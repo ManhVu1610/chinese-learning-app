@@ -14,14 +14,15 @@ import {
   Undo2,
   Volume2,
 } from 'lucide-react'
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import Page from '../components/layout/Page'
 import { Choice } from '../components/practice/PracticeSetup'
 import { useSpeech } from '../hooks/useSpeech'
-import { playCorrect, playWrong } from '../lib/sfx'
+import { playWrong } from '../lib/sfx'
 import type { Word } from '../types'
-import { fmtTime, GameFrame, GameOver, GameSetup, Stat, useSetting, useStopwatch, type Phase } from './shared'
+import { gameSfx } from './gameSfx'
+import { Burst, fmtTime, GameFrame, GameOver, GameSetup, Stat, useSetting, useStopwatch, type Phase } from './shared'
 import {
   applyMove,
   buildCategories,
@@ -115,7 +116,22 @@ export default function Solitaire() {
   const [budget, setBudget] = useState(999)
   /** số thẻ úp nhiều nhất trong một cột lúc chia bài (để tính chiều cao cố định của vùng cột) */
   const [maxDown, setMaxDown] = useState(0)
+  // Hiệu ứng: thẻ vừa rút (trượt từ chồng bài sang), ô đích vừa hoàn thành nhóm (nổ sáng).
+  const [drawnId, setDrawnId] = useState<string | null>(null)
+  const [burstSlot, setBurstSlot] = useState<{ i: number; t: number } | null>(null)
+  // Các thẻ đang úp ở lần vẽ trước: thẻ nào vừa lật ngửa thì chạy hiệu ứng lật.
+  const prevDown = useRef(new Set<string>())
   const ms = useStopwatch(phase === 'play', game)
+  // Sau mỗi lần vẽ: ghi lại các thẻ đang úp, để lần vẽ sau biết thẻ nào vừa lật ngửa.
+  useEffect(() => {
+    if (state)
+      prevDown.current = new Set(
+        state.cols
+          .flat()
+          .filter((c) => !c.up)
+          .map((c) => c.id),
+      )
+  }, [state])
   const { w: W, h: H } = useCardSize(Math.max(state?.cols.length ?? 4, state?.slots.length ?? 4))
   // Phần lộ ra của thẻ ngửa bị đè: đủ thấy nhãn góc trên, không lộ chữ lớn ở giữa.
   const PEEK_UP = Math.max(28, Math.round(H * 0.3))
@@ -136,7 +152,12 @@ export default function Solitaire() {
     setHint(null)
     setHints(0)
     setGame((g) => g + 1)
+    setDrawnId(null)
+    setBurstSlot(null)
+    prevDown.current = new Set()
     setPhase('play')
+    // Tiếng chia bài: mỗi thẻ trên cột một tiếng, khớp nhịp thẻ rơi.
+    gameSfx.deal(dealt.state.cols.reduce((n, col) => n + col.length, 0))
   }
 
   const playStage = (s: Stage) => {
@@ -242,11 +263,11 @@ export default function Solitaire() {
                 {t('game.solitaire.stage_range', { from, to, k: list[0].topics.length })}
               </h2>
               <ul className="mt-2 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
-                {list.map((s) => {
+                {list.map((s, idx) => {
                   const best = progress[s.key]
                   const isNext = s.key === nextKey
                   return (
-                    <li key={s.key}>
+                    <li key={s.key} className="g-fade-up" style={{ animationDelay: `${Math.min(idx, 20) * 25}ms` }}>
                       <button
                         type="button"
                         onClick={() => playStage(s)}
@@ -340,7 +361,24 @@ export default function Solitaire() {
     setState(next)
     setSel(null)
     setHint(null)
-    if (placedToSlot) playCorrect()
+    setDrawnId(m.kind === 'draw' && next.waste.length > state.waste.length ? next.waste[next.waste.length - 1].id : null)
+    if (next.done.length > state.done.length) {
+      // Nhóm vừa hoàn thành: ô đích chứa nhóm đó trước nước đi này.
+      const cat = next.done[next.done.length - 1]
+      const i = state.slots.findIndex((sl) => sl?.cat === cat)
+      if (i >= 0) {
+        const t = performance.now()
+        setBurstSlot({ i, t })
+        setTimeout(() => setBurstSlot((b) => (b?.t === t ? null : b)), 800)
+      }
+    }
+    // Âm thanh theo nước đi: rút / xếp lại chồng bài, đặt lên cột, lên ô đích, hoàn thành nhóm, lật thẻ úp.
+    if (m.kind === 'draw') (next.waste.length > state.waste.length ? gameSfx.draw : gameSfx.shuffle)()
+    else if (next.done.length > state.done.length) gameSfx.groupDone()
+    else if (placedToSlot) gameSfx.slot()
+    else gameSfx.place()
+    const downs = (st: State) => st.cols.reduce((n, col) => n + col.filter((c) => !c.up).length, 0)
+    if (downs(next) < downs(state)) setTimeout(() => gameSfx.flip(), 120)
     if (isWon(next, cats) || next.moves >= budget) finish(next)
     return true
   }
@@ -366,6 +404,7 @@ export default function Solitaire() {
   }
 
   const select = (src: Source) => {
+    gameSfx.pick()
     const cards = pickUp(state, src)
     if (!cards) return
     if (sameSource(sel, src)) return setSel(null)
@@ -399,6 +438,7 @@ export default function Solitaire() {
   }
 
   const askHint = () => {
+    gameSfx.hint()
     setHints((h) => h + 1)
     // Gợi ý theo lời giải ngắn nhất tìm được; không còn đủ lượt để thắng thì báo luôn.
     const sol = bestSolution(state, cats)
@@ -412,6 +452,7 @@ export default function Solitaire() {
     if (!prev) return
     setState(prev)
     setHistory((h) => h.slice(0, -1))
+    gameSfx.undo()
     setSel(null)
     setHint(null)
   }
@@ -427,6 +468,7 @@ export default function Solitaire() {
     (hintFrom?.type === 'col' && hintFrom.col === col && index >= hintFrom.index)
   const movesLeft = Math.max(0, budget - state.moves)
   const wasteTop = state.waste[state.waste.length - 1]
+  const justFlipped = (c: SCard) => c.up && prevDown.current.has(c.id)
   const gridCols = Math.max(state.cols.length, state.slots.length)
   const maxUp = Math.max(...cats.map((c) => c.words.length + 1))
   const colSpace = maxDown * PEEK_DOWN + (maxUp - 1) * PEEK_UP + H
@@ -436,6 +478,7 @@ export default function Solitaire() {
       card={c}
       cats={cats}
       flipped={flipped.includes(c.id)}
+      flipIn={justFlipped(c)}
       showPinyin={showPinyin}
       lang={lang}
       onFlip={() => flip(c.id)}
@@ -482,7 +525,9 @@ export default function Solitaire() {
             title={t('game.solitaire.moves_left')}
           >
             <span className="text-xs font-extrabold text-ink-soft">{t('game.solitaire.moves_short')}</span>
-            <span className="text-3xl leading-none font-extrabold tabular-nums">{movesLeft}</span>
+            <span key={movesLeft} className="g-pop text-3xl leading-none font-extrabold tabular-nums">
+              {movesLeft}
+            </span>
           </div>
           <div className="min-w-0 flex-1" />
           {/* Bài lật: xòe tối đa 3 thẻ vừa rút, thẻ mới nhất nằm trái (cầm được), thẻ cũ hơn lộ một dải bên phải */}
@@ -496,7 +541,11 @@ export default function Solitaire() {
                     <FannedCard key={c.id} card={c} cats={cats} left={(k + 1) * FAN(W)} width={W} height={H} strip={FAN(W)} z={2 - k} />
                   ))
                   .reverse()}
-                <div className="absolute top-0 left-0 z-10" style={{ width: W, height: H }}>
+                <div
+                  key={wasteTop.id}
+                  className={clsx('absolute top-0 left-0 z-10', drawnId === wasteTop.id && 'g-slide-in')}
+                  style={{ width: W, height: H }}
+                >
                   {faceCard(wasteTop, {
                     selected: isSel({ type: 'waste' }),
                     onClick: () => select({ type: 'waste' }),
@@ -512,7 +561,7 @@ export default function Solitaire() {
             type="button"
             onClick={() => run({ kind: 'draw' })}
             disabled={!state.stock.length && !state.waste.length}
-            className={clsx('relative shrink-0 rounded-2xl', hintDraw && 'ring-4 ring-amber-300')}
+            className={clsx('relative shrink-0 rounded-2xl', hintDraw && 'g-breathe ring-4 ring-amber-300')}
             style={{ width: W, height: H }}
             aria-label={state.stock.length ? t('game.solitaire.draw') : t('game.solitaire.recycle')}
             title={state.stock.length ? t('game.solitaire.draw') : t('game.solitaire.recycle')}
@@ -541,20 +590,21 @@ export default function Solitaire() {
             const slotFlipped = !!slot && flipped.includes(flipKey)
             return (
               <div key={i} className="relative mx-auto" style={{ width: W, height: H }}>
+                {burstSlot?.i === i && <Burst key={burstSlot.t} color="#c9a3ff" size={W} />}
                 <button
                   type="button"
                   onClick={() => dropOn({ type: 'slot', slot: i }, id)}
                   className={clsx(
                     'relative h-full w-full overflow-hidden rounded-2xl border-2 text-center transition-colors',
                     slot ? 'border-ink shadow-block-sm' : 'border-dashed border-ink/30 bg-white/40 text-ink-muted',
-                    target && 'ring-4 ring-amber-300',
+                    target && 'g-breathe ring-4 ring-amber-300',
                     bad === id && 'animate-wiggle',
                   )}
                   style={{ background: slot ? CAT_BG : undefined }}
                 >
                   {slot && cat ? (
                     <span className="flex h-full flex-col items-center justify-center gap-0.5 px-1 pt-4 pb-5 leading-tight">
-                      <span className="flex items-center gap-1 text-xs font-extrabold">
+                      <span key={`${slot.cat}-${slot.count}`} className="g-pop flex items-center gap-1 text-xs font-extrabold">
                         <Crown size={12} />
                         {slot.count}/{cat.words.length}
                       </span>
@@ -630,7 +680,7 @@ export default function Solitaire() {
             return (
               <div
                 key={ci}
-                className={clsx('relative mx-auto rounded-2xl', target && 'ring-4 ring-amber-300')}
+                className={clsx('relative mx-auto rounded-2xl', target && 'g-breathe ring-4 ring-amber-300')}
                 style={{ width: W, height: Math.max(colSpace, height) + 8 }}
                 onClick={(e) => {
                   if (e.target === e.currentTarget && sel) dropOn({ type: 'col', col: ci }, `col${ci}`)
@@ -651,7 +701,12 @@ export default function Solitaire() {
                 {col.map((c, i) => {
                   const top = col.slice(0, i).reduce((h, x) => h + (x.up ? PEEK_UP : PEEK_DOWN), 0)
                   return (
-                    <div key={c.id} className="absolute inset-x-0" style={{ top, height: H }}>
+                    <div
+                      key={c.id}
+                      className="g-card-in absolute inset-x-0"
+                      // Lúc mới chia bài: thẻ rơi xuống lần lượt theo cột; về sau thẻ được đặt sang cột mới thì nảy ngay.
+                      style={{ top, height: H, animationDelay: state.moves === 0 && !history.length ? `${ci * 70 + i * 55}ms` : undefined }}
+                    >
                       {c.up ? (
                         faceCard(c, {
                           selected: inSelRun(ci, i),
@@ -812,6 +867,7 @@ function FaceCard({
   card,
   cats,
   flipped,
+  flipIn,
   showPinyin,
   lang,
   onFlip,
@@ -823,6 +879,8 @@ function FaceCard({
   card: SCard
   cats: Category[]
   flipped: boolean
+  /** thẻ vừa lật ngửa: chạy hiệu ứng lật */
+  flipIn?: boolean
   showPinyin: boolean
   lang: 'vi' | 'en'
   onFlip: () => void
@@ -840,6 +898,7 @@ function FaceCard({
     <div
       className={clsx(
         'relative h-full w-full rounded-2xl border-2 border-ink shadow-block-sm transition-transform',
+        flipIn && 'g-flip-in',
         selected && '-translate-y-1.5 ring-4 ring-amber-300',
         bad && 'animate-wiggle',
       )}

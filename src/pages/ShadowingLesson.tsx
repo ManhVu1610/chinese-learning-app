@@ -15,6 +15,7 @@ import {
   Play,
   Repeat,
   Scissors,
+  Settings2,
   SkipBack,
   SkipForward,
   Trash2,
@@ -28,12 +29,17 @@ import Page from '../components/layout/Page'
 import Modal from '../components/Modal'
 import { useDictionary } from '../hooks/useDictionary'
 import {
+  channelLabel,
   fetchPresetSegments,
   formatTime,
+  lessonTitle,
+  loadChannels,
   newSegmentId,
   parseTranscript,
   presetInfo,
+  segMeaning,
   useShadowing,
+  type ChannelInfo,
   type ShadowSegment,
 } from '../hooks/useShadowing'
 import { useYouTubePlayer } from '../hooks/useYouTubePlayer'
@@ -48,14 +54,38 @@ interface View {
   showMeaning: boolean
   /** Tự ngắt câu: dừng video ở cuối mỗi câu để người học nói theo */
   autoPause: boolean
+  quality: Quality
+  /** Âm lượng 0–100 */
+  volume: number
 }
-const DEFAULTS: View = { speed: 1, showPinyin: true, showMeaning: true, autoPause: false }
+type Quality = 'low' | 'auto' | 'high'
+const QUALITIES: Quality[] = ['high', 'auto', 'low']
+const QUALITY_SCALE: Record<Quality, number> = { low: 0.5, auto: 1, high: 2.5 }
+/** Tên mức chất lượng YouTube đang phát → nhãn dễ hiểu. */
+const QUALITY_LABEL: Record<string, string> = {
+  tiny: '144p',
+  small: '240p',
+  medium: '360p',
+  large: '480p',
+  hd720: '720p',
+  hd1080: '1080p',
+  hd1440: '1440p',
+  hd2160: '4K',
+  highres: '4K+',
+}
+const DEFAULTS: View = { speed: 1, showPinyin: true, showMeaning: true, autoPause: false, quality: 'auto', volume: 100 }
 
 /** Một bài shadowing: video + thanh điều khiển bên trái, bản chép từng câu bên phải; có chế độ phóng to. */
 export default function ShadowingLesson() {
   const { id = '' } = useParams()
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const lang = i18n.language
+  const en = lang.startsWith('en')
   const { lessons, presetsLoaded, patch, patchSegment } = useShadowing()
+  const [channels, setChannels] = useState<ChannelInfo[]>([])
+  useEffect(() => {
+    loadChannels().then(setChannels)
+  }, [])
   const lesson = lessons.find((l) => l.id === id)
   const yt = useYouTubePlayer(lesson?.videoId ?? '')
   const { words: dictionary } = useDictionary()
@@ -74,6 +104,9 @@ export default function ShadowingLesson() {
   const [time, setTime] = useState(0)
   const [playing, setPlaying] = useState(false)
   const [muted, setMuted] = useState(false)
+  const [started, setStarted] = useState(false)
+  const [qualityNow, setQualityNow] = useState('')
+  const [qualityOpen, setQualityOpen] = useState(false)
   const [active, setActive] = useState(-1)
   const [loopIdx, setLoopIdx] = useState<number | null>(null)
   const [zoom, setZoom] = useState(false)
@@ -94,8 +127,14 @@ export default function ShadowingLesson() {
     if (!info?.count) return
     if (lesson.segments.length && (lesson.rev ?? 0) === (info.rev ?? 0)) return
     fetchPresetSegments(lesson.videoId).then((d) => {
-      if (d?.segments.length)
-        patch(lesson.id, { segments: d.segments, title: d.title ?? lesson.title, channel: d.channel, rev: info.rev ?? 0 })
+      if (!d?.segments.length) return
+      // Bản mới của file bài: giữ lại đánh dấu và điểm tự chấm của những câu không đổi.
+      const old = new Map(lesson.segments.map((s) => [`${s.start}|${s.text}`, s]))
+      const segs = d.segments.map((s) => {
+        const o = old.get(`${s.start}|${s.text}`)
+        return o ? { ...s, id: o.id, starred: o.starred, grade: o.grade } : s
+      })
+      patch(lesson.id, { segments: segs, title: d.title ?? lesson.title, channel: d.channel, rev: info.rev ?? 0 })
     })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lesson?.id, presetsLoaded])
@@ -130,7 +169,9 @@ export default function ShadowingLesson() {
       const { segments: segs, loopIdx: loop, autoPause } = live.current
       const isPlaying = p.getPlayerState() === 1
       setPlaying(isPlaying)
+      if (isPlaying) setStarted(true)
       setMuted(p.isMuted())
+      setQualityNow(p.getPlaybackQuality?.() ?? '')
       if (loop !== null && segs[loop] && isPlaying && now >= segs[loop].end - 0.05) {
         p.seekTo(segs[loop].start, true)
         lastT.current = segs[loop].start
@@ -156,6 +197,13 @@ export default function ShadowingLesson() {
   useEffect(() => {
     yt.player.current?.setPlaybackRate(view.speed)
   }, [view.speed, yt.player])
+  useEffect(() => {
+    if (yt.ready) yt.player.current?.setVolume(view.volume)
+  }, [view.volume, yt.ready, yt.player])
+  useEffect(() => {
+    // YouTube thường bỏ qua lệnh này, kích thước khung (scale) mới là thứ quyết định; gọi thêm cho chắc.
+    if (yt.ready) yt.player.current?.setPlaybackQuality?.(view.quality === 'high' ? 'hd1080' : view.quality === 'low' ? 'small' : 'default')
+  }, [view.quality, yt.ready, yt.player])
 
   // Cuộn bản chép theo câu đang chạy.
   const activeId = segments[active]?.id
@@ -220,7 +268,8 @@ export default function ShadowingLesson() {
     if (!lesson) return
     setTranslating(s.id)
     try {
-      patchSegment(lesson.id, s.id, { meaning: await translate(s.text, 'zh', 'vi') })
+      if (en) patchSegment(lesson.id, s.id, { meaningEn: await translate(s.text, 'zh', 'en') })
+      else patchSegment(lesson.id, s.id, { meaning: await translate(s.text, 'zh', 'vi') })
     } catch {
       /* lỗi mạng / hết lượt dịch miễn phí: giữ nguyên */
     } finally {
@@ -244,6 +293,12 @@ export default function ShadowingLesson() {
 
   const cur = segments[active]
   const duration = yt.duration || segments[segments.length - 1]?.end || 0
+  const title = lessonTitle(lesson, lang)
+  const channelName = lesson.channel ? channelLabel(lesson.channel, channels, lang) : ''
+  // Khung YouTube được làm cao hơn khung nhìn rồi cắt bớt trên/dưới để giấu tên video, kênh, logo của YouTube.
+  // Chất lượng: YouTube tự chọn theo kích thước khung, nên vẽ khung to/nhỏ hơn rồi thu/phóng về vừa chỗ.
+  const scale = QUALITY_SCALE[view.quality] ?? 1
+  const crop = 70 / scale
 
   const pill = (on: boolean, onClick: () => void, Icon: typeof Eye, label: string) => (
     <button key={label} type="button" onClick={onClick} aria-pressed={on} className={clsx('btn px-3 py-1.5 text-xs', on && 'bg-sand')}>
@@ -326,6 +381,39 @@ export default function ShadowingLesson() {
           <Gauge size={14} />
           {view.speed}x
         </button>
+        <span className="relative">
+          <button
+            type="button"
+            onClick={() => setQualityOpen((o) => !o)}
+            aria-expanded={qualityOpen}
+            title={t('shadowing.quality')}
+            className={clsx('btn px-3 py-1.5 text-xs', view.quality !== 'auto' && 'bg-sand')}
+          >
+            <Settings2 size={14} />
+            {(started && QUALITY_LABEL[qualityNow]) || t('shadowing.quality')}
+          </button>
+          {qualityOpen && (
+            <span className="box absolute bottom-full left-0 z-20 mb-2 flex w-56 flex-col p-1.5 sm:right-0 sm:left-auto">
+              {QUALITIES.map((q) => (
+                <button
+                  key={q}
+                  type="button"
+                  onClick={() => {
+                    setV({ quality: q })
+                    setQualityOpen(false)
+                  }}
+                  aria-pressed={view.quality === q}
+                  className={clsx('rounded-lg px-3 py-2 text-left text-sm', view.quality === q ? 'bg-sand font-bold' : 'hover:bg-paper')}
+                >
+                  {t(`shadowing.quality_${q}`)}
+                </button>
+              ))}
+              <span className="px-3 pt-1 pb-1.5 text-[11px] text-ink-soft">
+                {t('shadowing.quality_now', { q: (started && QUALITY_LABEL[qualityNow]) || '…' })}
+              </span>
+            </span>
+          )}
+        </span>
       </span>
     </div>
   )
@@ -350,15 +438,32 @@ export default function ShadowingLesson() {
         onClick={toggleMute}
         title={t('shadowing.volume')}
         aria-label={t('shadowing.volume')}
-        className="btn h-9 w-9 p-0"
+        className="btn h-9 w-9 shrink-0 p-0"
       >
-        {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
+        {muted || view.volume === 0 ? <VolumeX size={16} /> : <Volume2 size={16} />}
       </button>
+      <input
+        type="range"
+        min={0}
+        max={100}
+        step={5}
+        value={muted ? 0 : view.volume}
+        onChange={(e) => {
+          const v = Number(e.target.value)
+          setV({ volume: v })
+          if (muted && v > 0) {
+            p()?.unMute()
+            setMuted(false)
+          }
+        }}
+        aria-label={t('shadowing.volume')}
+        className="h-2 w-16 shrink-0 accent-[var(--color-brick)] sm:w-24"
+      />
     </div>
   )
 
   return (
-    <Page feature="shadowing" size="full" title={lesson.title} crumbs={[{ label: lesson.title }]} description={lesson.channel ?? ''}>
+    <Page feature="shadowing" size="full" title={title} crumbs={[{ label: title }]} description={channelName}>
       <div className={clsx(zoom && 'fixed inset-0 z-[60] overflow-y-auto bg-paper')}>
         <div
           className={clsx(zoom ? 'mx-auto space-y-3 px-4 py-4' : 'grid gap-5 lg:grid-cols-[minmax(0,1.55fr)_minmax(22rem,1fr)]')}
@@ -369,8 +474,8 @@ export default function ShadowingLesson() {
           <div className="min-w-0 space-y-3">
             {zoom ? (
               <div className="border-l-4 border-brick pl-3">
-                <p className="text-lg font-extrabold">{lesson.title}</p>
-                {lesson.channel && <p className="text-xs text-ink-soft">{lesson.channel}</p>}
+                <p className="text-lg font-extrabold">{title}</p>
+                {channelName && <p className="text-xs text-ink-soft">{channelName}</p>}
               </div>
             ) : (
               <Link to="/shadowing" className="inline-flex items-center gap-1 text-sm font-semibold text-ink-soft hover:text-ink">
@@ -379,12 +484,47 @@ export default function ShadowingLesson() {
               </Link>
             )}
             <div className="box relative overflow-hidden">
-              <div ref={yt.hostRef} className="aspect-video w-full bg-ink/90" />
+              <div className="relative aspect-video w-full overflow-hidden bg-black">
+                <div
+                  ref={yt.hostRef}
+                  className="absolute left-0"
+                  style={{
+                    top: -crop,
+                    width: `${scale * 100}%`,
+                    height: `calc((100% + ${crop * 2}px) * ${scale})`,
+                    transform: `scale(${1 / scale})`,
+                    transformOrigin: '0 0',
+                  }}
+                />
+                {/* Lớp che bắt bấm: chạm vào video để phát/dừng, không lộ giao diện YouTube khi rê chuột */}
+                <button
+                  type="button"
+                  onClick={togglePlay}
+                  disabled={!yt.ready}
+                  aria-label={playing ? t('shadowing.pause') : t('shadowing.play')}
+                  className="group absolute inset-0 flex items-center justify-center"
+                >
+                  {!started && (
+                    <img
+                      src={`https://i.ytimg.com/vi/${lesson.videoId}/hqdefault.jpg`}
+                      alt=""
+                      className="absolute inset-0 h-full w-full object-cover"
+                    />
+                  )}
+                  {!playing && (
+                    <span className="sticker relative bg-card p-4 transition-transform group-hover:scale-110">
+                      <Play size={28} />
+                    </span>
+                  )}
+                </button>
+              </div>
               {/* Phụ đề đè lên video khi phóng to */}
               {zoom && cur && (view.showMeaning || view.showPinyin) && (
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/55 to-transparent px-6 pt-10 pb-5 text-center">
                   {words(cur, 'sub')}
-                  {view.showMeaning && cur.meaning && <p className="mt-2 text-lg font-bold text-white drop-shadow">{cur.meaning}</p>}
+                  {view.showMeaning && segMeaning(cur, lang) && (
+                    <p className="mt-2 text-lg font-bold text-white drop-shadow">{segMeaning(cur, lang)}</p>
+                  )}
                 </div>
               )}
             </div>
@@ -507,8 +647,8 @@ export default function ShadowingLesson() {
                       className="field py-1 font-kai text-base"
                     />
                     <input
-                      value={s.meaning ?? ''}
-                      onChange={(e) => updateSeg(s.id, { meaning: e.target.value })}
+                      value={(en ? s.meaningEn : s.meaning) ?? ''}
+                      onChange={(e) => updateSeg(s.id, en ? { meaningEn: e.target.value } : { meaning: e.target.value })}
                       placeholder={t('shadowing.ph_meaning')}
                       className="field py-1 text-xs"
                     />
@@ -551,8 +691,8 @@ export default function ShadowingLesson() {
                     </div>
                     {words(s, 'card')}
                     {view.showMeaning &&
-                      (s.meaning ? (
-                        <p className="mt-2 text-sm text-ink-soft italic">{s.meaning}</p>
+                      ((en ? s.meaningEn : s.meaning) ? (
+                        <p className="mt-2 text-sm text-ink-soft italic">{en ? s.meaningEn : s.meaning}</p>
                       ) : (
                         <button
                           type="button"

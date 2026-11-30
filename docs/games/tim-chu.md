@@ -44,3 +44,7 @@ Chạy `npm run find-char` (đọc dữ liệu của Learn ở chế độ chỉ
 2. Vì dữ liệu nét không có sẵn thông tin "nét nào thuộc thành phần nào", viết script dựng dữ liệu kết hợp cây phân tách và so hình, chỉnh ngưỡng bằng cách kiểm tra tay trên các chữ 减, 想, 好, 明, 国, 谢, 踢.
 3. Giao diện vẽ chữ bằng SVG từ chính dữ liệu nét của app (`public/strokes`), dùng lại khung chung của mục Trò chơi (chọn nguồn từ, thanh chỉ số, màn kết thúc).
 4. Kiểm tra trong Chrome không giao diện: chơi trọn 3 chữ lớn (对, 起, 是) với 1 lần chọn sai, tới màn kết thúc.
+
+## Hiệu ứng
+
+Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).

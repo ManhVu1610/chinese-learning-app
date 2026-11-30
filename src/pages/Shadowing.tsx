@@ -1,11 +1,21 @@
 import clsx from 'clsx'
-import { ExternalLink, ListVideo, Play, Trash2, X } from 'lucide-react'
+import { ListVideo, Play, Trash2, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useSearchParams } from 'react-router-dom'
 import Page from '../components/layout/Page'
 import { ConfirmDialog } from '../components/notebook/Dialogs'
-import { formatTime, loadChannels, presetInfo, useShadowing, type ChannelInfo, type ShadowLesson } from '../hooks/useShadowing'
+import {
+  channelLabel,
+  formatTime,
+  lessonTitle,
+  loadChannels,
+  playlistLabel,
+  presetInfo,
+  useShadowing,
+  type ChannelInfo,
+  type ShadowLesson,
+} from '../hooks/useShadowing'
 
 type Tab = 'videos' | 'playlists' | 'mine'
 type Filter = 'all' | 'learning' | 'new'
@@ -62,7 +72,8 @@ export default function Shadowing() {
     return [...m.entries()]
   }, [videos, active])
   const info = channels.find((c) => c.name === active)
-  const nf = new Intl.NumberFormat(i18n.language, { notation: 'compact' })
+  const label = (name: string) => channelLabel(name, channels, i18n.language)
+  const plLabel = (name: string) => playlistLabel(name, active, channels, i18n.language)
 
   const shown = videos
     .filter((l) => !playlistFilter || (l.playlist || active) === playlistFilter)
@@ -75,7 +86,7 @@ export default function Shadowing() {
         <div className="mb-5 flex gap-2 overflow-x-auto pb-2" role="tablist" aria-label={t('shadowing.channels')}>
           {names.map((n) => {
             const c = channels.find((x) => x.name === n)
-            const label = n === MINE ? t('shadowing.tab_mine') : n
+            const name = n === MINE ? t('shadowing.tab_mine') : label(n)
             return (
               <button
                 key={n}
@@ -88,8 +99,8 @@ export default function Shadowing() {
                 }}
                 className={clsx('btn shrink-0 gap-2 py-1.5 pr-4 pl-1.5 text-sm', n === active && 'btn-primary')}
               >
-                <Avatar name={label} src={sized(c?.avatar, 's64')} className="h-7 w-7 text-xs" />
-                {label}
+                <Avatar name={name} src={sized(c?.avatar, 's64')} className="h-7 w-7 text-xs" />
+                {name}
               </button>
             )
           })}
@@ -107,23 +118,7 @@ export default function Shadowing() {
           <div className="mt-5 flex flex-wrap items-center gap-5">
             <Avatar name={active} src={sized(info?.avatar, 's176')} className="h-20 w-20 text-3xl sm:h-28 sm:w-28" />
             <div className="min-w-0 flex-1">
-              <h2 className="text-2xl font-extrabold break-words sm:text-4xl">{info?.title?.trim() || active}</h2>
-              <p className="mt-1 text-sm text-ink-soft">
-                {[
-                  info?.handle,
-                  info?.subscribers ? t('shadowing.subscribers', { n: nf.format(info.subscribers) }) : null,
-                  t('shadowing.video_count', { n: videos.length }),
-                ]
-                  .filter(Boolean)
-                  .join(' • ')}
-              </p>
-              {info?.description && <p className="mt-1 line-clamp-1 text-sm text-ink-soft">{info.description}</p>}
-              {info?.url && (
-                <a href={info.url} target="_blank" rel="noreferrer" className="btn mt-3 gap-2 px-4 py-1.5 text-sm">
-                  <ExternalLink size={14} />
-                  {t('shadowing.open_youtube')}
-                </a>
-              )}
+              <h2 className="text-2xl font-extrabold break-words sm:text-4xl">{label(active)}</h2>
             </div>
           </div>
         </header>
@@ -164,7 +159,7 @@ export default function Shadowing() {
                   </span>
                 </div>
               </div>
-              <p className="mt-2 line-clamp-2 font-extrabold group-hover:text-brick">{name}</p>
+              <p className="mt-2 line-clamp-2 font-extrabold group-hover:text-brick">{plLabel(name)}</p>
               <p className="text-sm font-semibold text-ink-soft group-hover:text-ink">{t('shadowing.view_playlist')}</p>
             </button>
           ))}
@@ -188,7 +183,7 @@ export default function Shadowing() {
             ))}
             {playlistFilter && (
               <button type="button" onClick={() => set({ ds: null })} className="tag ml-1 gap-1 bg-sand text-sm">
-                {t('shadowing.playlist_filter', { name: playlistFilter })}
+                {t('shadowing.playlist_filter', { name: plLabel(playlistFilter) })}
                 <X size={13} aria-label={t('shadowing.clear_filter')} />
               </button>
             )}
@@ -234,7 +229,8 @@ function Avatar({ name, src, className }: { name: string; src?: string; classNam
 
 /** Thẻ video kiểu YouTube: ảnh 16:9 bo góc, thời lượng ở góc, vạch hồng = phần đã luyện. */
 function VideoCard({ lesson: l, onDelete }: { lesson: ShadowLesson; onDelete?: (l: ShadowLesson) => void }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const title = lessonTitle(l, i18n.language)
   const p = presetInfo(l.videoId)
   const total = l.segments.length || p?.count || 0
   const done = doneOf(l)
@@ -264,7 +260,7 @@ function VideoCard({ lesson: l, onDelete }: { lesson: ShadowLesson; onDelete?: (
             </span>
           )}
         </div>
-        <p className="mt-2 line-clamp-2 pr-8 leading-snug font-extrabold group-hover:text-brick">{l.title}</p>
+        <p className="mt-2 line-clamp-2 pr-8 leading-snug font-extrabold group-hover:text-brick">{title}</p>
         <p className="mt-0.5 text-sm text-ink-soft">
           {total
             ? [t('shadowing.sentence_count', { n: total }), done ? t('shadowing.practiced', { done }) : null].filter(Boolean).join(' • ')
@@ -276,7 +272,7 @@ function VideoCard({ lesson: l, onDelete }: { lesson: ShadowLesson; onDelete?: (
           type="button"
           onClick={() => onDelete(l)}
           title={t('shadowing.delete')}
-          aria-label={`${t('shadowing.delete')} ${l.title}`}
+          aria-label={`${t('shadowing.delete')} ${title}`}
           className="btn absolute right-0 bottom-6 h-8 w-8 p-0 text-brick hover:bg-coral"
         >
           <Trash2 size={14} />

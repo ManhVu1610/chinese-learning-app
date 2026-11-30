@@ -12,6 +12,11 @@ export interface YTPlayer {
   mute(): void
   unMute(): void
   isMuted(): boolean
+  setVolume(v: number): void
+  getVolume(): number
+  getPlaybackQuality?(): string
+  getAvailableQualityLevels?(): string[]
+  setPlaybackQuality?(q: string): void
   getVideoData?(): { title?: string }
   destroy(): void
 }
@@ -76,7 +81,8 @@ export function useYouTubePlayer(videoId: string) {
         width: '100%',
         height: '100%',
         host: 'https://www.youtube-nocookie.com',
-        playerVars: { rel: 0, modestbranding: 1, playsinline: 1, cc_load_policy: 0 },
+        // Ẩn thanh điều khiển, chú thích, phím tắt của YouTube: app có điều khiển riêng.
+        playerVars: { rel: 0, modestbranding: 1, playsinline: 1, cc_load_policy: 0, controls: 0, disablekb: 1, fs: 0, iv_load_policy: 3 },
         events: {
           onReady: () => {
             if (cancelled) return

@@ -34,3 +34,7 @@ Chủ đề riêng: **Ao sen**. Mặt ao xanh, mỗi thẻ là một lá sen; n�
 1. Ảnh mẫu 7 chỉ dùng để lấy luật (lưới thẻ chữ Hán kèm pinyin và thẻ nghĩa, chạm hai thẻ cùng từ để dọn, thanh thời gian). Giao diện làm mới theo chủ đề Ao sen, vẽ bằng CSS và emoji, không dùng hình của ứng dụng khác.
 2. Thêm kiểu Úp lá để có thêm một mức khó dựa trên trí nhớ.
 3. Kiểm tra trong Chrome không giao diện: nối hết 2 ao liên tiếp tới màn kết thúc; để hết giờ ở mức Gấp (thua đúng lúc); xem bố cục 10 cặp trên màn hình điện thoại.
+
+## Hiệu ứng
+
+Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).

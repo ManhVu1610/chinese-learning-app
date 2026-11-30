@@ -29,3 +29,7 @@ Chủ đề riêng: **Vườn rau**. Luống đất nâu, mỗi lượt một co
 
 1. Ảnh mẫu 9 chỉ dùng để lấy luật (một vật mang nghĩa rơi xuống, 4 đáp án chữ Hán + pinyin có số 1–4, tim, tốc độ, tạm dừng). Giao diện làm lại theo chủ đề Vườn rau bằng CSS và emoji; mạng sống là ba cây cải thay vì trái tim trên thành phố.
 2. Kiểm tra trong Chrome không giao diện: chọn đúng bằng phím 1–4, một lần chọn sai, chơi hết 10 con bọ tới màn kết thúc.
+
+## Hiệu ứng
+
+Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).

@@ -8,7 +8,8 @@ import { playCorrect, playWrong } from '../lib/sfx'
 import { fetchStrokes, type StrokeData } from '../lib/strokes'
 import type { Word } from '../types'
 import { loadFindChar, shapeDistance, SHAPE_OK, type FindCharData } from './findCharData'
-import { fmtTime, GameFrame, GameOver, GameSetup, han, shuffle, Stat, useSetting, useStopwatch, type Phase } from './shared'
+import { gameSfx } from './gameSfx'
+import { Burst, fmtTime, GameFrame, GameOver, GameSetup, han, shuffle, Stat, useSetting, useStopwatch, type Phase } from './shared'
 
 /**
  * Tìm chữ (字中找字): một chữ lớn hiện mờ trong ô 田, người chơi chọn các nét để ghép thành một chữ ẩn bên trong
@@ -170,6 +171,8 @@ export default function FindChar() {
     playCorrect()
     if (supported) setTimeout(() => speak(hit.char), 300)
     setFound((f) => [...f, hit.char])
+    // Tìm đủ số chữ ẩn của lượt: hợp âm hoàn thành.
+    if (found.length + 1 >= level) setTimeout(() => gameSfx.groupDone(), 250)
     setStats((s) => ({ ...s, found: s.found + 1 }))
     setMsg({ kind: round.hints.includes(hit.char) ? 'ok' : 'extra', char: hit.char })
     setGlow(sel)
@@ -224,7 +227,8 @@ export default function FindChar() {
         </p>
 
         {/* Chữ lớn trong ô 田 */}
-        <div className="box mt-3 p-3">
+        <div className="box relative mt-3 p-3">
+          {(msg?.kind === 'ok' || msg?.kind === 'extra') && <Burst key={found.length} color="#3f9a6b" size={140} />}
           <svg viewBox="0 0 1024 1024" className="w-full touch-manipulation select-none" role="group" aria-label={round.char}>
             <rect x="8" y="8" width="1008" height="1008" fill="none" stroke="var(--color-line)" strokeWidth="6" />
             <line x1="512" y1="8" x2="512" y2="1016" stroke="var(--color-line)" strokeWidth="4" strokeDasharray="18 14" />
@@ -297,6 +301,7 @@ export default function FindChar() {
                 onClick={() => c && (supported && speak(c), revealStrokes(c))}
                 className={clsx(
                   'flex h-20 w-16 flex-col items-center justify-center rounded-2xl border-2 leading-tight',
+                  c && 'g-bounce-in',
                   c ? 'border-ink bg-card' : 'border-dashed border-line bg-paper text-2xl text-ink-muted',
                 )}
               >

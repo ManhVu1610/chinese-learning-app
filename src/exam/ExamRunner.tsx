@@ -170,7 +170,7 @@ export default function ExamRunner({
       <section className="mx-auto max-w-2xl px-4 py-10">
         <div className="box p-6 text-center md:p-8">
           <p className="text-sm font-bold text-ink-soft">
-            HSK {paper.level} · {paper.code} · {t('exam.section_n', { n: s.sectionIdx + 1, total: sections.length })}
+            {t('exam.paper_name', { level: paper.level, n: paper.no })} · {t('exam.section_n', { n: s.sectionIdx + 1, total: sections.length })}
           </p>
           <h1 className="mt-2 text-4xl font-extrabold" lang="zh-CN">
             {SECTION_ZH[secKey]}
@@ -210,7 +210,7 @@ export default function ExamRunner({
       <header className="box sticky top-2 z-20 flex flex-wrap items-center gap-x-4 gap-y-2 px-4 py-2.5">
         <div className="w-full min-w-0 sm:w-auto sm:flex-1">
           <p className="truncate text-xs font-bold text-ink-soft">
-            HSK {paper.level} · {paper.code} · {t(`exam.mode.${s.mode}`)}
+            {t('exam.paper_name', { level: paper.level, n: paper.no })} · {t(`exam.mode.${s.mode}`)}
           </p>
           <div className="flex flex-wrap gap-1.5 pt-0.5">
             {sections.map((k, i) => (

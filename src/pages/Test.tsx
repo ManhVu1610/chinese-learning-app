@@ -44,7 +44,6 @@ function usePaper(file: string | undefined) {
   return { paper, error }
 }
 
-const paperName = (m: Pick<ExamMeta, 'level' | 'code'>) => `HSK ${m.level} · ${m.code}`
 const passMark = (level: number) => (level <= 2 ? 120 : 180)
 const LEVEL_KEY = 'hsk_exam_level'
 
@@ -91,7 +90,7 @@ function PaperList() {
         <div className="box mb-6 flex flex-wrap items-center gap-3 bg-sand/60 p-4">
           <Clock size={20} />
           <p className="min-w-0 flex-1 font-semibold">
-            {t('exam.in_progress', { name: paperName(sessionMeta) })}
+            {t('exam.in_progress', { name: t('exam.paper_name', { level: sessionMeta.level, n: sessionMeta.no }) })}
             <span className="block text-sm font-normal text-ink-soft">
               {t(`exam.mode.${session.mode}`)} · {t(`exam.scope.${session.scope}`)}
             </span>
@@ -140,7 +139,7 @@ function PaperList() {
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block text-xs font-bold text-ink-soft">HSK {m.level}</span>
-                  <span className="block text-lg font-extrabold group-hover:text-brick">{m.code}</span>
+                  <span className="block text-lg font-extrabold group-hover:text-brick">{t('exam.paper_no', { n: m.no })}</span>
                   <span className="mt-1 block text-sm text-ink-soft">
                     {m.counts.writing
                       ? t('exam.counts', { l: m.counts.listening, r: m.counts.reading, w: m.counts.writing })
@@ -173,7 +172,7 @@ function PaperList() {
               return (
                 <li key={r.id} className="flex flex-wrap items-center gap-3 px-4 py-2.5">
                   <Link to={`/test/result/${r.id}`} className="min-w-0 flex-1 hover:text-brick">
-                    <span className="font-bold">{m ? paperName(m) : r.paperId}</span>
+                    <span className="font-bold">{m ? t('exam.paper_name', { level: m.level, n: m.no }) : r.paperId}</span>
                     <span className="block text-xs text-ink-soft">
                       {new Date(r.date).toLocaleString(i18n.language)} · {t(`exam.mode.${r.mode}`)} · {t(`exam.scope.${r.scope}`)}
                     </span>
@@ -245,9 +244,9 @@ function Setup() {
     <Page
       feature="test"
       size="narrow"
-      title={paperName(meta)}
+      title={t('exam.paper_name', { level: meta.level, n: meta.no })}
       description={t('exam.setup_desc', { level: meta.level })}
-      crumbs={[{ label: paperName(meta) }]}
+      crumbs={[{ label: t('exam.paper_name', { level: meta.level, n: meta.no }) }]}
     >
       <div className="space-y-3">
         <SettingsSection title={t('exam.choose_mode')} summary={t(`exam.mode.${mode}`)} storageKey="exam_mode">
@@ -343,9 +342,9 @@ function ResultScreen() {
     <Page
       feature="test"
       size="default"
-      title={paperName(paper)}
+      title={t('exam.paper_name', { level: paper.level, n: paper.no })}
       description={`${t('exam.result')} · ${t(`exam.scope.${record.scope}`)} · ${fmtClock(record.duration)}`}
-      crumbs={[{ label: paperName(paper), to: `/test/${paper.id}` }, { label: t('exam.result') }]}
+      crumbs={[{ label: t('exam.paper_name', { level: paper.level, n: paper.no }), to: `/test/${paper.id}` }, { label: t('exam.result') }]}
     >
       <ExamResult paper={paper} record={record} onRetry={() => nav(`/test/${paper.id}`)} />
     </Page>

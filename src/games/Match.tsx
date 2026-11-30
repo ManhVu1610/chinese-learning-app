@@ -7,7 +7,8 @@ import { hasMeaning } from '../components/practice/checks'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
-import { fmtTime, GameFrame, GameOver, GameSetup, shuffle, Stat, useSetting, useStopwatch, type Phase } from './shared'
+import { gameSfx } from './gameSfx'
+import { Burst, fmtTime, GameFrame, GameOver, GameSetup, shuffle, Stat, useSetting, useStopwatch, type Phase } from './shared'
 
 /**
  * Nối thẻ — chủ đề "Ao sen": các lá sen nổi trên mặt ao, nửa mang chữ Hán, nửa mang nghĩa (hoặc pinyin).
@@ -100,6 +101,7 @@ export default function Match() {
   }, [phase, deadline])
 
   const deal = (src: Word[], n: number, used: Set<string>) => {
+    setTimeout(() => gameSfx.deal(Math.min(pairs, src.length) * 2, 0.035), 50)
     const ws = pickWords(src, Math.min(pairs, src.length), pair, used)
     setCards(makeBoard(ws, pair))
     setSeen((s) => [...s, ...ws])
@@ -279,17 +281,19 @@ export default function Match() {
                 disabled={c.state === 'done'}
                 aria-label={open ? c.text : t('game.match.hidden')}
                 className={clsx(
-                  'relative flex aspect-[5/4] items-center justify-center p-2 text-center transition-all duration-300',
+                  'g-card-in relative flex aspect-[5/4] items-center justify-center p-2 text-center transition-all duration-300',
                   c.state === 'done' && 'pointer-events-none scale-75 opacity-0',
-                  isBad && 'animate-wiggle',
                   sel && !isBad && '-translate-y-1',
                 )}
-                style={{ transitionDelay: c.state === 'done' ? '250ms' : undefined }}
+                style={{ transitionDelay: c.state === 'done' ? '250ms' : undefined, animationDelay: `${i * 35}ms` }}
               >
+                {/* nối đúng: hai lá lóe sáng trước khi nở hoa */}
+                {sel && picked.length === 2 && !bad.length && <Burst color="#ff8fab" size={72} />}
                 {/* lá sen: hình tròn có khe hình nêm */}
                 <span
                   className={clsx(
                     'absolute top-1/2 left-1/2 aspect-square h-[108%] -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-ink',
+                    isBad && 'animate-wiggle',
                     isBad ? 'bg-coral' : sel ? 'bg-sand' : open ? (c.side === 'han' ? 'bg-[#bfe8a6]' : 'bg-[#d8f2c2]') : 'bg-[#7cc47a]',
                   )}
                   style={{

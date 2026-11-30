@@ -8,6 +8,8 @@ import SettingsSection from '../components/ui/SettingsSection'
 import { useSpeech } from '../hooks/useSpeech'
 import type { Word } from '../types'
 import type { GameKey } from './registry'
+import './games.css'
+import { gameSfx } from './gameSfx'
 
 export { han, shuffle } from './util'
 
@@ -92,7 +94,9 @@ function HowTo({ game }: { game: GameKey }) {
   const rules = t(`game.${game}.rules`, { returnObjects: true }) as string[]
   return (
     <SettingsSection title={t('game.how_to')} defaultOpen storageKey={`howto_${game}`}>
-      <ul className="list-disc space-y-1 pl-5 text-sm text-ink-soft">{Array.isArray(rules) && rules.map((r, i) => <li key={i}>{r}</li>)}</ul>
+      <ul className="list-disc space-y-1 pl-5 text-sm text-ink-soft">
+        {Array.isArray(rules) && rules.map((r, i) => <li key={i}>{r}</li>)}
+      </ul>
     </SettingsSection>
   )
 }
@@ -171,17 +175,28 @@ export function GameOver({
 }) {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
+  // Tiếng kèn khi thắng, hai nốt buồn khi thua (một lần khi màn kết thúc hiện ra).
+  useEffect(() => {
+    if (win) gameSfx.win()
+    else gameSfx.lose()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
   // Từ sai đưa lên đầu.
   const list = [...words].sort((a, b) => Number(wrongIds.includes(b.id)) - Number(wrongIds.includes(a.id)))
   return (
     <section className="mx-auto max-w-2xl px-4 py-8">
       <h1 className="text-xl font-bold">{t(`game.${game}.name`)}</h1>
-      <div className="box mt-5 p-6 text-center">
-        <p className="text-4xl">{win ? '🎉' : '💪'}</p>
+      <div className="box relative mt-5 overflow-hidden p-6 text-center">
+        {win && <Confetti />}
+        <p className="g-bounce-in text-4xl">{win ? '🎉' : '💪'}</p>
         <p className="mt-2 text-2xl font-extrabold">{win ? t('game.win') : (loseText ?? t('game.lose'))}</p>
         <dl className="mx-auto mt-4 grid max-w-md grid-cols-2 gap-2 text-sm sm:grid-cols-3">
-          {lines.map((l) => (
-            <div key={l.label} className="rounded-2xl border-2 border-line px-2 py-2">
+          {lines.map((l, i) => (
+            <div
+              key={l.label}
+              className="g-fade-up rounded-2xl border-2 border-line px-2 py-2"
+              style={{ animationDelay: `${300 + i * 90}ms` }}
+            >
               <dt className="text-xs text-ink-muted">{l.label}</dt>
               <dd className="text-lg font-extrabold tabular-nums">{l.value}</dd>
             </div>
@@ -233,3 +248,68 @@ export function GameOver({
 
 /** Phase chung: cài đặt → chơi → kết thúc. */
 export type Phase = 'setup' | 'play' | 'over'
+
+const CONFETTI_COLORS = ['#ff8fab', '#ffd166', '#8fd3c6', '#a59cf5', '#ffb38a', '#7ec4ff']
+
+/** Pháo giấy rơi (màn thắng). Vị trí, màu, góc xoay ngẫu nhiên, tạo một lần khi hiện. */
+export function Confetti({ count = 46 }: { count?: number }) {
+  const [pieces] = useState(() =>
+    Array.from({ length: count }, (_, i) => ({
+      left: Math.random() * 100,
+      x: `${(Math.random() - 0.5) * 160}px`,
+      r: `${(Math.random() - 0.5) * 900}deg`,
+      d: `${Math.random() * 0.5}s`,
+      w: 6 + Math.random() * 6,
+      color: CONFETTI_COLORS[i % CONFETTI_COLORS.length],
+      round: Math.random() < 0.3,
+    })),
+  )
+  return (
+    <div className="pointer-events-none absolute inset-0 z-10" aria-hidden>
+      {pieces.map((p, i) => (
+        <span
+          key={i}
+          className="g-confetti absolute top-0"
+          style={
+            {
+              left: `${p.left}%`,
+              width: p.w,
+              height: p.round ? p.w : p.w * 1.6,
+              background: p.color,
+              borderRadius: p.round ? '50%' : 2,
+              '--x': p.x,
+              '--r': p.r,
+              '--d': p.d,
+            } as React.CSSProperties
+          }
+        />
+      ))}
+    </div>
+  )
+}
+
+/** Hiệu ứng nổ nhỏ: vòng sáng + tia lấp lánh, đặt trong một khung position: relative. */
+export function Burst({ color = '#ffd166', size = 64 }: { color?: string; size?: number }) {
+  const sparks = 8
+  return (
+    <span className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center" aria-hidden>
+      <span className="g-ring absolute rounded-full border-4" style={{ width: size, height: size, borderColor: color }} />
+      {Array.from({ length: sparks }, (_, i) => {
+        const a = (i / sparks) * Math.PI * 2
+        return (
+          <span
+            key={i}
+            className="g-spark absolute h-2 w-2 rounded-full"
+            style={
+              {
+                background: i % 2 ? color : '#ffffff',
+                '--dx': `${Math.cos(a) * size * 0.75}px`,
+                '--dy': `${Math.sin(a) * size * 0.75}px`,
+              } as React.CSSProperties
+            }
+          />
+        )
+      })}
+    </span>
+  )
+}

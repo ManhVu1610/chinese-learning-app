@@ -7,7 +7,8 @@ import { hasMeaning } from '../components/practice/checks'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
-import { GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
+import { gameSfx } from './gameSfx'
+import { Burst, GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
 
 /**
  * Diệt bọ — chủ đề "Vườn rau": mỗi lượt một con bọ mang NGHĨA tiếng Việt bò xuống luống cải. Chọn nhanh chữ Hán đúng
@@ -135,6 +136,7 @@ export default function Bugs() {
     if (!round || round.result || paused || round.wrong.includes(w.id)) return
     if (w.id === round.answer.id) {
       round.result = 'caught'
+      gameSfx.pop()
       playCorrect()
       if (supported) setTimeout(() => speak(w.hanzi), 250)
       const c = combo + 1
@@ -226,7 +228,11 @@ export default function Bugs() {
             <Bug size={14} />
             {index + 1}/{queue.length}
           </Stat>
-          <Stat label={t('game.score')}>⭐ {score}</Stat>
+          <Stat label={t('game.score')}>
+            <span key={score} className="g-pop inline-block">
+              ⭐ {score}
+            </span>
+          </Stat>
           {combo > 1 && (
             <Stat className="bg-sand" label={t('game.combo')}>
               <Flame size={14} />x{combo}
@@ -269,6 +275,11 @@ export default function Bugs() {
             {round.result === 'caught' ? '💥' : round.sprite}
           </span>
         </div>
+        {round.result === 'caught' && (
+          <div className="absolute h-0 w-0" style={{ left: `${round.x}%`, top: `calc(${2 + p * 70}% + 40px)` }}>
+            <Burst color="#7cb35f" size={90} />
+          </div>
+        )}
         {round.result && (
           <div className="absolute inset-x-0 top-1/3 text-center">
             <span

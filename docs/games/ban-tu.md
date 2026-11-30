@@ -30,3 +30,7 @@ Chủ đề riêng: **Hội đèn lồng**. Trời đêm hội tím sẫm, đèn
 1. Ảnh mẫu 4–5 chỉ dùng để lấy luật (nghĩa rơi kèm chữ cái đầu pinyin + ô trống, gõ pinyin để bắn, tim, mốc, tốc độ, tạm dừng). Giao diện làm lại theo chủ đề riêng: thay vì chữ rơi trong mưa, đèn lồng **bay lên** trời đêm hội và người chơi bắn tên.
 2. Đèn lồng, trời sao và mái nhà vẽ hoàn toàn bằng CSS; cây cung là emoji. Không dùng hình của ứng dụng khác.
 3. Kiểm tra trong Chrome không giao diện: gõ pinyin đúng cho nhiều đèn liên tiếp (điểm và chuỗi tăng), để một số đèn bay mất cho tới khi hết mạng, xem màn kết thúc.
+
+## Hiệu ứng
+
+Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).

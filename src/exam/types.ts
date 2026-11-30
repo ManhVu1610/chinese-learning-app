@@ -45,6 +45,8 @@ export interface ExamQuestion {
 export interface ExamMeta {
   id: string
   code: string
+  /** Số thứ tự đề trong cấp (Đề 1, 2, 3…), app tự đánh lúc tải danh sách */
+  no: number
   level: number
   counts: Record<SectionKey, number>
   minutes: Record<SectionKey, number>
@@ -56,6 +58,8 @@ export interface ExamMeta {
 export interface ExamPaper {
   id: string
   code: string
+  /** Như ExamMeta.no */
+  no: number
   level: number
   minutes: Record<SectionKey, number>
   counts: Record<SectionKey, number>

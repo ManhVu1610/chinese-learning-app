@@ -8,6 +8,8 @@ export interface ShadowSegment {
   text: string
   /** Nghĩa tiếng Việt (tuỳ chọn, người dùng tự nhập) */
   meaning?: string
+  /** Nghĩa tiếng Anh (hiện khi giao diện đang là tiếng Anh) */
+  meaningEn?: string
   starred?: boolean
   /** Lần tự chấm gần nhất: 0 chưa đúng, 1 tạm được, 2 chuẩn */
   grade?: 0 | 1 | 2
@@ -46,6 +48,9 @@ export interface PresetInfo {
   playlist?: string
   /** Thời lượng video (giây) */
   duration?: number
+  /** Tên video đã dịch (title là tên gốc) */
+  title_vi?: string
+  title_en?: string
   /** Đổi mỗi khi file bài được tạo lại → app tự nạp bản mới */
   rev?: number
 }
@@ -60,8 +65,27 @@ export interface ChannelInfo {
   avatar?: string
   banner?: string
   subscribers?: number
-  description?: string
+  /** Tên kênh hiển thị theo ngôn ngữ giao diện */
+  label?: Localized
+  /** Tên danh sách phát theo ngôn ngữ: { "tên trong index.json": { vi, en } } */
+  playlists?: Record<string, Localized>
 }
+type Localized = { vi?: string; en?: string }
+const isEn = (lang?: string) => !!lang?.startsWith('en')
+const pick = (l: Localized | undefined, lang: string) => (isEn(lang) ? l?.en : l?.vi)
+
+/** Nghĩa của câu theo ngôn ngữ giao diện (tiếng Anh chưa có thì dùng tiếng Việt). */
+export const segMeaning = (s: ShadowSegment, lang: string) => (isEn(lang) ? s.meaningEn || s.meaning : s.meaning)
+/** Tên video theo ngôn ngữ giao diện. */
+export const lessonTitle = (l: { videoId: string; title: string; preset?: boolean }, lang: string) => {
+  const p = l.preset ? presetInfo(l.videoId) : undefined
+  return (isEn(lang) ? p?.title_en : p?.title_vi) || l.title
+}
+/** Tên kênh / danh sách phát theo ngôn ngữ giao diện. */
+export const channelLabel = (name: string, channels: ChannelInfo[], lang: string) =>
+  pick(channels.find((c) => c.name === name)?.label, lang) || name
+export const playlistLabel = (name: string, channel: string | undefined, channels: ChannelInfo[], lang: string) =>
+  pick(channels.find((c) => c.name === channel)?.playlists?.[name], lang) || name
 let channelPromise: Promise<ChannelInfo[]> | null = null
 export const loadChannels = () =>
   (channelPromise ??= fetch('/shadowing/channels.json')
@@ -87,13 +111,16 @@ export async function fetchPresetSegments(
     const r = await fetch(`/shadowing/${videoId}.json`)
     if (!r.ok) return null
     const data = await r.json()
-    const segments: ShadowSegment[] = (data.segments ?? []).map((x: { start: number; end: number; text: string; meaning?: string }) => ({
-      id: newId(),
-      start: x.start,
-      end: x.end,
-      text: x.text,
-      meaning: x.meaning || undefined,
-    }))
+    const segments: ShadowSegment[] = (data.segments ?? []).map(
+      (x: { start: number; end: number; text: string; meaning?: string; meaning_en?: string }) => ({
+        id: newId(),
+        start: x.start,
+        end: x.end,
+        text: x.text,
+        meaning: x.meaning || undefined,
+        meaningEn: x.meaning_en || undefined,
+      }),
+    )
     return { title: data.title, channel: data.channel, segments }
   } catch {
     return null

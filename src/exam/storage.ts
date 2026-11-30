@@ -38,7 +38,7 @@ export function removeRecord(id: string) {
 }
 
 /** Nơi lưu bộ đề khi chạy bản build (trang thật). */
-const HSK_DATA_HOST = ''
+const HSK_DATA_HOST = 'https://hsk-exams-data.pages.dev'
 
 /**
  * Bộ đề (ảnh trang đề + tệp nghe, ~ vài trăm MB) không nằm trong repo app mà ở một nơi lưu riêng.
@@ -52,10 +52,20 @@ let indexCache: Promise<ExamMeta[]> | null = null
 const paperCache = new Map<string, Promise<ExamPaper>>()
 
 export function loadIndex(): Promise<ExamMeta[]> {
-  indexCache ??= fetch(dataUrl('/hsk-exams/index.json')).then((r) => {
-    if (!r.ok) throw new Error(String(r.status))
-    return r.json()
-  })
+  indexCache ??= fetch(dataUrl('/hsk-exams/index.json'))
+    .then((r) => {
+      if (!r.ok) throw new Error(String(r.status))
+      return r.json() as Promise<Omit<ExamMeta, 'no'>[]>
+    })
+    .then((list) => {
+      // Đánh số đề trong từng cấp theo thứ tự của danh sách.
+      const seen = new Map<number, number>()
+      return list.map((m) => {
+        const no = (seen.get(m.level) ?? 0) + 1
+        seen.set(m.level, no)
+        return { ...m, no }
+      })
+    })
   indexCache.catch(() => (indexCache = null))
   return indexCache
 }
@@ -66,9 +76,12 @@ export function loadPaper(file: string): Promise<ExamPaper> {
     p = fetch(dataUrl(file))
       .then((r) => {
         if (!r.ok) throw new Error(String(r.status))
-        return r.json() as Promise<ExamPaper>
+        return r.json() as Promise<Omit<ExamPaper, 'no'>>
       })
-      .then((x) => ({ ...x, base: dataUrl(x.base), audio: x.audio ? dataUrl(x.audio) : null }))
+      .then(async (x) => {
+        const no = (await loadIndex().catch(() => [])).find((m) => m.file === file)?.no ?? 0
+        return { ...x, no, base: dataUrl(x.base), audio: x.audio ? dataUrl(x.audio) : null }
+      })
     p.catch(() => paperCache.delete(file))
     paperCache.set(file, p)
   }

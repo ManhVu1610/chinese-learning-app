@@ -8,7 +8,8 @@ import { useSpeech } from '../hooks/useSpeech'
 import { convertPinyinInput, stripTones } from '../lib/pinyinInput'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
-import { GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
+import { gameSfx } from './gameSfx'
+import { Burst, GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
 
 /**
  * Bắn từ — chủ đề "Hội đèn lồng": đèn lồng mang NGHĨA tiếng Việt bay lên trời đêm, kèm chữ cái đầu của pinyin
@@ -145,6 +146,8 @@ export default function Shooter() {
   }, [phase, paused, fast, cfg])
 
   const shootAt = (l: Lantern) => {
+    gameSfx.whoosh()
+    setTimeout(() => gameSfx.pop(), 140)
     const st = g.current
     l.end = { at: st.clock, how: 'hit' }
     st.hits++
@@ -230,7 +233,11 @@ export default function Shooter() {
             <Flag size={14} />
             {Math.min(milestone + 1, milestones)}/{milestones}
           </Stat>
-          <Stat label={t('game.score')}>⭐ {s.score}</Stat>
+          <Stat label={t('game.score')}>
+            <span key={s.score} className="g-pop inline-block">
+              ⭐ {s.score}
+            </span>
+          </Stat>
           {s.combo > 1 && (
             <Stat className="bg-sand" label={t('game.combo')}>
               <Flame size={14} />x{s.combo}
@@ -306,6 +313,7 @@ export default function Shooter() {
               <span className="h-2 w-12 rounded-b-md border-2 border-amber-900/50 bg-amber-300" />
               <span className="h-3 w-1 rounded-b-full bg-amber-300" />
               {l.end?.how === 'hit' && <span className="absolute top-6 font-kai text-3xl font-bold text-white">{l.word.hanzi}</span>}
+              {l.end?.how === 'hit' && <Burst color="#ffd166" size={110} />}
             </div>
           )
         })}

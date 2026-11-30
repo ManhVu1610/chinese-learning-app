@@ -3,6 +3,7 @@ import { ChevronRight } from 'lucide-react'
 import { lazy } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, Navigate, useParams } from 'react-router-dom'
+import '../games/games.css'
 import Page from '../components/layout/Page'
 import { games, type GameKey } from '../games/registry'
 
@@ -25,10 +26,10 @@ export default function Games() {
   return (
     <Page feature="games">
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {games.map((g) => {
+        {games.map((g, i) => {
           const Icon = g.icon
           return (
-            <li key={g.key}>
+            <li key={g.key} className="g-fade-up" style={{ animationDelay: `${i * 70}ms` }}>
               <Link
                 to={`/games/${g.key}`}
                 className="group box flex h-full items-start gap-3 p-4 transition-transform hover:-translate-y-0.5"
