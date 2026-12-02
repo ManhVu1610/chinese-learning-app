@@ -57,6 +57,31 @@ function swish(c: AudioContext, at: number, dur: number, vol: number, f1: number
   src.stop(t + dur + 0.02)
 }
 
+let splat: HTMLAudioElement | null = null
+/** Tệp tiếng "bẹp" (nạp một lần, dùng lại). */
+function splatAudio(): HTMLAudioElement | null {
+  if (typeof Audio === 'undefined') return null
+  if (!splat) {
+    splat = new Audio('/sounds/splat.mp3')
+    splat.preload = 'auto'
+    splat.volume = 0.9
+  }
+  return splat
+}
+
+/** Tiếng "bẹp" tổng hợp, dự phòng khi không phát được tệp: cú đập trầm + tiếng chát + tiếng bẹt ướt. */
+function squashSynth() {
+  const c = ac()
+  if (!c) return
+  note(c, 160, 0, 0.12, 0.22, 'sine', 55)
+  swish(c, 0, 0.05, 0.22, 2500, 1200, 0.7)
+  swish(c, 0.03, 0.16, 0.16, 900, 180, 3)
+  swish(c, 0.07, 0.1, 0.06, 1600, 500, 6)
+}
+
+/** Nạp sẵn các tệp âm thanh (gọi khi mở trò) để lần phát đầu không bị trễ. */
+export const preloadGameSounds = () => void splatAudio()?.load()
+
 export const gameSfx = {
   /** Chia bài: chuỗi tiếng "tạch" nhẹ, mỗi thẻ một tiếng. */
   deal(cards = 12, gap = 0.055) {
@@ -136,6 +161,20 @@ export const gameSfx = {
     if (!c) return
     note(c, 600, 0, 0.12, 0.16, 'sine', 180)
     swish(c, 0, 0.12, 0.12, 4000, 600, 0.8)
+  },
+  /**
+   * Đập bẹp con bọ: phát tệp tiếng "bẹp" người dùng gửi (public/sounds/splat.mp3); dự phòng bằng âm tổng hợp.
+   */
+  squash() {
+    if (!sfxEnabled()) return
+    // Dùng tệp âm thanh người dùng cung cấp (public/sounds/splat.mp3); không phát được thì dùng âm tổng hợp.
+    const a = splatAudio()
+    if (a) {
+      a.currentTime = 0
+      a.play().catch(() => squashSynth())
+      return
+    }
+    squashSynth()
   },
   /** Bắn tên: tiếng vút. */
   whoosh() {

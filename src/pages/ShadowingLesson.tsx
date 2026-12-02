@@ -1,17 +1,25 @@
 import clsx from 'clsx'
 import {
   ArrowLeft,
+  CircleCheck,
   ClipboardPaste,
+  Keyboard,
+  Mic,
+  PenLine,
+  RotateCcw,
+  Video,
+  VideoOff,
   Eye,
   EyeOff,
   Flag,
   FlagOff,
   Gauge,
   Languages,
+  Maximize,
   Maximize2,
+  Minimize,
   Minimize2,
   Pause,
-  Pencil,
   Play,
   Repeat,
   Scissors,
@@ -57,7 +65,58 @@ interface View {
   quality: Quality
   /** Âm lượng 0–100 */
   volume: number
+  /** Bắt chước phát âm hoặc Nghe - Viết chính tả (ghép mảnh câu) */
+  mode: 'shadow' | 'dictation'
+  /** Ẩn hình video, vẫn nghe tiếng */
+  hideVideo: boolean
+  /** Chép chính tả: gõ lại câu hoặc ghép mảnh */
+  dictTab: 'type' | 'pieces'
 }
+const HAN = /\p{Script=Han}/u
+/** Pinyin bỏ dấu, bỏ khoảng trắng để so (nǚ → nv). */
+const plainPinyin = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/ü/g, 'v')
+    .replace(/ü/g, 'v')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z]/g, '')
+interface Piece {
+  id: number
+  text: string
+}
+const PUNCT = /[^，。！？、；：,.!?;:…—～~]+[，。！？、；：,.!?;:…—～~”」』）)]*/g
+/** Cắt câu thành các mảnh để ghép: theo dấu câu; câu ngắn thì gom từng cụm từ. */
+function splitPieces(text: string, chips: WordChip[] | undefined): string[] {
+  const byPunct = (text.match(PUNCT) ?? []).map((s) => s.trim()).filter(Boolean)
+  if (byPunct.length >= 3 && byPunct.length <= 7) return byPunct
+  const words = chips?.length ? chips.map((c) => c.text) : [...text]
+  // Gộp dấu câu đứng riêng vào từ đứng trước.
+  const merged: string[] = []
+  for (const w of words) {
+    if (merged.length && /^[，。！？、；：,.!?;:…—～~”」』）)\s]+$/.test(w)) merged[merged.length - 1] += w
+    else merged.push(w)
+  }
+  const n = Math.min(byPunct.length > 7 ? 7 : 5, merged.length)
+  if (n <= 1) return merged.length ? [merged.join('')] : []
+  const out: string[] = []
+  const size = merged.length / n
+  for (let i = 0; i < n; i++) out.push(merged.slice(Math.round(i * size), Math.round((i + 1) * size)).join(''))
+  return out.filter(Boolean)
+}
+function shuffle<T>(list: T[]): T[] {
+  const a = [...list]
+  for (let tries = 0; tries < 5; tries++) {
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[a[i], a[j]] = [a[j], a[i]]
+    }
+    if (a.some((x, i) => x !== list[i])) break
+  }
+  return a
+}
+const norm = (s: string) => s.replace(/[\s，。！？、；：,.!?;:…—～~“”「」『』（）()"']/g, '')
 type Quality = 'low' | 'auto' | 'high'
 const QUALITIES: Quality[] = ['high', 'auto', 'low']
 const QUALITY_SCALE: Record<Quality, number> = { low: 0.5, auto: 1, high: 2.5 }
@@ -73,7 +132,7 @@ const QUALITY_LABEL: Record<string, string> = {
   hd2160: '4K',
   highres: '4K+',
 }
-const DEFAULTS: View = { speed: 1, showPinyin: true, showMeaning: true, autoPause: false, quality: 'auto', volume: 100 }
+const DEFAULTS: View = { speed: 1, showPinyin: true, showMeaning: true, autoPause: false, quality: 'auto', volume: 100, mode: 'shadow', hideVideo: false, dictTab: 'type' }
 
 /** Một bài shadowing: video + thanh điều khiển bên trái, bản chép từng câu bên phải; có chế độ phóng to. */
 export default function ShadowingLesson() {
@@ -110,6 +169,39 @@ export default function ShadowingLesson() {
   const [active, setActive] = useState(-1)
   const [loopIdx, setLoopIdx] = useState<number | null>(null)
   const [zoom, setZoom] = useState(false)
+  // Toàn màn hình thật (Fullscreen API) hoặc giả lập bằng CSS khi trình duyệt không hỗ trợ (vd. iPhone).
+  const frameRef = useRef<HTMLDivElement>(null)
+  const [nativeFull, setNativeFull] = useState(false)
+  const [pseudoFull, setPseudoFull] = useState(false)
+  const isFull = nativeFull || pseudoFull
+  useEffect(() => {
+    const on = () => setNativeFull(!!document.fullscreenElement && document.fullscreenElement === frameRef.current)
+    document.addEventListener('fullscreenchange', on)
+    return () => document.removeEventListener('fullscreenchange', on)
+  }, [])
+  const toggleFull = () => {
+    if (pseudoFull) return setPseudoFull(false)
+    if (document.fullscreenElement) return void document.exitFullscreen().catch(() => {})
+    const el = frameRef.current
+    if (!el?.requestFullscreen) return setPseudoFull(true)
+    el.requestFullscreen()
+      .then(() => (screen.orientation as unknown as { lock?: (o: string) => Promise<void> })?.lock?.('landscape').catch(() => {}))
+      .catch(() => setPseudoFull(true))
+  }
+  const [keysOpen, setKeysOpen] = useState(false)
+  // Nghe - Viết chính tả: câu đang chép, các mảnh (đã xáo), mảnh đã chọn, kết quả, thống kê.
+  const dictation = view.mode === 'dictation'
+  const [dIdx, setDIdx] = useState(0)
+  const [pieces, setPieces] = useState<Piece[]>([])
+  const [picked, setPicked] = useState<number[]>([])
+  const [dState, setDState] = useState<'idle' | 'wrong' | 'right'>('idle')
+  const [mistakes, setMistakes] = useState(0)
+  const [replays, setReplays] = useState(0)
+  const [typed, setTyped] = useState('')
+  const [reveal, setReveal] = useState(false)
+  /** Phát một câu rồi tự dừng ở cuối câu. */
+  const stopAt = useRef<number | null>(null)
+  const playedIdx = useRef(-1)
   const [pasteOpen, setPasteOpen] = useState(false)
   const [editing, setEditing] = useState(false)
   const [markStart, setMarkStart] = useState<number | null>(null)
@@ -172,6 +264,10 @@ export default function ShadowingLesson() {
       if (isPlaying) setStarted(true)
       setMuted(p.isMuted())
       setQualityNow(p.getPlaybackQuality?.() ?? '')
+      if (stopAt.current !== null && isPlaying && now >= stopAt.current - 0.05) {
+        stopAt.current = null
+        p.pauseVideo()
+      }
       if (loop !== null && segs[loop] && isPlaying && now >= segs[loop].end - 0.05) {
         p.seekTo(segs[loop].start, true)
         lastT.current = segs[loop].start
@@ -248,16 +344,95 @@ export default function ShadowingLesson() {
     setMuted(!muted)
   }
 
-  // Phím tắt: Space phát/dừng, ←/→ câu trước/sau, Esc thoát phóng to.
+  // ---- Nghe - Viết chính tả ----
+  const dSeg = segments[dIdx]
+  const dChipsReady = !!(dSeg && chips[dSeg.id])
+  useEffect(() => {
+    if (!dictation || !dSeg) return
+    setPieces(shuffle(splitPieces(dSeg.text, chips[dSeg.id])).map((text, i) => ({ id: i, text })))
+    setPicked([])
+    setDState('idle')
+    setTyped('')
+    setReveal(false)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dictation, dIdx, dSeg?.id, dSeg?.text, dChipsReady, view.dictTab])
+  /** Gõ chính tả: nhận chữ Hán (so từng chữ) hoặc pinyin không dấu (so cả câu). */
+  const checkTyped = () => {
+    if (!dSeg || !typed.trim() || dState === 'right') return
+    const ok = HAN.test(typed)
+      ? norm(typed) === norm(dSeg.text)
+      : plainPinyin(typed) === plainPinyin((chips[dSeg.id] ?? []).map((c) => c.pinyin).join(''))
+    setDState(ok ? 'right' : 'wrong')
+    if (!ok) setMistakes((m) => m + 1)
+  }
+  const playSentence = (i: number) => {
+    const s = segments[i]
+    if (!s) return
+    if (playedIdx.current === i) setReplays((r) => r + 1)
+    playedIdx.current = i
+    setLoopIdx(null)
+    stopAt.current = s.end
+    seekTo(s.start)
+  }
+  const goDict = (i: number) => {
+    const n = Math.max(0, Math.min(segments.length - 1, i))
+    setDIdx(n)
+    playSentence(n)
+  }
+  const dTogglePlay = () => {
+    if (playing) {
+      stopAt.current = null
+      return p()?.pauseVideo()
+    }
+    playSentence(dIdx)
+  }
+  const pick = (id: number) => {
+    if (!dSeg || dState === 'right' || picked.includes(id)) return
+    const list = [...picked, id]
+    setPicked(list)
+    if (list.length < pieces.length) return setDState('idle')
+    const ok = norm(list.map((k) => pieces.find((x) => x.id === k)?.text ?? '').join('')) === norm(dSeg.text)
+    setDState(ok ? 'right' : 'wrong')
+    if (!ok) setMistakes((m) => m + 1)
+  }
+  const unpick = (id: number) => {
+    if (dState === 'right') return
+    setPicked((l) => l.filter((k) => k !== id))
+    setDState('idle')
+  }
+  const setMode = (m: View['mode']) => {
+    if (m === view.mode) return
+    setV({ mode: m })
+    stopAt.current = null
+    if (m === 'dictation') {
+      setLoopIdx(null)
+      setZoom(false)
+      setDIdx(Math.max(0, active))
+      setMistakes(0)
+      setReplays(0)
+      playedIdx.current = -1
+      p()?.pauseVideo()
+    }
+  }
+
+  // Phím tắt: Space phát/dừng, ←/→ câu trước/sau, R nghe lại câu, L lặp câu, H ẩn video, F toàn màn hình, Esc thoát.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement
-      if (el.closest('input, textarea, select, [contenteditable]')) return
+      if (el.closest('input, textarea, select, [contenteditable]') || e.ctrlKey || e.metaKey || e.altKey) return
+      const k = e.key.toLowerCase()
       if (e.key === ' ') {
         e.preventDefault()
-        togglePlay()
-      } else if (e.key === 'ArrowLeft') prev()
-      else if (e.key === 'ArrowRight') next()
+        if (dictation) dTogglePlay()
+        else togglePlay()
+      } else if (e.key === 'ArrowLeft') dictation ? goDict(dIdx - 1) : prev()
+      else if (e.key === 'ArrowRight') dictation ? goDict(dIdx + 1) : next()
+      else if (k === 'r') dictation ? playSentence(dIdx) : goSeg(active)
+      else if (k === 'l' && !dictation) toggleLoop()
+      else if (k === 'h') setV({ hideVideo: !view.hideVideo })
+      else if (e.key === '?') setKeysOpen((o) => !o)
+      else if (k === 'f') toggleFull()
+      else if (e.key === 'Escape' && pseudoFull) setPseudoFull(false)
       else if (e.key === 'Escape' && zoom) setZoom(false)
     }
     window.addEventListener('keydown', onKey)
@@ -299,6 +474,9 @@ export default function ShadowingLesson() {
   // Chất lượng: YouTube tự chọn theo kích thước khung, nên vẽ khung to/nhỏ hơn rồi thu/phóng về vừa chỗ.
   const scale = QUALITY_SCALE[view.quality] ?? 1
   const crop = 70 / scale
+  const hidden = view.hideVideo && !isFull
+  // Câu hiển thị ở phụ đề: chế độ chép chính tả theo câu đang chép và chỉ hiện nghĩa (không lộ chữ Hán).
+  const subSeg = dictation ? dSeg : cur
 
   const pill = (on: boolean, onClick: () => void, Icon: typeof Eye, label: string) => (
     <button key={label} type="button" onClick={onClick} aria-pressed={on} className={clsx('btn px-3 py-1.5 text-xs', on && 'bg-sand')}>
@@ -322,8 +500,20 @@ export default function ShadowingLesson() {
   )
 
   /** Một câu dạng chữ + pinyin trên từng từ. */
-  const words = (s: ShadowSegment, size: 'card' | 'line' | 'sub') => {
+  const words = (s: ShadowSegment, size: 'card' | 'line' | 'sub' | 'full') => {
     const list = chips[s.id] ?? [{ text: s.text, pinyin: '' }]
+    if (size === 'full')
+      // Toàn màn hình: chữ co theo cạnh ngắn của màn hình, vừa đủ đọc mà không che nhiều hình.
+      return (
+        <span className="flex flex-wrap items-end justify-center gap-x-1.5 gap-y-0.5">
+          {list.map((c, i) => (
+            <span key={i} className="inline-flex flex-col items-center leading-tight">
+              {view.showPinyin && <span className="text-[clamp(10px,1.7vmin,15px)] text-white/75">{c.pinyin || ' '}</span>}
+              <span className="font-kai text-[clamp(17px,3.4vmin,32px)] font-bold text-white">{c.text}</span>
+            </span>
+          ))}
+        </span>
+      )
     return (
       <span
         className={clsx('flex flex-wrap items-end', size === 'card' ? 'gap-1.5' : 'gap-x-2 gap-y-1', size === 'sub' && 'justify-center')}
@@ -478,48 +668,146 @@ export default function ShadowingLesson() {
                 {channelName && <p className="text-xs text-ink-soft">{channelName}</p>}
               </div>
             ) : (
-              <Link to="/shadowing" className="inline-flex items-center gap-1 text-sm font-semibold text-ink-soft hover:text-ink">
-                <ArrowLeft size={15} />
-                {t('shadowing.back')}
-              </Link>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+                <Link to="/shadowing" className="inline-flex items-center gap-1 text-sm font-semibold text-ink-soft hover:text-ink">
+                  <ArrowLeft size={15} />
+                  {t('shadowing.back')}
+                </Link>
+                <div role="tablist" className="inline-flex rounded-xl border-2 border-ink bg-card p-0.5">
+                  {(['shadow', 'dictation'] as const).map((m) => (
+                    <button
+                      key={m}
+                      type="button"
+                      role="tab"
+                      aria-selected={view.mode === m}
+                      onClick={() => setMode(m)}
+                      className={clsx(
+                        'inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition-colors',
+                        view.mode === m ? 'bg-ink text-white' : 'text-ink-soft hover:text-ink',
+                      )}
+                    >
+                      {m === 'shadow' ? <Mic size={14} /> : <PenLine size={14} />}
+                      {t(`shadowing.mode_${m}`)}
+                    </button>
+                  ))}
+                </div>
+                <span className="ml-auto flex gap-2">
+                  {pill(
+                    view.hideVideo,
+                    () => setV({ hideVideo: !view.hideVideo }),
+                    view.hideVideo ? Video : VideoOff,
+                    view.hideVideo ? t('shadowing.show_video') : t('shadowing.hide_video'),
+                  )}
+                  {pill(false, () => setKeysOpen(true), Keyboard, t('shadowing.shortcuts'))}
+                </span>
+              </div>
             )}
-            <div className="box relative overflow-hidden">
-              <div className="relative aspect-video w-full overflow-hidden bg-black">
+            <div
+              ref={frameRef}
+              className={
+                isFull ? 'fixed inset-0 z-[90] flex items-center justify-center overflow-hidden bg-black' : 'box relative overflow-hidden'
+              }
+            >
+              <div
+                className={clsx('relative w-full overflow-hidden bg-black', hidden ? 'h-16' : 'aspect-video')}
+                style={isFull ? { width: 'min(100vw, calc(100dvh * 16 / 9))' } : undefined}
+              >
                 <div
                   ref={yt.hostRef}
                   className="absolute left-0"
-                  style={{
-                    top: -crop,
-                    width: `${scale * 100}%`,
-                    height: `calc((100% + ${crop * 2}px) * ${scale})`,
-                    transform: `scale(${1 / scale})`,
-                    transformOrigin: '0 0',
-                  }}
+                  style={
+                    hidden
+                      ? // Ẩn video: khung YouTube vẫn đủ lớn (để vẫn phát), chỉ bị che đi.
+                        { top: 0, width: '100%', aspectRatio: '16 / 9' }
+                      : {
+                          top: -crop,
+                          width: `${scale * 100}%`,
+                          height: `calc((100% + ${crop * 2}px) * ${scale})`,
+                          transform: `scale(${1 / scale})`,
+                          transformOrigin: '0 0',
+                        }
+                  }
                 />
                 {/* Lớp che bắt bấm: chạm vào video để phát/dừng, không lộ giao diện YouTube khi rê chuột */}
                 <button
                   type="button"
-                  onClick={togglePlay}
+                  onClick={dictation ? dTogglePlay : togglePlay}
                   disabled={!yt.ready}
                   aria-label={playing ? t('shadowing.pause') : t('shadowing.play')}
                   className="group absolute inset-0 flex items-center justify-center"
                 >
-                  {!started && (
+                  {hidden && (
+                    <span className="absolute inset-0 flex items-center justify-center gap-2 bg-ink px-12 text-sm font-semibold text-white/85">
+                      {playing ? <Pause size={18} /> : <Play size={18} />}
+                      <VideoOff size={16} className="opacity-70" />
+                      {t('shadowing.video_hidden')}
+                    </span>
+                  )}
+                  {!hidden && !started && (
                     <img
                       src={`https://i.ytimg.com/vi/${lesson.videoId}/hqdefault.jpg`}
                       alt=""
                       className="absolute inset-0 h-full w-full object-cover"
                     />
                   )}
-                  {!playing && (
+                  {!playing && !hidden && (
                     <span className="sticker relative bg-card p-4 transition-transform group-hover:scale-110">
                       <Play size={28} />
                     </span>
                   )}
                 </button>
               </div>
+              {/* Nút toàn màn hình (ngoài) / cụm điều khiển nhỏ (trong toàn màn hình) */}
+              {isFull ? (
+                <div className="absolute top-3 right-3 flex gap-2 opacity-70 transition-opacity hover:opacity-100">
+                  {[
+                    { label: t('shadowing.prev'), on: dictation ? () => goDict(dIdx - 1) : prev, icon: <SkipBack size={18} /> },
+                    {
+                      label: playing ? t('shadowing.pause') : t('shadowing.play'),
+                      on: dictation ? dTogglePlay : togglePlay,
+                      icon: playing ? <Pause size={18} /> : <Play size={18} />,
+                    },
+                    { label: t('shadowing.next'), on: dictation ? () => goDict(dIdx + 1) : next, icon: <SkipForward size={18} /> },
+                    { label: t('shadowing.exit_fullscreen'), on: toggleFull, icon: <Minimize size={18} /> },
+                  ].map((b) => (
+                    <button
+                      key={b.label}
+                      type="button"
+                      onClick={b.on}
+                      title={b.label}
+                      aria-label={b.label}
+                      className="flex h-10 w-10 items-center justify-center rounded-full bg-black/55 text-white hover:bg-black/75"
+                    >
+                      {b.icon}
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  onClick={toggleFull}
+                  title={t('shadowing.fullscreen')}
+                  aria-label={t('shadowing.fullscreen')}
+                  className="absolute right-2 bottom-2 flex h-9 w-9 items-center justify-center rounded-lg bg-black/55 text-white hover:bg-black/75"
+                >
+                  <Maximize size={18} />
+                </button>
+              )}
+              {/* Phụ đề toàn màn hình: hộp nhỏ ở đáy, cỡ chữ theo màn hình */}
+              {isFull && subSeg && (dictation ? !!segMeaning(subSeg, lang) : true) && (
+                <div className="pointer-events-none absolute inset-x-0 bottom-[3%] flex justify-center px-3">
+                  <div className="max-w-[92%] rounded-xl bg-black/55 px-4 py-1.5 text-center">
+                    {!dictation && words(subSeg, 'full')}
+                    {(dictation || view.showMeaning) && segMeaning(subSeg, lang) && (
+                      <p className="mt-0.5 text-[clamp(12px,2.3vmin,20px)] leading-snug font-semibold text-white/95">
+                        {segMeaning(subSeg, lang)}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              )}
               {/* Phụ đề đè lên video khi phóng to */}
-              {zoom && cur && (view.showMeaning || view.showPinyin) && (
+              {zoom && !isFull && cur && (view.showMeaning || view.showPinyin) && (
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/55 to-transparent px-6 pt-10 pb-5 text-center">
                   {words(cur, 'sub')}
                   {view.showMeaning && segMeaning(cur, lang) && (
@@ -528,6 +816,23 @@ export default function ShadowingLesson() {
                 </div>
               )}
             </div>
+            {/* Thanh phụ đề dưới video: luyện nói hiện chữ Hán + nghĩa; chép chính tả chỉ hiện nghĩa */}
+            {!zoom && !isFull && segments.length > 0 && (
+              <div className="-mt-1 flex min-h-12 flex-col items-center justify-center rounded-xl bg-ink px-4 py-2 text-center text-white">
+                {subSeg ? (
+                  <>
+                    {!dictation && <p className="font-kai text-xl leading-snug font-bold">{subSeg.text}</p>}
+                    {(dictation || view.showMeaning) && segMeaning(subSeg, lang) && (
+                      <p className={clsx('leading-snug', dictation ? 'text-base font-semibold' : 'mt-0.5 text-sm text-white/80')}>
+                        {segMeaning(subSeg, lang)}
+                      </p>
+                    )}
+                  </>
+                ) : (
+                  <p className="text-sm text-white/60">…</p>
+                )}
+              </div>
+            )}
             {yt.problem !== null && lesson.videoId && (
               <div className="box border-l-4 border-brick px-3 py-2 text-sm">
                 <p className="font-semibold">
@@ -546,15 +851,225 @@ export default function ShadowingLesson() {
               </div>
             )}
             {progress}
-            {controls}
-            {!zoom && <p className="text-xs text-ink-muted">{t('shadowing.keys_hint')}</p>}
+            {!dictation && controls}
+            {/* Khung câu hiện tại: câu đang nói (có pinyin, nghĩa) và câu kế tiếp mờ hơn */}
+            {!dictation && !zoom && segments.length > 0 && (
+              <div className="box p-4">
+                <p className="text-[11px] font-extrabold tracking-wide text-ink-muted uppercase">{t('shadowing.now_label')}</p>
+                {cur ? (
+                  <div className="mt-2 rounded-2xl border-2 border-ink bg-brick-soft/50 px-4 py-3">
+                    {words(cur, 'line')}
+                    {view.showMeaning && segMeaning(cur, lang) && <p className="mt-1.5 text-sm text-ink-soft">{segMeaning(cur, lang)}</p>}
+                  </div>
+                ) : (
+                  <p className="mt-2 text-sm text-ink-soft">{t('shadowing.now_empty')}</p>
+                )}
+                {segments[active + 1] && (
+                  <button
+                    type="button"
+                    onClick={() => goSeg(active + 1)}
+                    className="mt-3 block w-full rounded-2xl px-4 py-2 text-left opacity-55 transition-opacity hover:opacity-90"
+                  >
+                    <p className="text-[11px] font-extrabold tracking-wide text-ink-muted uppercase">{t('shadowing.next_label')}</p>
+                    <p className="mt-1 font-kai text-lg font-bold">{segments[active + 1].text}</p>
+                  </button>
+                )}
+              </div>
+            )}
+            {!zoom && !dictation && <p className="text-xs text-ink-muted">{t('shadowing.keys_hint')}</p>}
           </div>
 
-          {/* Bản chép */}
+          {dictation ? (
+            /* Nghe - Viết chính tả: nghe từng câu rồi chạm các mảnh để ghép lại */
+            <aside className={clsx('box flex flex-col gap-4 p-4 lg:sticky lg:top-24 lg:self-start', isFull && 'invisible')}>
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-sm font-extrabold uppercase">{t('shadowing.dict_title')}</p>
+                {segments.length > 0 && (
+                  <span className="tag bg-paper px-2 text-[11px]">
+                    {t('shadowing.dict_progress', { n: dIdx + 1, total: segments.length })}
+                  </span>
+                )}
+              </div>
+              {segments.length === 0 || !dSeg ? (
+                <p className="text-sm text-ink-soft">{t('shadowing.dict_empty')}</p>
+              ) : (
+                <>
+                  <div className="flex items-center justify-center gap-2">
+                    {square(() => goDict(dIdx - 1), t('shadowing.dict_prev'), <SkipBack size={18} />)}
+                    {square(() => playSentence(dIdx), t('shadowing.dict_replay'), <RotateCcw size={18} />)}
+                    {square(
+                      dTogglePlay,
+                      playing ? t('shadowing.pause') : t('shadowing.play'),
+                      playing ? <Pause size={22} /> : <Play size={22} />,
+                      false,
+                      true,
+                    )}
+                    {square(() => goDict(dIdx + 1), t('shadowing.dict_next_sent'), <SkipForward size={18} />)}
+                    <button
+                      type="button"
+                      onClick={cycleSpeed}
+                      title={t('shadowing.speed')}
+                      className={clsx('btn h-10 px-3 text-xs', view.speed !== 1 && 'bg-sand')}
+                    >
+                      {view.speed}x
+                    </button>
+                  </div>
+                  <div role="tablist" className="grid grid-cols-2 rounded-xl border-2 border-ink bg-paper p-0.5">
+                    {(['type', 'pieces'] as const).map((tb) => (
+                      <button
+                        key={tb}
+                        type="button"
+                        role="tab"
+                        aria-selected={view.dictTab === tb}
+                        onClick={() => setV({ dictTab: tb })}
+                        className={clsx(
+                          'rounded-lg py-1.5 text-xs font-bold transition-colors',
+                          view.dictTab === tb ? 'bg-ink text-white' : 'text-ink-soft hover:text-ink',
+                        )}
+                      >
+                        {t(`shadowing.dict_tab_${tb}`)}
+                      </button>
+                    ))}
+                  </div>
+                  {view.dictTab === 'type' ? (
+                    <>
+                      <p className="text-[11px] font-extrabold tracking-wide text-ink-muted uppercase">{t('shadowing.dict_type_hint')}</p>
+                      <form
+                        className="flex gap-2"
+                        onSubmit={(e) => {
+                          e.preventDefault()
+                          checkTyped()
+                        }}
+                      >
+                        <input
+                          value={typed}
+                          onChange={(e) => {
+                            setTyped(e.target.value)
+                            if (dState === 'wrong') setDState('idle')
+                          }}
+                          readOnly={dState === 'right'}
+                          placeholder={t('shadowing.dict_type_ph')}
+                          lang="zh"
+                          autoComplete="off"
+                          className={clsx(
+                            'field min-w-0 flex-1 py-2 font-kai text-lg',
+                            dState === 'right' && 'bg-sage/60',
+                            dState === 'wrong' && 'border-brick bg-brick-soft/50',
+                          )}
+                        />
+                        <button type="submit" disabled={!typed.trim() || dState === 'right'} className="btn btn-accent shrink-0 px-4 text-sm">
+                          {t('shadowing.dict_check')}
+                        </button>
+                      </form>
+                      {dState === 'wrong' && HAN.test(typed) && (
+                        // So từng chữ: chữ đúng vị trí màu thường, sai màu đỏ, thiếu thì gạch dưới.
+                        <p className="-mt-2 font-kai text-xl tracking-wide">
+                          {[...norm(dSeg.text)].map((ch, i) => {
+                            const got = [...norm(typed)][i]
+                            return (
+                              <span key={i} className={clsx(got === ch ? 'text-ink' : got ? 'text-brick line-through' : 'text-ink-muted')}>
+                                {got ?? '＿'}
+                              </span>
+                            )
+                          })}
+                        </p>
+                      )}
+                      {dState === 'wrong' && <p className="-mt-2 text-sm font-semibold text-brick">{t('shadowing.dict_type_wrong')}</p>}
+                      {dState !== 'right' && (
+                        <button
+                          type="button"
+                          onClick={() => setReveal((r) => !r)}
+                          className="-mt-2 self-start text-xs font-semibold text-ink-soft underline-offset-2 hover:underline"
+                        >
+                          {t('shadowing.dict_reveal')}
+                        </button>
+                      )}
+                      {reveal && dState !== 'right' && <div className="-mt-2 rounded-2xl bg-paper p-3">{words(dSeg, 'card')}</div>}
+                    </>
+                  ) : (
+                  <>
+                  <p className="text-[11px] font-extrabold tracking-wide text-ink-muted uppercase">{t('shadowing.dict_hint')}</p>
+                  <div
+                    className={clsx(
+                      'flex min-h-24 flex-wrap content-start gap-2 rounded-2xl border-2 border-dashed p-3 transition-colors',
+                      dState === 'right' ? 'border-ink bg-sage/60' : dState === 'wrong' ? 'border-brick bg-brick-soft/50' : 'border-line',
+                    )}
+                  >
+                    {picked.length === 0 && <span className="m-auto text-sm text-ink-muted">{t('shadowing.dict_answer_ph')}</span>}
+                    {picked.map((id) => {
+                      const pc = pieces.find((x) => x.id === id)
+                      return (
+                        pc && (
+                          <button
+                            key={id}
+                            type="button"
+                            onClick={() => unpick(id)}
+                            className="rounded-xl border-2 border-ink bg-card px-3 py-1.5 font-kai text-lg font-bold shadow-block-sm"
+                          >
+                            {pc.text}
+                          </button>
+                        )
+                      )
+                    })}
+                  </div>
+                  {dState === 'wrong' && <p className="-mt-2 text-sm font-semibold text-brick">{t('shadowing.dict_wrong')}</p>}
+                  {pieces.some((pc) => !picked.includes(pc.id)) && (
+                    <div className="flex flex-wrap justify-center gap-2">
+                      {pieces
+                        .filter((pc) => !picked.includes(pc.id))
+                        .map((pc) => (
+                          <button key={pc.id} type="button" onClick={() => pick(pc.id)} className="btn px-3 py-1.5 font-kai text-lg">
+                            {pc.text}
+                          </button>
+                        ))}
+                    </div>
+                  )}
+                  </>
+                  )}
+                  {dState === 'right' && (
+                    <div className="-mt-1 rounded-2xl bg-sand/50 p-3">
+                      <p className="mb-2 flex items-center gap-1.5 text-sm font-extrabold">
+                        <CircleCheck size={16} className="text-brick" />
+                        {t('shadowing.dict_right')}
+                      </p>
+                      {words(dSeg, 'card')}
+                      {segMeaning(dSeg, lang) && <p className="mt-2 text-sm text-ink-soft italic">{segMeaning(dSeg, lang)}</p>}
+                    </div>
+                  )}
+                  {dState === 'right' && dIdx >= segments.length - 1 ? (
+                    <p className="rounded-2xl bg-sage/60 px-3 py-2 text-center text-sm font-bold">{t('shadowing.dict_done')}</p>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => goDict(dIdx + 1)}
+                      disabled={dIdx >= segments.length - 1 || !yt.ready}
+                      className={clsx('btn w-full justify-center py-2.5 text-sm font-extrabold uppercase', dState === 'right' && 'btn-primary')}
+                    >
+                      {t('shadowing.dict_next')}
+                      <SkipForward size={16} />
+                    </button>
+                  )}
+                  <div className="grid grid-cols-2 gap-3">
+                    {[
+                      { label: t('shadowing.dict_mistakes'), value: mistakes },
+                      { label: t('shadowing.dict_replays'), value: replays },
+                    ].map((st) => (
+                      <div key={st.label} className="rounded-2xl border-2 border-line px-3 py-2 text-center">
+                        <p className="text-2xl font-extrabold tabular-nums">{st.value}</p>
+                        <p className="text-[11px] font-bold text-ink-muted uppercase">{st.label}</p>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+            </aside>
+          ) : (
+          /* Bản chép */
           <aside
             className={clsx(
               'box flex flex-col overflow-hidden',
               zoom ? 'max-h-[34vh] min-h-40' : 'max-h-[calc(100vh-7rem)] min-h-96 lg:sticky lg:top-24',
+              isFull && 'invisible', // không đè lên khung video toàn màn hình
             )}
           >
             <div className="flex flex-wrap items-center gap-1.5 border-b-2 border-ink bg-sand/60 px-3 py-2.5">
@@ -563,38 +1078,6 @@ export default function ShadowingLesson() {
               </p>
               {pill(view.showPinyin, () => setV({ showPinyin: !view.showPinyin }), Eye, 'Pinyin')}
               {pill(view.showMeaning, () => setV({ showMeaning: !view.showMeaning }), Languages, t('shadowing.show_meaning'))}
-              {!zoom && (
-                <>
-                  <button
-                    type="button"
-                    onClick={() => setPasteOpen(true)}
-                    title={t('shadowing.paste_transcript')}
-                    aria-label={t('shadowing.paste_transcript')}
-                    className="btn h-8 w-8 p-0"
-                  >
-                    <ClipboardPaste size={14} />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setEditing((v) => !v)}
-                    aria-pressed={editing}
-                    title={t('shadowing.edit')}
-                    aria-label={t('shadowing.edit')}
-                    className={clsx('btn h-8 w-8 p-0', editing && 'bg-card')}
-                  >
-                    <Pencil size={14} />
-                  </button>
-                </>
-              )}
-              <button
-                type="button"
-                onClick={() => setZoom((z) => !z)}
-                title={zoom ? t('shadowing.exit_zoom') : t('shadowing.zoom')}
-                aria-label={zoom ? t('shadowing.exit_zoom') : t('shadowing.zoom')}
-                className="btn h-8 w-8 p-0"
-              >
-                {zoom ? <Minimize2 size={14} /> : <Maximize2 size={14} />}
-              </button>
             </div>
             {editing && !zoom && (
               <div className="flex flex-wrap items-center gap-2 border-b-2 border-line px-3 py-2 text-xs">
@@ -712,8 +1195,34 @@ export default function ShadowingLesson() {
               )}
             </div>
           </aside>
+          )}
         </div>
       </div>
+
+      {keysOpen && (
+        <Modal onClose={() => setKeysOpen(false)} title={t('shadowing.shortcuts')}>
+          <ul className="divide-y-2 divide-line">
+            {[
+              ['Space', t('shadowing.key_play')],
+              ['←', t('shadowing.key_prev')],
+              ['→', t('shadowing.key_next')],
+              ['R', t('shadowing.key_replay')],
+              ['L', t('shadowing.key_loop')],
+              ['H', t('shadowing.key_hide')],
+              ['F', t('shadowing.key_full')],
+              ['Esc', t('shadowing.key_esc')],
+              ['?', t('shadowing.shortcuts')],
+            ].map(([k, label]) => (
+              <li key={k} className="flex items-center gap-3 py-2 text-sm">
+                <kbd className="min-w-14 rounded-lg border-2 border-ink bg-card px-2 py-0.5 text-center font-mono text-xs font-bold shadow-block-sm">
+                  {k}
+                </kbd>
+                {label}
+              </li>
+            ))}
+          </ul>
+        </Modal>
+      )}
 
       {pasteOpen && (
         <PasteTranscript

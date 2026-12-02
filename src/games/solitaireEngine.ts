@@ -215,22 +215,35 @@ export function pickUp(s: State, from: Source): SCard[] | null {
   const col = s.cols[from.col]
   const run = col.slice(from.index)
   if (!run.length || run.some((c) => !c.up)) return null
-  // Một chồng phải cùng nhóm; thẻ nhóm chỉ được nằm dưới cùng của chồng.
-  if (run.some((c) => c.cat !== run[0].cat) || run.slice(1).some((c) => c.kind === 'cat')) return null
+  // Một chồng phải cùng nhóm; thẻ nhóm chỉ được nằm dưới cùng (chồng mở) hoặc trên cùng (chồng đã "đóng nắp") của chồng.
+  if (run.some((c) => c.cat !== run[0].cat) || run.slice(1, -1).some((c) => c.kind === 'cat')) return null
+  if (run.length > 1 && run[0].kind === 'cat' && run[run.length - 1].kind === 'cat') return null
   return run
+}
+
+/** Thẻ nhóm đã được đặt đè lên các thẻ từ cùng nhóm ("đóng nắp"): không đặt thêm thẻ nào lên trên nó được nữa. */
+const isCapped = (col: SCard[]) => {
+  const top = col[col.length - 1]
+  const below = col[col.length - 2]
+  return !!top && top.kind === 'cat' && !!below && below.up && below.kind === 'word' && below.cat === top.cat
 }
 
 export function canDrop(s: State, run: SCard[], to: Target, cats: Category[]): boolean {
   if (to.type === 'slot') {
     const slot = s.slots[to.slot]
-    if (!slot) return run[0].kind === 'cat'
+    // Ô trống nhận một chồng có thẻ nhóm (ở dưới hoặc ở trên cùng): mở nhóm và tính luôn các thẻ từ đi kèm.
+    if (!slot) return run.some((c) => c.kind === 'cat') && run.length - 1 <= cats[run[0].cat].words.length
     const size = cats[slot.cat].words.length
     return run.every((c) => c.kind === 'word' && c.cat === slot.cat) && slot.count + run.length <= size
   }
   const col = s.cols[to.col]
   if (!col.length) return true
   const top = col[col.length - 1]
-  return top.up && top.cat === run[0].cat && run[0].kind === 'word'
+  if (!top.up || top.cat !== run[0].cat || isCapped(col)) return false
+  // Thẻ từ đặt lên thẻ từ hoặc thẻ nhóm cùng nhóm (như cũ); thẻ nhóm (hoặc chồng có thẻ nhóm ở trên cùng)
+  // được đặt đè lên thẻ từ cùng nhóm, sau đó chồng đã đóng nắp, không nhận thêm thẻ.
+  if (run[0].kind === 'word') return true
+  return run.length === 1 && top.kind === 'word'
 }
 
 export function applyMove(s: State, m: Move, cats: Category[]): State | null {
@@ -258,6 +271,8 @@ export function applyMove(s: State, m: Move, cats: Category[]): State | null {
   if (m.to.type === 'col') n.cols[m.to.col].push(...run)
   else {
     const i = m.to.slot
+    // Thẻ nhóm luôn vào ô trước (chồng đã đóng nắp có thẻ nhóm ở trên cùng).
+    run.sort((a, b) => (a.kind === 'cat' ? -1 : 0) - (b.kind === 'cat' ? -1 : 0))
     for (const c of run) {
       if (c.kind === 'cat') n.slots[i] = { cat: c.cat, count: 0 }
       else n.slots[i] = { ...n.slots[i]!, count: n.slots[i]!.count + 1, last: c }
@@ -273,6 +288,42 @@ export function applyMove(s: State, m: Move, cats: Category[]): State | null {
 }
 
 export const isWon = (s: State, cats: Category[]) => s.done.length === cats.length
+
+/** Thẻ từ đang úp trên các cột thuộc một nhóm đã mở trên ô đích (ứng viên cho nút "Rút thẻ úp"). */
+export function hiddenForSlots(s: State): { col: number; index: number; slot: number }[] {
+  const out: { col: number; index: number; slot: number }[] = []
+  s.cols.forEach((col, ci) =>
+    col.forEach((c, i) => {
+      if (c.up || c.kind !== 'word') return
+      const slot = s.slots.findIndex((sl) => sl?.cat === c.cat)
+      if (slot >= 0) out.push({ col: ci, index: i, slot })
+    }),
+  )
+  return out
+}
+
+/**
+ * Nút "Rút thẻ úp": lấy ngẫu nhiên một thẻ từ đang úp trên các cột, thuộc một nhóm đã mở trên ô đích, rồi đưa thẳng
+ * lên ô đích đó. Tính một nước. Trả về ván mới và ô đích nhận thẻ, hoặc null nếu không có thẻ nào hợp lệ.
+ */
+export function pullHidden(s: State, cats: Category[]): { state: State; slot: number; card: SCard } | null {
+  const options = hiddenForSlots(s)
+  if (!options.length) return null
+  const pick = options[Math.floor(Math.random() * options.length)]
+  const n = clone(s)
+  const col = n.cols[pick.col]
+  const [card] = col.splice(pick.index, 1)
+  card.up = true
+  if (col.length) col[col.length - 1].up = true
+  const slot = n.slots[pick.slot]!
+  n.slots[pick.slot] = { ...slot, count: slot.count + 1, last: card }
+  if (slot.count + 1 === cats[slot.cat].words.length) {
+    n.done.push(slot.cat)
+    n.slots[pick.slot] = null
+  }
+  n.moves++
+  return { state: n, slot: pick.slot, card }
+}
 
 /* ---------- Bộ giải (dùng để chia bài giải được và để gợi ý) ---------- */
 
@@ -427,7 +478,9 @@ export const STAGE: LevelConfig = { cats: TOPICS_PER_STAGE, size: 4, cols: 4, fi
  * 4 cột (cân bằng), 5 cột (nhiều bài trên bàn, ít bài rút).
  */
 export const STAGE_LAYOUTS: LevelConfig[] = [{ ...STAGE, cols: 3, first: 3, slots: 3 }, STAGE, { ...STAGE, cols: 5, first: 2, slots: 4 }]
-export const stageLayout = (stage: { n: number }) => STAGE_LAYOUTS[(stage.n - 1) % STAGE_LAYOUTS.length]
+export const stageLayout = (stage: { n: number }) =>
+  // Màn từ 8 chủ đề trở lên chỉ dùng bàn 4 hoặc 5 cột để bớt bài trong chồng rút.
+  topicsInStage(stage.n) >= 8 ? STAGE_LAYOUTS[1 + ((stage.n - 1) % 2)] : STAGE_LAYOUTS[(stage.n - 1) % STAGE_LAYOUTS.length]
 
 export interface Stage {
   /** thứ tự trên toàn bộ danh sách (dùng để sang màn tiếp theo) */
@@ -444,15 +497,24 @@ let topicsLoading: Promise<Topic[]> | null = null
 export const loadTopics = () => (topicsLoading ??= fetch('/games/topics.json').then((r) => r.json() as Promise<Topic[]>))
 
 /** Số màn mỗi cấp HSK. */
-export const STAGES_PER_LEVEL = 50
+export const STAGES_PER_LEVEL = 210
 
-/** Số chủ đề của màn thứ n trong cấp: tăng dần độ khó — 4 chủ đề (màn 1–15), 5 (16–35), 6 (36–50). */
-export const topicsInStage = (n: number) => (n <= 15 ? 4 : n <= 35 ? 5 : 6)
+/** Số màn trong mỗi chặng; 7 chặng × 30 màn = 210 màn mỗi cấp. */
+const TIER_LEN = 30
+
+/** Các chặng của mỗi cấp: [màn đầu, màn cuối] — chặng k (từ 0) có 4 + k chủ đề mỗi màn (4 → 10). */
+export const STAGE_TIERS: [number, number][] = Array.from({ length: STAGES_PER_LEVEL / TIER_LEN }, (_, k) => [
+  k * TIER_LEN + 1,
+  (k + 1) * TIER_LEN,
+])
+
+/** Số chủ đề của màn thứ n trong cấp: 4 (màn 1–30), 5 (31–60), … 10 (181–210). */
+export const topicsInStage = (n: number) => 4 + Math.floor((n - 1) / TIER_LEN)
 
 const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a)
 
 /**
- * Dựng 50 màn cho mỗi cấp HSK từ ~50 chủ đề của cấp đó. Màn thứ n lấy một "cửa sổ" các chủ đề liền nhau trong
+ * Dựng 210 màn cho mỗi cấp HSK từ 100 chủ đề của cấp đó. Màn thứ n lấy một "cửa sổ" các chủ đề liền nhau trong
  * tài liệu (chủ đề gần nhau thường cùng mảng nghĩa) bắt đầu từ vị trí (n − 1) × bước, vòng lại đầu danh sách khi
  * hết. Bước là số nguyên tố cùng nhau với số chủ đề (3, 7, 11 hoặc 13) nên 50 màn có 50 điểm bắt đầu khác nhau,
  * mỗi chủ đề xuất hiện ở khoảng 5 màn, và hai màn liền nhau không trùng nhóm chủ đề.
@@ -466,7 +528,7 @@ export function buildStages(topics: Topic[]): Stage[] {
     const step = [3, 7, 11, 13].find((x) => gcd(x, N) === 1) ?? 1
     for (let n = 1; n <= STAGES_PER_LEVEL; n++) {
       const k = Math.min(topicsInStage(n), N)
-      const start = ((n - 1) * step) % N
+      const start = ((n - 1) * step + Math.floor((n - 1) / N)) % N
       const chosen = Array.from({ length: k }, (_, j) => list[(start + j) % N])
       out.push({ no: out.length + 1, n, key: `${hsk}-${n}`, hsk, topics: chosen })
     }
@@ -475,7 +537,11 @@ export function buildStages(topics: Topic[]): Stage[] {
 }
 
 /** Các cỡ nhóm có thể có của màn thứ n: màn đầu nhóm nhỏ, màn sau nhóm lớn hơn. */
-export const stageSizes = (n: number) => (n <= 15 ? [3, 4, 5] : n <= 35 ? [3, 4, 5, 6] : [4, 5, 6, 8])
+export const stageSizes = (n: number) => {
+  // Càng nhiều chủ đề thì nhóm càng nhỏ để bàn không quá dài (tổng khoảng 20–45 thẻ từ).
+  const k = topicsInStage(n)
+  return k <= 5 ? [3, 4, 5] : k <= 7 ? [3, 4, 5, 6] : [3, 4, 5]
+}
 
 /**
  * Các nhóm của một màn: mỗi chủ đề một nhóm (thẻ nhóm ghi tên tiếng Trung), không chữ Hán nào thuộc hai nhóm.

@@ -397,6 +397,171 @@ const scenes = {
     sky('#3d3560') + moon(260, 46) + [[40, 30], [90, 60], [140, 24], [190, 50], [300, 100], [30, 100]].map(([x, y]) => star(x, y, 6)).join('') + `<path d="M130 90 L176 60" stroke="${C.sand}" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"/>` + star(180, 58, 8) + ground('#8f86b0', 168) + P(150, 176, 1.05, { body: C.sky, mood: 'worry', arms: 'up' }) + pine(270, 172, 0.9, '#7fb08c') + pine(40, 172, 0.8, '#7fb08c'),
 }
 
+// ---------- Truyện cười (src/data/jokeStories.ts) ----------
+const PX = (x, y, s, opts, extra = '', flip = false) => g(x, y, s, person(opts) + extra, flip)
+const glasses = `<circle cx="-6" cy="-66" r="5" fill="${C.white}" fill-opacity=".4" ${S} stroke-width="2"/><circle cx="6" cy="-66" r="5" fill="${C.white}" fill-opacity=".4" ${S} stroke-width="2"/><path d="M-1 -66 H1" ${S} stroke-width="2"/>`
+const eyePatch = `<path d="M-12 -72 L14 -60" ${S} stroke-width="2"/><ellipse cx="-6" cy="-66" rx="5" ry="4" fill="${INK}"/>`
+const text = (x, y, str, size = 22, fill = INK, weight = 800) =>
+  `<text x="${x}" y="${y}" font-family="Arial, sans-serif" font-weight="${weight}" font-size="${size}" fill="${fill}" text-anchor="middle">${str}</text>`
+const podium = (x, y, s = 1) => g(x, y, s, `<path d="M-26 0 L-20 -50 H20 L26 0 Z" fill="${C.wood}" ${S}/><rect x="-30" y="-58" width="60" height="10" rx="3" fill="${C.wood}" ${S}/><circle cx="0" cy="-30" r="7" fill="${C.sun}" ${S} stroke-width="2"/>`)
+const crossSign = (x, y, s = 1) => g(x, y, s, `<rect x="-20" y="-20" width="40" height="40" rx="8" fill="${C.white}" ${S}/><path d="M-4 -13 H4 V-4 H13 V4 H4 V13 H-4 V4 H-13 V-4 H-4 Z" fill="${C.brick}"/>`)
+const clock = (x, y, r = 20, hour = 9) => {
+  const a = ((hour % 12) / 12) * 2 * Math.PI - Math.PI / 2
+  return `<circle cx="${x}" cy="${y}" r="${r}" fill="${C.white}" ${S}/><path d="M${x} ${y} L${(x + Math.cos(a) * r * 0.55).toFixed(1)} ${(y + Math.sin(a) * r * 0.55).toFixed(1)} M${x} ${y} L${x} ${y - r * 0.75}" ${S}/><circle cx="${x}" cy="${y}" r="2.5" fill="${INK}"/>`
+}
+const board = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="#6f9c86" ${S} stroke-width="4"/><rect x="${x}" y="${y + h}" width="${w}" height="5" fill="${C.wood}" ${S} stroke-width="2"/>`
+const bubbles = (pts) => pts.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${C.white}" fill-opacity=".5" ${S} stroke-width="2"/>`).join('')
+const submarine = (x, y, s = 1) =>
+  g(
+    x,
+    y,
+    s,
+    `<rect x="-14" y="-62" width="26" height="20" rx="4" fill="${C.sun}" ${S}/><path d="M-2 -62 V-76 H10" fill="none" ${S}/>` +
+      `<rect x="-80" y="-44" width="160" height="50" rx="25" fill="${C.sun}" ${S}/><path d="M80 -19 L102 -36 L102 -2 Z" fill="${C.orange}" ${S}/>` +
+      `<circle cx="-42" cy="-19" r="12" fill="${C.water}" ${S}/><circle cx="-4" cy="-19" r="12" fill="${C.water}" ${S}/>` +
+      `<path d="M28 -31 h20 v24 h-20 z" fill="#3f6f8f" ${S}/><path d="M48 -31 l14 -8 v24 l-14 8 z" fill="${C.sky}" ${S} stroke-width="2.5"/>` +
+      `<path d="M30 -26 q8 8 2 20 M38 -28 q8 10 2 22" fill="none" stroke="#7fb2e5" stroke-width="3" stroke-linecap="round"/>`,
+  )
+const shelf = (x, y, w) =>
+  `<rect x="${x}" y="${y}" width="${w}" height="8" fill="${C.wood}" ${S}/>` +
+  Array.from({ length: Math.floor(w / 26) }, (_, i) => {
+    const bx = x + 8 + i * 26
+    const fill = [C.coral, C.sky, C.sage, C.lilac][i % 4]
+    return `<rect x="${bx}" y="${y - 26}" width="16" height="26" rx="4" fill="${fill}" ${S} stroke-width="2.5"/><rect x="${bx + 3}" y="${y - 32}" width="10" height="7" rx="2" fill="${C.white}" ${S} stroke-width="2"/>`
+  }).join('')
+const box = (x, y, w, h, fill = C.wood, label = '') =>
+  `<rect x="${x - w / 2}" y="${y - h}" width="${w}" height="${h}" rx="4" fill="${fill}" ${S}/><path d="M${x - w / 2} ${y - h + 14} H${x + w / 2}" ${S} stroke-width="2.5"/>` + (label ? text(x, y - h / 2 + 14, label, 24) : '')
+const paper = (x, y, w, h, rot, inner = '') =>
+  `<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="3" fill="${C.white}" ${S}/>${inner}</g>`
+const lines = (w, h, n, gap = 9) => Array.from({ length: n }, (_, i) => `<path d="M${-w / 2 + 8} ${-h / 2 + 12 + i * gap} H${w / 2 - 8 - (i % 3) * 8}" stroke="${C.gray}" stroke-width="2.5" stroke-linecap="round"/>`).join('')
+const scribble = (w) => `<path d="M${-w / 2 + 8} -6 q6 -10 10 0 t10 0 t10 0 t10 0 t10 0 M${-w / 2 + 8} 8 q6 -10 10 0 t10 0 t10 0 t10 0" fill="none" stroke="${C.gray}" stroke-width="2.5" stroke-linecap="round"/>`
+const bear = () =>
+  `<path d="M-20 -10 V0 M-6 -10 V0 M10 -10 V0 M22 -10 V0" stroke="${INK}" stroke-width="8" stroke-linecap="round"/><path d="M-20 -10 V-3 M-6 -10 V-3 M10 -10 V-3 M22 -10 V-3" stroke="#b07a4f" stroke-width="3" stroke-linecap="round"/>` +
+  `<ellipse cx="0" cy="-26" rx="32" ry="20" fill="#b07a4f" ${S}/>` +
+  `<circle cx="22" cy="-56" r="7" fill="#b07a4f" ${S}/><circle cx="44" cy="-54" r="7" fill="#b07a4f" ${S}/>` +
+  `<circle cx="34" cy="-42" r="17" fill="#b07a4f" ${S}/><ellipse cx="42" cy="-36" rx="9" ry="7" fill="${C.apricot}" ${S} stroke-width="2"/><circle cx="46" cy="-38" r="2.6" fill="${INK}"/>${eyes(30, 40, -46)}` +
+  `<path d="M36 -31 q4 3 8 0" fill="none" ${S} stroke-width="2"/>`
+const cowDrawing = () =>
+  `<path d="M-22 6 V16 M-10 8 V16 M10 8 V16 M20 6 V16" ${S} stroke-width="2.5"/>` +
+  `<ellipse cx="0" cy="0" rx="26" ry="12" fill="${C.white}" ${S} stroke-width="2.5"/><circle cx="-8" cy="-2" r="4" fill="${INK}"/><circle cx="10" cy="3" r="3" fill="${INK}"/>` +
+  `<ellipse cx="30" cy="-10" rx="10" ry="8" fill="${C.white}" ${S} stroke-width="2.5"/><ellipse cx="36" cy="-6" rx="5" ry="4" fill="${C.pink}" ${S} stroke-width="2"/><path d="M24 -16 l-4 -6 M34 -17 l3 -6" ${S} stroke-width="2.5"/>`
+const ticket = (x, y, rot) =>
+  `<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="-22" y="-12" width="44" height="24" rx="3" fill="${C.sand}" ${S} stroke-width="2.5"/><path d="M10 -12 V12" ${S} stroke-width="2" stroke-dasharray="3 3"/><path d="M-14 -2 h18 M-14 5 h12" stroke="${C.brick}" stroke-width="2.5" stroke-linecap="round"/></g>`
+const piano = (x, y, s = 1) =>
+  g(
+    x,
+    y,
+    s,
+    `<rect x="-50" y="-70" width="100" height="70" rx="6" fill="${C.dark}" ${S}/><rect x="-44" y="-36" width="88" height="16" fill="${C.white}" ${S} stroke-width="2"/>` +
+      [-33, -22, -11, 0, 11, 22, 33].map((k) => `<path d="M${k} -36 V-20" ${S} stroke-width="1.5"/>`).join('') +
+      [-27, -16, 5, 16, 27].map((k) => `<rect x="${k - 3}" y="-36" width="6" height="9" fill="${INK}"/>`).join('') +
+      `<path d="M-44 -20 V0 M44 -20 V0" ${S} stroke-width="4"/>`,
+  )
+const note = (x, y, s = 1) => g(x, y, s, `<path d="M0 0 V-22 L12 -26 V-6" fill="none" ${S}/><ellipse cx="-4" cy="0" rx="5" ry="4" fill="${INK}"/><ellipse cx="8" cy="-4" rx="5" ry="4" fill="${INK}"/>`)
+const bench = (x, y, w) => `<rect x="${x}" y="${y - 54}" width="${w}" height="54" fill="${C.wood}" ${S}/><path d="M${x} ${y - 40} H${x + w}" ${S} stroke-width="2.5"/>`
+const gavel = (x, y) => `<g transform="translate(${x} ${y}) rotate(-30)"><rect x="-14" y="-8" width="28" height="14" rx="3" fill="${C.wood}" ${S}/><path d="M0 6 V30" stroke="${INK}" stroke-width="6" stroke-linecap="round"/></g>`
+const magnifier = (x, y, r, inner = '') => `<path d="M${x + r * 0.7} ${y + r * 0.7} L${x + r * 1.5} ${y + r * 1.5}" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="${r}" fill="${C.white}" ${S} stroke-width="4"/>${inner}`
+const flea = (x, y, s = 1, legs = true) =>
+  g(
+    x,
+    y,
+    s,
+    (legs ? `<path d="M-6 6 l-8 12 M2 8 l-2 14 M10 6 l10 12" fill="none" ${S} stroke-width="2.5"/>` : '') +
+      `<ellipse cx="0" cy="0" rx="16" ry="11" fill="#9a6a4a" ${S}/><circle cx="16" cy="-4" r="7" fill="#9a6a4a" ${S}/><circle cx="18" cy="-6" r="1.8" fill="${C.white}"/>`,
+  )
+const coin = (x, y, r = 10) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${C.sun}" ${S}/><rect x="${x - r * 0.3}" y="${y - r * 0.3}" width="${r * 0.6}" height="${r * 0.6}" fill="${C.white}" ${S} stroke-width="2"/>`
+const candyBox = (x, y, s = 1) =>
+  g(x, y, s, `<rect x="-34" y="-30" width="68" height="30" rx="4" fill="${C.coral}" ${S}/><path d="M0 -30 V0 M-34 -16 H34" stroke="${C.brick}" stroke-width="4"/>` + [-20, -6, 8, 22].map((cx, i) => `<ellipse cx="${cx}" cy="-36" rx="7" ry="5" fill="${i % 2 ? C.sand : C.apricot}" ${S} stroke-width="2"/>`).join(''))
+const exitDoor = (x, y) =>
+  `<rect x="${x - 26}" y="${y - 90}" width="52" height="90" fill="${C.wood}" ${S}/><circle cx="${x + 16}" cy="${y - 44}" r="3" fill="${INK}"/>` +
+  `<rect x="${x - 24}" y="${y - 116}" width="48" height="20" rx="3" fill="#5cb87a" ${S} stroke-width="2.5"/><path d="M${x - 14} ${y - 106} h22 l-6 -5 M${x + 8} ${y - 106} l-6 5" fill="none" stroke="${C.white}" stroke-width="2.5" stroke-linecap="round"/>`
+const balloon = (x, y, fill) => `<path d="M${x} ${y + 16} q-4 14 2 30" fill="none" ${S} stroke-width="2"/><ellipse cx="${x}" cy="${y}" rx="12" ry="15" fill="${fill}" ${S}/>`
+const bunting = (y) => `<path d="M0 ${y} Q160 ${y + 26} 320 ${y}" fill="none" ${S} stroke-width="2"/>` + [30, 70, 110, 150, 190, 230, 270].map((x, i) => `<path d="M${x - 9} ${y + 8 + Math.sin(x / 100) * 8} l9 16 l9 -16 z" fill="${[C.coral, C.sand, C.sky, C.sage][i % 4]}" ${S} stroke-width="2"/>`).join('')
+const bigWatch = (x, y, r = 26) => `<rect x="${x - 10}" y="${y - r - 18}" width="20" height="${2 * r + 36}" rx="5" fill="${C.dark}" ${S}/><circle cx="${x}" cy="${y}" r="${r}" fill="${C.sky}" ${S} stroke-width="4"/><circle cx="${x}" cy="${y}" r="${r - 7}" fill="#3d3560" ${S} stroke-width="2"/><path d="M${x - 8} ${y - 4} h16 M${x - 8} ${y + 4} h10" stroke="#7fe0a8" stroke-width="2.5" stroke-linecap="round"/>`
+const suitcase = (x, y, w = 60, h = 70) =>
+  `<path d="M${x - 12} ${y - h} V${y - h - 12} H${x + 12} V${y - h}" fill="none" ${S}/><rect x="${x - w / 2}" y="${y - h}" width="${w}" height="${h}" rx="8" fill="${C.lilac}" ${S}/>` +
+  `<rect x="${x - 14}" y="${y - h / 2 - 16}" width="28" height="36" rx="4" fill="${C.sage}" ${S} stroke-width="2.5"/><rect x="${x - 6}" y="${y - h / 2 - 21}" width="12" height="5" fill="${INK}"/>` +
+  text(x, y - h / 2 - 1, '+', 14) + text(x, y - h / 2 + 15, '−', 14) +
+  `<circle cx="${x - w / 2 + 10}" cy="${y + 4}" r="4" fill="${INK}"/><circle cx="${x + w / 2 - 10}" cy="${y + 4}" r="4" fill="${INK}"/>`
+const plane = (x, y, s = 1) => g(x, y, s, `<path d="M-40 0 Q-40 -8 -28 -8 H30 Q44 -8 46 0 Q44 8 30 8 H-28 Q-40 8 -40 0 Z" fill="${C.white}" ${S}/><path d="M-4 -6 L-18 -28 H-8 L14 -6 Z M-4 6 L-14 24 H-4 L12 6 Z M-34 -6 L-42 -20 H-34 L-26 -6 Z" fill="${C.sky}" ${S} stroke-width="2.5"/>`)
+const tomato = (x, y, r = 10) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#ef6f6c" ${S}/><path d="M${x - 5} ${y - r + 1} l5 4 l5 -4 M${x} ${y - r + 5} v-6" fill="none" stroke="#4f9d63" stroke-width="2.5" stroke-linecap="round"/>`
+const motion = (x, y, dx) => `<path d="M${x} ${y} h${dx} M${x + 4} ${y + 8} h${dx * 0.7} M${x} ${y + 16} h${dx}" stroke="${INK}" stroke-width="2" stroke-linecap="round" opacity=".6"/>`
+const newspaper = (x, y, s = 1, rot = -6) =>
+  `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><rect x="-56" y="-40" width="112" height="80" rx="3" fill="${C.white}" ${S}/>${text(-24, -14, '报', 22)}<path d="M2 -26 H46 M2 -16 H40" stroke="${C.gray}" stroke-width="3" stroke-linecap="round"/><rect x="-46" y="-2" width="40" height="32" fill="${C.lilac}" ${S} stroke-width="2"/><path d="M2 2 H46 M2 12 H46 M2 22 H34" stroke="${C.gray}" stroke-width="3" stroke-linecap="round"/></g>`
+const babyBottle = (x, y, s = 1) => g(x, y, s, `<path d="M-4 -40 Q0 -48 4 -40 Z" fill="${C.sand}" ${S} stroke-width="2"/><rect x="-9" y="-40" width="18" height="6" fill="${C.coral}" ${S} stroke-width="2"/><rect x="-11" y="-34" width="22" height="34" rx="6" fill="${C.white}" ${S}/><path d="M-11 -18 H11" stroke="${C.sky}" stroke-width="10"/>`)
+const doorWithSign = (x, y) =>
+  `<rect x="${x - 34}" y="${y - 110}" width="68" height="110" fill="${C.wood}" ${S}/><circle cx="${x + 22}" cy="${y - 52}" r="3.5" fill="${INK}"/>` +
+  `<rect x="${x - 30}" y="${y - 100}" width="60" height="34" rx="4" fill="${C.sand}" ${S}/>` +
+  `<circle cx="${x - 2}" cy="${y - 86}" r="8" fill="${C.white}" ${S} stroke-width="2.5"/><path d="M${x + 4} ${y - 80} l8 8" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`
+const thief = (x, y, s = 1) =>
+  g(
+    x,
+    y,
+    s,
+    person({ body: C.dark, mood: 'shock', arms: 'up' }) + `<path d="M-17 -70 H17 V-62 H-17 Z" fill="${INK}"/><circle cx="-6" cy="-66" r="2.5" fill="${C.white}"/><circle cx="6" cy="-66" r="2.5" fill="${C.white}"/>`,
+  )
+const bigEye = (x, y, s = 1) => g(x, y, s, `<path d="M-16 0 Q0 -14 16 0 Q0 14 -16 0 Z" fill="${C.white}" ${S} stroke-width="2.5"/><circle cx="0" cy="0" r="5.5" fill="${INK}"/><circle cx="1.5" cy="-1.5" r="1.6" fill="${C.white}"/>`)
+const clipboard = (x, y, s = 1) => g(x, y, s, `<rect x="-22" y="-30" width="44" height="58" rx="4" fill="${C.wood}" ${S}/><rect x="-17" y="-22" width="34" height="44" fill="${C.white}" ${S} stroke-width="2"/><rect x="-9" y="-34" width="18" height="9" rx="2" fill="${C.gray}" ${S} stroke-width="2"/><path d="M-12 -12 h4 m4 0 h12 M-12 -2 h4 m4 0 h10 M-12 8 h4 m4 0 h12" stroke="${INK}" stroke-width="2" stroke-linecap="round"/>`)
+const foodFace = (x, y, s = 1) =>
+  g(
+    x,
+    y,
+    s,
+    `<path d="M-46 -30 Q-56 30 -40 60 M-38 -40 Q-50 20 -30 64 M46 -30 Q56 30 40 60 M38 -40 Q50 20 30 64" fill="none" stroke="${C.sand}" stroke-width="7" stroke-linecap="round"/>` +
+      `<path d="M-40 -34 Q0 -70 40 -34" fill="none" stroke="${C.sand}" stroke-width="16" stroke-linecap="round"/>` +
+      `<ellipse cx="0" cy="0" rx="36" ry="44" fill="${C.skin}" ${S}/>` +
+      `<circle cx="-22" cy="14" r="9" fill="#ef6f6c" ${S} stroke-width="2"/><path d="M-22 5 v-4" stroke="#4f9d63" stroke-width="2.5"/><circle cx="22" cy="14" r="9" fill="#ef6f6c" ${S} stroke-width="2"/><path d="M22 5 v-4" stroke="#4f9d63" stroke-width="2.5"/>` +
+      `<circle cx="-13" cy="-10" r="7" fill="#5b4a7a" ${S} stroke-width="2"/><circle cx="13" cy="-10" r="7" fill="#5b4a7a" ${S} stroke-width="2"/><circle cx="-11" cy="-12" r="2" fill="${C.white}"/><circle cx="15" cy="-12" r="2" fill="${C.white}"/>` +
+      `<path d="M-8 10 Q0 -2 8 10 Q0 14 -8 10 Z" fill="${C.white}" ${S} stroke-width="2"/><path d="M-4 6 l1 3 M0 4 l0 3 M4 6 l-1 3" ${S} stroke-width="1.5"/>` +
+      `<path d="M-16 24 H16 A16 16 0 0 1 -16 24 Z" fill="#ef6f6c" ${S} stroke-width="2.5"/><path d="M-12 26 H12" stroke="#4f9d63" stroke-width="3"/><circle cx="-5" cy="31" r="1.4" fill="${INK}"/><circle cx="5" cy="31" r="1.4" fill="${INK}"/>`,
+  )
+const indoor = (wall, floor = C.wood, y = 150) => sky(wall) + `<rect x="-5" y="${y}" width="330" height="60" fill="${floor}" ${S}/>`
+const dizzy = (x, y) => `<path d="M${x - 14} ${y} q14 -10 28 0 q-14 10 -28 0" fill="none" ${S} stroke-width="2"/>` + star(x - 16, y - 8, 5) + star(x + 18, y - 6, 5) + star(x, y - 16, 4)
+
+Object.assign(scenes, {
+  'joke-feel': () =>
+    indoor('#e6f3ff', C.sage) + crossSign(60, 50) + `<rect x="190" y="104" width="110" height="20" rx="6" fill="${C.white}" ${S}/><path d="M200 124 V150 M290 124 V150" ${S} stroke-width="4"/>` +
+    PX(110, 172, 1, { body: C.white, mood: 'smile', arms: 'side' }, glasses) + PX(222, 172, 1, { body: C.sky, mood: 'shock', arms: 'down' }) + text(262, 70, '?', 28, C.brick),
+  'joke-minute-nine': () =>
+    indoor(C.sand, C.wood, 156) + board(30, 24, 150, 80) + clock(250, 54, 26, 9) + text(105, 74, '10 min', 26, C.white) + P(110, 172, 1.05, { body: C.lilac, mood: 'worry', arms: 'down' }) + podium(110, 172, 1) + P(250, 178, 0.75, { body: C.coral, mood: 'smile', arms: 'up' }) + text(286, 120, '9!', 24, C.brick),
+  'joke-window': () =>
+    sky('#4f7fb3') + `<rect x="-5" y="0" width="330" height="18" fill="#9bc8f0"/>` + bubbles([[40, 60, 6], [52, 40, 4], [270, 50, 7], [286, 30, 4], [230, 150, 5]]) + submarine(150, 132, 1.15) + fishProp(60, 160, 1.2) + fishProp(280, 110, 1, C.sun) + `<path d="M-5 190 q40 -14 80 0 t80 0 t80 0 t90 0 V205 H-5 Z" fill="#e9d39a" ${S}/>`,
+  'joke-big-box': () =>
+    indoor('#eaf7ef', C.wood, 156) + shelf(20, 56, 150) + shelf(20, 110, 150) + box(250, 160, 80, 66, C.apricot, '?') + PX(150, 176, 1, { body: C.white, mood: 'smile', arms: 'side' }, glasses) + paper(64, 150, 52, 36, -10, scribble(52)),
+  'joke-bear': () =>
+    sky(C.sky) + mountain(70, 140, 160, 90, C.lilac) + pine(250, 140, 1) + ground(C.sage, 150) + `<path d="M-5 168 q60 -8 120 0 t120 0 t100 0 V205 H-5 Z" fill="${C.water}" ${S}/>` + g(250, 166, 0.95, bear(), true) + P(70, 166, 0.9, { body: C.coral, mood: 'shock', arms: 'up' }) + P(130, 166, 0.9, { body: C.sand, mood: 'smile', arms: 'hold' }) + bang(178, 80),
+  'joke-cow': () =>
+    indoor(C.apricot, C.wood, 156) + `<rect x="60" y="120" width="140" height="14" rx="4" fill="${C.wood}" ${S}/><path d="M80 134 V156 M180 134 V156" ${S} stroke-width="4"/>` + paper(130, 94, 80, 56, -6, cowDrawing()) + P(250, 176, 1, { body: C.white, girl: true, mood: 'smile', arms: 'side' }) + ticket(290, 116, 12) + ticket(276, 100, -10) + P(40, 176, 0.9, { body: C.sky, mood: 'shock', arms: 'down' }),
+  'joke-piano': () =>
+    indoor('#efe6ff', C.wood, 156) + bench(170, 156, 130) + PX(236, 112, 0.9, { body: C.dark, mood: 'worry', arms: 'hold' }) + gavel(196, 92) + piano(70, 156, 0.85) + note(40, 44, 0.8) + note(110, 34, 0.7) + P(130, 178, 0.95, { body: C.coral, girl: true, mood: 'smile', arms: 'side' }),
+  'joke-flea': () =>
+    indoor('#e6f3ff', C.sage, 156) + PX(80, 176, 1.05, { body: C.white, mood: 'smile', arms: 'side' }, glasses) + magnifier(210, 80, 46, flea(205, 84, 1.3, false)) + `<rect x="240" y="140" width="56" height="20" rx="3" fill="${C.sand}" ${S}/><path d="M248 150 h40" ${S} stroke-width="2"/>` + text(210, 160, '?', 22, C.brick),
+  'joke-old-coins': () =>
+    indoor('#e6f3ff', C.sage) + crossSign(280, 44, 0.9) + PX(90, 172, 1, { body: C.white, mood: 'smile', arms: 'side' }, glasses) + P(220, 172, 1, { body: C.sky, mood: 'worry', arms: 'down' }) + P(170, 176, 0.65, { body: C.sand, mood: 'smile', arms: 'down' }) + coin(140, 60, 12) + coin(166, 44, 10) + coin(186, 66, 11),
+  'joke-candy': () =>
+    indoor(C.lilac, C.wood, 156) + `<rect x="30" y="120" width="260" height="14" rx="4" fill="${C.wood}" ${S}/>` + candyBox(230, 120, 1.1) + paper(90, 96, 60, 44, -4, lines(60, 44, 3)) + `<path d="M70 80 L110 112 M110 80 L70 112" stroke="${C.brick}" stroke-width="5" stroke-linecap="round"/>` + PX(160, 176, 0.95, { body: C.sky, mood: 'smile', arms: 'hold' }, glasses) + heart(270, 50, 0.9),
+  'joke-way-out': () =>
+    indoor('#ffe9cf', C.coral, 156) + bunting(20) + balloon(40, 70, C.coral) + balloon(70, 60, C.sky) + exitDoor(260, 156) + P(180, 176, 1, { body: C.sage, mood: 'worry', arms: 'side' }) + P(80, 176, 0.9, { body: C.pink, girl: true, mood: 'smile', arms: 'up' }),
+  'joke-applause': () =>
+    indoor('#3d3560', '#8f86b0', 150) + `<path d="M0 0 H70 Q50 60 0 70 Z M320 0 H250 Q270 60 320 70 Z" fill="${C.brick}" ${S}/>` + P(160, 140, 1.05, { body: C.sand, mood: 'smile', arms: 'side' }) + podium(160, 140, 1) + [40, 90, 230, 280].map((x) => `<circle cx="${x}" cy="182" r="18" fill="${C.dark}" ${S}/>`).join('') + P(160, 206, 0.8, { body: C.sky, mood: 'smile', arms: 'up' }) + motion(130, 150, -14) + motion(190, 150, 14),
+  'joke-watch': () =>
+    sky(C.sky) + plane(230, 40, 0.9) + cloud(70, 40, 0.8) + ground('#d7cfdc', 168) + P(80, 176, 1, { body: C.coral, mood: 'shock', arms: 'side' }) + bigWatch(126, 120, 20) + suitcase(200, 172, 56, 80) + suitcase(270, 172, 56, 80),
+  'joke-poet': () =>
+    indoor('#fff1e0', C.wood, 156) + `<rect x="40" y="120" width="240" height="14" rx="4" fill="${C.wood}" ${S}/>` + `<path d="M70 120 V40 Q70 30 80 30 H120 Q130 30 130 40 V120" fill="${C.white}" ${S}/>` + `<g transform="translate(100 76)">${lines(60, 90, 8)}</g>` + PX(220, 176, 1, { body: C.lilac, mood: 'worry', arms: 'up' }, glasses) + dizzy(220, 82),
+  'joke-tomatoes': () =>
+    sky(C.sky) + sun(50, 40, 14) + ground(C.sage, 164) + P(170, 172, 1.15, { body: C.white, mood: 'smile', arms: 'side' }) + podium(170, 172, 1.1) + tomato(110, 60, 12) + tomato(240, 50, 11) + tomato(270, 90, 10) + motion(260, 50, 22) + motion(84, 60, -20) + `<path d="M150 70 q4 8 0 14" fill="none" stroke="#ef6f6c" stroke-width="4" stroke-linecap="round"/>`,
+  'joke-correction': () =>
+    indoor(C.coral, C.wood, 156) + newspaper(200, 86, 1.15) + babyBottle(290, 150, 1) + P(70, 176, 1, { body: C.sky, mood: 'shock', arms: 'up' }) + bang(102, 70),
+  'joke-detective-sign': () =>
+    indoor('#efe6ff', C.wood, 156) + doorWithSign(160, 156) + P(80, 176, 0.95, { body: C.sand, mood: 'smile', arms: 'side' }) + P(230, 176, 0.95, { body: C.pink, girl: true, mood: 'smile', arms: 'down' }) + thief(296, 176, 0.75) + motion(306, 120, 14),
+  'joke-precise': () =>
+    sky('#fff7e0') + [[40, 40], [90, 30], [140, 46], [190, 32], [240, 44], [290, 30], [60, 80], [110, 70], [160, 84], [210, 72], [270, 82]].map(([x, y]) => bigEye(x, y, 0.85)).join('') + ground(C.sand, 150) + PX(90, 176, 1, { body: C.coral, mood: 'shout', arms: 'down' }, glasses) + paper(130, 134, 46, 56, 8, lines(46, 56, 4)) + PX(240, 176, 1, { body: C.sky, mood: 'smile', arms: 'down' }, eyePatch),
+  'joke-statistician': () =>
+    indoor(C.sky, C.sage, 156) + PX(70, 176, 1, { body: C.lilac, mood: 'worry', arms: 'hold' }, glasses) + clipboard(70, 134, 0.8) + balloon(150, 56, C.coral) + balloon(220, 46, C.sand) + balloon(280, 60, C.sage) + P(150, 178, 0.6, { body: C.coral, mood: 'shout', arms: 'up' }) + P(195, 178, 0.6, { body: C.sand, girl: true, mood: 'smile', arms: 'up' }) + P(240, 178, 0.6, { body: C.sage, mood: 'smile', arms: 'side' }) + P(285, 178, 0.6, { body: C.sky, girl: true, mood: 'shock', arms: 'up' }),
+  'joke-adjectives': () =>
+    sky(C.lilac) + `<rect x="80" y="10" width="160" height="180" rx="6" fill="${C.white}" ${S}/>` + foodFace(160, 104, 1.05) + text(40, 60, '?', 30, C.brick) + text(282, 150, '!', 30, C.brick),
+})
+
 for (const [id, draw] of Object.entries(scenes)) {
   // Thuộc tính lặp trong một thẻ (vd nét mặc định ${S} rồi ghi đè stroke-width) làm SVG lỗi khi mở bằng <img>: giữ giá trị sau cùng.
   const body = draw().replace(/<[a-z]+\s[^>]*>/g, (tag) => {

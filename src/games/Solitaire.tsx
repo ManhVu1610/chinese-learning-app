@@ -1,6 +1,8 @@
 import clsx from 'clsx'
 import {
   ArrowRight,
+  WandSparkles,
+  CircleAlert,
   Check,
   Clock,
   Crown,
@@ -9,7 +11,8 @@ import {
   ListChecks,
   RefreshCw,
   Play,
-  RotateCw,
+  Info,
+  X,
   Shuffle,
   Undo2,
   Volume2,
@@ -28,6 +31,8 @@ import {
   buildCategories,
   buildStages,
   canDrop,
+  hiddenForSlots,
+  pullHidden,
   dealSolvable,
   isWon,
   loadTopics,
@@ -35,6 +40,7 @@ import {
   pickUp,
   bestSolution,
   STAGE,
+  STAGE_TIERS,
   stageLayout,
   stageCategories,
   type Category,
@@ -52,7 +58,7 @@ import {
  * Xếp từ — solitaire theo nhóm. Hai cách chơi:
  *  - Màn chơi: mỗi màn gồm 5 chủ đề trong tài liệu chủ đề từ vựng (public/games/topics.json), thẻ ghi tiếng Trung;
  *  - Tự chọn từ: lấy từ HSK / Sổ tay, chia nhóm theo loại từ, chữ chung hoặc bộ trong Sổ tay.
- * Mỗi thẻ có nút lật để xem pinyin và nghĩa. Luật: solitaireEngine.ts, docs/games/xep-tu.md
+ * Mỗi thẻ có nút thông tin (ⓘ) mở thẻ lớn ghi đủ chữ Hán, pinyin, nghĩa. Luật: solitaireEngine.ts, docs/games/xep-tu.md
  */
 
 /** Kích thước thẻ (px): chữ nhật đứng như lá bài, tỉ lệ cao/rộng 1.4, thu nhỏ trên màn hình hẹp. */
@@ -69,11 +75,12 @@ function useCardSize(cols: number) {
   const inner = Math.min(vw, 896) - (sm ? 32 : 24) - (sm ? 44 : 28)
   const gap = sm ? 12 : 8
   const w = Math.max(52, Math.min(base, Math.floor((Math.min(inner, 628) - gap * (cols - 1)) / cols)))
-  return { w, h: Math.round(w * 1.4) }
+  // Thẻ hẹp (điện thoại, 5 cột) cao hơn một chút để chữ Hán dài + pinyin vẫn đủ chỗ.
+  return { w, h: Math.round(w * (w < 70 ? 1.5 : 1.4)) }
 }
 
 const PEEK_DOWN = 16
-const PROGRESS_KEY = 'game_sol_progress_v2'
+const PROGRESS_KEY = 'game_sol_progress_v4'
 
 const sameSource = (a: Source | null, b: Source) =>
   !!a && a.type === b.type && (a.type === 'waste' || (b.type === 'col' && a.col === b.col && a.index === b.index))
@@ -97,8 +104,6 @@ export default function Solitaire() {
   // Cách chia theo bộ trong Sổ tay đã bỏ khỏi giao diện; lựa chọn cũ đã lưu thì quay về loại từ.
   const grouping: Grouping = savedGrouping === 'set' ? 'type' : savedGrouping
   const [hskTab, setHskTab] = useSetting<number>('game_sol_hsk', 1)
-  const [showPinyin, setShowPinyin] = useSetting<boolean>('game_sol_show_pinyin', false)
-  const [lang, setLang] = useSetting<'vi' | 'en'>('game_sol_lang', 'vi')
   const [stages, setStages] = useState<Stage[]>([])
   const [stage, setStage] = useState<Stage | null>(null)
   const [progress, setProgress] = useState(readProgress)
@@ -107,13 +112,16 @@ export default function Solitaire() {
   const [state, setState] = useState<State | null>(null)
   const [history, setHistory] = useState<State[]>([])
   const [sel, setSel] = useState<Source | null>(null)
-  const [flipped, setFlipped] = useState<string[]>([])
+  /** thẻ đang mở xem thông tin (thẻ lớn phủ bàn chơi) */
+  const [info, setInfo] = useState<{ word?: Word; cat?: Category } | null>(null)
   const [hint, setHint] = useState<{ move: Move | null; none?: boolean; short?: number } | null>(null)
   const [hints, setHints] = useState(0)
   const [bad, setBad] = useState<string | null>(null)
   const [error, setError] = useState('')
   const [game, setGame] = useState(0)
   const [budget, setBudget] = useState(999)
+  /** ván bế tắc: không còn đường thắng (none) hoặc đường thắng dài hơn số lượt còn lại (short = số nước cần) */
+  const [dead, setDead] = useState<{ none?: boolean; short?: number } | null>(null)
   /** số thẻ úp nhiều nhất trong một cột lúc chia bài (để tính chiều cao cố định của vùng cột) */
   const [maxDown, setMaxDown] = useState(0)
   // Hiệu ứng: thẻ vừa rút (trượt từ chồng bài sang), ô đích vừa hoàn thành nhóm (nổ sáng).
@@ -121,7 +129,67 @@ export default function Solitaire() {
   const [burstSlot, setBurstSlot] = useState<{ i: number; t: number } | null>(null)
   // Các thẻ đang úp ở lần vẽ trước: thẻ nào vừa lật ngửa thì chạy hiệu ứng lật.
   const prevDown = useRef(new Set<string>())
+  // Đang kéo một chồng thẻ: nguồn, các thẻ, vị trí con trỏ, độ lệch so với góc thẻ, chỗ đang rê tới (data-drop).
+  const [drag, setDrag] = useState<{
+    src: Source
+    cards: SCard[]
+    /** thẻ được nhấn là thẻ thứ mấy trong chồng */
+    pressed: number
+    x: number
+    y: number
+    sx: number
+    sy: number
+    offX: number
+    offY: number
+    moved: boolean
+    over: string | null
+    ok: boolean
+  } | null>(null)
+  const dragRef = useRef(drag)
+  dragRef.current = drag
   const ms = useStopwatch(phase === 'play', game)
+  // Kéo thả: theo dõi con trỏ trên cả cửa sổ trong lúc kéo (chuột và cảm ứng như nhau, qua Pointer Events).
+  useEffect(() => {
+    if (!drag) return
+    const parse = (id: string | null): Target | null =>
+      !id ? null : id.startsWith('slot-') ? { type: 'slot', slot: Number(id.slice(5)) } : { type: 'col', col: Number(id.slice(4)) }
+    const onMove = (e: PointerEvent) => {
+      const d = dragRef.current
+      if (!d || !state) return
+      e.preventDefault()
+      const moved = d.moved || Math.hypot(e.clientX - d.sx, e.clientY - d.sy) > 6
+      if (moved && !d.moved) gameSfx.pick()
+      const el = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('[data-drop]')
+      const over = el?.dataset.drop ?? null
+      const to = parse(over)
+      const sameCol = to?.type === 'col' && d.src.type === 'col' && to.col === d.src.col
+      setDrag({
+        ...d,
+        x: e.clientX,
+        y: e.clientY,
+        moved,
+        over: sameCol ? null : over,
+        ok: !!to && !sameCol && canDrop(state, d.cards, to, cats),
+      })
+    }
+    const onUp = () => {
+      const d = dragRef.current
+      setDrag(null)
+      if (!d || !d.moved || !d.over) return
+      const to = parse(d.over)
+      if (to) dropTo(d.src, to, to.type === 'slot' ? `slot${to.slot}` : `col${to.col}`)
+    }
+    window.addEventListener('pointermove', onMove, { passive: false })
+    window.addEventListener('pointerup', onUp)
+    window.addEventListener('pointercancel', onUp)
+    return () => {
+      window.removeEventListener('pointermove', onMove)
+      window.removeEventListener('pointerup', onUp)
+      window.removeEventListener('pointercancel', onUp)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [drag !== null])
+
   // Sau mỗi lần vẽ: ghi lại các thẻ đang úp, để lần vẽ sau biết thẻ nào vừa lật ngửa.
   useEffect(() => {
     if (state)
@@ -134,11 +202,28 @@ export default function Solitaire() {
   }, [state])
   const { w: W, h: H } = useCardSize(Math.max(state?.cols.length ?? 4, state?.slots.length ?? 4))
   // Phần lộ ra của thẻ ngửa bị đè: đủ thấy nhãn góc trên, không lộ chữ lớn ở giữa.
-  const PEEK_UP = Math.max(28, Math.round(H * 0.3))
+  // Phần lộ ra của thẻ ngửa bị đè: đủ cho nhãn góc 2 dòng (từ dài).
+  const PEEK_UP = Math.max(32, Math.round(H * 0.3))
 
   useEffect(() => {
     loadTopics().then((ts) => setStages(buildStages(ts)))
   }, [])
+
+  // Sau mỗi nước đi (chờ người chơi dừng tay một chút): cho bộ giải kiểm tra còn đường thắng không, hết thì báo bế tắc.
+  useEffect(() => {
+    setDead(null)
+    if (phase !== 'play' || !state || isWon(state, cats) || state.moves >= budget) return
+    const id = setTimeout(() => {
+      const sol = bestSolution(state, cats)
+      const left = budget - state.moves
+      if (!sol || sol.length > left) {
+        setDead(sol ? { short: sol.length } : { none: true })
+        gameSfx.lose()
+      }
+    }, 400)
+    return () => clearTimeout(id)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state, phase])
 
   const startWith = (c: Category[], cfg: Level | typeof STAGE) => {
     setCats(c)
@@ -148,7 +233,7 @@ export default function Solitaire() {
     setBudget(moveBudget(dealt.solution, cfg))
     setHistory([])
     setSel(null)
-    setFlipped([])
+    setInfo(null)
     setHint(null)
     setHints(0)
     setGame((g) => g + 1)
@@ -250,11 +335,7 @@ export default function Solitaire() {
           })}
         </div>
         {!stages.length && <p className="mt-6 text-ink-soft">{t('common.loading')}</p>}
-        {[
-          [1, 15],
-          [16, 35],
-          [36, 50],
-        ].map(([from, to]) => {
+        {STAGE_TIERS.map(([from, to]) => {
           const list = stages.filter((s) => s.hsk === hskTab && s.n >= from && s.n <= to)
           if (!list.length) return null
           return (
@@ -271,7 +352,6 @@ export default function Solitaire() {
                       <button
                         type="button"
                         onClick={() => playStage(s)}
-                        title={s.topics.map((tp) => `${tp.zh} · ${tp.vi}`).join(' | ')}
                         className={clsx(
                           'group relative flex h-full w-full flex-col rounded-2xl border-2 border-ink p-3 text-left shadow-block-sm transition-transform hover:-translate-y-0.5',
                           best ? 'bg-sage' : isNext ? 'bg-sand ring-4 ring-amber-200' : 'bg-card',
@@ -383,6 +463,21 @@ export default function Solitaire() {
     return true
   }
 
+  /** Nút "Rút thẻ úp": đưa ngẫu nhiên một thẻ úp của nhóm đã mở lên ô đích tương ứng. */
+  const pullCard = () => {
+    const r = pullHidden(state, cats)
+    if (!r) return
+    setHistory((h) => [...h.slice(-80), state])
+    setState(r.state)
+    setSel(null)
+    setHint(null)
+    const t = performance.now()
+    setBurstSlot({ i: r.slot, t })
+    setTimeout(() => setBurstSlot((b) => (b?.t === t ? null : b)), 800)
+    ;(r.state.done.length > state.done.length ? gameSfx.groupDone : gameSfx.slot)()
+    if (isWon(r.state, cats) || r.state.moves >= budget) finish(r.state)
+  }
+
   const fail = (id: string) => {
     playWrong()
     setBad(id)
@@ -390,25 +485,35 @@ export default function Solitaire() {
     setSel(null)
   }
 
-  /** Bấm vào một nơi đặt (cột / ô đích) khi đang cầm thẻ. */
-  const dropOn = (to: Target, id: string) => {
-    if (!sel) return false
-    const cards = pickUp(state, sel)
-    if (!cards) return false
-    if (!canDrop(state, cards, to, cats)) {
-      fail(id)
-      return true
-    }
-    run({ kind: 'move', from: sel, to })
-    return true
-  }
-
-  const select = (src: Source) => {
-    gameSfx.pick()
+  /** Thả chồng thẻ đang kéo vào một nơi đặt (cột / ô đích). */
+  const dropTo = (src: Source, to: Target, id: string) => {
     const cards = pickUp(state, src)
     if (!cards) return
-    if (sameSource(sel, src)) return setSel(null)
-    setSel(src)
+    if (!canDrop(state, cards, to, cats)) return fail(id)
+    run({ kind: 'move', from: src, to })
+  }
+
+  /** Bắt đầu kéo: nhấn giữ một thẻ ngửa (trong cột thì nhấc cả chồng cùng nhóm tính từ thẻ dưới cùng). */
+  const startDrag = (src: Source, e: React.PointerEvent, pressed: number) => {
+    if (e.button !== 0 && e.pointerType === 'mouse') return
+    const cards = pickUp(state, src)
+    if (!cards) return
+    const r = (e.currentTarget as HTMLElement).getBoundingClientRect()
+    setHint(null)
+    setDrag({
+      src,
+      cards,
+      pressed,
+      x: e.clientX,
+      y: e.clientY,
+      sx: e.clientX,
+      sy: e.clientY,
+      offX: e.clientX - r.left,
+      offY: e.clientY - r.top,
+      moved: false,
+      over: null,
+      ok: false,
+    })
   }
 
   /**
@@ -427,14 +532,6 @@ export default function Solitaire() {
     if (!cards) return
     const i = state.slots.findIndex((_, k) => canDrop(state, cards, { type: 'slot', slot: k }, cats))
     if (i >= 0) run({ kind: 'move', from: src, to: { type: 'slot', slot: i } })
-  }
-
-  const onColCard = (col: number, index: number) => {
-    const card = state.cols[col][index]
-    if (sel && !(sel.type === 'col' && sel.col === col)) {
-      if (dropOn({ type: 'col', col }, card.id)) return
-    }
-    if (card.up) select({ type: 'col', col, index: runStart(col, index) })
   }
 
   const askHint = () => {
@@ -457,7 +554,6 @@ export default function Solitaire() {
     setHint(null)
   }
 
-  const flip = (id: string) => setFlipped((f) => (f.includes(id) ? f.filter((x) => x !== id) : [...f, id]))
 
   const hintFrom = hint?.move?.kind === 'move' ? hint.move.from : null
   const hintTo = hint?.move?.kind === 'move' ? hint.move.to : null
@@ -473,19 +569,40 @@ export default function Solitaire() {
   const maxUp = Math.max(...cats.map((c) => c.words.length + 1))
   const colSpace = maxDown * PEEK_DOWN + (maxUp - 1) * PEEK_UP + H
 
-  const faceCard = (c: SCard, opts: { selected: boolean; onClick: () => void; onDoubleClick: () => void }) => (
+  const draggingIds = drag?.moved ? new Set(drag.cards.map((c) => c.id)) : null
+  /** Viền nơi đặt khi đang rê chồng thẻ tới: xanh = đặt được, đỏ = không. */
+  const dropRing = (id: string) => (drag?.moved && drag.over === id ? (drag.ok ? 'ring-4 ring-emerald-400' : 'ring-4 ring-rose-400') : '')
+
+  /** Số thẻ từ cùng nhóm đang nằm liền với thẻ chủ đề trong cột (hoặc trong chồng đang kéo), hiện trên thẻ chủ đề. */
+  const groupCount = (c: SCard) => {
+    if (c.kind !== 'cat') return 0
+    const list = state.cols.find((col) => col.some((x) => x.id === c.id)) ?? drag?.cards ?? []
+    const at = list.findIndex((x) => x.id === c.id)
+    if (at < 0) return 0
+    const same = (x?: SCard) => !!x && x.up && x.kind === 'word' && x.cat === c.cat
+    let n = 0
+    for (let i = at + 1; same(list[i]); i++) n++
+    for (let i = at - 1; same(list[i]); i--) n++
+    return n
+  }
+
+  const faceCard = (
+    c: SCard,
+    opts: { selected: boolean; onPointerDown?: (e: React.PointerEvent) => void; onDoubleClick: () => void; ghost?: boolean },
+  ) => (
     <FaceCard
       card={c}
       cats={cats}
-      flipped={flipped.includes(c.id)}
+      width={W}
+      height={H}
       flipIn={justFlipped(c)}
-      showPinyin={showPinyin}
-      lang={lang}
-      onFlip={() => flip(c.id)}
+      onInfo={() => setInfo(c.kind === 'cat' ? { cat: cats[c.cat] } : { word: c.word })}
+      count={groupCount(c)}
       selected={opts.selected}
       bad={bad === c.id}
-      onClick={opts.onClick}
+      onPointerDown={opts.onPointerDown}
       onDoubleClick={opts.onDoubleClick}
+      lifted={!opts.ghost && !!draggingIds?.has(c.id)}
     />
   )
 
@@ -548,7 +665,7 @@ export default function Solitaire() {
                 >
                   {faceCard(wasteTop, {
                     selected: isSel({ type: 'waste' }),
-                    onClick: () => select({ type: 'waste' }),
+                    onPointerDown: (e) => startDrag({ type: 'waste' }, e, 0),
                     onDoubleClick: () => autoSlot({ type: 'waste' }),
                   })}
                 </div>
@@ -586,14 +703,15 @@ export default function Solitaire() {
             const target = hintTo?.type === 'slot' && hintTo.slot === i
             const id = `slot${i}`
             const cat = slot ? cats[slot.cat] : null
-            const flipKey = slot ? `slot-cat-${slot.cat}` : ''
-            const slotFlipped = !!slot && flipped.includes(flipKey)
             return (
-              <div key={i} className="relative mx-auto" style={{ width: W, height: H }}>
+              <div
+                key={i}
+                data-drop={`slot-${i}`}
+                className={clsx('relative mx-auto rounded-2xl', dropRing(`slot-${i}`))}
+                style={{ width: W, height: H }}
+              >
                 {burstSlot?.i === i && <Burst key={burstSlot.t} color="#c9a3ff" size={W} />}
-                <button
-                  type="button"
-                  onClick={() => dropOn({ type: 'slot', slot: i }, id)}
+                <div
                   className={clsx(
                     'relative h-full w-full overflow-hidden rounded-2xl border-2 text-center transition-colors',
                     slot ? 'border-ink shadow-block-sm' : 'border-dashed border-ink/30 bg-white/40 text-ink-muted',
@@ -608,20 +726,8 @@ export default function Solitaire() {
                         <Crown size={12} />
                         {slot.count}/{cat.words.length}
                       </span>
-                      {slotFlipped ? (
-                        <>
-                          {cat.pinyin && <span className="line-clamp-1 text-[10px] font-bold text-ink-soft italic">{cat.pinyin}</span>}
-                          <span className="line-clamp-3 text-[11px] font-bold">
-                            {(lang === 'en' ? cat.subEn : cat.sub) || cat.sub || cat.title}
-                          </span>
-                        </>
-                      ) : (
-                        <>
-                          <span className="line-clamp-2 font-kai text-base font-bold break-all sm:text-lg">{cat.title}</span>
-                          {showPinyin && cat.pinyin && <span className="line-clamp-1 text-[10px] text-ink-soft italic">{cat.pinyin}</span>}
-                          {slot.last?.word && <span className="truncate font-kai text-xs text-ink-soft">{slot.last.word.hanzi}</span>}
-                        </>
-                      )}
+                      <HanziFit text={cat.title} w={W - 10} h={H - 58} max={18} />
+                      {slot.last?.word && <span className="max-w-full truncate font-kai text-xs text-ink-soft">{slot.last.word.hanzi}</span>}
                       <span className="mt-0.5 flex gap-0.5">
                         {cat.words.map((_, k) => (
                           <span key={k} className={clsx('h-1.5 w-1.5 rounded-full', k < slot.count ? 'bg-ink' : 'bg-ink/20')} />
@@ -634,22 +740,11 @@ export default function Solitaire() {
                       {t('game.solitaire.slot_empty')}
                     </span>
                   )}
-                </button>
-                {/* Thẻ chủ đề trên ô đích cũng lật được và có nút đọc */}
+                </div>
+                {/* Thẻ chủ đề trên ô đích cũng có nút thông tin và nút đọc */}
                 {slot && cat && (
                   <>
-                    <button
-                      type="button"
-                      onClick={() => flip(flipKey)}
-                      className={clsx(
-                        'absolute top-1 right-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-ink/60 bg-white/90 text-ink-soft hover:text-ink',
-                        slotFlipped && 'bg-sky text-ink',
-                      )}
-                      aria-label={slotFlipped ? t('game.solitaire.flip_back') : t('game.solitaire.flip')}
-                      title={slotFlipped ? t('game.solitaire.flip_back') : t('game.solitaire.flip')}
-                    >
-                      <RotateCw size={11} />
-                    </button>
+                    <InfoButton onClick={() => setInfo({ cat })} />
                     {supported && (
                       <button
                         type="button"
@@ -680,24 +775,37 @@ export default function Solitaire() {
             return (
               <div
                 key={ci}
+                data-drop={`col-${ci}`}
                 className={clsx('relative mx-auto rounded-2xl', target && 'g-breathe ring-4 ring-amber-300')}
                 style={{ width: W, height: Math.max(colSpace, height) + 8 }}
-                onClick={(e) => {
-                  if (e.target === e.currentTarget && sel) dropOn({ type: 'col', col: ci }, `col${ci}`)
-                }}
               >
                 {!col.length && (
-                  <button
-                    type="button"
-                    onClick={() => dropOn({ type: 'col', col: ci }, `col${ci}`)}
+                  <div
                     className={clsx(
                       'block w-full rounded-2xl border-2 border-dashed border-ink/25 bg-white/30',
                       bad === `col${ci}` && 'animate-wiggle',
+                      dropRing(`col-${ci}`),
                     )}
                     style={{ height: H }}
                     aria-label={t('game.solitaire.empty_col')}
                   />
                 )}
+                {/* Đang rê chồng thẻ tới cột này: viền màu bao quanh nhóm thẻ ngửa trên cùng (chỗ sẽ ghép vào), không bao cả cột */}
+                {col.length > 0 &&
+                  drag?.moved &&
+                  drag.over === `col-${ci}` &&
+                  (() => {
+                    const start = runStart(ci, col.length - 1)
+                    const top = col.slice(0, start).reduce((h, x) => h + (x.up ? PEEK_UP : PEEK_DOWN), 0)
+                    const h = (col.length - 1 - start) * PEEK_UP + H
+                    return (
+                      <div
+                        className={clsx('pointer-events-none absolute inset-x-0 z-30 rounded-2xl', dropRing(`col-${ci}`))}
+                        style={{ top, height: h }}
+                        aria-hidden
+                      />
+                    )
+                  })()}
                 {col.map((c, i) => {
                   const top = col.slice(0, i).reduce((h, x) => h + (x.up ? PEEK_UP : PEEK_DOWN), 0)
                   return (
@@ -710,18 +818,16 @@ export default function Solitaire() {
                       {c.up ? (
                         faceCard(c, {
                           selected: inSelRun(ci, i),
-                          onClick: () => onColCard(ci, i),
+                          onPointerDown: (e) => {
+                            const start = runStart(ci, i)
+                            startDrag({ type: 'col', col: ci, index: start }, e, i - start)
+                          },
                           onDoubleClick: () => autoSlot({ type: 'col', col: ci, index: runStart(ci, i) }),
                         })
                       ) : (
-                        <button
-                          type="button"
-                          className="block h-full w-full rounded-2xl"
-                          onClick={() => onColCard(ci, i)}
-                          aria-label={t('game.solitaire.face_down')}
-                        >
+                        <span className="block h-full w-full rounded-2xl" aria-label={t('game.solitaire.face_down')}>
                           <CardBack />
-                        </button>
+                        </span>
                       )}
                     </div>
                   )
@@ -730,10 +836,61 @@ export default function Solitaire() {
             )
           })}
         </div>
+        {info && <InfoCard info={info} onClose={() => setInfo(null)} />}
       </div>
 
+      {/* Chồng thẻ đang kéo: bay theo con trỏ, hơi nghiêng, đổ bóng */}
+      {drag?.moved && (
+        <div
+          className="pointer-events-none fixed z-50"
+          style={{ left: drag.x - drag.offX, top: drag.y - drag.offY - drag.pressed * PEEK_UP, width: W, rotate: '3deg' }}
+          aria-hidden
+        >
+          {drag.cards.map((c, k) => (
+            <div key={c.id} className="absolute inset-x-0 drop-shadow-[0_10px_8px_rgba(0,0,0,.25)]" style={{ top: k * PEEK_UP, height: H }}>
+              {faceCard(c, { selected: false, onDoubleClick: () => {}, ghost: true })}
+            </div>
+          ))}
+        </div>
+      )}
+
       {/* Chỉ báo khi Gợi ý không tìm được đường thắng */}
-      {(hint?.none || hint?.short) && (
+      {/* Ván bế tắc: thông báo nổi ở cuối màn hình, gợi ý ván mới hoặc dùng công cụ bên dưới */}
+      {dead && (
+        <div className="fixed inset-x-0 bottom-24 z-40 flex justify-center px-3 sm:bottom-6" role="alert">
+          <div className="g-info-in relative flex w-full max-w-md items-start gap-3 rounded-2xl border-2 border-ink bg-card p-3 pr-9 shadow-block sm:p-4">
+            <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-coral">
+              <CircleAlert size={18} />
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="font-extrabold">{t('game.solitaire.dead_title')}</p>
+              <p className="mt-0.5 text-sm text-ink-soft">
+                {dead.none ? t('game.solitaire.dead_none') : t('game.solitaire.dead_short', { n: dead.short, left: budget - state.moves })}
+              </p>
+              <div className="mt-2.5 flex flex-wrap gap-2">
+                <button type="button" onClick={() => begin()} className="btn bg-coral px-3 py-1 text-sm">
+                  <Shuffle size={15} />
+                  {t('game.new_game')}
+                </button>
+                <button type="button" onClick={undo} disabled={!history.length} className="btn bg-sky px-3 py-1 text-sm disabled:opacity-40">
+                  <Undo2 size={15} />
+                  {t('game.undo')}
+                </button>
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={() => setDead(null)}
+              className="absolute top-2 right-2 flex h-7 w-7 items-center justify-center rounded-full hover:bg-ink/10"
+              aria-label={t('game.solitaire.dead_close')}
+            >
+              <X size={16} />
+            </button>
+          </div>
+        </div>
+      )}
+
+      {!dead && (hint?.none || hint?.short) && (
         <p
           role="status"
           className="mx-auto mt-3 max-w-2xl rounded-2xl border-2 border-brick bg-coral/50 px-4 py-2 text-center text-sm font-semibold"
@@ -747,21 +904,13 @@ export default function Solitaire() {
         <ToolButton icon={<Lightbulb size={22} />} label={t('game.hint')} color="bg-sand" onClick={askHint} />
         <ToolButton icon={<Undo2 size={22} />} label={t('game.undo')} color="bg-sky" onClick={undo} disabled={!history.length} />
         <ToolButton icon={<Shuffle size={22} />} label={t('game.new_game')} color="bg-coral" onClick={() => begin()} />
-        {/* Bật/tắt pinyin trên thẻ; đổi ngôn ngữ nghĩa khi lật thẻ */}
         <ToolButton
-          icon={<span className="font-kai text-base font-bold">拼音</span>}
-          label={showPinyin ? t('game.solitaire.pinyin_on') : t('game.solitaire.pinyin_off')}
-          color={showPinyin ? 'bg-lilac' : 'bg-card'}
-          onClick={() => setShowPinyin(!showPinyin)}
-          pressed={showPinyin}
-          title={t('game.solitaire.pinyin_toggle')}
-        />
-        <ToolButton
-          icon={<span className="text-sm font-extrabold">{lang === 'vi' ? 'VI' : 'EN'}</span>}
-          label={lang === 'vi' ? t('game.solitaire.meaning_vi') : t('game.solitaire.meaning_en')}
-          color="bg-sage"
-          onClick={() => setLang(lang === 'vi' ? 'en' : 'vi')}
-          title={t('game.solitaire.meaning_lang')}
+          icon={<WandSparkles size={22} />}
+          label={t('game.solitaire.pull')}
+          color="bg-lilac"
+          onClick={pullCard}
+          disabled={!hiddenForSlots(state).length}
+          title={t('game.solitaire.pull_title')}
         />
       </div>
     </GameFrame>
@@ -791,6 +940,8 @@ function FannedCard({
 }) {
   const cat = card.kind === 'cat' ? cats[card.cat] : null
   const text = cat ? cat.title : (card.word?.hanzi ?? '')
+  // Chữ dọc: thu nhỏ cho vừa chiều cao thẻ để từ dài vẫn hiện đủ.
+  const size = Math.max(9, Math.min(16, strip * 0.7, (height - 16) / Math.max(1, [...text].length)))
   return (
     <div
       className="absolute top-0 rounded-2xl border-2 border-ink/70 shadow-block-sm"
@@ -798,8 +949,8 @@ function FannedCard({
       aria-hidden
     >
       <span
-        className="absolute top-2 right-0 bottom-2 flex items-center justify-center overflow-hidden font-kai text-base font-bold text-ink-soft"
-        style={{ width: strip, writingMode: 'vertical-rl' }}
+        className="absolute top-2 right-0 bottom-2 flex items-center justify-center overflow-hidden font-kai font-bold text-ink-soft"
+        style={{ width: strip, writingMode: 'vertical-rl', fontSize: size, lineHeight: 1 }}
       >
         {text}
       </span>
@@ -863,37 +1014,171 @@ function CardBack({ children }: { children?: ReactNode }) {
   )
 }
 
+/**
+ * Chia chữ Hán thành các dòng và chọn cỡ chữ lớn nhất vừa khung w × h (px), để từ dài (成语, cụm 6–9 chữ ở HSK cao)
+ * vẫn hiện đủ, không bị cắt. Ưu tiên một dòng khi cỡ chữ không thua quá nhiều; các dòng chia đều số chữ.
+ */
+function fitHanzi(text: string, w: number, h: number, max: number) {
+  const chars = [...text]
+  const n = Math.max(1, chars.length)
+  let best = { per: n, score: 0, size: 0 }
+  for (let per = n; per >= 1; per--) {
+    const lines = Math.ceil(n / per)
+    const size = Math.min(max, (w / per) * 0.96, h / (lines * 1.12))
+    const score = size * (lines === 1 ? 1.15 : 1)
+    if (score > best.score + 0.01) best = { per, score, size }
+  }
+  const lines = Math.ceil(n / best.per)
+  const per = Math.ceil(n / lines)
+  const out: string[] = []
+  for (let i = 0; i < n; i += per) out.push(chars.slice(i, i + per).join(''))
+  return { lines: out, size: Math.max(8, Math.floor(best.size)) }
+}
+
+function HanziFit({ text, w, h, max, className }: { text: string; w: number; h: number; max: number; className?: string }) {
+  const f = fitHanzi(text, w, h, max)
+  return (
+    <span className={clsx('flex flex-col items-center font-kai font-bold', className)} style={{ fontSize: f.size, lineHeight: 1.12 }}>
+      {f.lines.map((l, i) => (
+        <span key={i} className="whitespace-nowrap">
+          {l}
+        </span>
+      ))}
+    </span>
+  )
+}
+
+function InfoButton({ onClick }: { onClick: () => void }) {
+  const { t } = useTranslation()
+  return (
+    <button
+      type="button"
+      onPointerDown={(e) => e.stopPropagation()}
+      onClick={(e) => {
+        e.stopPropagation()
+        onClick()
+      }}
+      className="absolute top-1 right-1 z-10 flex h-5 w-5 items-center justify-center rounded-full border-2 border-ink/60 bg-white/90 text-ink-soft hover:bg-sky hover:text-ink"
+      aria-label={t('game.solitaire.info')}
+      title={t('game.solitaire.info')}
+    >
+      <Info size={12} />
+    </button>
+  )
+}
+
+/** Thẻ lớn phủ gần hết bàn chơi: đủ chữ Hán, pinyin, nghĩa Việt và Anh (thẻ chủ đề: tên Trung, pinyin, tên Việt/Anh). */
+function InfoCard({ info, onClose }: { info: { word?: Word; cat?: Category }; onClose: () => void }) {
+  const { t } = useTranslation()
+  const { speak, supported } = useSpeech()
+  const { word, cat } = info
+  const hanzi = cat ? cat.title : (word?.hanzi ?? '')
+  const pinyin = cat ? cat.pinyin : word?.pinyin
+  const vi = cat ? cat.sub : word?.meaning_vi
+  const en = cat ? cat.subEn : word?.meaning_en
+  const boxRef = useRef<HTMLDivElement>(null)
+  const [box, setBox] = useState({ w: 480, h: 320 })
+  useEffect(() => {
+    const el = boxRef.current
+    if (el) setBox({ w: el.clientWidth, h: el.clientHeight })
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
+  return (
+    <div className="g-info-bg absolute inset-0 z-40 flex items-start justify-center bg-ink/25 p-3 pt-[12%] backdrop-blur-[2px]" onClick={onClose}>
+      <div
+        role="dialog"
+        aria-label={hanzi}
+        onClick={(e) => e.stopPropagation()}
+        className="g-info-in relative flex max-h-full w-full max-w-[340px] flex-col items-center gap-2 overflow-auto rounded-[1.4rem] border-2 border-ink px-4 pt-10 pb-5 text-center shadow-block"
+        style={{ background: cat ? CAT_BG : '#fffaf0' }}
+      >
+        <button
+          type="button"
+          onClick={onClose}
+          className="absolute top-2 right-2 flex h-7 w-7 items-center justify-center rounded-full border-2 border-ink bg-card hover:bg-coral"
+          aria-label={t('common.close', 'Đóng')}
+        >
+          <X size={18} />
+        </button>
+        <div ref={boxRef} className="flex w-full items-center justify-center">
+          <HanziFit text={hanzi} w={box.w || 300} h={120} max={cat ? 44 : 56} />
+        </div>
+        {pinyin && <p className="text-base font-semibold text-ink-soft italic">{pinyin}</p>}
+        {supported && hanzi && (
+          <button
+            type="button"
+            onClick={() => speak(hanzi)}
+            className="flex items-center gap-1.5 rounded-full border-2 border-ink bg-sky px-3 py-1 text-xs font-bold shadow-block-sm"
+          >
+            <Volume2 size={16} />
+            {t('game.solitaire.listen')}
+          </button>
+        )}
+        <div className="mt-1 w-full space-y-1.5 text-left">
+          {vi && (
+            <p className="rounded-xl border-2 border-ink/15 bg-white/70 px-3 py-1.5">
+              <span className="mr-2 rounded-md bg-sage px-1.5 text-xs font-extrabold">VI</span>
+              <span className="text-sm font-semibold">{vi}</span>
+            </p>
+          )}
+          {en && (
+            <p className="rounded-xl border-2 border-ink/15 bg-white/70 px-3 py-1.5">
+              <span className="mr-2 rounded-md bg-sky px-1.5 text-xs font-extrabold">EN</span>
+              <span className="text-sm font-semibold">{en}</span>
+            </p>
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function FaceCard({
   card,
   cats,
-  flipped,
+  width,
+  height,
   flipIn,
-  showPinyin,
-  lang,
-  onFlip,
+  onInfo,
+  count = 0,
   selected,
   bad,
-  onClick,
+  onPointerDown,
   onDoubleClick,
+  lifted,
 }: {
   card: SCard
   cats: Category[]
-  flipped: boolean
+  width: number
+  height: number
   /** thẻ vừa lật ngửa: chạy hiệu ứng lật */
   flipIn?: boolean
-  showPinyin: boolean
-  lang: 'vi' | 'en'
-  onFlip: () => void
+  /** mở thẻ lớn xem đủ thông tin */
+  onInfo: () => void
+  /** thẻ chủ đề: số thẻ từ cùng nhóm đang xếp liền với nó */
+  count?: number
   selected: boolean
   bad: boolean
-  onClick: () => void
+  /** nhấn giữ để bắt đầu kéo */
+  onPointerDown?: (e: React.PointerEvent) => void
   onDoubleClick: () => void
+  /** thẻ đang được kéo đi: chỗ cũ chỉ còn bóng mờ */
+  lifted?: boolean
 }) {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
   const cat = card.kind === 'cat' ? cats[card.cat] : null
   const spoken = cat ? cat.title : (card.word?.hanzi ?? '')
   const w = card.word
+  const main = cat ? cat.title : (w?.hanzi ?? '')
+  const innerW = width - 10
+  // Thẻ trên bàn chỉ ghi chữ Hán (pinyin, nghĩa xem bằng nút ⓘ). Khung chữ: trừ nhãn góc trên và nút loa dưới.
+  // Nhãn góc trên trái: đọc được khi thẻ bị thẻ khác đè; từ dài thì xuống 2 dòng (chia đều) và thu nhỏ.
+  const label = fitHanzi(main, width - 34 - (cat ? 12 : 0), 26, 12)
+  const labelH = 4 + label.lines.length * Math.ceil(label.size * 1.12) + 3
+  const textH = height - labelH - 22
   return (
     <div
       className={clsx(
@@ -901,65 +1186,35 @@ function FaceCard({
         flipIn && 'g-flip-in',
         selected && '-translate-y-1.5 ring-4 ring-amber-300',
         bad && 'animate-wiggle',
+        lifted && 'opacity-25',
+        onPointerDown && 'cursor-grab touch-none active:cursor-grabbing',
       )}
-      style={{ background: bad ? 'var(--color-coral)' : cat ? CAT_BG : flipped ? '#e6f3ff' : '#fffaf0' }}
+      onPointerDown={onPointerDown}
+      style={{ background: bad ? 'var(--color-coral)' : cat ? CAT_BG : '#fffaf0' }}
     >
       <button
         type="button"
-        onClick={onClick}
         onDoubleClick={onDoubleClick}
-        className="flex h-full w-full flex-col items-center justify-center px-1.5 pt-5 pb-6 text-center leading-tight"
+        className="flex h-full w-full flex-col items-center justify-center px-[5px] pb-5 text-center leading-tight"
+        style={{ paddingTop: labelH }}
       >
-        {/* Góc trên trái: nhãn nhỏ, vẫn đọc được khi thẻ bị thẻ khác đè lên */}
-        <span className="absolute top-1 left-1.5 flex max-w-[calc(100%-2.25rem)] items-center gap-0.5 text-[11px] font-extrabold">
-          {cat && <Crown size={11} className="shrink-0" />}
-          <span className={clsx('truncate', !cat && 'font-kai text-xs text-ink-soft')}>
-            {cat ? `0/${cat.words.length} ${cat.title}` : w?.hanzi}
+        <span className="absolute top-1 left-1.5 flex items-start gap-0.5 text-left font-extrabold">
+          {cat && <Crown size={10} className="mt-px shrink-0" />}
+          <span className={clsx('flex flex-col font-kai', !cat && 'text-ink-soft')} style={{ fontSize: label.size, lineHeight: 1.12 }}>
+            {label.lines.map((l, i) => (
+              <span key={i} className="whitespace-nowrap">
+                {l}
+              </span>
+            ))}
           </span>
         </span>
-        {cat ? (
-          flipped ? (
-            <>
-              {cat.pinyin && <span className="max-w-full text-[11px] font-bold text-ink-soft italic sm:text-xs">{cat.pinyin}</span>}
-              <span className="mt-1 line-clamp-4 text-[11px] font-bold sm:text-xs">
-                {(lang === 'en' ? cat.subEn : cat.sub) || cat.sub || cat.title}
-              </span>
-            </>
-          ) : (
-            <>
-              <span className="line-clamp-3 font-kai text-base font-bold break-all sm:text-lg">{cat.title}</span>
-              {showPinyin && cat.pinyin && (
-                <span className="mt-0.5 line-clamp-2 text-[10px] text-ink-soft italic sm:text-[11px]">{cat.pinyin}</span>
-              )}
-            </>
-          )
-        ) : flipped && w ? (
-          <>
-            <span className="max-w-full truncate text-xs font-bold text-ink-soft italic sm:text-sm">{w.pinyin}</span>
-            <span className="mt-1 line-clamp-3 text-[11px] sm:text-xs">{(lang === 'en' && w.meaning_en) || w.meaning_vi}</span>
-          </>
-        ) : (
-          <span
-            className={clsx(
-              'font-kai font-bold break-all',
-              [...(w?.hanzi ?? '')].length >= 4
-                ? 'text-sm sm:text-base'
-                : [...(w?.hanzi ?? '')].length === 3
-                  ? 'text-base sm:text-xl'
-                  : 'text-xl sm:text-2xl',
-            )}
-          >
-            {w?.hanzi}
-          </span>
-        )}
-        {!cat && !flipped && showPinyin && w && (
-          <span className="mt-0.5 max-w-full truncate text-[11px] text-ink-soft italic sm:text-xs">{w.pinyin}</span>
-        )}
+        <HanziFit text={main} w={innerW} h={Math.max(16, textH)} max={cat ? 20 : width >= 80 ? 28 : 24} />
       </button>
       {/* Nút loa: đọc từ trên thẻ (thẻ chủ đề: đọc tên chủ đề) */}
       {supported && spoken && (
         <button
           type="button"
+          onPointerDown={(e) => e.stopPropagation()}
           onClick={(e) => {
             e.stopPropagation()
             speak(spoken)
@@ -971,22 +1226,13 @@ function FaceCard({
           <Volume2 size={11} />
         </button>
       )}
-      {/* Nút lật xem pinyin / nghĩa */}
-      <button
-        type="button"
-        onClick={(e) => {
-          e.stopPropagation()
-          onFlip()
-        }}
-        className={clsx(
-          'absolute top-1 right-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-ink/60 bg-white/90 text-ink-soft hover:text-ink',
-          flipped && 'bg-sky text-ink',
-        )}
-        aria-label={flipped ? t('game.solitaire.flip_back') : t('game.solitaire.flip')}
-        title={flipped ? t('game.solitaire.flip_back') : t('game.solitaire.flip')}
-      >
-        <RotateCw size={11} />
-      </button>
+      {/* Thẻ chủ đề: số từ của nhóm ở góc dưới phải */}
+      {cat && (
+        <span className="absolute right-1.5 bottom-1 text-[10px] font-extrabold text-ink-soft tabular-nums">
+          {count}/{cat.words.length}
+        </span>
+      )}
+      <InfoButton onClick={onInfo} />
     </div>
   )
 }

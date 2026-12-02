@@ -10,7 +10,7 @@ Chủ đề riêng: **Ao sen**. Mặt ao xanh, mỗi thẻ là một lá sen; n�
    - **Số cặp mỗi ván**: 6, 8 hoặc 10.
    - **Số ván**: 1, 3 hoặc 5 (dọn xong một ao thì sang ao mới với từ mới).
    - **Thời gian mỗi cặp**: Thong thả 10 giây, Vừa 7 giây, Gấp 4,5 giây.
-2. Lá chữ Hán có **pinyin nhỏ bên dưới** (khi nối với nghĩa). Chạm một lá rồi chạm lá cặp với nó. Chạm lá chữ Hán thì app đọc từ đó.
+2. Lá chữ Hán có **pinyin nhỏ bên dưới** (khi nối với nghĩa). Chạm một lá rồi chạm lá cặp với nó. Chạm chọn lá thì không đọc; chỉ khi nối đúng một cặp app mới đọc chữ Hán của cặp đó.
 3. **Đúng**: hai lá nở hoa 🪷 rồi biến mất. **Sai**: hai lá rung, đổi màu hồng và tính một lần sai (ở kiểu Úp lá, hai lá úp lại sau 0,9 giây).
 4. Ở kiểu Mở lá, chạm hai lá cùng loại (hai chữ Hán, hoặc hai nghĩa) chỉ là **đổi lựa chọn**, không tính sai.
 5. Mỗi ao có **thanh thời gian đếm ngược** (chuyển đỏ khi còn dưới 1/4). **Hết giờ mà chưa dọn xong ao là thua** ("Hết giờ rồi").
@@ -38,3 +38,15 @@ Chủ đề riêng: **Ao sen**. Mặt ao xanh, mỗi thẻ là một lá sen; n�
 ## Hiệu ứng
 
 Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).
+
+## Lá sen mới, dây nối và lật lá (2026-12-01)
+
+Theo ảnh mẫu lá sen người dùng gửi:
+
+- **Lá sen** (`LilyPad` trong Match.tsx) vẽ bằng SVG: hình tròn đầy đủ (bỏ kiểu khe hình nêm cũ), màu đậm ở mép nhạt dần vào giữa, 11 gân lá hơi cong tỏa từ tâm ra, chấm sáng ở tâm và vệt phản chiếu. Gân lá mỗi lá xoay một góc khác nhau. Màu theo trạng thái: lá chữ Hán xanh đậm hơn lá nghĩa, đang chọn vàng, chọn sai hồng đỏ, lá úp xanh sẫm. Ô lá giờ là hình vuông (`aspect-square`) để lá tròn đều.
+- **Hiệu ứng nối**: nối đúng thì một dây (vàng phát sáng + lõi xanh như cuống sen) được vẽ dần theo đường cong từ lá chọn trước sang lá vừa chạm (`g-link`: path `pathLength = 1`, `stroke-dashoffset` 1 → 0), hai lá lóe sáng, rồi cả hai nở thành hoa sen 🪷. Dây vẽ trong 0,22 giây; hai lá nở hoa sau 0,2 giây (rút ngắn hai lần theo yêu cầu "hiệu ứng nối nhanh hơn": 0,85 → 0,42 → 0,22 giây và 0,65 → 0,38 → 0,2 giây).
+- **Lật lá (kiểu Úp lá)**: mỗi lá có hai mặt (`g-flip-card`, `g-flip-inner`, `g-face`, `g-face-back` trong games.css). Mặt sau là lá sẫm có chú ếch; chạm thì lá **xoay 3D quanh trục dọc** sang mặt trước (0,5 giây, có nảy nhẹ), chọn sai thì sau 0,9 giây lật úp lại.
+
+## Nhãn mức thời gian (2026-12-01)
+
+Mục đổi tên thành "Thời gian", các nút rút gọn: Chậm · 10s, Vừa · 7s, Nhanh · 4.5s. (Lựa chọn "Không" — không tính giờ — đã thêm rồi bỏ theo yêu cầu người dùng; ai đã lưu lựa chọn đó thì tự quay về mức Vừa. Bắn từ và Diệt bọ cũng vậy.)

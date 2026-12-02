@@ -1,6 +1,6 @@
 import clsx from 'clsx'
 import { Clock, Layers, Link2, Timer } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Choice } from '../components/practice/PracticeSetup'
 import { hasMeaning } from '../components/practice/checks'
@@ -68,7 +68,8 @@ export default function Match() {
   const [mode, setMode] = useSetting<Mode>('game_match_mode', 'open')
   const [pairs, setPairs] = useSetting<number>('game_match_pairs', 6)
   const [boards, setBoards] = useSetting<number>('game_match_boards', 1)
-  const [pace, setPace] = useSetting<Pace>('game_match_pace', 'normal')
+  const [savedPace, setPace] = useSetting<Pace>('game_match_pace', 'normal')
+  const pace: Pace = savedPace in SEC_PER_PAIR ? savedPace : 'normal'
   /** thời điểm hết giờ của ao hiện tại, và tổng thời gian của ao */
   const [deadline, setDeadline] = useState({ at: 0, total: 1 })
   const [now, setNow] = useState(0)
@@ -78,6 +79,9 @@ export default function Match() {
   const [cards, setCards] = useState<Card[]>([])
   const [picked, setPicked] = useState<string[]>([])
   const [bad, setBad] = useState<string[]>([])
+  // Dây nối vừa vẽ giữa hai lá nối đúng (toạ độ trong khung mặt ao).
+  const [link, setLink] = useState<{ x1: number; y1: number; x2: number; y2: number; t: number } | null>(null)
+  const pondRef = useRef<HTMLDivElement>(null)
   const [mistakes, setMistakes] = useState(0)
   const [wrongIds, setWrongIds] = useState<string[]>([])
   const [seen, setSeen] = useState<Word[]>([])
@@ -187,15 +191,34 @@ export default function Match() {
 
   const tap = (c: Card) => {
     if (busy || c.state === 'done' || picked.includes(c.id)) return
-    if (c.side === 'han' && supported) speak(c.word.hanzi)
     if (!picked.length) return setPicked([c.id])
     const first = cards.find((x) => x.id === picked[0])!
     // Chạm lại cùng loại thẻ (vd hai thẻ chữ Hán) ở chế độ mở: đổi lựa chọn.
     if (mode === 'open' && first.side === c.side) return setPicked([c.id])
     if (first.word.id === c.word.id && first.side !== c.side) {
       playCorrect()
+      // Chỉ đọc từ khi nối đúng (chạm chọn lá thì không đọc).
+      if (supported) setTimeout(() => speak(c.word.hanzi), 350)
       setPicked([first.id, c.id])
       setBusy(true)
+      // Vẽ dây nối từ lá chọn trước sang lá vừa chạm.
+      const pond = pondRef.current
+      const a = pond?.querySelector<HTMLElement>(`[data-card="${first.id}"]`)
+      const b = pond?.querySelector<HTMLElement>(`[data-card="${c.id}"]`)
+      if (pond && a && b) {
+        const o = pond.getBoundingClientRect()
+        const ra = a.getBoundingClientRect()
+        const rb = b.getBoundingClientRect()
+        const t = performance.now()
+        setLink({
+          x1: ra.left + ra.width / 2 - o.left,
+          y1: ra.top + ra.height / 2 - o.top,
+          x2: rb.left + rb.width / 2 - o.left,
+          y2: rb.top + rb.height / 2 - o.top,
+          t,
+        })
+        setTimeout(() => setLink((l) => (l?.t === t ? null : l)), 260)
+      }
       setTimeout(() => {
         const next = cards.map((x) => (x.word.id === c.word.id ? { ...x, state: 'done' as const } : x))
         setCards(next)
@@ -207,7 +230,7 @@ export default function Match() {
             else deal(pool, board + 1, new Set(seen.map((w) => w.id)))
           }, 600)
         }
-      }, 450)
+      }, 200)
     } else {
       playWrong()
       setMistakes((m) => m + 1)
@@ -268,20 +291,22 @@ export default function Match() {
             'radial-gradient(circle at 20% 30%, rgba(255,255,255,.35) 0 6%, transparent 7%), radial-gradient(circle at 80% 70%, rgba(255,255,255,.25) 0 8%, transparent 9%), linear-gradient(160deg, #9ad7d9, #6fb7c6 60%, #5aa0b8)',
         }}
       >
-        <div className={clsx('grid gap-2.5 sm:gap-4', cols)}>
+        <div ref={pondRef} className={clsx('relative grid gap-2.5 sm:gap-4', cols)}>
           {cards.map((c, i) => {
             const open = mode === 'open' || picked.includes(c.id) || c.state === 'done'
             const sel = picked.includes(c.id)
             const isBad = bad.includes(c.id)
+            const variant = isBad ? 'bad' : sel ? 'sel' : c.side === 'han' ? 'han' : 'other'
             return (
               <button
                 key={c.id}
+                data-card={c.id}
                 type="button"
                 onClick={() => tap(c)}
                 disabled={c.state === 'done'}
                 aria-label={open ? c.text : t('game.match.hidden')}
                 className={clsx(
-                  'g-card-in relative flex aspect-[5/4] items-center justify-center p-2 text-center transition-all duration-300',
+                  'g-card-in g-flip-card relative aspect-square w-full transition-[translate,scale,opacity] duration-300',
                   c.state === 'done' && 'pointer-events-none scale-75 opacity-0',
                   sel && !isBad && '-translate-y-1',
                 )}
@@ -289,46 +314,120 @@ export default function Match() {
               >
                 {/* nối đúng: hai lá lóe sáng trước khi nở hoa */}
                 {sel && picked.length === 2 && !bad.length && <Burst color="#ff8fab" size={72} />}
-                {/* lá sen: hình tròn có khe hình nêm */}
-                <span
-                  className={clsx(
-                    'absolute top-1/2 left-1/2 aspect-square h-[108%] -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-ink',
-                    isBad && 'animate-wiggle',
-                    isBad ? 'bg-coral' : sel ? 'bg-sand' : open ? (c.side === 'han' ? 'bg-[#bfe8a6]' : 'bg-[#d8f2c2]') : 'bg-[#7cc47a]',
-                  )}
-                  style={{
-                    clipPath: 'polygon(50% 50%, 58% 0, 100% 0, 100% 100%, 0 100%, 0 0, 42% 0)',
-                    rotate: `${(i * 47) % 360}deg`,
-                    boxShadow: '0 4px 0 0 rgba(40,70,60,.35)',
-                  }}
-                />
-                <span className="relative">
-                  {c.state === 'done' ? (
-                    <span className="text-3xl">🪷</span>
-                  ) : open ? (
+                <span className={clsx('g-flip-inner', !open && 'is-back', isBad && 'animate-wiggle')}>
+                  {/* Mặt trước: lá sen sáng màu + chữ */}
+                  <span className="g-face flex items-center justify-center">
+                    <LilyPad variant={variant} turn={(i * 37) % 360} />
                     <span
-                      className={clsx(
-                        'line-clamp-3 leading-tight font-bold break-words',
-                        c.side === 'han' ? 'font-kai text-2xl sm:text-3xl' : 'text-xs sm:text-sm',
-                      )}
+                      className="relative flex max-w-[78%] flex-col items-center"
+                      style={{ textShadow: '0 1px 0 rgba(255,255,255,.7)' }}
                     >
-                      {c.text}
-                      {c.side === 'han' && pair === 'meaning' && (
-                        <span className="block font-sans text-[11px] font-semibold text-ink-soft italic">{c.word.pinyin}</span>
+                      {c.state === 'done' ? (
+                        <span className="g-bounce-in text-4xl">🪷</span>
+                      ) : (
+                        <span
+                          className={clsx(
+                            'line-clamp-3 leading-tight font-bold break-words',
+                            c.side === 'han' ? 'font-kai text-2xl sm:text-3xl' : 'text-xs sm:text-sm',
+                          )}
+                        >
+                          {c.text}
+                          {c.side === 'han' && pair === 'meaning' && (
+                            <span className="block font-sans text-[11px] font-semibold text-ink-soft italic">{c.word.pinyin}</span>
+                          )}
+                        </span>
                       )}
                     </span>
-                  ) : (
-                    <span className="text-2xl opacity-60">🐸</span>
-                  )}
+                  </span>
+                  {/* Mặt sau (úp lá): lá sen sẫm màu, có chú ếch ngồi */}
+                  <span className="g-face g-face-back flex items-center justify-center">
+                    <LilyPad variant="back" turn={(i * 53) % 360} />
+                    <span className="relative text-3xl opacity-80">🐸</span>
+                  </span>
                 </span>
               </button>
             )
           })}
+          {/* Dây nối giữa hai lá vừa nối đúng */}
+          {link && (
+            <svg key={link.t} className="pointer-events-none absolute inset-0 z-20 h-full w-full overflow-visible" aria-hidden>
+              <defs>
+                <filter id="vine-glow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="3" result="b" />
+                  <feMerge>
+                    <feMergeNode in="b" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              {[
+                { stroke: '#ffe27a', w: 7, glow: true },
+                { stroke: '#3f8f46', w: 3, glow: false },
+              ].map((ln) => (
+                <path
+                  key={ln.stroke}
+                  className="g-link"
+                  pathLength={1}
+                  d={`M ${link.x1} ${link.y1} Q ${(link.x1 + link.x2) / 2 + (link.y2 - link.y1) * 0.18} ${(link.y1 + link.y2) / 2 - (link.x2 - link.x1) * 0.18} ${link.x2} ${link.y2}`}
+                  fill="none"
+                  stroke={ln.stroke}
+                  strokeWidth={ln.w}
+                  strokeLinecap="round"
+                  filter={ln.glow ? 'url(#vine-glow)' : undefined}
+                />
+              ))}
+            </svg>
+          )}
         </div>
       </div>
       <p className="mt-3 text-center text-xs text-ink-muted">
         {t('game.mistakes')}: {mistakes}
       </p>
     </GameFrame>
+  )
+}
+
+/** Màu lá sen theo trạng thái: [mép, giữa, gân]. */
+const PAD_COLORS = {
+  han: ['#4f9f3f', '#9fdc7c', '#e8ffd8'],
+  other: ['#6aa84a', '#c4ec97', '#f4ffe6'],
+  sel: ['#b58a1c', '#ffe08a', '#fff8d9'],
+  bad: ['#c0504d', '#ffb3b3', '#fff0f0'],
+  back: ['#2f6f3a', '#5fae55', '#b9e6a6'],
+} as const
+
+/**
+ * Lá sen vẽ bằng SVG: hình tròn đầy đủ, màu đậm ở mép nhạt dần vào giữa, gân lá tỏa từ tâm ra (như lá sen thật),
+ * chấm sáng ở tâm. `turn` xoay gân lá để mỗi lá trông khác nhau.
+ */
+function LilyPad({ variant, turn }: { variant: keyof typeof PAD_COLORS; turn: number }) {
+  const [edge, mid, vein] = PAD_COLORS[variant]
+  const id = `pad-${variant}`
+  const veins = 11
+  return (
+    <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full drop-shadow-[0_4px_0_rgba(40,70,60,.35)]" aria-hidden>
+      <defs>
+        <radialGradient id={id} cx="45%" cy="40%" r="60%">
+          <stop offset="0%" stopColor={mid} />
+          <stop offset="70%" stopColor={mid} stopOpacity="0.92" />
+          <stop offset="100%" stopColor={edge} />
+        </radialGradient>
+      </defs>
+      <circle cx="50" cy="50" r="47" fill={`url(#${id})`} stroke="#574559" strokeWidth="2" />
+      <g transform={`rotate(${turn} 50 50)`} stroke={vein} strokeLinecap="round" fill="none" opacity="0.5">
+        {Array.from({ length: veins }, (_, k) => {
+          const a = (k / veins) * Math.PI * 2
+          const x = 50 + Math.cos(a) * 44
+          const y = 50 + Math.sin(a) * 44
+          // gân hơi cong cho tự nhiên
+          const cx = 50 + Math.cos(a + 0.12) * 22
+          const cy = 50 + Math.sin(a + 0.12) * 22
+          return <path key={k} d={`M 50 50 Q ${cx} ${cy} ${x} ${y}`} strokeWidth={k % 2 ? 0.9 : 1.3} />
+        })}
+      </g>
+      <circle cx="50" cy="50" r="2.6" fill={vein} />
+      {/* ánh sáng phản chiếu trên mặt lá */}
+      <ellipse cx="36" cy="30" rx="16" ry="8" fill="#ffffff" opacity="0.18" transform="rotate(-25 36 30)" />
+    </svg>
   )
 }

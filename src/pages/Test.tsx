@@ -64,7 +64,11 @@ function PaperList() {
   const { list, error } = useIndex()
   const [history, setHistory] = useState(loadHistory)
   const [session, setSession] = useState(loadSession)
-  const [level, setLevel] = useState(() => Number(localStorage.getItem(LEVEL_KEY)) || 4)
+  // 0 = tab "Bài tập thêm"
+  const [level, setLevel] = useState(() => {
+    const v = localStorage.getItem(LEVEL_KEY)
+    return v === null ? 4 : Number(v) || 0
+  })
   const pickLevel = (lv: number) => {
     localStorage.setItem(LEVEL_KEY, String(lv))
     setLevel(lv)
@@ -113,6 +117,15 @@ function PaperList() {
       )}
 
       <div className="mb-4 flex flex-wrap gap-2" role="tablist">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={level === 0}
+          onClick={() => pickLevel(0)}
+          className={clsx('btn px-4 py-1.5 text-sm', level === 0 && 'bg-sand')}
+        >
+          {t('exam.extra')}
+        </button>
         {levels.map((lv) => (
           <button
             key={lv}
@@ -127,7 +140,11 @@ function PaperList() {
           </button>
         ))}
       </div>
-      <p className="mb-3 text-sm text-ink-soft">{t('exam.level_hint', { level, count: items.length, pass: passMark(level), max: level <= 2 ? 200 : 300 })}</p>
+      {level === 0 ? (
+        <p className="box mb-8 p-6 text-center text-ink-soft">{t('exam.extra_empty')}</p>
+      ) : (
+        <p className="mb-3 text-sm text-ink-soft">{t('exam.level_hint', { level, count: items.length, pass: passMark(level), max: level <= 2 ? 200 : 300 })}</p>
+      )}
       <ul className="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((m) => {
           const b = best.get(m.id)

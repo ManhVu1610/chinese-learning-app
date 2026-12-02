@@ -59,7 +59,8 @@ export default function Shadowing() {
     )
   const active = names.includes(params.get('kenh') ?? '') ? params.get('kenh')! : (names[0] ?? '')
   const isMine = active === MINE
-  const tab: Tab = isMine ? 'mine' : params.get('tab') === 'playlists' ? 'playlists' : 'videos'
+  // Đã bỏ thẻ Video / Danh sách phát theo yêu cầu: luôn hiện lưới video.
+  const tab = (isMine ? 'mine' : 'videos') as Tab
   const playlistFilter = params.get('ds')
 
   const videos = useMemo(() => (isMine ? mine : presets.filter((l) => channelOf(l) === active)), [isMine, mine, presets, active]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -122,27 +123,6 @@ export default function Shadowing() {
             </div>
           </div>
         </header>
-      )}
-
-      {/* Thẻ Video / Danh sách phát */}
-      {!isMine && (
-        <nav className="mt-6 flex gap-6 border-b-2 border-line" role="tablist">
-          {(['videos', 'playlists'] as const).map((k) => (
-            <button
-              key={k}
-              type="button"
-              role="tab"
-              aria-selected={tab === k}
-              onClick={() => set({ tab: k === 'videos' ? null : k, ds: null })}
-              className={clsx(
-                '-mb-0.5 border-b-[3px] px-1 pb-2 font-extrabold transition-colors',
-                tab === k ? 'border-ink text-ink' : 'border-transparent text-ink-soft hover:text-ink',
-              )}
-            >
-              {t(k === 'videos' ? 'shadowing.tab_videos' : 'shadowing.tab_playlists')}
-            </button>
-          ))}
-        </nav>
       )}
 
       {tab === 'playlists' ? (

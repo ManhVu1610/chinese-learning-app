@@ -175,3 +175,218 @@
 .g-breathe {
   animation: g-breathe 1.4s ease-in-out infinite;
 }
+
+/* ---------- Bắn từ: đèn lồng vỡ ---------- */
+
+/* Mảnh giấy đỏ / khung vàng văng ra theo đường cong rồi rơi (dùng --dx, --py: đỉnh, --dy: chỗ rơi, --r: góc xoay). */
+@keyframes g-shard {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0);
+  }
+  35% {
+    opacity: 1;
+    transform: translate(calc(var(--dx) * 0.5), var(--py)) rotate(calc(var(--r) * 0.4));
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) rotate(var(--r));
+  }
+}
+.g-shard {
+  pointer-events: none;
+  animation: g-shard 1.1s cubic-bezier(0.25, 0.6, 0.5, 1) forwards;
+}
+
+/* Lóe sáng ở tâm khi đèn vỡ. */
+@keyframes g-flash {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.4);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+.g-flash {
+  pointer-events: none;
+  animation: g-flash 0.45s ease-out forwards;
+}
+
+/* Chữ đáp án: bật ra, đứng yên đủ lâu để đọc (~3 giây), rồi bay lên mờ dần (tổng 3,6 giây). */
+@keyframes g-answer {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px) scale(0.6);
+  }
+  8% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1.12);
+  }
+  14% {
+    transform: translate(-50%, 0) scale(1);
+  }
+  85% {
+    opacity: 1;
+    transform: translate(-50%, -6px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -26px) scale(0.96);
+  }
+}
+.g-answer {
+  pointer-events: none;
+  animation: g-answer 3.6s ease-out forwards;
+}
+
+/* ---------- Nối thẻ: dây nối giữa hai lá sen ---------- */
+
+/* Dây vẽ dần từ lá đầu sang lá sau (path có pathLength = 1), rồi mờ đi. */
+@keyframes g-link {
+  0% {
+    stroke-dashoffset: 1;
+    opacity: 1;
+  }
+  55% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+.g-link {
+  stroke-dasharray: 1;
+  animation: g-link 0.22s ease-out forwards;
+}
+
+/* Lá sen lật (chế độ úp lá): hai mặt, xoay quanh trục dọc. */
+.g-flip-card {
+  perspective: 700px;
+}
+.g-flip-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.3, 1.3, 0.5, 1);
+}
+.g-flip-inner.is-back {
+  transform: rotateY(180deg);
+}
+.g-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.g-face-back {
+  transform: rotateY(180deg);
+}
+
+/* ---------- Diệt bọ: dép tông đập bẹp con bọ ---------- */
+
+/* Dép lao xuống từ trên phải, đập (nảy dẹt một chút), giữ, rồi nhấc lên bay đi. Tổng 0,95 giây; chạm bọ ở ~0,17 giây. */
+@keyframes g-slap {
+  0% {
+    opacity: 0;
+    transform: translate(80px, -150px) rotate(-60deg) scale(1.15);
+  }
+  12% {
+    opacity: 1;
+  }
+  18% {
+    transform: translate(0, 0) rotate(10deg) scale(1);
+  }
+  26% {
+    transform: translate(0, 6px) rotate(6deg) scale(1.08, 0.88);
+  }
+  34% {
+    transform: translate(0, 0) rotate(6deg) scale(1);
+  }
+  68% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(6deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(70px, -130px) rotate(-45deg) scale(1.1);
+  }
+}
+.g-slap {
+  pointer-events: none;
+  transform-origin: 30% 80%;
+  animation: g-slap 0.95s cubic-bezier(0.3, 0.7, 0.4, 1) forwards;
+}
+
+/* Con bọ bị đập: dẹt lép xuống đúng lúc dép chạm, rồi mờ dần. */
+@keyframes g-squish {
+  0%,
+  17% {
+    transform: rotate(180deg) scale(1);
+    opacity: 1;
+  }
+  22% {
+    transform: rotate(180deg) scale(1.55, 0.22);
+  }
+  80% {
+    transform: rotate(180deg) scale(1.55, 0.22);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(180deg) scale(1.55, 0.22);
+    opacity: 0;
+  }
+}
+.g-squish {
+  animation: g-squish 1.15s ease-out forwards;
+}
+
+/* Vết bẹp loang ra trên đất. */
+@keyframes g-splat {
+  0%,
+  17% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+  24% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(1.15);
+  }
+  32% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  80% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+.g-splat {
+  pointer-events: none;
+  animation: g-splat 1.2s ease-out forwards;
+}
+
+/* Thẻ thông tin (Xếp từ): nền mờ dần, thẻ lật từ dưới lên theo trục ngang rồi đứng thẳng */
+@keyframes g-info-bg {
+  from { opacity: 0; }
+}
+.g-info-bg {
+  animation: g-info-bg 0.2s ease-out both;
+}
+@keyframes g-info-in {
+  0% { opacity: 0; transform: perspective(700px) translateY(40px) rotateX(-55deg) scale(0.85); }
+  60% { opacity: 1; transform: perspective(700px) translateY(-4px) rotateX(8deg) scale(1.01); }
+  100% { transform: perspective(700px) translateY(0) rotateX(0) scale(1); }
+}
+.g-info-in {
+  transform-origin: 50% 100%;
+  animation: g-info-in 0.42s cubic-bezier(0.25, 0.8, 0.3, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .g-info-in, .g-info-bg { animation: none; }
+}

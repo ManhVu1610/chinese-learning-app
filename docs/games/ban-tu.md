@@ -34,3 +34,14 @@ Chủ đề riêng: **Hội đèn lồng**. Trời đêm hội tím sẫm, đèn
 ## Hiệu ứng
 
 Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).
+
+## Hiệu ứng đèn lồng vỡ (2026-12-01)
+
+Bắn trúng thì đèn lồng không còn chỉ phóng to rồi mờ đi mà **vỡ tung** (`LanternShatter` trong Shooter.tsx, keyframe `g-shard`, `g-flash`, `g-answer` trong games.css):
+
+- Lóe sáng vàng ở tâm đèn (0,45 giây).
+- 14 mảnh giấy đỏ hình tam giác (hai sắc đỏ) văng ra mọi hướng, bay lên rồi rơi xuống theo đường cong như bị trọng lực kéo, vừa bay vừa xoay, mờ dần (1,1 giây).
+- Hai khung vàng (chóp và đáy đèn) rơi xuống, xoay vòng.
+- 12 tàn lửa vàng phát sáng bắn ra.
+- Vị trí, độ xa, góc xoay của mảnh vỡ được tạo ngẫu nhiên theo mã của đèn, nên mỗi đèn vỡ một kiểu.
+- **Chữ đáp án** (chữ Hán cỡ lớn phát sáng, dòng pinyin · nghĩa bên dưới) bật ra tại chỗ đèn vỡ, đứng yên khoảng 3 giây rồi mới bay lên mờ dần (tổng 3,6 giây; trước đây chỉ ~0,5 giây). Đèn bị bắn được giữ lại trong danh sách 3,7 giây để hiệu ứng chạy hết; hết ván thì chờ 2,4 giây mới sang màn kết thúc để kịp đọc chữ cuối cùng.

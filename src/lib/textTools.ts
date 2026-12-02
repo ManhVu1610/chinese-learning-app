@@ -53,6 +53,23 @@ const CUSTOM: Record<string, string> = {
   修得: 'xiū de',
   愁得: 'chóu de',
   跑得: 'pǎo de',
+  肚子: 'dù zi',
+  箱子: 'xiāng zi',
+  儿子: 'ér zi',
+  孩子: 'hái zi',
+  妻子: 'qī zi',
+  稿子: 'gǎo zi',
+  饺子: 'jiǎo zi',
+  教您: 'jiāo nín',
+  弹钢琴: 'tán gāng qín',
+  哪儿: 'nǎ er',
+  画儿: 'huà er',
+  点儿: 'diǎn er',
+  只寄: 'zhǐ jì',
+  不只: 'bù zhǐ',
+  长诗: 'cháng shī',
+  讲究: 'jiǎng jiu',
+  系鞋带: 'jì xié dài',
 }
 // 得 làm bổ ngữ (跑得很快) đọc nhẹ "de" khi đứng giữa động từ và từ chỉ mức độ/kết quả.
 const DE_NEXT = new Set([...'很太真非好快慢不多少高早晚清对漂干累像最越更特挺满一十有那这么怎都'])

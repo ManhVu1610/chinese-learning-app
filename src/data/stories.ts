@@ -1,13 +1,14 @@
 import type { HSKLevel } from '../types'
+import { jokeStories } from './jokeStories'
 
 /**
  * Truyện ngắn theo cấp HSK cho mục "Truyện".
  * Nguồn: truyện tự viết cho app, hoặc kể lại bằng lời mới các ngụ ngôn / điển tích cổ đã thuộc phạm vi công cộng
  * (Hàn Phi Tử, Mạnh Tử, Trang Tử, Liệt Tử, Chiến Quốc Sách, Hoài Nam Tử, Lã Thị Xuân Thu, Tân Tự, ngụ ngôn Aesop).
- * Không chép truyện từ giáo trình có bản quyền.
+ * Không chép truyện từ giáo trình có bản quyền. Truyện cười kể lại nằm ở jokeStories.ts.
  * Ảnh bìa: public/stories/<id>.svg, sinh bởi scripts/build-story-covers.mjs.
  */
-export type StorySource = 'original' | 'fable' | 'idiom'
+export type StorySource = 'original' | 'fable' | 'idiom' | 'joke'
 
 export interface StoryWord {
   hanzi: string
@@ -31,7 +32,7 @@ export interface Story {
   paragraphs: [string, string][][]
 }
 
-export const stories: Story[] = [
+const baseStories: Story[] = [
   // ---------------- HSK 1 ----------------
   {
     id: 'my-cat',
@@ -731,6 +732,9 @@ export const stories: Story[] = [
     ],
   },
 ]
+
+/** Mọi truyện, xếp theo cấp HSK (trong cùng cấp giữ thứ tự khai báo). */
+export const stories: Story[] = [...baseStories, ...jokeStories].sort((a, b) => a.level - b.level)
 
 export const storyById = (id: string) => stories.find((s) => s.id === id)
 

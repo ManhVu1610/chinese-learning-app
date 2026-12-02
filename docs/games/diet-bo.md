@@ -33,3 +33,9 @@ Chủ đề riêng: **Vườn rau**. Luống đất nâu, mỗi lượt một co
 ## Hiệu ứng
 
 Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).
+
+## Hiệu ứng dép tông (2026-12-01)
+
+Chọn đúng thì một chiếc **dép tông 🩴** lao xuống từ phía trên bên phải, đập vào con bọ (dép hơi dẹt lại khi chạm), giữ một nhịp rồi nhấc lên bay đi (`g-slap`, 0,95 giây). Đúng lúc dép chạm (~0,17 giây) con bọ **dẹt lép** xuống (`g-squish`), một **vết bẹp** màu xanh vàng loang ra trên đất (`g-splat`, SVG trong Bugs.tsx) và vang tiếng **"bẹp"** (`gameSfx.squash`: cú đập trầm + tiếng chát + tiếng bẹt ướt). Thay cho hiệu ứng nổ sáng và tiếng "bụp" trước đó.
+
+Cập nhật cùng ngày: dép to hơn (cỡ chữ `text-8xl`, vết bẹp 112 × 80 px). Tiếng "bẹp" dùng **tệp âm thanh người dùng gửi**, lưu ở `public/sounds/splat.mp3` (MP3 64 kbps, ~7 KB; tên gốc `splat_1_ydrYCQO.mp3`), phát bằng `HTMLAudioElement`, nạp sẵn khi mở trò (`preloadGameSounds`), vẫn theo công tắc âm báo của app; nếu trình duyệt không phát được tệp thì dùng âm tổng hợp cũ làm dự phòng.

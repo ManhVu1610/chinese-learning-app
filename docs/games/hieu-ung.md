@@ -49,7 +49,7 @@ Thêm ngày 2026-11-29 theo yêu cầu "làm hiệu ứng animation cho sinh đ�
 | `groupDone` | hoàn thành một nhóm (Xếp từ), tìm đủ chữ ẩn của một lượt (Tìm chữ) |
 | `hint` / `undo` | bấm Gợi ý / Hoàn tác |
 | `whoosh` + `pop` | bắn tên trúng đèn (Bắn từ) |
-| `pop` | diệt được bọ (Diệt bọ) |
+| `squash` | diệt được bọ (Diệt bọ): phát tệp `public/sounds/splat.mp3` do người dùng gửi (dự phòng: âm tổng hợp) |
 | `win` / `lose` | màn kết thúc của mọi trò (kèn vui khi thắng, hai nốt đi xuống khi thua) |
 
 Âm báo đúng/sai cũ (`lib/sfx.ts`) vẫn giữ cho câu trả lời đúng/sai. Kiểm tra: đếm số nút âm thanh tạo ra trong Chrome không giao diện — chia bài Màn 1 (12 thẻ) tạo 12 tiếng, rút bài, gợi ý, cả ván tới lúc thắng đều phát âm, không có lỗi.

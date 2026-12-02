@@ -9,7 +9,7 @@ import { convertPinyinInput, stripTones } from '../lib/pinyinInput'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
 import { gameSfx } from './gameSfx'
-import { Burst, GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
+import { GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
 
 /**
  * Bắn từ — chủ đề "Hội đèn lồng": đèn lồng mang NGHĨA tiếng Việt bay lên trời đêm, kèm chữ cái đầu của pinyin
@@ -47,7 +47,8 @@ export default function Shooter() {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
   const [phase, setPhase] = useState<Phase>('setup')
-  const [speed, setSpeed] = useSetting<Speed>('game_shoot_speed', 'normal')
+  const [savedSpeed, setSpeed] = useSetting<Speed>('game_shoot_speed', 'normal')
+  const speed: Speed = savedSpeed in SPEED ? savedSpeed : 'normal'
   const [total, setTotal] = useSetting<number>('game_shoot_words', 24)
   const [pool, setPool] = useState<Word[]>([])
   const [input, setInput] = useState('')
@@ -133,10 +134,11 @@ export default function Shooter() {
           playWrong()
         }
       }
-      st.lanterns = st.lanterns.filter((l) => !l.end || st.clock - l.end.at < 800)
+      // Đèn bị bắn vỡ giữ lại 3,7 giây để mảnh vỡ bay hết và chữ đáp án hiện đủ lâu để đọc; đèn bay mất thì 0,8 giây.
+      st.lanterns = st.lanterns.filter((l) => !l.end || st.clock - l.end.at < (l.end.how === 'hit' ? 3700 : 800))
       setFrame(now)
       if (st.lives <= 0 || (st.next >= st.queue.length && !st.lanterns.some((l) => !l.end))) {
-        setTimeout(() => setPhase('over'), 600)
+        setTimeout(() => setPhase('over'), 2400)
         return
       }
       id = requestAnimationFrame(tick)
@@ -285,12 +287,25 @@ export default function Shooter() {
           const top = 88 - p * 105
           // Phần pinyin người chơi đã gõ khớp với đèn này thì hiện ra.
           const shown = typed && l.key.startsWith(typed) ? typed.length : 1
+          if (l.end?.how === 'hit')
+            return (
+              <div key={l.id} className="pointer-events-none absolute" style={{ left: `${l.x}%`, top: `calc(${top}% + 52px)` }}>
+                <LanternShatter seed={l.id} />
+                <div className="g-answer absolute top-0 left-0 z-30 flex flex-col items-center whitespace-nowrap">
+                  <span className="font-kai text-5xl font-bold text-white" style={{ textShadow: '0 0 12px #ffb347, 0 2px 0 #7a1d22' }}>
+                    {l.word.hanzi}
+                  </span>
+                  <span className="mt-1 rounded-full bg-black/45 px-3 py-0.5 text-base font-bold text-amber-50">
+                    {l.word.pinyin} · {l.word.meaning_vi}
+                  </span>
+                </div>
+              </div>
+            )
           return (
             <div
               key={l.id}
               className={clsx(
                 'absolute flex -translate-x-1/2 flex-col items-center transition-[opacity,scale] duration-500',
-                l.end?.how === 'hit' && 'scale-150 opacity-0',
                 l.end?.how === 'escaped' && 'opacity-0',
               )}
               style={{ left: `${l.x}%`, top: `${top}%`, rotate: `${Math.sin((s.clock + l.id * 900) / 500) * 3}deg` }}
@@ -312,8 +327,6 @@ export default function Shooter() {
               </span>
               <span className="h-2 w-12 rounded-b-md border-2 border-amber-900/50 bg-amber-300" />
               <span className="h-3 w-1 rounded-b-full bg-amber-300" />
-              {l.end?.how === 'hit' && <span className="absolute top-6 font-kai text-3xl font-bold text-white">{l.word.hanzi}</span>}
-              {l.end?.how === 'hit' && <Burst color="#ffd166" size={110} />}
             </div>
           )
         })}
@@ -374,5 +387,104 @@ function Arrow({ to, scene }: { to: { x: number; y: number }; scene: HTMLDivElem
       )}
       style={{ left: go ? to.x : fromX, top: go ? to.y : fromY, transform: `translate(-50%,-50%) rotate(${angle}deg)` }}
     />
+  )
+}
+
+/**
+ * Đèn lồng vỡ: lóe sáng ở tâm, ~14 mảnh giấy đỏ hình tam giác văng ra theo đường cong rồi rơi xuống,
+ * 2 khung vàng (chóp, đáy) rơi, cùng tàn lửa lấp lánh. Vị trí, góc, độ xa ngẫu nhiên theo `seed` nên mỗi đèn vỡ khác nhau.
+ */
+function LanternShatter({ seed }: { seed: number }) {
+  const [parts] = useState(() => {
+    let x = seed * 9301 + 49297
+    const rnd = () => (x = (x * 9301 + 49297) % 233280) / 233280
+    const shards = Array.from({ length: 14 }, (_, i) => {
+      const a = (i / 14) * Math.PI * 2 + rnd() * 0.4
+      const dist = 60 + rnd() * 80
+      const w = 14 + rnd() * 18
+      return {
+        w,
+        h: w * (0.7 + rnd() * 0.6),
+        dx: Math.cos(a) * dist,
+        py: Math.sin(a) * dist * 0.6 - 30,
+        dy: Math.sin(a) * dist * 0.4 + 140 + rnd() * 80,
+        r: (rnd() - 0.5) * 720,
+        clip: rnd() < 0.5 ? 'polygon(0 0,100% 20%,40% 100%)' : 'polygon(10% 0,100% 60%,0 100%)',
+        delay: rnd() * 60,
+        tone: rnd(),
+      }
+    })
+    const embers = Array.from({ length: 12 }, () => {
+      const a = rnd() * Math.PI * 2
+      const dist = 40 + rnd() * 90
+      return { dx: Math.cos(a) * dist, py: Math.sin(a) * dist - 20, dy: Math.sin(a) * dist + 60, size: 3 + rnd() * 4 }
+    })
+    return { shards, embers }
+  })
+  return (
+    <div className="absolute top-0 left-0" aria-hidden>
+      <span
+        className="g-flash absolute h-28 w-28 -translate-x-1/2 -translate-y-1/2 rounded-full"
+        style={{ background: 'radial-gradient(circle, #fff8d6 0%, #ffd166 35%, rgba(255,140,60,0) 70%)' }}
+      />
+      {parts.shards.map((p, i) => (
+        <span
+          key={i}
+          className="g-shard absolute"
+          style={
+            {
+              width: p.w,
+              height: p.h,
+              left: -p.w / 2,
+              top: -p.h / 2,
+              clipPath: p.clip,
+              background: p.tone < 0.5 ? 'linear-gradient(135deg, #ff8a7a, #d6403f)' : 'linear-gradient(135deg, #e0504c, #a3262e)',
+              animationDelay: `${p.delay}ms`,
+              '--dx': `${p.dx}px`,
+              '--py': `${p.py}px`,
+              '--dy': `${p.dy}px`,
+              '--r': `${p.r}deg`,
+            } as React.CSSProperties
+          }
+        />
+      ))}
+      {/* khung vàng chóp và đáy rơi xuống */}
+      {[-34, 34].map((y, i) => (
+        <span
+          key={y}
+          className="g-shard absolute h-2 w-12 rounded-md border-2 border-amber-900/50 bg-amber-300"
+          style={
+            {
+              left: -24,
+              top: y,
+              '--dx': `${i ? 30 : -26}px`,
+              '--py': `${i ? -10 : -40}px`,
+              '--dy': `${200 + i * 30}px`,
+              '--r': `${i ? 140 : -200}deg`,
+            } as React.CSSProperties
+          }
+        />
+      ))}
+      {parts.embers.map((e, i) => (
+        <span
+          key={`e${i}`}
+          className="g-shard absolute rounded-full"
+          style={
+            {
+              width: e.size,
+              height: e.size,
+              left: -e.size / 2,
+              top: -e.size / 2,
+              background: i % 2 ? '#ffd166' : '#fff3c4',
+              boxShadow: '0 0 6px 2px rgba(255,190,90,.8)',
+              '--dx': `${e.dx}px`,
+              '--py': `${e.py}px`,
+              '--dy': `${e.dy}px`,
+              '--r': '0deg',
+            } as React.CSSProperties
+          }
+        />
+      ))}
+    </div>
   )
 }

@@ -34,13 +34,46 @@ function getVoice() {
   if (!cachedVoice) cachedVoice = pickVoice(speechSynthesis.getVoices())
   return cachedVoice
 }
+/**
+ * Khởi động trước bộ đọc: lần đầu người dùng chạm / bấm phím bất kỳ đâu trong trang,
+ * đọc thầm một ký tự (âm lượng 0) bằng đúng giọng sẽ dùng. Nhờ vậy lần bấm "nghe" đầu tiên
+ * không phải chờ trình duyệt nạp giọng / mở kết nối tới giọng online.
+ */
+let warmed = false
+function warmUp() {
+  if (warmed || !supported) return
+  const voice = getVoice()
+  if (!voice && speechSynthesis.getVoices().length === 0) return // chưa có danh sách giọng: đợi lần chạm sau
+  warmed = true
+  const u = new SpeechSynthesisUtterance('嗯')
+  if (voice) {
+    u.voice = voice
+    u.lang = voice.lang
+  } else u.lang = 'zh-CN'
+  u.volume = 0
+  u.rate = 2
+  speechSynthesis.speak(u)
+}
+
 if (supported) {
   // Danh sách giọng được nạp không đồng bộ: chọn lại khi nạp xong.
   speechSynthesis.addEventListener?.('voiceschanged', () => {
     cachedVoice = pickVoice(speechSynthesis.getVoices())
   })
   getVoice()
+  const onFirstInput = () => {
+    warmUp()
+    if (warmed) {
+      window.removeEventListener('pointerdown', onFirstInput, true)
+      window.removeEventListener('keydown', onFirstInput, true)
+    }
+  }
+  window.addEventListener('pointerdown', onFirstInput, true)
+  window.addEventListener('keydown', onFirstInput, true)
 }
+
+// Giữ tham chiếu tới câu đang đọc: Chrome đôi khi bỏ dở câu bị thu gom bộ nhớ.
+let current: SpeechSynthesisUtterance | null = null
 
 /** Giọng tiếng Trung phổ thông tốt nhất trên máy (dùng cho đọc lời thoại đề thi). */
 export const getMandarinVoice = () => getVoice()
@@ -60,7 +93,14 @@ export function useSpeech() {
       utterance.lang = lang
     }
     utterance.rate = rate
-    speechSynthesis.cancel()
+    // Chỉ dừng khi thật sự đang đọc: gọi cancel() lúc rảnh làm Chrome khởi động lại bộ đọc, gây trễ.
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel()
+    // Chrome hay tự "tạm dừng" bộ đọc sau một lúc không dùng: đánh thức trước khi đọc.
+    if (speechSynthesis.paused) speechSynthesis.resume()
+    current = utterance
+    utterance.onend = () => {
+      if (current === utterance) current = null
+    }
     speechSynthesis.speak(utterance)
   }
 

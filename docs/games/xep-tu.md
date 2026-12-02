@@ -99,3 +99,54 @@ Toàn bộ luật ở `src/games/solitaireEngine.ts` (thuần dữ liệu, khôn
 ## Hiệu ứng
 
 Xem `docs/games/hieu-ung.md` (bộ hiệu ứng chung thêm ngày 2026-11-29).
+
+## Kéo thả (2026-12-01)
+
+Theo yêu cầu "kéo thả, không chọn thẻ 1 rồi đưa vào thẻ 2 nữa": bỏ cách chạm thẻ để cầm rồi chạm chỗ đặt. Giờ **nhấn giữ một thẻ ngửa rồi kéo** (chuột hoặc ngón tay, dùng Pointer Events):
+
+- Kéo một thẻ trong cột thì kéo cả chồng ngửa cùng chủ đề tính từ thẻ dưới cùng (`runStart`), giống luật cũ.
+- Khi đã kéo quá 6 px: chồng thẻ bay theo con trỏ, hơi nghiêng, đổ bóng; chỗ cũ chỉ còn bóng mờ; có tiếng "tích" cầm thẻ.
+- Nơi đặt (ô đích, cột) có thuộc tính `data-drop` (`slot-i`, `col-i`). Ô đích đang rê tới sáng **viền xanh** nếu đặt được, **viền đỏ** nếu không (dùng `canDrop`); ở cột thì viền chỉ bao quanh **nhóm thẻ ngửa trên cùng** của cột (chỗ sẽ ghép vào) hoặc ô trống nếu cột trống, không bao cả chiều cao cột (theo yêu cầu người dùng).
+- Thả: đặt được thì đi nước như cũ (âm thanh, hiệu ứng, tính lượt); không được thì nơi đó rung và thẻ về chỗ cũ; thả ra ngoài thì không có gì xảy ra.
+- Vẫn giữ: chạm đúp để tự đưa lên ô đích, chạm chồng bài để rút, nút loa và nút lật trên thẻ, Gợi ý (viền vàng chỉ thẻ nên kéo và chỗ nên thả).
+- Thẻ ngửa có `touch-action: none` để kéo trên điện thoại không làm cuộn trang.
+
+Kiểm tra: máy tự chơi Màn 1 chỉ bằng kéo thả chuột (nhấn – di chuyển 8 bước – thả) theo Gợi ý, 20 lần kéo, thắng ván; chụp lúc đang kéo thẻ 四 lên ô đích (viền xanh).
+
+
+## Mặt sau chỉ có nghĩa (2026-12-01)
+
+Lật thẻ (thẻ từ, thẻ chủ đề trên cột và trên ô đích) giờ **chỉ hiện nghĩa** (tiếng Việt hoặc tiếng Anh theo nút VI/EN), không còn dòng pinyin. Pinyin xem bằng nút 拼音 ở mặt trước.
+
+## Bộ chủ đề mới, 150 màn mỗi cấp, nút thông tin (12/2026)
+
+**Bỏ toàn bộ màn cũ** (bộ 300 chủ đề trong `data-src/topics/`), dựng lại từ 6 tài liệu người dùng gửi:
+
+- `data-src/topics-v2/hsk1.md` … `hsk6.md`: mỗi cấp 100 chủ đề (đánh số 1–600), mỗi chủ đề 8–14 từ, tổng 6.021 từ. Định dạng `### Chủ đề N: tên tiếng Việt` và ` 1. 汉字 (pinyin) - nghĩa`.
+- Tài liệu chỉ có tên tiếng Việt, nên tên tiếng Trung và tiếng Anh của chủ đề được viết thêm trong `data-src/topics-v2/titles.tsv` (`tên Việt gốc<TAB>tên Trung<TAB>tên Anh`, 458 dòng). Tên gốc là tên Việt đã bỏ đuôi kiểu "(HSK 5)", "(Nâng cao HSK 4)", "(HSK 6 - Mở rộng)", vì nhiều chủ đề HSK 4–6 trùng tên chỉ khác đuôi. Pinyin tên chủ đề tạo bằng pinyin-pro.
+- `npm run topics` (`scripts/build-topics.mjs`) giờ đọc `topics-v2`. Chữ "deadline / 截止日期" chỉ giữ phần chữ Hán; "..." trong mẫu câu (不仅...而且...) đổi thành "…" cho gọn. Nghĩa tiếng Anh của từ lấy từ các tệp `data-src/topics/en-*.tsv` cũ, `data-src/topics-v2/en-words.tsv` (2.521 từ còn thiếu, Claude viết bổ sung) và `meaning_en` của từ điển HSK: đủ 6.021/6.021 từ.
+
+**150 màn mỗi cấp** (`STAGES_PER_LEVEL`, `STAGE_TIERS`): màn 1–50 có 4 chủ đề (nhóm 3–5 từ), 51–100 có 5 chủ đề (3–6 từ), 101–150 có 6 chủ đề (4, 5, 6 hoặc 8 từ). Cửa sổ chủ đề bắt đầu từ `(n − 1) × 3 + ⌊(n − 1) / 100⌋` (mod 100), nên 100 màn đầu có 100 điểm bắt đầu khác nhau và vòng sau lệch thêm một chủ đề. Tiến độ lưu ở khoá mới `game_sol_progress_v3` (tiến độ cũ không còn khớp màn).
+
+**Nút thông tin thay nút lật**: thẻ từ, thẻ chủ đề trên cột và ô đích đã mở có nút ⓘ ở góc phải trên. Bấm vào thì một thẻ lớn phủ gần kín bàn chơi hiện ra: chữ Hán rất to (tự co, xuống dòng khi dài), pinyin, nút Nghe đọc, nghĩa tiếng Việt và tiếng Anh (thẻ chủ đề: tên Trung, pinyin, tên Việt/Anh). Đóng bằng nút ✕, bấm ra ngoài thẻ hoặc phím Esc. Nút VI/EN dưới bàn chơi bỏ đi vì thẻ thông tin hiện cả hai nghĩa.
+
+**Dáng thẻ cho từ dài** (HSK cao có cụm 5–9 chữ như 陪伴是最长情的告白, 心理情绪与内心平衡):
+
+- `fitHanzi(text, w, h, max)` thử mọi cách chia dòng, chọn cỡ chữ lớn nhất vừa khung, ưu tiên một dòng nếu không nhỏ hơn quá nhiều, các dòng chia đều số chữ. Dùng cho chữ giữa thẻ, nhãn góc trên trái (tối đa 2 dòng, cỡ 8–12 px), tên chủ đề trên ô đích và chữ to trên thẻ thông tin. Bài lật xòe thu nhỏ chữ dọc theo chiều cao thẻ.
+- Khoảng trên của thẻ tính theo số dòng nhãn, nên chữ giữa thẻ không bị nhãn đè. Pinyin tự thu nhỏ để vừa 2 dòng. Số từ của thẻ chủ đề (0/n) chuyển xuống góc dưới phải.
+- Phần lộ ra của thẻ ngửa bị đè tăng lên ít nhất 32 px cho nhãn 2 dòng; thẻ hẹp (dưới 70 px, điện thoại hoặc bàn 5 cột) cao bằng 1,5 lần bề rộng thay vì 1,4.
+- Kiểm tra: HSK 4 màn 29, HSK 5 màn 120 trên máy tính, HSK 6 màn 150 trên điện thoại 390 px: không chữ Hán nào tràn khỏi thẻ, thẻ thông tin hiện đủ chữ, pinyin, nghĩa.
+
+**Thẻ thông tin gọn lại** (yêu cầu sau khi xem bản đầu): thẻ không còn phủ kín bàn mà là một thẻ nhỏ rộng tối đa 340 px, đặt hơi cao trong bàn chơi. Chữ Hán tối đa 56 px (tên chủ đề 44 px), pinyin, nút nghe và hai dòng nghĩa đều nhỏ lại. Hiệu ứng xuất hiện mới (`g-info-in` trong games.css): nền mờ dần trong 0,2 s, thẻ lật lên từ dưới theo trục ngang (nghiêng −55° → hơi vượt +8° → thẳng) trong 0,42 s; tắt khi máy bật giảm chuyển động.
+
+**Bỏ pinyin trên thẻ** (yêu cầu người dùng): thẻ từ, thẻ chủ đề và ô đích trên bàn chỉ ghi chữ Hán; pinyin và nghĩa chỉ xem trong thẻ thông tin ⓘ. Nút 拼音 Bật/Tắt dưới bàn chơi đã bỏ (khoá `game_sol_show_pinyin` không còn dùng), phần chỗ trước dành cho pinyin trả lại cho chữ Hán.
+
+**210 màn mỗi cấp, 7 nhóm từ 4 đến 10 chủ đề** (yêu cầu người dùng, thay cho 150 màn): `STAGES_PER_LEVEL = 210`, chặng 30 màn (`STAGE_TIERS` 1–30, 31–60, …, 181–210), `topicsInStage(n) = 4 + ⌊(n − 1) / 30⌋`. Cỡ nhóm (`stageSizes`): 4–5 chủ đề → 3–5 từ, 6–7 chủ đề → 3–6 từ, 8–10 chủ đề → 3–5 từ để bàn không quá dài (khoảng 16–45 thẻ từ). Kiểm tra bằng Node: 10 màn mẫu ở mọi chặng và 60 màn ngẫu nhiên thuộc chặng 8–10 chủ đề đều chia được ván giải được, lâu nhất 0,46 s; lời giải 28–156 nước, số lượt cho phép tính như cũ. Màn từ 8 chủ đề trở lên chỉ dùng bàn 4 hoặc 5 cột (bàn 3 cột với 10 chủ đề để 44 thẻ trong chồng rút, cần tới 170 lượt). Tiến độ chuyển sang khoá mới `game_sol_progress_v4` vì nội dung các màn đã đổi.
+
+**Báo bế tắc tự động** (yêu cầu người dùng): sau mỗi nước đi, khi người chơi dừng tay 0,4 s, `bestSolution` kiểm tra thế bài hiện tại. Nếu không còn đường thắng, hoặc đường thắng ngắn nhất tìm được dài hơn số lượt còn lại, một thông báo nổi hiện ở cuối màn hình (âm thanh `lose`, hiệu ứng `g-info-in`): "Ván này đã bế tắc", kèm lý do, nút **Ván mới** và **Hoàn tác**, và lời nhắc dùng các công cụ bên dưới. Thông báo tự ẩn khi người chơi đi tiếp (ví dụ sau khi Hoàn tác) và có nút ✕ để đóng. Dòng báo cũ của nút Gợi ý không hiện chồng lên khi thông báo này đang mở. Kiểm tra: Màn 1 HSK 1, rút bài liên tục đến khi còn 5 lượt thì hiện "Đường thắng ngắn nhất còn 31 nước nhưng chỉ còn 5 lượt".
+
+**Nút "Rút thẻ úp"** (yêu cầu người dùng, hàng công cụ sau Ván mới, biểu tượng đũa phép): lấy ngẫu nhiên một thẻ từ **đang úp** trên các cột mà chủ đề của nó **đã mở trên một ô đích**, rồi đưa thẳng thẻ đó lên ô đích ấy (`pullHidden` trong solitaireEngine.ts). Thẻ được rút ra khỏi giữa cột, các thẻ khác giữ thứ tự; nếu đủ từ thì nhóm hoàn thành như bình thường. Tính 1 lượt, Hoàn tác được, có tiếng và vòng sáng trên ô đích. Nút mờ đi khi không có thẻ nào hợp lệ (`hiddenForSlots`), vd khi chưa mở ô đích nào. Kiểm tra: 20 ván ngẫu nhiên trong Node, xen 99 lần rút với lời giải của bộ giải: ván nào cũng thắng, số thẻ trên cột giảm đúng 1, thẻ trên cùng mỗi cột luôn ngửa; trên trình duyệt Màn 2: 13 → 12 thẻ úp, ô 家庭与亲人 0/4 → 1/4, lượt 39 → 38.
+
+**Thẻ chủ đề đặt đè lên thẻ từ ("đóng nắp")** (yêu cầu người dùng): thẻ chủ đề (thẻ chính) nay được đặt lên trên thẻ từ (thẻ phụ) cùng chủ đề ở cột. Khi đó chồng đã "đóng nắp": không đặt thêm thẻ từ nào lên thẻ chủ đề ấy nữa (`isCapped` trong `canDrop`). Chồng vẫn kéo đi như thường: cả chồng (các thẻ từ + thẻ chủ đề trên cùng) sang cột trống, sang cột có thẻ từ cùng chủ đề trên cùng, hoặc lên ô đích trống. Khi lên ô đích, thẻ chủ đề mở ô và các thẻ từ kèm theo được tính luôn. Thẻ chủ đề đứng một mình hoặc nằm dưới cùng chồng thì vẫn nhận thêm thẻ từ như cũ. `pickUp` cho thẻ chủ đề nằm dưới cùng hoặc trên cùng chồng, không nằm giữa. Kiểm tra: 8 tình huống luật trong Node đều đúng; 20 ván tự chơi (có xen nút Rút thẻ úp) đều thắng; 60 ván chia mới đều giải được.
+
+**Số trên thẻ chủ đề ở cột**: góc dưới phải thẻ chủ đề nay ghi số thẻ từ cùng chủ đề đang xếp liền với nó trong cột (`groupCount`, đếm cả phía trên lẫn phía dưới, nên đúng cho chồng mở và chồng đã đóng nắp), vd 3/5 khi thẻ 一天的时段 nằm trên 下午, 上午, 中午. Chồng đang kéo cũng hiện số theo chồng đó. Trước đây số này luôn là 0/n.

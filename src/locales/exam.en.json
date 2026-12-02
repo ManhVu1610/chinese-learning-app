@@ -1,5 +1,5 @@
 {
-  "intro": "117 real HSK 1–6 papers, taken on screen like the exam room: original paper pages, original recordings, timed sections and HSK scoring.",
+  "intro": "HSK 1–6 papers taken on screen like the exam room: original paper pages, original recordings, timed sections and HSK scoring.",
   "load_error": "Couldn't load the paper. Please reload the page.",
   "counts": "Listening {{l}} · Reading {{r}} · Writing {{w}}",
   "audio_file": "Recording included",
@@ -7,6 +7,8 @@
   "in_progress": "You have {{name}} in progress",
   "paper_name": "HSK {{level}} · Test {{n}}",
   "paper_no": "Test {{n}}",
+  "extra": "Extra practice",
+  "extra_empty": "No extra practice yet. It will be added later.",
   "continue": "Continue",
   "discard": "Discard",
   "history": "History",

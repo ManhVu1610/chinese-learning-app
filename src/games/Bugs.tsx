@@ -7,8 +7,8 @@ import { hasMeaning } from '../components/practice/checks'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
-import { gameSfx } from './gameSfx'
-import { Burst, GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
+import { gameSfx, preloadGameSounds } from './gameSfx'
+import { GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
 
 /**
  * Diệt bọ — chủ đề "Vườn rau": mỗi lượt một con bọ mang NGHĨA tiếng Việt bò xuống luống cải. Chọn nhanh chữ Hán đúng
@@ -49,8 +49,11 @@ function makeOptions(answer: Word, pool: Word[]) {
 export default function Bugs() {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
+  // Nạp sẵn tiếng "bẹp" để lần đập đầu tiên không bị trễ.
+  useEffect(() => preloadGameSounds(), [])
   const [phase, setPhase] = useState<Phase>('setup')
-  const [speed, setSpeed] = useSetting<Speed>('game_bugs_speed', 'normal')
+  const [savedSpeed, setSpeed] = useSetting<Speed>('game_bugs_speed', 'normal')
+  const speed: Speed = savedSpeed in TRAVEL ? savedSpeed : 'normal'
   const [count, setCount] = useSetting<number>('game_bugs_count', 20)
   const [pool, setPool] = useState<Word[]>([])
   const [queue, setQueue] = useState<Word[]>([])
@@ -136,7 +139,7 @@ export default function Bugs() {
     if (!round || round.result || paused || round.wrong.includes(w.id)) return
     if (w.id === round.answer.id) {
       round.result = 'caught'
-      gameSfx.pop()
+      setTimeout(() => gameSfx.squash(), 160)
       playCorrect()
       if (supported) setTimeout(() => speak(w.hanzi), 250)
       const c = combo + 1
@@ -262,22 +265,31 @@ export default function Bugs() {
       >
         <div className="absolute inset-x-0 top-0 h-6 bg-[#8fcf7a]/70" />
         <div
-          className={clsx(
-            'absolute flex -translate-x-1/2 flex-col items-center transition-[opacity,scale] duration-500',
-            round.result === 'caught' && 'scale-0 opacity-0',
-          )}
+          className={clsx('absolute flex -translate-x-1/2 flex-col items-center transition-[opacity,scale] duration-500')}
           style={{ left: `${round.x + Math.sin(round.age / 260) * 1.5}%`, top: `${2 + p * 70}%` }}
         >
           <span className="max-w-48 rounded-xl border-2 border-ink bg-card px-3 py-1 text-center text-sm font-bold shadow-block-sm">
             {a.meaning_vi}
           </span>
-          <span className="text-4xl" style={{ transform: 'rotate(180deg)' }}>
-            {round.result === 'caught' ? '💥' : round.sprite}
+          {/* bọ: bị dép đập thì dẹt lép xuống */}
+          <span className={clsx('text-4xl', round.result === 'caught' && 'g-squish')} style={{ transform: 'rotate(180deg)' }}>
+            {round.sprite}
           </span>
         </div>
+        {/* Diệt được: dép tông đập xuống chỗ con bọ, để lại vết bẹp */}
         {round.result === 'caught' && (
-          <div className="absolute h-0 w-0" style={{ left: `${round.x}%`, top: `calc(${2 + p * 70}% + 40px)` }}>
-            <Burst color="#7cb35f" size={90} />
+          <div className="pointer-events-none absolute z-20 h-0 w-0" style={{ left: `${round.x}%`, top: `calc(${2 + p * 70}% + 52px)` }}>
+            <svg viewBox="0 0 100 70" className="g-splat absolute top-0 left-0 h-20 w-28" aria-hidden>
+              <path
+                d="M50 8 C62 4 70 16 78 14 C92 12 96 28 86 34 C98 42 90 58 76 54 C70 66 54 64 48 58 C38 68 22 62 24 50 C8 52 4 36 16 30 C6 20 18 6 30 14 C36 4 44 10 50 8 Z"
+                fill="#8fbf4f"
+                opacity="0.85"
+              />
+              <circle cx="88" cy="16" r="4" fill="#8fbf4f" />
+              <circle cx="10" cy="58" r="3" fill="#8fbf4f" />
+              <circle cx="60" cy="66" r="2.5" fill="#8fbf4f" />
+            </svg>
+            <span className="g-slap absolute -top-24 -left-16 block text-8xl drop-shadow-[0_6px_4px_rgba(0,0,0,.35)]">🩴</span>
           </div>
         )}
         {round.result && (
