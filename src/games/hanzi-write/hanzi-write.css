@@ -1,0 +1,69 @@
+/* Trò "Luyện viết chữ Hán": chỉ các hiệu ứng riêng; màu sắc, khung, nút dùng lớp chung của app. */
+
+.hw-board {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.hw-board svg { touch-action: none; }
+
+/* Gợi ý nét: nét kế tiếp + huy hiệu số thứ tự hiện rồi mờ dần */
+.hw-badge { animation: hw-badge 2.6s ease-out forwards; }
+@keyframes hw-badge {
+  0% { transform: translate(-50%, -50%) scale(0.3); opacity: 0; }
+  12% { transform: translate(-50%, -50%) scale(1.15); opacity: 1; }
+  75% { opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+}
+.hw-hint-stroke { animation: hw-hint 2.6s ease-out forwards; }
+@keyframes hw-hint {
+  0% { opacity: 0; }
+  12% { opacity: 0.8; }
+  70% { opacity: 0.7; }
+  100% { opacity: 0; }
+}
+
+/* Xong một chữ: ô sáng lên */
+.hw-glow { animation: hw-glow 0.8s ease-out forwards; }
+@keyframes hw-glow {
+  0% { box-shadow: inset 0 0 0 0 rgba(255, 209, 102, 0.8); }
+  50% { box-shadow: inset 0 0 40px 10px rgba(255, 209, 102, 0.6); }
+  100% { box-shadow: inset 0 0 0 0 rgba(255, 209, 102, 0); }
+}
+
+/* Ô tiến trình lật thành chữ thật */
+.hw-flip { animation: hw-flip 0.45s ease-out; }
+@keyframes hw-flip {
+  from { transform: rotateY(90deg); }
+  to { transform: rotateY(0); }
+}
+
+/* Đồng hồ còn ≤ 5 s */
+.hw-shake { animation: hw-shake 0.5s ease-in-out infinite; }
+@keyframes hw-shake {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  25% { transform: translateX(-2px) rotate(-3deg); }
+  75% { transform: translateX(2px) rotate(3deg); }
+}
+
+/* Sao tăng / sao bay lên */
+.hw-pop { animation: hw-pop 0.5s ease-out; }
+@keyframes hw-pop {
+  0%, 100% { transform: scale(1); }
+  40% { transform: scale(1.4); }
+}
+.hw-fly { animation: hw-fly 1.1s ease-out forwards; }
+@keyframes hw-fly {
+  0% { transform: translateY(10px) scale(0.6); opacity: 0; }
+  25% { opacity: 1; transform: translateY(0) scale(1.2); }
+  100% { transform: translateY(-70px) scale(1); opacity: 0; }
+}
+.hw-in { animation: hw-in 0.25s ease-out; }
+@keyframes hw-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hw-shake, .hw-flip { animation: none; }
+}

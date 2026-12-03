@@ -1,202 +1,433 @@
 import clsx from 'clsx'
-import { ArrowRight, Check, Clock, Eraser, Flag, Lightbulb, Search, Volume2 } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { ArrowRight, Check, Clock, Eraser, Flag, Layers, Lightbulb, Loader2, Play, Search, Volume2, VolumeX } from 'lucide-react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import Page from '../components/layout/Page'
 import { Choice } from '../components/practice/PracticeSetup'
+import SettingsSection from '../components/ui/SettingsSection'
 import { useSpeech } from '../hooks/useSpeech'
-import { playCorrect, playWrong } from '../lib/sfx'
+import { playCorrect, playWrong, setSfxEnabled, sfxEnabled } from '../lib/sfx'
 import { fetchStrokes, type StrokeData } from '../lib/strokes'
 import type { Word } from '../types'
-import { loadFindChar, shapeDistance, SHAPE_OK, type FindCharData } from './findCharData'
+import './find-char/fc.css'
+import {
+  distToPolyline,
+  LEVELS,
+  loadFindChar,
+  pickChars,
+  poolFor,
+  ROUND_OPTIONS,
+  scoreRound,
+  setKey,
+  shapeDistance,
+  SHAPE_OK,
+  TARGET,
+  type FindCharData,
+  type Level,
+  type Rounds,
+} from './findCharData'
 import { gameSfx } from './gameSfx'
-import { Burst, fmtTime, GameFrame, GameOver, GameSetup, han, shuffle, Stat, useSetting, useStopwatch, type Phase } from './shared'
+import { fmtTime, GameFrame, GameOver, Stat, useSetting, useStopwatch } from './shared'
 
 /**
- * Tìm chữ (字中找字): một chữ lớn hiện mờ trong ô 田, người chơi chọn các nét để ghép thành một chữ ẩn bên trong
- * (vd chọn 3 nét trong 减 thành 口) rồi bấm Kiểm tra. Mỗi chữ cần tìm 3 / 5 / 7 chữ ẩn. Chi tiết: docs/games/tim-chu.md
+ * Tìm chữ trong chữ: chữ gốc vẽ mờ trong ô 米, chạm / kéo qua các nét để ghép thành chữ nhỏ hơn ẩn bên trong,
+ * bấm Kiểm tra. Giao diện theo khung chung của các trò (Page + SettingsSection, GameFrame, GameOver).
+ * Chi tiết: docs/games/tim-chu.md
  */
 
-type Level = 3 | 5 | 7
-const ROUNDS = [3, 5, 10] as const
+type Phase = 'setup' | 'play' | 'round' | 'over'
 
 interface Part {
   char: string
-  strokes: number[]
+  sets: number[][]
   data: StrokeData | null
 }
 interface Round {
   char: string
-  word: Word
   big: StrokeData
   parts: Part[]
-  /** các chữ ẩn dùng làm gợi ý (đúng bằng số ô) */
-  hints: string[]
 }
+interface Found {
+  char: string
+  helped: boolean
+}
+interface RoundResult {
+  char: string
+  parts: Part[]
+  found: Found[]
+  ms: number
+  hints: number
+  mistakes: number
+  find: number
+  bonus: number
+  total: number
+}
+type Msg = { kind: 'bad' | 'dup' } | { kind: 'ok' | 'help'; char: string }
 
-const key = (a: number[]) => [...a].sort((x, y) => x - y).join(',')
+const HIT_RADIUS = 75
+const BEST_KEY = 'game_fc_best'
+
+const readBest = (): Record<string, number> => {
+  try {
+    return JSON.parse(localStorage.getItem(BEST_KEY) || '{}') ?? {}
+  } catch {
+    return {}
+  }
+}
 
 export default function FindChar() {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
+  const [level, setLevel] = useSetting<Level>('game_fc_lvl', 'easy')
+  const [rounds, setRounds] = useSetting<Rounds>('game_fc_rounds', '1')
   const [phase, setPhase] = useState<Phase>('setup')
-  const [level, setLevel] = useSetting<Level>('game_fc_level', 3)
-  const [rounds, setRounds] = useSetting<number>('game_fc_rounds', 5)
   const [data, setData] = useState<FindCharData | null>(null)
-  const [pool, setPool] = useState<Word[]>([])
   const [error, setError] = useState('')
-  const [queue, setQueue] = useState<{ char: string; word: Word }[]>([])
+  const [busy, setBusy] = useState(false)
+  const [chars, setChars] = useState<string[]>([])
   const [index, setIndex] = useState(0)
+  const [results, setResults] = useState<RoundResult[]>([])
   const [round, setRound] = useState<Round | null>(null)
   const [sel, setSel] = useState<number[]>([])
-  const [found, setFound] = useState<string[]>([])
-  const [msg, setMsg] = useState<{ kind: 'ok' | 'extra' | 'dup' | 'bad'; char?: string } | null>(null)
-  const [hintStep, setHintStep] = useState<{ char: string; show: boolean } | null>(null)
-  const [revealed, setRevealed] = useState(false)
+  const [hover, setHover] = useState(-1)
+  const [found, setFound] = useState<Found[]>([])
+  const [msg, setMsg] = useState<Msg | null>(null)
   const [glow, setGlow] = useState<number[]>([])
-  const [stats, setStats] = useState({ found: 0, mistakes: 0, hints: 0 })
-  const [game, setGame] = useState(0)
-  const ms = useStopwatch(phase === 'play', game)
+  const [hints, setHints] = useState(0)
+  const [mistakes, setMistakes] = useState(0)
+  const [shake, setShake] = useState(0)
+  const [confirmEnd, setConfirmEnd] = useState(false)
+  const [roundKey, setRoundKey] = useState(0)
+  const [sound, setSound] = useState(sfxEnabled())
+  const [best, setBest] = useState(0)
+  const ms = useStopwatch(phase === 'play', roundKey)
+  const msRef = useRef(0)
+  msRef.current = ms
+  const gRef = useRef<SVGGElement>(null)
+  const drag = useRef<{ add: boolean; seen: Set<number> } | null>(null)
+
+  const N = TARGET[level]
+  const info = (c: string) => data?.info[c] ?? ['', '', '']
+  const levelName = (l: Level) => t(`game.word-search.level_${l}`)
+  const bestKey = `${level}-${rounds}`
 
   useEffect(() => {
-    loadFindChar().then(setData)
-  }, [])
+    loadFindChar()
+      .then(setData)
+      .catch(() => setError(t('game.word-search.load_error')))
+  }, [t])
 
-  const openRound = async (q: { char: string; word: Word }[], i: number, d = data!) => {
-    const { char, word } = q[i]
+  /* ---------- Bắt đầu / mở màn ---------- */
+  const openRound = async (char: string, d: FindCharData) => {
     const big = await fetchStrokes(char)
-    const list = d.puzzles[char]
-    const parts: Part[] = await Promise.all(list.map(async ([c, s]) => ({ char: c, strokes: s, data: await fetchStrokes(c) })))
-    if (!big) return
-    setRound({ char, word, big, parts, hints: shuffle(list.map(([c]) => c)).slice(0, level) })
-    setIndex(i)
+    if (!big) return false
+    const list = d.puzzles[char]?.[1] ?? []
+    const parts: Part[] = await Promise.all(
+      list.map(async ([c, sets]) => ({ char: c, sets, data: sets[0].length >= 2 ? await fetchStrokes(c) : null })),
+    )
+    setRound({ char, big, parts })
     setSel([])
     setFound([])
     setMsg(null)
-    setHintStep(null)
-    setRevealed(false)
+    setGlow([])
+    setHints(0)
+    setMistakes(0)
+    setConfirmEnd(false)
+    setRoundKey((k) => k + 1)
+    return true
   }
 
-  const begin = async (pool: Word[]) => {
-    setPool(pool)
-    const d = data ?? (await loadFindChar())
-    setData(d)
-    // Mỗi chữ của các từ trong nguồn, nếu chữ đó có đủ số chữ ẩn của mức đã chọn.
-    const seen = new Set<string>()
-    const cands: { char: string; word: Word }[] = []
-    for (const w of shuffle(pool))
-      for (const c of han(w))
-        if (!seen.has(c) && (d.puzzles[c]?.length ?? 0) >= level) {
-          seen.add(c)
-          cands.push({ char: c, word: w })
-        }
-    if (!cands.length) {
-      setError(t('game.word-search.no_chars', { n: level }))
-      return
-    }
+  const start = async () => {
+    setBusy(true)
     setError('')
-    const q = cands.slice(0, rounds)
-    setQueue(q)
-    setStats({ found: 0, mistakes: 0, hints: 0 })
-    setGame((g) => g + 1)
-    await openRound(q, 0, d)
-    setPhase('play')
+    try {
+      const d = data ?? (await loadFindChar())
+      setData(d)
+      const want = Number(rounds)
+      // Lấy dư vài chữ dự phòng nếu thiếu dữ liệu nét.
+      const picks = pickChars(poolFor(d, level), want + 3)
+      const ok: string[] = []
+      for (const c of picks) {
+        if (ok.length >= want) break
+        if (!ok.length) {
+          if (await openRound(c, d)) ok.push(c)
+        } else ok.push(c)
+      }
+      if (!ok.length) throw new Error('no puzzle')
+      setChars(ok)
+      setIndex(0)
+      setResults([])
+      setPhase('play')
+    } catch {
+      setError(t('game.word-search.load_error'))
+    } finally {
+      setBusy(false)
+    }
   }
 
-  if (phase === 'setup' || !round)
-    return (
-      <GameSetup game="word-search" onStart={(w) => void begin(w)}>
-        <Choice
-          label={t('game.level')}
-          value={String(level)}
-          options={([3, 5, 7] as Level[]).map((l) => ({ value: String(l), label: t('game.word-search.level_n', { n: l }) }))}
-          onChange={(v) => setLevel(Number(v) as Level)}
-        />
-        <Choice
-          label={t('game.word-search.rounds')}
-          value={String(rounds)}
-          options={ROUNDS.map((n) => ({ value: String(n), label: String(n) }))}
-          onChange={(v) => setRounds(Number(v))}
-        />
-        {error && <p className="rounded-2xl border-2 border-ink bg-apricot/60 px-3 py-2 text-sm font-semibold">{error}</p>}
-      </GameSetup>
-    )
-
-  if (phase === 'over')
-    return (
-      <GameOver
-        game="word-search"
-        win
-        lines={[
-          { label: t('game.time'), value: fmtTime(ms) },
-          { label: t('game.word-search.found'), value: stats.found },
-          { label: t('game.mistakes'), value: stats.mistakes },
-          { label: t('game.hints'), value: stats.hints },
-        ]}
-        words={[...new Map(queue.slice(0, index + 1).map((q) => [q.word.id, q.word])).values()]}
-        onReplay={() => void begin(pool)}
-        onSetup={() => setPhase('setup')}
-      />
-    )
-
-  const info = (c: string) => data?.info[c] ?? ['', '', '']
-  const done = found.length >= level
-  const toggle = (i: number) => {
-    if (done || revealed) return
+  /* ---------- Chọn nét: chạm, kéo, bàn phím ---------- */
+  const playing = phase === 'play' && !confirmEnd
+  const toggle = (i: number, add?: boolean) => {
     setMsg(null)
-    setSel((s) => (s.includes(i) ? s.filter((x) => x !== i) : [...s, i]))
+    setSel((s) => {
+      const on = s.includes(i)
+      const want = add ?? !on
+      if (want === on) return s
+      return want ? [...s, i] : s.filter((x) => x !== i)
+    })
   }
+  const strokeAt = (e: React.PointerEvent) => {
+    const g = gRef.current
+    const m = g?.getScreenCTM()?.inverse()
+    if (!g || !m || !round) return -1
+    const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m)
+    let hit = -1
+    let bestD = HIT_RADIUS
+    round.big.medians.forEach((med, i) => {
+      const d = distToPolyline(p.x, p.y, med)
+      if (d < bestD) ((bestD = d), (hit = i))
+    })
+    return hit
+  }
+  const onDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (!playing) return
+    const i = strokeAt(e)
+    if (i < 0) return
+    e.preventDefault()
+    const add = !sel.includes(i)
+    drag.current = { add, seen: new Set([i]) }
+    toggle(i, add)
+    e.currentTarget.setPointerCapture?.(e.pointerId)
+  }
+  const onMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    const i = strokeAt(e)
+    if (drag.current) {
+      if (i >= 0 && !drag.current.seen.has(i)) {
+        drag.current.seen.add(i)
+        toggle(i, drag.current.add)
+      }
+    } else if (e.pointerType === 'mouse') setHover(i)
+  }
+  const onUp = () => {
+    drag.current = null
+  }
+
+  /* ---------- Kiểm tra, trợ giúp, hết màn ---------- */
+  const finishRound = useCallback(
+    (fnd: Found[], extraHints = 0) => {
+      if (!round) return
+      const own = fnd.filter((f) => !f.helped).length
+      const time = msRef.current
+      const r: RoundResult = {
+        char: round.char,
+        parts: round.parts,
+        found: fnd,
+        ms: time,
+        hints: hints + extraHints,
+        mistakes,
+        ...scoreRound(own, N, time),
+      }
+      setResults((list) => [...list, r])
+      setConfirmEnd(false)
+      setSel([])
+      setTimeout(() => gameSfx.groupDone(), 200)
+      setPhase('round')
+    },
+    [round, N, hints, mistakes],
+  )
 
   const check = () => {
-    if (sel.length < 2) return
-    const k = key(sel)
-    // Khớp đúng nhóm nét đã lưu, hoặc cùng hình với một chữ ẩn có cùng số nét (cách chọn khác vẫn đúng hình).
+    if (!round || !sel.length || !playing) return
+    const k = setKey(sel)
     const hit =
-      round.parts.find((p) => key(p.strokes) === k) ??
+      round.parts.find((p) => p.sets.some((s) => setKey(s) === k)) ??
       round.parts
-        .filter((p) => p.data)
+        .filter((p) => p.data && p.sets[0].length === sel.length)
         .map((p) => ({ p, d: shapeDistance(round.big, sel, p.data!) }))
         .filter((x) => x.d < SHAPE_OK)
         .sort((a, b) => a.d - b.d)[0]?.p
     if (!hit) {
       playWrong()
-      setStats((s) => ({ ...s, mistakes: s.mistakes + 1 }))
+      setMistakes((m) => m + 1)
+      setShake((s) => s + 1)
       setMsg({ kind: 'bad' })
       return
     }
-    if (found.includes(hit.char)) {
-      setMsg({ kind: 'dup', char: hit.char })
+    if (found.some((f) => f.char === hit.char)) {
+      setMsg({ kind: 'dup' })
       setSel([])
       return
     }
     playCorrect()
     if (supported) setTimeout(() => speak(hit.char), 300)
-    setFound((f) => [...f, hit.char])
-    // Tìm đủ số chữ ẩn của lượt: hợp âm hoàn thành.
-    if (found.length + 1 >= level) setTimeout(() => gameSfx.groupDone(), 250)
-    setStats((s) => ({ ...s, found: s.found + 1 }))
-    setMsg({ kind: round.hints.includes(hit.char) ? 'ok' : 'extra', char: hit.char })
+    const next = [...found, { char: hit.char, helped: false }]
+    setFound(next)
+    setMsg({ kind: 'ok', char: hit.char })
     setGlow(sel)
     setTimeout(() => setGlow([]), 900)
     setSel([])
-    if (hintStep?.char === hit.char) setHintStep(null)
+    if (next.length >= N) setTimeout(() => finishRound(next), 900)
   }
 
-  const hint = () => {
-    const next = round.hints.find((c) => !found.includes(c)) ?? round.parts.find((p) => !found.includes(p.char))?.char
-    if (!next) return
-    setStats((s) => ({ ...s, hints: s.hints + 1 }))
-    // Lần 1: cho biết pinyin + nghĩa; lần 2 (cùng chữ): tô các nét của nó.
-    setHintStep((h) => (h?.char === next ? { char: next, show: true } : { char: next, show: false }))
+  const help = () => {
+    if (!round || !playing) return
+    const left = round.parts.filter((p) => !found.some((f) => f.char === p.char))
+    const pick = [...left].sort((a, b) => a.sets[0].length - b.sets[0].length)[0]
+    if (!pick) return
+    const next = [...found, { char: pick.char, helped: true }]
+    setHints((h) => h + 1)
+    setFound(next)
+    setSel([])
+    setMsg({ kind: 'help', char: pick.char })
+    setGlow(pick.sets[0])
+    setTimeout(() => setGlow([]), 1200)
+    gameSfx.hint()
+    if (next.length >= N) setTimeout(() => finishRound(next, 1), 1200)
   }
 
-  const next = () => {
-    if (index + 1 >= queue.length) setPhase('over')
-    else void openRound(queue, index + 1)
+  const finishGame = () => {
+    const sum = results.reduce((s, r) => s + r.total, 0)
+    const map = readBest()
+    setBest(Math.max(sum, map[bestKey] ?? 0))
+    if (sum > (map[bestKey] ?? 0)) localStorage.setItem(BEST_KEY, JSON.stringify({ ...map, [bestKey]: sum }))
+    setPhase('over')
   }
 
-  const partOf = (c: string) => round.parts.find((p) => p.char === c)
-  const hinted = hintStep?.show ? (partOf(hintStep.char)?.strokes ?? []) : []
-  const revealStrokes = (c: string) => setGlow(partOf(c)?.strokes ?? [])
+  const nextRound = async () => {
+    if (index + 1 >= chars.length) return finishGame()
+    setBusy(true)
+    const d = data!
+    let ok = await openRound(chars[index + 1], d)
+    // Không có dữ liệu nét (hiếm): lấy chữ khác cùng độ khó.
+    if (!ok) {
+      const alt = pickChars(poolFor(d, level), 3).find((c) => !chars.includes(c))
+      if (alt) ok = await openRound(alt, d)
+    }
+    setBusy(false)
+    if (!ok) return setError(t('game.word-search.load_error'))
+    setIndex(index + 1)
+    setPhase('play')
+  }
+
+  const soundBtn = (
+    <button
+      type="button"
+      onClick={() => {
+        setSfxEnabled(!sound)
+        setSound(!sound)
+      }}
+      className="btn p-1.5"
+      aria-label={sound ? 'Tắt tiếng' : 'Bật tiếng'}
+      title={sound ? 'Tắt tiếng' : 'Bật tiếng'}
+    >
+      {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
+    </button>
+  )
+
+  /* ===================== MÀN BẮT ĐẦU ===================== */
+  if (phase === 'setup' || (phase !== 'over' && !round)) {
+    const rules = t('game.word-search.rules', { returnObjects: true }) as string[]
+    const bestNow = readBest()[bestKey]
+    return (
+      <Page
+        feature="games"
+        size="narrow"
+        title={t('game.word-search.name')}
+        description={t('game.word-search.intro')}
+        crumbs={[{ label: t('game.word-search.name') }]}
+      >
+        <div className="space-y-3">
+          <SettingsSection title={t('game.how_to')} defaultOpen storageKey="howto_findchar">
+            <ul className="list-disc space-y-1 pl-5 text-sm text-ink-soft">
+              {(Array.isArray(rules) ? rules : []).map((r) => (
+                <li key={r}>{r}</li>
+              ))}
+            </ul>
+          </SettingsSection>
+
+          <SettingsSection
+            title={t('practice.options')}
+            summary={`${levelName(level)} · ${t('game.word-search.level_d', { n: N })} · ${t('game.word-search.rounds_n', { n: rounds })}`}
+            defaultOpen
+            storageKey="practice_options_findchar"
+          >
+            <div className="space-y-3">
+              <Choice
+                label={t('game.word-search.level')}
+                value={level}
+                onChange={setLevel}
+                options={LEVELS.map((l) => ({ value: l, label: `${levelName(l)} · ${TARGET[l]}` }))}
+              />
+              <Choice
+                label={t('game.word-search.rounds')}
+                value={rounds}
+                onChange={setRounds}
+                options={ROUND_OPTIONS.map((r) => ({ value: r, label: r }))}
+              />
+            </div>
+            <p className="mt-2 text-sm text-ink-soft">
+              {t('game.word-search.setup_line', { n: N, r: rounds })}
+              {bestNow ? ` · ${t('game.word-search.best_n', { n: bestNow })}` : ''}
+            </p>
+          </SettingsSection>
+
+          <button type="button" onClick={() => void start()} disabled={busy || (!data && !error)} className="btn btn-accent w-full py-3">
+            {busy || !data ? <Loader2 size={18} className="animate-spin" /> : <Play size={18} />}
+            {busy || !data ? t('common.loading') : t('game.word-search.start', { n: N })}
+          </button>
+          {error && (
+            <p role="alert" className="text-center text-sm font-bold text-brick">
+              {error}
+            </p>
+          )}
+        </div>
+      </Page>
+    )
+  }
+
+  /* ===================== MÀN KẾT QUẢ ===================== */
+  if (phase === 'over') {
+    const sum = results.reduce((s, r) => s + r.total, 0)
+    const own = results.reduce((s, r) => s + Math.min(N, r.found.filter((f) => !f.helped).length), 0)
+    const words: Word[] = []
+    const wrongIds: string[] = []
+    results.forEach((r, ri) =>
+      r.parts.forEach((p) => {
+        const [py, , mean] = info(p.char)
+        const id = `${ri}-${p.char}`
+        const f = r.found.find((x) => x.char === p.char)
+        if (!f || f.helped) wrongIds.push(id)
+        words.push({ id, hanzi: p.char, pinyin: py, meaning_vi: mean, meaning_en: '', hsk_level: 1 } as unknown as Word)
+      }),
+    )
+    return (
+      <GameOver
+        game="word-search"
+        win={own > 0}
+        loseText={t('game.word-search.lose')}
+        lines={[
+          { label: t('game.score'), value: sum },
+          { label: t('game.word-search.found_total'), value: `${own}/${N * results.length}` },
+          { label: t('game.time'), value: fmtTime(results.reduce((s, r) => s + r.ms, 0)) },
+          { label: t('game.mistakes'), value: results.reduce((s, r) => s + r.mistakes, 0) },
+          { label: t('game.hints'), value: results.reduce((s, r) => s + r.hints, 0) },
+          { label: t('game.word-search.best_label', { l: levelName(level) }), value: best },
+        ]}
+        words={words}
+        wrongIds={wrongIds}
+        onReplay={() => void start()}
+        onSetup={() => setPhase('setup')}
+      />
+    )
+  }
+
+  /* ===================== MÀN CHƠI / HẾT MÀN ===================== */
+  const r = round!
+  const k = found.length
+  const last = results[results.length - 1]
+  const showRound = phase === 'round' && last
+  const isLast = index + 1 >= chars.length
+  const msgInfo = msg && (msg.kind === 'ok' || msg.kind === 'help') ? info(msg.char) : null
 
   return (
     <GameFrame
@@ -204,179 +435,249 @@ export default function FindChar() {
       onExit={() => setPhase('setup')}
       stats={
         <>
-          <Stat label={t('game.progress')}>
-            {index + 1}/{queue.length}
+          {chars.length > 1 && (
+            <Stat label={t('game.word-search.round_x', { x: index + 1, n: chars.length })}>
+              <Layers size={14} />
+              {index + 1}/{chars.length}
+            </Stat>
+          )}
+          <Stat label={t('game.word-search.found_k', { k: Math.min(k, N), n: N })}>
+            <Search size={14} />
+            {Math.min(k, N)}/{N}
           </Stat>
           <Stat label={t('game.time')}>
             <Clock size={14} />
-            {fmtTime(ms)}
+            {fmtTime(showRound ? last.ms : ms)}
           </Stat>
-          <Stat label={t('game.word-search.found')}>
-            <Search size={14} />
-            {Math.min(found.length, level)}/{level}
-          </Stat>
+          {soundBtn}
         </>
       }
     >
-      <div className="mx-auto max-w-md">
-        <p className="text-center text-sm text-ink-soft">
-          {t('game.word-search.find_in', { n: level })}{' '}
-          <span className="font-bold text-ink">
-            {round.word.hanzi} · {round.word.pinyin} · {round.word.meaning_vi}
-          </span>
-        </p>
+      {showRound ? (
+        <div className="mx-auto max-w-xl">
+          <div className="box p-5 text-center">
+            <p className="text-sm font-bold text-ink-soft">{t('game.word-search.round_over')}</p>
+            <p className="mt-1 text-2xl font-extrabold">
+              {t('game.word-search.result_title', { k: Math.min(last.found.length, N), n: N })}{' '}
+              <span className="font-kai" lang="zh">
+                {last.char}
+              </span>
+            </p>
+            <p className="mt-1 text-sm text-ink-soft">
+              {t('game.word-search.result_line', { t: fmtTime(last.ms), h: last.hints, s: last.total, f: last.find, b: last.bonus })}
+            </p>
 
-        {/* Chữ lớn trong ô 田 */}
-        <div className="box relative mt-3 p-3">
-          {(msg?.kind === 'ok' || msg?.kind === 'extra') && <Burst key={found.length} color="#3f9a6b" size={140} />}
-          <svg viewBox="0 0 1024 1024" className="w-full touch-manipulation select-none" role="group" aria-label={round.char}>
-            <rect x="8" y="8" width="1008" height="1008" fill="none" stroke="var(--color-line)" strokeWidth="6" />
-            <line x1="512" y1="8" x2="512" y2="1016" stroke="var(--color-line)" strokeWidth="4" strokeDasharray="18 14" />
-            <line x1="8" y1="512" x2="1016" y2="512" stroke="var(--color-line)" strokeWidth="4" strokeDasharray="18 14" />
-            <g transform="translate(0 900) scale(1 -1)">
-              {round.big.strokes.map((d, i) => (
-                <path
-                  key={i}
-                  d={d}
-                  className="transition-colors"
-                  fill={
-                    sel.includes(i)
-                      ? 'var(--color-brick)'
-                      : glow.includes(i)
-                        ? '#3f9a6b'
-                        : hinted.includes(i)
-                          ? '#e7b24a'
-                          : 'rgba(87,69,89,.2)'
-                  }
-                />
-              ))}
-              {/* vùng bấm rộng theo đường giữa nét */}
-              {round.big.medians.map((m, i) => (
-                <polyline
-                  key={`h${i}`}
-                  points={m.map((p) => p.join(',')).join(' ')}
-                  fill="none"
-                  stroke="transparent"
-                  strokeWidth={70}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="cursor-pointer"
-                  onClick={() => toggle(i)}
-                />
-              ))}
-            </g>
-          </svg>
+            <h3 className="mt-5 text-left text-sm font-bold">{t('game.word-search.hidden_title')}</h3>
+            <ul className="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-4">
+              {last.parts.map((p) => {
+                const f = last.found.find((x) => x.char === p.char)
+                const [py, hv] = info(p.char)
+                return (
+                  <li
+                    key={p.char}
+                    className={clsx(
+                      'relative rounded-2xl border-2 px-1 py-2 leading-tight',
+                      f ? 'border-ink bg-card' : 'border-dashed border-ink-muted bg-sand',
+                    )}
+                  >
+                    {f?.helped && <Lightbulb size={12} className="absolute top-1 right-1 text-ink-soft" aria-label={t('game.word-search.helped')} />}
+                    <button type="button" onClick={() => supported && speak(p.char)} className="font-kai text-3xl font-bold" lang="zh">
+                      {p.char}
+                    </button>
+                    <span className="block text-xs text-ink-soft italic">{py}</span>
+                    <span className="block truncate text-[11px] font-bold">{hv}</span>
+                    {!f && <span className="mt-0.5 block text-[10px] font-bold text-brick">{t('game.word-search.not_found')}</span>}
+                  </li>
+                )
+              })}
+            </ul>
+
+            <button type="button" onClick={() => void nextRound()} disabled={busy} className="btn btn-accent mt-5 w-full py-3">
+              {busy ? <Loader2 size={18} className="animate-spin" /> : <ArrowRight size={18} />}
+              {isLast ? t('game.word-search.see_result') : t('game.word-search.next')}
+            </button>
+            <p className="mt-3 text-xs text-ink-muted">{t('game.word-search.help_note')}</p>
+          </div>
         </div>
+      ) : (
+        <div className="mx-auto max-w-xl pb-24 md:pb-0">
+          <p className="text-center text-sm font-bold text-ink-soft">{t('game.word-search.find_n', { n: N })}</p>
 
-        {/* Thông báo */}
-        {msg && (
-          <p
-            role="status"
-            className={clsx(
-              'mt-3 rounded-2xl border-2 px-3 py-2 text-center text-sm font-semibold',
-              msg.kind === 'bad' ? 'border-brick bg-coral/60' : 'border-ink bg-sage/60',
-            )}
-          >
-            {msg.kind === 'bad' && t('game.word-search.msg_bad')}
-            {msg.kind === 'dup' && t('game.word-search.msg_dup', { c: msg.char })}
-            {msg.kind === 'ok' && t('game.word-search.msg_ok', { c: msg.char, p: info(msg.char!)[0] })}
-            {msg.kind === 'extra' && t('game.word-search.msg_extra', { c: msg.char, p: info(msg.char!)[0] })}
-          </p>
-        )}
-        {hintStep && !msg && (
-          <p className="mt-3 rounded-2xl border-2 border-ink bg-sand/60 px-3 py-2 text-center text-sm">
-            {t('game.word-search.hint_text', { p: info(hintStep.char)[0], m: info(hintStep.char)[2] })}
-          </p>
-        )}
+          {/* Ô chữ */}
+          <div key={shake} className={clsx('mx-auto mt-3 w-full max-w-[360px]', shake > 0 && 'fc-shake')}>
+            <svg
+              viewBox="0 0 1024 1024"
+              className="fc-board box block w-full bg-paper"
+              role="group"
+              aria-label={t('game.word-search.board_aria', { c: r.char, n: r.big.strokes.length })}
+              onPointerDown={onDown}
+              onPointerMove={onMove}
+              onPointerUp={onUp}
+              onPointerCancel={onUp}
+              onPointerLeave={() => setHover(-1)}
+            >
+              <line x1="512" y1="24" x2="512" y2="1000" stroke="var(--color-line)" strokeWidth="5" strokeDasharray="22 16" />
+              <line x1="24" y1="512" x2="1000" y2="512" stroke="var(--color-line)" strokeWidth="5" strokeDasharray="22 16" />
+              <line x1="40" y1="40" x2="984" y2="984" stroke="var(--color-line)" strokeWidth="4" strokeDasharray="14 18" />
+              <line x1="984" y1="40" x2="40" y2="984" stroke="var(--color-line)" strokeWidth="4" strokeDasharray="14 18" />
+              <g ref={gRef} transform="scale(1,-1) translate(0,-900)">
+                {/* lớp viền: nét đang chọn có viền mực */}
+                <g aria-hidden>
+                  {r.big.strokes.map((d, i) =>
+                    sel.includes(i) ? <path key={i} d={d} fill="none" stroke="var(--color-ink)" strokeWidth={18} strokeLinejoin="round" /> : null,
+                  )}
+                </g>
+                {/* lớp hiển thị */}
+                <g aria-hidden>
+                  {r.big.strokes.map((d, i) => (
+                    <path
+                      key={i}
+                      d={d}
+                      style={{ transition: 'fill .15s' }}
+                      fill={
+                        sel.includes(i)
+                          ? 'var(--color-brick)'
+                          : glow.includes(i)
+                            ? 'var(--color-sage)'
+                            : hover === i
+                              ? 'rgba(87,69,89,.35)'
+                              : 'rgba(87,69,89,.15)'
+                      }
+                    />
+                  ))}
+                </g>
+                {/* lớp vùng bấm: đường giữa nét vẽ dày, trong suốt; dùng cho bàn phím và trình đọc màn hình */}
+                <g>
+                  {r.big.medians.map((m, i) => (
+                    <path
+                      key={i}
+                      d={`M${m.map((p) => p.join(' ')).join(' L')}`}
+                      className="fc-hit"
+                      fill="none"
+                      stroke="transparent"
+                      strokeWidth={90}
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      role="button"
+                      tabIndex={0}
+                      aria-label={t('game.word-search.stroke', { i: i + 1 })}
+                      aria-pressed={sel.includes(i)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault()
+                          if (playing) toggle(i)
+                        }
+                      }}
+                    />
+                  ))}
+                </g>
+              </g>
+            </svg>
+          </div>
 
-        {/* Các ô chữ ẩn */}
-        <div className="mt-3 flex flex-wrap justify-center gap-2">
-          {Array.from({ length: level }, (_, i) => {
-            const c = found[i]
-            return (
-              <button
-                key={i}
-                type="button"
-                disabled={!c}
-                onClick={() => c && (supported && speak(c), revealStrokes(c))}
+          {/* Thông báo */}
+          <div aria-live="polite" className="mt-3 min-h-12">
+            {msg && (
+              <p
                 className={clsx(
-                  'flex h-20 w-16 flex-col items-center justify-center rounded-2xl border-2 leading-tight',
-                  c && 'g-bounce-in',
-                  c ? 'border-ink bg-card' : 'border-dashed border-line bg-paper text-2xl text-ink-muted',
+                  'g-bounce-in rounded-2xl border-2 border-ink px-4 py-2 text-center text-sm font-bold',
+                  msg.kind === 'bad' && 'bg-apricot',
+                  msg.kind === 'help' && 'bg-sand',
+                  msg.kind === 'ok' && 'bg-sage',
+                  msg.kind === 'dup' && 'bg-paper text-ink-soft',
                 )}
               >
-                {c ? (
-                  <>
-                    <span className="font-kai text-2xl font-bold text-[#3f9a6b]">{c}</span>
-                    <span className="text-[11px] text-ink-soft italic">{info(c)[0]}</span>
-                    <span className="max-w-full truncate px-1 text-[10px] font-bold uppercase">{info(c)[1]}</span>
-                  </>
-                ) : (
-                  '?'
-                )}
-              </button>
-            )
-          })}
-        </div>
+                {msg.kind === 'bad' && t('game.word-search.msg_bad')}
+                {msg.kind === 'dup' && t('game.word-search.msg_dup')}
+                {msg.kind === 'help' && t('game.word-search.msg_help', { c: msg.char, p: msgInfo?.[0] })}
+                {msg.kind === 'ok' && t('game.word-search.msg_ok', { c: msg.char, p: msgInfo?.[0], hv: msgInfo?.[1] || '—' })}
+              </p>
+            )}
+          </div>
 
-        {/* Nút */}
-        {done || revealed ? (
-          <div className="mt-4 space-y-3">
-            <div className="box p-3 text-sm">
-              <p className="font-bold">{t('game.word-search.all_parts', { c: round.char, n: round.parts.length })}</p>
-              <div className="mt-2 flex flex-wrap gap-1.5">
-                {round.parts.map((p) => (
-                  <button
-                    key={p.char}
-                    type="button"
-                    onMouseEnter={() => revealStrokes(p.char)}
-                    onFocus={() => revealStrokes(p.char)}
-                    onClick={() => (revealStrokes(p.char), supported && speak(p.char))}
-                    className={clsx('tag gap-1', found.includes(p.char) ? 'bg-sage' : 'bg-paper')}
-                    title={`${info(p.char)[0]} · ${info(p.char)[1]} · ${info(p.char)[2]}`}
-                  >
-                    <span className="font-kai text-base">{p.char}</span>
-                    <span className="font-normal text-ink-soft">{info(p.char)[0]}</span>
-                  </button>
-                ))}
-              </div>
-            </div>
-            <button type="button" onClick={next} className="btn btn-accent w-full py-3">
-              {index + 1 >= queue.length ? <Check size={18} /> : <ArrowRight size={18} />}
-              {index + 1 >= queue.length ? t('game.word-search.finish') : t('game.word-search.next_char')}
+          {/* Ô kết quả */}
+          <ul className="mt-1 flex flex-wrap justify-center gap-2" aria-label={t('game.word-search.found_k', { k: Math.min(k, N), n: N })}>
+            {Array.from({ length: N }, (_, i) => {
+              const f = found[i]
+              const [py, hv] = f ? info(f.char) : ['', '']
+              return (
+                <li
+                  key={f ? f.char : `empty${i}`}
+                  className={clsx(
+                    'relative flex h-[84px] w-[66px] flex-col items-center justify-center rounded-2xl border-2 leading-tight',
+                    f ? 'fc-bounce border-ink bg-card shadow-block-sm' : 'border-dashed border-ink-muted bg-paper',
+                  )}
+                >
+                  {f ? (
+                    <>
+                      {f.helped && <Lightbulb size={13} className="absolute top-1 right-1 text-ink-soft" aria-label={t('game.word-search.helped')} />}
+                      <span className="font-kai text-3xl font-bold" lang="zh">
+                        {f.char}
+                      </span>
+                      <span className="text-[10px] text-ink-soft italic">{py}</span>
+                      <span className="max-w-full truncate px-1 text-[10px] font-bold">{hv}</span>
+                    </>
+                  ) : (
+                    <span className="text-2xl font-bold text-ink-muted" aria-hidden>
+                      ?
+                    </span>
+                  )}
+                </li>
+              )
+            })}
+          </ul>
+
+          {/* Nút */}
+          <div className="mt-4 flex gap-2">
+            <button type="button" onClick={check} disabled={!sel.length || !playing} className="btn btn-accent flex-1 py-3">
+              <Check size={18} />
+              {t('game.word-search.check')}
+            </button>
+            <button type="button" onClick={() => (setSel([]), setMsg(null))} disabled={!sel.length || !playing} className="btn px-4">
+              <Eraser size={16} />
+              <span className="hidden sm:inline">{t('game.word-search.clear')}</span>
             </button>
           </div>
-        ) : (
-          <>
-            <div className="mt-4 flex gap-2">
-              <button type="button" onClick={check} disabled={sel.length < 2} className="btn btn-accent flex-1 py-3">
-                <Check size={18} />
-                {t('practice.check')}
+          <div className="mt-3 flex flex-wrap justify-center gap-2 text-sm">
+            <button type="button" onClick={help} disabled={!playing} className="btn px-4 py-1.5 text-sm">
+              <Lightbulb size={15} />
+              {t('game.word-search.help')}
+            </button>
+            <button type="button" onClick={() => setConfirmEnd(true)} disabled={!playing} className="btn px-4 py-1.5 text-sm">
+              <Flag size={15} />
+              {t('game.word-search.end')}
+            </button>
+            {supported && (
+              <button type="button" onClick={() => speak(r.char)} className="btn px-4 py-1.5 text-sm" aria-label={t('practice.play')}>
+                <Volume2 size={15} />
+                <span className="font-kai" lang="zh">
+                  {r.char}
+                </span>
               </button>
-              <button type="button" onClick={() => setSel([])} disabled={!sel.length} className="btn px-4">
-                <Eraser size={16} />
-                {t('game.word-search.clear')}
-              </button>
+            )}
+          </div>
+          <p className="mt-2 text-center text-xs text-ink-muted">{t('game.word-search.help_note')}</p>
+
+          {confirmEnd && (
+            <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4" role="dialog" aria-modal="true" aria-labelledby="fc-end-title">
+              <div className="box w-full max-w-sm p-5 text-center">
+                <p id="fc-end-title" className="text-lg font-extrabold">
+                  {t('game.word-search.end_title')}
+                </p>
+                <p className="mt-2 text-sm text-ink-soft">{t('game.word-search.end_text', { x: Math.max(0, N - k) })}</p>
+                <div className="mt-4 flex gap-2">
+                  <button type="button" autoFocus onClick={() => setConfirmEnd(false)} className="btn btn-accent flex-1 py-2.5">
+                    {t('game.word-search.keep')}
+                  </button>
+                  <button type="button" onClick={() => finishRound(found)} className="btn flex-1 py-2.5">
+                    {t('game.word-search.end')}
+                  </button>
+                </div>
+              </div>
             </div>
-            <div className="mt-3 flex justify-center gap-4 text-sm font-semibold text-ink-soft">
-              <button type="button" onClick={hint} className="inline-flex items-center gap-1 hover:text-ink">
-                <Lightbulb size={15} />
-                {t('game.hint')}
-              </button>
-              <button type="button" onClick={() => setRevealed(true)} className="inline-flex items-center gap-1 hover:text-ink">
-                <Flag size={15} />
-                {t('game.word-search.give_up')}
-              </button>
-              {supported && (
-                <button type="button" onClick={() => speak(round.char)} className="inline-flex items-center gap-1 hover:text-ink">
-                  <Volume2 size={15} />
-                  {round.char}
-                </button>
-              )}
-            </div>
-          </>
-        )}
-      </div>
+          )}
+        </div>
+      )}
     </GameFrame>
   )
 }

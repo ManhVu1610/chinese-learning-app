@@ -1,4 +1,4 @@
-# Học Tiếng Trung 汉字
+# ChienHSK 汉字
 
 Web app học tiếng Trung HSK miễn phí.
 

@@ -1,4 +1,5 @@
-export type HSKLevel = 1 | 2 | 3 | 4 | 5 | 6
+/** 1–6: HSK 2.0; 7–9 chỉ có trong bộ từ vựng HSK 3.0 */
+export type HSKLevel = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 export interface Example {
   hanzi: string

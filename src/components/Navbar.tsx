@@ -56,7 +56,7 @@ export default function Navbar() {
         <Link to="/" className="group flex shrink-0 items-center gap-2 font-extrabold">
           <span className="sticker -rotate-6 rounded-full bg-brick px-2.5 py-1 text-lg leading-none text-white">汉字</span>
           <span className="hidden text-ink lg:inline">
-            Học Tiếng Trung <span aria-hidden="true">🐼</span>
+            ChienHSK <span aria-hidden="true">🐼</span>
           </span>
         </Link>
 

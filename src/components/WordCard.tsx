@@ -14,6 +14,9 @@ export const levelColor: Record<HSKLevel, string> = {
   4: 'bg-apricot',
   5: 'bg-coral',
   6: 'bg-brick-soft',
+  7: 'bg-lilac',
+  8: 'bg-lilac',
+  9: 'bg-lilac',
 }
 
 /** Thẻ từ vựng: chữ Hán, pinyin, nghĩa VI/EN, nhãn HSK, nút phát âm và các nút thêm (lưu, xóa...). */

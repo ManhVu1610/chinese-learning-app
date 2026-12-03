@@ -7,12 +7,16 @@ import '../games/games.css'
 import Page from '../components/layout/Page'
 import { games, type GameKey } from '../games/registry'
 
-const screens: Record<GameKey, React.LazyExoticComponent<() => React.JSX.Element>> = {
+const screens: Record<GameKey, React.LazyExoticComponent<React.ComponentType>> = {
   'word-search': lazy(() => import('../games/FindChar')),
   shooter: lazy(() => import('../games/Shooter')),
   match: lazy(() => import('../games/Match')),
   bugs: lazy(() => import('../games/Bugs')),
   solitaire: lazy(() => import('../games/Solitaire')),
+  quiz: lazy(() => import('../games/Quiz')),
+  tones: lazy(() => import('../games/Tones')),
+  idioms: lazy(() => import('../games/Idioms')),
+  'hanzi-write': lazy(() => import('../games/HanziWrite')),
 }
 
 /** /games: danh sách trò chơi; /games/:game: màn chơi của một trò. */

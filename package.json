@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "shadowing": "node scripts/shadowing/make-lesson.mjs",
     "find-char": "node scripts/build-find-char.mjs",
-    "topics": "node scripts/build-topics.mjs"
+    "topics": "node scripts/build-topics.mjs",
+    "idioms": "node scripts/build-idioms.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

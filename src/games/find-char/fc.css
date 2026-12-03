@@ -1,0 +1,48 @@
+/* Tìm chữ trong chữ: chỉ phần riêng của ô chữ; màu, nút, khung dùng chung của app. */
+.fc-board {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.fc-hit {
+  cursor: pointer;
+  outline: none;
+}
+.fc-hit:focus-visible {
+  stroke: color-mix(in srgb, var(--color-sky) 55%, transparent);
+}
+
+.fc-shake {
+  animation: fc-shake 0.4s;
+}
+@keyframes fc-shake {
+  20%,
+  60% {
+    transform: translateX(-7px);
+  }
+  40%,
+  80% {
+    transform: translateX(7px);
+  }
+}
+.fc-bounce {
+  animation: fc-bounce 0.5s ease-out;
+}
+@keyframes fc-bounce {
+  0% {
+    transform: scale(0.6) rotateY(90deg);
+  }
+  60% {
+    transform: scale(1.1) rotateY(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fc-shake,
+  .fc-bounce {
+    animation: none !important;
+  }
+}

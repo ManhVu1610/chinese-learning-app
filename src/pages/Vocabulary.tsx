@@ -9,18 +9,45 @@ import { useDictionary } from '../hooks/useDictionary'
 import type { HSKLevel } from '../types'
 import Page from '../components/layout/Page'
 
-const levels: HSKLevel[] = [1, 2, 3, 4, 5, 6]
+type Version = '2.0' | '3.0'
+const VERSIONS: Version[] = ['3.0', '2.0']
+const LEVELS: Record<Version, HSKLevel[]> = {
+  '2.0': [1, 2, 3, 4, 5, 6],
+  '3.0': [1, 2, 3, 4, 5, 6, 7, 8, 9],
+}
+const VERSION_KEY = 'vocab.version'
 const PAGE = 60
+
+const readVersion = (): Version => {
+  try {
+    return localStorage.getItem(VERSION_KEY) === '2.0' ? '2.0' : '3.0'
+  } catch {
+    return '3.0'
+  }
+}
 
 export default function Vocabulary() {
   const { t } = useTranslation()
-  const { words, loading } = useDictionary()
+  const [version, setVersion] = useState<Version>(readVersion)
+  const { words, loading } = useDictionary(version)
   const [query, setQuery] = useState('')
   const [level, setLevel] = useState<HSKLevel | 'all'>(1)
   const [shown, setShown] = useState(PAGE)
+  const levels = LEVELS[version]
 
   // Đổi bộ lọc thì hiển thị lại từ đầu.
-  useEffect(() => setShown(PAGE), [query, level])
+  useEffect(() => setShown(PAGE), [query, level, version])
+
+  const changeVersion = (v: Version) => {
+    if (v === version) return
+    setVersion(v)
+    if (level !== 'all' && !LEVELS[v].includes(level)) setLevel(1)
+    try {
+      localStorage.setItem(VERSION_KEY, v)
+    } catch {
+      /* bỏ qua khi không lưu được */
+    }
+  }
 
   const counts = useMemo(() => {
     const c: Record<number, number> = {}
@@ -55,7 +82,24 @@ export default function Vocabulary() {
         />
       </div>
 
-      <div className="mt-5 flex flex-wrap gap-2.5">
+      <div className="mt-5 flex flex-wrap items-center gap-2.5">
+        <span className="text-sm font-bold text-ink-soft">{t('vocab.version')}</span>
+        <div role="group" aria-label={t('vocab.version')} className="flex gap-2">
+          {VERSIONS.map((v) => (
+            <button
+              key={v}
+              type="button"
+              onClick={() => changeVersion(v)}
+              aria-pressed={version === v}
+              className={clsx('btn px-4 py-1.5 text-sm', version === v ? 'bg-lilac' : 'text-ink-soft')}
+            >
+              HSK {v}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="mt-3 flex flex-wrap gap-2.5">
         {(['all', ...levels] as const).map((lv) => (
           <button
             key={lv}

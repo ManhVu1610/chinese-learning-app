@@ -1,10 +1,13 @@
 import clsx from 'clsx'
-import { Gamepad2, Heart, RotateCcw, Settings2, Volume2, X } from 'lucide-react'
+import { Gamepad2, Heart, Maximize2, Minimize2, Play, RotateCcw, Settings2, Volume2, X } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import PracticeSetup from '../components/practice/PracticeSetup'
+import Page from '../components/layout/Page'
+import SfxToggle from '../components/practice/SfxToggle'
 import SettingsSection from '../components/ui/SettingsSection'
+import { shuffle } from './util'
+import { useSavedWordSource, useWordPool, WordSourcePanel } from './WordSource'
 import { useSpeech } from '../hooks/useSpeech'
 import type { Word } from '../types'
 import type { GameKey } from './registry'
@@ -72,19 +75,27 @@ export function GameSetup({
   onStart: (words: Word[]) => void
 }) {
   const { t } = useTranslation()
+  const [source, setSource] = useSavedWordSource()
+  const data = useWordPool(source, filter)
+  const name = t(`game.${game}.name`)
   return (
-    <PracticeSetup
-      feature="games"
-      title={t(`game.${game}.name`)}
-      intro={t(`game.${game}.intro`)}
-      crumbs={[{ label: t(`game.${game}.name`) }]}
-      showCount={false}
-      filter={filter}
-      onStart={(_, pool) => onStart(pool)}
-      before={<HowTo game={game} />}
-    >
-      {children}
-    </PracticeSetup>
+    <Page feature="games" size="narrow" title={name} description={t(`game.${game}.intro`)} crumbs={[{ label: name }]}>
+      <div className="space-y-3">
+        <HowTo game={game} />
+        <WordSourcePanel value={source} onChange={setSource} data={data} />
+        <SettingsSection title={t('practice.options')} storageKey={`practice_options_${game}`}>
+          <div className="space-y-5">
+            {children}
+            <SfxToggle className="rounded-2xl border-2 border-line px-3 py-2" />
+          </div>
+        </SettingsSection>
+        <button type="button" onClick={() => onStart(shuffle(data.pool))} disabled={!data.pool.length} className="btn btn-accent w-full py-3">
+          <Play size={18} />
+          {data.loading ? t('common.loading') : `${t('practice.start')} · ${data.label}`}
+        </button>
+        {!data.pool.length && !data.loading && <p className="text-center text-sm text-ink-soft">{t('practice.empty_pool')}</p>}
+      </div>
+    </Page>
   )
 }
 
@@ -116,17 +127,80 @@ export function GameFrame({
   children: ReactNode
 }) {
   const { t } = useTranslation()
+  const [full, toggleFull] = useFullscreen()
+  const width = wide ? 'max-w-6xl' : 'max-w-4xl'
+  const bar = (
+    <>
+      <h1 className="mr-auto text-xl font-bold">{t(`game.${game}.name`)}</h1>
+      <div className="flex flex-wrap items-center gap-2 text-sm font-semibold tabular-nums">{stats}</div>
+      <FullscreenButton full={full} onClick={toggleFull} />
+      <button type="button" onClick={onExit} aria-label={t('practice.exit')} title={t('practice.exit')} className="btn p-1.5">
+        <X size={16} />
+      </button>
+    </>
+  )
+  // Toàn màn hình: phủ kín cửa sổ (ẩn thanh điều hướng của app), thanh trên cùng cố định, phần chơi ở giữa.
+  // Cùng một cây phần tử cho cả hai chế độ để phần chơi không bị dựng lại khi bật / tắt.
   return (
-    <section className={clsx('mx-auto px-3 py-6 sm:px-4', wide ? 'max-w-6xl' : 'max-w-4xl')}>
-      <div className="flex flex-wrap items-center gap-2">
-        <h1 className="mr-auto text-xl font-bold">{t(`game.${game}.name`)}</h1>
-        <div className="flex flex-wrap items-center gap-2 text-sm font-semibold tabular-nums">{stats}</div>
-        <button type="button" onClick={onExit} aria-label={t('practice.exit')} title={t('practice.exit')} className="btn p-1.5">
-          <X size={16} />
-        </button>
+    <section className={full ? 'fixed inset-0 z-[100] flex flex-col overflow-y-auto bg-paper' : clsx('mx-auto px-3 py-6 sm:px-4', width)}>
+      <div className={full ? 'sticky top-0 z-10 border-b-2 border-ink bg-card/95 backdrop-blur' : ''}>
+        <div className={clsx('flex flex-wrap items-center gap-2', full && clsx('mx-auto px-4 py-2.5', width))}>{bar}</div>
       </div>
-      <div className="mt-4">{children}</div>
+      <div className={full ? 'flex flex-1 items-center justify-center px-3 py-6 sm:px-6' : 'mt-4'}>
+        <div className={full ? clsx('w-full [&_.pb-24]:pb-0', width) : ''}>{children}</div>
+      </div>
     </section>
+  )
+}
+
+/**
+ * Chế độ toàn màn hình của khung chơi: phủ kín cửa sổ bằng CSS và xin trình duyệt vào toàn màn hình thật
+ * (nếu trình duyệt không cho thì vẫn phủ kín cửa sổ). Thoát toàn màn hình của trình duyệt (Esc) thì thoát luôn.
+ */
+export function useFullscreen() {
+  const [full, setFull] = useState(false)
+  useEffect(() => {
+    const on = () => {
+      if (!document.fullscreenElement) setFull(false)
+    }
+    document.addEventListener('fullscreenchange', on)
+    return () => document.removeEventListener('fullscreenchange', on)
+  }, [])
+  // Khoá cuộn trang phía sau khi đang phủ kín; rời trang thì thoát toàn màn hình của trình duyệt.
+  useEffect(() => {
+    if (!full) return
+    const prev = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.body.style.overflow = prev
+    }
+  }, [full])
+  useEffect(
+    () => () => {
+      if (document.fullscreenElement) void document.exitFullscreen().catch(() => {})
+    },
+    [],
+  )
+  const toggle = () => {
+    if (full) {
+      setFull(false)
+      if (document.fullscreenElement) void document.exitFullscreen().catch(() => {})
+    } else {
+      setFull(true)
+      void document.documentElement.requestFullscreen?.().catch(() => {})
+    }
+  }
+  return [full, toggle] as const
+}
+
+/** Nút tròn bật / tắt toàn màn hình. */
+export function FullscreenButton({ full, onClick }: { full: boolean; onClick: () => void }) {
+  const Icon = full ? Minimize2 : Maximize2
+  const label = full ? 'Thoát toàn màn hình' : 'Toàn màn hình'
+  return (
+    <button type="button" onClick={onClick} aria-label={label} title={label} className="btn rounded-full p-1.5">
+      <Icon size={16} />
+    </button>
   )
 }
 

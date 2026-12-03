@@ -37,6 +37,9 @@ for (const file of readdirSync(dir).filter((f) => /^hsk\d\.md$/.test(f)).sort())
         if (!t) problems.push(`thiếu tên Trung: #${m[1]} ${vi}`)
         cur = { id: Number(m[1]), hsk: level, vi, zh: t?.zh ?? vi, en: t?.en ?? '', words: [] }
         topics.push(cur)
+      } else if ((m = line.match(/^\d+\.\s+(\S+)\s*\(([^()]+)\)\s*-\s*(.+?)\s*\/\s*(\S+)\s*\(([^()]+)\)\s*-\s*(.+)$/)) && cur) {
+        // Cặp từ trái nghĩa trên một dòng: "左 (zuǒ) - Trái / 右 (yòu) - Phải" → một thẻ "左 · 右".
+        cur.words.push([`${m[1]} · ${m[4]}`, `${m[2]} · ${m[5]}`, `${m[3]} · ${m[6]}`])
       } else if ((m = line.match(/^\d+\.\s+(.+?)\s*\(([^()]+)\)\s*[-–:]\s*(.+)$/)) && cur) {
         // "deadline / 截止日期" → chỉ giữ phần chữ Hán; "..." → "…" cho gọn trên thẻ.
         const hz = m[1].replace(/^[A-Za-z ]+\/\s*/, '').replace(/\.{3}/g, '…').trim()
@@ -70,7 +73,8 @@ for (const t of topics) {
   t.words = t.words.filter(([h]) => !seen.has(h) && seen.add(h))
   t.py = pinyin(t.zh.replace(/[（）()]/g, ' ')).replace(/\s+/g, ' ').trim()
   for (const w of t.words) {
-    const e = en.get(w[0]) ?? ''
+    const pair = w[0].includes(' · ') ? w[0].split(' · ') : null
+    const e = en.get(w[0]) ?? (pair ? pair.map((h) => (en.get(h) ?? '').split(/[;,]/)[0].trim()).filter(Boolean).join(' · ') : '')
     if (!e) missingEn++
     w.push(e)
   }
