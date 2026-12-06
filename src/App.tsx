@@ -35,6 +35,10 @@ const Courses = lazy(() => import('./pages/Courses'))
 const CourseDetail = lazy(() => import('./pages/CourseDetail'))
 const Lesson = lazy(() => import('./pages/Lesson'))
 const ComingSoon = lazy(() => import('./components/ComingSoon'))
+const Terms = lazy(() => import('./pages/legal/Terms'))
+const Privacy = lazy(() => import('./pages/legal/Privacy'))
+const DeleteAccount = lazy(() => import('./pages/legal/DeleteAccount'))
+const Status = lazy(() => import('./pages/legal/Status'))
 
 function PageLoading() {
   const { t } = useTranslation()
@@ -78,6 +82,10 @@ export default function App() {
               <Route path="stories/:id" element={<StoryReader />} />
               <Route path="shadowing" element={<Shadowing />} />
               <Route path="shadowing/:id" element={<ShadowingLesson />} />
+              <Route path="dieu-khoan" element={<Terms />} />
+              <Route path="chinh-sach-bao-mat" element={<Privacy />} />
+              <Route path="xoa-tai-khoan" element={<DeleteAccount />} />
+              <Route path="trang-thai" element={<Status />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Route>
           </Routes>

@@ -1,7 +1,7 @@
 import { GoogleAuthProvider, signInWithPopup } from 'firebase/auth'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { auth, isFirebaseConfigured } from '../lib/firebase'
 import { migrateLocalToCloud } from '../lib/srsStore'
 
@@ -54,6 +54,18 @@ export default function Login() {
           </svg>
           {loading ? t('common.loading') : t('common.login_google')}
         </button>
+        {/* Thông báo để người dùng đồng ý có hiểu biết trước khi đăng nhập (pháp luật về bảo vệ dữ liệu cá nhân) */}
+        <p className="mt-3 text-xs leading-relaxed text-ink-soft">
+          Khi đăng nhập, bạn đồng ý với{' '}
+          <Link to="/dieu-khoan" className="font-semibold underline underline-offset-2 hover:text-brick">
+            Điều khoản sử dụng
+          </Link>{' '}
+          và cho phép lưu tên, email, ảnh đại diện cùng thẻ ôn tập của bạn theo{' '}
+          <Link to="/chinh-sach-bao-mat" className="font-semibold underline underline-offset-2 hover:text-brick">
+            Chính sách bảo mật
+          </Link>
+          .
+        </p>
 
         <button
           type="button"

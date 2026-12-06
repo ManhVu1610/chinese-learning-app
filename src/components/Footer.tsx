@@ -1,10 +1,11 @@
 import clsx from 'clsx'
 import { Link } from 'react-router-dom'
+import { useSiteStatus, type ServiceState } from '../lib/systemStatus'
 
 /**
  * Chân trang chung của ChienHSK.
  * - Tầng trên: thương hiệu (logo, mô tả) + 3 cột link (lấy từ `footerColumns`).
- * - Tầng dưới: bản quyền.
+ * - Tầng dưới: điều khoản, chính sách bảo mật, xoá tài khoản, trạng thái hệ thống (chấm màu theo kiểm tra thật) và bản quyền.
  * Ba cột đầu chỉ liệt kê những trang đã có trong app. Cột Cộng đồng chờ link thật ("#" = TODO).
  * Khi có trang / kênh mới thì thêm hoặc sửa dòng trong `footerColumns`.
  */
@@ -98,8 +99,28 @@ function FooterAnchor({ link }: { link: FooterLink }) {
   )
 }
 
+const legal: FooterLink[] = [
+  { label: 'Điều khoản sử dụng', to: '/dieu-khoan' },
+  { label: 'Chính sách bảo mật', to: '/chinh-sach-bao-mat' },
+  { label: 'Xoá tài khoản', to: '/xoa-tai-khoan' },
+]
+
+const STATUS_DOT: Record<ServiceState, string> = {
+  checking: 'bg-ink-muted',
+  ok: 'bg-[#3fa56b]',
+  down: 'bg-brick',
+  off: 'bg-ink-muted',
+}
+const STATUS_TEXT: Record<ServiceState, string> = {
+  checking: 'đang kiểm tra',
+  ok: 'hoạt động bình thường',
+  down: 'có sự cố',
+  off: 'chưa bật',
+}
+
 export default function Footer() {
   const year = new Date().getFullYear()
+  const status = useSiteStatus()
   return (
     <footer className="mt-10 border-t-2 border-ink bg-paper bg-[radial-gradient(var(--color-line)_1.6px,transparent_1.6px)] bg-[size:24px_24px] text-[15px] text-ink print:hidden">
       <div className="mx-auto max-w-[1280px] px-5 pt-10 pb-28 sm:px-9 md:pb-6">
@@ -137,8 +158,18 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Tầng dưới */}
-        <div className="mt-10 border-t-2 border-ink pt-6">
+        {/* Tầng dưới: link pháp lý + trạng thái · bản quyền */}
+        <div className="mt-10 flex flex-col gap-3 border-t-2 border-ink pt-6 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+          <div className="flex flex-wrap items-center gap-x-4">
+            {legal.map((l) => (
+              <FooterAnchor key={l.to} link={l} />
+            ))}
+            <Link to="/trang-thai" className={clsx(linkCls, 'inline-flex items-center gap-2')}>
+              <span aria-hidden="true" className={clsx('h-2 w-2 rounded-full', STATUS_DOT[status])} />
+              Trạng thái hệ thống
+              <span className="sr-only">: {STATUS_TEXT[status]}</span>
+            </Link>
+          </div>
           <p className="text-ink-soft">
             © {year} <span className="font-bold text-ink">ChienHSK</span> · Made in Vietnam
           </p>
