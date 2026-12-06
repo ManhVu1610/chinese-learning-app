@@ -1,10 +1,9 @@
-import { useTranslation } from 'react-i18next'
 import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
+import Footer from './Footer'
 import Navbar, { MobileTabBar } from './Navbar'
 
 export default function Layout() {
-  const { t } = useTranslation()
   const { pathname, hash } = useLocation()
   // Mở trang mới luôn bắt đầu từ đầu trang (trừ khi có #mục).
   useEffect(() => {
@@ -18,17 +17,7 @@ export default function Layout() {
       <main className="pt-22 print:p-0">
         <Outlet />
       </main>
-      <footer className="mx-auto max-w-6xl px-4 pt-6 pb-28 text-center text-xs text-ink-muted md:pb-8 print:hidden">
-        {t('common.credits_strokes')}{' '}
-        <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer" className="underline">
-          Make Me a Hanzi
-        </a>{' '}
-        (
-        <a href="/strokes/ARPHICPL.TXT" target="_blank" className="underline">
-          Arphic Public License
-        </a>
-        ) · {t('common.credits_fonts')}
-      </footer>
+      <Footer />
       <div className="print:hidden">
         <MobileTabBar />
       </div>
