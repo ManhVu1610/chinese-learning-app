@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-34",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 34,
+ "title": "Viết câu hỏi",
+ "desc": "Viết câu hỏi với 吗, 呢, 吧 và câu hỏi chính phản V不V.",
+ "grammar": "吗 · 呢 · 吧",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，今天练习写问句。“吗、呢、吧”有什么不一样？",
+   "pinyin": "Xiǎolán, jīntiān liànxí xiě wènjù. “Ma, ne, ba” yǒu shénme bù yíyàng?",
+   "vi": "Tiểu Lan, hôm nay luyện viết câu hỏi. \"吗, 呢, 吧\" khác nhau thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“吗”问是不是：你是学生吗？",
+   "pinyin": "“Ma” wèn shì bu shì: nǐ shì xuésheng ma?",
+   "vi": "\"吗\" hỏi có hay không: bạn là học sinh à?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“呢”呢？",
+   "pinyin": "Duì. “Ne” ne?",
+   "vi": "Đúng. Còn \"呢\"?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“呢”问同样的问题：我是越南人，你呢？",
+   "pinyin": "“Ne” wèn tóngyàng de wèntí: wǒ shì Yuènán rén, nǐ ne?",
+   "vi": "\"呢\" hỏi lại câu tương tự: tôi là người Việt, còn bạn?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“吧”是差不多知道答案：你是大卫的朋友吧？",
+   "pinyin": "Hěn hǎo. “Ba” shì chàbuduō zhīdao dá'àn: nǐ shì Dàwèi de péngyou ba?",
+   "vi": "Rất tốt. \"吧\" là gần như biết đáp án: bạn là bạn của David phải không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "还有“去不去”这样的问题，后面不能再加“吗”。",
+   "pinyin": "Hái yǒu “qù bu qù” zhèyàng de wèntí, hòumian bù néng zài jiā “ma”.",
+   "vi": "Còn kiểu \"đi không đi\", phía sau không được thêm \"吗\"."
+  }
+ ],
+ "lecture": [
+  "吗: câu hỏi có/không (你忙吗？).",
+  "呢: hỏi ngược lại câu trước (你呢？) hoặc hỏi \"ở đâu\" (我的书呢？).",
+  "吧: đoán, xác nhận (你是老师吧？); cũng dùng để đề nghị (我们走吧).",
+  "V不V / Adj不Adj: câu hỏi chính phản, KHÔNG thêm 吗 (你去不去？)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi có/không",
+   "formula": "Câu trần thuật + 吗？",
+   "examples": [
+    {
+     "hanzi": "你喜欢喝茶吗？",
+     "pinyin": "Nǐ xǐhuan hē chá ma?",
+     "vi": "Bạn thích uống trà không?"
+    }
+   ]
+  },
+  {
+   "title": "Chính phản",
+   "formula": "S + V + 不 + V + O？",
+   "examples": [
+    {
+     "hanzi": "你去不去公园？",
+     "pinyin": "Nǐ qù bu qù gōngyuán?",
+     "vi": "Bạn có đi công viên không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Có từ để hỏi (谁, 什么, 哪儿) thì không thêm 吗: 你去哪儿？"
+ ],
+ "vocab": [
+  {
+   "hanzi": "吗",
+   "pinyin": "ma",
+   "hanViet": "ma",
+   "pos": "Trợ từ",
+   "vi": "(trợ từ nghi vấn)",
+   "example": {
+    "hanzi": "好吗",
+    "pinyin": "hǎo ma",
+    "vi": "được không"
+   }
+  },
+  {
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "hanViet": "ni",
+   "pos": "Trợ từ",
+   "vi": "còn … thì sao",
+   "example": {
+    "hanzi": "你呢",
+    "pinyin": "nǐ ne",
+    "vi": "còn bạn"
+   }
+  },
+  {
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "hanViet": "ba",
+   "pos": "Trợ từ",
+   "vi": "nhé, phải không",
+   "example": {
+    "hanzi": "走吧",
+    "pinyin": "zǒu ba",
+    "vi": "đi thôi"
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "hanViet": "vấn đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi",
+   "example": {
+    "hanzi": "问问题",
+    "pinyin": "wèn wèntí",
+    "vi": "đặt câu hỏi"
+   }
+  },
+  {
+   "hanzi": "练习",
+   "pinyin": "liànxí",
+   "hanViet": "luyện tập",
+   "pos": "Động từ",
+   "vi": "luyện tập",
+   "example": {
+    "hanzi": "练习写字",
+    "pinyin": "liànxí xiě zì",
+    "vi": "luyện viết chữ"
+   }
+  },
+  {
+   "hanzi": "同样",
+   "pinyin": "tóngyàng",
+   "hanViet": "đồng dạng",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "同样的问题",
+    "pinyin": "tóngyàng de wèntí",
+    "vi": "câu hỏi giống nhau"
+   }
+  },
+  {
+   "hanzi": "加",
+   "pinyin": "jiā",
+   "hanViet": "gia",
+   "pos": "Động từ",
+   "vi": "thêm",
+   "example": {
+    "hanzi": "加一个字",
+    "pinyin": "jiā yí ge zì",
+    "vi": "thêm một chữ"
+   }
+  },
+  {
+   "hanzi": "答案",
+   "pinyin": "dá'àn",
+   "hanViet": "đáp án",
+   "pos": "Danh từ",
+   "vi": "câu trả lời",
+   "example": {
+    "hanzi": "知道答案",
+    "pinyin": "zhīdao dá'àn",
+    "vi": "biết đáp án"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "同样 nghĩa là gì?",
+   "options": [
+    "giống nhau",
+    "luyện tập",
+    "câu trả lời",
+    "thêm"
+   ],
+   "answer": 0,
+   "explain": "同样 (tóngyàng): giống nhau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào sai?",
+   "options": [
+    "你去不去吗？",
+    "你去不去？",
+    "你去吗？"
+   ],
+   "answer": 0,
+   "explain": "V不V không thêm 吗."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi là người Việt, còn bạn?\" dùng trợ từ nào?",
+   "options": [
+    "呢",
+    "吗",
+    "吧"
+   ],
+   "answer": 0,
+   "explain": "你呢？."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "呢",
+     "còn … thì sao"
+    ],
+    [
+     "答案",
+     "câu trả lời"
+    ],
+    [
+     "同样",
+     "giống nhau"
+    ],
+    [
+     "吧",
+     "nhé"
+    ]
+   ],
+   "explain": "呢 còn … thì sao · 答案 câu trả lời · 同样 giống nhau · 吧 nhé."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào sai?",
+   "options": [
+    "你去哪儿吗？",
+    "你去哪儿？",
+    "你去吗？"
+   ],
+   "answer": 0,
+   "explain": "Có từ để hỏi thì không thêm 吗."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "你是大卫的朋友",
+   "after": "？",
+   "options": [
+    "吧",
+    "呢",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Bạn là bạn của David phải không?",
+   "explain": "吧 = đoán, xác nhận."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "去",
+    "不",
+    "去",
+    "公园"
+   ],
+   "vi": "Bạn có đi công viên không?",
+   "explain": "V不V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "练习",
+   "answer": "liànxí",
+   "vi": "luyện tập",
+   "explain": "练习 đọc là liànxí."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "答案",
+   "answer": "dá'àn",
+   "vi": "câu trả lời",
+   "explain": "答案 đọc là dá'àn."
+  }
+ ]
+}

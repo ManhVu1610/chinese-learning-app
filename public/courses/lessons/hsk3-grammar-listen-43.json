@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-43",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 43,
+ "title": "Dám",
+ "desc": "Động từ năng nguyện 敢 (dám) và phủ định 不敢; câu hỏi 敢不敢.",
+ "grammar": "敢",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "安娜，周末我们去游乐园坐过山车，你敢不敢？",
+   "pinyin": "Ānnà, zhōumò wǒmen qù yóulèyuán zuò guòshānchē, nǐ gǎn bu gǎn?",
+   "vi": "An Na, cuối tuần mình đi công viên giải trí chơi tàu lượn, cậu có dám không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我不敢，我怕高。",
+   "pinyin": "Wǒ bù gǎn, wǒ pà gāo.",
+   "vi": "Mình không dám, mình sợ độ cao."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那你敢不敢吃很辣的菜？",
+   "pinyin": "Nà nǐ gǎn bu gǎn chī hěn là de cài?",
+   "vi": "Vậy cậu dám ăn món rất cay không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这个我敢！我什么辣的菜都敢吃。",
+   "pinyin": "Zhège wǒ gǎn! Wǒ shénme là de cài dōu gǎn chī.",
+   "vi": "Cái này mình dám! Món cay nào mình cũng dám ăn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我刚来中国的时候，不敢一个人坐出租车。",
+   "pinyin": "Wǒ gāng lái Zhōngguó de shíhou, bù gǎn yí ge rén zuò chūzūchē.",
+   "vi": "Hồi mới sang Trung Quốc, mình không dám đi taxi một mình."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "为什么？",
+   "pinyin": "Wèishénme?",
+   "vi": "Vì sao?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "因为我怕听不懂司机说的话。现在我敢跟司机聊天儿了。",
+   "pinyin": "Yīnwèi wǒ pà tīng bu dǒng sījī shuō de huà. Xiànzài wǒ gǎn gēn sījī liáotiānr le.",
+   "vi": "Vì mình sợ không hiểu tài xế nói gì. Giờ mình dám trò chuyện với tài xế rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你进步真快！",
+   "pinyin": "Nǐ jìnbù zhēn kuài!",
+   "vi": "Cậu tiến bộ nhanh thật!"
+  }
+ ],
+ "lecture": [
+  "敢 + V: dám làm gì (vượt qua nỗi sợ).",
+  "Phủ định: 不敢 + V (không dám).",
+  "Câu hỏi: 敢不敢 + V？ / 敢 + V + 吗？",
+  "怕 (sợ) thường đi cùng để giải thích lý do không dám."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dám",
+   "formula": "S + 敢 + V",
+   "examples": [
+    {
+     "hanzi": "我敢一个人去旅行。",
+     "pinyin": "Wǒ gǎn yí ge rén qù lǚxíng.",
+     "vi": "Tôi dám đi du lịch một mình."
+    },
+    {
+     "hanzi": "他什么都敢吃。",
+     "pinyin": "Tā shénme dōu gǎn chī.",
+     "vi": "Anh ấy cái gì cũng dám ăn."
+    }
+   ]
+  },
+  {
+   "title": "Không dám",
+   "formula": "S + 不敢 + V",
+   "examples": [
+    {
+     "hanzi": "我不敢坐飞机。",
+     "pinyin": "Wǒ bù gǎn zuò fēijī.",
+     "vi": "Tôi không dám đi máy bay."
+    },
+    {
+     "hanzi": "她不敢一个人回家。",
+     "pinyin": "Tā bù gǎn yí ge rén huí jiā.",
+     "vi": "Cô ấy không dám về nhà một mình."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "什么……都 + V: cái gì cũng … (什么都敢吃)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "敢",
+   "pinyin": "gǎn",
+   "hanViet": "cảm",
+   "pos": "Động từ năng nguyện",
+   "vi": "dám",
+   "example": {
+    "hanzi": "不敢去",
+    "pinyin": "bù gǎn qù",
+    "vi": "không dám đi"
+   }
+  },
+  {
+   "hanzi": "游乐园",
+   "pinyin": "yóulèyuán",
+   "hanViet": "du lạc viên",
+   "pos": "Danh từ",
+   "vi": "công viên giải trí",
+   "example": {
+    "hanzi": "去游乐园",
+    "pinyin": "qù yóulèyuán",
+    "vi": "đi công viên giải trí"
+   }
+  },
+  {
+   "hanzi": "过山车",
+   "pinyin": "guòshānchē",
+   "hanViet": "quá sơn xa",
+   "pos": "Danh từ",
+   "vi": "tàu lượn siêu tốc",
+   "example": {
+    "hanzi": "坐过山车",
+    "pinyin": "zuò guòshānchē",
+    "vi": "chơi tàu lượn"
+   }
+  },
+  {
+   "hanzi": "怕",
+   "pinyin": "pà",
+   "hanViet": "phạ",
+   "pos": "Động từ",
+   "vi": "sợ",
+   "example": {
+    "hanzi": "怕高",
+    "pinyin": "pà gāo",
+    "vi": "sợ độ cao"
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "辣的菜",
+    "pinyin": "là de cài",
+    "vi": "món cay"
+   }
+  },
+  {
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "hanViet": "xuất tô xa",
+   "pos": "Danh từ",
+   "vi": "taxi",
+   "example": {
+    "hanzi": "坐出租车",
+    "pinyin": "zuò chūzūchē",
+    "vi": "đi taxi"
+   }
+  },
+  {
+   "hanzi": "司机",
+   "pinyin": "sījī",
+   "hanViet": "tư cơ",
+   "pos": "Danh từ",
+   "vi": "tài xế",
+   "example": {
+    "hanzi": "出租车司机",
+    "pinyin": "chūzūchē sījī",
+    "vi": "tài xế taxi"
+   }
+  },
+  {
+   "hanzi": "进步",
+   "pinyin": "jìnbù",
+   "hanViet": "tiến bộ",
+   "pos": "Động từ",
+   "vi": "tiến bộ",
+   "example": {
+    "hanzi": "进步很快",
+    "pinyin": "jìnbù hěn kuài",
+    "vi": "tiến bộ nhanh"
+   }
+  },
+  {
+   "hanzi": "旅行",
+   "pinyin": "lǚxíng",
+   "hanViet": "lữ hành",
+   "pos": "Động từ",
+   "vi": "du lịch",
+   "example": {
+    "hanzi": "去旅行",
+    "pinyin": "qù lǚxíng",
+    "vi": "đi du lịch"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao An Na không dám chơi tàu lượn?",
+   "audio": "我不敢，我怕高。",
+   "options": [
+    "Sợ độ cao",
+    "Sợ tốc độ",
+    "Bị say xe"
+   ],
+   "answer": 0,
+   "explain": "我怕高."
+  },
+  {
+   "type": "choice",
+   "prompt": "游乐园 nghĩa là gì?",
+   "options": [
+    "tàu lượn siêu tốc",
+    "công viên giải trí",
+    "sợ",
+    "taxi"
+   ],
+   "answer": 1,
+   "explain": "游乐园 (yóulèyuán): công viên giải trí."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "一个人坐出租车。",
+   "options": [
+    "不敢",
+    "不会",
+    "不要"
+   ],
+   "answer": 0,
+   "vi": "Tôi không dám đi taxi một mình.",
+   "explain": "不敢 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "什么",
+    "都",
+    "敢",
+    "吃"
+   ],
+   "vi": "Anh ấy cái gì cũng dám ăn.",
+   "explain": "什么都敢 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "过山车",
+     "tàu lượn siêu tốc"
+    ],
+    [
+     "怕",
+     "sợ"
+    ],
+    [
+     "游乐园",
+     "công viên giải trí"
+    ],
+    [
+     "辣",
+     "cay"
+    ]
+   ],
+   "explain": "过山车 tàu lượn siêu tốc · 怕 sợ · 游乐园 công viên giải trí · 辣 cay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu hỏi đúng với 敢 là câu nào?",
+   "options": [
+    "你敢不敢坐过山车？",
+    "你敢坐不坐过山车？",
+    "你不敢敢坐过山车？"
+   ],
+   "answer": 0,
+   "explain": "敢不敢 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "过山车",
+   "answer": "guòshānchē",
+   "vi": "tàu lượn siêu tốc",
+   "explain": "过山车 đọc là guòshānchē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "因为我怕听不懂司机说的话。现在我敢跟司机聊天儿了。",
+   "pinyin": "Yīnwèi wǒ pà tīng bu dǒng sījī shuō de huà. Xiànzài wǒ gǎn gēn sījī liáotiānr le.",
+   "vi": "Vì mình sợ không hiểu tài xế nói gì. Giờ mình dám trò chuyện với tài xế rồi."
+  }
+ ]
+}

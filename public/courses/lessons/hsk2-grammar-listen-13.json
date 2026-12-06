@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-13",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 13,
+ "title": "Xem ba lần",
+ "desc": "Đếm số lần với 次 và số lượt trọn vẹn với 遍.",
+ "grammar": "次 · 遍",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，这个电影你看过几次？",
+   "pinyin": "Dàwèi, zhège diànyǐng nǐ kàn guo jǐ cì?",
+   "vi": "Đại Vệ, bộ phim này em xem mấy lần rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "看过两次。第一次没看懂，第二次看懂了。",
+   "pinyin": "Kàn guo liǎng cì. Dì yī cì méi kàn dǒng, dì èr cì kàn dǒng le.",
+   "vi": "Xem hai lần rồi ạ. Lần đầu không hiểu, lần hai hiểu rồi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "这篇课文你读了几遍？",
+   "pinyin": "Zhè piān kèwén nǐ dú le jǐ biàn?",
+   "vi": "Bài khóa này em đọc mấy lượt rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "读了三遍，还有几个字不认识。",
+   "pinyin": "Dú le sān biàn, hái yǒu jǐ ge zì bú rènshi.",
+   "vi": "Đọc ba lượt rồi, còn mấy chữ không biết."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没关系，请再读一遍，我听听。",
+   "pinyin": "Méi guānxi, qǐng zài dú yí biàn, wǒ tīngting.",
+   "vi": "Không sao, em đọc lại một lượt nữa, cô nghe thử."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的。老师，您去过几次上海？",
+   "pinyin": "Hǎo de. Lǎoshī, nín qù guo jǐ cì Shànghǎi?",
+   "vi": "Vâng ạ. Cô ơi, cô đến Thượng Hải mấy lần rồi ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "去过很多次，每次都住一个星期。",
+   "pinyin": "Qù guo hěn duō cì, měi cì dōu zhù yí ge xīngqī.",
+   "vi": "Đến nhiều lần rồi, lần nào cũng ở một tuần."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下次我也想去！",
+   "pinyin": "Xià cì wǒ yě xiǎng qù!",
+   "vi": "Lần sau em cũng muốn đi!"
+  }
+ ],
+ "lecture": [
+  "次 đếm số lần một việc xảy ra: 去过两次, 看过三次.",
+  "遍 đếm số lượt làm trọn vẹn từ đầu đến cuối: 读了三遍, 再说一遍.",
+  "Vị trí: V + 了 / 过 + số + 次 / 遍.",
+  "Tân ngữ là địa danh đứng trước hoặc sau 次 (去过两次上海); tân ngữ là đại từ đứng trước 次 (找过他两次)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Số lần",
+   "formula": "V + 了 / 过 + số + 次",
+   "examples": [
+    {
+     "hanzi": "我去过两次北京。",
+     "pinyin": "Wǒ qù guo liǎng cì Běijīng.",
+     "vi": "Tôi đã đến Bắc Kinh hai lần."
+    },
+    {
+     "hanzi": "我找过他三次。",
+     "pinyin": "Wǒ zhǎo guo tā sān cì.",
+     "vi": "Tôi đã tìm anh ấy ba lần."
+    }
+   ]
+  },
+  {
+   "title": "Trọn một lượt",
+   "formula": "V + 了 + số + 遍",
+   "examples": [
+    {
+     "hanzi": "请再说一遍。",
+     "pinyin": "Qǐng zài shuō yí biàn.",
+     "vi": "Xin nói lại một lượt nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "第一次 = lần đầu tiên; 下次 = lần sau; 每次 = mỗi lần."
+ ],
+ "vocab": [
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "hanViet": "thứ",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "我来过一次。",
+    "pinyin": "Wǒ lái guo yí cì.",
+    "vi": "Tôi đã đến một lần."
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lượt (trọn vẹn)",
+   "example": {
+    "hanzi": "请再读一遍。",
+    "pinyin": "Qǐng zài dú yí biàn.",
+    "vi": "Xin đọc lại một lượt."
+   }
+  },
+  {
+   "hanzi": "第一次",
+   "pinyin": "dì yī cì",
+   "hanViet": "đệ nhất thứ",
+   "pos": "Cụm từ",
+   "vi": "lần đầu tiên",
+   "example": {
+    "hanzi": "这是我第一次来中国。",
+    "pinyin": "Zhè shì wǒ dì yī cì lái Zhōngguó.",
+    "vi": "Đây là lần đầu tôi đến Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "课文",
+   "pinyin": "kèwén",
+   "hanViet": "khóa văn",
+   "pos": "Danh từ",
+   "vi": "bài khóa",
+   "example": {
+    "hanzi": "请读课文。",
+    "pinyin": "Qǐng dú kèwén.",
+    "vi": "Mời đọc bài khóa."
+   }
+  },
+  {
+   "hanzi": "读",
+   "pinyin": "dú",
+   "hanViet": "độc",
+   "pos": "Động từ",
+   "vi": "đọc",
+   "example": {
+    "hanzi": "他在读书。",
+    "pinyin": "Tā zài dú shū.",
+    "vi": "Anh ấy đang đọc sách."
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "biết (chữ, người)",
+   "example": {
+    "hanzi": "这个字我不认识。",
+    "pinyin": "Zhège zì wǒ bú rènshi.",
+    "vi": "Chữ này tôi không biết."
+   }
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "hanViet": "tái",
+   "pos": "Phó từ",
+   "vi": "lại, nữa",
+   "example": {
+    "hanzi": "明天再来吧。",
+    "pinyin": "Míngtiān zài lái ba.",
+    "vi": "Mai lại đến nhé."
+   }
+  },
+  {
+   "hanzi": "每次",
+   "pinyin": "měi cì",
+   "hanViet": "mỗi thứ",
+   "pos": "Cụm từ",
+   "vi": "mỗi lần",
+   "example": {
+    "hanzi": "他每次都迟到。",
+    "pinyin": "Tā měi cì dōu chídào.",
+    "vi": "Lần nào anh ấy cũng đến muộn."
+   }
+  },
+  {
+   "hanzi": "下次",
+   "pinyin": "xià cì",
+   "hanViet": "hạ thứ",
+   "pos": "Cụm từ",
+   "vi": "lần sau",
+   "example": {
+    "hanzi": "下次见！",
+    "pinyin": "Xià cì jiàn!",
+    "vi": "Hẹn lần sau!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đã đọc bài khóa mấy lượt?",
+   "audio": "读了三遍，还有几个字不认识。",
+   "options": [
+    "Ba lượt",
+    "Hai lượt",
+    "Một lượt"
+   ],
+   "answer": 0,
+   "explain": "三遍 = ba lượt."
+  },
+  {
+   "type": "choice",
+   "prompt": "读 nghĩa là gì?",
+   "options": [
+    "đọc",
+    "biết (chữ",
+    "lần sau",
+    "lần"
+   ],
+   "answer": 0,
+   "explain": "读 (dú): đọc."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请再说一",
+   "after": "。",
+   "options": [
+    "遍",
+    "个",
+    "本"
+   ],
+   "answer": 0,
+   "vi": "Xin nói lại một lượt nữa.",
+   "explain": "Nói lại trọn câu: 遍."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "去过",
+    "两次",
+    "北京"
+   ],
+   "vi": "Tôi đã đến Bắc Kinh hai lần.",
+   "explain": "V过 + số + 次 + địa danh."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "课文",
+     "bài khóa"
+    ],
+    [
+     "每次",
+     "mỗi lần"
+    ],
+    [
+     "遍",
+     "lượt (trọn vẹn)"
+    ],
+    [
+     "下次",
+     "lần sau"
+    ]
+   ],
+   "explain": "课文 bài khóa · 每次 mỗi lần · 遍 lượt (trọn vẹn) · 下次 lần sau."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi đã tìm anh ấy ba lần\" nói thế nào?",
+   "options": [
+    "我找过他三次。",
+    "我找过三次他。",
+    "我三次找过他。"
+   ],
+   "answer": 0,
+   "explain": "Tân ngữ là đại từ đứng trước 次."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "认识",
+   "answer": "rènshi",
+   "vi": "biết (chữ",
+   "explain": "认识 đọc là rènshi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "看过两次。第一次没看懂，第二次看懂了。",
+   "pinyin": "Kàn guo liǎng cì. Dì yī cì méi kàn dǒng, dì èr cì kàn dǒng le.",
+   "vi": "Xem hai lần rồi ạ. Lần đầu không hiểu, lần hai hiểu rồi."
+  }
+ ]
+}

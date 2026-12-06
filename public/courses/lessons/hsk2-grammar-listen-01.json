@@ -1,0 +1,323 @@
+{
+ "id": "hsk2-grammar-listen-01",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 1,
+ "title": "Ôn tập: chào hỏi và giới thiệu",
+ "desc": "Ôn cách chào hỏi, giới thiệu bản thân và người khác khi bắt đầu HSK 2.",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "你好！你是新来的同学吧？",
+   "pinyin": "Nǐ hǎo! Nǐ shì xīn lái de tóngxué ba?",
+   "vi": "Chào bạn! Bạn là bạn học mới đến phải không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "是的，我叫安娜，是从俄罗斯来的。",
+   "pinyin": "Shì de, wǒ jiào Ānnà, shì cóng Éluósī lái de.",
+   "vi": "Đúng vậy, mình tên An Na, đến từ Nga."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "欢迎欢迎！我叫王明，是北京人。",
+   "pinyin": "Huānyíng huānyíng! Wǒ jiào Wáng Míng, shì Běijīng rén.",
+   "vi": "Chào mừng bạn! Mình tên Vương Minh, người Bắc Kinh."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "认识你很高兴。你也是这个班的吗？",
+   "pinyin": "Rènshi nǐ hěn gāoxìng. Nǐ yě shì zhège bān de ma?",
+   "vi": "Rất vui được quen bạn. Bạn cũng ở lớp này à?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对。我来介绍一下，这是我们的班长小兰。",
+   "pinyin": "Duì. Wǒ lái jièshào yíxià, zhè shì wǒmen de bānzhǎng Xiǎolán.",
+   "vi": "Đúng. Để mình giới thiệu, đây là lớp trưởng Tiểu Lan của bọn mình."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "小兰你好！以后请多帮助。",
+   "pinyin": "Xiǎolán nǐ hǎo! Yǐhòu qǐng duō bāngzhù.",
+   "vi": "Chào Tiểu Lan! Sau này mong bạn giúp đỡ nhiều."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "别客气，有问题就问我们。",
+   "pinyin": "Bié kèqi, yǒu wèntí jiù wèn wǒmen.",
+   "vi": "Đừng khách sáo, có gì cứ hỏi bọn mình."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好的，谢谢你们！",
+   "pinyin": "Hǎo de, xièxie nǐmen!",
+   "vi": "Vâng, cảm ơn các bạn!"
+  }
+ ],
+ "lecture": [
+  "Ôn các mẫu tự giới thiệu: 我叫…, 我是…人, 我是从…来的.",
+  "Giới thiệu người khác: 我来介绍一下，这是…",
+  "欢迎 = chào mừng; nói lặp 欢迎欢迎 nghe nhiệt tình hơn.",
+  "以后请多帮助: câu lịch sự khi mới gặp, mong được giúp đỡ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói nơi mình đến",
+   "formula": "S + 是从 + nơi + 来的",
+   "examples": [
+    {
+     "hanzi": "我是从越南来的。",
+     "pinyin": "Wǒ shì cóng Yuènán lái de.",
+     "vi": "Tôi đến từ Việt Nam."
+    },
+    {
+     "hanzi": "他是从上海来的。",
+     "pinyin": "Tā shì cóng Shànghǎi lái de.",
+     "vi": "Anh ấy đến từ Thượng Hải."
+    }
+   ]
+  },
+  {
+   "title": "Giới thiệu người khác",
+   "formula": "我来介绍一下，这是 + người",
+   "examples": [
+    {
+     "hanzi": "我来介绍一下，这是我朋友。",
+     "pinyin": "Wǒ lái jièshào yíxià, zhè shì wǒ péngyou.",
+     "vi": "Để tôi giới thiệu, đây là bạn tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "新来的 = mới đến; 班长 = lớp trưởng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "hanViet": "tân",
+   "pos": "Tính từ",
+   "vi": "mới",
+   "example": {
+    "hanzi": "他是新同学。",
+    "pinyin": "Tā shì xīn tóngxué.",
+    "vi": "Cậu ấy là bạn học mới."
+   }
+  },
+  {
+   "hanzi": "欢迎",
+   "pinyin": "huānyíng",
+   "hanViet": "hoan nghênh",
+   "pos": "Động từ",
+   "vi": "chào mừng",
+   "example": {
+    "hanzi": "欢迎你来中国！",
+    "pinyin": "Huānyíng nǐ lái Zhōngguó!",
+    "vi": "Chào mừng bạn đến Trung Quốc!"
+   }
+  },
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "hanViet": "giới thiệu",
+   "pos": "Động từ",
+   "vi": "giới thiệu",
+   "example": {
+    "hanzi": "我来介绍一下。",
+    "pinyin": "Wǒ lái jièshào yíxià.",
+    "vi": "Để tôi giới thiệu một chút."
+   }
+  },
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Danh từ",
+   "vi": "lớp",
+   "example": {
+    "hanzi": "我们班有二十个人。",
+    "pinyin": "Wǒmen bān yǒu èrshí ge rén.",
+    "vi": "Lớp chúng tôi có hai mươi người."
+   }
+  },
+  {
+   "hanzi": "班长",
+   "pinyin": "bānzhǎng",
+   "hanViet": "ban trưởng",
+   "pos": "Danh từ",
+   "vi": "lớp trưởng",
+   "example": {
+    "hanzi": "她是我们的班长。",
+    "pinyin": "Tā shì wǒmen de bānzhǎng.",
+    "vi": "Cô ấy là lớp trưởng của chúng tôi."
+   }
+  },
+  {
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "hanViet": "dĩ hậu",
+   "pos": "Danh từ",
+   "vi": "sau này",
+   "example": {
+    "hanzi": "以后我们一起学习吧。",
+    "pinyin": "Yǐhòu wǒmen yìqǐ xuéxí ba.",
+    "vi": "Sau này chúng ta cùng học nhé."
+   }
+  },
+  {
+   "hanzi": "帮助",
+   "pinyin": "bāngzhù",
+   "hanViet": "bang trợ",
+   "pos": "Động từ",
+   "vi": "giúp đỡ",
+   "example": {
+    "hanzi": "谢谢你的帮助。",
+    "pinyin": "Xièxie nǐ de bāngzhù.",
+    "vi": "Cảm ơn sự giúp đỡ của bạn."
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "hanViet": "vấn đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, vấn đề",
+   "example": {
+    "hanzi": "你有问题吗？",
+    "pinyin": "Nǐ yǒu wèntí ma?",
+    "vi": "Bạn có câu hỏi không?"
+   }
+  },
+  {
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "hanViet": "cao hứng",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "认识你很高兴。",
+    "pinyin": "Rènshi nǐ hěn gāoxìng.",
+    "vi": "Rất vui được quen bạn."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na đến từ đâu?",
+   "audio": "我是从俄罗斯来的。",
+   "options": [
+    "Nga",
+    "Mỹ",
+    "Anh"
+   ],
+   "answer": 0,
+   "explain": "俄罗斯 = nước Nga."
+  },
+  {
+   "type": "choice",
+   "prompt": "问题 nghĩa là gì?",
+   "options": [
+    "vui",
+    "lớp",
+    "giới thiệu",
+    "câu hỏi"
+   ],
+   "answer": 3,
+   "explain": "问题 (wèntí): câu hỏi, vấn đề."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我来",
+   "after": "一下，这是我朋友。",
+   "options": [
+    "介绍",
+    "认识",
+    "欢迎"
+   ],
+   "answer": 0,
+   "vi": "Để tôi giới thiệu, đây là bạn tôi.",
+   "explain": "介绍 = giới thiệu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "是",
+    "从",
+    "越南",
+    "来的"
+   ],
+   "vi": "Tôi đến từ Việt Nam.",
+   "explain": "S + 是从 + nơi + 来的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "以后",
+     "sau này"
+    ],
+    [
+     "帮助",
+     "giúp đỡ"
+    ],
+    [
+     "高兴",
+     "vui"
+    ],
+    [
+     "班长",
+     "lớp trưởng"
+    ]
+   ],
+   "explain": "以后 sau này · 帮助 giúp đỡ · 高兴 vui · 班长 lớp trưởng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mới gặp bạn mới, câu nào lịch sự nhất?",
+   "options": [
+    "以后请多帮助。",
+    "你帮我吧。",
+    "你是谁？"
+   ],
+   "answer": 0,
+   "explain": "以后请多帮助 = mong được giúp đỡ nhiều."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "高兴",
+   "answer": "gāoxìng",
+   "vi": "vui",
+   "explain": "高兴 đọc là gāoxìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对。我来介绍一下，这是我们的班长小兰。",
+   "pinyin": "Duì. Wǒ lái jièshào yíxià, zhè shì wǒmen de bānzhǎng Xiǎolán.",
+   "vi": "Đúng. Để mình giới thiệu, đây là lớp trưởng Tiểu Lan của bọn mình."
+  }
+ ]
+}

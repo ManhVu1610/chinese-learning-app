@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-70",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 70,
+ "title": "Nghe: thông báo ở nhà ga",
+ "desc": "Luyện nghe thông báo (广播) ở nhà ga, sân bay: số chuyến, giờ, cửa lên, chậm trễ.",
+ "grammar": "广播",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "gb": {
+   "name": "广播",
+   "hanViet": "Loa thông báo",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "gb",
+   "hanzi": "各位旅客请注意，开往北京的G102次列车开始检票了。",
+   "pinyin": "Gè wèi lǚkè qǐng zhùyì, kāi wǎng Běijīng de G yāo líng èr cì lièchē kāishǐ jiǎnpiào le.",
+   "vi": "Quý khách chú ý, tàu G102 đi Bắc Kinh bắt đầu soát vé."
+  },
+  {
+   "speaker": "gb",
+   "hanzi": "请乘坐G102次列车的旅客到三号检票口检票上车。",
+   "pinyin": "Qǐng chéngzuò G yāo líng èr cì lièchē de lǚkè dào sān hào jiǎnpiào kǒu jiǎnpiào shàng chē.",
+   "vi": "Mời hành khách đi tàu G102 đến cửa soát vé số ba để soát vé lên tàu."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我的是G108，还没开始吗？",
+   "pinyin": "Wǒ de shì G yāo líng bā, hái méi kāishǐ ma?",
+   "vi": "Của mình là G108, vẫn chưa bắt đầu à?"
+  },
+  {
+   "speaker": "gb",
+   "hanzi": "各位旅客，由于天气原因，G108次列车晚点三十分钟。",
+   "pinyin": "Gè wèi lǚkè, yóuyú tiānqì yuányīn, G yāo líng bā cì lièchē wǎndiǎn sānshí fēnzhōng.",
+   "vi": "Quý khách chú ý, do thời tiết, tàu G108 chậm ba mươi phút."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "啊，晚点了！那我先去买杯咖啡。",
+   "pinyin": "À, wǎndiǎn le! Nà wǒ xiān qù mǎi bēi kāfēi.",
+   "vi": "Ôi, tàu bị chậm! Vậy mình đi mua cốc cà phê trước."
+  },
+  {
+   "speaker": "gb",
+   "hanzi": "给您带来的不便，我们表示歉意。",
+   "pinyin": "Gěi nín dàilái de búbiàn, wǒmen biǎoshì qiànyì.",
+   "vi": "Chúng tôi xin lỗi vì sự bất tiện này."
+  },
+  {
+   "speaker": "gb",
+   "hanzi": "请旅客们看好自己的行李。",
+   "pinyin": "Qǐng lǚkèmen kàn hǎo zìjǐ de xíngli.",
+   "vi": "Mời quý khách trông giữ hành lý của mình."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好，我把行李带着一起去。",
+   "pinyin": "Hǎo, wǒ bǎ xíngli dài zhe yìqǐ qù.",
+   "vi": "Được, mình mang hành lý đi cùng luôn."
+  }
+ ],
+ "lecture": [
+  "Mở đầu thông báo: 各位旅客请注意.",
+  "Thông tin chính: số chuyến (……次列车 / 航班), giờ, cửa (检票口 / 登机口).",
+  "Chậm trễ: 由于……原因, ……晚点/延误 + thời gian.",
+  "Số tàu đọc từng chữ số, số 1 đọc là yāo: G102 = G yāo líng èr."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thông báo chuyến",
+   "formula": "开往 + nơi + 的 + số + 次列车",
+   "examples": [
+    {
+     "hanzi": "开往上海的列车马上就要开了。",
+     "pinyin": "Kāi wǎng Shànghǎi de lièchē mǎshàng jiù yào kāi le.",
+     "vi": "Tàu đi Thượng Hải sắp chạy rồi."
+    },
+    {
+     "hanzi": "请到五号登机口登机。",
+     "pinyin": "Qǐng dào wǔ hào dēngjī kǒu dēngjī.",
+     "vi": "Mời đến cửa số năm lên máy bay."
+    }
+   ]
+  },
+  {
+   "title": "Nguyên nhân",
+   "formula": "由于 + nguyên nhân, + kết quả",
+   "examples": [
+    {
+     "hanzi": "由于下大雨，航班延误了。",
+     "pinyin": "Yóuyú xià dà yǔ, hángbān yánwù le.",
+     "vi": "Do mưa to, chuyến bay bị hoãn."
+    },
+    {
+     "hanzi": "由于时间关系，我们就说到这儿。",
+     "pinyin": "Yóuyú shíjiān guānxi, wǒmen jiù shuō dào zhèr.",
+     "vi": "Vì thời gian có hạn, chúng ta nói đến đây."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "由于 trang trọng hơn 因为, rất hay gặp trong thông báo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "旅客",
+   "pinyin": "lǚkè",
+   "hanViet": "lữ khách",
+   "pos": "Danh từ",
+   "vi": "hành khách",
+   "example": {
+    "hanzi": "各位旅客",
+    "pinyin": "gè wèi lǚkè",
+    "vi": "quý khách"
+   }
+  },
+  {
+   "hanzi": "开往",
+   "pinyin": "kāi wǎng",
+   "hanViet": "khai vãng",
+   "pos": "Động từ",
+   "vi": "chạy về, đi đến",
+   "example": {
+    "hanzi": "开往北京",
+    "pinyin": "kāi wǎng Běijīng",
+    "vi": "đi Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "列车",
+   "pinyin": "lièchē",
+   "hanViet": "liệt xa",
+   "pos": "Danh từ",
+   "vi": "đoàn tàu",
+   "example": {
+    "hanzi": "这次列车",
+    "pinyin": "zhè cì lièchē",
+    "vi": "chuyến tàu này"
+   }
+  },
+  {
+   "hanzi": "检票",
+   "pinyin": "jiǎnpiào",
+   "hanViet": "kiểm phiếu",
+   "pos": "Động từ",
+   "vi": "soát vé",
+   "example": {
+    "hanzi": "开始检票",
+    "pinyin": "kāishǐ jiǎnpiào",
+    "vi": "bắt đầu soát vé"
+   }
+  },
+  {
+   "hanzi": "晚点",
+   "pinyin": "wǎndiǎn",
+   "hanViet": "vãn điểm",
+   "pos": "Động từ",
+   "vi": "trễ giờ",
+   "example": {
+    "hanzi": "晚点半小时",
+    "pinyin": "wǎndiǎn bàn xiǎoshí",
+    "vi": "trễ nửa tiếng"
+   }
+  },
+  {
+   "hanzi": "由于",
+   "pinyin": "yóuyú",
+   "hanViet": "do vu",
+   "pos": "Liên từ",
+   "vi": "do, bởi vì",
+   "example": {
+    "hanzi": "由于天气",
+    "pinyin": "yóuyú tiānqì",
+    "vi": "do thời tiết"
+   }
+  },
+  {
+   "hanzi": "原因",
+   "pinyin": "yuányīn",
+   "hanViet": "nguyên nhân",
+   "pos": "Danh từ",
+   "vi": "nguyên nhân",
+   "example": {
+    "hanzi": "什么原因",
+    "pinyin": "shénme yuányīn",
+    "vi": "nguyên nhân gì"
+   }
+  },
+  {
+   "hanzi": "行李",
+   "pinyin": "xíngli",
+   "hanViet": "hành lý",
+   "pos": "Danh từ",
+   "vi": "hành lý",
+   "example": {
+    "hanzi": "带行李",
+    "pinyin": "dài xíngli",
+    "vi": "mang hành lý"
+   }
+  },
+  {
+   "hanzi": "航班",
+   "pinyin": "hángbān",
+   "hanViet": "hàng ban",
+   "pos": "Danh từ",
+   "vi": "chuyến bay",
+   "example": {
+    "hanzi": "航班延误",
+    "pinyin": "hángbān yánwù",
+    "vi": "chuyến bay bị hoãn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tàu G108 chậm bao lâu?",
+   "audio": "各位旅客，由于天气原因，G108次列车晚点三十分钟。",
+   "options": [
+    "30 phút",
+    "13 phút",
+    "3 tiếng"
+   ],
+   "answer": 0,
+   "explain": "晚点三十分钟."
+  },
+  {
+   "type": "choice",
+   "prompt": "行李 nghĩa là gì?",
+   "options": [
+    "trễ giờ",
+    "nguyên nhân",
+    "hành lý",
+    "chạy về"
+   ],
+   "answer": 2,
+   "explain": "行李 (xíngli): hành lý."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "下大雨，航班延误了。",
+   "options": [
+    "由于",
+    "所以",
+    "但是"
+   ],
+   "answer": 0,
+   "vi": "Do mưa to, chuyến bay bị hoãn.",
+   "explain": "由于 + nguyên nhân."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "到",
+    "三号",
+    "检票口",
+    "检票"
+   ],
+   "vi": "Mời đến cửa soát vé số ba để soát vé.",
+   "explain": "请到 + nơi + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "行李",
+     "hành lý"
+    ],
+    [
+     "旅客",
+     "hành khách"
+    ],
+    [
+     "航班",
+     "chuyến bay"
+    ],
+    [
+     "开往",
+     "chạy về"
+    ]
+   ],
+   "explain": "行李 hành lý · 旅客 hành khách · 航班 chuyến bay · 开往 chạy về."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tàu G102 soát vé ở cửa số mấy?",
+   "options": [
+    "Số ba",
+    "Số hai",
+    "Số tám"
+   ],
+   "answer": 0,
+   "explain": "三号检票口."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "航班",
+   "answer": "hángbān",
+   "vi": "chuyến bay",
+   "explain": "航班 đọc là hángbān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "各位旅客请注意，开往北京的G102次列车开始检票了。",
+   "pinyin": "Gè wèi lǚkè qǐng zhùyì, kāi wǎng Běijīng de G yāo líng èr cì lièchē kāishǐ jiǎnpiào le.",
+   "vi": "Quý khách chú ý, tàu G102 đi Bắc Kinh bắt đầu soát vé."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-64",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 64,
+ "title": "Nghe: sức khỏe và thể thao",
+ "desc": "Luyện nghe chủ đề sức khỏe: thói quen ăn uống, tập luyện, giấc ngủ, lời khuyên của bác sĩ.",
+ "grammar": "健康",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ys": {
+   "name": "刘医生",
+   "hanViet": "Bác sĩ Lưu",
+   "color": "sage"
+  },
+  "lz": {
+   "name": "李哲",
+   "hanViet": "Lý Triết",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ys",
+   "hanzi": "从体检结果来看，你的血压有点儿高，体重也超标了。",
+   "pinyin": "Cóng tǐjiǎn jiéguǒ lái kàn, nǐ de xuèyā yǒudiǎnr gāo, tǐzhòng yě chāobiāo le.",
+   "vi": "Xét kết quả khám, huyết áp của anh hơi cao, cân nặng cũng vượt chuẩn."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "最近工作忙，常常吃外卖，也没时间运动。",
+   "pinyin": "Zuìjìn gōngzuò máng, chángcháng chī wàimài, yě méi shíjiān yùndòng.",
+   "vi": "Dạo này bận việc, thường ăn đồ giao tận nơi, cũng không có thời gian vận động."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "外卖油和盐都太多。你最好自己做饭，多吃蔬菜水果。",
+   "pinyin": "Wàimài yóu hé yán dōu tài duō. Nǐ zuìhǎo zìjǐ zuò fàn, duō chī shūcài shuǐguǒ.",
+   "vi": "Đồ ăn giao nhiều dầu và muối quá. Anh tốt nhất tự nấu, ăn nhiều rau quả."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "那运动呢？我每天只有半个小时。",
+   "pinyin": "Nà yùndòng ne? Wǒ měi tiān zhǐ yǒu bàn ge xiǎoshí.",
+   "vi": "Còn vận động thì sao? Mỗi ngày tôi chỉ có nửa tiếng."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "半个小时也够了。快走或者慢跑都可以，关键是坚持。",
+   "pinyin": "Bàn ge xiǎoshí yě gòu le. Kuài zǒu huòzhě mànpǎo dōu kěyǐ, guānjiàn shì jiānchí.",
+   "vi": "Nửa tiếng cũng đủ. Đi bộ nhanh hoặc chạy chậm đều được, mấu chốt là kiên trì."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "我晚上经常睡不着，这跟血压有关系吗？",
+   "pinyin": "Wǒ wǎnshang jīngcháng shuì bu zháo, zhè gēn xuèyā yǒu guānxi ma?",
+   "vi": "Buổi tối tôi thường mất ngủ, có liên quan đến huyết áp không?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "有关系。睡前别看手机，保证每天睡七到八个小时。",
+   "pinyin": "Yǒu guānxi. Shuì qián bié kàn shǒujī, bǎozhèng měi tiān shuì qī dào bā ge xiǎoshí.",
+   "vi": "Có liên quan. Trước khi ngủ đừng xem điện thoại, đảm bảo ngủ 7–8 tiếng mỗi ngày."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "好的，我一定注意。三个月以后再来检查。",
+   "pinyin": "Hǎo de, wǒ yídìng zhùyì. Sān ge yuè yǐhòu zài lái jiǎnchá.",
+   "vi": "Vâng, tôi nhất định chú ý. Ba tháng sau tôi lại đến kiểm tra."
+  }
+ ],
+ "lecture": [
+  "Chỉ số sức khỏe: 血压 (huyết áp), 体重 (cân nặng), 超标 (vượt chuẩn), 体检 (khám sức khỏe).",
+  "Lời khuyên: 最好……, 多吃……, 少吃……, 别……, 保证…….",
+  "Vận động: 快走, 慢跑, 游泳, 健身, 打球; 关键是坚持.",
+  "Khi nghe chú ý: vấn đề sức khỏe, nguyên nhân, lời khuyên cụ thể (số giờ ngủ, thời gian tập)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời khuyên",
+   "formula": "你最好 + V · 别 + V",
+   "examples": [
+    {
+     "hanzi": "你最好每天喝八杯水。",
+     "pinyin": "Nǐ zuìhǎo měi tiān hē bā bēi shuǐ.",
+     "vi": "Tốt nhất bạn uống tám cốc nước mỗi ngày."
+    },
+    {
+     "hanzi": "睡前别喝咖啡。",
+     "pinyin": "Shuì qián bié hē kāfēi.",
+     "vi": "Trước khi ngủ đừng uống cà phê."
+    }
+   ]
+  },
+  {
+   "title": "Có liên quan",
+   "formula": "A + 跟 + B + 有关系 / 没关系",
+   "examples": [
+    {
+     "hanzi": "失眠跟压力有很大关系。",
+     "pinyin": "Shīmián gēn yālì yǒu hěn dà guānxi.",
+     "vi": "Mất ngủ có liên quan lớn đến áp lực."
+    },
+    {
+     "hanzi": "这件事跟我没关系。",
+     "pinyin": "Zhè jiàn shì gēn wǒ méi guānxi.",
+     "vi": "Việc này không liên quan đến tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "外卖 = đồ ăn giao tận nơi; 睡不着 = không ngủ được."
+ ],
+ "vocab": [
+  {
+   "hanzi": "体检",
+   "pinyin": "tǐjiǎn",
+   "hanViet": "thể kiểm",
+   "pos": "Danh từ",
+   "vi": "khám sức khỏe",
+   "example": {
+    "hanzi": "做体检",
+    "pinyin": "zuò tǐjiǎn",
+    "vi": "đi khám sức khỏe"
+   }
+  },
+  {
+   "hanzi": "血压",
+   "pinyin": "xuèyā",
+   "hanViet": "huyết áp",
+   "pos": "Danh từ",
+   "vi": "huyết áp",
+   "example": {
+    "hanzi": "血压高",
+    "pinyin": "xuèyā gāo",
+    "vi": "huyết áp cao"
+   }
+  },
+  {
+   "hanzi": "体重",
+   "pinyin": "tǐzhòng",
+   "hanViet": "thể trọng",
+   "pos": "Danh từ",
+   "vi": "cân nặng",
+   "example": {
+    "hanzi": "减体重",
+    "pinyin": "jiǎn tǐzhòng",
+    "vi": "giảm cân"
+   }
+  },
+  {
+   "hanzi": "外卖",
+   "pinyin": "wàimài",
+   "hanViet": "ngoại mại",
+   "pos": "Danh từ",
+   "vi": "đồ ăn giao tận nơi",
+   "example": {
+    "hanzi": "点外卖",
+    "pinyin": "diǎn wàimài",
+    "vi": "gọi đồ ăn"
+   }
+  },
+  {
+   "hanzi": "蔬菜",
+   "pinyin": "shūcài",
+   "hanViet": "sơ thái",
+   "pos": "Danh từ",
+   "vi": "rau",
+   "example": {
+    "hanzi": "多吃蔬菜",
+    "pinyin": "duō chī shūcài",
+    "vi": "ăn nhiều rau"
+   }
+  },
+  {
+   "hanzi": "慢跑",
+   "pinyin": "mànpǎo",
+   "hanViet": "mạn bào",
+   "pos": "Động từ",
+   "vi": "chạy chậm",
+   "example": {
+    "hanzi": "每天慢跑",
+    "pinyin": "měi tiān mànpǎo",
+    "vi": "chạy chậm mỗi ngày"
+   }
+  },
+  {
+   "hanzi": "关系",
+   "pinyin": "guānxi",
+   "hanViet": "quan hệ",
+   "pos": "Danh từ",
+   "vi": "liên quan",
+   "example": {
+    "hanzi": "有关系",
+    "pinyin": "yǒu guānxi",
+    "vi": "có liên quan"
+   }
+  },
+  {
+   "hanzi": "保证",
+   "pinyin": "bǎozhèng",
+   "hanViet": "bảo chứng",
+   "pos": "Động từ",
+   "vi": "đảm bảo",
+   "example": {
+    "hanzi": "保证质量",
+    "pinyin": "bǎozhèng zhìliàng",
+    "vi": "đảm bảo chất lượng"
+   }
+  },
+  {
+   "hanzi": "失眠",
+   "pinyin": "shīmián",
+   "hanViet": "thất miên",
+   "pos": "Động từ",
+   "vi": "mất ngủ",
+   "example": {
+    "hanzi": "经常失眠",
+    "pinyin": "jīngcháng shīmián",
+    "vi": "thường mất ngủ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bác sĩ khuyên ngủ bao nhiêu tiếng?",
+   "audio": "睡前别看手机，保证每天睡七到八个小时。",
+   "options": [
+    "7–8 tiếng",
+    "5–6 tiếng",
+    "9–10 tiếng"
+   ],
+   "answer": 0,
+   "explain": "七到八个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "体检 nghĩa là gì?",
+   "options": [
+    "khám sức khỏe",
+    "huyết áp",
+    "rau",
+    "đảm bảo"
+   ],
+   "answer": 0,
+   "explain": "体检 (tǐjiǎn): khám sức khỏe."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "失眠跟压力有很大",
+   "after": "。",
+   "options": [
+    "关系",
+    "关心",
+    "关键"
+   ],
+   "answer": 0,
+   "vi": "Mất ngủ có liên quan lớn đến áp lực.",
+   "explain": "跟……有关系."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你最好",
+    "每天",
+    "喝",
+    "八杯水"
+   ],
+   "vi": "Tốt nhất bạn uống tám cốc nước mỗi ngày.",
+   "explain": "最好 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "保证",
+     "đảm bảo"
+    ],
+    [
+     "慢跑",
+     "chạy chậm"
+    ],
+    [
+     "外卖",
+     "đồ ăn giao tận nơi"
+    ],
+    [
+     "失眠",
+     "mất ngủ"
+    ]
+   ],
+   "explain": "保证 đảm bảo · 慢跑 chạy chậm · 外卖 đồ ăn giao tận nơi · 失眠 mất ngủ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Lý Triết tăng cân?",
+   "options": [
+    "Ăn đồ giao và ít vận động",
+    "Ăn quá nhiều rau",
+    "Ngủ quá nhiều"
+   ],
+   "answer": 0,
+   "explain": "常常吃外卖，没时间运动."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "慢跑",
+   "answer": "mànpǎo",
+   "vi": "chạy chậm",
+   "explain": "慢跑 đọc là mànpǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "从体检结果来看，你的血压有点儿高，体重也超标了。",
+   "pinyin": "Cóng tǐjiǎn jiéguǒ lái kàn, nǐ de xuèyā yǒudiǎnr gāo, tǐzhòng yě chāobiāo le.",
+   "vi": "Xét kết quả khám, huyết áp của anh hơi cao, cân nặng cũng vượt chuẩn."
+  }
+ ]
+}

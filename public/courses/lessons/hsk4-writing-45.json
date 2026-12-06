@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-45",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 45,
+ "title": "Viết đánh giá sản phẩm",
+ "desc": "Viết đánh giá ngắn sau khi mua hàng: ưu điểm, nhược điểm, so sánh với mong đợi và lời khuyên.",
+ "grammar": "评价",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "我在网上买了一个电饭锅，网站让我写评价。",
+   "pinyin": "Wǒ zài wǎng shang mǎi le yí ge diànfànguō, wǎngzhàn ràng wǒ xiě píngjià.",
+   "vi": "Em mua một cái nồi cơm điện trên mạng, trang web bảo em viết đánh giá."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好的评价要说优点，也要说缺点，最后给别人建议。",
+   "pinyin": "Hǎo de píngjià yào shuō yōudiǎn, yě yào shuō quēdiǎn, zuìhòu gěi biérén jiànyì.",
+   "vi": "Một đánh giá tốt phải nói ưu điểm, cũng phải nói nhược điểm, cuối cùng cho người khác lời khuyên."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"这个电饭锅做出来的米饭又香又软，而且操作很简单。\"",
+   "pinyin": "\"Zhège diànfànguō zuò chūlai de mǐfàn yòu xiāng yòu ruǎn, érqiě cāozuò hěn jiǎndān.\"",
+   "vi": "\"Cơm nấu bằng nồi này vừa thơm vừa mềm, hơn nữa thao tác rất đơn giản.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，\"又……又……\"用得很自然。缺点呢？",
+   "pinyin": "Hěn hǎo, \"yòu… yòu…\" yòng de hěn zìrán. Quēdiǎn ne?",
+   "vi": "Rất tốt, \"又……又……\" dùng tự nhiên. Còn nhược điểm?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"不过，它比我想象的小一点儿，只适合两三个人用。\"",
+   "pinyin": "\"Búguò, tā bǐ wǒ xiǎngxiàng de xiǎo yìdiǎnr, zhǐ shìhé liǎng sān ge rén yòng.\"",
+   "vi": "\"Tuy nhiên, nó nhỏ hơn em tưởng một chút, chỉ hợp cho hai ba người dùng.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后写：\"总的来说，性价比很高，推荐给小家庭。\"",
+   "pinyin": "Zuìhòu xiě: \"Zǒng de lái shuō, xìngjiàbǐ hěn gāo, tuījiàn gěi xiǎo jiātíng.\"",
+   "vi": "Cuối viết: \"Nhìn chung, đáng đồng tiền, khuyên các gia đình nhỏ nên mua.\""
+  }
+ ],
+ "lecture": [
+  "Ưu điểm: 又……又……; 不但……而且…….",
+  "Nhược điểm: 不过/就是 + 有点儿……; 比我想象的 + Adj.",
+  "Kết luận: 总的来说……",
+  "Lời khuyên: 推荐给…… / 如果……，建议……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So với mong đợi",
+   "formula": "N + 比 + 我想象的 + Adj + 一点儿",
+   "examples": [
+    {
+     "hanzi": "它比我想象的小一点儿。",
+     "pinyin": "Tā bǐ wǒ xiǎngxiàng de xiǎo yìdiǎnr.",
+     "vi": "Nó nhỏ hơn tôi tưởng một chút."
+    }
+   ]
+  },
+  {
+   "title": "Kết luận",
+   "formula": "总的来说，……",
+   "examples": [
+    {
+     "hanzi": "总的来说，这个电饭锅性价比很高。",
+     "pinyin": "Zǒng de lái shuō, zhège diànfànguō xìngjiàbǐ hěn gāo.",
+     "vi": "Nhìn chung, nồi cơm điện này rất đáng tiền."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo: \"有点儿 + Adj\" dùng cho điều không vừa ý (有点儿贵); \"一点儿\" đứng sau tính từ khi so sánh (小一点儿)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "评价",
+   "pinyin": "píngjià",
+   "hanViet": "bình giá",
+   "pos": "Danh từ",
+   "vi": "đánh giá",
+   "example": {
+    "hanzi": "写评价",
+    "pinyin": "xiě píngjià",
+    "vi": "viết đánh giá"
+   }
+  },
+  {
+   "hanzi": "优点",
+   "pinyin": "yōudiǎn",
+   "hanViet": "ưu điểm",
+   "pos": "Danh từ",
+   "vi": "ưu điểm",
+   "example": {
+    "hanzi": "很多优点",
+    "pinyin": "hěn duō yōudiǎn",
+    "vi": "nhiều ưu điểm"
+   }
+  },
+  {
+   "hanzi": "缺点",
+   "pinyin": "quēdiǎn",
+   "hanViet": "khuyết điểm",
+   "pos": "Danh từ",
+   "vi": "nhược điểm",
+   "example": {
+    "hanzi": "一个缺点",
+    "pinyin": "yí ge quēdiǎn",
+    "vi": "một nhược điểm"
+   }
+  },
+  {
+   "hanzi": "操作",
+   "pinyin": "cāozuò",
+   "hanViet": "thao tác",
+   "pos": "Động từ",
+   "vi": "thao tác",
+   "example": {
+    "hanzi": "操作简单",
+    "pinyin": "cāozuò jiǎndān",
+    "vi": "thao tác đơn giản"
+   }
+  },
+  {
+   "hanzi": "想象",
+   "pinyin": "xiǎngxiàng",
+   "hanViet": "tưởng tượng",
+   "pos": "Động từ",
+   "vi": "tưởng tượng",
+   "example": {
+    "hanzi": "比想象的好",
+    "pinyin": "bǐ xiǎngxiàng de hǎo",
+    "vi": "tốt hơn tưởng tượng"
+   }
+  },
+  {
+   "hanzi": "适合",
+   "pinyin": "shìhé",
+   "hanViet": "thích hợp",
+   "pos": "Động từ",
+   "vi": "phù hợp",
+   "example": {
+    "hanzi": "适合小家庭",
+    "pinyin": "shìhé xiǎo jiātíng",
+    "vi": "phù hợp gia đình nhỏ"
+   }
+  },
+  {
+   "hanzi": "性价比",
+   "pinyin": "xìngjiàbǐ",
+   "hanViet": "tính giá tỷ",
+   "pos": "Danh từ",
+   "vi": "tỷ lệ giá trị trên giá",
+   "example": {
+    "hanzi": "性价比高",
+    "pinyin": "xìngjiàbǐ gāo",
+    "vi": "đáng đồng tiền"
+   }
+  },
+  {
+   "hanzi": "推荐",
+   "pinyin": "tuījiàn",
+   "hanViet": "thôi tiến",
+   "pos": "Động từ",
+   "vi": "giới thiệu, đề xuất",
+   "example": {
+    "hanzi": "推荐给朋友",
+    "pinyin": "tuījiàn gěi péngyou",
+    "vi": "giới thiệu cho bạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "想象 nghĩa là gì?",
+   "options": [
+    "đánh giá",
+    "giới thiệu",
+    "tỷ lệ giá trị trên giá",
+    "tưởng tượng"
+   ],
+   "answer": 3,
+   "explain": "想象 (xiǎngxiàng): tưởng tượng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "它比我想象的小一点儿。",
+    "它比我想象的有点儿小。",
+    "它比我想象的很小。"
+   ],
+   "answer": 0,
+   "explain": "比 + B + Adj + 一点儿."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "米饭又香又软。",
+    "米饭又香和软。",
+    "米饭香又又软。"
+   ],
+   "answer": 0,
+   "explain": "又 + Adj + 又 + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "推荐",
+     "giới thiệu"
+    ],
+    [
+     "优点",
+     "ưu điểm"
+    ],
+    [
+     "操作",
+     "thao tác"
+    ],
+    [
+     "评价",
+     "đánh giá"
+    ]
+   ],
+   "explain": "推荐 giới thiệu · 优点 ưu điểm · 操作 thao tác · 评价 đánh giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào dùng để kết luận?",
+   "options": [
+    "总的来说，性价比很高。",
+    "第一，米饭很香。",
+    "不过，有点儿小。"
+   ],
+   "answer": 0,
+   "explain": "总的来说: nhìn chung."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这件衣服",
+   "after": "有点儿贵，但是质量很好。",
+   "options": [
+    "就是",
+    "就要",
+    "只要"
+   ],
+   "answer": 0,
+   "vi": "Chiếc áo này chỉ là hơi đắt, nhưng chất lượng rất tốt.",
+   "explain": "就是 + 有点儿 + Adj: nêu nhược điểm nhẹ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "把这家店",
+    "推荐给了",
+    "很多朋友"
+   ],
+   "vi": "Tôi đã giới thiệu cửa hàng này cho nhiều bạn bè.",
+   "explain": "把 + O + 推荐给 + người."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "想象",
+   "answer": "xiǎngxiàng",
+   "vi": "tưởng tượng",
+   "explain": "想象 đọc là xiǎngxiàng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "推荐",
+   "answer": "tuījiàn",
+   "vi": "giới thiệu",
+   "explain": "推荐 đọc là tuījiàn."
+  }
+ ]
+}

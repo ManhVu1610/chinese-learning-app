@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-23",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 23,
+ "title": "Trước … rồi …",
+ "desc": "先……再/然后……: thứ tự các hành động; 再 cho việc chưa làm, 然后 nối tiếp.",
+ "grammar": "先……再……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "老师，我想办银行卡，应该怎么做？",
+   "pinyin": "Lǎoshī, wǒ xiǎng bàn yínhángkǎ, yīnggāi zěnme zuò?",
+   "vi": "Thưa thầy, em muốn làm thẻ ngân hàng, nên làm thế nào?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你先带护照去银行，再填一张表。",
+   "pinyin": "Nǐ xiān dài hùzhào qù yínháng, zài tián yì zhāng biǎo.",
+   "vi": "Em mang hộ chiếu đến ngân hàng trước, rồi điền một tờ đơn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "填完表以后呢？",
+   "pinyin": "Tián wán biǎo yǐhòu ne?",
+   "vi": "Điền đơn xong thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "然后把表和护照给工作人员，最后设一个密码。",
+   "pinyin": "Ránhòu bǎ biǎo hé hùzhào gěi gōngzuò rényuán, zuìhòu shè yí ge mìmǎ.",
+   "vi": "Sau đó đưa đơn và hộ chiếu cho nhân viên, cuối cùng đặt một mật khẩu."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "要等很长时间吗？",
+   "pinyin": "Yào děng hěn cháng shíjiān ma?",
+   "vi": "Có phải đợi lâu không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "人多的话要等一会儿。你可以先在网上预约，再去银行。",
+   "pinyin": "Rén duō de huà yào děng yíhuìr. Nǐ kěyǐ xiān zài wǎng shang yùyuē, zài qù yínháng.",
+   "vi": "Đông người thì phải đợi một lúc. Em có thể đặt lịch trên mạng trước, rồi mới đến ngân hàng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好主意！我先吃午饭，然后去银行。",
+   "pinyin": "Hǎo zhǔyi! Wǒ xiān chī wǔfàn, ránhòu qù yínháng.",
+   "vi": "Ý hay ạ! Em ăn trưa trước, sau đó đến ngân hàng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "别忘了带护照。",
+   "pinyin": "Bié wàng le dài hùzhào.",
+   "vi": "Đừng quên mang hộ chiếu."
+  }
+ ],
+ "lecture": [
+  "先 V1，再 V2: làm V1 trước rồi mới V2 (thường cho việc sẽ làm).",
+  "先 V1，然后 V2，最后 V3: trình tự nhiều bước.",
+  "再 đứng ngay trước động từ, sau chủ ngữ; 然后 đứng đầu vế câu.",
+  "……以后 / V完……: sau khi xong …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình tự hai bước",
+   "formula": "S + 先 + V1，再 + V2",
+   "examples": [
+    {
+     "hanzi": "你先洗手，再吃饭。",
+     "pinyin": "Nǐ xiān xǐ shǒu, zài chī fàn.",
+     "vi": "Con rửa tay trước rồi ăn cơm."
+    },
+    {
+     "hanzi": "我们先买票，再进去。",
+     "pinyin": "Wǒmen xiān mǎi piào, zài jìnqu.",
+     "vi": "Chúng ta mua vé trước rồi vào."
+    }
+   ]
+  },
+  {
+   "title": "Trình tự nhiều bước",
+   "formula": "先 + V1，然后 + V2，最后 + V3",
+   "examples": [
+    {
+     "hanzi": "先填表，然后交表，最后设密码。",
+     "pinyin": "Xiān tián biǎo, ránhòu jiāo biǎo, zuìhòu shè mìmǎ.",
+     "vi": "Điền đơn, nộp đơn, cuối cùng đặt mật khẩu."
+    },
+    {
+     "hanzi": "我先吃饭，然后去银行。",
+     "pinyin": "Wǒ xiān chī fàn, ránhòu qù yínháng.",
+     "vi": "Tôi ăn cơm trước, sau đó đi ngân hàng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "再 ở đây không có nghĩa \"lại lần nữa\" mà là \"rồi mới\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "办",
+   "pinyin": "bàn",
+   "hanViet": "biện",
+   "pos": "Động từ",
+   "vi": "làm (thủ tục)",
+   "example": {
+    "hanzi": "办手续",
+    "pinyin": "bàn shǒuxù",
+    "vi": "làm thủ tục"
+   }
+  },
+  {
+   "hanzi": "银行卡",
+   "pinyin": "yínhángkǎ",
+   "hanViet": "ngân hàng tạp",
+   "pos": "Danh từ",
+   "vi": "thẻ ngân hàng",
+   "example": {
+    "hanzi": "一张银行卡",
+    "pinyin": "yì zhāng yínhángkǎ",
+    "vi": "một thẻ ngân hàng"
+   }
+  },
+  {
+   "hanzi": "护照",
+   "pinyin": "hùzhào",
+   "hanViet": "hộ chiếu",
+   "pos": "Danh từ",
+   "vi": "hộ chiếu",
+   "example": {
+    "hanzi": "带护照",
+    "pinyin": "dài hùzhào",
+    "vi": "mang hộ chiếu"
+   }
+  },
+  {
+   "hanzi": "填",
+   "pinyin": "tián",
+   "hanViet": "điền",
+   "pos": "Động từ",
+   "vi": "điền",
+   "example": {
+    "hanzi": "填表",
+    "pinyin": "tián biǎo",
+    "vi": "điền đơn"
+   }
+  },
+  {
+   "hanzi": "表",
+   "pinyin": "biǎo",
+   "hanViet": "biểu",
+   "pos": "Danh từ",
+   "vi": "tờ đơn, bảng",
+   "example": {
+    "hanzi": "一张表",
+    "pinyin": "yì zhāng biǎo",
+    "vi": "một tờ đơn"
+   }
+  },
+  {
+   "hanzi": "工作人员",
+   "pinyin": "gōngzuò rényuán",
+   "hanViet": "công tác nhân viên",
+   "pos": "Danh từ",
+   "vi": "nhân viên",
+   "example": {
+    "hanzi": "问工作人员",
+    "pinyin": "wèn gōngzuò rényuán",
+    "vi": "hỏi nhân viên"
+   }
+  },
+  {
+   "hanzi": "密码",
+   "pinyin": "mìmǎ",
+   "hanViet": "mật mã",
+   "pos": "Danh từ",
+   "vi": "mật khẩu",
+   "example": {
+    "hanzi": "设密码",
+    "pinyin": "shè mìmǎ",
+    "vi": "đặt mật khẩu"
+   }
+  },
+  {
+   "hanzi": "预约",
+   "pinyin": "yùyuē",
+   "hanViet": "dự ước",
+   "pos": "Động từ",
+   "vi": "đặt lịch hẹn",
+   "example": {
+    "hanzi": "网上预约",
+    "pinyin": "wǎng shang yùyuē",
+    "vi": "đặt lịch online"
+   }
+  },
+  {
+   "hanzi": "然后",
+   "pinyin": "ránhòu",
+   "hanViet": "nhiên hậu",
+   "pos": "Liên từ",
+   "vi": "sau đó",
+   "example": {
+    "hanzi": "然后呢？",
+    "pinyin": "Ránhòu ne?",
+    "vi": "Sau đó thì sao?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trước khi đến ngân hàng có thể làm gì?",
+   "audio": "你可以先在网上预约，再去银行。",
+   "options": [
+    "Đặt lịch online",
+    "Gọi điện",
+    "Gửi thư"
+   ],
+   "answer": 0,
+   "explain": "先在网上预约."
+  },
+  {
+   "type": "choice",
+   "prompt": "然后 nghĩa là gì?",
+   "options": [
+    "tờ đơn",
+    "nhân viên",
+    "điền",
+    "sau đó"
+   ],
+   "answer": 3,
+   "explain": "然后 (ránhòu): sau đó."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你先洗手，",
+   "after": "吃饭。",
+   "options": [
+    "再",
+    "又",
+    "还"
+   ],
+   "answer": 0,
+   "vi": "Con rửa tay trước rồi ăn cơm.",
+   "explain": "先……再……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "先",
+    "买票",
+    "再",
+    "进去"
+   ],
+   "vi": "Chúng ta mua vé trước rồi vào.",
+   "explain": "先 V1 再 V2."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "填",
+     "điền"
+    ],
+    [
+     "工作人员",
+     "nhân viên"
+    ],
+    [
+     "然后",
+     "sau đó"
+    ],
+    [
+     "表",
+     "tờ đơn"
+    ]
+   ],
+   "explain": "填 điền · 工作人员 nhân viên · 然后 sau đó · 表 tờ đơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "你先填表，再给工作人员。",
+    "你再填表，先给工作人员。",
+    "先你填表，你再给工作人员先。"
+   ],
+   "answer": 0,
+   "explain": "先 V1，再 V2."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "密码",
+   "answer": "mìmǎ",
+   "vi": "mật khẩu",
+   "explain": "密码 đọc là mìmǎ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "人多的话要等一会儿。你可以先在网上预约，再去银行。",
+   "pinyin": "Rén duō de huà yào děng yíhuìr. Nǐ kěyǐ xiān zài wǎng shang yùyuē, zài qù yínháng.",
+   "vi": "Đông người thì phải đợi một lúc. Em có thể đặt lịch trên mạng trước, rồi mới đến ngân hàng."
+  }
+ ]
+}

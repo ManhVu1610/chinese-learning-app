@@ -1,0 +1,302 @@
+{
+ "id": "hsk1-speaking-11",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 11,
+ "title": "Hôm nay thứ mấy",
+ "desc": "Hỏi và nói thứ trong tuần.",
+ "grammar": "星期几",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "李华，今天星期几？",
+   "pinyin": "Lǐ Huá, jīntiān xīngqī jǐ?",
+   "vi": "Lý Hoa, hôm nay thứ mấy?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "今天星期三。",
+   "pinyin": "Jīntiān xīngqīsān.",
+   "vi": "Hôm nay thứ Tư."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们星期几有汉语课？",
+   "pinyin": "Wǒmen xīngqī jǐ yǒu Hànyǔ kè?",
+   "vi": "Chúng ta có tiết tiếng Trung vào thứ mấy?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "星期一和星期四。",
+   "pinyin": "Xīngqīyī hé xīngqīsì.",
+   "vi": "Thứ Hai và thứ Năm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那明天有课！",
+   "pinyin": "Nà míngtiān yǒu kè!",
+   "vi": "Vậy mai có tiết rồi!"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "对，明天星期四。星期天我们休息。",
+   "pinyin": "Duì, míngtiān xīngqīsì. Xīngqītiān wǒmen xiūxi.",
+   "vi": "Đúng, mai thứ Năm. Chủ nhật mình nghỉ."
+  }
+ ],
+ "lecture": [
+  "星期 + số: 星期一 là thứ Hai, 星期二 là thứ Ba… 星期六 là thứ Bảy.",
+  "Chủ nhật: 星期天 hoặc 星期日.",
+  "Lưu ý số lệch: 星期三 là thứ Tư (không phải thứ Ba)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi thứ",
+   "formula": "今天 + 星期几？",
+   "examples": [
+    {
+     "hanzi": "明天星期几？",
+     "pinyin": "Míngtiān xīngqī jǐ?",
+     "vi": "Mai thứ mấy?"
+    }
+   ]
+  },
+  {
+   "title": "Nói thứ",
+   "formula": "今天 + 星期 + số",
+   "examples": [
+    {
+     "hanzi": "今天星期五。",
+     "pinyin": "Jīntiān xīngqīwǔ.",
+     "vi": "Hôm nay thứ Sáu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 今天是星期几吗; câu có 几 không thêm 吗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "hanViet": "tinh kỳ",
+   "pos": "Danh từ",
+   "vi": "tuần; thứ",
+   "example": {
+    "hanzi": "一个星期",
+    "pinyin": "yí ge xīngqī",
+    "vi": "một tuần"
+   }
+  },
+  {
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "hanViet": "kim thiên",
+   "pos": "Danh từ",
+   "vi": "hôm nay",
+   "example": {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay rất nóng."
+   }
+  },
+  {
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "hanViet": "minh thiên",
+   "pos": "Danh từ",
+   "vi": "ngày mai",
+   "example": {
+    "hanzi": "明天见！",
+    "pinyin": "Míngtiān jiàn!",
+    "vi": "Mai gặp!"
+   }
+  },
+  {
+   "hanzi": "星期一",
+   "pinyin": "xīngqīyī",
+   "hanViet": "tinh kỳ nhất",
+   "pos": "Danh từ",
+   "vi": "thứ Hai",
+   "example": {
+    "hanzi": "星期一我很忙。",
+    "pinyin": "Xīngqīyī wǒ hěn máng.",
+    "vi": "Thứ Hai tôi rất bận."
+   }
+  },
+  {
+   "hanzi": "星期三",
+   "pinyin": "xīngqīsān",
+   "hanViet": "tinh kỳ tam",
+   "pos": "Danh từ",
+   "vi": "thứ Tư",
+   "example": {
+    "hanzi": "今天星期三。",
+    "pinyin": "Jīntiān xīngqīsān.",
+    "vi": "Hôm nay thứ Tư."
+   }
+  },
+  {
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "hanViet": "tinh kỳ thiên",
+   "pos": "Danh từ",
+   "vi": "chủ nhật",
+   "example": {
+    "hanzi": "星期天你做什么？",
+    "pinyin": "Xīngqītiān nǐ zuò shénme?",
+    "vi": "Chủ nhật bạn làm gì?"
+   }
+  },
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "hanViet": "khóa",
+   "pos": "Danh từ",
+   "vi": "tiết học",
+   "example": {
+    "hanzi": "今天有课。",
+    "pinyin": "Jīntiān yǒu kè.",
+    "vi": "Hôm nay có tiết."
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "我想休息。",
+    "pinyin": "Wǒ xiǎng xiūxi.",
+    "vi": "Tôi muốn nghỉ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hôm nay thứ mấy?",
+   "audio": "今天星期三。",
+   "options": [
+    "Thứ Ba",
+    "Thứ Tư",
+    "Thứ Năm"
+   ],
+   "answer": 1,
+   "explain": "星期三 = thứ Tư."
+  },
+  {
+   "type": "choice",
+   "prompt": "课 nghĩa là gì?",
+   "options": [
+    "tuần",
+    "hôm nay",
+    "tiết học",
+    "thứ Hai"
+   ],
+   "answer": 2,
+   "explain": "课 (kè): tiết học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn quên hôm nay thứ mấy. Hỏi bạn bè thế nào?",
+   "options": [
+    "今天星期几？",
+    "今天几星期？",
+    "今天星期什么？"
+   ],
+   "answer": 0,
+   "explain": "今天星期几？"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Thứ Bảy\" nói thế nào?",
+   "options": [
+    "星期七",
+    "星期六",
+    "星期五"
+   ],
+   "answer": 1,
+   "explain": "Thứ Bảy = 星期六."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "休息",
+     "nghỉ ngơi"
+    ],
+    [
+     "星期三",
+     "thứ Tư"
+    ],
+    [
+     "今天",
+     "hôm nay"
+    ],
+    [
+     "星期一",
+     "thứ Hai"
+    ]
+   ],
+   "explain": "休息 nghỉ ngơi · 星期三 thứ Tư · 今天 hôm nay · 星期一 thứ Hai."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "星期",
+    "几"
+   ],
+   "vi": "Mai thứ mấy?",
+   "explain": "Thời gian + 星期几."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "今天",
+   "answer": "jīntiān",
+   "vi": "hôm nay",
+   "explain": "今天 đọc là jīntiān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "李华，今天星期几？",
+   "pinyin": "Lǐ Huá, jīntiān xīngqī jǐ?",
+   "vi": "Lý Hoa, hôm nay thứ mấy?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们星期几有汉语课？",
+   "pinyin": "Wǒmen xīngqī jǐ yǒu Hànyǔ kè?",
+   "vi": "Chúng ta có tiết tiếng Trung vào thứ mấy?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，明天星期四。星期天我们休息。",
+   "pinyin": "Duì, míngtiān xīngqīsì. Xīngqītiān wǒmen xiūxi.",
+   "vi": "Đúng, mai thứ Năm. Chủ nhật mình nghỉ."
+  }
+ ]
+}

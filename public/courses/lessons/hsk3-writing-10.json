@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-10",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 10,
+ "title": "Bộ Ngọc 王",
+ "desc": "Bộ 王 (ngọc) liên quan đến ngọc, đồ quý; luyện chữ 玩 现 球 环.",
+ "grammar": "王",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“王”在左边的时候，叫王字旁，其实是“玉”的意思。",
+   "pinyin": "“Wáng” zài zuǒbian de shíhou, jiào wángzìpáng, qíshí shì “yù” de yìsi.",
+   "vi": "Khi 王 ở bên trái, gọi là bộ vương, thực ra mang nghĩa \"ngọc\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "所以“玩、球、环”本来都和玉有关系吗？",
+   "pinyin": "Suǒyǐ “wán, qiú, huán” běnlái dōu hé yù yǒu guānxi ma?",
+   "vi": "Vậy \"玩, 球, 环\" vốn đều liên quan đến ngọc ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "是的。以前人们拿着玉玩儿，所以有“玩”。在左边时最后一横变成提。",
+   "pinyin": "Shì de. Yǐqián rénmen ná zhe yù wánr, suǒyǐ yǒu “wán”. Zài zuǒbian shí zuìhòu yì héng biàn chéng tí.",
+   "vi": "Đúng. Ngày xưa người ta cầm ngọc chơi nên có \"玩\". Khi ở bên trái, nét ngang cuối biến thành hất."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“现在”的“现”也是王字旁，右边是“见”。",
+   "pinyin": "“Xiànzài” de “xiàn” yě shì wángzìpáng, yòubian shì “jiàn”.",
+   "vi": "Chữ \"现\" trong \"hiện tại\" cũng là bộ vương, bên phải là 见."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“环境”的“环”右边是“不”。",
+   "pinyin": "Duì. “Huánjìng” de “huán” yòubian shì “bù”.",
+   "vi": "Đúng. Chữ \"环\" trong \"môi trường\" bên phải là 不."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：现在我们去公园玩儿球吧，那里环境很好。",
+   "pinyin": "Xiànzài wǒmen qù gōngyuán wánr qiú ba, nàlǐ huánjìng hěn hǎo.",
+   "vi": "Em viết một câu: Bây giờ chúng ta ra công viên chơi bóng đi, môi trường ở đó rất tốt."
+  }
+ ],
+ "lecture": [
+  "王 ở bên trái (bộ vương, nghĩa ngọc) viết 4 nét, nét cuối là hất.",
+  "玩 (ngoạn) = 王 + 元 · 现 (hiện) = 王 + 见 · 球 (cầu) = 王 + 求 · 环 (hoàn) = 王 + 不.",
+  "球: chữ 求 bên phải chỉ âm (qiú).",
+  "打篮球, 踢足球: chơi bóng rổ, đá bóng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 王",
+   "formula": "玩 · 现 · 球 · 环",
+   "examples": [
+    {
+     "hanzi": "我们去打篮球吧。",
+     "pinyin": "Wǒmen qù dǎ lánqiú ba.",
+     "vi": "Chúng ta đi chơi bóng rổ đi."
+    }
+   ]
+  },
+  {
+   "title": "Đề nghị",
+   "formula": "…吧",
+   "examples": [
+    {
+     "hanzi": "现在去吧。",
+     "pinyin": "Xiànzài qù ba.",
+     "vi": "Bây giờ đi thôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "玉 (ngọc) đứng riêng có thêm một chấm; ở bên trái bỏ chấm thành 王."
+ ],
+ "vocab": [
+  {
+   "hanzi": "玩",
+   "pinyin": "wán",
+   "hanViet": "ngoạn",
+   "pos": "Động từ",
+   "vi": "chơi",
+   "example": {
+    "hanzi": "去玩儿",
+    "pinyin": "qù wánr",
+    "vi": "đi chơi"
+   }
+  },
+  {
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "hanViet": "hiện tại",
+   "pos": "Danh từ",
+   "vi": "bây giờ",
+   "example": {
+    "hanzi": "现在几点",
+    "pinyin": "xiànzài jǐ diǎn",
+    "vi": "bây giờ mấy giờ"
+   }
+  },
+  {
+   "hanzi": "球",
+   "pinyin": "qiú",
+   "hanViet": "cầu",
+   "pos": "Danh từ",
+   "vi": "quả bóng",
+   "example": {
+    "hanzi": "打球",
+    "pinyin": "dǎ qiú",
+    "vi": "chơi bóng"
+   }
+  },
+  {
+   "hanzi": "环境",
+   "pinyin": "huánjìng",
+   "hanViet": "hoàn cảnh",
+   "pos": "Danh từ",
+   "vi": "môi trường",
+   "example": {
+    "hanzi": "保护环境",
+    "pinyin": "bǎohù huánjìng",
+    "vi": "bảo vệ môi trường"
+   }
+  },
+  {
+   "hanzi": "篮球",
+   "pinyin": "lánqiú",
+   "hanViet": "lam cầu",
+   "pos": "Danh từ",
+   "vi": "bóng rổ",
+   "example": {
+    "hanzi": "打篮球",
+    "pinyin": "dǎ lánqiú",
+    "vi": "chơi bóng rổ"
+   }
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "hanViet": "túc cầu",
+   "pos": "Danh từ",
+   "vi": "bóng đá",
+   "example": {
+    "hanzi": "踢足球",
+    "pinyin": "tī zúqiú",
+    "vi": "đá bóng"
+   }
+  },
+  {
+   "hanzi": "发现",
+   "pinyin": "fāxiàn",
+   "hanViet": "phát hiện",
+   "pos": "Động từ",
+   "vi": "phát hiện",
+   "example": {
+    "hanzi": "发现问题",
+    "pinyin": "fāxiàn wèntí",
+    "vi": "phát hiện vấn đề"
+   }
+  },
+  {
+   "hanzi": "公园",
+   "pinyin": "gōngyuán",
+   "hanViet": "công viên",
+   "pos": "Danh từ",
+   "vi": "công viên",
+   "example": {
+    "hanzi": "去公园",
+    "pinyin": "qù gōngyuán",
+    "vi": "đi công viên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "公园 nghĩa là gì?",
+   "options": [
+    "bây giờ",
+    "công viên",
+    "phát hiện",
+    "môi trường"
+   ],
+   "answer": 1,
+   "explain": "公园 (gōngyuán): công viên."
+  },
+  {
+   "type": "choice",
+   "prompt": "王 khi ở bên trái mang nghĩa gì?",
+   "options": [
+    "Ngọc",
+    "Vua",
+    "Đất"
+   ],
+   "answer": 0,
+   "explain": "王字旁 = 玉."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bên phải chữ 环 là gì?",
+   "options": [
+    "不",
+    "见",
+    "元"
+   ],
+   "answer": 0,
+   "explain": "环 = 王 + 不."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "篮球",
+     "bóng rổ"
+    ],
+    [
+     "球",
+     "quả bóng"
+    ],
+    [
+     "玩",
+     "chơi"
+    ],
+    [
+     "环境",
+     "môi trường"
+    ]
+   ],
+   "explain": "篮球 bóng rổ · 球 quả bóng · 玩 chơi · 环境 môi trường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có bộ 王?",
+   "options": [
+    "打",
+    "玩",
+    "球"
+   ],
+   "answer": 0,
+   "explain": "打 có bộ 扌."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "",
+   "after": "在我们去公园吧。",
+   "options": [
+    "现",
+    "玩",
+    "环"
+   ],
+   "answer": 0,
+   "vi": "Bây giờ chúng ta đi công viên đi.",
+   "explain": "现在 = bây giờ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "去",
+    "打篮球",
+    "吧"
+   ],
+   "vi": "Chúng ta đi chơi bóng rổ đi.",
+   "explain": "…吧 đề nghị."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "公园",
+   "answer": "gōngyuán",
+   "vi": "công viên",
+   "explain": "公园 đọc là gōngyuán."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "现在",
+   "answer": "xiànzài",
+   "vi": "bây giờ",
+   "explain": "现在 đọc là xiànzài."
+  }
+ ]
+}

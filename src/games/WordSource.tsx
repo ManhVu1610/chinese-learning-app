@@ -9,10 +9,12 @@ import { UNCATEGORIZED, useNotebook } from '../hooks/useNotebook'
 import type { Word } from '../types'
 import { dedupe, loadCharParts, loadLessons, topicIndex, TOPICS, topicName, type Lesson, type SourceTab } from './hanzi-write/data'
 import { onlyHanText } from './util'
+import { courseById, loadLesson, moduleById, READY_LESSONS, type LessonData } from '../courses/data'
+import { lessonWords } from '../courses/lesson/VocabStep'
 
 /**
  * Phần "Lấy từ" dùng chung cho các trò chơi cần nguồn từ:
- * tab Cấp HSK (bộ 2.0 cấp 1–6 hoặc 3.0 cấp 1–9), Chủ đề (27 nhóm), Bộ thủ (50 bộ), Khoá học (chưa có, làm mờ),
+ * tab Cấp HSK (bộ 2.0 cấp 1–6 hoặc 3.0 cấp 1–9), Chủ đề (27 nhóm), Bộ thủ (50 bộ), Khoá học (từ của các bài đã soạn),
  * Sổ từ (các bộ trong Sổ tay); thu hẹp thêm theo chủ đề. Lựa chọn lưu ở localStorage.
  */
 
@@ -25,6 +27,8 @@ export interface WordSourceConfig {
   topic: string
   radical: number
   set: string
+  /** Bài trong Khoá học (id bài, vd hsk1-grammar-listen-01) */
+  courseLesson?: string
   /** Thu hẹp theo chủ đề lớn ('' = tất cả) */
   narrow: string
 }
@@ -35,7 +39,7 @@ const TABS: { value: SourceTab; label: string; icon: typeof BookOpen; soon?: boo
   { value: 'hsk', label: 'Cấp HSK', icon: BookOpen },
   { value: 'topic', label: 'Chủ đề', icon: Tags },
   { value: 'radical', label: 'Bộ thủ', icon: Shapes },
-  { value: 'course', label: 'Khoá học', icon: LibraryBig, soon: true },
+  { value: 'course', label: 'Khoá học', icon: LibraryBig },
   { value: 'set', label: 'Sổ từ', icon: BookMarked },
 ]
 const LEVELS: Record<HskVersion, number[]> = { '2.0': [1, 2, 3, 4, 5, 6], '3.0': [1, 2, 3, 4, 5, 6, 7, 8, 9] }
@@ -50,8 +54,7 @@ const tile = (on: boolean) =>
 const KEY = 'game_word_source'
 const readSaved = (): WordSourceConfig => {
   try {
-    const v = { ...defaultWordSource, ...JSON.parse(localStorage.getItem(KEY) || '{}') } as WordSourceConfig
-    return v.tab === 'course' ? { ...v, tab: 'hsk' } : v
+    return { ...defaultWordSource, ...JSON.parse(localStorage.getItem(KEY) || '{}') } as WordSourceConfig
   } catch {
     return defaultWordSource
   }
@@ -75,12 +78,18 @@ export function useWordPool(config: WordSourceConfig, filter?: (w: Word) => bool
   const { sets } = useNotebook()
   const [lessons, setLessons] = useState<Lesson[]>([])
   const [parts, setParts] = useState<Record<string, { r?: number[] }>>({})
+  const [courseLessons, setCourseLessons] = useState<LessonData[] | null>(null)
   useEffect(() => {
     loadLessons().then(setLessons)
     loadCharParts().then(setParts)
   }, [])
+  useEffect(() => {
+    if (config.tab !== 'course' || courseLessons) return
+    Promise.all([...READY_LESSONS].map(loadLesson)).then((all) => setCourseLessons(all.filter((l): l is LessonData => Boolean(l))))
+  }, [config.tab, courseLessons])
+  const courseLesson = courseLessons?.find((l) => l.id === config.courseLesson) ?? courseLessons?.[0]
 
-  const tab: SourceTab = config.tab === 'course' ? 'hsk' : config.tab
+  const tab: SourceTab = config.tab
   const tIndex = useMemo(() => topicIndex(lessons), [lessons])
   const usableSets = useMemo(() => sets.filter((s) => s.words.length), [sets])
   const radical = commonRadicals.find((r) => r.id === config.radical) ?? commonRadicals[0]
@@ -110,10 +119,12 @@ export function useWordPool(config: WordSourceConfig, filter?: (w: Word) => bool
       }
       case 'set':
         return usableSets.find((s) => s.id === config.set)?.words ?? usableSets[0]?.words ?? []
+      case 'course':
+        return courseLesson ? lessonWords(courseLesson, null) : []
       default:
         return dictionary.filter((w) => w.hsk_level === config.level)
     }
-  }, [tab, config.level, config.topic, config.set, dictionary, lessons, radical, parts, usableSets])
+  }, [tab, config.level, config.topic, config.set, dictionary, lessons, radical, parts, usableSets, courseLesson])
 
   const pool = useMemo(() => {
     let list = dedupe(base).filter(ok)
@@ -135,10 +146,25 @@ export function useWordPool(config: WordSourceConfig, filter?: (w: Word) => bool
           : 'Bộ thủ'
         : tab === 'set'
           ? setName(config.set)
-          : `HSK ${version} · cấp ${config.level}`
+          : tab === 'course'
+            ? courseLesson
+              ? `${courseById(courseLesson.course)?.title ?? ''} · Bài ${courseLesson.number}: ${courseLesson.title}`
+              : 'Khoá học'
+            : `HSK ${version} · cấp ${config.level}`
   const label = main + (config.narrow && tab !== 'topic' ? ` · ${topicName(config.narrow)}` : '')
 
-  return { pool, label, loading: loading && (tab === 'hsk' || tab === 'radical'), tab, version, levelCount, topicCount, usableSets }
+  return {
+    pool,
+    label,
+    loading: (loading && (tab === 'hsk' || tab === 'radical')) || (tab === 'course' && !courseLessons),
+    tab,
+    version,
+    levelCount,
+    topicCount,
+    usableSets,
+    courseLessons: courseLessons ?? [],
+    courseLesson,
+  }
 }
 
 export type WordPool = ReturnType<typeof useWordPool>
@@ -157,7 +183,7 @@ export function WordSourcePanel({
 }) {
   const { t } = useTranslation()
   const set = (patch: Partial<WordSourceConfig>) => onChange({ ...value, ...patch })
-  const { tab, version, levelCount, topicCount, usableSets, pool, label, loading } = data
+  const { tab, version, levelCount, topicCount, usableSets, pool, label, loading, courseLessons, courseLesson } = data
   const levels = LEVELS[version]
 
   return (
@@ -261,6 +287,33 @@ export function WordSourcePanel({
               ))}
             </div>
           )}
+
+          {tab === 'course' &&
+            (loading ? (
+              <p className="py-1 text-sm text-ink-muted">{t('common.loading')}</p>
+            ) : courseLessons.length ? (
+              <div className="grid max-h-72 gap-2 overflow-y-auto pr-1 sm:grid-cols-2 [scrollbar-width:thin]">
+                {courseLessons.map((l) => (
+                  <button
+                    key={l.id}
+                    type="button"
+                    aria-pressed={courseLesson?.id === l.id}
+                    onClick={() => set({ courseLesson: l.id })}
+                    className={clsx(tile(courseLesson?.id === l.id), 'items-start text-left')}
+                  >
+                    <span className="text-[11px] font-bold text-ink-muted">
+                      {courseById(l.course)?.title} · {moduleById(l.module)?.name}
+                    </span>
+                    <span className="text-[13px] leading-tight font-bold">
+                      Bài {l.number}: {l.title}
+                    </span>
+                    <span className="text-[11px] text-ink-muted tabular-nums">{l.vocab.length} từ</span>
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <p className="py-1 text-sm text-ink-muted">Chưa có bài nào trong Khoá học.</p>
+            ))}
 
           {tab === 'set' &&
             (usableSets.length ? (

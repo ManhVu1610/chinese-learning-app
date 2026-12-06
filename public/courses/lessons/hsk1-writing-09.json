@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-09",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 9,
+ "title": "Bộ Nguyệt 月",
+ "desc": "Viết các chữ có bộ 月: tháng, bạn bè và các bộ phận cơ thể.",
+ "grammar": "月",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“月”是月亮，也是一个月的“月”。",
+   "pinyin": "“Yuè” shì yuèliang, yě shì yí ge yuè de “yuè”.",
+   "vi": "\"Nguyệt\" là mặt trăng, cũng là \"tháng\" trong một tháng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "两个“月”在一起是“朋”吗？",
+   "pinyin": "Liǎng ge “yuè” zài yìqǐ shì “péng” ma?",
+   "vi": "Hai chữ \"nguyệt\" đứng cạnh nhau là \"bằng\" phải không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，“朋友”的“朋”。两个月亮在一起，像好朋友。",
+   "pinyin": "Duì, “péngyou” de “péng”. Liǎng ge yuèliang zài yìqǐ, xiàng hǎo péngyou.",
+   "vi": "Đúng, \"bằng\" trong bạn bè. Hai mặt trăng cạnh nhau như đôi bạn thân."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“有”里面也有“月”！",
+   "pinyin": "“Yǒu” lǐmiàn yě yǒu “yuè”!",
+   "vi": "Trong chữ \"hữu\" cũng có \"nguyệt\"!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "是的。左边的“月”常常和身体有关系。",
+   "pinyin": "Shì de. Zuǒbian de “yuè” chángcháng hé shēntǐ yǒu guānxi.",
+   "vi": "Đúng vậy. \"Nguyệt\" bên trái thường liên quan đến cơ thể."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我知道了：“脸”和“脚”！",
+   "pinyin": "Wǒ zhīdào le: “liǎn” hé “jiǎo”!",
+   "vi": "Em biết rồi: \"mặt\" và \"chân\"!"
+  }
+ ],
+ "lecture": [
+  "Bộ 月 (nguyệt) = mặt trăng, tháng. Viết 4 nét: phẩy, ngang gập móc, hai nét ngang nhỏ bên trong.",
+  "月 đứng bên trái thường là dạng của 肉 (thịt), chỉ cơ thể: 脸 mặt, 脚 chân, 胖 béo.",
+  "朋 = 月 + 月: chữ 月 bên trái viết hẹp hơn, nét phẩy cuối thu ngắn lại.",
+  "有 = 𠂇 + 月: ngang trước, phẩy sau, rồi viết 月 bên dưới."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ghép đôi",
+   "formula": "月 + 月 = 朋",
+   "examples": [
+    {
+     "hanzi": "朋友",
+     "pinyin": "péngyou",
+     "vi": "bạn bè"
+    }
+   ]
+  },
+  {
+   "title": "月 bên trái chỉ cơ thể",
+   "formula": "月 + phần phải",
+   "examples": [
+    {
+     "hanzi": "脸",
+     "pinyin": "liǎn",
+     "vi": "mặt"
+    },
+    {
+     "hanzi": "脚",
+     "pinyin": "jiǎo",
+     "vi": "chân"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Viết tháng: số + 月. 一月 = tháng 1, 十二月 = tháng 12."
+ ],
+ "vocab": [
+  {
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "hanViet": "nguyệt",
+   "pos": "Danh từ",
+   "vi": "tháng; mặt trăng",
+   "example": {
+    "hanzi": "一个月",
+    "pinyin": "yí ge yuè",
+    "vi": "một tháng"
+   }
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "hanViet": "bằng hữu",
+   "pos": "Danh từ",
+   "vi": "bạn bè",
+   "example": {
+    "hanzi": "好朋友",
+    "pinyin": "hǎo péngyou",
+    "vi": "bạn thân"
+   }
+  },
+  {
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "hanViet": "hữu",
+   "pos": "Động từ",
+   "vi": "có",
+   "example": {
+    "hanzi": "有时间",
+    "pinyin": "yǒu shíjiān",
+    "vi": "có thời gian"
+   }
+  },
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "hanViet": "y phục",
+   "pos": "Danh từ",
+   "vi": "quần áo",
+   "example": {
+    "hanzi": "买衣服",
+    "pinyin": "mǎi yīfu",
+    "vi": "mua quần áo"
+   }
+  },
+  {
+   "hanzi": "能",
+   "pinyin": "néng",
+   "hanViet": "năng",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể",
+   "example": {
+    "hanzi": "能来吗",
+    "pinyin": "néng lái ma",
+    "vi": "đến được không"
+   }
+  },
+  {
+   "hanzi": "脸",
+   "pinyin": "liǎn",
+   "hanViet": "kiểm",
+   "pos": "Danh từ",
+   "vi": "mặt",
+   "example": {
+    "hanzi": "洗脸",
+    "pinyin": "xǐ liǎn",
+    "vi": "rửa mặt"
+   }
+  },
+  {
+   "hanzi": "脚",
+   "pinyin": "jiǎo",
+   "hanViet": "cước",
+   "pos": "Danh từ",
+   "vi": "chân, bàn chân",
+   "example": {
+    "hanzi": "左脚",
+    "pinyin": "zuǒ jiǎo",
+    "vi": "chân trái"
+   }
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "hanViet": "thân thể",
+   "pos": "Danh từ",
+   "vi": "cơ thể, sức khỏe",
+   "example": {
+    "hanzi": "身体很好",
+    "pinyin": "shēntǐ hěn hǎo",
+    "vi": "sức khỏe tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "脸 nghĩa là gì?",
+   "options": [
+    "có",
+    "tháng",
+    "mặt",
+    "bạn bè"
+   ],
+   "answer": 2,
+   "explain": "脸 (liǎn): mặt."
+  },
+  {
+   "type": "choice",
+   "prompt": "月 + 月 ghép thành chữ gì?",
+   "options": [
+    "朋",
+    "明",
+    "用"
+   ],
+   "answer": 0,
+   "explain": "月 + 月 = 朋 (bằng, bạn)."
+  },
+  {
+   "type": "choice",
+   "prompt": "月 bên trái chữ 脸 thường liên quan đến gì?",
+   "options": [
+    "Cơ thể",
+    "Mặt trăng",
+    "Thời gian"
+   ],
+   "answer": 0,
+   "explain": "月 bên trái là dạng của 肉, chỉ cơ thể."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "身体",
+     "cơ thể"
+    ],
+    [
+     "衣服",
+     "quần áo"
+    ],
+    [
+     "脚",
+     "chân"
+    ],
+    [
+     "有",
+     "có"
+    ]
+   ],
+   "explain": "身体 cơ thể · 衣服 quần áo · 脚 chân · 有 có."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tháng ba\" viết thế nào?",
+   "options": [
+    "三月",
+    "月三",
+    "三个月"
+   ],
+   "answer": 0,
+   "explain": "Số + 月 = tháng mấy; 三个月 là ba tháng (khoảng thời gian)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他是我的",
+   "after": "友。",
+   "options": [
+    "朋",
+    "明",
+    "用"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy là bạn của tôi.",
+   "explain": "朋友 = bạn bè."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "有",
+    "很多",
+    "朋友"
+   ],
+   "vi": "Tôi có rất nhiều bạn.",
+   "explain": "S + 有 + 很多 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "衣服",
+   "answer": "yīfu",
+   "vi": "quần áo",
+   "explain": "衣服 đọc là yīfu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "身体",
+   "answer": "shēntǐ",
+   "vi": "cơ thể",
+   "explain": "身体 đọc là shēntǐ."
+  }
+ ]
+}

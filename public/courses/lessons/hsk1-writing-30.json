@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-30",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 30,
+ "title": "Bộ Mịch 纟",
+ "desc": "Viết các chữ có bộ 纟 về sợi tơ, màu sắc, giấy.",
+ "grammar": "纟",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“纟”是丝线，叫“绞丝旁”。",
+   "pinyin": "“纟” shì sīxiàn, jiào “jiǎosīpáng”.",
+   "vi": "\"纟\" là sợi tơ, gọi là \"giảo ti bàng\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“红”、“绿”都有“纟”，以前的丝线有很多颜色。",
+   "pinyin": "“Hóng”, “lǜ” dōu yǒu “纟”, yǐqián de sīxiàn yǒu hěn duō yánsè.",
+   "vi": "\"Hồng\", \"lục\" đều có 纟, ngày xưa sợi tơ có nhiều màu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“给”、“纸”、“练习”的“练”也有“纟”。",
+   "pinyin": "Duì. “Gěi”, “zhǐ”, “liànxí” de “liàn” yě yǒu “纟”.",
+   "vi": "Đúng. \"Cấp\", \"chỉ\", \"luyện\" trong luyện tập cũng có 纟."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我已经练习了很多次。",
+   "pinyin": "Wǒ yǐjīng liànxí le hěn duō cì.",
+   "vi": "Em đã luyện tập rất nhiều lần rồi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！请给我一张纸，我来介绍一个新字。",
+   "pinyin": "Hěn hǎo! Qǐng gěi wǒ yì zhāng zhǐ, wǒ lái jièshào yí ge xīn zì.",
+   "vi": "Rất tốt! Đưa cô một tờ giấy, cô giới thiệu một chữ mới."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "给您。是几年级的字？",
+   "pinyin": "Gěi nín. Shì jǐ niánjí de zì?",
+   "vi": "Của cô đây ạ. Là chữ của lớp mấy ạ?"
+  }
+ ],
+ "lecture": [
+  "Bộ 糸 (mịch) = sợi tơ. Khi đứng bên trái giản thành 纟 (3 nét): phẩy gập, phẩy gập, hất.",
+  "Chữ có 纟 liên quan đến tơ, dây, vải, màu sắc: 红, 绿, 线, 纸, 练, 级.",
+  "红 = 纟 + 工 (gợi âm); 给 = 纟 + 合.",
+  "Ba bộ bên trái dễ nhầm: 纟 (tơ, 3 nét), 钅 (kim loại, 5 nét), 讠 (lời nói, 2 nét)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tơ bên trái",
+   "formula": "纟 + phần phải",
+   "examples": [
+    {
+     "hanzi": "红色",
+     "pinyin": "hóngsè",
+     "vi": "màu đỏ"
+    },
+    {
+     "hanzi": "绿色",
+     "pinyin": "lǜsè",
+     "vi": "màu xanh lá"
+    }
+   ]
+  },
+  {
+   "title": "Đưa cho ai",
+   "formula": "给 + người + vật",
+   "examples": [
+    {
+     "hanzi": "给你",
+     "pinyin": "gěi nǐ",
+     "vi": "đưa bạn"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nét hất cuối của 纟 đi lên phải, không viết thành nét ngang."
+ ],
+ "vocab": [
+  {
+   "hanzi": "红色",
+   "pinyin": "hóngsè",
+   "hanViet": "hồng sắc",
+   "pos": "Danh từ",
+   "vi": "màu đỏ",
+   "example": {
+    "hanzi": "红色的衣服",
+    "pinyin": "hóngsè de yīfu",
+    "vi": "quần áo màu đỏ"
+   }
+  },
+  {
+   "hanzi": "绿色",
+   "pinyin": "lǜsè",
+   "hanViet": "lục sắc",
+   "pos": "Danh từ",
+   "vi": "màu xanh lá",
+   "example": {
+    "hanzi": "绿色的茶",
+    "pinyin": "lǜsè de chá",
+    "vi": "trà xanh"
+   }
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Động từ",
+   "vi": "cho, đưa",
+   "example": {
+    "hanzi": "给我",
+    "pinyin": "gěi wǒ",
+    "vi": "đưa tôi"
+   }
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "hanViet": "dĩ kinh",
+   "pos": "Phó từ",
+   "vi": "đã",
+   "example": {
+    "hanzi": "已经来了",
+    "pinyin": "yǐjīng lái le",
+    "vi": "đã đến rồi"
+   }
+  },
+  {
+   "hanzi": "年级",
+   "pinyin": "niánjí",
+   "hanViet": "niên cấp",
+   "pos": "Danh từ",
+   "vi": "khối lớp",
+   "example": {
+    "hanzi": "一年级",
+    "pinyin": "yī niánjí",
+    "vi": "lớp một"
+   }
+  },
+  {
+   "hanzi": "纸",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Danh từ",
+   "vi": "giấy",
+   "example": {
+    "hanzi": "一张纸",
+    "pinyin": "yì zhāng zhǐ",
+    "vi": "một tờ giấy"
+   }
+  },
+  {
+   "hanzi": "练习",
+   "pinyin": "liànxí",
+   "hanViet": "luyện tập",
+   "pos": "Động từ",
+   "vi": "luyện tập",
+   "example": {
+    "hanzi": "练习写字",
+    "pinyin": "liànxí xiě zì",
+    "vi": "luyện viết chữ"
+   }
+  },
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "hanViet": "giới thiệu",
+   "pos": "Động từ",
+   "vi": "giới thiệu",
+   "example": {
+    "hanzi": "介绍一下",
+    "pinyin": "jièshào yíxià",
+    "vi": "giới thiệu một chút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "练习 nghĩa là gì?",
+   "options": [
+    "giới thiệu",
+    "khối lớp",
+    "giấy",
+    "luyện tập"
+   ],
+   "answer": 3,
+   "explain": "练习 (liànxí): luyện tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 纟 liên quan đến gì?",
+   "options": [
+    "Sợi tơ, dây",
+    "Kim loại",
+    "Lời nói"
+   ],
+   "answer": 0,
+   "explain": "纟 = 糸, sợi tơ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 纟?",
+   "options": [
+    "红",
+    "江",
+    "工"
+   ],
+   "answer": 0,
+   "explain": "红 = 纟 + 工; 江 có 氵."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "给",
+     "cho"
+    ],
+    [
+     "介绍",
+     "giới thiệu"
+    ],
+    [
+     "年级",
+     "khối lớp"
+    ],
+    [
+     "练习",
+     "luyện tập"
+    ]
+   ],
+   "explain": "给 cho · 介绍 giới thiệu · 年级 khối lớp · 练习 luyện tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "纟 ghép với phần nào thành chữ 给?",
+   "options": [
+    "合",
+    "拿",
+    "会"
+   ],
+   "answer": 0,
+   "explain": "给 = 纟 + 合."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我喜欢",
+   "after": "色。",
+   "options": [
+    "绿",
+    "录",
+    "禄"
+   ],
+   "answer": 0,
+   "vi": "Tôi thích màu xanh lá.",
+   "explain": "绿色 = màu xanh lá."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "给",
+    "我",
+    "一张纸"
+   ],
+   "vi": "Xin đưa tôi một tờ giấy.",
+   "explain": "请 + 给 + người + vật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "绿色",
+   "answer": "lǜsè",
+   "vi": "màu xanh lá",
+   "explain": "绿色 đọc là lǜsè."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "已经",
+   "answer": "yǐjīng",
+   "vi": "đã",
+   "explain": "已经 đọc là yǐjīng."
+  }
+ ]
+}

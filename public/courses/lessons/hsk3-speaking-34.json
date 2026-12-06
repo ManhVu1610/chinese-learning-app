@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-34",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 34,
+ "title": "Hẹn gặp và đổi lịch",
+ "desc": "Hẹn gặp, xin đổi lịch khi có việc đột xuất và chốt thời gian mới.",
+ "grammar": "改时间",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wa": {
+   "name": "王老师",
+   "hanViet": "Cô Vương",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王老师，我们约好星期四下午辅导，我能不能改个时间？",
+   "pinyin": "Wáng lǎoshī, wǒmen yuē hǎo xīngqīsì xiàwǔ fǔdǎo, wǒ néng bu néng gǎi ge shíjiān?",
+   "vi": "Cô Vương, mình hẹn chiều thứ năm phụ đạo, em có thể đổi giờ không ạ?"
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "怎么了？",
+   "pinyin": "Zěnme le?",
+   "vi": "Có chuyện gì vậy?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那天我要陪朋友去医院，真不好意思。",
+   "pinyin": "Nà tiān wǒ yào péi péngyou qù yīyuàn, zhēn bù hǎoyìsi.",
+   "vi": "Hôm đó em phải đi cùng bạn đến bệnh viện, thật ngại quá."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "没关系。星期五上午怎么样？",
+   "pinyin": "Méi guānxi. Xīngqīwǔ shàngwǔ zěnmeyàng?",
+   "vi": "Không sao. Sáng thứ sáu thì sao?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "星期五上午我有课。下午可以吗？",
+   "pinyin": "Xīngqīwǔ shàngwǔ wǒ yǒu kè. Xiàwǔ kěyǐ ma?",
+   "vi": "Sáng thứ sáu em có tiết. Chiều được không ạ?"
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "下午我两点以后有空。",
+   "pinyin": "Xiàwǔ wǒ liǎng diǎn yǐhòu yǒu kòng.",
+   "vi": "Chiều cô rảnh sau hai giờ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那就星期五下午两点半，还在您的办公室，行吗？",
+   "pinyin": "Nà jiù xīngqīwǔ xiàwǔ liǎng diǎn bàn, hái zài nín de bàngōngshì, xíng ma?",
+   "vi": "Vậy hai rưỡi chiều thứ sáu, vẫn ở văn phòng cô, được không ạ?"
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "行，就这么定了。",
+   "pinyin": "Xíng, jiù zhème dìng le.",
+   "vi": "Được, quyết vậy nhé."
+  }
+ ],
+ "lecture": [
+  "Hẹn: 我们约……点在……见 / 你……有空吗?",
+  "Xin đổi: 能不能改个时间? / 我们改到……吧.",
+  "Lý do kèm xin lỗi: 那天我要……，真不好意思.",
+  "Đề xuất và chốt: ……怎么样? / ……可以吗? / 就这么定了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin đổi lịch",
+   "formula": "能不能 + 改个时间 / 改到 + thời gian",
+   "examples": [
+    {
+     "hanzi": "我们能不能改到下周？",
+     "pinyin": "Wǒmen néng bu néng gǎi dào xià zhōu?",
+     "vi": "Chúng ta đổi sang tuần sau được không?"
+    },
+    {
+     "hanzi": "会议改到明天上午了。",
+     "pinyin": "Huìyì gǎi dào míngtiān shàngwǔ le.",
+     "vi": "Cuộc họp đổi sang sáng mai rồi."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi thời gian rảnh",
+   "formula": "你 + thời gian + 有空吗？",
+   "examples": [
+    {
+     "hanzi": "你星期六晚上有空吗？",
+     "pinyin": "Nǐ xīngqīliù wǎnshang yǒu kòng ma?",
+     "vi": "Tối thứ bảy bạn có rảnh không?"
+    },
+    {
+     "hanzi": "我三点以后都有空。",
+     "pinyin": "Wǒ sān diǎn yǐhòu dōu yǒu kòng.",
+     "vi": "Sau ba giờ tôi đều rảnh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "约好 = đã hẹn xong; 约 = hẹn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "约",
+   "pinyin": "yuē",
+   "hanViet": "ước",
+   "pos": "Động từ",
+   "vi": "hẹn",
+   "example": {
+    "hanzi": "约好",
+    "pinyin": "yuē hǎo",
+    "vi": "hẹn xong"
+   }
+  },
+  {
+   "hanzi": "辅导",
+   "pinyin": "fǔdǎo",
+   "hanViet": "phụ đạo",
+   "pos": "Động từ",
+   "vi": "phụ đạo",
+   "example": {
+    "hanzi": "辅导作业",
+    "pinyin": "fǔdǎo zuòyè",
+    "vi": "hướng dẫn làm bài"
+   }
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "hanViet": "bồi",
+   "pos": "Động từ",
+   "vi": "đi cùng",
+   "example": {
+    "hanzi": "陪朋友",
+    "pinyin": "péi péngyou",
+    "vi": "đi cùng bạn"
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "去医院",
+    "pinyin": "qù yīyuàn",
+    "vi": "đi bệnh viện"
+   }
+  },
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Động từ",
+   "vi": "rảnh",
+   "example": {
+    "hanzi": "有空吗",
+    "pinyin": "yǒu kòng ma",
+    "vi": "có rảnh không"
+   }
+  },
+  {
+   "hanzi": "办公室",
+   "pinyin": "bàngōngshì",
+   "hanViet": "biện công thất",
+   "pos": "Danh từ",
+   "vi": "văn phòng",
+   "example": {
+    "hanzi": "在办公室",
+    "pinyin": "zài bàngōngshì",
+    "vi": "ở văn phòng"
+   }
+  },
+  {
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "hanViet": "thời gian",
+   "pos": "Danh từ",
+   "vi": "thời gian",
+   "example": {
+    "hanzi": "改时间",
+    "pinyin": "gǎi shíjiān",
+    "vi": "đổi giờ"
+   }
+  },
+  {
+   "hanzi": "下周",
+   "pinyin": "xià zhōu",
+   "hanViet": "hạ chu",
+   "pos": "Danh từ",
+   "vi": "tuần sau",
+   "example": {
+    "hanzi": "下周见",
+    "pinyin": "xià zhōu jiàn",
+    "vi": "tuần sau gặp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Họ hẹn lại vào lúc nào?",
+   "audio": "那就星期五下午两点半，还在您的办公室，行吗？",
+   "options": [
+    "2 giờ rưỡi chiều thứ sáu",
+    "Sáng thứ sáu",
+    "Chiều thứ năm"
+   ],
+   "answer": 0,
+   "explain": "星期五下午两点半."
+  },
+  {
+   "type": "choice",
+   "prompt": "办公室 nghĩa là gì?",
+   "options": [
+    "văn phòng",
+    "rảnh",
+    "tuần sau",
+    "thời gian"
+   ],
+   "answer": 0,
+   "explain": "办公室 (bàngōngshì): văn phòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn đổi buổi hẹn sang tuần sau. Bạn nói gì?",
+   "options": [
+    "我们能不能改到下周？",
+    "我们下周不见了。",
+    "下周你改我吗？"
+   ],
+   "answer": 0,
+   "explain": "改到 + thời gian."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao An Na xin đổi lịch?",
+   "options": [
+    "Đi cùng bạn đến bệnh viện",
+    "Bị ốm",
+    "Có bài thi"
+   ],
+   "answer": 0,
+   "explain": "陪朋友去医院."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "辅导",
+     "phụ đạo"
+    ],
+    [
+     "下周",
+     "tuần sau"
+    ],
+    [
+     "办公室",
+     "văn phòng"
+    ],
+    [
+     "陪",
+     "đi cùng"
+    ]
+   ],
+   "explain": "辅导 phụ đạo · 下周 tuần sau · 办公室 văn phòng · 陪 đi cùng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "星期六",
+    "晚上",
+    "有空",
+    "吗"
+   ],
+   "vi": "Tối thứ bảy bạn có rảnh không?",
+   "explain": "Hỏi thời gian rảnh."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医院",
+   "answer": "yīyuàn",
+   "vi": "bệnh viện",
+   "explain": "医院 đọc là yīyuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "王老师，我们约好星期四下午辅导，我能不能改个时间？",
+   "pinyin": "Wáng lǎoshī, wǒmen yuē hǎo xīngqīsì xiàwǔ fǔdǎo, wǒ néng bu néng gǎi ge shíjiān?",
+   "vi": "Cô Vương, mình hẹn chiều thứ năm phụ đạo, em có thể đổi giờ không ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那天我要陪朋友去医院，真不好意思。",
+   "pinyin": "Nà tiān wǒ yào péi péngyou qù yīyuàn, zhēn bù hǎoyìsi.",
+   "vi": "Hôm đó em phải đi cùng bạn đến bệnh viện, thật ngại quá."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那就星期五下午两点半，还在您的办公室，行吗？",
+   "pinyin": "Nà jiù xīngqīwǔ xiàwǔ liǎng diǎn bàn, hái zài nín de bàngōngshì, xíng ma?",
+   "vi": "Vậy hai rưỡi chiều thứ sáu, vẫn ở văn phòng cô, được không ạ?"
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-speaking-16",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 16,
+ "title": "Gọi món ở quán",
+ "desc": "Gọi món, gọi đồ uống và tính tiền ở quán ăn.",
+ "grammar": "我要……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ viên",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "fw",
+   "hanzi": "您好，您要什么？",
+   "pinyin": "Nín hǎo, nín yào shénme?",
+   "vi": "Chào anh, anh dùng gì ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我要一碗牛肉面。",
+   "pinyin": "Wǒ yào yì wǎn niúròu miàn.",
+   "vi": "Cho tôi một bát mì bò."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "喝什么？",
+   "pinyin": "Hē shénme?",
+   "vi": "Anh uống gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一杯茶，谢谢。",
+   "pinyin": "Yì bēi chá, xièxie.",
+   "vi": "Một cốc trà, cảm ơn."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好的，请等一下。",
+   "pinyin": "Hǎo de, qǐng děng yíxià.",
+   "vi": "Vâng, anh chờ chút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "服务员，买单！",
+   "pinyin": "Fúwùyuán, mǎi dān!",
+   "vi": "Phục vụ ơi, tính tiền!"
+  }
+ ],
+ "lecture": [
+  "Gọi món: 我要 + số + lượng từ + món: 我要一碗面.",
+  "Lượng từ hay dùng: 碗 (bát), 杯 (cốc), 个 (cái), 瓶 (chai).",
+  "Gọi tính tiền: 服务员，买单！ hoặc 结账."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gọi món",
+   "formula": "我要 + số + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "我要一杯咖啡。",
+     "pinyin": "Wǒ yào yì bēi kāfēi.",
+     "vi": "Cho tôi một cốc cà phê."
+    },
+    {
+     "hanzi": "我要两碗米饭。",
+     "pinyin": "Wǒ yào liǎng wǎn mǐfàn.",
+     "vi": "Cho tôi hai bát cơm."
+    }
+   ]
+  },
+  {
+   "title": "Gọi nhân viên",
+   "formula": "服务员，+ yêu cầu",
+   "examples": [
+    {
+     "hanzi": "服务员，再来一杯茶。",
+     "pinyin": "Fúwùyuán, zài lái yì bēi chá.",
+     "vi": "Phục vụ ơi, thêm một cốc trà."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Gọi 2 phần dùng 两: 两碗, không nói 二碗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "要",
+   "pinyin": "yào",
+   "hanViet": "yếu",
+   "pos": "Động từ",
+   "vi": "muốn, lấy",
+   "example": {
+    "hanzi": "我要这个。",
+    "pinyin": "Wǒ yào zhège.",
+    "vi": "Tôi lấy cái này."
+   }
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "hanViet": "oản",
+   "pos": "Lượng từ",
+   "vi": "bát",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "牛肉",
+   "pinyin": "niúròu",
+   "hanViet": "ngưu nhục",
+   "pos": "Danh từ",
+   "vi": "thịt bò",
+   "example": {
+    "hanzi": "我不吃牛肉。",
+    "pinyin": "Wǒ bù chī niúròu.",
+    "vi": "Tôi không ăn thịt bò."
+   }
+  },
+  {
+   "hanzi": "面",
+   "pinyin": "miàn",
+   "hanViet": "miến",
+   "pos": "Danh từ",
+   "vi": "mì",
+   "example": {
+    "hanzi": "我想吃面。",
+    "pinyin": "Wǒ xiǎng chī miàn.",
+    "vi": "Tôi muốn ăn mì."
+   }
+  },
+  {
+   "hanzi": "杯",
+   "pinyin": "bēi",
+   "hanViet": "bôi",
+   "pos": "Lượng từ",
+   "vi": "cốc",
+   "example": {
+    "hanzi": "一杯水",
+    "pinyin": "yì bēi shuǐ",
+    "vi": "một cốc nước"
+   }
+  },
+  {
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "hanViet": "trà",
+   "pos": "Danh từ",
+   "vi": "trà",
+   "example": {
+    "hanzi": "我喝茶。",
+    "pinyin": "Wǒ hē chá.",
+    "vi": "Tôi uống trà."
+   }
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "hanViet": "mễ phạn",
+   "pos": "Danh từ",
+   "vi": "cơm",
+   "example": {
+    "hanzi": "我要米饭。",
+    "pinyin": "Wǒ yào mǐfàn.",
+    "vi": "Cho tôi cơm."
+   }
+  },
+  {
+   "hanzi": "买单",
+   "pinyin": "mǎi dān",
+   "hanViet": "mãi đơn",
+   "pos": "Động từ",
+   "vi": "tính tiền",
+   "example": {
+    "hanzi": "服务员，买单！",
+    "pinyin": "Fúwùyuán, mǎi dān!",
+    "vi": "Phục vụ ơi, tính tiền!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David gọi món gì?",
+   "audio": "我要一碗牛肉面。",
+   "options": [
+    "Cơm rang",
+    "Mì bò",
+    "Bánh bao"
+   ],
+   "answer": 1,
+   "explain": "牛肉面 = mì bò."
+  },
+  {
+   "type": "choice",
+   "prompt": "买单 nghĩa là gì?",
+   "options": [
+    "trà",
+    "tính tiền",
+    "bát",
+    "thịt bò"
+   ],
+   "answer": 1,
+   "explain": "买单 (mǎi dān): tính tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ăn xong, bạn muốn trả tiền. Gọi nhân viên thế nào?",
+   "options": [
+    "服务员，买单！",
+    "服务员，你好吗？",
+    "服务员，再见！"
+   ],
+   "answer": 0,
+   "explain": "买单 = tính tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cho tôi hai cốc trà\" là câu nào?",
+   "options": [
+    "我要二杯茶。",
+    "我要两杯茶。",
+    "我要茶两杯。"
+   ],
+   "answer": 1,
+   "explain": "Hai + lượng từ dùng 两."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "面",
+     "mì"
+    ],
+    [
+     "碗",
+     "bát"
+    ],
+    [
+     "茶",
+     "trà"
+    ],
+    [
+     "牛肉",
+     "thịt bò"
+    ]
+   ],
+   "explain": "面 mì · 碗 bát · 茶 trà · 牛肉 thịt bò."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "要",
+    "一杯",
+    "咖啡"
+   ],
+   "vi": "Cho tôi một cốc cà phê.",
+   "explain": "我要 + số + lượng từ + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "买单",
+   "answer": "mǎi dān",
+   "vi": "tính tiền",
+   "explain": "买单 đọc là mǎi dān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "您好，您要什么？",
+   "pinyin": "Nín hǎo, nín yào shénme?",
+   "vi": "Chào anh, anh dùng gì ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我要一碗牛肉面。",
+   "pinyin": "Wǒ yào yì wǎn niúròu miàn.",
+   "vi": "Cho tôi một bát mì bò."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的，请等一下。",
+   "pinyin": "Hǎo de, qǐng děng yíxià.",
+   "vi": "Vâng, anh chờ chút."
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-32",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 32,
+ "title": "Muốn và cần",
+ "desc": "Phân biệt 想 (muốn, mong) và 要 (muốn chắc chắn, cần, lấy); nói \"không muốn\" bằng 不想.",
+ "grammar": "想 · 要",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你想买什么？",
+   "pinyin": "Xiǎolán, nǐ xiǎng mǎi shénme?",
+   "vi": "Tiểu Lan, bạn muốn mua gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我想买一个新书包。我的书包坏了。",
+   "pinyin": "Wǒ xiǎng mǎi yí ge xīn shūbāo. Wǒ de shūbāo huài le.",
+   "vi": "Mình muốn mua một cái cặp mới. Cặp mình hỏng rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这个蓝色的怎么样？",
+   "pinyin": "Zhège lánsè de zěnmeyàng?",
+   "vi": "Cái màu xanh này thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "很好看。服务员，我要这个。",
+   "pinyin": "Hěn hǎokàn. Fúwùyuán, wǒ yào zhège.",
+   "vi": "Đẹp lắm. Chị ơi, em lấy cái này."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你还要别的吗？",
+   "pinyin": "Nǐ hái yào bié de ma?",
+   "vi": "Bạn còn cần gì khác không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不要了。我要去银行，你去不去？",
+   "pinyin": "Bú yào le. Wǒ yào qù yínháng, nǐ qù bu qù?",
+   "vi": "Không cần nữa. Mình phải đi ngân hàng, bạn đi không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我不想去，我有点儿累。",
+   "pinyin": "Wǒ bù xiǎng qù, wǒ yǒudiǎnr lèi.",
+   "vi": "Mình không muốn đi, mình hơi mệt."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那你在咖啡馆等我吧。",
+   "pinyin": "Nà nǐ zài kāfēiguǎn děng wǒ ba.",
+   "vi": "Vậy bạn đợi mình ở quán cà phê nhé."
+  }
+ ],
+ "lecture": [
+  "想 + V = muốn, mong (ý nhẹ nhàng): 我想买一个书包.",
+  "要 + V = muốn chắc chắn, sắp, phải: 我要去银行.",
+  "要 + danh từ = cần, lấy (khi mua hàng, gọi món): 我要这个.",
+  "\"Không muốn\" nói 不想; 不要 + V nghĩa là \"đừng\": 不要说话."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mong muốn",
+   "formula": "S + 想 / 要 + V",
+   "examples": [
+    {
+     "hanzi": "我想去中国旅行。",
+     "pinyin": "Wǒ xiǎng qù Zhōngguó lǚxíng.",
+     "vi": "Tôi muốn đi du lịch Trung Quốc."
+    },
+    {
+     "hanzi": "我要学好汉语。",
+     "pinyin": "Wǒ yào xué hǎo Hànyǔ.",
+     "vi": "Tôi nhất định phải học giỏi tiếng Hán."
+    }
+   ]
+  },
+  {
+   "title": "Lấy, cần",
+   "formula": "S + 要 + số lượng + N",
+   "examples": [
+    {
+     "hanzi": "我要两杯咖啡。",
+     "pinyin": "Wǒ yào liǎng bēi kāfēi.",
+     "vi": "Tôi lấy hai cốc cà phê."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "想 còn nghĩa là nhớ: 我想妈妈 (tôi nhớ mẹ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "hanViet": "tưởng",
+   "pos": "Động từ năng nguyện",
+   "vi": "muốn; nhớ",
+   "example": {
+    "hanzi": "我想回家。",
+    "pinyin": "Wǒ xiǎng huí jiā.",
+    "vi": "Tôi muốn về nhà."
+   }
+  },
+  {
+   "hanzi": "要",
+   "pinyin": "yào",
+   "hanViet": "yếu",
+   "pos": "Động từ",
+   "vi": "muốn, cần, lấy",
+   "example": {
+    "hanzi": "你要什么？",
+    "pinyin": "Nǐ yào shénme?",
+    "vi": "Bạn lấy gì?"
+   }
+  },
+  {
+   "hanzi": "书包",
+   "pinyin": "shūbāo",
+   "hanViet": "thư bao",
+   "pos": "Danh từ",
+   "vi": "cặp sách",
+   "example": {
+    "hanzi": "我的书包很重。",
+    "pinyin": "Wǒ de shūbāo hěn zhòng.",
+    "vi": "Cặp sách tôi rất nặng."
+   }
+  },
+  {
+   "hanzi": "坏",
+   "pinyin": "huài",
+   "hanViet": "hoại",
+   "pos": "Tính từ",
+   "vi": "hỏng",
+   "example": {
+    "hanzi": "电脑坏了。",
+    "pinyin": "Diànnǎo huài le.",
+    "vi": "Máy tính hỏng rồi."
+   }
+  },
+  {
+   "hanzi": "蓝色",
+   "pinyin": "lánsè",
+   "hanViet": "lam sắc",
+   "pos": "Danh từ",
+   "vi": "màu xanh lam",
+   "example": {
+    "hanzi": "天是蓝色的。",
+    "pinyin": "Tiān shì lánsè de.",
+    "vi": "Trời màu xanh."
+   }
+  },
+  {
+   "hanzi": "好看",
+   "pinyin": "hǎokàn",
+   "hanViet": "hảo khán",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "这件衣服很好看。",
+    "pinyin": "Zhè jiàn yīfu hěn hǎokàn.",
+    "vi": "Bộ đồ này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "别的",
+   "pinyin": "bié de",
+   "hanViet": "biệt đích",
+   "pos": "Đại từ",
+   "vi": "cái khác",
+   "example": {
+    "hanzi": "还有别的吗？",
+    "pinyin": "Hái yǒu bié de ma?",
+    "vi": "Còn cái khác không?"
+   }
+  },
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "我去银行取钱。",
+    "pinyin": "Wǒ qù yínháng qǔ qián.",
+    "vi": "Tôi đi ngân hàng rút tiền."
+   }
+  },
+  {
+   "hanzi": "咖啡馆",
+   "pinyin": "kāfēiguǎn",
+   "hanViet": "già phê quán",
+   "pos": "Danh từ",
+   "vi": "quán cà phê",
+   "example": {
+    "hanzi": "我们在咖啡馆见。",
+    "pinyin": "Wǒmen zài kāfēiguǎn jiàn.",
+    "vi": "Chúng ta gặp ở quán cà phê."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Tiểu Lan muốn mua cặp mới?",
+   "audio": "我想买一个新书包。我的书包坏了。",
+   "options": [
+    "Cặp cũ bị hỏng",
+    "Cặp cũ quá nhỏ",
+    "Mua tặng bạn"
+   ],
+   "answer": 0,
+   "explain": "书包坏了 = cặp hỏng rồi."
+  },
+  {
+   "type": "choice",
+   "prompt": "要 nghĩa là gì?",
+   "options": [
+    "cái khác",
+    "hỏng",
+    "cặp sách",
+    "muốn"
+   ],
+   "answer": 3,
+   "explain": "要 (yào): muốn, cần, lấy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我不",
+   "after": "去，我有点儿累。",
+   "options": [
+    "想",
+    "要",
+    "会"
+   ],
+   "answer": 0,
+   "vi": "Tôi không muốn đi, tôi hơi mệt.",
+   "explain": "\"Không muốn\" dùng 不想."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "要",
+    "两杯",
+    "咖啡"
+   ],
+   "vi": "Tôi lấy hai cốc cà phê.",
+   "explain": "S + 要 + số lượng + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "书包",
+     "cặp sách"
+    ],
+    [
+     "蓝色",
+     "màu xanh lam"
+    ],
+    [
+     "想",
+     "muốn"
+    ],
+    [
+     "咖啡馆",
+     "quán cà phê"
+    ]
+   ],
+   "explain": "书包 cặp sách · 蓝色 màu xanh lam · 想 muốn · 咖啡馆 quán cà phê."
+  },
+  {
+   "type": "choice",
+   "prompt": "Gọi món ở quán, nói thế nào?",
+   "options": [
+    "我要一碗面条。",
+    "我想一碗面条。",
+    "我会一碗面条。"
+   ],
+   "answer": 0,
+   "explain": "Lấy, gọi món: 要 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "蓝色",
+   "answer": "lánsè",
+   "vi": "màu xanh lam",
+   "explain": "蓝色 đọc là lánsè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想买一个新书包。我的书包坏了。",
+   "pinyin": "Wǒ xiǎng mǎi yí ge xīn shūbāo. Wǒ de shūbāo huài le.",
+   "vi": "Mình muốn mua một cái cặp mới. Cặp mình hỏng rồi."
+  }
+ ]
+}

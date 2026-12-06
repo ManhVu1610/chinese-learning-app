@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-05",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 5,
+ "title": "Bộ Hỏa 火 灬",
+ "desc": "Bộ 火 và 灬 (bốn chấm lửa); luyện chữ 热 点 照 炒.",
+ "grammar": "火 灬",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“火”在左边写成“火”，在下面常常写成四个点“灬”。",
+   "pinyin": "“Huǒ” zài zuǒbian xiě chéng “huǒ”, zài xiàmian chángcháng xiě chéng sì ge diǎn “灬”.",
+   "vi": "\"火\" bên trái viết là 火, ở dưới thường viết thành bốn chấm 灬."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“热”下面有四个点，因为有火就热！",
+   "pinyin": "“Rè” xiàmian yǒu sì ge diǎn, yīnwèi yǒu huǒ jiù rè!",
+   "vi": "Dưới \"热\" có bốn chấm, vì có lửa thì nóng!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“点”、“照”下面也是“灬”。",
+   "pinyin": "Duì. “Diǎn”, “zhào” xiàmian yě shì “灬”.",
+   "vi": "Đúng. Dưới \"点\", \"照\" cũng là 灬."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“炒菜”的“炒”左边是“火”。",
+   "pinyin": "“Chǎo cài” de “chǎo” zuǒbian shì “huǒ”.",
+   "vi": "Chữ \"炒\" trong \"炒菜\" bên trái là 火."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "四个点从左到右写，第一个点向左，后面三个向右。",
+   "pinyin": "Sì ge diǎn cóng zuǒ dào yòu xiě, dì yī ge diǎn xiàng zuǒ, hòumian sān ge xiàng yòu.",
+   "vi": "Bốn chấm viết từ trái sang phải, chấm đầu hướng trái, ba chấm sau hướng phải."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天很热，我们去照相吧。",
+   "pinyin": "Jīntiān hěn rè, wǒmen qù zhàoxiàng ba.",
+   "vi": "Hôm nay nóng quá, chúng ta đi chụp ảnh nhé."
+  }
+ ],
+ "lecture": [
+  "火 (lửa) 4 nét: 丶 丿 丿 ㇏; đứng trái: nét cuối thu ngắn thành chấm.",
+  "灬 = lửa ở dưới chữ: 热 (nóng), 点 (điểm, giờ), 照 (chiếu, chụp).",
+  "炒 (xào) = 火 + 少: nấu bằng lửa.",
+  "灬 viết 4 chấm trái → phải, chấm đầu hơi nghiêng trái."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 灬",
+   "formula": "热 · 点 · 照",
+   "examples": [
+    {
+     "hanzi": "今天很热。",
+     "pinyin": "Jīntiān hěn rè.",
+     "vi": "Hôm nay rất nóng."
+    }
+   ]
+  },
+  {
+   "title": "Chữ có 火",
+   "formula": "炒 · 灯 · 烧",
+   "examples": [
+    {
+     "hanzi": "妈妈在炒菜。",
+     "pinyin": "Māma zài chǎo cài.",
+     "vi": "Mẹ đang xào rau."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không phải chữ nào có 灬 cũng liên quan lửa: 熊 (gấu), 然 (nhiên) chỉ mượn hình."
+ ],
+ "vocab": [
+  {
+   "hanzi": "火",
+   "pinyin": "huǒ",
+   "hanViet": "hỏa",
+   "pos": "Danh từ",
+   "vi": "lửa",
+   "example": {
+    "hanzi": "火车",
+    "pinyin": "huǒchē",
+    "vi": "tàu hỏa"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "天气很热",
+    "pinyin": "tiānqì hěn rè",
+    "vi": "trời rất nóng"
+   }
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Lượng từ",
+   "vi": "giờ, điểm",
+   "example": {
+    "hanzi": "三点",
+    "pinyin": "sān diǎn",
+    "vi": "ba giờ"
+   }
+  },
+  {
+   "hanzi": "照相",
+   "pinyin": "zhàoxiàng",
+   "hanViet": "chiếu tướng",
+   "pos": "Động từ",
+   "vi": "chụp ảnh",
+   "example": {
+    "hanzi": "去照相",
+    "pinyin": "qù zhàoxiàng",
+    "vi": "đi chụp ảnh"
+   }
+  },
+  {
+   "hanzi": "炒",
+   "pinyin": "chǎo",
+   "hanViet": "sao",
+   "pos": "Động từ",
+   "vi": "xào",
+   "example": {
+    "hanzi": "炒饭",
+    "pinyin": "chǎofàn",
+    "vi": "cơm rang"
+   }
+  },
+  {
+   "hanzi": "灯",
+   "pinyin": "dēng",
+   "hanViet": "đăng",
+   "pos": "Danh từ",
+   "vi": "đèn",
+   "example": {
+    "hanzi": "开灯",
+    "pinyin": "kāi dēng",
+    "vi": "bật đèn"
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "rau, món ăn",
+   "example": {
+    "hanzi": "做菜",
+    "pinyin": "zuò cài",
+    "vi": "nấu ăn"
+   }
+  },
+  {
+   "hanzi": "然后",
+   "pinyin": "ránhòu",
+   "hanViet": "nhiên hậu",
+   "pos": "Liên từ",
+   "vi": "sau đó",
+   "example": {
+    "hanzi": "然后去",
+    "pinyin": "ránhòu qù",
+    "vi": "sau đó đi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "炒 nghĩa là gì?",
+   "options": [
+    "xào",
+    "giờ",
+    "chụp ảnh",
+    "nóng"
+   ],
+   "answer": 0,
+   "explain": "炒 (chǎo): xào."
+  },
+  {
+   "type": "choice",
+   "prompt": "灬 là dạng của bộ nào?",
+   "options": [
+    "火",
+    "水",
+    "心"
+   ],
+   "answer": 0,
+   "explain": "灬 = 火 ở dưới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 灬?",
+   "options": [
+    "热",
+    "炒",
+    "灯"
+   ],
+   "answer": 0,
+   "explain": "热 dưới có 灬."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "照相",
+     "chụp ảnh"
+    ],
+    [
+     "灯",
+     "đèn"
+    ],
+    [
+     "然后",
+     "sau đó"
+    ],
+    [
+     "菜",
+     "rau"
+    ]
+   ],
+   "explain": "照相 chụp ảnh · 灯 đèn · 然后 sau đó · 菜 rau."
+  },
+  {
+   "type": "choice",
+   "prompt": "炒 gồm những phần nào?",
+   "options": [
+    "火 + 少",
+    "火 + 小",
+    "米 + 少"
+   ],
+   "answer": 0,
+   "explain": "炒 = 火 + 少."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "今天很",
+   "after": "，我们去游泳吧。",
+   "options": [
+    "热",
+    "点",
+    "照"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay nóng quá, đi bơi nhé.",
+   "explain": "热 = nóng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "妈妈",
+    "在",
+    "炒",
+    "菜"
+   ],
+   "vi": "Mẹ đang xào rau.",
+   "explain": "在 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "然后",
+   "answer": "ránhòu",
+   "vi": "sau đó",
+   "explain": "然后 đọc là ránhòu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "照相",
+   "answer": "zhàoxiàng",
+   "vi": "chụp ảnh",
+   "explain": "照相 đọc là zhàoxiàng."
+  }
+ ]
+}

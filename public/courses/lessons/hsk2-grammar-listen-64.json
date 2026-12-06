@@ -1,0 +1,342 @@
+{
+ "id": "hsk2-grammar-listen-64",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 64,
+ "title": "Ôn: câu phức",
+ "desc": "Ôn các cặp liên từ: 因为……所以, 虽然……但是, 如果……就, 不但……而且, 一边……一边.",
+ "grammar": "ôn tập",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，昨天你为什么没来上课？",
+   "pinyin": "Dàwèi, zuótiān nǐ wèishénme méi lái shàngkè?",
+   "vi": "Đại Vệ, hôm qua sao bạn không đi học?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "因为我感冒了，所以在家休息。",
+   "pinyin": "Yīnwèi wǒ gǎnmào le, suǒyǐ zài jiā xiūxi.",
+   "vi": "Vì mình bị cảm nên ở nhà nghỉ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "现在好点儿了吗？",
+   "pinyin": "Xiànzài hǎo diǎnr le ma?",
+   "vi": "Bây giờ đỡ chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "虽然还有点儿咳嗽，但是已经不发烧了。",
+   "pinyin": "Suīrán hái yǒudiǎnr késou, dànshì yǐjīng bù fāshāo le.",
+   "vi": "Tuy vẫn hơi ho nhưng đã hết sốt rồi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "如果你不明白昨天的课，我就给你讲讲。",
+   "pinyin": "Rúguǒ nǐ bù míngbai zuótiān de kè, wǒ jiù gěi nǐ jiǎngjiang.",
+   "vi": "Nếu bạn không hiểu bài hôm qua thì mình giảng cho."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好了！你不但学习好，而且很热情。",
+   "pinyin": "Tài hǎo le! Nǐ búdàn xuéxí hǎo, érqiě hěn rèqíng.",
+   "vi": "Tuyệt quá! Bạn không những học giỏi mà còn rất nhiệt tình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "哪里哪里。我们一边喝茶一边复习吧。",
+   "pinyin": "Nǎlǐ nǎlǐ. Wǒmen yìbiān hē chá yìbiān fùxí ba.",
+   "vi": "Đâu có. Chúng ta vừa uống trà vừa ôn bài nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，你喝热茶，我也喝热的，对嗓子好。",
+   "pinyin": "Hǎo, nǐ hē rè chá, wǒ yě hē rè de, duì sǎngzi hǎo.",
+   "vi": "Được, bạn uống trà nóng, mình cũng uống nóng, tốt cho họng."
+  }
+ ],
+ "lecture": [
+  "因为 A，所以 B: vì A nên B (nguyên nhân – kết quả).",
+  "虽然 A，但是 / 可是 B: tuy A nhưng B (chuyển ý).",
+  "如果 A，(S) 就 B: nếu A thì B (giả thiết).",
+  "不但 A，而且 B: không những A mà còn B (tăng tiến). 一边 V1 一边 V2: vừa … vừa …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nguyên nhân và chuyển ý",
+   "formula": "因为……所以…… · 虽然……但是……",
+   "examples": [
+    {
+     "hanzi": "因为下雨，所以比赛取消了。",
+     "pinyin": "Yīnwèi xià yǔ, suǒyǐ bǐsài qǔxiāo le.",
+     "vi": "Vì mưa nên trận đấu bị hủy."
+    },
+    {
+     "hanzi": "虽然很累，但是我很高兴。",
+     "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+     "vi": "Tuy rất mệt nhưng tôi rất vui."
+    }
+   ]
+  },
+  {
+   "title": "Giả thiết, tăng tiến, đồng thời",
+   "formula": "如果……就…… · 不但……而且…… · 一边……一边……",
+   "examples": [
+    {
+     "hanzi": "如果明天不下雨，我们就去公园。",
+     "pinyin": "Rúguǒ míngtiān bú xià yǔ, wǒmen jiù qù gōngyuán.",
+     "vi": "Nếu mai không mưa, chúng ta đi công viên."
+    },
+    {
+     "hanzi": "他一边听音乐一边做作业。",
+     "pinyin": "Tā yìbiān tīng yīnyuè yìbiān zuò zuòyè.",
+     "vi": "Cậu ấy vừa nghe nhạc vừa làm bài."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "就 đứng sau chủ ngữ vế hai: 如果……，我就……, không nói 就我."
+ ],
+ "vocab": [
+  {
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "hanViet": "nhân vị",
+   "pos": "Liên từ",
+   "vi": "bởi vì",
+   "example": {
+    "hanzi": "因为忙，我没去。",
+    "pinyin": "Yīnwèi máng, wǒ méi qù.",
+    "vi": "Vì bận nên tôi không đi."
+   }
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "hanViet": "sở dĩ",
+   "pos": "Liên từ",
+   "vi": "cho nên",
+   "example": {
+    "hanzi": "所以我来晚了。",
+    "pinyin": "Suǒyǐ wǒ lái wǎn le.",
+    "vi": "Cho nên tôi đến muộn."
+   }
+  },
+  {
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "hanViet": "tuy nhiên",
+   "pos": "Liên từ",
+   "vi": "tuy",
+   "example": {
+    "hanzi": "虽然贵，但是很好。",
+    "pinyin": "Suīrán guì, dànshì hěn hǎo.",
+    "vi": "Tuy đắt nhưng rất tốt."
+   }
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "hanViet": "đãn thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "但是我不喜欢。",
+    "pinyin": "Dànshì wǒ bù xǐhuan.",
+    "vi": "Nhưng tôi không thích."
+   }
+  },
+  {
+   "hanzi": "如果",
+   "pinyin": "rúguǒ",
+   "hanViet": "như quả",
+   "pos": "Liên từ",
+   "vi": "nếu",
+   "example": {
+    "hanzi": "如果你来，告诉我。",
+    "pinyin": "Rúguǒ nǐ lái, gàosu wǒ.",
+    "vi": "Nếu bạn đến, báo tôi."
+   }
+  },
+  {
+   "hanzi": "不但",
+   "pinyin": "búdàn",
+   "hanViet": "bất đãn",
+   "pos": "Liên từ",
+   "vi": "không những",
+   "example": {
+    "hanzi": "他不但聪明，而且努力。",
+    "pinyin": "Tā búdàn cōngming, érqiě nǔlì.",
+    "vi": "Cậu ấy không những thông minh mà còn chăm."
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "我感冒了。",
+    "pinyin": "Wǒ gǎnmào le.",
+    "vi": "Tôi bị cảm rồi."
+   }
+  },
+  {
+   "hanzi": "咳嗽",
+   "pinyin": "késou",
+   "hanViet": "khái thấu",
+   "pos": "Động từ",
+   "vi": "ho",
+   "example": {
+    "hanzi": "他一直咳嗽。",
+    "pinyin": "Tā yìzhí késou.",
+    "vi": "Anh ấy ho mãi."
+   }
+  },
+  {
+   "hanzi": "一边",
+   "pinyin": "yìbiān",
+   "hanViet": "nhất biên",
+   "pos": "Phó từ",
+   "vi": "vừa (… vừa)",
+   "example": {
+    "hanzi": "一边走一边说",
+    "pinyin": "yìbiān zǒu yìbiān shuō",
+    "vi": "vừa đi vừa nói"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao hôm qua Đại Vệ không đi học?",
+   "audio": "因为我感冒了，所以在家休息。",
+   "options": [
+    "Bị cảm",
+    "Đi du lịch",
+    "Ngủ quên"
+   ],
+   "answer": 0,
+   "explain": "因为我感冒了 = vì tôi bị cảm."
+  },
+  {
+   "type": "choice",
+   "prompt": "因为 nghĩa là gì?",
+   "options": [
+    "bởi vì",
+    "cho nên",
+    "nếu",
+    "ho"
+   ],
+   "answer": 0,
+   "explain": "因为 (yīnwèi): bởi vì."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "虽然很累，",
+   "after": "我很高兴。",
+   "options": [
+    "但是",
+    "所以",
+    "而且"
+   ],
+   "answer": 0,
+   "vi": "Tuy rất mệt nhưng tôi rất vui.",
+   "explain": "虽然……但是……."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "如果明天不下雨，我们",
+   "after": "去公园。",
+   "options": [
+    "就",
+    "才",
+    "都"
+   ],
+   "answer": 0,
+   "vi": "Nếu mai không mưa, chúng ta đi công viên.",
+   "explain": "如果……就……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "咳嗽",
+     "ho"
+    ],
+    [
+     "不但",
+     "không những"
+    ],
+    [
+     "但是",
+     "nhưng"
+    ],
+    [
+     "一边",
+     "vừa (… vừa)"
+    ]
+   ],
+   "explain": "咳嗽 ho · 不但 không những · 但是 nhưng · 一边 vừa (… vừa)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "一边",
+    "听音乐",
+    "一边",
+    "做作业"
+   ],
+   "vi": "Cậu ấy vừa nghe nhạc vừa làm bài.",
+   "explain": "一边 V1 一边 V2."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他不但聪明，而且很努力。",
+    "他不但聪明，所以很努力。",
+    "他虽然聪明，而且很努力。"
+   ],
+   "answer": 0,
+   "explain": "Tăng tiến: 不但……而且……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不但",
+   "answer": "búdàn",
+   "vi": "không những",
+   "explain": "不但 đọc là búdàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "虽然还有点儿咳嗽，但是已经不发烧了。",
+   "pinyin": "Suīrán hái yǒudiǎnr késou, dànshì yǐjīng bù fāshāo le.",
+   "vi": "Tuy vẫn hơi ho nhưng đã hết sốt rồi."
+  }
+ ]
+}

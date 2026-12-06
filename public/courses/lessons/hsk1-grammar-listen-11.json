@@ -1,0 +1,340 @@
+{
+ "id": "hsk1-grammar-listen-11",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 11,
+ "title": "Gọi món ăn",
+ "desc": "Gọi món ở quán với số lượng và lượng từ đúng.",
+ "grammar": "个 / 本 / 杯",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ viên",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "fw",
+   "hanzi": "你好！你们吃什么？",
+   "pinyin": "Nǐ hǎo! Nǐmen chī shénme?",
+   "vi": "Xin chào! Các anh chị ăn gì ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们要两碗米饭。",
+   "pinyin": "Wǒmen yào liǎng wǎn mǐfàn.",
+   "vi": "Cho chúng tôi hai bát cơm."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好的。喝什么？",
+   "pinyin": "Hǎo de. Hē shénme?",
+   "vi": "Vâng. Uống gì ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一杯茶，一杯水。",
+   "pinyin": "Yì bēi chá, yì bēi shuǐ.",
+   "vi": "Một cốc trà, một cốc nước."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "还要别的吗？",
+   "pinyin": "Hái yào bié de ma?",
+   "vi": "Còn cần gì khác không ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "再要一个菜，这个。",
+   "pinyin": "Zài yào yí ge cài, zhège.",
+   "vi": "Thêm một món nữa, món này."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好，请等一下。",
+   "pinyin": "Hǎo, qǐng děng yíxià.",
+   "vi": "Vâng, xin chờ một chút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢！",
+   "pinyin": "Xièxie!",
+   "vi": "Cảm ơn!"
+  }
+ ],
+ "lecture": [
+  "Tiếng Trung luôn có lượng từ giữa số và danh từ: 一杯茶 (một cốc trà), không nói 一茶.",
+  "个 là lượng từ chung: 一个人, 一个菜. 本 dùng cho sách: 一本书. 杯 dùng cho cốc: 一杯水.",
+  "碗 (wǎn) là bát: 一碗米饭.",
+  "Gọi món: 我要… hoặc 我们要… (tôi muốn/cho tôi…)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Số lượng",
+   "formula": "số + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "一杯茶",
+     "pinyin": "yì bēi chá",
+     "vi": "một cốc trà"
+    },
+    {
+     "hanzi": "两本书",
+     "pinyin": "liǎng běn shū",
+     "vi": "hai quyển sách"
+    }
+   ]
+  },
+  {
+   "title": "Gọi món",
+   "formula": "S + 要 + số + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "我要一杯水。",
+     "pinyin": "Wǒ yào yì bēi shuǐ.",
+     "vi": "Cho tôi một cốc nước."
+    },
+    {
+     "hanzi": "我们要两碗米饭。",
+     "pinyin": "Wǒmen yào liǎng wǎn mǐfàn.",
+     "vi": "Cho chúng tôi hai bát cơm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không bỏ lượng từ: 两茶 sai, phải là 两杯茶.",
+  "一 trước thanh 1, 2, 3 đọc yì (一杯 yì bēi), trước thanh 4 đọc yí (一个 yí ge)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "hanViet": "cật",
+   "pos": "Động từ",
+   "vi": "ăn",
+   "example": {
+    "hanzi": "你吃什么？",
+    "pinyin": "Nǐ chī shénme?",
+    "vi": "Bạn ăn gì?"
+   }
+  },
+  {
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "hanViet": "hát",
+   "pos": "Động từ",
+   "vi": "uống",
+   "example": {
+    "hanzi": "我喝茶。",
+    "pinyin": "Wǒ hē chá.",
+    "vi": "Tôi uống trà."
+   }
+  },
+  {
+   "hanzi": "要",
+   "pinyin": "yào",
+   "hanViet": "yếu",
+   "pos": "Động từ",
+   "vi": "muốn, cần",
+   "example": {
+    "hanzi": "我要一杯水。",
+    "pinyin": "Wǒ yào yì bēi shuǐ.",
+    "vi": "Cho tôi một cốc nước."
+   }
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "hanViet": "mễ phạn",
+   "pos": "Danh từ",
+   "vi": "cơm",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "hanViet": "trà",
+   "pos": "Danh từ",
+   "vi": "trà",
+   "example": {
+    "hanzi": "中国茶很好喝。",
+    "pinyin": "Zhōngguó chá hěn hǎo hē.",
+    "vi": "Trà Trung Quốc rất ngon."
+   }
+  },
+  {
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "hanViet": "thủy",
+   "pos": "Danh từ",
+   "vi": "nước",
+   "example": {
+    "hanzi": "我喝水。",
+    "pinyin": "Wǒ hē shuǐ.",
+    "vi": "Tôi uống nước."
+   }
+  },
+  {
+   "hanzi": "杯",
+   "pinyin": "bēi",
+   "hanViet": "bôi",
+   "pos": "Lượng từ",
+   "vi": "cốc, ly",
+   "example": {
+    "hanzi": "两杯茶",
+    "pinyin": "liǎng bēi chá",
+    "vi": "hai cốc trà"
+   }
+  },
+  {
+   "hanzi": "本",
+   "pinyin": "běn",
+   "hanViet": "bản",
+   "pos": "Lượng từ",
+   "vi": "quyển",
+   "example": {
+    "hanzi": "一本书",
+    "pinyin": "yì běn shū",
+    "vi": "một quyển sách"
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "món ăn, rau",
+   "example": {
+    "hanzi": "这个菜很好吃。",
+    "pinyin": "Zhège cài hěn hǎochī.",
+    "vi": "Món này rất ngon."
+   }
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "hanViet": "oản",
+   "pos": "Lượng từ",
+   "vi": "bát",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn món được gọi",
+   "audio": "我要一杯茶。",
+   "options": [
+    "一杯水",
+    "一杯茶",
+    "一碗米饭"
+   ],
+   "answer": 1,
+   "explain": "杯 là cốc, 茶 là trà: một cốc trà."
+  },
+  {
+   "type": "choice",
+   "prompt": "杯 nghĩa là gì?",
+   "options": [
+    "uống",
+    "cơm",
+    "cốc",
+    "món ăn"
+   ],
+   "answer": 2,
+   "explain": "杯 (bēi): cốc, ly."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn lượng từ đúng",
+   "before": "我有两",
+   "after": "书。",
+   "options": [
+    "本",
+    "杯",
+    "个"
+   ],
+   "answer": 0,
+   "vi": "Tôi có hai quyển sách.",
+   "explain": "Sách dùng lượng từ 本."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "要",
+    "两碗",
+    "米饭"
+   ],
+   "vi": "Cho chúng tôi hai bát cơm.",
+   "explain": "S + 要 + số + lượng từ + danh từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "本",
+     "quyển"
+    ],
+    [
+     "菜",
+     "món ăn"
+    ],
+    [
+     "米饭",
+     "cơm"
+    ],
+    [
+     "杯",
+     "cốc"
+    ]
+   ],
+   "explain": "本 quyển · 菜 món ăn · 米饭 cơm · 杯 cốc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我要一茶。",
+    "我要一杯茶。",
+    "我要茶一杯。"
+   ],
+   "answer": 1,
+   "explain": "Phải có lượng từ giữa số và danh từ: 一杯茶."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "米饭",
+   "answer": "mǐfàn",
+   "vi": "cơm",
+   "explain": "米饭 đọc là mǐfàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好！你们吃什么？",
+   "pinyin": "Nǐ hǎo! Nǐmen chī shénme?",
+   "vi": "Xin chào! Các anh chị ăn gì ạ?"
+  }
+ ]
+}

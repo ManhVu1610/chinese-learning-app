@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-08",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 8,
+ "title": "Câu chữ 把 (1)",
+ "desc": "Câu chữ 把: đưa tân ngữ lên trước động từ để nhấn mạnh việc xử lý nó.",
+ "grammar": "把 + O + V + 了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "rose"
+  },
+  "xm": {
+   "name": "小明",
+   "hanViet": "Tiểu Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小明，你把房间打扫了吗？",
+   "pinyin": "Xiǎomíng, nǐ bǎ fángjiān dǎsǎo le ma?",
+   "vi": "Tiểu Minh, con đã dọn phòng chưa?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "打扫了。我还把脏衣服洗了。",
+   "pinyin": "Dǎsǎo le. Wǒ hái bǎ zāng yīfu xǐ le.",
+   "vi": "Dọn rồi ạ. Con còn giặt quần áo bẩn rồi."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "真棒！你把牛奶喝了没有？",
+   "pinyin": "Zhēn bàng! Nǐ bǎ niúnǎi hē le méiyǒu?",
+   "vi": "Giỏi lắm! Con uống sữa chưa?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "还没喝。妈，我把你的杯子打破了，对不起。",
+   "pinyin": "Hái méi hē. Mā, wǒ bǎ nǐ de bēizi dǎ pò le, duìbuqǐ.",
+   "vi": "Chưa ạ. Mẹ ơi, con làm vỡ cốc của mẹ rồi, con xin lỗi."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "没关系。你没把手弄伤吧？",
+   "pinyin": "Méi guānxi. Nǐ méi bǎ shǒu nòng shāng ba?",
+   "vi": "Không sao. Con không làm đứt tay chứ?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "没有。我已经把碎片扔了。",
+   "pinyin": "Méiyǒu. Wǒ yǐjīng bǎ suìpiàn rēng le.",
+   "vi": "Không ạ. Con đã vứt mảnh vỡ đi rồi."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好孩子。现在把牛奶喝了吧。",
+   "pinyin": "Hǎo háizi. Xiànzài bǎ niúnǎi hē le ba.",
+   "vi": "Con ngoan. Giờ uống sữa đi."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "好，我马上喝。",
+   "pinyin": "Hǎo, wǒ mǎshàng hē.",
+   "vi": "Vâng, con uống ngay."
+  }
+ ],
+ "lecture": [
+  "Câu 把: S + 把 + O (xác định) + V + thành phần khác (了, bổ ngữ…).",
+  "Động từ không đứng một mình: phải có 了, bổ ngữ hoặc thành phần khác.",
+  "Tân ngữ phải là thứ đã xác định (这本书, 你的杯子), không nói 把一本书.",
+  "Phủ định: 没(有) + 把……; động từ năng nguyện đặt trước 把."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xử lý đối tượng",
+   "formula": "S + 把 + O + V + 了",
+   "examples": [
+    {
+     "hanzi": "我把作业写了。",
+     "pinyin": "Wǒ bǎ zuòyè xiě le.",
+     "vi": "Tôi đã làm bài tập rồi."
+    },
+    {
+     "hanzi": "他把苹果吃了。",
+     "pinyin": "Tā bǎ píngguǒ chī le.",
+     "vi": "Anh ấy ăn quả táo rồi."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định",
+   "formula": "S + 没 + 把 + O + V + 补语",
+   "examples": [
+    {
+     "hanzi": "我没把杯子打破。",
+     "pinyin": "Wǒ méi bǎ bēizi dǎ pò.",
+     "vi": "Tôi không làm vỡ cốc."
+    },
+    {
+     "hanzi": "你别把钱包丢了。",
+     "pinyin": "Nǐ bié bǎ qiánbāo diū le.",
+     "vi": "Bạn đừng làm mất ví."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không dùng 把 với động từ cảm giác, nhận thức: không nói 我把他看见了 → 我看见他了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "把",
+   "pinyin": "bǎ",
+   "hanViet": "bả",
+   "pos": "Giới từ",
+   "vi": "(đưa tân ngữ lên trước)",
+   "example": {
+    "hanzi": "把门关上",
+    "pinyin": "bǎ mén guān shang",
+    "vi": "đóng cửa lại"
+   }
+  },
+  {
+   "hanzi": "打扫",
+   "pinyin": "dǎsǎo",
+   "hanViet": "đả tảo",
+   "pos": "Động từ",
+   "vi": "quét dọn",
+   "example": {
+    "hanzi": "打扫房间",
+    "pinyin": "dǎsǎo fángjiān",
+    "vi": "dọn phòng"
+   }
+  },
+  {
+   "hanzi": "脏",
+   "pinyin": "zāng",
+   "hanViet": "tạng",
+   "pos": "Tính từ",
+   "vi": "bẩn",
+   "example": {
+    "hanzi": "脏衣服",
+    "pinyin": "zāng yīfu",
+    "vi": "quần áo bẩn"
+   }
+  },
+  {
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "hanViet": "tẩy",
+   "pos": "Động từ",
+   "vi": "giặt, rửa",
+   "example": {
+    "hanzi": "洗衣服",
+    "pinyin": "xǐ yīfu",
+    "vi": "giặt quần áo"
+   }
+  },
+  {
+   "hanzi": "棒",
+   "pinyin": "bàng",
+   "hanViet": "bổng",
+   "pos": "Tính từ",
+   "vi": "giỏi, tuyệt",
+   "example": {
+    "hanzi": "真棒",
+    "pinyin": "zhēn bàng",
+    "vi": "giỏi quá"
+   }
+  },
+  {
+   "hanzi": "打破",
+   "pinyin": "dǎ pò",
+   "hanViet": "đả phá",
+   "pos": "Động từ",
+   "vi": "làm vỡ",
+   "example": {
+    "hanzi": "打破杯子",
+    "pinyin": "dǎ pò bēizi",
+    "vi": "làm vỡ cốc"
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cái cốc",
+   "example": {
+    "hanzi": "一个杯子",
+    "pinyin": "yí ge bēizi",
+    "vi": "một cái cốc"
+   }
+  },
+  {
+   "hanzi": "扔",
+   "pinyin": "rēng",
+   "hanViet": "nhưng",
+   "pos": "Động từ",
+   "vi": "vứt, ném",
+   "example": {
+    "hanzi": "扔垃圾",
+    "pinyin": "rēng lājī",
+    "vi": "vứt rác"
+   }
+  },
+  {
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "hanViet": "hài tử",
+   "pos": "Danh từ",
+   "vi": "đứa trẻ, con",
+   "example": {
+    "hanzi": "好孩子",
+    "pinyin": "hǎo háizi",
+    "vi": "đứa trẻ ngoan"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Minh đã làm vỡ gì?",
+   "audio": "还没喝。妈，我把你的杯子打破了，对不起。",
+   "options": [
+    "Cốc của mẹ",
+    "Bát cơm",
+    "Cửa sổ"
+   ],
+   "answer": 0,
+   "explain": "把你的杯子打破了."
+  },
+  {
+   "type": "choice",
+   "prompt": "杯子 nghĩa là gì?",
+   "options": [
+    "cái cốc",
+    "giặt",
+    "(đưa tân ngữ lên trước)",
+    "vứt"
+   ],
+   "answer": 0,
+   "explain": "杯子 (bēizi): cái cốc."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "房间打扫了。",
+   "options": [
+    "把",
+    "被",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã dọn phòng rồi.",
+   "explain": "S + 把 + O + V + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "别",
+    "把",
+    "钱包",
+    "丢",
+    "了"
+   ],
+   "vi": "Bạn đừng làm mất ví.",
+   "explain": "别 + 把 + O + V + 了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "把",
+     "(đưa tân ngữ lên trước)"
+    ],
+    [
+     "打扫",
+     "quét dọn"
+    ],
+    [
+     "洗",
+     "giặt"
+    ],
+    [
+     "脏",
+     "bẩn"
+    ]
+   ],
+   "explain": "把 (đưa tân ngữ lên trước) · 打扫 quét dọn · 洗 giặt · 脏 bẩn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我把作业写了。",
+    "我把作业写。",
+    "我把一个作业写了。"
+   ],
+   "answer": 0,
+   "explain": "V không đứng một mình; O phải xác định."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "孩子",
+   "answer": "háizi",
+   "vi": "đứa trẻ",
+   "explain": "孩子 đọc là háizi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "还没喝。妈，我把你的杯子打破了，对不起。",
+   "pinyin": "Hái méi hē. Mā, wǒ bǎ nǐ de bēizi dǎ pò le, duìbuqǐ.",
+   "vi": "Chưa ạ. Mẹ ơi, con làm vỡ cốc của mẹ rồi, con xin lỗi."
+  }
+ ]
+}

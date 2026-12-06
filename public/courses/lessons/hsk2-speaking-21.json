@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-21",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 21,
+ "title": "Gọi điện thoại",
+ "desc": "Mở đầu cuộc gọi, hỏi tìm người, xưng danh và kết thúc lịch sự.",
+ "grammar": "喂，请问……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "mom": {
+   "name": "王明妈妈",
+   "hanViet": "Mẹ Vương Minh",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "喂，你好！",
+   "pinyin": "Wéi, nǐ hǎo!",
+   "vi": "A lô, xin chào!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "喂，阿姨好！请问王明在家吗？",
+   "pinyin": "Wéi, āyí hǎo! Qǐngwèn Wáng Míng zài jiā ma?",
+   "vi": "A lô, cháu chào cô! Xin hỏi Vương Minh có nhà không ạ?"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "在。你是哪位？",
+   "pinyin": "Zài. Nǐ shì nǎ wèi?",
+   "vi": "Có. Cháu là ai đấy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我是他的同学，叫小兰。",
+   "pinyin": "Wǒ shì tā de tóngxué, jiào Xiǎolán.",
+   "vi": "Cháu là bạn học của bạn ấy, tên Tiểu Lan."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "哦，小兰啊。你等一下，我去叫他。",
+   "pinyin": "Ò, Xiǎolán a. Nǐ děng yíxià, wǒ qù jiào tā.",
+   "vi": "À, Tiểu Lan à. Cháu đợi chút, cô đi gọi nó."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好的，谢谢阿姨。",
+   "pinyin": "Hǎo de, xièxie āyí.",
+   "vi": "Vâng, cảm ơn cô."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "小兰，不好意思，他在洗澡，你过十分钟再打来吧。",
+   "pinyin": "Xiǎolán, bù hǎoyìsi, tā zài xǐzǎo, nǐ guò shí fēnzhōng zài dǎ lái ba.",
+   "vi": "Tiểu Lan, ngại quá, nó đang tắm, mười phút nữa cháu gọi lại nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "没关系，我一会儿再打。阿姨再见！",
+   "pinyin": "Méi guānxi, wǒ yíhuìr zài dǎ. Āyí zàijiàn!",
+   "vi": "Không sao ạ, lát nữa cháu gọi lại. Cháu chào cô!"
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 喂 (wéi), 你好！",
+  "Hỏi người: 请问 + tên + 在吗？ / 我找…….",
+  "Hỏi danh tính: 你是哪位？ / 您哪位？ Đáp: 我是…….",
+  "Kết thúc: 我一会儿再打 / 那先这样 / 再见."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tìm người qua điện thoại",
+   "formula": "请问 + người + 在 (家) 吗？ · 我找 + người",
+   "examples": [
+    {
+     "hanzi": "请问李老师在吗？",
+     "pinyin": "Qǐngwèn Lǐ lǎoshī zài ma?",
+     "vi": "Xin hỏi thầy Lý có ở đó không?"
+    },
+    {
+     "hanzi": "你好，我找王经理。",
+     "pinyin": "Nǐ hǎo, wǒ zhǎo Wáng jīnglǐ.",
+     "vi": "Xin chào, tôi tìm giám đốc Vương."
+    }
+   ]
+  },
+  {
+   "title": "Gọi lại",
+   "formula": "过 + thời gian + 再打 · 一会儿再打",
+   "examples": [
+    {
+     "hanzi": "我过半个小时再打来。",
+     "pinyin": "Wǒ guò bàn ge xiǎoshí zài dǎ lái.",
+     "vi": "Nửa tiếng nữa tôi gọi lại."
+    },
+    {
+     "hanzi": "请他一会儿给我回电话。",
+     "pinyin": "Qǐng tā yíhuìr gěi wǒ huí diànhuà.",
+     "vi": "Nhờ anh ấy lát gọi lại cho tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "喂 khi nghe điện thoại đọc thanh 2 (wéi), nhẹ nhàng, không phải thanh 4."
+ ],
+ "vocab": [
+  {
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "hanViet": "uy",
+   "pos": "Thán từ",
+   "vi": "a lô",
+   "example": {
+    "hanzi": "喂，你好！",
+    "pinyin": "Wéi, nǐ hǎo!",
+    "vi": "A lô, xin chào!"
+   }
+  },
+  {
+   "hanzi": "哪位",
+   "pinyin": "nǎ wèi",
+   "hanViet": "na vị",
+   "pos": "Đại từ",
+   "vi": "vị nào, ai",
+   "example": {
+    "hanzi": "请问您是哪位？",
+    "pinyin": "Qǐngwèn nín shì nǎ wèi?",
+    "vi": "Xin hỏi ông là ai?"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "gọi",
+   "example": {
+    "hanzi": "妈妈叫你。",
+    "pinyin": "Māma jiào nǐ.",
+    "vi": "Mẹ gọi bạn đấy."
+   }
+  },
+  {
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "hanViet": "đả",
+   "pos": "Động từ",
+   "vi": "gọi (điện)",
+   "example": {
+    "hanzi": "我再打给你。",
+    "pinyin": "Wǒ zài dǎ gěi nǐ.",
+    "vi": "Tôi gọi lại cho bạn."
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "tìm (người)",
+   "example": {
+    "hanzi": "你找谁？",
+    "pinyin": "Nǐ zhǎo shéi?",
+    "vi": "Bạn tìm ai?"
+   }
+  },
+  {
+   "hanzi": "回电话",
+   "pinyin": "huí diànhuà",
+   "hanViet": "hồi điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi lại",
+   "example": {
+    "hanzi": "请给我回电话。",
+    "pinyin": "Qǐng gěi wǒ huí diànhuà.",
+    "vi": "Hãy gọi lại cho tôi."
+   }
+  },
+  {
+   "hanzi": "经理",
+   "pinyin": "jīnglǐ",
+   "hanViet": "kinh lý",
+   "pos": "Danh từ",
+   "vi": "giám đốc, quản lý",
+   "example": {
+    "hanzi": "王经理不在。",
+    "pinyin": "Wáng jīnglǐ bú zài.",
+    "vi": "Giám đốc Vương không có ở đây."
+   }
+  },
+  {
+   "hanzi": "洗澡",
+   "pinyin": "xǐzǎo",
+   "hanViet": "tẩy táo",
+   "pos": "Động từ",
+   "vi": "tắm",
+   "example": {
+    "hanzi": "他在洗澡。",
+    "pinyin": "Tā zài xǐzǎo.",
+    "vi": "Anh ấy đang tắm."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Vương Minh chưa nghe máy được?",
+   "audio": "他在洗澡，你过十分钟再打来吧。",
+   "options": [
+    "Đang tắm",
+    "Đang ngủ",
+    "Đi vắng"
+   ],
+   "answer": 0,
+   "explain": "他在洗澡 = đang tắm."
+  },
+  {
+   "type": "choice",
+   "prompt": "洗澡 nghĩa là gì?",
+   "options": [
+    "tắm",
+    "a lô",
+    "tìm (người)",
+    "gọi (điện)"
+   ],
+   "answer": 0,
+   "explain": "洗澡 (xǐzǎo): tắm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn gọi đến công ty tìm ông Vương. Bạn nói gì?",
+   "options": [
+    "你好，我找王先生。",
+    "你好，王先生找我。",
+    "王先生你找吗？"
+   ],
+   "answer": 0,
+   "explain": "我找 + người."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người nghe máy hỏi bạn là ai. Câu hỏi đó là gì?",
+   "options": [
+    "你是哪位？",
+    "你是哪儿？",
+    "你在哪位？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi danh tính qua điện thoại: 哪位."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "叫",
+     "gọi"
+    ],
+    [
+     "找",
+     "tìm (người)"
+    ],
+    [
+     "洗澡",
+     "tắm"
+    ],
+    [
+     "哪位",
+     "vị nào"
+    ]
+   ],
+   "explain": "叫 gọi · 找 tìm (người) · 洗澡 tắm · 哪位 vị nào."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "一会儿",
+    "再",
+    "打"
+   ],
+   "vi": "Lát nữa tôi gọi lại.",
+   "explain": "一会儿再 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "经理",
+   "answer": "jīnglǐ",
+   "vi": "giám đốc",
+   "explain": "经理 đọc là jīnglǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哦，小兰啊。你等一下，我去叫他。",
+   "pinyin": "Ò, Xiǎolán a. Nǐ děng yíxià, wǒ qù jiào tā.",
+   "vi": "À, Tiểu Lan à. Cháu đợi chút, cô đi gọi nó."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，不好意思，他在洗澡，你过十分钟再打来吧。",
+   "pinyin": "Xiǎolán, bù hǎoyìsi, tā zài xǐzǎo, nǐ guò shí fēnzhōng zài dǎ lái ba.",
+   "vi": "Tiểu Lan, ngại quá, nó đang tắm, mười phút nữa cháu gọi lại nhé."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "没关系，我一会儿再打。阿姨再见！",
+   "pinyin": "Méi guānxi, wǒ yíhuìr zài dǎ. Āyí zàijiàn!",
+   "vi": "Không sao ạ, lát nữa cháu gọi lại. Cháu chào cô!"
+  }
+ ]
+}

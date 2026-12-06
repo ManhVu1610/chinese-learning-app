@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-03",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 3,
+ "title": "Bộ Lực 力",
+ "desc": "Bộ 力 liên quan đến sức lực; luyện chữ 动 男 办 努.",
+ "grammar": "力",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“力”是力气的意思。你看，“男”字下面有“力”。",
+   "pinyin": "“Lì” shì lìqi de yìsi. Nǐ kàn, “nán” zì xiàmian yǒu “lì”.",
+   "vi": "\"力\" nghĩa là sức lực. Em xem, dưới chữ \"男\" có \"力\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "田里工作要用力气，所以是男人。",
+   "pinyin": "Tián li gōngzuò yào yòng lìqi, suǒyǐ shì nánrén.",
+   "vi": "Làm việc ngoài ruộng cần sức, nên là đàn ông."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！“运动”的“动”右边也是“力”。",
+   "pinyin": "Hěn hǎo! “Yùndòng” de “dòng” yòubian yě shì “lì”.",
+   "vi": "Rất tốt! Chữ \"动\" trong \"运动\" bên phải cũng là 力."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“力”怎么写？",
+   "pinyin": "“Lì” zěnme xiě?",
+   "vi": "\"力\" viết thế nào?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "两笔：先写横折钩，再写撇。撇要穿过横。",
+   "pinyin": "Liǎng bǐ: xiān xiě héng zhé gōu, zài xiě piě. Piě yào chuānguò héng.",
+   "vi": "Hai nét: ngang gập móc trước, phẩy sau. Nét phẩy phải xuyên qua nét ngang."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我要努力学习！“努”下面也有“力”。",
+   "pinyin": "Wǒ yào nǔlì xuéxí! “Nǔ” xiàmian yě yǒu “lì”.",
+   "vi": "Em sẽ cố gắng học! Dưới chữ \"努\" cũng có 力."
+  }
+ ],
+ "lecture": [
+  "力 (sức): 2 nét: 𠃌 (ngang gập móc) → 丿 xuyên qua.",
+  "男 = 田 (ruộng) + 力: người dùng sức ở ruộng → đàn ông.",
+  "动 (động) = 云 + 力 · 努 (cố) = 奴 + 力 · 办 (làm) có 力 ở giữa.",
+  "Phân biệt 力 (lì, 2 nét) với 刀 (dāo, 2 nét): nét phẩy của 力 vươn lên trên nét ngang."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 力",
+   "formula": "男 · 动 · 努 · 办",
+   "examples": [
+    {
+     "hanzi": "他每天运动。",
+     "pinyin": "Tā měitiān yùndòng.",
+     "vi": "Anh ấy vận động mỗi ngày."
+    }
+   ]
+  },
+  {
+   "title": "Cố gắng làm",
+   "formula": "努力 + V",
+   "examples": [
+    {
+     "hanzi": "我要努力学习。",
+     "pinyin": "Wǒ yào nǔlì xuéxí.",
+     "vi": "Tôi sẽ cố gắng học tập."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "办 (bàn) viết: 力 trước, rồi hai chấm hai bên (先中间后两边)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "力气",
+   "pinyin": "lìqi",
+   "hanViet": "lực khí",
+   "pos": "Danh từ",
+   "vi": "sức lực",
+   "example": {
+    "hanzi": "没有力气",
+    "pinyin": "méiyǒu lìqi",
+    "vi": "không có sức"
+   }
+  },
+  {
+   "hanzi": "男",
+   "pinyin": "nán",
+   "hanViet": "nam",
+   "pos": "Tính từ",
+   "vi": "nam",
+   "example": {
+    "hanzi": "男人",
+    "pinyin": "nánrén",
+    "vi": "đàn ông"
+   }
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "hanViet": "vận động",
+   "pos": "Động từ",
+   "vi": "vận động, thể thao",
+   "example": {
+    "hanzi": "做运动",
+    "pinyin": "zuò yùndòng",
+    "vi": "tập thể thao"
+   }
+  },
+  {
+   "hanzi": "努力",
+   "pinyin": "nǔlì",
+   "hanViet": "nỗ lực",
+   "pos": "Động từ",
+   "vi": "cố gắng",
+   "example": {
+    "hanzi": "努力工作",
+    "pinyin": "nǔlì gōngzuò",
+    "vi": "làm việc chăm chỉ"
+   }
+  },
+  {
+   "hanzi": "办法",
+   "pinyin": "bànfǎ",
+   "hanViet": "biện pháp",
+   "pos": "Danh từ",
+   "vi": "cách, biện pháp",
+   "example": {
+    "hanzi": "有办法",
+    "pinyin": "yǒu bànfǎ",
+    "vi": "có cách"
+   }
+  },
+  {
+   "hanzi": "动",
+   "pinyin": "dòng",
+   "hanViet": "động",
+   "pos": "Động từ",
+   "vi": "động, cử động",
+   "example": {
+    "hanzi": "别动",
+    "pinyin": "bié dòng",
+    "vi": "đừng động đậy"
+   }
+  },
+  {
+   "hanzi": "田",
+   "pinyin": "tián",
+   "hanViet": "điền",
+   "pos": "Danh từ",
+   "vi": "ruộng",
+   "example": {
+    "hanzi": "种田",
+    "pinyin": "zhòng tián",
+    "vi": "làm ruộng"
+   }
+  },
+  {
+   "hanzi": "用",
+   "pinyin": "yòng",
+   "hanViet": "dụng",
+   "pos": "Động từ",
+   "vi": "dùng",
+   "example": {
+    "hanzi": "用笔写",
+    "pinyin": "yòng bǐ xiě",
+    "vi": "viết bằng bút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "用 nghĩa là gì?",
+   "options": [
+    "dùng",
+    "cách",
+    "ruộng",
+    "nam"
+   ],
+   "answer": 0,
+   "explain": "用 (yòng): dùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "男 gồm những bộ phận nào?",
+   "options": [
+    "田 + 力",
+    "日 + 力",
+    "田 + 刀"
+   ],
+   "answer": 0,
+   "explain": "男 = 田 + 力."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có 力?",
+   "options": [
+    "别",
+    "动",
+    "努"
+   ],
+   "answer": 0,
+   "explain": "别 có 刂, không có 力."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "男",
+     "nam"
+    ],
+    [
+     "办法",
+     "cách"
+    ],
+    [
+     "力气",
+     "sức lực"
+    ],
+    [
+     "用",
+     "dùng"
+    ]
+   ],
+   "explain": "男 nam · 办法 cách · 力气 sức lực · 用 dùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nét thứ hai của 力 là nét gì?",
+   "options": [
+    "Phẩy",
+    "Sổ",
+    "Chấm"
+   ],
+   "answer": 0,
+   "explain": "𠃌 rồi 丿."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我要努",
+   "after": "学习。",
+   "options": [
+    "力",
+    "刀",
+    "动"
+   ],
+   "answer": 0,
+   "vi": "Tôi sẽ cố gắng học.",
+   "explain": "努力 = cố gắng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "每天",
+    "都",
+    "运动"
+   ],
+   "vi": "Mỗi ngày anh ấy đều vận động.",
+   "explain": "每天都 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "运动",
+   "answer": "yùndòng",
+   "vi": "vận động",
+   "explain": "运动 đọc là yùndòng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "力气",
+   "answer": "lìqi",
+   "vi": "sức lực",
+   "explain": "力气 đọc là lìqi."
+  }
+ ]
+}

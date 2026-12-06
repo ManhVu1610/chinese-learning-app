@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-38",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 38,
+ "title": "Nhận xét món ăn",
+ "desc": "Khen, chê món ăn và nói vị.",
+ "grammar": "太……了",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "小兰，这个菜怎么样？",
+   "pinyin": "Xiǎo Lán, zhège cài zěnmeyàng?",
+   "vi": "Tiểu Lan, món này thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太好吃了！是你做的吗？",
+   "pinyin": "Tài hǎochī le! Shì nǐ zuò de ma?",
+   "vi": "Ngon quá! Bạn nấu à?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "是。这个汤呢？",
+   "pinyin": "Shì. Zhège tāng ne?",
+   "vi": "Ừ. Còn canh này?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "有点儿咸。",
+   "pinyin": "Yǒudiǎnr xián.",
+   "vi": "Hơi mặn."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "这个鱼太辣了吗？",
+   "pinyin": "Zhège yú tài là le ma?",
+   "vi": "Món cá này cay quá à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不辣，很香！我还想吃一碗米饭。",
+   "pinyin": "Bú là, hěn xiāng! Wǒ hái xiǎng chī yì wǎn mǐfàn.",
+   "vi": "Không cay, thơm lắm! Mình muốn ăn thêm một bát cơm."
+  }
+ ],
+ "lecture": [
+  "Khen mạnh: 太好吃了！ / 太好喝了！",
+  "Chê nhẹ: 有点儿 + Adj: 有点儿咸 (hơi mặn).",
+  "Vị: 甜 ngọt, 咸 mặn, 辣 cay, 酸 chua, 香 thơm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khen, cảm thán",
+   "formula": "太 + Adj + 了",
+   "examples": [
+    {
+     "hanzi": "太好吃了！",
+     "pinyin": "Tài hǎochī le!",
+     "vi": "Ngon quá!"
+    }
+   ]
+  },
+  {
+   "title": "Chê nhẹ nhàng",
+   "formula": "有点儿 + Adj",
+   "examples": [
+    {
+     "hanzi": "有点儿辣。",
+     "pinyin": "Yǒudiǎnr là.",
+     "vi": "Hơi cay."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi chê món người khác nấu, dùng 有点儿 nghe lịch sự hơn 太……了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "hanViet": "hảo cật",
+   "pos": "Tính từ",
+   "vi": "ngon",
+   "example": {
+    "hanzi": "很好吃",
+    "pinyin": "hěn hǎochī",
+    "vi": "rất ngon"
+   }
+  },
+  {
+   "hanzi": "汤",
+   "pinyin": "tāng",
+   "hanViet": "thang",
+   "pos": "Danh từ",
+   "vi": "canh",
+   "example": {
+    "hanzi": "喝汤",
+    "pinyin": "hē tāng",
+    "vi": "ăn canh"
+   }
+  },
+  {
+   "hanzi": "咸",
+   "pinyin": "xián",
+   "hanViet": "hàm",
+   "pos": "Tính từ",
+   "vi": "mặn",
+   "example": {
+    "hanzi": "有点儿咸",
+    "pinyin": "yǒudiǎnr xián",
+    "vi": "hơi mặn"
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "我不吃辣。",
+    "pinyin": "Wǒ bù chī là.",
+    "vi": "Tôi không ăn cay."
+   }
+  },
+  {
+   "hanzi": "甜",
+   "pinyin": "tián",
+   "hanViet": "điềm",
+   "pos": "Tính từ",
+   "vi": "ngọt",
+   "example": {
+    "hanzi": "西瓜很甜。",
+    "pinyin": "Xīguā hěn tián.",
+    "vi": "Dưa hấu rất ngọt."
+   }
+  },
+  {
+   "hanzi": "香",
+   "pinyin": "xiāng",
+   "hanViet": "hương",
+   "pos": "Tính từ",
+   "vi": "thơm",
+   "example": {
+    "hanzi": "很香！",
+    "pinyin": "Hěn xiāng!",
+    "vi": "Thơm quá!"
+   }
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "hanViet": "oản",
+   "pos": "Lượng từ",
+   "vi": "bát",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "hanViet": "hoàn",
+   "pos": "Phó từ",
+   "vi": "còn, thêm",
+   "example": {
+    "hanzi": "我还要。",
+    "pinyin": "Wǒ hái yào.",
+    "vi": "Tôi còn muốn nữa."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: món canh thế nào?",
+   "audio": "有点儿咸。",
+   "options": [
+    "Hơi ngọt",
+    "Hơi mặn",
+    "Rất cay"
+   ],
+   "answer": 1,
+   "explain": "咸 = mặn."
+  },
+  {
+   "type": "choice",
+   "prompt": "碗 nghĩa là gì?",
+   "options": [
+    "còn",
+    "cay",
+    "bát",
+    "thơm"
+   ],
+   "answer": 2,
+   "explain": "碗 (wǎn): bát."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn được mời ăn và món rất ngon. Khen thế nào?",
+   "options": [
+    "太好吃了！",
+    "太好吃。",
+    "好吃太了！"
+   ],
+   "answer": 0,
+   "explain": "太 + Adj + 了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Món hơi cay, bạn nói lịch sự thế nào?",
+   "options": [
+    "有点儿辣。",
+    "太辣不好吃！",
+    "一点儿辣。"
+   ],
+   "answer": 0,
+   "explain": "有点儿 + Adj để chê nhẹ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "香",
+     "thơm"
+    ],
+    [
+     "汤",
+     "canh"
+    ],
+    [
+     "甜",
+     "ngọt"
+    ],
+    [
+     "碗",
+     "bát"
+    ]
+   ],
+   "explain": "香 thơm · 汤 canh · 甜 ngọt · 碗 bát."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "菜",
+    "太",
+    "好吃了"
+   ],
+   "vi": "Món này ngon quá.",
+   "explain": "N + 太 + Adj + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "好吃",
+   "answer": "hǎochī",
+   "vi": "ngon",
+   "explain": "好吃 đọc là hǎochī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，这个菜怎么样？",
+   "pinyin": "Xiǎo Lán, zhège cài zěnmeyàng?",
+   "vi": "Tiểu Lan, món này thế nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "太好吃了！是你做的吗？",
+   "pinyin": "Tài hǎochī le! Shì nǐ zuò de ma?",
+   "vi": "Ngon quá! Bạn nấu à?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不辣，很香！我还想吃一碗米饭。",
+   "pinyin": "Bú là, hěn xiāng! Wǒ hái xiǎng chī yì wǎn mǐfàn.",
+   "vi": "Không cay, thơm lắm! Mình muốn ăn thêm một bát cơm."
+  }
+ ]
+}

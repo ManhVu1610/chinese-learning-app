@@ -1,0 +1,309 @@
+{
+ "id": "hsk2-reading-34",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 34,
+ "title": "Siêu thị giảm giá",
+ "desc": "Đọc tờ quảng cáo giảm giá của siêu thị: món nào giảm, giảm bao nhiêu, đến khi nào.",
+ "grammar": "打折",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "gg": {
+   "name": "广告",
+   "hanViet": "Quảng cáo",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "gg",
+   "hanzi": "快乐超市周末大打折！",
+   "pinyin": "Kuàilè chāoshì zhōumò dà dǎzhé!",
+   "vi": "Siêu thị Khoái Lạc giảm giá lớn cuối tuần!"
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "时间：本周六和周日，早上八点到晚上十点。",
+   "pinyin": "Shíjiān: běn zhōuliù hé zhōurì, zǎoshang bā diǎn dào wǎnshang shí diǎn.",
+   "vi": "Thời gian: thứ bảy và chủ nhật tuần này, tám giờ sáng đến mười giờ tối."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "水果全部打八折，苹果五块钱一斤。",
+   "pinyin": "Shuǐguǒ quánbù dǎ bā zhé, píngguǒ wǔ kuài qián yì jīn.",
+   "vi": "Hoa quả giảm 20% toàn bộ, táo năm tệ một cân."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "牛奶买两瓶送一瓶。",
+   "pinyin": "Niúnǎi mǎi liǎng píng sòng yì píng.",
+   "vi": "Sữa mua hai chai tặng một chai."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "衣服打五折，有很多新的颜色和样子。",
+   "pinyin": "Yīfu dǎ wǔ zhé, yǒu hěn duō xīn de yánsè hé yàngzi.",
+   "vi": "Quần áo giảm 50%, có nhiều màu và kiểu mới."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "买东西超过两百块，可以送您一个漂亮的杯子。",
+   "pinyin": "Mǎi dōngxi chāoguò liǎng bǎi kuài, kěyǐ sòng nín yí ge piàoliang de bēizi.",
+   "vi": "Mua hàng trên hai trăm tệ được tặng một chiếc cốc đẹp."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "超市就在火车站东边，坐三路公共汽车可以到。",
+   "pinyin": "Chāoshì jiù zài huǒchēzhàn dōngbian, zuò sān lù gōnggòng qìchē kěyǐ dào.",
+   "vi": "Siêu thị ở ngay phía đông ga tàu, đi xe buýt số 3 là đến."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "欢迎大家来买！东西不多，卖完就没有了。",
+   "pinyin": "Huānyíng dàjiā lái mǎi! Dōngxi bù duō, mài wán jiù méiyǒu le.",
+   "vi": "Mời mọi người đến mua! Hàng có hạn, bán hết là thôi."
+  }
+ ],
+ "lecture": [
+  "打八折 = trả 80% giá, tức giảm 20%. 打五折 = giảm một nửa.",
+  "买二送一: mua hai tặng một.",
+  "超过 + số: vượt quá, trên ….",
+  "卖完就没有了: bán hết là hết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giảm giá",
+   "formula": "打 + số + 折",
+   "examples": [
+    {
+     "hanzi": "这件衣服打七折。",
+     "pinyin": "Zhè jiàn yīfu dǎ qī zhé.",
+     "vi": "Áo này giảm 30%."
+    },
+    {
+     "hanzi": "今天所有的书都打九折。",
+     "pinyin": "Jīntiān suǒyǒu de shū dōu dǎ jiǔ zhé.",
+     "vi": "Hôm nay mọi sách đều giảm 10%."
+    }
+   ]
+  },
+  {
+   "title": "Vượt quá",
+   "formula": "超过 + số lượng",
+   "examples": [
+    {
+     "hanzi": "他每天睡觉不超过六个小时。",
+     "pinyin": "Tā měitiān shuìjiào bù chāoguò liù ge xiǎoshí.",
+     "vi": "Mỗi ngày anh ấy ngủ không quá sáu tiếng."
+    },
+    {
+     "hanzi": "这儿的人超过一千。",
+     "pinyin": "Zhèr de rén chāoguò yì qiān.",
+     "vi": "Ở đây có hơn một nghìn người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đọc quảng cáo cần để ý con số: 折 càng nhỏ thì càng rẻ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "打折",
+   "pinyin": "dǎzhé",
+   "hanViet": "đả chiết",
+   "pos": "Động từ",
+   "vi": "giảm giá",
+   "example": {
+    "hanzi": "这儿在打折。",
+    "pinyin": "Zhèr zài dǎzhé.",
+    "vi": "Ở đây đang giảm giá."
+   }
+  },
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "去超市买菜",
+    "pinyin": "qù chāoshì mǎi cài",
+    "vi": "đi siêu thị mua rau"
+   }
+  },
+  {
+   "hanzi": "全部",
+   "pinyin": "quánbù",
+   "hanViet": "toàn bộ",
+   "pos": "Danh từ",
+   "vi": "toàn bộ",
+   "example": {
+    "hanzi": "全部卖完了",
+    "pinyin": "quánbù mài wán le",
+    "vi": "bán hết toàn bộ"
+   }
+  },
+  {
+   "hanzi": "斤",
+   "pinyin": "jīn",
+   "hanViet": "cân",
+   "pos": "Lượng từ",
+   "vi": "cân (nửa ký)",
+   "example": {
+    "hanzi": "一斤苹果",
+    "pinyin": "yì jīn píngguǒ",
+    "vi": "một cân táo"
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "tặng",
+   "example": {
+    "hanzi": "买一送一",
+    "pinyin": "mǎi yī sòng yī",
+    "vi": "mua một tặng một"
+   }
+  },
+  {
+   "hanzi": "样子",
+   "pinyin": "yàngzi",
+   "hanViet": "dạng tử",
+   "pos": "Danh từ",
+   "vi": "kiểu dáng",
+   "example": {
+    "hanzi": "这个样子很好看。",
+    "pinyin": "Zhège yàngzi hěn hǎokàn.",
+    "vi": "Kiểu này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "超过",
+   "pinyin": "chāoguò",
+   "hanViet": "siêu quá",
+   "pos": "Động từ",
+   "vi": "vượt quá",
+   "example": {
+    "hanzi": "不超过一百块",
+    "pinyin": "bù chāoguò yì bǎi kuài",
+    "vi": "không quá một trăm tệ"
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cái cốc",
+   "example": {
+    "hanzi": "一个杯子",
+    "pinyin": "yí ge bēizi",
+    "vi": "một cái cốc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hoa quả giảm bao nhiêu?",
+   "audio": "水果全部打八折，苹果五块钱一斤。",
+   "options": [
+    "Giảm 20%",
+    "Giảm 80%",
+    "Giảm 50%"
+   ],
+   "answer": 0,
+   "explain": "打八折 = trả 80%, giảm 20%."
+  },
+  {
+   "type": "choice",
+   "prompt": "样子 nghĩa là gì?",
+   "options": [
+    "kiểu dáng",
+    "tặng",
+    "cái cốc",
+    "vượt quá"
+   ],
+   "answer": 0,
+   "explain": "样子 (yàngzi): kiểu dáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mua sữa được ưu đãi gì?",
+   "options": [
+    "Mua hai tặng một",
+    "Giảm một nửa",
+    "Tặng cốc"
+   ],
+   "answer": 0,
+   "explain": "牛奶买两瓶送一瓶."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mua bao nhiêu thì được tặng cốc?",
+   "options": [
+    "Trên hai trăm tệ",
+    "Trên một trăm tệ",
+    "Trên năm mươi tệ"
+   ],
+   "answer": 0,
+   "explain": "超过两百块."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "超市",
+     "siêu thị"
+    ],
+    [
+     "杯子",
+     "cái cốc"
+    ],
+    [
+     "样子",
+     "kiểu dáng"
+    ],
+    [
+     "全部",
+     "toàn bộ"
+    ]
+   ],
+   "explain": "超市 siêu thị · 杯子 cái cốc · 样子 kiểu dáng · 全部 toàn bộ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Điền từ thích hợp",
+   "before": "这件衣服打",
+   "after": "折，很便宜。",
+   "options": [
+    "五",
+    "块",
+    "斤"
+   ],
+   "answer": 0,
+   "vi": "Áo này giảm một nửa, rất rẻ.",
+   "explain": "打 + số + 折."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "超市",
+   "answer": "chāoshì",
+   "vi": "siêu thị",
+   "explain": "超市 đọc là chāoshì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "买东西超过两百块，可以送您一个漂亮的杯子。",
+   "pinyin": "Mǎi dōngxi chāoguò liǎng bǎi kuài, kěyǐ sòng nín yí ge piàoliang de bēizi.",
+   "vi": "Mua hàng trên hai trăm tệ được tặng một chiếc cốc đẹp."
+  }
+ ]
+}

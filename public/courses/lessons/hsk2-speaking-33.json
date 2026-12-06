@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-33",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 33,
+ "title": "Kể chuyến du lịch",
+ "desc": "Kể nơi đã đi, đi với ai, làm gì và cảm nhận với 过, 了, 得.",
+ "grammar": "去过",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "安娜，你去过西安吗？",
+   "pinyin": "Ānnà, nǐ qù guo Xī'ān ma?",
+   "vi": "An Na, bạn đã đến Tây An chưa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "去过，去年夏天和家人一起去的。",
+   "pinyin": "Qù guo, qùnián xiàtiān hé jiārén yìqǐ qù de.",
+   "vi": "Đến rồi, mùa hè năm ngoái đi cùng gia đình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你们在那儿玩儿了几天？",
+   "pinyin": "Nǐmen zài nàr wánr le jǐ tiān?",
+   "vi": "Các bạn chơi ở đó mấy ngày?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "玩儿了四天。我们看了兵马俑，还在古城墙上骑了自行车。",
+   "pinyin": "Wánr le sì tiān. Wǒmen kàn le Bīngmǎyǒng, hái zài gǔ chéngqiáng shang qí le zìxíngchē.",
+   "vi": "Chơi bốn ngày. Bọn mình xem tượng binh mã, còn đạp xe trên tường thành cổ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "听起来真有意思！那儿的东西好吃吗？",
+   "pinyin": "Tīng qǐlai zhēn yǒu yìsi! Nàr de dōngxi hǎochī ma?",
+   "vi": "Nghe thú vị thật! Đồ ăn ở đó ngon không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "特别好吃，我最喜欢那儿的面条。不过天气太热了。",
+   "pinyin": "Tèbié hǎochī, wǒ zuì xǐhuan nàr de miàntiáo. Búguò tiānqì tài rè le.",
+   "vi": "Cực ngon, mình thích nhất mì ở đó. Có điều trời nóng quá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你玩儿得开心吗？",
+   "pinyin": "Nǐ wánr de kāixīn ma?",
+   "vi": "Bạn chơi có vui không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "非常开心！如果有机会，我还想再去一次。",
+   "pinyin": "Fēicháng kāixīn! Rúguǒ yǒu jīhuì, wǒ hái xiǎng zài qù yí cì.",
+   "vi": "Vui lắm! Nếu có dịp mình còn muốn đi lần nữa."
+  }
+ ],
+ "lecture": [
+  "Hỏi kinh nghiệm: 你去过……吗？ Đáp: 去过 / 没去过.",
+  "Nói chi tiết bằng 是……的: 去年夏天和家人一起去的 (nhấn mạnh thời gian, người đi cùng).",
+  "Kể hoạt động: V + 了 + O: 看了兵马俑, 骑了自行车.",
+  "Cảm nhận: 玩儿得很开心 / 特别有意思 / 不过……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhấn mạnh chi tiết đã xảy ra",
+   "formula": "(是) + thời gian / cách / người + V + 的",
+   "examples": [
+    {
+     "hanzi": "我是坐飞机去的。",
+     "pinyin": "Wǒ shì zuò fēijī qù de.",
+     "vi": "Tôi đi bằng máy bay."
+    },
+    {
+     "hanzi": "我们是去年认识的。",
+     "pinyin": "Wǒmen shì qùnián rènshi de.",
+     "vi": "Chúng tôi quen nhau năm ngoái."
+    }
+   ]
+  },
+  {
+   "title": "Kể cảm nhận",
+   "formula": "V + 得 + (很 / 非常) + Adj",
+   "examples": [
+    {
+     "hanzi": "我们玩儿得很开心。",
+     "pinyin": "Wǒmen wánr de hěn kāixīn.",
+     "vi": "Chúng tôi chơi rất vui."
+    },
+    {
+     "hanzi": "那次旅游我吃得特别好。",
+     "pinyin": "Nà cì lǚyóu wǒ chī de tèbié hǎo.",
+     "vi": "Chuyến du lịch đó tôi ăn uống rất ngon."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Luyện nói: kể một chuyến đi của bạn: đi đâu, khi nào, với ai, làm gì, cảm nhận."
+ ],
+ "vocab": [
+  {
+   "hanzi": "西安",
+   "pinyin": "Xī'ān",
+   "hanViet": "Tây An",
+   "pos": "Danh từ",
+   "vi": "Tây An",
+   "example": {
+    "hanzi": "西安很有名。",
+    "pinyin": "Xī'ān hěn yǒumíng.",
+    "vi": "Tây An rất nổi tiếng."
+   }
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "hanViet": "khứ niên",
+   "pos": "Danh từ",
+   "vi": "năm ngoái",
+   "example": {
+    "hanzi": "去年我去了北京。",
+    "pinyin": "Qùnián wǒ qù le Běijīng.",
+    "vi": "Năm ngoái tôi đi Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "夏天",
+   "pinyin": "xiàtiān",
+   "hanViet": "hạ thiên",
+   "pos": "Danh từ",
+   "vi": "mùa hè",
+   "example": {
+    "hanzi": "夏天很热。",
+    "pinyin": "Xiàtiān hěn rè.",
+    "vi": "Mùa hè rất nóng."
+   }
+  },
+  {
+   "hanzi": "古",
+   "pinyin": "gǔ",
+   "hanViet": "cổ",
+   "pos": "Tính từ",
+   "vi": "cổ, xưa",
+   "example": {
+    "hanzi": "古城",
+    "pinyin": "gǔ chéng",
+    "vi": "thành cổ"
+   }
+  },
+  {
+   "hanzi": "面条",
+   "pinyin": "miàntiáo",
+   "hanViet": "diện điều",
+   "pos": "Danh từ",
+   "vi": "mì sợi",
+   "example": {
+    "hanzi": "我想吃面条。",
+    "pinyin": "Wǒ xiǎng chī miàntiáo.",
+    "vi": "Tôi muốn ăn mì."
+   }
+  },
+  {
+   "hanzi": "开心",
+   "pinyin": "kāixīn",
+   "hanViet": "khai tâm",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "玩儿得很开心。",
+    "pinyin": "Wánr de hěn kāixīn.",
+    "vi": "Chơi rất vui."
+   }
+  },
+  {
+   "hanzi": "机会",
+   "pinyin": "jīhuì",
+   "hanViet": "cơ hội",
+   "pos": "Danh từ",
+   "vi": "cơ hội",
+   "example": {
+    "hanzi": "这是个好机会。",
+    "pinyin": "Zhè shì ge hǎo jīhuì.",
+    "vi": "Đây là cơ hội tốt."
+   }
+  },
+  {
+   "hanzi": "非常",
+   "pinyin": "fēicháng",
+   "hanViet": "phi thường",
+   "pos": "Phó từ",
+   "vi": "rất, vô cùng",
+   "example": {
+    "hanzi": "非常感谢！",
+    "pinyin": "Fēicháng gǎnxiè!",
+    "vi": "Vô cùng cảm ơn!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na đi Tây An với ai?",
+   "audio": "去过，去年夏天和家人一起去的。",
+   "options": [
+    "Gia đình",
+    "Bạn học",
+    "Một mình"
+   ],
+   "answer": 0,
+   "explain": "和家人一起 = cùng gia đình."
+  },
+  {
+   "type": "choice",
+   "prompt": "机会 nghĩa là gì?",
+   "options": [
+    "năm ngoái",
+    "cơ hội",
+    "cổ",
+    "rất"
+   ],
+   "answer": 1,
+   "explain": "机会 (jīhuì): cơ hội."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi bạn mình đã từng đến Bắc Kinh chưa. Câu nào đúng?",
+   "options": [
+    "你去过北京吗？",
+    "你去北京过吗？",
+    "你过去北京吗？"
+   ],
+   "answer": 0,
+   "explain": "V + 过 + O + 吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn nhấn mạnh mình đi bằng máy bay. Câu nào đúng?",
+   "options": [
+    "我是坐飞机去的。",
+    "我坐飞机是去了。",
+    "我是去坐飞机的了。"
+   ],
+   "answer": 0,
+   "explain": "是 + cách + V + 的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "古",
+     "cổ"
+    ],
+    [
+     "去年",
+     "năm ngoái"
+    ],
+    [
+     "机会",
+     "cơ hội"
+    ],
+    [
+     "夏天",
+     "mùa hè"
+    ]
+   ],
+   "explain": "古 cổ · 去年 năm ngoái · 机会 cơ hội · 夏天 mùa hè."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "玩儿",
+    "得",
+    "很",
+    "开心"
+   ],
+   "vi": "Chúng tôi chơi rất vui.",
+   "explain": "V + 得 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "夏天",
+   "answer": "xiàtiān",
+   "vi": "mùa hè",
+   "explain": "夏天 đọc là xiàtiān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "玩儿了四天。我们看了兵马俑，还在古城墙上骑了自行车。",
+   "pinyin": "Wánr le sì tiān. Wǒmen kàn le Bīngmǎyǒng, hái zài gǔ chéngqiáng shang qí le zìxíngchē.",
+   "vi": "Chơi bốn ngày. Bọn mình xem tượng binh mã, còn đạp xe trên tường thành cổ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "特别好吃，我最喜欢那儿的面条。不过天气太热了。",
+   "pinyin": "Tèbié hǎochī, wǒ zuì xǐhuan nàr de miàntiáo. Búguò tiānqì tài rè le.",
+   "vi": "Cực ngon, mình thích nhất mì ở đó. Có điều trời nóng quá."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "非常开心！如果有机会，我还想再去一次。",
+   "pinyin": "Fēicháng kāixīn! Rúguǒ yǒu jīhuì, wǒ hái xiǎng zài qù yí cì.",
+   "vi": "Vui lắm! Nếu có dịp mình còn muốn đi lần nữa."
+  }
+ ]
+}

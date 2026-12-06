@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-31",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 31,
+ "title": "Báo đồ hỏng",
+ "desc": "Báo cho chủ nhà hoặc bộ phận sửa chữa khi đồ trong nhà bị hỏng; mô tả sự cố và hẹn giờ sửa.",
+ "grammar": "坏了",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "fd": {
+   "name": "房东",
+   "hanViet": "Chủ nhà",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "喂，张阿姨，我是六零二的安娜。厨房的水管坏了，一直在漏水。",
+   "pinyin": "Wéi, Zhāng āyí, wǒ shì liù líng èr de Ānnà. Chúfáng de shuǐguǎn huài le, yìzhí zài lòu shuǐ.",
+   "vi": "A lô, cô Trương, cháu là An Na phòng 602. Ống nước trong bếp hỏng rồi, nước cứ rò ra."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "啊？漏得厉害吗？",
+   "pinyin": "Á? Lòu de lìhai ma?",
+   "vi": "Hả? Rò nhiều không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "挺厉害的，地上都是水。我已经把总开关关了。",
+   "pinyin": "Tǐng lìhai de, dì shang dōu shì shuǐ. Wǒ yǐjīng bǎ zǒng kāiguān guān le.",
+   "vi": "Khá nhiều ạ, dưới đất toàn nước. Cháu đã khóa van tổng rồi."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "做得对！我马上找人去修。你下午在家吗？",
+   "pinyin": "Zuò de duì! Wǒ mǎshàng zhǎo rén qù xiū. Nǐ xiàwǔ zài jiā ma?",
+   "vi": "Làm đúng lắm! Cô tìm người đến sửa ngay. Chiều cháu có nhà không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "两点以后在家。还有，卧室的灯也不亮了。",
+   "pinyin": "Liǎng diǎn yǐhòu zài jiā. Hái yǒu, wòshì de dēng yě bú liàng le.",
+   "vi": "Sau hai giờ cháu ở nhà. Còn nữa, đèn phòng ngủ cũng không sáng nữa."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "可能是灯泡坏了，让师傅一起看看。",
+   "pinyin": "Kěnéng shì dēngpào huài le, ràng shīfu yìqǐ kànkan.",
+   "vi": "Có lẽ bóng đèn hỏng, để thợ xem luôn một thể."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "修理费谁付？",
+   "pinyin": "Xiūlǐ fèi shéi fù?",
+   "vi": "Tiền sửa ai trả ạ?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "这些是正常损坏，我来付。",
+   "pinyin": "Zhèxiē shì zhèngcháng sǔnhuài, wǒ lái fù.",
+   "vi": "Mấy cái này là hỏng bình thường, cô trả."
+  }
+ ],
+ "lecture": [
+  "Báo sự cố: N + 坏了 / 不亮了 / 打不开了 / 漏水了.",
+  "Mô tả mức độ: ……得厉害, 一直在…….",
+  "Hẹn sửa: 什么时候来修? 我……点以后在家.",
+  "Hỏi chi phí: 修理费谁付? 要多少钱?"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Báo hỏng",
+   "formula": "N + 坏了 / V + 不 + bổ ngữ + 了",
+   "examples": [
+    {
+     "hanzi": "洗衣机坏了。",
+     "pinyin": "Xǐyījī huài le.",
+     "vi": "Máy giặt hỏng rồi."
+    },
+    {
+     "hanzi": "门锁打不开了。",
+     "pinyin": "Ménsuǒ dǎ bu kāi le.",
+     "vi": "Khóa cửa không mở được nữa."
+    }
+   ]
+  },
+  {
+   "title": "Hẹn giờ",
+   "formula": "我 + thời gian + 在家，你们 + 什么时候 + 能来？",
+   "examples": [
+    {
+     "hanzi": "我晚上七点以后在家。",
+     "pinyin": "Wǒ wǎnshang qī diǎn yǐhòu zài jiā.",
+     "vi": "Sau bảy giờ tối tôi ở nhà."
+    },
+    {
+     "hanzi": "师傅什么时候能来？",
+     "pinyin": "Shīfu shénme shíhou néng lái?",
+     "vi": "Khi nào thợ đến được?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "不亮了: 了 cho biết trạng thái mới (trước sáng, giờ không sáng)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "水管",
+   "pinyin": "shuǐguǎn",
+   "hanViet": "thủy quản",
+   "pos": "Danh từ",
+   "vi": "ống nước",
+   "example": {
+    "hanzi": "水管坏了",
+    "pinyin": "shuǐguǎn huài le",
+    "vi": "ống nước hỏng"
+   }
+  },
+  {
+   "hanzi": "漏",
+   "pinyin": "lòu",
+   "hanViet": "lậu",
+   "pos": "Động từ",
+   "vi": "rò, dột",
+   "example": {
+    "hanzi": "漏水",
+    "pinyin": "lòu shuǐ",
+    "vi": "rò nước"
+   }
+  },
+  {
+   "hanzi": "开关",
+   "pinyin": "kāiguān",
+   "hanViet": "khai quan",
+   "pos": "Danh từ",
+   "vi": "công tắc, van",
+   "example": {
+    "hanzi": "关开关",
+    "pinyin": "guān kāiguān",
+    "vi": "tắt công tắc"
+   }
+  },
+  {
+   "hanzi": "修",
+   "pinyin": "xiū",
+   "hanViet": "tu",
+   "pos": "Động từ",
+   "vi": "sửa",
+   "example": {
+    "hanzi": "修电脑",
+    "pinyin": "xiū diànnǎo",
+    "vi": "sửa máy tính"
+   }
+  },
+  {
+   "hanzi": "卧室",
+   "pinyin": "wòshì",
+   "hanViet": "ngọa thất",
+   "pos": "Danh từ",
+   "vi": "phòng ngủ",
+   "example": {
+    "hanzi": "在卧室",
+    "pinyin": "zài wòshì",
+    "vi": "trong phòng ngủ"
+   }
+  },
+  {
+   "hanzi": "亮",
+   "pinyin": "liàng",
+   "hanViet": "lượng",
+   "pos": "Tính từ",
+   "vi": "sáng",
+   "example": {
+    "hanzi": "灯不亮",
+    "pinyin": "dēng bú liàng",
+    "vi": "đèn không sáng"
+   }
+  },
+  {
+   "hanzi": "灯泡",
+   "pinyin": "dēngpào",
+   "hanViet": "đăng phao",
+   "pos": "Danh từ",
+   "vi": "bóng đèn",
+   "example": {
+    "hanzi": "换灯泡",
+    "pinyin": "huàn dēngpào",
+    "vi": "thay bóng đèn"
+   }
+  },
+  {
+   "hanzi": "修理",
+   "pinyin": "xiūlǐ",
+   "hanViet": "tu lý",
+   "pos": "Động từ",
+   "vi": "sửa chữa",
+   "example": {
+    "hanzi": "修理费",
+    "pinyin": "xiūlǐ fèi",
+    "vi": "phí sửa chữa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cái gì trong bếp bị hỏng?",
+   "audio": "喂，张阿姨，我是六零二的安娜。厨房的水管坏了，一直在漏水。",
+   "options": [
+    "Ống nước",
+    "Bóng đèn",
+    "Tủ lạnh"
+   ],
+   "answer": 0,
+   "explain": "水管坏了."
+  },
+  {
+   "type": "choice",
+   "prompt": "灯泡 nghĩa là gì?",
+   "options": [
+    "bóng đèn",
+    "ống nước",
+    "rò",
+    "công tắc"
+   ],
+   "answer": 0,
+   "explain": "灯泡 (dēngpào): bóng đèn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Máy giặt nhà bạn hỏng. Bạn báo chủ nhà thế nào?",
+   "options": [
+    "阿姨，洗衣机坏了，能找人来修吗？",
+    "阿姨，洗衣机很好。",
+    "阿姨，我想买洗衣机。"
+   ],
+   "answer": 0,
+   "explain": "Báo hỏng + đề nghị sửa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai trả tiền sửa?",
+   "options": [
+    "Chủ nhà",
+    "An Na",
+    "Thợ sửa"
+   ],
+   "answer": 0,
+   "explain": "我来付."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "卧室",
+     "phòng ngủ"
+    ],
+    [
+     "灯泡",
+     "bóng đèn"
+    ],
+    [
+     "漏",
+     "rò"
+    ],
+    [
+     "亮",
+     "sáng"
+    ]
+   ],
+   "explain": "卧室 phòng ngủ · 灯泡 bóng đèn · 漏 rò · 亮 sáng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "师傅",
+    "什么",
+    "时候",
+    "能",
+    "来"
+   ],
+   "vi": "Khi nào thợ đến được?",
+   "explain": "Hẹn giờ sửa."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "开关",
+   "answer": "kāiguān",
+   "vi": "công tắc",
+   "explain": "开关 đọc là kāiguān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "喂，张阿姨，我是六零二的安娜。厨房的水管坏了，一直在漏水。",
+   "pinyin": "Wéi, Zhāng āyí, wǒ shì liù líng èr de Ānnà. Chúfáng de shuǐguǎn huài le, yìzhí zài lòu shuǐ.",
+   "vi": "A lô, cô Trương, cháu là An Na phòng 602. Ống nước trong bếp hỏng rồi, nước cứ rò ra."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "挺厉害的，地上都是水。我已经把总开关关了。",
+   "pinyin": "Tǐng lìhai de, dì shang dōu shì shuǐ. Wǒ yǐjīng bǎ zǒng kāiguān guān le.",
+   "vi": "Khá nhiều ạ, dưới đất toàn nước. Cháu đã khóa van tổng rồi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "做得对！我马上找人去修。你下午在家吗？",
+   "pinyin": "Zuò de duì! Wǒ mǎshàng zhǎo rén qù xiū. Nǐ xiàwǔ zài jiā ma?",
+   "vi": "Làm đúng lắm! Cô tìm người đến sửa ngay. Chiều cháu có nhà không?"
+  }
+ ]
+}

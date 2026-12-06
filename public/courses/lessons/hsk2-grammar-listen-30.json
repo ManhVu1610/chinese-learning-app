@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-grammar-listen-30",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 30,
+ "title": "Biết, có thể, được phép",
+ "desc": "Phân biệt 会 (kỹ năng), 能 (điều kiện, khả năng) và 可以 (được phép).",
+ "grammar": "会 · 能 · 可以",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "老师，您会开车吗？",
+   "pinyin": "Lǎoshī, nín huì kāichē ma?",
+   "vi": "Cô ơi, cô biết lái xe không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "会，可是今天不能开，我喝了一点儿酒。",
+   "pinyin": "Huì, kěshì jīntiān bù néng kāi, wǒ hē le yìdiǎnr jiǔ.",
+   "vi": "Biết, nhưng hôm nay không lái được, cô uống chút rượu."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那我可以送您回家吗？我会开车。",
+   "pinyin": "Nà wǒ kěyǐ sòng nín huí jiā ma? Wǒ huì kāichē.",
+   "vi": "Vậy em đưa cô về được không ạ? Em biết lái xe."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你有中国的驾照吗？没有驾照不能开车。",
+   "pinyin": "Nǐ yǒu Zhōngguó de jiàzhào ma? Méiyǒu jiàzhào bù néng kāichē.",
+   "vi": "Em có bằng lái Trung Quốc không? Không có bằng thì không được lái."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有，上个月刚拿到。",
+   "pinyin": "Yǒu, shàng ge yuè gāng ná dào.",
+   "vi": "Có ạ, tháng trước em vừa lấy được."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "太好了。这儿可以停车吗？",
+   "pinyin": "Tài hǎo le. Zhèr kěyǐ tíngchē ma?",
+   "vi": "Tốt quá. Chỗ này có được đỗ xe không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不可以，我们去前面停吧。",
+   "pinyin": "Bù kěyǐ, wǒmen qù qiánmian tíng ba.",
+   "vi": "Không được ạ, mình ra phía trước đỗ nhé."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好，谢谢你！",
+   "pinyin": "Hǎo, xièxie nǐ!",
+   "vi": "Được, cảm ơn em!"
+  }
+ ],
+ "lecture": [
+  "会 = biết làm (kỹ năng phải học mới có): 会开车, 会游泳, 会说汉语.",
+  "能 = có thể, đủ điều kiện hoặc khả năng: 今天不能开 (vì đã uống rượu).",
+  "可以 = được phép; dùng để xin phép: 我可以送您回家吗？ 这儿可以停车吗？",
+  "Từ chối khi xin phép: 不可以 hoặc 不能 (không được)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kỹ năng",
+   "formula": "S + 会 + V",
+   "examples": [
+    {
+     "hanzi": "我会游泳。",
+     "pinyin": "Wǒ huì yóuyǒng.",
+     "vi": "Tôi biết bơi."
+    }
+   ]
+  },
+  {
+   "title": "Điều kiện, khả năng",
+   "formula": "S + 能 / 不能 + V",
+   "examples": [
+    {
+     "hanzi": "我感冒了，不能去上课。",
+     "pinyin": "Wǒ gǎnmào le, bù néng qù shàngkè.",
+     "vi": "Tôi bị cảm, không đi học được."
+    }
+   ]
+  },
+  {
+   "title": "Xin phép",
+   "formula": "S + 可以 + V + 吗？",
+   "examples": [
+    {
+     "hanzi": "我可以进来吗？",
+     "pinyin": "Wǒ kěyǐ jìnlai ma?",
+     "vi": "Tôi vào được không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "会 còn diễn tả việc có thể sẽ xảy ra: 明天会下雨 (mai có thể mưa)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "会",
+   "pinyin": "huì",
+   "hanViet": "hội",
+   "pos": "Động từ năng nguyện",
+   "vi": "biết (kỹ năng)",
+   "example": {
+    "hanzi": "你会说英语吗？",
+    "pinyin": "Nǐ huì shuō Yīngyǔ ma?",
+    "vi": "Bạn biết nói tiếng Anh không?"
+   }
+  },
+  {
+   "hanzi": "开车",
+   "pinyin": "kāichē",
+   "hanViet": "khai xa",
+   "pos": "Động từ",
+   "vi": "lái xe",
+   "example": {
+    "hanzi": "我不会开车。",
+    "pinyin": "Wǒ bú huì kāichē.",
+    "vi": "Tôi không biết lái xe."
+   }
+  },
+  {
+   "hanzi": "能",
+   "pinyin": "néng",
+   "hanViet": "năng",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể",
+   "example": {
+    "hanzi": "你明天能来吗？",
+    "pinyin": "Nǐ míngtiān néng lái ma?",
+    "vi": "Mai bạn đến được không?"
+   }
+  },
+  {
+   "hanzi": "酒",
+   "pinyin": "jiǔ",
+   "hanViet": "tửu",
+   "pos": "Danh từ",
+   "vi": "rượu",
+   "example": {
+    "hanzi": "他不喝酒。",
+    "pinyin": "Tā bù hē jiǔ.",
+    "vi": "Anh ấy không uống rượu."
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "đưa, tiễn",
+   "example": {
+    "hanzi": "我送你去机场。",
+    "pinyin": "Wǒ sòng nǐ qù jīchǎng.",
+    "vi": "Tôi đưa bạn ra sân bay."
+   }
+  },
+  {
+   "hanzi": "驾照",
+   "pinyin": "jiàzhào",
+   "hanViet": "giá chiếu",
+   "pos": "Danh từ",
+   "vi": "bằng lái xe",
+   "example": {
+    "hanzi": "我有驾照。",
+    "pinyin": "Wǒ yǒu jiàzhào.",
+    "vi": "Tôi có bằng lái."
+   }
+  },
+  {
+   "hanzi": "刚",
+   "pinyin": "gāng",
+   "hanViet": "cương",
+   "pos": "Phó từ",
+   "vi": "vừa mới",
+   "example": {
+    "hanzi": "我刚到。",
+    "pinyin": "Wǒ gāng dào.",
+    "vi": "Tôi vừa đến."
+   }
+  },
+  {
+   "hanzi": "停车",
+   "pinyin": "tíngchē",
+   "hanViet": "đình xa",
+   "pos": "Động từ",
+   "vi": "đỗ xe",
+   "example": {
+    "hanzi": "这儿不能停车。",
+    "pinyin": "Zhèr bù néng tíngchē.",
+    "vi": "Ở đây không được đỗ xe."
+   }
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "hanViet": "du vịnh",
+   "pos": "Động từ",
+   "vi": "bơi",
+   "example": {
+    "hanzi": "我们去游泳吧。",
+    "pinyin": "Wǒmen qù yóuyǒng ba.",
+    "vi": "Chúng ta đi bơi nhé."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao cô Lý không lái xe hôm nay?",
+   "audio": "会，可是今天不能开，我喝了一点儿酒。",
+   "options": [
+    "Đã uống rượu",
+    "Không biết lái",
+    "Không có bằng"
+   ],
+   "answer": 0,
+   "explain": "喝了一点儿酒 = đã uống chút rượu."
+  },
+  {
+   "type": "choice",
+   "prompt": "刚 nghĩa là gì?",
+   "options": [
+    "có thể",
+    "vừa mới",
+    "đưa",
+    "bơi"
+   ],
+   "answer": 1,
+   "explain": "刚 (gāng): vừa mới."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "游泳。",
+   "options": [
+    "会",
+    "能",
+    "可以"
+   ],
+   "answer": 0,
+   "vi": "Tôi biết bơi.",
+   "explain": "Kỹ năng học được: 会."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "可以",
+    "进来",
+    "吗"
+   ],
+   "vi": "Tôi vào được không?",
+   "explain": "Xin phép: S + 可以 + V + 吗？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "送",
+     "đưa"
+    ],
+    [
+     "驾照",
+     "bằng lái xe"
+    ],
+    [
+     "开车",
+     "lái xe"
+    ],
+    [
+     "停车",
+     "đỗ xe"
+    ]
+   ],
+   "explain": "送 đưa · 驾照 bằng lái xe · 开车 lái xe · 停车 đỗ xe."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xin phép mở cửa sổ, nói thế nào?",
+   "options": [
+    "我可以开窗户吗？",
+    "我会开窗户吗？",
+    "我开窗户会吗？"
+   ],
+   "answer": 0,
+   "explain": "Xin phép dùng 可以."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "游泳",
+   "answer": "yóuyǒng",
+   "vi": "bơi",
+   "explain": "游泳 đọc là yóuyǒng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "会，可是今天不能开，我喝了一点儿酒。",
+   "pinyin": "Huì, kěshì jīntiān bù néng kāi, wǒ hē le yìdiǎnr jiǔ.",
+   "vi": "Biết, nhưng hôm nay không lái được, cô uống chút rượu."
+  }
+ ]
+}

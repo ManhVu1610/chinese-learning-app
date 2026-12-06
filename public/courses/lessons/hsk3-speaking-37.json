@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-37",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 37,
+ "title": "Hỏi tiến độ công việc",
+ "desc": "Hỏi và trả lời về tiến độ: đã xong chưa, còn bao nhiêu, gặp khó khăn gì, khi nào xong.",
+ "grammar": "做完了吗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jl": {
+   "name": "经理",
+   "hanViet": "Giám đốc",
+   "color": "sky"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jl",
+   "hanzi": "王明，上周让你翻译的那份材料，翻译完了吗？",
+   "pinyin": "Wáng Míng, shàng zhōu ràng nǐ fānyì de nà fèn cáiliào, fānyì wán le ma?",
+   "vi": "Vương Minh, tài liệu tuần trước tôi giao anh dịch, dịch xong chưa?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "还没完，翻译了一大半了，还剩下十几页。",
+   "pinyin": "Hái méi wán, fānyì le yí dà bàn le, hái shèng xià shí jǐ yè.",
+   "vi": "Chưa xong ạ, dịch được hơn nửa rồi, còn lại mười mấy trang."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "遇到什么困难了吗？",
+   "pinyin": "Yùdào shénme kùnnan le ma?",
+   "vi": "Có gặp khó khăn gì không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "有一些专业词语我不太确定，需要查一下。",
+   "pinyin": "Yǒu yìxiē zhuānyè cíyǔ wǒ bú tài quèdìng, xūyào chá yíxià.",
+   "vi": "Có một số thuật ngữ chuyên ngành tôi chưa chắc lắm, cần tra lại."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "你可以问问技术部的小刘，他很了解这方面。",
+   "pinyin": "Nǐ kěyǐ wènwen jìshù bù de Xiǎo Liú, tā hěn liǎojiě zhè fāngmiàn.",
+   "vi": "Anh có thể hỏi Tiểu Lưu bên phòng kỹ thuật, cậu ấy rất hiểu mảng này."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好的，谢谢经理。",
+   "pinyin": "Hǎo de, xièxie jīnglǐ.",
+   "vi": "Vâng, cảm ơn giám đốc."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "大概什么时候能完成？客户星期五要。",
+   "pinyin": "Dàgài shénme shíhou néng wánchéng? Kèhù xīngqīwǔ yào.",
+   "vi": "Khoảng khi nào xong được? Khách hàng cần vào thứ sáu."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我保证星期四下班以前交给您。",
+   "pinyin": "Wǒ bǎozhèng xīngqīsì xiàbān yǐqián jiāo gěi nín.",
+   "vi": "Tôi đảm bảo trước giờ tan làm thứ năm sẽ nộp ông."
+  }
+ ],
+ "lecture": [
+  "Hỏi: ……做完了吗? / ……怎么样了? / 什么时候能完成?",
+  "Trả lời tiến độ: 已经……了 / 还没完，做了一半 / 还剩下…….",
+  "Nêu khó khăn: 遇到了一些问题 / 我不太确定…….",
+  "Cam kết: 我保证…… / ……以前交给您."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tiến độ",
+   "formula": "V + 了 + phần + 了，还剩下 + phần",
+   "examples": [
+    {
+     "hanzi": "我写了一半了，还剩下三页。",
+     "pinyin": "Wǒ xiě le yíbàn le, hái shèng xià sān yè.",
+     "vi": "Tôi viết được một nửa, còn ba trang."
+    },
+    {
+     "hanzi": "准备工作差不多做完了。",
+     "pinyin": "Zhǔnbèi gōngzuò chàbuduō zuò wán le.",
+     "vi": "Việc chuẩn bị gần xong rồi."
+    }
+   ]
+  },
+  {
+   "title": "Cam kết",
+   "formula": "我保证 + thời gian + 以前 + V",
+   "examples": [
+    {
+     "hanzi": "我保证明天以前改好。",
+     "pinyin": "Wǒ bǎozhèng míngtiān yǐqián gǎi hǎo.",
+     "vi": "Tôi đảm bảo trước mai sửa xong."
+    },
+    {
+     "hanzi": "我会按时完成的。",
+     "pinyin": "Wǒ huì ànshí wánchéng de.",
+     "vi": "Tôi sẽ hoàn thành đúng hạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一大半 = hơn một nửa; 十几页 = mười mấy trang."
+ ],
+ "vocab": [
+  {
+   "hanzi": "材料",
+   "pinyin": "cáiliào",
+   "hanViet": "tài liệu",
+   "pos": "Danh từ",
+   "vi": "tài liệu",
+   "example": {
+    "hanzi": "一份材料",
+    "pinyin": "yí fèn cáiliào",
+    "vi": "một tập tài liệu"
+   }
+  },
+  {
+   "hanzi": "剩下",
+   "pinyin": "shèng xià",
+   "hanViet": "thặng hạ",
+   "pos": "Động từ",
+   "vi": "còn lại",
+   "example": {
+    "hanzi": "还剩下",
+    "pinyin": "hái shèng xià",
+    "vi": "vẫn còn lại"
+   }
+  },
+  {
+   "hanzi": "页",
+   "pinyin": "yè",
+   "hanViet": "hiệt",
+   "pos": "Lượng từ",
+   "vi": "trang",
+   "example": {
+    "hanzi": "十页",
+    "pinyin": "shí yè",
+    "vi": "mười trang"
+   }
+  },
+  {
+   "hanzi": "困难",
+   "pinyin": "kùnnan",
+   "hanViet": "khốn nan",
+   "pos": "Danh từ",
+   "vi": "khó khăn",
+   "example": {
+    "hanzi": "遇到困难",
+    "pinyin": "yùdào kùnnan",
+    "vi": "gặp khó khăn"
+   }
+  },
+  {
+   "hanzi": "确定",
+   "pinyin": "quèdìng",
+   "hanViet": "xác định",
+   "pos": "Động từ",
+   "vi": "chắc chắn",
+   "example": {
+    "hanzi": "不太确定",
+    "pinyin": "bú tài quèdìng",
+    "vi": "chưa chắc lắm"
+   }
+  },
+  {
+   "hanzi": "了解",
+   "pinyin": "liǎojiě",
+   "hanViet": "liễu giải",
+   "pos": "Động từ",
+   "vi": "hiểu rõ",
+   "example": {
+    "hanzi": "很了解",
+    "pinyin": "hěn liǎojiě",
+    "vi": "rất hiểu"
+   }
+  },
+  {
+   "hanzi": "完成",
+   "pinyin": "wánchéng",
+   "hanViet": "hoàn thành",
+   "pos": "Động từ",
+   "vi": "hoàn thành",
+   "example": {
+    "hanzi": "完成工作",
+    "pinyin": "wánchéng gōngzuò",
+    "vi": "hoàn thành công việc"
+   }
+  },
+  {
+   "hanzi": "保证",
+   "pinyin": "bǎozhèng",
+   "hanViet": "bảo chứng",
+   "pos": "Động từ",
+   "vi": "đảm bảo",
+   "example": {
+    "hanzi": "我保证",
+    "pinyin": "wǒ bǎozhèng",
+    "vi": "tôi đảm bảo"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh còn bao nhiêu trang chưa dịch?",
+   "audio": "还没完，翻译了一大半了，还剩下十几页。",
+   "options": [
+    "Mười mấy trang",
+    "Một nửa",
+    "Hai trang"
+   ],
+   "answer": 0,
+   "explain": "还剩下十几页."
+  },
+  {
+   "type": "choice",
+   "prompt": "困难 nghĩa là gì?",
+   "options": [
+    "tài liệu",
+    "còn lại",
+    "hiểu rõ",
+    "khó khăn"
+   ],
+   "answer": 3,
+   "explain": "困难 (kùnnan): khó khăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Sếp hỏi báo cáo xong chưa, bạn mới làm được một nửa. Bạn nói gì?",
+   "options": [
+    "还没完，写了一半了。",
+    "已经写完了。",
+    "我不写了。"
+   ],
+   "answer": 0,
+   "explain": "还没完 + tiến độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vương Minh hứa nộp khi nào?",
+   "options": [
+    "Trước giờ tan làm thứ năm",
+    "Thứ sáu",
+    "Ngày mai"
+   ],
+   "answer": 0,
+   "explain": "星期四下班以前."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "剩下",
+     "còn lại"
+    ],
+    [
+     "完成",
+     "hoàn thành"
+    ],
+    [
+     "保证",
+     "đảm bảo"
+    ],
+    [
+     "材料",
+     "tài liệu"
+    ]
+   ],
+   "explain": "剩下 còn lại · 完成 hoàn thành · 保证 đảm bảo · 材料 tài liệu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "会",
+    "按时",
+    "完成",
+    "的"
+   ],
+   "vi": "Tôi sẽ hoàn thành đúng hạn.",
+   "explain": "会……的: khẳng định."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "材料",
+   "answer": "cáiliào",
+   "vi": "tài liệu",
+   "explain": "材料 đọc là cáiliào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "王明，上周让你翻译的那份材料，翻译完了吗？",
+   "pinyin": "Wáng Míng, shàng zhōu ràng nǐ fānyì de nà fèn cáiliào, fānyì wán le ma?",
+   "vi": "Vương Minh, tài liệu tuần trước tôi giao anh dịch, dịch xong chưa?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "还没完，翻译了一大半了，还剩下十几页。",
+   "pinyin": "Hái méi wán, fānyì le yí dà bàn le, hái shèng xià shí jǐ yè.",
+   "vi": "Chưa xong ạ, dịch được hơn nửa rồi, còn lại mười mấy trang."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你可以问问技术部的小刘，他很了解这方面。",
+   "pinyin": "Nǐ kěyǐ wènwen jìshù bù de Xiǎo Liú, tā hěn liǎojiě zhè fāngmiàn.",
+   "vi": "Anh có thể hỏi Tiểu Lưu bên phòng kỹ thuật, cậu ấy rất hiểu mảng này."
+  }
+ ]
+}

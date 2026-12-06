@@ -1,0 +1,343 @@
+{
+ "id": "hsk2-grammar-listen-47",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 47,
+ "title": "的, 得 và 地",
+ "desc": "Phân biệt ba trợ từ đều đọc \"de\": 的 trước danh từ, 地 trước động từ, 得 sau động từ.",
+ "grammar": "的 · 得 · 地",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Thầy Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，这是你写的作业吗？",
+   "pinyin": "Dàwèi, zhè shì nǐ xiě de zuòyè ma?",
+   "vi": "Đại Vệ, đây là bài tập em viết à?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "是的，老师。我写得不好吗？",
+   "pinyin": "Shì de, lǎoshī. Wǒ xiě de bù hǎo ma?",
+   "vi": "Vâng thưa thầy. Em viết không tốt ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你的汉字写得很漂亮，可是\"的、得、地\"用错了。",
+   "pinyin": "Nǐ de Hànzì xiě de hěn piàoliang, kěshì \"de, de, de\" yòng cuò le.",
+   "vi": "Chữ Hán em viết rất đẹp, nhưng dùng sai \"的, 得, 地\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这三个字读音一样，我常常分不清楚。",
+   "pinyin": "Zhè sān ge zì dúyīn yíyàng, wǒ chángcháng fēn bu qīngchu.",
+   "vi": "Ba chữ này đọc giống nhau, em hay không phân biệt được."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很简单。名词前面用\"的\"，比如\"漂亮的衣服\"。",
+   "pinyin": "Hěn jiǎndān. Míngcí qiánmiàn yòng \"de\", bǐrú \"piàoliang de yīfu\".",
+   "vi": "Đơn giản thôi. Trước danh từ dùng \"的\", ví dụ \"bộ quần áo đẹp\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "动词前面用\"地\"，比如\"高兴地说\"；动词后面用\"得\"，比如\"跑得快\"。",
+   "pinyin": "Dòngcí qiánmiàn yòng \"de\", bǐrú \"gāoxìng de shuō\"; dòngcí hòumiàn yòng \"de\", bǐrú \"pǎo de kuài\".",
+   "vi": "Trước động từ dùng \"地\", ví dụ \"vui vẻ nói\"; sau động từ dùng \"得\", ví dụ \"chạy nhanh\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "明白了！我会认真地改。",
+   "pinyin": "Míngbai le! Wǒ huì rènzhēn de gǎi.",
+   "vi": "Em hiểu rồi! Em sẽ sửa cẩn thận."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好，你学得很快。",
+   "pinyin": "Hǎo, nǐ xué de hěn kuài.",
+   "vi": "Tốt, em học nhanh lắm."
+  }
+ ],
+ "lecture": [
+  "的: nối định ngữ với danh từ: 我的书, 漂亮的衣服.",
+  "地: nối trạng ngữ (thường là tính từ) với động từ: 认真地学习, 高兴地说.",
+  "得: đứng sau động từ, nối với bổ ngữ trình độ: 跑得快, 写得很漂亮.",
+  "Mẹo: sau 的 là danh từ, sau 地 là động từ, trước 得 là động từ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Định ngữ và trạng ngữ",
+   "formula": "Định ngữ + 的 + N · Trạng ngữ + 地 + V",
+   "examples": [
+    {
+     "hanzi": "这是我妈妈做的菜。",
+     "pinyin": "Zhè shì wǒ māma zuò de cài.",
+     "vi": "Đây là món mẹ tôi nấu."
+    },
+    {
+     "hanzi": "他认真地听课。",
+     "pinyin": "Tā rènzhēn de tīngkè.",
+     "vi": "Anh ấy chăm chú nghe giảng."
+    }
+   ]
+  },
+  {
+   "title": "Bổ ngữ trình độ",
+   "formula": "V + 得 + (很) + Adj",
+   "examples": [
+    {
+     "hanzi": "她唱得很好听。",
+     "pinyin": "Tā chàng de hěn hǎotīng.",
+     "vi": "Cô ấy hát rất hay."
+    },
+    {
+     "hanzi": "你来得太晚了。",
+     "pinyin": "Nǐ lái de tài wǎn le.",
+     "vi": "Bạn đến muộn quá."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi nói ba chữ đọc giống nhau \"de\"; chỉ khi viết mới cần phân biệt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "今天的作业很多。",
+    "pinyin": "Jīntiān de zuòyè hěn duō.",
+    "vi": "Bài tập hôm nay nhiều."
+   }
+  },
+  {
+   "hanzi": "汉字",
+   "pinyin": "Hànzì",
+   "hanViet": "Hán tự",
+   "pos": "Danh từ",
+   "vi": "chữ Hán",
+   "example": {
+    "hanzi": "汉字不太难。",
+    "pinyin": "Hànzì bú tài nán.",
+    "vi": "Chữ Hán không khó lắm."
+   }
+  },
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "hanViet": "phiêu lượng",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "这件衣服很漂亮。",
+    "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+    "vi": "Bộ quần áo này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "错",
+   "pinyin": "cuò",
+   "hanViet": "thác",
+   "pos": "Tính từ",
+   "vi": "sai",
+   "example": {
+    "hanzi": "我写错了。",
+    "pinyin": "Wǒ xiě cuò le.",
+    "vi": "Tôi viết sai rồi."
+   }
+  },
+  {
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "hanViet": "nhất dạng",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "我们的书一样。",
+    "pinyin": "Wǒmen de shū yíyàng.",
+    "vi": "Sách chúng ta giống nhau."
+   }
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "hanViet": "thanh sở",
+   "pos": "Tính từ",
+   "vi": "rõ ràng",
+   "example": {
+    "hanzi": "老师说得很清楚。",
+    "pinyin": "Lǎoshī shuō de hěn qīngchu.",
+    "vi": "Thầy nói rất rõ."
+   }
+  },
+  {
+   "hanzi": "简单",
+   "pinyin": "jiǎndān",
+   "hanViet": "giản đơn",
+   "pos": "Tính từ",
+   "vi": "đơn giản",
+   "example": {
+    "hanzi": "这个问题很简单。",
+    "pinyin": "Zhège wèntí hěn jiǎndān.",
+    "vi": "Câu hỏi này rất đơn giản."
+   }
+  },
+  {
+   "hanzi": "认真",
+   "pinyin": "rènzhēn",
+   "hanViet": "nhận chân",
+   "pos": "Tính từ",
+   "vi": "nghiêm túc, chăm chỉ",
+   "example": {
+    "hanzi": "他学习很认真。",
+    "pinyin": "Tā xuéxí hěn rènzhēn.",
+    "vi": "Anh ấy học rất chăm."
+   }
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "hanViet": "cải",
+   "pos": "Động từ",
+   "vi": "sửa",
+   "example": {
+    "hanzi": "请改一下。",
+    "pinyin": "Qǐng gǎi yíxià.",
+    "vi": "Hãy sửa một chút."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thầy khen Đại Vệ điều gì?",
+   "audio": "你的汉字写得很漂亮",
+   "options": [
+    "Viết chữ Hán đẹp",
+    "Nói lưu loát",
+    "Đến sớm"
+   ],
+   "answer": 0,
+   "explain": "汉字写得很漂亮 = viết chữ Hán rất đẹp."
+  },
+  {
+   "type": "choice",
+   "prompt": "改 nghĩa là gì?",
+   "options": [
+    "sửa",
+    "nghiêm túc",
+    "đơn giản",
+    "đẹp"
+   ],
+   "answer": 0,
+   "explain": "改 (gǎi): sửa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "她唱",
+   "after": "很好听。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Cô ấy hát rất hay.",
+   "explain": "Sau động từ, trước bổ ngữ dùng 得."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他认真",
+   "after": "听课。",
+   "options": [
+    "地",
+    "的",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy chăm chú nghe giảng.",
+   "explain": "Trạng ngữ trước động từ dùng 地."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "认真",
+     "nghiêm túc"
+    ],
+    [
+     "作业",
+     "bài tập"
+    ],
+    [
+     "汉字",
+     "chữ Hán"
+    ],
+    [
+     "错",
+     "sai"
+    ]
+   ],
+   "explain": "认真 nghiêm túc · 作业 bài tập · 汉字 chữ Hán · 错 sai."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这",
+    "是",
+    "妈妈",
+    "做",
+    "的",
+    "菜"
+   ],
+   "vi": "Đây là món mẹ nấu.",
+   "explain": "Định ngữ + 的 + danh từ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他高兴地说：“谢谢！”",
+    "他高兴的说：“谢谢！”",
+    "他高兴得说：“谢谢！”"
+   ],
+   "answer": 0,
+   "explain": "Tính từ làm trạng ngữ trước động từ dùng 地."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "汉字",
+   "answer": "Hànzì",
+   "vi": "chữ Hán",
+   "explain": "汉字 đọc là Hànzì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "动词前面用\"地\"，比如\"高兴地说\"；动词后面用\"得\"，比如\"跑得快\"。",
+   "pinyin": "Dòngcí qiánmiàn yòng \"de\", bǐrú \"gāoxìng de shuō\"; dòngcí hòumiàn yòng \"de\", bǐrú \"pǎo de kuài\".",
+   "vi": "Trước động từ dùng \"地\", ví dụ \"vui vẻ nói\"; sau động từ dùng \"得\", ví dụ \"chạy nhanh\"."
+  }
+ ]
+}

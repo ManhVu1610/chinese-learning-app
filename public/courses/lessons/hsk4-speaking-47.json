@@ -1,0 +1,325 @@
+{
+ "id": "hsk4-speaking-47",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 47,
+ "title": "Tóm tắt một bài báo",
+ "desc": "Tóm tắt nội dung bài báo: chủ đề, số liệu chính, nguyên nhân, kết luận và ý kiến của mình.",
+ "grammar": "总结",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "你今天看新闻了吗？有什么值得关注的？",
+   "pinyin": "Nǐ jīntiān kàn xīnwén le ma? Yǒu shénme zhíde guānzhù de?",
+   "vi": "Hôm nay cậu xem tin tức chưa? Có gì đáng chú ý không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我看了一篇关于年轻人睡眠的文章。文章主要讲的是，现在年轻人普遍睡得太少。",
+   "pinyin": "Wǒ kàn le yì piān guānyú niánqīng rén shuìmián de wénzhāng. Wénzhāng zhǔyào jiǎng de shì, xiànzài niánqīng rén pǔbiàn shuì de tài shǎo.",
+   "vi": "Mình đọc một bài về giấc ngủ của người trẻ. Bài chủ yếu nói hiện nay người trẻ nhìn chung ngủ quá ít."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "有具体数据吗？",
+   "pinyin": "Yǒu jùtǐ shùjù ma?",
+   "vi": "Có số liệu cụ thể không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "有。调查显示，百分之六十的年轻人每天睡不到七个小时，其中很多人十二点以后才睡。",
+   "pinyin": "Yǒu. Diàochá xiǎnshì, bǎi fēn zhī liùshí de niánqīng rén měi tiān shuì bu dào qī ge xiǎoshí, qízhōng hěn duō rén shí'èr diǎn yǐhòu cái shuì.",
+   "vi": "Có. Khảo sát cho thấy 60% người trẻ mỗi ngày ngủ không đủ 7 tiếng, trong đó nhiều người sau 12 giờ mới ngủ."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "原因是什么？",
+   "pinyin": "Yuányīn shì shénme?",
+   "vi": "Nguyên nhân là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "文章认为主要有两个原因：一是工作压力大，二是睡前玩手机。",
+   "pinyin": "Wénzhāng rènwéi zhǔyào yǒu liǎng ge yuányīn: yī shì gōngzuò yālì dà, èr shì shuì qián wán shǒujī.",
+   "vi": "Bài cho rằng chủ yếu có hai nguyên nhân: một là áp lực công việc lớn, hai là chơi điện thoại trước khi ngủ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后作者建议，睡前一个小时放下手机，周末也要按时起床。",
+   "pinyin": "Zuìhòu zuòzhě jiànyì, shuì qián yí ge xiǎoshí fàng xià shǒujī, zhōumò yě yào ànshí qǐchuáng.",
+   "vi": "Cuối cùng tác giả khuyên, một tiếng trước khi ngủ bỏ điện thoại xuống, cuối tuần cũng phải dậy đúng giờ."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "总结得很清楚。我觉得说的就是我！今晚开始试试。",
+   "pinyin": "Zǒngjié de hěn qīngchu. Wǒ juéde shuō de jiù shì wǒ! Jīn wǎn kāishǐ shìshi.",
+   "vi": "Tóm tắt rất rõ. Mình thấy nói đúng mình! Tối nay bắt đầu thử."
+  }
+ ],
+ "lecture": [
+  "Khung tóm tắt: chủ đề (文章主要讲的是……) → số liệu (调查显示……) → nguyên nhân (文章认为……) → đề xuất (作者建议……) → ý kiến mình.",
+  "Từ trích dẫn: 调查显示, 文章认为, 作者建议, 据报道 (theo đưa tin).",
+  "Giữ ngắn gọn, chỉ nêu ý chính và số liệu quan trọng.",
+  "Không đủ: V + 不到 + số lượng (睡不到七个小时)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khảo sát cho thấy",
+   "formula": "调查 / 研究 + 显示，……",
+   "examples": [
+    {
+     "hanzi": "研究显示，每天运动三十分钟有利于健康。",
+     "pinyin": "Yánjiū xiǎnshì, měi tiān yùndòng sānshí fēnzhōng yǒulì yú jiànkāng.",
+     "vi": "Nghiên cứu cho thấy vận động 30 phút mỗi ngày có lợi cho sức khỏe."
+    },
+    {
+     "hanzi": "调查显示，大部分学生喜欢网上学习。",
+     "pinyin": "Diàochá xiǎnshì, dà bùfen xuésheng xǐhuan wǎngshàng xuéxí.",
+     "vi": "Khảo sát cho thấy phần lớn học sinh thích học online."
+    }
+   ]
+  },
+  {
+   "title": "Không đạt",
+   "formula": "V + 不到 + số lượng",
+   "examples": [
+    {
+     "hanzi": "他每个月挣不到三千块。",
+     "pinyin": "Tā měi ge yuè zhèng bu dào sānqiān kuài.",
+     "vi": "Anh ấy mỗi tháng kiếm không đến 3.000 tệ."
+    },
+    {
+     "hanzi": "这本书我一天看不到十页。",
+     "pinyin": "Zhè běn shū wǒ yì tiān kàn bu dào shí yè.",
+     "vi": "Cuốn sách này mỗi ngày tôi đọc không đến 10 trang."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "睡眠 = giấc ngủ; 显示 = cho thấy; 普遍 = phổ biến, nhìn chung."
+ ],
+ "vocab": [
+  {
+   "hanzi": "新闻",
+   "pinyin": "xīnwén",
+   "hanViet": "tân văn",
+   "pos": "Danh từ",
+   "vi": "tin tức",
+   "example": {
+    "hanzi": "看新闻",
+    "pinyin": "kàn xīnwén",
+    "vi": "xem tin tức"
+   }
+  },
+  {
+   "hanzi": "睡眠",
+   "pinyin": "shuìmián",
+   "hanViet": "thụy miên",
+   "pos": "Danh từ",
+   "vi": "giấc ngủ",
+   "example": {
+    "hanzi": "睡眠不足",
+    "pinyin": "shuìmián bùzú",
+    "vi": "thiếu ngủ"
+   }
+  },
+  {
+   "hanzi": "普遍",
+   "pinyin": "pǔbiàn",
+   "hanViet": "phổ biến",
+   "pos": "Phó từ",
+   "vi": "nhìn chung, phổ biến",
+   "example": {
+    "hanzi": "普遍认为",
+    "pinyin": "pǔbiàn rènwéi",
+    "vi": "phổ biến cho rằng"
+   }
+  },
+  {
+   "hanzi": "具体",
+   "pinyin": "jùtǐ",
+   "hanViet": "cụ thể",
+   "pos": "Tính từ",
+   "vi": "cụ thể",
+   "example": {
+    "hanzi": "具体数据",
+    "pinyin": "jùtǐ shùjù",
+    "vi": "số liệu cụ thể"
+   }
+  },
+  {
+   "hanzi": "显示",
+   "pinyin": "xiǎnshì",
+   "hanViet": "hiển thị",
+   "pos": "Động từ",
+   "vi": "cho thấy",
+   "example": {
+    "hanzi": "调查显示",
+    "pinyin": "diàochá xiǎnshì",
+    "vi": "khảo sát cho thấy"
+   }
+  },
+  {
+   "hanzi": "原因",
+   "pinyin": "yuányīn",
+   "hanViet": "nguyên nhân",
+   "pos": "Danh từ",
+   "vi": "nguyên nhân",
+   "example": {
+    "hanzi": "主要原因",
+    "pinyin": "zhǔyào yuányīn",
+    "vi": "nguyên nhân chính"
+   }
+  },
+  {
+   "hanzi": "作者",
+   "pinyin": "zuòzhě",
+   "hanViet": "tác giả",
+   "pos": "Danh từ",
+   "vi": "tác giả",
+   "example": {
+    "hanzi": "文章的作者",
+    "pinyin": "wénzhāng de zuòzhě",
+    "vi": "tác giả bài viết"
+   }
+  },
+  {
+   "hanzi": "总结",
+   "pinyin": "zǒngjié",
+   "hanViet": "tổng kết",
+   "pos": "Động từ",
+   "vi": "tóm tắt, tổng kết",
+   "example": {
+    "hanzi": "总结一下",
+    "pinyin": "zǒngjié yíxià",
+    "vi": "tóm tắt một chút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bao nhiêu phần trăm người trẻ ngủ không đủ 7 tiếng?",
+   "audio": "调查显示，百分之六十的年轻人每天睡不到七个小时。",
+   "options": [
+    "60%",
+    "70%",
+    "16%"
+   ],
+   "answer": 0,
+   "explain": "百分之六十."
+  },
+  {
+   "type": "choice",
+   "prompt": "总结 nghĩa là gì?",
+   "options": [
+    "tóm tắt",
+    "tác giả",
+    "nhìn chung",
+    "cho thấy"
+   ],
+   "answer": 0,
+   "explain": "总结 (zǒngjié): tóm tắt, tổng kết."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn dẫn kết quả nghiên cứu. Câu nào phù hợp?",
+   "options": [
+    "研究显示，每天运动有利于健康。",
+    "研究运动显示每天健康。",
+    "显示研究健康有利。"
+   ],
+   "answer": 0,
+   "explain": "研究显示 + kết quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tác giả khuyên gì?",
+   "options": [
+    "Bỏ điện thoại một tiếng trước khi ngủ",
+    "Uống thuốc ngủ",
+    "Ngủ trưa nhiều hơn"
+   ],
+   "answer": 0,
+   "explain": "睡前一个小时放下手机."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "总结",
+     "tóm tắt"
+    ],
+    [
+     "新闻",
+     "tin tức"
+    ],
+    [
+     "睡眠",
+     "giấc ngủ"
+    ],
+    [
+     "具体",
+     "cụ thể"
+    ]
+   ],
+   "explain": "总结 tóm tắt · 新闻 tin tức · 睡眠 giấc ngủ · 具体 cụ thể."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他每个月",
+    "挣不到",
+    "三千块"
+   ],
+   "vi": "Anh ấy mỗi tháng kiếm không đến 3.000 tệ.",
+   "explain": "V + 不到 + số."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "具体",
+   "answer": "jùtǐ",
+   "vi": "cụ thể",
+   "explain": "具体 đọc là jùtǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我看了一篇关于年轻人睡眠的文章。文章主要讲的是，现在年轻人普遍睡得太少。",
+   "pinyin": "Wǒ kàn le yì piān guānyú niánqīng rén shuìmián de wénzhāng. Wénzhāng zhǔyào jiǎng de shì, xiànzài niánqīng rén pǔbiàn shuì de tài shǎo.",
+   "vi": "Mình đọc một bài về giấc ngủ của người trẻ. Bài chủ yếu nói hiện nay người trẻ nhìn chung ngủ quá ít."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有。调查显示，百分之六十的年轻人每天睡不到七个小时，其中很多人十二点以后才睡。",
+   "pinyin": "Yǒu. Diàochá xiǎnshì, bǎi fēn zhī liùshí de niánqīng rén měi tiān shuì bu dào qī ge xiǎoshí, qízhōng hěn duō rén shí'èr diǎn yǐhòu cái shuì.",
+   "vi": "Có. Khảo sát cho thấy 60% người trẻ mỗi ngày ngủ không đủ 7 tiếng, trong đó nhiều người sau 12 giờ mới ngủ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "文章认为主要有两个原因：一是工作压力大，二是睡前玩手机。",
+   "pinyin": "Wénzhāng rènwéi zhǔyào yǒu liǎng ge yuányīn: yī shì gōngzuò yālì dà, èr shì shuì qián wán shǒujī.",
+   "vi": "Bài cho rằng chủ yếu có hai nguyên nhân: một là áp lực công việc lớn, hai là chơi điện thoại trước khi ngủ."
+  }
+ ]
+}

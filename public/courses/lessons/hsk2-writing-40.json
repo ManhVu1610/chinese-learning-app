@@ -1,0 +1,303 @@
+{
+ "id": "hsk2-writing-40",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 40,
+ "title": "Viết thư cho bạn",
+ "desc": "Viết thư ngắn cho bạn: xưng hô, hỏi thăm, kể chuyện, lời chúc, ký tên, ngày.",
+ "grammar": "信",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你想给在越南的朋友写一封信。第一行写什么？",
+   "pinyin": "Xiǎolán, nǐ xiǎng gěi zài Yuènán de péngyou xiě yì fēng xìn. Dì yī háng xiě shénme?",
+   "vi": "Tiểu Lan, em muốn viết thư cho bạn ở Việt Nam. Dòng đầu viết gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "顶格写“亲爱的阿梅：”，然后第二行空两格写“你好！”",
+   "pinyin": "Dǐng gé xiě “Qīn'ài de Ā Méi:”, ránhòu dì èr háng kòng liǎng gé xiě “Nǐ hǎo!”",
+   "vi": "Viết sát lề \"Mai thân mến:\", rồi dòng hai lùi hai ô viết \"Chào cậu!\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。正文写什么？",
+   "pinyin": "Hěn hǎo. Zhèngwén xiě shénme?",
+   "vi": "Rất tốt. Phần chính viết gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "先问问她最近怎么样，再说说我在中国的生活和学习。",
+   "pinyin": "Xiān wènwen tā zuìjìn zěnmeyàng, zài shuōshuo wǒ zài Zhōngguó de shēnghuó hé xuéxí.",
+   "vi": "Trước hỏi thăm dạo này bạn thế nào, rồi kể cuộc sống và học tập của em ở Trung Quốc."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后呢？",
+   "pinyin": "Zuìhòu ne?",
+   "vi": "Cuối cùng thì sao?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "写“祝你学习进步！”，右下角写“你的朋友小兰”和日期。",
+   "pinyin": "Xiě “Zhù nǐ xuéxí jìnbù!”, yòu xiàjiǎo xiě “nǐ de péngyou Xiǎolán” hé rìqī.",
+   "vi": "Viết \"Chúc cậu học tập tiến bộ!\", góc dưới phải ghi \"Bạn của cậu, Tiểu Lan\" và ngày."
+  }
+ ],
+ "lecture": [
+  "Bố cục thư: 称呼 (xưng hô, sát lề) → 问候 (你好！) → 正文 (nội dung) → 祝福 (lời chúc) → 署名 + 日期 (góc dưới phải).",
+  "Xưng hô: 亲爱的 + tên： · thầy cô: 尊敬的 + 王老师：",
+  "Nội dung: hỏi thăm (你最近怎么样？), kể chuyện (我在……), hẹn (有空来……玩儿).",
+  "Lời chúc: 祝你 + 身体健康 / 学习进步 / 工作顺利."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi thăm",
+   "formula": "你最近 + 怎么样/忙吗？",
+   "examples": [
+    {
+     "hanzi": "你最近怎么样？",
+     "pinyin": "Nǐ zuìjìn zěnmeyàng?",
+     "vi": "Dạo này bạn thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Lời chúc cuối thư",
+   "formula": "祝你 + lời chúc！",
+   "examples": [
+    {
+     "hanzi": "祝你学习进步！",
+     "pinyin": "Zhù nǐ xuéxí jìnbù!",
+     "vi": "Chúc bạn học tập tiến bộ!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thư gửi thầy cô, người lớn dùng 您 và 尊敬的 để lịch sự."
+ ],
+ "vocab": [
+  {
+   "hanzi": "信",
+   "pinyin": "xìn",
+   "hanViet": "tín",
+   "pos": "Danh từ",
+   "vi": "lá thư",
+   "example": {
+    "hanzi": "写信",
+    "pinyin": "xiě xìn",
+    "vi": "viết thư"
+   }
+  },
+  {
+   "hanzi": "封",
+   "pinyin": "fēng",
+   "hanViet": "phong",
+   "pos": "Lượng từ",
+   "vi": "lá (thư)",
+   "example": {
+    "hanzi": "一封信",
+    "pinyin": "yì fēng xìn",
+    "vi": "một lá thư"
+   }
+  },
+  {
+   "hanzi": "亲爱的",
+   "pinyin": "qīn'ài de",
+   "hanViet": "thân ái",
+   "pos": "Tính từ",
+   "vi": "thân mến",
+   "example": {
+    "hanzi": "亲爱的朋友",
+    "pinyin": "qīn'ài de péngyou",
+    "vi": "bạn thân mến"
+   }
+  },
+  {
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "hanViet": "tối cận",
+   "pos": "Danh từ",
+   "vi": "dạo này",
+   "example": {
+    "hanzi": "最近好吗",
+    "pinyin": "zuìjìn hǎo ma",
+    "vi": "dạo này khỏe không"
+   }
+  },
+  {
+   "hanzi": "生活",
+   "pinyin": "shēnghuó",
+   "hanViet": "sinh hoạt",
+   "pos": "Danh từ",
+   "vi": "cuộc sống",
+   "example": {
+    "hanzi": "大学生活",
+    "pinyin": "dàxué shēnghuó",
+    "vi": "cuộc sống đại học"
+   }
+  },
+  {
+   "hanzi": "进步",
+   "pinyin": "jìnbù",
+   "hanViet": "tiến bộ",
+   "pos": "Động từ",
+   "vi": "tiến bộ",
+   "example": {
+    "hanzi": "学习进步",
+    "pinyin": "xuéxí jìnbù",
+    "vi": "học tập tiến bộ"
+   }
+  },
+  {
+   "hanzi": "尊敬",
+   "pinyin": "zūnjìng",
+   "hanViet": "tôn kính",
+   "pos": "Tính từ",
+   "vi": "kính mến",
+   "example": {
+    "hanzi": "尊敬的老师",
+    "pinyin": "zūnjìng de lǎoshī",
+    "vi": "thầy kính mến"
+   }
+  },
+  {
+   "hanzi": "顺利",
+   "pinyin": "shùnlì",
+   "hanViet": "thuận lợi",
+   "pos": "Tính từ",
+   "vi": "thuận lợi",
+   "example": {
+    "hanzi": "工作顺利",
+    "pinyin": "gōngzuò shùnlì",
+    "vi": "công việc thuận lợi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "封 nghĩa là gì?",
+   "options": [
+    "cuộc sống",
+    "thuận lợi",
+    "lá (thư)",
+    "lá thư"
+   ],
+   "answer": 2,
+   "explain": "封 (fēng): lá (thư)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xưng hô đầu thư viết ở đâu?",
+   "options": [
+    "Sát lề dòng đầu",
+    "Giữa dòng",
+    "Góc dưới phải"
+   ],
+   "answer": 0,
+   "explain": "称呼 viết sát lề."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng từ của 信 là gì?",
+   "options": [
+    "封",
+    "张",
+    "本"
+   ],
+   "answer": 0,
+   "explain": "一封信."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "进步",
+     "tiến bộ"
+    ],
+    [
+     "顺利",
+     "thuận lợi"
+    ],
+    [
+     "尊敬",
+     "kính mến"
+    ],
+    [
+     "最近",
+     "dạo này"
+    ]
+   ],
+   "explain": "进步 tiến bộ · 顺利 thuận lợi · 尊敬 kính mến · 最近 dạo này."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thư gửi thầy giáo nên mở đầu thế nào?",
+   "options": [
+    "尊敬的王老师：",
+    "亲爱的王：",
+    "王你好"
+   ],
+   "answer": 0,
+   "explain": "尊敬的 + 老师."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "祝你学习",
+   "after": "步！",
+   "options": [
+    "进",
+    "近",
+    "远"
+   ],
+   "answer": 0,
+   "vi": "Chúc bạn học tập tiến bộ!",
+   "explain": "进步 = tiến bộ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "最近",
+    "怎么样"
+   ],
+   "vi": "Dạo này bạn thế nào?",
+   "explain": "最近 + 怎么样."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "最近",
+   "answer": "zuìjìn",
+   "vi": "dạo này",
+   "explain": "最近 đọc là zuìjìn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "进步",
+   "answer": "jìnbù",
+   "vi": "tiến bộ",
+   "explain": "进步 đọc là jìnbù."
+  }
+ ]
+}

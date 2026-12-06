@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-38",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 38,
+ "title": "Mời khách đến nhà",
+ "desc": "Đón khách, mời vào, mời ngồi, mời uống và tiễn khách.",
+ "grammar": "请进 · 请坐",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，我来了！",
+   "pinyin": "Xiǎolán, wǒ lái le!",
+   "vi": "Tiểu Lan, mình đến rồi!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "欢迎欢迎！快请进。不用换鞋。",
+   "pinyin": "Huānyíng huānyíng! Kuài qǐng jìn. Búyòng huàn xié.",
+   "vi": "Chào mừng chào mừng! Mời vào. Không cần thay giày đâu."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你家真漂亮！这是我买的水果，一点儿心意。",
+   "pinyin": "Nǐ jiā zhēn piàoliang! Zhè shì wǒ mǎi de shuǐguǒ, yìdiǎnr xīnyì.",
+   "vi": "Nhà bạn đẹp thật! Đây là hoa quả mình mua, chút lòng thành."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你太客气了！请坐，喝茶还是喝咖啡？",
+   "pinyin": "Nǐ tài kèqi le! Qǐng zuò, hē chá háishi hē kāfēi?",
+   "vi": "Bạn khách sáo quá! Mời ngồi, uống trà hay cà phê?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "喝茶吧，谢谢。",
+   "pinyin": "Hē chá ba, xièxie.",
+   "vi": "Trà nhé, cảm ơn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "饭马上就好，你先坐一会儿，随便看看。",
+   "pinyin": "Fàn mǎshàng jiù hǎo, nǐ xiān zuò yíhuìr, suíbiàn kànkan.",
+   "vi": "Cơm sắp xong rồi, bạn ngồi chơi một lát, cứ tự nhiên."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "……时间不早了，我该走了。谢谢你的招待！",
+   "pinyin": "... Shíjiān bù zǎo le, wǒ gāi zǒu le. Xièxie nǐ de zhāodài!",
+   "vi": "… Muộn rồi, mình phải về đây. Cảm ơn bạn đã tiếp đãi!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "再坐一会儿吧！……那好，慢走，有空常来玩儿！",
+   "pinyin": "Zài zuò yíhuìr ba! ... Nà hǎo, màn zǒu, yǒu kòng cháng lái wánr!",
+   "vi": "Ngồi thêm chút đã! … Thôi được, đi cẩn thận nhé, rảnh thì hay đến chơi!"
+  }
+ ],
+ "lecture": [
+  "Đón khách: 欢迎欢迎 / 请进 / 请坐 / 别客气.",
+  "Mời uống: 喝茶还是喝咖啡？ / 喝点儿什么？",
+  "Khách cáo về: 时间不早了，我该走了 / 谢谢你的招待.",
+  "Tiễn khách: 再坐一会儿吧 / 慢走 / 有空常来玩儿."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mời lịch sự",
+   "formula": "请 + V (进 / 坐 / 喝茶 / 吃)",
+   "examples": [
+    {
+     "hanzi": "请进，请坐。",
+     "pinyin": "Qǐng jìn, qǐng zuò.",
+     "vi": "Mời vào, mời ngồi."
+    },
+    {
+     "hanzi": "请喝茶。",
+     "pinyin": "Qǐng hē chá.",
+     "vi": "Mời uống trà."
+    }
+   ]
+  },
+  {
+   "title": "Xin phép về",
+   "formula": "时间不早了，我该 + V + 了",
+   "examples": [
+    {
+     "hanzi": "我该回家了。",
+     "pinyin": "Wǒ gāi huí jiā le.",
+     "vi": "Tôi phải về nhà rồi."
+    },
+    {
+     "hanzi": "太晚了，我们该走了。",
+     "pinyin": "Tài wǎn le, wǒmen gāi zǒu le.",
+     "vi": "Muộn quá rồi, chúng tôi phải đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "慢走 = \"đi từ từ\", câu tiễn khách rất thông dụng, không có nghĩa bảo khách đi chậm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "欢迎",
+   "pinyin": "huānyíng",
+   "hanViet": "hoan nghênh",
+   "pos": "Động từ",
+   "vi": "chào mừng",
+   "example": {
+    "hanzi": "欢迎你来！",
+    "pinyin": "Huānyíng nǐ lái!",
+    "vi": "Chào mừng bạn đến!"
+   }
+  },
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "hanViet": "tiến",
+   "pos": "Động từ",
+   "vi": "vào",
+   "example": {
+    "hanzi": "请进！",
+    "pinyin": "Qǐng jìn!",
+    "vi": "Mời vào!"
+   }
+  },
+  {
+   "hanzi": "心意",
+   "pinyin": "xīnyì",
+   "hanViet": "tâm ý",
+   "pos": "Danh từ",
+   "vi": "tấm lòng",
+   "example": {
+    "hanzi": "一点儿心意。",
+    "pinyin": "Yìdiǎnr xīnyì.",
+    "vi": "Chút lòng thành."
+   }
+  },
+  {
+   "hanzi": "随便",
+   "pinyin": "suíbiàn",
+   "hanViet": "tùy tiện",
+   "pos": "Phó từ",
+   "vi": "tự nhiên, tùy ý",
+   "example": {
+    "hanzi": "随便坐。",
+    "pinyin": "Suíbiàn zuò.",
+    "vi": "Cứ ngồi tự nhiên."
+   }
+  },
+  {
+   "hanzi": "该",
+   "pinyin": "gāi",
+   "hanViet": "cai",
+   "pos": "Động từ",
+   "vi": "nên, phải",
+   "example": {
+    "hanzi": "我该走了。",
+    "pinyin": "Wǒ gāi zǒu le.",
+    "vi": "Tôi phải đi rồi."
+   }
+  },
+  {
+   "hanzi": "招待",
+   "pinyin": "zhāodài",
+   "hanViet": "chiêu đãi",
+   "pos": "Động từ",
+   "vi": "tiếp đãi",
+   "example": {
+    "hanzi": "谢谢你的招待。",
+    "pinyin": "Xièxie nǐ de zhāodài.",
+    "vi": "Cảm ơn bạn đã tiếp đãi."
+   }
+  },
+  {
+   "hanzi": "慢走",
+   "pinyin": "màn zǒu",
+   "hanViet": "mạn tẩu",
+   "pos": "Cụm từ",
+   "vi": "đi cẩn thận (tiễn khách)",
+   "example": {
+    "hanzi": "慢走，再见！",
+    "pinyin": "Màn zǒu, zàijiàn!",
+    "vi": "Đi cẩn thận nhé, tạm biệt!"
+   }
+  },
+  {
+   "hanzi": "换鞋",
+   "pinyin": "huàn xié",
+   "hanViet": "hoán hài",
+   "pos": "Động từ",
+   "vi": "thay giày",
+   "example": {
+    "hanzi": "请换鞋。",
+    "pinyin": "Qǐng huàn xié.",
+    "vi": "Xin thay giày."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ chọn uống gì?",
+   "audio": "喝茶吧，谢谢。",
+   "options": [
+    "Trà",
+    "Cà phê",
+    "Nước cam"
+   ],
+   "answer": 0,
+   "explain": "喝茶吧 = uống trà."
+  },
+  {
+   "type": "choice",
+   "prompt": "慢走 nghĩa là gì?",
+   "options": [
+    "thay giày",
+    "tự nhiên",
+    "đi cẩn thận (tiễn khách)",
+    "tiếp đãi"
+   ],
+   "answer": 2,
+   "explain": "慢走 (màn zǒu): đi cẩn thận (tiễn khách)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Khách đến nhà, bạn mở cửa. Bạn nói gì?",
+   "options": [
+    "欢迎欢迎！请进！",
+    "你来干什么？",
+    "请走！"
+   ],
+   "answer": 0,
+   "explain": "Đón khách: 欢迎 / 请进."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khách chào về, bạn tiễn thế nào?",
+   "options": [
+    "慢走，有空常来玩儿！",
+    "快走吧！",
+    "你走了吗？"
+   ],
+   "answer": 0,
+   "explain": "Tiễn khách: 慢走."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "招待",
+     "tiếp đãi"
+    ],
+    [
+     "进",
+     "vào"
+    ],
+    [
+     "该",
+     "nên"
+    ],
+    [
+     "慢走",
+     "đi cẩn thận (tiễn khách)"
+    ]
+   ],
+   "explain": "招待 tiếp đãi · 进 vào · 该 nên · 慢走 đi cẩn thận (tiễn khách)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "时间",
+    "不早了",
+    "我",
+    "该",
+    "走了"
+   ],
+   "vi": "Muộn rồi, tôi phải đi.",
+   "explain": "该 + V + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "欢迎",
+   "answer": "huānyíng",
+   "vi": "chào mừng",
+   "explain": "欢迎 đọc là huānyíng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你家真漂亮！这是我买的水果，一点儿心意。",
+   "pinyin": "Nǐ jiā zhēn piàoliang! Zhè shì wǒ mǎi de shuǐguǒ, yìdiǎnr xīnyì.",
+   "vi": "Nhà bạn đẹp thật! Đây là hoa quả mình mua, chút lòng thành."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "……时间不早了，我该走了。谢谢你的招待！",
+   "pinyin": "... Shíjiān bù zǎo le, wǒ gāi zǒu le. Xièxie nǐ de zhāodài!",
+   "vi": "… Muộn rồi, mình phải về đây. Cảm ơn bạn đã tiếp đãi!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "再坐一会儿吧！……那好，慢走，有空常来玩儿！",
+   "pinyin": "Zài zuò yíhuìr ba! ... Nà hǎo, màn zǒu, yǒu kòng cháng lái wánr!",
+   "vi": "Ngồi thêm chút đã! … Thôi được, đi cẩn thận nhé, rảnh thì hay đến chơi!"
+  }
+ ]
+}

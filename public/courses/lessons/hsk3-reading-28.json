@@ -1,0 +1,310 @@
+{
+ "id": "hsk3-reading-28",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 28,
+ "title": "Công viên cuối tuần",
+ "desc": "Đọc thông tin giới thiệu một công viên: giờ mở cửa, giá vé, khu vui chơi và lưu ý cho du khách.",
+ "grammar": "公园",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "js": {
+   "name": "介绍",
+   "hanViet": "Giới thiệu",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "js",
+   "hanzi": "阳光森林公园游客须知",
+   "pinyin": "Yángguāng Sēnlín Gōngyuán yóukè xūzhī",
+   "vi": "Thông tin cho du khách công viên rừng Dương Quang"
+  },
+  {
+   "speaker": "js",
+   "hanzi": "开放时间：每天早上六点到晚上九点，冬季（十一月到二月）晚上六点关门。",
+   "pinyin": "Kāifàng shíjiān: měi tiān zǎoshang liù diǎn dào wǎnshang jiǔ diǎn, dōngjì (shíyī yuè dào èr yuè) wǎnshang liù diǎn guān mén.",
+   "vi": "Giờ mở cửa: 6 giờ sáng đến 9 giờ tối hằng ngày, mùa đông (tháng 11 đến tháng 2) đóng cửa lúc 6 giờ tối."
+  },
+  {
+   "speaker": "js",
+   "hanzi": "门票：成人二十元，学生和六十岁以上的老人半价，一米二以下的儿童免费。",
+   "pinyin": "Ménpiào: chéngrén èrshí yuán, xuésheng hé liùshí suì yǐshàng de lǎorén bànjià, yì mǐ èr yǐxià de értóng miǎnfèi.",
+   "vi": "Vé vào: người lớn 20 tệ, học sinh và người trên 60 tuổi nửa giá, trẻ em dưới 1m2 miễn phí."
+  },
+  {
+   "speaker": "js",
+   "hanzi": "公园里有一个大湖，游客可以租船，每小时五十元。",
+   "pinyin": "Gōngyuán li yǒu yí ge dà hú, yóukè kěyǐ zū chuán, měi xiǎoshí wǔshí yuán.",
+   "vi": "Trong công viên có một hồ lớn, du khách có thể thuê thuyền, 50 tệ mỗi giờ."
+  },
+  {
+   "speaker": "js",
+   "hanzi": "东边是儿童游乐区，西边是烧烤区，需要提前在网上预约。",
+   "pinyin": "Dōngbian shì értóng yóulè qū, xībian shì shāokǎo qū, xūyào tíqián zài wǎng shang yùyuē.",
+   "vi": "Phía đông là khu vui chơi trẻ em, phía tây là khu nướng BBQ, cần đặt trước trên mạng."
+  },
+  {
+   "speaker": "js",
+   "hanzi": "请不要在烧烤区以外的地方用火。",
+   "pinyin": "Qǐng bú yào zài shāokǎo qū yǐwài de dìfang yòng huǒ.",
+   "vi": "Xin không dùng lửa ngoài khu nướng."
+  },
+  {
+   "speaker": "js",
+   "hanzi": "请不要给动物喂食，也不要随便摘花。",
+   "pinyin": "Qǐng bú yào gěi dòngwù wèi shí, yě bú yào suíbiàn zhāi huā.",
+   "vi": "Xin không cho động vật ăn, cũng không tùy tiện hái hoa."
+  },
+  {
+   "speaker": "js",
+   "hanzi": "如果需要帮助，请到南门的游客服务中心。",
+   "pinyin": "Rúguǒ xūyào bāngzhù, qǐng dào nán mén de yóukè fúwù zhōngxīn.",
+   "vi": "Nếu cần giúp đỡ, xin đến trung tâm dịch vụ du khách ở cổng nam."
+  }
+ ],
+ "lecture": [
+  "须知 = những điều cần biết; bố cục: giờ mở cửa → giá vé → dịch vụ → khu vực → quy định → hỗ trợ.",
+  "Giá vé có nhiều mức: 成人, 学生, 老人, 儿童; 半价 (nửa giá), 免费 (miễn phí).",
+  "以上 / 以下 / 以外 = trở lên / trở xuống / ngoài ….",
+  "Câu hỏi thường tính tiền: ví dụ hai người lớn + một học sinh = bao nhiêu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trên, dưới",
+   "formula": "số + 以上/以下",
+   "examples": [
+    {
+     "hanzi": "十八岁以上的人可以参加。",
+     "pinyin": "Shíbā suì yǐshàng de rén kěyǐ cānjiā.",
+     "vi": "Người từ 18 tuổi trở lên được tham gia."
+    },
+    {
+     "hanzi": "三岁以下的孩子不用买票。",
+     "pinyin": "Sān suì yǐxià de háizi búyòng mǎi piào.",
+     "vi": "Trẻ dưới 3 tuổi không cần mua vé."
+    }
+   ]
+  },
+  {
+   "title": "Ngoài phạm vi",
+   "formula": "在 + nơi + 以外的地方",
+   "examples": [
+    {
+     "hanzi": "请不要在教室以外的地方吃东西。",
+     "pinyin": "Qǐng bú yào zài jiàoshì yǐwài de dìfang chī dōngxi.",
+     "vi": "Xin không ăn ở ngoài lớp học."
+    },
+    {
+     "hanzi": "除了周末以外，每天都开门。",
+     "pinyin": "Chúle zhōumò yǐwài, měi tiān dōu kāi mén.",
+     "vi": "Ngoài cuối tuần, ngày nào cũng mở cửa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "预约 = đặt lịch trước; rất hay gặp ở bệnh viện, nhà hàng, khu vui chơi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "须知",
+   "pinyin": "xūzhī",
+   "hanViet": "tu tri",
+   "pos": "Danh từ",
+   "vi": "những điều cần biết",
+   "example": {
+    "hanzi": "游客须知",
+    "pinyin": "yóukè xūzhī",
+    "vi": "lưu ý cho du khách"
+   }
+  },
+  {
+   "hanzi": "成人",
+   "pinyin": "chéngrén",
+   "hanViet": "thành nhân",
+   "pos": "Danh từ",
+   "vi": "người lớn",
+   "example": {
+    "hanzi": "成人票",
+    "pinyin": "chéngrén piào",
+    "vi": "vé người lớn"
+   }
+  },
+  {
+   "hanzi": "半价",
+   "pinyin": "bànjià",
+   "hanViet": "bán giá",
+   "pos": "Danh từ",
+   "vi": "nửa giá",
+   "example": {
+    "hanzi": "学生半价",
+    "pinyin": "xuésheng bànjià",
+    "vi": "học sinh nửa giá"
+   }
+  },
+  {
+   "hanzi": "儿童",
+   "pinyin": "értóng",
+   "hanViet": "nhi đồng",
+   "pos": "Danh từ",
+   "vi": "trẻ em",
+   "example": {
+    "hanzi": "儿童免费",
+    "pinyin": "értóng miǎnfèi",
+    "vi": "trẻ em miễn phí"
+   }
+  },
+  {
+   "hanzi": "租",
+   "pinyin": "zū",
+   "hanViet": "tô",
+   "pos": "Động từ",
+   "vi": "thuê",
+   "example": {
+    "hanzi": "租船",
+    "pinyin": "zū chuán",
+    "vi": "thuê thuyền"
+   }
+  },
+  {
+   "hanzi": "烧烤",
+   "pinyin": "shāokǎo",
+   "hanViet": "thiêu khảo",
+   "pos": "Danh từ",
+   "vi": "đồ nướng, BBQ",
+   "example": {
+    "hanzi": "烧烤区",
+    "pinyin": "shāokǎo qū",
+    "vi": "khu nướng"
+   }
+  },
+  {
+   "hanzi": "预约",
+   "pinyin": "yùyuē",
+   "hanViet": "dự ước",
+   "pos": "Động từ",
+   "vi": "đặt trước",
+   "example": {
+    "hanzi": "网上预约",
+    "pinyin": "wǎng shang yùyuē",
+    "vi": "đặt trước trên mạng"
+   }
+  },
+  {
+   "hanzi": "喂",
+   "pinyin": "wèi",
+   "hanViet": "úy",
+   "pos": "Động từ",
+   "vi": "cho ăn",
+   "example": {
+    "hanzi": "喂动物",
+    "pinyin": "wèi dòngwù",
+    "vi": "cho động vật ăn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "成人 nghĩa là gì?",
+   "options": [
+    "người lớn",
+    "những điều cần biết",
+    "đặt trước",
+    "nửa giá"
+   ],
+   "answer": 0,
+   "explain": "成人 (chéngrén): người lớn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vé vào cửa của học sinh là bao nhiêu?",
+   "options": [
+    "10 tệ",
+    "20 tệ",
+    "Miễn phí"
+   ],
+   "answer": 0,
+   "explain": "学生半价: 20 ÷ 2 = 10."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn dùng khu nướng BBQ cần làm gì?",
+   "options": [
+    "Đặt trước trên mạng",
+    "Mua vé riêng tại cổng",
+    "Không cần gì"
+   ],
+   "answer": 0,
+   "explain": "需要提前在网上预约."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "预约",
+     "đặt trước"
+    ],
+    [
+     "半价",
+     "nửa giá"
+    ],
+    [
+     "烧烤",
+     "đồ nướng"
+    ],
+    [
+     "儿童",
+     "trẻ em"
+    ]
+   ],
+   "explain": "预约 đặt trước · 半价 nửa giá · 烧烤 đồ nướng · 儿童 trẻ em."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "三岁",
+   "after": "的孩子不用买票。",
+   "options": [
+    "以下",
+    "以上",
+    "以外"
+   ],
+   "answer": 0,
+   "vi": "Trẻ dưới 3 tuổi không cần mua vé.",
+   "explain": "số + 以下."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "十八岁",
+    "以上的",
+    "人",
+    "可以",
+    "参加"
+   ],
+   "vi": "Người từ 18 tuổi trở lên được tham gia.",
+   "explain": "số + 以上."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "烧烤",
+   "answer": "shāokǎo",
+   "vi": "đồ nướng",
+   "explain": "烧烤 đọc là shāokǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "开放时间：每天早上六点到晚上九点，冬季（十一月到二月）晚上六点关门。",
+   "pinyin": "Kāifàng shíjiān: měi tiān zǎoshang liù diǎn dào wǎnshang jiǔ diǎn, dōngjì (shíyī yuè dào èr yuè) wǎnshang liù diǎn guān mén.",
+   "vi": "Giờ mở cửa: 6 giờ sáng đến 9 giờ tối hằng ngày, mùa đông (tháng 11 đến tháng 2) đóng cửa lúc 6 giờ tối."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-05",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 5,
+ "title": "Chữ dễ nhầm: 历 厉 励",
+ "desc": "Phân biệt 历 (lịch), 厉 (lệ — nghiêm), 励 (lệ — khích lệ) trong các từ HSK 4.",
+ "grammar": "历 厉 励",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，\"经历\"\"厉害\"\"鼓励\"里的字都读lì，我常常写混。",
+   "pinyin": "Lǎoshī, \"jīnglì\" \"lìhai\" \"gǔlì\" li de zì dōu dú lì, wǒ chángcháng xiě hùn.",
+   "vi": "Cô ơi, chữ trong \"经历\", \"厉害\", \"鼓励\" đều đọc lì, em hay viết lẫn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "它们外面都有\"厂\"，区别在里面。\"历\"里面是\"力\"，\"厉\"里面是\"万\"。",
+   "pinyin": "Tāmen wàimiàn dōu yǒu \"chǎng\", qūbié zài lǐmiàn. \"Lì\" lǐmiàn shì \"lì\", \"lì\" lǐmiàn shì \"wàn\".",
+   "vi": "Bên ngoài đều có \"厂\", khác nhau ở bên trong. \"历\" bên trong là \"力\", \"厉\" bên trong là \"万\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"励\"呢？",
+   "pinyin": "Nà \"lì\" ne?",
+   "vi": "Còn \"励\" thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"励\"是\"厉\"加上一个\"力\"。鼓励别人要给他力量，所以右边有\"力\"。",
+   "pinyin": "\"Lì\" shì \"lì\" jiā shang yí ge \"lì\". Gǔlì biérén yào gěi tā lìliang, suǒyǐ yòubiān yǒu \"lì\".",
+   "vi": "\"励\" là \"厉\" thêm một chữ \"力\". Khích lệ người khác là cho họ sức mạnh, nên bên phải có \"力\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我记住了：\"经历、历史\"用\"历\"；\"厉害、严厉\"用\"厉\"；\"鼓励、奖励\"用\"励\"。",
+   "pinyin": "Wǒ jì zhù le: \"jīnglì, lìshǐ\" yòng \"lì\"; \"lìhai, yánlì\" yòng \"lì\"; \"gǔlì, jiǎnglì\" yòng \"lì\".",
+   "vi": "Em nhớ rồi: \"经历, 历史\" dùng \"历\"; \"厉害, 严厉\" dùng \"厉\"; \"鼓励, 奖励\" dùng \"励\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！考试时根据词语的意思来判断，就不会写错了。",
+   "pinyin": "Hěn hǎo! Kǎoshì shí gēnjù cíyǔ de yìsi lái pànduàn, jiù bú huì xiě cuò le.",
+   "vi": "Rất tốt! Khi thi dựa vào nghĩa của từ để phán đoán là sẽ không viết sai."
+  }
+ ],
+ "lecture": [
+  "历 (厂 + 力): trải qua, lịch — 经历, 历史, 日历.",
+  "厉 (厂 + 万): nghiêm, giỏi — 厉害, 严厉.",
+  "励 (厉 + 力): khích lệ — 鼓励, 奖励.",
+  "Mẹo: khích lệ cần \"sức\" → 励 có thêm 力."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trải qua, lịch",
+   "formula": "经历 · 历史 · 日历",
+   "examples": [
+    {
+     "hanzi": "历：厂 → 力",
+     "pinyin": "lì",
+     "vi": "trải qua, lịch"
+    }
+   ]
+  },
+  {
+   "title": "Khích lệ",
+   "formula": "鼓励 · 奖励 · 励志",
+   "examples": [
+    {
+     "hanzi": "励：厂 → 万 → 力",
+     "pinyin": "lì",
+     "vi": "khích lệ"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "厉害 vừa nghĩa \"giỏi ghê\" (khen) vừa nghĩa \"dữ dội\" (đau, lạnh)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "经历",
+   "pinyin": "jīnglì",
+   "hanViet": "kinh lịch",
+   "pos": "Danh từ",
+   "vi": "trải nghiệm",
+   "example": {
+    "hanzi": "难忘的经历",
+    "pinyin": "nánwàng de jīnglì",
+    "vi": "trải nghiệm khó quên"
+   }
+  },
+  {
+   "hanzi": "历史",
+   "pinyin": "lìshǐ",
+   "hanViet": "lịch sử",
+   "pos": "Danh từ",
+   "vi": "lịch sử",
+   "example": {
+    "hanzi": "中国历史",
+    "pinyin": "Zhōngguó lìshǐ",
+    "vi": "lịch sử Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "厉害",
+   "pinyin": "lìhai",
+   "hanViet": "lệ hại",
+   "pos": "Tính từ",
+   "vi": "giỏi, dữ dội",
+   "example": {
+    "hanzi": "你真厉害",
+    "pinyin": "nǐ zhēn lìhai",
+    "vi": "bạn giỏi thật"
+   }
+  },
+  {
+   "hanzi": "严厉",
+   "pinyin": "yánlì",
+   "hanViet": "nghiêm lệ",
+   "pos": "Tính từ",
+   "vi": "nghiêm khắc",
+   "example": {
+    "hanzi": "严厉的老师",
+    "pinyin": "yánlì de lǎoshī",
+    "vi": "thầy nghiêm khắc"
+   }
+  },
+  {
+   "hanzi": "鼓励",
+   "pinyin": "gǔlì",
+   "hanViet": "cổ lệ",
+   "pos": "Động từ",
+   "vi": "khích lệ",
+   "example": {
+    "hanzi": "鼓励学生",
+    "pinyin": "gǔlì xuésheng",
+    "vi": "khích lệ học sinh"
+   }
+  },
+  {
+   "hanzi": "奖励",
+   "pinyin": "jiǎnglì",
+   "hanViet": "tưởng lệ",
+   "pos": "Động từ",
+   "vi": "khen thưởng",
+   "example": {
+    "hanzi": "得到奖励",
+    "pinyin": "dédào jiǎnglì",
+    "vi": "được thưởng"
+   }
+  },
+  {
+   "hanzi": "区别",
+   "pinyin": "qūbié",
+   "hanViet": "khu biệt",
+   "pos": "Danh từ",
+   "vi": "sự khác biệt",
+   "example": {
+    "hanzi": "有什么区别",
+    "pinyin": "yǒu shénme qūbié",
+    "vi": "khác nhau gì"
+   }
+  },
+  {
+   "hanzi": "力量",
+   "pinyin": "lìliang",
+   "hanViet": "lực lượng",
+   "pos": "Danh từ",
+   "vi": "sức mạnh",
+   "example": {
+    "hanzi": "给我力量",
+    "pinyin": "gěi wǒ lìliang",
+    "vi": "cho tôi sức mạnh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "鼓励 nghĩa là gì?",
+   "options": [
+    "khích lệ",
+    "giỏi",
+    "nghiêm khắc",
+    "lịch sử"
+   ],
+   "answer": 0,
+   "explain": "鼓励 (gǔlì): khích lệ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Lịch sử\" viết thế nào?",
+   "options": [
+    "历史",
+    "厉史",
+    "励史"
+   ],
+   "answer": 0,
+   "explain": "历 = trải qua, lịch."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Khích lệ học sinh\" viết thế nào?",
+   "options": [
+    "鼓励学生",
+    "鼓历学生",
+    "鼓厉学生"
+   ],
+   "answer": 0,
+   "explain": "励 có thêm 力."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "严厉",
+     "nghiêm khắc"
+    ],
+    [
+     "奖励",
+     "khen thưởng"
+    ],
+    [
+     "力量",
+     "sức mạnh"
+    ],
+    [
+     "区别",
+     "sự khác biệt"
+    ]
+   ],
+   "explain": "严厉 nghiêm khắc · 奖励 khen thưởng · 力量 sức mạnh · 区别 sự khác biệt."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bạn giỏi thật\" viết thế nào?",
+   "options": [
+    "你真厉害",
+    "你真历害",
+    "你真励害"
+   ],
+   "answer": 0,
+   "explain": "厉害."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这是一次难忘的经",
+   "after": "。",
+   "options": [
+    "历",
+    "厉",
+    "励"
+   ],
+   "answer": 0,
+   "vi": "Đây là một trải nghiệm khó quên.",
+   "explain": "经历."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "妈妈",
+    "一直",
+    "鼓励",
+    "我"
+   ],
+   "vi": "Mẹ luôn khích lệ tôi.",
+   "explain": "鼓励."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "鼓励",
+   "answer": "gǔlì",
+   "vi": "khích lệ",
+   "explain": "鼓励 đọc là gǔlì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "力量",
+   "answer": "lìliang",
+   "vi": "sức mạnh",
+   "explain": "力量 đọc là lìliang."
+  }
+ ]
+}

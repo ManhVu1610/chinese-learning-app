@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-08",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 8,
+ "title": "Bộ Phộc 攵",
+ "desc": "Bộ 攵 (phản văn) liên quan đến hành động, đánh, dạy; luyện chữ 放 教 数 收.",
+ "grammar": "攵",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“攵”的样子像一只手拿着东西，所以和动作有关系。",
+   "pinyin": "“攵” de yàngzi xiàng yì zhī shǒu ná zhe dōngxi, suǒyǐ hé dòngzuò yǒu guānxi.",
+   "vi": "攵 trông như bàn tay cầm đồ vật, nên liên quan đến hành động."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“放、教、收”都是动词，都有“攵”。",
+   "pinyin": "“Fàng, jiāo, shōu” dōu shì dòngcí, dōu yǒu “攵”.",
+   "vi": "\"放, 教, 收\" đều là động từ, đều có 攵."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“攵”有四笔：撇、横、撇、捺。它总是在右边。",
+   "pinyin": "Duì. “攵” yǒu sì bǐ: piě, héng, piě, nà. Tā zǒngshì zài yòubian.",
+   "vi": "Đúng. 攵 có bốn nét: phẩy, ngang, phẩy, mác. Nó luôn ở bên phải."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“数学”的“数”也有，左边是“米”和“女”。",
+   "pinyin": "“Shùxué” de “shù” yě yǒu, zuǒbian shì “mǐ” hé “nǚ”.",
+   "vi": "Chữ \"数\" trong \"toán học\" cũng có, bên trái là 米 và 女."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "没错。“攵”的捺要写得舒展，但不能太长。",
+   "pinyin": "Méi cuò. “攵” de nà yào xiě de shūzhǎn, dàn bù néng tài cháng.",
+   "vi": "Không sai. Nét mác của 攵 phải viết thoải mái nhưng không quá dài."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：放学以后，老师教我们数数，然后收作业。",
+   "pinyin": "Fàngxué yǐhòu, lǎoshī jiāo wǒmen shǔ shù, ránhòu shōu zuòyè.",
+   "vi": "Em viết một câu: Tan học, thầy dạy chúng em đếm số, rồi thu bài tập."
+  }
+ ],
+ "lecture": [
+  "攵 (phộc) = tay cầm gậy, chỉ hành động; 4 nét: 丿 → 一 → 丿 → ㇏.",
+  "放 (phóng) = 方 + 攵 · 教 (giáo) = 孝 + 攵 · 数 (số) = 娄 + 攵 · 收 (thu) = 丩 + 攵.",
+  "教 có hai âm: jiāo (dạy) và jiào (教室 lớp học).",
+  "数 có hai âm: shǔ (đếm) và shù (số, 数学)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 攵",
+   "formula": "放 · 教 · 数 · 收",
+   "examples": [
+    {
+     "hanzi": "老师教我们汉语。",
+     "pinyin": "Lǎoshī jiāo wǒmen Hànyǔ.",
+     "vi": "Thầy dạy chúng tôi tiếng Trung."
+    }
+   ]
+  },
+  {
+   "title": "Dạy ai cái gì",
+   "formula": "教 + người + N",
+   "examples": [
+    {
+     "hanzi": "妈妈教我做饭。",
+     "pinyin": "Māma jiāo wǒ zuò fàn.",
+     "vi": "Mẹ dạy tôi nấu cơm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "攵 khác 夂 (truy): 夂 không có nét ngang ngắn phía trên như trong 冬, 各."
+ ],
+ "vocab": [
+  {
+   "hanzi": "放学",
+   "pinyin": "fàngxué",
+   "hanViet": "phóng học",
+   "pos": "Động từ",
+   "vi": "tan học",
+   "example": {
+    "hanzi": "放学以后",
+    "pinyin": "fàngxué yǐhòu",
+    "vi": "sau khi tan học"
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "教汉语",
+    "pinyin": "jiāo Hànyǔ",
+    "vi": "dạy tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "hanViet": "giáo thất",
+   "pos": "Danh từ",
+   "vi": "lớp học",
+   "example": {
+    "hanzi": "在教室",
+    "pinyin": "zài jiàoshì",
+    "vi": "ở lớp học"
+   }
+  },
+  {
+   "hanzi": "数学",
+   "pinyin": "shùxué",
+   "hanViet": "số học",
+   "pos": "Danh từ",
+   "vi": "toán",
+   "example": {
+    "hanzi": "数学课",
+    "pinyin": "shùxué kè",
+    "vi": "giờ toán"
+   }
+  },
+  {
+   "hanzi": "收",
+   "pinyin": "shōu",
+   "hanViet": "thu",
+   "pos": "Động từ",
+   "vi": "thu, nhận",
+   "example": {
+    "hanzi": "收作业",
+    "pinyin": "shōu zuòyè",
+    "vi": "thu bài tập"
+   }
+  },
+  {
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "hanViet": "phóng",
+   "pos": "Động từ",
+   "vi": "đặt, để",
+   "example": {
+    "hanzi": "放在桌子上",
+    "pinyin": "fàng zài zhuōzi shang",
+    "vi": "để trên bàn"
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "写作业",
+    "pinyin": "xiě zuòyè",
+    "vi": "làm bài tập"
+   }
+  },
+  {
+   "hanzi": "数",
+   "pinyin": "shǔ",
+   "hanViet": "số",
+   "pos": "Động từ",
+   "vi": "đếm",
+   "example": {
+    "hanzi": "数一数",
+    "pinyin": "shǔ yi shǔ",
+    "vi": "đếm thử"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "作业 nghĩa là gì?",
+   "options": [
+    "đặt",
+    "thu",
+    "đếm",
+    "bài tập"
+   ],
+   "answer": 3,
+   "explain": "作业 (zuòyè): bài tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "攵 thường liên quan đến gì?",
+   "options": [
+    "Hành động",
+    "Nước",
+    "Cây"
+   ],
+   "answer": 0,
+   "explain": "攵 = tay cầm gậy."
+  },
+  {
+   "type": "choice",
+   "prompt": "教 trong 教室 đọc thế nào?",
+   "options": [
+    "jiào",
+    "jiāo",
+    "jiǎo"
+   ],
+   "answer": 0,
+   "explain": "教室 jiàoshì."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "教",
+     "dạy"
+    ],
+    [
+     "收",
+     "thu"
+    ],
+    [
+     "教室",
+     "lớp học"
+    ],
+    [
+     "放学",
+     "tan học"
+    ]
+   ],
+   "explain": "教 dạy · 收 thu · 教室 lớp học · 放学 tan học."
+  },
+  {
+   "type": "choice",
+   "prompt": "攵 có mấy nét?",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "撇 横 撇 捺."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "妈妈",
+   "after": "我做饭。",
+   "options": [
+    "教",
+    "放",
+    "收"
+   ],
+   "answer": 0,
+   "vi": "Mẹ dạy tôi nấu cơm.",
+   "explain": "教 + người + N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "老师",
+    "教",
+    "我们",
+    "汉语"
+   ],
+   "vi": "Thầy dạy chúng tôi tiếng Trung.",
+   "explain": "教 + người + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "作业",
+   "answer": "zuòyè",
+   "vi": "bài tập",
+   "explain": "作业 đọc là zuòyè."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "数学",
+   "answer": "shùxué",
+   "vi": "toán",
+   "explain": "数学 đọc là shùxué."
+  }
+ ]
+}

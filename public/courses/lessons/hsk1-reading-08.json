@@ -1,0 +1,286 @@
+{
+ "id": "hsk1-reading-08",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 8,
+ "title": "Chú mèo nhỏ",
+ "desc": "Đọc đoạn tả chú mèo nuôi trong nhà.",
+ "grammar": "它……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "我家有一只小猫，它叫咪咪。",
+   "pinyin": "Wǒ jiā yǒu yì zhī xiǎo māo, tā jiào Mīmi.",
+   "vi": "Nhà tôi có một chú mèo nhỏ, tên là Mimi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "咪咪是白色的，眼睛很大。",
+   "pinyin": "Mīmi shì báisè de, yǎnjing hěn dà.",
+   "vi": "Mimi màu trắng, mắt rất to."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "它今年两岁了。",
+   "pinyin": "Tā jīnnián liǎng suì le.",
+   "vi": "Năm nay nó hai tuổi rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "咪咪喜欢吃鱼，也喜欢睡觉。",
+   "pinyin": "Mīmi xǐhuan chī yú, yě xǐhuan shuìjiào.",
+   "vi": "Mimi thích ăn cá, cũng thích ngủ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "每天我回家的时候，它都在门口等我。",
+   "pinyin": "Měi tiān wǒ huí jiā de shíhou, tā dōu zài ménkǒu děng wǒ.",
+   "vi": "Mỗi ngày lúc tôi về nhà, nó đều đợi tôi ở cửa."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我很喜欢咪咪，它是我的好朋友。",
+   "pinyin": "Wǒ hěn xǐhuan Mīmi, tā shì wǒ de hǎo péngyou.",
+   "vi": "Tôi rất thích Mimi, nó là bạn thân của tôi."
+  }
+ ],
+ "lecture": [
+  "Bài khóa tả con vật: tên, màu, tuổi, sở thích, thói quen.",
+  "它 = nó (con vật, đồ vật).",
+  "……的时候 = lúc…: 我回家的时候.",
+  "Màu + 的: 白色的 (màu trắng)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tả màu",
+   "formula": "S + 是 + màu + 的",
+   "examples": [
+    {
+     "hanzi": "我的包是红色的。",
+     "pinyin": "Wǒ de bāo shì hóngsè de.",
+     "vi": "Túi của tôi màu đỏ."
+    }
+   ]
+  },
+  {
+   "title": "Lúc làm gì",
+   "formula": "S + V + 的时候，……",
+   "examples": [
+    {
+     "hanzi": "吃饭的时候，我不看手机。",
+     "pinyin": "Chī fàn de shíhou, wǒ bú kàn shǒujī.",
+     "vi": "Lúc ăn cơm, tôi không xem điện thoại."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tuổi con vật cũng dùng 岁: 它两岁了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "它",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "pos": "Đại từ",
+   "vi": "nó",
+   "example": {
+    "hanzi": "它很可爱。",
+    "pinyin": "Tā hěn kě'ài.",
+    "vi": "Nó rất dễ thương."
+   }
+  },
+  {
+   "hanzi": "白色",
+   "pinyin": "báisè",
+   "hanViet": "bạch sắc",
+   "pos": "Danh từ",
+   "vi": "màu trắng",
+   "example": {
+    "hanzi": "白色的猫",
+    "pinyin": "báisè de māo",
+    "vi": "con mèo trắng"
+   }
+  },
+  {
+   "hanzi": "眼睛",
+   "pinyin": "yǎnjing",
+   "hanViet": "nhãn tình",
+   "pos": "Danh từ",
+   "vi": "mắt",
+   "example": {
+    "hanzi": "眼睛很大",
+    "pinyin": "yǎnjing hěn dà",
+    "vi": "mắt rất to"
+   }
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "hanViet": "ngư",
+   "pos": "Danh từ",
+   "vi": "cá",
+   "example": {
+    "hanzi": "喜欢吃鱼",
+    "pinyin": "xǐhuan chī yú",
+    "vi": "thích ăn cá"
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "它在睡觉。",
+    "pinyin": "Tā zài shuìjiào.",
+    "vi": "Nó đang ngủ."
+   }
+  },
+  {
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "hanViet": "thời hậu",
+   "pos": "Danh từ",
+   "vi": "lúc",
+   "example": {
+    "hanzi": "回家的时候",
+    "pinyin": "huí jiā de shíhou",
+    "vi": "lúc về nhà"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cửa ra vào",
+   "example": {
+    "hanzi": "在门口",
+    "pinyin": "zài ménkǒu",
+    "vi": "ở cửa"
+   }
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "hanViet": "đẳng",
+   "pos": "Động từ",
+   "vi": "đợi",
+   "example": {
+    "hanzi": "等我",
+    "pinyin": "děng wǒ",
+    "vi": "đợi tôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mimi màu gì?",
+   "audio": "咪咪是白色的，眼睛很大。",
+   "options": [
+    "Đen",
+    "Trắng",
+    "Vàng"
+   ],
+   "answer": 1,
+   "explain": "白色 = màu trắng."
+  },
+  {
+   "type": "choice",
+   "prompt": "门口 nghĩa là gì?",
+   "options": [
+    "lúc",
+    "ngủ",
+    "đợi",
+    "cửa ra vào"
+   ],
+   "answer": 3,
+   "explain": "门口 (ménkǒu): cửa ra vào."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, Mimi bao nhiêu tuổi?",
+   "options": [
+    "1 tuổi",
+    "2 tuổi",
+    "3 tuổi"
+   ],
+   "answer": 1,
+   "explain": "它今年两岁了。"
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỗi ngày Mimi làm gì khi Vương Minh về?",
+   "options": [
+    "Ngủ trên giường",
+    "Đợi ở cửa",
+    "Ăn cá"
+   ],
+   "answer": 1,
+   "explain": "它都在门口等我."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "白色",
+     "màu trắng"
+    ],
+    [
+     "睡觉",
+     "ngủ"
+    ],
+    [
+     "眼睛",
+     "mắt"
+    ],
+    [
+     "它",
+     "nó"
+    ]
+   ],
+   "explain": "白色 màu trắng · 睡觉 ngủ · 眼睛 mắt · 它 nó."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "它",
+    "在",
+    "门口",
+    "等",
+    "我"
+   ],
+   "vi": "Nó đợi tôi ở cửa.",
+   "explain": "S + 在 + nơi + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "时候",
+   "answer": "shíhou",
+   "vi": "lúc",
+   "explain": "时候 đọc là shíhou."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "每天我回家的时候，它都在门口等我。",
+   "pinyin": "Měi tiān wǒ huí jiā de shíhou, tā dōu zài ménkǒu děng wǒ.",
+   "vi": "Mỗi ngày lúc tôi về nhà, nó đều đợi tôi ở cửa."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-12",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 12,
+ "title": "Vị trí trạng ngữ",
+ "desc": "Viết đúng vị trí trạng ngữ: thời gian, nơi chốn, đối tượng (跟, 给, 对), phó từ (都, 也, 已经, 一直).",
+ "grammar": "状语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "如果一个句子里有好几个状语，它们的顺序是什么？",
+   "pinyin": "Rúguǒ yí ge jùzi li yǒu hǎo jǐ ge zhuàngyǔ, tāmen de shùnxù shì shénme?",
+   "vi": "Nếu trong một câu có mấy trạng ngữ, thứ tự của chúng thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我记得一般是：时间、副词、地点、对象，然后是动词。",
+   "pinyin": "Wǒ jìde yìbān shì: shíjiān, fùcí, dìdiǎn, duìxiàng, ránhòu shì dòngcí.",
+   "vi": "Em nhớ thường là: thời gian, phó từ, nơi chốn, đối tượng, rồi đến động từ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。比如：\"他昨天也在图书馆跟同学讨论了问题。\"",
+   "pinyin": "Duì. Bǐrú: \"Tā zuótiān yě zài túshūguǎn gēn tóngxué tǎolùn le wèntí.\"",
+   "vi": "Đúng. Ví dụ: \"Hôm qua anh ấy cũng thảo luận vấn đề với bạn ở thư viện.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"昨天\"是时间，\"也\"是副词，\"在图书馆\"是地点，\"跟同学\"是对象。",
+   "pinyin": "\"Zuótiān\" shì shíjiān, \"yě\" shì fùcí, \"zài túshūguǎn\" shì dìdiǎn, \"gēn tóngxué\" shì duìxiàng.",
+   "vi": "\"昨天\" là thời gian, \"也\" là phó từ, \"在图书馆\" là nơi chốn, \"跟同学\" là đối tượng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。时间词也可以放在主语前面：\"昨天他也在图书馆……\"，但是副词一定要在主语后面。",
+   "pinyin": "Hěn hǎo. Shíjiāncí yě kěyǐ fàng zài zhǔyǔ qiánmiàn: \"Zuótiān tā yě zài túshūguǎn……\", dànshì fùcí yídìng yào zài zhǔyǔ hòumiàn.",
+   "vi": "Rất tốt. Từ thời gian cũng có thể đặt trước chủ ngữ: \"昨天他也在图书馆……\", nhưng phó từ nhất định phải sau chủ ngữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以不能说\"也他昨天……\"。我明白了。",
+   "pinyin": "Suǒyǐ bù néng shuō \"yě tā zuótiān……\". Wǒ míngbai le.",
+   "vi": "Nên không thể nói \"也他昨天……\". Em hiểu rồi."
+  }
+ ],
+ "lecture": [
+  "Thứ tự trạng ngữ: thời gian → phó từ (也, 都, 已经, 一直) → nơi chốn → đối tượng → động từ.",
+  "Thời gian có thể đứng trước hoặc sau chủ ngữ.",
+  "Phó từ (也, 都, 就, 才, 还) luôn sau chủ ngữ, trước động từ.",
+  "Đối tượng: 跟/和 + người, 给 + người, 对 + người/việc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhiều trạng ngữ",
+   "formula": "S + thời gian + phó từ + 在 nơi + 跟 người + V",
+   "examples": [
+    {
+     "hanzi": "他昨天也在图书馆跟同学讨论了问题。",
+     "pinyin": "Tā zuótiān yě zài túshūguǎn gēn tóngxué tǎolùn le wèntí.",
+     "vi": "Hôm qua anh ấy cũng thảo luận vấn đề với bạn ở thư viện."
+    }
+   ]
+  },
+  {
+   "title": "Đối với",
+   "formula": "S + 对 + N + tính từ / V",
+   "examples": [
+    {
+     "hanzi": "老师对我们非常耐心。",
+     "pinyin": "Lǎoshī duì wǒmen fēicháng nàixīn.",
+     "vi": "Cô giáo rất kiên nhẫn với chúng tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "都 tổng kết các thứ phía trước nó: \"我们都喜欢\" ✓, không viết \"都我们喜欢\" ✗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "副词",
+   "pinyin": "fùcí",
+   "hanViet": "phó từ",
+   "pos": "Danh từ",
+   "vi": "phó từ",
+   "example": {
+    "hanzi": "使用副词",
+    "pinyin": "shǐyòng fùcí",
+    "vi": "dùng phó từ"
+   }
+  },
+  {
+   "hanzi": "地点",
+   "pinyin": "dìdiǎn",
+   "hanViet": "địa điểm",
+   "pos": "Danh từ",
+   "vi": "địa điểm",
+   "example": {
+    "hanzi": "时间和地点",
+    "pinyin": "shíjiān hé dìdiǎn",
+    "vi": "thời gian và địa điểm"
+   }
+  },
+  {
+   "hanzi": "对象",
+   "pinyin": "duìxiàng",
+   "hanViet": "đối tượng",
+   "pos": "Danh từ",
+   "vi": "đối tượng",
+   "example": {
+    "hanzi": "说话的对象",
+    "pinyin": "shuōhuà de duìxiàng",
+    "vi": "đối tượng nói chuyện"
+   }
+  },
+  {
+   "hanzi": "讨论",
+   "pinyin": "tǎolùn",
+   "hanViet": "thảo luận",
+   "pos": "Động từ",
+   "vi": "thảo luận",
+   "example": {
+    "hanzi": "讨论问题",
+    "pinyin": "tǎolùn wèntí",
+    "vi": "thảo luận vấn đề"
+   }
+  },
+  {
+   "hanzi": "耐心",
+   "pinyin": "nàixīn",
+   "hanViet": "nại tâm",
+   "pos": "Tính từ",
+   "vi": "kiên nhẫn",
+   "example": {
+    "hanzi": "非常耐心",
+    "pinyin": "fēicháng nàixīn",
+    "vi": "rất kiên nhẫn"
+   }
+  },
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "hanViet": "nhất trực",
+   "pos": "Phó từ",
+   "vi": "luôn luôn",
+   "example": {
+    "hanzi": "一直在等",
+    "pinyin": "yìzhí zài děng",
+    "vi": "luôn chờ"
+   }
+  },
+  {
+   "hanzi": "顺序",
+   "pinyin": "shùnxù",
+   "hanViet": "thuận tự",
+   "pos": "Danh từ",
+   "vi": "thứ tự",
+   "example": {
+    "hanzi": "状语的顺序",
+    "pinyin": "zhuàngyǔ de shùnxù",
+    "vi": "thứ tự trạng ngữ"
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "在图书馆",
+    "pinyin": "zài túshūguǎn",
+    "vi": "ở thư viện"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "地点 nghĩa là gì?",
+   "options": [
+    "luôn luôn",
+    "thứ tự",
+    "địa điểm",
+    "kiên nhẫn"
+   ],
+   "answer": 2,
+   "explain": "地点 (dìdiǎn): địa điểm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我们都喜欢这个老师。",
+    "都我们喜欢这个老师。",
+    "我们喜欢都这个老师。"
+   ],
+   "answer": 0,
+   "explain": "Phó từ sau chủ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他昨天也在图书馆学习。",
+    "他也昨天学习在图书馆。",
+    "也他昨天在图书馆学习。"
+   ],
+   "answer": 0,
+   "explain": "Thời gian → phó từ → nơi chốn."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "耐心",
+     "kiên nhẫn"
+    ],
+    [
+     "副词",
+     "phó từ"
+    ],
+    [
+     "对象",
+     "đối tượng"
+    ],
+    [
+     "讨论",
+     "thảo luận"
+    ]
+   ],
+   "explain": "耐心 kiên nhẫn · 副词 phó từ · 对象 đối tượng · 讨论 thảo luận."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cô giáo rất kiên nhẫn với chúng tôi\" viết thế nào?",
+   "options": [
+    "老师对我们非常耐心。",
+    "老师非常耐心对我们。",
+    "对我们老师耐心非常。"
+   ],
+   "answer": 0,
+   "explain": "对 + người + tính từ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "在这儿等了你两个小时。",
+   "options": [
+    "一直",
+    "也",
+    "都"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã chờ bạn ở đây suốt hai tiếng.",
+   "explain": "一直 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "昨天",
+    "跟同学",
+    "讨论了问题"
+   ],
+   "vi": "Hôm qua anh ấy thảo luận vấn đề với bạn.",
+   "explain": "S + thời gian + 跟 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "顺序",
+   "answer": "shùnxù",
+   "vi": "thứ tự",
+   "explain": "顺序 đọc là shùnxù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "讨论",
+   "answer": "tǎolùn",
+   "vi": "thảo luận",
+   "explain": "讨论 đọc là tǎolùn."
+  }
+ ]
+}

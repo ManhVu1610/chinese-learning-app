@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-speaking-09",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 9,
+ "title": "Số đếm 1–10",
+ "desc": "Đếm và nói số từ 1 đến 10, luyện thanh điệu từng số.",
+ "grammar": "一 到 十",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，我们一起数数：一、二、三。",
+   "pinyin": "Dàwèi, wǒmen yìqǐ shǔ shù: yī, èr, sān.",
+   "vi": "David, chúng ta cùng đếm nhé: một, hai, ba."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "四、五、六、七、八、九、十！",
+   "pinyin": "Sì, wǔ, liù, qī, bā, jiǔ, shí!",
+   "vi": "Bốn, năm, sáu, bảy, tám, chín, mười!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！你的手机里有几个汉语老师？",
+   "pinyin": "Hěn hǎo! Nǐ de shǒujī lǐ yǒu jǐ ge Hànyǔ lǎoshī?",
+   "vi": "Tốt lắm! Trong điện thoại em có mấy giáo viên tiếng Trung?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "哈哈，只有一个，就是您！",
+   "pinyin": "Hāha, zhǐ yǒu yí ge, jiù shì nín!",
+   "vi": "Haha, chỉ có một, chính là cô!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那教室里有几个学生？",
+   "pinyin": "Nà jiàoshì lǐ yǒu jǐ ge xuésheng?",
+   "vi": "Vậy trong lớp có mấy học sinh?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有九个学生。",
+   "pinyin": "Yǒu jiǔ ge xuésheng.",
+   "vi": "Có chín học sinh."
+  }
+ ],
+ "lecture": [
+  "Mười số đầu: 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ, 六 liù, 七 qī, 八 bā, 九 jiǔ, 十 shí.",
+  "一 đổi thanh: trước thanh 4 đọc yí (一个 yí ge), trước thanh 1, 2, 3 đọc yì (一起 yìqǐ).",
+  "Số + lượng từ + danh từ: 九个学生; không nói 九学生."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đếm người, vật",
+   "formula": "số + 个 + N",
+   "examples": [
+    {
+     "hanzi": "三个朋友",
+     "pinyin": "sān ge péngyou",
+     "vi": "ba người bạn"
+    },
+    {
+     "hanzi": "十个苹果",
+     "pinyin": "shí ge píngguǒ",
+     "vi": "mười quả táo"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi số nhỏ",
+   "formula": "有 + 几个 + N？",
+   "examples": [
+    {
+     "hanzi": "你有几个哥哥？",
+     "pinyin": "Nǐ yǒu jǐ ge gēge?",
+     "vi": "Bạn có mấy anh trai?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "四 sì (bốn) và 十 shí (mười) dễ nhầm: 四 thanh 4, lưỡi thẳng; 十 thanh 2, uốn lưỡi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "一",
+   "pinyin": "yī",
+   "hanViet": "nhất",
+   "pos": "Số từ",
+   "vi": "một",
+   "example": {
+    "hanzi": "一个人",
+    "pinyin": "yí ge rén",
+    "vi": "một người"
+   }
+  },
+  {
+   "hanzi": "二",
+   "pinyin": "èr",
+   "hanViet": "nhị",
+   "pos": "Số từ",
+   "vi": "hai",
+   "example": {
+    "hanzi": "二月",
+    "pinyin": "èr yuè",
+    "vi": "tháng hai"
+   }
+  },
+  {
+   "hanzi": "三",
+   "pinyin": "sān",
+   "hanViet": "tam",
+   "pos": "Số từ",
+   "vi": "ba",
+   "example": {
+    "hanzi": "三本书",
+    "pinyin": "sān běn shū",
+    "vi": "ba cuốn sách"
+   }
+  },
+  {
+   "hanzi": "四",
+   "pinyin": "sì",
+   "hanViet": "tứ",
+   "pos": "Số từ",
+   "vi": "bốn",
+   "example": {
+    "hanzi": "四个人",
+    "pinyin": "sì ge rén",
+    "vi": "bốn người"
+   }
+  },
+  {
+   "hanzi": "七",
+   "pinyin": "qī",
+   "hanViet": "thất",
+   "pos": "Số từ",
+   "vi": "bảy",
+   "example": {
+    "hanzi": "七点",
+    "pinyin": "qī diǎn",
+    "vi": "bảy giờ"
+   }
+  },
+  {
+   "hanzi": "九",
+   "pinyin": "jiǔ",
+   "hanViet": "cửu",
+   "pos": "Số từ",
+   "vi": "chín",
+   "example": {
+    "hanzi": "九个学生",
+    "pinyin": "jiǔ ge xuésheng",
+    "vi": "chín học sinh"
+   }
+  },
+  {
+   "hanzi": "十",
+   "pinyin": "shí",
+   "hanViet": "thập",
+   "pos": "Số từ",
+   "vi": "mười",
+   "example": {
+    "hanzi": "十块钱",
+    "pinyin": "shí kuài qián",
+    "vi": "mười tệ"
+   }
+  },
+  {
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "hanViet": "giáo thất",
+   "pos": "Danh từ",
+   "vi": "phòng học",
+   "example": {
+    "hanzi": "教室里有人。",
+    "pinyin": "Jiàoshì lǐ yǒu rén.",
+    "vi": "Trong phòng học có người."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: trong lớp có mấy học sinh?",
+   "audio": "有九个学生。",
+   "options": [
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "九 jiǔ = 9."
+  },
+  {
+   "type": "choice",
+   "prompt": "九 nghĩa là gì?",
+   "options": [
+    "ba",
+    "một",
+    "chín",
+    "hai"
+   ],
+   "answer": 2,
+   "explain": "九 (jiǔ): chín."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn mua 4 quả táo. Nói thế nào?",
+   "options": [
+    "四苹果",
+    "四个苹果",
+    "个四苹果"
+   ],
+   "answer": 1,
+   "explain": "Số + 个 + danh từ."
+  },
+  {
+   "type": "choice",
+   "prompt": "一个 đọc thế nào?",
+   "options": [
+    "yī ge",
+    "yí ge",
+    "yì ge"
+   ],
+   "answer": 1,
+   "explain": "Trước 个 (thanh 4 gốc), 一 đọc thanh 2."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "教室",
+     "phòng học"
+    ],
+    [
+     "四",
+     "bốn"
+    ],
+    [
+     "十",
+     "mười"
+    ],
+    [
+     "三",
+     "ba"
+    ]
+   ],
+   "explain": "教室 phòng học · 四 bốn · 十 mười · 三 ba."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "有",
+    "三个",
+    "朋友"
+   ],
+   "vi": "Tôi có ba người bạn.",
+   "explain": "S + 有 + số + 个 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "教室",
+   "answer": "jiàoshì",
+   "vi": "phòng học",
+   "explain": "教室 đọc là jiàoshì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，我们一起数数：一、二、三。",
+   "pinyin": "Dàwèi, wǒmen yìqǐ shǔ shù: yī, èr, sān.",
+   "vi": "David, chúng ta cùng đếm nhé: một, hai, ba."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "四、五、六、七、八、九、十！",
+   "pinyin": "Sì, wǔ, liù, qī, bā, jiǔ, shí!",
+   "vi": "Bốn, năm, sáu, bảy, tám, chín, mười!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很好！你的手机里有几个汉语老师？",
+   "pinyin": "Hěn hǎo! Nǐ de shǒujī lǐ yǒu jǐ ge Hànyǔ lǎoshī?",
+   "vi": "Tốt lắm! Trong điện thoại em có mấy giáo viên tiếng Trung?"
+  }
+ ]
+}

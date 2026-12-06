@@ -1,0 +1,330 @@
+{
+ "id": "hsk3-grammar-listen-01",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 1,
+ "title": "Ôn tập: ngữ pháp HSK 2",
+ "desc": "Ôn nhanh các điểm ngữ pháp HSK 2 (了, 过, 着, 比, 是……的, 得) trước khi vào HSK 3.",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "安娜，暑假过得怎么样？",
+   "pinyin": "Ānnà, shǔjià guò de zěnmeyàng?",
+   "vi": "An Na, kỳ nghỉ hè của em thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "过得很好！我去了云南，那儿的风景比我想的还漂亮。",
+   "pinyin": "Guò de hěn hǎo! Wǒ qù le Yúnnán, nàr de fēngjǐng bǐ wǒ xiǎng de hái piàoliang.",
+   "vi": "Rất tuyệt ạ! Em đã đi Vân Nam, phong cảnh ở đó còn đẹp hơn em nghĩ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你以前去过云南吗？",
+   "pinyin": "Nǐ yǐqián qù guo Yúnnán ma?",
+   "vi": "Trước đây em đã từng đi Vân Nam chưa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "没去过，这是第一次。我是坐火车去的。",
+   "pinyin": "Méi qù guo, zhè shì dì yī cì. Wǒ shì zuò huǒchē qù de.",
+   "vi": "Chưa từng ạ, đây là lần đầu. Em đi bằng tàu hỏa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你的汉语说得越来越好了。",
+   "pinyin": "Nǐ de Hànyǔ shuō de yuè lái yuè hǎo le.",
+   "vi": "Tiếng Hán của em ngày càng giỏi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢老师！在云南的时候，我每天都跟当地人聊天儿。",
+   "pinyin": "Xièxie lǎoshī! Zài Yúnnán de shíhou, wǒ měi tiān dōu gēn dāngdì rén liáotiānr.",
+   "vi": "Cảm ơn thầy! Hồi ở Vân Nam, ngày nào em cũng nói chuyện với người địa phương."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。今天我们开始学习HSK三级。",
+   "pinyin": "Hěn hǎo. Jīntiān wǒmen kāishǐ xuéxí HSK sān jí.",
+   "vi": "Rất tốt. Hôm nay chúng ta bắt đầu học HSK 3."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "太好了！我已经准备好了。",
+   "pinyin": "Tài hǎo le! Wǒ yǐjīng zhǔnbèi hǎo le.",
+   "vi": "Tuyệt quá! Em đã chuẩn bị xong rồi."
+  }
+ ],
+ "lecture": [
+  "V了: hoàn thành (去了云南) · V过: kinh nghiệm (去过) · 是……的: nhấn mạnh cách thức (是坐火车去的).",
+  "A 比 B + 还 + Adj: A còn … hơn B (比我想的还漂亮).",
+  "V得 + Adj: đánh giá mức độ (说得很好).",
+  "越来越 + Adj: ngày càng …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhắc lại trợ từ động thái",
+   "formula": "V了 · V过 · V着",
+   "examples": [
+    {
+     "hanzi": "我去了云南。",
+     "pinyin": "Wǒ qù le Yúnnán.",
+     "vi": "Tôi đã đi Vân Nam."
+    },
+    {
+     "hanzi": "我没去过上海。",
+     "pinyin": "Wǒ méi qù guo Shànghǎi.",
+     "vi": "Tôi chưa từng đến Thượng Hải."
+    }
+   ]
+  },
+  {
+   "title": "Nhắc lại bổ ngữ trạng thái",
+   "formula": "V + 得 + Adj",
+   "examples": [
+    {
+     "hanzi": "她唱得很好听。",
+     "pinyin": "Tā chàng de hěn hǎotīng.",
+     "vi": "Cô ấy hát rất hay."
+    },
+    {
+     "hanzi": "你说得越来越好了。",
+     "pinyin": "Nǐ shuō de yuè lái yuè hǎo le.",
+     "vi": "Bạn nói ngày càng giỏi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "HSK 3 có khoảng 600 từ và các mẫu câu mới như 把, 被, bổ ngữ xu hướng và khả năng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "暑假",
+   "pinyin": "shǔjià",
+   "hanViet": "thử giả",
+   "pos": "Danh từ",
+   "vi": "kỳ nghỉ hè",
+   "example": {
+    "hanzi": "暑假快到了。",
+    "pinyin": "Shǔjià kuài dào le.",
+    "vi": "Sắp đến nghỉ hè rồi."
+   }
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēngjǐng",
+   "hanViet": "phong cảnh",
+   "pos": "Danh từ",
+   "vi": "phong cảnh",
+   "example": {
+    "hanzi": "这儿的风景很美。",
+    "pinyin": "Zhèr de fēngjǐng hěn měi.",
+    "vi": "Phong cảnh ở đây rất đẹp."
+   }
+  },
+  {
+   "hanzi": "第一次",
+   "pinyin": "dì yī cì",
+   "hanViet": "đệ nhất thứ",
+   "pos": "Cụm từ",
+   "vi": "lần đầu tiên",
+   "example": {
+    "hanzi": "我第一次来中国。",
+    "pinyin": "Wǒ dì yī cì lái Zhōngguó.",
+    "vi": "Lần đầu tôi đến Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "越来越",
+   "pinyin": "yuè lái yuè",
+   "hanViet": "việt lai việt",
+   "pos": "Phó từ",
+   "vi": "ngày càng",
+   "example": {
+    "hanzi": "天气越来越冷。",
+    "pinyin": "Tiānqì yuè lái yuè lěng.",
+    "vi": "Trời ngày càng lạnh."
+   }
+  },
+  {
+   "hanzi": "当地",
+   "pinyin": "dāngdì",
+   "hanViet": "đương địa",
+   "pos": "Danh từ",
+   "vi": "địa phương",
+   "example": {
+    "hanzi": "当地的菜很好吃。",
+    "pinyin": "Dāngdì de cài hěn hǎochī.",
+    "vi": "Món ăn địa phương rất ngon."
+   }
+  },
+  {
+   "hanzi": "聊天儿",
+   "pinyin": "liáotiānr",
+   "hanViet": "liêu thiên nhi",
+   "pos": "Động từ",
+   "vi": "trò chuyện",
+   "example": {
+    "hanzi": "我们聊天儿吧。",
+    "pinyin": "Wǒmen liáotiānr ba.",
+    "vi": "Chúng ta trò chuyện nhé."
+   }
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "hanViet": "khai thủy",
+   "pos": "Động từ",
+   "vi": "bắt đầu",
+   "example": {
+    "hanzi": "现在开始上课。",
+    "pinyin": "Xiànzài kāishǐ shàngkè.",
+    "vi": "Bây giờ bắt đầu vào học."
+   }
+  },
+  {
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "hanViet": "chuẩn bị",
+   "pos": "Động từ",
+   "vi": "chuẩn bị",
+   "example": {
+    "hanzi": "我准备好了。",
+    "pinyin": "Wǒ zhǔnbèi hǎo le.",
+    "vi": "Tôi chuẩn bị xong rồi."
+   }
+  },
+  {
+   "hanzi": "级",
+   "pinyin": "jí",
+   "hanViet": "cấp",
+   "pos": "Lượng từ",
+   "vi": "cấp, bậc",
+   "example": {
+    "hanzi": "HSK三级",
+    "pinyin": "HSK sān jí",
+    "vi": "HSK cấp 3"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na đến Vân Nam bằng gì?",
+   "audio": "没去过，这是第一次。我是坐火车去的。",
+   "options": [
+    "Tàu hỏa",
+    "Máy bay",
+    "Xe buýt"
+   ],
+   "answer": 0,
+   "explain": "是坐火车去的."
+  },
+  {
+   "type": "choice",
+   "prompt": "准备 nghĩa là gì?",
+   "options": [
+    "cấp",
+    "ngày càng",
+    "lần đầu tiên",
+    "chuẩn bị"
+   ],
+   "answer": 3,
+   "explain": "准备 (zhǔnbèi): chuẩn bị."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我以前没去",
+   "after": "云南。",
+   "options": [
+    "过",
+    "了",
+    "着"
+   ],
+   "answer": 0,
+   "vi": "Trước đây tôi chưa từng đi Vân Nam.",
+   "explain": "没 + V过."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你的",
+    "汉语",
+    "说",
+    "得",
+    "越来越",
+    "好",
+    "了"
+   ],
+   "vi": "Tiếng Hán của bạn nói ngày càng giỏi.",
+   "explain": "V得 + 越来越 + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "聊天儿",
+     "trò chuyện"
+    ],
+    [
+     "开始",
+     "bắt đầu"
+    ],
+    [
+     "级",
+     "cấp"
+    ],
+    [
+     "当地",
+     "địa phương"
+    ]
+   ],
+   "explain": "聊天儿 trò chuyện · 开始 bắt đầu · 级 cấp · 当地 địa phương."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "那儿的风景比我想的还漂亮。",
+    "那儿的风景比我想的很漂亮。",
+    "那儿的风景很比我想的漂亮。"
+   ],
+   "answer": 0,
+   "explain": "比……还 + Adj, không dùng 很."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "聊天儿",
+   "answer": "liáotiānr",
+   "vi": "trò chuyện",
+   "explain": "聊天儿 đọc là liáotiānr."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "过得很好！我去了云南，那儿的风景比我想的还漂亮。",
+   "pinyin": "Guò de hěn hǎo! Wǒ qù le Yúnnán, nàr de fēngjǐng bǐ wǒ xiǎng de hái piàoliang.",
+   "vi": "Rất tuyệt ạ! Em đã đi Vân Nam, phong cảnh ở đó còn đẹp hơn em nghĩ."
+  }
+ ]
+}

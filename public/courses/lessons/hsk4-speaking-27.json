@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-27",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 27,
+ "title": "Trả lời phỏng vấn xin việc",
+ "desc": "Trả lời các câu hỏi phỏng vấn khó: điểm yếu, xử lý mâu thuẫn, kế hoạch 5 năm, mức lương mong muốn.",
+ "grammar": "面试",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ms": {
+   "name": "面试官",
+   "hanViet": "Người phỏng vấn",
+   "color": "sage"
+  },
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ms",
+   "hanzi": "你觉得自己最大的缺点是什么？",
+   "pinyin": "Nǐ juéde zìjǐ zuì dà de quēdiǎn shì shénme?",
+   "vi": "Anh thấy nhược điểm lớn nhất của mình là gì?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我有时候太追求完美，做事比较慢。不过现在我会先定好时间，按时完成。",
+   "pinyin": "Wǒ yǒu shíhou tài zhuīqiú wánměi, zuò shì bǐjiào màn. Búguò xiànzài wǒ huì xiān dìng hǎo shíjiān, ànshí wánchéng.",
+   "vi": "Đôi khi tôi quá cầu toàn, làm việc hơi chậm. Nhưng bây giờ tôi đặt thời gian trước, hoàn thành đúng hạn."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "如果你和同事意见不一样，你会怎么做？",
+   "pinyin": "Rúguǒ nǐ hé tóngshì yìjiàn bù yíyàng, nǐ huì zěnme zuò?",
+   "vi": "Nếu anh và đồng nghiệp bất đồng ý kiến, anh sẽ làm thế nào?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我会先认真听他的想法，然后用数据说明我的理由。如果还是不能统一，就请经理决定。",
+   "pinyin": "Wǒ huì xiān rènzhēn tīng tā de xiǎngfǎ, ránhòu yòng shùjù shuōmíng wǒ de lǐyóu. Rúguǒ háishi bù néng tǒngyī, jiù qǐng jīnglǐ juédìng.",
+   "vi": "Tôi sẽ nghe kỹ ý của anh ấy trước, sau đó dùng số liệu giải thích lý do của mình. Nếu vẫn không thống nhất, thì nhờ quản lý quyết định."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "你五年以后的计划是什么？",
+   "pinyin": "Nǐ wǔ nián yǐhòu de jìhuà shì shénme?",
+   "vi": "Kế hoạch 5 năm tới của anh là gì?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我希望在这个领域积累经验，三到五年内成为一名项目经理。",
+   "pinyin": "Wǒ xīwàng zài zhège lǐngyù jīlěi jīngyàn, sān dào wǔ nián nèi chéngwéi yì míng xiàngmù jīnglǐ.",
+   "vi": "Tôi mong tích lũy kinh nghiệm trong lĩnh vực này, trong 3–5 năm trở thành quản lý dự án."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "你对工资有什么要求？",
+   "pinyin": "Nǐ duì gōngzī yǒu shénme yāoqiú?",
+   "vi": "Anh có yêu cầu gì về lương?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我希望月薪在一万左右，当然也可以根据公司的规定再商量。",
+   "pinyin": "Wǒ xīwàng yuèxīn zài yíwàn zuǒyòu, dāngrán yě kěyǐ gēnjù gōngsī de guīdìng zài shāngliang.",
+   "vi": "Tôi mong lương tháng khoảng 10.000, tất nhiên cũng có thể thương lượng theo quy định công ty."
+  }
+ ],
+ "lecture": [
+  "Hỏi điểm yếu: nêu điểm yếu thật nhưng không nghiêm trọng + cách đang khắc phục (不过现在我会……).",
+  "Xử lý mâu thuẫn: 先……然后……; 如果还是……就…….",
+  "Kế hoạch: 我希望……内成为…….",
+  "Lương: 我希望……左右，当然也可以……再商量 (linh hoạt)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nếu vẫn … thì",
+   "formula": "如果还是 + 不 / 没 + V，就 + V",
+   "examples": [
+    {
+     "hanzi": "如果还是不舒服，就去医院吧。",
+     "pinyin": "Rúguǒ háishi bù shūfu, jiù qù yīyuàn ba.",
+     "vi": "Nếu vẫn khó chịu thì đi viện đi."
+    },
+    {
+     "hanzi": "如果还是找不到，就报警。",
+     "pinyin": "Rúguǒ háishi zhǎo bu dào, jiù bàojǐng.",
+     "vi": "Nếu vẫn không tìm thấy thì báo cảnh sát."
+    }
+   ]
+  },
+  {
+   "title": "Khoảng chừng",
+   "formula": "số lượng + 左右",
+   "examples": [
+    {
+     "hanzi": "从这儿到机场要一个小时左右。",
+     "pinyin": "Cóng zhèr dào jīchǎng yào yí ge xiǎoshí zuǒyòu.",
+     "vi": "Từ đây đến sân bay mất khoảng một tiếng."
+    },
+    {
+     "hanzi": "他三十岁左右。",
+     "pinyin": "Tā sānshí suì zuǒyòu.",
+     "vi": "Anh ấy khoảng ba mươi tuổi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "追求完美 = cầu toàn; 月薪 = lương tháng; 领域 = lĩnh vực."
+ ],
+ "vocab": [
+  {
+   "hanzi": "缺点",
+   "pinyin": "quēdiǎn",
+   "hanViet": "khuyết điểm",
+   "pos": "Danh từ",
+   "vi": "nhược điểm",
+   "example": {
+    "hanzi": "最大的缺点",
+    "pinyin": "zuì dà de quēdiǎn",
+    "vi": "nhược điểm lớn nhất"
+   }
+  },
+  {
+   "hanzi": "追求",
+   "pinyin": "zhuīqiú",
+   "hanViet": "truy cầu",
+   "pos": "Động từ",
+   "vi": "theo đuổi",
+   "example": {
+    "hanzi": "追求完美",
+    "pinyin": "zhuīqiú wánměi",
+    "vi": "cầu toàn"
+   }
+  },
+  {
+   "hanzi": "理由",
+   "pinyin": "lǐyóu",
+   "hanViet": "lý do",
+   "pos": "Danh từ",
+   "vi": "lý do",
+   "example": {
+    "hanzi": "说明理由",
+    "pinyin": "shuōmíng lǐyóu",
+    "vi": "giải thích lý do"
+   }
+  },
+  {
+   "hanzi": "统一",
+   "pinyin": "tǒngyī",
+   "hanViet": "thống nhất",
+   "pos": "Động từ",
+   "vi": "thống nhất",
+   "example": {
+    "hanzi": "意见统一",
+    "pinyin": "yìjiàn tǒngyī",
+    "vi": "ý kiến thống nhất"
+   }
+  },
+  {
+   "hanzi": "领域",
+   "pinyin": "lǐngyù",
+   "hanViet": "lĩnh vực",
+   "pos": "Danh từ",
+   "vi": "lĩnh vực",
+   "example": {
+    "hanzi": "这个领域",
+    "pinyin": "zhège lǐngyù",
+    "vi": "lĩnh vực này"
+   }
+  },
+  {
+   "hanzi": "月薪",
+   "pinyin": "yuèxīn",
+   "hanViet": "nguyệt tân",
+   "pos": "Danh từ",
+   "vi": "lương tháng",
+   "example": {
+    "hanzi": "月薪一万",
+    "pinyin": "yuèxīn yíwàn",
+    "vi": "lương tháng 10.000"
+   }
+  },
+  {
+   "hanzi": "左右",
+   "pinyin": "zuǒyòu",
+   "hanViet": "tả hữu",
+   "pos": "Danh từ",
+   "vi": "khoảng",
+   "example": {
+    "hanzi": "一万左右",
+    "pinyin": "yíwàn zuǒyòu",
+    "vi": "khoảng 10.000"
+   }
+  },
+  {
+   "hanzi": "根据",
+   "pinyin": "gēnjù",
+   "hanViet": "căn cứ",
+   "pos": "Giới từ",
+   "vi": "căn cứ vào",
+   "example": {
+    "hanzi": "根据规定",
+    "pinyin": "gēnjù guīdìng",
+    "vi": "theo quy định"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhược điểm Trương Vĩ nêu là gì?",
+   "audio": "我有时候太追求完美，做事比较慢。",
+   "options": [
+    "Quá cầu toàn, làm chậm",
+    "Hay đến muộn",
+    "Không biết tiếng Anh"
+   ],
+   "answer": 0,
+   "explain": "太追求完美."
+  },
+  {
+   "type": "choice",
+   "prompt": "追求 nghĩa là gì?",
+   "options": [
+    "theo đuổi",
+    "lĩnh vực",
+    "lương tháng",
+    "khoảng"
+   ],
+   "answer": 0,
+   "explain": "追求 (zhuīqiú): theo đuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Phỏng vấn hỏi lương mong muốn. Câu nào khéo?",
+   "options": [
+    "我希望月薪一万左右，也可以再商量。",
+    "给我越多越好。",
+    "不知道，随便。"
+   ],
+   "answer": 0,
+   "explain": "Nêu mức + linh hoạt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trương Vĩ muốn làm gì trong 3–5 năm?",
+   "options": [
+    "Trở thành quản lý dự án",
+    "Mở công ty riêng",
+    "Đi du học"
+   ],
+   "answer": 0,
+   "explain": "成为一名项目经理."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "追求",
+     "theo đuổi"
+    ],
+    [
+     "理由",
+     "lý do"
+    ],
+    [
+     "根据",
+     "căn cứ vào"
+    ],
+    [
+     "月薪",
+     "lương tháng"
+    ]
+   ],
+   "explain": "追求 theo đuổi · 理由 lý do · 根据 căn cứ vào · 月薪 lương tháng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "从这儿到机场",
+    "要",
+    "一个小时",
+    "左右"
+   ],
+   "vi": "Từ đây đến sân bay mất khoảng một tiếng.",
+   "explain": "số + 左右."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "缺点",
+   "answer": "quēdiǎn",
+   "vi": "nhược điểm",
+   "explain": "缺点 đọc là quēdiǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我有时候太追求完美，做事比较慢。不过现在我会先定好时间，按时完成。",
+   "pinyin": "Wǒ yǒu shíhou tài zhuīqiú wánměi, zuò shì bǐjiào màn. Búguò xiànzài wǒ huì xiān dìng hǎo shíjiān, ànshí wánchéng.",
+   "vi": "Đôi khi tôi quá cầu toàn, làm việc hơi chậm. Nhưng bây giờ tôi đặt thời gian trước, hoàn thành đúng hạn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会先认真听他的想法，然后用数据说明我的理由。如果还是不能统一，就请经理决定。",
+   "pinyin": "Wǒ huì xiān rènzhēn tīng tā de xiǎngfǎ, ránhòu yòng shùjù shuōmíng wǒ de lǐyóu. Rúguǒ háishi bù néng tǒngyī, jiù qǐng jīnglǐ juédìng.",
+   "vi": "Tôi sẽ nghe kỹ ý của anh ấy trước, sau đó dùng số liệu giải thích lý do của mình. Nếu vẫn không thống nhất, thì nhờ quản lý quyết định."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我希望在这个领域积累经验，三到五年内成为一名项目经理。",
+   "pinyin": "Wǒ xīwàng zài zhège lǐngyù jīlěi jīngyàn, sān dào wǔ nián nèi chéngwéi yì míng xiàngmù jīnglǐ.",
+   "vi": "Tôi mong tích lũy kinh nghiệm trong lĩnh vực này, trong 3–5 năm trở thành quản lý dự án."
+  }
+ ]
+}

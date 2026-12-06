@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-04",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 4,
+ "title": "Nói về trường học",
+ "desc": "Kể về trường, lớp, môn học, thầy cô và hoạt động ở trường.",
+ "grammar": "学校",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "xm": {
+   "name": "小明",
+   "hanViet": "Tiểu Minh",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "小明，你们学校大不大？",
+   "pinyin": "Xiǎo Míng, nǐmen xuéxiào dà bu dà?",
+   "vi": "Tiểu Minh, trường cậu có to không?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "很大，有三千多个学生，还有一个很大的操场。",
+   "pinyin": "Hěn dà, yǒu sānqiān duō ge xuésheng, hái yǒu yí ge hěn dà de cāochǎng.",
+   "vi": "To lắm, có hơn ba nghìn học sinh, còn có một sân vận động rất lớn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你最喜欢哪门课？",
+   "pinyin": "Nǐ zuì xǐhuan nǎ mén kè?",
+   "vi": "Cậu thích môn nào nhất?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "历史课。我们的历史老师讲得特别有意思，大家都爱听。",
+   "pinyin": "Lìshǐ kè. Wǒmen de lìshǐ lǎoshī jiǎng de tèbié yǒu yìsi, dàjiā dōu ài tīng.",
+   "vi": "Môn lịch sử. Thầy lịch sử của bọn mình giảng rất thú vị, ai cũng thích nghe."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "有没有你不喜欢的课？",
+   "pinyin": "Yǒu méiyǒu nǐ bù xǐhuan de kè?",
+   "vi": "Có môn nào cậu không thích không?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "化学。我觉得太难了，考试常常不及格。",
+   "pinyin": "Huàxué. Wǒ juéde tài nán le, kǎoshì chángcháng bù jígé.",
+   "vi": "Hóa học. Mình thấy khó quá, thi thường không đạt."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "下课以后你们有什么活动？",
+   "pinyin": "Xià kè yǐhòu nǐmen yǒu shénme huódòng?",
+   "vi": "Tan học các cậu có hoạt động gì?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "我参加了学校的足球队，每周二和周四训练。",
+   "pinyin": "Wǒ cānjiā le xuéxiào de zúqiú duì, měi zhōu'èr hé zhōusì xùnliàn.",
+   "vi": "Mình tham gia đội bóng đá của trường, tập vào thứ ba và thứ năm hằng tuần."
+  }
+ ],
+ "lecture": [
+  "Giới thiệu trường: quy mô (有……个学生), cơ sở vật chất (图书馆, 操场).",
+  "Môn học: 最喜欢……课, 因为……; không thích: 觉得……太难了.",
+  "Hoạt động: 参加……队/俱乐部, 每周……训练.",
+  "门 là lượng từ cho môn học: 一门课."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Môn yêu thích",
+   "formula": "我最喜欢 + môn + 课，因为……",
+   "examples": [
+    {
+     "hanzi": "我最喜欢音乐课，因为可以唱歌。",
+     "pinyin": "Wǒ zuì xǐhuan yīnyuè kè, yīnwèi kěyǐ chàng gē.",
+     "vi": "Tôi thích nhất môn âm nhạc vì được hát."
+    },
+    {
+     "hanzi": "这学期我们有六门课。",
+     "pinyin": "Zhè xuéqī wǒmen yǒu liù mén kè.",
+     "vi": "Học kỳ này chúng tôi có sáu môn."
+    }
+   ]
+  },
+  {
+   "title": "Hoạt động",
+   "formula": "参加 + tổ chức · 每周 + ngày + V",
+   "examples": [
+    {
+     "hanzi": "她参加了学校的合唱团。",
+     "pinyin": "Tā cānjiā le xuéxiào de héchàngtuán.",
+     "vi": "Cô ấy tham gia dàn hợp xướng của trường."
+    },
+    {
+     "hanzi": "我们每周五开班会。",
+     "pinyin": "Wǒmen měi zhōuwǔ kāi bānhuì.",
+     "vi": "Thứ sáu hằng tuần chúng tôi họp lớp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "不及格 = không đạt (dưới điểm sàn); 及格 = đạt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "操场",
+   "pinyin": "cāochǎng",
+   "hanViet": "thao trường",
+   "pos": "Danh từ",
+   "vi": "sân vận động (trường)",
+   "example": {
+    "hanzi": "在操场上",
+    "pinyin": "zài cāochǎng shang",
+    "vi": "trên sân trường"
+   }
+  },
+  {
+   "hanzi": "门",
+   "pinyin": "mén",
+   "hanViet": "môn",
+   "pos": "Lượng từ",
+   "vi": "môn (học)",
+   "example": {
+    "hanzi": "一门课",
+    "pinyin": "yì mén kè",
+    "vi": "một môn học"
+   }
+  },
+  {
+   "hanzi": "历史",
+   "pinyin": "lìshǐ",
+   "hanViet": "lịch sử",
+   "pos": "Danh từ",
+   "vi": "lịch sử",
+   "example": {
+    "hanzi": "历史课",
+    "pinyin": "lìshǐ kè",
+    "vi": "môn lịch sử"
+   }
+  },
+  {
+   "hanzi": "化学",
+   "pinyin": "huàxué",
+   "hanViet": "hóa học",
+   "pos": "Danh từ",
+   "vi": "hóa học",
+   "example": {
+    "hanzi": "学化学",
+    "pinyin": "xué huàxué",
+    "vi": "học hóa"
+   }
+  },
+  {
+   "hanzi": "及格",
+   "pinyin": "jígé",
+   "hanViet": "cập cách",
+   "pos": "Động từ",
+   "vi": "đạt (điểm)",
+   "example": {
+    "hanzi": "考试及格了",
+    "pinyin": "kǎoshì jígé le",
+    "vi": "thi đạt rồi"
+   }
+  },
+  {
+   "hanzi": "活动",
+   "pinyin": "huódòng",
+   "hanViet": "hoạt động",
+   "pos": "Danh từ",
+   "vi": "hoạt động",
+   "example": {
+    "hanzi": "课外活动",
+    "pinyin": "kèwài huódòng",
+    "vi": "hoạt động ngoại khóa"
+   }
+  },
+  {
+   "hanzi": "参加",
+   "pinyin": "cānjiā",
+   "hanViet": "tham gia",
+   "pos": "Động từ",
+   "vi": "tham gia",
+   "example": {
+    "hanzi": "参加比赛",
+    "pinyin": "cānjiā bǐsài",
+    "vi": "tham gia thi đấu"
+   }
+  },
+  {
+   "hanzi": "训练",
+   "pinyin": "xùnliàn",
+   "hanViet": "huấn luyện",
+   "pos": "Động từ",
+   "vi": "tập luyện",
+   "example": {
+    "hanzi": "每天训练",
+    "pinyin": "měi tiān xùnliàn",
+    "vi": "tập luyện mỗi ngày"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trường Tiểu Minh có bao nhiêu học sinh?",
+   "audio": "很大，有三千多个学生，还有一个很大的操场。",
+   "options": [
+    "Hơn 3000",
+    "Hơn 300",
+    "Khoảng 30000"
+   ],
+   "answer": 0,
+   "explain": "三千多个学生."
+  },
+  {
+   "type": "choice",
+   "prompt": "参加 nghĩa là gì?",
+   "options": [
+    "hóa học",
+    "đạt (điểm)",
+    "tham gia",
+    "lịch sử"
+   ],
+   "answer": 2,
+   "explain": "参加 (cānjiā): tham gia."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói thích môn lịch sử vì thầy giảng hay. Bạn nói gì?",
+   "options": [
+    "我最喜欢历史课，因为老师讲得很有意思。",
+    "历史课最喜欢我，老师很有意思。",
+    "我历史课喜欢最，老师讲得有意思。"
+   ],
+   "answer": 0,
+   "explain": "最喜欢 + môn + 因为…"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tiểu Minh tập bóng đá khi nào?",
+   "options": [
+    "Thứ ba và thứ năm",
+    "Thứ hai và thứ tư",
+    "Cuối tuần"
+   ],
+   "answer": 0,
+   "explain": "每周二和周四训练."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "操场",
+     "sân vận động (trường)"
+    ],
+    [
+     "门",
+     "môn (học)"
+    ],
+    [
+     "训练",
+     "tập luyện"
+    ],
+    [
+     "活动",
+     "hoạt động"
+    ]
+   ],
+   "explain": "操场 sân vận động (trường) · 门 môn (học) · 训练 tập luyện · 活动 hoạt động."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这学期",
+    "我们",
+    "有",
+    "六门",
+    "课"
+   ],
+   "vi": "Học kỳ này chúng tôi có sáu môn.",
+   "explain": "门: lượng từ môn học."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "操场",
+   "answer": "cāochǎng",
+   "vi": "sân vận động (trường)",
+   "explain": "操场 đọc là cāochǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很大，有三千多个学生，还有一个很大的操场。",
+   "pinyin": "Hěn dà, yǒu sānqiān duō ge xuésheng, hái yǒu yí ge hěn dà de cāochǎng.",
+   "vi": "To lắm, có hơn ba nghìn học sinh, còn có một sân vận động rất lớn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "历史课。我们的历史老师讲得特别有意思，大家都爱听。",
+   "pinyin": "Lìshǐ kè. Wǒmen de lìshǐ lǎoshī jiǎng de tèbié yǒu yìsi, dàjiā dōu ài tīng.",
+   "vi": "Môn lịch sử. Thầy lịch sử của bọn mình giảng rất thú vị, ai cũng thích nghe."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我参加了学校的足球队，每周二和周四训练。",
+   "pinyin": "Wǒ cānjiā le xuéxiào de zúqiú duì, měi zhōu'èr hé zhōusì xùnliàn.",
+   "vi": "Mình tham gia đội bóng đá của trường, tập vào thứ ba và thứ năm hằng tuần."
+  }
+ ]
+}

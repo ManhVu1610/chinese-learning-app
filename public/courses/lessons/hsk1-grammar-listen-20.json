@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-20",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 20,
+ "title": "Thời tiết hôm nay",
+ "desc": "Hỏi và nói về thời tiết, nhiệt độ.",
+ "grammar": "怎么样",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，今天天气怎么样？",
+   "pinyin": "Xiǎo Lán, jīntiān tiānqì zěnmeyàng?",
+   "vi": "Tiểu Lan, thời tiết hôm nay thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "今天很热，三十五度。",
+   "pinyin": "Jīntiān hěn rè, sānshíwǔ dù.",
+   "vi": "Hôm nay rất nóng, ba mươi lăm độ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "明天呢？",
+   "pinyin": "Míngtiān ne?",
+   "vi": "Còn ngày mai?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "明天下雨，不太热。",
+   "pinyin": "Míngtiān xià yǔ, bú tài rè.",
+   "vi": "Ngày mai trời mưa, không nóng lắm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "北京的冬天很冷。",
+   "pinyin": "Běijīng de dōngtiān hěn lěng.",
+   "vi": "Mùa đông ở Bắc Kinh rất lạnh."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "河内的冬天怎么样？",
+   "pinyin": "Hénèi de dōngtiān zěnmeyàng?",
+   "vi": "Mùa đông Hà Nội thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有点儿冷，但是不下雪。",
+   "pinyin": "Yǒudiǎnr lěng, dànshì bú xià xuě.",
+   "vi": "Hơi lạnh nhưng không có tuyết."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我喜欢春天，不冷也不热。",
+   "pinyin": "Wǒ xǐhuan chūntiān, bù lěng yě bú rè.",
+   "vi": "Mình thích mùa xuân, không lạnh cũng không nóng."
+  }
+ ],
+ "lecture": [
+  "怎么样 (zěnmeyàng) = thế nào, hỏi ý kiến hoặc tình trạng: 天气怎么样？",
+  "Nói thời tiết bằng câu tính từ: 很热 (rất nóng), 很冷 (rất lạnh).",
+  "下雨 = mưa, 下雪 = tuyết rơi (下 = rơi xuống).",
+  "Độ: số + 度: 三十五度."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi thế nào",
+   "formula": "N + 怎么样？",
+   "examples": [
+    {
+     "hanzi": "今天天气怎么样？",
+     "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+     "vi": "Thời tiết hôm nay thế nào?"
+    },
+    {
+     "hanzi": "你的新老师怎么样？",
+     "pinyin": "Nǐ de xīn lǎoshī zěnmeyàng?",
+     "vi": "Giáo viên mới của bạn thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Không… cũng không…",
+   "formula": "不 + Adj1 + 也不 + Adj2",
+   "examples": [
+    {
+     "hanzi": "不冷也不热。",
+     "pinyin": "Bù lěng yě bú rè.",
+     "vi": "Không lạnh cũng không nóng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "怎么样 đứng cuối câu, không cần 吗.",
+  "怎么样 còn dùng để rủ: 我们去看电影，怎么样？ (đi xem phim nhé, thế nào?)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "hanViet": "thiên khí",
+   "pos": "Danh từ",
+   "vi": "thời tiết",
+   "example": {
+    "hanzi": "今天天气很好。",
+    "pinyin": "Jīntiān tiānqì hěn hǎo.",
+    "vi": "Hôm nay trời đẹp."
+   }
+  },
+  {
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "hanViet": "chẩm ma dạng",
+   "pos": "Đại từ",
+   "vi": "thế nào",
+   "example": {
+    "hanzi": "你怎么样？",
+    "pinyin": "Nǐ zěnmeyàng?",
+    "vi": "Bạn thế nào?"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay rất nóng."
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "hanViet": "lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh",
+   "example": {
+    "hanzi": "北京很冷。",
+    "pinyin": "Běijīng hěn lěng.",
+    "vi": "Bắc Kinh rất lạnh."
+   }
+  },
+  {
+   "hanzi": "下雨",
+   "pinyin": "xià yǔ",
+   "hanViet": "hạ vũ",
+   "pos": "Động từ",
+   "vi": "mưa",
+   "example": {
+    "hanzi": "明天下雨。",
+    "pinyin": "Míngtiān xià yǔ.",
+    "vi": "Mai trời mưa."
+   }
+  },
+  {
+   "hanzi": "度",
+   "pinyin": "dù",
+   "hanViet": "độ",
+   "pos": "Lượng từ",
+   "vi": "độ",
+   "example": {
+    "hanzi": "三十度",
+    "pinyin": "sānshí dù",
+    "vi": "ba mươi độ"
+   }
+  },
+  {
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "hanViet": "đông thiên",
+   "pos": "Danh từ",
+   "vi": "mùa đông",
+   "example": {
+    "hanzi": "冬天很冷。",
+    "pinyin": "Dōngtiān hěn lěng.",
+    "vi": "Mùa đông rất lạnh."
+   }
+  },
+  {
+   "hanzi": "春天",
+   "pinyin": "chūntiān",
+   "hanViet": "xuân thiên",
+   "pos": "Danh từ",
+   "vi": "mùa xuân",
+   "example": {
+    "hanzi": "我喜欢春天。",
+    "pinyin": "Wǒ xǐhuan chūntiān.",
+    "vi": "Tôi thích mùa xuân."
+   }
+  },
+  {
+   "hanzi": "下雪",
+   "pinyin": "xià xuě",
+   "hanViet": "hạ tuyết",
+   "pos": "Động từ",
+   "vi": "tuyết rơi",
+   "example": {
+    "hanzi": "北京下雪了。",
+    "pinyin": "Běijīng xià xuě le.",
+    "vi": "Bắc Kinh có tuyết rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn thời tiết ngày mai",
+   "audio": "明天下雨，不太热。",
+   "options": [
+    "Nắng nóng",
+    "Mưa, không nóng lắm",
+    "Có tuyết"
+   ],
+   "answer": 1,
+   "explain": "下雨 là mưa; 不太热 là không nóng lắm."
+  },
+  {
+   "type": "choice",
+   "prompt": "热 nghĩa là gì?",
+   "options": [
+    "tuyết rơi",
+    "mưa",
+    "lạnh",
+    "nóng"
+   ],
+   "answer": 3,
+   "explain": "热 (rè): nóng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "今天天气",
+   "after": "？",
+   "options": [
+    "怎么样",
+    "什么",
+    "几"
+   ],
+   "answer": 0,
+   "vi": "Thời tiết hôm nay thế nào?",
+   "explain": "Hỏi tình trạng dùng 怎么样."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "河内的",
+    "冬天",
+    "有点儿",
+    "冷"
+   ],
+   "vi": "Mùa đông Hà Nội hơi lạnh.",
+   "explain": "有点儿 đứng trước tính từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "下雪",
+     "tuyết rơi"
+    ],
+    [
+     "度",
+     "độ"
+    ],
+    [
+     "冷",
+     "lạnh"
+    ],
+    [
+     "春天",
+     "mùa xuân"
+    ]
+   ],
+   "explain": "下雪 tuyết rơi · 度 độ · 冷 lạnh · 春天 mùa xuân."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Không lạnh cũng không nóng\" là câu nào?",
+   "options": [
+    "不冷也不热。",
+    "不冷不也热。",
+    "也不冷不热。"
+   ],
+   "answer": 0,
+   "explain": "Cấu trúc 不 A 也不 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下雨",
+   "answer": "xià yǔ",
+   "vi": "mưa",
+   "explain": "下雨 đọc là xià yǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我喜欢春天，不冷也不热。",
+   "pinyin": "Wǒ xǐhuan chūntiān, bù lěng yě bú rè.",
+   "vi": "Mình thích mùa xuân, không lạnh cũng không nóng."
+  }
+ ]
+}

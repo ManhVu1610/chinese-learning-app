@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-19",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 19,
+ "title": "Vì trời mưa nên ở nhà",
+ "desc": "Nói nguyên nhân và kết quả với 因为……所以……",
+ "grammar": "因为……所以……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，昨天你为什么没来上课？",
+   "pinyin": "Dàwèi, zuótiān nǐ wèishénme méi lái shàngkè?",
+   "vi": "Đại Vệ, hôm qua sao em không đi học?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "因为我发烧了，所以去医院了。",
+   "pinyin": "Yīnwèi wǒ fāshāo le, suǒyǐ qù yīyuàn le.",
+   "vi": "Vì em bị sốt nên đi bệnh viện ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "现在身体怎么样？",
+   "pinyin": "Xiànzài shēntǐ zěnmeyàng?",
+   "vi": "Bây giờ sức khỏe em thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好多了。医生说因为我太累了，所以生病了。",
+   "pinyin": "Hǎo duō le. Yīshēng shuō yīnwèi wǒ tài lèi le, suǒyǐ shēngbìng le.",
+   "vi": "Đỡ nhiều rồi ạ. Bác sĩ nói vì em mệt quá nên mới ốm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你要多休息。昨天的作业你可以明天交。",
+   "pinyin": "Nǐ yào duō xiūxi. Zuótiān de zuòyè nǐ kěyǐ míngtiān jiāo.",
+   "vi": "Em phải nghỉ ngơi nhiều. Bài tập hôm qua em có thể nộp vào mai."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢老师。我没来，所以不知道作业是什么。",
+   "pinyin": "Xièxie lǎoshī. Wǒ méi lái, suǒyǐ bù zhīdào zuòyè shì shénme.",
+   "vi": "Cảm ơn cô. Em không đến nên không biết bài tập là gì."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你问问小兰吧，她知道。",
+   "pinyin": "Nǐ wènwen Xiǎolán ba, tā zhīdào.",
+   "vi": "Em hỏi Tiểu Lan nhé, bạn ấy biết."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的，我现在就去问她。",
+   "pinyin": "Hǎo de, wǒ xiànzài jiù qù wèn tā.",
+   "vi": "Vâng, em đi hỏi bạn ấy ngay."
+  }
+ ],
+ "lecture": [
+  "因为 + nguyên nhân，所以 + kết quả = vì … nên …",
+  "Có thể chỉ dùng một vế: 我没来，所以不知道; hoặc 因为我发烧了.",
+  "Trả lời câu hỏi 为什么 (tại sao) thường bắt đầu bằng 因为.",
+  "所以 luôn đứng đầu vế kết quả, trước chủ ngữ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nguyên nhân – kết quả",
+   "formula": "因为 + nguyên nhân，所以 + kết quả",
+   "examples": [
+    {
+     "hanzi": "因为下雨，所以我没去。",
+     "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ méi qù.",
+     "vi": "Vì trời mưa nên tôi không đi."
+    },
+    {
+     "hanzi": "因为他很忙，所以没时间吃饭。",
+     "pinyin": "Yīnwèi tā hěn máng, suǒyǐ méi shíjiān chī fàn.",
+     "vi": "Vì anh ấy bận nên không có thời gian ăn."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ dùng một vế",
+   "formula": "A，所以 B",
+   "examples": [
+    {
+     "hanzi": "我感冒了，所以没来。",
+     "pinyin": "Wǒ gǎnmào le, suǒyǐ méi lái.",
+     "vi": "Tôi bị cảm nên không đến."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hỏi 为什么？ → đáp 因为…"
+ ],
+ "vocab": [
+  {
+   "hanzi": "为什么",
+   "pinyin": "wèishénme",
+   "hanViet": "vị thập ma",
+   "pos": "Đại từ",
+   "vi": "tại sao",
+   "example": {
+    "hanzi": "你为什么不去？",
+    "pinyin": "Nǐ wèishénme bú qù?",
+    "vi": "Sao bạn không đi?"
+   }
+  },
+  {
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "hanViet": "nhân vị",
+   "pos": "Liên từ",
+   "vi": "bởi vì",
+   "example": {
+    "hanzi": "因为我很忙。",
+    "pinyin": "Yīnwèi wǒ hěn máng.",
+    "vi": "Vì tôi rất bận."
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "孩子发烧了。",
+    "pinyin": "Háizi fāshāo le.",
+    "vi": "Đứa bé bị sốt rồi."
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "他在医院工作。",
+    "pinyin": "Tā zài yīyuàn gōngzuò.",
+    "vi": "Anh ấy làm ở bệnh viện."
+   }
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "hanViet": "thân thể",
+   "pos": "Danh từ",
+   "vi": "sức khỏe, cơ thể",
+   "example": {
+    "hanzi": "你身体好吗？",
+    "pinyin": "Nǐ shēntǐ hǎo ma?",
+    "vi": "Bạn khỏe không?"
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "我要去看医生。",
+    "pinyin": "Wǒ yào qù kàn yīshēng.",
+    "vi": "Tôi phải đi khám bác sĩ."
+   }
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "hanViet": "sinh bệnh",
+   "pos": "Động từ",
+   "vi": "bị ốm",
+   "example": {
+    "hanzi": "他生病了。",
+    "pinyin": "Tā shēngbìng le.",
+    "vi": "Anh ấy ốm rồi."
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "你好好休息吧。",
+    "pinyin": "Nǐ hǎohǎo xiūxi ba.",
+    "vi": "Bạn nghỉ ngơi cho tốt nhé."
+   }
+  },
+  {
+   "hanzi": "交",
+   "pinyin": "jiāo",
+   "hanViet": "giao",
+   "pos": "Động từ",
+   "vi": "nộp",
+   "example": {
+    "hanzi": "请明天交作业。",
+    "pinyin": "Qǐng míngtiān jiāo zuòyè.",
+    "vi": "Mai nộp bài tập nhé."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Đại Vệ không đi học?",
+   "audio": "因为我发烧了，所以去医院了。",
+   "options": [
+    "Bị sốt",
+    "Bận việc",
+    "Ngủ quên"
+   ],
+   "answer": 0,
+   "explain": "发烧 = sốt."
+  },
+  {
+   "type": "choice",
+   "prompt": "医生 nghĩa là gì?",
+   "options": [
+    "tại sao",
+    "bác sĩ",
+    "nộp",
+    "bởi vì"
+   ],
+   "answer": 1,
+   "explain": "医生 (yīshēng): bác sĩ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "因为下雨，",
+   "after": "我没去。",
+   "options": [
+    "所以",
+    "但是",
+    "如果"
+   ],
+   "answer": 0,
+   "vi": "Vì trời mưa nên tôi không đi.",
+   "explain": "因为 … 所以 …"
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "因为",
+    "他很忙",
+    "所以",
+    "没时间吃饭"
+   ],
+   "vi": "Vì anh ấy bận nên không có thời gian ăn.",
+   "explain": "因为 A，所以 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "休息",
+     "nghỉ ngơi"
+    ],
+    [
+     "因为",
+     "bởi vì"
+    ],
+    [
+     "生病",
+     "bị ốm"
+    ],
+    [
+     "医生",
+     "bác sĩ"
+    ]
+   ],
+   "explain": "休息 nghỉ ngơi · 因为 bởi vì · 生病 bị ốm · 医生 bác sĩ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào trả lời được câu hỏi 你为什么没来？",
+   "options": [
+    "因为我生病了。",
+    "所以我生病了。",
+    "我生病因为了。"
+   ],
+   "answer": 0,
+   "explain": "Trả lời 为什么 bằng 因为."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "身体",
+   "answer": "shēntǐ",
+   "vi": "sức khỏe",
+   "explain": "身体 đọc là shēntǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好多了。医生说因为我太累了，所以生病了。",
+   "pinyin": "Hǎo duō le. Yīshēng shuō yīnwèi wǒ tài lèi le, suǒyǐ shēngbìng le.",
+   "vi": "Đỡ nhiều rồi ạ. Bác sĩ nói vì em mệt quá nên mới ốm."
+  }
+ ]
+}

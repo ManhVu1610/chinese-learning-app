@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-22",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 22,
+ "title": "Hẹn gặp bạn",
+ "desc": "Hẹn thời gian, địa điểm gặp nhau.",
+ "grammar": "……见",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "小兰，星期六我们一起去公园吧！",
+   "pinyin": "Xiǎo Lán, xīngqīliù wǒmen yìqǐ qù gōngyuán ba!",
+   "vi": "Tiểu Lan, thứ Bảy mình cùng đi công viên nhé!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好啊！几点见？",
+   "pinyin": "Hǎo a! Jǐ diǎn jiàn?",
+   "vi": "Được đó! Mấy giờ gặp?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "上午九点，怎么样？",
+   "pinyin": "Shàngwǔ jiǔ diǎn, zěnmeyàng?",
+   "vi": "Chín giờ sáng, thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "九点太早了，十点吧。",
+   "pinyin": "Jiǔ diǎn tài zǎo le, shí diǎn ba.",
+   "vi": "Chín giờ sớm quá, mười giờ đi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "好，十点在公园门口见。",
+   "pinyin": "Hǎo, shí diǎn zài gōngyuán ménkǒu jiàn.",
+   "vi": "Được, mười giờ gặp ở cổng công viên."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不见不散！",
+   "pinyin": "Bú jiàn bú sàn!",
+   "vi": "Không gặp không về!"
+  }
+ ],
+ "lecture": [
+  "Hẹn giờ: 几点见？ Đáp: giờ + 见 / giờ + 吧.",
+  "Hẹn chỗ: thời gian + 在 + nơi + 见: 十点在门口见.",
+  "不见不散 = không gặp không về, câu chốt cuộc hẹn rất thường dùng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hẹn gặp",
+   "formula": "thời gian + 在 + nơi + 见",
+   "examples": [
+    {
+     "hanzi": "明天八点在学校见。",
+     "pinyin": "Míngtiān bā diǎn zài xuéxiào jiàn.",
+     "vi": "Tám giờ mai gặp ở trường."
+    }
+   ]
+  },
+  {
+   "title": "Đề nghị giờ khác",
+   "formula": "giờ + 吧",
+   "examples": [
+    {
+     "hanzi": "十点吧。",
+     "pinyin": "Shí diǎn ba.",
+     "vi": "Mười giờ đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thời gian đứng trước nơi chốn: 十点在门口见, không nói 在门口十点见."
+ ],
+ "vocab": [
+  {
+   "hanzi": "公园",
+   "pinyin": "gōngyuán",
+   "hanViet": "công viên",
+   "pos": "Danh từ",
+   "vi": "công viên",
+   "example": {
+    "hanzi": "公园里人很多。",
+    "pinyin": "Gōngyuán lǐ rén hěn duō.",
+    "vi": "Trong công viên đông người."
+   }
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "hanViet": "kiến",
+   "pos": "Động từ",
+   "vi": "gặp",
+   "example": {
+    "hanzi": "明天见！",
+    "pinyin": "Míngtiān jiàn!",
+    "vi": "Mai gặp!"
+   }
+  },
+  {
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "hanViet": "thượng ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi sáng",
+   "example": {
+    "hanzi": "上午我上课。",
+    "pinyin": "Shàngwǔ wǒ shàng kè.",
+    "vi": "Buổi sáng tôi đi học."
+   }
+  },
+  {
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "hanViet": "tảo",
+   "pos": "Tính từ",
+   "vi": "sớm",
+   "example": {
+    "hanzi": "太早了。",
+    "pinyin": "Tài zǎo le.",
+    "vi": "Sớm quá."
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cổng, cửa",
+   "example": {
+    "hanzi": "在门口等我。",
+    "pinyin": "Zài ménkǒu děng wǒ.",
+    "vi": "Đợi tôi ở cổng."
+   }
+  },
+  {
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "hanViet": "nhất khởi",
+   "pos": "Phó từ",
+   "vi": "cùng nhau",
+   "example": {
+    "hanzi": "一起去吧。",
+    "pinyin": "Yìqǐ qù ba.",
+    "vi": "Cùng đi nhé."
+   }
+  },
+  {
+   "hanzi": "星期六",
+   "pinyin": "xīngqīliù",
+   "hanViet": "tinh kỳ lục",
+   "pos": "Danh từ",
+   "vi": "thứ Bảy",
+   "example": {
+    "hanzi": "星期六见！",
+    "pinyin": "Xīngqīliù jiàn!",
+    "vi": "Thứ Bảy gặp!"
+   }
+  },
+  {
+   "hanzi": "不见不散",
+   "pinyin": "bú jiàn bú sàn",
+   "hanViet": "bất kiến bất tán",
+   "pos": "Thành ngữ",
+   "vi": "không gặp không về",
+   "example": {
+    "hanzi": "明天见，不见不散！",
+    "pinyin": "Míngtiān jiàn, bú jiàn bú sàn!",
+    "vi": "Mai gặp nhé, không gặp không về!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hai bạn hẹn gặp lúc mấy giờ?",
+   "audio": "好，十点在公园门口见。",
+   "options": [
+    "9 giờ",
+    "10 giờ",
+    "11 giờ"
+   ],
+   "answer": 1,
+   "explain": "十点 = mười giờ."
+  },
+  {
+   "type": "choice",
+   "prompt": "见 nghĩa là gì?",
+   "options": [
+    "gặp",
+    "sớm",
+    "công viên",
+    "không gặp không về"
+   ],
+   "answer": 0,
+   "explain": "见 (jiàn): gặp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hẹn bạn 8 giờ mai ở trường. Nói gì?",
+   "options": [
+    "明天八点在学校见。",
+    "在学校明天见八点。",
+    "明天学校八点在见。"
+   ],
+   "answer": 0,
+   "explain": "Thời gian + 在 + nơi + 见."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giờ bạn đề xuất quá sớm. Bạn đáp gì?",
+   "options": [
+    "太早了，十点吧。",
+    "太晚了，八点吧。",
+    "很好，九点吧。"
+   ],
+   "answer": 0,
+   "explain": "太早了 = sớm quá."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一起",
+     "cùng nhau"
+    ],
+    [
+     "早",
+     "sớm"
+    ],
+    [
+     "公园",
+     "công viên"
+    ],
+    [
+     "见",
+     "gặp"
+    ]
+   ],
+   "explain": "一起 cùng nhau · 早 sớm · 公园 công viên · 见 gặp."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "十点",
+    "在",
+    "门口",
+    "见"
+   ],
+   "vi": "Mười giờ gặp ở cổng.",
+   "explain": "Giờ + 在 + nơi + 见."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "门口",
+   "answer": "ménkǒu",
+   "vi": "cổng",
+   "explain": "门口 đọc là ménkǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，星期六我们一起去公园吧！",
+   "pinyin": "Xiǎo Lán, xīngqīliù wǒmen yìqǐ qù gōngyuán ba!",
+   "vi": "Tiểu Lan, thứ Bảy mình cùng đi công viên nhé!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "九点太早了，十点吧。",
+   "pinyin": "Jiǔ diǎn tài zǎo le, shí diǎn ba.",
+   "vi": "Chín giờ sớm quá, mười giờ đi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好，十点在公园门口见。",
+   "pinyin": "Hǎo, shí diǎn zài gōngyuán ménkǒu jiàn.",
+   "vi": "Được, mười giờ gặp ở cổng công viên."
+  }
+ ]
+}

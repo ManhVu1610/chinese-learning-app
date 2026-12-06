@@ -1,0 +1,316 @@
+{
+ "id": "hsk1-grammar-listen-03",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 3,
+ "title": "Hỏi quốc tịch",
+ "desc": "Hỏi và nói mình là người nước nào.",
+ "grammar": "哪国人",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "大卫，你是哪国人？",
+   "pinyin": "Dàwèi, nǐ shì nǎ guó rén?",
+   "vi": "David, bạn là người nước nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我是美国人。你是中国人吗？",
+   "pinyin": "Wǒ shì Měiguó rén. Nǐ shì Zhōngguó rén ma?",
+   "vi": "Mình là người Mỹ. Bạn là người Trung Quốc à?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "是，我是北京人。",
+   "pinyin": "Shì, wǒ shì Běijīng rén.",
+   "vi": "Đúng, mình là người Bắc Kinh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她是哪国人？",
+   "pinyin": "Tā shì nǎ guó rén?",
+   "vi": "Cô ấy là người nước nào?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "她是越南人，她叫小兰。",
+   "pinyin": "Tā shì Yuènán rén, tā jiào Xiǎo Lán.",
+   "vi": "Cô ấy là người Việt Nam, tên là Tiểu Lan."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她会说汉语吗？",
+   "pinyin": "Tā huì shuō Hànyǔ ma?",
+   "vi": "Cô ấy biết nói tiếng Trung không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "会，她的汉语很好。",
+   "pinyin": "Huì, tā de Hànyǔ hěn hǎo.",
+   "vi": "Biết chứ, tiếng Trung của cô ấy rất tốt."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们都是汉语学生！",
+   "pinyin": "Wǒmen dōu shì Hànyǔ xuésheng!",
+   "vi": "Chúng mình đều là học sinh tiếng Trung!"
+  }
+ ],
+ "lecture": [
+  "Hỏi quốc tịch: 你是哪国人？ 哪 (nǎ) là \"nào\", 国 (guó) là \"nước\".",
+  "Trả lời: tên nước + 人: 越南人 người Việt Nam, 中国人 người Trung Quốc, 美国人 người Mỹ.",
+  "Tên thành phố + 人 cũng được: 北京人 người Bắc Kinh, 河内人 người Hà Nội.",
+  "哪 (nǎ, thanh 3) khác 那 (nà, thanh 4, \"kia\"); nghe kỹ thanh điệu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi quốc tịch",
+   "formula": "S + 是 + 哪国人？",
+   "examples": [
+    {
+     "hanzi": "你是哪国人？",
+     "pinyin": "Nǐ shì nǎ guó rén?",
+     "vi": "Bạn là người nước nào?"
+    },
+    {
+     "hanzi": "你老师是哪国人？",
+     "pinyin": "Nǐ lǎoshī shì nǎ guó rén?",
+     "vi": "Giáo viên của bạn là người nước nào?"
+    }
+   ]
+  },
+  {
+   "title": "Trả lời",
+   "formula": "S + 是 + tên nước + 人",
+   "examples": [
+    {
+     "hanzi": "我是越南人。",
+     "pinyin": "Wǒ shì Yuènán rén.",
+     "vi": "Tôi là người Việt Nam."
+    },
+    {
+     "hanzi": "他是美国人。",
+     "pinyin": "Tā shì Měiguó rén.",
+     "vi": "Anh ấy là người Mỹ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 你是什么国人？ Hỏi nước nào dùng 哪国.",
+  "哪 (nǎ, nào) và 那 (nà, kia) viết khác nhau một bộ 口."
+ ],
+ "vocab": [
+  {
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "hanViet": "na",
+   "pos": "Đại từ",
+   "vi": "nào",
+   "example": {
+    "hanzi": "你是哪国人？",
+    "pinyin": "Nǐ shì nǎ guó rén?",
+    "vi": "Bạn là người nước nào?"
+   }
+  },
+  {
+   "hanzi": "国",
+   "pinyin": "guó",
+   "hanViet": "quốc",
+   "pos": "Danh từ",
+   "vi": "nước, quốc gia",
+   "example": {
+    "hanzi": "中国是一个大国。",
+    "pinyin": "Zhōngguó shì yí ge dà guó.",
+    "vi": "Trung Quốc là một nước lớn."
+   }
+  },
+  {
+   "hanzi": "人",
+   "pinyin": "rén",
+   "hanViet": "nhân",
+   "pos": "Danh từ",
+   "vi": "người",
+   "example": {
+    "hanzi": "他是越南人。",
+    "pinyin": "Tā shì Yuènán rén.",
+    "vi": "Anh ấy là người Việt Nam."
+   }
+  },
+  {
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "hanViet": "trung quốc",
+   "pos": "Danh từ riêng",
+   "vi": "Trung Quốc",
+   "example": {
+    "hanzi": "我想去中国。",
+    "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+    "vi": "Tôi muốn đi Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "美国",
+   "pinyin": "Měiguó",
+   "hanViet": "mỹ quốc",
+   "pos": "Danh từ riêng",
+   "vi": "nước Mỹ",
+   "example": {
+    "hanzi": "大卫是美国人。",
+    "pinyin": "Dàwèi shì Měiguó rén.",
+    "vi": "David là người Mỹ."
+   }
+  },
+  {
+   "hanzi": "北京",
+   "pinyin": "Běijīng",
+   "hanViet": "bắc kinh",
+   "pos": "Danh từ riêng",
+   "vi": "Bắc Kinh",
+   "example": {
+    "hanzi": "我是北京人。",
+    "pinyin": "Wǒ shì Běijīng rén.",
+    "vi": "Tôi là người Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "hanViet": "hán ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Hán, tiếng Trung",
+   "example": {
+    "hanzi": "我学习汉语。",
+    "pinyin": "Wǒ xuéxí Hànyǔ.",
+    "vi": "Tôi học tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "hanViet": "đô",
+   "pos": "Phó từ",
+   "vi": "đều",
+   "example": {
+    "hanzi": "我们都是学生。",
+    "pinyin": "Wǒmen dōu shì xuésheng.",
+    "vi": "Chúng tôi đều là học sinh."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu trả lời phù hợp",
+   "audio": "你是哪国人？",
+   "options": [
+    "我叫大卫。",
+    "我是美国人。",
+    "我是学生。"
+   ],
+   "answer": 1,
+   "explain": "Câu hỏi \"Bạn là người nước nào?\" nên trả lời bằng tên nước + 人."
+  },
+  {
+   "type": "choice",
+   "prompt": "都 nghĩa là gì?",
+   "options": [
+    "đều",
+    "nước Mỹ",
+    "tiếng Hán",
+    "nước"
+   ],
+   "answer": 0,
+   "explain": "都 (dōu): đều."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你是",
+   "after": "国人？",
+   "options": [
+    "哪",
+    "那",
+    "吗"
+   ],
+   "answer": 0,
+   "vi": "Bạn là người nước nào?",
+   "explain": "哪 (nǎ) nghĩa là \"nào\"; 那 (nà) là \"kia\"."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "都",
+    "是",
+    "越南人"
+   ],
+   "vi": "Chúng tôi đều là người Việt Nam.",
+   "explain": "都 đứng sau chủ ngữ, trước động từ 是."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "国",
+     "nước"
+    ],
+    [
+     "美国",
+     "nước Mỹ"
+    ],
+    [
+     "哪",
+     "nào"
+    ],
+    [
+     "都",
+     "đều"
+    ]
+   ],
+   "explain": "国 nước · 美国 nước Mỹ · 哪 nào · 都 đều."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Người Mỹ\" tiếng Trung là gì?",
+   "options": [
+    "中国人",
+    "美国人",
+    "越南人"
+   ],
+   "answer": 1,
+   "explain": "美国 là nước Mỹ, thêm 人 thành người Mỹ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "美国",
+   "answer": "Měiguó",
+   "vi": "nước Mỹ",
+   "explain": "美国 đọc là Měiguó."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我是美国人。你是中国人吗？",
+   "pinyin": "Wǒ shì Měiguó rén. Nǐ shì Zhōngguó rén ma?",
+   "vi": "Mình là người Mỹ. Bạn là người Trung Quốc à?"
+  }
+ ]
+}

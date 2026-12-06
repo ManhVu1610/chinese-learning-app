@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-08",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 8,
+ "title": "Thư của mẹ",
+ "desc": "Đọc lá thư người mẹ gửi con đi học xa: nhắn nhủ, lo lắng và kỳ vọng.",
+ "grammar": "家书",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "xx": {
+   "name": "书信",
+   "hanViet": "Lá thư",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "xx",
+   "hanzi": "亲爱的小雨：",
+   "pinyin": "Qīn'ài de Xiǎoyǔ:",
+   "vi": "Tiểu Vũ thân yêu:"
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "你去北京上大学已经三个月了。家里一切都好，你不用担心。",
+   "pinyin": "Nǐ qù Běijīng shàng dàxué yǐjīng sān ge yuè le. Jiā li yíqiè dōu hǎo, nǐ búyòng dānxīn.",
+   "vi": "Con lên Bắc Kinh học đại học đã ba tháng rồi. Ở nhà mọi việc đều ổn, con không cần lo."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "你上次在电话里说，北方的冬天太干，你的嗓子常常不舒服。",
+   "pinyin": "Nǐ shàng cì zài diànhuà li shuō, běifāng de dōngtiān tài gān, nǐ de sǎngzi chángcháng bù shūfu.",
+   "vi": "Lần trước con nói trong điện thoại, mùa đông phương Bắc quá khô, cổ họng con hay khó chịu."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "我给你寄了一些梨和蜂蜜，每天晚上喝一杯蜂蜜水，对嗓子有好处。",
+   "pinyin": "Wǒ gěi nǐ jì le yìxiē lí hé fēngmì, měi tiān wǎnshang hē yì bēi fēngmì shuǐ, duì sǎngzi yǒu hǎochù.",
+   "vi": "Mẹ gửi cho con ít lê và mật ong, mỗi tối uống một cốc nước mật ong, tốt cho cổ họng."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "妈妈知道你学习很忙，但是再忙也要按时吃饭，别总是吃方便面。",
+   "pinyin": "Māma zhīdào nǐ xuéxí hěn máng, dànshì zài máng yě yào ànshí chī fàn, bié zǒngshì chī fāngbiànmiàn.",
+   "vi": "Mẹ biết con học bận, nhưng bận mấy cũng phải ăn đúng giờ, đừng lúc nào cũng ăn mì tôm."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "大学不只是学知识的地方，也是学会独立生活的地方。",
+   "pinyin": "Dàxué bù zhǐ shì xué zhīshi de dìfang, yě shì xuéhuì dúlì shēnghuó de dìfang.",
+   "vi": "Đại học không chỉ là nơi học kiến thức, mà còn là nơi học sống tự lập."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "遇到困难不要一个人扛着，多和老师、同学聊聊，也可以随时给家里打电话。",
+   "pinyin": "Yùdào kùnnan búyào yí ge rén káng zhe, duō hé lǎoshī, tóngxué liáoliao, yě kěyǐ suíshí gěi jiā li dǎ diànhuà.",
+   "vi": "Gặp khó khăn đừng một mình gánh chịu, hãy trò chuyện nhiều với thầy cô, bạn bè, cũng có thể gọi về nhà bất cứ lúc nào."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "寒假早点儿回来，爸爸说要给你做你最爱吃的红烧鱼。想你的妈妈。",
+   "pinyin": "Hánjià zǎo diǎnr huílai, bàba shuō yào gěi nǐ zuò nǐ zuì ài chī de hóngshāo yú. Xiǎng nǐ de māma.",
+   "vi": "Nghỉ đông về sớm nhé, bố nói sẽ làm món cá kho con thích nhất. Mẹ nhớ con."
+  }
+ ],
+ "lecture": [
+  "Thư gia đình: lời gọi thân mật → hỏi thăm → dặn dò → kỳ vọng → hẹn gặp → ký tên.",
+  "Giọng điệu: quan tâm, dặn dò (别……, 不要……, 也要……).",
+  "Thông tin chi tiết: gửi lê và mật ong, món cá kho."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dù … đến mấy cũng",
+   "formula": "再 + tính từ + 也 + V",
+   "examples": [
+    {
+     "hanzi": "再忙也要按时吃饭。",
+     "pinyin": "Zài máng yě yào ànshí chī fàn.",
+     "vi": "Bận mấy cũng phải ăn đúng giờ."
+    },
+    {
+     "hanzi": "再累也不能放弃。",
+     "pinyin": "Zài lèi yě bù néng fàngqì.",
+     "vi": "Mệt mấy cũng không được bỏ cuộc."
+    }
+   ]
+  },
+  {
+   "title": "Có lợi cho",
+   "formula": "对 + N + 有好处",
+   "examples": [
+    {
+     "hanzi": "多运动对身体有好处。",
+     "pinyin": "Duō yùndòng duì shēntǐ yǒu hǎochù.",
+     "vi": "Vận động nhiều có lợi cho sức khỏe."
+    },
+    {
+     "hanzi": "早睡早起对学习有好处。",
+     "pinyin": "Zǎo shuì zǎo qǐ duì xuéxí yǒu hǎochù.",
+     "vi": "Ngủ sớm dậy sớm có lợi cho việc học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "扛 = vác, gánh (nghĩa bóng: một mình chịu đựng)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "亲爱",
+   "pinyin": "qīn'ài",
+   "hanViet": "thân ái",
+   "pos": "Tính từ",
+   "vi": "thân yêu",
+   "example": {
+    "hanzi": "亲爱的妈妈",
+    "pinyin": "qīn'ài de māma",
+    "vi": "mẹ thân yêu"
+   }
+  },
+  {
+   "hanzi": "一切",
+   "pinyin": "yíqiè",
+   "hanViet": "nhất thiết",
+   "pos": "Đại từ",
+   "vi": "mọi thứ",
+   "example": {
+    "hanzi": "一切都好",
+    "pinyin": "yíqiè dōu hǎo",
+    "vi": "mọi thứ đều ổn"
+   }
+  },
+  {
+   "hanzi": "嗓子",
+   "pinyin": "sǎngzi",
+   "hanViet": "tảng tử",
+   "pos": "Danh từ",
+   "vi": "cổ họng",
+   "example": {
+    "hanzi": "嗓子疼",
+    "pinyin": "sǎngzi téng",
+    "vi": "đau họng"
+   }
+  },
+  {
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "gửi (bưu điện)",
+   "example": {
+    "hanzi": "寄东西",
+    "pinyin": "jì dōngxi",
+    "vi": "gửi đồ"
+   }
+  },
+  {
+   "hanzi": "蜂蜜",
+   "pinyin": "fēngmì",
+   "hanViet": "phong mật",
+   "pos": "Danh từ",
+   "vi": "mật ong",
+   "example": {
+    "hanzi": "蜂蜜水",
+    "pinyin": "fēngmì shuǐ",
+    "vi": "nước mật ong"
+   }
+  },
+  {
+   "hanzi": "按时",
+   "pinyin": "ànshí",
+   "hanViet": "án thời",
+   "pos": "Phó từ",
+   "vi": "đúng giờ",
+   "example": {
+    "hanzi": "按时吃饭",
+    "pinyin": "ànshí chī fàn",
+    "vi": "ăn đúng giờ"
+   }
+  },
+  {
+   "hanzi": "独立",
+   "pinyin": "dúlì",
+   "hanViet": "độc lập",
+   "pos": "Tính từ",
+   "vi": "tự lập",
+   "example": {
+    "hanzi": "独立生活",
+    "pinyin": "dúlì shēnghuó",
+    "vi": "sống tự lập"
+   }
+  },
+  {
+   "hanzi": "困难",
+   "pinyin": "kùnnan",
+   "hanViet": "khốn nan",
+   "pos": "Danh từ",
+   "vi": "khó khăn",
+   "example": {
+    "hanzi": "遇到困难",
+    "pinyin": "yùdào kùnnan",
+    "vi": "gặp khó khăn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "独立 nghĩa là gì?",
+   "options": [
+    "đúng giờ",
+    "mật ong",
+    "khó khăn",
+    "tự lập"
+   ],
+   "answer": 3,
+   "explain": "独立 (dúlì): tự lập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao mẹ gửi lê và mật ong?",
+   "options": [
+    "Vì cổ họng Tiểu Vũ hay khó chịu",
+    "Vì Tiểu Vũ thích ăn ngọt",
+    "Vì sắp đến Tết"
+   ],
+   "answer": 0,
+   "explain": "嗓子常常不舒服."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo mẹ, đại học còn là nơi học gì?",
+   "options": [
+    "Học sống tự lập",
+    "Học nấu ăn",
+    "Học lái xe"
+   ],
+   "answer": 0,
+   "explain": "学会独立生活."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一切",
+     "mọi thứ"
+    ],
+    [
+     "蜂蜜",
+     "mật ong"
+    ],
+    [
+     "嗓子",
+     "cổ họng"
+    ],
+    [
+     "亲爱",
+     "thân yêu"
+    ]
+   ],
+   "explain": "一切 mọi thứ · 蜂蜜 mật ong · 嗓子 cổ họng · 亲爱 thân yêu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "再忙也要",
+   "after": "吃饭。",
+   "options": [
+    "按时",
+    "一切",
+    "独立"
+   ],
+   "answer": 0,
+   "vi": "Bận mấy cũng phải ăn đúng giờ.",
+   "explain": "按时 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "多运动",
+    "对身体",
+    "有",
+    "好处"
+   ],
+   "vi": "Vận động nhiều có lợi cho sức khỏe.",
+   "explain": "对……有好处."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "蜂蜜",
+   "answer": "fēngmì",
+   "vi": "mật ong",
+   "explain": "蜂蜜 đọc là fēngmì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "遇到困难不要一个人扛着，多和老师、同学聊聊，也可以随时给家里打电话。",
+   "pinyin": "Yùdào kùnnan búyào yí ge rén káng zhe, duō hé lǎoshī, tóngxué liáoliao, yě kěyǐ suíshí gěi jiā li dǎ diànhuà.",
+   "vi": "Gặp khó khăn đừng một mình gánh chịu, hãy trò chuyện nhiều với thầy cô, bạn bè, cũng có thể gọi về nhà bất cứ lúc nào."
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "hsk1-grammar-listen-05",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 5,
+ "title": "Gia đình tôi",
+ "desc": "Giới thiệu các thành viên trong gia đình.",
+ "grammar": "有 / 没有",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "小兰，这是你的家人吗？",
+   "pinyin": "Xiǎo Lán, zhè shì nǐ de jiārén ma?",
+   "vi": "Tiểu Lan, đây là người nhà của bạn à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是。这是我爸爸，这是我妈妈。",
+   "pinyin": "Shì. Zhè shì wǒ bàba, zhè shì wǒ māma.",
+   "vi": "Ừ. Đây là bố mình, đây là mẹ mình."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你有哥哥吗？",
+   "pinyin": "Nǐ yǒu gēge ma?",
+   "vi": "Bạn có anh trai không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我没有哥哥，我有一个姐姐。",
+   "pinyin": "Wǒ méiyǒu gēge, wǒ yǒu yí ge jiějie.",
+   "vi": "Mình không có anh trai, mình có một chị gái."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你有弟弟妹妹吗？",
+   "pinyin": "Nǐ yǒu dìdi mèimei ma?",
+   "vi": "Bạn có em trai em gái không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "有，我有一个弟弟。你呢？",
+   "pinyin": "Yǒu, wǒ yǒu yí ge dìdi. Nǐ ne?",
+   "vi": "Có, mình có một em trai. Còn bạn?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我没有，我是独生女。",
+   "pinyin": "Wǒ méiyǒu, wǒ shì dúshēngnǚ.",
+   "vi": "Mình không có, mình là con một."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你爸爸妈妈好吗？",
+   "pinyin": "Nǐ bàba māma hǎo ma?",
+   "vi": "Bố mẹ bạn khỏe không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "他们都很好，谢谢！",
+   "pinyin": "Tāmen dōu hěn hǎo, xièxie!",
+   "vi": "Họ đều khỏe, cảm ơn bạn!"
+  }
+ ],
+ "lecture": [
+  "有 (yǒu) là \"có\": 我有一个姐姐 = Tôi có một chị gái.",
+  "Phủ định của 有 là 没有 (méiyǒu), không dùng 不有.",
+  "Trước danh từ chỉ người thường có số đếm + 个: 一个哥哥, 两个妹妹.",
+  "一 (yī) trước 个 đọc thành yí: 一个 yí ge."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có",
+   "formula": "S + 有 + (số + 个) + N",
+   "examples": [
+    {
+     "hanzi": "我有一个弟弟。",
+     "pinyin": "Wǒ yǒu yí ge dìdi.",
+     "vi": "Tôi có một em trai."
+    },
+    {
+     "hanzi": "她有两个姐姐。",
+     "pinyin": "Tā yǒu liǎng ge jiějie.",
+     "vi": "Cô ấy có hai chị gái."
+    }
+   ]
+  },
+  {
+   "title": "Không có",
+   "formula": "S + 没有 + N",
+   "examples": [
+    {
+     "hanzi": "我没有哥哥。",
+     "pinyin": "Wǒ méiyǒu gēge.",
+     "vi": "Tôi không có anh trai."
+    },
+    {
+     "hanzi": "他没有妹妹。",
+     "pinyin": "Tā méiyǒu mèimei.",
+     "vi": "Anh ấy không có em gái."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我不有哥哥; phủ định của 有 luôn là 没有.",
+  "Nói hai cái/hai người dùng 两个, không dùng 二个."
+ ],
+ "vocab": [
+  {
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "hanViet": "hữu",
+   "pos": "Động từ",
+   "vi": "có",
+   "example": {
+    "hanzi": "我有一个姐姐。",
+    "pinyin": "Wǒ yǒu yí ge jiějie.",
+    "vi": "Tôi có một chị gái."
+   }
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "hanViet": "một hữu",
+   "pos": "Động từ",
+   "vi": "không có",
+   "example": {
+    "hanzi": "我没有弟弟。",
+    "pinyin": "Wǒ méiyǒu dìdi.",
+    "vi": "Tôi không có em trai."
+   }
+  },
+  {
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "hanViet": "ba ba",
+   "pos": "Danh từ",
+   "vi": "bố",
+   "example": {
+    "hanzi": "我爸爸是老师。",
+    "pinyin": "Wǒ bàba shì lǎoshī.",
+    "vi": "Bố tôi là giáo viên."
+   }
+  },
+  {
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "hanViet": "ma ma",
+   "pos": "Danh từ",
+   "vi": "mẹ",
+   "example": {
+    "hanzi": "我妈妈很好。",
+    "pinyin": "Wǒ māma hěn hǎo.",
+    "vi": "Mẹ tôi rất khỏe."
+   }
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "hanViet": "ca ca",
+   "pos": "Danh từ",
+   "vi": "anh trai",
+   "example": {
+    "hanzi": "你有哥哥吗？",
+    "pinyin": "Nǐ yǒu gēge ma?",
+    "vi": "Bạn có anh trai không?"
+   }
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "hanViet": "tỷ tỷ",
+   "pos": "Danh từ",
+   "vi": "chị gái",
+   "example": {
+    "hanzi": "我姐姐是医生。",
+    "pinyin": "Wǒ jiějie shì yīshēng.",
+    "vi": "Chị tôi là bác sĩ."
+   }
+  },
+  {
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "hanViet": "đệ đệ",
+   "pos": "Danh từ",
+   "vi": "em trai",
+   "example": {
+    "hanzi": "我弟弟是学生。",
+    "pinyin": "Wǒ dìdi shì xuésheng.",
+    "vi": "Em trai tôi là học sinh."
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "hanViet": "muội muội",
+   "pos": "Danh từ",
+   "vi": "em gái",
+   "example": {
+    "hanzi": "她妹妹叫小月。",
+    "pinyin": "Tā mèimei jiào Xiǎo Yuè.",
+    "vi": "Em gái cô ấy tên là Tiểu Nguyệt."
+   }
+  },
+  {
+   "hanzi": "个",
+   "pinyin": "ge",
+   "hanViet": "cá",
+   "pos": "Lượng từ",
+   "vi": "cái, người (lượng từ chung)",
+   "example": {
+    "hanzi": "一个人",
+    "pinyin": "yí ge rén",
+    "vi": "một người"
+   }
+  },
+  {
+   "hanzi": "他们",
+   "pinyin": "tāmen",
+   "hanViet": "tha môn",
+   "pos": "Đại từ",
+   "vi": "họ, bọn họ",
+   "example": {
+    "hanzi": "他们都是老师。",
+    "pinyin": "Tāmen dōu shì lǎoshī.",
+    "vi": "Họ đều là giáo viên."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "我没有哥哥。",
+   "options": [
+    "我有哥哥。",
+    "我没有哥哥。",
+    "我有一个姐姐。"
+   ],
+   "answer": 1,
+   "explain": "Câu nghe có 没有: \"Tôi không có anh trai\"."
+  },
+  {
+   "type": "choice",
+   "prompt": "他们 nghĩa là gì?",
+   "options": [
+    "bố",
+    "anh trai",
+    "em gái",
+    "họ"
+   ],
+   "answer": 3,
+   "explain": "他们 (tāmen): họ, bọn họ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "弟弟。",
+   "options": [
+    "不有",
+    "没有",
+    "不是"
+   ],
+   "answer": 1,
+   "vi": "Tôi không có em trai.",
+   "explain": "Phủ định của 有 là 没有."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "有",
+    "一个",
+    "姐姐"
+   ],
+   "vi": "Tôi có một chị gái.",
+   "explain": "Chủ ngữ + 有 + số lượng + 个 + danh từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "他们",
+     "họ"
+    ],
+    [
+     "姐姐",
+     "chị gái"
+    ],
+    [
+     "妈妈",
+     "mẹ"
+    ],
+    [
+     "个",
+     "cái"
+    ]
+   ],
+   "explain": "他们 họ · 姐姐 chị gái · 妈妈 mẹ · 个 cái."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Hai em gái\" nói thế nào?",
+   "options": [
+    "二个妹妹",
+    "两个妹妹",
+    "两妹妹"
+   ],
+   "answer": 1,
+   "explain": "Trước lượng từ dùng 两, và phải có 个: 两个妹妹."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "姐姐",
+   "answer": "jiějie",
+   "vi": "chị gái",
+   "explain": "姐姐 đọc là jiějie."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是。这是我爸爸，这是我妈妈。",
+   "pinyin": "Shì. Zhè shì wǒ bàba, zhè shì wǒ māma.",
+   "vi": "Ừ. Đây là bố mình, đây là mẹ mình."
+  }
+ ]
+}

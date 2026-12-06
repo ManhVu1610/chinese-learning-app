@@ -1,0 +1,310 @@
+{
+ "id": "hsk3-reading-07",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 7,
+ "title": "Bản tin thời tiết trong tuần",
+ "desc": "Đọc bản tin thời tiết một tuần: nhiệt độ, mưa gió, thay đổi và lời khuyên.",
+ "grammar": "天气预报",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "tq": {
+   "name": "天气预报",
+   "hanViet": "Dự báo thời tiết",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "tq",
+   "hanzi": "本周天气预报",
+   "pinyin": "Běn zhōu tiānqì yùbào",
+   "vi": "Dự báo thời tiết tuần này"
+  },
+  {
+   "speaker": "tq",
+   "hanzi": "周一、周二天气晴，最高气温二十六度，最低十五度，适合出门。",
+   "pinyin": "Zhōuyī, zhōu'èr tiānqì qíng, zuì gāo qìwēn èrshíliù dù, zuì dī shíwǔ dù, shìhé chū mén.",
+   "vi": "Thứ hai, thứ ba trời nắng, nhiệt độ cao nhất 26 độ, thấp nhất 15 độ, thích hợp ra ngoài."
+  },
+  {
+   "speaker": "tq",
+   "hanzi": "周三开始变阴，下午可能有小雨。",
+   "pinyin": "Zhōusān kāishǐ biàn yīn, xiàwǔ kěnéng yǒu xiǎo yǔ.",
+   "vi": "Thứ tư bắt đầu chuyển âm u, buổi chiều có thể có mưa nhỏ."
+  },
+  {
+   "speaker": "tq",
+   "hanzi": "周四有大雨，还会刮大风，气温比前几天低七八度。",
+   "pinyin": "Zhōusì yǒu dà yǔ, hái huì guā dà fēng, qìwēn bǐ qián jǐ tiān dī qī bā dù.",
+   "vi": "Thứ năm có mưa to, còn có gió lớn, nhiệt độ thấp hơn mấy hôm trước bảy tám độ."
+  },
+  {
+   "speaker": "tq",
+   "hanzi": "请大家出门带好雨伞，开车的朋友要注意安全。",
+   "pinyin": "Qǐng dàjiā chū mén dài hǎo yǔsǎn, kāi chē de péngyou yào zhùyì ānquán.",
+   "vi": "Mọi người ra ngoài nhớ mang ô, ai lái xe cần chú ý an toàn."
+  },
+  {
+   "speaker": "tq",
+   "hanzi": "周五雨停了，但是早晚比较冷，最好多穿一件外套。",
+   "pinyin": "Zhōuwǔ yǔ tíng le, dànshì zǎo wǎn bǐjiào lěng, zuìhǎo duō chuān yí jiàn wàitào.",
+   "vi": "Thứ sáu tạnh mưa, nhưng sáng tối khá lạnh, tốt nhất mặc thêm một áo khoác."
+  },
+  {
+   "speaker": "tq",
+   "hanzi": "周末又是晴天，气温慢慢回到二十度左右。",
+   "pinyin": "Zhōumò yòu shì qíngtiān, qìwēn mànman huí dào èrshí dù zuǒyòu.",
+   "vi": "Cuối tuần lại nắng, nhiệt độ dần trở về khoảng 20 độ."
+  },
+  {
+   "speaker": "tq",
+   "hanzi": "这是去郊区爬山、看红叶的好时候。",
+   "pinyin": "Zhè shì qù jiāoqū pá shān, kàn hóngyè de hǎo shíhou.",
+   "vi": "Đây là thời điểm tốt để đi ngoại ô leo núi, ngắm lá đỏ."
+  }
+ ],
+ "lecture": [
+  "Đọc theo ngày: 周一……周日, ghi lại trời nắng/mưa và nhiệt độ.",
+  "Từ thời tiết: 晴, 阴, 小雨, 大雨, 刮风, 气温, 最高/最低.",
+  "Sự thay đổi: 开始变……, ……停了, 又是……, 比……低/高…….",
+  "Lời khuyên đi kèm: 带好雨伞, 注意安全, 多穿……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thay đổi thời tiết",
+   "formula": "开始 + 变 + Adj · 又是 + N",
+   "examples": [
+    {
+     "hanzi": "天开始变冷了。",
+     "pinyin": "Tiān kāishǐ biàn lěng le.",
+     "vi": "Trời bắt đầu trở lạnh."
+    },
+    {
+     "hanzi": "明天又是一个好天气。",
+     "pinyin": "Míngtiān yòu shì yí ge hǎo tiānqì.",
+     "vi": "Mai lại là một ngày đẹp trời."
+    }
+   ]
+  },
+  {
+   "title": "So sánh nhiệt độ",
+   "formula": "今天 + 比 + 昨天 + 低/高 + số + 度",
+   "examples": [
+    {
+     "hanzi": "今天比昨天高三度。",
+     "pinyin": "Jīntiān bǐ zuótiān gāo sān dù.",
+     "vi": "Hôm nay cao hơn hôm qua ba độ."
+    },
+    {
+     "hanzi": "晚上比白天低十度。",
+     "pinyin": "Wǎnshang bǐ báitiān dī shí dù.",
+     "vi": "Ban đêm thấp hơn ban ngày mười độ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "七八度 = bảy tám độ, hai số liền nhau là cách ước lượng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "气温",
+   "pinyin": "qìwēn",
+   "hanViet": "khí ôn",
+   "pos": "Danh từ",
+   "vi": "nhiệt độ không khí",
+   "example": {
+    "hanzi": "气温很高",
+    "pinyin": "qìwēn hěn gāo",
+    "vi": "nhiệt độ cao"
+   }
+  },
+  {
+   "hanzi": "出门",
+   "pinyin": "chū mén",
+   "hanViet": "xuất môn",
+   "pos": "Động từ",
+   "vi": "ra ngoài",
+   "example": {
+    "hanzi": "出门带伞",
+    "pinyin": "chū mén dài sǎn",
+    "vi": "ra ngoài mang ô"
+   }
+  },
+  {
+   "hanzi": "阴",
+   "pinyin": "yīn",
+   "hanViet": "âm",
+   "pos": "Tính từ",
+   "vi": "âm u",
+   "example": {
+    "hanzi": "阴天",
+    "pinyin": "yīntiān",
+    "vi": "trời âm u"
+   }
+  },
+  {
+   "hanzi": "刮",
+   "pinyin": "guā",
+   "hanViet": "quát",
+   "pos": "Động từ",
+   "vi": "thổi (gió)",
+   "example": {
+    "hanzi": "刮大风",
+    "pinyin": "guā dà fēng",
+    "vi": "gió to"
+   }
+  },
+  {
+   "hanzi": "低",
+   "pinyin": "dī",
+   "hanViet": "đê",
+   "pos": "Tính từ",
+   "vi": "thấp",
+   "example": {
+    "hanzi": "气温低",
+    "pinyin": "qìwēn dī",
+    "vi": "nhiệt độ thấp"
+   }
+  },
+  {
+   "hanzi": "早晚",
+   "pinyin": "zǎo wǎn",
+   "hanViet": "tảo vãn",
+   "pos": "Danh từ",
+   "vi": "sáng và tối",
+   "example": {
+    "hanzi": "早晚很冷",
+    "pinyin": "zǎo wǎn hěn lěng",
+    "vi": "sáng tối lạnh"
+   }
+  },
+  {
+   "hanzi": "红叶",
+   "pinyin": "hóngyè",
+   "hanViet": "hồng diệp",
+   "pos": "Danh từ",
+   "vi": "lá đỏ",
+   "example": {
+    "hanzi": "看红叶",
+    "pinyin": "kàn hóngyè",
+    "vi": "ngắm lá đỏ"
+   }
+  },
+  {
+   "hanzi": "郊区",
+   "pinyin": "jiāoqū",
+   "hanViet": "giao khu",
+   "pos": "Danh từ",
+   "vi": "ngoại ô",
+   "example": {
+    "hanzi": "去郊区",
+    "pinyin": "qù jiāoqū",
+    "vi": "đi ngoại ô"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "气温 nghĩa là gì?",
+   "options": [
+    "ngoại ô",
+    "thổi (gió)",
+    "lá đỏ",
+    "nhiệt độ không khí"
+   ],
+   "answer": 3,
+   "explain": "气温 (qìwēn): nhiệt độ không khí."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày nào có mưa to và gió lớn?",
+   "options": [
+    "Thứ năm",
+    "Thứ tư",
+    "Thứ sáu"
+   ],
+   "answer": 0,
+   "explain": "周四有大雨，还会刮大风."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thứ sáu nên chú ý điều gì?",
+   "options": [
+    "Sáng tối lạnh, mặc thêm áo",
+    "Mang ô",
+    "Trời rất nóng"
+   ],
+   "answer": 0,
+   "explain": "早晚比较冷."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "低",
+     "thấp"
+    ],
+    [
+     "阴",
+     "âm u"
+    ],
+    [
+     "红叶",
+     "lá đỏ"
+    ],
+    [
+     "气温",
+     "nhiệt độ không khí"
+    ]
+   ],
+   "explain": "低 thấp · 阴 âm u · 红叶 lá đỏ · 气温 nhiệt độ không khí."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "今天",
+   "after": "昨天高三度。",
+   "options": [
+    "比",
+    "跟",
+    "没有"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay cao hơn hôm qua ba độ.",
+   "explain": "A比B + Adj + số lượng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "天",
+    "开始",
+    "变",
+    "冷",
+    "了"
+   ],
+   "vi": "Trời bắt đầu trở lạnh.",
+   "explain": "开始变 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "郊区",
+   "answer": "jiāoqū",
+   "vi": "ngoại ô",
+   "explain": "郊区 đọc là jiāoqū."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "周一、周二天气晴，最高气温二十六度，最低十五度，适合出门。",
+   "pinyin": "Zhōuyī, zhōu'èr tiānqì qíng, zuì gāo qìwēn èrshíliù dù, zuì dī shíwǔ dù, shìhé chū mén.",
+   "vi": "Thứ hai, thứ ba trời nắng, nhiệt độ cao nhất 26 độ, thấp nhất 15 độ, thích hợp ra ngoài."
+  }
+ ]
+}

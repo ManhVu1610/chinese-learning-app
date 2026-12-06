@@ -1,0 +1,303 @@
+{
+ "id": "hsk4-writing-24",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 24,
+ "title": "Ôn: trật tự từ",
+ "desc": "Ôn trật tự từ bài 11–23 qua các câu xếp từ kiểu đề HSK 4.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "我们来做几道排序题。第一题：已经/把/他/写完了/作业。",
+   "pinyin": "Wǒmen lái zuò jǐ dào páixù tí. Dì yī tí: yǐjīng / bǎ / tā / xiě wán le / zuòyè.",
+   "vi": "Ta làm mấy câu xếp từ. Câu 1: 已经/把/他/写完了/作业."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先找动词\"写完了\"，再看到\"把\"，所以是：他已经把作业写完了。",
+   "pinyin": "Xiān zhǎo dòngcí \"xiě wán le\", zài kàndào \"bǎ\", suǒyǐ shì: Tā yǐjīng bǎ zuòyè xiě wán le.",
+   "vi": "Tìm động từ \"写完了\" trước, rồi thấy \"把\", nên là: 他已经把作业写完了."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，副词\"已经\"在\"把\"前面。第二题：比/高/弟弟/哥哥/五厘米。",
+   "pinyin": "Hěn hǎo, fùcí \"yǐjīng\" zài \"bǎ\" qiánmiàn. Dì èr tí: bǐ / gāo / dìdi / gēge / wǔ límǐ.",
+   "vi": "Rất tốt, phó từ \"已经\" đứng trước \"把\". Câu 2: 比/高/弟弟/哥哥/五厘米."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "哥哥比弟弟高五厘米。数量放在形容词后面。",
+   "pinyin": "Gēge bǐ dìdi gāo wǔ límǐ. Shùliàng fàng zài xíngróngcí hòumiàn.",
+   "vi": "哥哥比弟弟高五厘米. Số lượng đặt sau tính từ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三题：一张/墙上/着/照片/挂/全家。",
+   "pinyin": "Dì sān tí: yì zhāng / qiáng shang / zhe / zhàopiàn / guà / quánjiā.",
+   "vi": "Câu 3: 一张/墙上/着/照片/挂/全家."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "墙上挂着一张全家照片。这是存现句，地方在最前面。",
+   "pinyin": "Qiáng shang guà zhe yì zhāng quánjiā zhàopiàn. Zhè shì cúnxiànjù, dìfang zài zuì qiánmiàn.",
+   "vi": "墙上挂着一张全家照片. Đây là câu tồn hiện, nơi chốn đứng đầu."
+  }
+ ],
+ "lecture": [
+  "Bước xếp câu: tìm động từ → tìm mẫu câu đặc biệt (把, 被, 比, 着) → đặt chủ ngữ, tân ngữ → đặt trạng ngữ, định ngữ.",
+  "Phó từ/phủ định trước 把/被; số lượng sau tính từ trong câu 比.",
+  "Câu tồn hiện: nơi chốn đầu câu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phó từ trước 把",
+   "formula": "S + 已经 + 把 + O + V + 完了",
+   "examples": [
+    {
+     "hanzi": "他已经把作业写完了。",
+     "pinyin": "Tā yǐjīng bǎ zuòyè xiě wán le.",
+     "vi": "Anh ấy đã làm xong bài tập rồi."
+    }
+   ]
+  },
+  {
+   "title": "Tồn hiện",
+   "formula": "Nơi + V + 着 + 一张 + N",
+   "examples": [
+    {
+     "hanzi": "墙上挂着一张全家照片。",
+     "pinyin": "Qiáng shang guà zhe yì zhāng quánjiā zhàopiàn.",
+     "vi": "Trên tường treo một tấm ảnh cả nhà."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Xếp xong, đọc to câu một lần: câu đúng thường nghe tự nhiên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "排序",
+   "pinyin": "páixù",
+   "hanViet": "bài tự",
+   "pos": "Động từ",
+   "vi": "sắp xếp thứ tự",
+   "example": {
+    "hanzi": "排序题",
+    "pinyin": "páixù tí",
+    "vi": "câu sắp xếp"
+   }
+  },
+  {
+   "hanzi": "道",
+   "pinyin": "dào",
+   "hanViet": "đạo",
+   "pos": "Lượng từ",
+   "vi": "câu (đề)",
+   "example": {
+    "hanzi": "几道题",
+    "pinyin": "jǐ dào tí",
+    "vi": "mấy câu"
+   }
+  },
+  {
+   "hanzi": "厘米",
+   "pinyin": "límǐ",
+   "hanViet": "li mễ",
+   "pos": "Lượng từ",
+   "vi": "centimet",
+   "example": {
+    "hanzi": "五厘米",
+    "pinyin": "wǔ límǐ",
+    "vi": "5 cm"
+   }
+  },
+  {
+   "hanzi": "照片",
+   "pinyin": "zhàopiàn",
+   "hanViet": "chiếu phiến",
+   "pos": "Danh từ",
+   "vi": "ảnh",
+   "example": {
+    "hanzi": "全家照片",
+    "pinyin": "quánjiā zhàopiàn",
+    "vi": "ảnh cả nhà"
+   }
+  },
+  {
+   "hanzi": "全家",
+   "pinyin": "quánjiā",
+   "hanViet": "toàn gia",
+   "pos": "Danh từ",
+   "vi": "cả nhà",
+   "example": {
+    "hanzi": "全家人",
+    "pinyin": "quánjiā rén",
+    "vi": "cả nhà"
+   }
+  },
+  {
+   "hanzi": "写完",
+   "pinyin": "xiě wán",
+   "hanViet": "tả hoàn",
+   "pos": "Động từ",
+   "vi": "viết xong",
+   "example": {
+    "hanzi": "写完作业",
+    "pinyin": "xiě wán zuòyè",
+    "vi": "làm xong bài"
+   }
+  },
+  {
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "hanViet": "cao",
+   "pos": "Tính từ",
+   "vi": "cao",
+   "example": {
+    "hanzi": "比我高",
+    "pinyin": "bǐ wǒ gāo",
+    "vi": "cao hơn tôi"
+   }
+  },
+  {
+   "hanzi": "题",
+   "pinyin": "tí",
+   "hanViet": "đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, đề",
+   "example": {
+    "hanzi": "第一题",
+    "pinyin": "dì yī tí",
+    "vi": "câu 1"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "照片 nghĩa là gì?",
+   "options": [
+    "câu (đề)",
+    "sắp xếp thứ tự",
+    "ảnh",
+    "câu hỏi"
+   ],
+   "answer": 2,
+   "explain": "照片 (zhàopiàn): ảnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他已经把作业写完了。",
+    "他把作业已经写完了。",
+    "已经他把作业写完了。"
+   ],
+   "answer": 0,
+   "explain": "Phó từ trước 把."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "哥哥比弟弟高五厘米。",
+    "哥哥比弟弟五厘米高。",
+    "哥哥高比弟弟五厘米。"
+   ],
+   "answer": 0,
+   "explain": "Số lượng sau tính từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "全家",
+     "cả nhà"
+    ],
+    [
+     "道",
+     "câu (đề)"
+    ],
+    [
+     "排序",
+     "sắp xếp thứ tự"
+    ],
+    [
+     "厘米",
+     "centimet"
+    ]
+   ],
+   "explain": "全家 cả nhà · 道 câu (đề) · 排序 sắp xếp thứ tự · 厘米 centimet."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước đầu tiên khi xếp từ thành câu là gì?",
+   "options": [
+    "Tìm động từ",
+    "Tìm từ ngắn nhất",
+    "Tìm dấu câu"
+   ],
+   "answer": 0,
+   "explain": "Động từ là xương sống."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "墙上挂",
+   "after": "一张全家照片。",
+   "options": [
+    "着",
+    "了",
+    "过"
+   ],
+   "answer": 0,
+   "vi": "Trên tường treo một tấm ảnh cả nhà.",
+   "explain": "V + 着."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "已经",
+    "把作业",
+    "写完了"
+   ],
+   "vi": "Anh ấy đã làm xong bài tập rồi.",
+   "explain": "S + 已经 + 把 + O + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "照片",
+   "answer": "zhàopiàn",
+   "vi": "ảnh",
+   "explain": "照片 đọc là zhàopiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "写完",
+   "answer": "xiě wán",
+   "vi": "viết xong",
+   "explain": "写完 đọc là xiě wán."
+  }
+ ]
+}

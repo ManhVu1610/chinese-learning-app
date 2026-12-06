@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-12",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 12,
+ "title": "Học tiếng Trung hai năm",
+ "desc": "Dùng bổ ngữ thời lượng để nói hành động kéo dài bao lâu.",
+ "grammar": "V + 了 + thời lượng",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，你学汉语学了多长时间了？",
+   "pinyin": "Dàwèi, nǐ xué Hànyǔ xué le duō cháng shíjiān le?",
+   "vi": "Đại Vệ, bạn học tiếng Hán được bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "学了两年了。你呢？",
+   "pinyin": "Xué le liǎng nián le. Nǐ ne?",
+   "vi": "Học được hai năm rồi. Còn bạn?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我学了一年半。你每天学习几个小时？",
+   "pinyin": "Wǒ xué le yì nián bàn. Nǐ měi tiān xuéxí jǐ ge xiǎoshí?",
+   "vi": "Mình học được một năm rưỡi. Mỗi ngày bạn học mấy tiếng?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "三个小时。我还在中国住了半年。",
+   "pinyin": "Sān ge xiǎoshí. Wǒ hái zài Zhōngguó zhù le bàn nián.",
+   "vi": "Ba tiếng. Mình còn sống ở Trung Quốc nửa năm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "所以你说得这么好！",
+   "pinyin": "Suǒyǐ nǐ shuō de zhème hǎo!",
+   "vi": "Thảo nào bạn nói giỏi thế!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "哪里。我等了你半个小时了，我们走吧。",
+   "pinyin": "Nǎli. Wǒ děng le nǐ bàn ge xiǎoshí le, wǒmen zǒu ba.",
+   "vi": "Đâu có. Mình đợi bạn nửa tiếng rồi, mình đi thôi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "对不起！我睡了一会儿，起晚了。",
+   "pinyin": "Duìbuqǐ! Wǒ shuì le yíhuìr, qǐ wǎn le.",
+   "vi": "Xin lỗi! Mình ngủ một lúc, dậy muộn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "没事，电影还有十分钟才开始。",
+   "pinyin": "Méi shì, diànyǐng hái yǒu shí fēnzhōng cái kāishǐ.",
+   "vi": "Không sao, mười phút nữa phim mới bắt đầu."
+  }
+ ],
+ "lecture": [
+  "Bổ ngữ thời lượng đứng sau động từ: V + 了 + thời lượng: 住了半年, 等了半个小时.",
+  "Có tân ngữ thì lặp động từ: 学汉语学了两年; hoặc V了 + thời lượng + (的) + O: 学了两年汉语.",
+  "V了 + thời lượng + 了: việc vẫn còn tiếp diễn đến bây giờ: 学了两年了.",
+  "Hỏi thời lượng: 多长时间 hoặc 多久."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kéo dài bao lâu",
+   "formula": "S + V + 了 + thời lượng",
+   "examples": [
+    {
+     "hanzi": "我等了半个小时。",
+     "pinyin": "Wǒ děng le bàn ge xiǎoshí.",
+     "vi": "Tôi đã đợi nửa tiếng."
+    },
+    {
+     "hanzi": "他在北京住了三年。",
+     "pinyin": "Tā zài Běijīng zhù le sān nián.",
+     "vi": "Anh ấy đã sống ở Bắc Kinh ba năm."
+    }
+   ]
+  },
+  {
+   "title": "Có tân ngữ",
+   "formula": "S + V + O + V + 了 + thời lượng + (了)",
+   "examples": [
+    {
+     "hanzi": "我学汉语学了两年了。",
+     "pinyin": "Wǒ xué Hànyǔ xué le liǎng nián le.",
+     "vi": "Tôi học tiếng Hán được hai năm rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "学了两年: đã học 2 năm (có thể đã dừng); 学了两年了: đến nay vẫn đang học."
+ ],
+ "vocab": [
+  {
+   "hanzi": "多长时间",
+   "pinyin": "duō cháng shíjiān",
+   "hanViet": "đa trường thời gian",
+   "pos": "Cụm từ",
+   "vi": "bao lâu",
+   "example": {
+    "hanzi": "你等了多长时间？",
+    "pinyin": "Nǐ děng le duō cháng shíjiān?",
+    "vi": "Bạn đợi bao lâu rồi?"
+   }
+  },
+  {
+   "hanzi": "年",
+   "pinyin": "nián",
+   "hanViet": "niên",
+   "pos": "Danh từ",
+   "vi": "năm",
+   "example": {
+    "hanzi": "我学了一年。",
+    "pinyin": "Wǒ xué le yì nián.",
+    "vi": "Tôi học một năm."
+   }
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "hanViet": "bán",
+   "pos": "Số từ",
+   "vi": "nửa",
+   "example": {
+    "hanzi": "半个小时",
+    "pinyin": "bàn ge xiǎoshí",
+    "vi": "nửa tiếng"
+   }
+  },
+  {
+   "hanzi": "每天",
+   "pinyin": "měi tiān",
+   "hanViet": "mỗi thiên",
+   "pos": "Danh từ",
+   "vi": "mỗi ngày",
+   "example": {
+    "hanzi": "我每天学习。",
+    "pinyin": "Wǒ měi tiān xuéxí.",
+    "vi": "Tôi học mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "hanViet": "trú",
+   "pos": "Động từ",
+   "vi": "ở, sống",
+   "example": {
+    "hanzi": "你住在哪儿？",
+    "pinyin": "Nǐ zhù zài nǎr?",
+    "vi": "Bạn sống ở đâu?"
+   }
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "hanViet": "đẳng",
+   "pos": "Động từ",
+   "vi": "đợi",
+   "example": {
+    "hanzi": "请等一下。",
+    "pinyin": "Qǐng děng yíxià.",
+    "vi": "Xin đợi một chút."
+   }
+  },
+  {
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "hanViet": "nhất hội nhi",
+   "pos": "Danh từ",
+   "vi": "một lát",
+   "example": {
+    "hanzi": "休息一会儿吧。",
+    "pinyin": "Xiūxi yíhuìr ba.",
+    "vi": "Nghỉ một lát đi."
+   }
+  },
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "hanViet": "điện ảnh",
+   "pos": "Danh từ",
+   "vi": "phim",
+   "example": {
+    "hanzi": "我们去看电影吧。",
+    "pinyin": "Wǒmen qù kàn diànyǐng ba.",
+    "vi": "Chúng ta đi xem phim nhé."
+   }
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "hanViet": "sở dĩ",
+   "pos": "Liên từ",
+   "vi": "cho nên",
+   "example": {
+    "hanzi": "所以我来晚了。",
+    "pinyin": "Suǒyǐ wǒ lái wǎn le.",
+    "vi": "Cho nên tôi đến muộn."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ học tiếng Hán bao lâu rồi?",
+   "audio": "学了两年了。",
+   "options": [
+    "Hai năm",
+    "Một năm rưỡi",
+    "Nửa năm"
+   ],
+   "answer": 0,
+   "explain": "两年 = hai năm."
+  },
+  {
+   "type": "choice",
+   "prompt": "年 nghĩa là gì?",
+   "options": [
+    "một lát",
+    "cho nên",
+    "năm",
+    "mỗi ngày"
+   ],
+   "answer": 2,
+   "explain": "年 (nián): năm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我等",
+   "after": "半个小时。",
+   "options": [
+    "了",
+    "过",
+    "着"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã đợi nửa tiếng.",
+   "explain": "V + 了 + thời lượng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "在北京",
+    "住了",
+    "三年"
+   ],
+   "vi": "Anh ấy đã sống ở Bắc Kinh ba năm.",
+   "explain": "S + 在 + nơi + V了 + thời lượng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "等",
+     "đợi"
+    ],
+    [
+     "电影",
+     "phim"
+    ],
+    [
+     "一会儿",
+     "một lát"
+    ],
+    [
+     "住",
+     "ở"
+    ]
+   ],
+   "explain": "等 đợi · 电影 phim · 一会儿 một lát · 住 ở."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bạn học bao lâu rồi?\" nói thế nào?",
+   "options": [
+    "你学了多长时间了？",
+    "你多长时间学了？",
+    "你学了几点了？"
+   ],
+   "answer": 0,
+   "explain": "V了 + 多长时间 + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "电影",
+   "answer": "diànyǐng",
+   "vi": "phim",
+   "explain": "电影 đọc là diànyǐng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哪里。我等了你半个小时了，我们走吧。",
+   "pinyin": "Nǎli. Wǒ děng le nǐ bàn ge xiǎoshí le, wǒmen zǒu ba.",
+   "vi": "Đâu có. Mình đợi bạn nửa tiếng rồi, mình đi thôi."
+  }
+ ]
+}

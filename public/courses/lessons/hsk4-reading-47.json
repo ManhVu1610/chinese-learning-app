@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-47",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 47,
+ "title": "Kỹ năng: đoán nghĩa từ mới",
+ "desc": "Luyện đoán nghĩa từ mới khi đọc: dựa vào bộ thủ, thành phần từ, ngữ cảnh và từ đối lập.",
+ "grammar": "猜词义",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài văn",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "读文章时遇到生词，很多人的第一反应是马上查词典。",
+   "pinyin": "Dú wénzhāng shí yùdào shēngcí, hěn duō rén de dì yī fǎnyìng shì mǎshàng chá cídiǎn.",
+   "vi": "Khi đọc gặp từ mới, phản xạ đầu tiên của nhiều người là tra từ điển ngay."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "可是考试的时候不能查词典，所以学会猜词义非常重要。",
+   "pinyin": "Kěshì kǎoshì de shíhou bù néng chá cídiǎn, suǒyǐ xuéhuì cāi cíyì fēicháng zhòngyào.",
+   "vi": "Nhưng khi thi không được tra từ điển, nên học cách đoán nghĩa từ rất quan trọng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "第一个方法是看偏旁。比如看到带\"氵\"的字，就能猜到它可能和水有关，像\"洗\"\"湖\"\"渴\"。",
+   "pinyin": "Dì yī ge fāngfǎ shì kàn piānpáng. Bǐrú kàndào dài \"shuǐ\" de zì, jiù néng cāi dào tā kěnéng hé shuǐ yǒuguān, xiàng \"xǐ\" \"hú\" \"kě\".",
+   "vi": "Cách thứ nhất là xem bộ thủ. Ví dụ thấy chữ có bộ \"氵\" là đoán được có thể liên quan đến nước, như \"洗\", \"湖\", \"渴\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "第二个方法是拆开词语。比如\"电影院\"，\"电影\"加\"院\"，就是看电影的地方。",
+   "pinyin": "Dì èr ge fāngfǎ shì chāi kāi cíyǔ. Bǐrú \"diànyǐngyuàn\", \"diànyǐng\" jiā \"yuàn\", jiù shì kàn diànyǐng de dìfang.",
+   "vi": "Cách thứ hai là tách từ. Ví dụ \"电影院\" = \"电影\" + \"院\", là nơi xem phim."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "第三个方法是看上下文。例如\"他很节约，从来不乱花一分钱\"，后半句解释了\"节约\"的意思。",
+   "pinyin": "Dì sān ge fāngfǎ shì kàn shàngxiàwén. Lìrú \"tā hěn jiéyuē, cónglái bú luàn huā yì fēn qián\", hòu bàn jù jiěshì le \"jiéyuē\" de yìsi.",
+   "vi": "Cách thứ ba là xem ngữ cảnh. Ví dụ \"他很节约，从来不乱花一分钱\", nửa câu sau giải thích nghĩa của \"节约\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "第四个方法是找反义词。\"姐姐很外向，妹妹却很内向\"，知道\"外向\"，就能猜出\"内向\"。",
+   "pinyin": "Dì sì ge fāngfǎ shì zhǎo fǎnyìcí. \"Jiějie hěn wàixiàng, mèimei què hěn nèixiàng\", zhīdào \"wàixiàng\", jiù néng cāi chū \"nèixiàng\".",
+   "vi": "Cách thứ tư là tìm từ trái nghĩa. \"Chị rất hướng ngoại, em lại rất hướng nội\", biết \"外向\" là đoán ra \"内向\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "当然，猜出来的意思不一定百分之百准确，读完以后最好再查一下确认。",
+   "pinyin": "Dāngrán, cāi chūlái de yìsi bù yídìng bǎi fēn zhī bǎi zhǔnquè, dú wán yǐhòu zuìhǎo zài chá yíxià quèrèn.",
+   "vi": "Tất nhiên, nghĩa đoán ra chưa chắc chính xác 100%, đọc xong tốt nhất nên tra lại để xác nhận."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "经常练习猜词，你的阅读速度会越来越快，词汇量也会越来越大。",
+   "pinyin": "Jīngcháng liànxí cāi cí, nǐ de yuèdú sùdù huì yuè lái yuè kuài, cíhuìliàng yě huì yuè lái yuè dà.",
+   "vi": "Thường xuyên luyện đoán từ, tốc độ đọc của bạn sẽ ngày càng nhanh, vốn từ cũng ngày càng lớn."
+  }
+ ],
+ "lecture": [
+  "Bốn cách đoán nghĩa: bộ thủ → tách từ → ngữ cảnh → từ trái nghĩa.",
+  "Sau \"却\", \"但是\" thường là ý trái ngược → giúp đoán nghĩa.",
+  "Đoán xong nên tra lại để xác nhận."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thứ nhất / thứ hai …",
+   "formula": "第一个方法是……，第二个方法是……",
+   "examples": [
+    {
+     "hanzi": "第一个原因是价格，第二个原因是质量。",
+     "pinyin": "Dì yī ge yuányīn shì jiàgé, dì èr ge yuányīn shì zhìliàng.",
+     "vi": "Lý do thứ nhất là giá, lý do thứ hai là chất lượng."
+    },
+    {
+     "hanzi": "第一步是报名，第二步是交费。",
+     "pinyin": "Dì yī bù shì bàomíng, dì èr bù shì jiāo fèi.",
+     "vi": "Bước một là đăng ký, bước hai là nộp phí."
+    }
+   ]
+  },
+  {
+   "title": "Ví dụ như",
+   "formula": "像 + ví dụ (liệt kê)",
+   "examples": [
+    {
+     "hanzi": "我喜欢吃水果，像苹果、香蕉、西瓜。",
+     "pinyin": "Wǒ xǐhuan chī shuǐguǒ, xiàng píngguǒ, xiāngjiāo, xīguā.",
+     "vi": "Tôi thích ăn trái cây, như táo, chuối, dưa hấu."
+    },
+    {
+     "hanzi": "很多城市，像北京、上海，房价都很高。",
+     "pinyin": "Hěn duō chéngshì, xiàng Běijīng, Shànghǎi, fángjià dōu hěn gāo.",
+     "vi": "Nhiều thành phố như Bắc Kinh, Thượng Hải, giá nhà đều rất cao."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "偏旁 = bộ thủ; 上下文 = ngữ cảnh; 反义词 = từ trái nghĩa; 词汇量 = vốn từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "生词",
+   "pinyin": "shēngcí",
+   "hanViet": "sinh từ",
+   "pos": "Danh từ",
+   "vi": "từ mới",
+   "example": {
+    "hanzi": "遇到生词",
+    "pinyin": "yùdào shēngcí",
+    "vi": "gặp từ mới"
+   }
+  },
+  {
+   "hanzi": "反应",
+   "pinyin": "fǎnyìng",
+   "hanViet": "phản ứng",
+   "pos": "Danh từ",
+   "vi": "phản xạ, phản ứng",
+   "example": {
+    "hanzi": "第一反应",
+    "pinyin": "dì yī fǎnyìng",
+    "vi": "phản xạ đầu tiên"
+   }
+  },
+  {
+   "hanzi": "偏旁",
+   "pinyin": "piānpáng",
+   "hanViet": "thiên bàng",
+   "pos": "Danh từ",
+   "vi": "bộ thủ",
+   "example": {
+    "hanzi": "看偏旁",
+    "pinyin": "kàn piānpáng",
+    "vi": "xem bộ thủ"
+   }
+  },
+  {
+   "hanzi": "节约",
+   "pinyin": "jiéyuē",
+   "hanViet": "tiết ước",
+   "pos": "Tính từ",
+   "vi": "tiết kiệm",
+   "example": {
+    "hanzi": "很节约",
+    "pinyin": "hěn jiéyuē",
+    "vi": "rất tiết kiệm"
+   }
+  },
+  {
+   "hanzi": "外向",
+   "pinyin": "wàixiàng",
+   "hanViet": "ngoại hướng",
+   "pos": "Tính từ",
+   "vi": "hướng ngoại",
+   "example": {
+    "hanzi": "性格外向",
+    "pinyin": "xìnggé wàixiàng",
+    "vi": "tính hướng ngoại"
+   }
+  },
+  {
+   "hanzi": "内向",
+   "pinyin": "nèixiàng",
+   "hanViet": "nội hướng",
+   "pos": "Tính từ",
+   "vi": "hướng nội",
+   "example": {
+    "hanzi": "有点儿内向",
+    "pinyin": "yǒudiǎnr nèixiàng",
+    "vi": "hơi hướng nội"
+   }
+  },
+  {
+   "hanzi": "准确",
+   "pinyin": "zhǔnquè",
+   "hanViet": "chuẩn xác",
+   "pos": "Tính từ",
+   "vi": "chính xác",
+   "example": {
+    "hanzi": "不一定准确",
+    "pinyin": "bù yídìng zhǔnquè",
+    "vi": "chưa chắc chính xác"
+   }
+  },
+  {
+   "hanzi": "速度",
+   "pinyin": "sùdù",
+   "hanViet": "tốc độ",
+   "pos": "Danh từ",
+   "vi": "tốc độ",
+   "example": {
+    "hanzi": "阅读速度",
+    "pinyin": "yuèdú sùdù",
+    "vi": "tốc độ đọc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "速度 nghĩa là gì?",
+   "options": [
+    "tốc độ",
+    "chính xác",
+    "bộ thủ",
+    "hướng ngoại"
+   ],
+   "answer": 0,
+   "explain": "速度 (sùdù): tốc độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ có bộ \"氵\" thường liên quan đến gì?",
+   "options": [
+    "Nước",
+    "Lửa",
+    "Cây"
+   ],
+   "answer": 0,
+   "explain": "和水有关."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong câu \"他很节约，从来不乱花一分钱\", \"节约\" nghĩa là gì?",
+   "options": [
+    "Tiết kiệm",
+    "Hào phóng",
+    "Lười biếng"
+   ],
+   "answer": 0,
+   "explain": "从来不乱花一分钱."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "速度",
+     "tốc độ"
+    ],
+    [
+     "生词",
+     "từ mới"
+    ],
+    [
+     "反应",
+     "phản xạ"
+    ],
+    [
+     "节约",
+     "tiết kiệm"
+    ]
+   ],
+   "explain": "速度 tốc độ · 生词 từ mới · 反应 phản xạ · 节约 tiết kiệm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "姐姐很外向，妹妹却很",
+   "after": "。",
+   "options": [
+    "内向",
+    "节约",
+    "准确"
+   ],
+   "answer": 0,
+   "vi": "Chị rất hướng ngoại, em lại rất hướng nội.",
+   "explain": "Trái nghĩa với 外向."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "第一步",
+    "是报名，",
+    "第二步",
+    "是交费"
+   ],
+   "vi": "Bước một là đăng ký, bước hai là nộp phí.",
+   "explain": "第一……第二……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "节约",
+   "answer": "jiéyuē",
+   "vi": "tiết kiệm",
+   "explain": "节约 đọc là jiéyuē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "第一个方法是看偏旁。比如看到带\"氵\"的字，就能猜到它可能和水有关，像\"洗\"\"湖\"\"渴\"。",
+   "pinyin": "Dì yī ge fāngfǎ shì kàn piānpáng. Bǐrú kàndào dài \"shuǐ\" de zì, jiù néng cāi dào tā kěnéng hé shuǐ yǒuguān, xiàng \"xǐ\" \"hú\" \"kě\".",
+   "vi": "Cách thứ nhất là xem bộ thủ. Ví dụ thấy chữ có bộ \"氵\" là đoán được có thể liên quan đến nước, như \"洗\", \"湖\", \"渴\"."
+  }
+ ]
+}

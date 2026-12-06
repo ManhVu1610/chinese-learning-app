@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-15",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 15,
+ "title": "Bộ Thị 礻",
+ "desc": "Bộ 礻 liên quan đến lễ nghi, cầu chúc, thần linh; luyện chữ 礼 视 福 社.",
+ "grammar": "礻",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "上次学了“衤”，今天学“礻”。“礻”是“示”的样子。",
+   "pinyin": "Shàng cì xué le “衤”, jīntiān xué “礻”. “礻” shì “shì” de yàngzi.",
+   "vi": "Lần trước học 衤, hôm nay học 礻. 礻 là dạng của 示."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“礼物”的“礼”有“礻”，送礼是一种礼貌。",
+   "pinyin": "“Lǐwù” de “lǐ” yǒu “礻”, sòng lǐ shì yì zhǒng lǐmào.",
+   "vi": "\"礼\" trong \"礼物\" có 礻, tặng quà là một phép lịch sự."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“电视”的“视”和“幸福”的“福”也有。",
+   "pinyin": "Duì. “Diànshì” de “shì” hé “xìngfú” de “fú” yě yǒu.",
+   "vi": "Đúng. \"视\" trong \"电视\" và \"福\" trong \"幸福\" cũng có."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“礻”只有一个点，对吗？",
+   "pinyin": "“礻” zhǐ yǒu yí ge diǎn, duì ma?",
+   "vi": "礻 chỉ có một chấm, đúng không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，四笔：点、横撇、竖、点。",
+   "pinyin": "Duì, sì bǐ: diǎn, héng piě, shù, diǎn.",
+   "vi": "Đúng, bốn nét: chấm, ngang phẩy, sổ, chấm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "春节的时候，中国人在门上贴“福”字。",
+   "pinyin": "Chūnjié de shíhou, Zhōngguó rén zài mén shang tiē “fú” zì.",
+   "vi": "Dịp Tết, người Trung Quốc dán chữ \"福\" lên cửa."
+  }
+ ],
+ "lecture": [
+  "礻 (thị) 4 nét: 丶 ㇇ 丨 丶 — một chấm.",
+  "礼 (lễ) = 礻 + 乚 · 视 (nhìn) = 礻 + 见 · 福 (phúc) = 礻 + 畐 · 社 (xã) = 礻 + 土.",
+  "礻 liên quan lễ nghĩa, may mắn, thần linh; 衤 liên quan quần áo.",
+  "祝 (chúc) đã học ở HSK 1 cũng có 礻."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 礻",
+   "formula": "礼 · 视 · 福 · 祝",
+   "examples": [
+    {
+     "hanzi": "这是给你的礼物。",
+     "pinyin": "Zhè shì gěi nǐ de lǐwù.",
+     "vi": "Đây là quà cho bạn."
+    }
+   ]
+  },
+  {
+   "title": "Làm gì lúc nào",
+   "formula": "……的时候，S + V",
+   "examples": [
+    {
+     "hanzi": "春节的时候，我们回家。",
+     "pinyin": "Chūnjié de shíhou, wǒmen huí jiā.",
+     "vi": "Dịp Tết, chúng tôi về nhà."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "视 có 见 (nhìn thấy) bên phải: \"nhìn\" + lễ → xem (电视)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "礼物",
+   "pinyin": "lǐwù",
+   "hanViet": "lễ vật",
+   "pos": "Danh từ",
+   "vi": "quà tặng",
+   "example": {
+    "hanzi": "送礼物",
+    "pinyin": "sòng lǐwù",
+    "vi": "tặng quà"
+   }
+  },
+  {
+   "hanzi": "礼貌",
+   "pinyin": "lǐmào",
+   "hanViet": "lễ mạo",
+   "pos": "Danh từ",
+   "vi": "lịch sự",
+   "example": {
+    "hanzi": "有礼貌",
+    "pinyin": "yǒu lǐmào",
+    "vi": "lễ phép"
+   }
+  },
+  {
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "hanViet": "điện thị",
+   "pos": "Danh từ",
+   "vi": "tivi",
+   "example": {
+    "hanzi": "看电视",
+    "pinyin": "kàn diànshì",
+    "vi": "xem tivi"
+   }
+  },
+  {
+   "hanzi": "幸福",
+   "pinyin": "xìngfú",
+   "hanViet": "hạnh phúc",
+   "pos": "Tính từ",
+   "vi": "hạnh phúc",
+   "example": {
+    "hanzi": "很幸福",
+    "pinyin": "hěn xìngfú",
+    "vi": "rất hạnh phúc"
+   }
+  },
+  {
+   "hanzi": "春节",
+   "pinyin": "Chūnjié",
+   "hanViet": "xuân tiết",
+   "pos": "Danh từ",
+   "vi": "Tết Nguyên đán",
+   "example": {
+    "hanzi": "过春节",
+    "pinyin": "guò Chūnjié",
+    "vi": "ăn Tết"
+   }
+  },
+  {
+   "hanzi": "贴",
+   "pinyin": "tiē",
+   "hanViet": "thiếp",
+   "pos": "Động từ",
+   "vi": "dán",
+   "example": {
+    "hanzi": "贴字",
+    "pinyin": "tiē zì",
+    "vi": "dán chữ"
+   }
+  },
+  {
+   "hanzi": "门",
+   "pinyin": "mén",
+   "hanViet": "môn",
+   "pos": "Danh từ",
+   "vi": "cửa",
+   "example": {
+    "hanzi": "开门",
+    "pinyin": "kāi mén",
+    "vi": "mở cửa"
+   }
+  },
+  {
+   "hanzi": "种",
+   "pinyin": "zhǒng",
+   "hanViet": "chủng",
+   "pos": "Lượng từ",
+   "vi": "loại",
+   "example": {
+    "hanzi": "一种",
+    "pinyin": "yì zhǒng",
+    "vi": "một loại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "幸福 nghĩa là gì?",
+   "options": [
+    "hạnh phúc",
+    "loại",
+    "cửa",
+    "quà tặng"
+   ],
+   "answer": 0,
+   "explain": "幸福 (xìngfú): hạnh phúc."
+  },
+  {
+   "type": "choice",
+   "prompt": "礻 có mấy nét?",
+   "options": [
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "丶 ㇇ 丨 丶."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có 礻?",
+   "options": [
+    "裤",
+    "福",
+    "礼"
+   ],
+   "answer": 0,
+   "explain": "裤 có 衤."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "门",
+     "cửa"
+    ],
+    [
+     "电视",
+     "tivi"
+    ],
+    [
+     "贴",
+     "dán"
+    ],
+    [
+     "礼物",
+     "quà tặng"
+    ]
+   ],
+   "explain": "门 cửa · 电视 tivi · 贴 dán · 礼物 quà tặng."
+  },
+  {
+   "type": "choice",
+   "prompt": "视 có phần nào bên phải?",
+   "options": [
+    "见",
+    "贝",
+    "目"
+   ],
+   "answer": 0,
+   "explain": "视 = 礻 + 见."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这是给你的",
+   "after": "物。",
+   "options": [
+    "礼",
+    "视",
+    "福"
+   ],
+   "answer": 0,
+   "vi": "Đây là quà cho bạn.",
+   "explain": "礼物 = quà."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "春节",
+    "的时候",
+    "我们",
+    "回家"
+   ],
+   "vi": "Dịp Tết chúng tôi về nhà.",
+   "explain": "……的时候."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "电视",
+   "answer": "diànshì",
+   "vi": "tivi",
+   "explain": "电视 đọc là diànshì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "礼物",
+   "answer": "lǐwù",
+   "vi": "quà tặng",
+   "explain": "礼物 đọc là lǐwù."
+  }
+ ]
+}

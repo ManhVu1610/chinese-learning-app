@@ -1,0 +1,307 @@
+{
+ "id": "hsk1-speaking-29",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 29,
+ "title": "Đang làm gì đấy",
+ "desc": "Hỏi và nói việc đang làm lúc này.",
+ "grammar": "在 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "王明，你在做什么？",
+   "pinyin": "Wáng Míng, nǐ zài zuò shénme?",
+   "vi": "Vương Minh, con đang làm gì đấy?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我在做作业。",
+   "pinyin": "Wǒ zài zuò zuòyè.",
+   "vi": "Con đang làm bài tập."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "你爸爸呢？",
+   "pinyin": "Nǐ bàba ne?",
+   "vi": "Còn bố con?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "他在看电视。妈妈，您在做什么？",
+   "pinyin": "Tā zài kàn diànshì. Māma, nín zài zuò shénme?",
+   "vi": "Bố đang xem ti vi. Mẹ đang làm gì ạ?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "我在做饭，饭快好了。",
+   "pinyin": "Wǒ zài zuò fàn, fàn kuài hǎo le.",
+   "vi": "Mẹ đang nấu cơm, cơm sắp xong rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "太好了，我饿了！",
+   "pinyin": "Tài hǎo le, wǒ è le!",
+   "vi": "Tuyệt quá, con đói rồi!"
+  }
+ ],
+ "lecture": [
+  "在 + V = đang làm gì: 我在做作业.",
+  "Hỏi: 你在做什么？ / 他在干什么？",
+  "快……了 = sắp… rồi: 饭快好了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đang làm gì",
+   "formula": "S + 在 + V + O",
+   "examples": [
+    {
+     "hanzi": "他在睡觉。",
+     "pinyin": "Tā zài shuìjiào.",
+     "vi": "Anh ấy đang ngủ."
+    },
+    {
+     "hanzi": "我在学习汉语。",
+     "pinyin": "Wǒ zài xuéxí Hànyǔ.",
+     "vi": "Tôi đang học tiếng Trung."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi đang làm gì",
+   "formula": "S + 在 + 做什么？",
+   "examples": [
+    {
+     "hanzi": "你在做什么？",
+     "pinyin": "Nǐ zài zuò shénme?",
+     "vi": "Bạn đang làm gì?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phủ định: 没在 + V (không đang…): 我没在睡觉."
+ ],
+ "vocab": [
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "hanViet": "tại",
+   "pos": "Phó từ",
+   "vi": "đang",
+   "example": {
+    "hanzi": "我在吃饭。",
+    "pinyin": "Wǒ zài chī fàn.",
+    "vi": "Tôi đang ăn cơm."
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "做作业",
+    "pinyin": "zuò zuòyè",
+    "vi": "làm bài tập"
+   }
+  },
+  {
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "hanViet": "điện thị",
+   "pos": "Danh từ",
+   "vi": "ti vi",
+   "example": {
+    "hanzi": "看电视",
+    "pinyin": "kàn diànshì",
+    "vi": "xem ti vi"
+   }
+  },
+  {
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "hanViet": "ba ba",
+   "pos": "Danh từ",
+   "vi": "bố",
+   "example": {
+    "hanzi": "我爸爸在家。",
+    "pinyin": "Wǒ bàba zài jiā.",
+    "vi": "Bố tôi ở nhà."
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu cơm",
+   "example": {
+    "hanzi": "妈妈在做饭。",
+    "pinyin": "Māma zài zuò fàn.",
+    "vi": "Mẹ đang nấu cơm."
+   }
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "hanViet": "khoái",
+   "pos": "Phó từ",
+   "vi": "sắp",
+   "example": {
+    "hanzi": "快到了。",
+    "pinyin": "Kuài dào le.",
+    "vi": "Sắp đến rồi."
+   }
+  },
+  {
+   "hanzi": "饿",
+   "pinyin": "è",
+   "hanViet": "ngạ",
+   "pos": "Tính từ",
+   "vi": "đói",
+   "example": {
+    "hanzi": "你饿吗？",
+    "pinyin": "Nǐ è ma?",
+    "vi": "Bạn đói không?"
+   }
+  },
+  {
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "hanViet": "học tập",
+   "pos": "Động từ",
+   "vi": "học",
+   "example": {
+    "hanzi": "我在学习。",
+    "pinyin": "Wǒ zài xuéxí.",
+    "vi": "Tôi đang học."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bố Vương Minh đang làm gì?",
+   "audio": "他在看电视。",
+   "options": [
+    "Đang ngủ",
+    "Đang xem ti vi",
+    "Đang nấu cơm"
+   ],
+   "answer": 1,
+   "explain": "在看电视 = đang xem ti vi."
+  },
+  {
+   "type": "choice",
+   "prompt": "做饭 nghĩa là gì?",
+   "options": [
+    "đói",
+    "nấu cơm",
+    "đang",
+    "ti vi"
+   ],
+   "answer": 1,
+   "explain": "做饭 (zuò fàn): nấu cơm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn gọi điện và muốn hỏi bạn mình đang làm gì. Nói gì?",
+   "options": [
+    "你在做什么？",
+    "你做什么了？",
+    "你想做什么？"
+   ],
+   "answer": 0,
+   "explain": "在 + V hỏi việc đang làm."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi đang học tiếng Trung\" là câu nào?",
+   "options": [
+    "我在学习汉语。",
+    "我学习在汉语。",
+    "我学习汉语在。"
+   ],
+   "answer": 0,
+   "explain": "S + 在 + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "饿",
+     "đói"
+    ],
+    [
+     "作业",
+     "bài tập"
+    ],
+    [
+     "学习",
+     "học"
+    ],
+    [
+     "在",
+     "đang"
+    ]
+   ],
+   "explain": "饿 đói · 作业 bài tập · 学习 học · 在 đang."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "妈妈",
+    "在",
+    "做饭"
+   ],
+   "vi": "Mẹ đang nấu cơm.",
+   "explain": "S + 在 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爸爸",
+   "answer": "bàba",
+   "vi": "bố",
+   "explain": "爸爸 đọc là bàba."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "王明，你在做什么？",
+   "pinyin": "Wáng Míng, nǐ zài zuò shénme?",
+   "vi": "Vương Minh, con đang làm gì đấy?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他在看电视。妈妈，您在做什么？",
+   "pinyin": "Tā zài kàn diànshì. Māma, nín zài zuò shénme?",
+   "vi": "Bố đang xem ti vi. Mẹ đang làm gì ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我在做饭，饭快好了。",
+   "pinyin": "Wǒ zài zuò fàn, fàn kuài hǎo le.",
+   "vi": "Mẹ đang nấu cơm, cơm sắp xong rồi."
+  }
+ ]
+}

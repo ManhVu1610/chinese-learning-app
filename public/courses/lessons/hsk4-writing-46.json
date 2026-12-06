@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-46",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 46,
+ "title": "Viết nhật ký",
+ "desc": "Viết nhật ký: ngày tháng, thời tiết, sự việc chính theo thứ tự thời gian và cảm nghĩ cuối ngày.",
+ "grammar": "日记",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "写日记是练习写作最好的方法之一。你每天都写吗？",
+   "pinyin": "Xiě rìjì shì liànxí xiězuò zuì hǎo de fāngfǎ zhī yī. Nǐ měitiān dōu xiě ma?",
+   "vi": "Viết nhật ký là một trong những cách luyện viết tốt nhất. Em có viết mỗi ngày không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想开始写。第一行写什么？",
+   "pinyin": "Wǒ xiǎng kāishǐ xiě. Dì yī háng xiě shénme?",
+   "vi": "Em muốn bắt đầu viết. Dòng đầu viết gì ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第一行写日期、星期和天气，比如\"十二月六日 星期日 晴\"。",
+   "pinyin": "Dì yī háng xiě rìqī, xīngqī hé tiānqì, bǐrú \"shí'èr yuè liù rì xīngqīrì qíng\".",
+   "vi": "Dòng đầu viết ngày, thứ và thời tiết, như \"Ngày 6 tháng 12, Chủ nhật, trời nắng\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "然后按时间顺序写：\"今天早上……，中午……，晚上……\"。",
+   "pinyin": "Ránhòu àn shíjiān shùnxù xiě: \"Jīntiān zǎoshang…, zhōngwǔ…, wǎnshang…\".",
+   "vi": "Sau đó viết theo thứ tự thời gian: \"Sáng nay…, trưa…, tối…\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。但是不要写成流水账，要选一件最有意思的事，写得详细一点儿，最后写感受。",
+   "pinyin": "Duì. Dànshì búyào xiě chéng liúshuǐzhàng, yào xuǎn yí jiàn zuì yǒu yìsi de shì, xiě de xiángxì yìdiǎnr, zuìhòu xiě gǎnshòu.",
+   "vi": "Đúng. Nhưng đừng viết thành kể lể liệt kê, hãy chọn một chuyện thú vị nhất, viết chi tiết hơn, cuối cùng viết cảm nhận."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"今天虽然很累，但是我过得很充实。\"",
+   "pinyin": "\"Jīntiān suīrán hěn lèi, dànshì wǒ guò de hěn chōngshí.\"",
+   "vi": "\"Hôm nay tuy mệt nhưng em sống rất trọn vẹn.\""
+  }
+ ],
+ "lecture": [
+  "Dòng đầu: ngày + thứ + thời tiết.",
+  "Thân bài: 先……，然后……，最后……; chọn 1 chuyện chính kể chi tiết.",
+  "Cảm nghĩ: 我觉得……; 今天过得很……; 我希望明天…….",
+  "Nhật ký kể việc đã xảy ra: dùng 了, 过, 是……的."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thứ tự thời gian",
+   "formula": "先 + V1，然后 + V2，最后 + V3",
+   "examples": [
+    {
+     "hanzi": "我先去超市买了菜，然后回家做饭，最后和家人一起看电影。",
+     "pinyin": "Wǒ xiān qù chāoshì mǎi le cài, ránhòu huí jiā zuò fàn, zuìhòu hé jiārén yìqǐ kàn diànyǐng.",
+     "vi": "Tôi đi siêu thị mua đồ ăn trước, rồi về nhà nấu cơm, cuối cùng xem phim cùng gia đình."
+    }
+   ]
+  },
+  {
+   "title": "Cảm nghĩ cuối ngày",
+   "formula": "今天虽然……，但是我过得很 + Adj",
+   "examples": [
+    {
+     "hanzi": "今天虽然很累，但是我过得很充实。",
+     "pinyin": "Jīntiān suīrán hěn lèi, dànshì wǒ guò de hěn chōngshí.",
+     "vi": "Hôm nay tuy mệt nhưng tôi sống rất trọn vẹn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo: nhật ký là viết cho mình, có thể dùng câu ngắn, nhưng vẫn cần đúng ngữ pháp."
+ ],
+ "vocab": [
+  {
+   "hanzi": "日记",
+   "pinyin": "rìjì",
+   "hanViet": "nhật ký",
+   "pos": "Danh từ",
+   "vi": "nhật ký",
+   "example": {
+    "hanzi": "写日记",
+    "pinyin": "xiě rìjì",
+    "vi": "viết nhật ký"
+   }
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Tính từ",
+   "vi": "nắng, quang",
+   "example": {
+    "hanzi": "天气晴",
+    "pinyin": "tiānqì qíng",
+    "vi": "trời nắng"
+   }
+  },
+  {
+   "hanzi": "顺序",
+   "pinyin": "shùnxù",
+   "hanViet": "thuận tự",
+   "pos": "Danh từ",
+   "vi": "thứ tự",
+   "example": {
+    "hanzi": "时间顺序",
+    "pinyin": "shíjiān shùnxù",
+    "vi": "thứ tự thời gian"
+   }
+  },
+  {
+   "hanzi": "流水账",
+   "pinyin": "liúshuǐzhàng",
+   "hanViet": "lưu thủy trướng",
+   "pos": "Danh từ",
+   "vi": "kể lể liệt kê",
+   "example": {
+    "hanzi": "写成流水账",
+    "pinyin": "xiě chéng liúshuǐzhàng",
+    "vi": "viết thành liệt kê"
+   }
+  },
+  {
+   "hanzi": "详细",
+   "pinyin": "xiángxì",
+   "hanViet": "tường tế",
+   "pos": "Tính từ",
+   "vi": "chi tiết",
+   "example": {
+    "hanzi": "写得详细",
+    "pinyin": "xiě de xiángxì",
+    "vi": "viết chi tiết"
+   }
+  },
+  {
+   "hanzi": "感受",
+   "pinyin": "gǎnshòu",
+   "hanViet": "cảm thụ",
+   "pos": "Danh từ",
+   "vi": "cảm nhận",
+   "example": {
+    "hanzi": "写感受",
+    "pinyin": "xiě gǎnshòu",
+    "vi": "viết cảm nhận"
+   }
+  },
+  {
+   "hanzi": "充实",
+   "pinyin": "chōngshí",
+   "hanViet": "sung thực",
+   "pos": "Tính từ",
+   "vi": "trọn vẹn, phong phú",
+   "example": {
+    "hanzi": "过得很充实",
+    "pinyin": "guò de hěn chōngshí",
+    "vi": "sống rất trọn vẹn"
+   }
+  },
+  {
+   "hanzi": "之一",
+   "pinyin": "zhī yī",
+   "hanViet": "chi nhất",
+   "pos": "Danh từ",
+   "vi": "một trong số",
+   "example": {
+    "hanzi": "方法之一",
+    "pinyin": "fāngfǎ zhī yī",
+    "vi": "một trong những cách"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "感受 nghĩa là gì?",
+   "options": [
+    "nhật ký",
+    "nắng",
+    "cảm nhận",
+    "một trong số"
+   ],
+   "answer": 2,
+   "explain": "感受 (gǎnshòu): cảm nhận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dòng đầu tiên của nhật ký thường viết gì?",
+   "options": [
+    "Ngày, thứ, thời tiết",
+    "Tên người nhận",
+    "Tiêu đề 通知"
+   ],
+   "answer": 0,
+   "explain": "日期 + 星期 + 天气."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我先吃了早饭，然后去上课。",
+    "我然后吃了早饭，先去上课。",
+    "我先吃了早饭，最后然后去上课。"
+   ],
+   "answer": 0,
+   "explain": "先……，然后……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "日记",
+     "nhật ký"
+    ],
+    [
+     "详细",
+     "chi tiết"
+    ],
+    [
+     "之一",
+     "một trong số"
+    ],
+    [
+     "感受",
+     "cảm nhận"
+    ]
+   ],
+   "explain": "日记 nhật ký · 详细 chi tiết · 之一 một trong số · 感受 cảm nhận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "今天我过得很充实。",
+    "今天我过很充实。",
+    "今天我很过得充实。"
+   ],
+   "answer": 0,
+   "explain": "过得 + 很 + Adj."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "吃完晚饭以后，我们",
+   "after": "一起去公园散步了。",
+   "options": [
+    "又",
+    "再",
+    "还没"
+   ],
+   "answer": 0,
+   "vi": "Ăn tối xong, chúng tôi lại cùng đi dạo công viên.",
+   "explain": "又 + V + 了: việc đã lặp lại."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这是",
+    "我第一次",
+    "用汉语",
+    "写日记"
+   ],
+   "vi": "Đây là lần đầu tôi viết nhật ký bằng tiếng Trung.",
+   "explain": "这是 + 第一次 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "顺序",
+   "answer": "shùnxù",
+   "vi": "thứ tự",
+   "explain": "顺序 đọc là shùnxù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "之一",
+   "answer": "zhī yī",
+   "vi": "một trong số",
+   "explain": "之一 đọc là zhī yī."
+  }
+ ]
+}

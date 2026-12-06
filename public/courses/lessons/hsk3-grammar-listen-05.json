@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-05",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 5,
+ "title": "Bổ ngữ xu hướng đơn",
+ "desc": "Bổ ngữ xu hướng 来 (về phía người nói) và 去 (rời xa người nói); vị trí tân ngữ nơi chốn.",
+ "grammar": "V + 来 / 去",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "rose"
+  },
+  "xm": {
+   "name": "小明",
+   "hanViet": "Tiểu Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小明，你在楼下吗？快上来吃饭！",
+   "pinyin": "Xiǎomíng, nǐ zài lóu xià ma? Kuài shànglai chī fàn!",
+   "vi": "Tiểu Minh, con ở dưới nhà à? Mau lên ăn cơm!"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "妈，我马上上去。爸爸回来了吗？",
+   "pinyin": "Mā, wǒ mǎshàng shàngqu. Bàba huílai le ma?",
+   "vi": "Mẹ, con lên ngay. Bố về chưa ạ?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "还没回来。他说七点回家来。",
+   "pinyin": "Hái méi huílai. Tā shuō qī diǎn huí jiā lai.",
+   "vi": "Chưa về. Bố nói bảy giờ về nhà."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "我的朋友在外面，我可以带他进来吗？",
+   "pinyin": "Wǒ de péngyou zài wàimian, wǒ kěyǐ dài tā jìnlai ma?",
+   "vi": "Bạn con ở bên ngoài, con dẫn bạn ấy vào được không?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "当然可以。请他进来一起吃吧。",
+   "pinyin": "Dāngrán kěyǐ. Qǐng tā jìnlai yìqǐ chī ba.",
+   "vi": "Tất nhiên được. Mời bạn ấy vào ăn cùng."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "谢谢妈！我们现在进屋去。",
+   "pinyin": "Xièxie mā! Wǒmen xiànzài jìn wū qu.",
+   "vi": "Cảm ơn mẹ! Bọn con vào nhà ngay đây."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "别忘了把自行车推进来。",
+   "pinyin": "Bié wàng le bǎ zìxíngchē tuī jìnlai.",
+   "vi": "Đừng quên dắt xe đạp vào."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "知道了！",
+   "pinyin": "Zhīdao le!",
+   "vi": "Con biết rồi!"
+  }
+ ],
+ "lecture": [
+  "V + 来: hướng về phía người nói (上来, 进来, 回来).",
+  "V + 去: rời xa người nói (上去, 进去, 出去).",
+  "Tân ngữ chỉ nơi chốn đặt giữa V và 来/去: 回家来, 进屋去, 上楼去.",
+  "Động từ xu hướng: 上 (lên) 下 (xuống) 进 (vào) 出 (ra) 回 (về) 过 (qua) 起 (dậy)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hướng đi",
+   "formula": "S + V + 来/去",
+   "examples": [
+    {
+     "hanzi": "你上来吧。",
+     "pinyin": "Nǐ shànglai ba.",
+     "vi": "Bạn lên đây đi."
+    },
+    {
+     "hanzi": "他出去了。",
+     "pinyin": "Tā chūqu le.",
+     "vi": "Anh ấy ra ngoài rồi."
+    }
+   ]
+  },
+  {
+   "title": "Có tân ngữ nơi chốn",
+   "formula": "S + V + nơi + 来/去",
+   "examples": [
+    {
+     "hanzi": "他回家来了。",
+     "pinyin": "Tā huí jiā lai le.",
+     "vi": "Anh ấy về nhà rồi."
+    },
+    {
+     "hanzi": "我们进教室去吧。",
+     "pinyin": "Wǒmen jìn jiàoshì qu ba.",
+     "vi": "Chúng ta vào lớp đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Xác định 来/去 theo vị trí người nói: mẹ ở trên gọi 上来, con ở dưới trả lời 上去."
+ ],
+ "vocab": [
+  {
+   "hanzi": "楼下",
+   "pinyin": "lóu xià",
+   "hanViet": "lâu hạ",
+   "pos": "Danh từ",
+   "vi": "dưới nhà, tầng dưới",
+   "example": {
+    "hanzi": "在楼下",
+    "pinyin": "zài lóu xià",
+    "vi": "ở dưới nhà"
+   }
+  },
+  {
+   "hanzi": "马上",
+   "pinyin": "mǎshàng",
+   "hanViet": "mã thượng",
+   "pos": "Phó từ",
+   "vi": "ngay lập tức",
+   "example": {
+    "hanzi": "我马上来。",
+    "pinyin": "Wǒ mǎshàng lái.",
+    "vi": "Tôi đến ngay."
+   }
+  },
+  {
+   "hanzi": "回来",
+   "pinyin": "huílai",
+   "hanViet": "hồi lai",
+   "pos": "Động từ",
+   "vi": "trở về",
+   "example": {
+    "hanzi": "他回来了。",
+    "pinyin": "Tā huílai le.",
+    "vi": "Anh ấy về rồi."
+   }
+  },
+  {
+   "hanzi": "外面",
+   "pinyin": "wàimian",
+   "hanViet": "ngoại diện",
+   "pos": "Danh từ",
+   "vi": "bên ngoài",
+   "example": {
+    "hanzi": "在外面",
+    "pinyin": "zài wàimian",
+    "vi": "ở bên ngoài"
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đới",
+   "pos": "Động từ",
+   "vi": "dẫn, mang",
+   "example": {
+    "hanzi": "带朋友来",
+    "pinyin": "dài péngyou lái",
+    "vi": "dẫn bạn đến"
+   }
+  },
+  {
+   "hanzi": "进来",
+   "pinyin": "jìnlai",
+   "hanViet": "tiến lai",
+   "pos": "Động từ",
+   "vi": "đi vào (phía người nói)",
+   "example": {
+    "hanzi": "请进来。",
+    "pinyin": "Qǐng jìnlai.",
+    "vi": "Mời vào."
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "đương nhiên",
+   "example": {
+    "hanzi": "当然可以",
+    "pinyin": "dāngrán kěyǐ",
+    "vi": "tất nhiên được"
+   }
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "hanViet": "tự hành xa",
+   "pos": "Danh từ",
+   "vi": "xe đạp",
+   "example": {
+    "hanzi": "骑自行车",
+    "pinyin": "qí zìxíngchē",
+    "vi": "đi xe đạp"
+   }
+  },
+  {
+   "hanzi": "推",
+   "pinyin": "tuī",
+   "hanViet": "thôi",
+   "pos": "Động từ",
+   "vi": "đẩy, dắt",
+   "example": {
+    "hanzi": "推车",
+    "pinyin": "tuī chē",
+    "vi": "đẩy xe"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bố mấy giờ về nhà?",
+   "audio": "还没回来。他说七点回家来。",
+   "options": [
+    "Bảy giờ",
+    "Sáu giờ",
+    "Tám giờ"
+   ],
+   "answer": 0,
+   "explain": "七点回家来."
+  },
+  {
+   "type": "choice",
+   "prompt": "带 nghĩa là gì?",
+   "options": [
+    "dẫn",
+    "đẩy",
+    "bên ngoài",
+    "trở về"
+   ],
+   "answer": 0,
+   "explain": "带 (dài): dẫn, mang."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "小明，快上",
+   "after": "吃饭！",
+   "options": [
+    "来",
+    "去",
+    "到"
+   ],
+   "answer": 0,
+   "vi": "Tiểu Minh, mau lên đây ăn cơm!",
+   "explain": "Mẹ ở trên → 上来."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "进",
+    "教室",
+    "去",
+    "吧"
+   ],
+   "vi": "Chúng ta vào lớp đi.",
+   "explain": "V + nơi + 去."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "外面",
+     "bên ngoài"
+    ],
+    [
+     "当然",
+     "đương nhiên"
+    ],
+    [
+     "推",
+     "đẩy"
+    ],
+    [
+     "楼下",
+     "dưới nhà"
+    ]
+   ],
+   "explain": "外面 bên ngoài · 当然 đương nhiên · 推 đẩy · 楼下 dưới nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他回家来了。",
+    "他回来家了。",
+    "他家回来了。"
+   ],
+   "answer": 0,
+   "explain": "V + nơi + 来."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "当然",
+   "answer": "dāngrán",
+   "vi": "đương nhiên",
+   "explain": "当然 đọc là dāngrán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的朋友在外面，我可以带他进来吗？",
+   "pinyin": "Wǒ de péngyou zài wàimian, wǒ kěyǐ dài tā jìnlai ma?",
+   "vi": "Bạn con ở bên ngoài, con dẫn bạn ấy vào được không?"
+  }
+ ]
+}

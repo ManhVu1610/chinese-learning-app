@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-26",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 26,
+ "title": "Đi hay không đi",
+ "desc": "Đặt câu hỏi chính phản V不V, 有没有, 是不是 thay cho 吗.",
+ "grammar": "V不V？",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，明天的晚会你去不去？",
+   "pinyin": "Xiǎolán, míngtiān de wǎnhuì nǐ qù bu qù?",
+   "vi": "Tiểu Lan, buổi liên hoan mai bạn đi không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "去。你是不是也要唱歌？",
+   "pinyin": "Qù. Nǐ shì bu shì yě yào chànggē?",
+   "vi": "Đi chứ. Có phải bạn cũng sẽ hát không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对，我有点儿紧张。我唱得好不好听？",
+   "pinyin": "Duì, wǒ yǒudiǎnr jǐnzhāng. Wǒ chàng de hǎo bu hǎotīng?",
+   "vi": "Ừ, mình hơi hồi hộp. Mình hát có hay không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "很好听！你有没有准备衣服？",
+   "pinyin": "Hěn hǎotīng! Nǐ yǒu méiyǒu zhǔnbèi yīfu?",
+   "vi": "Hay lắm! Bạn đã chuẩn bị quần áo chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "还没有。你可不可以陪我去买？",
+   "pinyin": "Hái méiyǒu. Nǐ kě bu kěyǐ péi wǒ qù mǎi?",
+   "vi": "Chưa. Bạn đi mua cùng mình được không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "可以。下午三点方便不方便？",
+   "pinyin": "Kěyǐ. Xiàwǔ sān diǎn fāngbiàn bu fāngbiàn?",
+   "vi": "Được. Ba giờ chiều có tiện không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "方便。我们在学校门口见，好不好？",
+   "pinyin": "Fāngbiàn. Wǒmen zài xuéxiào ménkǒu jiàn, hǎo bu hǎo?",
+   "vi": "Tiện. Mình gặp ở cổng trường nhé, được không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好！",
+   "pinyin": "Hǎo!",
+   "vi": "Được!"
+  }
+ ],
+ "lecture": [
+  "Câu hỏi chính phản ghép dạng khẳng định và phủ định: 去不去, 辣不辣, 是不是.",
+  "Với 有 dùng 有没有; với động từ hai âm tiết: 可不可以, 方便不方便.",
+  "Câu V不V đã là câu hỏi nên không thêm 吗.",
+  "Chữ 不 ở giữa đọc nhẹ: qù bu qù."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu hỏi chính phản",
+   "formula": "S + V不V + (O)？",
+   "examples": [
+    {
+     "hanzi": "你喝不喝咖啡？",
+     "pinyin": "Nǐ hē bu hē kāfēi?",
+     "vi": "Bạn có uống cà phê không?"
+    },
+    {
+     "hanzi": "这个菜辣不辣？",
+     "pinyin": "Zhège cài là bu là?",
+     "vi": "Món này có cay không?"
+    }
+   ]
+  },
+  {
+   "title": "Với 有 và từ hai âm tiết",
+   "formula": "有没有 · 可不可以 · 喜欢不喜欢",
+   "examples": [
+    {
+     "hanzi": "你有没有时间？",
+     "pinyin": "Nǐ yǒu méiyǒu shíjiān?",
+     "vi": "Bạn có thời gian không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 你去不去吗？ ✗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "晚会",
+   "pinyin": "wǎnhuì",
+   "hanViet": "vãn hội",
+   "pos": "Danh từ",
+   "vi": "buổi liên hoan",
+   "example": {
+    "hanzi": "晚会几点开始？",
+    "pinyin": "Wǎnhuì jǐ diǎn kāishǐ?",
+    "vi": "Buổi liên hoan mấy giờ bắt đầu?"
+   }
+  },
+  {
+   "hanzi": "唱",
+   "pinyin": "chàng",
+   "hanViet": "xướng",
+   "pos": "Động từ",
+   "vi": "hát",
+   "example": {
+    "hanzi": "你唱一个吧。",
+    "pinyin": "Nǐ chàng yí ge ba.",
+    "vi": "Bạn hát một bài đi."
+   }
+  },
+  {
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "hanViet": "khẩn trương",
+   "pos": "Tính từ",
+   "vi": "căng thẳng, hồi hộp",
+   "example": {
+    "hanzi": "别紧张。",
+    "pinyin": "Bié jǐnzhāng.",
+    "vi": "Đừng căng thẳng."
+   }
+  },
+  {
+   "hanzi": "好听",
+   "pinyin": "hǎotīng",
+   "hanViet": "hảo thính",
+   "pos": "Tính từ",
+   "vi": "hay (nghe)",
+   "example": {
+    "hanzi": "这首歌很好听。",
+    "pinyin": "Zhè shǒu gē hěn hǎotīng.",
+    "vi": "Bài hát này rất hay."
+   }
+  },
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "hanViet": "y phục",
+   "pos": "Danh từ",
+   "vi": "quần áo",
+   "example": {
+    "hanzi": "我想买衣服。",
+    "pinyin": "Wǒ xiǎng mǎi yīfu.",
+    "vi": "Tôi muốn mua quần áo."
+   }
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "hanViet": "bồi",
+   "pos": "Động từ",
+   "vi": "đi cùng, ở cùng",
+   "example": {
+    "hanzi": "我陪你去。",
+    "pinyin": "Wǒ péi nǐ qù.",
+    "vi": "Tôi đi cùng bạn."
+   }
+  },
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "hanViet": "khả dĩ",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể, được",
+   "example": {
+    "hanzi": "可以进来吗？",
+    "pinyin": "Kěyǐ jìnlai ma?",
+    "vi": "Vào được không?"
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "tiện",
+   "example": {
+    "hanzi": "你什么时候方便？",
+    "pinyin": "Nǐ shénme shíhou fāngbiàn?",
+    "vi": "Khi nào bạn tiện?"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cổng, cửa",
+   "example": {
+    "hanzi": "我在门口等你。",
+    "pinyin": "Wǒ zài ménkǒu děng nǐ.",
+    "vi": "Tôi đợi bạn ở cổng."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ nhờ Tiểu Lan việc gì?",
+   "audio": "还没有。你可不可以陪我去买？",
+   "options": [
+    "Đi mua quần áo cùng",
+    "Dạy hát",
+    "Đến liên hoan sớm"
+   ],
+   "answer": 0,
+   "explain": "陪我去买 = đi mua cùng mình."
+  },
+  {
+   "type": "choice",
+   "prompt": "陪 nghĩa là gì?",
+   "options": [
+    "cổng",
+    "hay (nghe)",
+    "hát",
+    "đi cùng"
+   ],
+   "answer": 3,
+   "explain": "陪 (péi): đi cùng, ở cùng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你有",
+   "after": "时间？",
+   "options": [
+    "没有",
+    "不有",
+    "不"
+   ],
+   "answer": 0,
+   "vi": "Bạn có thời gian không?",
+   "explain": "有 → 有没有."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个菜",
+    "辣",
+    "不",
+    "辣"
+   ],
+   "vi": "Món này có cay không?",
+   "explain": "adj不adj？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "晚会",
+     "buổi liên hoan"
+    ],
+    [
+     "衣服",
+     "quần áo"
+    ],
+    [
+     "门口",
+     "cổng"
+    ],
+    [
+     "可以",
+     "có thể"
+    ]
+   ],
+   "explain": "晚会 buổi liên hoan · 衣服 quần áo · 门口 cổng · 可以 có thể."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào SAI?",
+   "options": [
+    "你去不去吗？",
+    "你去不去？",
+    "你去吗？"
+   ],
+   "answer": 0,
+   "explain": "Câu V不V không thêm 吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "门口",
+   "answer": "ménkǒu",
+   "vi": "cổng",
+   "explain": "门口 đọc là ménkǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，我有点儿紧张。我唱得好不好听？",
+   "pinyin": "Duì, wǒ yǒudiǎnr jǐnzhāng. Wǒ chàng de hǎo bu hǎotīng?",
+   "vi": "Ừ, mình hơi hồi hộp. Mình hát có hay không?"
+  }
+ ]
+}

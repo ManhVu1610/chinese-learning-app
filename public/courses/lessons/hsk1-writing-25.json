@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-writing-25",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 25,
+ "title": "Bộ Đao 刂",
+ "desc": "Viết các chữ có bộ 刂 (đao đứng) luôn đặt bên phải.",
+ "grammar": "刂",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“刂”是“刀”，叫“立刀旁”，常常在右边。",
+   "pinyin": "“刂” shì “dāo”, jiào “lìdāopáng”, chángcháng zài yòubian.",
+   "vi": "\"刂\" là \"đao\", gọi là \"đao đứng\", thường ở bên phải."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“到”、“别”、“刚”右边都是“刂”。",
+   "pinyin": "“Dào”, “bié”, “gāng” yòubian dōu shì “刂”.",
+   "vi": "Bên phải \"đáo\", \"biệt\", \"cương\" đều là 刂."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“前面”的“前”右下边也有。",
+   "pinyin": "Duì. “Qiánmian” de “qián” yòu xiàbian yě yǒu.",
+   "vi": "Đúng. Góc dưới bên phải chữ \"tiền\" trong phía trước cũng có."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老师，我刚才写了“刷牙”的“刷”。",
+   "pinyin": "Lǎoshī, wǒ gāngcái xiě le “shuāyá” de “shuā”.",
+   "vi": "Thưa cô, em vừa viết chữ \"loát\" trong đánh răng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "写得很好，别忘了竖钩要长。",
+   "pinyin": "Xiě de hěn hǎo, bié wàng le shùgōu yào cháng.",
+   "vi": "Viết rất đẹp, đừng quên nét sổ móc phải dài."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的。现在八点一刻，我们到教室了。",
+   "pinyin": "Hǎo de. Xiànzài bā diǎn yí kè, wǒmen dào jiàoshì le.",
+   "vi": "Vâng. Bây giờ là tám giờ mười lăm, chúng ta đến lớp rồi."
+  }
+ ],
+ "lecture": [
+  "Bộ 刀 (đao) = con dao, viết 2 nét. Khi đứng bên phải biến thành 刂: sổ ngắn, sổ móc dài.",
+  "刂 luôn đứng bên phải: 到, 别, 刚, 刻, 刷, 前.",
+  "Nét sổ móc của 刂 là nét dài nhất, kéo xuống thấp hơn phần bên trái.",
+  "一刻 = mười lăm phút: 八点一刻 = 8 giờ 15."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dao đứng bên phải",
+   "formula": "phần trái + 刂",
+   "examples": [
+    {
+     "hanzi": "到",
+     "pinyin": "dào",
+     "vi": "đến"
+    },
+    {
+     "hanzi": "别",
+     "pinyin": "bié",
+     "vi": "đừng; khác"
+    }
+   ]
+  },
+  {
+   "title": "Nói giờ với 刻",
+   "formula": "几点 + 一刻 / 三刻",
+   "examples": [
+    {
+     "hanzi": "八点一刻",
+     "pinyin": "bā diǎn yí kè",
+     "vi": "8 giờ 15"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "刚才 (vừa nãy) là danh từ thời gian; 刚 (vừa mới) là phó từ đứng trước động từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "hanViet": "đáo",
+   "pos": "Động từ",
+   "vi": "đến",
+   "example": {
+    "hanzi": "到家",
+    "pinyin": "dào jiā",
+    "vi": "về đến nhà"
+   }
+  },
+  {
+   "hanzi": "别",
+   "pinyin": "bié",
+   "hanViet": "biệt",
+   "pos": "Phó từ",
+   "vi": "đừng",
+   "example": {
+    "hanzi": "别说话",
+    "pinyin": "bié shuōhuà",
+    "vi": "đừng nói chuyện"
+   }
+  },
+  {
+   "hanzi": "刚才",
+   "pinyin": "gāngcái",
+   "hanViet": "cương tài",
+   "pos": "Danh từ",
+   "vi": "vừa nãy",
+   "example": {
+    "hanzi": "刚才他来了",
+    "pinyin": "gāngcái tā lái le",
+    "vi": "vừa nãy anh ấy đến"
+   }
+  },
+  {
+   "hanzi": "前面",
+   "pinyin": "qiánmian",
+   "hanViet": "tiền diện",
+   "pos": "Danh từ",
+   "vi": "phía trước",
+   "example": {
+    "hanzi": "在前面",
+    "pinyin": "zài qiánmian",
+    "vi": "ở phía trước"
+   }
+  },
+  {
+   "hanzi": "一刻",
+   "pinyin": "yí kè",
+   "hanViet": "nhất khắc",
+   "pos": "Danh từ",
+   "vi": "mười lăm phút",
+   "example": {
+    "hanzi": "九点一刻",
+    "pinyin": "jiǔ diǎn yí kè",
+    "vi": "9 giờ 15"
+   }
+  },
+  {
+   "hanzi": "刀",
+   "pinyin": "dāo",
+   "hanViet": "đao",
+   "pos": "Danh từ",
+   "vi": "con dao",
+   "example": {
+    "hanzi": "一把刀",
+    "pinyin": "yì bǎ dāo",
+    "vi": "một con dao"
+   }
+  },
+  {
+   "hanzi": "刷牙",
+   "pinyin": "shuāyá",
+   "hanViet": "loát nha",
+   "pos": "Động từ",
+   "vi": "đánh răng",
+   "example": {
+    "hanzi": "早上刷牙",
+    "pinyin": "zǎoshang shuāyá",
+    "vi": "đánh răng buổi sáng"
+   }
+  },
+  {
+   "hanzi": "划船",
+   "pinyin": "huáchuán",
+   "hanViet": "hoa thuyền",
+   "pos": "Động từ",
+   "vi": "chèo thuyền",
+   "example": {
+    "hanzi": "去划船",
+    "pinyin": "qù huáchuán",
+    "vi": "đi chèo thuyền"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "刚才 nghĩa là gì?",
+   "options": [
+    "con dao",
+    "phía trước",
+    "vừa nãy",
+    "đừng"
+   ],
+   "answer": 2,
+   "explain": "刚才 (gāngcái): vừa nãy."
+  },
+  {
+   "type": "choice",
+   "prompt": "刂 là dạng của bộ nào?",
+   "options": [
+    "刀",
+    "力",
+    "人"
+   ],
+   "answer": 0,
+   "explain": "刂 = 刀 khi đứng bên phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "刂 thường đứng ở vị trí nào trong chữ?",
+   "options": [
+    "Bên phải",
+    "Bên trái",
+    "Bên trên"
+   ],
+   "answer": 0,
+   "explain": "到, 别, 刚 đều có 刂 bên phải."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "前面",
+     "phía trước"
+    ],
+    [
+     "到",
+     "đến"
+    ],
+    [
+     "刷牙",
+     "đánh răng"
+    ],
+    [
+     "划船",
+     "chèo thuyền"
+    ]
+   ],
+   "explain": "前面 phía trước · 到 đến · 刷牙 đánh răng · 划船 chèo thuyền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 刂?",
+   "options": [
+    "别",
+    "朋",
+    "明"
+   ],
+   "answer": 0,
+   "explain": "别 = 另 + 刂."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我们",
+   "after": "教室了。",
+   "options": [
+    "到",
+    "倒",
+    "道"
+   ],
+   "answer": 0,
+   "vi": "Chúng ta đến lớp rồi.",
+   "explain": "到 = đến."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "现在",
+    "八点",
+    "一刻"
+   ],
+   "vi": "Bây giờ là 8 giờ 15.",
+   "explain": "现在八点一刻。"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "刷牙",
+   "answer": "shuāyá",
+   "vi": "đánh răng",
+   "explain": "刷牙 đọc là shuāyá."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "刚才",
+   "answer": "gāngcái",
+   "vi": "vừa nãy",
+   "explain": "刚才 đọc là gāngcái."
+  }
+ ]
+}

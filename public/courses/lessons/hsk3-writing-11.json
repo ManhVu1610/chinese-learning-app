@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-11",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 11,
+ "title": "Bộ Thạch 石",
+ "desc": "Bộ 石 liên quan đến đá, đồ cứng; luyện chữ 碗 碰 确 研.",
+ "grammar": "石",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“石”就是石头。在左边时，“石”要写得窄一点儿。",
+   "pinyin": "“Shí” jiù shì shítou. Zài zuǒbian shí, “shí” yào xiě de zhǎi yìdiǎnr.",
+   "vi": "\"石\" chính là đá. Khi ở bên trái, 石 phải viết hẹp một chút."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“碗”为什么有“石”？碗不是石头做的啊。",
+   "pinyin": "“Wǎn” wèi shénme yǒu “shí”? Wǎn bú shì shítou zuò de a.",
+   "vi": "Sao \"碗\" lại có 石? Bát đâu phải làm bằng đá."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很早以前的碗是用石头或者陶做的，所以用“石”。",
+   "pinyin": "Hěn zǎo yǐqián de wǎn shì yòng shítou huòzhě táo zuò de, suǒyǐ yòng “shí”.",
+   "vi": "Bát thời rất xa xưa làm bằng đá hoặc gốm, nên dùng 石."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“碰”和“确”呢？",
+   "pinyin": "“Pèng” hé “què” ne?",
+   "vi": "Còn \"碰\" và \"确\"?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“碰”是两个硬东西撞在一起；“确”本来指石头很硬，现在是“确实、正确”。",
+   "pinyin": "“Pèng” shì liǎng ge yìng dōngxi zhuàng zài yìqǐ; “què” běnlái zhǐ shítou hěn yìng, xiànzài shì “quèshí, zhèngquè”.",
+   "vi": "\"碰\" là hai vật cứng va vào nhau; \"确\" vốn chỉ đá cứng, nay là \"quả thực, chính xác\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：我在路上碰到了老同学，他的答案确实正确。",
+   "pinyin": "Wǒ zài lù shang pèngdào le lǎo tóngxué, tā de dá'àn quèshí zhèngquè.",
+   "vi": "Em viết một câu: Em gặp bạn học cũ trên đường, đáp án của bạn ấy quả thực chính xác."
+  }
+ ],
+ "lecture": [
+  "石 (thạch) = đá; 5 nét. Ở bên trái viết hẹp, nét phẩy ngắn.",
+  "碗 (oản) = 石 + 宛 · 碰 (bính) = 石 + 並 · 确 (xác) = 石 + 角 · 研 (nghiên) = 石 + 开.",
+  "碰到 = tình cờ gặp; 确实 = quả thực; 正确 = chính xác.",
+  "研究 = nghiên cứu (研 vốn là mài đá)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 石",
+   "formula": "碗 · 碰 · 确 · 研",
+   "examples": [
+    {
+     "hanzi": "我吃了两碗饭。",
+     "pinyin": "Wǒ chī le liǎng wǎn fàn.",
+     "vi": "Tôi ăn hai bát cơm."
+    }
+   ]
+  },
+  {
+   "title": "Tình cờ gặp",
+   "formula": "V + 到 (碰到 · 遇到)",
+   "examples": [
+    {
+     "hanzi": "我在超市碰到了老师。",
+     "pinyin": "Wǒ zài chāoshì pèngdào le lǎoshī.",
+     "vi": "Tôi tình cờ gặp thầy ở siêu thị."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "碗 cũng là lượng từ: 一碗面条 (một bát mì)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "石头",
+   "pinyin": "shítou",
+   "hanViet": "thạch đầu",
+   "pos": "Danh từ",
+   "vi": "hòn đá",
+   "example": {
+    "hanzi": "一块石头",
+    "pinyin": "yí kuài shítou",
+    "vi": "một hòn đá"
+   }
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "hanViet": "oản",
+   "pos": "Danh từ",
+   "vi": "bát",
+   "example": {
+    "hanzi": "一碗饭",
+    "pinyin": "yì wǎn fàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "碰到",
+   "pinyin": "pèngdào",
+   "hanViet": "bính đáo",
+   "pos": "Động từ",
+   "vi": "tình cờ gặp",
+   "example": {
+    "hanzi": "碰到朋友",
+    "pinyin": "pèngdào péngyou",
+    "vi": "gặp bạn"
+   }
+  },
+  {
+   "hanzi": "确实",
+   "pinyin": "quèshí",
+   "hanViet": "xác thực",
+   "pos": "Phó từ",
+   "vi": "quả thực",
+   "example": {
+    "hanzi": "确实很好",
+    "pinyin": "quèshí hěn hǎo",
+    "vi": "quả thực rất tốt"
+   }
+  },
+  {
+   "hanzi": "正确",
+   "pinyin": "zhèngquè",
+   "hanViet": "chính xác",
+   "pos": "Tính từ",
+   "vi": "chính xác",
+   "example": {
+    "hanzi": "正确答案",
+    "pinyin": "zhèngquè dá'àn",
+    "vi": "đáp án đúng"
+   }
+  },
+  {
+   "hanzi": "研究",
+   "pinyin": "yánjiū",
+   "hanViet": "nghiên cứu",
+   "pos": "Động từ",
+   "vi": "nghiên cứu",
+   "example": {
+    "hanzi": "研究问题",
+    "pinyin": "yánjiū wèntí",
+    "vi": "nghiên cứu vấn đề"
+   }
+  },
+  {
+   "hanzi": "答案",
+   "pinyin": "dá'àn",
+   "hanViet": "đáp án",
+   "pos": "Danh từ",
+   "vi": "đáp án",
+   "example": {
+    "hanzi": "找答案",
+    "pinyin": "zhǎo dá'àn",
+    "vi": "tìm đáp án"
+   }
+  },
+  {
+   "hanzi": "硬",
+   "pinyin": "yìng",
+   "hanViet": "ngạnh",
+   "pos": "Tính từ",
+   "vi": "cứng",
+   "example": {
+    "hanzi": "很硬",
+    "pinyin": "hěn yìng",
+    "vi": "rất cứng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "答案 nghĩa là gì?",
+   "options": [
+    "hòn đá",
+    "bát",
+    "đáp án",
+    "quả thực"
+   ],
+   "answer": 2,
+   "explain": "答案 (dá'àn): đáp án."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi 石 ở bên trái, viết thế nào?",
+   "options": [
+    "Hẹp hơn",
+    "To hơn",
+    "Không đổi"
+   ],
+   "answer": 0,
+   "explain": "石 bên trái viết hẹp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 石?",
+   "options": [
+    "碗",
+    "晚",
+    "完"
+   ],
+   "answer": 0,
+   "explain": "碗 = 石 + 宛."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "硬",
+     "cứng"
+    ],
+    [
+     "正确",
+     "chính xác"
+    ],
+    [
+     "碗",
+     "bát"
+    ],
+    [
+     "确实",
+     "quả thực"
+    ]
+   ],
+   "explain": "硬 cứng · 正确 chính xác · 碗 bát · 确实 quả thực."
+  },
+  {
+   "type": "choice",
+   "prompt": "正确 nghĩa là gì?",
+   "options": [
+    "Chính xác",
+    "Đẹp",
+    "Cứng"
+   ],
+   "answer": 0,
+   "explain": "正确 = chính xác."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我吃了两",
+   "after": "饭。",
+   "options": [
+    "碗",
+    "晚",
+    "完"
+   ],
+   "answer": 0,
+   "vi": "Tôi ăn hai bát cơm.",
+   "explain": "碗 = bát."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "在超市",
+    "碰到了",
+    "老师"
+   ],
+   "vi": "Tôi tình cờ gặp thầy ở siêu thị.",
+   "explain": "碰到 = tình cờ gặp."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "碰到",
+   "answer": "pèngdào",
+   "vi": "tình cờ gặp",
+   "explain": "碰到 đọc là pèngdào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "石头",
+   "answer": "shítou",
+   "vi": "hòn đá",
+   "explain": "石头 đọc là shítou."
+  }
+ ]
+}

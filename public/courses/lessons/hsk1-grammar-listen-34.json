@@ -1,0 +1,328 @@
+{
+ "id": "hsk1-grammar-listen-34",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 34,
+ "title": "Ai đến vậy",
+ "desc": "Hỏi về người bằng 谁 và giới thiệu người khác.",
+ "grammar": "谁",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小兰，有人敲门，是谁？",
+   "pinyin": "Xiǎo Lán, yǒu rén qiāo mén, shì shéi?",
+   "vi": "Tiểu Lan, có người gõ cửa, ai thế?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是我的同学，她叫王丽。",
+   "pinyin": "Shì wǒ de tóngxué, tā jiào Wáng Lì.",
+   "vi": "Là bạn học của con, bạn ấy tên Vương Lệ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "她来做什么？",
+   "pinyin": "Tā lái zuò shénme?",
+   "vi": "Bạn ấy đến làm gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我们一起学习汉语。",
+   "pinyin": "Wǒmen yìqǐ xuéxí Hànyǔ.",
+   "vi": "Bọn con cùng học tiếng Trung."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好。桌子上的书是谁的？",
+   "pinyin": "Hǎo. Zhuōzi shang de shū shì shéi de?",
+   "vi": "Ừ. Sách trên bàn là của ai?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是王丽的。",
+   "pinyin": "Shì Wáng Lì de.",
+   "vi": "Là của Vương Lệ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "谁想喝茶？",
+   "pinyin": "Shéi xiǎng hē chá?",
+   "vi": "Ai muốn uống trà nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我们都想喝，谢谢妈妈！",
+   "pinyin": "Wǒmen dōu xiǎng hē, xièxie māma!",
+   "vi": "Bọn con đều muốn uống, cảm ơn mẹ!"
+  }
+ ],
+ "lecture": [
+  "谁 (shéi) = ai. Đặt 谁 vào đúng chỗ của người cần hỏi, không đảo trật tự câu.",
+  "他是谁？ (anh ấy là ai?) → 他是我的同学。",
+  "谁的 = của ai: 这是谁的书？ → 是王丽的。",
+  "谁 làm chủ ngữ: 谁想喝茶？ (ai muốn uống trà?)"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi người là ai",
+   "formula": "S + 是 + 谁？",
+   "examples": [
+    {
+     "hanzi": "他是谁？",
+     "pinyin": "Tā shì shéi?",
+     "vi": "Anh ấy là ai?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi đồ của ai",
+   "formula": "N + 是 + 谁的？",
+   "examples": [
+    {
+     "hanzi": "这本书是谁的？",
+     "pinyin": "Zhè běn shū shì shéi de?",
+     "vi": "Cuốn sách này của ai?"
+    }
+   ]
+  },
+  {
+   "title": "谁 làm chủ ngữ",
+   "formula": "谁 + V + O？",
+   "examples": [
+    {
+     "hanzi": "谁会说汉语？",
+     "pinyin": "Shéi huì shuō Hànyǔ?",
+     "vi": "Ai biết nói tiếng Trung?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "谁 thường đọc shéi; cũng có người đọc shuí, cả hai đều đúng.",
+  "Câu có 谁 đã là câu hỏi, không thêm 吗 ở cuối."
+ ],
+ "vocab": [
+  {
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "hanViet": "thùy",
+   "pos": "Đại từ",
+   "vi": "ai",
+   "example": {
+    "hanzi": "你找谁？",
+    "pinyin": "Nǐ zhǎo shéi?",
+    "vi": "Bạn tìm ai?"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "他是我的同学。",
+    "pinyin": "Tā shì wǒ de tóngxué.",
+    "vi": "Cậu ấy là bạn học của tôi."
+   }
+  },
+  {
+   "hanzi": "门",
+   "pinyin": "mén",
+   "hanViet": "môn",
+   "pos": "Danh từ",
+   "vi": "cửa",
+   "example": {
+    "hanzi": "请开门。",
+    "pinyin": "Qǐng kāi mén.",
+    "vi": "Mời mở cửa."
+   }
+  },
+  {
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "hanViet": "học tập",
+   "pos": "Động từ",
+   "vi": "học",
+   "example": {
+    "hanzi": "我在学习汉语。",
+    "pinyin": "Wǒ zài xuéxí Hànyǔ.",
+    "vi": "Tôi đang học tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "hanViet": "Hán ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Trung",
+   "example": {
+    "hanzi": "汉语不太难。",
+    "pinyin": "Hànyǔ bú tài nán.",
+    "vi": "Tiếng Trung không khó lắm."
+   }
+  },
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "hanViet": "trác tử",
+   "pos": "Danh từ",
+   "vi": "cái bàn",
+   "example": {
+    "hanzi": "书在桌子上。",
+    "pinyin": "Shū zài zhuōzi shang.",
+    "vi": "Sách ở trên bàn."
+   }
+  },
+  {
+   "hanzi": "书",
+   "pinyin": "shū",
+   "hanViet": "thư",
+   "pos": "Danh từ",
+   "vi": "sách",
+   "example": {
+    "hanzi": "我有三本书。",
+    "pinyin": "Wǒ yǒu sān běn shū.",
+    "vi": "Tôi có ba cuốn sách."
+   }
+  },
+  {
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "hanViet": "trà",
+   "pos": "Danh từ",
+   "vi": "trà",
+   "example": {
+    "hanzi": "你喝茶吗？",
+    "pinyin": "Nǐ hē chá ma?",
+    "vi": "Bạn uống trà không?"
+   }
+  },
+  {
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "hanViet": "đô",
+   "pos": "Phó từ",
+   "vi": "đều",
+   "example": {
+    "hanzi": "我们都是学生。",
+    "pinyin": "Wǒmen dōu shì xuésheng.",
+    "vi": "Chúng tôi đều là học sinh."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: người đến là ai?",
+   "audio": "是我的同学，她叫王丽。",
+   "options": [
+    "Cô giáo",
+    "Bạn học",
+    "Chị gái"
+   ],
+   "answer": 1,
+   "explain": "同学 = bạn học."
+  },
+  {
+   "type": "choice",
+   "prompt": "桌子 nghĩa là gì?",
+   "options": [
+    "trà",
+    "cửa",
+    "cái bàn",
+    "tiếng Trung"
+   ],
+   "answer": 2,
+   "explain": "桌子 (zhuōzi): cái bàn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这本书是",
+   "after": "的？",
+   "options": [
+    "谁",
+    "什么",
+    "哪儿"
+   ],
+   "answer": 0,
+   "vi": "Cuốn sách này của ai?",
+   "explain": "谁的 = của ai."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "是",
+    "谁"
+   ],
+   "vi": "Anh ấy là ai?",
+   "explain": "Giữ trật tự câu trần thuật, thay người bằng 谁."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "汉语",
+     "tiếng Trung"
+    ],
+    [
+     "书",
+     "sách"
+    ],
+    [
+     "都",
+     "đều"
+    ],
+    [
+     "学习",
+     "học"
+    ]
+   ],
+   "explain": "汉语 tiếng Trung · 书 sách · 都 đều · 学习 học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu hỏi nào đúng?",
+   "options": [
+    "谁是他吗？",
+    "他是谁？",
+    "他谁是？"
+   ],
+   "answer": 1,
+   "explain": "Câu có 谁 không thêm 吗; 谁 đứng chỗ cần hỏi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "汉语",
+   "answer": "Hànyǔ",
+   "vi": "tiếng Trung",
+   "explain": "汉语 đọc là Hànyǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，有人敲门，是谁？",
+   "pinyin": "Xiǎo Lán, yǒu rén qiāo mén, shì shéi?",
+   "vi": "Tiểu Lan, có người gõ cửa, ai thế?"
+  }
+ ]
+}

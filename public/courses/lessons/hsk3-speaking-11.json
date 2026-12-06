@@ -1,0 +1,325 @@
+{
+ "id": "hsk3-speaking-11",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 11,
+ "title": "Xin lỗi và giải thích",
+ "desc": "Xin lỗi khi đến muộn, làm sai, quên việc; giải thích lý do và đưa ra cách sửa.",
+ "grammar": "对不起，因为……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "jl": {
+   "name": "经理",
+   "hanViet": "Giám đốc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "经理，对不起，我来晚了。",
+   "pinyin": "Jīnglǐ, duìbuqǐ, wǒ lái wǎn le.",
+   "vi": "Giám đốc, xin lỗi, tôi đến muộn."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "怎么回事？会议九点就开始了。",
+   "pinyin": "Zěnme huí shì? Huìyì jiǔ diǎn jiù kāishǐ le.",
+   "vi": "Có chuyện gì vậy? Cuộc họp bắt đầu lúc chín giờ rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "路上出了交通事故，堵车堵了四十分钟。",
+   "pinyin": "Lù shang chū le jiāotōng shìgù, dǔ chē dǔ le sìshí fēnzhōng.",
+   "vi": "Trên đường có tai nạn giao thông, tắc đường bốn mươi phút."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "你应该早点儿打电话告诉我们。",
+   "pinyin": "Nǐ yīnggāi zǎo diǎnr dǎ diànhuà gàosu wǒmen.",
+   "vi": "Lẽ ra anh nên gọi điện báo sớm cho chúng tôi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "您说得对，是我考虑得不周到。我的手机正好没电了。",
+   "pinyin": "Nín shuō de duì, shì wǒ kǎolǜ de bù zhōudào. Wǒ de shǒujī zhènghǎo méi diàn le.",
+   "vi": "Ông nói đúng, là tôi suy nghĩ chưa chu đáo. Điện thoại tôi lại vừa hết pin."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "好吧。会议的内容你问一下小王。",
+   "pinyin": "Hǎo ba. Huìyì de nèiróng nǐ wèn yíxià Xiǎo Wáng.",
+   "vi": "Thôi được. Nội dung cuộc họp anh hỏi Tiểu Vương nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的，我下午把报告写好交给您。以后一定注意。",
+   "pinyin": "Hǎo de, wǒ xiàwǔ bǎ bàogào xiě hǎo jiāo gěi nín. Yǐhòu yídìng zhùyì.",
+   "vi": "Vâng, chiều nay tôi sẽ viết xong báo cáo nộp ông. Sau này nhất định chú ý."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "没关系，下次别忘了提前联系。",
+   "pinyin": "Méi guānxi, xià cì bié wàng le tíqián liánxì.",
+   "vi": "Không sao, lần sau đừng quên liên lạc trước."
+  }
+ ],
+ "lecture": [
+  "Xin lỗi: 对不起 / 真抱歉 / 不好意思 (nhẹ hơn).",
+  "Giải thích: 因为…… / 路上…… / 正好…….",
+  "Nhận lỗi: 是我不好 / 是我考虑得不周到.",
+  "Hứa sửa: 以后一定注意 / 我马上……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin lỗi kèm lý do",
+   "formula": "对不起，(因为) + lý do",
+   "examples": [
+    {
+     "hanzi": "真抱歉，我把你的书弄丢了。",
+     "pinyin": "Zhēn bàoqiàn, wǒ bǎ nǐ de shū nòng diū le.",
+     "vi": "Thật xin lỗi, tôi làm mất sách của bạn rồi."
+    },
+    {
+     "hanzi": "不好意思，我忘了给你回电话。",
+     "pinyin": "Bù hǎoyìsi, wǒ wàng le gěi nǐ huí diànhuà.",
+     "vi": "Ngại quá, tôi quên gọi lại cho bạn."
+    }
+   ]
+  },
+  {
+   "title": "Hứa sửa",
+   "formula": "以后一定 + V · 我马上 + V",
+   "examples": [
+    {
+     "hanzi": "以后一定准时。",
+     "pinyin": "Yǐhòu yídìng zhǔnshí.",
+     "vi": "Sau này nhất định đúng giờ."
+    },
+    {
+     "hanzi": "我马上给你买一本新的。",
+     "pinyin": "Wǒ mǎshàng gěi nǐ mǎi yì běn xīn de.",
+     "vi": "Tôi mua ngay cho bạn một quyển mới."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "怎么回事 = có chuyện gì vậy, hỏi nguyên nhân sự việc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "会议",
+   "pinyin": "huìyì",
+   "hanViet": "hội nghị",
+   "pos": "Danh từ",
+   "vi": "cuộc họp",
+   "example": {
+    "hanzi": "开会议",
+    "pinyin": "kāi huìyì",
+    "vi": "mở cuộc họp"
+   }
+  },
+  {
+   "hanzi": "交通",
+   "pinyin": "jiāotōng",
+   "hanViet": "giao thông",
+   "pos": "Danh từ",
+   "vi": "giao thông",
+   "example": {
+    "hanzi": "交通事故",
+    "pinyin": "jiāotōng shìgù",
+    "vi": "tai nạn giao thông"
+   }
+  },
+  {
+   "hanzi": "堵车",
+   "pinyin": "dǔ chē",
+   "hanViet": "đổ xa",
+   "pos": "Động từ",
+   "vi": "tắc đường",
+   "example": {
+    "hanzi": "路上堵车",
+    "pinyin": "lù shang dǔ chē",
+    "vi": "trên đường tắc"
+   }
+  },
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ",
+   "vi": "nên",
+   "example": {
+    "hanzi": "应该早点儿来",
+    "pinyin": "yīnggāi zǎo diǎnr lái",
+    "vi": "nên đến sớm"
+   }
+  },
+  {
+   "hanzi": "考虑",
+   "pinyin": "kǎolǜ",
+   "hanViet": "khảo lự",
+   "pos": "Động từ",
+   "vi": "suy nghĩ, cân nhắc",
+   "example": {
+    "hanzi": "考虑一下",
+    "pinyin": "kǎolǜ yíxià",
+    "vi": "cân nhắc một chút"
+   }
+  },
+  {
+   "hanzi": "报告",
+   "pinyin": "bàogào",
+   "hanViet": "báo cáo",
+   "pos": "Danh từ",
+   "vi": "báo cáo",
+   "example": {
+    "hanzi": "写报告",
+    "pinyin": "xiě bàogào",
+    "vi": "viết báo cáo"
+   }
+  },
+  {
+   "hanzi": "抱歉",
+   "pinyin": "bàoqiàn",
+   "hanViet": "bão khiểm",
+   "pos": "Tính từ",
+   "vi": "xin lỗi, ân hận",
+   "example": {
+    "hanzi": "真抱歉",
+    "pinyin": "zhēn bàoqiàn",
+    "vi": "thật xin lỗi"
+   }
+  },
+  {
+   "hanzi": "提前",
+   "pinyin": "tíqián",
+   "hanViet": "đề tiền",
+   "pos": "Động từ",
+   "vi": "trước, sớm hơn",
+   "example": {
+    "hanzi": "提前联系",
+    "pinyin": "tíqián liánxì",
+    "vi": "liên lạc trước"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ bị tắc đường bao lâu?",
+   "audio": "路上出了交通事故，堵车堵了四十分钟。",
+   "options": [
+    "40 phút",
+    "14 phút",
+    "4 tiếng"
+   ],
+   "answer": 0,
+   "explain": "堵了四十分钟."
+  },
+  {
+   "type": "choice",
+   "prompt": "抱歉 nghĩa là gì?",
+   "options": [
+    "cuộc họp",
+    "giao thông",
+    "xin lỗi",
+    "nên"
+   ],
+   "answer": 2,
+   "explain": "抱歉 (bàoqiàn): xin lỗi, ân hận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn quên gọi lại cho bạn mình. Bạn nói gì?",
+   "options": [
+    "不好意思，我忘了给你回电话。",
+    "没关系，我忘了。",
+    "你为什么不给我打电话？"
+   ],
+   "answer": 0,
+   "explain": "Xin lỗi + nêu việc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đại Vệ hứa chiều nay làm gì?",
+   "options": [
+    "Viết xong báo cáo",
+    "Đi họp lại",
+    "Mua điện thoại mới"
+   ],
+   "answer": 0,
+   "explain": "把报告写好交给您."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "提前",
+     "trước"
+    ],
+    [
+     "考虑",
+     "suy nghĩ"
+    ],
+    [
+     "交通",
+     "giao thông"
+    ],
+    [
+     "应该",
+     "nên"
+    ]
+   ],
+   "explain": "提前 trước · 考虑 suy nghĩ · 交通 giao thông · 应该 nên."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "以后",
+    "一定",
+    "注意"
+   ],
+   "vi": "Sau này nhất định chú ý.",
+   "explain": "Hứa sửa."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "应该",
+   "answer": "yīnggāi",
+   "vi": "nên",
+   "explain": "应该 đọc là yīnggāi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "路上出了交通事故，堵车堵了四十分钟。",
+   "pinyin": "Lù shang chū le jiāotōng shìgù, dǔ chē dǔ le sìshí fēnzhōng.",
+   "vi": "Trên đường có tai nạn giao thông, tắc đường bốn mươi phút."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "您说得对，是我考虑得不周到。我的手机正好没电了。",
+   "pinyin": "Nín shuō de duì, shì wǒ kǎolǜ de bù zhōudào. Wǒ de shǒujī zhènghǎo méi diàn le.",
+   "vi": "Ông nói đúng, là tôi suy nghĩ chưa chu đáo. Điện thoại tôi lại vừa hết pin."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的，我下午把报告写好交给您。以后一定注意。",
+   "pinyin": "Hǎo de, wǒ xiàwǔ bǎ bàogào xiě hǎo jiāo gěi nín. Yǐhòu yídìng zhùyì.",
+   "vi": "Vâng, chiều nay tôi sẽ viết xong báo cáo nộp ông. Sau này nhất định chú ý."
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "id": "hsk2-grammar-listen-22",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 22,
+ "title": "Vừa ăn vừa xem tivi",
+ "desc": "Nói hai hành động diễn ra cùng lúc với 一边……一边……",
+ "grammar": "一边……一边……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "mom": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "小兰，别一边吃饭一边看手机！",
+   "pinyin": "Xiǎolán, bié yìbiān chī fàn yìbiān kàn shǒujī!",
+   "vi": "Tiểu Lan, đừng vừa ăn cơm vừa xem điện thoại!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对不起，妈妈。我在看明天的天气。",
+   "pinyin": "Duìbuqǐ, māma. Wǒ zài kàn míngtiān de tiānqì.",
+   "vi": "Con xin lỗi mẹ. Con đang xem thời tiết ngày mai."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你爸爸也喜欢一边吃饭一边看电视。",
+   "pinyin": "Nǐ bàba yě xǐhuan yìbiān chī fàn yìbiān kàn diànshì.",
+   "vi": "Bố con cũng thích vừa ăn vừa xem tivi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "哈哈，我们一家人都一样。",
+   "pinyin": "Hāha, wǒmen yì jiā rén dōu yíyàng.",
+   "vi": "Haha, cả nhà mình đều giống nhau."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "吃完饭，你可以一边听音乐一边写作业。",
+   "pinyin": "Chī wán fàn, nǐ kěyǐ yìbiān tīng yīnyuè yìbiān xiě zuòyè.",
+   "vi": "Ăn xong, con có thể vừa nghe nhạc vừa làm bài."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太好了！我们一边洗碗一边聊天吧。",
+   "pinyin": "Tài hǎo le! Wǒmen yìbiān xǐ wǎn yìbiān liáotiān ba.",
+   "vi": "Tuyệt quá! Mình vừa rửa bát vừa nói chuyện nhé."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "好，你今天在学校怎么样？",
+   "pinyin": "Hǎo, nǐ jīntiān zài xuéxiào zěnmeyàng?",
+   "vi": "Được, hôm nay ở trường con thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "很好，老师表扬我了！",
+   "pinyin": "Hěn hǎo, lǎoshī biǎoyáng wǒ le!",
+   "vi": "Tốt lắm ạ, cô giáo khen con!"
+  }
+ ],
+ "lecture": [
+  "一边 V1 一边 V2 = vừa V1 vừa V2: một người làm hai việc cùng lúc.",
+  "Chủ ngữ đứng trước 一边 thứ nhất: 他一边走一边唱歌.",
+  "Khuyên ai đừng làm hai việc cùng lúc: 别一边…一边….",
+  "Khẩu ngữ có thể nói gọn: 边吃边聊."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vừa … vừa …",
+   "formula": "S + 一边 + V1 + 一边 + V2",
+   "examples": [
+    {
+     "hanzi": "他一边走一边唱歌。",
+     "pinyin": "Tā yìbiān zǒu yìbiān chànggē.",
+     "vi": "Anh ấy vừa đi vừa hát."
+    },
+    {
+     "hanzi": "我们一边喝茶一边聊天。",
+     "pinyin": "Wǒmen yìbiān hē chá yìbiān liáotiān.",
+     "vi": "Chúng tôi vừa uống trà vừa trò chuyện."
+    }
+   ]
+  },
+  {
+   "title": "Khuyên đừng",
+   "formula": "别 + 一边 V1 + 一边 V2",
+   "examples": [
+    {
+     "hanzi": "别一边开车一边打电话。",
+     "pinyin": "Bié yìbiān kāichē yìbiān dǎ diànhuà.",
+     "vi": "Đừng vừa lái xe vừa gọi điện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hai động từ phải là những việc có thể làm cùng lúc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "一边",
+   "pinyin": "yìbiān",
+   "hanViet": "nhất biên",
+   "pos": "Phó từ",
+   "vi": "vừa … (vừa …)",
+   "example": {
+    "hanzi": "一边听一边写",
+    "pinyin": "yìbiān tīng yìbiān xiě",
+    "vi": "vừa nghe vừa viết"
+   }
+  },
+  {
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "hanViet": "thủ cơ",
+   "pos": "Danh từ",
+   "vi": "điện thoại di động",
+   "example": {
+    "hanzi": "我的手机没电了。",
+    "pinyin": "Wǒ de shǒujī méi diàn le.",
+    "vi": "Điện thoại tôi hết pin rồi."
+   }
+  },
+  {
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "hanViet": "điện thị",
+   "pos": "Danh từ",
+   "vi": "tivi",
+   "example": {
+    "hanzi": "晚上看电视。",
+    "pinyin": "Wǎnshang kàn diànshì.",
+    "vi": "Tối xem tivi."
+   }
+  },
+  {
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "hanViet": "ba ba",
+   "pos": "Danh từ",
+   "vi": "bố",
+   "example": {
+    "hanzi": "我爸爸是医生。",
+    "pinyin": "Wǒ bàba shì yīshēng.",
+    "vi": "Bố tôi là bác sĩ."
+   }
+  },
+  {
+   "hanzi": "音乐",
+   "pinyin": "yīnyuè",
+   "hanViet": "âm nhạc",
+   "pos": "Danh từ",
+   "vi": "âm nhạc",
+   "example": {
+    "hanzi": "我喜欢听音乐。",
+    "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+    "vi": "Tôi thích nghe nhạc."
+   }
+  },
+  {
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "hanViet": "tẩy",
+   "pos": "Động từ",
+   "vi": "rửa, giặt",
+   "example": {
+    "hanzi": "洗手",
+    "pinyin": "xǐ shǒu",
+    "vi": "rửa tay"
+   }
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "hanViet": "oản",
+   "pos": "Danh từ",
+   "vi": "cái bát",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "聊天",
+   "pinyin": "liáotiān",
+   "hanViet": "liêu thiên",
+   "pos": "Động từ",
+   "vi": "trò chuyện",
+   "example": {
+    "hanzi": "我们在聊天。",
+    "pinyin": "Wǒmen zài liáotiān.",
+    "vi": "Chúng tôi đang trò chuyện."
+   }
+  },
+  {
+   "hanzi": "表扬",
+   "pinyin": "biǎoyáng",
+   "hanViet": "biểu dương",
+   "pos": "Động từ",
+   "vi": "khen ngợi",
+   "example": {
+    "hanzi": "老师表扬了他。",
+    "pinyin": "Lǎoshī biǎoyáng le tā.",
+    "vi": "Cô giáo khen cậu ấy."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bố Tiểu Lan thích làm gì khi ăn cơm?",
+   "audio": "你爸爸也喜欢一边吃饭一边看电视。",
+   "options": [
+    "Xem tivi",
+    "Xem điện thoại",
+    "Nghe nhạc"
+   ],
+   "answer": 0,
+   "explain": "一边吃饭一边看电视 = vừa ăn vừa xem tivi."
+  },
+  {
+   "type": "choice",
+   "prompt": "手机 nghĩa là gì?",
+   "options": [
+    "điện thoại di động",
+    "cái bát",
+    "vừa … (vừa …)",
+    "bố"
+   ],
+   "answer": 0,
+   "explain": "手机 (shǒujī): điện thoại di động."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他一边走",
+   "after": "唱歌。",
+   "options": [
+    "一边",
+    "一起",
+    "一样"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy vừa đi vừa hát.",
+   "explain": "一边 … 一边 …"
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "一边",
+    "喝茶",
+    "一边",
+    "聊天"
+   ],
+   "vi": "Chúng tôi vừa uống trà vừa trò chuyện.",
+   "explain": "S + 一边 V1 + 一边 V2."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "洗",
+     "rửa"
+    ],
+    [
+     "碗",
+     "cái bát"
+    ],
+    [
+     "一边",
+     "vừa … (vừa …)"
+    ],
+    [
+     "手机",
+     "điện thoại di động"
+    ]
+   ],
+   "explain": "洗 rửa · 碗 cái bát · 一边 vừa … (vừa …) · 手机 điện thoại di động."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đừng vừa lái xe vừa gọi điện\" nói thế nào?",
+   "options": [
+    "别一边开车一边打电话。",
+    "别开车一边打电话一边。",
+    "一边别开车一边打电话。"
+   ],
+   "answer": 0,
+   "explain": "别 + 一边 V1 一边 V2."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "音乐",
+   "answer": "yīnyuè",
+   "vi": "âm nhạc",
+   "explain": "音乐 đọc là yīnyuè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "吃完饭，你可以一边听音乐一边写作业。",
+   "pinyin": "Chī wán fàn, nǐ kěyǐ yìbiān tīng yīnyuè yìbiān xiě zuòyè.",
+   "vi": "Ăn xong, con có thể vừa nghe nhạc vừa làm bài."
+  }
+ ]
+}

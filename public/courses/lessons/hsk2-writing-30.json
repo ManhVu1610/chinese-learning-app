@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-30",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 30,
+ "title": "Viết câu với 得",
+ "desc": "Viết câu đánh giá mức độ hành động bằng bổ ngữ trạng thái V + 得 + Adj.",
+ "grammar": "V + 得 + Adj",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你的汉字写得怎么样？",
+   "pinyin": "Xiǎolán, nǐ de Hànzì xiě de zěnmeyàng?",
+   "vi": "Tiểu Lan, chữ Hán của em viết thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我写得不太好，可是写得很认真。",
+   "pinyin": "Wǒ xiě de bú tài hǎo, kěshì xiě de hěn rènzhēn.",
+   "vi": "Em viết không đẹp lắm, nhưng viết rất cẩn thận."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "动词后边有宾语的时候怎么写？",
+   "pinyin": "Dòngcí hòubian yǒu bīnyǔ de shíhou zěnme xiě?",
+   "vi": "Khi sau động từ có tân ngữ thì viết thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "重复动词：她说汉语说得很流利。也可以说：她汉语说得很流利。",
+   "pinyin": "Chóngfù dòngcí: tā shuō Hànyǔ shuō de hěn liúlì. Yě kěyǐ shuō: tā Hànyǔ shuō de hěn liúlì.",
+   "vi": "Lặp lại động từ: cô ấy nói tiếng Hán nói rất lưu loát. Cũng có thể: tiếng Hán cô ấy nói rất lưu loát."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。注意“得”是“彳”，不是“亻”，和“的、地”不一样。",
+   "pinyin": "Duì. Zhùyì “de” shì “彳”, bú shì “亻”, hé “de, de” bù yíyàng.",
+   "vi": "Đúng. Chú ý \"得\" có bộ 彳, không phải 亻, khác với \"的, 地\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "老师，您讲得非常清楚！",
+   "pinyin": "Lǎoshī, nín jiǎng de fēicháng qīngchu!",
+   "vi": "Cô giảng rất rõ ràng ạ!"
+  }
+ ],
+ "lecture": [
+  "V + 得 + (很/非常/不太) + Adj: đánh giá hành động.",
+  "Có tân ngữ: V + O + V + 得 + Adj, hoặc O + V + 得 + Adj.",
+  "Phủ định: V + 得 + 不 + Adj (写得不好).",
+  "的 (sau định ngữ, trước danh từ) · 地 (trước động từ) · 得 (sau động từ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bổ ngữ trạng thái",
+   "formula": "S + V + 得 + Adj",
+   "examples": [
+    {
+     "hanzi": "他跑得很快。",
+     "pinyin": "Tā pǎo de hěn kuài.",
+     "vi": "Anh ấy chạy rất nhanh."
+    }
+   ]
+  },
+  {
+   "title": "Có tân ngữ",
+   "formula": "S + (V) + O + V + 得 + Adj",
+   "examples": [
+    {
+     "hanzi": "她汉语说得很流利。",
+     "pinyin": "Tā Hànyǔ shuō de hěn liúlì.",
+     "vi": "Cô ấy nói tiếng Hán rất lưu loát."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "得 bộ 彳 (sách, bước chân) 3 nét: 丿 丿 丨; đừng viết thành 亻."
+ ],
+ "vocab": [
+  {
+   "hanzi": "得",
+   "pinyin": "de",
+   "hanViet": "đắc",
+   "pos": "Trợ từ",
+   "vi": "(nối bổ ngữ)",
+   "example": {
+    "hanzi": "写得好",
+    "pinyin": "xiě de hǎo",
+    "vi": "viết đẹp"
+   }
+  },
+  {
+   "hanzi": "认真",
+   "pinyin": "rènzhēn",
+   "hanViet": "nhận chân",
+   "pos": "Tính từ",
+   "vi": "nghiêm túc, cẩn thận",
+   "example": {
+    "hanzi": "很认真",
+    "pinyin": "hěn rènzhēn",
+    "vi": "rất cẩn thận"
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "hanViet": "lưu lợi",
+   "pos": "Tính từ",
+   "vi": "lưu loát",
+   "example": {
+    "hanzi": "说得流利",
+    "pinyin": "shuō de liúlì",
+    "vi": "nói lưu loát"
+   }
+  },
+  {
+   "hanzi": "讲",
+   "pinyin": "jiǎng",
+   "hanViet": "giảng",
+   "pos": "Động từ",
+   "vi": "giảng, nói",
+   "example": {
+    "hanzi": "讲课",
+    "pinyin": "jiǎngkè",
+    "vi": "giảng bài"
+   }
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "hanViet": "thanh sở",
+   "pos": "Tính từ",
+   "vi": "rõ ràng",
+   "example": {
+    "hanzi": "很清楚",
+    "pinyin": "hěn qīngchu",
+    "vi": "rất rõ"
+   }
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "hanViet": "khoái",
+   "pos": "Tính từ",
+   "vi": "nhanh",
+   "example": {
+    "hanzi": "跑得快",
+    "pinyin": "pǎo de kuài",
+    "vi": "chạy nhanh"
+   }
+  },
+  {
+   "hanzi": "宾语",
+   "pinyin": "bīnyǔ",
+   "hanViet": "tân ngữ",
+   "pos": "Danh từ",
+   "vi": "tân ngữ",
+   "example": {
+    "hanzi": "动词和宾语",
+    "pinyin": "dòngcí hé bīnyǔ",
+    "vi": "động từ và tân ngữ"
+   }
+  },
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "lặp lại",
+   "example": {
+    "hanzi": "重复一遍",
+    "pinyin": "chóngfù yí biàn",
+    "vi": "lặp lại một lần"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "宾语 nghĩa là gì?",
+   "options": [
+    "lặp lại",
+    "rõ ràng",
+    "nhanh",
+    "tân ngữ"
+   ],
+   "answer": 3,
+   "explain": "宾语 (bīnyǔ): tân ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "她说汉语说得很好。",
+    "她说汉语得很好。",
+    "她说得汉语很好。"
+   ],
+   "answer": 0,
+   "explain": "V + O + V + 得 + Adj."
+  },
+  {
+   "type": "choice",
+   "prompt": "得 có bộ gì?",
+   "options": [
+    "彳",
+    "亻",
+    "扌"
+   ],
+   "answer": 0,
+   "explain": "得 bộ 彳."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "流利",
+     "lưu loát"
+    ],
+    [
+     "重复",
+     "lặp lại"
+    ],
+    [
+     "清楚",
+     "rõ ràng"
+    ],
+    [
+     "宾语",
+     "tân ngữ"
+    ]
+   ],
+   "explain": "流利 lưu loát · 重复 lặp lại · 清楚 rõ ràng · 宾语 tân ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 这是我___书.",
+   "options": [
+    "的",
+    "得",
+    "地"
+   ],
+   "answer": 0,
+   "explain": "的 đứng trước danh từ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他跑",
+   "after": "很快。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy chạy rất nhanh.",
+   "explain": "V + 得 + Adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "汉语",
+    "说",
+    "得",
+    "很",
+    "流利"
+   ],
+   "vi": "Cô ấy nói tiếng Hán rất lưu loát.",
+   "explain": "O + V + 得 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "流利",
+   "answer": "liúlì",
+   "vi": "lưu loát",
+   "explain": "流利 đọc là liúlì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "清楚",
+   "answer": "qīngchu",
+   "vi": "rõ ràng",
+   "explain": "清楚 đọc là qīngchu."
+  }
+ ]
+}

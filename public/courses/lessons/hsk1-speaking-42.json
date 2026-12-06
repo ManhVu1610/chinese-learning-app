@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-42",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 42,
+ "title": "Ôn: mua bán",
+ "desc": "Ôn trọn một lượt mua hàng: hỏi giá, mặc cả, chốt mua, trả tiền.",
+ "grammar": "多少钱 · 要",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "sy": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "你好，这个包多少钱？",
+   "pinyin": "Nǐ hǎo, zhège bāo duōshao qián?",
+   "vi": "Chào chị, cái túi này bao nhiêu tiền?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "一百二十块。",
+   "pinyin": "Yìbǎi èrshí kuài.",
+   "vi": "Một trăm hai mươi tệ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太贵了，一百块可以吗？",
+   "pinyin": "Tài guì le, yìbǎi kuài kěyǐ ma?",
+   "vi": "Đắt quá, một trăm tệ được không?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "一百一，不能再便宜了。",
+   "pinyin": "Yìbǎi yī, bù néng zài piányi le.",
+   "vi": "Một trăm mười, không bớt được nữa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，我要了。可以用手机付钱吗？",
+   "pinyin": "Hǎo, wǒ yào le. Kěyǐ yòng shǒujī fù qián ma?",
+   "vi": "Được, tôi lấy. Trả bằng điện thoại được không?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "可以，请扫这儿。",
+   "pinyin": "Kěyǐ, qǐng sǎo zhèr.",
+   "vi": "Được, chị quét chỗ này."
+  }
+ ],
+ "lecture": [
+  "Bài ôn: một lượt mua hàng đầy đủ.",
+  "Hỏi giá → chê đắt và đề nghị giá → chốt 我要了 → hỏi cách trả tiền.",
+  "一百一 = 110 (nói tắt); 一百二十 = 120."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chốt mua",
+   "formula": "好，我要了",
+   "examples": [
+    {
+     "hanzi": "好，我要这个。",
+     "pinyin": "Hǎo, wǒ yào zhège.",
+     "vi": "Được, tôi lấy cái này."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi cách trả tiền",
+   "formula": "可以 + 用 + phương tiện + 付钱吗？",
+   "examples": [
+    {
+     "hanzi": "可以用卡付钱吗？",
+     "pinyin": "Kěyǐ yòng kǎ fù qián ma?",
+     "vi": "Trả bằng thẻ được không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Ở Trung Quốc thường trả tiền bằng quét mã điện thoại (扫码)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "hanViet": "bao",
+   "pos": "Danh từ",
+   "vi": "túi",
+   "example": {
+    "hanzi": "这个包很好看。",
+    "pinyin": "Zhège bāo hěn hǎokàn.",
+    "vi": "Cái túi này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了",
+    "pinyin": "tài guì le",
+    "vi": "đắt quá"
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "很便宜",
+    "pinyin": "hěn piányi",
+    "vi": "rất rẻ"
+   }
+  },
+  {
+   "hanzi": "能",
+   "pinyin": "néng",
+   "hanViet": "năng",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể",
+   "example": {
+    "hanzi": "不能",
+    "pinyin": "bù néng",
+    "vi": "không thể"
+   }
+  },
+  {
+   "hanzi": "付钱",
+   "pinyin": "fù qián",
+   "hanViet": "phó tiền",
+   "pos": "Động từ",
+   "vi": "trả tiền",
+   "example": {
+    "hanzi": "在哪儿付钱？",
+    "pinyin": "Zài nǎr fù qián?",
+    "vi": "Trả tiền ở đâu?"
+   }
+  },
+  {
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "hanViet": "thủ cơ",
+   "pos": "Danh từ",
+   "vi": "điện thoại",
+   "example": {
+    "hanzi": "用手机付钱",
+    "pinyin": "yòng shǒujī fù qián",
+    "vi": "trả bằng điện thoại"
+   }
+  },
+  {
+   "hanzi": "扫",
+   "pinyin": "sǎo",
+   "hanViet": "tảo",
+   "pos": "Động từ",
+   "vi": "quét",
+   "example": {
+    "hanzi": "扫这儿",
+    "pinyin": "sǎo zhèr",
+    "vi": "quét chỗ này"
+   }
+  },
+  {
+   "hanzi": "卡",
+   "pinyin": "kǎ",
+   "hanViet": "ca",
+   "pos": "Danh từ",
+   "vi": "thẻ",
+   "example": {
+    "hanzi": "银行卡",
+    "pinyin": "yínháng kǎ",
+    "vi": "thẻ ngân hàng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: cuối cùng túi bán giá bao nhiêu?",
+   "audio": "一百一，不能再便宜了。",
+   "options": [
+    "100 tệ",
+    "110 tệ",
+    "120 tệ"
+   ],
+   "answer": 1,
+   "explain": "一百一 = 110."
+  },
+  {
+   "type": "choice",
+   "prompt": "付钱 nghĩa là gì?",
+   "options": [
+    "trả tiền",
+    "thẻ",
+    "quét",
+    "có thể"
+   ],
+   "answer": 0,
+   "explain": "付钱 (fù qián): trả tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn đồng ý mua. Nói gì?",
+   "options": [
+    "好，我要了。",
+    "好，我卖了。",
+    "好，你要了。"
+   ],
+   "answer": 0,
+   "explain": "我要了 = tôi lấy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn trả bằng thẻ. Hỏi thế nào?",
+   "options": [
+    "可以用卡付钱吗？",
+    "可以卡用付钱吗？",
+    "卡可以付钱我吗？"
+   ],
+   "answer": 0,
+   "explain": "可以 + 用 + phương tiện + 付钱吗？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "贵",
+     "đắt"
+    ],
+    [
+     "扫",
+     "quét"
+    ],
+    [
+     "付钱",
+     "trả tiền"
+    ],
+    [
+     "能",
+     "có thể"
+    ]
+   ],
+   "explain": "贵 đắt · 扫 quét · 付钱 trả tiền · 能 có thể."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "包",
+    "多少",
+    "钱"
+   ],
+   "vi": "Cái túi này bao nhiêu tiền?",
+   "explain": "N + 多少钱？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "手机",
+   "answer": "shǒujī",
+   "vi": "điện thoại",
+   "explain": "手机 đọc là shǒujī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "太贵了，一百块可以吗？",
+   "pinyin": "Tài guì le, yìbǎi kuài kěyǐ ma?",
+   "vi": "Đắt quá, một trăm tệ được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一百一，不能再便宜了。",
+   "pinyin": "Yìbǎi yī, bù néng zài piányi le.",
+   "vi": "Một trăm mười, không bớt được nữa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好，我要了。可以用手机付钱吗？",
+   "pinyin": "Hǎo, wǒ yào le. Kěyǐ yòng shǒujī fù qián ma?",
+   "vi": "Được, tôi lấy. Trả bằng điện thoại được không?"
+  }
+ ]
+}

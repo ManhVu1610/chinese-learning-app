@@ -1,0 +1,320 @@
+{
+ "id": "hsk3-reading-10",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 10,
+ "title": "Tin nhắn nhóm lớp",
+ "desc": "Đọc chuỗi tin nhắn trong nhóm chat của lớp: thông báo, câu hỏi, trả lời và kế hoạch.",
+ "grammar": "群消息",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "bz": {
+   "name": "班长",
+   "hanViet": "Lớp trưởng",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "bz",
+   "hanzi": "@所有人　明天上午的口语课改到306教室，别走错了。",
+   "pinyin": "@ suǒyǒu rén　Míngtiān shàngwǔ de kǒuyǔ kè gǎi dào sān líng liù jiàoshì, bié zǒu cuò le.",
+   "vi": "@Mọi người: Tiết khẩu ngữ sáng mai đổi sang phòng 306, đừng đi nhầm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "收到！请问老师说要带什么吗？",
+   "pinyin": "Shōudào! Qǐngwèn lǎoshī shuō yào dài shénme ma?",
+   "vi": "Đã nhận! Xin hỏi cô có bảo mang gì không?"
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "带上次发的练习，还要准备一个两分钟的自我介绍。",
+   "pinyin": "Dài shàng cì fā de liànxí, hái yào zhǔnbèi yí ge liǎng fēnzhōng de zìwǒ jièshào.",
+   "vi": "Mang bài tập phát lần trước, còn phải chuẩn bị bài tự giới thiệu hai phút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我上次请假了，没拿到练习，谁能拍照发给我？",
+   "pinyin": "Wǒ shàng cì qǐng jià le, méi ná dào liànxí, shéi néng pāi zhào fā gěi wǒ?",
+   "vi": "Lần trước mình xin nghỉ, không nhận được bài tập, ai có thể chụp ảnh gửi mình không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我发给你了，你看看清楚不清楚。",
+   "pinyin": "Wǒ fā gěi nǐ le, nǐ kànkan qīngchu bu qīngchu.",
+   "vi": "Mình gửi cậu rồi, cậu xem có rõ không."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "很清楚，谢谢安娜！",
+   "pinyin": "Hěn qīngchu, xièxie Ānnà!",
+   "vi": "Rất rõ, cảm ơn An Na!"
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "还有，周五晚上班里聚餐，想参加的同学请在群里报名，周三以前报名。",
+   "pinyin": "Hái yǒu, zhōuwǔ wǎnshang bān li jùcān, xiǎng cānjiā de tóngxué qǐng zài qún li bàomíng, zhōusān yǐqián bàomíng.",
+   "vi": "Còn nữa, tối thứ sáu lớp liên hoan, bạn nào muốn tham gia xin đăng ký trong nhóm, trước thứ tư."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我报名！+1",
+   "pinyin": "Wǒ bàomíng! Jiā yī",
+   "vi": "Mình đăng ký! +1"
+  }
+ ],
+ "lecture": [
+  "Tin nhắn nhóm: @所有人 = gửi cho mọi người; 收到 = đã nhận.",
+  "Câu ngắn, khẩu ngữ, nhiều câu hỏi – trả lời liên tiếp.",
+  "Tìm thông tin chính: đổi phòng, cần mang gì, ai cần giúp, hạn đăng ký.",
+  "+1 trong nhóm chat nghĩa là \"tôi cũng tham gia\"."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đổi lịch, địa điểm",
+   "formula": "N + 改到 + nơi/thời gian",
+   "examples": [
+    {
+     "hanzi": "明天的考试改到下午了。",
+     "pinyin": "Míngtiān de kǎoshì gǎi dào xiàwǔ le.",
+     "vi": "Bài thi mai đổi sang buổi chiều."
+    },
+    {
+     "hanzi": "聚会改到我家了。",
+     "pinyin": "Jùhuì gǎi dào wǒ jiā le.",
+     "vi": "Buổi gặp mặt đổi sang nhà tôi."
+    }
+   ]
+  },
+  {
+   "title": "Hạn chót",
+   "formula": "请在 + thời gian + 以前 + V",
+   "examples": [
+    {
+     "hanzi": "请在周三以前交作业。",
+     "pinyin": "Qǐng zài zhōusān yǐqián jiāo zuòyè.",
+     "vi": "Xin nộp bài trước thứ tư."
+    },
+    {
+     "hanzi": "报名请在月底以前。",
+     "pinyin": "Bàomíng qǐng zài yuèdǐ yǐqián.",
+     "vi": "Xin đăng ký trước cuối tháng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "走错 = đi nhầm; 看错 = nhìn nhầm; 错 làm bổ ngữ kết quả."
+ ],
+ "vocab": [
+  {
+   "hanzi": "所有",
+   "pinyin": "suǒyǒu",
+   "hanViet": "sở hữu",
+   "pos": "Tính từ",
+   "vi": "tất cả",
+   "example": {
+    "hanzi": "所有人",
+    "pinyin": "suǒyǒu rén",
+    "vi": "tất cả mọi người"
+   }
+  },
+  {
+   "hanzi": "口语",
+   "pinyin": "kǒuyǔ",
+   "hanViet": "khẩu ngữ",
+   "pos": "Danh từ",
+   "vi": "khẩu ngữ, nói",
+   "example": {
+    "hanzi": "口语课",
+    "pinyin": "kǒuyǔ kè",
+    "vi": "lớp khẩu ngữ"
+   }
+  },
+  {
+   "hanzi": "收到",
+   "pinyin": "shōudào",
+   "hanViet": "thu đáo",
+   "pos": "Động từ",
+   "vi": "nhận được",
+   "example": {
+    "hanzi": "收到了",
+    "pinyin": "shōudào le",
+    "vi": "nhận được rồi"
+   }
+  },
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐng jià",
+   "hanViet": "thỉnh giá",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "请一天假",
+    "pinyin": "qǐng yì tiān jià",
+    "vi": "xin nghỉ một ngày"
+   }
+  },
+  {
+   "hanzi": "拍照",
+   "pinyin": "pāi zhào",
+   "hanViet": "phách chiếu",
+   "pos": "Động từ",
+   "vi": "chụp ảnh",
+   "example": {
+    "hanzi": "拍照发给我",
+    "pinyin": "pāi zhào fā gěi wǒ",
+    "vi": "chụp ảnh gửi tôi"
+   }
+  },
+  {
+   "hanzi": "聚餐",
+   "pinyin": "jùcān",
+   "hanViet": "tụ xan",
+   "pos": "Động từ",
+   "vi": "liên hoan, ăn chung",
+   "example": {
+    "hanzi": "班里聚餐",
+    "pinyin": "bān li jùcān",
+    "vi": "lớp liên hoan"
+   }
+  },
+  {
+   "hanzi": "群",
+   "pinyin": "qún",
+   "hanViet": "quần",
+   "pos": "Danh từ",
+   "vi": "nhóm (chat)",
+   "example": {
+    "hanzi": "微信群",
+    "pinyin": "Wēixìn qún",
+    "vi": "nhóm WeChat"
+   }
+  },
+  {
+   "hanzi": "报名",
+   "pinyin": "bàomíng",
+   "hanViet": "báo danh",
+   "pos": "Động từ",
+   "vi": "đăng ký",
+   "example": {
+    "hanzi": "在群里报名",
+    "pinyin": "zài qún li bàomíng",
+    "vi": "đăng ký trong nhóm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "报名 nghĩa là gì?",
+   "options": [
+    "khẩu ngữ",
+    "đăng ký",
+    "nhóm (chat)",
+    "xin nghỉ"
+   ],
+   "answer": 1,
+   "explain": "报名 (bàomíng): đăng ký."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tiết khẩu ngữ ngày mai học ở đâu?",
+   "options": [
+    "Phòng 306",
+    "Phòng 603",
+    "Phòng 360"
+   ],
+   "answer": 0,
+   "explain": "改到306教室."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Đại Vệ không có bài tập?",
+   "options": [
+    "Lần trước xin nghỉ",
+    "Làm mất",
+    "Quên mang"
+   ],
+   "answer": 0,
+   "explain": "我上次请假了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "拍照",
+     "chụp ảnh"
+    ],
+    [
+     "收到",
+     "nhận được"
+    ],
+    [
+     "所有",
+     "tất cả"
+    ],
+    [
+     "请假",
+     "xin nghỉ"
+    ]
+   ],
+   "explain": "拍照 chụp ảnh · 收到 nhận được · 所有 tất cả · 请假 xin nghỉ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请在周三",
+   "after": "交作业。",
+   "options": [
+    "以前",
+    "以后",
+    "时候"
+   ],
+   "answer": 0,
+   "vi": "Xin nộp bài trước thứ tư.",
+   "explain": "在……以前: trước …."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天的",
+    "考试",
+    "改到",
+    "下午",
+    "了"
+   ],
+   "vi": "Bài thi mai đổi sang buổi chiều.",
+   "explain": "改到 + thời gian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "聚餐",
+   "answer": "jùcān",
+   "vi": "liên hoan",
+   "explain": "聚餐 đọc là jùcān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "还有，周五晚上班里聚餐，想参加的同学请在群里报名，周三以前报名。",
+   "pinyin": "Hái yǒu, zhōuwǔ wǎnshang bān li jùcān, xiǎng cānjiā de tóngxué qǐng zài qún li bàomíng, zhōusān yǐqián bàomíng.",
+   "vi": "Còn nữa, tối thứ sáu lớp liên hoan, bạn nào muốn tham gia xin đăng ký trong nhóm, trước thứ tư."
+  }
+ ]
+}

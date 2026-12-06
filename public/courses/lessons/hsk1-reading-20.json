@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-20",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 20,
+ "title": "Thư gửi bạn",
+ "desc": "Đọc một lá thư ngắn kể cuộc sống ở nơi mới.",
+ "grammar": "你好吗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "亲爱的小红：你好吗？",
+   "pinyin": "Qīn'ài de Xiǎo Hóng: Nǐ hǎo ma?",
+   "vi": "Hồng thân mến: Bạn khỏe không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我来北京已经三个月了，现在很习惯。",
+   "pinyin": "Wǒ lái Běijīng yǐjīng sān ge yuè le, xiànzài hěn xíguàn.",
+   "vi": "Mình đến Bắc Kinh được ba tháng rồi, giờ đã quen lắm."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我住在学校里，房间不大，可是很干净。",
+   "pinyin": "Wǒ zhù zài xuéxiào lǐ, fángjiān bú dà, kěshì hěn gānjìng.",
+   "vi": "Mình ở trong trường, phòng không rộng nhưng rất sạch."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这儿的菜很好吃，就是有点儿咸。",
+   "pinyin": "Zhèr de cài hěn hǎochī, jiùshì yǒudiǎnr xián.",
+   "vi": "Đồ ăn ở đây rất ngon, chỉ là hơi mặn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我很想你，希望你明年来北京看我！",
+   "pinyin": "Wǒ hěn xiǎng nǐ, xīwàng nǐ míngnián lái Běijīng kàn wǒ!",
+   "vi": "Mình rất nhớ bạn, mong năm sau bạn đến Bắc Kinh thăm mình!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你的朋友：小兰",
+   "pinyin": "Nǐ de péngyou: Xiǎo Lán",
+   "vi": "Bạn của bạn: Tiểu Lan"
+  }
+ ],
+ "lecture": [
+  "Bài khóa là thư: mở đầu 亲爱的……, kết thúc 你的朋友：……",
+  "……已经 + thời gian + 了 = đã được bao lâu rồi.",
+  "就是 = chỉ là (nêu điểm chưa tốt)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã được bao lâu",
+   "formula": "S + V + 已经 + thời gian + 了",
+   "examples": [
+    {
+     "hanzi": "我学汉语已经一年了。",
+     "pinyin": "Wǒ xué Hànyǔ yǐjīng yì nián le.",
+     "vi": "Tôi học tiếng Trung được một năm rồi."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ là…",
+   "formula": "A 很好，就是 + điểm chưa tốt",
+   "examples": [
+    {
+     "hanzi": "这个房间很好，就是有点儿小。",
+     "pinyin": "Zhège fángjiān hěn hǎo, jiùshì yǒudiǎnr xiǎo.",
+     "vi": "Phòng này rất tốt, chỉ là hơi nhỏ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "习惯 = quen (với cuộc sống, thói quen mới)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "亲爱",
+   "pinyin": "qīn'ài",
+   "hanViet": "thân ái",
+   "pos": "Tính từ",
+   "vi": "thân mến",
+   "example": {
+    "hanzi": "亲爱的妈妈",
+    "pinyin": "qīn'ài de māma",
+    "vi": "mẹ thân yêu"
+   }
+  },
+  {
+   "hanzi": "习惯",
+   "pinyin": "xíguàn",
+   "hanViet": "tập quán",
+   "pos": "Động từ",
+   "vi": "quen",
+   "example": {
+    "hanzi": "我习惯了。",
+    "pinyin": "Wǒ xíguàn le.",
+    "vi": "Tôi quen rồi."
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch",
+   "example": {
+    "hanzi": "很干净",
+    "pinyin": "hěn gānjìng",
+    "vi": "rất sạch"
+   }
+  },
+  {
+   "hanzi": "咸",
+   "pinyin": "xián",
+   "hanViet": "hàm",
+   "pos": "Tính từ",
+   "vi": "mặn",
+   "example": {
+    "hanzi": "有点儿咸",
+    "pinyin": "yǒudiǎnr xián",
+    "vi": "hơi mặn"
+   }
+  },
+  {
+   "hanzi": "就是",
+   "pinyin": "jiùshì",
+   "hanViet": "tựu thị",
+   "pos": "Liên từ",
+   "vi": "chỉ là",
+   "example": {
+    "hanzi": "就是太贵了",
+    "pinyin": "jiùshì tài guì le",
+    "vi": "chỉ là đắt quá"
+   }
+  },
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "hanViet": "tưởng",
+   "pos": "Động từ",
+   "vi": "nhớ",
+   "example": {
+    "hanzi": "我想你。",
+    "pinyin": "Wǒ xiǎng nǐ.",
+    "vi": "Mình nhớ bạn."
+   }
+  },
+  {
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "hanViet": "hy vọng",
+   "pos": "Động từ",
+   "vi": "mong",
+   "example": {
+    "hanzi": "希望你好",
+    "pinyin": "xīwàng nǐ hǎo",
+    "vi": "mong bạn khỏe"
+   }
+  },
+  {
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "hanViet": "minh niên",
+   "pos": "Danh từ",
+   "vi": "năm sau",
+   "example": {
+    "hanzi": "明年见",
+    "pinyin": "míngnián jiàn",
+    "vi": "hẹn năm sau"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đến Bắc Kinh được bao lâu?",
+   "audio": "我来北京已经三个月了，现在很习惯。",
+   "options": [
+    "1 tháng",
+    "3 tháng",
+    "3 năm"
+   ],
+   "answer": 1,
+   "explain": "三个月 = ba tháng."
+  },
+  {
+   "type": "choice",
+   "prompt": "干净 nghĩa là gì?",
+   "options": [
+    "nhớ",
+    "sạch",
+    "chỉ là",
+    "mong"
+   ],
+   "answer": 1,
+   "explain": "干净 (gānjìng): sạch."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo thư, đồ ăn ở Bắc Kinh thế nào?",
+   "options": [
+    "Ngon nhưng hơi mặn",
+    "Rất cay",
+    "Không ngon"
+   ],
+   "answer": 0,
+   "explain": "很好吃，就是有点儿咸."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tiểu Lan mong bạn làm gì?",
+   "options": [
+    "Viết thư lại",
+    "Năm sau đến thăm",
+    "Gửi quà"
+   ],
+   "answer": 1,
+   "explain": "希望你明年来北京看我."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "想",
+     "nhớ"
+    ],
+    [
+     "咸",
+     "mặn"
+    ],
+    [
+     "明年",
+     "năm sau"
+    ],
+    [
+     "就是",
+     "chỉ là"
+    ]
+   ],
+   "explain": "想 nhớ · 咸 mặn · 明年 năm sau · 就是 chỉ là."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "学汉语",
+    "已经",
+    "一年",
+    "了"
+   ],
+   "vi": "Tôi học tiếng Trung được một năm rồi.",
+   "explain": "S + V + 已经 + thời gian + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "干净",
+   "answer": "gānjìng",
+   "vi": "sạch",
+   "explain": "干净 đọc là gānjìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我住在学校里，房间不大，可是很干净。",
+   "pinyin": "Wǒ zhù zài xuéxiào lǐ, fángjiān bú dà, kěshì hěn gānjìng.",
+   "vi": "Mình ở trong trường, phòng không rộng nhưng rất sạch."
+  }
+ ]
+}

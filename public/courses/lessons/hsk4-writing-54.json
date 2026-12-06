@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-54",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 54,
+ "title": "Lỗi sai thường gặp khi viết",
+ "desc": "Sửa các câu sai (病句) hay gặp: thiếu thành phần, sai trật tự, dùng sai từ nối, lặp từ, sai lượng từ.",
+ "grammar": "病句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们来改病句。第一句：\"我昨天去了图书馆看书了。\"有什么问题？",
+   "pinyin": "Jīntiān wǒmen lái gǎi bìngjù. Dì yī jù: \"Wǒ zuótiān qù le túshūguǎn kàn shū le.\" Yǒu shénme wèntí?",
+   "vi": "Hôm nay sửa câu sai. Câu 1: \"我昨天去了图书馆看书了。\" có vấn đề gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"了\"用了两次。应该说\"我昨天去图书馆看书了\"。",
+   "pinyin": "\"Le\" yòng le liǎng cì. Yīnggāi shuō \"wǒ zuótiān qù túshūguǎn kàn shū le\".",
+   "vi": "\"了\" dùng hai lần. Nên nói \"我昨天去图书馆看书了\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，连动句的\"了\"一般放在第二个动词后面或句末。第二句：\"通过这次活动，使我认识了很多朋友。\"",
+   "pinyin": "Duì, liándòng jù de \"le\" yìbān fàng zài dì èr ge dòngcí hòumiàn huò jùmò. Dì èr jù: \"Tōngguò zhè cì huódòng, shǐ wǒ rènshi le hěn duō péngyou.\"",
+   "vi": "Đúng, \"了\" trong câu liên động thường ở sau động từ thứ hai hoặc cuối câu. Câu 2: \"通过这次活动，使我认识了很多朋友。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这句没有主语。去掉\"使\"：\"通过这次活动，我认识了很多朋友。\"",
+   "pinyin": "Zhè jù méiyǒu zhǔyǔ. Qùdiào \"shǐ\": \"Tōngguò zhè cì huódòng, wǒ rènshi le hěn duō péngyou.\"",
+   "vi": "Câu này không có chủ ngữ. Bỏ \"使\": \"通过这次活动，我认识了很多朋友。\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！第三句：\"虽然他很努力，所以成绩不太好。\"",
+   "pinyin": "Hěn hǎo! Dì sān jù: \"Suīrán tā hěn nǔlì, suǒyǐ chéngjì bú tài hǎo.\"",
+   "vi": "Rất tốt! Câu 3: \"虽然他很努力，所以成绩不太好。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"虽然\"要跟\"但是\"一起用：\"虽然他很努力，但是成绩不太好。\"",
+   "pinyin": "\"Suīrán\" yào gēn \"dànshì\" yìqǐ yòng: \"Suīrán tā hěn nǔlì, dànshì chéngjì bú tài hǎo.\"",
+   "vi": "\"虽然\" phải đi với \"但是\": \"虽然他很努力，但是成绩不太好。\""
+  }
+ ],
+ "lecture": [
+  "Thiếu chủ ngữ: 通过……，使我…… ✗ → 通过……，我…… ✓.",
+  "Thừa 了: 去了图书馆看书了 ✗ → 去图书馆看书了 ✓.",
+  "Sai cặp từ nối: 虽然……所以 ✗ → 虽然……但是 ✓.",
+  "Sai trật tự: 我在家昨天 ✗ → 我昨天在家 ✓; 比 + 很 ✗."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu có 通过",
+   "formula": "通过 + N，S + V",
+   "examples": [
+    {
+     "hanzi": "通过这次活动，我认识了很多朋友。",
+     "pinyin": "Tōngguò zhè cì huódòng, wǒ rènshi le hěn duō péngyou.",
+     "vi": "Qua hoạt động lần này, tôi quen được nhiều bạn."
+    }
+   ]
+  },
+  {
+   "title": "Câu liên động với 了",
+   "formula": "S + 去 + nơi chốn + V + O + 了",
+   "examples": [
+    {
+     "hanzi": "我昨天去图书馆看书了。",
+     "pinyin": "Wǒ zuótiān qù túshūguǎn kàn shū le.",
+     "vi": "Hôm qua tôi đến thư viện đọc sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo kiểm tra: tìm chủ ngữ – vị ngữ trước, rồi xem từ nối có đúng cặp không."
+ ],
+ "vocab": [
+  {
+   "hanzi": "病句",
+   "pinyin": "bìngjù",
+   "hanViet": "bệnh cú",
+   "pos": "Danh từ",
+   "vi": "câu sai",
+   "example": {
+    "hanzi": "改病句",
+    "pinyin": "gǎi bìngjù",
+    "vi": "sửa câu sai"
+   }
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "hanViet": "cải",
+   "pos": "Động từ",
+   "vi": "sửa",
+   "example": {
+    "hanzi": "改错",
+    "pinyin": "gǎi cuò",
+    "vi": "sửa lỗi"
+   }
+  },
+  {
+   "hanzi": "通过",
+   "pinyin": "tōngguò",
+   "hanViet": "thông qua",
+   "pos": "Giới từ",
+   "vi": "thông qua",
+   "example": {
+    "hanzi": "通过学习",
+    "pinyin": "tōngguò xuéxí",
+    "vi": "qua việc học"
+   }
+  },
+  {
+   "hanzi": "活动",
+   "pinyin": "huódòng",
+   "hanViet": "hoạt động",
+   "pos": "Danh từ",
+   "vi": "hoạt động",
+   "example": {
+    "hanzi": "参加活动",
+    "pinyin": "cānjiā huódòng",
+    "vi": "tham gia hoạt động"
+   }
+  },
+  {
+   "hanzi": "使",
+   "pinyin": "shǐ",
+   "hanViet": "sử",
+   "pos": "Động từ",
+   "vi": "khiến",
+   "example": {
+    "hanzi": "使我明白",
+    "pinyin": "shǐ wǒ míngbai",
+    "vi": "khiến tôi hiểu"
+   }
+  },
+  {
+   "hanzi": "努力",
+   "pinyin": "nǔlì",
+   "hanViet": "nỗ lực",
+   "pos": "Tính từ",
+   "vi": "chăm chỉ, cố gắng",
+   "example": {
+    "hanzi": "很努力",
+    "pinyin": "hěn nǔlì",
+    "vi": "rất cố gắng"
+   }
+  },
+  {
+   "hanzi": "句末",
+   "pinyin": "jùmò",
+   "hanViet": "cú mạt",
+   "pos": "Danh từ",
+   "vi": "cuối câu",
+   "example": {
+    "hanzi": "放在句末",
+    "pinyin": "fàng zài jùmò",
+    "vi": "đặt cuối câu"
+   }
+  },
+  {
+   "hanzi": "主语",
+   "pinyin": "zhǔyǔ",
+   "hanViet": "chủ ngữ",
+   "pos": "Danh từ",
+   "vi": "chủ ngữ",
+   "example": {
+    "hanzi": "没有主语",
+    "pinyin": "méiyǒu zhǔyǔ",
+    "vi": "không có chủ ngữ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "改 nghĩa là gì?",
+   "options": [
+    "sửa",
+    "chăm chỉ",
+    "chủ ngữ",
+    "câu sai"
+   ],
+   "answer": 0,
+   "explain": "改 (gǎi): sửa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "通过这次活动，我认识了很多朋友。",
+    "通过这次活动，使我认识了很多朋友。",
+    "这次活动通过，我认识了很多朋友。"
+   ],
+   "answer": 0,
+   "explain": "Có 通过 thì không dùng 使 thiếu chủ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "虽然他很努力，但是成绩不太好。",
+    "虽然他很努力，所以成绩不太好。",
+    "因为他很努力，但是成绩不太好。"
+   ],
+   "answer": 0,
+   "explain": "虽然……但是."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "病句",
+     "câu sai"
+    ],
+    [
+     "改",
+     "sửa"
+    ],
+    [
+     "努力",
+     "chăm chỉ"
+    ],
+    [
+     "句末",
+     "cuối câu"
+    ]
+   ],
+   "explain": "病句 câu sai · 改 sửa · 努力 chăm chỉ · 句末 cuối câu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我昨天在家休息。",
+    "我在家昨天休息。",
+    "我休息在家昨天。"
+   ],
+   "answer": 0,
+   "explain": "Thời gian trước nơi chốn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这本书我已经看",
+   "after": "三遍了。",
+   "options": [
+    "了",
+    "过的",
+    "着"
+   ],
+   "answer": 0,
+   "vi": "Cuốn sách này tôi đã đọc ba lần rồi.",
+   "explain": "V + 了 + số lần + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个故事",
+    "使我",
+    "明白了",
+    "一个道理"
+   ],
+   "vi": "Câu chuyện này khiến tôi hiểu một đạo lý.",
+   "explain": "Chủ ngữ + 使 + người + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "主语",
+   "answer": "zhǔyǔ",
+   "vi": "chủ ngữ",
+   "explain": "主语 đọc là zhǔyǔ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "努力",
+   "answer": "nǔlì",
+   "vi": "chăm chỉ",
+   "explain": "努力 đọc là nǔlì."
+  }
+ ]
+}

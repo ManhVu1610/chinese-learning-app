@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-28",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 28,
+ "title": "Bộ Trúc ⺮",
+ "desc": "Viết các chữ có bộ ⺮ về đồ làm bằng tre và phân biệt với 艹.",
+ "grammar": "⺮",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“⺮”是竹子，叫“竹字头”。",
+   "pinyin": "“⺮” shì zhúzi, jiào “zhúzìtóu”.",
+   "vi": "\"⺮\" là cây tre, gọi là \"trúc đầu\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“笔”上面是竹子，下面是“毛”，以前的笔是这样做的！",
+   "pinyin": "“Bǐ” shàngmian shì zhúzi, xiàmian shì “máo”, yǐqián de bǐ shì zhèyàng zuò de!",
+   "vi": "Trên \"bút\" là tre, dưới là \"mao\" (lông), ngày xưa bút làm như vậy!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“筷子”也是竹子做的。",
+   "pinyin": "Duì. “Kuàizi” yě shì zhúzi zuò de.",
+   "vi": "Đúng. Đũa cũng làm bằng tre."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“第一”、“等”、“回答”的“答”也有“⺮”。",
+   "pinyin": "“Dì yī”, “děng”, “huídá” de “dá” yě yǒu “⺮”.",
+   "vi": "\"Đệ\" trong thứ nhất, \"đẳng\", \"đáp\" trong trả lời cũng có ⺮."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“笑”呢？",
+   "pinyin": "“Xiào” ne?",
+   "vi": "Còn \"tiếu\" thì sao?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "也有！这个很简单，我笑了。",
+   "pinyin": "Yě yǒu! Zhège hěn jiǎndān, wǒ xiào le.",
+   "vi": "Cũng có ạ! Cái này đơn giản quá, em cười rồi."
+  }
+ ],
+ "lecture": [
+  "Bộ 竹 (trúc) = tre. Khi ở trên biến thành ⺮ (6 nét): phẩy, ngang, chấm, phẩy, ngang, chấm.",
+  "⺮ (tre, 6 nét) khác 艹 (cỏ, 3 nét): ⺮ giống hai chữ 𠂉 đứng cạnh nhau.",
+  "笔 = ⺮ + 毛: cán tre và lông thú làm thành bút lông.",
+  "Chữ có ⺮ thường là đồ làm bằng tre: 笔, 筷, 篮, 箱."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tre ở trên",
+   "formula": "⺮ + phần dưới",
+   "examples": [
+    {
+     "hanzi": "笔",
+     "pinyin": "bǐ",
+     "vi": "bút"
+    },
+    {
+     "hanzi": "筷子",
+     "pinyin": "kuàizi",
+     "vi": "đũa"
+    }
+   ]
+  },
+  {
+   "title": "Số thứ tự",
+   "formula": "第 + số",
+   "examples": [
+    {
+     "hanzi": "第一",
+     "pinyin": "dì yī",
+     "vi": "thứ nhất"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "等, 特, 待 đều có 寺 nhưng chỉ 等 có ⺮."
+ ],
+ "vocab": [
+  {
+   "hanzi": "笔",
+   "pinyin": "bǐ",
+   "hanViet": "bút",
+   "pos": "Danh từ",
+   "vi": "bút",
+   "example": {
+    "hanzi": "一支笔",
+    "pinyin": "yì zhī bǐ",
+    "vi": "một cây bút"
+   }
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "hanViet": "đẳng",
+   "pos": "Động từ",
+   "vi": "đợi",
+   "example": {
+    "hanzi": "等一下",
+    "pinyin": "děng yíxià",
+    "vi": "đợi một chút"
+   }
+  },
+  {
+   "hanzi": "第一",
+   "pinyin": "dì yī",
+   "hanViet": "đệ nhất",
+   "pos": "Số từ",
+   "vi": "thứ nhất",
+   "example": {
+    "hanzi": "第一次",
+    "pinyin": "dì yī cì",
+    "vi": "lần đầu tiên"
+   }
+  },
+  {
+   "hanzi": "回答",
+   "pinyin": "huídá",
+   "hanViet": "hồi đáp",
+   "pos": "Động từ",
+   "vi": "trả lời",
+   "example": {
+    "hanzi": "回答问题",
+    "pinyin": "huídá wèntí",
+    "vi": "trả lời câu hỏi"
+   }
+  },
+  {
+   "hanzi": "篮球",
+   "pinyin": "lánqiú",
+   "hanViet": "lam cầu",
+   "pos": "Danh từ",
+   "vi": "bóng rổ",
+   "example": {
+    "hanzi": "打篮球",
+    "pinyin": "dǎ lánqiú",
+    "vi": "chơi bóng rổ"
+   }
+  },
+  {
+   "hanzi": "筷子",
+   "pinyin": "kuàizi",
+   "hanViet": "khoái tử",
+   "pos": "Danh từ",
+   "vi": "đũa",
+   "example": {
+    "hanzi": "用筷子",
+    "pinyin": "yòng kuàizi",
+    "vi": "dùng đũa"
+   }
+  },
+  {
+   "hanzi": "简单",
+   "pinyin": "jiǎndān",
+   "hanViet": "giản đơn",
+   "pos": "Tính từ",
+   "vi": "đơn giản",
+   "example": {
+    "hanzi": "很简单",
+    "pinyin": "hěn jiǎndān",
+    "vi": "rất đơn giản"
+   }
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "hanViet": "tiếu",
+   "pos": "Động từ",
+   "vi": "cười",
+   "example": {
+    "hanzi": "笑了",
+    "pinyin": "xiào le",
+    "vi": "cười rồi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "等 nghĩa là gì?",
+   "options": [
+    "đợi",
+    "bút",
+    "đơn giản",
+    "thứ nhất"
+   ],
+   "answer": 0,
+   "explain": "等 (děng): đợi."
+  },
+  {
+   "type": "choice",
+   "prompt": "⺮ có hình gì?",
+   "options": [
+    "Cây tre",
+    "Cỏ",
+    "Mái nhà"
+   ],
+   "answer": 0,
+   "explain": "⺮ = 竹, cây tre."
+  },
+  {
+   "type": "choice",
+   "prompt": "笔 gồm ⺮ và phần nào?",
+   "options": [
+    "毛",
+    "手",
+    "七"
+   ],
+   "answer": 0,
+   "explain": "笔 = ⺮ + 毛."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "简单",
+     "đơn giản"
+    ],
+    [
+     "第一",
+     "thứ nhất"
+    ],
+    [
+     "筷子",
+     "đũa"
+    ],
+    [
+     "回答",
+     "trả lời"
+    ]
+   ],
+   "explain": "简单 đơn giản · 第一 thứ nhất · 筷子 đũa · 回答 trả lời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ ⺮?",
+   "options": [
+    "等",
+    "特",
+    "待"
+   ],
+   "answer": 0,
+   "explain": "等 có ⺮; 特 có 牛; 待 có 彳."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请",
+   "after": "一下。",
+   "options": [
+    "等",
+    "第",
+    "答"
+   ],
+   "answer": 0,
+   "vi": "Xin đợi một chút.",
+   "explain": "等 = đợi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "会",
+    "用",
+    "筷子"
+   ],
+   "vi": "Tôi biết dùng đũa.",
+   "explain": "S + 会 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "简单",
+   "answer": "jiǎndān",
+   "vi": "đơn giản",
+   "explain": "简单 đọc là jiǎndān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "第一",
+   "answer": "dì yī",
+   "vi": "thứ nhất",
+   "explain": "第一 đọc là dì yī."
+  }
+ ]
+}

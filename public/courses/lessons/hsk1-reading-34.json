@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-34",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 34,
+ "title": "Hẹn gặp ở thư viện",
+ "desc": "Đọc tin nhắn hẹn và trả lời câu hỏi chi tiết.",
+ "grammar": "……见",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "李华，明天下午你有空吗？",
+   "pinyin": "Lǐ Huá, míngtiān xiàwǔ nǐ yǒu kòng ma?",
+   "vi": "Lý Hoa, chiều mai bạn rảnh không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "下个星期一有汉语考试，我们一起复习吧。",
+   "pinyin": "Xià ge xīngqīyī yǒu Hànyǔ kǎoshì, wǒmen yìqǐ fùxí ba.",
+   "vi": "Thứ Hai tuần sau thi tiếng Trung, mình cùng ôn bài nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "两点在图书馆三楼见，好吗？",
+   "pinyin": "Liǎng diǎn zài túshūguǎn sān lóu jiàn, hǎo ma?",
+   "vi": "Hai giờ gặp ở tầng ba thư viện, được không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "请带上你的书和本子。",
+   "pinyin": "Qǐng dài shàng nǐ de shū hé běnzi.",
+   "vi": "Nhớ mang sách và vở của bạn nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "复习完了，我请你喝奶茶！",
+   "pinyin": "Fùxí wán le, wǒ qǐng nǐ hē nǎichá!",
+   "vi": "Ôn xong, mình mời bạn uống trà sữa!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "看到消息请回复我。",
+   "pinyin": "Kàn dào xiāoxi qǐng huífù wǒ.",
+   "vi": "Đọc được tin nhắn thì trả lời mình nhé."
+  }
+ ],
+ "lecture": [
+  "Bài khóa là tin nhắn hẹn. Tìm: khi nào, ở đâu, làm gì, mang gì.",
+  "有空 = rảnh; V + 完了 = làm xong rồi.",
+  "带上 = mang theo."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hẹn",
+   "formula": "thời gian + 在 + nơi + 见",
+   "examples": [
+    {
+     "hanzi": "三点在门口见。",
+     "pinyin": "Sān diǎn zài ménkǒu jiàn.",
+     "vi": "Ba giờ gặp ở cổng."
+    }
+   ]
+  },
+  {
+   "title": "Làm xong",
+   "formula": "V + 完了",
+   "examples": [
+    {
+     "hanzi": "我吃完了。",
+     "pinyin": "Wǒ chī wán le.",
+     "vi": "Tôi ăn xong rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "好吗？ thêm cuối câu để hỏi ý người nghe một cách nhẹ nhàng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Cụm từ",
+   "vi": "rảnh",
+   "example": {
+    "hanzi": "你有空吗？",
+    "pinyin": "Nǐ yǒu kòng ma?",
+    "vi": "Bạn rảnh không?"
+   }
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Danh từ",
+   "vi": "kỳ thi",
+   "example": {
+    "hanzi": "汉语考试",
+    "pinyin": "Hànyǔ kǎoshì",
+    "vi": "thi tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "复习",
+   "pinyin": "fùxí",
+   "hanViet": "phục tập",
+   "pos": "Động từ",
+   "vi": "ôn tập",
+   "example": {
+    "hanzi": "一起复习",
+    "pinyin": "yìqǐ fùxí",
+    "vi": "cùng ôn tập"
+   }
+  },
+  {
+   "hanzi": "本子",
+   "pinyin": "běnzi",
+   "hanViet": "bản tử",
+   "pos": "Danh từ",
+   "vi": "quyển vở",
+   "example": {
+    "hanzi": "我的本子",
+    "pinyin": "wǒ de běnzi",
+    "vi": "vở của tôi"
+   }
+  },
+  {
+   "hanzi": "完",
+   "pinyin": "wán",
+   "hanViet": "hoàn",
+   "pos": "Động từ",
+   "vi": "xong",
+   "example": {
+    "hanzi": "做完了",
+    "pinyin": "zuò wán le",
+    "vi": "làm xong rồi"
+   }
+  },
+  {
+   "hanzi": "奶茶",
+   "pinyin": "nǎichá",
+   "hanViet": "nãi trà",
+   "pos": "Danh từ",
+   "vi": "trà sữa",
+   "example": {
+    "hanzi": "喝奶茶",
+    "pinyin": "hē nǎichá",
+    "vi": "uống trà sữa"
+   }
+  },
+  {
+   "hanzi": "消息",
+   "pinyin": "xiāoxi",
+   "hanViet": "tiêu tức",
+   "pos": "Danh từ",
+   "vi": "tin nhắn, tin tức",
+   "example": {
+    "hanzi": "看消息",
+    "pinyin": "kàn xiāoxi",
+    "vi": "xem tin nhắn"
+   }
+  },
+  {
+   "hanzi": "回复",
+   "pinyin": "huífù",
+   "hanViet": "hồi phục",
+   "pos": "Động từ",
+   "vi": "trả lời",
+   "example": {
+    "hanzi": "请回复",
+    "pinyin": "qǐng huífù",
+    "vi": "xin trả lời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hai bạn hẹn gặp ở đâu?",
+   "audio": "两点在图书馆三楼见，好吗？",
+   "options": [
+    "Tầng 2 thư viện",
+    "Tầng 3 thư viện",
+    "Cổng trường"
+   ],
+   "answer": 1,
+   "explain": "图书馆三楼 = tầng ba thư viện."
+  },
+  {
+   "type": "choice",
+   "prompt": "奶茶 nghĩa là gì?",
+   "options": [
+    "trà sữa",
+    "xong",
+    "trả lời",
+    "tin nhắn"
+   ],
+   "answer": 0,
+   "explain": "奶茶 (nǎichá): trà sữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo tin nhắn, kỳ thi vào khi nào?",
+   "options": [
+    "Chiều mai",
+    "Thứ Hai tuần sau",
+    "Thứ Bảy này"
+   ],
+   "answer": 1,
+   "explain": "下个星期一有汉语考试."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ôn xong, Tiểu Lan định làm gì?",
+   "options": [
+    "Mời bạn uống trà sữa",
+    "Đi xem phim",
+    "Về nhà ngủ"
+   ],
+   "answer": 0,
+   "explain": "我请你喝奶茶."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "考试",
+     "kỳ thi"
+    ],
+    [
+     "回复",
+     "trả lời"
+    ],
+    [
+     "奶茶",
+     "trà sữa"
+    ],
+    [
+     "复习",
+     "ôn tập"
+    ]
+   ],
+   "explain": "考试 kỳ thi · 回复 trả lời · 奶茶 trà sữa · 复习 ôn tập."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "三点",
+    "在",
+    "门口",
+    "见"
+   ],
+   "vi": "Ba giờ gặp ở cổng.",
+   "explain": "Thời gian + 在 + nơi + 见."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "回复",
+   "answer": "huífù",
+   "vi": "trả lời",
+   "explain": "回复 đọc là huífù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下个星期一有汉语考试，我们一起复习吧。",
+   "pinyin": "Xià ge xīngqīyī yǒu Hànyǔ kǎoshì, wǒmen yìqǐ fùxí ba.",
+   "vi": "Thứ Hai tuần sau thi tiếng Trung, mình cùng ôn bài nhé."
+  }
+ ]
+}

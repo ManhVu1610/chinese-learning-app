@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-43",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 43,
+ "title": "Bày tỏ cảm xúc",
+ "desc": "Nói cảm xúc vui, buồn, lo, tức giận và an ủi người khác.",
+ "grammar": "高兴 · 难过",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "小兰，你怎么了？看起来不太高兴。",
+   "pinyin": "Xiǎolán, nǐ zěnme le? Kàn qǐlai bú tài gāoxìng.",
+   "vi": "Tiểu Lan, bạn sao thế? Trông không vui lắm."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我的小狗丢了，我很难过。",
+   "pinyin": "Wǒ de xiǎo gǒu diū le, wǒ hěn nánguò.",
+   "vi": "Con cún của mình bị lạc rồi, mình buồn lắm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "啊？什么时候丢的？",
+   "pinyin": "Á? Shénme shíhou diū de?",
+   "vi": "Hả? Lạc lúc nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "昨天晚上散步的时候。我找了一个晚上都没找到，真着急。",
+   "pinyin": "Zuótiān wǎnshang sànbù de shíhou. Wǒ zhǎo le yí ge wǎnshang dōu méi zhǎodào, zhēn zháojí.",
+   "vi": "Lúc đi dạo tối qua. Mình tìm cả tối mà không thấy, sốt ruột lắm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "别难过，我们一起想办法。可以在网上发个寻狗启事。",
+   "pinyin": "Bié nánguò, wǒmen yìqǐ xiǎng bànfǎ. Kěyǐ zài wǎng shang fā ge xún gǒu qǐshì.",
+   "vi": "Đừng buồn, chúng ta cùng nghĩ cách. Có thể đăng tin tìm chó trên mạng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好主意！谢谢你，有你在我放心多了。",
+   "pinyin": "Hǎo zhǔyi! Xièxie nǐ, yǒu nǐ zài wǒ fàngxīn duō le.",
+   "vi": "Ý hay! Cảm ơn bạn, có bạn mình yên tâm hơn nhiều."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "……你看！有人打电话说找到你的小狗了！",
+   "pinyin": "... Nǐ kàn! Yǒu rén dǎ diànhuà shuō zhǎodào nǐ de xiǎo gǒu le!",
+   "vi": "… Nhìn kìa! Có người gọi điện nói tìm thấy cún của bạn rồi!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "真的吗？太好了！我高兴死了！",
+   "pinyin": "Zhēn de ma? Tài hǎo le! Wǒ gāoxìng sǐ le!",
+   "vi": "Thật không? Tuyệt quá! Mình vui chết mất!"
+  }
+ ],
+ "lecture": [
+  "Hỏi cảm xúc: 你怎么了？ / 你看起来不太高兴.",
+  "Nói cảm xúc: 我很 + 高兴 / 难过 / 着急 / 担心 / 生气.",
+  "Mức độ rất cao (khẩu ngữ): Adj + 死了 / 极了: 高兴死了, 累极了.",
+  "An ủi: 别难过 / 别着急 / 没事儿 / 我们一起想办法."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói cảm xúc",
+   "formula": "我 (很 / 有点儿) + Adj · Adj + 死了 / 极了",
+   "examples": [
+    {
+     "hanzi": "我有点儿担心。",
+     "pinyin": "Wǒ yǒudiǎnr dānxīn.",
+     "vi": "Tôi hơi lo."
+    },
+    {
+     "hanzi": "今天累死了！",
+     "pinyin": "Jīntiān lèi sǐ le!",
+     "vi": "Hôm nay mệt chết đi được!"
+    }
+   ]
+  },
+  {
+   "title": "An ủi",
+   "formula": "别 + Adj / V，+ lời động viên",
+   "examples": [
+    {
+     "hanzi": "别着急，慢慢来。",
+     "pinyin": "Bié zháojí, mànman lái.",
+     "vi": "Đừng vội, từ từ thôi."
+    },
+    {
+     "hanzi": "别担心，会好的。",
+     "pinyin": "Bié dānxīn, huì hǎo de.",
+     "vi": "Đừng lo, sẽ ổn thôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "死了 chỉ là cách nói phóng đại trong khẩu ngữ, không mang nghĩa tiêu cực thật."
+ ],
+ "vocab": [
+  {
+   "hanzi": "难过",
+   "pinyin": "nánguò",
+   "hanViet": "nan quá",
+   "pos": "Tính từ",
+   "vi": "buồn",
+   "example": {
+    "hanzi": "我很难过。",
+    "pinyin": "Wǒ hěn nánguò.",
+    "vi": "Tôi rất buồn."
+   }
+  },
+  {
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "hanViet": "cẩu",
+   "pos": "Danh từ",
+   "vi": "chó",
+   "example": {
+    "hanzi": "我家有一只狗。",
+    "pinyin": "Wǒ jiā yǒu yì zhī gǒu.",
+    "vi": "Nhà tôi có một con chó."
+   }
+  },
+  {
+   "hanzi": "丢",
+   "pinyin": "diū",
+   "hanViet": "đâu",
+   "pos": "Động từ",
+   "vi": "mất, lạc",
+   "example": {
+    "hanzi": "我的钱包丢了。",
+    "pinyin": "Wǒ de qiánbāo diū le.",
+    "vi": "Ví của tôi mất rồi."
+   }
+  },
+  {
+   "hanzi": "着急",
+   "pinyin": "zháojí",
+   "hanViet": "trứ cấp",
+   "pos": "Tính từ",
+   "vi": "sốt ruột",
+   "example": {
+    "hanzi": "别着急。",
+    "pinyin": "Bié zháojí.",
+    "vi": "Đừng sốt ruột."
+   }
+  },
+  {
+   "hanzi": "担心",
+   "pinyin": "dānxīn",
+   "hanViet": "đảm tâm",
+   "pos": "Động từ",
+   "vi": "lo lắng",
+   "example": {
+    "hanzi": "我很担心你。",
+    "pinyin": "Wǒ hěn dānxīn nǐ.",
+    "vi": "Tôi rất lo cho bạn."
+   }
+  },
+  {
+   "hanzi": "生气",
+   "pinyin": "shēngqì",
+   "hanViet": "sinh khí",
+   "pos": "Động từ",
+   "vi": "tức giận",
+   "example": {
+    "hanzi": "他生气了。",
+    "pinyin": "Tā shēngqì le.",
+    "vi": "Anh ấy giận rồi."
+   }
+  },
+  {
+   "hanzi": "极了",
+   "pinyin": "jí le",
+   "hanViet": "cực liễu",
+   "pos": "Phó từ",
+   "vi": "cực kỳ",
+   "example": {
+    "hanzi": "好极了！",
+    "pinyin": "Hǎo jí le!",
+    "vi": "Tốt cực kỳ!"
+   }
+  },
+  {
+   "hanzi": "办法",
+   "pinyin": "bànfǎ",
+   "hanViet": "biện pháp",
+   "pos": "Danh từ",
+   "vi": "cách",
+   "example": {
+    "hanzi": "有办法了！",
+    "pinyin": "Yǒu bànfǎ le!",
+    "vi": "Có cách rồi!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Tiểu Lan buồn?",
+   "audio": "我的小狗丢了，我很难过。",
+   "options": [
+    "Cún bị lạc",
+    "Thi trượt",
+    "Bị ốm"
+   ],
+   "answer": 0,
+   "explain": "小狗丢了 = cún bị lạc."
+  },
+  {
+   "type": "choice",
+   "prompt": "狗 nghĩa là gì?",
+   "options": [
+    "cách",
+    "chó",
+    "mất",
+    "tức giận"
+   ],
+   "answer": 1,
+   "explain": "狗 (gǒu): chó."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mình đang lo lắng vì kỳ thi. Bạn an ủi thế nào?",
+   "options": [
+    "别担心，会好的。",
+    "你担心吧。",
+    "我不担心你。"
+   ],
+   "answer": 0,
+   "explain": "An ủi: 别担心，会好的."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn nói \"Hôm nay mệt chết đi được\". Câu nào đúng?",
+   "options": [
+    "今天累死了！",
+    "今天死累了！",
+    "今天累了死！"
+   ],
+   "answer": 0,
+   "explain": "Adj + 死了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "丢",
+     "mất"
+    ],
+    [
+     "狗",
+     "chó"
+    ],
+    [
+     "极了",
+     "cực kỳ"
+    ],
+    [
+     "担心",
+     "lo lắng"
+    ]
+   ],
+   "explain": "丢 mất · 狗 chó · 极了 cực kỳ · 担心 lo lắng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "别",
+    "着急",
+    "慢慢",
+    "来"
+   ],
+   "vi": "Đừng vội, từ từ thôi.",
+   "explain": "别 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "担心",
+   "answer": "dānxīn",
+   "vi": "lo lắng",
+   "explain": "担心 đọc là dānxīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "昨天晚上散步的时候。我找了一个晚上都没找到，真着急。",
+   "pinyin": "Zuótiān wǎnshang sànbù de shíhou. Wǒ zhǎo le yí ge wǎnshang dōu méi zhǎodào, zhēn zháojí.",
+   "vi": "Lúc đi dạo tối qua. Mình tìm cả tối mà không thấy, sốt ruột lắm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "别难过，我们一起想办法。可以在网上发个寻狗启事。",
+   "pinyin": "Bié nánguò, wǒmen yìqǐ xiǎng bànfǎ. Kěyǐ zài wǎng shang fā ge xún gǒu qǐshì.",
+   "vi": "Đừng buồn, chúng ta cùng nghĩ cách. Có thể đăng tin tìm chó trên mạng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "……你看！有人打电话说找到你的小狗了！",
+   "pinyin": "... Nǐ kàn! Yǒu rén dǎ diànhuà shuō zhǎodào nǐ de xiǎo gǒu le!",
+   "vi": "… Nhìn kìa! Có người gọi điện nói tìm thấy cún của bạn rồi!"
+  }
+ ]
+}

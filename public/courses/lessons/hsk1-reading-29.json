@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-29",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 29,
+ "title": "Bức ảnh gia đình",
+ "desc": "Đọc đoạn giới thiệu từng người trong một bức ảnh.",
+ "grammar": "这是……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "这是我们家去年春节的照片。",
+   "pinyin": "Zhè shì wǒmen jiā qùnián Chūnjié de zhàopiàn.",
+   "vi": "Đây là ảnh nhà tôi dịp Tết năm ngoái."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "中间坐着的是我爷爷和奶奶。",
+   "pinyin": "Zhōngjiān zuò zhe de shì wǒ yéye hé nǎinai.",
+   "vi": "Người ngồi ở giữa là ông bà tôi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "爷爷左边是我爸爸，右边是我妈妈。",
+   "pinyin": "Yéye zuǒbian shì wǒ bàba, yòubian shì wǒ māma.",
+   "vi": "Bên trái ông là bố tôi, bên phải là mẹ tôi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "后面站着的是我和我妹妹。",
+   "pinyin": "Hòumiàn zhàn zhe de shì wǒ hé wǒ mèimei.",
+   "vi": "Người đứng phía sau là tôi và em gái."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "妹妹前面的小狗叫豆豆。",
+   "pinyin": "Mèimei qiánmiàn de xiǎo gǒu jiào Dòudou.",
+   "vi": "Chú chó trước mặt em gái tên Đậu Đậu."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那天大家都很高兴。",
+   "pinyin": "Nà tiān dàjiā dōu hěn gāoxìng.",
+   "vi": "Hôm đó mọi người đều rất vui."
+  }
+ ],
+ "lecture": [
+  "Bài khóa tả vị trí từng người trong ảnh: 中间, 左边, 右边, 前面, 后面.",
+  "V + 着 + 的 + 是 = người đang (ngồi/đứng) là…: 中间坐着的是爷爷.",
+  "春节 = Tết Nguyên đán."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ai ở vị trí nào",
+   "formula": "Vị trí + 是 + người",
+   "examples": [
+    {
+     "hanzi": "我左边是我的同学。",
+     "pinyin": "Wǒ zuǒbian shì wǒ de tóngxué.",
+     "vi": "Bên trái tôi là bạn học của tôi."
+    }
+   ]
+  },
+  {
+   "title": "Người đang làm gì là ai",
+   "formula": "V + 着 + 的 + 是 + người",
+   "examples": [
+    {
+     "hanzi": "站着的是我哥哥。",
+     "pinyin": "Zhàn zhe de shì wǒ gēge.",
+     "vi": "Người đang đứng là anh trai tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "着 (zhe) chỉ trạng thái kéo dài; sẽ học kỹ ở HSK 2."
+ ],
+ "vocab": [
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "hanViet": "khứ niên",
+   "pos": "Danh từ",
+   "vi": "năm ngoái",
+   "example": {
+    "hanzi": "去年冬天",
+    "pinyin": "qùnián dōngtiān",
+    "vi": "mùa đông năm ngoái"
+   }
+  },
+  {
+   "hanzi": "春节",
+   "pinyin": "Chūnjié",
+   "hanViet": "Xuân Tiết",
+   "pos": "Danh từ",
+   "vi": "Tết Nguyên đán",
+   "example": {
+    "hanzi": "春节快乐！",
+    "pinyin": "Chūnjié kuàilè!",
+    "vi": "Chúc mừng năm mới!"
+   }
+  },
+  {
+   "hanzi": "照片",
+   "pinyin": "zhàopiàn",
+   "hanViet": "chiếu phiến",
+   "pos": "Danh từ",
+   "vi": "ảnh",
+   "example": {
+    "hanzi": "一张照片",
+    "pinyin": "yì zhāng zhàopiàn",
+    "vi": "một bức ảnh"
+   }
+  },
+  {
+   "hanzi": "中间",
+   "pinyin": "zhōngjiān",
+   "hanViet": "trung gian",
+   "pos": "Danh từ",
+   "vi": "ở giữa",
+   "example": {
+    "hanzi": "坐在中间",
+    "pinyin": "zuò zài zhōngjiān",
+    "vi": "ngồi ở giữa"
+   }
+  },
+  {
+   "hanzi": "左边",
+   "pinyin": "zuǒbian",
+   "hanViet": "tả biên",
+   "pos": "Danh từ",
+   "vi": "bên trái",
+   "example": {
+    "hanzi": "在左边",
+    "pinyin": "zài zuǒbian",
+    "vi": "ở bên trái"
+   }
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "hanViet": "hữu biên",
+   "pos": "Danh từ",
+   "vi": "bên phải",
+   "example": {
+    "hanzi": "在右边",
+    "pinyin": "zài yòubian",
+    "vi": "ở bên phải"
+   }
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "hanViet": "trạm",
+   "pos": "Động từ",
+   "vi": "đứng",
+   "example": {
+    "hanzi": "站着",
+    "pinyin": "zhàn zhe",
+    "vi": "đang đứng"
+   }
+  },
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "hanViet": "đại gia",
+   "pos": "Đại từ",
+   "vi": "mọi người",
+   "example": {
+    "hanzi": "大家都来了。",
+    "pinyin": "Dàjiā dōu lái le.",
+    "vi": "Mọi người đều đến rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: ai ngồi ở giữa?",
+   "audio": "中间坐着的是我爷爷和奶奶。",
+   "options": [
+    "Bố mẹ",
+    "Ông bà",
+    "Anh em"
+   ],
+   "answer": 1,
+   "explain": "爷爷和奶奶 = ông bà."
+  },
+  {
+   "type": "choice",
+   "prompt": "左边 nghĩa là gì?",
+   "options": [
+    "đứng",
+    "bên trái",
+    "năm ngoái",
+    "ảnh"
+   ],
+   "answer": 1,
+   "explain": "左边 (zuǒbian): bên trái."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, mẹ Vương Minh ở vị trí nào?",
+   "options": [
+    "Bên trái ông",
+    "Bên phải ông",
+    "Phía sau"
+   ],
+   "answer": 1,
+   "explain": "右边是我妈妈."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ảnh được chụp khi nào?",
+   "options": [
+    "Tết năm ngoái",
+    "Sinh nhật bố",
+    "Hè năm nay"
+   ],
+   "answer": 0,
+   "explain": "去年春节的照片."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "站",
+     "đứng"
+    ],
+    [
+     "春节",
+     "Tết Nguyên đán"
+    ],
+    [
+     "大家",
+     "mọi người"
+    ],
+    [
+     "去年",
+     "năm ngoái"
+    ]
+   ],
+   "explain": "站 đứng · 春节 Tết Nguyên đán · 大家 mọi người · 去年 năm ngoái."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "左边",
+    "是",
+    "我的",
+    "同学"
+   ],
+   "vi": "Bên trái tôi là bạn học của tôi.",
+   "explain": "Vị trí + 是 + người."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "照片",
+   "answer": "zhàopiàn",
+   "vi": "ảnh",
+   "explain": "照片 đọc là zhàopiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "爷爷左边是我爸爸，右边是我妈妈。",
+   "pinyin": "Yéye zuǒbian shì wǒ bàba, yòubian shì wǒ māma.",
+   "vi": "Bên trái ông là bố tôi, bên phải là mẹ tôi."
+  }
+ ]
+}

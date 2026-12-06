@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-09",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 9,
+ "title": "Nói tiếng Trung rất giỏi",
+ "desc": "Dùng bổ ngữ trạng thái V + 得 + tính từ để đánh giá cách làm.",
+ "grammar": "V + 得 + adj",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，你英语说得真好！",
+   "pinyin": "Wáng Míng, nǐ Yīngyǔ shuō de zhēn hǎo!",
+   "vi": "Vương Minh, bạn nói tiếng Anh giỏi thật!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "哪里哪里，说得不太好。你汉语说得很流利。",
+   "pinyin": "Nǎli nǎli, shuō de bú tài hǎo. Nǐ Hànyǔ shuō de hěn liúlì.",
+   "vi": "Đâu có, nói không giỏi lắm. Bạn nói tiếng Hán rất trôi chảy."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢！不过我写汉字写得很慢。",
+   "pinyin": "Xièxie! Búguò wǒ xiě Hànzì xiě de hěn màn.",
+   "vi": "Cảm ơn! Nhưng mình viết chữ Hán rất chậm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你昨天睡得好吗？你看起来很累。",
+   "pinyin": "Nǐ zuótiān shuì de hǎo ma? Nǐ kàn qǐlai hěn lèi.",
+   "vi": "Hôm qua bạn ngủ ngon không? Trông bạn mệt quá."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "睡得不好，我晚上看书看得太晚了。",
+   "pinyin": "Shuì de bù hǎo, wǒ wǎnshang kàn shū kàn de tài wǎn le.",
+   "vi": "Ngủ không ngon, tối qua mình đọc sách muộn quá."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你跑步跑得快吗？明天学校有比赛。",
+   "pinyin": "Nǐ pǎobù pǎo de kuài ma? Míngtiān xuéxiào yǒu bǐsài.",
+   "vi": "Bạn chạy có nhanh không? Mai trường có cuộc thi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "跑得不快，但是我想试试。",
+   "pinyin": "Pǎo de bú kuài, dànshì wǒ xiǎng shìshi.",
+   "vi": "Chạy không nhanh, nhưng mình muốn thử."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，加油！",
+   "pinyin": "Hǎo, jiāyóu!",
+   "vi": "Được, cố lên!"
+  }
+ ],
+ "lecture": [
+  "V + 得 + (很) + tính từ: đánh giá hành động diễn ra thế nào: 说得很好, 跑得很快.",
+  "Có tân ngữ thì lặp lại động từ: 写汉字写得很慢; hoặc đưa tân ngữ lên trước: 汉语说得很流利.",
+  "Phủ định: V得 + 不 + adj: 睡得不好.",
+  "Câu hỏi: V得 + adj + 吗？ hoặc V得怎么样？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đánh giá hành động",
+   "formula": "S + V + 得 + (很) + adj",
+   "examples": [
+    {
+     "hanzi": "他跑得很快。",
+     "pinyin": "Tā pǎo de hěn kuài.",
+     "vi": "Anh ấy chạy rất nhanh."
+    },
+    {
+     "hanzi": "我睡得不好。",
+     "pinyin": "Wǒ shuì de bù hǎo.",
+     "vi": "Tôi ngủ không ngon."
+    }
+   ]
+  },
+  {
+   "title": "Có tân ngữ",
+   "formula": "S + (V) + O + V + 得 + adj",
+   "examples": [
+    {
+     "hanzi": "她写汉字写得很漂亮。",
+     "pinyin": "Tā xiě Hànzì xiě de hěn piàoliang.",
+     "vi": "Cô ấy viết chữ Hán rất đẹp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "哪里哪里 = đâu có, đâu có (đáp lại lời khen một cách khiêm tốn)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "hanViet": "Anh ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Anh",
+   "example": {
+    "hanzi": "他会说英语。",
+    "pinyin": "Tā huì shuō Yīngyǔ.",
+    "vi": "Anh ấy biết nói tiếng Anh."
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "hanViet": "lưu lợi",
+   "pos": "Tính từ",
+   "vi": "trôi chảy",
+   "example": {
+    "hanzi": "她汉语说得很流利。",
+    "pinyin": "Tā Hànyǔ shuō de hěn liúlì.",
+    "vi": "Cô ấy nói tiếng Hán rất trôi chảy."
+   }
+  },
+  {
+   "hanzi": "汉字",
+   "pinyin": "Hànzì",
+   "hanViet": "Hán tự",
+   "pos": "Danh từ",
+   "vi": "chữ Hán",
+   "example": {
+    "hanzi": "汉字很难写。",
+    "pinyin": "Hànzì hěn nán xiě.",
+    "vi": "Chữ Hán rất khó viết."
+   }
+  },
+  {
+   "hanzi": "睡",
+   "pinyin": "shuì",
+   "hanViet": "thụy",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "你睡得好吗？",
+    "pinyin": "Nǐ shuì de hǎo ma?",
+    "vi": "Bạn ngủ ngon không?"
+   }
+  },
+  {
+   "hanzi": "看起来",
+   "pinyin": "kàn qǐlai",
+   "hanViet": "khán khởi lai",
+   "pos": "Động từ",
+   "vi": "trông có vẻ",
+   "example": {
+    "hanzi": "你看起来很高兴。",
+    "pinyin": "Nǐ kàn qǐlai hěn gāoxìng.",
+    "vi": "Trông bạn có vẻ rất vui."
+   }
+  },
+  {
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "hanViet": "lụy",
+   "pos": "Tính từ",
+   "vi": "mệt",
+   "example": {
+    "hanzi": "我今天很累。",
+    "pinyin": "Wǒ jīntiān hěn lèi.",
+    "vi": "Hôm nay tôi rất mệt."
+   }
+  },
+  {
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "hanViet": "vãn",
+   "pos": "Tính từ",
+   "vi": "muộn",
+   "example": {
+    "hanzi": "太晚了，睡吧。",
+    "pinyin": "Tài wǎn le, shuì ba.",
+    "vi": "Muộn quá rồi, ngủ đi."
+   }
+  },
+  {
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "hanViet": "bào bộ",
+   "pos": "Động từ",
+   "vi": "chạy bộ",
+   "example": {
+    "hanzi": "我每天早上跑步。",
+    "pinyin": "Wǒ měi tiān zǎoshang pǎobù.",
+    "vi": "Sáng nào tôi cũng chạy bộ."
+   }
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "hanViet": "đãn thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "很好吃，但是很贵。",
+    "pinyin": "Hěn hǎochī, dànshì hěn guì.",
+    "vi": "Rất ngon nhưng rất đắt."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na yếu ở điểm nào?",
+   "audio": "不过我写汉字写得很慢。",
+   "options": [
+    "Viết chữ Hán chậm",
+    "Nói chậm",
+    "Đọc chậm"
+   ],
+   "answer": 0,
+   "explain": "写汉字写得很慢 = viết chữ Hán rất chậm."
+  },
+  {
+   "type": "choice",
+   "prompt": "累 nghĩa là gì?",
+   "options": [
+    "muộn",
+    "tiếng Anh",
+    "mệt",
+    "trôi chảy"
+   ],
+   "answer": 2,
+   "explain": "累 (lèi): mệt."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他跑",
+   "after": "很快。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy chạy rất nhanh.",
+   "explain": "V + 得 + adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "写汉字",
+    "写得",
+    "很漂亮"
+   ],
+   "vi": "Cô ấy viết chữ Hán rất đẹp.",
+   "explain": "S + V O + V得 + adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "跑步",
+     "chạy bộ"
+    ],
+    [
+     "晚",
+     "muộn"
+    ],
+    [
+     "睡",
+     "ngủ"
+    ],
+    [
+     "汉字",
+     "chữ Hán"
+    ]
+   ],
+   "explain": "跑步 chạy bộ · 晚 muộn · 睡 ngủ · 汉字 chữ Hán."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi ngủ không ngon\" nói thế nào?",
+   "options": [
+    "我睡得不好。",
+    "我不睡得好。",
+    "我睡不得好。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định: V得 + 不 + adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "看起来",
+   "answer": "kàn qǐlai",
+   "vi": "trông có vẻ",
+   "explain": "看起来 đọc là kàn qǐlai."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哪里哪里，说得不太好。你汉语说得很流利。",
+   "pinyin": "Nǎli nǎli, shuō de bú tài hǎo. Nǐ Hànyǔ shuō de hěn liúlì.",
+   "vi": "Đâu có, nói không giỏi lắm. Bạn nói tiếng Hán rất trôi chảy."
+  }
+ ]
+}

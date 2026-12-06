@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-22",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 22,
+ "title": "Chữ dễ nhầm: 己 已",
+ "desc": "Phân biệt 己 (bản thân), 已 (đã) và 巳: khác nhau ở nét cuối.",
+ "grammar": "己 · 已",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你看这两个字：“己”和“已”，有什么不一样？",
+   "pinyin": "Xiǎolán, nǐ kàn zhè liǎng ge zì: “jǐ” hé “yǐ”, yǒu shénme bù yíyàng?",
+   "vi": "Tiểu Lan, em xem hai chữ \"己\" và \"已\", khác nhau thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "很像！“已”左上边的竖弯钩高一点儿。",
+   "pinyin": "Hěn xiàng! “Yǐ” zuǒ shàngbian de shù wān gōu gāo yìdiǎnr.",
+   "vi": "Rất giống! Nét sổ cong móc bên trái của \"已\" cao hơn một chút."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“己”是开口的，“已”半开口。有一句话：“己开已半巳全封。”",
+   "pinyin": "Duì. “Jǐ” shì kāikǒu de, “yǐ” bàn kāikǒu. Yǒu yí jù huà: “Jǐ kāi yǐ bàn sì quán fēng.”",
+   "vi": "Đúng. 己 hở miệng, 已 hở một nửa. Có câu: \"己 mở, 已 nửa, 巳 kín.\""
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“自己”用“己”，“已经”用“已”。",
+   "pinyin": "“Zìjǐ” yòng “jǐ”, “yǐjīng” yòng “yǐ”.",
+   "vi": "\"自己\" dùng 己, \"已经\" dùng 已."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“记”和“起”里面也是“己”。",
+   "pinyin": "Hěn hǎo. “Jì” hé “qǐ” lǐmiàn yě shì “jǐ”.",
+   "vi": "Rất tốt. Trong \"记\" và \"起\" cũng là 己."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我已经自己做完作业了！",
+   "pinyin": "Wǒ yǐjīng zìjǐ zuò wán zuòyè le!",
+   "vi": "Em đã tự làm xong bài tập rồi!"
+  }
+ ],
+ "lecture": [
+  "己 (jǐ, bản thân): nét cuối không chạm, hở hoàn toàn.",
+  "已 (yǐ, đã): nét sổ cong móc lên một nửa, hở một nửa.",
+  "巳 (sì, tị — con giáp): kín hoàn toàn. Câu nhớ: 己开已半巳全封.",
+  "Chữ có 己: 记 (ghi nhớ), 起 (dậy), 纪 (kỷ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tự mình",
+   "formula": "自己 + V",
+   "examples": [
+    {
+     "hanzi": "我自己去。",
+     "pinyin": "Wǒ zìjǐ qù.",
+     "vi": "Tôi tự đi."
+    }
+   ]
+  },
+  {
+   "title": "Đã … rồi",
+   "formula": "已经 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他已经走了。",
+     "pinyin": "Tā yǐjīng zǒu le.",
+     "vi": "Anh ấy đã đi rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Viết nhanh hay nhầm 已经 thành 己经: hãy kiểm tra nét móc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "hanViet": "tự kỷ",
+   "pos": "Đại từ",
+   "vi": "bản thân, tự mình",
+   "example": {
+    "hanzi": "我自己",
+    "pinyin": "wǒ zìjǐ",
+    "vi": "tự tôi"
+   }
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "hanViet": "dĩ kinh",
+   "pos": "Phó từ",
+   "vi": "đã",
+   "example": {
+    "hanzi": "已经来了",
+    "pinyin": "yǐjīng lái le",
+    "vi": "đã đến rồi"
+   }
+  },
+  {
+   "hanzi": "记",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "nhớ, ghi",
+   "example": {
+    "hanzi": "记住",
+    "pinyin": "jìzhù",
+    "vi": "nhớ kỹ"
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "七点起床",
+    "pinyin": "qī diǎn qǐchuáng",
+    "vi": "dậy lúc bảy giờ"
+   }
+  },
+  {
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "hanViet": "nhất khởi",
+   "pos": "Phó từ",
+   "vi": "cùng nhau",
+   "example": {
+    "hanzi": "一起去",
+    "pinyin": "yìqǐ qù",
+    "vi": "cùng đi"
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "做作业",
+    "pinyin": "zuò zuòyè",
+    "vi": "làm bài tập"
+   }
+  },
+  {
+   "hanzi": "像",
+   "pinyin": "xiàng",
+   "hanViet": "tượng",
+   "pos": "Động từ",
+   "vi": "giống",
+   "example": {
+    "hanzi": "很像",
+    "pinyin": "hěn xiàng",
+    "vi": "rất giống"
+   }
+  },
+  {
+   "hanzi": "句",
+   "pinyin": "jù",
+   "hanViet": "cú",
+   "pos": "Lượng từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "一句话",
+    "pinyin": "yí jù huà",
+    "vi": "một câu nói"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "已经 nghĩa là gì?",
+   "options": [
+    "đã",
+    "thức dậy",
+    "bản thân",
+    "câu"
+   ],
+   "answer": 0,
+   "explain": "已经 (yǐjīng): đã."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"đã\"?",
+   "options": [
+    "已",
+    "己",
+    "巳"
+   ],
+   "answer": 0,
+   "explain": "已经 = đã."
+  },
+  {
+   "type": "choice",
+   "prompt": "己 có đặc điểm gì?",
+   "options": [
+    "Hở hoàn toàn",
+    "Hở một nửa",
+    "Kín hoàn toàn"
+   ],
+   "answer": 0,
+   "explain": "己开已半巳全封."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "作业",
+     "bài tập"
+    ],
+    [
+     "起床",
+     "thức dậy"
+    ],
+    [
+     "自己",
+     "bản thân"
+    ],
+    [
+     "已经",
+     "đã"
+    ]
+   ],
+   "explain": "作业 bài tập · 起床 thức dậy · 自己 bản thân · 已经 đã."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 己 bên trong?",
+   "options": [
+    "记",
+    "已",
+    "巴"
+   ],
+   "answer": 0,
+   "explain": "记 = 讠 + 己."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "经做完作业了。",
+   "options": [
+    "已",
+    "己",
+    "巳"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã làm xong bài tập rồi.",
+   "explain": "已经 = đã."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "已经",
+    "走",
+    "了"
+   ],
+   "vi": "Anh ấy đã đi rồi.",
+   "explain": "已经 + V + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "起床",
+   "answer": "qǐchuáng",
+   "vi": "thức dậy",
+   "explain": "起床 đọc là qǐchuáng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一起",
+   "answer": "yìqǐ",
+   "vi": "cùng nhau",
+   "explain": "一起 đọc là yìqǐ."
+  }
+ ]
+}

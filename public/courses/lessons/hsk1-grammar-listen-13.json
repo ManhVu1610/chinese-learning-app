@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-13",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 13,
+ "title": "Đi siêu thị",
+ "desc": "Nói mình muốn mua gì, muốn làm gì khi đi siêu thị.",
+ "grammar": "想 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小兰，我想去超市，你去吗？",
+   "pinyin": "Xiǎo Lán, wǒ xiǎng qù chāoshì, nǐ qù ma?",
+   "vi": "Tiểu Lan, mẹ muốn đi siêu thị, con đi không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "去！我想买牛奶。",
+   "pinyin": "Qù! Wǒ xiǎng mǎi niúnǎi.",
+   "vi": "Đi ạ! Con muốn mua sữa."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "你还想买什么？",
+   "pinyin": "Nǐ hái xiǎng mǎi shénme?",
+   "vi": "Con còn muốn mua gì nữa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我想买一些水果。",
+   "pinyin": "Wǒ xiǎng mǎi yìxiē shuǐguǒ.",
+   "vi": "Con muốn mua ít hoa quả."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好。我想买米和鸡蛋。",
+   "pinyin": "Hǎo. Wǒ xiǎng mǎi mǐ hé jīdàn.",
+   "vi": "Được. Mẹ muốn mua gạo và trứng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，我不想买菜。",
+   "pinyin": "Māma, wǒ bù xiǎng mǎi cài.",
+   "vi": "Mẹ ơi, con không muốn mua rau đâu."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "不行，菜很好！",
+   "pinyin": "Bù xíng, cài hěn hǎo!",
+   "vi": "Không được, rau tốt lắm!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好吧，我们走吧。",
+   "pinyin": "Hǎo ba, wǒmen zǒu ba.",
+   "vi": "Thôi được, mình đi thôi."
+  }
+ ],
+ "lecture": [
+  "想 (xiǎng) + động từ = muốn làm gì: 我想买牛奶 = Tôi muốn mua sữa.",
+  "Phủ định: 不想 + động từ: 我不想买菜.",
+  "Hỏi: 你想买什么？ hoặc 你想去吗？",
+  "一些 (yìxiē) = một ít, một vài: 一些水果."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Muốn làm gì",
+   "formula": "S + 想 + V + O",
+   "examples": [
+    {
+     "hanzi": "我想去超市。",
+     "pinyin": "Wǒ xiǎng qù chāoshì.",
+     "vi": "Tôi muốn đi siêu thị."
+    },
+    {
+     "hanzi": "她想喝茶。",
+     "pinyin": "Tā xiǎng hē chá.",
+     "vi": "Cô ấy muốn uống trà."
+    }
+   ]
+  },
+  {
+   "title": "Không muốn",
+   "formula": "S + 不想 + V + O",
+   "examples": [
+    {
+     "hanzi": "我不想买菜。",
+     "pinyin": "Wǒ bù xiǎng mǎi cài.",
+     "vi": "Tôi không muốn mua rau."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "想 đứng trước động từ, không nói 我买想牛奶.",
+  "想 còn có nghĩa \"nhớ\": 我想妈妈 = Tôi nhớ mẹ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "hanViet": "tưởng",
+   "pos": "Động từ năng nguyện",
+   "vi": "muốn; nhớ",
+   "example": {
+    "hanzi": "我想去中国。",
+    "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+    "vi": "Tôi muốn đi Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "超市在哪儿？",
+    "pinyin": "Chāoshì zài nǎr?",
+    "vi": "Siêu thị ở đâu?"
+   }
+  },
+  {
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "hanViet": "mãi",
+   "pos": "Động từ",
+   "vi": "mua",
+   "example": {
+    "hanzi": "我想买书。",
+    "pinyin": "Wǒ xiǎng mǎi shū.",
+    "vi": "Tôi muốn mua sách."
+   }
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "hanViet": "ngưu nãi",
+   "pos": "Danh từ",
+   "vi": "sữa bò",
+   "example": {
+    "hanzi": "我喝牛奶。",
+    "pinyin": "Wǒ hē niúnǎi.",
+    "vi": "Tôi uống sữa."
+   }
+  },
+  {
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "hanViet": "thủy quả",
+   "pos": "Danh từ",
+   "vi": "hoa quả, trái cây",
+   "example": {
+    "hanzi": "我喜欢吃水果。",
+    "pinyin": "Wǒ xǐhuan chī shuǐguǒ.",
+    "vi": "Tôi thích ăn hoa quả."
+   }
+  },
+  {
+   "hanzi": "一些",
+   "pinyin": "yìxiē",
+   "hanViet": "nhất ta",
+   "pos": "Số lượng từ",
+   "vi": "một ít, một vài",
+   "example": {
+    "hanzi": "一些书",
+    "pinyin": "yìxiē shū",
+    "vi": "một vài quyển sách"
+   }
+  },
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "hanViet": "kê đản",
+   "pos": "Danh từ",
+   "vi": "trứng gà",
+   "example": {
+    "hanzi": "我要买鸡蛋。",
+    "pinyin": "Wǒ yào mǎi jīdàn.",
+    "vi": "Tôi cần mua trứng."
+   }
+  },
+  {
+   "hanzi": "米",
+   "pinyin": "mǐ",
+   "hanViet": "mễ",
+   "pos": "Danh từ",
+   "vi": "gạo",
+   "example": {
+    "hanzi": "一斤米",
+    "pinyin": "yì jīn mǐ",
+    "vi": "một cân gạo"
+   }
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "hanViet": "tẩu",
+   "pos": "Động từ",
+   "vi": "đi, đi bộ",
+   "example": {
+    "hanzi": "我们走吧。",
+    "pinyin": "Wǒmen zǒu ba.",
+    "vi": "Chúng ta đi thôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "我想买牛奶。",
+   "options": [
+    "我想喝牛奶。",
+    "我想买牛奶。",
+    "我不想买牛奶。"
+   ],
+   "answer": 1,
+   "explain": "买 (mǎi) là mua; 喝 (hē) là uống."
+  },
+  {
+   "type": "choice",
+   "prompt": "水果 nghĩa là gì?",
+   "options": [
+    "hoa quả",
+    "một ít",
+    "đi",
+    "muốn"
+   ],
+   "answer": 0,
+   "explain": "水果 (shuǐguǒ): hoa quả, trái cây."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我不",
+   "after": "买菜。",
+   "options": [
+    "想",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Tôi không muốn mua rau.",
+   "explain": "不想 + động từ: không muốn làm gì."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "去",
+    "超市"
+   ],
+   "vi": "Tôi muốn đi siêu thị.",
+   "explain": "S + 想 + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "牛奶",
+     "sữa bò"
+    ],
+    [
+     "米",
+     "gạo"
+    ],
+    [
+     "超市",
+     "siêu thị"
+    ],
+    [
+     "走",
+     "đi"
+    ]
+   ],
+   "explain": "牛奶 sữa bò · 米 gạo · 超市 siêu thị · 走 đi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bạn muốn mua gì?\" nói thế nào?",
+   "options": [
+    "你想买什么？",
+    "你买想什么？",
+    "什么你想买？"
+   ],
+   "answer": 0,
+   "explain": "想 đứng trước động từ; 什么 ở vị trí tân ngữ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "水果",
+   "answer": "shuǐguǒ",
+   "vi": "hoa quả",
+   "explain": "水果 đọc là shuǐguǒ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，我想去超市，你去吗？",
+   "pinyin": "Xiǎo Lán, wǒ xiǎng qù chāoshì, nǐ qù ma?",
+   "vi": "Tiểu Lan, mẹ muốn đi siêu thị, con đi không?"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-04",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 4,
+ "title": "Bộ Thổ 土",
+ "desc": "Bộ 土 (đất), khi đứng bên trái nét cuối thành nét hất; luyện chữ 地 在 坐 场.",
+ "grammar": "土",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“土”就是地上的土。在左边的时候，最后一横变成提。",
+   "pinyin": "“Tǔ” jiù shì dì shang de tǔ. Zài zuǒbian de shíhou, zuìhòu yì héng biàn chéng tí.",
+   "vi": "\"土\" là đất. Khi ở bên trái, nét ngang cuối biến thành nét hất."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "所以“地”的左边是“土”，最后一笔向上。",
+   "pinyin": "Suǒyǐ “dì” de zuǒbian shì “tǔ”, zuìhòu yì bǐ xiàng shàng.",
+   "vi": "Vậy bên trái chữ \"地\" là 土, nét cuối hất lên."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“场”也一样，“操场”“机场”都用它。",
+   "pinyin": "Duì. “Chǎng” yě yíyàng, “cāochǎng” “jīchǎng” dōu yòng tā.",
+   "vi": "Đúng. \"场\" cũng vậy, \"操场\", \"机场\" đều dùng nó."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“坐”字有两个“人”坐在“土”上！",
+   "pinyin": "“Zuò” zì yǒu liǎng ge “rén” zuò zài “tǔ” shang!",
+   "vi": "Chữ \"坐\" có hai \"người\" ngồi trên \"đất\"!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "哈哈，很好记。“在”的下面也是“土”。",
+   "pinyin": "Hāha, hěn hǎo jì. “Zài” de xiàmian yě shì “tǔ”.",
+   "vi": "Haha, rất dễ nhớ. Dưới chữ \"在\" cũng là 土."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我写：我们坐在操场上。",
+   "pinyin": "Wǒ xiě: wǒmen zuò zài cāochǎng shang.",
+   "vi": "Em viết: Chúng em ngồi trên sân trường."
+  }
+ ],
+ "lecture": [
+  "土 (đất): 3 nét 一 丨 一; khi đứng trái: 一 丨 ㇀ (nét hất).",
+  "地 (đất, nơi) = 土 + 也 · 场 (bãi, sân) = 土 + 昜 rút gọn.",
+  "坐 (ngồi) = 从 (hai người) + 土 · 在 (ở) có 土 ở dưới.",
+  "Chữ 土: nét ngang dưới dài hơn ngang trên; ngược với 士 (sĩ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 土",
+   "formula": "地 · 场 · 坐 · 在",
+   "examples": [
+    {
+     "hanzi": "他坐在椅子上。",
+     "pinyin": "Tā zuò zài yǐzi shang.",
+     "vi": "Anh ấy ngồi trên ghế."
+    }
+   ]
+  },
+  {
+   "title": "Ngồi ở đâu",
+   "formula": "坐在 + nơi + 上",
+   "examples": [
+    {
+     "hanzi": "我们坐在操场上。",
+     "pinyin": "Wǒmen zuò zài cāochǎng shang.",
+     "vi": "Chúng tôi ngồi trên sân trường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "土 và 士: 土 ngang dưới dài, 士 ngang trên dài."
+ ],
+ "vocab": [
+  {
+   "hanzi": "地",
+   "pinyin": "dì",
+   "hanViet": "địa",
+   "pos": "Danh từ",
+   "vi": "đất, mặt đất",
+   "example": {
+    "hanzi": "地上",
+    "pinyin": "dì shang",
+    "vi": "trên mặt đất"
+   }
+  },
+  {
+   "hanzi": "场",
+   "pinyin": "chǎng",
+   "hanViet": "trường",
+   "pos": "Danh từ",
+   "vi": "bãi, sân",
+   "example": {
+    "hanzi": "机场",
+    "pinyin": "jīchǎng",
+    "vi": "sân bay"
+   }
+  },
+  {
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "pos": "Động từ",
+   "vi": "ngồi",
+   "example": {
+    "hanzi": "请坐",
+    "pinyin": "qǐng zuò",
+    "vi": "mời ngồi"
+   }
+  },
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "hanViet": "tại",
+   "pos": "Giới từ",
+   "vi": "ở",
+   "example": {
+    "hanzi": "在家",
+    "pinyin": "zài jiā",
+    "vi": "ở nhà"
+   }
+  },
+  {
+   "hanzi": "操场",
+   "pinyin": "cāochǎng",
+   "hanViet": "thao trường",
+   "pos": "Danh từ",
+   "vi": "sân trường",
+   "example": {
+    "hanzi": "在操场上",
+    "pinyin": "zài cāochǎng shang",
+    "vi": "trên sân trường"
+   }
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "hanViet": "cơ trường",
+   "pos": "Danh từ",
+   "vi": "sân bay",
+   "example": {
+    "hanzi": "去机场",
+    "pinyin": "qù jīchǎng",
+    "vi": "ra sân bay"
+   }
+  },
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "hanViet": "địa phương",
+   "pos": "Danh từ",
+   "vi": "nơi, chỗ",
+   "example": {
+    "hanzi": "什么地方",
+    "pinyin": "shénme dìfang",
+    "vi": "nơi nào"
+   }
+  },
+  {
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "hanViet": "ỷ tử",
+   "pos": "Danh từ",
+   "vi": "cái ghế",
+   "example": {
+    "hanzi": "一把椅子",
+    "pinyin": "yì bǎ yǐzi",
+    "vi": "một cái ghế"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "地方 nghĩa là gì?",
+   "options": [
+    "ở",
+    "sân trường",
+    "nơi",
+    "ngồi"
+   ],
+   "answer": 2,
+   "explain": "地方 (dìfang): nơi, chỗ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi 土 đứng bên trái, nét cuối thành nét gì?",
+   "options": [
+    "Nét hất",
+    "Nét móc",
+    "Nét chấm"
+   ],
+   "answer": 0,
+   "explain": "一 丨 ㇀."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có hai \"người\" trên \"đất\"?",
+   "options": [
+    "坐",
+    "在",
+    "地"
+   ],
+   "answer": 0,
+   "explain": "坐 = 从 + 土."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "地",
+     "đất"
+    ],
+    [
+     "场",
+     "bãi"
+    ],
+    [
+     "椅子",
+     "cái ghế"
+    ],
+    [
+     "机场",
+     "sân bay"
+    ]
+   ],
+   "explain": "地 đất · 场 bãi · 椅子 cái ghế · 机场 sân bay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào là \"sân\" trong 机场?",
+   "options": [
+    "场",
+    "地",
+    "坐"
+   ],
+   "answer": 0,
+   "explain": "场 = 土 + 昜."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我们坐",
+   "after": "操场上。",
+   "options": [
+    "在",
+    "地",
+    "场"
+   ],
+   "answer": 0,
+   "vi": "Chúng tôi ngồi trên sân trường.",
+   "explain": "坐在 + nơi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "坐",
+    "在",
+    "椅子",
+    "上"
+   ],
+   "vi": "Anh ấy ngồi trên ghế.",
+   "explain": "坐在 + nơi + 上."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "操场",
+   "answer": "cāochǎng",
+   "vi": "sân trường",
+   "explain": "操场 đọc là cāochǎng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "机场",
+   "answer": "jīchǎng",
+   "vi": "sân bay",
+   "explain": "机场 đọc là jīchǎng."
+  }
+ ]
+}

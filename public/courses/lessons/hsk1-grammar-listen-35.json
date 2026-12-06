@@ -1,0 +1,330 @@
+{
+ "id": "hsk1-grammar-listen-35",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 35,
+ "title": "Có bao nhiêu người",
+ "desc": "Hỏi số lượng lớn bằng 多少 và phân biệt với 几.",
+ "grammar": "多少",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "王明，你们学校有多少学生？",
+   "pinyin": "Wáng Míng, nǐmen xuéxiào yǒu duōshao xuésheng?",
+   "vi": "Vương Minh, trường các bạn có bao nhiêu học sinh?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "大概三千个学生。",
+   "pinyin": "Dàgài sānqiān ge xuésheng.",
+   "vi": "Khoảng ba nghìn học sinh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有多少老师？",
+   "pinyin": "Yǒu duōshao lǎoshī?",
+   "vi": "Có bao nhiêu giáo viên?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "两百多个老师。",
+   "pinyin": "Liǎngbǎi duō ge lǎoshī.",
+   "vi": "Hơn hai trăm giáo viên."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你们班有几个学生？",
+   "pinyin": "Nǐmen bān yǒu jǐ ge xuésheng?",
+   "vi": "Lớp bạn có mấy học sinh?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我们班有三十五个学生。",
+   "pinyin": "Wǒmen bān yǒu sānshíwǔ ge xuésheng.",
+   "vi": "Lớp mình có ba mươi lăm học sinh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你家有几口人？",
+   "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "Nhà bạn có mấy người?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "四口人：爸爸、妈妈、妹妹和我。",
+   "pinyin": "Sì kǒu rén: bàba, māma, mèimei hé wǒ.",
+   "vi": "Bốn người: bố, mẹ, em gái và mình."
+  }
+ ],
+ "lecture": [
+  "多少 hỏi số lượng, thường dùng khi đoán số lớn (trên 10): 多少学生？",
+  "几 dùng khi đoán số nhỏ (dưới 10) và luôn cần lượng từ: 几个, 几口.",
+  "Sau 多少 có thể bỏ lượng từ: 多少学生, 多少钱.",
+  "多 sau số tròn = hơn: 两百多 (hơn hai trăm)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi số lượng lớn",
+   "formula": "有 + 多少 + N？",
+   "examples": [
+    {
+     "hanzi": "你们学校有多少学生？",
+     "pinyin": "Nǐmen xuéxiào yǒu duōshao xuésheng?",
+     "vi": "Trường các bạn có bao nhiêu học sinh?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi số lượng nhỏ",
+   "formula": "有 + 几 + lượng từ + N？",
+   "examples": [
+    {
+     "hanzi": "你有几个哥哥？",
+     "pinyin": "Nǐ yǒu jǐ ge gēge?",
+     "vi": "Bạn có mấy anh trai?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi số người trong nhà",
+   "formula": "你家有几口人？",
+   "examples": [
+    {
+     "hanzi": "我家有五口人。",
+     "pinyin": "Wǒ jiā yǒu wǔ kǒu rén.",
+     "vi": "Nhà tôi có năm người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "几 bắt buộc có lượng từ: không nói 几学生, phải nói 几个学生.",
+  "口 là lượng từ đếm người trong gia đình."
+ ],
+ "vocab": [
+  {
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "hanViet": "đa thiểu",
+   "pos": "Đại từ",
+   "vi": "bao nhiêu",
+   "example": {
+    "hanzi": "你要多少？",
+    "pinyin": "Nǐ yào duōshao?",
+    "vi": "Bạn cần bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "hanViet": "kỷ",
+   "pos": "Đại từ",
+   "vi": "mấy",
+   "example": {
+    "hanzi": "你几岁？",
+    "pinyin": "Nǐ jǐ suì?",
+    "vi": "Em mấy tuổi?"
+   }
+  },
+  {
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "hanViet": "học hiệu",
+   "pos": "Danh từ",
+   "vi": "trường học",
+   "example": {
+    "hanzi": "我们学校很大。",
+    "pinyin": "Wǒmen xuéxiào hěn dà.",
+    "vi": "Trường chúng tôi rất lớn."
+   }
+  },
+  {
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "hanViet": "học sinh",
+   "pos": "Danh từ",
+   "vi": "học sinh",
+   "example": {
+    "hanzi": "他是大学生。",
+    "pinyin": "Tā shì dàxuéshēng.",
+    "vi": "Anh ấy là sinh viên."
+   }
+  },
+  {
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "hanViet": "lão sư",
+   "pos": "Danh từ",
+   "vi": "giáo viên",
+   "example": {
+    "hanzi": "王老师很好。",
+    "pinyin": "Wáng lǎoshī hěn hǎo.",
+    "vi": "Thầy Vương rất tốt."
+   }
+  },
+  {
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "hanViet": "thiên",
+   "pos": "Số từ",
+   "vi": "nghìn",
+   "example": {
+    "hanzi": "三千块",
+    "pinyin": "sānqiān kuài",
+    "vi": "ba nghìn tệ"
+   }
+  },
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Danh từ",
+   "vi": "lớp",
+   "example": {
+    "hanzi": "我们班有三十个人。",
+    "pinyin": "Wǒmen bān yǒu sānshí ge rén.",
+    "vi": "Lớp tôi có ba mươi người."
+   }
+  },
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "người (trong nhà)",
+   "example": {
+    "hanzi": "我家有三口人。",
+    "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+    "vi": "Nhà tôi có ba người."
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "hanViet": "muội muội",
+   "pos": "Danh từ",
+   "vi": "em gái",
+   "example": {
+    "hanzi": "我妹妹五岁。",
+    "pinyin": "Wǒ mèimei wǔ suì.",
+    "vi": "Em gái tôi năm tuổi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: lớp của Vương Minh có bao nhiêu học sinh?",
+   "audio": "我们班有三十五个学生。",
+   "options": [
+    "25",
+    "35",
+    "53"
+   ],
+   "answer": 1,
+   "explain": "三十五 = 35."
+  },
+  {
+   "type": "choice",
+   "prompt": "班 nghĩa là gì?",
+   "options": [
+    "nghìn",
+    "bao nhiêu",
+    "mấy",
+    "lớp"
+   ],
+   "answer": 3,
+   "explain": "班 (bān): lớp."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你家有",
+   "after": "口人？",
+   "options": [
+    "几",
+    "多少",
+    "什么"
+   ],
+   "answer": 0,
+   "vi": "Nhà bạn có mấy người?",
+   "explain": "Số người trong nhà ít, dùng 几 + 口."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你们",
+    "学校",
+    "有",
+    "多少",
+    "学生"
+   ],
+   "vi": "Trường các bạn có bao nhiêu học sinh?",
+   "explain": "有 + 多少 + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "妹妹",
+     "em gái"
+    ],
+    [
+     "班",
+     "lớp"
+    ],
+    [
+     "多少",
+     "bao nhiêu"
+    ],
+    [
+     "学校",
+     "trường học"
+    ]
+   ],
+   "explain": "妹妹 em gái · 班 lớp · 多少 bao nhiêu · 学校 trường học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào sai?",
+   "options": [
+    "你有几个朋友？",
+    "你们班有几学生？",
+    "这个多少钱？"
+   ],
+   "answer": 1,
+   "explain": "几 phải đi với lượng từ: 几个学生."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "学校",
+   "answer": "xuéxiào",
+   "vi": "trường học",
+   "explain": "学校 đọc là xuéxiào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "四口人：爸爸、妈妈、妹妹和我。",
+   "pinyin": "Sì kǒu rén: bàba, māma, mèimei hé wǒ.",
+   "vi": "Bốn người: bố, mẹ, em gái và mình."
+  }
+ ]
+}

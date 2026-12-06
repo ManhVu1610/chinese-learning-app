@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-16",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 16,
+ "title": "Bổ ngữ động lượng",
+ "desc": "Bổ ngữ động lượng: V + 了 + số + 次/遍/趟/下 — hành động xảy ra mấy lần.",
+ "grammar": "V + 了 + số + 次 / 遍",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "安娜，你来过长城吗？",
+   "pinyin": "Ānnà, nǐ lái guo Chángchéng ma?",
+   "vi": "An Na, cậu từng đến Vạn Lý Trường Thành chưa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "来过两次了。第一次是跟爸爸妈妈来的。",
+   "pinyin": "Lái guo liǎng cì le. Dì yī cì shì gēn bàba māma lái de.",
+   "vi": "Mình đến hai lần rồi. Lần đầu là đi cùng bố mẹ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这个电影你看了几遍？",
+   "pinyin": "Zhège diànyǐng nǐ kàn le jǐ biàn?",
+   "vi": "Phim này cậu xem mấy lượt rồi?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "看了三遍，每遍都很感动。",
+   "pinyin": "Kàn le sān biàn, měi biàn dōu hěn gǎndòng.",
+   "vi": "Xem ba lượt, lượt nào cũng xúc động."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我昨天去了一趟超市，买了很多水果。",
+   "pinyin": "Wǒ zuótiān qù le yí tàng chāoshì, mǎi le hěn duō shuǐguǒ.",
+   "vi": "Hôm qua mình đi siêu thị một chuyến, mua nhiều hoa quả."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你请我吃一个吧！",
+   "pinyin": "Nǐ qǐng wǒ chī yí ge ba!",
+   "vi": "Cậu mời mình ăn một quả đi!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好。对了，请你帮我看一下这个句子对不对。",
+   "pinyin": "Hǎo. Duì le, qǐng nǐ bāng wǒ kàn yíxià zhège jùzi duì bu duì.",
+   "vi": "Được. À, cậu giúp mình xem câu này đúng không."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我看了一下，没有问题。",
+   "pinyin": "Wǒ kàn le yíxià, méiyǒu wèntí.",
+   "vi": "Mình xem qua rồi, không có vấn đề gì."
+  }
+ ],
+ "lecture": [
+  "次: số lần nói chung (来过两次).",
+  "遍: một lượt từ đầu đến cuối (看了三遍, 读一遍).",
+  "趟: một chuyến đi về (去了一趟超市).",
+  "一下: làm thử, làm nhanh một chút (看一下)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mấy lần",
+   "formula": "S + V + 了/过 + số + 次/遍/趟",
+   "examples": [
+    {
+     "hanzi": "我去过两次长城。",
+     "pinyin": "Wǒ qù guo liǎng cì Chángchéng.",
+     "vi": "Tôi đến Vạn Lý Trường Thành hai lần."
+    },
+    {
+     "hanzi": "这本书我看了三遍。",
+     "pinyin": "Zhè běn shū wǒ kàn le sān biàn.",
+     "vi": "Quyển sách này tôi đọc ba lượt."
+    }
+   ]
+  },
+  {
+   "title": "Tân ngữ là đại từ",
+   "formula": "S + V + 了 + đại từ + số + 次",
+   "examples": [
+    {
+     "hanzi": "我找了他两次。",
+     "pinyin": "Wǒ zhǎo le tā liǎng cì.",
+     "vi": "Tôi tìm anh ấy hai lần."
+    },
+    {
+     "hanzi": "请再说一遍。",
+     "pinyin": "Qǐng zài shuō yí biàn.",
+     "vi": "Xin nói lại một lần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tân ngữ là địa danh có thể đứng trước hoặc sau: 去过两次北京 / 去过北京两次."
+ ],
+ "vocab": [
+  {
+   "hanzi": "长城",
+   "pinyin": "Chángchéng",
+   "hanViet": "Trường Thành",
+   "pos": "Danh từ",
+   "vi": "Vạn Lý Trường Thành",
+   "example": {
+    "hanzi": "爬长城",
+    "pinyin": "pá Chángchéng",
+    "vi": "leo Trường Thành"
+   }
+  },
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "hanViet": "thứ",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "三次",
+    "pinyin": "sān cì",
+    "vi": "ba lần"
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lượt (từ đầu đến cuối)",
+   "example": {
+    "hanzi": "读一遍",
+    "pinyin": "dú yí biàn",
+    "vi": "đọc một lượt"
+   }
+  },
+  {
+   "hanzi": "感动",
+   "pinyin": "gǎndòng",
+   "hanViet": "cảm động",
+   "pos": "Tính từ",
+   "vi": "xúc động",
+   "example": {
+    "hanzi": "很感动",
+    "pinyin": "hěn gǎndòng",
+    "vi": "rất xúc động"
+   }
+  },
+  {
+   "hanzi": "趟",
+   "pinyin": "tàng",
+   "hanViet": "tranh",
+   "pos": "Lượng từ",
+   "vi": "chuyến",
+   "example": {
+    "hanzi": "去一趟",
+    "pinyin": "qù yí tàng",
+    "vi": "đi một chuyến"
+   }
+  },
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "去超市",
+    "pinyin": "qù chāoshì",
+    "vi": "đi siêu thị"
+   }
+  },
+  {
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "hanViet": "thủy quả",
+   "pos": "Danh từ",
+   "vi": "hoa quả",
+   "example": {
+    "hanzi": "买水果",
+    "pinyin": "mǎi shuǐguǒ",
+    "vi": "mua hoa quả"
+   }
+  },
+  {
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "hanViet": "nhất hạ",
+   "pos": "Số lượng từ",
+   "vi": "một chút, thử",
+   "example": {
+    "hanzi": "看一下",
+    "pinyin": "kàn yíxià",
+    "vi": "xem một chút"
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "hanViet": "vấn đề",
+   "pos": "Danh từ",
+   "vi": "vấn đề",
+   "example": {
+    "hanzi": "没有问题",
+    "pinyin": "méiyǒu wèntí",
+    "vi": "không có vấn đề"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na đã xem phim mấy lượt?",
+   "audio": "看了三遍，每遍都很感动。",
+   "options": [
+    "Ba lượt",
+    "Hai lượt",
+    "Một lượt"
+   ],
+   "answer": 0,
+   "explain": "看了三遍."
+  },
+  {
+   "type": "choice",
+   "prompt": "一下 nghĩa là gì?",
+   "options": [
+    "vấn đề",
+    "một chút",
+    "lần",
+    "siêu thị"
+   ],
+   "answer": 1,
+   "explain": "一下 (yíxià): một chút, thử."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我昨天去了一",
+   "after": "超市。",
+   "options": [
+    "趟",
+    "遍",
+    "本"
+   ],
+   "answer": 0,
+   "vi": "Hôm qua tôi đi siêu thị một chuyến.",
+   "explain": "趟 = chuyến."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这本书",
+    "我",
+    "看",
+    "了",
+    "三遍"
+   ],
+   "vi": "Quyển sách này tôi đọc ba lượt.",
+   "explain": "V + 了 + số + 遍."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "感动",
+     "xúc động"
+    ],
+    [
+     "问题",
+     "vấn đề"
+    ],
+    [
+     "超市",
+     "siêu thị"
+    ],
+    [
+     "水果",
+     "hoa quả"
+    ]
+   ],
+   "explain": "感动 xúc động · 问题 vấn đề · 超市 siêu thị · 水果 hoa quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我找了他两次。",
+    "我找了两次他。",
+    "我两次找了他。"
+   ],
+   "answer": 0,
+   "explain": "Đại từ đặt trước 次."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "问题",
+   "answer": "wèntí",
+   "vi": "vấn đề",
+   "explain": "问题 đọc là wèntí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。对了，请你帮我看一下这个句子对不对。",
+   "pinyin": "Hǎo. Duì le, qǐng nǐ bāng wǒ kàn yíxià zhège jùzi duì bu duì.",
+   "vi": "Được. À, cậu giúp mình xem câu này đúng không."
+  }
+ ]
+}

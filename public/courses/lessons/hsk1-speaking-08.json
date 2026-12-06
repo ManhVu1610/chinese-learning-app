@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-08",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 8,
+ "title": "Xin lỗi đúng lúc",
+ "desc": "Xin lỗi khi làm phiền, đến muộn, làm sai và đáp lại.",
+ "grammar": "对不起",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，老师，我来晚了。",
+   "pinyin": "Duìbuqǐ, lǎoshī, wǒ lái wǎn le.",
+   "vi": "Em xin lỗi cô, em đến muộn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没关系，请坐。",
+   "pinyin": "Méi guānxi, qǐng zuò.",
+   "vi": "Không sao, em ngồi đi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不好意思，我没带书。",
+   "pinyin": "Bù hǎoyìsi, wǒ méi dài shū.",
+   "vi": "Em ngại quá, em không mang sách."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你跟同学一起看吧。",
+   "pinyin": "Nǐ gēn tóngxué yìqǐ kàn ba.",
+   "vi": "Em xem chung với bạn nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，我的作业也没写完。",
+   "pinyin": "Duìbuqǐ, wǒ de zuòyè yě méi xiě wán.",
+   "vi": "Em xin lỗi, bài tập em cũng chưa viết xong."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "大卫！明天一定要写完。",
+   "pinyin": "Dàwèi! Míngtiān yídìng yào xiě wán.",
+   "vi": "David! Mai nhất định phải viết xong đấy."
+  }
+ ],
+ "lecture": [
+  "对不起: xin lỗi khi mình có lỗi rõ ràng.",
+  "不好意思: ngại quá, nhẹ hơn; dùng khi làm phiền, nhờ vả, lỗi nhỏ.",
+  "Đáp lại: 没关系 (không sao), 没事儿 (không có gì)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin lỗi kèm lý do",
+   "formula": "对不起，+ việc mình làm",
+   "examples": [
+    {
+     "hanzi": "对不起，我来晚了。",
+     "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+     "vi": "Xin lỗi, tôi đến muộn."
+    }
+   ]
+  },
+  {
+   "title": "Lỗi nhỏ, làm phiền",
+   "formula": "不好意思，+ việc",
+   "examples": [
+    {
+     "hanzi": "不好意思，请问厕所在哪儿？",
+     "pinyin": "Bù hǎoyìsi, qǐngwèn cèsuǒ zài nǎr?",
+     "vi": "Xin lỗi, cho hỏi nhà vệ sinh ở đâu?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一定要 = nhất định phải, dùng để nhắc nhở mạnh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "hanViet": "đối bất khởi",
+   "pos": "Cụm từ",
+   "vi": "xin lỗi",
+   "example": {
+    "hanzi": "对不起，我错了。",
+    "pinyin": "Duìbuqǐ, wǒ cuò le.",
+    "vi": "Xin lỗi, tôi sai rồi."
+   }
+  },
+  {
+   "hanzi": "没关系",
+   "pinyin": "méi guānxi",
+   "hanViet": "một quan hệ",
+   "pos": "Cụm từ",
+   "vi": "không sao",
+   "example": {
+    "hanzi": "没关系！",
+    "pinyin": "Méi guānxi!",
+    "vi": "Không sao!"
+   }
+  },
+  {
+   "hanzi": "不好意思",
+   "pinyin": "bù hǎoyìsi",
+   "hanViet": "bất hảo ý tư",
+   "pos": "Cụm từ",
+   "vi": "ngại quá",
+   "example": {
+    "hanzi": "不好意思，打扰了。",
+    "pinyin": "Bù hǎoyìsi, dǎrǎo le.",
+    "vi": "Ngại quá, làm phiền rồi."
+   }
+  },
+  {
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "hanViet": "vãn",
+   "pos": "Tính từ",
+   "vi": "muộn",
+   "example": {
+    "hanzi": "我来晚了。",
+    "pinyin": "Wǒ lái wǎn le.",
+    "vi": "Tôi đến muộn."
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đái",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "你带手机了吗？",
+    "pinyin": "Nǐ dài shǒujī le ma?",
+    "vi": "Bạn mang điện thoại chưa?"
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "作业很多。",
+    "pinyin": "Zuòyè hěn duō.",
+    "vi": "Bài tập rất nhiều."
+   }
+  },
+  {
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "hanViet": "tả",
+   "pos": "Động từ",
+   "vi": "viết",
+   "example": {
+    "hanzi": "写汉字",
+    "pinyin": "xiě Hànzì",
+    "vi": "viết chữ Hán"
+   }
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "hanViet": "nhất định",
+   "pos": "Phó từ",
+   "vi": "nhất định",
+   "example": {
+    "hanzi": "我一定去。",
+    "pinyin": "Wǒ yídìng qù.",
+    "vi": "Tôi nhất định đi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David quên mang gì?",
+   "audio": "不好意思，我没带书。",
+   "options": [
+    "Sách",
+    "Bút",
+    "Điện thoại"
+   ],
+   "answer": 0,
+   "explain": "没带书 = không mang sách."
+  },
+  {
+   "type": "choice",
+   "prompt": "写 nghĩa là gì?",
+   "options": [
+    "bài tập",
+    "mang theo",
+    "nhất định",
+    "viết"
+   ],
+   "answer": 3,
+   "explain": "写 (xiě): viết."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn giẫm vào chân người khác trên xe buýt. Nói gì?",
+   "options": [
+    "对不起！",
+    "不客气！",
+    "谢谢！"
+   ],
+   "answer": 0,
+   "explain": "Có lỗi thì nói 对不起."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người ta xin lỗi bạn. Bạn đáp gì?",
+   "options": [
+    "不客气。",
+    "没关系。",
+    "不好意思。"
+   ],
+   "answer": 1,
+   "explain": "Đáp lời xin lỗi bằng 没关系."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "没关系",
+     "không sao"
+    ],
+    [
+     "带",
+     "mang theo"
+    ],
+    [
+     "不好意思",
+     "ngại quá"
+    ],
+    [
+     "对不起",
+     "xin lỗi"
+    ]
+   ],
+   "explain": "没关系 không sao · 带 mang theo · 不好意思 ngại quá · 对不起 xin lỗi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "对不起",
+    "我",
+    "来",
+    "晚了"
+   ],
+   "vi": "Xin lỗi, tôi đến muộn.",
+   "explain": "对不起 + việc mình làm."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "作业",
+   "answer": "zuòyè",
+   "vi": "bài tập",
+   "explain": "作业 đọc là zuòyè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，老师，我来晚了。",
+   "pinyin": "Duìbuqǐ, lǎoshī, wǒ lái wǎn le.",
+   "vi": "Em xin lỗi cô, em đến muộn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，我的作业也没写完。",
+   "pinyin": "Duìbuqǐ, wǒ de zuòyè yě méi xiě wán.",
+   "vi": "Em xin lỗi, bài tập em cũng chưa viết xong."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫！明天一定要写完。",
+   "pinyin": "Dàwèi! Míngtiān yídìng yào xiě wán.",
+   "vi": "David! Mai nhất định phải viết xong đấy."
+  }
+ ]
+}

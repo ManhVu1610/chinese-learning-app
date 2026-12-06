@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-03",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 3,
+ "title": "Bạn của tôi",
+ "desc": "Đọc đoạn tả một người bạn nước ngoài.",
+ "grammar": "他是……人",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫是我的好朋友。",
+   "pinyin": "Dàwèi shì wǒ de hǎo péngyou.",
+   "vi": "David là bạn thân của mình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他是美国人，今年二十二岁。",
+   "pinyin": "Tā shì Měiguó rén, jīnnián èrshí'èr suì.",
+   "vi": "Cậu ấy là người Mỹ, năm nay hai mươi hai tuổi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他个子很高，也很喜欢笑。",
+   "pinyin": "Tā gèzi hěn gāo, yě hěn xǐhuan xiào.",
+   "vi": "Cậu ấy cao, cũng rất hay cười."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他会说英语和法语，汉语说得也不错。",
+   "pinyin": "Tā huì shuō Yīngyǔ hé Fǎyǔ, Hànyǔ shuō de yě búcuò.",
+   "vi": "Cậu ấy biết nói tiếng Anh và tiếng Pháp, tiếng Trung nói cũng khá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "周末我们常常一起去喝咖啡。",
+   "pinyin": "Zhōumò wǒmen chángcháng yìqǐ qù hē kāfēi.",
+   "vi": "Cuối tuần bọn mình thường cùng đi uống cà phê."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我很高兴有这样一个朋友。",
+   "pinyin": "Wǒ hěn gāoxìng yǒu zhèyàng yí ge péngyou.",
+   "vi": "Mình rất vui vì có một người bạn như vậy."
+  }
+ ],
+ "lecture": [
+  "Bài khóa tả một người bạn: quốc tịch, tuổi, ngoại hình, khả năng, thói quen.",
+  "常常 = thường thường; đứng trước động từ.",
+  "说得不错 = nói khá tốt (V + 得 + nhận xét, học kỹ ở HSK 2)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thói quen",
+   "formula": "S + 常常 + V",
+   "examples": [
+    {
+     "hanzi": "我常常去图书馆。",
+     "pinyin": "Wǒ chángcháng qù túshūguǎn.",
+     "vi": "Tôi thường đến thư viện."
+    }
+   ]
+  },
+  {
+   "title": "Biết nhiều thứ",
+   "formula": "会 + V + A 和 B",
+   "examples": [
+    {
+     "hanzi": "她会说汉语和英语。",
+     "pinyin": "Tā huì shuō Hànyǔ hé Yīngyǔ.",
+     "vi": "Cô ấy biết nói tiếng Trung và tiếng Anh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "好朋友 = bạn thân (không phải \"bạn tốt\" theo nghĩa đen)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "好朋友",
+   "pinyin": "hǎo péngyou",
+   "hanViet": "hảo bằng hữu",
+   "pos": "Danh từ",
+   "vi": "bạn thân",
+   "example": {
+    "hanzi": "他是我的好朋友。",
+    "pinyin": "Tā shì wǒ de hǎo péngyou.",
+    "vi": "Cậu ấy là bạn thân tôi."
+   }
+  },
+  {
+   "hanzi": "美国",
+   "pinyin": "Měiguó",
+   "hanViet": "Mỹ Quốc",
+   "pos": "Danh từ riêng",
+   "vi": "nước Mỹ",
+   "example": {
+    "hanzi": "美国人",
+    "pinyin": "Měiguó rén",
+    "vi": "người Mỹ"
+   }
+  },
+  {
+   "hanzi": "个子",
+   "pinyin": "gèzi",
+   "hanViet": "cá tử",
+   "pos": "Danh từ",
+   "vi": "vóc dáng",
+   "example": {
+    "hanzi": "个子很高",
+    "pinyin": "gèzi hěn gāo",
+    "vi": "dáng cao"
+   }
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "hanViet": "tiếu",
+   "pos": "Động từ",
+   "vi": "cười",
+   "example": {
+    "hanzi": "她喜欢笑。",
+    "pinyin": "Tā xǐhuan xiào.",
+    "vi": "Cô ấy hay cười."
+   }
+  },
+  {
+   "hanzi": "法语",
+   "pinyin": "Fǎyǔ",
+   "hanViet": "Pháp ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Pháp",
+   "example": {
+    "hanzi": "说法语",
+    "pinyin": "shuō Fǎyǔ",
+    "vi": "nói tiếng Pháp"
+   }
+  },
+  {
+   "hanzi": "不错",
+   "pinyin": "búcuò",
+   "hanViet": "bất thác",
+   "pos": "Tính từ",
+   "vi": "khá tốt",
+   "example": {
+    "hanzi": "很不错",
+    "pinyin": "hěn búcuò",
+    "vi": "rất khá"
+   }
+  },
+  {
+   "hanzi": "常常",
+   "pinyin": "chángcháng",
+   "hanViet": "thường thường",
+   "pos": "Phó từ",
+   "vi": "thường xuyên",
+   "example": {
+    "hanzi": "我常常喝茶。",
+    "pinyin": "Wǒ chángcháng hē chá.",
+    "vi": "Tôi thường uống trà."
+   }
+  },
+  {
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "hanViet": "già phi",
+   "pos": "Danh từ",
+   "vi": "cà phê",
+   "example": {
+    "hanzi": "喝咖啡",
+    "pinyin": "hē kāfēi",
+    "vi": "uống cà phê"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David là người nước nào?",
+   "audio": "他是美国人，今年二十二岁。",
+   "options": [
+    "Anh",
+    "Mỹ",
+    "Pháp"
+   ],
+   "answer": 1,
+   "explain": "美国人 = người Mỹ."
+  },
+  {
+   "type": "choice",
+   "prompt": "咖啡 nghĩa là gì?",
+   "options": [
+    "cà phê",
+    "tiếng Pháp",
+    "thường xuyên",
+    "nước Mỹ"
+   ],
+   "answer": 0,
+   "explain": "咖啡 (kāfēi): cà phê."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, David biết nói những tiếng gì?",
+   "options": [
+    "Anh, Pháp và Trung",
+    "Chỉ tiếng Anh",
+    "Anh và Việt"
+   ],
+   "answer": 0,
+   "explain": "英语和法语，汉语也不错."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối tuần hai bạn thường làm gì?",
+   "options": [
+    "Đi xem phim",
+    "Đi uống cà phê",
+    "Đi leo núi"
+   ],
+   "answer": 1,
+   "explain": "一起去喝咖啡."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "美国",
+     "nước Mỹ"
+    ],
+    [
+     "法语",
+     "tiếng Pháp"
+    ],
+    [
+     "好朋友",
+     "bạn thân"
+    ],
+    [
+     "咖啡",
+     "cà phê"
+    ]
+   ],
+   "explain": "美国 nước Mỹ · 法语 tiếng Pháp · 好朋友 bạn thân · 咖啡 cà phê."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "常常",
+    "去",
+    "图书馆"
+   ],
+   "vi": "Tôi thường đến thư viện.",
+   "explain": "S + 常常 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "常常",
+   "answer": "chángcháng",
+   "vi": "thường xuyên",
+   "explain": "常常 đọc là chángcháng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他会说英语和法语，汉语说得也不错。",
+   "pinyin": "Tā huì shuō Yīngyǔ hé Fǎyǔ, Hànyǔ shuō de yě búcuò.",
+   "vi": "Cậu ấy biết nói tiếng Anh và tiếng Pháp, tiếng Trung nói cũng khá."
+  }
+ ]
+}

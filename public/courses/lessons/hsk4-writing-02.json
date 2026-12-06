@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-02",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 2,
+ "title": "Chữ hình thanh HSK 4",
+ "desc": "Nhận ra phần nghĩa và phần âm trong chữ hình thanh HSK 4 để viết đúng và nhớ lâu.",
+ "grammar": "形声字",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "汉字里大部分是形声字：一部分表示意思，一部分表示读音。",
+   "pinyin": "Hànzì li dà bùfen shì xíngshēngzì: yí bùfen biǎoshì yìsi, yí bùfen biǎoshì dúyīn.",
+   "vi": "Phần lớn chữ Hán là chữ hình thanh: một phần biểu thị nghĩa, một phần biểu thị âm đọc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如\"清、请、情、晴\"，右边都是\"青\"，读音都差不多。",
+   "pinyin": "Bǐrú \"qīng, qǐng, qíng, qíng\", yòubiān dōu shì \"qīng\", dúyīn dōu chàbuduō.",
+   "vi": "Ví dụ \"清, 请, 情, 晴\", bên phải đều là \"青\", âm đọc đều gần giống."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。左边决定意思：水清的\"清\"有三点水，请客的\"请\"有言字旁。",
+   "pinyin": "Duì. Zuǒbiān juédìng yìsi: shuǐ qīng de \"qīng\" yǒu sān diǎn shuǐ, qǐngkè de \"qǐng\" yǒu yánzìpáng.",
+   "vi": "Đúng. Bên trái quyết định nghĩa: \"清\" (nước trong) có ba chấm thủy, \"请\" (mời) có bộ ngôn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"情\"有竖心旁，和感情有关；\"晴\"有日字旁，和太阳有关。",
+   "pinyin": "Nà \"qíng\" yǒu shùxīnpáng, hé gǎnqíng yǒuguān; \"qíng\" yǒu rìzìpáng, hé tàiyáng yǒuguān.",
+   "vi": "Vậy \"情\" có bộ tâm đứng, liên quan tình cảm; \"晴\" có bộ nhật, liên quan mặt trời."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确！再看\"guǎn\"：饭馆的\"馆\"和管理的\"管\"，你能分清吗？",
+   "pinyin": "Wánquán zhèngquè! Zài kàn \"guǎn\": fànguǎn de \"guǎn\" hé guǎnlǐ de \"guǎn\", nǐ néng fēn qīng ma?",
+   "vi": "Hoàn toàn đúng! Xem tiếp \"guǎn\": \"馆\" trong quán ăn và \"管\" trong quản lý, em phân biệt được không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"馆\"有食字旁，和吃有关；\"管\"有竹字头，原来指竹管。",
+   "pinyin": "\"Guǎn\" yǒu shízìpáng, hé chī yǒuguān; \"guǎn\" yǒu zhúzìtóu, yuánlái zhǐ zhúguǎn.",
+   "vi": "\"馆\" có bộ thực, liên quan ăn uống; \"管\" có bộ trúc, vốn chỉ ống tre."
+  }
+ ],
+ "lecture": [
+  "Chữ hình thanh = bộ nghĩa + bộ âm (青 → 清 请 情 晴).",
+  "氵 nước; 讠 lời nói; 忄 tình cảm; 日 mặt trời; 饣 ăn uống; ⺮ tre.",
+  "Viết sai thường do nhầm bộ nghĩa: 请 (mời) ≠ 清 (trong) ≠ 情 (tình).",
+  "Nhìn nghĩa của từ để chọn đúng bộ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng phần âm 青",
+   "formula": "清 · 请 · 情 · 晴",
+   "examples": [
+    {
+     "hanzi": "晴：日 → 青",
+     "pinyin": "qíng",
+     "vi": "trời nắng"
+    }
+   ]
+  },
+  {
+   "title": "Cùng phần âm 官",
+   "formula": "馆 · 管",
+   "examples": [
+    {
+     "hanzi": "馆：饣 → 官",
+     "pinyin": "guǎn",
+     "vi": "quán, nhà (饭馆, 图书馆)"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Gặp chữ lạ, nhìn phần âm để đoán cách đọc, nhìn bộ thủ để đoán nghĩa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "形声字",
+   "pinyin": "xíngshēngzì",
+   "hanViet": "hình thanh tự",
+   "pos": "Danh từ",
+   "vi": "chữ hình thanh",
+   "example": {
+    "hanzi": "学习形声字",
+    "pinyin": "xuéxí xíngshēngzì",
+    "vi": "học chữ hình thanh"
+   }
+  },
+  {
+   "hanzi": "清",
+   "pinyin": "qīng",
+   "hanViet": "thanh",
+   "pos": "Tính từ",
+   "vi": "trong, rõ",
+   "example": {
+    "hanzi": "水很清",
+    "pinyin": "shuǐ hěn qīng",
+    "vi": "nước rất trong"
+   }
+  },
+  {
+   "hanzi": "情",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Danh từ",
+   "vi": "tình cảm",
+   "example": {
+    "hanzi": "感情",
+    "pinyin": "gǎnqíng",
+    "vi": "tình cảm"
+   }
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Tính từ",
+   "vi": "nắng",
+   "example": {
+    "hanzi": "晴天",
+    "pinyin": "qíngtiān",
+    "vi": "trời nắng"
+   }
+  },
+  {
+   "hanzi": "馆",
+   "pinyin": "guǎn",
+   "hanViet": "quán",
+   "pos": "Danh từ",
+   "vi": "quán, nhà",
+   "example": {
+    "hanzi": "图书馆",
+    "pinyin": "túshūguǎn",
+    "vi": "thư viện"
+   }
+  },
+  {
+   "hanzi": "管理",
+   "pinyin": "guǎnlǐ",
+   "hanViet": "quản lý",
+   "pos": "Động từ",
+   "vi": "quản lý",
+   "example": {
+    "hanzi": "管理公司",
+    "pinyin": "guǎnlǐ gōngsī",
+    "vi": "quản lý công ty"
+   }
+  },
+  {
+   "hanzi": "决定",
+   "pinyin": "juédìng",
+   "hanViet": "quyết định",
+   "pos": "Động từ",
+   "vi": "quyết định",
+   "example": {
+    "hanzi": "决定意思",
+    "pinyin": "juédìng yìsi",
+    "vi": "quyết định nghĩa"
+   }
+  },
+  {
+   "hanzi": "分清",
+   "pinyin": "fēn qīng",
+   "hanViet": "phân thanh",
+   "pos": "Động từ",
+   "vi": "phân biệt rõ",
+   "example": {
+    "hanzi": "分清这两个字",
+    "pinyin": "fēn qīng zhè liǎng ge zì",
+    "vi": "phân biệt rõ hai chữ này"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "情 nghĩa là gì?",
+   "options": [
+    "tình cảm",
+    "phân biệt rõ",
+    "quản lý",
+    "quyết định"
+   ],
+   "answer": 0,
+   "explain": "情 (qíng): tình cảm."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Trời nắng\" viết thế nào?",
+   "options": [
+    "晴天",
+    "情天",
+    "请天"
+   ],
+   "answer": 0,
+   "explain": "晴 có bộ 日."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào liên quan đến tình cảm?",
+   "options": [
+    "情",
+    "清",
+    "请"
+   ],
+   "answer": 0,
+   "explain": "情 có bộ 忄."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "管理",
+     "quản lý"
+    ],
+    [
+     "情",
+     "tình cảm"
+    ],
+    [
+     "晴",
+     "nắng"
+    ],
+    [
+     "清",
+     "trong"
+    ]
+   ],
+   "explain": "管理 quản lý · 情 tình cảm · 晴 nắng · 清 trong."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Thư viện\" viết thế nào?",
+   "options": [
+    "图书馆",
+    "图书管",
+    "图书官"
+   ],
+   "answer": 0,
+   "explain": "馆 có bộ 饣 (nơi chốn)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "今天我",
+   "after": "客，大家随便吃。",
+   "options": [
+    "请",
+    "清",
+    "情"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay tôi mời, mọi người cứ ăn tự nhiên.",
+   "explain": "请客 = mời khách."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这里的",
+    "水",
+    "非常",
+    "清"
+   ],
+   "vi": "Nước ở đây rất trong.",
+   "explain": "清 = trong."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "形声字",
+   "answer": "xíngshēngzì",
+   "vi": "chữ hình thanh",
+   "explain": "形声字 đọc là xíngshēngzì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "管理",
+   "answer": "guǎnlǐ",
+   "vi": "quản lý",
+   "explain": "管理 đọc là guǎnlǐ."
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-speaking-08",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 8,
+ "title": "Lập kế hoạch cuối tuần",
+ "desc": "Bàn kế hoạch cuối tuần: đề xuất, sắp xếp thời gian, chia việc và chốt lịch.",
+ "grammar": "打算",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  },
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "这个周末你有什么打算？",
+   "pinyin": "Zhège zhōumò nǐ yǒu shénme dǎsuan?",
+   "vi": "Cuối tuần này cậu có dự định gì?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "还没想好。你有什么好主意？",
+   "pinyin": "Hái méi xiǎng hǎo. Nǐ yǒu shénme hǎo zhǔyi?",
+   "vi": "Mình chưa nghĩ ra. Cậu có ý hay gì không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我们去郊区爬山吧，听说那儿的风景特别美。",
+   "pinyin": "Wǒmen qù jiāoqū pá shān ba, tīngshuō nàr de fēngjǐng tèbié měi.",
+   "vi": "Bọn mình đi leo núi ở ngoại ô đi, nghe nói phong cảnh ở đó rất đẹp."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好主意！那我们星期六早上几点出发？",
+   "pinyin": "Hǎo zhǔyi! Nà wǒmen xīngqīliù zǎoshang jǐ diǎn chūfā?",
+   "vi": "Ý hay! Vậy sáng thứ bảy mấy giờ xuất phát?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "七点半在学校门口见，先坐公交车，再走半个小时。",
+   "pinyin": "Qī diǎn bàn zài xuéxiào ménkǒu jiàn, xiān zuò gōngjiāochē, zài zǒu bàn ge xiǎoshí.",
+   "vi": "Bảy rưỡi gặp ở cổng trường, trước tiên đi xe buýt, sau đó đi bộ nửa tiếng."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "我来准备吃的和水，你带照相机吧。",
+   "pinyin": "Wǒ lái zhǔnbèi chī de hé shuǐ, nǐ dài zhàoxiàngjī ba.",
+   "vi": "Mình lo chuẩn bị đồ ăn và nước, cậu mang máy ảnh nhé."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "行。要是下雨的话，我们就改成去看展览。",
+   "pinyin": "Xíng. Yàoshi xià yǔ dehuà, wǒmen jiù gǎi chéng qù kàn zhǎnlǎn.",
+   "vi": "Được. Nếu trời mưa thì bọn mình đổi sang đi xem triển lãm."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "就这么定了！",
+   "pinyin": "Jiù zhème dìng le!",
+   "vi": "Quyết vậy nhé!"
+  }
+ ],
+ "lecture": [
+  "Hỏi kế hoạch: 有什么打算? 有什么好主意?",
+  "Đề xuất: 我们……吧 / 要不要……? / ……怎么样?",
+  "Sắp xếp: 先……, 再……, 然后……; chia việc: 我来 + V.",
+  "Phương án dự phòng: 要是……的话，就…… ; chốt: 就这么定了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình tự",
+   "formula": "先 + V1，再 + V2，然后 + V3",
+   "examples": [
+    {
+     "hanzi": "我们先吃饭，再去看电影。",
+     "pinyin": "Wǒmen xiān chī fàn, zài qù kàn diànyǐng.",
+     "vi": "Chúng ta ăn cơm trước, rồi đi xem phim."
+    },
+    {
+     "hanzi": "先做作业，然后再玩儿。",
+     "pinyin": "Xiān zuò zuòyè, ránhòu zài wánr.",
+     "vi": "Làm bài tập trước, sau đó mới chơi."
+    }
+   ]
+  },
+  {
+   "title": "Chia việc",
+   "formula": "我来 + V，你 + V + 吧",
+   "examples": [
+    {
+     "hanzi": "我来买票，你订饭店吧。",
+     "pinyin": "Wǒ lái mǎi piào, nǐ dìng fàndiàn ba.",
+     "vi": "Tôi mua vé, cậu đặt nhà hàng nhé."
+    },
+    {
+     "hanzi": "这件事我来办。",
+     "pinyin": "Zhè jiàn shì wǒ lái bàn.",
+     "vi": "Việc này để tôi lo."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "要是……的话 = 如果……, khẩu ngữ hơn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "打算",
+   "pinyin": "dǎsuan",
+   "hanViet": "đả toán",
+   "pos": "Danh từ",
+   "vi": "dự định",
+   "example": {
+    "hanzi": "有什么打算",
+    "pinyin": "yǒu shénme dǎsuan",
+    "vi": "có dự định gì"
+   }
+  },
+  {
+   "hanzi": "主意",
+   "pinyin": "zhǔyi",
+   "hanViet": "chủ ý",
+   "pos": "Danh từ",
+   "vi": "ý kiến, ý tưởng",
+   "example": {
+    "hanzi": "好主意",
+    "pinyin": "hǎo zhǔyi",
+    "vi": "ý hay"
+   }
+  },
+  {
+   "hanzi": "郊区",
+   "pinyin": "jiāoqū",
+   "hanViet": "giao khu",
+   "pos": "Danh từ",
+   "vi": "ngoại ô",
+   "example": {
+    "hanzi": "去郊区",
+    "pinyin": "qù jiāoqū",
+    "vi": "đi ngoại ô"
+   }
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēngjǐng",
+   "hanViet": "phong cảnh",
+   "pos": "Danh từ",
+   "vi": "phong cảnh",
+   "example": {
+    "hanzi": "风景很美",
+    "pinyin": "fēngjǐng hěn měi",
+    "vi": "phong cảnh đẹp"
+   }
+  },
+  {
+   "hanzi": "照相机",
+   "pinyin": "zhàoxiàngjī",
+   "hanViet": "chiếu tướng cơ",
+   "pos": "Danh từ",
+   "vi": "máy ảnh",
+   "example": {
+    "hanzi": "带照相机",
+    "pinyin": "dài zhàoxiàngjī",
+    "vi": "mang máy ảnh"
+   }
+  },
+  {
+   "hanzi": "要是",
+   "pinyin": "yàoshi",
+   "hanViet": "yếu thị",
+   "pos": "Liên từ",
+   "vi": "nếu",
+   "example": {
+    "hanzi": "要是下雨",
+    "pinyin": "yàoshi xià yǔ",
+    "vi": "nếu trời mưa"
+   }
+  },
+  {
+   "hanzi": "展览",
+   "pinyin": "zhǎnlǎn",
+   "hanViet": "triển lãm",
+   "pos": "Danh từ",
+   "vi": "triển lãm",
+   "example": {
+    "hanzi": "看展览",
+    "pinyin": "kàn zhǎnlǎn",
+    "vi": "xem triển lãm"
+   }
+  },
+  {
+   "hanzi": "定",
+   "pinyin": "dìng",
+   "hanViet": "định",
+   "pos": "Động từ",
+   "vi": "quyết định, chốt",
+   "example": {
+    "hanzi": "就这么定了",
+    "pinyin": "jiù zhème dìng le",
+    "vi": "quyết vậy nhé"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Họ gặp nhau ở đâu?",
+   "audio": "七点半在学校门口见，先坐公交车，再走半个小时。",
+   "options": [
+    "Cổng trường",
+    "Bến xe buýt",
+    "Chân núi"
+   ],
+   "answer": 0,
+   "explain": "在学校门口见."
+  },
+  {
+   "type": "choice",
+   "prompt": "展览 nghĩa là gì?",
+   "options": [
+    "nếu",
+    "máy ảnh",
+    "quyết định",
+    "triển lãm"
+   ],
+   "answer": 3,
+   "explain": "展览 (zhǎnlǎn): triển lãm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nhận phần mua vé. Bạn nói gì?",
+   "options": [
+    "我来买票吧。",
+    "你来买票我吧。",
+    "买票来我吧。"
+   ],
+   "answer": 0,
+   "explain": "我来 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nếu trời mưa họ sẽ làm gì?",
+   "options": [
+    "Đi xem triển lãm",
+    "Ở nhà",
+    "Vẫn leo núi"
+   ],
+   "answer": 0,
+   "explain": "改成去看展览."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主意",
+     "ý kiến"
+    ],
+    [
+     "照相机",
+     "máy ảnh"
+    ],
+    [
+     "郊区",
+     "ngoại ô"
+    ],
+    [
+     "打算",
+     "dự định"
+    ]
+   ],
+   "explain": "主意 ý kiến · 照相机 máy ảnh · 郊区 ngoại ô · 打算 dự định."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "先",
+    "吃饭",
+    "再",
+    "去",
+    "看电影"
+   ],
+   "vi": "Chúng ta ăn cơm trước rồi đi xem phim.",
+   "explain": "先……再……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "风景",
+   "answer": "fēngjǐng",
+   "vi": "phong cảnh",
+   "explain": "风景 đọc là fēngjǐng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们去郊区爬山吧，听说那儿的风景特别美。",
+   "pinyin": "Wǒmen qù jiāoqū pá shān ba, tīngshuō nàr de fēngjǐng tèbié měi.",
+   "vi": "Bọn mình đi leo núi ở ngoại ô đi, nghe nói phong cảnh ở đó rất đẹp."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "七点半在学校门口见，先坐公交车，再走半个小时。",
+   "pinyin": "Qī diǎn bàn zài xuéxiào ménkǒu jiàn, xiān zuò gōngjiāochē, zài zǒu bàn ge xiǎoshí.",
+   "vi": "Bảy rưỡi gặp ở cổng trường, trước tiên đi xe buýt, sau đó đi bộ nửa tiếng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "行。要是下雨的话，我们就改成去看展览。",
+   "pinyin": "Xíng. Yàoshi xià yǔ dehuà, wǒmen jiù gǎi chéng qù kàn zhǎnlǎn.",
+   "vi": "Được. Nếu trời mưa thì bọn mình đổi sang đi xem triển lãm."
+  }
+ ]
+}

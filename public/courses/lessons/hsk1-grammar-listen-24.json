@@ -1,0 +1,336 @@
+{
+ "id": "hsk1-grammar-listen-24",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 24,
+ "title": "Ở nhà hàng",
+ "desc": "Gọi món, gọi thêm và tính tiền ở nhà hàng.",
+ "grammar": "要 / 来",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ viên",
+   "color": "lilac"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "fw",
+   "hanzi": "您好，几位？",
+   "pinyin": "Nín hǎo, jǐ wèi?",
+   "vi": "Xin chào, mấy người ạ?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "两位。",
+   "pinyin": "Liǎng wèi.",
+   "vi": "Hai người."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "请坐。这是菜单。",
+   "pinyin": "Qǐng zuò. Zhè shì càidān.",
+   "vi": "Mời ngồi. Đây là thực đơn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "来一个鱼，一个鸡肉，两碗米饭。",
+   "pinyin": "Lái yí ge yú, yí ge jīròu, liǎng wǎn mǐfàn.",
+   "vi": "Cho một món cá, một món gà, hai bát cơm."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "要喝点儿什么？",
+   "pinyin": "Yào hē diǎnr shénme?",
+   "vi": "Anh muốn uống gì không ạ?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "来两瓶啤酒。",
+   "pinyin": "Lái liǎng píng píjiǔ.",
+   "vi": "Cho hai chai bia."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "服务员，买单！",
+   "pinyin": "Fúwùyuán, mǎidān!",
+   "vi": "Phục vụ ơi, tính tiền!"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "一共一百二十块。",
+   "pinyin": "Yígòng yìbǎi èrshí kuài.",
+   "vi": "Tổng cộng một trăm hai mươi tệ."
+  }
+ ],
+ "lecture": [
+  "Ở nhà hàng hay dùng 来 (lái) để gọi món: 来一个鱼 = cho một món cá.",
+  "要 cũng dùng để gọi: 我要一杯茶.",
+  "Hỏi số người lịch sự: 几位？ (位 là lượng từ kính trọng cho người).",
+  "Tính tiền: 买单！ hoặc 结账！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gọi món",
+   "formula": "来 / 要 + số + lượng từ + món",
+   "examples": [
+    {
+     "hanzi": "来一个鱼。",
+     "pinyin": "Lái yí ge yú.",
+     "vi": "Cho một món cá."
+    },
+    {
+     "hanzi": "我要两瓶啤酒。",
+     "pinyin": "Wǒ yào liǎng píng píjiǔ.",
+     "vi": "Cho tôi hai chai bia."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi số người",
+   "formula": "几位？",
+   "examples": [
+    {
+     "hanzi": "您好，几位？",
+     "pinyin": "Nín hǎo, jǐ wèi?",
+     "vi": "Xin chào, mấy người ạ?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "来 khi gọi món không mang nghĩa \"đến\", mà là \"cho (tôi)\".",
+  "位 lịch sự hơn 个 khi đếm người: 两位 = hai vị."
+ ],
+ "vocab": [
+  {
+   "hanzi": "来",
+   "pinyin": "lái",
+   "hanViet": "lai",
+   "pos": "Động từ",
+   "vi": "đến; cho (gọi món)",
+   "example": {
+    "hanzi": "来一杯茶！",
+    "pinyin": "Lái yì bēi chá!",
+    "vi": "Cho một cốc trà!"
+   }
+  },
+  {
+   "hanzi": "位",
+   "pinyin": "wèi",
+   "hanViet": "vị",
+   "pos": "Lượng từ",
+   "vi": "vị, người (lịch sự)",
+   "example": {
+    "hanzi": "几位？",
+    "pinyin": "Jǐ wèi?",
+    "vi": "Mấy vị?"
+   }
+  },
+  {
+   "hanzi": "菜单",
+   "pinyin": "càidān",
+   "hanViet": "thái đơn",
+   "pos": "Danh từ",
+   "vi": "thực đơn",
+   "example": {
+    "hanzi": "请给我菜单。",
+    "pinyin": "Qǐng gěi wǒ càidān.",
+    "vi": "Cho tôi xin thực đơn."
+   }
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "hanViet": "ngư",
+   "pos": "Danh từ",
+   "vi": "cá",
+   "example": {
+    "hanzi": "我喜欢吃鱼。",
+    "pinyin": "Wǒ xǐhuan chī yú.",
+    "vi": "Tôi thích ăn cá."
+   }
+  },
+  {
+   "hanzi": "鸡肉",
+   "pinyin": "jīròu",
+   "hanViet": "kê nhục",
+   "pos": "Danh từ",
+   "vi": "thịt gà",
+   "example": {
+    "hanzi": "来一个鸡肉。",
+    "pinyin": "Lái yí ge jīròu.",
+    "vi": "Cho một món gà."
+   }
+  },
+  {
+   "hanzi": "瓶",
+   "pinyin": "píng",
+   "hanViet": "bình",
+   "pos": "Lượng từ",
+   "vi": "chai, bình",
+   "example": {
+    "hanzi": "一瓶水",
+    "pinyin": "yì píng shuǐ",
+    "vi": "một chai nước"
+   }
+  },
+  {
+   "hanzi": "啤酒",
+   "pinyin": "píjiǔ",
+   "hanViet": "bì tửu",
+   "pos": "Danh từ",
+   "vi": "bia",
+   "example": {
+    "hanzi": "他喝啤酒。",
+    "pinyin": "Tā hē píjiǔ.",
+    "vi": "Anh ấy uống bia."
+   }
+  },
+  {
+   "hanzi": "买单",
+   "pinyin": "mǎidān",
+   "hanViet": "mãi đơn",
+   "pos": "Động từ",
+   "vi": "tính tiền",
+   "example": {
+    "hanzi": "服务员，买单！",
+    "pinyin": "Fúwùyuán, mǎidān!",
+    "vi": "Phục vụ ơi, tính tiền!"
+   }
+  },
+  {
+   "hanzi": "服务员",
+   "pinyin": "fúwùyuán",
+   "hanViet": "phục vụ viên",
+   "pos": "Danh từ",
+   "vi": "nhân viên phục vụ",
+   "example": {
+    "hanzi": "服务员，你好！",
+    "pinyin": "Fúwùyuán, nǐ hǎo!",
+    "vi": "Chào bạn phục vụ!"
+   }
+  },
+  {
+   "hanzi": "一百",
+   "pinyin": "yìbǎi",
+   "hanViet": "nhất bách",
+   "pos": "Số từ",
+   "vi": "một trăm",
+   "example": {
+    "hanzi": "一百块",
+    "pinyin": "yìbǎi kuài",
+    "vi": "một trăm tệ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn món được gọi thêm",
+   "audio": "来两瓶啤酒。",
+   "options": [
+    "Hai chai bia",
+    "Hai bát cơm",
+    "Hai cốc trà"
+   ],
+   "answer": 0,
+   "explain": "瓶 là chai, 啤酒 là bia."
+  },
+  {
+   "type": "choice",
+   "prompt": "鱼 nghĩa là gì?",
+   "options": [
+    "thực đơn",
+    "đến",
+    "cá",
+    "vị"
+   ],
+   "answer": 2,
+   "explain": "鱼 (yú): cá."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "服务员，",
+   "after": "单！",
+   "options": [
+    "买",
+    "卖",
+    "来"
+   ],
+   "answer": 0,
+   "vi": "Phục vụ ơi, tính tiền!",
+   "explain": "Tính tiền là 买单."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "来",
+    "一个",
+    "鱼",
+    "两碗",
+    "米饭"
+   ],
+   "vi": "Cho một món cá, hai bát cơm.",
+   "explain": "来 + số + lượng từ + món."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "鸡肉",
+     "thịt gà"
+    ],
+    [
+     "鱼",
+     "cá"
+    ],
+    [
+     "来",
+     "đến"
+    ],
+    [
+     "菜单",
+     "thực đơn"
+    ]
+   ],
+   "explain": "鸡肉 thịt gà · 鱼 cá · 来 đến · 菜单 thực đơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phục vụ hỏi số người lịch sự thế nào?",
+   "options": [
+    "几个人？",
+    "几位？",
+    "多少人？"
+   ],
+   "answer": 1,
+   "explain": "位 là lượng từ lịch sự cho người."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "啤酒",
+   "answer": "píjiǔ",
+   "vi": "bia",
+   "explain": "啤酒 đọc là píjiǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "来一个鱼，一个鸡肉，两碗米饭。",
+   "pinyin": "Lái yí ge yú, yí ge jīròu, liǎng wǎn mǐfàn.",
+   "vi": "Cho một món cá, một món gà, hai bát cơm."
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "hsk1-grammar-listen-33",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 33,
+ "title": "Mua quần áo",
+ "desc": "Hỏi giá, nhận xét và mặc cả khi mua quần áo.",
+ "grammar": "太……了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "sy": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sy",
+   "hanzi": "你好，你想买什么？",
+   "pinyin": "Nǐ hǎo, nǐ xiǎng mǎi shénme?",
+   "vi": "Chào bạn, bạn muốn mua gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我想买一件衣服。这件多少钱？",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn yīfu. Zhè jiàn duōshao qián?",
+   "vi": "Tôi muốn mua một chiếc áo. Cái này bao nhiêu tiền?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "三百块。",
+   "pinyin": "Sānbǎi kuài.",
+   "vi": "Ba trăm tệ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太贵了！便宜一点儿，可以吗？",
+   "pinyin": "Tài guì le! Piányi yìdiǎnr, kěyǐ ma?",
+   "vi": "Đắt quá! Rẻ hơn một chút được không?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "两百五十块，怎么样？",
+   "pinyin": "Liǎngbǎi wǔshí kuài, zěnmeyàng?",
+   "vi": "Hai trăm năm mươi tệ, thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这件太大了，有小的吗？",
+   "pinyin": "Zhè jiàn tài dà le, yǒu xiǎo de ma?",
+   "vi": "Cái này to quá, có cỡ nhỏ không?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "有，你看这件。",
+   "pinyin": "Yǒu, nǐ kàn zhè jiàn.",
+   "vi": "Có, bạn xem cái này."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这件很漂亮，我买了！",
+   "pinyin": "Zhè jiàn hěn piàoliang, wǒ mǎi le!",
+   "vi": "Cái này đẹp lắm, tôi mua!"
+  }
+ ],
+ "lecture": [
+  "太 + tính từ + 了 = quá…, thường để chê hoặc cảm thán: 太贵了, 太大了.",
+  "Hỏi giá: 这件多少钱？ 件 là lượng từ cho áo.",
+  "Xin bớt giá: 便宜一点儿，可以吗？",
+  "大的 / 小的 = cái to / cái nhỏ (的 thay cho danh từ đã nói)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cảm thán mức độ",
+   "formula": "太 + Adj + 了",
+   "examples": [
+    {
+     "hanzi": "太贵了！",
+     "pinyin": "Tài guì le!",
+     "vi": "Đắt quá!"
+    },
+    {
+     "hanzi": "今天太热了。",
+     "pinyin": "Jīntiān tài rè le.",
+     "vi": "Hôm nay nóng quá."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi giá đồ",
+   "formula": "这 + 件 + N + 多少钱？",
+   "examples": [
+    {
+     "hanzi": "这件衣服多少钱？",
+     "pinyin": "Zhè jiàn yīfu duōshao qián?",
+     "vi": "Chiếc áo này bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "title": "Xin rẻ hơn",
+   "formula": "Adj + 一点儿，可以吗？",
+   "examples": [
+    {
+     "hanzi": "便宜一点儿，可以吗？",
+     "pinyin": "Piányi yìdiǎnr, kěyǐ ma?",
+     "vi": "Rẻ hơn chút được không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đừng quên 了 ở cuối: 太贵了, không nói 太贵.",
+  "很贵 chỉ là nhận xét bình thường; 太贵了 mang ý \"quá mức\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "hanViet": "y phục",
+   "pos": "Danh từ",
+   "vi": "quần áo",
+   "example": {
+    "hanzi": "这件衣服很漂亮。",
+    "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+    "vi": "Chiếc áo này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "hanViet": "kiện",
+   "pos": "Lượng từ",
+   "vi": "chiếc, cái (áo, việc)",
+   "example": {
+    "hanzi": "一件衣服",
+    "pinyin": "yí jiàn yīfu",
+    "vi": "một chiếc áo"
+   }
+  },
+  {
+   "hanzi": "太",
+   "pinyin": "tài",
+   "hanViet": "thái",
+   "pos": "Phó từ",
+   "vi": "quá",
+   "example": {
+    "hanzi": "太好了！",
+    "pinyin": "Tài hǎo le!",
+    "vi": "Tốt quá!"
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "这个太贵了。",
+    "pinyin": "Zhège tài guì le.",
+    "vi": "Cái này đắt quá."
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "这里的东西很便宜。",
+    "pinyin": "Zhèlǐ de dōngxi hěn piányi.",
+    "vi": "Đồ ở đây rất rẻ."
+   }
+  },
+  {
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "hanViet": "khối",
+   "pos": "Lượng từ",
+   "vi": "tệ (đồng)",
+   "example": {
+    "hanzi": "十块钱",
+    "pinyin": "shí kuài qián",
+    "vi": "mười tệ"
+   }
+  },
+  {
+   "hanzi": "百",
+   "pinyin": "bǎi",
+   "hanViet": "bách",
+   "pos": "Số từ",
+   "vi": "trăm",
+   "example": {
+    "hanzi": "三百块",
+    "pinyin": "sānbǎi kuài",
+    "vi": "ba trăm tệ"
+   }
+  },
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "hanViet": "phiêu lượng",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "你的衣服很漂亮。",
+    "pinyin": "Nǐ de yīfu hěn piàoliang.",
+    "vi": "Áo của bạn rất đẹp."
+   }
+  },
+  {
+   "hanzi": "大",
+   "pinyin": "dà",
+   "hanViet": "đại",
+   "pos": "Tính từ",
+   "vi": "to, lớn",
+   "example": {
+    "hanzi": "这件太大了。",
+    "pinyin": "Zhè jiàn tài dà le.",
+    "vi": "Cái này to quá."
+   }
+  },
+  {
+   "hanzi": "小",
+   "pinyin": "xiǎo",
+   "hanViet": "tiểu",
+   "pos": "Tính từ",
+   "vi": "nhỏ",
+   "example": {
+    "hanzi": "有小的吗？",
+    "pinyin": "Yǒu xiǎo de ma?",
+    "vi": "Có cái nhỏ không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: chiếc áo đầu tiên giá bao nhiêu?",
+   "audio": "三百块。",
+   "options": [
+    "30 tệ",
+    "300 tệ",
+    "250 tệ"
+   ],
+   "answer": 1,
+   "explain": "三百块 = ba trăm tệ."
+  },
+  {
+   "type": "choice",
+   "prompt": "百 nghĩa là gì?",
+   "options": [
+    "chiếc",
+    "trăm",
+    "đẹp",
+    "to"
+   ],
+   "answer": 1,
+   "explain": "百 (bǎi): trăm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "太贵",
+   "after": "！",
+   "options": [
+    "了",
+    "吗",
+    "呢"
+   ],
+   "answer": 0,
+   "vi": "Đắt quá!",
+   "explain": "Cấu trúc 太 + Adj + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这件",
+    "衣服",
+    "太",
+    "大了"
+   ],
+   "vi": "Chiếc áo này to quá.",
+   "explain": "这件衣服 + 太 + 大 + 了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "贵",
+     "đắt"
+    ],
+    [
+     "小",
+     "nhỏ"
+    ],
+    [
+     "太",
+     "quá"
+    ],
+    [
+     "漂亮",
+     "đẹp"
+    ]
+   ],
+   "explain": "贵 đắt · 小 nhỏ · 太 quá · 漂亮 đẹp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nói \"Rẻ hơn chút được không?\" thế nào?",
+   "options": [
+    "便宜一点儿，可以吗？",
+    "一点儿便宜，可以吗？",
+    "便宜很，可以吗？"
+   ],
+   "answer": 0,
+   "explain": "Adj + 一点儿 = hơn một chút."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "漂亮",
+   "answer": "piàoliang",
+   "vi": "đẹp",
+   "explain": "漂亮 đọc là piàoliang."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想买一件衣服。这件多少钱？",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn yīfu. Zhè jiàn duōshao qián?",
+   "vi": "Tôi muốn mua một chiếc áo. Cái này bao nhiêu tiền?"
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-10",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 10,
+ "title": "Số điện thoại của tôi",
+ "desc": "Đọc số điện thoại rõ ràng và hỏi lại khi nghe chưa rõ.",
+ "grammar": "号码",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你的电话号码是多少？",
+   "pinyin": "Xiǎo Lán, nǐ de diànhuà hàomǎ shì duōshao?",
+   "vi": "Tiểu Lan, số điện thoại của bạn là bao nhiêu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "零九八，七六五，四三二一。",
+   "pinyin": "Líng jiǔ bā, qī liù wǔ, sì sān èr yāo.",
+   "vi": "098 765 4321."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "零九八……后面是什么？",
+   "pinyin": "Líng jiǔ bā... hòumiàn shì shénme?",
+   "vi": "098… phía sau là gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "七六五，四三二一。",
+   "pinyin": "Qī liù wǔ, sì sān èr yāo.",
+   "vi": "765 4321."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，我给你打一个试试。",
+   "pinyin": "Hǎo, wǒ gěi nǐ dǎ yí ge shìshi.",
+   "vi": "Được, mình gọi thử một cuộc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "响了，就是这个！",
+   "pinyin": "Xiǎng le, jiù shì zhège!",
+   "vi": "Đổ chuông rồi, đúng số này!"
+  }
+ ],
+ "lecture": [
+  "Đọc số điện thoại từng chữ số, chia thành nhóm 3–4 số và ngắt hơi giữa các nhóm.",
+  "Số 1 trong số điện thoại đọc yāo; số 0 đọc líng.",
+  "Nghe chưa rõ: hỏi lại phần còn thiếu: ……后面是什么？ hoặc 请再说一遍。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi số điện thoại",
+   "formula": "你的电话号码是多少？",
+   "examples": [
+    {
+     "hanzi": "他的手机号码是多少？",
+     "pinyin": "Tā de shǒujī hàomǎ shì duōshao?",
+     "vi": "Số di động của anh ấy là bao nhiêu?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi lại phần chưa nghe rõ",
+   "formula": "…… + 后面是什么？",
+   "examples": [
+    {
+     "hanzi": "一三八后面是什么？",
+     "pinyin": "Yāo sān bā hòumiàn shì shénme?",
+     "vi": "Sau 138 là gì?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hỏi số điện thoại dùng 多少, không dùng 几."
+ ],
+ "vocab": [
+  {
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "hanViet": "điện thoại",
+   "pos": "Danh từ",
+   "vi": "điện thoại",
+   "example": {
+    "hanzi": "我给你打电话。",
+    "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+    "vi": "Tôi gọi điện cho bạn."
+   }
+  },
+  {
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "hanViet": "hiệu mã",
+   "pos": "Danh từ",
+   "vi": "số",
+   "example": {
+    "hanzi": "你的号码是多少？",
+    "pinyin": "Nǐ de hàomǎ shì duōshao?",
+    "vi": "Số của bạn là bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "hanViet": "đa thiểu",
+   "pos": "Đại từ",
+   "vi": "bao nhiêu",
+   "example": {
+    "hanzi": "多少钱？",
+    "pinyin": "Duōshao qián?",
+    "vi": "Bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "零",
+   "pinyin": "líng",
+   "hanViet": "linh",
+   "pos": "Số từ",
+   "vi": "số không",
+   "example": {
+    "hanzi": "零九八",
+    "pinyin": "líng jiǔ bā",
+    "vi": "098"
+   }
+  },
+  {
+   "hanzi": "后面",
+   "pinyin": "hòumiàn",
+   "hanViet": "hậu diện",
+   "pos": "Danh từ",
+   "vi": "phía sau",
+   "example": {
+    "hanzi": "后面是什么？",
+    "pinyin": "Hòumiàn shì shénme?",
+    "vi": "Phía sau là gì?"
+   }
+  },
+  {
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "hanViet": "đả",
+   "pos": "Động từ",
+   "vi": "gọi (điện); đánh",
+   "example": {
+    "hanzi": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "vi": "gọi điện thoại"
+   }
+  },
+  {
+   "hanzi": "试",
+   "pinyin": "shì",
+   "hanViet": "thí",
+   "pos": "Động từ",
+   "vi": "thử",
+   "example": {
+    "hanzi": "你试试。",
+    "pinyin": "Nǐ shìshi.",
+    "vi": "Bạn thử xem."
+   }
+  },
+  {
+   "hanzi": "就是",
+   "pinyin": "jiù shì",
+   "hanViet": "tựu thị",
+   "pos": "Cụm từ",
+   "vi": "chính là",
+   "example": {
+    "hanzi": "就是他！",
+    "pinyin": "Jiù shì tā!",
+    "vi": "Chính là anh ấy!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn số đúng",
+   "audio": "零九八，七六五，四三二一。",
+   "options": [
+    "098 765 4321",
+    "098 765 4371",
+    "089 765 4321"
+   ],
+   "answer": 0,
+   "explain": "Đọc từng số: 零九八 / 七六五 / 四三二一."
+  },
+  {
+   "type": "choice",
+   "prompt": "就是 nghĩa là gì?",
+   "options": [
+    "số",
+    "chính là",
+    "thử",
+    "số không"
+   ],
+   "answer": 1,
+   "explain": "就是 (jiù shì): chính là."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn nghe được 3 số đầu, chưa rõ phần sau. Nói gì?",
+   "options": [
+    "一三八后面是什么？",
+    "一三八是谁？",
+    "一三八多少钱？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi lại phần sau bằng 后面是什么."
+  },
+  {
+   "type": "choice",
+   "prompt": "Số 1 trong số điện thoại thường đọc là gì?",
+   "options": [
+    "yī",
+    "yāo",
+    "yí"
+   ],
+   "answer": 1,
+   "explain": "Tránh nhầm với 七 qī nên đọc yāo."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "后面",
+     "phía sau"
+    ],
+    [
+     "多少",
+     "bao nhiêu"
+    ],
+    [
+     "电话",
+     "điện thoại"
+    ],
+    [
+     "零",
+     "số không"
+    ]
+   ],
+   "explain": "后面 phía sau · 多少 bao nhiêu · 电话 điện thoại · 零 số không."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你的",
+    "电话号码",
+    "是",
+    "多少"
+   ],
+   "vi": "Số điện thoại của bạn là bao nhiêu?",
+   "explain": "N + 是多少？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "电话",
+   "answer": "diànhuà",
+   "vi": "điện thoại",
+   "explain": "电话 đọc là diànhuà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你的电话号码是多少？",
+   "pinyin": "Xiǎo Lán, nǐ de diànhuà hàomǎ shì duōshao?",
+   "vi": "Tiểu Lan, số điện thoại của bạn là bao nhiêu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "零九八，七六五，四三二一。",
+   "pinyin": "Líng jiǔ bā, qī liù wǔ, sì sān èr yāo.",
+   "vi": "098 765 4321."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "零九八……后面是什么？",
+   "pinyin": "Líng jiǔ bā... hòumiàn shì shénme?",
+   "vi": "098… phía sau là gì?"
+  }
+ ]
+}

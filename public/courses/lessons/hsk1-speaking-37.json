@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-37",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 37,
+ "title": "Rủ đi chơi",
+ "desc": "Rủ bạn làm gì cùng, nhận lời hoặc từ chối khéo.",
+ "grammar": "……吧",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，今天天气很好，我们去爬山吧！",
+   "pinyin": "Dàwèi, jīntiān tiānqì hěn hǎo, wǒmen qù pá shān ba!",
+   "vi": "David, hôm nay trời đẹp, mình đi leo núi nhé!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，今天我有事。",
+   "pinyin": "Duìbuqǐ, jīntiān wǒ yǒu shì.",
+   "vi": "Xin lỗi, hôm nay mình có việc."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那明天去吧？",
+   "pinyin": "Nà míngtiān qù ba?",
+   "vi": "Vậy mai đi nhé?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "明天可以！几点走？",
+   "pinyin": "Míngtiān kěyǐ! Jǐ diǎn zǒu?",
+   "vi": "Mai thì được! Mấy giờ đi?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "早上七点。别忘了带水。",
+   "pinyin": "Zǎoshang qī diǎn. Bié wàng le dài shuǐ.",
+   "vi": "Bảy giờ sáng. Đừng quên mang nước."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，明天见！",
+   "pinyin": "Hǎo, míngtiān jiàn!",
+   "vi": "Được, mai gặp!"
+  }
+ ],
+ "lecture": [
+  "Rủ: 我们 + V + 吧！",
+  "Nhận lời: 好啊 / 好的 / 可以. Từ chối khéo: 对不起，我有事 / 下次吧.",
+  "Đề nghị thời gian khác: 那 + thời gian + V + 吧？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Rủ cùng làm",
+   "formula": "我们 + (一起) + V + 吧",
+   "examples": [
+    {
+     "hanzi": "我们一起去吃饭吧！",
+     "pinyin": "Wǒmen yìqǐ qù chī fàn ba!",
+     "vi": "Chúng ta cùng đi ăn nhé!"
+    }
+   ]
+  },
+  {
+   "title": "Từ chối khéo",
+   "formula": "对不起，我 + lý do",
+   "examples": [
+    {
+     "hanzi": "对不起，我今天很忙。",
+     "pinyin": "Duìbuqǐ, wǒ jīntiān hěn máng.",
+     "vi": "Xin lỗi, hôm nay tôi rất bận."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "下次吧 = để lần sau nhé; câu từ chối nhẹ nhàng, giữ quan hệ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "爬山",
+   "pinyin": "pá shān",
+   "hanViet": "ba sơn",
+   "pos": "Động từ",
+   "vi": "leo núi",
+   "example": {
+    "hanzi": "我喜欢爬山。",
+    "pinyin": "Wǒ xǐhuan pá shān.",
+    "vi": "Tôi thích leo núi."
+   }
+  },
+  {
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "hanViet": "ba",
+   "pos": "Trợ từ",
+   "vi": "nhé, đi",
+   "example": {
+    "hanzi": "走吧！",
+    "pinyin": "Zǒu ba!",
+    "vi": "Đi thôi!"
+   }
+  },
+  {
+   "hanzi": "有事",
+   "pinyin": "yǒu shì",
+   "hanViet": "hữu sự",
+   "pos": "Cụm từ",
+   "vi": "có việc",
+   "example": {
+    "hanzi": "我有事。",
+    "pinyin": "Wǒ yǒu shì.",
+    "vi": "Tôi có việc."
+   }
+  },
+  {
+   "hanzi": "别",
+   "pinyin": "bié",
+   "hanViet": "biệt",
+   "pos": "Phó từ",
+   "vi": "đừng",
+   "example": {
+    "hanzi": "别忘了！",
+    "pinyin": "Bié wàng le!",
+    "vi": "Đừng quên!"
+   }
+  },
+  {
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "hanViet": "vong",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "我忘了。",
+    "pinyin": "Wǒ wàng le.",
+    "vi": "Tôi quên rồi."
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đái",
+   "pos": "Động từ",
+   "vi": "mang",
+   "example": {
+    "hanzi": "带水",
+    "pinyin": "dài shuǐ",
+    "vi": "mang nước"
+   }
+  },
+  {
+   "hanzi": "下次",
+   "pinyin": "xià cì",
+   "hanViet": "hạ thứ",
+   "pos": "Danh từ",
+   "vi": "lần sau",
+   "example": {
+    "hanzi": "下次吧。",
+    "pinyin": "Xià cì ba.",
+    "vi": "Để lần sau nhé."
+   }
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "hanViet": "tẩu",
+   "pos": "Động từ",
+   "vi": "đi, xuất phát",
+   "example": {
+    "hanzi": "几点走？",
+    "pinyin": "Jǐ diǎn zǒu?",
+    "vi": "Mấy giờ đi?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: vì sao hôm nay David không đi?",
+   "audio": "对不起，今天我有事。",
+   "options": [
+    "Vì có việc",
+    "Vì trời mưa",
+    "Vì bị ốm"
+   ],
+   "answer": 0,
+   "explain": "有事 = có việc."
+  },
+  {
+   "type": "choice",
+   "prompt": "别 nghĩa là gì?",
+   "options": [
+    "leo núi",
+    "nhé",
+    "mang",
+    "đừng"
+   ],
+   "answer": 3,
+   "explain": "别 (bié): đừng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn rủ bạn cùng đi ăn. Nói gì?",
+   "options": [
+    "我们一起去吃饭吧！",
+    "我们一起去吃饭吗了！",
+    "我们吃饭去一起吧！"
+   ],
+   "answer": 0,
+   "explain": "我们 + 一起 + V + 吧."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn bận nhưng muốn từ chối nhẹ nhàng. Nói gì?",
+   "options": [
+    "对不起，我有事，下次吧。",
+    "不去！",
+    "我不喜欢你。"
+   ],
+   "answer": 0,
+   "explain": "Xin lỗi + lý do + 下次吧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "吧",
+     "nhé"
+    ],
+    [
+     "下次",
+     "lần sau"
+    ],
+    [
+     "走",
+     "đi"
+    ],
+    [
+     "爬山",
+     "leo núi"
+    ]
+   ],
+   "explain": "吧 nhé · 下次 lần sau · 走 đi · 爬山 leo núi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "去",
+    "爬山",
+    "吧"
+   ],
+   "vi": "Chúng ta đi leo núi nhé.",
+   "explain": "我们 + V + 吧."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爬山",
+   "answer": "pá shān",
+   "vi": "leo núi",
+   "explain": "爬山 đọc là pá shān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，今天天气很好，我们去爬山吧！",
+   "pinyin": "Dàwèi, jīntiān tiānqì hěn hǎo, wǒmen qù pá shān ba!",
+   "vi": "David, hôm nay trời đẹp, mình đi leo núi nhé!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，今天我有事。",
+   "pinyin": "Duìbuqǐ, jīntiān wǒ yǒu shì.",
+   "vi": "Xin lỗi, hôm nay mình có việc."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "早上七点。别忘了带水。",
+   "pinyin": "Zǎoshang qī diǎn. Bié wàng le dài shuǐ.",
+   "vi": "Bảy giờ sáng. Đừng quên mang nước."
+  }
+ ]
+}

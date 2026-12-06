@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-speaking-29",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 29,
+ "title": "Gửi đồ chuyển phát",
+ "desc": "Gửi bưu kiện, chuyển phát nhanh: hỏi giá, thời gian, đóng gói và theo dõi đơn.",
+ "grammar": "寄快递",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "kd": {
+   "name": "快递员",
+   "hanViet": "Nhân viên chuyển phát",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "师傅，我想寄一个包裹到上海，最快几天能到？",
+   "pinyin": "Shīfu, wǒ xiǎng jì yí ge bāoguǒ dào Shànghǎi, zuì kuài jǐ tiān néng dào?",
+   "vi": "Anh ơi, tôi muốn gửi một bưu kiện đến Thượng Hải, nhanh nhất mấy ngày tới nơi?"
+  },
+  {
+   "speaker": "kd",
+   "hanzi": "寄特快的话，明天下午就能到；普通的要三天。",
+   "pinyin": "Jì tèkuài dehuà, míngtiān xiàwǔ jiù néng dào; pǔtōng de yào sān tiān.",
+   "vi": "Gửi hỏa tốc thì chiều mai là đến; thường thì mất ba ngày."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "价格差多少？",
+   "pinyin": "Jiàgé chà duōshao?",
+   "vi": "Giá chênh bao nhiêu?"
+  },
+  {
+   "speaker": "kd",
+   "hanzi": "我先称一下。两公斤，特快三十，普通十五。",
+   "pinyin": "Wǒ xiān chēng yíxià. Liǎng gōngjīn, tèkuài sānshí, pǔtōng shíwǔ.",
+   "vi": "Để tôi cân trước. Hai cân, hỏa tốc ba mươi, thường mười lăm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不急，寄普通的吧。里面是几个杯子，容易碎。",
+   "pinyin": "Bù jí, jì pǔtōng de ba. Lǐmiàn shì jǐ ge bēizi, róngyì suì.",
+   "vi": "Không gấp, gửi thường đi. Bên trong là mấy cái cốc, dễ vỡ."
+  },
+  {
+   "speaker": "kd",
+   "hanzi": "那我多包一层，再贴个\"易碎\"的标签。",
+   "pinyin": "Nà wǒ duō bāo yì céng, zài tiē ge \"yìsuì\" de biāoqiān.",
+   "vi": "Vậy tôi bọc thêm một lớp, dán thêm nhãn \"dễ vỡ\"."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "太好了。怎么查包裹到哪儿了？",
+   "pinyin": "Tài hǎo le. Zěnme chá bāoguǒ dào nǎr le?",
+   "vi": "Tốt quá. Làm sao tra bưu kiện đến đâu rồi?"
+  },
+  {
+   "speaker": "kd",
+   "hanzi": "用这个单号在手机上就能查。",
+   "pinyin": "Yòng zhège dānhào zài shǒujī shang jiù néng chá.",
+   "vi": "Dùng mã vận đơn này tra trên điện thoại là được."
+  }
+ ],
+ "lecture": [
+  "Gửi: 寄 + đồ + 到 + nơi; hỏi: 几天能到? 多少钱?",
+  "Loại dịch vụ: 特快 (hỏa tốc), 普通 (thường).",
+  "Đóng gói: 包好, 易碎 (dễ vỡ), 贴标签.",
+  "Theo dõi: 查快递, 单号 (mã vận đơn)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gửi đồ",
+   "formula": "寄 + N + 到 + nơi",
+   "examples": [
+    {
+     "hanzi": "我想寄几本书到北京。",
+     "pinyin": "Wǒ xiǎng jì jǐ běn shū dào Běijīng.",
+     "vi": "Tôi muốn gửi mấy quyển sách đến Bắc Kinh."
+    },
+    {
+     "hanzi": "寄到国外多少钱？",
+     "pinyin": "Jì dào guówài duōshao qián?",
+     "vi": "Gửi ra nước ngoài bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "title": "Lựa chọn",
+   "formula": "……的话，就……；……要……",
+   "examples": [
+    {
+     "hanzi": "寄特快的话，明天就到。",
+     "pinyin": "Jì tèkuài dehuà, míngtiān jiù dào.",
+     "vi": "Nếu gửi hỏa tốc thì mai đến."
+    },
+    {
+     "hanzi": "普通的要一个星期。",
+     "pinyin": "Pǔtōng de yào yí ge xīngqī.",
+     "vi": "Loại thường mất một tuần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "师傅 là cách gọi lịch sự với thợ, tài xế, nhân viên dịch vụ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "gửi",
+   "example": {
+    "hanzi": "寄信",
+    "pinyin": "jì xìn",
+    "vi": "gửi thư"
+   }
+  },
+  {
+   "hanzi": "包裹",
+   "pinyin": "bāoguǒ",
+   "hanViet": "bao khỏa",
+   "pos": "Danh từ",
+   "vi": "bưu kiện",
+   "example": {
+    "hanzi": "一个包裹",
+    "pinyin": "yí ge bāoguǒ",
+    "vi": "một bưu kiện"
+   }
+  },
+  {
+   "hanzi": "特快",
+   "pinyin": "tèkuài",
+   "hanViet": "đặc khoái",
+   "pos": "Tính từ",
+   "vi": "hỏa tốc",
+   "example": {
+    "hanzi": "特快专递",
+    "pinyin": "tèkuài zhuāndì",
+    "vi": "chuyển phát nhanh"
+   }
+  },
+  {
+   "hanzi": "普通",
+   "pinyin": "pǔtōng",
+   "hanViet": "phổ thông",
+   "pos": "Tính từ",
+   "vi": "thường",
+   "example": {
+    "hanzi": "普通的",
+    "pinyin": "pǔtōng de",
+    "vi": "loại thường"
+   }
+  },
+  {
+   "hanzi": "称",
+   "pinyin": "chēng",
+   "hanViet": "xứng",
+   "pos": "Động từ",
+   "vi": "cân",
+   "example": {
+    "hanzi": "称一下",
+    "pinyin": "chēng yíxià",
+    "vi": "cân thử"
+   }
+  },
+  {
+   "hanzi": "碎",
+   "pinyin": "suì",
+   "hanViet": "toái",
+   "pos": "Động từ",
+   "vi": "vỡ",
+   "example": {
+    "hanzi": "容易碎",
+    "pinyin": "róngyì suì",
+    "vi": "dễ vỡ"
+   }
+  },
+  {
+   "hanzi": "标签",
+   "pinyin": "biāoqiān",
+   "hanViet": "tiêu thiêm",
+   "pos": "Danh từ",
+   "vi": "nhãn",
+   "example": {
+    "hanzi": "贴标签",
+    "pinyin": "tiē biāoqiān",
+    "vi": "dán nhãn"
+   }
+  },
+  {
+   "hanzi": "查",
+   "pinyin": "chá",
+   "hanViet": "tra",
+   "pos": "Động từ",
+   "vi": "tra, kiểm tra",
+   "example": {
+    "hanzi": "查快递",
+    "pinyin": "chá kuàidì",
+    "vi": "tra bưu phẩm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Gửi hỏa tốc thì khi nào đến?",
+   "audio": "寄特快的话，明天下午就能到；普通的要三天。",
+   "options": [
+    "Chiều mai",
+    "Ba ngày nữa",
+    "Sáng nay"
+   ],
+   "answer": 0,
+   "explain": "明天下午就能到."
+  },
+  {
+   "type": "choice",
+   "prompt": "称 nghĩa là gì?",
+   "options": [
+    "nhãn",
+    "cân",
+    "gửi",
+    "hỏa tốc"
+   ],
+   "answer": 1,
+   "explain": "称 (chēng): cân."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi gửi ra nước ngoài giá bao nhiêu. Bạn nói gì?",
+   "options": [
+    "寄到国外多少钱？",
+    "国外寄我多少？",
+    "你寄国外吗？"
+   ],
+   "answer": 0,
+   "explain": "寄到 + nơi + 多少钱."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na chọn gửi loại nào?",
+   "options": [
+    "Loại thường, 15 tệ",
+    "Hỏa tốc, 30 tệ",
+    "Hỏa tốc, 15 tệ"
+   ],
+   "answer": 0,
+   "explain": "寄普通的吧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "标签",
+     "nhãn"
+    ],
+    [
+     "包裹",
+     "bưu kiện"
+    ],
+    [
+     "查",
+     "tra"
+    ],
+    [
+     "寄",
+     "gửi"
+    ]
+   ],
+   "explain": "标签 nhãn · 包裹 bưu kiện · 查 tra · 寄 gửi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "寄",
+    "几本",
+    "书",
+    "到",
+    "北京"
+   ],
+   "vi": "Tôi muốn gửi mấy quyển sách đến Bắc Kinh.",
+   "explain": "寄 + N + 到 + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "普通",
+   "answer": "pǔtōng",
+   "vi": "thường",
+   "explain": "普通 đọc là pǔtōng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "师傅，我想寄一个包裹到上海，最快几天能到？",
+   "pinyin": "Shīfu, wǒ xiǎng jì yí ge bāoguǒ dào Shànghǎi, zuì kuài jǐ tiān néng dào?",
+   "vi": "Anh ơi, tôi muốn gửi một bưu kiện đến Thượng Hải, nhanh nhất mấy ngày tới nơi?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "寄特快的话，明天下午就能到；普通的要三天。",
+   "pinyin": "Jì tèkuài dehuà, míngtiān xiàwǔ jiù néng dào; pǔtōng de yào sān tiān.",
+   "vi": "Gửi hỏa tốc thì chiều mai là đến; thường thì mất ba ngày."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不急，寄普通的吧。里面是几个杯子，容易碎。",
+   "pinyin": "Bù jí, jì pǔtōng de ba. Lǐmiàn shì jǐ ge bēizi, róngyì suì.",
+   "vi": "Không gấp, gửi thường đi. Bên trong là mấy cái cốc, dễ vỡ."
+  }
+ ]
+}

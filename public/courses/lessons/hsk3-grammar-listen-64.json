@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-grammar-listen-64",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 64,
+ "title": "Nghe: ở bệnh viện",
+ "desc": "Luyện nghe hội thoại khám bệnh: mô tả triệu chứng, nghe lời dặn của bác sĩ.",
+ "grammar": "看病",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "yi": {
+   "name": "医生",
+   "hanViet": "Bác sĩ",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yi",
+   "hanzi": "你好，哪儿不舒服？",
+   "pinyin": "Nǐ hǎo, nǎr bù shūfu?",
+   "vi": "Chào anh, anh thấy khó chịu ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "医生，我头疼，还有点儿发烧。",
+   "pinyin": "Yīshēng, wǒ tóuténg, hái yǒudiǎnr fāshāo.",
+   "vi": "Bác sĩ, tôi đau đầu, còn hơi sốt nữa."
+  },
+  {
+   "speaker": "yi",
+   "hanzi": "从什么时候开始的？",
+   "pinyin": "Cóng shénme shíhou kāishǐ de?",
+   "vi": "Bắt đầu từ lúc nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "昨天晚上开始的，今天早上更厉害了。",
+   "pinyin": "Zuótiān wǎnshang kāishǐ de, jīntiān zǎoshang gèng lìhai le.",
+   "vi": "Bắt đầu từ tối qua, sáng nay nặng hơn."
+  },
+  {
+   "speaker": "yi",
+   "hanzi": "我给你检查一下。……三十八度五，你感冒了。",
+   "pinyin": "Wǒ gěi nǐ jiǎnchá yíxià. …… Sānshíbā dù wǔ, nǐ gǎnmào le.",
+   "vi": "Để tôi khám cho anh. … Ba mươi tám độ rưỡi, anh bị cảm rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "要打针吗？",
+   "pinyin": "Yào dǎ zhēn ma?",
+   "vi": "Có phải tiêm không ạ?"
+  },
+  {
+   "speaker": "yi",
+   "hanzi": "不用打针，吃药就行。这种药一天三次，每次两片，饭后吃。",
+   "pinyin": "Búyòng dǎ zhēn, chī yào jiù xíng. Zhè zhǒng yào yì tiān sān cì, měi cì liǎng piàn, fàn hòu chī.",
+   "vi": "Không cần tiêm, uống thuốc là được. Thuốc này ngày ba lần, mỗi lần hai viên, uống sau ăn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的，谢谢医生。",
+   "pinyin": "Hǎo de, xièxie yīshēng.",
+   "vi": "Vâng, cảm ơn bác sĩ."
+  }
+ ],
+ "lecture": [
+  "Hỏi bệnh: 哪儿不舒服? 怎么了? 从什么时候开始的?",
+  "Triệu chứng: 头疼, 发烧, 咳嗽, 嗓子疼, 肚子疼, 感冒.",
+  "Lời dặn: 一天……次, 每次……片, 饭前/饭后吃, 多喝水, 好好休息.",
+  "Khi nghe chú ý con số: nhiệt độ, số lần, số viên."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mô tả triệu chứng",
+   "formula": "我 + bộ phận + 疼 / 我 + 发烧/咳嗽",
+   "examples": [
+    {
+     "hanzi": "我嗓子疼。",
+     "pinyin": "Wǒ sǎngzi téng.",
+     "vi": "Tôi đau họng."
+    },
+    {
+     "hanzi": "他有点儿咳嗽。",
+     "pinyin": "Tā yǒudiǎnr késou.",
+     "vi": "Anh ấy hơi ho."
+    }
+   ]
+  },
+  {
+   "title": "Cách dùng thuốc",
+   "formula": "一天 + số + 次，每次 + số + 片",
+   "examples": [
+    {
+     "hanzi": "一天两次，每次一片。",
+     "pinyin": "Yì tiān liǎng cì, měi cì yí piàn.",
+     "vi": "Ngày hai lần, mỗi lần một viên."
+    },
+    {
+     "hanzi": "这药饭前吃。",
+     "pinyin": "Zhè yào fàn qián chī.",
+     "vi": "Thuốc này uống trước ăn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "有点儿 + tính từ diễn tả mức độ nhẹ, thường mang ý không hài lòng: 有点儿发烧."
+ ],
+ "vocab": [
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "看医生",
+    "pinyin": "kàn yīshēng",
+    "vi": "đi khám bác sĩ"
+   }
+  },
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu, khỏe",
+   "example": {
+    "hanzi": "不舒服",
+    "pinyin": "bù shūfu",
+    "vi": "khó chịu, mệt"
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "有点儿发烧",
+    "pinyin": "yǒudiǎnr fāshāo",
+    "vi": "hơi sốt"
+   }
+  },
+  {
+   "hanzi": "厉害",
+   "pinyin": "lìhai",
+   "hanViet": "lệ hại",
+   "pos": "Tính từ",
+   "vi": "dữ dội, nặng",
+   "example": {
+    "hanzi": "疼得厉害",
+    "pinyin": "téng de lìhai",
+    "vi": "đau dữ dội"
+   }
+  },
+  {
+   "hanzi": "检查",
+   "pinyin": "jiǎnchá",
+   "hanViet": "kiểm tra",
+   "pos": "Động từ",
+   "vi": "kiểm tra, khám",
+   "example": {
+    "hanzi": "检查身体",
+    "pinyin": "jiǎnchá shēntǐ",
+    "vi": "khám sức khỏe"
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "我感冒了",
+    "pinyin": "wǒ gǎnmào le",
+    "vi": "tôi bị cảm"
+   }
+  },
+  {
+   "hanzi": "打针",
+   "pinyin": "dǎ zhēn",
+   "hanViet": "đả châm",
+   "pos": "Động từ",
+   "vi": "tiêm",
+   "example": {
+    "hanzi": "不用打针",
+    "pinyin": "búyòng dǎ zhēn",
+    "vi": "không cần tiêm"
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "吃药",
+    "pinyin": "chī yào",
+    "vi": "uống thuốc"
+   }
+  },
+  {
+   "hanzi": "咳嗽",
+   "pinyin": "késou",
+   "hanViet": "khái thấu",
+   "pos": "Động từ",
+   "vi": "ho",
+   "example": {
+    "hanzi": "咳嗽得厉害",
+    "pinyin": "késou de lìhai",
+    "vi": "ho nhiều"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỗi lần uống mấy viên thuốc?",
+   "audio": "不用打针，吃药就行。这种药一天三次，每次两片，饭后吃。",
+   "options": [
+    "Hai viên",
+    "Ba viên",
+    "Một viên"
+   ],
+   "answer": 0,
+   "explain": "每次两片."
+  },
+  {
+   "type": "choice",
+   "prompt": "医生 nghĩa là gì?",
+   "options": [
+    "bác sĩ",
+    "dễ chịu",
+    "kiểm tra",
+    "thuốc"
+   ],
+   "answer": 0,
+   "explain": "医生 (yīshēng): bác sĩ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你好，哪儿不",
+   "after": "？",
+   "options": [
+    "舒服",
+    "高兴",
+    "方便"
+   ],
+   "answer": 0,
+   "vi": "Chào anh, anh thấy khó chịu ở đâu?",
+   "explain": "哪儿不舒服."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这种",
+    "药",
+    "一天",
+    "三次"
+   ],
+   "vi": "Thuốc này ngày ba lần.",
+   "explain": "一天 + số + 次."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "药",
+     "thuốc"
+    ],
+    [
+     "感冒",
+     "bị cảm"
+    ],
+    [
+     "厉害",
+     "dữ dội"
+    ],
+    [
+     "咳嗽",
+     "ho"
+    ]
+   ],
+   "explain": "药 thuốc · 感冒 bị cảm · 厉害 dữ dội · 咳嗽 ho."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đại Vệ bị bệnh gì?",
+   "options": [
+    "Cảm",
+    "Đau bụng",
+    "Gãy chân"
+   ],
+   "answer": 0,
+   "explain": "你感冒了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "感冒",
+   "answer": "gǎnmào",
+   "vi": "bị cảm",
+   "explain": "感冒 đọc là gǎnmào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不用打针，吃药就行。这种药一天三次，每次两片，饭后吃。",
+   "pinyin": "Búyòng dǎ zhēn, chī yào jiù xíng. Zhè zhǒng yào yì tiān sān cì, měi cì liǎng piàn, fàn hòu chī.",
+   "vi": "Không cần tiêm, uống thuốc là được. Thuốc này ngày ba lần, mỗi lần hai viên, uống sau ăn."
+  }
+ ]
+}

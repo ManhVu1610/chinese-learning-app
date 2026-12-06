@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-46",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 46,
+ "title": "Kể lại câu chuyện đã nghe",
+ "desc": "Nghe một câu chuyện ngắn rồi kể lại bằng lời của mình: nhân vật, diễn biến, kết thúc, bài học.",
+ "grammar": "复述",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "老师",
+   "hanViet": "Giáo viên",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "我先讲一个小故事，然后请你用自己的话复述一遍。",
+   "pinyin": "Wǒ xiān jiǎng yí ge xiǎo gùshi, ránhòu qǐng nǐ yòng zìjǐ de huà fùshù yí biàn.",
+   "vi": "Thầy kể một câu chuyện nhỏ trước, sau đó em kể lại bằng lời của mình."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "有个人想买鞋，他先在家量好了脚的大小，写在一张纸上。到了市场，他发现忘了带那张纸，就回家去拿。",
+   "pinyin": "Yǒu ge rén xiǎng mǎi xié, tā xiān zài jiā liáng hǎo le jiǎo de dàxiǎo, xiě zài yì zhāng zhǐ shang. Dào le shìchǎng, tā fāxiàn wàng le dài nà zhāng zhǐ, jiù huí jiā qù ná.",
+   "vi": "Có người muốn mua giày, anh ta đo cỡ chân ở nhà trước, viết lên một tờ giấy. Đến chợ, anh phát hiện quên mang tờ giấy, liền về nhà lấy."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "等他回来，市场已经关门了。别人问他：为什么不用自己的脚试一试？他说：我只相信量好的尺码。",
+   "pinyin": "Děng tā huílái, shìchǎng yǐjīng guānmén le. Biérén wèn tā: wèi shénme bú yòng zìjǐ de jiǎo shì yi shì? Tā shuō: wǒ zhǐ xiāngxìn liáng hǎo de chǐmǎ.",
+   "vi": "Đợi anh quay lại, chợ đã đóng cửa. Người khác hỏi: sao không thử bằng chân mình? Anh nói: tôi chỉ tin số đo đã đo."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好，我来复述。故事说的是一个人去买鞋。他在家量了脚，把尺码写在纸上，可是去市场的时候忘了带。",
+   "pinyin": "Hǎo, wǒ lái fùshù. Gùshi shuō de shì yí ge rén qù mǎi xié. Tā zài jiā liáng le jiǎo, bǎ chǐmǎ xiě zài zhǐ shang, kěshì qù shìchǎng de shíhou wàng le dài.",
+   "vi": "Vâng, em kể lại. Câu chuyện nói về một người đi mua giày. Anh đo chân ở nhà, viết cỡ lên giấy, nhưng khi đi chợ quên mang."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "于是他回家拿，结果回来的时候市场关门了，鞋没买成。",
+   "pinyin": "Yúshì tā huí jiā ná, jiéguǒ huílái de shíhou shìchǎng guānmén le, xié méi mǎi chéng.",
+   "vi": "Thế là anh về nhà lấy, kết quả lúc quay lại chợ đã đóng, giày không mua được."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "有人问他为什么不直接用脚试，他说他只相信纸上的尺码。",
+   "pinyin": "Yǒu rén wèn tā wèi shénme bù zhíjiē yòng jiǎo shì, tā shuō tā zhǐ xiāngxìn zhǐ shang de chǐmǎ.",
+   "vi": "Có người hỏi sao không thử trực tiếp bằng chân, anh nói chỉ tin cỡ trên giấy."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这个故事告诉我们，做事不能太死板，要根据实际情况灵活处理。",
+   "pinyin": "Zhège gùshi gàosu wǒmen, zuò shì bù néng tài sǐbǎn, yào gēnjù shíjì qíngkuàng línghuó chǔlǐ.",
+   "vi": "Câu chuyện cho chúng ta biết, làm việc không nên quá cứng nhắc, phải xử lý linh hoạt theo thực tế."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！顺序清楚，用了自己的话，还说出了道理。",
+   "pinyin": "Hěn hǎo! Shùnxù qīngchu, yòng le zìjǐ de huà, hái shuō chū le dàolǐ.",
+   "vi": "Rất tốt! Trình tự rõ, dùng lời của mình, còn nói ra được bài học."
+  }
+ ],
+ "lecture": [
+  "Kể lại: 故事说的是…… (giới thiệu) → diễn biến với từ nối 于是, 结果, 后来 → kết thúc → bài học (这个故事告诉我们……).",
+  "Dùng lời của mình, không cần thuộc lòng từng chữ; giữ đúng trình tự.",
+  "Đổi lời trực tiếp thành gián tiếp: 他说\"我只相信……\" → 他说他只相信…….",
+  "Phần HSKK trung cấp có dạng nghe rồi thuật lại; luyện tóm ý chính trước."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kết quả không thành",
+   "formula": "V + 成 / 没 V + 成",
+   "examples": [
+    {
+     "hanzi": "因为下雨，比赛没比成。",
+     "pinyin": "Yīnwèi xià yǔ, bǐsài méi bǐ chéng.",
+     "vi": "Vì mưa, trận đấu không diễn ra được."
+    },
+    {
+     "hanzi": "票卖完了，电影没看成。",
+     "pinyin": "Piào mài wán le, diànyǐng méi kàn chéng.",
+     "vi": "Vé bán hết, không xem được phim."
+    }
+   ]
+  },
+  {
+   "title": "Giới thiệu nội dung",
+   "formula": "故事说的是 / 这篇文章讲的是 + nội dung",
+   "examples": [
+    {
+     "hanzi": "这部电影讲的是一个小男孩的成长。",
+     "pinyin": "Zhè bù diànyǐng jiǎng de shì yí ge xiǎo nánhái de chéngzhǎng.",
+     "vi": "Bộ phim này kể về sự trưởng thành của một cậu bé."
+    },
+    {
+     "hanzi": "故事说的是一个农民和一条蛇。",
+     "pinyin": "Gùshi shuō de shì yí ge nóngmín hé yì tiáo shé.",
+     "vi": "Câu chuyện nói về một người nông dân và một con rắn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "复述 = thuật lại; 死板 = cứng nhắc; 灵活 = linh hoạt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "复述",
+   "pinyin": "fùshù",
+   "hanViet": "phục thuật",
+   "pos": "Động từ",
+   "vi": "thuật lại",
+   "example": {
+    "hanzi": "复述故事",
+    "pinyin": "fùshù gùshi",
+    "vi": "kể lại câu chuyện"
+   }
+  },
+  {
+   "hanzi": "量",
+   "pinyin": "liáng",
+   "hanViet": "lượng",
+   "pos": "Động từ",
+   "vi": "đo",
+   "example": {
+    "hanzi": "量尺寸",
+    "pinyin": "liáng chǐcùn",
+    "vi": "đo kích thước"
+   }
+  },
+  {
+   "hanzi": "市场",
+   "pinyin": "shìchǎng",
+   "hanViet": "thị trường",
+   "pos": "Danh từ",
+   "vi": "chợ",
+   "example": {
+    "hanzi": "去市场",
+    "pinyin": "qù shìchǎng",
+    "vi": "đi chợ"
+   }
+  },
+  {
+   "hanzi": "尺码",
+   "pinyin": "chǐmǎ",
+   "hanViet": "xích mã",
+   "pos": "Danh từ",
+   "vi": "cỡ, size",
+   "example": {
+    "hanzi": "鞋的尺码",
+    "pinyin": "xié de chǐmǎ",
+    "vi": "cỡ giày"
+   }
+  },
+  {
+   "hanzi": "于是",
+   "pinyin": "yúshì",
+   "hanViet": "ư thị",
+   "pos": "Liên từ",
+   "vi": "thế là",
+   "example": {
+    "hanzi": "于是回家",
+    "pinyin": "yúshì huí jiā",
+    "vi": "thế là về nhà"
+   }
+  },
+  {
+   "hanzi": "死板",
+   "pinyin": "sǐbǎn",
+   "hanViet": "tử bản",
+   "pos": "Tính từ",
+   "vi": "cứng nhắc",
+   "example": {
+    "hanzi": "太死板",
+    "pinyin": "tài sǐbǎn",
+    "vi": "quá cứng nhắc"
+   }
+  },
+  {
+   "hanzi": "灵活",
+   "pinyin": "línghuó",
+   "hanViet": "linh hoạt",
+   "pos": "Tính từ",
+   "vi": "linh hoạt",
+   "example": {
+    "hanzi": "灵活处理",
+    "pinyin": "línghuó chǔlǐ",
+    "vi": "xử lý linh hoạt"
+   }
+  },
+  {
+   "hanzi": "实际",
+   "pinyin": "shíjì",
+   "hanViet": "thực tế",
+   "pos": "Danh từ",
+   "vi": "thực tế",
+   "example": {
+    "hanzi": "实际情况",
+    "pinyin": "shíjì qíngkuàng",
+    "vi": "tình hình thực tế"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao người đó không mua được giày?",
+   "audio": "等他回来，市场已经关门了。",
+   "options": [
+    "Chợ đã đóng cửa",
+    "Hết giày",
+    "Không đủ tiền"
+   ],
+   "answer": 0,
+   "explain": "市场已经关门了."
+  },
+  {
+   "type": "choice",
+   "prompt": "死板 nghĩa là gì?",
+   "options": [
+    "thuật lại",
+    "đo",
+    "cứng nhắc",
+    "thực tế"
+   ],
+   "answer": 2,
+   "explain": "死板 (sǐbǎn): cứng nhắc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói không xem được phim vì hết vé. Bạn nói gì?",
+   "options": [
+    "票卖完了，电影没看成。",
+    "电影看成没，票完了。",
+    "票没看成卖完。"
+   ],
+   "answer": 0,
+   "explain": "没 V 成."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài học của câu chuyện là gì?",
+   "options": [
+    "Làm việc không nên cứng nhắc",
+    "Phải luôn mang giấy",
+    "Đừng đi chợ muộn"
+   ],
+   "answer": 0,
+   "explain": "不能太死板，要灵活处理."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "复述",
+     "thuật lại"
+    ],
+    [
+     "于是",
+     "thế là"
+    ],
+    [
+     "实际",
+     "thực tế"
+    ],
+    [
+     "死板",
+     "cứng nhắc"
+    ]
+   ],
+   "explain": "复述 thuật lại · 于是 thế là · 实际 thực tế · 死板 cứng nhắc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这部电影",
+    "讲的是",
+    "一个小男孩的",
+    "成长"
+   ],
+   "vi": "Bộ phim này kể về sự trưởng thành của một cậu bé.",
+   "explain": "讲的是 + nội dung."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "市场",
+   "answer": "shìchǎng",
+   "vi": "chợ",
+   "explain": "市场 đọc là shìchǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有个人想买鞋，他先在家量好了脚的大小，写在一张纸上。到了市场，他发现忘了带那张纸，就回家去拿。",
+   "pinyin": "Yǒu ge rén xiǎng mǎi xié, tā xiān zài jiā liáng hǎo le jiǎo de dàxiǎo, xiě zài yì zhāng zhǐ shang. Dào le shìchǎng, tā fāxiàn wàng le dài nà zhāng zhǐ, jiù huí jiā qù ná.",
+   "vi": "Có người muốn mua giày, anh ta đo cỡ chân ở nhà trước, viết lên một tờ giấy. Đến chợ, anh phát hiện quên mang tờ giấy, liền về nhà lấy."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "等他回来，市场已经关门了。别人问他：为什么不用自己的脚试一试？他说：我只相信量好的尺码。",
+   "pinyin": "Děng tā huílái, shìchǎng yǐjīng guānmén le. Biérén wèn tā: wèi shénme bú yòng zìjǐ de jiǎo shì yi shì? Tā shuō: wǒ zhǐ xiāngxìn liáng hǎo de chǐmǎ.",
+   "vi": "Đợi anh quay lại, chợ đã đóng cửa. Người khác hỏi: sao không thử bằng chân mình? Anh nói: tôi chỉ tin số đo đã đo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好，我来复述。故事说的是一个人去买鞋。他在家量了脚，把尺码写在纸上，可是去市场的时候忘了带。",
+   "pinyin": "Hǎo, wǒ lái fùshù. Gùshi shuō de shì yí ge rén qù mǎi xié. Tā zài jiā liáng le jiǎo, bǎ chǐmǎ xiě zài zhǐ shang, kěshì qù shìchǎng de shíhou wàng le dài.",
+   "vi": "Vâng, em kể lại. Câu chuyện nói về một người đi mua giày. Anh đo chân ở nhà, viết cỡ lên giấy, nhưng khi đi chợ quên mang."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-speaking-31",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 31,
+ "title": "Ở khách sạn",
+ "desc": "Hỏi phòng trống, nhận phòng và hỏi tiện ích.",
+ "grammar": "有……吗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Lễ tân",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，有房间吗？",
+   "pinyin": "Nǐ hǎo, yǒu fángjiān ma?",
+   "vi": "Chào chị, còn phòng không?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "有。您住几天？",
+   "pinyin": "Yǒu. Nín zhù jǐ tiān?",
+   "vi": "Còn ạ. Anh ở mấy ngày?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "住三天。一天多少钱？",
+   "pinyin": "Zhù sān tiān. Yì tiān duōshao qián?",
+   "vi": "Ở ba ngày. Một ngày bao nhiêu tiền?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "三百块。这是您的房间号：五零八。",
+   "pinyin": "Sānbǎi kuài. Zhè shì nín de fángjiān hào: wǔ líng bā.",
+   "vi": "Ba trăm tệ. Đây là số phòng của anh: 508."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "房间里有网吗？",
+   "pinyin": "Fángjiān lǐ yǒu wǎng ma?",
+   "vi": "Trong phòng có mạng không?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "有，密码在桌子上。",
+   "pinyin": "Yǒu, mìmǎ zài zhuōzi shang.",
+   "vi": "Có, mật khẩu ở trên bàn."
+  }
+ ],
+ "lecture": [
+  "Hỏi có không: 有 + N + 吗？ Đáp: 有 / 没有.",
+  "Hỏi ở mấy ngày: 住几天？ Giá mỗi ngày: 一天多少钱？",
+  "Số phòng đọc từng chữ số: 五零八."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi có không",
+   "formula": "有 + N + 吗？",
+   "examples": [
+    {
+     "hanzi": "有热水吗？",
+     "pinyin": "Yǒu rè shuǐ ma?",
+     "vi": "Có nước nóng không?"
+    }
+   ]
+  },
+  {
+   "title": "Ở bao lâu",
+   "formula": "住 + số + 天",
+   "examples": [
+    {
+     "hanzi": "我住两天。",
+     "pinyin": "Wǒ zhù liǎng tiān.",
+     "vi": "Tôi ở hai ngày."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Trả lời phủ định của 有 luôn là 没有, không dùng 不有."
+ ],
+ "vocab": [
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "hanViet": "phòng gian",
+   "pos": "Danh từ",
+   "vi": "phòng",
+   "example": {
+    "hanzi": "我的房间",
+    "pinyin": "wǒ de fángjiān",
+    "vi": "phòng của tôi"
+   }
+  },
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "hanViet": "trú",
+   "pos": "Động từ",
+   "vi": "ở, trọ",
+   "example": {
+    "hanzi": "住几天？",
+    "pinyin": "Zhù jǐ tiān?",
+    "vi": "Ở mấy ngày?"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "số",
+   "example": {
+    "hanzi": "房间号",
+    "pinyin": "fángjiān hào",
+    "vi": "số phòng"
+   }
+  },
+  {
+   "hanzi": "网",
+   "pinyin": "wǎng",
+   "hanViet": "võng",
+   "pos": "Danh từ",
+   "vi": "mạng internet",
+   "example": {
+    "hanzi": "有网吗？",
+    "pinyin": "Yǒu wǎng ma?",
+    "vi": "Có mạng không?"
+   }
+  },
+  {
+   "hanzi": "密码",
+   "pinyin": "mìmǎ",
+   "hanViet": "mật mã",
+   "pos": "Danh từ",
+   "vi": "mật khẩu",
+   "example": {
+    "hanzi": "密码是多少？",
+    "pinyin": "Mìmǎ shì duōshao?",
+    "vi": "Mật khẩu là gì?"
+   }
+  },
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "hanViet": "trác tử",
+   "pos": "Danh từ",
+   "vi": "cái bàn",
+   "example": {
+    "hanzi": "在桌子上",
+    "pinyin": "zài zhuōzi shang",
+    "vi": "ở trên bàn"
+   }
+  },
+  {
+   "hanzi": "热水",
+   "pinyin": "rè shuǐ",
+   "hanViet": "nhiệt thủy",
+   "pos": "Danh từ",
+   "vi": "nước nóng",
+   "example": {
+    "hanzi": "有热水吗？",
+    "pinyin": "Yǒu rè shuǐ ma?",
+    "vi": "Có nước nóng không?"
+   }
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "hanViet": "một hữu",
+   "pos": "Động từ",
+   "vi": "không có",
+   "example": {
+    "hanzi": "没有房间了。",
+    "pinyin": "Méiyǒu fángjiān le.",
+    "vi": "Hết phòng rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David ở phòng số mấy?",
+   "audio": "这是您的房间号：五零八。",
+   "options": [
+    "508",
+    "580",
+    "518"
+   ],
+   "answer": 0,
+   "explain": "五零八 = 508."
+  },
+  {
+   "type": "choice",
+   "prompt": "热水 nghĩa là gì?",
+   "options": [
+    "nước nóng",
+    "phòng",
+    "ở",
+    "số"
+   ],
+   "answer": 0,
+   "explain": "热水 (rè shuǐ): nước nóng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn đến khách sạn, muốn hỏi còn phòng không. Nói gì?",
+   "options": [
+    "有房间吗？",
+    "房间在吗？",
+    "是房间吗？"
+   ],
+   "answer": 0,
+   "explain": "有 + N + 吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Lễ tân hỏi 您住几天？ Bạn ở hai ngày. Đáp gì?",
+   "options": [
+    "住两天。",
+    "住二天。",
+    "两天住吗。"
+   ],
+   "answer": 0,
+   "explain": "两 + 天."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "密码",
+     "mật khẩu"
+    ],
+    [
+     "热水",
+     "nước nóng"
+    ],
+    [
+     "住",
+     "ở"
+    ],
+    [
+     "桌子",
+     "cái bàn"
+    ]
+   ],
+   "explain": "密码 mật khẩu · 热水 nước nóng · 住 ở · 桌子 cái bàn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "房间",
+    "里",
+    "有",
+    "网",
+    "吗"
+   ],
+   "vi": "Trong phòng có mạng không?",
+   "explain": "Nơi + 有 + N + 吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "密码",
+   "answer": "mìmǎ",
+   "vi": "mật khẩu",
+   "explain": "密码 đọc là mìmǎ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "住三天。一天多少钱？",
+   "pinyin": "Zhù sān tiān. Yì tiān duōshao qián?",
+   "vi": "Ở ba ngày. Một ngày bao nhiêu tiền?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "三百块。这是您的房间号：五零八。",
+   "pinyin": "Sānbǎi kuài. Zhè shì nín de fángjiān hào: wǔ líng bā.",
+   "vi": "Ba trăm tệ. Đây là số phòng của anh: 508."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有，密码在桌子上。",
+   "pinyin": "Yǒu, mìmǎ zài zhuōzi shang.",
+   "vi": "Có, mật khẩu ở trên bàn."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-31",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 31,
+ "title": "Viết câu bổ ngữ kết quả",
+ "desc": "Viết câu với bổ ngữ kết quả (完 好 到 懂 错 见 清楚) để nói kết quả của hành động.",
+ "grammar": "结果补语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“我听了”和“我听懂了”有什么不一样？",
+   "pinyin": "“Wǒ tīng le” hé “wǒ tīng dǒng le” yǒu shénme bù yíyàng?",
+   "vi": "\"Tôi nghe rồi\" và \"Tôi nghe hiểu rồi\" khác nhau thế nào?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“听懂了”说明结果：不只是听了，而且明白了。",
+   "pinyin": "“Tīng dǒng le” shuōmíng jiéguǒ: bù zhǐ shì tīng le, érqiě míngbai le.",
+   "vi": "\"听懂了\" nói rõ kết quả: không chỉ nghe mà còn hiểu."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对，这叫结果补语。常用的有“完、好、到、懂、错、见、清楚”。",
+   "pinyin": "Duì, zhè jiào jiéguǒ bǔyǔ. Chángyòng de yǒu “wán, hǎo, dào, dǒng, cuò, jiàn, qīngchu”.",
+   "vi": "Đúng, đây gọi là bổ ngữ kết quả. Thường dùng có \"完, 好, 到, 懂, 错, 见, 清楚\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "否定是不是用“没”？“我没听懂”。",
+   "pinyin": "Fǒudìng shì bu shì yòng “méi”? “Wǒ méi tīng dǒng”.",
+   "vi": "Phủ định dùng 没 phải không ạ? \"Tôi chưa nghe hiểu\"."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对，用“没”，后面不加“了”。不能写“我没听懂了”。",
+   "pinyin": "Duì, yòng “méi”, hòumiàn bù jiā “le”. Bù néng xiě “wǒ méi tīng dǒng le”.",
+   "vi": "Đúng, dùng 没, phía sau không thêm 了. Không được viết \"我没听懂了\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：我写完作业了，可是有一个字写错了，老师说的话我也没听清楚。",
+   "pinyin": "Wǒ xiě wán zuòyè le, kěshì yǒu yí ge zì xiě cuò le, lǎoshī shuō de huà wǒ yě méi tīng qīngchu.",
+   "vi": "Em viết một câu: Em làm xong bài rồi, nhưng có một chữ viết sai, lời thầy nói em cũng nghe không rõ."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc: V + bổ ngữ kết quả (+ 了) (+ O): 写完了作业, 看见了他.",
+  "完 (xong) · 好 (xong, tốt) · 到 (đạt được) · 懂 (hiểu) · 错 (sai) · 见 (thấy) · 清楚 (rõ).",
+  "Phủ định: 没 + V + bổ ngữ, bỏ 了.",
+  "Câu hỏi: V + bổ ngữ + 了吗? hoặc V + bổ ngữ + 了没有?"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bổ ngữ kết quả",
+   "formula": "V + 完 hoặc 懂 hoặc 错 + 了",
+   "examples": [
+    {
+     "hanzi": "这本书我看完了。",
+     "pinyin": "Zhè běn shū wǒ kàn wán le.",
+     "vi": "Cuốn sách này tôi đọc xong rồi."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định",
+   "formula": "没 + V + bổ ngữ",
+   "examples": [
+    {
+     "hanzi": "我没找到他的电话。",
+     "pinyin": "Wǒ méi zhǎo dào tā de diànhuà.",
+     "vi": "Tôi không tìm thấy số điện thoại của anh ấy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "看 và 看见: 看 là nhìn (hành động), 看见 là nhìn thấy (kết quả)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "结果",
+   "pinyin": "jiéguǒ",
+   "hanViet": "kết quả",
+   "pos": "Danh từ",
+   "vi": "kết quả",
+   "example": {
+    "hanzi": "考试结果",
+    "pinyin": "kǎoshì jiéguǒ",
+    "vi": "kết quả thi"
+   }
+  },
+  {
+   "hanzi": "懂",
+   "pinyin": "dǒng",
+   "hanViet": "đổng",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "听懂",
+    "pinyin": "tīng dǒng",
+    "vi": "nghe hiểu"
+   }
+  },
+  {
+   "hanzi": "错",
+   "pinyin": "cuò",
+   "hanViet": "thác",
+   "pos": "Tính từ",
+   "vi": "sai",
+   "example": {
+    "hanzi": "写错",
+    "pinyin": "xiě cuò",
+    "vi": "viết sai"
+   }
+  },
+  {
+   "hanzi": "看见",
+   "pinyin": "kànjiàn",
+   "hanViet": "khán kiến",
+   "pos": "Động từ",
+   "vi": "nhìn thấy",
+   "example": {
+    "hanzi": "看见他",
+    "pinyin": "kànjiàn tā",
+    "vi": "thấy anh ấy"
+   }
+  },
+  {
+   "hanzi": "找到",
+   "pinyin": "zhǎo dào",
+   "hanViet": "trảo đáo",
+   "pos": "Động từ",
+   "vi": "tìm thấy",
+   "example": {
+    "hanzi": "找到了",
+    "pinyin": "zhǎo dào le",
+    "vi": "tìm thấy rồi"
+   }
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "hanViet": "thanh sở",
+   "pos": "Tính từ",
+   "vi": "rõ",
+   "example": {
+    "hanzi": "听清楚",
+    "pinyin": "tīng qīngchu",
+    "vi": "nghe rõ"
+   }
+  },
+  {
+   "hanzi": "补语",
+   "pinyin": "bǔyǔ",
+   "hanViet": "bổ ngữ",
+   "pos": "Danh từ",
+   "vi": "bổ ngữ",
+   "example": {
+    "hanzi": "结果补语",
+    "pinyin": "jiéguǒ bǔyǔ",
+    "vi": "bổ ngữ kết quả"
+   }
+  },
+  {
+   "hanzi": "准备好",
+   "pinyin": "zhǔnbèi hǎo",
+   "hanViet": "chuẩn bị hảo",
+   "pos": "Động từ",
+   "vi": "chuẩn bị xong",
+   "example": {
+    "hanzi": "准备好了",
+    "pinyin": "zhǔnbèi hǎo le",
+    "vi": "chuẩn bị xong rồi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "补语 nghĩa là gì?",
+   "options": [
+    "bổ ngữ",
+    "kết quả",
+    "hiểu",
+    "sai"
+   ],
+   "answer": 0,
+   "explain": "补语 (bǔyǔ): bổ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我没听懂。",
+    "我没听懂了。",
+    "我不听懂了。"
+   ],
+   "answer": 0,
+   "explain": "没 + V + bổ ngữ, không 了."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Nhìn thấy\" viết thế nào?",
+   "options": [
+    "看见",
+    "看到见",
+    "见看"
+   ],
+   "answer": 0,
+   "explain": "看见 = nhìn thấy."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "找到",
+     "tìm thấy"
+    ],
+    [
+     "补语",
+     "bổ ngữ"
+    ],
+    [
+     "懂",
+     "hiểu"
+    ],
+    [
+     "清楚",
+     "rõ"
+    ]
+   ],
+   "explain": "找到 tìm thấy · 补语 bổ ngữ · 懂 hiểu · 清楚 rõ."
+  },
+  {
+   "type": "choice",
+   "prompt": "写错 nghĩa là gì?",
+   "options": [
+    "Viết sai",
+    "Viết xong",
+    "Viết rõ"
+   ],
+   "answer": 0,
+   "explain": "错 = sai."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这本书我看",
+   "after": "了。",
+   "options": [
+    "完",
+    "见",
+    "到了"
+   ],
+   "answer": 0,
+   "vi": "Cuốn sách này tôi đọc xong rồi.",
+   "explain": "V + 完."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "没",
+    "找到",
+    "他的电话"
+   ],
+   "vi": "Tôi không tìm thấy số điện thoại của anh ấy.",
+   "explain": "没 + V + 到."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "看见",
+   "answer": "kànjiàn",
+   "vi": "nhìn thấy",
+   "explain": "看见 đọc là kànjiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "补语",
+   "answer": "bǔyǔ",
+   "vi": "bổ ngữ",
+   "explain": "补语 đọc là bǔyǔ."
+  }
+ ]
+}

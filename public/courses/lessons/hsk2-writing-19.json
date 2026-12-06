@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-19",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 19,
+ "title": "Bộ Hộ 户",
+ "desc": "Bộ 户 (cửa một cánh) liên quan đến cửa, nhà; luyện chữ 房 所 扇 启.",
+ "grammar": "户",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“门”是两扇门，“户”是一扇门。",
+   "pinyin": "“Mén” shì liǎng shàn mén, “hù” shì yí shàn mén.",
+   "vi": "门 là cửa hai cánh, 户 là cửa một cánh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“房间”的“房”上面就是“户”！",
+   "pinyin": "“Fángjiān” de “fáng” shàngmian jiù shì “hù”!",
+   "vi": "Trên chữ \"房\" trong \"房间\" chính là 户!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“所以”的“所”左边也是“户”。",
+   "pinyin": "Duì. “Suǒyǐ” de “suǒ” zuǒbian yě shì “hù”.",
+   "vi": "Đúng. Bên trái chữ \"所\" trong \"所以\" cũng là 户."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“户”怎么写？",
+   "pinyin": "“Hù” zěnme xiě?",
+   "vi": "户 viết thế nào?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "四笔：点、横折、横、撇。和“尸”不一样，上面有点。",
+   "pinyin": "Sì bǐ: diǎn, héng zhé, héng, piě. Hé “shī” bù yíyàng, shàngmian yǒu diǎn.",
+   "vi": "Bốn nét: chấm, ngang gập, ngang, phẩy. Khác 尸, trên có chấm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我的房间有一扇大窗户，所以很亮。",
+   "pinyin": "Wǒ de fángjiān yǒu yí shàn dà chuānghu, suǒyǐ hěn liàng.",
+   "vi": "Phòng em có một ô cửa sổ lớn, nên rất sáng."
+  }
+ ],
+ "lecture": [
+  "户 (hộ) 4 nét: 丶 𠃍 一 丿.",
+  "房 (phòng) = 户 + 方 · 所 (nơi, sở) = 户 + 斤 · 扇 (cánh, lượng từ cửa) = 户 + 羽.",
+  "窗户 (cửa sổ): 户 đứng sau, đọc nhẹ hu.",
+  "户 có chấm trên, 尸 (thi) không có."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 户",
+   "formula": "房 · 所 · 扇 · 窗户",
+   "examples": [
+    {
+     "hanzi": "我的房间很大。",
+     "pinyin": "Wǒ de fángjiān hěn dà.",
+     "vi": "Phòng tôi rất to."
+    }
+   ]
+  },
+  {
+   "title": "Kết quả",
+   "formula": "……，所以……",
+   "examples": [
+    {
+     "hanzi": "窗户很大，所以很亮。",
+     "pinyin": "Chuānghu hěn dà, suǒyǐ hěn liàng.",
+     "vi": "Cửa sổ lớn nên rất sáng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "扇 dùng làm lượng từ cho cửa: 一扇门, 一扇窗户."
+ ],
+ "vocab": [
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "hanViet": "phòng gian",
+   "pos": "Danh từ",
+   "vi": "căn phòng",
+   "example": {
+    "hanzi": "我的房间",
+    "pinyin": "wǒ de fángjiān",
+    "vi": "phòng tôi"
+   }
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "hanViet": "sở dĩ",
+   "pos": "Liên từ",
+   "vi": "cho nên",
+   "example": {
+    "hanzi": "所以我来了",
+    "pinyin": "suǒyǐ wǒ lái le",
+    "vi": "nên tôi đến"
+   }
+  },
+  {
+   "hanzi": "窗户",
+   "pinyin": "chuānghu",
+   "hanViet": "song hộ",
+   "pos": "Danh từ",
+   "vi": "cửa sổ",
+   "example": {
+    "hanzi": "开窗户",
+    "pinyin": "kāi chuānghu",
+    "vi": "mở cửa sổ"
+   }
+  },
+  {
+   "hanzi": "扇",
+   "pinyin": "shàn",
+   "hanViet": "phiến",
+   "pos": "Lượng từ",
+   "vi": "cánh (cửa)",
+   "example": {
+    "hanzi": "一扇门",
+    "pinyin": "yí shàn mén",
+    "vi": "một cánh cửa"
+   }
+  },
+  {
+   "hanzi": "亮",
+   "pinyin": "liàng",
+   "hanViet": "lượng",
+   "pos": "Tính từ",
+   "vi": "sáng",
+   "example": {
+    "hanzi": "很亮",
+    "pinyin": "hěn liàng",
+    "vi": "rất sáng"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cửa ra vào",
+   "example": {
+    "hanzi": "在门口",
+    "pinyin": "zài ménkǒu",
+    "vi": "ở cửa"
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "tiện",
+   "example": {
+    "hanzi": "很方便",
+    "pinyin": "hěn fāngbiàn",
+    "vi": "rất tiện"
+   }
+  },
+  {
+   "hanzi": "厕所",
+   "pinyin": "cèsuǒ",
+   "hanViet": "xí sở",
+   "pos": "Danh từ",
+   "vi": "nhà vệ sinh",
+   "example": {
+    "hanzi": "去厕所",
+    "pinyin": "qù cèsuǒ",
+    "vi": "đi vệ sinh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "门口 nghĩa là gì?",
+   "options": [
+    "nhà vệ sinh",
+    "tiện",
+    "cửa ra vào",
+    "căn phòng"
+   ],
+   "answer": 2,
+   "explain": "门口 (ménkǒu): cửa ra vào."
+  },
+  {
+   "type": "choice",
+   "prompt": "户 khác 门 thế nào?",
+   "options": [
+    "户 một cánh, 门 hai cánh",
+    "户 hai cánh, 门 một cánh",
+    "Giống nhau"
+   ],
+   "answer": 0,
+   "explain": "户 = cửa một cánh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 户?",
+   "options": [
+    "房",
+    "床",
+    "店"
+   ],
+   "answer": 0,
+   "explain": "房 = 户 + 方."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "厕所",
+     "nhà vệ sinh"
+    ],
+    [
+     "扇",
+     "cánh (cửa)"
+    ],
+    [
+     "门口",
+     "cửa ra vào"
+    ],
+    [
+     "亮",
+     "sáng"
+    ]
+   ],
+   "explain": "厕所 nhà vệ sinh · 扇 cánh (cửa) · 门口 cửa ra vào · 亮 sáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng từ của 门 là gì?",
+   "options": [
+    "扇",
+    "张",
+    "条"
+   ],
+   "answer": 0,
+   "explain": "一扇门."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我的",
+   "after": "间很大。",
+   "options": [
+    "房",
+    "所",
+    "户"
+   ],
+   "answer": 0,
+   "vi": "Phòng tôi rất to.",
+   "explain": "房间 = phòng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "窗户",
+    "很",
+    "大",
+    "所以",
+    "很",
+    "亮"
+   ],
+   "vi": "Cửa sổ lớn nên rất sáng.",
+   "explain": "……所以……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "门口",
+   "answer": "ménkǒu",
+   "vi": "cửa ra vào",
+   "explain": "门口 đọc là ménkǒu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "方便",
+   "answer": "fāngbiàn",
+   "vi": "tiện",
+   "explain": "方便 đọc là fāngbiàn."
+  }
+ ]
+}

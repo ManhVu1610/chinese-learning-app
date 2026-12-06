@@ -1,0 +1,327 @@
+{
+ "id": "hsk1-grammar-listen-46",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 46,
+ "title": "Mời khách",
+ "desc": "Mời khách vào nhà, ngồi, uống nước bằng 请 + V.",
+ "grammar": "请 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，欢迎欢迎！请进！",
+   "pinyin": "Dàwèi, huānyíng huānyíng! Qǐng jìn!",
+   "vi": "David, chào mừng! Mời vào!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢！你家真漂亮。",
+   "pinyin": "Xièxie! Nǐ jiā zhēn piàoliang.",
+   "vi": "Cảm ơn! Nhà bạn đẹp thật."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "请坐。你想喝什么？",
+   "pinyin": "Qǐng zuò. Nǐ xiǎng hē shénme?",
+   "vi": "Mời ngồi. Bạn muốn uống gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "喝茶吧。",
+   "pinyin": "Hē chá ba.",
+   "vi": "Uống trà đi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，请喝茶。请吃水果。",
+   "pinyin": "Hǎo, qǐng hē chá. Qǐng chī shuǐguǒ.",
+   "vi": "Được, mời uống trà. Mời ăn hoa quả."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这些苹果很好吃！",
+   "pinyin": "Zhèxiē píngguǒ hěn hǎochī!",
+   "vi": "Mấy quả táo này ngon quá!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "喜欢就多吃一点儿。",
+   "pinyin": "Xǐhuan jiù duō chī yìdiǎnr.",
+   "vi": "Thích thì ăn thêm đi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你太客气了！",
+   "pinyin": "Nǐ tài kèqi le!",
+   "vi": "Bạn khách sáo quá!"
+  }
+ ],
+ "lecture": [
+  "请 + V = mời…, xin hãy…; câu lịch sự khi mời hoặc nhờ.",
+  "Các câu mời quen thuộc: 请进 (mời vào), 请坐 (mời ngồi), 请喝茶 (mời uống trà).",
+  "Khách đáp: 谢谢 hoặc 你太客气了 (bạn khách sáo quá).",
+  "欢迎欢迎 lặp lại để tỏ ra nhiệt tình."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời mời",
+   "formula": "请 + V",
+   "examples": [
+    {
+     "hanzi": "请进！",
+     "pinyin": "Qǐng jìn!",
+     "vi": "Mời vào!"
+    },
+    {
+     "hanzi": "请坐。",
+     "pinyin": "Qǐng zuò.",
+     "vi": "Mời ngồi."
+    }
+   ]
+  },
+  {
+   "title": "Mời làm gì với đồ vật",
+   "formula": "请 + V + O",
+   "examples": [
+    {
+     "hanzi": "请喝茶。",
+     "pinyin": "Qǐng hē chá.",
+     "vi": "Mời uống trà."
+    },
+    {
+     "hanzi": "请吃水果。",
+     "pinyin": "Qǐng chī shuǐguǒ.",
+     "vi": "Mời ăn hoa quả."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "请 đứng đầu câu, trước động từ: không nói 进请.",
+  "请 còn có nghĩa \"mời (ăn), đãi\": 我请你吃饭 = tôi mời bạn ăn cơm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "pos": "Động từ",
+   "vi": "mời, xin",
+   "example": {
+    "hanzi": "请喝水。",
+    "pinyin": "Qǐng hē shuǐ.",
+    "vi": "Mời uống nước."
+   }
+  },
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "hanViet": "tiến",
+   "pos": "Động từ",
+   "vi": "vào",
+   "example": {
+    "hanzi": "请进来。",
+    "pinyin": "Qǐng jìnlai.",
+    "vi": "Mời vào."
+   }
+  },
+  {
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "pos": "Động từ",
+   "vi": "ngồi",
+   "example": {
+    "hanzi": "请坐这儿。",
+    "pinyin": "Qǐng zuò zhèr.",
+    "vi": "Mời ngồi đây."
+   }
+  },
+  {
+   "hanzi": "真",
+   "pinyin": "zhēn",
+   "hanViet": "chân",
+   "pos": "Phó từ",
+   "vi": "thật, thật là",
+   "example": {
+    "hanzi": "今天真热。",
+    "pinyin": "Jīntiān zhēn rè.",
+    "vi": "Hôm nay nóng thật."
+   }
+  },
+  {
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "hanViet": "thủy quả",
+   "pos": "Danh từ",
+   "vi": "hoa quả",
+   "example": {
+    "hanzi": "我喜欢吃水果。",
+    "pinyin": "Wǒ xǐhuan chī shuǐguǒ.",
+    "vi": "Tôi thích ăn hoa quả."
+   }
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "hanViet": "bình quả",
+   "pos": "Danh từ",
+   "vi": "quả táo",
+   "example": {
+    "hanzi": "一个苹果",
+    "pinyin": "yí ge píngguǒ",
+    "vi": "một quả táo"
+   }
+  },
+  {
+   "hanzi": "这些",
+   "pinyin": "zhèxiē",
+   "hanViet": "giá ta",
+   "pos": "Đại từ",
+   "vi": "những… này",
+   "example": {
+    "hanzi": "这些书是我的。",
+    "pinyin": "Zhèxiē shū shì wǒ de.",
+    "vi": "Những cuốn sách này là của tôi."
+   }
+  },
+  {
+   "hanzi": "客气",
+   "pinyin": "kèqi",
+   "hanViet": "khách khí",
+   "pos": "Tính từ",
+   "vi": "khách sáo",
+   "example": {
+    "hanzi": "别客气。",
+    "pinyin": "Bié kèqi.",
+    "vi": "Đừng khách sáo."
+   }
+  },
+  {
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "hanViet": "hát",
+   "pos": "Động từ",
+   "vi": "uống",
+   "example": {
+    "hanzi": "你喝什么？",
+    "pinyin": "Nǐ hē shénme?",
+    "vi": "Bạn uống gì?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh mời David làm gì đầu tiên?",
+   "audio": "大卫，欢迎欢迎！请进！",
+   "options": [
+    "Mời ngồi",
+    "Mời vào",
+    "Mời uống trà"
+   ],
+   "answer": 1,
+   "explain": "请进 = mời vào."
+  },
+  {
+   "type": "choice",
+   "prompt": "苹果 nghĩa là gì?",
+   "options": [
+    "mời",
+    "thật",
+    "quả táo",
+    "vào"
+   ],
+   "answer": 2,
+   "explain": "苹果 (píngguǒ): quả táo."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你好，",
+   "after": "坐！",
+   "options": [
+    "请",
+    "是",
+    "也"
+   ],
+   "answer": 0,
+   "vi": "Chào bạn, mời ngồi!",
+   "explain": "Lời mời: 请 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "喝",
+    "茶"
+   ],
+   "vi": "Mời uống trà.",
+   "explain": "请 + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "请",
+     "mời"
+    ],
+    [
+     "进",
+     "vào"
+    ],
+    [
+     "喝",
+     "uống"
+    ],
+    [
+     "客气",
+     "khách sáo"
+    ]
+   ],
+   "explain": "请 mời · 进 vào · 喝 uống · 客气 khách sáo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khách được mời nhiều, đáp lại thế nào cho lịch sự?",
+   "options": [
+    "你太客气了！",
+    "不客气！",
+    "对不起！"
+   ],
+   "answer": 0,
+   "explain": "你太客气了 = bạn khách sáo quá."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "苹果",
+   "answer": "píngguǒ",
+   "vi": "quả táo",
+   "explain": "苹果 đọc là píngguǒ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，欢迎欢迎！请进！",
+   "pinyin": "Dàwèi, huānyíng huānyíng! Qǐng jìn!",
+   "vi": "David, chào mừng! Mời vào!"
+  }
+ ]
+}

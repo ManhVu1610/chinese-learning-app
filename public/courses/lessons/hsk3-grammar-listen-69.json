@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-69",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 69,
+ "title": "Nghe: mặc cả khi mua sắm",
+ "desc": "Luyện nghe mặc cả: hỏi giá, xin bớt, so sánh và chốt giá.",
+ "grammar": "便宜点儿",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lb": {
+   "name": "老板",
+   "hanViet": "Ông chủ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "老板，这个包多少钱？",
+   "pinyin": "Lǎobǎn, zhège bāo duōshao qián?",
+   "vi": "Ông chủ, cái túi này bao nhiêu tiền?"
+  },
+  {
+   "speaker": "lb",
+   "hanzi": "三百八，这是今年最流行的样子。",
+   "pinyin": "Sānbǎi bā, zhè shì jīnnián zuì liúxíng de yàngzi.",
+   "vi": "Ba trăm tám mươi, đây là kiểu thịnh hành nhất năm nay."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "太贵了，便宜点儿吧。两百怎么样？",
+   "pinyin": "Tài guì le, piányi diǎnr ba. Liǎngbǎi zěnmeyàng?",
+   "vi": "Đắt quá, bớt chút đi. Hai trăm được không?"
+  },
+  {
+   "speaker": "lb",
+   "hanzi": "两百太少了，我连本钱都不够。三百吧。",
+   "pinyin": "Liǎngbǎi tài shǎo le, wǒ lián běnqián dōu bú gòu. Sānbǎi ba.",
+   "vi": "Hai trăm ít quá, tôi còn không đủ vốn. Ba trăm đi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "旁边那家店一样的包才两百五。",
+   "pinyin": "Pángbiān nà jiā diàn yíyàng de bāo cái liǎngbǎi wǔ.",
+   "vi": "Cửa hàng bên cạnh cái túi y hệt chỉ có hai trăm rưỡi."
+  },
+  {
+   "speaker": "lb",
+   "hanzi": "好吧好吧，二百六，不能再少了。",
+   "pinyin": "Hǎo ba hǎo ba, èrbǎi liù, bù néng zài shǎo le.",
+   "vi": "Thôi được, hai trăm sáu, không bớt được nữa."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "二百五吧，我买两个。",
+   "pinyin": "Èrbǎi wǔ ba, wǒ mǎi liǎng ge.",
+   "vi": "Hai trăm rưỡi đi, tôi mua hai cái."
+  },
+  {
+   "speaker": "lb",
+   "hanzi": "行，两个五百，给你装好。",
+   "pinyin": "Xíng, liǎng ge wǔbǎi, gěi nǐ zhuāng hǎo.",
+   "vi": "Được, hai cái năm trăm, tôi gói cho chị."
+  }
+ ],
+ "lecture": [
+  "Xin bớt: 便宜点儿吧, 能不能便宜一点儿, 打个折吧.",
+  "Trả giá: số tiền + 怎么样? / 行不行?",
+  "Người bán từ chối: 不能再少了, 已经很便宜了, 连本钱都不够.",
+  "Chú ý giá cuối cùng khi nghe: thường người bán nhượng bộ ở câu sau."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin bớt",
+   "formula": "便宜 + 点儿/一点儿 + 吧",
+   "examples": [
+    {
+     "hanzi": "能便宜一点儿吗？",
+     "pinyin": "Néng piányi yìdiǎnr ma?",
+     "vi": "Có thể bớt một chút không?"
+    },
+    {
+     "hanzi": "买两个能打折吗？",
+     "pinyin": "Mǎi liǎng ge néng dǎ zhé ma?",
+     "vi": "Mua hai cái có giảm giá không?"
+    }
+   ]
+  },
+  {
+   "title": "Chỉ có",
+   "formula": "才 + số lượng (ít)",
+   "examples": [
+    {
+     "hanzi": "那件才一百块。",
+     "pinyin": "Nà jiàn cái yìbǎi kuài.",
+     "vi": "Cái kia chỉ có một trăm tệ."
+    },
+    {
+     "hanzi": "他才来了两天。",
+     "pinyin": "Tā cái lái le liǎng tiān.",
+     "vi": "Anh ấy mới đến được hai ngày."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "二百五 đọc số thì không sao, nhưng nói về người thì có nghĩa là \"ngốc\", cần chú ý ngữ cảnh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "老板",
+   "pinyin": "lǎobǎn",
+   "hanViet": "lão bản",
+   "pos": "Danh từ",
+   "vi": "ông chủ",
+   "example": {
+    "hanzi": "问老板",
+    "pinyin": "wèn lǎobǎn",
+    "vi": "hỏi ông chủ"
+   }
+  },
+  {
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "hanViet": "bao",
+   "pos": "Danh từ",
+   "vi": "túi",
+   "example": {
+    "hanzi": "一个包",
+    "pinyin": "yí ge bāo",
+    "vi": "một cái túi"
+   }
+  },
+  {
+   "hanzi": "流行",
+   "pinyin": "liúxíng",
+   "hanViet": "lưu hành",
+   "pos": "Tính từ",
+   "vi": "thịnh hành",
+   "example": {
+    "hanzi": "很流行",
+    "pinyin": "hěn liúxíng",
+    "vi": "rất thịnh hành"
+   }
+  },
+  {
+   "hanzi": "样子",
+   "pinyin": "yàngzi",
+   "hanViet": "dạng tử",
+   "pos": "Danh từ",
+   "vi": "kiểu dáng",
+   "example": {
+    "hanzi": "新样子",
+    "pinyin": "xīn yàngzi",
+    "vi": "kiểu mới"
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "便宜点儿",
+    "pinyin": "piányi diǎnr",
+    "vi": "rẻ chút"
+   }
+  },
+  {
+   "hanzi": "连……都",
+   "pinyin": "lián……dōu",
+   "hanViet": "liên…đô",
+   "pos": "Cụm",
+   "vi": "ngay cả … cũng",
+   "example": {
+    "hanzi": "连他都知道",
+    "pinyin": "lián tā dōu zhīdào",
+    "vi": "ngay cả anh ấy cũng biết"
+   }
+  },
+  {
+   "hanzi": "打折",
+   "pinyin": "dǎ zhé",
+   "hanViet": "đả chiết",
+   "pos": "Động từ",
+   "vi": "giảm giá",
+   "example": {
+    "hanzi": "打八折",
+    "pinyin": "dǎ bā zhé",
+    "vi": "giảm 20%"
+   }
+  },
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "hanViet": "tài",
+   "pos": "Phó từ",
+   "vi": "chỉ, mới",
+   "example": {
+    "hanzi": "才两百",
+    "pinyin": "cái liǎngbǎi",
+    "vi": "chỉ hai trăm"
+   }
+  },
+  {
+   "hanzi": "装",
+   "pinyin": "zhuāng",
+   "hanViet": "trang",
+   "pos": "Động từ",
+   "vi": "đựng, gói",
+   "example": {
+    "hanzi": "装好",
+    "pinyin": "zhuāng hǎo",
+    "vi": "gói xong"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuối cùng An Na mua hai cái túi giá bao nhiêu?",
+   "audio": "行，两个五百，给你装好。",
+   "options": [
+    "500 tệ",
+    "520 tệ",
+    "600 tệ"
+   ],
+   "answer": 0,
+   "explain": "两个五百."
+  },
+  {
+   "type": "choice",
+   "prompt": "包 nghĩa là gì?",
+   "options": [
+    "túi",
+    "ông chủ",
+    "ngay cả … cũng",
+    "thịnh hành"
+   ],
+   "answer": 0,
+   "explain": "包 (bāo): túi."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "太贵了，",
+   "after": "点儿吧。",
+   "options": [
+    "便宜",
+    "流行",
+    "贵"
+   ],
+   "answer": 0,
+   "vi": "Đắt quá, bớt chút đi.",
+   "explain": "便宜点儿吧."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "买",
+    "两个",
+    "能",
+    "打折",
+    "吗"
+   ],
+   "vi": "Mua hai cái có giảm giá không?",
+   "explain": "Hỏi giảm giá."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "才",
+     "chỉ"
+    ],
+    [
+     "老板",
+     "ông chủ"
+    ],
+    [
+     "连……都",
+     "ngay cả … cũng"
+    ],
+    [
+     "装",
+     "đựng"
+    ]
+   ],
+   "explain": "才 chỉ · 老板 ông chủ · 连……都 ngay cả … cũng · 装 đựng."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"不能再少了\" nghĩa là gì?",
+   "options": [
+    "Không bớt được nữa",
+    "Không mua nữa",
+    "Còn ít hàng"
+   ],
+   "answer": 0,
+   "explain": "Người bán từ chối bớt."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "连……都",
+   "answer": "lián……dōu",
+   "vi": "ngay cả … cũng",
+   "explain": "连……都 đọc là lián……dōu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "两百太少了，我连本钱都不够。三百吧。",
+   "pinyin": "Liǎngbǎi tài shǎo le, wǒ lián běnqián dōu bú gòu. Sānbǎi ba.",
+   "vi": "Hai trăm ít quá, tôi còn không đủ vốn. Ba trăm đi."
+  }
+ ]
+}

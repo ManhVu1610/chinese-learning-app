@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-58",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 58,
+ "title": "Trạng thái kéo dài",
+ "desc": "Trợ từ 着 sau động từ chỉ trạng thái kéo dài, hoặc cách thức đi kèm một hành động khác.",
+ "grammar": "V着",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，你看，门口站着一个人。",
+   "pinyin": "Dàwèi, nǐ kàn, ménkǒu zhàn zhe yí ge rén.",
+   "vi": "Đại Vệ, cậu xem, ở cửa có một người đang đứng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "是我的同学，他手里拿着一本书。",
+   "pinyin": "Shì wǒ de tóngxué, tā shǒu li ná zhe yì běn shū.",
+   "vi": "Là bạn cùng lớp mình, trong tay cậu ấy đang cầm một quyển sách."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "他为什么不进来？门开着呢。",
+   "pinyin": "Tā wèishénme bú jìnlai? Mén kāi zhe ne.",
+   "vi": "Sao cậu ấy không vào? Cửa đang mở mà."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "他在等我。我们要一起去图书馆。",
+   "pinyin": "Tā zài děng wǒ. Wǒmen yào yìqǐ qù túshūguǎn.",
+   "vi": "Cậu ấy đang đợi mình. Bọn mình định cùng đi thư viện."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "外边下着雨呢，你带伞了吗？",
+   "pinyin": "Wàibian xià zhe yǔ ne, nǐ dài sǎn le ma?",
+   "vi": "Bên ngoài đang mưa đấy, cậu mang ô chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "带了。图书馆不远，我们走着去。",
+   "pinyin": "Dài le. Túshūguǎn bù yuǎn, wǒmen zǒu zhe qù.",
+   "vi": "Mang rồi. Thư viện không xa, bọn mình đi bộ đi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "别忘了，桌子上放着你的手机。",
+   "pinyin": "Bié wàng le, zhuōzi shang fàng zhe nǐ de shǒujī.",
+   "vi": "Đừng quên nhé, trên bàn đang để điện thoại của cậu."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "哎呀，谢谢你！",
+   "pinyin": "Āiyā, xièxie nǐ!",
+   "vi": "Ôi, cảm ơn cậu!"
+  }
+ ],
+ "lecture": [
+  "V + 着: trạng thái duy trì: 门开着 (cửa đang mở).",
+  "Câu tồn hiện: nơi chốn + V着 + số lượng + N: 桌子上放着手机.",
+  "V1着 + V2: V1 là cách thức làm V2: 走着去 (đi bộ đến), 笑着说 (cười nói).",
+  "Phủ định: 没 + V着: 门没开着."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trạng thái",
+   "formula": "S + V着 (+ O) (+ 呢)",
+   "examples": [
+    {
+     "hanzi": "灯开着呢。",
+     "pinyin": "Dēng kāi zhe ne.",
+     "vi": "Đèn đang bật."
+    },
+    {
+     "hanzi": "他穿着一件红衣服。",
+     "pinyin": "Tā chuān zhe yí jiàn hóng yīfu.",
+     "vi": "Anh ấy mặc một chiếc áo đỏ."
+    }
+   ]
+  },
+  {
+   "title": "Cách thức",
+   "formula": "S + V1着 + V2",
+   "examples": [
+    {
+     "hanzi": "她笑着说：\"欢迎！\"",
+     "pinyin": "Tā xiào zhe shuō: \"Huānyíng!\"",
+     "vi": "Cô ấy cười nói: \"Chào mừng!\""
+    },
+    {
+     "hanzi": "我们走着去吧。",
+     "pinyin": "Wǒmen zǒu zhe qù ba.",
+     "vi": "Chúng ta đi bộ đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "正在 nhấn hành động đang diễn ra; 着 nhấn trạng thái còn giữ nguyên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "着",
+   "pinyin": "zhe",
+   "hanViet": "trứ",
+   "pos": "Trợ từ",
+   "vi": "đang (trạng thái)",
+   "example": {
+    "hanzi": "开着",
+    "pinyin": "kāi zhe",
+    "vi": "đang mở"
+   }
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "hanViet": "trạm",
+   "pos": "Động từ",
+   "vi": "đứng",
+   "example": {
+    "hanzi": "站着",
+    "pinyin": "zhàn zhe",
+    "vi": "đang đứng"
+   }
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "hanViet": "nã",
+   "pos": "Động từ",
+   "vi": "cầm, lấy",
+   "example": {
+    "hanzi": "拿着书",
+    "pinyin": "ná zhe shū",
+    "vi": "cầm sách"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cửa ra vào",
+   "example": {
+    "hanzi": "在门口",
+    "pinyin": "zài ménkǒu",
+    "vi": "ở cửa"
+   }
+  },
+  {
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "hanViet": "tản",
+   "pos": "Danh từ",
+   "vi": "ô, dù",
+   "example": {
+    "hanzi": "带伞",
+    "pinyin": "dài sǎn",
+    "vi": "mang ô"
+   }
+  },
+  {
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "hanViet": "phóng",
+   "pos": "Động từ",
+   "vi": "đặt, để",
+   "example": {
+    "hanzi": "放着",
+    "pinyin": "fàng zhe",
+    "vi": "đang để"
+   }
+  },
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "hanViet": "trác tử",
+   "pos": "Danh từ",
+   "vi": "cái bàn",
+   "example": {
+    "hanzi": "桌子上",
+    "pinyin": "zhuōzi shang",
+    "vi": "trên bàn"
+   }
+  },
+  {
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "hanViet": "xuyên",
+   "pos": "Động từ",
+   "vi": "mặc",
+   "example": {
+    "hanzi": "穿着",
+    "pinyin": "chuān zhe",
+    "vi": "đang mặc"
+   }
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "hanViet": "tiếu",
+   "pos": "Động từ",
+   "vi": "cười",
+   "example": {
+    "hanzi": "笑着说",
+    "pinyin": "xiào zhe shuō",
+    "vi": "cười nói"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Họ đến thư viện bằng cách nào?",
+   "audio": "带了。图书馆不远，我们走着去。",
+   "options": [
+    "Đi bộ",
+    "Đi xe buýt",
+    "Đạp xe"
+   ],
+   "answer": 0,
+   "explain": "走着去: đi bộ đến."
+  },
+  {
+   "type": "choice",
+   "prompt": "拿 nghĩa là gì?",
+   "options": [
+    "cười",
+    "cầm",
+    "cái bàn",
+    "đặt"
+   ],
+   "answer": 1,
+   "explain": "拿 (ná): cầm, lấy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "桌子上放",
+   "after": "你的手机。",
+   "options": [
+    "着",
+    "过",
+    "的"
+   ],
+   "answer": 0,
+   "vi": "Trên bàn đang để điện thoại của bạn.",
+   "explain": "Nơi chốn + V着 + N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "笑",
+    "着",
+    "说",
+    "欢迎"
+   ],
+   "vi": "Cô ấy cười nói chào mừng.",
+   "explain": "V1着 + V2."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "伞",
+     "ô"
+    ],
+    [
+     "门口",
+     "cửa ra vào"
+    ],
+    [
+     "放",
+     "đặt"
+    ],
+    [
+     "桌子",
+     "cái bàn"
+    ]
+   ],
+   "explain": "伞 ô · 门口 cửa ra vào · 放 đặt · 桌子 cái bàn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"门没开着\" nghĩa là gì?",
+   "options": [
+    "Cửa không mở",
+    "Cửa đã mở rồi",
+    "Cửa vừa đóng"
+   ],
+   "answer": 0,
+   "explain": "Phủ định: 没 + V着."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "桌子",
+   "answer": "zhuōzi",
+   "vi": "cái bàn",
+   "explain": "桌子 đọc là zhuōzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是我的同学，他手里拿着一本书。",
+   "pinyin": "Shì wǒ de tóngxué, tā shǒu li ná zhe yì běn shū.",
+   "vi": "Là bạn cùng lớp mình, trong tay cậu ấy đang cầm một quyển sách."
+  }
+ ]
+}

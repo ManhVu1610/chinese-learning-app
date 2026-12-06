@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-39",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 39,
+ "title": "Sao bạn đến muộn",
+ "desc": "Hỏi lý do bằng 为什么 và trả lời bằng 因为.",
+ "grammar": "为什么",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你今天为什么来晚了？",
+   "pinyin": "Dàwèi, nǐ jīntiān wèi shénme lái wǎn le?",
+   "vi": "David, hôm nay sao em đến muộn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，老师。因为我起床晚了。",
+   "pinyin": "Duìbuqǐ, lǎoshī. Yīnwèi wǒ qǐ chuáng wǎn le.",
+   "vi": "Em xin lỗi cô. Vì em dậy muộn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "为什么起床晚了？",
+   "pinyin": "Wèi shénme qǐ chuáng wǎn le?",
+   "vi": "Sao lại dậy muộn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "昨天晚上我十二点才睡觉。",
+   "pinyin": "Zuótiān wǎnshang wǒ shí'èr diǎn cái shuìjiào.",
+   "vi": "Tối qua mười hai giờ em mới ngủ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你为什么睡得那么晚？",
+   "pinyin": "Nǐ wèi shénme shuì de nàme wǎn?",
+   "vi": "Sao em ngủ muộn thế?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "因为作业很多。",
+   "pinyin": "Yīnwèi zuòyè hěn duō.",
+   "vi": "Vì bài tập nhiều ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好，明天早点儿来。",
+   "pinyin": "Hǎo, míngtiān zǎo diǎnr lái.",
+   "vi": "Được, mai đến sớm một chút nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的，老师。",
+   "pinyin": "Hǎo de, lǎoshī.",
+   "vi": "Vâng, thưa cô."
+  }
+ ],
+ "lecture": [
+  "为什么 = tại sao, đứng sau chủ ngữ, trước động từ: 你为什么来晚了？",
+  "Trả lời bằng 因为 + lý do: 因为我起床晚了。",
+  "晚 = muộn, 早 = sớm. 来晚了 = đến muộn rồi.",
+  "才 + V = mới (muộn hơn dự kiến): 十二点才睡觉."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi lý do",
+   "formula": "S + 为什么 + V？",
+   "examples": [
+    {
+     "hanzi": "你为什么不去？",
+     "pinyin": "Nǐ wèi shénme bú qù?",
+     "vi": "Sao bạn không đi?"
+    },
+    {
+     "hanzi": "他为什么不高兴？",
+     "pinyin": "Tā wèi shénme bù gāoxìng?",
+     "vi": "Sao anh ấy không vui?"
+    }
+   ]
+  },
+  {
+   "title": "Trả lời lý do",
+   "formula": "因为 + lý do",
+   "examples": [
+    {
+     "hanzi": "因为我很忙。",
+     "pinyin": "Yīnwèi wǒ hěn máng.",
+     "vi": "Vì tôi rất bận."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Có thể đặt 为什么 đầu câu: 为什么你来晚了？ nhưng sau chủ ngữ tự nhiên hơn.",
+  "Câu có 为什么 không thêm 吗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "为什么",
+   "pinyin": "wèi shénme",
+   "hanViet": "vị thập ma",
+   "pos": "Đại từ",
+   "vi": "tại sao",
+   "example": {
+    "hanzi": "你为什么学汉语？",
+    "pinyin": "Nǐ wèi shénme xué Hànyǔ?",
+    "vi": "Sao bạn học tiếng Trung?"
+   }
+  },
+  {
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "hanViet": "nhân vị",
+   "pos": "Liên từ",
+   "vi": "bởi vì",
+   "example": {
+    "hanzi": "因为下雨，我不去。",
+    "pinyin": "Yīnwèi xià yǔ, wǒ bú qù.",
+    "vi": "Vì trời mưa, tôi không đi."
+   }
+  },
+  {
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "hanViet": "vãn",
+   "pos": "Tính từ",
+   "vi": "muộn",
+   "example": {
+    "hanzi": "太晚了。",
+    "pinyin": "Tài wǎn le.",
+    "vi": "Muộn quá rồi."
+   }
+  },
+  {
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "hanViet": "tảo",
+   "pos": "Tính từ",
+   "vi": "sớm",
+   "example": {
+    "hanzi": "你来得很早。",
+    "pinyin": "Nǐ lái de hěn zǎo.",
+    "vi": "Bạn đến rất sớm."
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐ chuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "我六点起床。",
+    "pinyin": "Wǒ liù diǎn qǐ chuáng.",
+    "vi": "Tôi dậy lúc sáu giờ."
+   }
+  },
+  {
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "hanViet": "đối bất khởi",
+   "pos": "Cụm từ",
+   "vi": "xin lỗi",
+   "example": {
+    "hanzi": "对不起，我来晚了。",
+    "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+    "vi": "Xin lỗi, tôi đến muộn."
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "今天的作业很多。",
+    "pinyin": "Jīntiān de zuòyè hěn duō.",
+    "vi": "Bài tập hôm nay nhiều."
+   }
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "hanViet": "vãn thượng",
+   "pos": "Danh từ",
+   "vi": "buổi tối",
+   "example": {
+    "hanzi": "晚上我看电视。",
+    "pinyin": "Wǎnshang wǒ kàn diànshì.",
+    "vi": "Buổi tối tôi xem ti vi."
+   }
+  },
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "hanViet": "tài",
+   "pos": "Phó từ",
+   "vi": "mới (muộn)",
+   "example": {
+    "hanzi": "他十点才来。",
+    "pinyin": "Tā shí diǎn cái lái.",
+    "vi": "Mười giờ anh ấy mới đến."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: vì sao David ngủ muộn?",
+   "audio": "因为作业很多。",
+   "options": [
+    "Vì xem phim",
+    "Vì bài tập nhiều",
+    "Vì bị ốm"
+   ],
+   "answer": 1,
+   "explain": "作业很多 = bài tập nhiều."
+  },
+  {
+   "type": "choice",
+   "prompt": "作业 nghĩa là gì?",
+   "options": [
+    "sớm",
+    "thức dậy",
+    "bài tập",
+    "xin lỗi"
+   ],
+   "answer": 2,
+   "explain": "作业 (zuòyè): bài tập."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "不去？",
+   "options": [
+    "为什么",
+    "什么",
+    "怎么样"
+   ],
+   "answer": 0,
+   "vi": "Sao bạn không đi?",
+   "explain": "Hỏi lý do dùng 为什么."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "为什么",
+    "来",
+    "晚了"
+   ],
+   "vi": "Sao bạn đến muộn?",
+   "explain": "S + 为什么 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "早",
+     "sớm"
+    ],
+    [
+     "因为",
+     "bởi vì"
+    ],
+    [
+     "对不起",
+     "xin lỗi"
+    ],
+    [
+     "晚上",
+     "buổi tối"
+    ]
+   ],
+   "explain": "早 sớm · 因为 bởi vì · 对不起 xin lỗi · 晚上 buổi tối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trả lời câu \"你为什么不去？\" thế nào?",
+   "options": [
+    "因为我很忙。",
+    "所以我很忙。",
+    "我很忙吗？"
+   ],
+   "answer": 0,
+   "explain": "Trả lời lý do bằng 因为."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "作业",
+   "answer": "zuòyè",
+   "vi": "bài tập",
+   "explain": "作业 đọc là zuòyè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，老师。因为我起床晚了。",
+   "pinyin": "Duìbuqǐ, lǎoshī. Yīnwèi wǒ qǐ chuáng wǎn le.",
+   "vi": "Em xin lỗi cô. Vì em dậy muộn."
+  }
+ ]
+}

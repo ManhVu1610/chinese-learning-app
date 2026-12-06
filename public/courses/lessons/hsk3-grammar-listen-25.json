@@ -1,0 +1,330 @@
+{
+ "id": "hsk3-grammar-listen-25",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 25,
+ "title": "Chỉ cần … là …",
+ "desc": "只要……就……: điều kiện đủ — chỉ cần có A thì sẽ có B.",
+ "grammar": "只要……就……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "老师，我怎么才能学好汉语？",
+   "pinyin": "Lǎoshī, wǒ zěnme cái néng xué hǎo Hànyǔ?",
+   "vi": "Thưa thầy, làm thế nào em mới học giỏi tiếng Hán?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "只要你每天练习，就一定能学好。",
+   "pinyin": "Zhǐyào nǐ měi tiān liànxí, jiù yídìng néng xué hǎo.",
+   "vi": "Chỉ cần em luyện tập mỗi ngày là nhất định học giỏi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "每天练习多长时间？",
+   "pinyin": "Měi tiān liànxí duō cháng shíjiān?",
+   "vi": "Mỗi ngày luyện bao lâu ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "不用很长，只要半个小时就够了。",
+   "pinyin": "Búyòng hěn cháng, zhǐyào bàn ge xiǎoshí jiù gòu le.",
+   "vi": "Không cần lâu, chỉ cần nửa tiếng là đủ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我常常忘记生词。",
+   "pinyin": "Wǒ chángcháng wàngjì shēngcí.",
+   "vi": "Em hay quên từ mới."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "只要多用，就不会忘。你可以用新词写日记。",
+   "pinyin": "Zhǐyào duō yòng, jiù bú huì wàng. Nǐ kěyǐ yòng xīn cí xiě rìjì.",
+   "vi": "Chỉ cần dùng nhiều là không quên. Em có thể dùng từ mới viết nhật ký."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好主意！只要有问题，我就来问您，可以吗？",
+   "pinyin": "Hǎo zhǔyi! Zhǐyào yǒu wèntí, wǒ jiù lái wèn nín, kěyǐ ma?",
+   "vi": "Ý hay ạ! Hễ có thắc mắc là em đến hỏi thầy, được không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "当然可以，我每天下午都在办公室。",
+   "pinyin": "Dāngrán kěyǐ, wǒ měi tiān xiàwǔ dōu zài bàngōngshì.",
+   "vi": "Tất nhiên được, chiều nào thầy cũng ở văn phòng."
+  }
+ ],
+ "lecture": [
+  "只要 A，就 B: chỉ cần A (điều kiện đủ) là B.",
+  "只要 đứng đầu vế hoặc sau chủ ngữ; 就 đứng sau chủ ngữ vế sau, trước động từ.",
+  "只要……就够了: chỉ cần … là đủ.",
+  "Thường đi với 一定, 能, 会 ở vế sau."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Điều kiện đủ",
+   "formula": "只要 + điều kiện，(S) + 就 + kết quả",
+   "examples": [
+    {
+     "hanzi": "只要你努力，就能成功。",
+     "pinyin": "Zhǐyào nǐ nǔlì, jiù néng chénggōng.",
+     "vi": "Chỉ cần bạn cố gắng là có thể thành công."
+    },
+    {
+     "hanzi": "只要不下雨，我们就去爬山。",
+     "pinyin": "Zhǐyào bú xià yǔ, wǒmen jiù qù pá shān.",
+     "vi": "Chỉ cần không mưa là chúng ta đi leo núi."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ cần … là đủ",
+   "formula": "只要 + số lượng + 就够了",
+   "examples": [
+    {
+     "hanzi": "只要十分钟就够了。",
+     "pinyin": "Zhǐyào shí fēnzhōng jiù gòu le.",
+     "vi": "Chỉ cần mười phút là đủ."
+    },
+    {
+     "hanzi": "只要一百块就够了。",
+     "pinyin": "Zhǐyào yì bǎi kuài jiù gòu le.",
+     "vi": "Chỉ cần một trăm tệ là đủ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "只要 nói điều kiện \"dễ\", đủ là được; 只有 nói điều kiện \"duy nhất\" (bài sau)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "只要",
+   "pinyin": "zhǐyào",
+   "hanViet": "chỉ yếu",
+   "pos": "Liên từ",
+   "vi": "chỉ cần",
+   "example": {
+    "hanzi": "只要你来",
+    "pinyin": "zhǐyào nǐ lái",
+    "vi": "chỉ cần bạn đến"
+   }
+  },
+  {
+   "hanzi": "练习",
+   "pinyin": "liànxí",
+   "hanViet": "luyện tập",
+   "pos": "Động từ",
+   "vi": "luyện tập",
+   "example": {
+    "hanzi": "每天练习",
+    "pinyin": "měi tiān liànxí",
+    "vi": "luyện tập mỗi ngày"
+   }
+  },
+  {
+   "hanzi": "够",
+   "pinyin": "gòu",
+   "hanViet": "cấu",
+   "pos": "Động từ",
+   "vi": "đủ",
+   "example": {
+    "hanzi": "钱够了",
+    "pinyin": "qián gòu le",
+    "vi": "tiền đủ rồi"
+   }
+  },
+  {
+   "hanzi": "忘记",
+   "pinyin": "wàngjì",
+   "hanViet": "vong ký",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "忘记名字",
+    "pinyin": "wàngjì míngzi",
+    "vi": "quên tên"
+   }
+  },
+  {
+   "hanzi": "生词",
+   "pinyin": "shēngcí",
+   "hanViet": "sinh từ",
+   "pos": "Danh từ",
+   "vi": "từ mới",
+   "example": {
+    "hanzi": "记生词",
+    "pinyin": "jì shēngcí",
+    "vi": "nhớ từ mới"
+   }
+  },
+  {
+   "hanzi": "日记",
+   "pinyin": "rìjì",
+   "hanViet": "nhật ký",
+   "pos": "Danh từ",
+   "vi": "nhật ký",
+   "example": {
+    "hanzi": "写日记",
+    "pinyin": "xiě rìjì",
+    "vi": "viết nhật ký"
+   }
+  },
+  {
+   "hanzi": "办公室",
+   "pinyin": "bàngōngshì",
+   "hanViet": "biện công thất",
+   "pos": "Danh từ",
+   "vi": "văn phòng",
+   "example": {
+    "hanzi": "在办公室",
+    "pinyin": "zài bàngōngshì",
+    "vi": "ở văn phòng"
+   }
+  },
+  {
+   "hanzi": "成功",
+   "pinyin": "chénggōng",
+   "hanViet": "thành công",
+   "pos": "Động từ",
+   "vi": "thành công",
+   "example": {
+    "hanzi": "一定会成功",
+    "pinyin": "yídìng huì chénggōng",
+    "vi": "nhất định thành công"
+   }
+  },
+  {
+   "hanzi": "努力",
+   "pinyin": "nǔlì",
+   "hanViet": "nỗ lực",
+   "pos": "Động từ",
+   "vi": "cố gắng",
+   "example": {
+    "hanzi": "努力学习",
+    "pinyin": "nǔlì xuéxí",
+    "vi": "cố gắng học"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỗi ngày nên luyện tập bao lâu?",
+   "audio": "不用很长，只要半个小时就够了。",
+   "options": [
+    "Nửa tiếng",
+    "Một tiếng",
+    "Hai tiếng"
+   ],
+   "answer": 0,
+   "explain": "只要半个小时就够了."
+  },
+  {
+   "type": "choice",
+   "prompt": "够 nghĩa là gì?",
+   "options": [
+    "nhật ký",
+    "luyện tập",
+    "đủ",
+    "văn phòng"
+   ],
+   "answer": 2,
+   "explain": "够 (gòu): đủ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "只要你每天练习，",
+   "after": "一定能学好。",
+   "options": [
+    "就",
+    "才",
+    "再"
+   ],
+   "answer": 0,
+   "vi": "Chỉ cần bạn luyện tập mỗi ngày là nhất định học giỏi.",
+   "explain": "只要……就……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "只要",
+    "不",
+    "下雨",
+    "我们",
+    "就",
+    "去",
+    "爬山"
+   ],
+   "vi": "Chỉ cần không mưa là chúng ta đi leo núi.",
+   "explain": "只要 A，就 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "忘记",
+     "quên"
+    ],
+    [
+     "练习",
+     "luyện tập"
+    ],
+    [
+     "只要",
+     "chỉ cần"
+    ],
+    [
+     "努力",
+     "cố gắng"
+    ]
+   ],
+   "explain": "忘记 quên · 练习 luyện tập · 只要 chỉ cần · 努力 cố gắng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "只要你努力，就能成功。",
+    "只要你努力，才能成功。",
+    "只要努力你，能就成功。"
+   ],
+   "answer": 0,
+   "explain": "只要 đi với 就."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "日记",
+   "answer": "rìjì",
+   "vi": "nhật ký",
+   "explain": "日记 đọc là rìjì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "只要多用，就不会忘。你可以用新词写日记。",
+   "pinyin": "Zhǐyào duō yòng, jiù bú huì wàng. Nǐ kěyǐ yòng xīn cí xiě rìjì.",
+   "vi": "Chỉ cần dùng nhiều là không quên. Em có thể dùng từ mới viết nhật ký."
+  }
+ ]
+}

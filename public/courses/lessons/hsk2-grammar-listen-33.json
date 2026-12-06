@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-grammar-listen-33",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 33,
+ "title": "Cũng, đều, còn",
+ "desc": "Dùng đúng vị trí các phó từ 也 (cũng), 都 (đều), 还 (còn, vẫn).",
+ "grammar": "也 · 都 · 还",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "小兰，你喜欢吃辣的吗？",
+   "pinyin": "Xiǎolán, nǐ xǐhuan chī là de ma?",
+   "vi": "Tiểu Lan, bạn thích ăn cay không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "喜欢。我妈妈也喜欢，我们家人都喜欢。",
+   "pinyin": "Xǐhuan. Wǒ māma yě xǐhuan, wǒmen jiā rén dōu xǐhuan.",
+   "vi": "Thích. Mẹ mình cũng thích, cả nhà mình đều thích."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我不喜欢吃辣的，我室友也不喜欢。",
+   "pinyin": "Wǒ bù xǐhuan chī là de, wǒ shìyǒu yě bù xǐhuan.",
+   "vi": "Mình không thích ăn cay, bạn cùng phòng mình cũng không thích."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你还在找房子吗？",
+   "pinyin": "Nǐ hái zài zhǎo fángzi ma?",
+   "vi": "Bạn vẫn đang tìm nhà à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "对，还没找到。附近的房子都太贵了。",
+   "pinyin": "Duì, hái méi zhǎo dào. Fùjìn de fángzi dōu tài guì le.",
+   "vi": "Ừ, vẫn chưa tìm được. Nhà quanh đây đều đắt quá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我们楼还有一个房间，你去看看吧。",
+   "pinyin": "Wǒmen lóu hái yǒu yí ge fángjiān, nǐ qù kànkan ba.",
+   "vi": "Tòa nhà mình còn một phòng, bạn đi xem thử đi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "真的吗？房间里有空调吗？",
+   "pinyin": "Zhēn de ma? Fángjiān lǐ yǒu kōngtiáo ma?",
+   "vi": "Thật à? Trong phòng có điều hòa không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "有，还有洗衣机，都是新的。",
+   "pinyin": "Yǒu, hái yǒu xǐyījī, dōu shì xīn de.",
+   "vi": "Có, còn có cả máy giặt, đều mới cả."
+  }
+ ],
+ "lecture": [
+  "也 = cũng: người hoặc vật khác giống điều vừa nói: 我妈妈也喜欢.",
+  "都 = đều: tổng kết cho cả nhóm đứng trước nó: 我们家人都喜欢.",
+  "还 = còn (thêm vào) hoặc vẫn (đang tiếp diễn): 还有洗衣机, 还在找房子.",
+  "Các phó từ này đứng sau chủ ngữ, trước động từ; khi đi chung, 也 đứng trước 都."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cũng, đều",
+   "formula": "S + 也 / 都 + V",
+   "examples": [
+    {
+     "hanzi": "我也是学生。",
+     "pinyin": "Wǒ yě shì xuésheng.",
+     "vi": "Tôi cũng là học sinh."
+    },
+    {
+     "hanzi": "我们都喜欢吃饺子。",
+     "pinyin": "Wǒmen dōu xǐhuan chī jiǎozi.",
+     "vi": "Chúng tôi đều thích ăn sủi cảo."
+    }
+   ]
+  },
+  {
+   "title": "Còn, vẫn",
+   "formula": "S + 还 + V",
+   "examples": [
+    {
+     "hanzi": "他还在睡觉。",
+     "pinyin": "Tā hái zài shuìjiào.",
+     "vi": "Anh ấy vẫn đang ngủ."
+    },
+    {
+     "hanzi": "我还要一杯茶。",
+     "pinyin": "Wǒ hái yào yì bēi chá.",
+     "vi": "Tôi lấy thêm một cốc trà."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 也我喜欢 ✗ → 我也喜欢 ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "hanViet": "dã",
+   "pos": "Phó từ",
+   "vi": "cũng",
+   "example": {
+    "hanzi": "我也去。",
+    "pinyin": "Wǒ yě qù.",
+    "vi": "Tôi cũng đi."
+   }
+  },
+  {
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "hanViet": "đô",
+   "pos": "Phó từ",
+   "vi": "đều",
+   "example": {
+    "hanzi": "他们都来了。",
+    "pinyin": "Tāmen dōu lái le.",
+    "vi": "Họ đều đến rồi."
+   }
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "hanViet": "hoàn",
+   "pos": "Phó từ",
+   "vi": "còn, vẫn",
+   "example": {
+    "hanzi": "你还在吗？",
+    "pinyin": "Nǐ hái zài ma?",
+    "vi": "Bạn vẫn còn đó chứ?"
+   }
+  },
+  {
+   "hanzi": "室友",
+   "pinyin": "shìyǒu",
+   "hanViet": "thất hữu",
+   "pos": "Danh từ",
+   "vi": "bạn cùng phòng",
+   "example": {
+    "hanzi": "我的室友是日本人。",
+    "pinyin": "Wǒ de shìyǒu shì Rìběn rén.",
+    "vi": "Bạn cùng phòng tôi là người Nhật."
+   }
+  },
+  {
+   "hanzi": "房子",
+   "pinyin": "fángzi",
+   "hanViet": "phòng tử",
+   "pos": "Danh từ",
+   "vi": "nhà",
+   "example": {
+    "hanzi": "这个房子很大。",
+    "pinyin": "Zhège fángzi hěn dà.",
+    "vi": "Căn nhà này rất rộng."
+   }
+  },
+  {
+   "hanzi": "楼",
+   "pinyin": "lóu",
+   "hanViet": "lâu",
+   "pos": "Danh từ",
+   "vi": "tòa nhà; tầng",
+   "example": {
+    "hanzi": "我住三楼。",
+    "pinyin": "Wǒ zhù sān lóu.",
+    "vi": "Tôi ở tầng ba."
+   }
+  },
+  {
+   "hanzi": "空调",
+   "pinyin": "kōngtiáo",
+   "hanViet": "không điều",
+   "pos": "Danh từ",
+   "vi": "điều hòa",
+   "example": {
+    "hanzi": "开空调吧。",
+    "pinyin": "Kāi kōngtiáo ba.",
+    "vi": "Bật điều hòa đi."
+   }
+  },
+  {
+   "hanzi": "洗衣机",
+   "pinyin": "xǐyījī",
+   "hanViet": "tẩy y cơ",
+   "pos": "Danh từ",
+   "vi": "máy giặt",
+   "example": {
+    "hanzi": "洗衣机坏了。",
+    "pinyin": "Xǐyījī huài le.",
+    "vi": "Máy giặt hỏng rồi."
+   }
+  },
+  {
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "hanViet": "phụ cận",
+   "pos": "Danh từ",
+   "vi": "gần đây",
+   "example": {
+    "hanzi": "附近有超市吗？",
+    "pinyin": "Fùjìn yǒu chāoshì ma?",
+    "vi": "Gần đây có siêu thị không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trong căn phòng trống có những gì?",
+   "audio": "有，还有洗衣机，都是新的。",
+   "options": [
+    "Điều hòa và máy giặt",
+    "Chỉ có điều hòa",
+    "Chỉ có máy giặt"
+   ],
+   "answer": 0,
+   "explain": "有 (điều hòa) + 还有洗衣机."
+  },
+  {
+   "type": "choice",
+   "prompt": "空调 nghĩa là gì?",
+   "options": [
+    "đều",
+    "điều hòa",
+    "máy giặt",
+    "bạn cùng phòng"
+   ],
+   "answer": 1,
+   "explain": "空调 (kōngtiáo): điều hòa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我们",
+   "after": "喜欢吃饺子。",
+   "options": [
+    "都",
+    "和",
+    "跟"
+   ],
+   "answer": 0,
+   "vi": "Chúng tôi đều thích ăn sủi cảo.",
+   "explain": "都 = đều."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他们",
+    "也",
+    "都",
+    "去了"
+   ],
+   "vi": "Họ cũng đều đi rồi.",
+   "explain": "也 đứng trước 都."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "室友",
+     "bạn cùng phòng"
+    ],
+    [
+     "附近",
+     "gần đây"
+    ],
+    [
+     "都",
+     "đều"
+    ],
+    [
+     "还",
+     "còn"
+    ]
+   ],
+   "explain": "室友 bạn cùng phòng · 附近 gần đây · 都 đều · 还 còn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我也喜欢。",
+    "也我喜欢。",
+    "我喜欢也。"
+   ],
+   "answer": 0,
+   "explain": "Phó từ đứng sau chủ ngữ, trước động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "附近",
+   "answer": "fùjìn",
+   "vi": "gần đây",
+   "explain": "附近 đọc là fùjìn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "喜欢。我妈妈也喜欢，我们家人都喜欢。",
+   "pinyin": "Xǐhuan. Wǒ māma yě xǐhuan, wǒmen jiā rén dōu xǐhuan.",
+   "vi": "Thích. Mẹ mình cũng thích, cả nhà mình đều thích."
+  }
+ ]
+}

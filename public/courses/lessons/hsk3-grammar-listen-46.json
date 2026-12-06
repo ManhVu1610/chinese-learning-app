@@ -1,0 +1,330 @@
+{
+ "id": "hsk3-grammar-listen-46",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 46,
+ "title": "Về (chủ đề)",
+ "desc": "Giới từ 关于 (về, liên quan đến) giới thiệu chủ đề; đứng đầu câu hoặc làm định ngữ.",
+ "grammar": "关于",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，你在看什么书？",
+   "pinyin": "Dàwèi, nǐ zài kàn shénme shū?",
+   "vi": "David, cậu đang đọc sách gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一本关于中国历史的书，很有意思。",
+   "pinyin": "Yì běn guānyú Zhōngguó lìshǐ de shū, hěn yǒu yìsi.",
+   "vi": "Một quyển sách về lịch sử Trung Quốc, rất thú vị."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "关于历史，我知道得很少。",
+   "pinyin": "Guānyú lìshǐ, wǒ zhīdao de hěn shǎo.",
+   "vi": "Về lịch sử, mình biết rất ít."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们下周的作业也是关于历史的，要写一篇文章。",
+   "pinyin": "Wǒmen xià zhōu de zuòyè yě shì guānyú lìshǐ de, yào xiě yì piān wénzhāng.",
+   "vi": "Bài tập tuần sau của chúng ta cũng về lịch sử, phải viết một bài văn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "真的吗？关于这个作业，老师说了什么？",
+   "pinyin": "Zhēn de ma? Guānyú zhège zuòyè, lǎoshī shuō le shénme?",
+   "vi": "Thật à? Về bài tập này, thầy đã nói gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老师说可以写关于长城或者故宫的故事。",
+   "pinyin": "Lǎoshī shuō kěyǐ xiě guānyú Chángchéng huòzhě Gùgōng de gùshi.",
+   "vi": "Thầy nói có thể viết câu chuyện về Trường Thành hoặc Cố Cung."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那我写关于长城的吧。你能借我这本书吗？",
+   "pinyin": "Nà wǒ xiě guānyú Chángchéng de ba. Nǐ néng jiè wǒ zhè běn shū ma?",
+   "vi": "Vậy mình viết về Trường Thành. Cậu cho mình mượn quyển này được không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "当然可以，我看完就给你。",
+   "pinyin": "Dāngrán kěyǐ, wǒ kàn wán jiù gěi nǐ.",
+   "vi": "Tất nhiên được, mình đọc xong là đưa cậu."
+  }
+ ],
+ "lecture": [
+  "关于 + chủ đề: về, liên quan đến.",
+  "Làm định ngữ: 关于 + chủ đề + 的 + N (关于历史的书).",
+  "Làm trạng ngữ: đặt đầu câu, trước chủ ngữ (关于这个问题，我……).",
+  "关于 không đặt sau chủ ngữ: không nói 我关于历史知道得很少."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Định ngữ",
+   "formula": "关于 + chủ đề + 的 + N",
+   "examples": [
+    {
+     "hanzi": "这是一本关于中国文化的书。",
+     "pinyin": "Zhè shì yì běn guānyú Zhōngguó wénhuà de shū.",
+     "vi": "Đây là một quyển sách về văn hóa Trung Quốc."
+    },
+    {
+     "hanzi": "我看了一个关于熊猫的电影。",
+     "pinyin": "Wǒ kàn le yí ge guānyú xióngmāo de diànyǐng.",
+     "vi": "Tôi xem một bộ phim về gấu trúc."
+    }
+   ]
+  },
+  {
+   "title": "Trạng ngữ đầu câu",
+   "formula": "关于 + chủ đề，S + V",
+   "examples": [
+    {
+     "hanzi": "关于这个问题，我们明天再讨论。",
+     "pinyin": "Guānyú zhège wèntí, wǒmen míngtiān zài tǎolùn.",
+     "vi": "Về vấn đề này, mai chúng ta bàn tiếp."
+    },
+    {
+     "hanzi": "关于历史，我知道得很少。",
+     "pinyin": "Guānyú lìshǐ, wǒ zhīdao de hěn shǎo.",
+     "vi": "Về lịch sử, tôi biết rất ít."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi nghe, 关于 báo hiệu chủ đề chính của đoạn hội thoại."
+ ],
+ "vocab": [
+  {
+   "hanzi": "关于",
+   "pinyin": "guānyú",
+   "hanViet": "quan ư",
+   "pos": "Giới từ",
+   "vi": "về",
+   "example": {
+    "hanzi": "关于这件事",
+    "pinyin": "guānyú zhè jiàn shì",
+    "vi": "về việc này"
+   }
+  },
+  {
+   "hanzi": "历史",
+   "pinyin": "lìshǐ",
+   "hanViet": "lịch sử",
+   "pos": "Danh từ",
+   "vi": "lịch sử",
+   "example": {
+    "hanzi": "中国历史",
+    "pinyin": "Zhōngguó lìshǐ",
+    "vi": "lịch sử Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "篇",
+   "pinyin": "piān",
+   "hanViet": "thiên",
+   "pos": "Lượng từ",
+   "vi": "bài (văn)",
+   "example": {
+    "hanzi": "一篇文章",
+    "pinyin": "yì piān wénzhāng",
+    "vi": "một bài văn"
+   }
+  },
+  {
+   "hanzi": "文章",
+   "pinyin": "wénzhāng",
+   "hanViet": "văn chương",
+   "pos": "Danh từ",
+   "vi": "bài văn",
+   "example": {
+    "hanzi": "写文章",
+    "pinyin": "xiě wénzhāng",
+    "vi": "viết bài văn"
+   }
+  },
+  {
+   "hanzi": "故事",
+   "pinyin": "gùshi",
+   "hanViet": "cố sự",
+   "pos": "Danh từ",
+   "vi": "câu chuyện",
+   "example": {
+    "hanzi": "讲故事",
+    "pinyin": "jiǎng gùshi",
+    "vi": "kể chuyện"
+   }
+  },
+  {
+   "hanzi": "借",
+   "pinyin": "jiè",
+   "hanViet": "tá",
+   "pos": "Động từ",
+   "vi": "mượn",
+   "example": {
+    "hanzi": "借书",
+    "pinyin": "jiè shū",
+    "vi": "mượn sách"
+   }
+  },
+  {
+   "hanzi": "讨论",
+   "pinyin": "tǎolùn",
+   "hanViet": "thảo luận",
+   "pos": "Động từ",
+   "vi": "thảo luận",
+   "example": {
+    "hanzi": "讨论问题",
+    "pinyin": "tǎolùn wèntí",
+    "vi": "thảo luận vấn đề"
+   }
+  },
+  {
+   "hanzi": "文化",
+   "pinyin": "wénhuà",
+   "hanViet": "văn hóa",
+   "pos": "Danh từ",
+   "vi": "văn hóa",
+   "example": {
+    "hanzi": "中国文化",
+    "pinyin": "Zhōngguó wénhuà",
+    "vi": "văn hóa Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "熊猫",
+   "pinyin": "xióngmāo",
+   "hanViet": "hùng miêu",
+   "pos": "Danh từ",
+   "vi": "gấu trúc",
+   "example": {
+    "hanzi": "大熊猫",
+    "pinyin": "dà xióngmāo",
+    "vi": "gấu trúc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Sách David đang đọc nói về gì?",
+   "audio": "一本关于中国历史的书，很有意思。",
+   "options": [
+    "Lịch sử Trung Quốc",
+    "Văn hóa Pháp",
+    "Ẩm thực"
+   ],
+   "answer": 0,
+   "explain": "关于中国历史的书."
+  },
+  {
+   "type": "choice",
+   "prompt": "借 nghĩa là gì?",
+   "options": [
+    "về",
+    "bài văn",
+    "mượn",
+    "lịch sử"
+   ],
+   "answer": 2,
+   "explain": "借 (jiè): mượn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这是一本",
+   "after": "中国文化的书。",
+   "options": [
+    "关于",
+    "对于",
+    "为了"
+   ],
+   "answer": 0,
+   "vi": "Đây là quyển sách về văn hóa Trung Quốc.",
+   "explain": "关于 + chủ đề + 的 + N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "关于",
+    "这个",
+    "问题",
+    "我们",
+    "明天",
+    "再",
+    "讨论"
+   ],
+   "vi": "Về vấn đề này, mai chúng ta bàn tiếp.",
+   "explain": "关于 đặt đầu câu."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "关于",
+     "về"
+    ],
+    [
+     "历史",
+     "lịch sử"
+    ],
+    [
+     "熊猫",
+     "gấu trúc"
+    ],
+    [
+     "文化",
+     "văn hóa"
+    ]
+   ],
+   "explain": "关于 về · 历史 lịch sử · 熊猫 gấu trúc · 文化 văn hóa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "关于历史，我知道得很少。",
+    "我关于历史知道得很少。",
+    "我知道关于得历史很少。"
+   ],
+   "answer": 0,
+   "explain": "关于 không đặt sau chủ ngữ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "历史",
+   "answer": "lìshǐ",
+   "vi": "lịch sử",
+   "explain": "历史 đọc là lìshǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们下周的作业也是关于历史的，要写一篇文章。",
+   "pinyin": "Wǒmen xià zhōu de zuòyè yě shì guānyú lìshǐ de, yào xiě yì piān wénzhāng.",
+   "vi": "Bài tập tuần sau của chúng ta cũng về lịch sử, phải viết một bài văn."
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-59",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 59,
+ "title": "Phân biệt 过 và 了",
+ "desc": "过 nói về trải nghiệm đã từng có; 了 nói về hành động đã hoàn thành hoặc có thay đổi.",
+ "grammar": "过 · 了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "李华，你去过上海吗？",
+   "pinyin": "Lǐ Huá, nǐ qù guo Shànghǎi ma?",
+   "vi": "Lý Hoa, cậu đã từng đến Thượng Hải chưa?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "去过，前年我去过一次。你呢？",
+   "pinyin": "Qù guo, qiánnián wǒ qù guo yí cì. Nǐ ne?",
+   "vi": "Từng đến rồi, năm kia mình đi một lần. Còn cậu?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我没去过。下个月我要去上海出差。",
+   "pinyin": "Wǒ méi qù guo. Xià ge yuè wǒ yào qù Shànghǎi chūchāi.",
+   "vi": "Mình chưa từng đi. Tháng sau mình sẽ đi Thượng Hải công tác."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "机票买了吗？",
+   "pinyin": "Jīpiào mǎi le ma?",
+   "vi": "Mua vé máy bay chưa?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "昨天买了，也订了酒店。",
+   "pinyin": "Zuótiān mǎi le, yě dìng le jiǔdiàn.",
+   "vi": "Hôm qua mua rồi, cũng đặt khách sạn rồi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你吃过上海的小笼包吗？一定要尝尝。",
+   "pinyin": "Nǐ chī guo Shànghǎi de xiǎolóngbāo ma? Yídìng yào chángchang.",
+   "vi": "Cậu ăn bánh bao nhỏ Thượng Hải bao giờ chưa? Nhất định phải nếm thử."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没吃过，听说很好吃。",
+   "pinyin": "Méi chī guo, tīngshuō hěn hǎochī.",
+   "vi": "Chưa ăn bao giờ, nghe nói ngon lắm."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我上次吃了三笼！",
+   "pinyin": "Wǒ shàng cì chī le sān lóng!",
+   "vi": "Lần trước mình ăn ba lồng luôn!"
+  }
+ ],
+ "lecture": [
+  "V + 过: đã từng trải qua (kinh nghiệm), thường không cụ thể lúc nào.",
+  "V + 了: hành động đã xảy ra, hoàn thành vào một thời điểm cụ thể.",
+  "Phủ định: 没 + V + 过 (chưa từng); 没 + V (không có 了): 我没买.",
+  "Câu hỏi: V过……吗? / V过没有?; V了吗? / V了没有?"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trải nghiệm",
+   "formula": "S + V过 + O",
+   "examples": [
+    {
+     "hanzi": "我学过一年汉语。",
+     "pinyin": "Wǒ xué guo yì nián Hànyǔ.",
+     "vi": "Tôi từng học tiếng Trung một năm."
+    },
+    {
+     "hanzi": "他从来没喝过咖啡。",
+     "pinyin": "Tā cónglái méi hē guo kāfēi.",
+     "vi": "Anh ấy chưa bao giờ uống cà phê."
+    }
+   ]
+  },
+  {
+   "title": "Hoàn thành",
+   "formula": "S + V了 + O",
+   "examples": [
+    {
+     "hanzi": "我昨天买了一本书。",
+     "pinyin": "Wǒ zuótiān mǎi le yì běn shū.",
+     "vi": "Hôm qua tôi đã mua một quyển sách."
+    },
+    {
+     "hanzi": "他已经走了。",
+     "pinyin": "Tā yǐjīng zǒu le.",
+     "vi": "Anh ấy đi rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "从来没 + V过: chưa bao giờ; nhấn mạnh hơn 没V过."
+ ],
+ "vocab": [
+  {
+   "hanzi": "过",
+   "pinyin": "guo",
+   "hanViet": "quá",
+   "pos": "Trợ từ",
+   "vi": "đã từng",
+   "example": {
+    "hanzi": "去过",
+    "pinyin": "qù guo",
+    "vi": "đã từng đi"
+   }
+  },
+  {
+   "hanzi": "前年",
+   "pinyin": "qiánnián",
+   "hanViet": "tiền niên",
+   "pos": "Danh từ",
+   "vi": "năm kia",
+   "example": {
+    "hanzi": "前年夏天",
+    "pinyin": "qiánnián xiàtiān",
+    "vi": "mùa hè năm kia"
+   }
+  },
+  {
+   "hanzi": "出差",
+   "pinyin": "chūchāi",
+   "hanViet": "xuất sai",
+   "pos": "Động từ",
+   "vi": "đi công tác",
+   "example": {
+    "hanzi": "去上海出差",
+    "pinyin": "qù Shànghǎi chūchāi",
+    "vi": "đi Thượng Hải công tác"
+   }
+  },
+  {
+   "hanzi": "机票",
+   "pinyin": "jīpiào",
+   "hanViet": "cơ phiếu",
+   "pos": "Danh từ",
+   "vi": "vé máy bay",
+   "example": {
+    "hanzi": "买机票",
+    "pinyin": "mǎi jīpiào",
+    "vi": "mua vé máy bay"
+   }
+  },
+  {
+   "hanzi": "订",
+   "pinyin": "dìng",
+   "hanViet": "đính",
+   "pos": "Động từ",
+   "vi": "đặt (trước)",
+   "example": {
+    "hanzi": "订酒店",
+    "pinyin": "dìng jiǔdiàn",
+    "vi": "đặt khách sạn"
+   }
+  },
+  {
+   "hanzi": "酒店",
+   "pinyin": "jiǔdiàn",
+   "hanViet": "tửu điếm",
+   "pos": "Danh từ",
+   "vi": "khách sạn",
+   "example": {
+    "hanzi": "五星酒店",
+    "pinyin": "wǔ xīng jiǔdiàn",
+    "vi": "khách sạn năm sao"
+   }
+  },
+  {
+   "hanzi": "尝",
+   "pinyin": "cháng",
+   "hanViet": "thường",
+   "pos": "Động từ",
+   "vi": "nếm",
+   "example": {
+    "hanzi": "尝尝",
+    "pinyin": "chángchang",
+    "vi": "nếm thử"
+   }
+  },
+  {
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "hanViet": "tòng lai",
+   "pos": "Phó từ",
+   "vi": "từ trước đến nay",
+   "example": {
+    "hanzi": "从来没去过",
+    "pinyin": "cónglái méi qù guo",
+    "vi": "chưa bao giờ đi"
+   }
+  },
+  {
+   "hanzi": "听说",
+   "pinyin": "tīngshuō",
+   "hanViet": "thính thuyết",
+   "pos": "Động từ",
+   "vi": "nghe nói",
+   "example": {
+    "hanzi": "听说他病了",
+    "pinyin": "tīngshuō tā bìng le",
+    "vi": "nghe nói anh ấy ốm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa từng đến Thượng Hải mấy lần?",
+   "audio": "去过，前年我去过一次。你呢？",
+   "options": [
+    "Một lần",
+    "Hai lần",
+    "Chưa từng"
+   ],
+   "answer": 0,
+   "explain": "去过一次."
+  },
+  {
+   "type": "choice",
+   "prompt": "订 nghĩa là gì?",
+   "options": [
+    "đặt (trước)",
+    "đã từng",
+    "từ trước đến nay",
+    "năm kia"
+   ],
+   "answer": 0,
+   "explain": "订 (dìng): đặt (trước)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他从来没喝",
+   "after": "咖啡。",
+   "options": [
+    "过",
+    "了",
+    "着"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy chưa bao giờ uống cà phê.",
+   "explain": "从来没 + V过."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "昨天",
+    "买",
+    "了",
+    "一本",
+    "书"
+   ],
+   "vi": "Hôm qua tôi đã mua một quyển sách.",
+   "explain": "V了 + O, thời điểm cụ thể."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "出差",
+     "đi công tác"
+    ],
+    [
+     "过",
+     "đã từng"
+    ],
+    [
+     "前年",
+     "năm kia"
+    ],
+    [
+     "从来",
+     "từ trước đến nay"
+    ]
+   ],
+   "explain": "出差 đi công tác · 过 đã từng · 前年 năm kia · 从来 từ trước đến nay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phủ định đúng của \"我买了机票\" là gì?",
+   "options": [
+    "我没买机票。",
+    "我没买了机票。",
+    "我不买过机票。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định bỏ 了: 没 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "从来",
+   "answer": "cónglái",
+   "vi": "từ trước đến nay",
+   "explain": "从来 đọc là cónglái."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你吃过上海的小笼包吗？一定要尝尝。",
+   "pinyin": "Nǐ chī guo Shànghǎi de xiǎolóngbāo ma? Yídìng yào chángchang.",
+   "vi": "Cậu ăn bánh bao nhỏ Thượng Hải bao giờ chưa? Nhất định phải nếm thử."
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "id": "hsk3-reading-03",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 3,
+ "title": "Thông báo nghỉ lễ",
+ "desc": "Đọc thông báo nghỉ lễ của trường: thời gian nghỉ, ngày học bù, dịch vụ mở cửa và lưu ý.",
+ "grammar": "放假通知",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "tz": {
+   "name": "通知",
+   "hanViet": "Thông báo",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "tz",
+   "hanzi": "关于国庆节放假的通知",
+   "pinyin": "Guānyú Guóqìng Jié fàng jià de tōngzhī",
+   "vi": "Thông báo về việc nghỉ lễ Quốc khánh"
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "根据学校安排，今年国庆节从十月一日到七日放假，共七天。",
+   "pinyin": "Gēnjù xuéxiào ānpái, jīnnián Guóqìng Jié cóng shí yuè yī rì dào qī rì fàng jià, gòng qī tiān.",
+   "vi": "Theo sắp xếp của nhà trường, Quốc khánh năm nay nghỉ từ ngày 1 đến ngày 7 tháng 10, tổng cộng bảy ngày."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "九月二十八日（星期日）上课，上星期五的课。",
+   "pinyin": "Jiǔ yuè èrshíbā rì (xīngqīrì) shàng kè, shàng xīngqīwǔ de kè.",
+   "vi": "Ngày 28 tháng 9 (chủ nhật) đi học, học theo lịch thứ sáu."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "放假期间，图书馆每天上午九点到下午五点开放。",
+   "pinyin": "Fàng jià qījiān, túshūguǎn měi tiān shàngwǔ jiǔ diǎn dào xiàwǔ wǔ diǎn kāifàng.",
+   "vi": "Trong thời gian nghỉ, thư viện mở cửa mỗi ngày từ chín giờ sáng đến năm giờ chiều."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "学生食堂只开一号食堂，其他食堂关门。",
+   "pinyin": "Xuésheng shítáng zhǐ kāi yī hào shítáng, qítā shítáng guān mén.",
+   "vi": "Căng tin sinh viên chỉ mở căng tin số một, các căng tin khác đóng cửa."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "留在学校的同学请注意安全，离开宿舍时一定要关好门窗。",
+   "pinyin": "Liú zài xuéxiào de tóngxué qǐng zhùyì ānquán, líkāi sùshè shí yídìng yào guān hǎo ménchuāng.",
+   "vi": "Các bạn ở lại trường xin chú ý an toàn, khi rời ký túc xá nhất định phải đóng kỹ cửa."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "回家或者去旅游的同学，请在九月二十六日以前告诉班主任。",
+   "pinyin": "Huí jiā huòzhě qù lǚyóu de tóngxué, qǐng zài jiǔ yuè èrshíliù rì yǐqián gàosu bānzhǔrèn.",
+   "vi": "Các bạn về nhà hoặc đi du lịch, xin báo giáo viên chủ nhiệm trước ngày 26 tháng 9."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "祝大家节日快乐！　学生处　九月二十日",
+   "pinyin": "Zhù dàjiā jiérì kuàilè! Xuéshēng chù　jiǔ yuè èrshí rì",
+   "vi": "Chúc mọi người ngày lễ vui vẻ! Phòng Công tác sinh viên, ngày 20 tháng 9"
+  }
+ ],
+ "lecture": [
+  "Thông báo trang trọng: tiêu đề 关于……的通知, kết thúc bằng đơn vị và ngày.",
+  "Tìm thông tin: nghỉ từ ngày nào đến ngày nào, ngày nào học bù, dịch vụ nào mở.",
+  "Từ trang trọng: 根据 (theo), 期间 (trong thời gian), 开放 (mở cửa), 共 (tổng cộng).",
+  "……时 = ……的时候 trong văn viết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Theo",
+   "formula": "根据 + căn cứ，……",
+   "examples": [
+    {
+     "hanzi": "根据天气预报，明天有雨。",
+     "pinyin": "Gēnjù tiānqì yùbào, míngtiān yǒu yǔ.",
+     "vi": "Theo dự báo thời tiết, mai có mưa."
+    },
+    {
+     "hanzi": "根据规定，这里不能吸烟。",
+     "pinyin": "Gēnjù guīdìng, zhèlǐ bù néng xīyān.",
+     "vi": "Theo quy định, ở đây không được hút thuốc."
+    }
+   ]
+  },
+  {
+   "title": "Trong thời gian",
+   "formula": "N + 期间",
+   "examples": [
+    {
+     "hanzi": "考试期间请不要说话。",
+     "pinyin": "Kǎoshì qījiān qǐng bú yào shuōhuà.",
+     "vi": "Trong thời gian thi xin đừng nói chuyện."
+    },
+    {
+     "hanzi": "放假期间，银行照常营业。",
+     "pinyin": "Fàng jià qījiān, yínháng zhàocháng yíngyè.",
+     "vi": "Trong kỳ nghỉ, ngân hàng hoạt động bình thường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "上星期五的课 = học theo thời khóa biểu thứ sáu (ngày học bù)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "通知",
+   "pinyin": "tōngzhī",
+   "hanViet": "thông tri",
+   "pos": "Danh từ",
+   "vi": "thông báo",
+   "example": {
+    "hanzi": "看通知",
+    "pinyin": "kàn tōngzhī",
+    "vi": "xem thông báo"
+   }
+  },
+  {
+   "hanzi": "放假",
+   "pinyin": "fàng jià",
+   "hanViet": "phóng giá",
+   "pos": "Động từ",
+   "vi": "nghỉ (lễ)",
+   "example": {
+    "hanzi": "放假七天",
+    "pinyin": "fàng jià qī tiān",
+    "vi": "nghỉ bảy ngày"
+   }
+  },
+  {
+   "hanzi": "根据",
+   "pinyin": "gēnjù",
+   "hanViet": "căn cứ",
+   "pos": "Giới từ",
+   "vi": "theo, căn cứ",
+   "example": {
+    "hanzi": "根据安排",
+    "pinyin": "gēnjù ānpái",
+    "vi": "theo sắp xếp"
+   }
+  },
+  {
+   "hanzi": "期间",
+   "pinyin": "qījiān",
+   "hanViet": "kỳ gian",
+   "pos": "Danh từ",
+   "vi": "trong thời gian",
+   "example": {
+    "hanzi": "放假期间",
+    "pinyin": "fàng jià qījiān",
+    "vi": "trong kỳ nghỉ"
+   }
+  },
+  {
+   "hanzi": "开放",
+   "pinyin": "kāifàng",
+   "hanViet": "khai phóng",
+   "pos": "Động từ",
+   "vi": "mở cửa",
+   "example": {
+    "hanzi": "图书馆开放",
+    "pinyin": "túshūguǎn kāifàng",
+    "vi": "thư viện mở cửa"
+   }
+  },
+  {
+   "hanzi": "安全",
+   "pinyin": "ānquán",
+   "hanViet": "an toàn",
+   "pos": "Danh từ",
+   "vi": "an toàn",
+   "example": {
+    "hanzi": "注意安全",
+    "pinyin": "zhùyì ānquán",
+    "vi": "chú ý an toàn"
+   }
+  },
+  {
+   "hanzi": "离开",
+   "pinyin": "líkāi",
+   "hanViet": "ly khai",
+   "pos": "Động từ",
+   "vi": "rời khỏi",
+   "example": {
+    "hanzi": "离开宿舍",
+    "pinyin": "líkāi sùshè",
+    "vi": "rời ký túc xá"
+   }
+  },
+  {
+   "hanzi": "班主任",
+   "pinyin": "bānzhǔrèn",
+   "hanViet": "ban chủ nhiệm",
+   "pos": "Danh từ",
+   "vi": "giáo viên chủ nhiệm",
+   "example": {
+    "hanzi": "告诉班主任",
+    "pinyin": "gàosu bānzhǔrèn",
+    "vi": "báo giáo viên chủ nhiệm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "班主任 nghĩa là gì?",
+   "options": [
+    "giáo viên chủ nhiệm",
+    "mở cửa",
+    "rời khỏi",
+    "nghỉ (lễ)"
+   ],
+   "answer": 0,
+   "explain": "班主任 (bānzhǔrèn): giáo viên chủ nhiệm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kỳ nghỉ Quốc khánh kéo dài bao lâu?",
+   "options": [
+    "Bảy ngày",
+    "Ba ngày",
+    "Năm ngày"
+   ],
+   "answer": 0,
+   "explain": "共七天."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày 28 tháng 9 sinh viên học theo lịch ngày nào?",
+   "options": [
+    "Thứ sáu",
+    "Chủ nhật",
+    "Thứ hai"
+   ],
+   "answer": 0,
+   "explain": "上星期五的课."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "放假",
+     "nghỉ (lễ)"
+    ],
+    [
+     "开放",
+     "mở cửa"
+    ],
+    [
+     "通知",
+     "thông báo"
+    ],
+    [
+     "班主任",
+     "giáo viên chủ nhiệm"
+    ]
+   ],
+   "explain": "放假 nghỉ (lễ) · 开放 mở cửa · 通知 thông báo · 班主任 giáo viên chủ nhiệm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "天气预报，明天有雨。",
+   "options": [
+    "根据",
+    "关于",
+    "为了"
+   ],
+   "answer": 0,
+   "vi": "Theo dự báo thời tiết, mai có mưa.",
+   "explain": "根据: theo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "考试",
+    "期间",
+    "请",
+    "不要",
+    "说话"
+   ],
+   "vi": "Trong thời gian thi xin đừng nói chuyện.",
+   "explain": "N + 期间."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "期间",
+   "answer": "qījiān",
+   "vi": "trong thời gian",
+   "explain": "期间 đọc là qījiān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "根据学校安排，今年国庆节从十月一日到七日放假，共七天。",
+   "pinyin": "Gēnjù xuéxiào ānpái, jīnnián Guóqìng Jié cóng shí yuè yī rì dào qī rì fàng jià, gòng qī tiān.",
+   "vi": "Theo sắp xếp của nhà trường, Quốc khánh năm nay nghỉ từ ngày 1 đến ngày 7 tháng 10, tổng cộng bảy ngày."
+  }
+ ]
+}

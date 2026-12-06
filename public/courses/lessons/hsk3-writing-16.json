@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-16",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 16,
+ "title": "Bộ Phương 方",
+ "desc": "Bộ 方 liên quan đến hướng, cờ; luyện chữ 旅 旁 族 放.",
+ "grammar": "方",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“方”的意思是方向，也有方形的意思。“旅”和“族”的左边都是“方”。",
+   "pinyin": "“Fāng” de yìsi shì fāngxiàng, yě yǒu fāngxíng de yìsi. “Lǚ” hé “zú” de zuǒbian dōu shì “fāng”.",
+   "vi": "\"方\" nghĩa là phương hướng, cũng có nghĩa hình vuông. Bên trái \"旅\" và \"族\" đều là 方."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“旅游”的“旅”右边很难写。",
+   "pinyin": "“Lǚyóu” de “lǚ” yòubian hěn nán xiě.",
+   "vi": "Bên phải chữ \"旅\" trong \"du lịch\" rất khó viết."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "先写“方”，再写上面的撇和横，最后写下面像“衣”的部分。",
+   "pinyin": "Xiān xiě “fāng”, zài xiě shàngmiàn de piě hé héng, zuìhòu xiě xiàmiàn xiàng “yī” de bùfen.",
+   "vi": "Viết 方 trước, rồi phẩy và ngang phía trên, cuối cùng phần dưới giống chữ 衣."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“旁边”的“旁”上面不是“方”吗？",
+   "pinyin": "“Pángbiān” de “páng” shàngmiàn bú shì “fāng” ma?",
+   "vi": "Chữ \"旁\" trong \"bên cạnh\" phía trên không phải 方 sao ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“旁”是上下结构，“方”在下面。“放”是“方”加“攵”，我们学过了。",
+   "pinyin": "“Páng” shì shàngxià jiégòu, “fāng” zài xiàmiàn. “Fàng” shì “fāng” jiā “攵”, wǒmen xué guo le.",
+   "vi": "\"旁\" là cấu trúc trên dưới, 方 ở dưới. \"放\" là 方 cộng 攵, chúng ta đã học rồi."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：放假的时候，我和家人去少数民族地区旅游。",
+   "pinyin": "Fàngjià de shíhou, wǒ hé jiārén qù shǎoshù mínzú dìqū lǚyóu.",
+   "vi": "Em viết một câu: Kỳ nghỉ, em cùng gia đình đi du lịch vùng dân tộc thiểu số."
+  }
+ ],
+ "lecture": [
+  "方 (phương) = hướng, vuông; 4 nét: 丶 → 一 → 𠃌 → 丿.",
+  "旅 (lữ) = 方 + 𠂉 + 衣 biến thể · 族 (tộc) = 方 + 𠂉 + 矢 · 旁 (bàng) = 立 biến thể + 冖 + 方 · 放 (phóng) = 方 + 攵.",
+  "Ở bên trái, nét 𠃌 của 方 viết gọn để nhường chỗ phần phải.",
+  "旅游 = du lịch; 民族 = dân tộc; 放假 = nghỉ lễ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 方",
+   "formula": "旅 · 族 · 旁 · 放",
+   "examples": [
+    {
+     "hanzi": "我喜欢去旅游。",
+     "pinyin": "Wǒ xǐhuan qù lǚyóu.",
+     "vi": "Tôi thích đi du lịch."
+    }
+   ]
+  },
+  {
+   "title": "Khi …",
+   "formula": "…的时候，S + V",
+   "examples": [
+    {
+     "hanzi": "放假的时候，我去看爷爷。",
+     "pinyin": "Fàngjià de shíhou, wǒ qù kàn yéye.",
+     "vi": "Khi được nghỉ, tôi đi thăm ông."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Việt Nam có 54 dân tộc (民族), Trung Quốc có 56 dân tộc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "方向",
+   "pinyin": "fāngxiàng",
+   "hanViet": "phương hướng",
+   "pos": "Danh từ",
+   "vi": "hướng",
+   "example": {
+    "hanzi": "找方向",
+    "pinyin": "zhǎo fāngxiàng",
+    "vi": "tìm hướng"
+   }
+  },
+  {
+   "hanzi": "旅游",
+   "pinyin": "lǚyóu",
+   "hanViet": "lữ du",
+   "pos": "Động từ",
+   "vi": "du lịch",
+   "example": {
+    "hanzi": "去旅游",
+    "pinyin": "qù lǚyóu",
+    "vi": "đi du lịch"
+   }
+  },
+  {
+   "hanzi": "民族",
+   "pinyin": "mínzú",
+   "hanViet": "dân tộc",
+   "pos": "Danh từ",
+   "vi": "dân tộc",
+   "example": {
+    "hanzi": "少数民族",
+    "pinyin": "shǎoshù mínzú",
+    "vi": "dân tộc thiểu số"
+   }
+  },
+  {
+   "hanzi": "放假",
+   "pinyin": "fàngjià",
+   "hanViet": "phóng giả",
+   "pos": "Động từ",
+   "vi": "nghỉ lễ",
+   "example": {
+    "hanzi": "放假了",
+    "pinyin": "fàngjià le",
+    "vi": "được nghỉ rồi"
+   }
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "hanViet": "bàng biên",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "学校旁边",
+    "pinyin": "xuéxiào pángbiān",
+    "vi": "cạnh trường"
+   }
+  },
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "hanViet": "địa phương",
+   "pos": "Danh từ",
+   "vi": "nơi, chỗ",
+   "example": {
+    "hanzi": "什么地方",
+    "pinyin": "shénme dìfang",
+    "vi": "chỗ nào"
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "thuận tiện",
+   "example": {
+    "hanzi": "很方便",
+    "pinyin": "hěn fāngbiàn",
+    "vi": "rất tiện"
+   }
+  },
+  {
+   "hanzi": "家人",
+   "pinyin": "jiārén",
+   "hanViet": "gia nhân",
+   "pos": "Danh từ",
+   "vi": "người nhà",
+   "example": {
+    "hanzi": "和家人",
+    "pinyin": "hé jiārén",
+    "vi": "cùng gia đình"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "家人 nghĩa là gì?",
+   "options": [
+    "nơi",
+    "người nhà",
+    "du lịch",
+    "dân tộc"
+   ],
+   "answer": 1,
+   "explain": "家人 (jiārén): người nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong chữ 旁, 方 nằm ở đâu?",
+   "options": [
+    "Phía dưới",
+    "Bên trái",
+    "Bên phải"
+   ],
+   "answer": 0,
+   "explain": "旁 trên dưới, 方 ở dưới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 方 bên trái?",
+   "options": [
+    "旅",
+    "放",
+    "旁"
+   ],
+   "answer": 0,
+   "explain": "旅 có 方 bên trái."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "放假",
+     "nghỉ lễ"
+    ],
+    [
+     "旅游",
+     "du lịch"
+    ],
+    [
+     "地方",
+     "nơi"
+    ],
+    [
+     "民族",
+     "dân tộc"
+    ]
+   ],
+   "explain": "放假 nghỉ lễ · 旅游 du lịch · 地方 nơi · 民族 dân tộc."
+  },
+  {
+   "type": "choice",
+   "prompt": "旅游 nghĩa là gì?",
+   "options": [
+    "Du lịch",
+    "Dân tộc",
+    "Phương hướng"
+   ],
+   "answer": 0,
+   "explain": "旅游 = du lịch."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "",
+   "after": "假的时候，我去看爷爷。",
+   "options": [
+    "放",
+    "旅",
+    "方"
+   ],
+   "answer": 0,
+   "vi": "Khi được nghỉ, tôi đi thăm ông.",
+   "explain": "放假 = nghỉ lễ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "喜欢",
+    "去",
+    "旅游"
+   ],
+   "vi": "Tôi thích đi du lịch.",
+   "explain": "喜欢 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "方向",
+   "answer": "fāngxiàng",
+   "vi": "hướng",
+   "explain": "方向 đọc là fāngxiàng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "民族",
+   "answer": "mínzú",
+   "vi": "dân tộc",
+   "explain": "民族 đọc là mínzú."
+  }
+ ]
+}

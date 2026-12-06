@@ -1,0 +1,303 @@
+{
+ "id": "hsk3-writing-33",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 33,
+ "title": "Viết câu bổ ngữ khả năng",
+ "desc": "Viết câu với bổ ngữ khả năng V得 hoặc V不 + kết quả để nói có thể hay không thể làm được.",
+ "grammar": "可能补语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "黑板上的字太小了，你看得见吗？",
+   "pinyin": "Hēibǎn shang de zì tài xiǎo le, nǐ kàn de jiàn ma?",
+   "vi": "Chữ trên bảng nhỏ quá, em nhìn thấy được không?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我看不见，我坐得太远了。",
+   "pinyin": "Wǒ kàn bu jiàn, wǒ zuò de tài yuǎn le.",
+   "vi": "Em không nhìn thấy, em ngồi xa quá."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“看得见”“看不见”就是可能补语：动词和结果中间加“得”或者“不”。",
+   "pinyin": "“Kàn de jiàn” “kàn bu jiàn” jiù shì kěnéng bǔyǔ: dòngcí hé jiéguǒ zhōngjiān jiā “de” huòzhě “bu”.",
+   "vi": "\"看得见\", \"看不见\" chính là bổ ngữ khả năng: thêm 得 hoặc 不 giữa động từ và kết quả."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "那“听得懂”“听不懂”“做得完”“做不完”也是吧？",
+   "pinyin": "Nà “tīng de dǒng” “tīng bu dǒng” “zuò de wán” “zuò bu wán” yě shì ba?",
+   "vi": "Vậy \"听得懂\", \"听不懂\", \"做得完\", \"做不完\" cũng thế phải không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。问别人可以说“你听得懂听不懂？”回答常常用否定：“听不懂。”",
+   "pinyin": "Duì. Wèn biérén kěyǐ shuō “nǐ tīng de dǒng tīng bu dǒng?” Huídá chángcháng yòng fǒudìng: “tīng bu dǒng.”",
+   "vi": "Đúng. Hỏi người khác có thể nói \"你听得懂听不懂?\" Trả lời thường dùng phủ định: \"听不懂\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：作业太多了，今天晚上我做不完，明天也不一定做得完。",
+   "pinyin": "Zuòyè tài duō le, jīntiān wǎnshang wǒ zuò bu wán, míngtiān yě bù yídìng zuò de wán.",
+   "vi": "Em viết một câu: Bài tập nhiều quá, tối nay em làm không xong, mai cũng chưa chắc làm xong."
+  }
+ ],
+ "lecture": [
+  "Khẳng định: V + 得 + kết quả hoặc xu hướng (看得见, 回得来).",
+  "Phủ định: V + 不 + kết quả hoặc xu hướng (听不懂, 买不到, 吃不了).",
+  "Câu hỏi: V得C + V不C? hoặc V得C吗?",
+  "Phân biệt: 我没听懂 (thực tế chưa hiểu) và 我听不懂 (không có khả năng hiểu)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không thể làm được",
+   "formula": "V + 不 + kết quả",
+   "examples": [
+    {
+     "hanzi": "这么多菜，我吃不完。",
+     "pinyin": "Zhème duō cài, wǒ chī bu wán.",
+     "vi": "Nhiều món thế này, tôi ăn không hết."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi khả năng",
+   "formula": "V + 得 + C + V + 不 + C",
+   "examples": [
+    {
+     "hanzi": "你看得清楚看不清楚？",
+     "pinyin": "Nǐ kàn de qīngchu kàn bu qīngchu?",
+     "vi": "Bạn nhìn có rõ không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "吃不了 (chī bu liǎo) = ăn không hết; 了 ở đây đọc liǎo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "黑板",
+   "pinyin": "hēibǎn",
+   "hanViet": "hắc bản",
+   "pos": "Danh từ",
+   "vi": "bảng đen",
+   "example": {
+    "hanzi": "看黑板",
+    "pinyin": "kàn hēibǎn",
+    "vi": "nhìn bảng"
+   }
+  },
+  {
+   "hanzi": "看得见",
+   "pinyin": "kàn de jiàn",
+   "hanViet": "khán đắc kiến",
+   "pos": "Động từ",
+   "vi": "nhìn thấy được",
+   "example": {
+    "hanzi": "看得见吗",
+    "pinyin": "kàn de jiàn ma",
+    "vi": "thấy được không"
+   }
+  },
+  {
+   "hanzi": "听不懂",
+   "pinyin": "tīng bu dǒng",
+   "hanViet": "thính bất đổng",
+   "pos": "Động từ",
+   "vi": "nghe không hiểu",
+   "example": {
+    "hanzi": "我听不懂",
+    "pinyin": "wǒ tīng bu dǒng",
+    "vi": "tôi nghe không hiểu"
+   }
+  },
+  {
+   "hanzi": "做不完",
+   "pinyin": "zuò bu wán",
+   "hanViet": "tố bất hoàn",
+   "pos": "Động từ",
+   "vi": "làm không xong",
+   "example": {
+    "hanzi": "今天做不完",
+    "pinyin": "jīntiān zuò bu wán",
+    "vi": "hôm nay làm không xong"
+   }
+  },
+  {
+   "hanzi": "买不到",
+   "pinyin": "mǎi bu dào",
+   "hanViet": "mãi bất đáo",
+   "pos": "Động từ",
+   "vi": "mua không được",
+   "example": {
+    "hanzi": "票买不到",
+    "pinyin": "piào mǎi bu dào",
+    "vi": "không mua được vé"
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "pos": "Tính từ",
+   "vi": "xa",
+   "example": {
+    "hanzi": "太远了",
+    "pinyin": "tài yuǎn le",
+    "vi": "xa quá"
+   }
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "hanViet": "nhất định",
+   "pos": "Phó từ",
+   "vi": "chắc chắn",
+   "example": {
+    "hanzi": "不一定",
+    "pinyin": "bù yídìng",
+    "vi": "chưa chắc"
+   }
+  },
+  {
+   "hanzi": "可能",
+   "pinyin": "kěnéng",
+   "hanViet": "khả năng",
+   "pos": "Danh từ",
+   "vi": "khả năng",
+   "example": {
+    "hanzi": "可能补语",
+    "pinyin": "kěnéng bǔyǔ",
+    "vi": "bổ ngữ khả năng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "一定 nghĩa là gì?",
+   "options": [
+    "nhìn thấy được",
+    "chắc chắn",
+    "làm không xong",
+    "khả năng"
+   ],
+   "answer": 1,
+   "explain": "一定 (yídìng): chắc chắn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi nghe không hiểu\" (không có khả năng) viết thế nào?",
+   "options": [
+    "我听不懂。",
+    "我不听懂。",
+    "我没听得懂。"
+   ],
+   "answer": 0,
+   "explain": "V + 不 + kết quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "看得见 nghĩa là gì?",
+   "options": [
+    "Nhìn thấy được",
+    "Đã nhìn thấy",
+    "Không nhìn thấy"
+   ],
+   "answer": 0,
+   "explain": "V得C = có thể."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "做不完",
+     "làm không xong"
+    ],
+    [
+     "看得见",
+     "nhìn thấy được"
+    ],
+    [
+     "一定",
+     "chắc chắn"
+    ],
+    [
+     "听不懂",
+     "nghe không hiểu"
+    ]
+   ],
+   "explain": "做不完 làm không xong · 看得见 nhìn thấy được · 一定 chắc chắn · 听不懂 nghe không hiểu."
+  },
+  {
+   "type": "choice",
+   "prompt": "吃不了 đọc thế nào?",
+   "options": [
+    "chī bu liǎo",
+    "chī bu le",
+    "chī bu lāo"
+   ],
+   "answer": 0,
+   "explain": "了 = liǎo."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这么多菜，我吃",
+   "after": "完。",
+   "options": [
+    "不",
+    "没",
+    "得不"
+   ],
+   "answer": 0,
+   "vi": "Nhiều món thế này, tôi ăn không hết.",
+   "explain": "V + 不 + 完."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "看得清楚",
+    "看不清楚"
+   ],
+   "vi": "Bạn nhìn có rõ không?",
+   "explain": "V得C + V不C."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "听不懂",
+   "answer": "tīng bu dǒng",
+   "vi": "nghe không hiểu",
+   "explain": "听不懂 đọc là tīng bu dǒng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "买不到",
+   "answer": "mǎi bu dào",
+   "vi": "mua không được",
+   "explain": "买不到 đọc là mǎi bu dào."
+  }
+ ]
+}

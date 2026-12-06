@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-18",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 18,
+ "title": "Đi taxi",
+ "desc": "Đọc đoạn kể một chuyến taxi ra sân bay.",
+ "grammar": "去 + nơi",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "今天早上，我要去机场接朋友。",
+   "pinyin": "Jīntiān zǎoshang, wǒ yào qù jīchǎng jiē péngyou.",
+   "vi": "Sáng nay tôi phải ra sân bay đón bạn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我在学校门口坐了一辆出租车。",
+   "pinyin": "Wǒ zài xuéxiào ménkǒu zuò le yí liàng chūzūchē.",
+   "vi": "Tôi bắt một chiếc taxi ở cổng trường."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我对司机说：“师傅，去机场。”",
+   "pinyin": "Wǒ duì sījī shuō: “Shīfu, qù jīchǎng.”",
+   "vi": "Tôi nói với tài xế: \"Bác tài, ra sân bay.\""
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "路上车很多，我们开了一个小时。",
+   "pinyin": "Lù shang chē hěn duō, wǒmen kāi le yí ge xiǎoshí.",
+   "vi": "Trên đường xe đông, chúng tôi đi mất một tiếng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "到机场的时候，朋友已经在等我了。",
+   "pinyin": "Dào jīchǎng de shíhou, péngyou yǐjīng zài děng wǒ le.",
+   "vi": "Lúc đến sân bay, bạn tôi đã đợi tôi rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "车费一百二十块，有点儿贵。",
+   "pinyin": "Chēfèi yìbǎi èrshí kuài, yǒudiǎnr guì.",
+   "vi": "Tiền xe một trăm hai mươi tệ, hơi đắt."
+  }
+ ],
+ "lecture": [
+  "Bài khóa có lời nói trực tiếp: 对 + người + 说：“……”.",
+  "去 + nơi + V = đi đâu làm gì: 去机场接朋友.",
+  "已经……了 = đã… rồi."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói với ai",
+   "formula": "S + 对 + người + 说",
+   "examples": [
+    {
+     "hanzi": "老师对我们说：“明天考试。”",
+     "pinyin": "Lǎoshī duì wǒmen shuō: “Míngtiān kǎoshì.”",
+     "vi": "Thầy nói với chúng tôi: \"Mai thi.\""
+    }
+   ]
+  },
+  {
+   "title": "Đã… rồi",
+   "formula": "S + 已经 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他已经走了。",
+     "pinyin": "Tā yǐjīng zǒu le.",
+     "vi": "Anh ấy đã đi rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "辆 là lượng từ cho xe: 一辆车."
+ ],
+ "vocab": [
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "hanViet": "cơ trường",
+   "pos": "Danh từ",
+   "vi": "sân bay",
+   "example": {
+    "hanzi": "去机场",
+    "pinyin": "qù jīchǎng",
+    "vi": "ra sân bay"
+   }
+  },
+  {
+   "hanzi": "接",
+   "pinyin": "jiē",
+   "hanViet": "tiếp",
+   "pos": "Động từ",
+   "vi": "đón",
+   "example": {
+    "hanzi": "接朋友",
+    "pinyin": "jiē péngyou",
+    "vi": "đón bạn"
+   }
+  },
+  {
+   "hanzi": "辆",
+   "pinyin": "liàng",
+   "hanViet": "lượng",
+   "pos": "Lượng từ",
+   "vi": "chiếc (xe)",
+   "example": {
+    "hanzi": "一辆车",
+    "pinyin": "yí liàng chē",
+    "vi": "một chiếc xe"
+   }
+  },
+  {
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "hanViet": "xuất tô xa",
+   "pos": "Danh từ",
+   "vi": "taxi",
+   "example": {
+    "hanzi": "坐出租车",
+    "pinyin": "zuò chūzūchē",
+    "vi": "đi taxi"
+   }
+  },
+  {
+   "hanzi": "司机",
+   "pinyin": "sījī",
+   "hanViet": "tư cơ",
+   "pos": "Danh từ",
+   "vi": "tài xế",
+   "example": {
+    "hanzi": "出租车司机",
+    "pinyin": "chūzūchē sījī",
+    "vi": "tài xế taxi"
+   }
+  },
+  {
+   "hanzi": "对",
+   "pinyin": "duì",
+   "hanViet": "đối",
+   "pos": "Giới từ",
+   "vi": "với (nói với)",
+   "example": {
+    "hanzi": "对他说",
+    "pinyin": "duì tā shuō",
+    "vi": "nói với anh ấy"
+   }
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "hanViet": "dĩ kinh",
+   "pos": "Phó từ",
+   "vi": "đã",
+   "example": {
+    "hanzi": "已经到了",
+    "pinyin": "yǐjīng dào le",
+    "vi": "đã đến rồi"
+   }
+  },
+  {
+   "hanzi": "车费",
+   "pinyin": "chēfèi",
+   "hanViet": "xa phí",
+   "pos": "Danh từ",
+   "vi": "tiền xe",
+   "example": {
+    "hanzi": "车费多少？",
+    "pinyin": "Chēfèi duōshao?",
+    "vi": "Tiền xe bao nhiêu?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: đi taxi mất bao lâu?",
+   "audio": "路上车很多，我们开了一个小时。",
+   "options": [
+    "30 phút",
+    "1 tiếng",
+    "2 tiếng"
+   ],
+   "answer": 1,
+   "explain": "一个小时 = một tiếng."
+  },
+  {
+   "type": "choice",
+   "prompt": "已经 nghĩa là gì?",
+   "options": [
+    "sân bay",
+    "đã",
+    "tài xế",
+    "tiền xe"
+   ],
+   "answer": 1,
+   "explain": "已经 (yǐjīng): đã."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, David ra sân bay làm gì?",
+   "options": [
+    "Đón bạn",
+    "Đi du lịch",
+    "Đổi vé"
+   ],
+   "answer": 0,
+   "explain": "去机场接朋友."
+  },
+  {
+   "type": "choice",
+   "prompt": "David bắt taxi ở đâu?",
+   "options": [
+    "Ở cổng trường",
+    "Ở nhà",
+    "Ở ga tàu"
+   ],
+   "answer": 0,
+   "explain": "在学校门口坐了一辆出租车."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "车费",
+     "tiền xe"
+    ],
+    [
+     "出租车",
+     "taxi"
+    ],
+    [
+     "已经",
+     "đã"
+    ],
+    [
+     "辆",
+     "chiếc (xe)"
+    ]
+   ],
+   "explain": "车费 tiền xe · 出租车 taxi · 已经 đã · 辆 chiếc (xe)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "已经",
+    "走",
+    "了"
+   ],
+   "vi": "Anh ấy đã đi rồi.",
+   "explain": "S + 已经 + V + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "出租车",
+   "answer": "chūzūchē",
+   "vi": "taxi",
+   "explain": "出租车 đọc là chūzūchē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "到机场的时候，朋友已经在等我了。",
+   "pinyin": "Dào jīchǎng de shíhou, péngyou yǐjīng zài děng wǒ le.",
+   "vi": "Lúc đến sân bay, bạn tôi đã đợi tôi rồi."
+  }
+ ]
+}

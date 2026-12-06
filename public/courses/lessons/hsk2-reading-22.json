@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-reading-22",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 22,
+ "title": "Thư của mẹ",
+ "desc": "Đọc thư mẹ gửi con đi học xa: hỏi thăm, dặn dò, tin nhà.",
+ "grammar": "别忘了",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "mom": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "亲爱的儿子：",
+   "pinyin": "Qīn'ài de érzi:",
+   "vi": "Con trai yêu quý:"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你去上海已经两个月了，学习忙不忙？身体好吗？",
+   "pinyin": "Nǐ qù Shànghǎi yǐjīng liǎng ge yuè le, xuéxí máng bu máng? Shēntǐ hǎo ma?",
+   "vi": "Con đi Thượng Hải đã hai tháng rồi, học có bận không? Sức khỏe tốt chứ?"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "天气越来越冷了，别忘了多穿衣服，晚上睡觉的时候要盖好被子。",
+   "pinyin": "Tiānqì yuè lái yuè lěng le, bié wàng le duō chuān yīfu, wǎnshang shuìjiào de shíhou yào gài hǎo bèizi.",
+   "vi": "Trời ngày càng lạnh, đừng quên mặc thêm áo, tối ngủ phải đắp chăn cẩn thận."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你一个人在外面，吃饭要按时，别总是吃方便面。",
+   "pinyin": "Nǐ yí ge rén zài wàimiàn, chīfàn yào ànshí, bié zǒngshì chī fāngbiànmiàn.",
+   "vi": "Con ở một mình bên ngoài, ăn uống phải đúng giờ, đừng suốt ngày ăn mì gói."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "钱不够的话，就给家里打电话，不要不好意思。",
+   "pinyin": "Qián bú gòu de huà, jiù gěi jiā li dǎ diànhuà, búyào bù hǎoyìsi.",
+   "vi": "Nếu không đủ tiền thì gọi điện về nhà, đừng ngại."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "家里一切都好。你爸爸最近在学用电脑，每天晚上都看你的照片。",
+   "pinyin": "Jiā li yíqiè dōu hǎo. Nǐ bàba zuìjìn zài xué yòng diànnǎo, měi tiān wǎnshang dōu kàn nǐ de zhàopiàn.",
+   "vi": "Nhà mình mọi việc đều ổn. Bố con dạo này đang học dùng máy tính, tối nào cũng xem ảnh con."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你的小狗也很好，就是常常在你的房间门口等你。",
+   "pinyin": "Nǐ de xiǎo gǒu yě hěn hǎo, jiùshì chángcháng zài nǐ de fángjiān ménkǒu děng nǐ.",
+   "vi": "Con chó nhỏ của con cũng khỏe, chỉ là hay nằm đợi con trước cửa phòng."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "放寒假的时候早点儿回来，妈妈给你做你最爱吃的饺子。妈妈 十一月五日",
+   "pinyin": "Fàng hánjià de shíhou zǎo diǎnr huílai, māma gěi nǐ zuò nǐ zuì ài chī de jiǎozi. Māma, shíyī yuè wǔ rì",
+   "vi": "Nghỉ đông thì về sớm nhé, mẹ làm sủi cảo con thích nhất. Mẹ, ngày 5 tháng 11"
+  }
+ ],
+ "lecture": [
+  "Thư gia đình: hỏi thăm → dặn dò (别忘了, 要, 别) → tin nhà → mong con về.",
+  "Dặn dò: 别忘了 + V; 要 + V; 别总是 + V; 不要 + Adj.",
+  "……的话，就……: nếu … thì ….",
+  "一切都好 = mọi thứ đều ổn; 就是…… = chỉ có điều."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dặn dò",
+   "formula": "别忘了 + V · 要 + V · 别总是 + V",
+   "examples": [
+    {
+     "hanzi": "别忘了吃药。",
+     "pinyin": "Bié wàng le chī yào.",
+     "vi": "Đừng quên uống thuốc."
+    },
+    {
+     "hanzi": "别总是玩儿手机。",
+     "pinyin": "Bié zǒngshì wánr shǒujī.",
+     "vi": "Đừng suốt ngày chơi điện thoại."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ có điều",
+   "formula": "……都很好，就是 + điểm chưa tốt",
+   "examples": [
+    {
+     "hanzi": "这个房子很好，就是有点儿远。",
+     "pinyin": "Zhège fángzi hěn hǎo, jiùshì yǒudiǎnr yuǎn.",
+     "vi": "Căn nhà này tốt, chỉ có điều hơi xa."
+    },
+    {
+     "hanzi": "他什么都好，就是不爱说话。",
+     "pinyin": "Tā shénme dōu hǎo, jiùshì bú ài shuōhuà.",
+     "vi": "Anh ấy cái gì cũng tốt, chỉ là ít nói."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "寒假 = nghỉ đông; 暑假 = nghỉ hè."
+ ],
+ "vocab": [
+  {
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "hanViet": "nhi tử",
+   "pos": "Danh từ",
+   "vi": "con trai",
+   "example": {
+    "hanzi": "亲爱的儿子",
+    "pinyin": "qīn'ài de érzi",
+    "vi": "con trai yêu quý"
+   }
+  },
+  {
+   "hanzi": "盖",
+   "pinyin": "gài",
+   "hanViet": "cái",
+   "pos": "Động từ",
+   "vi": "đắp",
+   "example": {
+    "hanzi": "盖被子",
+    "pinyin": "gài bèizi",
+    "vi": "đắp chăn"
+   }
+  },
+  {
+   "hanzi": "被子",
+   "pinyin": "bèizi",
+   "hanViet": "bị tử",
+   "pos": "Danh từ",
+   "vi": "chăn",
+   "example": {
+    "hanzi": "一床被子",
+    "pinyin": "yì chuáng bèizi",
+    "vi": "một cái chăn"
+   }
+  },
+  {
+   "hanzi": "按时",
+   "pinyin": "ànshí",
+   "hanViet": "án thời",
+   "pos": "Phó từ",
+   "vi": "đúng giờ",
+   "example": {
+    "hanzi": "按时吃饭",
+    "pinyin": "ànshí chīfàn",
+    "vi": "ăn đúng giờ"
+   }
+  },
+  {
+   "hanzi": "方便面",
+   "pinyin": "fāngbiànmiàn",
+   "hanViet": "phương tiện diện",
+   "pos": "Danh từ",
+   "vi": "mì gói",
+   "example": {
+    "hanzi": "吃方便面",
+    "pinyin": "chī fāngbiànmiàn",
+    "vi": "ăn mì gói"
+   }
+  },
+  {
+   "hanzi": "一切",
+   "pinyin": "yíqiè",
+   "hanViet": "nhất thiết",
+   "pos": "Đại từ",
+   "vi": "mọi thứ",
+   "example": {
+    "hanzi": "一切都好。",
+    "pinyin": "Yíqiè dōu hǎo.",
+    "vi": "Mọi thứ đều ổn."
+   }
+  },
+  {
+   "hanzi": "就是",
+   "pinyin": "jiùshì",
+   "hanViet": "tựu thị",
+   "pos": "Phó từ",
+   "vi": "chỉ có điều",
+   "example": {
+    "hanzi": "就是有点儿贵",
+    "pinyin": "jiùshì yǒudiǎnr guì",
+    "vi": "chỉ có điều hơi đắt"
+   }
+  },
+  {
+   "hanzi": "寒假",
+   "pinyin": "hánjià",
+   "hanViet": "hàn giá",
+   "pos": "Danh từ",
+   "vi": "nghỉ đông",
+   "example": {
+    "hanzi": "放寒假",
+    "pinyin": "fàng hánjià",
+    "vi": "nghỉ đông"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Người con đi Thượng Hải được bao lâu rồi?",
+   "audio": "你去上海已经两个月了，学习忙不忙？",
+   "options": [
+    "Hai tháng",
+    "Hai năm",
+    "Hai tuần"
+   ],
+   "answer": 0,
+   "explain": "已经两个月了."
+  },
+  {
+   "type": "choice",
+   "prompt": "盖 nghĩa là gì?",
+   "options": [
+    "đắp",
+    "đúng giờ",
+    "con trai",
+    "nghỉ đông"
+   ],
+   "answer": 0,
+   "explain": "盖 (gài): đắp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mẹ dặn không nên làm gì?",
+   "options": [
+    "Suốt ngày ăn mì gói",
+    "Gọi điện về nhà",
+    "Mặc nhiều áo"
+   ],
+   "answer": 0,
+   "explain": "别总是吃方便面."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bố dạo này đang làm gì?",
+   "options": [
+    "Học dùng máy tính",
+    "Học nấu ăn",
+    "Đi du lịch"
+   ],
+   "answer": 0,
+   "explain": "你爸爸最近在学用电脑."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一切",
+     "mọi thứ"
+    ],
+    [
+     "按时",
+     "đúng giờ"
+    ],
+    [
+     "儿子",
+     "con trai"
+    ],
+    [
+     "盖",
+     "đắp"
+    ]
+   ],
+   "explain": "一切 mọi thứ · 按时 đúng giờ · 儿子 con trai · 盖 đắp."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "别",
+    "忘了",
+    "吃药"
+   ],
+   "vi": "Đừng quên uống thuốc.",
+   "explain": "别忘了 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "按时",
+   "answer": "ànshí",
+   "vi": "đúng giờ",
+   "explain": "按时 đọc là ànshí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "放寒假的时候早点儿回来，妈妈给你做你最爱吃的饺子。妈妈 十一月五日",
+   "pinyin": "Fàng hánjià de shíhou zǎo diǎnr huílai, māma gěi nǐ zuò nǐ zuì ài chī de jiǎozi. Māma, shíyī yuè wǔ rì",
+   "vi": "Nghỉ đông thì về sớm nhé, mẹ làm sủi cảo con thích nhất. Mẹ, ngày 5 tháng 11"
+  }
+ ]
+}

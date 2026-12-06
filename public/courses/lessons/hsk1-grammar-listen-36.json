@@ -1,0 +1,324 @@
+{
+ "id": "hsk1-grammar-listen-36",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 36,
+ "title": "Ở trường học",
+ "desc": "Nói về môn học, bạn bè ở trường và nối danh từ bằng 和.",
+ "grammar": "和",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你今天有什么课？",
+   "pinyin": "Xiǎo Lán, nǐ jīntiān yǒu shénme kè?",
+   "vi": "Tiểu Lan, hôm nay bạn có môn gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我有汉语课和英语课。",
+   "pinyin": "Wǒ yǒu Hànyǔ kè hé Yīngyǔ kè.",
+   "vi": "Mình có tiết tiếng Trung và tiết tiếng Anh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你的汉语老师是谁？",
+   "pinyin": "Nǐ de Hànyǔ lǎoshī shì shéi?",
+   "vi": "Giáo viên tiếng Trung của bạn là ai?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是李老师。她很好，也很漂亮。",
+   "pinyin": "Shì Lǐ lǎoshī. Tā hěn hǎo, yě hěn piàoliang.",
+   "vi": "Là cô Lý. Cô rất tốt, cũng rất xinh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下课以后你做什么？",
+   "pinyin": "Xià kè yǐhòu nǐ zuò shénme?",
+   "vi": "Tan học bạn làm gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我和朋友去图书馆看书。",
+   "pinyin": "Wǒ hé péngyou qù túshūguǎn kàn shū.",
+   "vi": "Mình với bạn đi thư viện đọc sách."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我也想去，可以吗？",
+   "pinyin": "Wǒ yě xiǎng qù, kěyǐ ma?",
+   "vi": "Mình cũng muốn đi, được không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "当然可以！",
+   "pinyin": "Dāngrán kěyǐ!",
+   "vi": "Tất nhiên là được!"
+  }
+ ],
+ "lecture": [
+  "和 (hé) = và, với; dùng để nối hai danh từ hoặc đại từ: 汉语课和英语课.",
+  "我和朋友 + V = tôi với bạn cùng làm gì.",
+  "和 không nối hai động từ hay hai câu. Nối câu dùng 也, 还.",
+  "下课 = tan học; 上课 = vào học."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nối hai danh từ",
+   "formula": "N1 + 和 + N2",
+   "examples": [
+    {
+     "hanzi": "我有汉语课和英语课。",
+     "pinyin": "Wǒ yǒu Hànyǔ kè hé Yīngyǔ kè.",
+     "vi": "Tôi có tiết tiếng Trung và tiếng Anh."
+    },
+    {
+     "hanzi": "爸爸和妈妈都是老师。",
+     "pinyin": "Bàba hé māma dōu shì lǎoshī.",
+     "vi": "Bố và mẹ đều là giáo viên."
+    }
+   ]
+  },
+  {
+   "title": "Làm cùng ai",
+   "formula": "S + 和 + người + V",
+   "examples": [
+    {
+     "hanzi": "我和朋友去图书馆。",
+     "pinyin": "Wǒ hé péngyou qù túshūguǎn.",
+     "vi": "Tôi với bạn đi thư viện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 她很好和很漂亮; nối hai tính từ hoặc hai vế dùng 也: 她很好，也很漂亮。",
+  "Khi liệt kê nhiều thứ, 和 đứng trước thứ cuối cùng: 苹果、香蕉和茶."
+ ],
+ "vocab": [
+  {
+   "hanzi": "和",
+   "pinyin": "hé",
+   "hanViet": "hòa",
+   "pos": "Liên từ",
+   "vi": "và, với",
+   "example": {
+    "hanzi": "我和你",
+    "pinyin": "wǒ hé nǐ",
+    "vi": "tôi và bạn"
+   }
+  },
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "hanViet": "khóa",
+   "pos": "Danh từ",
+   "vi": "tiết học, môn học",
+   "example": {
+    "hanzi": "今天有三节课。",
+    "pinyin": "Jīntiān yǒu sān jié kè.",
+    "vi": "Hôm nay có ba tiết."
+   }
+  },
+  {
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "hanViet": "Anh ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Anh",
+   "example": {
+    "hanzi": "他会说英语。",
+    "pinyin": "Tā huì shuō Yīngyǔ.",
+    "vi": "Anh ấy biết nói tiếng Anh."
+   }
+  },
+  {
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "hanViet": "kim thiên",
+   "pos": "Danh từ",
+   "vi": "hôm nay",
+   "example": {
+    "hanzi": "今天星期一。",
+    "pinyin": "Jīntiān xīngqīyī.",
+    "vi": "Hôm nay thứ Hai."
+   }
+  },
+  {
+   "hanzi": "下课",
+   "pinyin": "xià kè",
+   "hanViet": "hạ khóa",
+   "pos": "Động từ",
+   "vi": "tan học",
+   "example": {
+    "hanzi": "几点下课？",
+    "pinyin": "Jǐ diǎn xià kè?",
+    "vi": "Mấy giờ tan học?"
+   }
+  },
+  {
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "hanViet": "dĩ hậu",
+   "pos": "Danh từ",
+   "vi": "sau khi, sau này",
+   "example": {
+    "hanzi": "吃饭以后",
+    "pinyin": "chī fàn yǐhòu",
+    "vi": "sau khi ăn cơm"
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "图书馆在哪儿？",
+    "pinyin": "Túshūguǎn zài nǎr?",
+    "vi": "Thư viện ở đâu?"
+   }
+  },
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "hanViet": "dã",
+   "pos": "Phó từ",
+   "vi": "cũng",
+   "example": {
+    "hanzi": "我也是学生。",
+    "pinyin": "Wǒ yě shì xuésheng.",
+    "vi": "Tôi cũng là học sinh."
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "tất nhiên",
+   "example": {
+    "hanzi": "当然可以。",
+    "pinyin": "Dāngrán kěyǐ.",
+    "vi": "Tất nhiên là được."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hôm nay Tiểu Lan có môn gì?",
+   "audio": "我有汉语课和英语课。",
+   "options": [
+    "Tiếng Trung và tiếng Anh",
+    "Chỉ tiếng Anh",
+    "Toán và tiếng Trung"
+   ],
+   "answer": 0,
+   "explain": "汉语课和英语课 = tiết tiếng Trung và tiết tiếng Anh."
+  },
+  {
+   "type": "choice",
+   "prompt": "课 nghĩa là gì?",
+   "options": [
+    "cũng",
+    "sau khi",
+    "tiết học",
+    "tất nhiên"
+   ],
+   "answer": 2,
+   "explain": "课 (kè): tiết học, môn học."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "朋友去图书馆。",
+   "options": [
+    "和",
+    "也",
+    "都"
+   ],
+   "answer": 0,
+   "vi": "Tôi với bạn đi thư viện.",
+   "explain": "和 nối 我 và 朋友."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "爸爸",
+    "和",
+    "妈妈",
+    "都是",
+    "老师"
+   ],
+   "vi": "Bố và mẹ đều là giáo viên.",
+   "explain": "N1 + 和 + N2 + 都 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "当然",
+     "tất nhiên"
+    ],
+    [
+     "也",
+     "cũng"
+    ],
+    [
+     "和",
+     "và"
+    ],
+    [
+     "课",
+     "tiết học"
+    ]
+   ],
+   "explain": "当然 tất nhiên · 也 cũng · 和 và · 课 tiết học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "她很好和很漂亮。",
+    "她很好，也很漂亮。",
+    "她和很好很漂亮。"
+   ],
+   "answer": 1,
+   "explain": "Hai vế tính từ nối bằng 也, không dùng 和."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "以后",
+   "answer": "yǐhòu",
+   "vi": "sau khi",
+   "explain": "以后 đọc là yǐhòu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是李老师。她很好，也很漂亮。",
+   "pinyin": "Shì Lǐ lǎoshī. Tā hěn hǎo, yě hěn piàoliang.",
+   "vi": "Là cô Lý. Cô rất tốt, cũng rất xinh."
+  }
+ ]
+}

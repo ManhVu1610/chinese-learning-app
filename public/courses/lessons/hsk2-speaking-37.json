@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-37",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 37,
+ "title": "Chúc mừng",
+ "desc": "Chúc mừng sinh nhật, năm mới, thi đỗ, kết hôn và đáp lại lời chúc.",
+ "grammar": "祝你……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "安娜，听说你通过HSK考试了，祝贺你！",
+   "pinyin": "Ānnà, tīngshuō nǐ tōngguò HSK kǎoshì le, zhùhè nǐ!",
+   "vi": "An Na, nghe nói bạn thi đỗ HSK rồi, chúc mừng bạn!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢！我也没想到能考得这么好。",
+   "pinyin": "Xièxie! Wǒ yě méi xiǎngdào néng kǎo de zhème hǎo.",
+   "vi": "Cảm ơn! Mình cũng không ngờ thi tốt thế."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这是你努力的结果。对了，明天是你的生日吧？",
+   "pinyin": "Zhè shì nǐ nǔlì de jiéguǒ. Duì le, míngtiān shì nǐ de shēngrì ba?",
+   "vi": "Đây là kết quả của sự cố gắng. À đúng rồi, mai là sinh nhật bạn nhỉ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你还记得！",
+   "pinyin": "Nǐ hái jìde!",
+   "vi": "Bạn vẫn nhớ à!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "当然。提前祝你生日快乐，身体健康，天天开心！",
+   "pinyin": "Dāngrán. Tíqián zhù nǐ shēngrì kuàilè, shēntǐ jiànkāng, tiāntiān kāixīn!",
+   "vi": "Tất nhiên. Chúc trước bạn sinh nhật vui vẻ, khỏe mạnh, ngày nào cũng vui!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢你！也祝你工作顺利！",
+   "pinyin": "Xièxie nǐ! Yě zhù nǐ gōngzuò shùnlì!",
+   "vi": "Cảm ơn bạn! Cũng chúc bạn công việc thuận lợi!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "下个月我姐姐结婚，你一起来参加婚礼吧。",
+   "pinyin": "Xià ge yuè wǒ jiějie jiéhūn, nǐ yìqǐ lái cānjiā hūnlǐ ba.",
+   "vi": "Tháng sau chị mình cưới, bạn cùng đến dự đám cưới nhé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好啊！我要祝他们新婚快乐，白头到老！",
+   "pinyin": "Hǎo a! Wǒ yào zhù tāmen xīnhūn kuàilè, báitóu dào lǎo!",
+   "vi": "Được! Mình sẽ chúc họ tân hôn hạnh phúc, đầu bạc răng long!"
+  }
+ ],
+ "lecture": [
+  "Chúc mừng thành tích: 祝贺你！ / 恭喜你！",
+  "Lời chúc: 祝你 + 生日快乐 / 新年快乐 / 身体健康 / 工作顺利 / 一路平安.",
+  "Chúc trước: 提前祝你…….",
+  "Đáp lại: 谢谢！也祝你……！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chúc",
+   "formula": "祝 + người + lời chúc",
+   "examples": [
+    {
+     "hanzi": "祝你新年快乐！",
+     "pinyin": "Zhù nǐ xīnnián kuàilè!",
+     "vi": "Chúc bạn năm mới vui vẻ!"
+    },
+    {
+     "hanzi": "祝你一路平安！",
+     "pinyin": "Zhù nǐ yílù píng'ān!",
+     "vi": "Chúc bạn thượng lộ bình an!"
+    }
+   ]
+  },
+  {
+   "title": "Chúc mừng việc đã đạt",
+   "formula": "祝贺 / 恭喜 + người + (việc)",
+   "examples": [
+    {
+     "hanzi": "恭喜你找到了新工作！",
+     "pinyin": "Gōngxǐ nǐ zhǎodào le xīn gōngzuò!",
+     "vi": "Chúc mừng bạn tìm được việc mới!"
+    },
+    {
+     "hanzi": "祝贺你们！",
+     "pinyin": "Zhùhè nǐmen!",
+     "vi": "Chúc mừng các bạn!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "祝 dùng cho điều mong muốn tương lai; 祝贺 / 恭喜 dùng cho việc đã đạt được."
+ ],
+ "vocab": [
+  {
+   "hanzi": "祝",
+   "pinyin": "zhù",
+   "hanViet": "chúc",
+   "pos": "Động từ",
+   "vi": "chúc",
+   "example": {
+    "hanzi": "祝你好运！",
+    "pinyin": "Zhù nǐ hǎoyùn!",
+    "vi": "Chúc bạn may mắn!"
+   }
+  },
+  {
+   "hanzi": "祝贺",
+   "pinyin": "zhùhè",
+   "hanViet": "chúc hạ",
+   "pos": "Động từ",
+   "vi": "chúc mừng",
+   "example": {
+    "hanzi": "祝贺你！",
+    "pinyin": "Zhùhè nǐ!",
+    "vi": "Chúc mừng bạn!"
+   }
+  },
+  {
+   "hanzi": "通过",
+   "pinyin": "tōngguò",
+   "hanViet": "thông qua",
+   "pos": "Động từ",
+   "vi": "vượt qua, đỗ",
+   "example": {
+    "hanzi": "他通过了考试。",
+    "pinyin": "Tā tōngguò le kǎoshì.",
+    "vi": "Anh ấy đỗ kỳ thi."
+   }
+  },
+  {
+   "hanzi": "努力",
+   "pinyin": "nǔlì",
+   "hanViet": "nỗ lực",
+   "pos": "Tính từ",
+   "vi": "cố gắng",
+   "example": {
+    "hanzi": "他很努力。",
+    "pinyin": "Tā hěn nǔlì.",
+    "vi": "Anh ấy rất cố gắng."
+   }
+  },
+  {
+   "hanzi": "提前",
+   "pinyin": "tíqián",
+   "hanViet": "đề tiền",
+   "pos": "Động từ",
+   "vi": "trước (thời hạn)",
+   "example": {
+    "hanzi": "提前到。",
+    "pinyin": "Tíqián dào.",
+    "vi": "Đến trước giờ."
+   }
+  },
+  {
+   "hanzi": "顺利",
+   "pinyin": "shùnlì",
+   "hanViet": "thuận lợi",
+   "pos": "Tính từ",
+   "vi": "thuận lợi",
+   "example": {
+    "hanzi": "一切顺利！",
+    "pinyin": "Yíqiè shùnlì!",
+    "vi": "Mọi việc thuận lợi!"
+   }
+  },
+  {
+   "hanzi": "婚礼",
+   "pinyin": "hūnlǐ",
+   "hanViet": "hôn lễ",
+   "pos": "Danh từ",
+   "vi": "đám cưới",
+   "example": {
+    "hanzi": "参加婚礼",
+    "pinyin": "cānjiā hūnlǐ",
+    "vi": "dự đám cưới"
+   }
+  },
+  {
+   "hanzi": "参加",
+   "pinyin": "cānjiā",
+   "hanViet": "tham gia",
+   "pos": "Động từ",
+   "vi": "tham gia, dự",
+   "example": {
+    "hanzi": "我参加了比赛。",
+    "pinyin": "Wǒ cānjiā le bǐsài.",
+    "vi": "Tôi tham gia cuộc thi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh chúc mừng An Na việc gì?",
+   "audio": "听说你通过HSK考试了，祝贺你！",
+   "options": [
+    "Thi đỗ HSK",
+    "Tìm được việc",
+    "Kết hôn"
+   ],
+   "answer": 0,
+   "explain": "通过HSK考试 = thi đỗ HSK."
+  },
+  {
+   "type": "choice",
+   "prompt": "努力 nghĩa là gì?",
+   "options": [
+    "chúc",
+    "chúc mừng",
+    "thuận lợi",
+    "cố gắng"
+   ],
+   "answer": 3,
+   "explain": "努力 (nǔlì): cố gắng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mình sắp đi xa. Bạn chúc gì?",
+   "options": [
+    "祝你一路平安！",
+    "祝贺你一路！",
+    "恭喜你平安了！"
+   ],
+   "answer": 0,
+   "explain": "祝你一路平安."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn được chúc sinh nhật vui vẻ. Bạn đáp lại thế nào?",
+   "options": [
+    "谢谢！也祝你天天开心！",
+    "不客气！",
+    "没关系！"
+   ],
+   "answer": 0,
+   "explain": "Đáp lời chúc: 谢谢！也祝你……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "祝贺",
+     "chúc mừng"
+    ],
+    [
+     "婚礼",
+     "đám cưới"
+    ],
+    [
+     "参加",
+     "tham gia"
+    ],
+    [
+     "祝",
+     "chúc"
+    ]
+   ],
+   "explain": "祝贺 chúc mừng · 婚礼 đám cưới · 参加 tham gia · 祝 chúc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "祝",
+    "你",
+    "工作",
+    "顺利"
+   ],
+   "vi": "Chúc bạn công việc thuận lợi.",
+   "explain": "祝 + người + lời chúc."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "祝贺",
+   "answer": "zhùhè",
+   "vi": "chúc mừng",
+   "explain": "祝贺 đọc là zhùhè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "安娜，听说你通过HSK考试了，祝贺你！",
+   "pinyin": "Ānnà, tīngshuō nǐ tōngguò HSK kǎoshì le, zhùhè nǐ!",
+   "vi": "An Na, nghe nói bạn thi đỗ HSK rồi, chúc mừng bạn!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这是你努力的结果。对了，明天是你的生日吧？",
+   "pinyin": "Zhè shì nǐ nǔlì de jiéguǒ. Duì le, míngtiān shì nǐ de shēngrì ba?",
+   "vi": "Đây là kết quả của sự cố gắng. À đúng rồi, mai là sinh nhật bạn nhỉ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "当然。提前祝你生日快乐，身体健康，天天开心！",
+   "pinyin": "Dāngrán. Tíqián zhù nǐ shēngrì kuàilè, shēntǐ jiànkāng, tiāntiān kāixīn!",
+   "vi": "Tất nhiên. Chúc trước bạn sinh nhật vui vẻ, khỏe mạnh, ngày nào cũng vui!"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-18",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 18,
+ "title": "Bộ Nghiễm 广",
+ "desc": "Bộ 广 (mái nhà) liên quan đến nhà cửa; luyện chữ 床 店 座 应.",
+ "grammar": "广",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“广”像一个大房子的屋顶和一面墙。",
+   "pinyin": "“Guǎng” xiàng yí ge dà fángzi de wūdǐng hé yí miàn qiáng.",
+   "vi": "广 giống mái và một bức tường của ngôi nhà lớn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "所以“床、店、座”都有“广”，都在房子里。",
+   "pinyin": "Suǒyǐ “chuáng, diàn, zuò” dōu yǒu “guǎng”, dōu zài fángzi li.",
+   "vi": "Vì thế \"床, 店, 座\" đều có 广, đều ở trong nhà."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“广”三笔：点、横、撇。撇要长。",
+   "pinyin": "Hěn hǎo. “Guǎng” sān bǐ: diǎn, héng, piě. Piě yào cháng.",
+   "vi": "Rất tốt. 广 ba nét: chấm, ngang, phẩy. Nét phẩy phải dài."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“应该”的“应”也有“广”。",
+   "pinyin": "“Yīnggāi” de “yīng” yě yǒu “guǎng”.",
+   "vi": "\"应\" trong \"应该\" cũng có 广."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“广”不能写成“厂”，“厂”没有上面的点。",
+   "pinyin": "Duì. “Guǎng” bù néng xiě chéng “chǎng”, “chǎng” méiyǒu shàngmian de diǎn.",
+   "vi": "Đúng. 广 không được viết thành 厂, 厂 không có chấm trên đầu."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我应该早点儿上床睡觉，明天要去商店工作。",
+   "pinyin": "Wǒ yīnggāi zǎo diǎnr shàng chuáng shuìjiào, míngtiān yào qù shāngdiàn gōngzuò.",
+   "vi": "Em nên lên giường ngủ sớm, mai phải đi làm ở cửa hàng."
+  }
+ ],
+ "lecture": [
+  "广 (nghiễm) 3 nét: 丶 一 丿 (phẩy dài bao bên trái).",
+  "床 (giường) = 广 + 木 · 店 (tiệm) = 广 + 占 · 座 (chỗ ngồi) = 广 + 坐 · 应 (nên) = 广 + 业 biến thể.",
+  "广 có chấm, 厂 (xưởng) không có chấm.",
+  "Phần bên trong viết sau, nằm gọn dưới mái."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 广",
+   "formula": "床 · 店 · 座 · 应",
+   "examples": [
+    {
+     "hanzi": "这个座位有人吗？",
+     "pinyin": "Zhège zuòwèi yǒu rén ma?",
+     "vi": "Chỗ này có ai ngồi chưa?"
+    }
+   ]
+  },
+  {
+   "title": "Nên làm gì",
+   "formula": "应该 + V",
+   "examples": [
+    {
+     "hanzi": "你应该多休息。",
+     "pinyin": "Nǐ yīnggāi duō xiūxi.",
+     "vi": "Bạn nên nghỉ ngơi nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "广 đứng riêng nghĩa là rộng: 广场 (quảng trường), 广告 (quảng cáo)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "床",
+   "pinyin": "chuáng",
+   "hanViet": "sàng",
+   "pos": "Danh từ",
+   "vi": "giường",
+   "example": {
+    "hanzi": "上床",
+    "pinyin": "shàng chuáng",
+    "vi": "lên giường"
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "去商店",
+    "pinyin": "qù shāngdiàn",
+    "vi": "đi cửa hàng"
+   }
+  },
+  {
+   "hanzi": "座位",
+   "pinyin": "zuòwèi",
+   "hanViet": "tọa vị",
+   "pos": "Danh từ",
+   "vi": "chỗ ngồi",
+   "example": {
+    "hanzi": "有座位",
+    "pinyin": "yǒu zuòwèi",
+    "vi": "có chỗ ngồi"
+   }
+  },
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ năng nguyện",
+   "vi": "nên",
+   "example": {
+    "hanzi": "应该去",
+    "pinyin": "yīnggāi qù",
+    "vi": "nên đi"
+   }
+  },
+  {
+   "hanzi": "广场",
+   "pinyin": "guǎngchǎng",
+   "hanViet": "quảng trường",
+   "pos": "Danh từ",
+   "vi": "quảng trường",
+   "example": {
+    "hanzi": "天安门广场",
+    "pinyin": "Tiān'ānmén Guǎngchǎng",
+    "vi": "Quảng trường Thiên An Môn"
+   }
+  },
+  {
+   "hanzi": "房子",
+   "pinyin": "fángzi",
+   "hanViet": "phòng tử",
+   "pos": "Danh từ",
+   "vi": "ngôi nhà",
+   "example": {
+    "hanzi": "大房子",
+    "pinyin": "dà fángzi",
+    "vi": "ngôi nhà lớn"
+   }
+  },
+  {
+   "hanzi": "厂",
+   "pinyin": "chǎng",
+   "hanViet": "xưởng",
+   "pos": "Danh từ",
+   "vi": "nhà máy",
+   "example": {
+    "hanzi": "工厂",
+    "pinyin": "gōngchǎng",
+    "vi": "nhà máy"
+   }
+  },
+  {
+   "hanzi": "早点儿",
+   "pinyin": "zǎo diǎnr",
+   "hanViet": "tảo điểm nhi",
+   "pos": "Phó từ",
+   "vi": "sớm một chút",
+   "example": {
+    "hanzi": "早点儿睡",
+    "pinyin": "zǎo diǎnr shuì",
+    "vi": "ngủ sớm chút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "厂 nghĩa là gì?",
+   "options": [
+    "giường",
+    "nhà máy",
+    "quảng trường",
+    "sớm một chút"
+   ],
+   "answer": 1,
+   "explain": "厂 (chǎng): nhà máy."
+  },
+  {
+   "type": "choice",
+   "prompt": "广 khác 厂 ở điểm nào?",
+   "options": [
+    "广 có chấm trên",
+    "厂 có chấm trên",
+    "Không khác"
+   ],
+   "answer": 0,
+   "explain": "广 = 丶 一 丿."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"giường\"?",
+   "options": [
+    "床",
+    "店",
+    "座"
+   ],
+   "answer": 0,
+   "explain": "床 = 广 + 木."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "早点儿",
+     "sớm một chút"
+    ],
+    [
+     "应该",
+     "nên"
+    ],
+    [
+     "厂",
+     "nhà máy"
+    ],
+    [
+     "座位",
+     "chỗ ngồi"
+    ]
+   ],
+   "explain": "早点儿 sớm một chút · 应该 nên · 厂 nhà máy · 座位 chỗ ngồi."
+  },
+  {
+   "type": "choice",
+   "prompt": "座 gồm những phần nào?",
+   "options": [
+    "广 + 坐",
+    "广 + 土",
+    "厂 + 坐"
+   ],
+   "answer": 0,
+   "explain": "座 = 广 + 坐."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "你",
+   "after": "该多休息。",
+   "options": [
+    "应",
+    "床",
+    "店"
+   ],
+   "answer": 0,
+   "vi": "Bạn nên nghỉ ngơi nhiều.",
+   "explain": "应该 = nên."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "座位",
+    "有",
+    "人",
+    "吗"
+   ],
+   "vi": "Chỗ này có ai ngồi chưa?",
+   "explain": "有人吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "座位",
+   "answer": "zuòwèi",
+   "vi": "chỗ ngồi",
+   "explain": "座位 đọc là zuòwèi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "应该",
+   "answer": "yīnggāi",
+   "vi": "nên",
+   "explain": "应该 đọc là yīnggāi."
+  }
+ ]
+}

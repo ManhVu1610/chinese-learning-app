@@ -1,0 +1,283 @@
+{
+ "id": "hsk1-reading-30",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 30,
+ "title": "Học chữ Hán",
+ "desc": "Đọc đoạn chia sẻ cách học chữ Hán.",
+ "grammar": "怎么写",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "很多人觉得汉字很难，我刚开始的时候也这么想。",
+   "pinyin": "Hěn duō rén juéde Hànzì hěn nán, wǒ gāng kāishǐ de shíhou yě zhème xiǎng.",
+   "vi": "Nhiều người thấy chữ Hán khó, lúc mới bắt đầu mình cũng nghĩ vậy."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "后来我发现，很多汉字有一样的部分。",
+   "pinyin": "Hòulái wǒ fāxiàn, hěn duō Hànzì yǒu yíyàng de bùfen.",
+   "vi": "Sau đó mình phát hiện nhiều chữ Hán có phần giống nhau."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "比如“妈”、“姐”、“妹”都有“女”。",
+   "pinyin": "Bǐrú “mā”, “jiě”, “mèi” dōu yǒu “nǚ”.",
+   "vi": "Ví dụ \"mẹ\", \"chị\", \"em gái\" đều có bộ \"nữ\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "每天我写二十个汉字，一个写五遍。",
+   "pinyin": "Měi tiān wǒ xiě èrshí ge Hànzì, yí ge xiě wǔ biàn.",
+   "vi": "Mỗi ngày mình viết hai mươi chữ, mỗi chữ viết năm lần."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不会写的时候，我就问老师：“这个字怎么写？”",
+   "pinyin": "Bú huì xiě de shíhou, wǒ jiù wèn lǎoshī: “Zhège zì zěnme xiě?”",
+   "vi": "Lúc không biết viết, mình hỏi cô: \"Chữ này viết thế nào ạ?\""
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "现在我觉得汉字很有意思。",
+   "pinyin": "Xiànzài wǒ juéde Hànzì hěn yǒu yìsi.",
+   "vi": "Bây giờ mình thấy chữ Hán rất thú vị."
+  }
+ ],
+ "lecture": [
+  "Bài khóa đi từ ý kiến cũ (很难) đến ý kiến mới (很有意思).",
+  "比如 = ví dụ như; dùng để đưa ví dụ.",
+  "一样的 = giống nhau; 部分 = phần."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đưa ví dụ",
+   "formula": "比如 + ví dụ",
+   "examples": [
+    {
+     "hanzi": "我喜欢水果，比如苹果和香蕉。",
+     "pinyin": "Wǒ xǐhuan shuǐguǒ, bǐrú píngguǒ hé xiāngjiāo.",
+     "vi": "Tôi thích hoa quả, ví dụ táo và chuối."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi cách viết",
+   "formula": "这个字怎么写？",
+   "examples": [
+    {
+     "hanzi": "“爱”字怎么写？",
+     "pinyin": "“Ài” zì zěnme xiě?",
+     "vi": "Chữ \"ài\" viết thế nào?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chữ có bộ 女 thường liên quan đến phụ nữ: 妈, 姐, 妹, 好."
+ ],
+ "vocab": [
+  {
+   "hanzi": "难",
+   "pinyin": "nán",
+   "hanViet": "nan",
+   "pos": "Tính từ",
+   "vi": "khó",
+   "example": {
+    "hanzi": "汉字很难。",
+    "pinyin": "Hànzì hěn nán.",
+    "vi": "Chữ Hán rất khó."
+   }
+  },
+  {
+   "hanzi": "刚",
+   "pinyin": "gāng",
+   "hanViet": "cương",
+   "pos": "Phó từ",
+   "vi": "vừa mới",
+   "example": {
+    "hanzi": "刚开始",
+    "pinyin": "gāng kāishǐ",
+    "vi": "mới bắt đầu"
+   }
+  },
+  {
+   "hanzi": "发现",
+   "pinyin": "fāxiàn",
+   "hanViet": "phát hiện",
+   "pos": "Động từ",
+   "vi": "phát hiện",
+   "example": {
+    "hanzi": "我发现了。",
+    "pinyin": "Wǒ fāxiàn le.",
+    "vi": "Tôi phát hiện ra rồi."
+   }
+  },
+  {
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "hanViet": "nhất dạng",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "一样的",
+    "pinyin": "yíyàng de",
+    "vi": "giống nhau"
+   }
+  },
+  {
+   "hanzi": "比如",
+   "pinyin": "bǐrú",
+   "hanViet": "tỉ như",
+   "pos": "Liên từ",
+   "vi": "ví dụ như",
+   "example": {
+    "hanzi": "比如说",
+    "pinyin": "bǐrú shuō",
+    "vi": "ví dụ nói"
+   }
+  },
+  {
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "hanViet": "tả",
+   "pos": "Động từ",
+   "vi": "viết",
+   "example": {
+    "hanzi": "写汉字",
+    "pinyin": "xiě Hànzì",
+    "vi": "viết chữ Hán"
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lần (từ đầu đến cuối)",
+   "example": {
+    "hanzi": "写五遍",
+    "pinyin": "xiě wǔ biàn",
+    "vi": "viết năm lần"
+   }
+  },
+  {
+   "hanzi": "字",
+   "pinyin": "zì",
+   "hanViet": "tự",
+   "pos": "Danh từ",
+   "vi": "chữ",
+   "example": {
+    "hanzi": "这个字",
+    "pinyin": "zhège zì",
+    "vi": "chữ này"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: mỗi ngày Tiểu Lan viết bao nhiêu chữ?",
+   "audio": "每天我写二十个汉字，一个写五遍。",
+   "options": [
+    "5 chữ",
+    "12 chữ",
+    "20 chữ"
+   ],
+   "answer": 2,
+   "explain": "二十个汉字 = hai mươi chữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "遍 nghĩa là gì?",
+   "options": [
+    "chữ",
+    "ví dụ như",
+    "viết",
+    "lần (từ đầu đến cuối)"
+   ],
+   "answer": 3,
+   "explain": "遍 (biàn): lần (từ đầu đến cuối)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, các chữ 妈, 姐, 妹 có điểm gì chung?",
+   "options": [
+    "Đều có bộ 女",
+    "Đều đọc thanh 1",
+    "Đều có 5 nét"
+   ],
+   "answer": 0,
+   "explain": "都有“女”."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bây giờ Tiểu Lan thấy chữ Hán thế nào?",
+   "options": [
+    "Rất khó",
+    "Rất thú vị",
+    "Rất chán"
+   ],
+   "answer": 1,
+   "explain": "现在我觉得汉字很有意思."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "发现",
+     "phát hiện"
+    ],
+    [
+     "字",
+     "chữ"
+    ],
+    [
+     "比如",
+     "ví dụ như"
+    ],
+    [
+     "遍",
+     "lần (từ đầu đến cuối)"
+    ]
+   ],
+   "explain": "发现 phát hiện · 字 chữ · 比如 ví dụ như · 遍 lần (từ đầu đến cuối)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个字",
+    "怎么",
+    "写"
+   ],
+   "vi": "Chữ này viết thế nào?",
+   "explain": "N + 怎么写？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "发现",
+   "answer": "fāxiàn",
+   "vi": "phát hiện",
+   "explain": "发现 đọc là fāxiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很多人觉得汉字很难，我刚开始的时候也这么想。",
+   "pinyin": "Hěn duō rén juéde Hànzì hěn nán, wǒ gāng kāishǐ de shíhou yě zhème xiǎng.",
+   "vi": "Nhiều người thấy chữ Hán khó, lúc mới bắt đầu mình cũng nghĩ vậy."
+  }
+ ]
+}

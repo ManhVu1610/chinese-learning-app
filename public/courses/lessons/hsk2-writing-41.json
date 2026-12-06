@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-41",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 41,
+ "title": "Viết về gia đình",
+ "desc": "Viết đoạn văn 5–6 câu giới thiệu gia đình: có mấy người, nghề nghiệp, tính cách, sở thích.",
+ "grammar": "我的家",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，今天写一段话介绍你的家。第一句写什么？",
+   "pinyin": "Dàwèi, jīntiān xiě yí duàn huà jièshào nǐ de jiā. Dì yī jù xiě shénme?",
+   "vi": "David, hôm nay viết một đoạn giới thiệu gia đình. Câu đầu viết gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我家有四口人：爸爸、妈妈、妹妹和我。",
+   "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, mèimei hé wǒ.",
+   "vi": "Nhà em có bốn người: bố, mẹ, em gái và em."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。然后一个一个介绍。",
+   "pinyin": "Hěn hǎo. Ránhòu yí ge yí ge jièshào.",
+   "vi": "Rất tốt. Sau đó giới thiệu từng người."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我爸爸是医生，工作很忙。我妈妈是老师，她做饭做得很好吃。",
+   "pinyin": "Wǒ bàba shì yīshēng, gōngzuò hěn máng. Wǒ māma shì lǎoshī, tā zuò fàn zuò de hěn hǎochī.",
+   "vi": "Bố em là bác sĩ, công việc rất bận. Mẹ em là giáo viên, mẹ nấu ăn rất ngon."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我妹妹比我小三岁，她很喜欢画画儿。",
+   "pinyin": "Wǒ mèimei bǐ wǒ xiǎo sān suì, tā hěn xǐhuan huà huàr.",
+   "vi": "Em gái nhỏ hơn em ba tuổi, em ấy rất thích vẽ tranh."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后写一句感受吧。",
+   "pinyin": "Zuìhòu xiě yí jù gǎnshòu ba.",
+   "vi": "Cuối cùng viết một câu cảm nghĩ nhé."
+  }
+ ],
+ "lecture": [
+  "Bố cục: câu mở (家有几口人) → từng người (nghề, tính cách, sở thích) → câu kết (我爱我的家).",
+  "Dùng lại mẫu đã học: A 比 B 小……岁 · V得 + Adj · 喜欢 + V.",
+  "Liệt kê thành viên dùng 、 và 和 trước người cuối.",
+  "Đoạn văn lùi hai ô đầu dòng; mỗi câu kết thúc bằng 。."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Số người",
+   "formula": "我家有 + số + 口人",
+   "examples": [
+    {
+     "hanzi": "我家有四口人。",
+     "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+     "vi": "Nhà tôi có bốn người."
+    }
+   ]
+  },
+  {
+   "title": "Câu kết",
+   "formula": "我爱我的家 / 我的家很幸福",
+   "examples": [
+    {
+     "hanzi": "我爱我的家。",
+     "pinyin": "Wǒ ài wǒ de jiā.",
+     "vi": "Tôi yêu gia đình tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lượng từ cho số người trong nhà là 口, không dùng 个."
+ ],
+ "vocab": [
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "hanViet": "giới thiệu",
+   "pos": "Động từ",
+   "vi": "giới thiệu",
+   "example": {
+    "hanzi": "介绍一下",
+    "pinyin": "jièshào yíxià",
+    "vi": "giới thiệu một chút"
+   }
+  },
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "(người trong nhà)",
+   "example": {
+    "hanzi": "四口人",
+    "pinyin": "sì kǒu rén",
+    "vi": "bốn người"
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "当医生",
+    "pinyin": "dāng yīshēng",
+    "vi": "làm bác sĩ"
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "很忙",
+    "pinyin": "hěn máng",
+    "vi": "rất bận"
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu cơm",
+   "example": {
+    "hanzi": "妈妈做饭",
+    "pinyin": "māma zuò fàn",
+    "vi": "mẹ nấu cơm"
+   }
+  },
+  {
+   "hanzi": "画画儿",
+   "pinyin": "huà huàr",
+   "hanViet": "họa họa nhi",
+   "pos": "Động từ",
+   "vi": "vẽ tranh",
+   "example": {
+    "hanzi": "喜欢画画儿",
+    "pinyin": "xǐhuan huà huàr",
+    "vi": "thích vẽ tranh"
+   }
+  },
+  {
+   "hanzi": "段",
+   "pinyin": "duàn",
+   "hanViet": "đoạn",
+   "pos": "Lượng từ",
+   "vi": "đoạn",
+   "example": {
+    "hanzi": "一段话",
+    "pinyin": "yí duàn huà",
+    "vi": "một đoạn văn"
+   }
+  },
+  {
+   "hanzi": "爱",
+   "pinyin": "ài",
+   "hanViet": "ái",
+   "pos": "Động từ",
+   "vi": "yêu",
+   "example": {
+    "hanzi": "我爱你",
+    "pinyin": "wǒ ài nǐ",
+    "vi": "tôi yêu bạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "画画儿 nghĩa là gì?",
+   "options": [
+    "vẽ tranh",
+    "đoạn",
+    "bác sĩ",
+    "nấu cơm"
+   ],
+   "answer": 0,
+   "explain": "画画儿 (huà huàr): vẽ tranh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu mở đầu nào phù hợp?",
+   "options": [
+    "我家有四口人。",
+    "我家有四个人口。",
+    "我有家四口人。"
+   ],
+   "answer": 0,
+   "explain": "我家有 + số + 口人."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng từ đúng trong \"四___人\" (người trong nhà)?",
+   "options": [
+    "口",
+    "个",
+    "位"
+   ],
+   "answer": 0,
+   "explain": "几口人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "画画儿",
+     "vẽ tranh"
+    ],
+    [
+     "段",
+     "đoạn"
+    ],
+    [
+     "口",
+     "(người trong nhà)"
+    ],
+    [
+     "爱",
+     "yêu"
+    ]
+   ],
+   "explain": "画画儿 vẽ tranh · 段 đoạn · 口 (người trong nhà) · 爱 yêu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào dùng đúng 比?",
+   "options": [
+    "妹妹比我小三岁。",
+    "妹妹比我很小。",
+    "妹妹小比我三岁。"
+   ],
+   "answer": 0,
+   "explain": "A 比 B + Adj + số."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "妈妈做饭做",
+   "after": "很好吃。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Mẹ nấu ăn rất ngon.",
+   "explain": "V得 + Adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "爸爸",
+    "是",
+    "医生"
+   ],
+   "vi": "Bố tôi là bác sĩ.",
+   "explain": "A 是 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "画画儿",
+   "answer": "huà huàr",
+   "vi": "vẽ tranh",
+   "explain": "画画儿 đọc là huà huàr."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "介绍",
+   "answer": "jièshào",
+   "vi": "giới thiệu",
+   "explain": "介绍 đọc là jièshào."
+  }
+ ]
+}

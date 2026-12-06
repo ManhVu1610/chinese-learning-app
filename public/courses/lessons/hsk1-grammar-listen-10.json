@@ -1,0 +1,327 @@
+{
+ "id": "hsk1-grammar-listen-10",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 10,
+ "title": "Mấy giờ rồi",
+ "desc": "Hỏi giờ và nói giờ làm các việc trong ngày.",
+ "grammar": "点 / 分",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，现在几点？",
+   "pinyin": "Māma, xiànzài jǐ diǎn?",
+   "vi": "Mẹ ơi, bây giờ mấy giờ rồi?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "现在七点十分。",
+   "pinyin": "Xiànzài qī diǎn shí fēn.",
+   "vi": "Bây giờ là bảy giờ mười phút."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "啊，我八点上课！",
+   "pinyin": "À, wǒ bā diǎn shàngkè!",
+   "vi": "Ôi, tám giờ con vào học!"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "你几点去学校？",
+   "pinyin": "Nǐ jǐ diǎn qù xuéxiào?",
+   "vi": "Mấy giờ con đi đến trường?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "七点半。",
+   "pinyin": "Qī diǎn bàn.",
+   "vi": "Bảy rưỡi ạ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "先吃早饭吧。",
+   "pinyin": "Xiān chī zǎofàn ba.",
+   "vi": "Ăn sáng trước đã."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好。我下午五点回家。",
+   "pinyin": "Hǎo. Wǒ xiàwǔ wǔ diǎn huí jiā.",
+   "vi": "Vâng. Năm giờ chiều con về nhà."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好，晚上见！",
+   "pinyin": "Hǎo, wǎnshang jiàn!",
+   "vi": "Ừ, tối gặp nhé!"
+  }
+ ],
+ "lecture": [
+  "Giờ: số + 点 (diǎn); phút: số + 分 (fēn): 七点十分 = 7 giờ 10.",
+  "Rưỡi: 半 (bàn): 七点半 = 7 giờ 30. Hai giờ nói 两点, không nói 二点.",
+  "Hỏi giờ: 现在几点？",
+  "Giờ đứng trước động từ: 我八点上课 = Tôi vào học lúc 8 giờ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói giờ",
+   "formula": "số + 点 + số + 分 / 半",
+   "examples": [
+    {
+     "hanzi": "七点十分",
+     "pinyin": "qī diǎn shí fēn",
+     "vi": "bảy giờ mười"
+    },
+    {
+     "hanzi": "两点半",
+     "pinyin": "liǎng diǎn bàn",
+     "vi": "hai rưỡi"
+    }
+   ]
+  },
+  {
+   "title": "Giờ làm việc",
+   "formula": "S + giờ + V",
+   "examples": [
+    {
+     "hanzi": "我八点上课。",
+     "pinyin": "Wǒ bā diǎn shàngkè.",
+     "vi": "Tôi vào học lúc tám giờ."
+    },
+    {
+     "hanzi": "他下午五点回家。",
+     "pinyin": "Tā xiàwǔ wǔ diǎn huí jiā.",
+     "vi": "Anh ấy về nhà lúc năm giờ chiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我上课八点; giờ đứng trước động từ.",
+  "2 giờ là 两点, không phải 二点."
+ ],
+ "vocab": [
+  {
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "hanViet": "hiện tại",
+   "pos": "Danh từ",
+   "vi": "bây giờ",
+   "example": {
+    "hanzi": "现在几点？",
+    "pinyin": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?"
+   }
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Lượng từ",
+   "vi": "giờ",
+   "example": {
+    "hanzi": "八点",
+    "pinyin": "bā diǎn",
+    "vi": "tám giờ"
+   }
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "hanViet": "phân",
+   "pos": "Lượng từ",
+   "vi": "phút",
+   "example": {
+    "hanzi": "十分",
+    "pinyin": "shí fēn",
+    "vi": "mười phút"
+   }
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "hanViet": "bán",
+   "pos": "Số từ",
+   "vi": "rưỡi, một nửa",
+   "example": {
+    "hanzi": "七点半",
+    "pinyin": "qī diǎn bàn",
+    "vi": "bảy rưỡi"
+   }
+  },
+  {
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "hanViet": "học hiệu",
+   "pos": "Danh từ",
+   "vi": "trường học",
+   "example": {
+    "hanzi": "我去学校。",
+    "pinyin": "Wǒ qù xuéxiào.",
+    "vi": "Tôi đến trường."
+   }
+  },
+  {
+   "hanzi": "去",
+   "pinyin": "qù",
+   "hanViet": "khứ",
+   "pos": "Động từ",
+   "vi": "đi",
+   "example": {
+    "hanzi": "你去哪儿？",
+    "pinyin": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?"
+   }
+  },
+  {
+   "hanzi": "回家",
+   "pinyin": "huí jiā",
+   "hanViet": "hồi gia",
+   "pos": "Động từ",
+   "vi": "về nhà",
+   "example": {
+    "hanzi": "我五点回家。",
+    "pinyin": "Wǒ wǔ diǎn huí jiā.",
+    "vi": "Tôi về nhà lúc năm giờ."
+   }
+  },
+  {
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "hanViet": "hạ ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi chiều",
+   "example": {
+    "hanzi": "下午见！",
+    "pinyin": "Xiàwǔ jiàn!",
+    "vi": "Chiều gặp nhé!"
+   }
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "hanViet": "vãn thượng",
+   "pos": "Danh từ",
+   "vi": "buổi tối",
+   "example": {
+    "hanzi": "晚上我看书。",
+    "pinyin": "Wǎnshang wǒ kàn shū.",
+    "vi": "Buổi tối tôi đọc sách."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn giờ bạn nghe được",
+   "audio": "现在七点十分。",
+   "options": [
+    "7:10",
+    "10:07",
+    "7:30"
+   ],
+   "answer": 0,
+   "explain": "七点十分 = bảy giờ mười phút."
+  },
+  {
+   "type": "choice",
+   "prompt": "下午 nghĩa là gì?",
+   "options": [
+    "rưỡi",
+    "buổi chiều",
+    "giờ",
+    "buổi tối"
+   ],
+   "answer": 1,
+   "explain": "下午 (xiàwǔ): buổi chiều."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "现在两点",
+   "after": "。",
+   "options": [
+    "半",
+    "分",
+    "号"
+   ],
+   "answer": 0,
+   "vi": "Bây giờ là hai rưỡi.",
+   "explain": "Rưỡi là 半: 两点半."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "八点",
+    "上课"
+   ],
+   "vi": "Tôi vào học lúc tám giờ.",
+   "explain": "Giờ đứng sau chủ ngữ, trước động từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "学校",
+     "trường học"
+    ],
+    [
+     "去",
+     "đi"
+    ],
+    [
+     "现在",
+     "bây giờ"
+    ],
+    [
+     "半",
+     "rưỡi"
+    ]
+   ],
+   "explain": "学校 trường học · 去 đi · 现在 bây giờ · 半 rưỡi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"2 giờ\" nói thế nào?",
+   "options": [
+    "二点",
+    "两点",
+    "二个点"
+   ],
+   "answer": 1,
+   "explain": "Nói giờ dùng 两点, không dùng 二点."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "现在",
+   "answer": "xiànzài",
+   "vi": "bây giờ",
+   "explain": "现在 đọc là xiànzài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。我下午五点回家。",
+   "pinyin": "Hǎo. Wǒ xiàwǔ wǔ diǎn huí jiā.",
+   "vi": "Vâng. Năm giờ chiều con về nhà."
+  }
+ ]
+}

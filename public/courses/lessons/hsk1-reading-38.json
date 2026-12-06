@@ -1,0 +1,295 @@
+{
+ "id": "hsk1-reading-38",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 38,
+ "title": "Ôn: gia đình và bạn bè",
+ "desc": "Đọc hai đoạn ngắn về gia đình và bạn bè, trả lời câu hỏi.",
+ "grammar": "是 · 有",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "我叫小兰，我家有五口人：爸爸、妈妈、哥哥、弟弟和我。",
+   "pinyin": "Wǒ jiào Xiǎo Lán, wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi hé wǒ.",
+   "vi": "Mình tên Tiểu Lan, nhà mình có năm người: bố, mẹ, anh trai, em trai và mình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "爸爸是司机，妈妈是老师，哥哥在银行工作。",
+   "pinyin": "Bàba shì sījī, māma shì lǎoshī, gēge zài yínháng gōngzuò.",
+   "vi": "Bố là tài xế, mẹ là giáo viên, anh trai làm ở ngân hàng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "弟弟今年十岁，是小学生。",
+   "pinyin": "Dìdi jīnnián shí suì, shì xiǎoxuéshēng.",
+   "vi": "Em trai năm nay mười tuổi, là học sinh tiểu học."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "在北京，我有很多朋友。",
+   "pinyin": "Zài Běijīng, wǒ yǒu hěn duō péngyou.",
+   "vi": "Ở Bắc Kinh, mình có rất nhiều bạn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "大卫是美国人，李华是上海人，王明是北京人。",
+   "pinyin": "Dàwèi shì Měiguó rén, Lǐ Huá shì Shànghǎi rén, Wáng Míng shì Běijīng rén.",
+   "vi": "David là người Mỹ, Lý Hoa là người Thượng Hải, Vương Minh là người Bắc Kinh."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我们常常一起学习，一起玩儿。",
+   "pinyin": "Wǒmen chángcháng yìqǐ xuéxí, yìqǐ wánr.",
+   "vi": "Bọn mình thường cùng học, cùng chơi."
+  }
+ ],
+ "lecture": [
+  "Bài ôn tập: đọc nhanh để lấy thông tin về người (nghề, tuổi, quê).",
+  "Mẹo: gạch chân tên người, rồi tìm 是/在/有 ngay sau tên.",
+  "Kiểu câu hỏi giống đề HSK 1: chọn thông tin đúng theo bài."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ôn 是",
+   "formula": "S + 是 + nghề / quê",
+   "examples": [
+    {
+     "hanzi": "他是医生。",
+     "pinyin": "Tā shì yīshēng.",
+     "vi": "Anh ấy là bác sĩ."
+    }
+   ]
+  },
+  {
+   "title": "Ôn 有",
+   "formula": "S + 有 + số lượng + N",
+   "examples": [
+    {
+     "hanzi": "我有两个哥哥。",
+     "pinyin": "Wǒ yǒu liǎng ge gēge.",
+     "vi": "Tôi có hai anh trai."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "小学生 = học sinh tiểu học; 大学生 = sinh viên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "người (trong nhà)",
+   "example": {
+    "hanzi": "五口人",
+    "pinyin": "wǔ kǒu rén",
+    "vi": "năm người"
+   }
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "hanViet": "ca ca",
+   "pos": "Danh từ",
+   "vi": "anh trai",
+   "example": {
+    "hanzi": "我哥哥",
+    "pinyin": "wǒ gēge",
+    "vi": "anh trai tôi"
+   }
+  },
+  {
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "hanViet": "đệ đệ",
+   "pos": "Danh từ",
+   "vi": "em trai",
+   "example": {
+    "hanzi": "我弟弟",
+    "pinyin": "wǒ dìdi",
+    "vi": "em trai tôi"
+   }
+  },
+  {
+   "hanzi": "司机",
+   "pinyin": "sījī",
+   "hanViet": "tư cơ",
+   "pos": "Danh từ",
+   "vi": "tài xế",
+   "example": {
+    "hanzi": "爸爸是司机。",
+    "pinyin": "Bàba shì sījī.",
+    "vi": "Bố là tài xế."
+   }
+  },
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "在银行工作",
+    "pinyin": "zài yínháng gōngzuò",
+    "vi": "làm ở ngân hàng"
+   }
+  },
+  {
+   "hanzi": "小学生",
+   "pinyin": "xiǎoxuéshēng",
+   "hanViet": "tiểu học sinh",
+   "pos": "Danh từ",
+   "vi": "học sinh tiểu học",
+   "example": {
+    "hanzi": "他是小学生。",
+    "pinyin": "Tā shì xiǎoxuéshēng.",
+    "vi": "Em ấy là học sinh tiểu học."
+   }
+  },
+  {
+   "hanzi": "上海",
+   "pinyin": "Shànghǎi",
+   "hanViet": "Thượng Hải",
+   "pos": "Danh từ riêng",
+   "vi": "Thượng Hải",
+   "example": {
+    "hanzi": "上海人",
+    "pinyin": "Shànghǎi rén",
+    "vi": "người Thượng Hải"
+   }
+  },
+  {
+   "hanzi": "玩儿",
+   "pinyin": "wánr",
+   "hanViet": "ngoạn nhi",
+   "pos": "Động từ",
+   "vi": "chơi",
+   "example": {
+    "hanzi": "一起玩儿",
+    "pinyin": "yìqǐ wánr",
+    "vi": "cùng chơi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: anh trai Tiểu Lan làm ở đâu?",
+   "audio": "爸爸是司机，妈妈是老师，哥哥在银行工作。",
+   "options": [
+    "Ngân hàng",
+    "Trường học",
+    "Bệnh viện"
+   ],
+   "answer": 0,
+   "explain": "哥哥在银行工作."
+  },
+  {
+   "type": "choice",
+   "prompt": "上海 nghĩa là gì?",
+   "options": [
+    "chơi",
+    "tài xế",
+    "Thượng Hải",
+    "học sinh tiểu học"
+   ],
+   "answer": 2,
+   "explain": "上海 (Shànghǎi): Thượng Hải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, nhà Tiểu Lan có mấy người?",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "五口人."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai là người Thượng Hải?",
+   "options": [
+    "David",
+    "Lý Hoa",
+    "Vương Minh"
+   ],
+   "answer": 1,
+   "explain": "李华是上海人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "小学生",
+     "học sinh tiểu học"
+    ],
+    [
+     "哥哥",
+     "anh trai"
+    ],
+    [
+     "银行",
+     "ngân hàng"
+    ],
+    [
+     "上海",
+     "Thượng Hải"
+    ]
+   ],
+   "explain": "小学生 học sinh tiểu học · 哥哥 anh trai · 银行 ngân hàng · 上海 Thượng Hải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Em trai Tiểu Lan bao nhiêu tuổi?",
+   "options": [
+    "8 tuổi",
+    "10 tuổi",
+    "12 tuổi"
+   ],
+   "answer": 1,
+   "explain": "弟弟今年十岁."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "有",
+    "两个",
+    "哥哥"
+   ],
+   "vi": "Tôi có hai anh trai.",
+   "explain": "S + 有 + số lượng + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "哥哥",
+   "answer": "gēge",
+   "vi": "anh trai",
+   "explain": "哥哥 đọc là gēge."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我叫小兰，我家有五口人：爸爸、妈妈、哥哥、弟弟和我。",
+   "pinyin": "Wǒ jiào Xiǎo Lán, wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, dìdi hé wǒ.",
+   "vi": "Mình tên Tiểu Lan, nhà mình có năm người: bố, mẹ, anh trai, em trai và mình."
+  }
+ ]
+}

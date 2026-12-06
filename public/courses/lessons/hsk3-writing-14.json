@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-14",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 14,
+ "title": "Bộ Mãnh 皿",
+ "desc": "Bộ 皿 liên quan đến đồ đựng như chậu, đĩa; luyện chữ 盘 盒 盐 盖.",
+ "grammar": "皿",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“皿”是放东西的器具，像碗、盘子。它常常在字的下面。",
+   "pinyin": "“Mǐn” shì fàng dōngxi de qìjù, xiàng wǎn, pánzi. Tā chángcháng zài zì de xiàmiàn.",
+   "vi": "\"皿\" là đồ đựng, như bát, đĩa. Nó thường ở phía dưới chữ."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“盘子”的“盘”下面是“皿”，上面是“舟”。",
+   "pinyin": "“Pánzi” de “pán” xiàmiàn shì “mǐn”, shàngmiàn shì “zhōu”.",
+   "vi": "Chữ \"盘\" trong \"盘子\" dưới là 皿, trên là 舟."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“盒子”的“盒”、“盐”和“盖”也都有“皿”。",
+   "pinyin": "Duì. “Hézi” de “hé”, “yán” hé “gài” yě dōu yǒu “mǐn”.",
+   "vi": "Đúng. \"盒\" trong \"hộp\", \"盐\" và \"盖\" cũng đều có 皿."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“皿”怎么写？",
+   "pinyin": "“Mǐn” zěnme xiě?",
+   "vi": "皿 viết thế nào ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "五笔：竖、横折、竖、竖、横。最后一横要长，把上面托住。",
+   "pinyin": "Wǔ bǐ: shù, héngzhé, shù, shù, héng. Zuìhòu yì héng yào cháng, bǎ shàngmiàn tuō zhù.",
+   "vi": "Năm nét: sổ, ngang gập, sổ, sổ, ngang. Nét ngang cuối phải dài, đỡ phần trên."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：请把盐放在盒子里，再把盖子盖好，放在盘子旁边。",
+   "pinyin": "Qǐng bǎ yán fàng zài hézi li, zài bǎ gàizi gài hǎo, fàng zài pánzi pángbiān.",
+   "vi": "Em viết một câu: Hãy cho muối vào hộp, đậy nắp lại, đặt cạnh cái đĩa."
+  }
+ ],
+ "lecture": [
+  "皿 (mãnh) = đồ đựng; 5 nét, thường nằm dưới chữ, nét ngang cuối dài.",
+  "盘 (bàn) = 舟 + 皿 · 盒 (hạp) = 合 + 皿 · 盐 (diêm) = 土 + 卜 + 皿 · 盖 (cái) = 𦍌 + 皿.",
+  "盖 vừa là danh từ (盖子 nắp) vừa là động từ (盖好 đậy lại).",
+  "把 + O + V + 好: làm xong, làm cẩn thận."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 皿",
+   "formula": "盘 · 盒 · 盐 · 盖",
+   "examples": [
+    {
+     "hanzi": "桌子上有一个盘子。",
+     "pinyin": "Zhuōzi shang yǒu yí ge pánzi.",
+     "vi": "Trên bàn có một cái đĩa."
+    }
+   ]
+  },
+  {
+   "title": "Làm xong cẩn thận",
+   "formula": "把 + O + V + 好",
+   "examples": [
+    {
+     "hanzi": "请把门关好。",
+     "pinyin": "Qǐng bǎ mén guān hǎo.",
+     "vi": "Xin hãy đóng cửa cẩn thận."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "血 (máu) cũng có 皿 với một nét phẩy trên đầu, đừng nhầm với 皿."
+ ],
+ "vocab": [
+  {
+   "hanzi": "盘子",
+   "pinyin": "pánzi",
+   "hanViet": "bàn tử",
+   "pos": "Danh từ",
+   "vi": "cái đĩa",
+   "example": {
+    "hanzi": "一个盘子",
+    "pinyin": "yí ge pánzi",
+    "vi": "một cái đĩa"
+   }
+  },
+  {
+   "hanzi": "盒子",
+   "pinyin": "hézi",
+   "hanViet": "hạp tử",
+   "pos": "Danh từ",
+   "vi": "hộp",
+   "example": {
+    "hanzi": "小盒子",
+    "pinyin": "xiǎo hézi",
+    "vi": "hộp nhỏ"
+   }
+  },
+  {
+   "hanzi": "盐",
+   "pinyin": "yán",
+   "hanViet": "diêm",
+   "pos": "Danh từ",
+   "vi": "muối",
+   "example": {
+    "hanzi": "放盐",
+    "pinyin": "fàng yán",
+    "vi": "cho muối"
+   }
+  },
+  {
+   "hanzi": "盖",
+   "pinyin": "gài",
+   "hanViet": "cái",
+   "pos": "Động từ",
+   "vi": "đậy",
+   "example": {
+    "hanzi": "盖好",
+    "pinyin": "gài hǎo",
+    "vi": "đậy kỹ"
+   }
+  },
+  {
+   "hanzi": "盖子",
+   "pinyin": "gàizi",
+   "hanViet": "cái tử",
+   "pos": "Danh từ",
+   "vi": "nắp",
+   "example": {
+    "hanzi": "瓶子的盖子",
+    "pinyin": "píngzi de gàizi",
+    "vi": "nắp chai"
+   }
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "hanViet": "bàng biên",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "在旁边",
+    "pinyin": "zài pángbiān",
+    "vi": "ở bên cạnh"
+   }
+  },
+  {
+   "hanzi": "关",
+   "pinyin": "guān",
+   "hanViet": "quan",
+   "pos": "Động từ",
+   "vi": "đóng",
+   "example": {
+    "hanzi": "关门",
+    "pinyin": "guān mén",
+    "vi": "đóng cửa"
+   }
+  },
+  {
+   "hanzi": "器具",
+   "pinyin": "qìjù",
+   "hanViet": "khí cụ",
+   "pos": "Danh từ",
+   "vi": "đồ dùng",
+   "example": {
+    "hanzi": "厨房器具",
+    "pinyin": "chúfáng qìjù",
+    "vi": "đồ dùng nhà bếp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "器具 nghĩa là gì?",
+   "options": [
+    "đồ dùng",
+    "muối",
+    "hộp",
+    "nắp"
+   ],
+   "answer": 0,
+   "explain": "器具 (qìjù): đồ dùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "皿 thường nằm ở vị trí nào trong chữ?",
+   "options": [
+    "Phía dưới",
+    "Bên trái",
+    "Bên phải"
+   ],
+   "answer": 0,
+   "explain": "皿 thường ở dưới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 盘 phía trên là gì?",
+   "options": [
+    "舟",
+    "合",
+    "土"
+   ],
+   "answer": 0,
+   "explain": "盘 = 舟 + 皿."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "盐",
+     "muối"
+    ],
+    [
+     "盒子",
+     "hộp"
+    ],
+    [
+     "旁边",
+     "bên cạnh"
+    ],
+    [
+     "盘子",
+     "cái đĩa"
+    ]
+   ],
+   "explain": "盐 muối · 盒子 hộp · 旁边 bên cạnh · 盘子 cái đĩa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 皿?",
+   "options": [
+    "盒",
+    "合",
+    "和"
+   ],
+   "answer": 0,
+   "explain": "盒 = 合 + 皿."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "菜里要放一点儿",
+   "after": "。",
+   "options": [
+    "盐",
+    "盘",
+    "盖"
+   ],
+   "answer": 0,
+   "vi": "Món ăn phải cho một chút muối.",
+   "explain": "盐 = muối."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "把门",
+    "关",
+    "好"
+   ],
+   "vi": "Xin hãy đóng cửa cẩn thận.",
+   "explain": "把 + O + V + 好."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "盒子",
+   "answer": "hézi",
+   "vi": "hộp",
+   "explain": "盒子 đọc là hézi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "盖子",
+   "answer": "gàizi",
+   "vi": "nắp",
+   "explain": "盖子 đọc là gàizi."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-grammar-listen-31",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 31,
+ "title": "Nên và phải",
+ "desc": "Dùng 应该 để khuyên và 得 (děi) để nói việc bắt buộc; phủ định bằng 不应该, 不用.",
+ "grammar": "应该 · 得",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ys": {
+   "name": "医生",
+   "hanViet": "Bác sĩ",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ys",
+   "hanzi": "你哪儿不舒服？",
+   "pinyin": "Nǐ nǎr bù shūfu?",
+   "vi": "Anh khó chịu ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我嗓子疼，还有点儿发烧。",
+   "pinyin": "Wǒ sǎngzi téng, hái yǒudiǎnr fāshāo.",
+   "vi": "Tôi đau họng, còn hơi sốt."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "你感冒了。你得吃药，还应该多喝水。",
+   "pinyin": "Nǐ gǎnmào le. Nǐ děi chī yào, hái yīnggāi duō hē shuǐ.",
+   "vi": "Anh bị cảm rồi. Anh phải uống thuốc, còn nên uống nhiều nước."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我明天得上班，可以去吗？",
+   "pinyin": "Wǒ míngtiān děi shàngbān, kěyǐ qù ma?",
+   "vi": "Mai tôi phải đi làm, đi được không?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "你应该在家休息两天，不应该去上班。",
+   "pinyin": "Nǐ yīnggāi zài jiā xiūxi liǎng tiān, bù yīnggāi qù shàngbān.",
+   "vi": "Anh nên ở nhà nghỉ hai ngày, không nên đi làm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好吧。这个药一天得吃几次？",
+   "pinyin": "Hǎo ba. Zhège yào yì tiān děi chī jǐ cì?",
+   "vi": "Thôi được. Thuốc này một ngày phải uống mấy lần?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "一天三次，饭后吃。你不用再来医院了。",
+   "pinyin": "Yì tiān sān cì, fàn hòu chī. Nǐ búyòng zài lái yīyuàn le.",
+   "vi": "Ngày ba lần, uống sau bữa ăn. Anh không cần đến bệnh viện nữa."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢医生！",
+   "pinyin": "Xièxie yīshēng!",
+   "vi": "Cảm ơn bác sĩ!"
+  }
+ ],
+ "lecture": [
+  "应该 + V = nên (lời khuyên, điều hợp lý): 你应该多喝水.",
+  "得 (děi) + V = phải (bắt buộc, dùng nhiều trong khẩu ngữ): 你得吃药.",
+  "Phủ định của 应该 là 不应该 (không nên).",
+  "Phủ định của 得 (děi) là 不用 (không cần), không nói 不得."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời khuyên",
+   "formula": "S + (不)应该 + V",
+   "examples": [
+    {
+     "hanzi": "你应该早点儿睡觉。",
+     "pinyin": "Nǐ yīnggāi zǎo diǎnr shuìjiào.",
+     "vi": "Bạn nên ngủ sớm một chút."
+    },
+    {
+     "hanzi": "你不应该喝那么多酒。",
+     "pinyin": "Nǐ bù yīnggāi hē nàme duō jiǔ.",
+     "vi": "Bạn không nên uống nhiều rượu thế."
+    }
+   ]
+  },
+  {
+   "title": "Bắt buộc",
+   "formula": "S + 得 (děi) + V ↔ S + 不用 + V",
+   "examples": [
+    {
+     "hanzi": "我得走了。",
+     "pinyin": "Wǒ děi zǒu le.",
+     "vi": "Tôi phải đi rồi."
+    },
+    {
+     "hanzi": "你不用来了。",
+     "pinyin": "Nǐ búyòng lái le.",
+     "vi": "Bạn không cần đến nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chữ 得 có ba cách đọc: děi (phải), de (V得 + adj), dé (đạt được)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu, khỏe",
+   "example": {
+    "hanzi": "我有点儿不舒服。",
+    "pinyin": "Wǒ yǒudiǎnr bù shūfu.",
+    "vi": "Tôi hơi khó chịu."
+   }
+  },
+  {
+   "hanzi": "嗓子",
+   "pinyin": "sǎngzi",
+   "hanViet": "tảng tử",
+   "pos": "Danh từ",
+   "vi": "cổ họng",
+   "example": {
+    "hanzi": "我嗓子疼。",
+    "pinyin": "Wǒ sǎngzi téng.",
+    "vi": "Tôi đau họng."
+   }
+  },
+  {
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "hanViet": "đông",
+   "pos": "Tính từ",
+   "vi": "đau",
+   "example": {
+    "hanzi": "肚子疼",
+    "pinyin": "dùzi téng",
+    "vi": "đau bụng"
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "你吃药了吗？",
+    "pinyin": "Nǐ chī yào le ma?",
+    "vi": "Bạn uống thuốc chưa?"
+   }
+  },
+  {
+   "hanzi": "得",
+   "pinyin": "děi",
+   "hanViet": "đắc",
+   "pos": "Động từ năng nguyện",
+   "vi": "phải",
+   "example": {
+    "hanzi": "我得回家了。",
+    "pinyin": "Wǒ děi huí jiā le.",
+    "vi": "Tôi phải về nhà rồi."
+   }
+  },
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ năng nguyện",
+   "vi": "nên",
+   "example": {
+    "hanzi": "你应该去看医生。",
+    "pinyin": "Nǐ yīnggāi qù kàn yīshēng.",
+    "vi": "Bạn nên đi khám bác sĩ."
+   }
+  },
+  {
+   "hanzi": "上班",
+   "pinyin": "shàngbān",
+   "hanViet": "thượng ban",
+   "pos": "Động từ",
+   "vi": "đi làm",
+   "example": {
+    "hanzi": "我九点上班。",
+    "pinyin": "Wǒ jiǔ diǎn shàngbān.",
+    "vi": "Tôi đi làm lúc chín giờ."
+   }
+  },
+  {
+   "hanzi": "不用",
+   "pinyin": "búyòng",
+   "hanViet": "bất dụng",
+   "pos": "Phó từ",
+   "vi": "không cần",
+   "example": {
+    "hanzi": "不用谢！",
+    "pinyin": "Búyòng xiè!",
+    "vi": "Không cần cảm ơn!"
+   }
+  },
+  {
+   "hanzi": "饭后",
+   "pinyin": "fàn hòu",
+   "hanViet": "phạn hậu",
+   "pos": "Danh từ",
+   "vi": "sau bữa ăn",
+   "example": {
+    "hanzi": "饭后吃药",
+    "pinyin": "fàn hòu chī yào",
+    "vi": "uống thuốc sau ăn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thuốc uống mấy lần một ngày?",
+   "audio": "一天三次，饭后吃。",
+   "options": [
+    "Ba lần",
+    "Hai lần",
+    "Một lần"
+   ],
+   "answer": 0,
+   "explain": "一天三次 = ngày ba lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "上班 nghĩa là gì?",
+   "options": [
+    "đi làm",
+    "dễ chịu",
+    "thuốc",
+    "đau"
+   ],
+   "answer": 0,
+   "explain": "上班 (shàngbān): đi làm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "走了，再见！",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Tôi phải đi rồi, tạm biệt!",
+   "explain": "得 (děi) = phải."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "应该",
+    "早点儿",
+    "睡觉"
+   ],
+   "vi": "Bạn nên ngủ sớm một chút.",
+   "explain": "S + 应该 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "得",
+     "phải"
+    ],
+    [
+     "药",
+     "thuốc"
+    ],
+    [
+     "应该",
+     "nên"
+    ],
+    [
+     "上班",
+     "đi làm"
+    ]
+   ],
+   "explain": "得 phải · 药 thuốc · 应该 nên · 上班 đi làm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phủ định của 我得去 (tôi phải đi) là gì?",
+   "options": [
+    "我不用去。",
+    "我不得去。",
+    "我没得去。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định 得 (děi) dùng 不用."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "嗓子",
+   "answer": "sǎngzi",
+   "vi": "cổ họng",
+   "explain": "嗓子 đọc là sǎngzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一天三次，饭后吃。你不用再来医院了。",
+   "pinyin": "Yì tiān sān cì, fàn hòu chī. Nǐ búyòng zài lái yīyuàn le.",
+   "vi": "Ngày ba lần, uống sau bữa ăn. Anh không cần đến bệnh viện nữa."
+  }
+ ]
+}

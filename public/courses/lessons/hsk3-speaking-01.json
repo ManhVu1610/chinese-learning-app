@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-01",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 1,
+ "title": "Giới thiệu bản thân chi tiết",
+ "desc": "Giới thiệu tên, quê, nghề nghiệp, sở thích và lý do học tiếng Trung một cách mạch lạc.",
+ "grammar": "自我介绍",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "wa": {
+   "name": "王老师",
+   "hanViet": "Cô Vương",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wa",
+   "hanzi": "大卫，请你给大家做一个自我介绍吧。",
+   "pinyin": "Dàwèi, qǐng nǐ gěi dàjiā zuò yí ge zìwǒ jièshào ba.",
+   "vi": "Đại Vệ, em hãy tự giới thiệu với mọi người nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "大家好！我叫大卫，来自英国伦敦，今年二十四岁。",
+   "pinyin": "Dàjiā hǎo! Wǒ jiào Dàwèi, láizì Yīngguó Lúndūn, jīnnián èrshísì suì.",
+   "vi": "Chào mọi người! Tôi tên Đại Vệ, đến từ London, Anh, năm nay hai mươi tư tuổi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我大学毕业以后，在一家贸易公司工作了两年。",
+   "pinyin": "Wǒ dàxué bìyè yǐhòu, zài yì jiā màoyì gōngsī gōngzuò le liǎng nián.",
+   "vi": "Sau khi tốt nghiệp đại học, tôi làm ở một công ty thương mại hai năm."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "你为什么想学汉语呢？",
+   "pinyin": "Nǐ wèishénme xiǎng xué Hànyǔ ne?",
+   "vi": "Vì sao em muốn học tiếng Trung?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "因为我们公司和中国有很多生意，我希望以后能直接跟中国客人交流。",
+   "pinyin": "Yīnwèi wǒmen gōngsī hé Zhōngguó yǒu hěn duō shēngyi, wǒ xīwàng yǐhòu néng zhíjiē gēn Zhōngguó kèrén jiāoliú.",
+   "vi": "Vì công ty tôi làm ăn nhiều với Trung Quốc, tôi mong sau này có thể trao đổi trực tiếp với khách Trung Quốc."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "你有什么爱好？",
+   "pinyin": "Nǐ yǒu shénme àihào?",
+   "vi": "Em có sở thích gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我喜欢爬山和做饭，周末常常做中国菜。",
+   "pinyin": "Wǒ xǐhuan pá shān hé zuò fàn, zhōumò chángcháng zuò Zhōngguó cài.",
+   "vi": "Tôi thích leo núi và nấu ăn, cuối tuần thường nấu món Trung Quốc."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "很高兴认识大家，希望以后多多帮助！",
+   "pinyin": "Hěn gāoxìng rènshi dàjiā, xīwàng yǐhòu duōduō bāngzhù!",
+   "vi": "Rất vui được làm quen với mọi người, mong sau này được giúp đỡ nhiều!"
+  }
+ ],
+ "lecture": [
+  "Trình tự: chào → tên, tuổi, quê (来自……) → học tập/công việc → lý do → sở thích → câu kết.",
+  "Dùng liên từ để nối ý: 因为……所以, 以后, 而且.",
+  "Câu kết lịch sự: 很高兴认识大家 / 希望以后多多帮助 / 请多关照.",
+  "Nói chậm, mỗi ý một câu ngắn, tránh kể quá dài một ý."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Quê và nghề",
+   "formula": "我来自 + nơi · 我在 + nơi + 工作/学习",
+   "examples": [
+    {
+     "hanzi": "我来自越南河内。",
+     "pinyin": "Wǒ láizì Yuènán Hénèi.",
+     "vi": "Tôi đến từ Hà Nội, Việt Nam."
+    },
+    {
+     "hanzi": "我在一家银行工作。",
+     "pinyin": "Wǒ zài yì jiā yínháng gōngzuò.",
+     "vi": "Tôi làm việc ở một ngân hàng."
+    }
+   ]
+  },
+  {
+   "title": "Lý do và mong muốn",
+   "formula": "因为……，我希望……",
+   "examples": [
+    {
+     "hanzi": "因为喜欢中国文化，我希望去中国留学。",
+     "pinyin": "Yīnwèi xǐhuan Zhōngguó wénhuà, wǒ xīwàng qù Zhōngguó liúxué.",
+     "vi": "Vì thích văn hóa Trung Quốc, tôi mong được đi du học Trung Quốc."
+    },
+    {
+     "hanzi": "我希望以后当一名翻译。",
+     "pinyin": "Wǒ xīwàng yǐhòu dāng yì míng fānyì.",
+     "vi": "Tôi mong sau này làm phiên dịch."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "请多关照 là câu khách sáo rất hay dùng khi mới gặp, nghĩa là \"mong được giúp đỡ\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "自我介绍",
+   "pinyin": "zìwǒ jièshào",
+   "hanViet": "tự ngã giới thiệu",
+   "pos": "Danh từ",
+   "vi": "tự giới thiệu",
+   "example": {
+    "hanzi": "做自我介绍",
+    "pinyin": "zuò zìwǒ jièshào",
+    "vi": "tự giới thiệu"
+   }
+  },
+  {
+   "hanzi": "来自",
+   "pinyin": "láizì",
+   "hanViet": "lai tự",
+   "pos": "Động từ",
+   "vi": "đến từ",
+   "example": {
+    "hanzi": "来自中国",
+    "pinyin": "láizì Zhōngguó",
+    "vi": "đến từ Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "毕业",
+   "pinyin": "bìyè",
+   "hanViet": "tất nghiệp",
+   "pos": "Động từ",
+   "vi": "tốt nghiệp",
+   "example": {
+    "hanzi": "大学毕业",
+    "pinyin": "dàxué bìyè",
+    "vi": "tốt nghiệp đại học"
+   }
+  },
+  {
+   "hanzi": "贸易",
+   "pinyin": "màoyì",
+   "hanViet": "mậu dịch",
+   "pos": "Danh từ",
+   "vi": "thương mại",
+   "example": {
+    "hanzi": "贸易公司",
+    "pinyin": "màoyì gōngsī",
+    "vi": "công ty thương mại"
+   }
+  },
+  {
+   "hanzi": "生意",
+   "pinyin": "shēngyi",
+   "hanViet": "sinh ý",
+   "pos": "Danh từ",
+   "vi": "việc làm ăn",
+   "example": {
+    "hanzi": "做生意",
+    "pinyin": "zuò shēngyi",
+    "vi": "làm ăn buôn bán"
+   }
+  },
+  {
+   "hanzi": "直接",
+   "pinyin": "zhíjiē",
+   "hanViet": "trực tiếp",
+   "pos": "Tính từ",
+   "vi": "trực tiếp",
+   "example": {
+    "hanzi": "直接说",
+    "pinyin": "zhíjiē shuō",
+    "vi": "nói thẳng"
+   }
+  },
+  {
+   "hanzi": "交流",
+   "pinyin": "jiāoliú",
+   "hanViet": "giao lưu",
+   "pos": "Động từ",
+   "vi": "trao đổi, giao lưu",
+   "example": {
+    "hanzi": "用汉语交流",
+    "pinyin": "yòng Hànyǔ jiāoliú",
+    "vi": "trao đổi bằng tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "爱好",
+   "pinyin": "àihào",
+   "hanViet": "ái hảo",
+   "pos": "Danh từ",
+   "vi": "sở thích",
+   "example": {
+    "hanzi": "我的爱好",
+    "pinyin": "wǒ de àihào",
+    "vi": "sở thích của tôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đã làm việc bao lâu?",
+   "audio": "我大学毕业以后，在一家贸易公司工作了两年。",
+   "options": [
+    "Hai năm",
+    "Bốn năm",
+    "Một năm"
+   ],
+   "answer": 0,
+   "explain": "工作了两年."
+  },
+  {
+   "type": "choice",
+   "prompt": "爱好 nghĩa là gì?",
+   "options": [
+    "tốt nghiệp",
+    "thương mại",
+    "đến từ",
+    "sở thích"
+   ],
+   "answer": 3,
+   "explain": "爱好 (àihào): sở thích."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ngày đầu đến lớp, bạn kết thúc phần tự giới thiệu thế nào?",
+   "options": [
+    "很高兴认识大家，请多关照！",
+    "再见，我走了！",
+    "你们好吗？"
+   ],
+   "answer": 0,
+   "explain": "Câu kết lịch sự khi mới quen."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"我来自越南\" nghĩa là gì?",
+   "options": [
+    "Tôi đến từ Việt Nam",
+    "Tôi sắp đi Việt Nam",
+    "Tôi thích Việt Nam"
+   ],
+   "answer": 0,
+   "explain": "来自: đến từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "直接",
+     "trực tiếp"
+    ],
+    [
+     "贸易",
+     "thương mại"
+    ],
+    [
+     "爱好",
+     "sở thích"
+    ],
+    [
+     "生意",
+     "việc làm ăn"
+    ]
+   ],
+   "explain": "直接 trực tiếp · 贸易 thương mại · 爱好 sở thích · 生意 việc làm ăn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "希望",
+    "以后",
+    "当",
+    "翻译"
+   ],
+   "vi": "Tôi mong sau này làm phiên dịch.",
+   "explain": "希望 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "直接",
+   "answer": "zhíjiē",
+   "vi": "trực tiếp",
+   "explain": "直接 đọc là zhíjiē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大家好！我叫大卫，来自英国伦敦，今年二十四岁。",
+   "pinyin": "Dàjiā hǎo! Wǒ jiào Dàwèi, láizì Yīngguó Lúndūn, jīnnián èrshísì suì.",
+   "vi": "Chào mọi người! Tôi tên Đại Vệ, đến từ London, Anh, năm nay hai mươi tư tuổi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我大学毕业以后，在一家贸易公司工作了两年。",
+   "pinyin": "Wǒ dàxué bìyè yǐhòu, zài yì jiā màoyì gōngsī gōngzuò le liǎng nián.",
+   "vi": "Sau khi tốt nghiệp đại học, tôi làm ở một công ty thương mại hai năm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "因为我们公司和中国有很多生意，我希望以后能直接跟中国客人交流。",
+   "pinyin": "Yīnwèi wǒmen gōngsī hé Zhōngguó yǒu hěn duō shēngyi, wǒ xīwàng yǐhòu néng zhíjiē gēn Zhōngguó kèrén jiāoliú.",
+   "vi": "Vì công ty tôi làm ăn nhiều với Trung Quốc, tôi mong sau này có thể trao đổi trực tiếp với khách Trung Quốc."
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "id": "hsk1-grammar-listen-55",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 55,
+ "title": "Cùng đi ăn nhé",
+ "desc": "Rủ rê, đề nghị bằng 吧 và đáp lại lời rủ.",
+ "grammar": "吧",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王明，中午了，我们一起去吃饭吧！",
+   "pinyin": "Wáng Míng, zhōngwǔ le, wǒmen yìqǐ qù chī fàn ba!",
+   "vi": "Vương Minh, trưa rồi, mình cùng đi ăn cơm nhé!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好吧。去哪儿吃？",
+   "pinyin": "Hǎo ba. Qù nǎr chī?",
+   "vi": "Được thôi. Đi đâu ăn?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "去学校旁边的饭馆吧，那儿的面条很好吃。",
+   "pinyin": "Qù xuéxiào pángbiān de fànguǎn ba, nàr de miàntiáo hěn hǎochī.",
+   "vi": "Đến quán cạnh trường đi, mì ở đó ngon lắm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那个女孩是你的同学吧？",
+   "pinyin": "Nàge nǚhái shì nǐ de tóngxué ba?",
+   "vi": "Cô gái kia là bạn học của bạn phải không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，她叫丽丽，也跟我们一起去吧。",
+   "pinyin": "Duì, tā jiào Lìli, yě gēn wǒmen yìqǐ qù ba.",
+   "vi": "Đúng, bạn ấy tên Lệ Lệ, cũng đi cùng mình nhé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好啊！我们走吧。",
+   "pinyin": "Hǎo a! Wǒmen zǒu ba.",
+   "vi": "Được đó! Mình đi thôi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "今天我请客吧。",
+   "pinyin": "Jīntiān wǒ qǐng kè ba.",
+   "vi": "Hôm nay để mình mời nhé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不用，我们AA吧。",
+   "pinyin": "Búyòng, wǒmen AA ba.",
+   "vi": "Không cần đâu, mình chia đều nhé."
+  }
+ ],
+ "lecture": [
+  "吧 cuối câu có hai cách dùng chính.",
+  "Rủ rê, đề nghị: 我们去吃饭吧！ (mình đi ăn nhé!).",
+  "Đoán và muốn xác nhận: 那个女孩是你的同学吧？ (cô gái kia là bạn học của bạn phải không?).",
+  "Đồng ý nhẹ nhàng: 好吧 (được thôi)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Rủ rê, đề nghị",
+   "formula": "S + V + O + 吧",
+   "examples": [
+    {
+     "hanzi": "我们走吧。",
+     "pinyin": "Wǒmen zǒu ba.",
+     "vi": "Chúng ta đi thôi."
+    },
+    {
+     "hanzi": "你喝点儿水吧。",
+     "pinyin": "Nǐ hē diǎnr shuǐ ba.",
+     "vi": "Bạn uống chút nước đi."
+    }
+   ]
+  },
+  {
+   "title": "Đoán và hỏi lại",
+   "formula": "câu trần thuật + 吧？",
+   "examples": [
+    {
+     "hanzi": "你是老师吧？",
+     "pinyin": "Nǐ shì lǎoshī ba?",
+     "vi": "Anh là giáo viên phải không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "吗 hỏi khi không biết; 吧 hỏi khi đã đoán được phần lớn.",
+  "请客 = mời (trả tiền) cho người khác."
+ ],
+ "vocab": [
+  {
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "hanViet": "ba",
+   "pos": "Trợ từ",
+   "vi": "nhé, đi (rủ rê); phải không",
+   "example": {
+    "hanzi": "我们走吧。",
+    "pinyin": "Wǒmen zǒu ba.",
+    "vi": "Chúng ta đi thôi."
+   }
+  },
+  {
+   "hanzi": "中午",
+   "pinyin": "zhōngwǔ",
+   "hanViet": "trung ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi trưa",
+   "example": {
+    "hanzi": "中午你在哪儿吃饭？",
+    "pinyin": "Zhōngwǔ nǐ zài nǎr chī fàn?",
+    "vi": "Trưa bạn ăn ở đâu?"
+   }
+  },
+  {
+   "hanzi": "吃饭",
+   "pinyin": "chī fàn",
+   "hanViet": "cật phạn",
+   "pos": "Động từ",
+   "vi": "ăn cơm",
+   "example": {
+    "hanzi": "我们去吃饭吧。",
+    "pinyin": "Wǒmen qù chī fàn ba.",
+    "vi": "Chúng ta đi ăn cơm nhé."
+   }
+  },
+  {
+   "hanzi": "面条",
+   "pinyin": "miàntiáo",
+   "hanViet": "miến điều",
+   "pos": "Danh từ",
+   "vi": "mì sợi",
+   "example": {
+    "hanzi": "我想吃面条。",
+    "pinyin": "Wǒ xiǎng chī miàntiáo.",
+    "vi": "Tôi muốn ăn mì."
+   }
+  },
+  {
+   "hanzi": "那儿",
+   "pinyin": "nàr",
+   "hanViet": "na nhi",
+   "pos": "Đại từ",
+   "vi": "ở đó",
+   "example": {
+    "hanzi": "那儿人很多。",
+    "pinyin": "Nàr rén hěn duō.",
+    "vi": "Ở đó đông người."
+   }
+  },
+  {
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "hanViet": "cân",
+   "pos": "Giới từ",
+   "vi": "cùng, với",
+   "example": {
+    "hanzi": "我跟你去。",
+    "pinyin": "Wǒ gēn nǐ qù.",
+    "vi": "Tôi đi với bạn."
+   }
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "hanViet": "tẩu",
+   "pos": "Động từ",
+   "vi": "đi, rời đi",
+   "example": {
+    "hanzi": "我走了。",
+    "pinyin": "Wǒ zǒu le.",
+    "vi": "Tôi đi đây."
+   }
+  },
+  {
+   "hanzi": "请客",
+   "pinyin": "qǐng kè",
+   "hanViet": "thỉnh khách",
+   "pos": "Động từ",
+   "vi": "mời, đãi",
+   "example": {
+    "hanzi": "今天我请客。",
+    "pinyin": "Jīntiān wǒ qǐng kè.",
+    "vi": "Hôm nay tôi mời."
+   }
+  },
+  {
+   "hanzi": "不用",
+   "pinyin": "búyòng",
+   "hanViet": "bất dụng",
+   "pos": "Phó từ",
+   "vi": "không cần",
+   "example": {
+    "hanzi": "不用谢。",
+    "pinyin": "Búyòng xiè.",
+    "vi": "Không cần cảm ơn."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan rủ đi đâu?",
+   "audio": "去学校旁边的饭馆吧。",
+   "options": [
+    "Quán cạnh trường",
+    "Siêu thị",
+    "Nhà Vương Minh"
+   ],
+   "answer": 0,
+   "explain": "学校旁边的饭馆 = quán ăn cạnh trường."
+  },
+  {
+   "type": "choice",
+   "prompt": "面条 nghĩa là gì?",
+   "options": [
+    "mì sợi",
+    "nhé",
+    "ăn cơm",
+    "ở đó"
+   ],
+   "answer": 0,
+   "explain": "面条 (miàntiáo): mì sợi."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我们一起去吃饭",
+   "after": "！",
+   "options": [
+    "吧",
+    "吗",
+    "呢"
+   ],
+   "answer": 0,
+   "vi": "Chúng ta cùng đi ăn nhé!",
+   "explain": "Rủ rê dùng 吧."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "一起",
+    "去",
+    "看电影",
+    "吧"
+   ],
+   "vi": "Chúng ta cùng đi xem phim nhé.",
+   "explain": "S + 一起 + V + O + 吧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "走",
+     "đi"
+    ],
+    [
+     "请客",
+     "mời"
+    ],
+    [
+     "不用",
+     "không cần"
+    ],
+    [
+     "跟",
+     "cùng"
+    ]
+   ],
+   "explain": "走 đi · 请客 mời · 不用 không cần · 跟 cùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn đoán người kia là giáo viên, hỏi thế nào?",
+   "options": [
+    "你是老师吧？",
+    "你是老师呢？",
+    "你是老师了？"
+   ],
+   "answer": 0,
+   "explain": "Đoán và hỏi lại dùng 吧."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不用",
+   "answer": "búyòng",
+   "vi": "không cần",
+   "explain": "不用 đọc là búyòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "去学校旁边的饭馆吧，那儿的面条很好吃。",
+   "pinyin": "Qù xuéxiào pángbiān de fànguǎn ba, nàr de miàntiáo hěn hǎochī.",
+   "vi": "Đến quán cạnh trường đi, mì ở đó ngon lắm."
+  }
+ ]
+}

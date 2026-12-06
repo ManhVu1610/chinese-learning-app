@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-36",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 36,
+ "title": "Con chó của bạn tôi",
+ "desc": "Đọc đoạn tả một chú chó và tính cách của nó.",
+ "grammar": "只 · 狗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "我朋友王明家有一只大狗，叫黑黑。",
+   "pinyin": "Wǒ péngyou Wáng Míng jiā yǒu yì zhī dà gǒu, jiào Hēihei.",
+   "vi": "Nhà bạn tôi Vương Minh có một con chó to tên Hắc Hắc."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "黑黑三岁了，很聪明，也很听话。",
+   "pinyin": "Hēihei sān suì le, hěn cōngming, yě hěn tīnghuà.",
+   "vi": "Hắc Hắc ba tuổi, rất thông minh, cũng rất ngoan."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "它会坐下，也会握手。",
+   "pinyin": "Tā huì zuò xià, yě huì wò shǒu.",
+   "vi": "Nó biết ngồi xuống, cũng biết bắt tay."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "每天晚上，王明都带它出去跑步。",
+   "pinyin": "Měi tiān wǎnshang, Wáng Míng dōu dài tā chūqu pǎobù.",
+   "vi": "Tối nào Vương Minh cũng dắt nó ra ngoài chạy bộ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "第一次见我的时候，它叫得很大声。",
+   "pinyin": "Dì-yī cì jiàn wǒ de shíhou, tā jiào de hěn dà shēng.",
+   "vi": "Lần đầu gặp tôi, nó sủa rất to."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "现在我们是好朋友了。",
+   "pinyin": "Xiànzài wǒmen shì hǎo péngyou le.",
+   "vi": "Bây giờ chúng tôi là bạn tốt rồi."
+  }
+ ],
+ "lecture": [
+  "Bài khóa tả con vật bằng khả năng (会 + V) và thói quen (每天……都……).",
+  "带 + con vật/người + 出去 = dắt đi ra ngoài.",
+  "……了 cuối câu chỉ sự thay đổi: 现在我们是好朋友了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thay đổi trạng thái",
+   "formula": "现在 + S + ……了",
+   "examples": [
+    {
+     "hanzi": "现在我会说汉语了。",
+     "pinyin": "Xiànzài wǒ huì shuō Hànyǔ le.",
+     "vi": "Bây giờ tôi biết nói tiếng Trung rồi."
+    }
+   ]
+  },
+  {
+   "title": "Dắt ra ngoài",
+   "formula": "S + 带 + ai/con gì + 出去 + V",
+   "examples": [
+    {
+     "hanzi": "妈妈带我出去玩儿。",
+     "pinyin": "Māma dài wǒ chūqu wánr.",
+     "vi": "Mẹ dẫn tôi ra ngoài chơi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "叫 vừa là \"tên là\", vừa là \"sủa, kêu\" (con vật)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "只",
+   "pinyin": "zhī",
+   "hanViet": "chích",
+   "pos": "Lượng từ",
+   "vi": "con (con vật)",
+   "example": {
+    "hanzi": "一只狗",
+    "pinyin": "yì zhī gǒu",
+    "vi": "một con chó"
+   }
+  },
+  {
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "hanViet": "cẩu",
+   "pos": "Danh từ",
+   "vi": "chó",
+   "example": {
+    "hanzi": "大狗",
+    "pinyin": "dà gǒu",
+    "vi": "chó to"
+   }
+  },
+  {
+   "hanzi": "聪明",
+   "pinyin": "cōngming",
+   "hanViet": "thông minh",
+   "pos": "Tính từ",
+   "vi": "thông minh",
+   "example": {
+    "hanzi": "很聪明",
+    "pinyin": "hěn cōngming",
+    "vi": "rất thông minh"
+   }
+  },
+  {
+   "hanzi": "听话",
+   "pinyin": "tīnghuà",
+   "hanViet": "thính thoại",
+   "pos": "Tính từ",
+   "vi": "ngoan, vâng lời",
+   "example": {
+    "hanzi": "这个孩子很听话。",
+    "pinyin": "Zhège háizi hěn tīnghuà.",
+    "vi": "Đứa bé này rất ngoan."
+   }
+  },
+  {
+   "hanzi": "握手",
+   "pinyin": "wò shǒu",
+   "hanViet": "ác thủ",
+   "pos": "Động từ",
+   "vi": "bắt tay",
+   "example": {
+    "hanzi": "跟他握手",
+    "pinyin": "gēn tā wò shǒu",
+    "vi": "bắt tay anh ấy"
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đái",
+   "pos": "Động từ",
+   "vi": "dắt, dẫn",
+   "example": {
+    "hanzi": "带狗出去",
+    "pinyin": "dài gǒu chūqu",
+    "vi": "dắt chó ra ngoài"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "sủa, kêu",
+   "example": {
+    "hanzi": "狗在叫",
+    "pinyin": "gǒu zài jiào",
+    "vi": "chó đang sủa"
+   }
+  },
+  {
+   "hanzi": "大声",
+   "pinyin": "dà shēng",
+   "hanViet": "đại thanh",
+   "pos": "Phó từ",
+   "vi": "to tiếng",
+   "example": {
+    "hanzi": "大声说",
+    "pinyin": "dà shēng shuō",
+    "vi": "nói to"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hắc Hắc mấy tuổi?",
+   "audio": "黑黑三岁了，很聪明，也很听话。",
+   "options": [
+    "2 tuổi",
+    "3 tuổi",
+    "5 tuổi"
+   ],
+   "answer": 1,
+   "explain": "三岁 = ba tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "狗 nghĩa là gì?",
+   "options": [
+    "bắt tay",
+    "dắt",
+    "chó",
+    "sủa"
+   ],
+   "answer": 2,
+   "explain": "狗 (gǒu): chó."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, Hắc Hắc biết làm gì?",
+   "options": [
+    "Ngồi xuống và bắt tay",
+    "Hát và nhảy",
+    "Mở cửa"
+   ],
+   "answer": 0,
+   "explain": "会坐下，也会握手."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lần đầu gặp David, Hắc Hắc thế nào?",
+   "options": [
+    "Sủa rất to",
+    "Rất vui",
+    "Đi ngủ"
+   ],
+   "answer": 0,
+   "explain": "叫得很大声."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "大声",
+     "to tiếng"
+    ],
+    [
+     "只",
+     "con (con vật)"
+    ],
+    [
+     "狗",
+     "chó"
+    ],
+    [
+     "叫",
+     "sủa"
+    ]
+   ],
+   "explain": "大声 to tiếng · 只 con (con vật) · 狗 chó · 叫 sủa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "现在",
+    "我",
+    "会",
+    "说汉语",
+    "了"
+   ],
+   "vi": "Bây giờ tôi biết nói tiếng Trung rồi.",
+   "explain": "现在 + S + …… + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "大声",
+   "answer": "dà shēng",
+   "vi": "to tiếng",
+   "explain": "大声 đọc là dà shēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我朋友王明家有一只大狗，叫黑黑。",
+   "pinyin": "Wǒ péngyou Wáng Míng jiā yǒu yì zhī dà gǒu, jiào Hēihei.",
+   "vi": "Nhà bạn tôi Vương Minh có một con chó to tên Hắc Hắc."
+  }
+ ]
+}

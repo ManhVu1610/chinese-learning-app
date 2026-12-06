@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-53",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 53,
+ "title": "Ôn: sắp xếp đoạn văn",
+ "desc": "Ôn dạng sắp xếp ba câu thành đoạn (phần 2 HSK 4): tìm câu đầu, đại từ, liên từ, trình tự.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài văn",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "HSK四级阅读第二部分是排列顺序：给你A、B、C三个句子，请排成一段话。",
+   "pinyin": "HSK sì jí yuèdú dì èr bùfen shì páiliè shùnxù: gěi nǐ A, B, C sān ge jùzi, qǐng pái chéng yí duàn huà.",
+   "vi": "Phần hai phần đọc HSK 4 là sắp xếp thứ tự: cho ba câu A, B, C, hãy xếp thành một đoạn."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "第一步是找开头的句子。开头的句子一般能独立存在，有完整的主语。",
+   "pinyin": "Dì yī bù shì zhǎo kāitóu de jùzi. Kāitóu de jùzi yìbān néng dúlì cúnzài, yǒu wánzhěng de zhǔyǔ.",
+   "vi": "Bước một là tìm câu mở đầu. Câu mở đầu thường đứng độc lập được, có chủ ngữ đầy đủ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "以\"他\"\"这\"\"因此\"\"但是\"\"而且\"开头的句子，通常不能放在第一个。",
+   "pinyin": "Yǐ \"tā\" \"zhè\" \"yīncǐ\" \"dànshì\" \"érqiě\" kāitóu de jùzi, tōngcháng bù néng fàng zài dì yī ge.",
+   "vi": "Câu bắt đầu bằng \"他\", \"这\", \"因此\", \"但是\", \"而且\" thường không thể đứng đầu."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "第二步是找成对的关联词。看到\"虽然\"，就去找\"但是\"；看到\"不但\"，就去找\"而且\"。",
+   "pinyin": "Dì èr bù shì zhǎo chéng duì de guānliáncí. Kàndào \"suīrán\", jiù qù zhǎo \"dànshì\"; kàndào \"búdàn\", jiù qù zhǎo \"érqiě\".",
+   "vi": "Bước hai là tìm liên từ đi theo cặp. Thấy \"虽然\" thì tìm \"但是\"; thấy \"不但\" thì tìm \"而且\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "第三步是看时间顺序，比如\"先\"\"然后\"\"最后\"，或者\"早上\"\"中午\"\"晚上\"。",
+   "pinyin": "Dì sān bù shì kàn shíjiān shùnxù, bǐrú \"xiān\" \"ránhòu\" \"zuìhòu\", huòzhě \"zǎoshang\" \"zhōngwǔ\" \"wǎnshang\".",
+   "vi": "Bước ba là xem trình tự thời gian, như \"先\", \"然后\", \"最后\", hoặc \"sáng\", \"trưa\", \"tối\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "举个例子：A. 所以他每天都去游泳 B. 小李很喜欢运动 C. 尤其是游泳",
+   "pinyin": "Jǔ ge lìzi: A. Suǒyǐ tā měi tiān dōu qù yóuyǒng B. Xiǎo Lǐ hěn xǐhuan yùndòng C. Yóuqí shì yóuyǒng",
+   "vi": "Ví dụ: A. Vì vậy ngày nào anh ấy cũng đi bơi B. Tiểu Lý rất thích thể thao C. Nhất là bơi lội"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "B有完整的主语，是开头；C\"尤其\"补充说明B；A\"所以\"表示结果，放在最后。答案是BCA。",
+   "pinyin": "B yǒu wánzhěng de zhǔyǔ, shì kāitóu; C \"yóuqí\" bǔchōng shuōmíng B; A \"suǒyǐ\" biǎoshì jiéguǒ, fàng zài zuìhòu. Dá'àn shì BCA.",
+   "vi": "B có chủ ngữ đầy đủ, là câu đầu; C \"尤其\" bổ sung cho B; A \"所以\" biểu thị kết quả, đặt cuối. Đáp án là BCA."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "排好以后，从头到尾读一遍，如果读起来很自然，就说明顺序对了。",
+   "pinyin": "Pái hǎo yǐhòu, cóng tóu dào wěi dú yí biàn, rúguǒ dú qǐlái hěn zìrán, jiù shuōmíng shùnxù duì le.",
+   "vi": "Xếp xong, đọc từ đầu đến cuối một lượt, nếu đọc tự nhiên là thứ tự đã đúng."
+  }
+ ],
+ "lecture": [
+  "Câu đầu: có chủ ngữ đầy đủ; không bắt đầu bằng 他/这/因此/但是/而且.",
+  "Cặp liên từ: 虽然→但是, 不但→而且, 因为→所以.",
+  "Trình tự thời gian; 尤其 = nhất là (bổ sung cho câu trước)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhất là",
+   "formula": "……，尤其是 + N / câu",
+   "examples": [
+    {
+     "hanzi": "我喜欢水果，尤其是西瓜。",
+     "pinyin": "Wǒ xǐhuan shuǐguǒ, yóuqí shì xīguā.",
+     "vi": "Tôi thích trái cây, nhất là dưa hấu."
+    },
+    {
+     "hanzi": "北京的冬天很冷，尤其是晚上。",
+     "pinyin": "Běijīng de dōngtiān hěn lěng, yóuqí shì wǎnshang.",
+     "vi": "Mùa đông Bắc Kinh rất lạnh, nhất là buổi tối."
+    }
+   ]
+  },
+  {
+   "title": "Từ đầu đến cuối",
+   "formula": "从 + A + 到 + B",
+   "examples": [
+    {
+     "hanzi": "他从头到尾都没说话。",
+     "pinyin": "Tā cóng tóu dào wěi dōu méi shuōhuà.",
+     "vi": "Từ đầu đến cuối anh ấy không nói gì."
+    },
+    {
+     "hanzi": "从早到晚他都在工作。",
+     "pinyin": "Cóng zǎo dào wǎn tā dōu zài gōngzuò.",
+     "vi": "Từ sáng đến tối anh ấy đều làm việc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "排列 = sắp xếp; 成对 = theo cặp; 尤其 = nhất là, đặc biệt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "排列",
+   "pinyin": "páiliè",
+   "hanViet": "bài liệt",
+   "pos": "Động từ",
+   "vi": "sắp xếp",
+   "example": {
+    "hanzi": "排列顺序",
+    "pinyin": "páiliè shùnxù",
+    "vi": "sắp xếp thứ tự"
+   }
+  },
+  {
+   "hanzi": "顺序",
+   "pinyin": "shùnxù",
+   "hanViet": "thuận tự",
+   "pos": "Danh từ",
+   "vi": "thứ tự",
+   "example": {
+    "hanzi": "时间顺序",
+    "pinyin": "shíjiān shùnxù",
+    "vi": "trình tự thời gian"
+   }
+  },
+  {
+   "hanzi": "独立",
+   "pinyin": "dúlì",
+   "hanViet": "độc lập",
+   "pos": "Động từ",
+   "vi": "độc lập",
+   "example": {
+    "hanzi": "独立存在",
+    "pinyin": "dúlì cúnzài",
+    "vi": "tồn tại độc lập"
+   }
+  },
+  {
+   "hanzi": "主语",
+   "pinyin": "zhǔyǔ",
+   "hanViet": "chủ ngữ",
+   "pos": "Danh từ",
+   "vi": "chủ ngữ",
+   "example": {
+    "hanzi": "完整的主语",
+    "pinyin": "wánzhěng de zhǔyǔ",
+    "vi": "chủ ngữ đầy đủ"
+   }
+  },
+  {
+   "hanzi": "成对",
+   "pinyin": "chéng duì",
+   "hanViet": "thành đối",
+   "pos": "Động từ",
+   "vi": "thành cặp",
+   "example": {
+    "hanzi": "成对的关联词",
+    "pinyin": "chéng duì de guānliáncí",
+    "vi": "liên từ theo cặp"
+   }
+  },
+  {
+   "hanzi": "尤其",
+   "pinyin": "yóuqí",
+   "hanViet": "vưu kỳ",
+   "pos": "Phó từ",
+   "vi": "nhất là",
+   "example": {
+    "hanzi": "尤其是游泳",
+    "pinyin": "yóuqí shì yóuyǒng",
+    "vi": "nhất là bơi lội"
+   }
+  },
+  {
+   "hanzi": "补充",
+   "pinyin": "bǔchōng",
+   "hanViet": "bổ sung",
+   "pos": "Động từ",
+   "vi": "bổ sung",
+   "example": {
+    "hanzi": "补充说明",
+    "pinyin": "bǔchōng shuōmíng",
+    "vi": "bổ sung giải thích"
+   }
+  },
+  {
+   "hanzi": "自然",
+   "pinyin": "zìrán",
+   "hanViet": "tự nhiên",
+   "pos": "Tính từ",
+   "vi": "tự nhiên",
+   "example": {
+    "hanzi": "读起来很自然",
+    "pinyin": "dú qǐlái hěn zìrán",
+    "vi": "đọc rất tự nhiên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "自然 nghĩa là gì?",
+   "options": [
+    "độc lập",
+    "sắp xếp",
+    "thứ tự",
+    "tự nhiên"
+   ],
+   "answer": 3,
+   "explain": "自然 (zìrán): tự nhiên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu bắt đầu bằng từ nào thường KHÔNG đứng đầu đoạn?",
+   "options": [
+    "因此",
+    "小李",
+    "今天"
+   ],
+   "answer": 0,
+   "explain": "以\"因此\"开头的句子通常不能放在第一个."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong ví dụ, đáp án đúng là gì?",
+   "options": [
+    "BCA",
+    "ABC",
+    "CAB"
+   ],
+   "answer": 0,
+   "explain": "B → C → A."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "独立",
+     "độc lập"
+    ],
+    [
+     "成对",
+     "thành cặp"
+    ],
+    [
+     "顺序",
+     "thứ tự"
+    ],
+    [
+     "补充",
+     "bổ sung"
+    ]
+   ],
+   "explain": "独立 độc lập · 成对 thành cặp · 顺序 thứ tự · 补充 bổ sung."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我喜欢水果，",
+   "after": "是西瓜。",
+   "options": [
+    "尤其",
+    "补充",
+    "独立"
+   ],
+   "answer": 0,
+   "vi": "Tôi thích trái cây, nhất là dưa hấu.",
+   "explain": "尤其是."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "从头到尾",
+    "都没",
+    "说话"
+   ],
+   "vi": "Từ đầu đến cuối anh ấy không nói gì.",
+   "explain": "从头到尾."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "尤其",
+   "answer": "yóuqí",
+   "vi": "nhất là",
+   "explain": "尤其 đọc là yóuqí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "B有完整的主语，是开头；C\"尤其\"补充说明B；A\"所以\"表示结果，放在最后。答案是BCA。",
+   "pinyin": "B yǒu wánzhěng de zhǔyǔ, shì kāitóu; C \"yóuqí\" bǔchōng shuōmíng B; A \"suǒyǐ\" biǎoshì jiéguǒ, fàng zài zuìhòu. Dá'àn shì BCA.",
+   "vi": "B có chủ ngữ đầy đủ, là câu đầu; C \"尤其\" bổ sung cho B; A \"所以\" biểu thị kết quả, đặt cuối. Đáp án là BCA."
+  }
+ ]
+}

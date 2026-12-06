@@ -1,0 +1,290 @@
+{
+ "id": "hsk1-reading-23",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 23,
+ "title": "Bố tôi",
+ "desc": "Đọc đoạn tả công việc và thói quen của bố.",
+ "grammar": "工作",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "我爸爸今年五十岁，是一个出租车司机。",
+   "pinyin": "Wǒ bàba jīnnián wǔshí suì, shì yí ge chūzūchē sījī.",
+   "vi": "Bố tôi năm nay năm mươi tuổi, là một tài xế taxi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "他每天早上五点就出门工作。",
+   "pinyin": "Tā měi tiān zǎoshang wǔ diǎn jiù chū mén gōngzuò.",
+   "vi": "Mỗi sáng năm giờ bố đã ra khỏi nhà đi làm."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "晚上八点多才回家。",
+   "pinyin": "Wǎnshang bā diǎn duō cái huí jiā.",
+   "vi": "Hơn tám giờ tối mới về nhà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "他工作很累，可是从来不说累。",
+   "pinyin": "Tā gōngzuò hěn lèi, kěshì cónglái bù shuō lèi.",
+   "vi": "Công việc của bố rất mệt, nhưng bố chưa bao giờ kêu mệt."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "周末他喜欢在家看报纸、喝茶。",
+   "pinyin": "Zhōumò tā xǐhuan zài jiā kàn bàozhǐ, hē chá.",
+   "vi": "Cuối tuần bố thích ở nhà đọc báo, uống trà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我爱我的爸爸。",
+   "pinyin": "Wǒ ài wǒ de bàba.",
+   "vi": "Tôi yêu bố tôi."
+  }
+ ],
+ "lecture": [
+  "就 và 才 với thời gian: 五点就出门 (sớm, đã); 八点多才回家 (muộn, mới).",
+  "从来不 + V = chưa bao giờ, không bao giờ.",
+  "八点多 = hơn tám giờ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sớm / muộn",
+   "formula": "giờ + 就 + V (sớm) / giờ + 才 + V (muộn)",
+   "examples": [
+    {
+     "hanzi": "他六点就起床了。",
+     "pinyin": "Tā liù diǎn jiù qǐ chuáng le.",
+     "vi": "Sáu giờ anh ấy đã dậy rồi."
+    },
+    {
+     "hanzi": "他十点才来。",
+     "pinyin": "Tā shí diǎn cái lái.",
+     "vi": "Mười giờ anh ấy mới đến."
+    }
+   ]
+  },
+  {
+   "title": "Không bao giờ",
+   "formula": "S + 从来不 + V",
+   "examples": [
+    {
+     "hanzi": "我从来不喝酒。",
+     "pinyin": "Wǒ cónglái bù hē jiǔ.",
+     "vi": "Tôi không bao giờ uống rượu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Số + 多 = hơn: 八点多, 二十多岁."
+ ],
+ "vocab": [
+  {
+   "hanzi": "司机",
+   "pinyin": "sījī",
+   "hanViet": "tư cơ",
+   "pos": "Danh từ",
+   "vi": "tài xế",
+   "example": {
+    "hanzi": "他是司机。",
+    "pinyin": "Tā shì sījī.",
+    "vi": "Anh ấy là tài xế."
+   }
+  },
+  {
+   "hanzi": "出门",
+   "pinyin": "chū mén",
+   "hanViet": "xuất môn",
+   "pos": "Động từ",
+   "vi": "ra khỏi nhà",
+   "example": {
+    "hanzi": "早上出门",
+    "pinyin": "zǎoshang chū mén",
+    "vi": "sáng ra khỏi nhà"
+   }
+  },
+  {
+   "hanzi": "就",
+   "pinyin": "jiù",
+   "hanViet": "tựu",
+   "pos": "Phó từ",
+   "vi": "đã (sớm)",
+   "example": {
+    "hanzi": "五点就走了",
+    "pinyin": "wǔ diǎn jiù zǒu le",
+    "vi": "năm giờ đã đi rồi"
+   }
+  },
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "hanViet": "tài",
+   "pos": "Phó từ",
+   "vi": "mới (muộn)",
+   "example": {
+    "hanzi": "十点才睡",
+    "pinyin": "shí diǎn cái shuì",
+    "vi": "mười giờ mới ngủ"
+   }
+  },
+  {
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "hanViet": "tòng lai",
+   "pos": "Phó từ",
+   "vi": "từ trước đến nay",
+   "example": {
+    "hanzi": "从来不说",
+    "pinyin": "cónglái bù shuō",
+    "vi": "chưa bao giờ nói"
+   }
+  },
+  {
+   "hanzi": "报纸",
+   "pinyin": "bàozhǐ",
+   "hanViet": "báo chỉ",
+   "pos": "Danh từ",
+   "vi": "báo",
+   "example": {
+    "hanzi": "看报纸",
+    "pinyin": "kàn bàozhǐ",
+    "vi": "đọc báo"
+   }
+  },
+  {
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "hanViet": "công tác",
+   "pos": "Động từ",
+   "vi": "làm việc",
+   "example": {
+    "hanzi": "去工作",
+    "pinyin": "qù gōngzuò",
+    "vi": "đi làm"
+   }
+  },
+  {
+   "hanzi": "爱",
+   "pinyin": "ài",
+   "hanViet": "ái",
+   "pos": "Động từ",
+   "vi": "yêu",
+   "example": {
+    "hanzi": "我爱你。",
+    "pinyin": "Wǒ ài nǐ.",
+    "vi": "Tôi yêu bạn."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bố Lý Hoa làm nghề gì?",
+   "audio": "我爸爸今年五十岁，是一个出租车司机。",
+   "options": [
+    "Bác sĩ",
+    "Tài xế taxi",
+    "Giáo viên"
+   ],
+   "answer": 1,
+   "explain": "出租车司机 = tài xế taxi."
+  },
+  {
+   "type": "choice",
+   "prompt": "报纸 nghĩa là gì?",
+   "options": [
+    "làm việc",
+    "mới (muộn)",
+    "từ trước đến nay",
+    "báo"
+   ],
+   "answer": 3,
+   "explain": "报纸 (bàozhǐ): báo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, mỗi sáng bố ra khỏi nhà lúc mấy giờ?",
+   "options": [
+    "5 giờ",
+    "6 giờ",
+    "8 giờ"
+   ],
+   "answer": 0,
+   "explain": "五点就出门."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối tuần bố thích làm gì?",
+   "options": [
+    "Đọc báo, uống trà",
+    "Đi câu cá",
+    "Đá bóng"
+   ],
+   "answer": 0,
+   "explain": "看报纸、喝茶."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "才",
+     "mới (muộn)"
+    ],
+    [
+     "就",
+     "đã (sớm)"
+    ],
+    [
+     "爱",
+     "yêu"
+    ],
+    [
+     "从来",
+     "từ trước đến nay"
+    ]
+   ],
+   "explain": "才 mới (muộn) · 就 đã (sớm) · 爱 yêu · 从来 từ trước đến nay."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "六点",
+    "就",
+    "起床",
+    "了"
+   ],
+   "vi": "Sáu giờ anh ấy đã dậy rồi.",
+   "explain": "Giờ + 就 + V + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "报纸",
+   "answer": "bàozhǐ",
+   "vi": "báo",
+   "explain": "报纸 đọc là bàozhǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我爸爸今年五十岁，是一个出租车司机。",
+   "pinyin": "Wǒ bàba jīnnián wǔshí suì, shì yí ge chūzūchē sījī.",
+   "vi": "Bố tôi năm nay năm mươi tuổi, là một tài xế taxi."
+  }
+ ]
+}

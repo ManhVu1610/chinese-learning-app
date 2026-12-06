@@ -1,0 +1,310 @@
+{
+ "id": "hsk1-writing-07",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 7,
+ "title": "Bộ Mộc 木",
+ "desc": "Viết các chữ có bộ 木 liên quan đến cây, đồ gỗ.",
+ "grammar": "木",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“木”是一棵树。两个“木”是什么字？",
+   "pinyin": "“Mù” shì yì kē shù. Liǎng ge “mù” shì shénme zì?",
+   "vi": "\"Mộc\" là một cái cây. Hai chữ \"mộc\" là chữ gì?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "是“林”，树林的“林”！",
+   "pinyin": "Shì “lín”, shùlín de “lín”!",
+   "vi": "Là \"lâm\", \"lâm\" trong rừng cây!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“桌子”、“椅子”、“杯子”都有“木”。",
+   "pinyin": "Duì. “Zhuōzi”, “yǐzi”, “bēizi” dōu yǒu “mù”.",
+   "vi": "Đúng. \"Bàn\", \"ghế\", \"cốc\" đều có bộ \"mộc\"."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "因为以前它们是木头做的吧？",
+   "pinyin": "Yīnwèi yǐqián tāmen shì mùtou zuò de ba?",
+   "vi": "Vì trước đây chúng làm bằng gỗ ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "说得好！“本”是树的下面加一笔。",
+   "pinyin": "Shuō de hǎo! “Běn” shì shù de xiàmiàn jiā yì bǐ.",
+   "vi": "Nói hay lắm! \"Bản\" là thêm một nét ở dưới chữ cây."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "“一本书”的“本”！",
+   "pinyin": "“Yì běn shū” de “běn”!",
+   "vi": "\"Bản\" trong \"một cuốn sách\"!"
+  }
+ ],
+ "lecture": [
+  "Bộ 木 (mộc) = cây, gỗ. Chữ có 木 thường là cây hoặc đồ gỗ: 桌, 椅, 杯, 树, 林.",
+  "木 viết 4 nét: ngang, sổ, phẩy, mác.",
+  "木 đứng bên trái thì nét mác thu thành nét chấm: 树, 椅, 杯.",
+  "本 = 木 + một nét ngang ở gốc (gốc cây) → cuốn (sách)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ghép hai chữ giống nhau",
+   "formula": "木 + 木 = 林",
+   "examples": [
+    {
+     "hanzi": "树林",
+     "pinyin": "shùlín",
+     "vi": "rừng cây"
+    }
+   ]
+  },
+  {
+   "title": "Đồ gỗ",
+   "formula": "木 + phần âm",
+   "examples": [
+    {
+     "hanzi": "一张桌子",
+     "pinyin": "yì zhāng zhuōzi",
+     "vi": "một cái bàn"
+    },
+    {
+     "hanzi": "一杯茶",
+     "pinyin": "yì bēi chá",
+     "vi": "một cốc trà"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "三个木 = 森 (sēn, rừng rậm)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "木",
+   "pinyin": "mù",
+   "hanViet": "mộc",
+   "pos": "Danh từ",
+   "vi": "gỗ, cây",
+   "example": {
+    "hanzi": "木头",
+    "pinyin": "mùtou",
+    "vi": "gỗ"
+   }
+  },
+  {
+   "hanzi": "树",
+   "pinyin": "shù",
+   "hanViet": "thụ",
+   "pos": "Danh từ",
+   "vi": "cây",
+   "example": {
+    "hanzi": "一棵树",
+    "pinyin": "yì kē shù",
+    "vi": "một cái cây"
+   }
+  },
+  {
+   "hanzi": "林",
+   "pinyin": "lín",
+   "hanViet": "lâm",
+   "pos": "Danh từ",
+   "vi": "rừng",
+   "example": {
+    "hanzi": "树林",
+    "pinyin": "shùlín",
+    "vi": "rừng cây"
+   }
+  },
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "hanViet": "trác tử",
+   "pos": "Danh từ",
+   "vi": "cái bàn",
+   "example": {
+    "hanzi": "桌子上",
+    "pinyin": "zhuōzi shang",
+    "vi": "trên bàn"
+   }
+  },
+  {
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "hanViet": "ỷ tử",
+   "pos": "Danh từ",
+   "vi": "cái ghế",
+   "example": {
+    "hanzi": "坐在椅子上",
+    "pinyin": "zuò zài yǐzi shang",
+    "vi": "ngồi trên ghế"
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cái cốc",
+   "example": {
+    "hanzi": "一个杯子",
+    "pinyin": "yí ge bēizi",
+    "vi": "một cái cốc"
+   }
+  },
+  {
+   "hanzi": "本",
+   "pinyin": "běn",
+   "hanViet": "bản",
+   "pos": "Lượng từ",
+   "vi": "cuốn, quyển",
+   "example": {
+    "hanzi": "一本书",
+    "pinyin": "yì běn shū",
+    "vi": "một cuốn sách"
+   }
+  },
+  {
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "hanViet": "học hiệu",
+   "pos": "Danh từ",
+   "vi": "trường học",
+   "example": {
+    "hanzi": "我的学校",
+    "pinyin": "wǒ de xuéxiào",
+    "vi": "trường tôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "木 nghĩa là gì?",
+   "options": [
+    "trường học",
+    "cái bàn",
+    "cuốn",
+    "gỗ"
+   ],
+   "answer": 3,
+   "explain": "木 (mù): gỗ, cây."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hai chữ 木 ghép lại thành chữ gì?",
+   "options": [
+    "林",
+    "森",
+    "本"
+   ],
+   "answer": 0,
+   "explain": "木 + 木 = 林."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có bộ 木?",
+   "options": [
+    "桌",
+    "椅",
+    "喝"
+   ],
+   "answer": 2,
+   "explain": "喝 có bộ 口."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "椅子",
+     "cái ghế"
+    ],
+    [
+     "林",
+     "rừng"
+    ],
+    [
+     "本",
+     "cuốn"
+    ],
+    [
+     "木",
+     "gỗ"
+    ]
+   ],
+   "explain": "椅子 cái ghế · 林 rừng · 本 cuốn · 木 gỗ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 木 có mấy nét?",
+   "options": [
+    "3 nét",
+    "4 nét",
+    "5 nét"
+   ],
+   "answer": 1,
+   "explain": "Ngang, sổ, phẩy, mác: 4 nét."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我有一",
+   "after": "书。",
+   "options": [
+    "本",
+    "木",
+    "术"
+   ],
+   "answer": 0,
+   "vi": "Tôi có một cuốn sách.",
+   "explain": "本 = lượng từ cuốn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "桌子",
+    "上",
+    "有",
+    "一个",
+    "杯子"
+   ],
+   "vi": "Trên bàn có một cái cốc.",
+   "explain": "Nơi + 上 + 有 + vật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "学校",
+   "answer": "xuéxiào",
+   "vi": "trường học",
+   "explain": "学校 đọc là xuéxiào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "桌子",
+   "answer": "zhuōzi",
+   "vi": "cái bàn",
+   "explain": "桌子 đọc là zhuōzi."
+  }
+ ]
+}

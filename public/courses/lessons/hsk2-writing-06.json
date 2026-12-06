@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-06",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 6,
+ "title": "Bộ Thực 饣",
+ "desc": "Bộ 饣 liên quan đến ăn uống; luyện chữ 饭 饿 饱 馆.",
+ "grammar": "饣",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“饣”是“食”的意思，和吃有关系。",
+   "pinyin": "“饣” shì “shí” de yìsi, hé chī yǒu guānxi.",
+   "vi": "饣 nghĩa là \"thực\", liên quan đến ăn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“饭、饿、饱”都有“饣”，我一看就明白！",
+   "pinyin": "“Fàn, è, bǎo” dōu yǒu “饣”, wǒ yí kàn jiù míngbai!",
+   "vi": "\"饭, 饿, 饱\" đều có 饣, em nhìn là hiểu ngay!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“饭馆”的“馆”也是，吃饭的地方。",
+   "pinyin": "“Fànguǎn” de “guǎn” yě shì, chī fàn de dìfang.",
+   "vi": "\"馆\" trong \"饭馆\" cũng vậy, nơi ăn cơm."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“饣”怎么写？",
+   "pinyin": "“饣” zěnme xiě?",
+   "vi": "饣 viết thế nào?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "三笔：撇、横钩、竖提。别写成“亻”。",
+   "pinyin": "Sān bǐ: piě, héng gōu, shù tí. Bié xiě chéng “亻”.",
+   "vi": "Ba nét: phẩy, ngang móc, sổ hất. Đừng viết thành 亻."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我饿了，我们去饭馆吃饭吧！吃饱了再学习。",
+   "pinyin": "Wǒ è le, wǒmen qù fànguǎn chī fàn ba! Chī bǎo le zài xuéxí.",
+   "vi": "Em đói rồi, chúng ta đi quán ăn nhé! Ăn no rồi học tiếp."
+  }
+ ],
+ "lecture": [
+  "饣 (thực) 3 nét: 丿 → ㇇ → ㇙(sổ hất).",
+  "饭 (cơm) = 饣 + 反 · 饿 (đói) = 饣 + 我 · 饱 (no) = 饣 + 包 · 馆 (quán) = 饣 + 官.",
+  "Phần bên phải thường gợi âm: 包 bāo → 饱 bǎo, 反 fǎn → 饭 fàn.",
+  "Đừng nhầm 饣 (3 nét) với 亻 (2 nét)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 饣",
+   "formula": "饭 · 饿 · 饱 · 馆",
+   "examples": [
+    {
+     "hanzi": "我饿了。",
+     "pinyin": "Wǒ è le.",
+     "vi": "Tôi đói rồi."
+    }
+   ]
+  },
+  {
+   "title": "Làm xong rồi mới",
+   "formula": "V + 了 + 再 + V",
+   "examples": [
+    {
+     "hanzi": "吃饱了再学习。",
+     "pinyin": "Chī bǎo le zài xuéxí.",
+     "vi": "Ăn no rồi hãy học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "饿 có 我 bên phải: mẹo nhớ \"tôi đói\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饭",
+   "pinyin": "fàn",
+   "hanViet": "phạn",
+   "pos": "Danh từ",
+   "vi": "cơm",
+   "example": {
+    "hanzi": "吃饭",
+    "pinyin": "chī fàn",
+    "vi": "ăn cơm"
+   }
+  },
+  {
+   "hanzi": "饿",
+   "pinyin": "è",
+   "hanViet": "ngạ",
+   "pos": "Tính từ",
+   "vi": "đói",
+   "example": {
+    "hanzi": "我很饿。",
+    "pinyin": "Wǒ hěn è.",
+    "vi": "Tôi rất đói."
+   }
+  },
+  {
+   "hanzi": "饱",
+   "pinyin": "bǎo",
+   "hanViet": "bão",
+   "pos": "Tính từ",
+   "vi": "no",
+   "example": {
+    "hanzi": "吃饱了",
+    "pinyin": "chī bǎo le",
+    "vi": "ăn no rồi"
+   }
+  },
+  {
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "hanViet": "phạn quán",
+   "pos": "Danh từ",
+   "vi": "quán ăn",
+   "example": {
+    "hanzi": "去饭馆",
+    "pinyin": "qù fànguǎn",
+    "vi": "đi quán ăn"
+   }
+  },
+  {
+   "hanzi": "明白",
+   "pinyin": "míngbai",
+   "hanViet": "minh bạch",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "我明白了。",
+    "pinyin": "Wǒ míngbai le.",
+    "vi": "Tôi hiểu rồi."
+   }
+  },
+  {
+   "hanzi": "关系",
+   "pinyin": "guānxi",
+   "hanViet": "quan hệ",
+   "pos": "Danh từ",
+   "vi": "quan hệ, liên quan",
+   "example": {
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "vi": "không sao"
+   }
+  },
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "hanViet": "tảo phạn",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "吃早饭",
+    "pinyin": "chī zǎofàn",
+    "vi": "ăn sáng"
+   }
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "hanViet": "tái",
+   "pos": "Phó từ",
+   "vi": "rồi mới, lại",
+   "example": {
+    "hanzi": "明天再来",
+    "pinyin": "míngtiān zài lái",
+    "vi": "mai lại đến"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "饭馆 nghĩa là gì?",
+   "options": [
+    "đói",
+    "quán ăn",
+    "quan hệ",
+    "rồi mới"
+   ],
+   "answer": 1,
+   "explain": "饭馆 (fànguǎn): quán ăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "饣 có mấy nét?",
+   "options": [
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "丿 ㇇ ㇙."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"đói\"?",
+   "options": [
+    "饿",
+    "饱",
+    "饭"
+   ],
+   "answer": 0,
+   "explain": "饿 = đói."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "饿",
+     "đói"
+    ],
+    [
+     "饱",
+     "no"
+    ],
+    [
+     "早饭",
+     "bữa sáng"
+    ],
+    [
+     "关系",
+     "quan hệ"
+    ]
+   ],
+   "explain": "饿 đói · 饱 no · 早饭 bữa sáng · 关系 quan hệ."
+  },
+  {
+   "type": "choice",
+   "prompt": "饱 gồm những phần nào?",
+   "options": [
+    "饣 + 包",
+    "饣 + 反",
+    "饣 + 我"
+   ],
+   "answer": 0,
+   "explain": "饱 = 饣 + 包."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我们去饭",
+   "after": "吃饭吧。",
+   "options": [
+    "馆",
+    "饿",
+    "饱"
+   ],
+   "answer": 0,
+   "vi": "Chúng ta đi quán ăn nhé.",
+   "explain": "饭馆 = quán ăn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "吃",
+    "饱",
+    "了",
+    "再",
+    "学习"
+   ],
+   "vi": "Ăn no rồi hãy học.",
+   "explain": "V了再V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "关系",
+   "answer": "guānxi",
+   "vi": "quan hệ",
+   "explain": "关系 đọc là guānxi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "明白",
+   "answer": "míngbai",
+   "vi": "hiểu",
+   "explain": "明白 đọc là míngbai."
+  }
+ ]
+}

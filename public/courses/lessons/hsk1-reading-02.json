@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-02",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 2,
+ "title": "Gia đình tôi",
+ "desc": "Đọc đoạn giới thiệu gia đình bốn người.",
+ "grammar": "我家有……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "我家有四口人。",
+   "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+   "vi": "Nhà tôi có bốn người."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "爸爸是医生，他很忙。",
+   "pinyin": "Bàba shì yīshēng, tā hěn máng.",
+   "vi": "Bố là bác sĩ, bố rất bận."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "妈妈是老师，她教英语。",
+   "pinyin": "Māma shì lǎoshī, tā jiāo Yīngyǔ.",
+   "vi": "Mẹ là giáo viên, mẹ dạy tiếng Anh."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我有一个妹妹，她八岁。",
+   "pinyin": "Wǒ yǒu yí ge mèimei, tā bā suì.",
+   "vi": "Tôi có một em gái, em tám tuổi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我们家还有一只小猫。",
+   "pinyin": "Wǒmen jiā hái yǒu yì zhī xiǎo māo.",
+   "vi": "Nhà tôi còn có một chú mèo nhỏ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我很爱我的家。",
+   "pinyin": "Wǒ hěn ài wǒ de jiā.",
+   "vi": "Tôi rất yêu gia đình mình."
+  }
+ ],
+ "lecture": [
+  "Bài khóa giới thiệu từng người trong nhà: nghề, tuổi, đặc điểm.",
+  "口 đếm người trong gia đình: 四口人; 只 đếm con vật nhỏ: 一只猫.",
+  "还有 = còn có; dùng để thêm một ý."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhà có mấy người",
+   "formula": "我家有 + số + 口人",
+   "examples": [
+    {
+     "hanzi": "他家有五口人。",
+     "pinyin": "Tā jiā yǒu wǔ kǒu rén.",
+     "vi": "Nhà anh ấy có năm người."
+    }
+   ]
+  },
+  {
+   "title": "Thêm ý",
+   "formula": "还有 + N",
+   "examples": [
+    {
+     "hanzi": "我还有一个哥哥。",
+     "pinyin": "Wǒ hái yǒu yí ge gēge.",
+     "vi": "Tôi còn có một anh trai."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "只 (zhī) đếm con vật; khác 只 (zhǐ) nghĩa là \"chỉ\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "người (trong nhà)",
+   "example": {
+    "hanzi": "四口人",
+    "pinyin": "sì kǒu rén",
+    "vi": "bốn người"
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "爸爸是医生。",
+    "pinyin": "Bàba shì yīshēng.",
+    "vi": "Bố là bác sĩ."
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "他很忙。",
+    "pinyin": "Tā hěn máng.",
+    "vi": "Anh ấy rất bận."
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "教英语",
+    "pinyin": "jiāo Yīngyǔ",
+    "vi": "dạy tiếng Anh"
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "hanViet": "muội muội",
+   "pos": "Danh từ",
+   "vi": "em gái",
+   "example": {
+    "hanzi": "我妹妹",
+    "pinyin": "wǒ mèimei",
+    "vi": "em gái tôi"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhī",
+   "hanViet": "chích",
+   "pos": "Lượng từ",
+   "vi": "con (con vật)",
+   "example": {
+    "hanzi": "一只狗",
+    "pinyin": "yì zhī gǒu",
+    "vi": "một con chó"
+   }
+  },
+  {
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "hanViet": "miêu",
+   "pos": "Danh từ",
+   "vi": "con mèo",
+   "example": {
+    "hanzi": "小猫",
+    "pinyin": "xiǎo māo",
+    "vi": "mèo con"
+   }
+  },
+  {
+   "hanzi": "爱",
+   "pinyin": "ài",
+   "hanViet": "ái",
+   "pos": "Động từ",
+   "vi": "yêu",
+   "example": {
+    "hanzi": "我爱妈妈。",
+    "pinyin": "Wǒ ài māma.",
+    "vi": "Tôi yêu mẹ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: mẹ Vương Minh dạy môn gì?",
+   "audio": "妈妈是老师，她教英语。",
+   "options": [
+    "Tiếng Trung",
+    "Tiếng Anh",
+    "Toán"
+   ],
+   "answer": 1,
+   "explain": "教英语 = dạy tiếng Anh."
+  },
+  {
+   "type": "choice",
+   "prompt": "忙 nghĩa là gì?",
+   "options": [
+    "bận",
+    "yêu",
+    "con (con vật)",
+    "con mèo"
+   ],
+   "answer": 0,
+   "explain": "忙 (máng): bận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, bố Vương Minh làm nghề gì?",
+   "options": [
+    "Giáo viên",
+    "Bác sĩ",
+    "Tài xế"
+   ],
+   "answer": 1,
+   "explain": "爸爸是医生。"
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà Vương Minh còn nuôi con gì?",
+   "options": [
+    "Một con chó",
+    "Một con mèo",
+    "Hai con cá"
+   ],
+   "answer": 1,
+   "explain": "一只小猫 = một chú mèo nhỏ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "只",
+     "con (con vật)"
+    ],
+    [
+     "忙",
+     "bận"
+    ],
+    [
+     "教",
+     "dạy"
+    ],
+    [
+     "医生",
+     "bác sĩ"
+    ]
+   ],
+   "explain": "只 con (con vật) · 忙 bận · 教 dạy · 医生 bác sĩ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我家",
+    "有",
+    "四口",
+    "人"
+   ],
+   "vi": "Nhà tôi có bốn người.",
+   "explain": "我家有 + số + 口人."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医生",
+   "answer": "yīshēng",
+   "vi": "bác sĩ",
+   "explain": "医生 đọc là yīshēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "妈妈是老师，她教英语。",
+   "pinyin": "Māma shì lǎoshī, tā jiāo Yīngyǔ.",
+   "vi": "Mẹ là giáo viên, mẹ dạy tiếng Anh."
+  }
+ ]
+}

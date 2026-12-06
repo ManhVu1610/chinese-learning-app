@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-grammar-listen-62",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 62,
+ "title": "Phân số và phần trăm",
+ "desc": "Đọc phân số (……分之……), phần trăm (百分之……) và số thập phân (点).",
+ "grammar": "分之",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  },
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "张丽，你看这个调查了吗？",
+   "pinyin": "Zhāng Lì, nǐ kàn zhège diàochá le ma?",
+   "vi": "Trương Lệ, cậu xem cuộc khảo sát này chưa?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "看了。百分之六十的学生每天运动。",
+   "pinyin": "Kàn le. Bǎi fēn zhī liùshí de xuésheng měi tiān yùndòng.",
+   "vi": "Xem rồi. Sáu mươi phần trăm sinh viên mỗi ngày đều tập thể thao."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "还有三分之一的学生喜欢跑步。",
+   "pinyin": "Hái yǒu sān fēn zhī yī de xuésheng xǐhuan pǎobù.",
+   "vi": "Còn có một phần ba sinh viên thích chạy bộ."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "我们班呢？我觉得大概一半吧。",
+   "pinyin": "Wǒmen bān ne? Wǒ juéde dàgài yíbàn ba.",
+   "vi": "Lớp mình thì sao? Mình nghĩ khoảng một nửa."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "老师说我们班的成绩提高了百分之十五。",
+   "pinyin": "Lǎoshī shuō wǒmen bān de chéngjì tígāo le bǎi fēn zhī shíwǔ.",
+   "vi": "Cô nói thành tích lớp mình tăng mười lăm phần trăm."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "太好了！平均分是多少？",
+   "pinyin": "Tài hǎo le! Píngjūn fēn shì duōshao?",
+   "vi": "Tuyệt quá! Điểm trung bình là bao nhiêu?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "八十五点五分。",
+   "pinyin": "Bāshíwǔ diǎn wǔ fēn.",
+   "vi": "Tám mươi lăm phẩy năm điểm."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "比上次高多了。",
+   "pinyin": "Bǐ shàng cì gāo duō le.",
+   "vi": "Cao hơn lần trước nhiều."
+  }
+ ],
+ "lecture": [
+  "Phân số: mẫu số + 分之 + tử số: 三分之一 = 1/3 (đọc mẫu trước, tử sau).",
+  "Phần trăm: 百分之 + số: 百分之六十 = 60%.",
+  "Số thập phân dùng 点: 85.5 = 八十五点五; 0.5 = 零点五.",
+  "一半: một nửa; 提高了百分之……: tăng …%."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phân số",
+   "formula": "B + 分之 + A (= A/B)",
+   "examples": [
+    {
+     "hanzi": "四分之三",
+     "pinyin": "sì fēn zhī sān",
+     "vi": "ba phần tư"
+    },
+    {
+     "hanzi": "五分之二的人",
+     "pinyin": "wǔ fēn zhī èr de rén",
+     "vi": "hai phần năm số người"
+    }
+   ]
+  },
+  {
+   "title": "Phần trăm",
+   "formula": "百分之 + số",
+   "examples": [
+    {
+     "hanzi": "百分之百",
+     "pinyin": "bǎi fēn zhī bǎi",
+     "vi": "một trăm phần trăm"
+    },
+    {
+     "hanzi": "价格降低了百分之二十。",
+     "pinyin": "Jiàgé jiàngdī le bǎi fēn zhī èrshí.",
+     "vi": "Giá giảm hai mươi phần trăm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Người Việt hay đọc ngược (một phần ba); tiếng Trung đọc mẫu số trước: 三分之一."
+ ],
+ "vocab": [
+  {
+   "hanzi": "分之",
+   "pinyin": "fēn zhī",
+   "hanViet": "phân chi",
+   "pos": "Cụm",
+   "vi": "phần (phân số)",
+   "example": {
+    "hanzi": "三分之一",
+    "pinyin": "sān fēn zhī yī",
+    "vi": "một phần ba"
+   }
+  },
+  {
+   "hanzi": "调查",
+   "pinyin": "diàochá",
+   "hanViet": "điều tra",
+   "pos": "Danh từ",
+   "vi": "khảo sát",
+   "example": {
+    "hanzi": "做调查",
+    "pinyin": "zuò diàochá",
+    "vi": "làm khảo sát"
+   }
+  },
+  {
+   "hanzi": "一半",
+   "pinyin": "yíbàn",
+   "hanViet": "nhất bán",
+   "pos": "Số từ",
+   "vi": "một nửa",
+   "example": {
+    "hanzi": "一半的人",
+    "pinyin": "yíbàn de rén",
+    "vi": "một nửa số người"
+   }
+  },
+  {
+   "hanzi": "成绩",
+   "pinyin": "chéngjì",
+   "hanViet": "thành tích",
+   "pos": "Danh từ",
+   "vi": "thành tích, điểm",
+   "example": {
+    "hanzi": "成绩很好",
+    "pinyin": "chéngjì hěn hǎo",
+    "vi": "thành tích tốt"
+   }
+  },
+  {
+   "hanzi": "提高",
+   "pinyin": "tígāo",
+   "hanViet": "đề cao",
+   "pos": "Động từ",
+   "vi": "nâng cao",
+   "example": {
+    "hanzi": "提高水平",
+    "pinyin": "tígāo shuǐpíng",
+    "vi": "nâng cao trình độ"
+   }
+  },
+  {
+   "hanzi": "平均",
+   "pinyin": "píngjūn",
+   "hanViet": "bình quân",
+   "pos": "Tính từ",
+   "vi": "trung bình",
+   "example": {
+    "hanzi": "平均分",
+    "pinyin": "píngjūn fēn",
+    "vi": "điểm trung bình"
+   }
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "hanViet": "vận động",
+   "pos": "Động từ",
+   "vi": "tập thể thao",
+   "example": {
+    "hanzi": "每天运动",
+    "pinyin": "měi tiān yùndòng",
+    "vi": "tập thể thao mỗi ngày"
+   }
+  },
+  {
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "hanViet": "bào bộ",
+   "pos": "Động từ",
+   "vi": "chạy bộ",
+   "example": {
+    "hanzi": "喜欢跑步",
+    "pinyin": "xǐhuan pǎobù",
+    "vi": "thích chạy bộ"
+   }
+  },
+  {
+   "hanzi": "降低",
+   "pinyin": "jiàngdī",
+   "hanViet": "giáng đê",
+   "pos": "Động từ",
+   "vi": "hạ thấp, giảm",
+   "example": {
+    "hanzi": "降低价格",
+    "pinyin": "jiàngdī jiàgé",
+    "vi": "giảm giá"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bao nhiêu phần trăm sinh viên tập thể thao mỗi ngày?",
+   "audio": "看了。百分之六十的学生每天运动。",
+   "options": [
+    "60%",
+    "16%",
+    "6%"
+   ],
+   "answer": 0,
+   "explain": "百分之六十."
+  },
+  {
+   "type": "choice",
+   "prompt": "运动 nghĩa là gì?",
+   "options": [
+    "trung bình",
+    "phần (phân số)",
+    "thành tích",
+    "tập thể thao"
+   ],
+   "answer": 3,
+   "explain": "运动 (yùndòng): tập thể thao."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "三",
+   "after": "之一的学生喜欢跑步。",
+   "options": [
+    "分",
+    "点",
+    "半"
+   ],
+   "answer": 0,
+   "vi": "Một phần ba sinh viên thích chạy bộ.",
+   "explain": "Mẫu + 分之 + tử."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "价格",
+    "降低",
+    "了",
+    "百分之二十"
+   ],
+   "vi": "Giá giảm hai mươi phần trăm.",
+   "explain": "降低了 + 百分之…"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "运动",
+     "tập thể thao"
+    ],
+    [
+     "调查",
+     "khảo sát"
+    ],
+    [
+     "一半",
+     "một nửa"
+    ],
+    [
+     "降低",
+     "hạ thấp"
+    ]
+   ],
+   "explain": "运动 tập thể thao · 调查 khảo sát · 一半 một nửa · 降低 hạ thấp."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"四分之三\" là bao nhiêu?",
+   "options": [
+    "Ba phần tư",
+    "Bốn phần ba",
+    "Một phần tư"
+   ],
+   "answer": 0,
+   "explain": "Đọc mẫu số trước."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一半",
+   "answer": "yíbàn",
+   "vi": "một nửa",
+   "explain": "一半 đọc là yíbàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师说我们班的成绩提高了百分之十五。",
+   "pinyin": "Lǎoshī shuō wǒmen bān de chéngjì tígāo le bǎi fēn zhī shíwǔ.",
+   "vi": "Cô nói thành tích lớp mình tăng mười lăm phần trăm."
+  }
+ ]
+}

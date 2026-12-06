@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-speaking-07",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 7,
+ "title": "Cảm ơn và đáp lại",
+ "desc": "Cảm ơn nhiều mức độ và đáp lại lời cảm ơn.",
+ "grammar": "谢谢 / 不客气",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，这是你的书。",
+   "pinyin": "Xiǎo Lán, zhè shì nǐ de shū.",
+   "vi": "Tiểu Lan, đây là sách của bạn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢你！",
+   "pinyin": "Xièxie nǐ!",
+   "vi": "Cảm ơn bạn!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不客气。",
+   "pinyin": "Bú kèqi.",
+   "vi": "Không có gì."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你帮了我很多，太谢谢你了！",
+   "pinyin": "Nǐ bāng le wǒ hěn duō, tài xièxie nǐ le!",
+   "vi": "Bạn giúp mình nhiều quá, cảm ơn bạn lắm!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不用谢，我们是好朋友。",
+   "pinyin": "Búyòng xiè, wǒmen shì hǎo péngyou.",
+   "vi": "Không cần cảm ơn, mình là bạn thân mà."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那我请你喝咖啡吧！",
+   "pinyin": "Nà wǒ qǐng nǐ hē kāfēi ba!",
+   "vi": "Vậy mình mời bạn uống cà phê nhé!"
+  }
+ ],
+ "lecture": [
+  "Cảm ơn: 谢谢 / 谢谢你; cảm ơn nhiều: 太谢谢你了 / 非常感谢.",
+  "Đáp lại: 不客气 (không có gì), 不用谢 (không cần cảm ơn), 没事儿 (thân mật).",
+  "谢谢 đọc xièxie: chữ thứ hai đọc nhẹ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cảm ơn nhiều",
+   "formula": "太 + 谢谢 + 你 + 了",
+   "examples": [
+    {
+     "hanzi": "太谢谢你了！",
+     "pinyin": "Tài xièxie nǐ le!",
+     "vi": "Cảm ơn bạn nhiều lắm!"
+    }
+   ]
+  },
+  {
+   "title": "Đáp lời cảm ơn",
+   "formula": "不客气 / 不用谢",
+   "examples": [
+    {
+     "hanzi": "不用谢。",
+     "pinyin": "Búyòng xiè.",
+     "vi": "Không cần cảm ơn đâu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không đáp 谢谢 bằng 没关系; 没关系 dùng để đáp lời xin lỗi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "hanViet": "tạ tạ",
+   "pos": "Động từ",
+   "vi": "cảm ơn",
+   "example": {
+    "hanzi": "谢谢老师！",
+    "pinyin": "Xièxie lǎoshī!",
+    "vi": "Cảm ơn thầy!"
+   }
+  },
+  {
+   "hanzi": "不客气",
+   "pinyin": "bú kèqi",
+   "hanViet": "bất khách khí",
+   "pos": "Cụm từ",
+   "vi": "không có gì",
+   "example": {
+    "hanzi": "不客气！",
+    "pinyin": "Bú kèqi!",
+    "vi": "Không có gì!"
+   }
+  },
+  {
+   "hanzi": "帮",
+   "pinyin": "bāng",
+   "hanViet": "bang",
+   "pos": "Động từ",
+   "vi": "giúp",
+   "example": {
+    "hanzi": "你帮我一下。",
+    "pinyin": "Nǐ bāng wǒ yíxià.",
+    "vi": "Bạn giúp tôi một chút."
+   }
+  },
+  {
+   "hanzi": "不用",
+   "pinyin": "búyòng",
+   "hanViet": "bất dụng",
+   "pos": "Phó từ",
+   "vi": "không cần",
+   "example": {
+    "hanzi": "不用了，谢谢。",
+    "pinyin": "Búyòng le, xièxie.",
+    "vi": "Không cần đâu, cảm ơn."
+   }
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "hanViet": "bằng hữu",
+   "pos": "Danh từ",
+   "vi": "bạn",
+   "example": {
+    "hanzi": "他是我的好朋友。",
+    "pinyin": "Tā shì wǒ de hǎo péngyou.",
+    "vi": "Anh ấy là bạn thân tôi."
+   }
+  },
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "pos": "Động từ",
+   "vi": "mời",
+   "example": {
+    "hanzi": "我请你吃饭。",
+    "pinyin": "Wǒ qǐng nǐ chī fàn.",
+    "vi": "Tôi mời bạn ăn cơm."
+   }
+  },
+  {
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "hanViet": "già phi",
+   "pos": "Danh từ",
+   "vi": "cà phê",
+   "example": {
+    "hanzi": "你喝咖啡吗？",
+    "pinyin": "Nǐ hē kāfēi ma?",
+    "vi": "Bạn uống cà phê không?"
+   }
+  },
+  {
+   "hanzi": "书",
+   "pinyin": "shū",
+   "hanViet": "thư",
+   "pos": "Danh từ",
+   "vi": "sách",
+   "example": {
+    "hanzi": "这是你的书。",
+    "pinyin": "Zhè shì nǐ de shū.",
+    "vi": "Đây là sách của bạn."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh đáp lại thế nào?",
+   "audio": "不用谢，我们是好朋友。",
+   "options": [
+    "Không cần cảm ơn",
+    "Xin lỗi",
+    "Tạm biệt"
+   ],
+   "answer": 0,
+   "explain": "不用谢 = không cần cảm ơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "谢谢 nghĩa là gì?",
+   "options": [
+    "sách",
+    "không cần",
+    "cà phê",
+    "cảm ơn"
+   ],
+   "answer": 3,
+   "explain": "谢谢 (xièxie): cảm ơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn giúp người khác, họ nói 谢谢. Bạn đáp gì?",
+   "options": [
+    "没关系。",
+    "不客气。",
+    "对不起。"
+   ],
+   "answer": 1,
+   "explain": "Đáp lời cảm ơn bằng 不客气."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn cảm ơn thật nhiều, nói câu nào?",
+   "options": [
+    "太谢谢你了！",
+    "谢谢你吗？",
+    "你谢谢！"
+   ],
+   "answer": 0,
+   "explain": "太……了 nhấn mạnh mức độ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "朋友",
+     "bạn"
+    ],
+    [
+     "帮",
+     "giúp"
+    ],
+    [
+     "咖啡",
+     "cà phê"
+    ],
+    [
+     "谢谢",
+     "cảm ơn"
+    ]
+   ],
+   "explain": "朋友 bạn · 帮 giúp · 咖啡 cà phê · 谢谢 cảm ơn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "请",
+    "你",
+    "喝",
+    "咖啡"
+   ],
+   "vi": "Tôi mời bạn uống cà phê.",
+   "explain": "S + 请 + người + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "咖啡",
+   "answer": "kāfēi",
+   "vi": "cà phê",
+   "explain": "咖啡 đọc là kāfēi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，这是你的书。",
+   "pinyin": "Xiǎo Lán, zhè shì nǐ de shū.",
+   "vi": "Tiểu Lan, đây là sách của bạn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你帮了我很多，太谢谢你了！",
+   "pinyin": "Nǐ bāng le wǒ hěn duō, tài xièxie nǐ le!",
+   "vi": "Bạn giúp mình nhiều quá, cảm ơn bạn lắm!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不用谢，我们是好朋友。",
+   "pinyin": "Búyòng xiè, wǒmen shì hǎo péngyou.",
+   "vi": "Không cần cảm ơn, mình là bạn thân mà."
+  }
+ ]
+}

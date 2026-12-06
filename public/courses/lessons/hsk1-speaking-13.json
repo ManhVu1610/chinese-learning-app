@@ -1,0 +1,307 @@
+{
+ "id": "hsk1-speaking-13",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 13,
+ "title": "Bây giờ mấy giờ",
+ "desc": "Hỏi và nói giờ, phút, rưỡi, kém.",
+ "grammar": "几点",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，现在几点？",
+   "pinyin": "Xiǎo Lán, xiànzài jǐ diǎn?",
+   "vi": "Tiểu Lan, bây giờ mấy giờ?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "现在八点二十。",
+   "pinyin": "Xiànzài bā diǎn èrshí.",
+   "vi": "Bây giờ tám giờ hai mươi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "电影几点开始？",
+   "pinyin": "Diànyǐng jǐ diǎn kāishǐ?",
+   "vi": "Phim mấy giờ bắt đầu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "九点半。还有一个多小时。",
+   "pinyin": "Jiǔ diǎn bàn. Hái yǒu yí ge duō xiǎoshí.",
+   "vi": "Chín rưỡi. Còn hơn một tiếng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那我们先去吃饭吧。",
+   "pinyin": "Nà wǒmen xiān qù chī fàn ba.",
+   "vi": "Vậy mình đi ăn trước nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，九点一刻回来。",
+   "pinyin": "Hǎo, jiǔ diǎn yí kè huílai.",
+   "vi": "Được, chín giờ mười lăm quay lại."
+  }
+ ],
+ "lecture": [
+  "Giờ: số + 点; phút: số + 分 (có thể bỏ 分 khi nói nhanh: 八点二十).",
+  "半 = rưỡi (30 phút); 一刻 = mười lăm phút; 三刻 = bốn mươi lăm phút.",
+  "差 + phút + giờ = kém: 差五分九点 (chín giờ kém năm)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giờ",
+   "formula": "现在几点？",
+   "examples": [
+    {
+     "hanzi": "现在几点了？",
+     "pinyin": "Xiànzài jǐ diǎn le?",
+     "vi": "Bây giờ mấy giờ rồi?"
+    }
+   ]
+  },
+  {
+   "title": "Nói giờ",
+   "formula": "số + 点 (+ 半 / 一刻 / số phút)",
+   "examples": [
+    {
+     "hanzi": "现在三点半。",
+     "pinyin": "Xiànzài sān diǎn bàn.",
+     "vi": "Bây giờ ba rưỡi."
+    },
+    {
+     "hanzi": "七点一刻",
+     "pinyin": "qī diǎn yí kè",
+     "vi": "bảy giờ mười lăm"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "2 giờ nói 两点, không nói 二点."
+ ],
+ "vocab": [
+  {
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "hanViet": "hiện tại",
+   "pos": "Danh từ",
+   "vi": "bây giờ",
+   "example": {
+    "hanzi": "现在几点？",
+    "pinyin": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?"
+   }
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Lượng từ",
+   "vi": "giờ",
+   "example": {
+    "hanzi": "八点",
+    "pinyin": "bā diǎn",
+    "vi": "tám giờ"
+   }
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "hanViet": "bán",
+   "pos": "Số từ",
+   "vi": "rưỡi",
+   "example": {
+    "hanzi": "九点半",
+    "pinyin": "jiǔ diǎn bàn",
+    "vi": "chín rưỡi"
+   }
+  },
+  {
+   "hanzi": "刻",
+   "pinyin": "kè",
+   "hanViet": "khắc",
+   "pos": "Lượng từ",
+   "vi": "mười lăm phút",
+   "example": {
+    "hanzi": "一刻",
+    "pinyin": "yí kè",
+    "vi": "mười lăm phút"
+   }
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "hanViet": "tiểu thời",
+   "pos": "Danh từ",
+   "vi": "tiếng đồng hồ",
+   "example": {
+    "hanzi": "两个小时",
+    "pinyin": "liǎng ge xiǎoshí",
+    "vi": "hai tiếng"
+   }
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "hanViet": "khai thủy",
+   "pos": "Động từ",
+   "vi": "bắt đầu",
+   "example": {
+    "hanzi": "上课开始了。",
+    "pinyin": "Shàng kè kāishǐ le.",
+    "vi": "Vào học rồi."
+   }
+  },
+  {
+   "hanzi": "回来",
+   "pinyin": "huílai",
+   "hanViet": "hồi lai",
+   "pos": "Động từ",
+   "vi": "quay lại",
+   "example": {
+    "hanzi": "你几点回来？",
+    "pinyin": "Nǐ jǐ diǎn huílai?",
+    "vi": "Mấy giờ bạn về?"
+   }
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "hanViet": "tiên",
+   "pos": "Phó từ",
+   "vi": "trước",
+   "example": {
+    "hanzi": "你先吃。",
+    "pinyin": "Nǐ xiān chī.",
+    "vi": "Bạn ăn trước đi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: phim bắt đầu lúc mấy giờ?",
+   "audio": "九点半。还有一个多小时。",
+   "options": [
+    "9:00",
+    "9:15",
+    "9:30"
+   ],
+   "answer": 2,
+   "explain": "九点半 = chín rưỡi."
+  },
+  {
+   "type": "choice",
+   "prompt": "小时 nghĩa là gì?",
+   "options": [
+    "tiếng đồng hồ",
+    "bây giờ",
+    "trước",
+    "mười lăm phút"
+   ],
+   "answer": 0,
+   "explain": "小时 (xiǎoshí): tiếng đồng hồ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"7 giờ 15\" có thể nói thế nào?",
+   "options": [
+    "七点一刻",
+    "七点半",
+    "七点三刻"
+   ],
+   "answer": 0,
+   "explain": "一刻 = 15 phút."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn biết giờ. Hỏi người bên cạnh thế nào?",
+   "options": [
+    "请问，现在几点？",
+    "请问，现在多少？",
+    "请问，几点现在？"
+   ],
+   "answer": 0,
+   "explain": "现在几点？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "刻",
+     "mười lăm phút"
+    ],
+    [
+     "先",
+     "trước"
+    ],
+    [
+     "点",
+     "giờ"
+    ],
+    [
+     "回来",
+     "quay lại"
+    ]
+   ],
+   "explain": "刻 mười lăm phút · 先 trước · 点 giờ · 回来 quay lại."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "电影",
+    "几点",
+    "开始"
+   ],
+   "vi": "Phim mấy giờ bắt đầu?",
+   "explain": "S + 几点 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "开始",
+   "answer": "kāishǐ",
+   "vi": "bắt đầu",
+   "explain": "开始 đọc là kāishǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "九点半。还有一个多小时。",
+   "pinyin": "Jiǔ diǎn bàn. Hái yǒu yí ge duō xiǎoshí.",
+   "vi": "Chín rưỡi. Còn hơn một tiếng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那我们先去吃饭吧。",
+   "pinyin": "Nà wǒmen xiān qù chī fàn ba.",
+   "vi": "Vậy mình đi ăn trước nhé."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好，九点一刻回来。",
+   "pinyin": "Hǎo, jiǔ diǎn yí kè huílai.",
+   "vi": "Được, chín giờ mười lăm quay lại."
+  }
+ ]
+}

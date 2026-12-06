@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-14",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 14,
+ "title": "Đi bệnh viện",
+ "desc": "Đọc đoạn kể một lần bị ốm và đi khám.",
+ "grammar": "不舒服",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "昨天早上我起床的时候，觉得很不舒服。",
+   "pinyin": "Zuótiān zǎoshang wǒ qǐ chuáng de shíhou, juéde hěn bù shūfu.",
+   "vi": "Sáng qua lúc ngủ dậy, tôi thấy rất khó chịu."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我头疼，还发烧了。",
+   "pinyin": "Wǒ tóu téng, hái fāshāo le.",
+   "vi": "Tôi đau đầu, còn bị sốt."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我的朋友王明送我去医院。",
+   "pinyin": "Wǒ de péngyou Wáng Míng sòng wǒ qù yīyuàn.",
+   "vi": "Bạn tôi Vương Minh đưa tôi đến bệnh viện."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "医生说我感冒了，要多喝水，多休息。",
+   "pinyin": "Yīshēng shuō wǒ gǎnmào le, yào duō hē shuǐ, duō xiūxi.",
+   "vi": "Bác sĩ nói tôi bị cảm, phải uống nhiều nước, nghỉ ngơi nhiều."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我吃了药，睡了一天。",
+   "pinyin": "Wǒ chī le yào, shuì le yì tiān.",
+   "vi": "Tôi uống thuốc, ngủ cả ngày."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天我好多了。",
+   "pinyin": "Jīntiān wǒ hǎo duō le.",
+   "vi": "Hôm nay tôi đỡ nhiều rồi."
+  }
+ ],
+ "lecture": [
+  "Bài khóa kể theo trình tự: triệu chứng → đi khám → lời bác sĩ → kết quả.",
+  "送 + người + 去 + nơi = đưa ai đi đâu.",
+  "好多了 = đỡ nhiều rồi; Adj + 多了 = … hơn nhiều."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đưa ai đi đâu",
+   "formula": "S + 送 + người + 去 + nơi",
+   "examples": [
+    {
+     "hanzi": "爸爸送我去机场。",
+     "pinyin": "Bàba sòng wǒ qù jīchǎng.",
+     "vi": "Bố đưa tôi ra sân bay."
+    }
+   ]
+  },
+  {
+   "title": "Hơn nhiều",
+   "formula": "Adj + 多了",
+   "examples": [
+    {
+     "hanzi": "今天暖和多了。",
+     "pinyin": "Jīntiān nuǎnhuo duō le.",
+     "vi": "Hôm nay ấm hơn nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "吃药 = uống thuốc (thuốc viên); tiếng Trung dùng 吃."
+ ],
+ "vocab": [
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu",
+   "example": {
+    "hanzi": "不舒服",
+    "pinyin": "bù shūfu",
+    "vi": "khó chịu"
+   }
+  },
+  {
+   "hanzi": "头疼",
+   "pinyin": "tóu téng",
+   "hanViet": "đầu đông",
+   "pos": "Động từ",
+   "vi": "đau đầu",
+   "example": {
+    "hanzi": "我头疼。",
+    "pinyin": "Wǒ tóu téng.",
+    "vi": "Tôi đau đầu."
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "发烧了",
+    "pinyin": "fāshāo le",
+    "vi": "bị sốt"
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "đưa (ai đi); tặng",
+   "example": {
+    "hanzi": "送你回家",
+    "pinyin": "sòng nǐ huí jiā",
+    "vi": "đưa bạn về nhà"
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "我感冒了。",
+    "pinyin": "Wǒ gǎnmào le.",
+    "vi": "Tôi bị cảm."
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "多休息",
+    "pinyin": "duō xiūxi",
+    "vi": "nghỉ ngơi nhiều"
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "吃药",
+    "pinyin": "chī yào",
+    "vi": "uống thuốc"
+   }
+  },
+  {
+   "hanzi": "好多了",
+   "pinyin": "hǎo duō le",
+   "hanViet": "hảo đa liễu",
+   "pos": "Cụm từ",
+   "vi": "đỡ nhiều rồi",
+   "example": {
+    "hanzi": "我好多了。",
+    "pinyin": "Wǒ hǎo duō le.",
+    "vi": "Tôi đỡ nhiều rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bác sĩ nói David bị gì?",
+   "audio": "医生说我感冒了，要多喝水，多休息。",
+   "options": [
+    "Đau bụng",
+    "Bị cảm",
+    "Đau răng"
+   ],
+   "answer": 1,
+   "explain": "感冒 = bị cảm."
+  },
+  {
+   "type": "choice",
+   "prompt": "好多了 nghĩa là gì?",
+   "options": [
+    "đỡ nhiều rồi",
+    "sốt",
+    "đau đầu",
+    "bị cảm"
+   ],
+   "answer": 0,
+   "explain": "好多了 (hǎo duō le): đỡ nhiều rồi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, ai đưa David đến bệnh viện?",
+   "options": [
+    "Mẹ",
+    "Vương Minh",
+    "Cô giáo"
+   ],
+   "answer": 1,
+   "explain": "王明送我去医院."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay David thế nào?",
+   "options": [
+    "Đỡ nhiều rồi",
+    "Vẫn sốt cao",
+    "Phải nằm viện"
+   ],
+   "answer": 0,
+   "explain": "今天我好多了。"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "发烧",
+     "sốt"
+    ],
+    [
+     "头疼",
+     "đau đầu"
+    ],
+    [
+     "休息",
+     "nghỉ ngơi"
+    ],
+    [
+     "舒服",
+     "dễ chịu"
+    ]
+   ],
+   "explain": "发烧 sốt · 头疼 đau đầu · 休息 nghỉ ngơi · 舒服 dễ chịu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "爸爸",
+    "送",
+    "我",
+    "去",
+    "机场"
+   ],
+   "vi": "Bố đưa tôi ra sân bay.",
+   "explain": "S + 送 + người + 去 + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "头疼",
+   "answer": "tóu téng",
+   "vi": "đau đầu",
+   "explain": "头疼 đọc là tóu téng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "昨天早上我起床的时候，觉得很不舒服。",
+   "pinyin": "Zuótiān zǎoshang wǒ qǐ chuáng de shíhou, juéde hěn bù shūfu.",
+   "vi": "Sáng qua lúc ngủ dậy, tôi thấy rất khó chịu."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-speaking-26",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 26,
+ "title": "Xin phép làm gì",
+ "desc": "Hỏi xin phép lịch sự và đáp lại.",
+ "grammar": "可以……吗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "老师，我可以进来吗？",
+   "pinyin": "Lǎoshī, wǒ kěyǐ jìnlai ma?",
+   "vi": "Thưa cô, em vào được không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以，请进。",
+   "pinyin": "Kěyǐ, qǐng jìn.",
+   "vi": "Được, mời vào."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我可以坐这儿吗？",
+   "pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+   "vi": "Em ngồi đây được không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以。今天我们考试。",
+   "pinyin": "Kěyǐ. Jīntiān wǒmen kǎoshì.",
+   "vi": "Được. Hôm nay chúng ta kiểm tra."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "考试的时候可以看书吗？",
+   "pinyin": "Kǎoshì de shíhou kěyǐ kàn shū ma?",
+   "vi": "Lúc kiểm tra có được xem sách không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "不可以！",
+   "pinyin": "Bù kěyǐ!",
+   "vi": "Không được!"
+  }
+ ],
+ "lecture": [
+  "Xin phép: 我可以 + V + 吗？",
+  "Cho phép: 可以 / 当然可以. Từ chối: 不可以 / 不行.",
+  "的时候 = lúc, khi: 考试的时候."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin phép",
+   "formula": "我可以 + V (+ O) + 吗？",
+   "examples": [
+    {
+     "hanzi": "我可以用你的笔吗？",
+     "pinyin": "Wǒ kěyǐ yòng nǐ de bǐ ma?",
+     "vi": "Tôi dùng bút của bạn được không?"
+    }
+   ]
+  },
+  {
+   "title": "Đáp lại",
+   "formula": "可以 / 不可以 / 不行",
+   "examples": [
+    {
+     "hanzi": "当然可以。",
+     "pinyin": "Dāngrán kěyǐ.",
+     "vi": "Tất nhiên là được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "不行 nghe thân mật hơn 不可以."
+ ],
+ "vocab": [
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "hanViet": "khả dĩ",
+   "pos": "Động từ năng nguyện",
+   "vi": "được, có thể",
+   "example": {
+    "hanzi": "我可以走吗？",
+    "pinyin": "Wǒ kěyǐ zǒu ma?",
+    "vi": "Tôi đi được không?"
+   }
+  },
+  {
+   "hanzi": "进来",
+   "pinyin": "jìnlai",
+   "hanViet": "tiến lai",
+   "pos": "Động từ",
+   "vi": "đi vào",
+   "example": {
+    "hanzi": "请进来。",
+    "pinyin": "Qǐng jìnlai.",
+    "vi": "Mời vào."
+   }
+  },
+  {
+   "hanzi": "这儿",
+   "pinyin": "zhèr",
+   "hanViet": "giá nhi",
+   "pos": "Đại từ",
+   "vi": "ở đây",
+   "example": {
+    "hanzi": "坐这儿吧。",
+    "pinyin": "Zuò zhèr ba.",
+    "vi": "Ngồi đây đi."
+   }
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Động từ",
+   "vi": "thi, kiểm tra",
+   "example": {
+    "hanzi": "明天考试。",
+    "pinyin": "Míngtiān kǎoshì.",
+    "vi": "Mai thi."
+   }
+  },
+  {
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "hanViet": "thời hậu",
+   "pos": "Danh từ",
+   "vi": "lúc, khi",
+   "example": {
+    "hanzi": "吃饭的时候",
+    "pinyin": "chī fàn de shíhou",
+    "vi": "lúc ăn cơm"
+   }
+  },
+  {
+   "hanzi": "用",
+   "pinyin": "yòng",
+   "hanViet": "dụng",
+   "pos": "Động từ",
+   "vi": "dùng",
+   "example": {
+    "hanzi": "我用一下。",
+    "pinyin": "Wǒ yòng yíxià.",
+    "vi": "Tôi dùng một chút."
+   }
+  },
+  {
+   "hanzi": "笔",
+   "pinyin": "bǐ",
+   "hanViet": "bút",
+   "pos": "Danh từ",
+   "vi": "cái bút",
+   "example": {
+    "hanzi": "这是我的笔。",
+    "pinyin": "Zhè shì wǒ de bǐ.",
+    "vi": "Đây là bút của tôi."
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "tất nhiên",
+   "example": {
+    "hanzi": "当然！",
+    "pinyin": "Dāngrán!",
+    "vi": "Tất nhiên!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: lúc kiểm tra có được xem sách không?",
+   "audio": "不可以！",
+   "options": [
+    "Được",
+    "Không được",
+    "Được một chút"
+   ],
+   "answer": 1,
+   "explain": "不可以 = không được."
+  },
+  {
+   "type": "choice",
+   "prompt": "用 nghĩa là gì?",
+   "options": [
+    "cái bút",
+    "được",
+    "dùng",
+    "lúc"
+   ],
+   "answer": 2,
+   "explain": "用 (yòng): dùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn mượn bút của bạn cùng bàn. Nói gì?",
+   "options": [
+    "我可以用你的笔吗？",
+    "你的笔可以吗？",
+    "我会用你的笔吗？"
+   ],
+   "answer": 0,
+   "explain": "Xin phép: 我可以 + V + 吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn đồng ý vui vẻ, nói gì?",
+   "options": [
+    "当然可以。",
+    "不行。",
+    "不客气。"
+   ],
+   "answer": 0,
+   "explain": "当然可以 = tất nhiên được."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "进来",
+     "đi vào"
+    ],
+    [
+     "当然",
+     "tất nhiên"
+    ],
+    [
+     "可以",
+     "được"
+    ],
+    [
+     "这儿",
+     "ở đây"
+    ]
+   ],
+   "explain": "进来 đi vào · 当然 tất nhiên · 可以 được · 这儿 ở đây."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "可以",
+    "坐",
+    "这儿",
+    "吗"
+   ],
+   "vi": "Tôi ngồi đây được không?",
+   "explain": "我可以 + V + 吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "考试",
+   "answer": "kǎoshì",
+   "vi": "thi",
+   "explain": "考试 đọc là kǎoshì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师，我可以进来吗？",
+   "pinyin": "Lǎoshī, wǒ kěyǐ jìnlai ma?",
+   "vi": "Thưa cô, em vào được không ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以。今天我们考试。",
+   "pinyin": "Kěyǐ. Jīntiān wǒmen kǎoshì.",
+   "vi": "Được. Hôm nay chúng ta kiểm tra."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "考试的时候可以看书吗？",
+   "pinyin": "Kǎoshì de shíhou kěyǐ kàn shū ma?",
+   "vi": "Lúc kiểm tra có được xem sách không ạ?"
+  }
+ ]
+}

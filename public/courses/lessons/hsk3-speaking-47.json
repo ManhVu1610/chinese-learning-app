@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-47",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 47,
+ "title": "Dự tiệc sinh nhật",
+ "desc": "Đến dự tiệc sinh nhật: tặng quà, nói lời chúc, nâng ly và trò chuyện trong bữa tiệc.",
+ "grammar": "生日",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "张丽，生日快乐！这是送给你的礼物，希望你喜欢。",
+   "pinyin": "Zhāng Lì, shēngrì kuàilè! Zhè shì sòng gěi nǐ de lǐwù, xīwàng nǐ xǐhuan.",
+   "vi": "Trương Lệ, sinh nhật vui vẻ! Đây là quà tặng cậu, mong cậu thích."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "谢谢！你太客气了。我可以现在打开吗？",
+   "pinyin": "Xièxie! Nǐ tài kèqi le. Wǒ kěyǐ xiànzài dǎkāi ma?",
+   "vi": "Cảm ơn! Cậu khách sáo quá. Mình mở bây giờ được không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "当然可以。",
+   "pinyin": "Dāngrán kěyǐ.",
+   "vi": "Đương nhiên được."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "哇，是一条围巾！颜色真好看，正是我想要的。",
+   "pinyin": "Wā, shì yì tiáo wéijīn! Yánsè zhēn hǎokàn, zhèng shì wǒ xiǎng yào de.",
+   "vi": "Oa, là một chiếc khăn quàng! Màu đẹp quá, đúng là thứ mình muốn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你今年多大了？",
+   "pinyin": "Nǐ jīnnián duō dà le?",
+   "vi": "Năm nay cậu bao nhiêu tuổi rồi?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "二十二了。快来切蛋糕吧，大家都在等你。",
+   "pinyin": "Èrshí'èr le. Kuài lái qiē dàngāo ba, dàjiā dōu zài děng nǐ.",
+   "vi": "Hai mươi hai rồi. Mau lại cắt bánh đi, mọi người đều đang đợi cậu."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "来，大家一起举杯，祝张丽越来越漂亮，天天开心！",
+   "pinyin": "Lái, dàjiā yìqǐ jǔ bēi, zhù Zhāng Lì yuè lái yuè piàoliang, tiāntiān kāixīn!",
+   "vi": "Nào, mọi người cùng nâng ly, chúc Trương Lệ ngày càng xinh đẹp, ngày nào cũng vui!"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "谢谢大家！干杯！",
+   "pinyin": "Xièxie dàjiā! Gān bēi!",
+   "vi": "Cảm ơn mọi người! Cạn ly!"
+  }
+ ],
+ "lecture": [
+  "Tặng quà: 这是送给你的礼物 / 一点儿小意思 / 希望你喜欢.",
+  "Nhận quà: 谢谢 / 你太客气了 / 正是我想要的.",
+  "Người Trung Quốc thường hỏi 可以现在打开吗? trước khi mở quà.",
+  "Nâng ly: 大家一起举杯 / 祝…… / 干杯!"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tặng quà",
+   "formula": "这是送给 + người + 的礼物",
+   "examples": [
+    {
+     "hanzi": "这是送给你的小礼物。",
+     "pinyin": "Zhè shì sòng gěi nǐ de xiǎo lǐwù.",
+     "vi": "Đây là món quà nhỏ tặng bạn."
+    },
+    {
+     "hanzi": "一点儿小意思，请收下。",
+     "pinyin": "Yìdiǎnr xiǎo yìsi, qǐng shōu xià.",
+     "vi": "Chút quà nhỏ, xin nhận cho."
+    }
+   ]
+  },
+  {
+   "title": "Nâng ly chúc",
+   "formula": "祝 + người + lời chúc，干杯！",
+   "examples": [
+    {
+     "hanzi": "祝我们的友谊长长久久，干杯！",
+     "pinyin": "Zhù wǒmen de yǒuyì chángchángjiǔjiǔ, gān bēi!",
+     "vi": "Chúc tình bạn chúng ta mãi bền lâu, cạn ly!"
+    },
+    {
+     "hanzi": "为大家的健康干杯！",
+     "pinyin": "Wèi dàjiā de jiànkāng gān bēi!",
+     "vi": "Vì sức khỏe mọi người, cạn ly!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tránh tặng đồng hồ (送钟 đồng âm 送终) — điều kiêng kỵ ở Trung Quốc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "礼物",
+   "pinyin": "lǐwù",
+   "hanViet": "lễ vật",
+   "pos": "Danh từ",
+   "vi": "quà",
+   "example": {
+    "hanzi": "送礼物",
+    "pinyin": "sòng lǐwù",
+    "vi": "tặng quà"
+   }
+  },
+  {
+   "hanzi": "打开",
+   "pinyin": "dǎkāi",
+   "hanViet": "đả khai",
+   "pos": "Động từ",
+   "vi": "mở ra",
+   "example": {
+    "hanzi": "打开礼物",
+    "pinyin": "dǎkāi lǐwù",
+    "vi": "mở quà"
+   }
+  },
+  {
+   "hanzi": "正是",
+   "pinyin": "zhèng shì",
+   "hanViet": "chính thị",
+   "pos": "Cụm",
+   "vi": "chính là",
+   "example": {
+    "hanzi": "正是我要的",
+    "pinyin": "zhèng shì wǒ yào de",
+    "vi": "chính là thứ tôi cần"
+   }
+  },
+  {
+   "hanzi": "切",
+   "pinyin": "qiē",
+   "hanViet": "thiết",
+   "pos": "Động từ",
+   "vi": "cắt",
+   "example": {
+    "hanzi": "切蛋糕",
+    "pinyin": "qiē dàngāo",
+    "vi": "cắt bánh"
+   }
+  },
+  {
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "hanViet": "đản cao",
+   "pos": "Danh từ",
+   "vi": "bánh ngọt",
+   "example": {
+    "hanzi": "生日蛋糕",
+    "pinyin": "shēngrì dàngāo",
+    "vi": "bánh sinh nhật"
+   }
+  },
+  {
+   "hanzi": "举杯",
+   "pinyin": "jǔ bēi",
+   "hanViet": "cử bôi",
+   "pos": "Động từ",
+   "vi": "nâng ly",
+   "example": {
+    "hanzi": "一起举杯",
+    "pinyin": "yìqǐ jǔ bēi",
+    "vi": "cùng nâng ly"
+   }
+  },
+  {
+   "hanzi": "干杯",
+   "pinyin": "gān bēi",
+   "hanViet": "can bôi",
+   "pos": "Động từ",
+   "vi": "cạn ly",
+   "example": {
+    "hanzi": "干杯！",
+    "pinyin": "gān bēi!",
+    "vi": "cạn ly!"
+   }
+  },
+  {
+   "hanzi": "友谊",
+   "pinyin": "yǒuyì",
+   "hanViet": "hữu nghị",
+   "pos": "Danh từ",
+   "vi": "tình bạn",
+   "example": {
+    "hanzi": "我们的友谊",
+    "pinyin": "wǒmen de yǒuyì",
+    "vi": "tình bạn của chúng ta"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trương Lệ năm nay bao nhiêu tuổi?",
+   "audio": "二十二了。快来切蛋糕吧，大家都在等你。",
+   "options": [
+    "22 tuổi",
+    "20 tuổi",
+    "12 tuổi"
+   ],
+   "answer": 0,
+   "explain": "二十二了."
+  },
+  {
+   "type": "choice",
+   "prompt": "友谊 nghĩa là gì?",
+   "options": [
+    "tình bạn",
+    "cạn ly",
+    "chính là",
+    "bánh ngọt"
+   ],
+   "answer": 0,
+   "explain": "友谊 (yǒuyì): tình bạn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn tặng quà và muốn nói khiêm tốn. Bạn nói gì?",
+   "options": [
+    "一点儿小意思，请收下。",
+    "这个礼物很贵，你要好好用。",
+    "你给我礼物吧。"
+   ],
+   "answer": 0,
+   "explain": "小意思: chút quà nhỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Món quà An Na tặng là gì?",
+   "options": [
+    "Khăn quàng",
+    "Bánh sinh nhật",
+    "Đồng hồ"
+   ],
+   "answer": 0,
+   "explain": "一条围巾."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "友谊",
+     "tình bạn"
+    ],
+    [
+     "礼物",
+     "quà"
+    ],
+    [
+     "打开",
+     "mở ra"
+    ],
+    [
+     "切",
+     "cắt"
+    ]
+   ],
+   "explain": "友谊 tình bạn · 礼物 quà · 打开 mở ra · 切 cắt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "为",
+    "大家的",
+    "健康",
+    "干杯"
+   ],
+   "vi": "Vì sức khỏe mọi người, cạn ly!",
+   "explain": "为 + … + 干杯."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "干杯",
+   "answer": "gān bēi",
+   "vi": "cạn ly",
+   "explain": "干杯 đọc là gān bēi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "张丽，生日快乐！这是送给你的礼物，希望你喜欢。",
+   "pinyin": "Zhāng Lì, shēngrì kuàilè! Zhè shì sòng gěi nǐ de lǐwù, xīwàng nǐ xǐhuan.",
+   "vi": "Trương Lệ, sinh nhật vui vẻ! Đây là quà tặng cậu, mong cậu thích."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哇，是一条围巾！颜色真好看，正是我想要的。",
+   "pinyin": "Wā, shì yì tiáo wéijīn! Yánsè zhēn hǎokàn, zhèng shì wǒ xiǎng yào de.",
+   "vi": "Oa, là một chiếc khăn quàng! Màu đẹp quá, đúng là thứ mình muốn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "来，大家一起举杯，祝张丽越来越漂亮，天天开心！",
+   "pinyin": "Lái, dàjiā yìqǐ jǔ bēi, zhù Zhāng Lì yuè lái yuè piàoliang, tiāntiān kāixīn!",
+   "vi": "Nào, mọi người cùng nâng ly, chúc Trương Lệ ngày càng xinh đẹp, ngày nào cũng vui!"
+  }
+ ]
+}

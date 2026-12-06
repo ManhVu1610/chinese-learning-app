@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-17",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 17,
+ "title": "Nói về thời tiết",
+ "desc": "Hỏi và tả thời tiết, nhiệt độ, nói thích mùa nào.",
+ "grammar": "天气怎么样",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "今天天气怎么样？",
+   "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+   "vi": "Hôm nay thời tiết thế nào?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "今天是晴天，不冷也不热，二十度左右。",
+   "pinyin": "Jīntiān shì qíngtiān, bù lěng yě bú rè, èrshí dù zuǒyòu.",
+   "vi": "Hôm nay trời nắng, không lạnh cũng không nóng, khoảng hai mươi độ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "太好了！你们这儿的冬天冷不冷？",
+   "pinyin": "Tài hǎo le! Nǐmen zhèr de dōngtiān lěng bu lěng?",
+   "vi": "Tuyệt quá! Mùa đông ở đây có lạnh không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "很冷，最低零下十度，常常下雪。",
+   "pinyin": "Hěn lěng, zuì dī língxià shí dù, chángcháng xià xuě.",
+   "vi": "Rất lạnh, thấp nhất âm mười độ, hay có tuyết."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我们国家没有雪，一年四季都很热。",
+   "pinyin": "Wǒmen guójiā méiyǒu xuě, yì nián sì jì dōu hěn rè.",
+   "vi": "Nước mình không có tuyết, quanh năm đều nóng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你最喜欢哪个季节？",
+   "pinyin": "Nǐ zuì xǐhuan nǎge jìjié?",
+   "vi": "Bạn thích mùa nào nhất?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我最喜欢秋天，天气凉快，风景也漂亮。",
+   "pinyin": "Wǒ zuì xǐhuan qiūtiān, tiānqì liángkuai, fēngjǐng yě piàoliang.",
+   "vi": "Mình thích mùa thu nhất, trời mát, cảnh cũng đẹp."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我也是。春天风太大，夏天又太热。",
+   "pinyin": "Wǒ yě shì. Chūntiān fēng tài dà, xiàtiān yòu tài rè.",
+   "vi": "Mình cũng vậy. Mùa xuân gió to quá, mùa hè lại nóng quá."
+  }
+ ],
+ "lecture": [
+  "Hỏi: 今天天气怎么样？ / ……冷不冷？ / 多少度？",
+  "Tả: 晴天, 阴天, 下雨, 下雪, 刮风; 冷, 热, 凉快, 暖和.",
+  "Nhiệt độ: số + 度; dưới 0: 零下 + số + 度.",
+  "Không A cũng không B: 不冷也不热."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tả thời tiết",
+   "formula": "天气 + (很 / 不太) + Adj · 不 A 也不 B",
+   "examples": [
+    {
+     "hanzi": "今天很暖和。",
+     "pinyin": "Jīntiān hěn nuǎnhuo.",
+     "vi": "Hôm nay rất ấm áp."
+    },
+    {
+     "hanzi": "不冷也不热，很舒服。",
+     "pinyin": "Bù lěng yě bú rè, hěn shūfu.",
+     "vi": "Không lạnh cũng không nóng, rất dễ chịu."
+    }
+   ]
+  },
+  {
+   "title": "Nhiệt độ",
+   "formula": "(零下) + số + 度",
+   "examples": [
+    {
+     "hanzi": "今天三十五度。",
+     "pinyin": "Jīntiān sānshíwǔ dù.",
+     "vi": "Hôm nay ba mươi lăm độ."
+    },
+    {
+     "hanzi": "晚上零下五度。",
+     "pinyin": "Wǎnshang língxià wǔ dù.",
+     "vi": "Tối nay âm năm độ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Bốn mùa: 春天, 夏天, 秋天, 冬天."
+ ],
+ "vocab": [
+  {
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "hanViet": "thiên khí",
+   "pos": "Danh từ",
+   "vi": "thời tiết",
+   "example": {
+    "hanzi": "天气很好。",
+    "pinyin": "Tiānqì hěn hǎo.",
+    "vi": "Thời tiết rất đẹp."
+   }
+  },
+  {
+   "hanzi": "度",
+   "pinyin": "dù",
+   "hanViet": "độ",
+   "pos": "Lượng từ",
+   "vi": "độ",
+   "example": {
+    "hanzi": "二十度",
+    "pinyin": "èrshí dù",
+    "vi": "hai mươi độ"
+   }
+  },
+  {
+   "hanzi": "零下",
+   "pinyin": "língxià",
+   "hanViet": "linh hạ",
+   "pos": "Danh từ",
+   "vi": "dưới không độ",
+   "example": {
+    "hanzi": "零下三度",
+    "pinyin": "língxià sān dù",
+    "vi": "âm ba độ"
+   }
+  },
+  {
+   "hanzi": "下雪",
+   "pinyin": "xià xuě",
+   "hanViet": "hạ tuyết",
+   "pos": "Động từ",
+   "vi": "tuyết rơi",
+   "example": {
+    "hanzi": "外面下雪了。",
+    "pinyin": "Wàimiàn xià xuě le.",
+    "vi": "Bên ngoài tuyết rơi rồi."
+   }
+  },
+  {
+   "hanzi": "季节",
+   "pinyin": "jìjié",
+   "hanViet": "quý tiết",
+   "pos": "Danh từ",
+   "vi": "mùa",
+   "example": {
+    "hanzi": "你喜欢哪个季节？",
+    "pinyin": "Nǐ xǐhuan nǎge jìjié?",
+    "vi": "Bạn thích mùa nào?"
+   }
+  },
+  {
+   "hanzi": "秋天",
+   "pinyin": "qiūtiān",
+   "hanViet": "thu thiên",
+   "pos": "Danh từ",
+   "vi": "mùa thu",
+   "example": {
+    "hanzi": "秋天很凉快。",
+    "pinyin": "Qiūtiān hěn liángkuai.",
+    "vi": "Mùa thu rất mát."
+   }
+  },
+  {
+   "hanzi": "凉快",
+   "pinyin": "liángkuai",
+   "hanViet": "lương khoái",
+   "pos": "Tính từ",
+   "vi": "mát mẻ",
+   "example": {
+    "hanzi": "今天很凉快。",
+    "pinyin": "Jīntiān hěn liángkuai.",
+    "vi": "Hôm nay rất mát."
+   }
+  },
+  {
+   "hanzi": "暖和",
+   "pinyin": "nuǎnhuo",
+   "hanViet": "noãn hòa",
+   "pos": "Tính từ",
+   "vi": "ấm áp",
+   "example": {
+    "hanzi": "春天很暖和。",
+    "pinyin": "Chūntiān hěn nuǎnhuo.",
+    "vi": "Mùa xuân rất ấm."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hôm nay khoảng bao nhiêu độ?",
+   "audio": "今天是晴天，不冷也不热，二十度左右。",
+   "options": [
+    "Khoảng 20 độ",
+    "Âm 10 độ",
+    "35 độ"
+   ],
+   "answer": 0,
+   "explain": "二十度左右 = khoảng 20 độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "度 nghĩa là gì?",
+   "options": [
+    "tuyết rơi",
+    "dưới không độ",
+    "độ",
+    "mát mẻ"
+   ],
+   "answer": 2,
+   "explain": "度 (dù): độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi bạn hôm nay trời thế nào. Câu nào đúng?",
+   "options": [
+    "今天天气怎么样？",
+    "今天怎么样天气？",
+    "天气今天什么？"
+   ],
+   "answer": 0,
+   "explain": "天气怎么样？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Nói \"không lạnh cũng không nóng\". Câu nào đúng?",
+   "options": [
+    "不冷也不热。",
+    "不冷不也热。",
+    "冷不也热不。"
+   ],
+   "answer": 0,
+   "explain": "不 A 也不 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "下雪",
+     "tuyết rơi"
+    ],
+    [
+     "季节",
+     "mùa"
+    ],
+    [
+     "度",
+     "độ"
+    ],
+    [
+     "天气",
+     "thời tiết"
+    ]
+   ],
+   "explain": "下雪 tuyết rơi · 季节 mùa · 度 độ · 天气 thời tiết."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "最",
+    "喜欢",
+    "秋天"
+   ],
+   "vi": "Tôi thích mùa thu nhất.",
+   "explain": "最 + 喜欢 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "暖和",
+   "answer": "nuǎnhuo",
+   "vi": "ấm áp",
+   "explain": "暖和 đọc là nuǎnhuo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天是晴天，不冷也不热，二十度左右。",
+   "pinyin": "Jīntiān shì qíngtiān, bù lěng yě bú rè, èrshí dù zuǒyòu.",
+   "vi": "Hôm nay trời nắng, không lạnh cũng không nóng, khoảng hai mươi độ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们国家没有雪，一年四季都很热。",
+   "pinyin": "Wǒmen guójiā méiyǒu xuě, yì nián sì jì dōu hěn rè.",
+   "vi": "Nước mình không có tuyết, quanh năm đều nóng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我最喜欢秋天，天气凉快，风景也漂亮。",
+   "pinyin": "Wǒ zuì xǐhuan qiūtiān, tiānqì liángkuai, fēngjǐng yě piàoliang.",
+   "vi": "Mình thích mùa thu nhất, trời mát, cảnh cũng đẹp."
+  }
+ ]
+}

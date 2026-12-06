@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-15",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 15,
+ "title": "Thương lượng",
+ "desc": "Thương lượng để đạt thỏa thuận: nêu yêu cầu, nhượng bộ, đưa điều kiện và chốt.",
+ "grammar": "商量",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "fd": {
+   "name": "房东",
+   "hanViet": "Chủ nhà",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "王阿姨，我想跟您商量一下房租的事。",
+   "pinyin": "Wáng āyí, wǒ xiǎng gēn nín shāngliang yíxià fángzū de shì.",
+   "vi": "Cô Vương, cháu muốn bàn với cô chuyện tiền thuê nhà."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "怎么了？房租不是一直三千吗？",
+   "pinyin": "Zěnme le? Fángzū bú shì yìzhí sānqiān ma?",
+   "vi": "Sao thế? Tiền thuê chẳng phải vẫn 3.000 sao?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "是的。合同下个月到期，我想续租两年，您看房租能不能便宜一点儿？",
+   "pinyin": "Shì de. Hétong xià ge yuè dàoqī, wǒ xiǎng xùzū liǎng nián, nín kàn fángzū néng bu néng piányi yìdiǎnr?",
+   "vi": "Vâng. Hợp đồng tháng sau hết hạn, cháu muốn thuê tiếp hai năm, cô xem tiền thuê có thể bớt chút không?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "现在附近的房子都涨价了，我本来还想涨两百呢。",
+   "pinyin": "Xiànzài fùjìn de fángzi dōu zhǎngjià le, wǒ běnlái hái xiǎng zhǎng liǎngbǎi ne.",
+   "vi": "Bây giờ nhà quanh đây đều tăng giá, cô vốn còn định tăng 200 đấy."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我理解。不过我住了三年，从来没晚交过房租，房子也保持得很干净。",
+   "pinyin": "Wǒ lǐjiě. Búguò wǒ zhù le sān nián, cónglái méi wǎn jiāo guo fángzū, fángzi yě bǎochí de hěn gānjìng.",
+   "vi": "Cháu hiểu. Nhưng cháu ở ba năm, chưa bao giờ trả tiền muộn, nhà cũng giữ rất sạch."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "这倒是。那这样吧，房租不涨，还是三千，但是要一次交半年。",
+   "pinyin": "Zhè dàoshì. Nà zhèyàng ba, fángzū bù zhǎng, háishi sānqiān, dànshì yào yí cì jiāo bàn nián.",
+   "vi": "Cái đó đúng. Vậy thế này, tiền thuê không tăng, vẫn 3.000, nhưng phải trả một lần nửa năm."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "可以。那空调坏了，您能帮忙修一下吗？",
+   "pinyin": "Kěyǐ. Nà kōngtiáo huài le, nín néng bāngmáng xiū yíxià ma?",
+   "vi": "Được ạ. Vậy điều hòa hỏng, cô có thể giúp sửa không?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "没问题，就这么定了！",
+   "pinyin": "Méi wèntí, jiù zhème dìng le!",
+   "vi": "Không vấn đề, chốt vậy nhé!"
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 我想跟您商量一下……; 您看……能不能……?",
+  "Nêu điểm mạnh của mình làm lý do: 我……从来没……过, ……也…….",
+  "Bên kia nhượng bộ có điều kiện: 那这样吧，……，但是要…….",
+  "Chốt: 就这么定了 / 一言为定."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đề nghị khéo",
+   "formula": "您看 + 能不能 + V?",
+   "examples": [
+    {
+     "hanzi": "您看能不能晚两天交？",
+     "pinyin": "Nín kàn néng bu néng wǎn liǎng tiān jiāo?",
+     "vi": "Anh xem có thể nộp muộn hai ngày không?"
+    },
+    {
+     "hanzi": "您看价格能不能再低一点儿？",
+     "pinyin": "Nín kàn jiàgé néng bu néng zài dī yìdiǎnr?",
+     "vi": "Anh xem giá có thể thấp hơn chút nữa không?"
+    }
+   ]
+  },
+  {
+   "title": "Nhượng bộ có điều kiện",
+   "formula": "那这样吧，A，但是 B",
+   "examples": [
+    {
+     "hanzi": "那这样吧，打九折，但是你要多买两件。",
+     "pinyin": "Nà zhèyàng ba, dǎ jiǔ zhé, dànshì nǐ yào duō mǎi liǎng jiàn.",
+     "vi": "Vậy thế này, giảm 10%, nhưng bạn phải mua thêm hai cái."
+    },
+    {
+     "hanzi": "那这样吧，今天先做一半，明天再做完。",
+     "pinyin": "Nà zhèyàng ba, jīntiān xiān zuò yíbàn, míngtiān zài zuò wán.",
+     "vi": "Vậy thế này, hôm nay làm một nửa, mai làm xong."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "续租 = thuê tiếp; 到期 = hết hạn; 就这么定了 = chốt thế nhé."
+ ],
+ "vocab": [
+  {
+   "hanzi": "商量",
+   "pinyin": "shāngliang",
+   "hanViet": "thương lượng",
+   "pos": "Động từ",
+   "vi": "bàn bạc",
+   "example": {
+    "hanzi": "商量一下",
+    "pinyin": "shāngliang yíxià",
+    "vi": "bàn một chút"
+   }
+  },
+  {
+   "hanzi": "到期",
+   "pinyin": "dàoqī",
+   "hanViet": "đáo kỳ",
+   "pos": "Động từ",
+   "vi": "hết hạn",
+   "example": {
+    "hanzi": "合同到期",
+    "pinyin": "hétong dàoqī",
+    "vi": "hợp đồng hết hạn"
+   }
+  },
+  {
+   "hanzi": "续",
+   "pinyin": "xù",
+   "hanViet": "tục",
+   "pos": "Động từ",
+   "vi": "tiếp tục, gia hạn",
+   "example": {
+    "hanzi": "续租",
+    "pinyin": "xùzū",
+    "vi": "thuê tiếp"
+   }
+  },
+  {
+   "hanzi": "涨价",
+   "pinyin": "zhǎngjià",
+   "hanViet": "trướng giá",
+   "pos": "Động từ",
+   "vi": "tăng giá",
+   "example": {
+    "hanzi": "房子涨价",
+    "pinyin": "fángzi zhǎngjià",
+    "vi": "nhà tăng giá"
+   }
+  },
+  {
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "hanViet": "tòng lai",
+   "pos": "Phó từ",
+   "vi": "xưa nay, chưa từng",
+   "example": {
+    "hanzi": "从来没迟到",
+    "pinyin": "cónglái méi chídào",
+    "vi": "chưa từng đến muộn"
+   }
+  },
+  {
+   "hanzi": "保持",
+   "pinyin": "bǎochí",
+   "hanViet": "bảo trì",
+   "pos": "Động từ",
+   "vi": "giữ gìn",
+   "example": {
+    "hanzi": "保持干净",
+    "pinyin": "bǎochí gānjìng",
+    "vi": "giữ sạch sẽ"
+   }
+  },
+  {
+   "hanzi": "空调",
+   "pinyin": "kōngtiáo",
+   "hanViet": "không điều",
+   "pos": "Danh từ",
+   "vi": "điều hòa",
+   "example": {
+    "hanzi": "开空调",
+    "pinyin": "kāi kōngtiáo",
+    "vi": "bật điều hòa"
+   }
+  },
+  {
+   "hanzi": "修",
+   "pinyin": "xiū",
+   "hanViet": "tu",
+   "pos": "Động từ",
+   "vi": "sửa",
+   "example": {
+    "hanzi": "修空调",
+    "pinyin": "xiū kōngtiáo",
+    "vi": "sửa điều hòa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chủ nhà vốn định tăng bao nhiêu?",
+   "audio": "现在附近的房子都涨价了，我本来还想涨两百呢。",
+   "options": [
+    "200 tệ",
+    "300 tệ",
+    "3.000 tệ"
+   ],
+   "answer": 0,
+   "explain": "涨两百."
+  },
+  {
+   "type": "choice",
+   "prompt": "涨价 nghĩa là gì?",
+   "options": [
+    "tăng giá",
+    "sửa",
+    "điều hòa",
+    "bàn bạc"
+   ],
+   "answer": 0,
+   "explain": "涨价 (zhǎngjià): tăng giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn xin giảm giá khéo léo. Bạn nói gì?",
+   "options": [
+    "您看价格能不能再低一点儿？",
+    "太贵了，便宜！",
+    "你的价格不对。"
+   ],
+   "answer": 0,
+   "explain": "您看……能不能……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều kiện của chủ nhà là gì?",
+   "options": [
+    "Trả một lần nửa năm",
+    "Trả thêm 200",
+    "Thuê năm năm"
+   ],
+   "answer": 0,
+   "explain": "要一次交半年."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "空调",
+     "điều hòa"
+    ],
+    [
+     "续",
+     "tiếp tục"
+    ],
+    [
+     "保持",
+     "giữ gìn"
+    ],
+    [
+     "商量",
+     "bàn bạc"
+    ]
+   ],
+   "explain": "空调 điều hòa · 续 tiếp tục · 保持 giữ gìn · 商量 bàn bạc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "那这样吧",
+    "打九折",
+    "但是",
+    "你要多买两件"
+   ],
+   "vi": "Vậy thế này, giảm 10%, nhưng bạn phải mua thêm hai cái.",
+   "explain": "那这样吧……但是……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "涨价",
+   "answer": "zhǎngjià",
+   "vi": "tăng giá",
+   "explain": "涨价 đọc là zhǎngjià."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是的。合同下个月到期，我想续租两年，您看房租能不能便宜一点儿？",
+   "pinyin": "Shì de. Hétong xià ge yuè dàoqī, wǒ xiǎng xùzū liǎng nián, nín kàn fángzū néng bu néng piányi yìdiǎnr?",
+   "vi": "Vâng. Hợp đồng tháng sau hết hạn, cháu muốn thuê tiếp hai năm, cô xem tiền thuê có thể bớt chút không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我理解。不过我住了三年，从来没晚交过房租，房子也保持得很干净。",
+   "pinyin": "Wǒ lǐjiě. Búguò wǒ zhù le sān nián, cónglái méi wǎn jiāo guo fángzū, fángzi yě bǎochí de hěn gānjìng.",
+   "vi": "Cháu hiểu. Nhưng cháu ở ba năm, chưa bao giờ trả tiền muộn, nhà cũng giữ rất sạch."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这倒是。那这样吧，房租不涨，还是三千，但是要一次交半年。",
+   "pinyin": "Zhè dàoshì. Nà zhèyàng ba, fángzū bù zhǎng, háishi sānqiān, dànshì yào yí cì jiāo bàn nián.",
+   "vi": "Cái đó đúng. Vậy thế này, tiền thuê không tăng, vẫn 3.000, nhưng phải trả một lần nửa năm."
+  }
+ ]
+}

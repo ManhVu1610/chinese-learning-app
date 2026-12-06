@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-35",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 35,
+ "title": "Mua hoa quả",
+ "desc": "Hỏi giá theo cân, nói số cân cần mua.",
+ "grammar": "几斤",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "sy": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "苹果怎么卖？",
+   "pinyin": "Píngguǒ zěnme mài?",
+   "vi": "Táo bán thế nào?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "五块一斤。您要几斤？",
+   "pinyin": "Wǔ kuài yì jīn. Nín yào jǐ jīn?",
+   "vi": "Năm tệ một cân. Chị lấy mấy cân?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "我要两斤。香蕉呢？",
+   "pinyin": "Wǒ yào liǎng jīn. Xiāngjiāo ne?",
+   "vi": "Tôi lấy hai cân. Còn chuối?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "香蕉三块一斤，很新鲜。",
+   "pinyin": "Xiāngjiāo sān kuài yì jīn, hěn xīnxiān.",
+   "vi": "Chuối ba tệ một cân, rất tươi."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "也要一斤。一共多少钱？",
+   "pinyin": "Yě yào yì jīn. Yígòng duōshao qián?",
+   "vi": "Lấy thêm một cân. Tổng cộng bao nhiêu?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "一共十三块。",
+   "pinyin": "Yígòng shísān kuài.",
+   "vi": "Tổng cộng mười ba tệ."
+  }
+ ],
+ "lecture": [
+  "Hỏi giá hàng cân: N + 怎么卖？ (bán thế nào?).",
+  "斤 = cân Trung Quốc (0,5 kg). 五块一斤 = 5 tệ một cân.",
+  "Nói số lượng: 我要 + số + 斤."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giá",
+   "formula": "N + 怎么卖？",
+   "examples": [
+    {
+     "hanzi": "西瓜怎么卖？",
+     "pinyin": "Xīguā zěnme mài?",
+     "vi": "Dưa hấu bán thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Mua theo cân",
+   "formula": "我要 + số + 斤 (+ N)",
+   "examples": [
+    {
+     "hanzi": "我要三斤苹果。",
+     "pinyin": "Wǒ yào sān jīn píngguǒ.",
+     "vi": "Tôi lấy ba cân táo."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "1 斤 Trung Quốc = 500 g, khác 1 cân Việt Nam (1 kg)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "怎么卖",
+   "pinyin": "zěnme mài",
+   "hanViet": "chẩm ma mại",
+   "pos": "Cụm từ",
+   "vi": "bán thế nào",
+   "example": {
+    "hanzi": "这个怎么卖？",
+    "pinyin": "Zhège zěnme mài?",
+    "vi": "Cái này bán thế nào?"
+   }
+  },
+  {
+   "hanzi": "斤",
+   "pinyin": "jīn",
+   "hanViet": "cân",
+   "pos": "Lượng từ",
+   "vi": "cân (500 g)",
+   "example": {
+    "hanzi": "一斤",
+    "pinyin": "yì jīn",
+    "vi": "một cân"
+   }
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "hanViet": "bình quả",
+   "pos": "Danh từ",
+   "vi": "táo",
+   "example": {
+    "hanzi": "我喜欢苹果。",
+    "pinyin": "Wǒ xǐhuan píngguǒ.",
+    "vi": "Tôi thích táo."
+   }
+  },
+  {
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "hanViet": "hương tiêu",
+   "pos": "Danh từ",
+   "vi": "chuối",
+   "example": {
+    "hanzi": "一斤香蕉",
+    "pinyin": "yì jīn xiāngjiāo",
+    "vi": "một cân chuối"
+   }
+  },
+  {
+   "hanzi": "新鲜",
+   "pinyin": "xīnxiān",
+   "hanViet": "tân tiên",
+   "pos": "Tính từ",
+   "vi": "tươi",
+   "example": {
+    "hanzi": "水果很新鲜。",
+    "pinyin": "Shuǐguǒ hěn xīnxiān.",
+    "vi": "Hoa quả rất tươi."
+   }
+  },
+  {
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "hanViet": "lưỡng",
+   "pos": "Số từ",
+   "vi": "hai",
+   "example": {
+    "hanzi": "两斤",
+    "pinyin": "liǎng jīn",
+    "vi": "hai cân"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共多少？",
+    "pinyin": "Yígòng duōshao?",
+    "vi": "Tổng cộng bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "十三",
+   "pinyin": "shísān",
+   "hanViet": "thập tam",
+   "pos": "Số từ",
+   "vi": "mười ba",
+   "example": {
+    "hanzi": "十三块",
+    "pinyin": "shísān kuài",
+    "vi": "mười ba tệ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: táo giá bao nhiêu một cân?",
+   "audio": "五块一斤。您要几斤？",
+   "options": [
+    "3 tệ",
+    "5 tệ",
+    "13 tệ"
+   ],
+   "answer": 1,
+   "explain": "五块一斤 = 5 tệ một cân."
+  },
+  {
+   "type": "choice",
+   "prompt": "一共 nghĩa là gì?",
+   "options": [
+    "táo",
+    "bán thế nào",
+    "cân (500 g)",
+    "tổng cộng"
+   ],
+   "answer": 3,
+   "explain": "一共 (yígòng): tổng cộng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ở chợ, bạn muốn hỏi giá dưa hấu. Nói gì?",
+   "options": [
+    "西瓜怎么卖？",
+    "西瓜怎么买？",
+    "西瓜是什么？"
+   ],
+   "answer": 0,
+   "explain": "N + 怎么卖？"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi lấy hai cân\" là câu nào?",
+   "options": [
+    "我要二斤。",
+    "我要两斤。",
+    "我两斤要。"
+   ],
+   "answer": 1,
+   "explain": "两 + lượng từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一共",
+     "tổng cộng"
+    ],
+    [
+     "怎么卖",
+     "bán thế nào"
+    ],
+    [
+     "苹果",
+     "táo"
+    ],
+    [
+     "斤",
+     "cân (500 g)"
+    ]
+   ],
+   "explain": "一共 tổng cộng · 怎么卖 bán thế nào · 苹果 táo · 斤 cân (500 g)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "要",
+    "三斤",
+    "苹果"
+   ],
+   "vi": "Tôi lấy ba cân táo.",
+   "explain": "我要 + số + 斤 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "苹果",
+   "answer": "píngguǒ",
+   "vi": "táo",
+   "explain": "苹果 đọc là píngguǒ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "五块一斤。您要几斤？",
+   "pinyin": "Wǔ kuài yì jīn. Nín yào jǐ jīn?",
+   "vi": "Năm tệ một cân. Chị lấy mấy cân?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "香蕉三块一斤，很新鲜。",
+   "pinyin": "Xiāngjiāo sān kuài yì jīn, hěn xīnxiān.",
+   "vi": "Chuối ba tệ một cân, rất tươi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "也要一斤。一共多少钱？",
+   "pinyin": "Yě yào yì jīn. Yígòng duōshao qián?",
+   "vi": "Lấy thêm một cân. Tổng cộng bao nhiêu?"
+  }
+ ]
+}

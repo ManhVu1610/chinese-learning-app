@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-37",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 37,
+ "title": "Viết tên và tự giới thiệu",
+ "desc": "Viết một đoạn tự giới thiệu ngắn: họ tên, tuổi, quốc tịch, sở thích.",
+ "grammar": "我叫……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们写自我介绍。先写名字。",
+   "pinyin": "Jīntiān wǒmen xiě zìwǒ jièshào. Xiān xiě míngzi.",
+   "vi": "Hôm nay chúng ta viết bài tự giới thiệu. Viết tên trước."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我姓阮，叫阮小兰。",
+   "pinyin": "Wǒ xìng Ruǎn, jiào Ruǎn Xiǎolán.",
+   "vi": "Em họ Nguyễn, tên là Nguyễn Tiểu Lan."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“姓”有“女”字旁。你多大？",
+   "pinyin": "Hěn hǎo. “Xìng” yǒu “nǚ” zìpáng. Nǐ duō dà?",
+   "vi": "Rất tốt. \"Tính\" có bộ \"nữ\". Em bao nhiêu tuổi?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我二十岁，是越南人，现在在北京学习汉语。",
+   "pinyin": "Wǒ èrshí suì, shì Yuènán rén, xiànzài zài Běijīng xuéxí Hànyǔ.",
+   "vi": "Em 20 tuổi, là người Việt Nam, hiện đang học tiếng Hán ở Bắc Kinh."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后可以写爱好。",
+   "pinyin": "Zuìhòu kěyǐ xiě àihào.",
+   "vi": "Cuối cùng có thể viết sở thích."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我喜欢看书和听音乐。很高兴认识大家！",
+   "pinyin": "Wǒ xǐhuan kàn shū hé tīng yīnyuè. Hěn gāoxìng rènshi dàjiā!",
+   "vi": "Em thích đọc sách và nghe nhạc. Rất vui được làm quen với mọi người!"
+  }
+ ],
+ "lecture": [
+  "Trình tự đoạn tự giới thiệu: tên → tuổi → quốc tịch → nơi học hoặc làm việc → sở thích → lời chào kết.",
+  "我姓… (họ là…), 我叫… (tên là…): 姓 = 女 + 生.",
+  "Một số họ Việt: 阮 Ruǎn (Nguyễn), 陈 Chén (Trần), 黎 Lí (Lê), 范 Fàn (Phạm).",
+  "Câu kết thường dùng: 很高兴认识大家！ (Rất vui được làm quen với mọi người!)"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Họ và tên",
+   "formula": "我姓 + họ，叫 + họ tên",
+   "examples": [
+    {
+     "hanzi": "我姓阮",
+     "pinyin": "wǒ xìng Ruǎn",
+     "vi": "tôi họ Nguyễn"
+    }
+   ]
+  },
+  {
+   "title": "Sở thích",
+   "formula": "我喜欢 + V + O",
+   "examples": [
+    {
+     "hanzi": "听音乐",
+     "pinyin": "tīng yīnyuè",
+     "vi": "nghe nhạc"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi viết tay, để một ô trống đầu đoạn và dùng dấu phẩy \"，\" và dấu chấm \"。\" của tiếng Trung."
+ ],
+ "vocab": [
+  {
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "hanViet": "danh tự",
+   "pos": "Danh từ",
+   "vi": "tên",
+   "example": {
+    "hanzi": "你的名字",
+    "pinyin": "nǐ de míngzi",
+    "vi": "tên của bạn"
+   }
+  },
+  {
+   "hanzi": "姓",
+   "pinyin": "xìng",
+   "hanViet": "tính",
+   "pos": "Động từ",
+   "vi": "họ là",
+   "example": {
+    "hanzi": "您贵姓",
+    "pinyin": "nín guìxìng",
+    "vi": "ngài họ gì"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "tên là, gọi",
+   "example": {
+    "hanzi": "我叫小兰",
+    "pinyin": "wǒ jiào Xiǎolán",
+    "vi": "tôi tên Tiểu Lan"
+   }
+  },
+  {
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "hanViet": "tuế",
+   "pos": "Lượng từ",
+   "vi": "tuổi",
+   "example": {
+    "hanzi": "二十岁",
+    "pinyin": "èrshí suì",
+    "vi": "hai mươi tuổi"
+   }
+  },
+  {
+   "hanzi": "越南",
+   "pinyin": "Yuènán",
+   "hanViet": "Việt Nam",
+   "pos": "Danh từ",
+   "vi": "Việt Nam",
+   "example": {
+    "hanzi": "越南人",
+    "pinyin": "Yuènán rén",
+    "vi": "người Việt Nam"
+   }
+  },
+  {
+   "hanzi": "爱好",
+   "pinyin": "àihào",
+   "hanViet": "ái hảo",
+   "pos": "Danh từ",
+   "vi": "sở thích",
+   "example": {
+    "hanzi": "我的爱好",
+    "pinyin": "wǒ de àihào",
+    "vi": "sở thích của tôi"
+   }
+  },
+  {
+   "hanzi": "音乐",
+   "pinyin": "yīnyuè",
+   "hanViet": "âm nhạc",
+   "pos": "Danh từ",
+   "vi": "âm nhạc",
+   "example": {
+    "hanzi": "听音乐",
+    "pinyin": "tīng yīnyuè",
+    "vi": "nghe nhạc"
+   }
+  },
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "hanViet": "đại gia",
+   "pos": "Đại từ",
+   "vi": "mọi người",
+   "example": {
+    "hanzi": "大家好",
+    "pinyin": "dàjiā hǎo",
+    "vi": "chào mọi người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "岁 nghĩa là gì?",
+   "options": [
+    "tên",
+    "họ là",
+    "sở thích",
+    "tuổi"
+   ],
+   "answer": 3,
+   "explain": "岁 (suì): tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Họ \"Nguyễn\" viết thế nào?",
+   "options": [
+    "阮",
+    "陈",
+    "黎"
+   ],
+   "answer": 0,
+   "explain": "阮 Ruǎn = Nguyễn; 陈 = Trần; 黎 = Lê."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 姓 có bộ gì?",
+   "options": [
+    "女",
+    "亻",
+    "口"
+   ],
+   "answer": 0,
+   "explain": "姓 = 女 + 生."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "姓",
+     "họ là"
+    ],
+    [
+     "音乐",
+     "âm nhạc"
+    ],
+    [
+     "大家",
+     "mọi người"
+    ],
+    [
+     "名字",
+     "tên"
+    ]
+   ],
+   "explain": "姓 họ là · 音乐 âm nhạc · 大家 mọi người · 名字 tên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào hợp để kết bài tự giới thiệu?",
+   "options": [
+    "很高兴认识大家",
+    "我不认识大家",
+    "大家好吗"
+   ],
+   "answer": 0,
+   "explain": "很高兴认识大家 = rất vui được làm quen mọi người."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "阮，叫阮小兰。",
+   "options": [
+    "姓",
+    "性",
+    "星"
+   ],
+   "answer": 0,
+   "vi": "Tôi họ Nguyễn, tên là Nguyễn Tiểu Lan.",
+   "explain": "姓 = họ là."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "在",
+    "北京",
+    "学习汉语"
+   ],
+   "vi": "Tôi học tiếng Hán ở Bắc Kinh.",
+   "explain": "S + 在 + nơi + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "名字",
+   "answer": "míngzi",
+   "vi": "tên",
+   "explain": "名字 đọc là míngzi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爱好",
+   "answer": "àihào",
+   "vi": "sở thích",
+   "explain": "爱好 đọc là àihào."
+  }
+ ]
+}

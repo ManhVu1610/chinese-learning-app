@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-03",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 3,
+ "title": "Hóa ra và vốn dĩ",
+ "desc": "Phân biệt 原来 (hóa ra, vốn là) và 本来 (vốn dĩ, đương nhiên) trong câu kể và câu phát hiện.",
+ "grammar": "原来 · 本来",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lz": {
+   "name": "李哲",
+   "hanViet": "Lý Triết",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lz",
+   "hanzi": "我刚才在楼下看见一个人很像你，原来是你妹妹啊！",
+   "pinyin": "Wǒ gāngcái zài lóu xià kànjiàn yí ge rén hěn xiàng nǐ, yuánlái shì nǐ mèimei a!",
+   "vi": "Lúc nãy mình thấy dưới lầu có người rất giống cậu, hóa ra là em gái cậu!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "对，她昨天来北京玩儿。她本来打算下个月来，可是正好放假，就提前来了。",
+   "pinyin": "Duì, tā zuótiān lái Běijīng wánr. Tā běnlái dǎsuan xià ge yuè lái, kěshì zhènghǎo fàngjià, jiù tíqián lái le.",
+   "vi": "Đúng, hôm qua nó đến Bắc Kinh chơi. Vốn định tháng sau mới đến, nhưng đúng dịp nghỉ nên đến sớm."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "怪不得你这两天这么忙。原来的计划都改了吧？",
+   "pinyin": "Guàibude nǐ zhè liǎng tiān zhème máng. Yuánlái de jìhuà dōu gǎi le ba?",
+   "vi": "Thảo nào hai hôm nay cậu bận thế. Kế hoạch ban đầu đều đổi hết rồi nhỉ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "是啊。我本来想周末去图书馆，现在只好陪她去逛街了。",
+   "pinyin": "Shì a. Wǒ běnlái xiǎng zhōumò qù túshūguǎn, xiànzài zhǐhǎo péi tā qù guàng jiē le.",
+   "vi": "Ừ. Mình vốn định cuối tuần đi thư viện, giờ đành đi dạo phố với nó."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "姐姐陪妹妹，本来就是应该的嘛。",
+   "pinyin": "Jiějie péi mèimei, běnlái jiù shì yīnggāi de ma.",
+   "vi": "Chị đi cùng em, vốn dĩ là điều nên làm mà."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你说得对。对了，你原来不是住在学校东边吗？怎么也在这儿？",
+   "pinyin": "Nǐ shuō de duì. Duì le, nǐ yuánlái bú shì zhù zài xuéxiào dōngbian ma? Zěnme yě zài zhèr?",
+   "vi": "Cậu nói đúng. À, trước đây cậu chẳng phải ở phía đông trường sao? Sao cũng ở đây?"
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "我上个月搬过来了，原来的房子离公司太远。",
+   "pinyin": "Wǒ shàng ge yuè bān guòlái le, yuánlái de fángzi lí gōngsī tài yuǎn.",
+   "vi": "Tháng trước mình chuyển sang đây rồi, nhà cũ cách công ty xa quá."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "原来我们是邻居啊！以后可以常常一起吃饭了。",
+   "pinyin": "Yuánlái wǒmen shì línjū a! Yǐhòu kěyǐ chángcháng yìqǐ chī fàn le.",
+   "vi": "Hóa ra chúng ta là hàng xóm! Sau này có thể thường xuyên ăn cơm cùng nhau rồi."
+  }
+ ],
+ "lecture": [
+  "原来 (phó từ) = hóa ra: phát hiện sự thật trước đó không biết (原来是你妹妹).",
+  "原来 (tính từ, danh từ) = ban đầu, trước đây: 原来的计划, 原来的房子.",
+  "本来 = vốn dĩ, lúc đầu (thường kèm sự thay đổi sau đó): 本来打算……可是…….",
+  "本来就 = vốn dĩ là (lẽ đương nhiên): 本来就应该."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hóa ra",
+   "formula": "原来 + sự thật mới phát hiện",
+   "examples": [
+    {
+     "hanzi": "原来他是你的老师！",
+     "pinyin": "Yuánlái tā shì nǐ de lǎoshī!",
+     "vi": "Hóa ra anh ấy là thầy của cậu!"
+    },
+    {
+     "hanzi": "门没锁，原来他在家。",
+     "pinyin": "Mén méi suǒ, yuánlái tā zài jiā.",
+     "vi": "Cửa không khóa, hóa ra anh ấy ở nhà."
+    }
+   ]
+  },
+  {
+   "title": "Vốn định … nhưng",
+   "formula": "S + 本来 + V，可是 hoặc 但是 + …",
+   "examples": [
+    {
+     "hanzi": "我本来想去，可是下雨了。",
+     "pinyin": "Wǒ běnlái xiǎng qù, kěshì xià yǔ le.",
+     "vi": "Tôi vốn định đi, nhưng trời mưa."
+    },
+    {
+     "hanzi": "他本来不同意，后来同意了。",
+     "pinyin": "Tā běnlái bù tóngyì, hòulái tóngyì le.",
+     "vi": "Anh ấy lúc đầu không đồng ý, sau đó đồng ý."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chỉ 原来 có nghĩa \"hóa ra\"; chỉ 本来 có nghĩa \"lẽ đương nhiên\" (本来就应该)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "原来",
+   "pinyin": "yuánlái",
+   "hanViet": "nguyên lai",
+   "pos": "Phó từ",
+   "vi": "hóa ra; ban đầu",
+   "example": {
+    "hanzi": "原来是你",
+    "pinyin": "yuánlái shì nǐ",
+    "vi": "hóa ra là cậu"
+   }
+  },
+  {
+   "hanzi": "本来",
+   "pinyin": "běnlái",
+   "hanViet": "bản lai",
+   "pos": "Phó từ",
+   "vi": "vốn dĩ",
+   "example": {
+    "hanzi": "本来打算",
+    "pinyin": "běnlái dǎsuan",
+    "vi": "vốn định"
+   }
+  },
+  {
+   "hanzi": "提前",
+   "pinyin": "tíqián",
+   "hanViet": "đề tiền",
+   "pos": "Động từ",
+   "vi": "sớm hơn dự kiến",
+   "example": {
+    "hanzi": "提前来",
+    "pinyin": "tíqián lái",
+    "vi": "đến sớm"
+   }
+  },
+  {
+   "hanzi": "怪不得",
+   "pinyin": "guàibude",
+   "hanViet": "quái bất đắc",
+   "pos": "Phó từ",
+   "vi": "thảo nào",
+   "example": {
+    "hanzi": "怪不得这么忙",
+    "pinyin": "guàibude zhème máng",
+    "vi": "thảo nào bận thế"
+   }
+  },
+  {
+   "hanzi": "计划",
+   "pinyin": "jìhuà",
+   "hanViet": "kế hoạch",
+   "pos": "Danh từ",
+   "vi": "kế hoạch",
+   "example": {
+    "hanzi": "改计划",
+    "pinyin": "gǎi jìhuà",
+    "vi": "đổi kế hoạch"
+   }
+  },
+  {
+   "hanzi": "逛街",
+   "pinyin": "guàng jiē",
+   "hanViet": "cuống nhai",
+   "pos": "Động từ",
+   "vi": "dạo phố",
+   "example": {
+    "hanzi": "去逛街",
+    "pinyin": "qù guàng jiē",
+    "vi": "đi dạo phố"
+   }
+  },
+  {
+   "hanzi": "搬",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Động từ",
+   "vi": "chuyển",
+   "example": {
+    "hanzi": "搬过来",
+    "pinyin": "bān guòlái",
+    "vi": "chuyển sang đây"
+   }
+  },
+  {
+   "hanzi": "邻居",
+   "pinyin": "línjū",
+   "hanViet": "lân cư",
+   "pos": "Danh từ",
+   "vi": "hàng xóm",
+   "example": {
+    "hanzi": "好邻居",
+    "pinyin": "hǎo línjū",
+    "vi": "hàng xóm tốt"
+   }
+  },
+  {
+   "hanzi": "正好",
+   "pinyin": "zhènghǎo",
+   "hanViet": "chính hảo",
+   "pos": "Phó từ",
+   "vi": "vừa đúng lúc",
+   "example": {
+    "hanzi": "正好放假",
+    "pinyin": "zhènghǎo fàngjià",
+    "vi": "đúng dịp nghỉ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Lý Triết chuyển nhà?",
+   "audio": "我上个月搬过来了，原来的房子离公司太远。",
+   "options": [
+    "Nhà cũ xa công ty",
+    "Nhà cũ quá đắt",
+    "Nhà cũ quá nhỏ"
+   ],
+   "answer": 0,
+   "explain": "原来的房子离公司太远."
+  },
+  {
+   "type": "choice",
+   "prompt": "邻居 nghĩa là gì?",
+   "options": [
+    "hàng xóm",
+    "chuyển",
+    "sớm hơn dự kiến",
+    "dạo phố"
+   ],
+   "answer": 0,
+   "explain": "邻居 (línjū): hàng xóm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "门没锁，",
+   "after": "他在家。",
+   "options": [
+    "原来",
+    "本来",
+    "后来"
+   ],
+   "answer": 0,
+   "vi": "Cửa không khóa, hóa ra anh ấy ở nhà.",
+   "explain": "原来 = hóa ra."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "本来",
+    "想去",
+    "可是下雨了"
+   ],
+   "vi": "Tôi vốn định đi, nhưng trời mưa.",
+   "explain": "本来……可是……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "本来",
+     "vốn dĩ"
+    ],
+    [
+     "正好",
+     "vừa đúng lúc"
+    ],
+    [
+     "邻居",
+     "hàng xóm"
+    ],
+    [
+     "搬",
+     "chuyển"
+    ]
+   ],
+   "explain": "本来 vốn dĩ · 正好 vừa đúng lúc · 邻居 hàng xóm · 搬 chuyển."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào dùng đúng?",
+   "options": [
+    "学生本来就应该好好学习。",
+    "学生原来就应该好好学习。",
+    "学生后来就应该好好学习。"
+   ],
+   "answer": 0,
+   "explain": "本来就 = lẽ đương nhiên."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "计划",
+   "answer": "jìhuà",
+   "vi": "kế hoạch",
+   "explain": "计划 đọc là jìhuà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，她昨天来北京玩儿。她本来打算下个月来，可是正好放假，就提前来了。",
+   "pinyin": "Duì, tā zuótiān lái Běijīng wánr. Tā běnlái dǎsuan xià ge yuè lái, kěshì zhènghǎo fàngjià, jiù tíqián lái le.",
+   "vi": "Đúng, hôm qua nó đến Bắc Kinh chơi. Vốn định tháng sau mới đến, nhưng đúng dịp nghỉ nên đến sớm."
+  }
+ ]
+}

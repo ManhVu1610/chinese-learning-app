@@ -1,0 +1,324 @@
+{
+ "id": "hsk1-grammar-listen-14",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 14,
+ "title": "Hỏi đường đến trường",
+ "desc": "Hỏi đường, nói đi từ đâu đến đâu và mất bao lâu.",
+ "grammar": "从……到……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "李华，从你家到学校远吗？",
+   "pinyin": "Lǐ Huá, cóng nǐ jiā dào xuéxiào yuǎn ma?",
+   "vi": "Lý Hoa, từ nhà bạn đến trường có xa không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "不太远。从我家到学校要二十分钟。",
+   "pinyin": "Bú tài yuǎn. Cóng wǒ jiā dào xuéxiào yào èrshí fēnzhōng.",
+   "vi": "Không xa lắm. Từ nhà mình đến trường mất hai mươi phút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你怎么去？",
+   "pinyin": "Nǐ zěnme qù?",
+   "vi": "Bạn đi bằng gì?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我坐公共汽车。你呢？",
+   "pinyin": "Wǒ zuò gōnggòng qìchē. Nǐ ne?",
+   "vi": "Mình đi xe buýt. Còn bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我住在学校旁边，走路五分钟。",
+   "pinyin": "Wǒ zhù zài xuéxiào pángbiān, zǒulù wǔ fēnzhōng.",
+   "vi": "Mình ở cạnh trường, đi bộ năm phút."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "真近！",
+   "pinyin": "Zhēn jìn!",
+   "vi": "Gần thật!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "请问，从学校到火车站怎么走？",
+   "pinyin": "Qǐngwèn, cóng xuéxiào dào huǒchēzhàn zěnme zǒu?",
+   "vi": "Cho hỏi, từ trường đến ga tàu đi thế nào?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "一直往前走，十分钟就到。",
+   "pinyin": "Yìzhí wǎng qián zǒu, shí fēnzhōng jiù dào.",
+   "vi": "Cứ đi thẳng, mười phút là tới."
+  }
+ ],
+ "lecture": [
+  "从 A 到 B = từ A đến B: 从我家到学校.",
+  "Hỏi đường: 从…到…怎么走？ (đi thế nào?); hỏi xa gần: 远吗？",
+  "Mất bao lâu: 要 + thời gian: 要二十分钟.",
+  "请问 (qǐngwèn) = cho hỏi, dùng mở đầu câu hỏi lịch sự với người lạ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từ… đến…",
+   "formula": "从 + A + 到 + B + V / Adj",
+   "examples": [
+    {
+     "hanzi": "从我家到学校很远。",
+     "pinyin": "Cóng wǒ jiā dào xuéxiào hěn yuǎn.",
+     "vi": "Từ nhà tôi đến trường rất xa."
+    },
+    {
+     "hanzi": "从学校到火车站怎么走？",
+     "pinyin": "Cóng xuéxiào dào huǒchēzhàn zěnme zǒu?",
+     "vi": "Từ trường đến ga tàu đi thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Mất bao lâu",
+   "formula": "(从…到…) + 要 + thời gian",
+   "examples": [
+    {
+     "hanzi": "要二十分钟。",
+     "pinyin": "Yào èrshí fēnzhōng.",
+     "vi": "Mất hai mươi phút."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "分 là phút khi nói giờ (七点十分); khoảng thời gian nói 分钟: 二十分钟.",
+  "Không nói 从我家去学校到; 从 và 到 đi thành cặp."
+ ],
+ "vocab": [
+  {
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "hanViet": "tòng",
+   "pos": "Giới từ",
+   "vi": "từ",
+   "example": {
+    "hanzi": "从北京来",
+    "pinyin": "cóng Běijīng lái",
+    "vi": "đến từ Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "hanViet": "đáo",
+   "pos": "Động từ",
+   "vi": "đến",
+   "example": {
+    "hanzi": "我到学校了。",
+    "pinyin": "Wǒ dào xuéxiào le.",
+    "vi": "Tôi đến trường rồi."
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "pos": "Tính từ",
+   "vi": "xa",
+   "example": {
+    "hanzi": "学校很远。",
+    "pinyin": "Xuéxiào hěn yuǎn.",
+    "vi": "Trường rất xa."
+   }
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "hanViet": "cận",
+   "pos": "Tính từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "我家很近。",
+    "pinyin": "Wǒ jiā hěn jìn.",
+    "vi": "Nhà tôi rất gần."
+   }
+  },
+  {
+   "hanzi": "分钟",
+   "pinyin": "fēnzhōng",
+   "hanViet": "phân chung",
+   "pos": "Danh từ",
+   "vi": "phút (khoảng thời gian)",
+   "example": {
+    "hanzi": "五分钟",
+    "pinyin": "wǔ fēnzhōng",
+    "vi": "năm phút"
+   }
+  },
+  {
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "hanViet": "chẩm ma",
+   "pos": "Đại từ",
+   "vi": "thế nào, làm sao",
+   "example": {
+    "hanzi": "怎么走？",
+    "pinyin": "Zěnme zǒu?",
+    "vi": "Đi thế nào?"
+   }
+  },
+  {
+   "hanzi": "请问",
+   "pinyin": "qǐngwèn",
+   "hanViet": "thỉnh vấn",
+   "pos": "Cụm từ",
+   "vi": "cho hỏi",
+   "example": {
+    "hanzi": "请问，你是王老师吗？",
+    "pinyin": "Qǐngwèn, nǐ shì Wáng lǎoshī ma?",
+    "vi": "Cho hỏi, anh là thầy Vương ạ?"
+   }
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "hanViet": "hỏa xa trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu hỏa",
+   "example": {
+    "hanzi": "火车站在哪儿？",
+    "pinyin": "Huǒchēzhàn zài nǎr?",
+    "vi": "Ga tàu ở đâu?"
+   }
+  },
+  {
+   "hanzi": "公共汽车",
+   "pinyin": "gōnggòng qìchē",
+   "hanViet": "công cộng khí xa",
+   "pos": "Danh từ",
+   "vi": "xe buýt",
+   "example": {
+    "hanzi": "我坐公共汽车。",
+    "pinyin": "Wǒ zuò gōnggòng qìchē.",
+    "vi": "Tôi đi xe buýt."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn thời gian bạn nghe được",
+   "audio": "从我家到学校要二十分钟。",
+   "options": [
+    "10 phút",
+    "20 phút",
+    "2 tiếng"
+   ],
+   "answer": 1,
+   "explain": "二十分钟 = hai mươi phút."
+  },
+  {
+   "type": "choice",
+   "prompt": "火车站 nghĩa là gì?",
+   "options": [
+    "ga tàu hỏa",
+    "xa",
+    "gần",
+    "phút (khoảng thời gian)"
+   ],
+   "answer": 0,
+   "explain": "火车站 (huǒchēzhàn): ga tàu hỏa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "从我家",
+   "after": "学校很近。",
+   "options": [
+    "到",
+    "在",
+    "去"
+   ],
+   "answer": 0,
+   "vi": "Từ nhà tôi đến trường rất gần.",
+   "explain": "Cặp 从…到… nghĩa là từ… đến…."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "从",
+    "学校",
+    "到",
+    "火车站",
+    "怎么走"
+   ],
+   "vi": "Từ trường đến ga tàu đi thế nào?",
+   "explain": "从 A 到 B + 怎么走."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "远",
+     "xa"
+    ],
+    [
+     "公共汽车",
+     "xe buýt"
+    ],
+    [
+     "怎么",
+     "thế nào"
+    ],
+    [
+     "请问",
+     "cho hỏi"
+    ]
+   ],
+   "explain": "远 xa · 公共汽车 xe buýt · 怎么 thế nào · 请问 cho hỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào hỏi đường lịch sự?",
+   "options": [
+    "请问，火车站怎么走？",
+    "火车站怎么走请问？",
+    "怎么走火车站？"
+   ],
+   "answer": 0,
+   "explain": "请问 đặt đầu câu; 怎么走 đứng sau địa điểm."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "怎么",
+   "answer": "zěnme",
+   "vi": "thế nào",
+   "explain": "怎么 đọc là zěnme."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不太远。从我家到学校要二十分钟。",
+   "pinyin": "Bú tài yuǎn. Cóng wǒ jiā dào xuéxiào yào èrshí fēnzhōng.",
+   "vi": "Không xa lắm. Từ nhà mình đến trường mất hai mươi phút."
+  }
+ ]
+}

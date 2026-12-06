@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-speaking-26",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 26,
+ "title": "Mua sắm và mặc cả",
+ "desc": "Mua đồ: hỏi cỡ, màu, giá, thử đồ và mặc cả theo cách lịch sự.",
+ "grammar": "便宜点儿",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  },
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "你好，这件外套有大一点儿的吗？",
+   "pinyin": "Nǐ hǎo, zhè jiàn wàitào yǒu dà yìdiǎnr de ma?",
+   "vi": "Chào bạn, chiếc áo khoác này có cỡ to hơn chút không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "有，您穿多大号的？",
+   "pinyin": "Yǒu, nín chuān duō dà hào de?",
+   "vi": "Có ạ, chị mặc cỡ bao nhiêu?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "中号的。有没有别的颜色？",
+   "pinyin": "Zhōng hào de. Yǒu méiyǒu bié de yánsè?",
+   "vi": "Cỡ M. Có màu khác không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "还有灰色和咖啡色的。试衣间在那边。",
+   "pinyin": "Hái yǒu huīsè hé kāfēisè de. Shìyījiān zài nàbiān.",
+   "vi": "Còn màu xám và màu nâu. Phòng thử đồ ở bên kia."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "灰色的挺合适的。多少钱？",
+   "pinyin": "Huīsè de tǐng héshì de. Duōshao qián?",
+   "vi": "Màu xám khá vừa. Bao nhiêu tiền?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "原价六百，现在打八折，四百八。",
+   "pinyin": "Yuánjià liùbǎi, xiànzài dǎ bā zhé, sìbǎi bā.",
+   "vi": "Giá gốc sáu trăm, giờ giảm 20%, bốn trăm tám mươi."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "四百行不行？我是你们的老顾客了。",
+   "pinyin": "Sìbǎi xíng bu xíng? Wǒ shì nǐmen de lǎo gùkè le.",
+   "vi": "Bốn trăm được không? Tôi là khách quen rồi mà."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "最低四百五，再送您一条围巾。",
+   "pinyin": "Zuì dī sìbǎi wǔ, zài sòng nín yì tiáo wéijīn.",
+   "vi": "Thấp nhất bốn trăm năm mươi, tặng thêm chị một chiếc khăn quàng."
+  }
+ ],
+ "lecture": [
+  "Hỏi hàng: 有……的吗? 有没有别的颜色/大一点儿的?",
+  "Cỡ: 大号/中号/小号, 穿多大号的?",
+  "Giảm giá: 打八折 = trả 80% giá (giảm 20%); 原价 = giá gốc.",
+  "Mặc cả: 数字 + 行不行? / 便宜点儿吧 / 我是老顾客了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi lựa chọn khác",
+   "formula": "有没有 + 别的颜色/大一点儿的？",
+   "examples": [
+    {
+     "hanzi": "有没有小一点儿的？",
+     "pinyin": "Yǒu méiyǒu xiǎo yìdiǎnr de?",
+     "vi": "Có cái nhỏ hơn chút không?"
+    },
+    {
+     "hanzi": "这双鞋有黑色的吗？",
+     "pinyin": "Zhè shuāng xié yǒu hēisè de ma?",
+     "vi": "Đôi giày này có màu đen không?"
+    }
+   ]
+  },
+  {
+   "title": "Giảm giá",
+   "formula": "打 + số + 折",
+   "examples": [
+    {
+     "hanzi": "全部打九折。",
+     "pinyin": "Quánbù dǎ jiǔ zhé.",
+     "vi": "Tất cả giảm 10%."
+    },
+    {
+     "hanzi": "打完折多少钱？",
+     "pinyin": "Dǎ wán zhé duōshao qián?",
+     "vi": "Giảm giá xong bao nhiêu tiền?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "打八折 nghĩa là trả 80%, không phải giảm 80% — người Việt hay nhầm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "外套",
+   "pinyin": "wàitào",
+   "hanViet": "ngoại sáo",
+   "pos": "Danh từ",
+   "vi": "áo khoác",
+   "example": {
+    "hanzi": "穿外套",
+    "pinyin": "chuān wàitào",
+    "vi": "mặc áo khoác"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "cỡ, số",
+   "example": {
+    "hanzi": "中号",
+    "pinyin": "zhōng hào",
+    "vi": "cỡ M"
+   }
+  },
+  {
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "hanViet": "nhan sắc",
+   "pos": "Danh từ",
+   "vi": "màu sắc",
+   "example": {
+    "hanzi": "什么颜色",
+    "pinyin": "shénme yánsè",
+    "vi": "màu gì"
+   }
+  },
+  {
+   "hanzi": "试衣间",
+   "pinyin": "shìyījiān",
+   "hanViet": "thí y gian",
+   "pos": "Danh từ",
+   "vi": "phòng thử đồ",
+   "example": {
+    "hanzi": "去试衣间",
+    "pinyin": "qù shìyījiān",
+    "vi": "vào phòng thử đồ"
+   }
+  },
+  {
+   "hanzi": "原价",
+   "pinyin": "yuánjià",
+   "hanViet": "nguyên giá",
+   "pos": "Danh từ",
+   "vi": "giá gốc",
+   "example": {
+    "hanzi": "原价一百",
+    "pinyin": "yuánjià yìbǎi",
+    "vi": "giá gốc một trăm"
+   }
+  },
+  {
+   "hanzi": "打折",
+   "pinyin": "dǎ zhé",
+   "hanViet": "đả chiết",
+   "pos": "Động từ",
+   "vi": "giảm giá",
+   "example": {
+    "hanzi": "打八折",
+    "pinyin": "dǎ bā zhé",
+    "vi": "giảm 20%"
+   }
+  },
+  {
+   "hanzi": "顾客",
+   "pinyin": "gùkè",
+   "hanViet": "cố khách",
+   "pos": "Danh từ",
+   "vi": "khách hàng",
+   "example": {
+    "hanzi": "老顾客",
+    "pinyin": "lǎo gùkè",
+    "vi": "khách quen"
+   }
+  },
+  {
+   "hanzi": "围巾",
+   "pinyin": "wéijīn",
+   "hanViet": "vi cân",
+   "pos": "Danh từ",
+   "vi": "khăn quàng",
+   "example": {
+    "hanzi": "一条围巾",
+    "pinyin": "yì tiáo wéijīn",
+    "vi": "một chiếc khăn quàng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Giá cuối cùng của chiếc áo là bao nhiêu?",
+   "audio": "最低四百五，再送您一条围巾。",
+   "options": [
+    "450 tệ",
+    "400 tệ",
+    "480 tệ"
+   ],
+   "answer": 0,
+   "explain": "最低四百五."
+  },
+  {
+   "type": "choice",
+   "prompt": "打折 nghĩa là gì?",
+   "options": [
+    "khách hàng",
+    "áo khoác",
+    "giảm giá",
+    "giá gốc"
+   ],
+   "answer": 2,
+   "explain": "打折 (dǎ zhé): giảm giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi có cỡ nhỏ hơn không. Bạn nói gì?",
+   "options": [
+    "有没有小一点儿的？",
+    "有没有大一点儿的？",
+    "这件太小了。"
+   ],
+   "answer": 0,
+   "explain": "小一点儿的."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"打八折\" nghĩa là gì?",
+   "options": [
+    "Trả 80% giá",
+    "Giảm 80%",
+    "Giảm 8 tệ"
+   ],
+   "answer": 0,
+   "explain": "打八折 = trả 80%."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "号",
+     "cỡ"
+    ],
+    [
+     "围巾",
+     "khăn quàng"
+    ],
+    [
+     "外套",
+     "áo khoác"
+    ],
+    [
+     "颜色",
+     "màu sắc"
+    ]
+   ],
+   "explain": "号 cỡ · 围巾 khăn quàng · 外套 áo khoác · 颜色 màu sắc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这件",
+    "外套",
+    "有",
+    "大一点儿",
+    "的",
+    "吗"
+   ],
+   "vi": "Chiếc áo khoác này có cỡ to hơn chút không?",
+   "explain": "有……的吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "围巾",
+   "answer": "wéijīn",
+   "vi": "khăn quàng",
+   "explain": "围巾 đọc là wéijīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，这件外套有大一点儿的吗？",
+   "pinyin": "Nǐ hǎo, zhè jiàn wàitào yǒu dà yìdiǎnr de ma?",
+   "vi": "Chào bạn, chiếc áo khoác này có cỡ to hơn chút không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "还有灰色和咖啡色的。试衣间在那边。",
+   "pinyin": "Hái yǒu huīsè hé kāfēisè de. Shìyījiān zài nàbiān.",
+   "vi": "Còn màu xám và màu nâu. Phòng thử đồ ở bên kia."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "四百行不行？我是你们的老顾客了。",
+   "pinyin": "Sìbǎi xíng bu xíng? Wǒ shì nǐmen de lǎo gùkè le.",
+   "vi": "Bốn trăm được không? Tôi là khách quen rồi mà."
+  }
+ ]
+}

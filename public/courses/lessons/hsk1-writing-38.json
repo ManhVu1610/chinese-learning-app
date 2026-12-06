@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-38",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 38,
+ "title": "Viết tin nhắn ngắn",
+ "desc": "Viết tin nhắn hẹn gặp có đủ thời gian, địa điểm và cách trả lời lịch sự.",
+ "grammar": "短信",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "老师，我想给朋友写短信，可以帮我看看吗？",
+   "pinyin": "Lǎoshī, wǒ xiǎng gěi péngyou xiě duǎnxìn, kěyǐ bāng wǒ kànkan ma?",
+   "vi": "Thưa cô, em muốn viết tin nhắn cho bạn, cô xem giúp em được không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好。短信要短，先写对方的名字。",
+   "pinyin": "Hǎo. Duǎnxìn yào duǎn, xiān xiě duìfāng de míngzi.",
+   "vi": "Được. Tin nhắn phải ngắn, viết tên người nhận trước."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“小兰：明天下午三点我们在学校门口见，好吗？”",
+   "pinyin": "“Xiǎo Lán: míngtiān xiàwǔ sān diǎn wǒmen zài xuéxiào ménkǒu jiàn, hǎo ma?”",
+   "vi": "\"Tiểu Lan: 3 giờ chiều mai chúng ta gặp ở cổng trường nhé?\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！时间、地点都很清楚。最后写你的名字。",
+   "pinyin": "Hěn hǎo! Shíjiān, dìdiǎn dōu hěn qīngchu. Zuìhòu xiě nǐ de míngzi.",
+   "vi": "Rất tốt! Thời gian, địa điểm đều rõ ràng. Cuối cùng ký tên em."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "写“大卫”。如果她不能来呢？",
+   "pinyin": "Xiě “Dàwèi”. Rúguǒ tā bù néng lái ne?",
+   "vi": "Ký \"Đại Vệ\". Nếu bạn ấy không đến được thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "她会回短信：“对不起，我明天没有时间。”",
+   "pinyin": "Tā huì huí duǎnxìn: “Duìbuqǐ, wǒ míngtiān méiyǒu shíjiān.”",
+   "vi": "Bạn ấy sẽ nhắn lại: \"Xin lỗi, mai mình không có thời gian.\""
+  }
+ ],
+ "lecture": [
+  "Bố cục tin nhắn: tên người nhận + dấu hai chấm \"：\" → nội dung → ký tên.",
+  "Trật tự câu hẹn: thời gian → (ai) → 在 + địa điểm → động từ: 明天下午三点我们在门口见.",
+  "Kết tin nhắn hỏi ý kiến bằng 好吗？ hoặc 可以吗？",
+  "Từ chối lịch sự: 对不起，我…没有时间。 Đáp lại: 没关系！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hẹn gặp",
+   "formula": "thời gian + 在 + nơi + 见",
+   "examples": [
+    {
+     "hanzi": "门口见",
+     "pinyin": "ménkǒu jiàn",
+     "vi": "gặp ở cổng"
+    }
+   ]
+  },
+  {
+   "title": "Xin lỗi và đáp",
+   "formula": "对不起 → 没关系",
+   "examples": [
+    {
+     "hanzi": "没关系",
+     "pinyin": "méi guānxi",
+     "vi": "không sao"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thời gian trong tiếng Trung luôn đứng trước động từ, không đặt ở cuối câu như tiếng Việt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "短信",
+   "pinyin": "duǎnxìn",
+   "hanViet": "đoản tín",
+   "pos": "Danh từ",
+   "vi": "tin nhắn",
+   "example": {
+    "hanzi": "写短信",
+    "pinyin": "xiě duǎnxìn",
+    "vi": "viết tin nhắn"
+   }
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "hanViet": "kiến",
+   "pos": "Động từ",
+   "vi": "gặp",
+   "example": {
+    "hanzi": "明天见",
+    "pinyin": "míngtiān jiàn",
+    "vi": "mai gặp"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cổng, cửa",
+   "example": {
+    "hanzi": "学校门口",
+    "pinyin": "xuéxiào ménkǒu",
+    "vi": "cổng trường"
+   }
+  },
+  {
+   "hanzi": "地点",
+   "pinyin": "dìdiǎn",
+   "hanViet": "địa điểm",
+   "pos": "Danh từ",
+   "vi": "địa điểm",
+   "example": {
+    "hanzi": "见面地点",
+    "pinyin": "jiànmiàn dìdiǎn",
+    "vi": "địa điểm gặp"
+   }
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "hanViet": "thanh sở",
+   "pos": "Tính từ",
+   "vi": "rõ ràng",
+   "example": {
+    "hanzi": "很清楚",
+    "pinyin": "hěn qīngchu",
+    "vi": "rất rõ"
+   }
+  },
+  {
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "hanViet": "đối bất khởi",
+   "pos": "Động từ",
+   "vi": "xin lỗi",
+   "example": {
+    "hanzi": "对不起，我来晚了",
+    "pinyin": "duìbuqǐ, wǒ lái wǎn le",
+    "vi": "xin lỗi, tôi đến muộn"
+   }
+  },
+  {
+   "hanzi": "没关系",
+   "pinyin": "méi guānxi",
+   "hanViet": "một quan hệ",
+   "pos": "Cụm từ",
+   "vi": "không sao",
+   "example": {
+    "hanzi": "没关系！",
+    "pinyin": "méi guānxi!",
+    "vi": "không sao đâu!"
+   }
+  },
+  {
+   "hanzi": "回",
+   "pinyin": "huí",
+   "hanViet": "hồi",
+   "pos": "Động từ",
+   "vi": "trả lời (tin); về",
+   "example": {
+    "hanzi": "回短信",
+    "pinyin": "huí duǎnxìn",
+    "vi": "nhắn lại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "没关系 nghĩa là gì?",
+   "options": [
+    "trả lời (tin)",
+    "địa điểm",
+    "không sao",
+    "xin lỗi"
+   ],
+   "answer": 2,
+   "explain": "没关系 (méi guānxi): không sao."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong câu hẹn, thời gian đứng ở đâu?",
+   "options": [
+    "Trước địa điểm và động từ",
+    "Sau động từ",
+    "Cuối câu"
+   ],
+   "answer": 0,
+   "explain": "Thời gian đứng trước: 明天三点在门口见."
+  },
+  {
+   "type": "choice",
+   "prompt": "Sau tên người nhận tin nhắn dùng dấu gì?",
+   "options": [
+    "Dấu hai chấm",
+    "Dấu chấm hỏi",
+    "Dấu chấm than"
+   ],
+   "answer": 0,
+   "explain": "Ví dụ: 小兰：…"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "对不起",
+     "xin lỗi"
+    ],
+    [
+     "见",
+     "gặp"
+    ],
+    [
+     "清楚",
+     "rõ ràng"
+    ],
+    [
+     "没关系",
+     "không sao"
+    ]
+   ],
+   "explain": "对不起 xin lỗi · 见 gặp · 清楚 rõ ràng · 没关系 không sao."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào từ chối lịch sự?",
+   "options": [
+    "对不起，我没有时间",
+    "我不想去",
+    "你别来"
+   ],
+   "answer": 0,
+   "explain": "对不起 + lý do là cách từ chối lịch sự."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "明天",
+   "after": "！",
+   "options": [
+    "见",
+    "现",
+    "贝"
+   ],
+   "answer": 0,
+   "vi": "Mai gặp nhé!",
+   "explain": "明天见 = mai gặp."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "明天",
+    "在门口",
+    "见"
+   ],
+   "vi": "Mai chúng ta gặp ở cổng.",
+   "explain": "S + thời gian + 在 + nơi + 见."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "短信",
+   "answer": "duǎnxìn",
+   "vi": "tin nhắn",
+   "explain": "短信 đọc là duǎnxìn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "没关系",
+   "answer": "méi guānxi",
+   "vi": "không sao",
+   "explain": "没关系 đọc là méi guānxi."
+  }
+ ]
+}

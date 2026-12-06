@@ -1,0 +1,315 @@
+{
+ "id": "hsk1-speaking-41",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 41,
+ "title": "Ôn: giới thiệu bản thân",
+ "desc": "Nói trọn một đoạn tự giới thiệu: tên, tuổi, quê, nghề, gia đình.",
+ "grammar": "是 · 叫 · 岁",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大家好！我叫王明，今年二十一岁。",
+   "pinyin": "Dàjiā hǎo! Wǒ jiào Wáng Míng, jīnnián èrshíyī suì.",
+   "vi": "Chào mọi người! Mình tên Vương Minh, năm nay hai mươi mốt tuổi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我是上海人，现在是大学生。",
+   "pinyin": "Wǒ shì Shànghǎi rén, xiànzài shì dàxuéshēng.",
+   "vi": "Mình là người Thượng Hải, hiện là sinh viên."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我家有三口人：爸爸、妈妈和我。",
+   "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.",
+   "vi": "Nhà mình có ba người: bố, mẹ và mình."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我喜欢踢足球，也喜欢听音乐。",
+   "pinyin": "Wǒ xǐhuan tī zúqiú, yě xǐhuan tīng yīnyuè.",
+   "vi": "Mình thích đá bóng, cũng thích nghe nhạc."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你会说英语吗？",
+   "pinyin": "Nǐ huì shuō Yīngyǔ ma?",
+   "vi": "Bạn biết nói tiếng Anh không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "会一点儿。认识大家很高兴！",
+   "pinyin": "Huì yìdiǎnr. Rènshi dàjiā hěn gāoxìng!",
+   "vi": "Biết một chút. Rất vui được làm quen với mọi người!"
+  }
+ ],
+ "lecture": [
+  "Bài ôn: gom các mẫu câu tự giới thiệu đã luyện.",
+  "Thứ tự gợi ý: chào → tên, tuổi → quê → nghề → gia đình → sở thích → câu kết.",
+  "Luyện nói to cả đoạn 3 lần, mỗi lần nhanh hơn một chút."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tên, tuổi",
+   "formula": "我叫……，今年……岁",
+   "examples": [
+    {
+     "hanzi": "我叫阮兰，今年二十岁。",
+     "pinyin": "Wǒ jiào Ruǎn Lán, jīnnián èrshí suì.",
+     "vi": "Tôi tên Nguyễn Lan, năm nay hai mươi tuổi."
+    }
+   ]
+  },
+  {
+   "title": "Quê, nghề",
+   "formula": "我是……人，是……",
+   "examples": [
+    {
+     "hanzi": "我是越南人，是老师。",
+     "pinyin": "Wǒ shì Yuènán rén, shì lǎoshī.",
+     "vi": "Tôi là người Việt Nam, là giáo viên."
+    }
+   ]
+  },
+  {
+   "title": "Gia đình",
+   "formula": "我家有……口人",
+   "examples": [
+    {
+     "hanzi": "我家有四口人。",
+     "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+     "vi": "Nhà tôi có bốn người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu kết hay dùng: 认识大家很高兴 / 谢谢大家."
+ ],
+ "vocab": [
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "hanViet": "đại gia",
+   "pos": "Đại từ",
+   "vi": "mọi người",
+   "example": {
+    "hanzi": "大家好！",
+    "pinyin": "Dàjiā hǎo!",
+    "vi": "Chào mọi người!"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "tên là",
+   "example": {
+    "hanzi": "我叫王明。",
+    "pinyin": "Wǒ jiào Wáng Míng.",
+    "vi": "Tôi tên Vương Minh."
+   }
+  },
+  {
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "hanViet": "tuế",
+   "pos": "Lượng từ",
+   "vi": "tuổi",
+   "example": {
+    "hanzi": "二十岁",
+    "pinyin": "èrshí suì",
+    "vi": "hai mươi tuổi"
+   }
+  },
+  {
+   "hanzi": "大学生",
+   "pinyin": "dàxuéshēng",
+   "hanViet": "đại học sinh",
+   "pos": "Danh từ",
+   "vi": "sinh viên",
+   "example": {
+    "hanzi": "我是大学生。",
+    "pinyin": "Wǒ shì dàxuéshēng.",
+    "vi": "Tôi là sinh viên."
+   }
+  },
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "người (trong nhà)",
+   "example": {
+    "hanzi": "三口人",
+    "pinyin": "sān kǒu rén",
+    "vi": "ba người"
+   }
+  },
+  {
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "hanViet": "Anh ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Anh",
+   "example": {
+    "hanzi": "说英语",
+    "pinyin": "shuō Yīngyǔ",
+    "vi": "nói tiếng Anh"
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "quen biết",
+   "example": {
+    "hanzi": "认识你很高兴。",
+    "pinyin": "Rènshi nǐ hěn gāoxìng.",
+    "vi": "Rất vui được làm quen."
+   }
+  },
+  {
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "hanViet": "cao hứng",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "很高兴",
+    "pinyin": "hěn gāoxìng",
+    "vi": "rất vui"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh bao nhiêu tuổi?",
+   "audio": "大家好！我叫王明，今年二十一岁。",
+   "options": [
+    "12 tuổi",
+    "21 tuổi",
+    "20 tuổi"
+   ],
+   "answer": 1,
+   "explain": "二十一 = 21."
+  },
+  {
+   "type": "choice",
+   "prompt": "英语 nghĩa là gì?",
+   "options": [
+    "tiếng Anh",
+    "quen biết",
+    "tuổi",
+    "người (trong nhà)"
+   ],
+   "answer": 0,
+   "explain": "英语 (Yīngyǔ): tiếng Anh."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: nhà Vương Minh có mấy người?",
+   "audio": "我家有三口人：爸爸、妈妈和我。",
+   "options": [
+    "2 người",
+    "3 người",
+    "4 người"
+   ],
+   "answer": 1,
+   "explain": "三口人 = ba người."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Kết thúc phần tự giới thiệu trước lớp. Câu nào hợp?",
+   "options": [
+    "认识大家很高兴！",
+    "对不起大家！",
+    "大家再见吗？"
+   ],
+   "answer": 0,
+   "explain": "认识大家很高兴 là câu kết lịch sự."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "英语",
+     "tiếng Anh"
+    ],
+    [
+     "认识",
+     "quen biết"
+    ],
+    [
+     "叫",
+     "tên là"
+    ],
+    [
+     "高兴",
+     "vui"
+    ]
+   ],
+   "explain": "英语 tiếng Anh · 认识 quen biết · 叫 tên là · 高兴 vui."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "家",
+    "有",
+    "四口人"
+   ],
+   "vi": "Nhà tôi có bốn người.",
+   "explain": "我家有 + số + 口人."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "高兴",
+   "answer": "gāoxìng",
+   "vi": "vui",
+   "explain": "高兴 đọc là gāoxìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大家好！我叫王明，今年二十一岁。",
+   "pinyin": "Dàjiā hǎo! Wǒ jiào Wáng Míng, jīnnián èrshíyī suì.",
+   "vi": "Chào mọi người! Mình tên Vương Minh, năm nay hai mươi mốt tuổi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我家有三口人：爸爸、妈妈和我。",
+   "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.",
+   "vi": "Nhà mình có ba người: bố, mẹ và mình."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我喜欢踢足球，也喜欢听音乐。",
+   "pinyin": "Wǒ xǐhuan tī zúqiú, yě xǐhuan tīng yīnyuè.",
+   "vi": "Mình thích đá bóng, cũng thích nghe nhạc."
+  }
+ ]
+}

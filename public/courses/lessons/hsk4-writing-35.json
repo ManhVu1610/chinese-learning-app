@@ -1,0 +1,305 @@
+{
+ "id": "hsk4-writing-35",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 35,
+ "title": "Đề HSK 4: sắp xếp thành câu (2)",
+ "desc": "Luyện các câu khó trong 完成句子: câu 把, 被, 比, bổ ngữ và câu có 是……的.",
+ "grammar": "完成句子",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们练习比较难的句子。看到\"把\"或者\"被\"，你先想什么？",
+   "pinyin": "Jīntiān wǒmen liànxí bǐjiào nán de jùzi. Kàndào \"bǎ\" huòzhě \"bèi\", nǐ xiān xiǎng shénme?",
+   "vi": "Hôm nay luyện câu khó hơn. Thấy \"把\" hoặc \"被\", em nghĩ đến gì trước?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"把\"后面是宾语，动词后面一定要有别的成分，比如\"了、完、好、到\"。",
+   "pinyin": "\"Bǎ\" hòumiàn shì bīnyǔ, dòngcí hòumiàn yídìng yào yǒu bié de chéngfèn, bǐrú \"le, wán, hǎo, dào\".",
+   "vi": "Sau \"把\" là tân ngữ, sau động từ nhất định phải có thành phần khác như \"了, 完, 好, 到\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。\"被\"字句也一样：\"我的自行车被弟弟骑走了\"。",
+   "pinyin": "Hěn hǎo. \"Bèi\" zì jù yě yíyàng: \"Wǒ de zìxíngchē bèi dìdi qí zǒu le\".",
+   "vi": "Rất tốt. Câu \"被\" cũng vậy: \"我的自行车被弟弟骑走了\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果有\"比\"呢？比如\"今年、比、热、去年、更、夏天的\"。",
+   "pinyin": "Rúguǒ yǒu \"bǐ\" ne? Bǐrú \"jīnnián, bǐ, rè, qùnián, gèng, xiàtiān de\".",
+   "vi": "Nếu có \"比\" thì sao? Ví dụ \"今年、比、热、去年、更、夏天的\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "先找比较的两个东西：今年夏天和去年。\"更\"放在形容词前面：\"今年夏天比去年更热\"。",
+   "pinyin": "Xiān zhǎo bǐjiào de liǎng ge dōngxi: jīnnián xiàtiān hé qùnián. \"Gèng\" fàng zài xíngróngcí qiánmiàn: \"Jīnnián xiàtiān bǐ qùnián gèng rè\".",
+   "vi": "Tìm hai thứ được so sánh: hè năm nay và năm ngoái. \"更\" đặt trước tính từ: \"今年夏天比去年更热\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"夏天的\"这个词怎么用呢？哦，\"今年的夏天\"。",
+   "pinyin": "\"Xiàtiān de\" zhège cí zěnme yòng ne? Ò, \"jīnnián de xiàtiān\".",
+   "vi": "\"夏天的\" dùng thế nào nhỉ? À, là \"今年的夏天\"."
+  }
+ ],
+ "lecture": [
+  "Câu 把: S + 把 + O + V + thành phần khác (了/完/好/到/在…).",
+  "Câu 被: S (bị) + 被 + người làm + V + thành phần khác.",
+  "Câu 比: A + 比 + B + (更/还) + Adj; không dùng 很/非常.",
+  "Câu 是……的: nhấn mạnh thời gian, nơi chốn, cách thức của việc đã xảy ra."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh",
+   "formula": "A + 比 + B + 更 + Adj",
+   "examples": [
+    {
+     "hanzi": "今年的夏天比去年更热。",
+     "pinyin": "Jīnnián de xiàtiān bǐ qùnián gèng rè.",
+     "vi": "Mùa hè năm nay nóng hơn năm ngoái."
+    }
+   ]
+  },
+  {
+   "title": "Câu 被",
+   "formula": "S + 被 + người + V + bổ ngữ + 了",
+   "examples": [
+    {
+     "hanzi": "我的自行车被弟弟骑走了。",
+     "pinyin": "Wǒ de zìxíngchē bèi dìdi qí zǒu le.",
+     "vi": "Xe đạp của tôi bị em trai đạp đi mất rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: \"他比我很高\" ✗ → \"他比我高得多\" ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "成分",
+   "pinyin": "chéngfèn",
+   "hanViet": "thành phần",
+   "pos": "Danh từ",
+   "vi": "thành phần",
+   "example": {
+    "hanzi": "句子成分",
+    "pinyin": "jùzi chéngfèn",
+    "vi": "thành phần câu"
+   }
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "hanViet": "tự hành xa",
+   "pos": "Danh từ",
+   "vi": "xe đạp",
+   "example": {
+    "hanzi": "骑自行车",
+    "pinyin": "qí zìxíngchē",
+    "vi": "đi xe đạp"
+   }
+  },
+  {
+   "hanzi": "更",
+   "pinyin": "gèng",
+   "hanViet": "cánh",
+   "pos": "Phó từ",
+   "vi": "càng, hơn",
+   "example": {
+    "hanzi": "更热",
+    "pinyin": "gèng rè",
+    "vi": "nóng hơn"
+   }
+  },
+  {
+   "hanzi": "宾语",
+   "pinyin": "bīnyǔ",
+   "hanViet": "tân ngữ",
+   "pos": "Danh từ",
+   "vi": "tân ngữ",
+   "example": {
+    "hanzi": "找宾语",
+    "pinyin": "zhǎo bīnyǔ",
+    "vi": "tìm tân ngữ"
+   }
+  },
+  {
+   "hanzi": "比较",
+   "pinyin": "bǐjiào",
+   "hanViet": "tỷ giảo",
+   "pos": "Phó từ",
+   "vi": "tương đối",
+   "example": {
+    "hanzi": "比较难",
+    "pinyin": "bǐjiào nán",
+    "vi": "khá khó"
+   }
+  },
+  {
+   "hanzi": "骑",
+   "pinyin": "qí",
+   "hanViet": "kỵ",
+   "pos": "Động từ",
+   "vi": "cưỡi, đạp",
+   "example": {
+    "hanzi": "骑走了",
+    "pinyin": "qí zǒu le",
+    "vi": "đạp đi mất"
+   }
+  },
+  {
+   "hanzi": "打扫",
+   "pinyin": "dǎsǎo",
+   "hanViet": "đả tảo",
+   "pos": "Động từ",
+   "vi": "quét dọn",
+   "example": {
+    "hanzi": "打扫干净",
+    "pinyin": "dǎsǎo gānjìng",
+    "vi": "dọn sạch"
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch sẽ",
+   "example": {
+    "hanzi": "很干净",
+    "pinyin": "hěn gānjìng",
+    "vi": "rất sạch"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "打扫 nghĩa là gì?",
+   "options": [
+    "càng",
+    "thành phần",
+    "xe đạp",
+    "quét dọn"
+   ],
+   "answer": 3,
+   "explain": "打扫 (dǎsǎo): quét dọn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我把房间打扫干净了。",
+    "我把房间打扫。",
+    "我打扫把房间干净了。"
+   ],
+   "answer": 0,
+   "explain": "Sau động từ trong câu 把 cần bổ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "今年的夏天比去年更热。",
+    "今年的夏天比去年很热。",
+    "今年的夏天更比去年热。"
+   ],
+   "answer": 0,
+   "explain": "比 không đi với 很; 更 trước tính từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "打扫",
+     "quét dọn"
+    ],
+    [
+     "成分",
+     "thành phần"
+    ],
+    [
+     "更",
+     "càng"
+    ],
+    [
+     "自行车",
+     "xe đạp"
+    ]
+   ],
+   "explain": "打扫 quét dọn · 成分 thành phần · 更 càng · 自行车 xe đạp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我是坐飞机来的。",
+    "我是来坐飞机的。",
+    "我坐飞机是的来。"
+   ],
+   "answer": 0,
+   "explain": "是 + cách thức + V + 的."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "那本书",
+   "after": "同学借走了。",
+   "options": [
+    "被",
+    "把",
+    "比"
+   ],
+   "answer": 0,
+   "vi": "Cuốn sách đó bị bạn cùng lớp mượn mất rồi.",
+   "explain": "Câu bị động 被."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请你",
+    "把",
+    "这些材料",
+    "放在",
+    "桌子上"
+   ],
+   "vi": "Bạn hãy đặt những tài liệu này lên bàn.",
+   "explain": "把 + O + V + 在 + nơi chốn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "自行车",
+   "answer": "zìxíngchē",
+   "vi": "xe đạp",
+   "explain": "自行车 đọc là zìxíngchē."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "比较",
+   "answer": "bǐjiào",
+   "vi": "tương đối",
+   "explain": "比较 đọc là bǐjiào."
+  }
+ ]
+}

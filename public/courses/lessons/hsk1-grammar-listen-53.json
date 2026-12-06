@@ -1,0 +1,329 @@
+{
+ "id": "hsk1-grammar-listen-53",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 53,
+ "title": "Mất bao lâu",
+ "desc": "Hỏi và nói thời gian kéo dài bằng 多长时间.",
+ "grammar": "多长时间",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，你从家到学校要多长时间？",
+   "pinyin": "Dàwèi, nǐ cóng jiā dào xuéxiào yào duō cháng shíjiān?",
+   "vi": "David, từ nhà bạn đến trường mất bao lâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "坐地铁要二十分钟。",
+   "pinyin": "Zuò dìtiě yào èrshí fēnzhōng.",
+   "vi": "Đi tàu điện ngầm mất hai mươi phút."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你每天学习多长时间汉语？",
+   "pinyin": "Nǐ měi tiān xuéxí duō cháng shíjiān Hànyǔ?",
+   "vi": "Mỗi ngày bạn học tiếng Trung bao lâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "两个小时。",
+   "pinyin": "Liǎng ge xiǎoshí.",
+   "vi": "Hai tiếng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你来北京多长时间了？",
+   "pinyin": "Nǐ lái Běijīng duō cháng shíjiān le?",
+   "vi": "Bạn đến Bắc Kinh bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "三个月了。",
+   "pinyin": "Sān ge yuè le.",
+   "vi": "Ba tháng rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "时间过得真快！",
+   "pinyin": "Shíjiān guò de zhēn kuài!",
+   "vi": "Thời gian trôi nhanh thật!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "是啊，我很喜欢这儿。",
+   "pinyin": "Shì a, wǒ hěn xǐhuan zhèr.",
+   "vi": "Đúng thế, mình rất thích ở đây."
+  }
+ ],
+ "lecture": [
+  "多长时间 = bao lâu, hỏi khoảng thời gian kéo dài.",
+  "Trả lời bằng khoảng thời gian: 二十分钟, 两个小时, 三天, 三个月.",
+  "Thời lượng đứng sau động từ: 学习两个小时.",
+  "从 A 到 B = từ A đến B: 从家到学校."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi bao lâu",
+   "formula": "S + V + 多长时间？",
+   "examples": [
+    {
+     "hanzi": "坐车要多长时间？",
+     "pinyin": "Zuò chē yào duō cháng shíjiān?",
+     "vi": "Đi xe mất bao lâu?"
+    }
+   ]
+  },
+  {
+   "title": "Nói thời lượng",
+   "formula": "V + thời lượng (+ O)",
+   "examples": [
+    {
+     "hanzi": "我每天学习两个小时。",
+     "pinyin": "Wǒ měi tiān xuéxí liǎng ge xiǎoshí.",
+     "vi": "Mỗi ngày tôi học hai tiếng."
+    }
+   ]
+  },
+  {
+   "title": "Từ đâu đến đâu",
+   "formula": "从 + A + 到 + B",
+   "examples": [
+    {
+     "hanzi": "从家到公司要半个小时。",
+     "pinyin": "Cóng jiā dào gōngsī yào bàn ge xiǎoshí.",
+     "vi": "Từ nhà đến công ty mất nửa tiếng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "几点 hỏi thời điểm (lúc mấy giờ); 多长时间 hỏi khoảng thời gian (bao lâu).",
+  "小时 cần lượng từ 个: 两个小时; 分钟 thì không cần: 二十分钟."
+ ],
+ "vocab": [
+  {
+   "hanzi": "多长时间",
+   "pinyin": "duō cháng shíjiān",
+   "hanViet": "đa trường thời gian",
+   "pos": "Cụm từ",
+   "vi": "bao lâu",
+   "example": {
+    "hanzi": "你等了多长时间？",
+    "pinyin": "Nǐ děng le duō cháng shíjiān?",
+    "vi": "Bạn đợi bao lâu rồi?"
+   }
+  },
+  {
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "hanViet": "thời gian",
+   "pos": "Danh từ",
+   "vi": "thời gian",
+   "example": {
+    "hanzi": "我没有时间。",
+    "pinyin": "Wǒ méiyǒu shíjiān.",
+    "vi": "Tôi không có thời gian."
+   }
+  },
+  {
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "hanViet": "tòng",
+   "pos": "Giới từ",
+   "vi": "từ",
+   "example": {
+    "hanzi": "我从越南来。",
+    "pinyin": "Wǒ cóng Yuènán lái.",
+    "vi": "Tôi đến từ Việt Nam."
+   }
+  },
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "hanViet": "địa thiết",
+   "pos": "Danh từ",
+   "vi": "tàu điện ngầm",
+   "example": {
+    "hanzi": "我坐地铁上班。",
+    "pinyin": "Wǒ zuò dìtiě shàng bān.",
+    "vi": "Tôi đi tàu điện ngầm đi làm."
+   }
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "hanViet": "tiểu thời",
+   "pos": "Danh từ",
+   "vi": "tiếng, giờ đồng hồ",
+   "example": {
+    "hanzi": "一个小时",
+    "pinyin": "yí ge xiǎoshí",
+    "vi": "một tiếng"
+   }
+  },
+  {
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "hanViet": "nguyệt",
+   "pos": "Danh từ",
+   "vi": "tháng",
+   "example": {
+    "hanzi": "这个月我很忙。",
+    "pinyin": "Zhège yuè wǒ hěn máng.",
+    "vi": "Tháng này tôi rất bận."
+   }
+  },
+  {
+   "hanzi": "要",
+   "pinyin": "yào",
+   "hanViet": "yếu",
+   "pos": "Động từ",
+   "vi": "cần, mất (thời gian)",
+   "example": {
+    "hanzi": "要十分钟。",
+    "pinyin": "Yào shí fēnzhōng.",
+    "vi": "Mất mười phút."
+   }
+  },
+  {
+   "hanzi": "公司",
+   "pinyin": "gōngsī",
+   "hanViet": "công ty",
+   "pos": "Danh từ",
+   "vi": "công ty",
+   "example": {
+    "hanzi": "他在公司工作。",
+    "pinyin": "Tā zài gōngsī gōngzuò.",
+    "vi": "Anh ấy làm ở công ty."
+   }
+  },
+  {
+   "hanzi": "过",
+   "pinyin": "guò",
+   "hanViet": "quá",
+   "pos": "Động từ",
+   "vi": "trôi qua; qua",
+   "example": {
+    "hanzi": "时间过得很快。",
+    "pinyin": "Shíjiān guò de hěn kuài.",
+    "vi": "Thời gian trôi rất nhanh."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: mỗi ngày David học tiếng Trung bao lâu?",
+   "audio": "两个小时。",
+   "options": [
+    "2 tiếng",
+    "20 phút",
+    "3 tháng"
+   ],
+   "answer": 0,
+   "explain": "两个小时 = hai tiếng."
+  },
+  {
+   "type": "choice",
+   "prompt": "公司 nghĩa là gì?",
+   "options": [
+    "tháng",
+    "bao lâu",
+    "thời gian",
+    "công ty"
+   ],
+   "answer": 3,
+   "explain": "公司 (gōngsī): công ty."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "坐车要",
+   "after": "？",
+   "options": [
+    "多长时间",
+    "几点",
+    "多少"
+   ],
+   "answer": 0,
+   "vi": "Đi xe mất bao lâu?",
+   "explain": "Hỏi khoảng thời gian dùng 多长时间."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "每天",
+    "学习",
+    "两个小时"
+   ],
+   "vi": "Mỗi ngày tôi học hai tiếng.",
+   "explain": "Thời lượng đứng sau động từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "从",
+     "từ"
+    ],
+    [
+     "地铁",
+     "tàu điện ngầm"
+    ],
+    [
+     "小时",
+     "tiếng"
+    ],
+    [
+     "过",
+     "trôi qua"
+    ]
+   ],
+   "explain": "从 từ · 地铁 tàu điện ngầm · 小时 tiếng · 过 trôi qua."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn hỏi \"Bạn dậy lúc mấy giờ?\", dùng câu nào?",
+   "options": [
+    "你几点起床？",
+    "你起床多长时间？",
+    "你多少起床？"
+   ],
+   "answer": 0,
+   "explain": "Thời điểm dùng 几点."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "小时",
+   "answer": "xiǎoshí",
+   "vi": "tiếng",
+   "explain": "小时 đọc là xiǎoshí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，你从家到学校要多长时间？",
+   "pinyin": "Dàwèi, nǐ cóng jiā dào xuéxiào yào duō cháng shíjiān?",
+   "vi": "David, từ nhà bạn đến trường mất bao lâu?"
+  }
+ ]
+}

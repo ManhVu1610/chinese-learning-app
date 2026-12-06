@@ -1,0 +1,324 @@
+{
+ "id": "hsk1-grammar-listen-21",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 21,
+ "title": "Đi bằng gì",
+ "desc": "Nói phương tiện đi lại và hỏi đi bằng gì.",
+ "grammar": "坐 / 开",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "大卫，你明天怎么去机场？",
+   "pinyin": "Dàwèi, nǐ míngtiān zěnme qù jīchǎng?",
+   "vi": "David, mai bạn đi sân bay bằng gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我坐出租车去。",
+   "pinyin": "Wǒ zuò chūzūchē qù.",
+   "vi": "Mình đi taxi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "坐地铁也很方便。",
+   "pinyin": "Zuò dìtiě yě hěn fāngbiàn.",
+   "vi": "Đi tàu điện ngầm cũng rất tiện."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我的东西很多，坐出租车好。",
+   "pinyin": "Wǒ de dōngxi hěn duō, zuò chūzūchē hǎo.",
+   "vi": "Đồ của mình nhiều, đi taxi tốt hơn."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我爸爸开车送你吧！",
+   "pinyin": "Wǒ bàba kāichē sòng nǐ ba!",
+   "vi": "Để bố mình lái xe đưa bạn đi nhé!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "真的吗？太谢谢了！",
+   "pinyin": "Zhēn de ma? Tài xièxie le!",
+   "vi": "Thật à? Cảm ơn nhiều quá!"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "不客气。你坐几点的飞机？",
+   "pinyin": "Bú kèqi. Nǐ zuò jǐ diǎn de fēijī?",
+   "vi": "Không có gì. Bạn bay chuyến mấy giờ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下午三点的。",
+   "pinyin": "Xiàwǔ sān diǎn de.",
+   "vi": "Chuyến ba giờ chiều."
+  }
+ ],
+ "lecture": [
+  "坐 (zuò) + phương tiện = đi bằng (ngồi trên): 坐出租车, 坐地铁, 坐飞机.",
+  "开 (kāi) + 车 = lái xe; 骑 (qí) + xe đạp/xe máy = đạp/chạy xe.",
+  "Hỏi đi bằng gì: 你怎么去？",
+  "Cấu trúc: S + 坐 + phương tiện + 去/来 + nơi: 我坐地铁去学校."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đi bằng gì",
+   "formula": "S + 坐 + phương tiện + 去 + nơi",
+   "examples": [
+    {
+     "hanzi": "我坐地铁去学校。",
+     "pinyin": "Wǒ zuò dìtiě qù xuéxiào.",
+     "vi": "Tôi đi tàu điện ngầm đến trường."
+    },
+    {
+     "hanzi": "他坐飞机去北京。",
+     "pinyin": "Tā zuò fēijī qù Běijīng.",
+     "vi": "Anh ấy đi máy bay đến Bắc Kinh."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi cách đi",
+   "formula": "S + 怎么 + 去 + nơi？",
+   "examples": [
+    {
+     "hanzi": "你怎么去机场？",
+     "pinyin": "Nǐ zěnme qù jīchǎng?",
+     "vi": "Bạn đi sân bay bằng gì?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我去学校坐地铁 theo thứ tự tiếng Việt; phương tiện đứng trước 去.",
+  "Người lái dùng 开车; hành khách dùng 坐车."
+ ],
+ "vocab": [
+  {
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "pos": "Động từ",
+   "vi": "ngồi; đi (phương tiện)",
+   "example": {
+    "hanzi": "我坐出租车。",
+    "pinyin": "Wǒ zuò chūzūchē.",
+    "vi": "Tôi đi taxi."
+   }
+  },
+  {
+   "hanzi": "开车",
+   "pinyin": "kāichē",
+   "hanViet": "khai xa",
+   "pos": "Động từ",
+   "vi": "lái xe",
+   "example": {
+    "hanzi": "我爸爸开车。",
+    "pinyin": "Wǒ bàba kāichē.",
+    "vi": "Bố tôi lái xe."
+   }
+  },
+  {
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "hanViet": "xuất tô xa",
+   "pos": "Danh từ",
+   "vi": "taxi",
+   "example": {
+    "hanzi": "我们坐出租车吧。",
+    "pinyin": "Wǒmen zuò chūzūchē ba.",
+    "vi": "Chúng ta đi taxi nhé."
+   }
+  },
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "hanViet": "địa thiết",
+   "pos": "Danh từ",
+   "vi": "tàu điện ngầm",
+   "example": {
+    "hanzi": "坐地铁很方便。",
+    "pinyin": "Zuò dìtiě hěn fāngbiàn.",
+    "vi": "Đi tàu điện ngầm rất tiện."
+   }
+  },
+  {
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "hanViet": "phi cơ",
+   "pos": "Danh từ",
+   "vi": "máy bay",
+   "example": {
+    "hanzi": "我坐飞机去北京。",
+    "pinyin": "Wǒ zuò fēijī qù Běijīng.",
+    "vi": "Tôi đi máy bay đến Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "hanViet": "cơ trường",
+   "pos": "Danh từ",
+   "vi": "sân bay",
+   "example": {
+    "hanzi": "机场很远。",
+    "pinyin": "Jīchǎng hěn yuǎn.",
+    "vi": "Sân bay rất xa."
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "tiện lợi",
+   "example": {
+    "hanzi": "这儿很方便。",
+    "pinyin": "Zhèr hěn fāngbiàn.",
+    "vi": "Ở đây rất tiện."
+   }
+  },
+  {
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "hanViet": "đông tây",
+   "pos": "Danh từ",
+   "vi": "đồ đạc, đồ vật",
+   "example": {
+    "hanzi": "我的东西很多。",
+    "pinyin": "Wǒ de dōngxi hěn duō.",
+    "vi": "Đồ của tôi rất nhiều."
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "đưa, tiễn; tặng",
+   "example": {
+    "hanzi": "我送你。",
+    "pinyin": "Wǒ sòng nǐ.",
+    "vi": "Tôi đưa bạn đi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn phương tiện của David",
+   "audio": "我坐出租车去。",
+   "options": [
+    "Tàu điện ngầm",
+    "Taxi",
+    "Máy bay"
+   ],
+   "answer": 1,
+   "explain": "出租车 (chūzūchē) là taxi."
+  },
+  {
+   "type": "choice",
+   "prompt": "东西 nghĩa là gì?",
+   "options": [
+    "taxi",
+    "đồ đạc",
+    "tàu điện ngầm",
+    "lái xe"
+   ],
+   "answer": 1,
+   "explain": "东西 (dōngxi): đồ đạc, đồ vật."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我爸爸",
+   "after": "车送你。",
+   "options": [
+    "开",
+    "坐",
+    "去"
+   ],
+   "answer": 0,
+   "vi": "Bố tôi lái xe đưa bạn.",
+   "explain": "Lái xe là 开车."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "坐",
+    "地铁",
+    "去",
+    "学校"
+   ],
+   "vi": "Tôi đi tàu điện ngầm đến trường.",
+   "explain": "S + 坐 + phương tiện + 去 + nơi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "机场",
+     "sân bay"
+    ],
+    [
+     "地铁",
+     "tàu điện ngầm"
+    ],
+    [
+     "飞机",
+     "máy bay"
+    ],
+    [
+     "送",
+     "đưa"
+    ]
+   ],
+   "explain": "机场 sân bay · 地铁 tàu điện ngầm · 飞机 máy bay · 送 đưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bạn đi sân bay bằng gì?\" là câu nào?",
+   "options": [
+    "你怎么去机场？",
+    "你去机场怎么？",
+    "怎么你机场去？"
+   ],
+   "answer": 0,
+   "explain": "S + 怎么 + 去 + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "东西",
+   "answer": "dōngxi",
+   "vi": "đồ đạc",
+   "explain": "东西 đọc là dōngxi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的东西很多，坐出租车好。",
+   "pinyin": "Wǒ de dōngxi hěn duō, zuò chūzūchē hǎo.",
+   "vi": "Đồ của mình nhiều, đi taxi tốt hơn."
+  }
+ ]
+}

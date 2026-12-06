@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-07",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 7,
+ "title": "Sắp đến Tết rồi",
+ "desc": "Dùng 要……了, 快……了, 就要……了 để nói việc sắp xảy ra.",
+ "grammar": "要……了 · 快……了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "小兰，快要放寒假了，你回家吗？",
+   "pinyin": "Xiǎolán, kuài yào fàng hánjià le, nǐ huí jiā ma?",
+   "vi": "Tiểu Lan, sắp nghỉ đông rồi, bạn có về nhà không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "回。春节快到了，我要回越南过年。",
+   "pinyin": "Huí. Chūnjié kuài dào le, wǒ yào huí Yuènán guònián.",
+   "vi": "Có. Sắp Tết rồi, mình về Việt Nam ăn Tết."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你的飞机几点起飞？",
+   "pinyin": "Nǐ de fēijī jǐ diǎn qǐfēi?",
+   "vi": "Máy bay của bạn mấy giờ cất cánh?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "下个星期六早上八点。我明天就要去买礼物了。",
+   "pinyin": "Xià ge xīngqīliù zǎoshang bā diǎn. Wǒ míngtiān jiù yào qù mǎi lǐwù le.",
+   "vi": "Tám giờ sáng thứ Bảy tuần sau. Mai mình phải đi mua quà rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我也要买礼物。我们现在一起去吧？",
+   "pinyin": "Wǒ yě yào mǎi lǐwù. Wǒmen xiànzài yìqǐ qù ba?",
+   "vi": "Mình cũng cần mua quà. Bây giờ mình cùng đi nhé?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好啊，不过快下雨了，带上伞吧。",
+   "pinyin": "Hǎo a, búguò kuài xià yǔ le, dàishang sǎn ba.",
+   "vi": "Được, nhưng sắp mưa rồi, mang theo ô nhé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "商店快要关门了吗？",
+   "pinyin": "Shāngdiàn kuài yào guān mén le ma?",
+   "vi": "Cửa hàng sắp đóng cửa chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "还没有，九点才关门。我们走吧！",
+   "pinyin": "Hái méiyǒu, jiǔ diǎn cái guān mén. Wǒmen zǒu ba!",
+   "vi": "Chưa đâu, chín giờ mới đóng. Mình đi thôi!"
+  }
+ ],
+ "lecture": [
+  "要…了, 快…了, 快要…了 đều nghĩa là \"sắp…\": 快下雨了 (sắp mưa rồi).",
+  "Khi có thời gian cụ thể, dùng 就要…了, không dùng 快要: 明天就要去买礼物了.",
+  "快 + 到了 + danh từ chỉ ngày lễ, thời điểm: 春节快到了.",
+  "Trả lời phủ định câu hỏi \"sắp… chưa\": 还没有."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sắp xảy ra",
+   "formula": "(快 / 快要 / 要) + V + 了",
+   "examples": [
+    {
+     "hanzi": "火车要开了。",
+     "pinyin": "Huǒchē yào kāi le.",
+     "vi": "Tàu sắp chạy rồi."
+    },
+    {
+     "hanzi": "天快黑了。",
+     "pinyin": "Tiān kuài hēi le.",
+     "vi": "Trời sắp tối rồi."
+    }
+   ]
+  },
+  {
+   "title": "Có thời gian cụ thể",
+   "formula": "thời gian + 就要 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他下个月就要结婚了。",
+     "pinyin": "Tā xià ge yuè jiù yào jiéhūn le.",
+     "vi": "Tháng sau anh ấy cưới rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 明天快要考试了 ✗ → 明天就要考试了 ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "放寒假",
+   "pinyin": "fàng hánjià",
+   "hanViet": "phóng hàn giả",
+   "pos": "Động từ",
+   "vi": "nghỉ đông",
+   "example": {
+    "hanzi": "我们一月放寒假。",
+    "pinyin": "Wǒmen yīyuè fàng hánjià.",
+    "vi": "Tháng một chúng tôi nghỉ đông."
+   }
+  },
+  {
+   "hanzi": "春节",
+   "pinyin": "Chūnjié",
+   "hanViet": "Xuân tiết",
+   "pos": "Danh từ",
+   "vi": "Tết Nguyên đán",
+   "example": {
+    "hanzi": "春节快到了。",
+    "pinyin": "Chūnjié kuài dào le.",
+    "vi": "Sắp Tết rồi."
+   }
+  },
+  {
+   "hanzi": "过年",
+   "pinyin": "guònián",
+   "hanViet": "quá niên",
+   "pos": "Động từ",
+   "vi": "ăn Tết",
+   "example": {
+    "hanzi": "你在哪儿过年？",
+    "pinyin": "Nǐ zài nǎr guònián?",
+    "vi": "Bạn ăn Tết ở đâu?"
+   }
+  },
+  {
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "hanViet": "phi cơ",
+   "pos": "Danh từ",
+   "vi": "máy bay",
+   "example": {
+    "hanzi": "我坐飞机去上海。",
+    "pinyin": "Wǒ zuò fēijī qù Shànghǎi.",
+    "vi": "Tôi đi máy bay đến Thượng Hải."
+   }
+  },
+  {
+   "hanzi": "起飞",
+   "pinyin": "qǐfēi",
+   "hanViet": "khởi phi",
+   "pos": "Động từ",
+   "vi": "cất cánh",
+   "example": {
+    "hanzi": "飞机要起飞了。",
+    "pinyin": "Fēijī yào qǐfēi le.",
+    "vi": "Máy bay sắp cất cánh rồi."
+   }
+  },
+  {
+   "hanzi": "礼物",
+   "pinyin": "lǐwù",
+   "hanViet": "lễ vật",
+   "pos": "Danh từ",
+   "vi": "quà",
+   "example": {
+    "hanzi": "这是给你的礼物。",
+    "pinyin": "Zhè shì gěi nǐ de lǐwù.",
+    "vi": "Đây là quà cho bạn."
+   }
+  },
+  {
+   "hanzi": "不过",
+   "pinyin": "búguò",
+   "hanViet": "bất quá",
+   "pos": "Liên từ",
+   "vi": "nhưng, có điều",
+   "example": {
+    "hanzi": "很好，不过有点儿贵。",
+    "pinyin": "Hěn hǎo, búguò yǒudiǎnr guì.",
+    "vi": "Rất tốt, có điều hơi đắt."
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "商店九点关门。",
+    "pinyin": "Shāngdiàn jiǔ diǎn guān mén.",
+    "vi": "Cửa hàng chín giờ đóng cửa."
+   }
+  },
+  {
+   "hanzi": "关门",
+   "pinyin": "guān mén",
+   "hanViet": "quan môn",
+   "pos": "Động từ",
+   "vi": "đóng cửa",
+   "example": {
+    "hanzi": "银行快关门了。",
+    "pinyin": "Yínháng kuài guān mén le.",
+    "vi": "Ngân hàng sắp đóng cửa rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan về Việt Nam để làm gì?",
+   "audio": "春节快到了，我要回越南过年。",
+   "options": [
+    "Ăn Tết",
+    "Đi làm",
+    "Đi học"
+   ],
+   "answer": 0,
+   "explain": "过年 = ăn Tết."
+  },
+  {
+   "type": "choice",
+   "prompt": "放寒假 nghĩa là gì?",
+   "options": [
+    "nhưng",
+    "cất cánh",
+    "nghỉ đông",
+    "máy bay"
+   ],
+   "answer": 2,
+   "explain": "放寒假 (fàng hánjià): nghỉ đông."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他下个月",
+   "after": "要结婚了。",
+   "options": [
+    "就",
+    "快",
+    "才"
+   ],
+   "answer": 0,
+   "vi": "Tháng sau anh ấy cưới rồi.",
+   "explain": "Có thời gian cụ thể dùng 就要…了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "天",
+    "快",
+    "黑",
+    "了"
+   ],
+   "vi": "Trời sắp tối rồi.",
+   "explain": "快 + adj + 了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "起飞",
+     "cất cánh"
+    ],
+    [
+     "关门",
+     "đóng cửa"
+    ],
+    [
+     "放寒假",
+     "nghỉ đông"
+    ],
+    [
+     "过年",
+     "ăn Tết"
+    ]
+   ],
+   "explain": "起飞 cất cánh · 关门 đóng cửa · 放寒假 nghỉ đông · 过年 ăn Tết."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ngày mai thi rồi\" nói thế nào?",
+   "options": [
+    "明天就要考试了。",
+    "明天快要考试了。",
+    "明天考试快了。"
+   ],
+   "answer": 0,
+   "explain": "Có thời gian cụ thể: 就要…了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "过年",
+   "answer": "guònián",
+   "vi": "ăn Tết",
+   "explain": "过年 đọc là guònián."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下个星期六早上八点。我明天就要去买礼物了。",
+   "pinyin": "Xià ge xīngqīliù zǎoshang bā diǎn. Wǒ míngtiān jiù yào qù mǎi lǐwù le.",
+   "vi": "Tám giờ sáng thứ Bảy tuần sau. Mai mình phải đi mua quà rồi."
+  }
+ ]
+}

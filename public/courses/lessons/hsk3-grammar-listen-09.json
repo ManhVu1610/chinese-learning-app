@@ -1,0 +1,330 @@
+{
+ "id": "hsk3-grammar-listen-09",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 9,
+ "title": "Câu chữ 把 (2)",
+ "desc": "Câu 把 với kết quả vị trí: 把 + O + V + 在/到/给 + nơi/người.",
+ "grammar": "把 + O + V + 在 / 到 / 给",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，你帮我搬家吧，我把东西都放在门口了。",
+   "pinyin": "Dàwèi, nǐ bāng wǒ bānjiā ba, wǒ bǎ dōngxi dōu fàng zài ménkǒu le.",
+   "vi": "David, cậu giúp mình chuyển nhà nhé, mình để hết đồ ở cửa rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好。这张桌子放在哪儿？",
+   "pinyin": "Hǎo. Zhè zhāng zhuōzi fàng zài nǎr?",
+   "vi": "Được. Cái bàn này để đâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "请你把桌子搬到窗户旁边。",
+   "pinyin": "Qǐng nǐ bǎ zhuōzi bān dào chuānghu pángbiān.",
+   "vi": "Cậu chuyển cái bàn đến cạnh cửa sổ giúp mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这些书呢？",
+   "pinyin": "Zhèxiē shū ne?",
+   "vi": "Còn chỗ sách này?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "把书放在书架上。那本词典是小王的，你把它还给他吧。",
+   "pinyin": "Bǎ shū fàng zài shūjià shang. Nà běn cídiǎn shì Xiǎo Wáng de, nǐ bǎ tā huán gěi tā ba.",
+   "vi": "Để sách lên giá. Quyển từ điển kia của Tiểu Vương, cậu trả lại cho cậu ấy nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "没问题。我把照片挂在墙上，好吗？",
+   "pinyin": "Méi wèntí. Wǒ bǎ zhàopiàn guà zài qiáng shang, hǎo ma?",
+   "vi": "Không vấn đề. Mình treo ảnh lên tường nhé?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好啊。最后把垃圾拿到楼下去。",
+   "pinyin": "Hǎo a. Zuìhòu bǎ lājī ná dào lóu xià qu.",
+   "vi": "Được. Cuối cùng mang rác xuống dưới nhà."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "都做好了！你请我吃饭吧！",
+   "pinyin": "Dōu zuò hǎo le! Nǐ qǐng wǒ chī fàn ba!",
+   "vi": "Xong hết rồi! Cậu mời mình ăn cơm nhé!"
+  }
+ ],
+ "lecture": [
+  "把 + O + V + 在 + nơi: đặt vật ở đâu (放在桌子上, 挂在墙上).",
+  "把 + O + V + 到 + nơi: đưa vật tới đâu (搬到窗户旁边, 拿到楼下).",
+  "把 + O + V + 给 + người: chuyển vật cho ai (还给他, 送给妈妈).",
+  "Mẫu này hầu như bắt buộc dùng 把: không nói 我放书在桌子上."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đặt ở",
+   "formula": "S + 把 + O + V + 在 + nơi",
+   "examples": [
+    {
+     "hanzi": "我把书放在桌子上。",
+     "pinyin": "Wǒ bǎ shū fàng zài zhuōzi shang.",
+     "vi": "Tôi đặt sách lên bàn."
+    },
+    {
+     "hanzi": "他把照片挂在墙上了。",
+     "pinyin": "Tā bǎ zhàopiàn guà zài qiáng shang le.",
+     "vi": "Anh ấy treo ảnh lên tường rồi."
+    }
+   ]
+  },
+  {
+   "title": "Đưa đến, trao cho",
+   "formula": "S + 把 + O + V + 到 + nơi / 给 + người",
+   "examples": [
+    {
+     "hanzi": "请把桌子搬到这儿。",
+     "pinyin": "Qǐng bǎ zhuōzi bān dào zhèr.",
+     "vi": "Xin chuyển bàn đến đây."
+    },
+    {
+     "hanzi": "我把词典还给他了。",
+     "pinyin": "Wǒ bǎ cídiǎn huán gěi tā le.",
+     "vi": "Tôi trả từ điển cho anh ấy rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "还 đọc huán khi nghĩa \"trả lại\", hái khi nghĩa \"còn\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "搬家",
+   "pinyin": "bānjiā",
+   "hanViet": "ban gia",
+   "pos": "Động từ",
+   "vi": "chuyển nhà",
+   "example": {
+    "hanzi": "下个月搬家",
+    "pinyin": "xià ge yuè bānjiā",
+    "vi": "tháng sau chuyển nhà"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cửa ra vào",
+   "example": {
+    "hanzi": "在门口",
+    "pinyin": "zài ménkǒu",
+    "vi": "ở cửa"
+   }
+  },
+  {
+   "hanzi": "搬",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Động từ",
+   "vi": "chuyển, khiêng",
+   "example": {
+    "hanzi": "搬桌子",
+    "pinyin": "bān zhuōzi",
+    "vi": "khiêng bàn"
+   }
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "hanViet": "bàng biên",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "在我旁边",
+    "pinyin": "zài wǒ pángbiān",
+    "vi": "bên cạnh tôi"
+   }
+  },
+  {
+   "hanzi": "书架",
+   "pinyin": "shūjià",
+   "hanViet": "thư giá",
+   "pos": "Danh từ",
+   "vi": "giá sách",
+   "example": {
+    "hanzi": "放在书架上",
+    "pinyin": "fàng zài shūjià shang",
+    "vi": "đặt lên giá sách"
+   }
+  },
+  {
+   "hanzi": "词典",
+   "pinyin": "cídiǎn",
+   "hanViet": "từ điển",
+   "pos": "Danh từ",
+   "vi": "từ điển",
+   "example": {
+    "hanzi": "查词典",
+    "pinyin": "chá cídiǎn",
+    "vi": "tra từ điển"
+   }
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "huán",
+   "hanViet": "hoàn",
+   "pos": "Động từ",
+   "vi": "trả lại",
+   "example": {
+    "hanzi": "还书",
+    "pinyin": "huán shū",
+    "vi": "trả sách"
+   }
+  },
+  {
+   "hanzi": "挂",
+   "pinyin": "guà",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "treo",
+   "example": {
+    "hanzi": "挂在墙上",
+    "pinyin": "guà zài qiáng shang",
+    "vi": "treo lên tường"
+   }
+  },
+  {
+   "hanzi": "垃圾",
+   "pinyin": "lājī",
+   "hanViet": "lạp ngập",
+   "pos": "Danh từ",
+   "vi": "rác",
+   "example": {
+    "hanzi": "扔垃圾",
+    "pinyin": "rēng lājī",
+    "vi": "vứt rác"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cái bàn được chuyển đến đâu?",
+   "audio": "请你把桌子搬到窗户旁边。",
+   "options": [
+    "Cạnh cửa sổ",
+    "Cạnh cửa ra vào",
+    "Dưới nhà"
+   ],
+   "answer": 0,
+   "explain": "搬到窗户旁边."
+  },
+  {
+   "type": "choice",
+   "prompt": "词典 nghĩa là gì?",
+   "options": [
+    "trả lại",
+    "chuyển nhà",
+    "từ điển",
+    "cửa ra vào"
+   ],
+   "answer": 2,
+   "explain": "词典 (cídiǎn): từ điển."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我把词典还",
+   "after": "他了。",
+   "options": [
+    "给",
+    "在",
+    "到"
+   ],
+   "answer": 0,
+   "vi": "Tôi trả từ điển cho anh ấy rồi.",
+   "explain": "V + 给 + người."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "把",
+    "书",
+    "放",
+    "在",
+    "桌子",
+    "上"
+   ],
+   "vi": "Tôi đặt sách lên bàn.",
+   "explain": "把 + O + V在 + nơi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "挂",
+     "treo"
+    ],
+    [
+     "还",
+     "trả lại"
+    ],
+    [
+     "旁边",
+     "bên cạnh"
+    ],
+    [
+     "搬",
+     "chuyển"
+    ]
+   ],
+   "explain": "挂 treo · 还 trả lại · 旁边 bên cạnh · 搬 chuyển."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我把书放在桌子上。",
+    "我放书在桌子上。",
+    "我把书在桌子上放。"
+   ],
+   "answer": 0,
+   "explain": "把 + O + V + 在 + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "书架",
+   "answer": "shūjià",
+   "vi": "giá sách",
+   "explain": "书架 đọc là shūjià."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "把书放在书架上。那本词典是小王的，你把它还给他吧。",
+   "pinyin": "Bǎ shū fàng zài shūjià shang. Nà běn cídiǎn shì Xiǎo Wáng de, nǐ bǎ tā huán gěi tā ba.",
+   "vi": "Để sách lên giá. Quyển từ điển kia của Tiểu Vương, cậu trả lại cho cậu ấy nhé."
+  }
+ ]
+}

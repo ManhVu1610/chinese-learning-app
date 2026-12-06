@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-42",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 42,
+ "title": "Ôn: viết câu",
+ "desc": "Ôn trật tự câu, câu hỏi và phủ định để viết câu HSK 1 đúng ngữ pháp.",
+ "grammar": "câu",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天复习写句子。中文句子的顺序是什么？",
+   "pinyin": "Jīntiān fùxí xiě jùzi. Zhōngwén jùzi de shùnxù shì shénme?",
+   "vi": "Hôm nay ôn viết câu. Trật tự câu tiếng Trung là gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "主语、时间、地点、动词、宾语。比如“我明天在家看书”。",
+   "pinyin": "Zhǔyǔ, shíjiān, dìdiǎn, dòngcí, bīnyǔ. Bǐrú “wǒ míngtiān zài jiā kàn shū”.",
+   "vi": "Chủ ngữ, thời gian, địa điểm, động từ, tân ngữ. Ví dụ \"Mai tôi đọc sách ở nhà\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。问问题呢？",
+   "pinyin": "Duì. Wèn wèntí ne?",
+   "vi": "Đúng. Còn đặt câu hỏi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "句子后面加“吗”：你明天在家吗？",
+   "pinyin": "Jùzi hòumian jiā “ma”: nǐ míngtiān zài jiā ma?",
+   "vi": "Thêm \"吗\" cuối câu: Mai bạn có ở nhà không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“不”和“没”有什么不一样？",
+   "pinyin": "Hěn hǎo. “Bù” hé “méi” yǒu shénme bù yíyàng?",
+   "vi": "Rất tốt. \"不\" và \"没\" khác nhau thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“不”说现在和以后，“没”说以前：我昨天没去。",
+   "pinyin": "“Bù” shuō xiànzài hé yǐhòu, “méi” shuō yǐqián: wǒ zuótiān méi qù.",
+   "vi": "\"不\" nói về hiện tại và tương lai, \"没\" nói về quá khứ: Hôm qua tôi không đi."
+  }
+ ],
+ "lecture": [
+  "Trật tự câu: chủ ngữ + thời gian + 在 + nơi chốn + động từ + tân ngữ.",
+  "Câu hỏi có/không: thêm 吗 cuối câu. Câu có 什么, 哪儿, 谁, 几 thì không thêm 吗.",
+  "Từ để hỏi đứng đúng vị trí của thông tin cần hỏi, không đảo lên đầu câu: 你去哪儿？",
+  "Phủ định: 不 cho hiện tại, tương lai, thói quen; 没 cho việc đã không xảy ra. 有 chỉ phủ định bằng 没."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trật tự câu",
+   "formula": "S + thời gian + 在 + nơi + V + O",
+   "examples": [
+    {
+     "hanzi": "我明天在家看书",
+     "pinyin": "wǒ míngtiān zài jiā kàn shū",
+     "vi": "mai tôi đọc sách ở nhà"
+    }
+   ]
+  },
+  {
+   "title": "Phủ định",
+   "formula": "不 + V · 没 + V",
+   "examples": [
+    {
+     "hanzi": "我昨天没去",
+     "pinyin": "wǒ zuótiān méi qù",
+     "vi": "hôm qua tôi không đi"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Sở hữu dùng 的: 我的书; với người thân thiết có thể bỏ 的: 我妈妈."
+ ],
+ "vocab": [
+  {
+   "hanzi": "句子",
+   "pinyin": "jùzi",
+   "hanViet": "cú tử",
+   "pos": "Danh từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "写句子",
+    "pinyin": "xiě jùzi",
+    "vi": "viết câu"
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "hanViet": "vấn đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi",
+   "example": {
+    "hanzi": "问问题",
+    "pinyin": "wèn wèntí",
+    "vi": "đặt câu hỏi"
+   }
+  },
+  {
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "hanViet": "tạc thiên",
+   "pos": "Danh từ",
+   "vi": "hôm qua",
+   "example": {
+    "hanzi": "昨天下午",
+    "pinyin": "zuótiān xiàwǔ",
+    "vi": "chiều hôm qua"
+   }
+  },
+  {
+   "hanzi": "不",
+   "pinyin": "bù",
+   "hanViet": "bất",
+   "pos": "Phó từ",
+   "vi": "không",
+   "example": {
+    "hanzi": "不去",
+    "pinyin": "bú qù",
+    "vi": "không đi"
+   }
+  },
+  {
+   "hanzi": "没",
+   "pinyin": "méi",
+   "hanViet": "một",
+   "pos": "Phó từ",
+   "vi": "không (đã không), chưa",
+   "example": {
+    "hanzi": "没来",
+    "pinyin": "méi lái",
+    "vi": "không đến"
+   }
+  },
+  {
+   "hanzi": "吗",
+   "pinyin": "ma",
+   "hanViet": "ma",
+   "pos": "Trợ từ",
+   "vi": "không? (câu hỏi)",
+   "example": {
+    "hanzi": "好吗",
+    "pinyin": "hǎo ma",
+    "vi": "được không"
+   }
+  },
+  {
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "hanViet": "ná nhi",
+   "pos": "Đại từ",
+   "vi": "ở đâu",
+   "example": {
+    "hanzi": "去哪儿",
+    "pinyin": "qù nǎr",
+    "vi": "đi đâu"
+   }
+  },
+  {
+   "hanzi": "的",
+   "pinyin": "de",
+   "hanViet": "đích",
+   "pos": "Trợ từ",
+   "vi": "của",
+   "example": {
+    "hanzi": "我的书",
+    "pinyin": "wǒ de shū",
+    "vi": "sách của tôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "没 nghĩa là gì?",
+   "options": [
+    "không (đã không)",
+    "của",
+    "ở đâu",
+    "không"
+   ],
+   "answer": 0,
+   "explain": "没 (méi): không (đã không), chưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng trật tự?",
+   "options": [
+    "我明天在家看书",
+    "我看书在家明天",
+    "明天看书我在家"
+   ],
+   "answer": 0,
+   "explain": "S + thời gian + 在 + nơi + V + O."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào SAI?",
+   "options": [
+    "你去哪儿吗？",
+    "你去哪儿？",
+    "你去北京吗？"
+   ],
+   "answer": 0,
+   "explain": "Câu đã có 哪儿 thì không thêm 吗."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "问题",
+     "câu hỏi"
+    ],
+    [
+     "哪儿",
+     "ở đâu"
+    ],
+    [
+     "没",
+     "không (đã không)"
+    ],
+    [
+     "不",
+     "không"
+    ]
+   ],
+   "explain": "问题 câu hỏi · 哪儿 ở đâu · 没 không (đã không) · 不 không."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Hôm qua tôi không đi\" viết thế nào?",
+   "options": [
+    "我昨天没去",
+    "我昨天不去",
+    "我没昨天去"
+   ],
+   "answer": 0,
+   "explain": "Việc đã không xảy ra dùng 没."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这是我",
+   "after": "书。",
+   "options": [
+    "的",
+    "得",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Đây là sách của tôi.",
+   "explain": "的 chỉ sở hữu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "明天",
+    "在家",
+    "吗"
+   ],
+   "vi": "Mai bạn có ở nhà không?",
+   "explain": "你明天在家吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "问题",
+   "answer": "wèntí",
+   "vi": "câu hỏi",
+   "explain": "问题 đọc là wèntí."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "昨天",
+   "answer": "zuótiān",
+   "vi": "hôm qua",
+   "explain": "昨天 đọc là zuótiān."
+  }
+ ]
+}

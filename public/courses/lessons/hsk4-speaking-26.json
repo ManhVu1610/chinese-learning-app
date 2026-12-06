@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-26",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 26,
+ "title": "Gọi điện công việc",
+ "desc": "Gọi điện công việc: giới thiệu, nêu mục đích, hẹn lịch, nhờ chuyển lời và xác nhận lại.",
+ "grammar": "打电话",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "qt": {
+   "name": "前台",
+   "hanViet": "Lễ tân",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "qt",
+   "hanzi": "您好，华星公司，请问有什么可以帮您？",
+   "pinyin": "Nín hǎo, Huáxīng gōngsī, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+   "vi": "Xin chào, công ty Hoa Tinh, tôi có thể giúp gì ạ?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "您好，我是越南明光贸易公司的阮美玲，请问李总在吗？",
+   "pinyin": "Nín hǎo, wǒ shì Yuènán Míngguāng màoyì gōngsī de Ruǎn Měilíng, qǐngwèn Lǐ zǒng zài ma?",
+   "vi": "Xin chào, tôi là Nguyễn Mỹ Linh của công ty thương mại Minh Quang, Việt Nam. Xin hỏi giám đốc Lý có ở đó không?"
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "不好意思，李总正在开会，大概下午三点结束。您有什么事吗？",
+   "pinyin": "Bù hǎoyìsi, Lǐ zǒng zhèngzài kāihuì, dàgài xiàwǔ sān diǎn jiéshù. Nín yǒu shénme shì ma?",
+   "vi": "Xin lỗi, giám đốc Lý đang họp, khoảng 3 giờ chiều xong. Chị có việc gì ạ?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想跟他约个时间，谈一下下个月的订单。能麻烦您帮我转告一下吗？",
+   "pinyin": "Wǒ xiǎng gēn tā yuē ge shíjiān, tán yíxià xià ge yuè de dìngdān. Néng máfan nín bāng wǒ zhuǎngào yíxià ma?",
+   "vi": "Tôi muốn hẹn thời gian với ông ấy, bàn về đơn hàng tháng sau. Phiền chị chuyển lời giúp được không?"
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "好的。请留一下您的电话号码。",
+   "pinyin": "Hǎo de. Qǐng liú yíxià nín de diànhuà hàomǎ.",
+   "vi": "Vâng. Xin chị để lại số điện thoại."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我的手机是八四，九零三，五五七，二六八。",
+   "pinyin": "Wǒ de shǒujī shì bā sì, jiǔ líng sān, wǔ wǔ qī, èr liù bā.",
+   "vi": "Điện thoại của tôi là 84-903-557-268."
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "我重复一下：八四九零三五五七二六八，阮小姐，关于下个月订单的事。对吗？",
+   "pinyin": "Wǒ chóngfù yíxià: bā sì jiǔ líng sān wǔ wǔ qī èr liù bā, Ruǎn xiǎojiě, guānyú xià ge yuè dìngdān de shì. Duì ma?",
+   "vi": "Tôi nhắc lại: 84903557268, chị Nguyễn, về việc đơn hàng tháng sau. Đúng không ạ?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对，谢谢您！麻烦您了。",
+   "pinyin": "Duì, xièxie nín! Máfan nín le.",
+   "vi": "Đúng, cảm ơn chị! Phiền chị rồi."
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 您好，我是……公司的……; 请问……在吗?",
+  "Nêu mục đích: 我想跟他约个时间，谈一下…….",
+  "Nhờ chuyển lời: 能麻烦您帮我转告一下吗? 请他给我回个电话.",
+  "Xác nhận: 我重复一下……，对吗? Đọc số điện thoại từng chữ số, 1 đọc là yāo."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phiền ai làm gì",
+   "formula": "能麻烦您 + V + 吗?",
+   "examples": [
+    {
+     "hanzi": "能麻烦您再说一遍吗？",
+     "pinyin": "Néng máfan nín zài shuō yí biàn ma?",
+     "vi": "Phiền anh nói lại một lần được không?"
+    },
+    {
+     "hanzi": "能麻烦您帮我拿一下吗？",
+     "pinyin": "Néng máfan nín bāng wǒ ná yíxià ma?",
+     "vi": "Phiền chị cầm giúp tôi được không?"
+    }
+   ]
+  },
+  {
+   "title": "Về việc",
+   "formula": "关于 + N (+ 的事)",
+   "examples": [
+    {
+     "hanzi": "关于放假的事，公司还没决定。",
+     "pinyin": "Guānyú fàngjià de shì, gōngsī hái méi juédìng.",
+     "vi": "Về việc nghỉ lễ, công ty chưa quyết định."
+    },
+    {
+     "hanzi": "我想问一下关于签证的问题。",
+     "pinyin": "Wǒ xiǎng wèn yíxià guānyú qiānzhèng de wèntí.",
+     "vi": "Tôi muốn hỏi về vấn đề visa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "李总 = giám đốc Lý (总 = gọi tắt 总经理); 转告 = chuyển lời."
+ ],
+ "vocab": [
+  {
+   "hanzi": "约",
+   "pinyin": "yuē",
+   "hanViet": "ước",
+   "pos": "Động từ",
+   "vi": "hẹn",
+   "example": {
+    "hanzi": "约时间",
+    "pinyin": "yuē shíjiān",
+    "vi": "hẹn giờ"
+   }
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "hanViet": "đính đơn",
+   "pos": "Danh từ",
+   "vi": "đơn hàng",
+   "example": {
+    "hanzi": "新订单",
+    "pinyin": "xīn dìngdān",
+    "vi": "đơn hàng mới"
+   }
+  },
+  {
+   "hanzi": "麻烦",
+   "pinyin": "máfan",
+   "hanViet": "ma phiền",
+   "pos": "Động từ",
+   "vi": "làm phiền",
+   "example": {
+    "hanzi": "麻烦您了",
+    "pinyin": "máfan nín le",
+    "vi": "phiền anh rồi"
+   }
+  },
+  {
+   "hanzi": "转告",
+   "pinyin": "zhuǎngào",
+   "hanViet": "chuyển cáo",
+   "pos": "Động từ",
+   "vi": "chuyển lời",
+   "example": {
+    "hanzi": "帮我转告",
+    "pinyin": "bāng wǒ zhuǎngào",
+    "vi": "chuyển lời giúp tôi"
+   }
+  },
+  {
+   "hanzi": "留",
+   "pinyin": "liú",
+   "hanViet": "lưu",
+   "pos": "Động từ",
+   "vi": "để lại",
+   "example": {
+    "hanzi": "留电话",
+    "pinyin": "liú diànhuà",
+    "vi": "để lại số điện thoại"
+   }
+  },
+  {
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "hanViet": "hiệu mã",
+   "pos": "Danh từ",
+   "vi": "số",
+   "example": {
+    "hanzi": "电话号码",
+    "pinyin": "diànhuà hàomǎ",
+    "vi": "số điện thoại"
+   }
+  },
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "nhắc lại",
+   "example": {
+    "hanzi": "重复一下",
+    "pinyin": "chóngfù yíxià",
+    "vi": "nhắc lại"
+   }
+  },
+  {
+   "hanzi": "关于",
+   "pinyin": "guānyú",
+   "hanViet": "quan vu",
+   "pos": "Giới từ",
+   "vi": "về",
+   "example": {
+    "hanzi": "关于这件事",
+    "pinyin": "guānyú zhè jiàn shì",
+    "vi": "về việc này"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Giám đốc Lý khi nào họp xong?",
+   "audio": "李总正在开会，大概下午三点结束。",
+   "options": [
+    "Khoảng 3 giờ chiều",
+    "Khoảng 10 giờ sáng",
+    "Ngày mai"
+   ],
+   "answer": 0,
+   "explain": "下午三点结束."
+  },
+  {
+   "type": "choice",
+   "prompt": "号码 nghĩa là gì?",
+   "options": [
+    "nhắc lại",
+    "hẹn",
+    "số",
+    "để lại"
+   ],
+   "answer": 2,
+   "explain": "号码 (hàomǎ): số."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn không nghe rõ, muốn nhờ nói lại. Bạn nói gì?",
+   "options": [
+    "能麻烦您再说一遍吗？",
+    "你说什么？大声点！",
+    "听不懂，再见。"
+   ],
+   "answer": 0,
+   "explain": "能麻烦您 + V + 吗."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh gọi để bàn việc gì?",
+   "options": [
+    "Đơn hàng tháng sau",
+    "Tuyển dụng",
+    "Hợp đồng thuê nhà"
+   ],
+   "answer": 0,
+   "explain": "下个月的订单."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "订单",
+     "đơn hàng"
+    ],
+    [
+     "关于",
+     "về"
+    ],
+    [
+     "约",
+     "hẹn"
+    ],
+    [
+     "麻烦",
+     "làm phiền"
+    ]
+   ],
+   "explain": "订单 đơn hàng · 关于 về · 约 hẹn · 麻烦 làm phiền."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我想问一下",
+    "关于",
+    "签证的",
+    "问题"
+   ],
+   "vi": "Tôi muốn hỏi về vấn đề visa.",
+   "explain": "关于 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "号码",
+   "answer": "hàomǎ",
+   "vi": "số",
+   "explain": "号码 đọc là hàomǎ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不好意思，李总正在开会，大概下午三点结束。您有什么事吗？",
+   "pinyin": "Bù hǎoyìsi, Lǐ zǒng zhèngzài kāihuì, dàgài xiàwǔ sān diǎn jiéshù. Nín yǒu shénme shì ma?",
+   "vi": "Xin lỗi, giám đốc Lý đang họp, khoảng 3 giờ chiều xong. Chị có việc gì ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想跟他约个时间，谈一下下个月的订单。能麻烦您帮我转告一下吗？",
+   "pinyin": "Wǒ xiǎng gēn tā yuē ge shíjiān, tán yíxià xià ge yuè de dìngdān. Néng máfan nín bāng wǒ zhuǎngào yíxià ma?",
+   "vi": "Tôi muốn hẹn thời gian với ông ấy, bàn về đơn hàng tháng sau. Phiền chị chuyển lời giúp được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我重复一下：八四九零三五五七二六八，阮小姐，关于下个月订单的事。对吗？",
+   "pinyin": "Wǒ chóngfù yíxià: bā sì jiǔ líng sān wǔ wǔ qī èr liù bā, Ruǎn xiǎojiě, guānyú xià ge yuè dìngdān de shì. Duì ma?",
+   "vi": "Tôi nhắc lại: 84903557268, chị Nguyễn, về việc đơn hàng tháng sau. Đúng không ạ?"
+  }
+ ]
+}

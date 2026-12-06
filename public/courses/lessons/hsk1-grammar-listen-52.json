@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-52",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 52,
+ "title": "Trên bàn có gì",
+ "desc": "Nói vị trí đồ vật bằng 上, 下, 里.",
+ "grammar": "上 / 下 / 里",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，我的手机在哪儿？",
+   "pinyin": "Māma, wǒ de shǒujī zài nǎr?",
+   "vi": "Mẹ ơi, điện thoại của con đâu?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "在桌子上。",
+   "pinyin": "Zài zhuōzi shang.",
+   "vi": "Ở trên bàn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "桌子上没有。只有一本书和一个杯子。",
+   "pinyin": "Zhuōzi shang méiyǒu. Zhǐ yǒu yì běn shū hé yí ge bēizi.",
+   "vi": "Trên bàn không có. Chỉ có một cuốn sách và một cái cốc."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "你看看椅子下面。",
+   "pinyin": "Nǐ kànkan yǐzi xiàmiàn.",
+   "vi": "Con xem dưới ghế xem."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "也没有。",
+   "pinyin": "Yě méiyǒu.",
+   "vi": "Cũng không có."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "你的包里呢？",
+   "pinyin": "Nǐ de bāo lǐ ne?",
+   "vi": "Trong túi con thì sao?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "啊，在包里！谢谢妈妈。",
+   "pinyin": "À, zài bāo lǐ! Xièxie māma.",
+   "vi": "A, ở trong túi! Cảm ơn mẹ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "你呀，总是找东西。",
+   "pinyin": "Nǐ ya, zǒngshì zhǎo dōngxi.",
+   "vi": "Con đấy, lúc nào cũng tìm đồ."
+  }
+ ],
+ "lecture": [
+  "上 = trên, 下/下面 = dưới, 里 = trong. Đặt sau danh từ: 桌子上, 椅子下面, 包里.",
+  "Vật ở đâu: vật + 在 + nơi + 上/下/里: 手机在桌子上。",
+  "Ở đâu có gì: nơi + 上/里 + 有 + vật: 桌子上有一本书。",
+  "没有 = không có: 桌子上没有手机。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vật ở đâu",
+   "formula": "vật + 在 + N + 上 / 下面 / 里",
+   "examples": [
+    {
+     "hanzi": "书在桌子上。",
+     "pinyin": "Shū zài zhuōzi shang.",
+     "vi": "Sách ở trên bàn."
+    },
+    {
+     "hanzi": "猫在椅子下面。",
+     "pinyin": "Māo zài yǐzi xiàmiàn.",
+     "vi": "Con mèo ở dưới ghế."
+    }
+   ]
+  },
+  {
+   "title": "Ở đâu có gì",
+   "formula": "N + 上 / 里 + 有 + vật",
+   "examples": [
+    {
+     "hanzi": "包里有一个手机。",
+     "pinyin": "Bāo lǐ yǒu yí ge shǒujī.",
+     "vi": "Trong túi có một chiếc điện thoại."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 在上桌子; từ chỉ vị trí đứng sau danh từ.",
+  "上, 里 trong cụm vị trí thường đọc nhẹ (thanh nhẹ): zhuōzi shang."
+ ],
+ "vocab": [
+  {
+   "hanzi": "上",
+   "pinyin": "shàng",
+   "hanViet": "thượng",
+   "pos": "Danh từ",
+   "vi": "trên",
+   "example": {
+    "hanzi": "床上有一本书。",
+    "pinyin": "Chuáng shang yǒu yì běn shū.",
+    "vi": "Trên giường có một cuốn sách."
+   }
+  },
+  {
+   "hanzi": "下面",
+   "pinyin": "xiàmiàn",
+   "hanViet": "hạ diện",
+   "pos": "Danh từ",
+   "vi": "phía dưới",
+   "example": {
+    "hanzi": "桌子下面有一只猫。",
+    "pinyin": "Zhuōzi xiàmiàn yǒu yì zhī māo.",
+    "vi": "Dưới bàn có một con mèo."
+   }
+  },
+  {
+   "hanzi": "里",
+   "pinyin": "lǐ",
+   "hanViet": "lý",
+   "pos": "Danh từ",
+   "vi": "trong",
+   "example": {
+    "hanzi": "房间里有人。",
+    "pinyin": "Fángjiān lǐ yǒu rén.",
+    "vi": "Trong phòng có người."
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cái cốc",
+   "example": {
+    "hanzi": "这是我的杯子。",
+    "pinyin": "Zhè shì wǒ de bēizi.",
+    "vi": "Đây là cốc của tôi."
+   }
+  },
+  {
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "hanViet": "ỷ tử",
+   "pos": "Danh từ",
+   "vi": "cái ghế",
+   "example": {
+    "hanzi": "请坐在椅子上。",
+    "pinyin": "Qǐng zuò zài yǐzi shang.",
+    "vi": "Mời ngồi lên ghế."
+   }
+  },
+  {
+   "hanzi": "本",
+   "pinyin": "běn",
+   "hanViet": "bản",
+   "pos": "Lượng từ",
+   "vi": "cuốn, quyển",
+   "example": {
+    "hanzi": "一本书",
+    "pinyin": "yì běn shū",
+    "vi": "một cuốn sách"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "我只有十块钱。",
+    "pinyin": "Wǒ zhǐ yǒu shí kuài qián.",
+    "vi": "Tôi chỉ có mười tệ."
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "tìm",
+   "example": {
+    "hanzi": "你找什么？",
+    "pinyin": "Nǐ zhǎo shénme?",
+    "vi": "Bạn tìm gì?"
+   }
+  },
+  {
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "hanViet": "miêu",
+   "pos": "Danh từ",
+   "vi": "con mèo",
+   "example": {
+    "hanzi": "我喜欢猫。",
+    "pinyin": "Wǒ xǐhuan māo.",
+    "vi": "Tôi thích mèo."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: điện thoại ở đâu?",
+   "audio": "啊，在包里！",
+   "options": [
+    "Trên bàn",
+    "Dưới ghế",
+    "Trong túi"
+   ],
+   "answer": 2,
+   "explain": "包里 = trong túi."
+  },
+  {
+   "type": "choice",
+   "prompt": "只 nghĩa là gì?",
+   "options": [
+    "chỉ",
+    "con mèo",
+    "trên",
+    "trong"
+   ],
+   "answer": 0,
+   "explain": "只 (zhǐ): chỉ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "书在桌子",
+   "after": "。",
+   "options": [
+    "上",
+    "里",
+    "下"
+   ],
+   "answer": 0,
+   "vi": "Sách ở trên bàn.",
+   "explain": "桌子上 = trên bàn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "包里",
+    "有",
+    "一个",
+    "手机"
+   ],
+   "vi": "Trong túi có một chiếc điện thoại.",
+   "explain": "Nơi + 里 + 有 + vật."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "椅子",
+     "cái ghế"
+    ],
+    [
+     "上",
+     "trên"
+    ],
+    [
+     "猫",
+     "con mèo"
+    ],
+    [
+     "下面",
+     "phía dưới"
+    ]
+   ],
+   "explain": "椅子 cái ghế · 上 trên · 猫 con mèo · 下面 phía dưới."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Con mèo ở dưới ghế\" là câu nào?",
+   "options": [
+    "猫在下面椅子。",
+    "猫在椅子下面。",
+    "椅子猫在下面。"
+   ],
+   "answer": 1,
+   "explain": "Danh từ + 下面."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下面",
+   "answer": "xiàmiàn",
+   "vi": "phía dưới",
+   "explain": "下面 đọc là xiàmiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "桌子上没有。只有一本书和一个杯子。",
+   "pinyin": "Zhuōzi shang méiyǒu. Zhǐ yǒu yì běn shū hé yí ge bēizi.",
+   "vi": "Trên bàn không có. Chỉ có một cuốn sách và một cái cốc."
+  }
+ ]
+}

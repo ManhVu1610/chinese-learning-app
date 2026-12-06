@@ -1,0 +1,308 @@
+{
+ "id": "hsk3-reading-35",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 35,
+ "title": "Đọc biển báo",
+ "desc": "Đọc hiểu các biển báo, thông báo ngắn nơi công cộng và chọn tình huống phù hợp.",
+ "grammar": "标志",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "bz": {
+   "name": "标志",
+   "hanViet": "Biển báo",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "bz",
+   "hanzi": "禁止吸烟。",
+   "pinyin": "Jìnzhǐ xīyān.",
+   "vi": "Cấm hút thuốc."
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "小心地滑。",
+   "pinyin": "Xiǎoxīn dì huá.",
+   "vi": "Cẩn thận sàn trơn."
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "请勿拍照。",
+   "pinyin": "Qǐng wù pāizhào.",
+   "vi": "Xin đừng chụp ảnh."
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "此处不能停车，违者罚款二百元。",
+   "pinyin": "Cǐ chù bù néng tíng chē, wéizhě fákuǎn èrbǎi yuán.",
+   "vi": "Nơi này không được đỗ xe, vi phạm phạt 200 tệ."
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "安全出口　请保持通道畅通。",
+   "pinyin": "Ānquán chūkǒu　Qǐng bǎochí tōngdào chàngtōng.",
+   "vi": "Lối thoát hiểm – Xin giữ lối đi thông thoáng."
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "节约用水，人人有责。",
+   "pinyin": "Jiéyuē yòng shuǐ, rénrén yǒu zé.",
+   "vi": "Tiết kiệm nước là trách nhiệm của mọi người."
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "本店暂停营业，下周一恢复。",
+   "pinyin": "Běn diàn zàntíng yíngyè, xià zhōuyī huīfù.",
+   "vi": "Cửa hàng tạm ngừng kinh doanh, thứ hai tuần sau mở lại."
+  },
+  {
+   "speaker": "bz",
+   "hanzi": "请排队上车，先下后上。",
+   "pinyin": "Qǐng pái duì shàng chē, xiān xià hòu shàng.",
+   "vi": "Xin xếp hàng lên xe, xuống trước lên sau."
+  }
+ ],
+ "lecture": [
+  "Biển báo dùng văn viết ngắn gọn: 禁止 (cấm), 请勿 (xin đừng), 小心 (cẩn thận), 此处 (nơi này).",
+  "勿 = 不要 trong văn viết trang trọng.",
+  "暂停 = tạm ngừng; 恢复 = khôi phục.",
+  "Câu hỏi thường gặp: biển này thường thấy ở đâu / muốn nói gì."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cấm",
+   "formula": "禁止 + V · 请勿 + V",
+   "examples": [
+    {
+     "hanzi": "禁止入内。",
+     "pinyin": "Jìnzhǐ rù nèi.",
+     "vi": "Cấm vào."
+    },
+    {
+     "hanzi": "请勿大声说话。",
+     "pinyin": "Qǐng wù dà shēng shuōhuà.",
+     "vi": "Xin đừng nói to."
+    }
+   ]
+  },
+  {
+   "title": "Tạm thời",
+   "formula": "暂停 + V，(thời gian) + 恢复",
+   "examples": [
+    {
+     "hanzi": "电梯暂停使用。",
+     "pinyin": "Diàntī zàntíng shǐyòng.",
+     "vi": "Thang máy tạm ngừng sử dụng."
+    },
+    {
+     "hanzi": "网站明天恢复正常。",
+     "pinyin": "Wǎngzhàn míngtiān huīfù zhèngcháng.",
+     "vi": "Trang web mai hoạt động lại bình thường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "此 = 这 (văn viết); 违者 = người vi phạm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "禁止",
+   "pinyin": "jìnzhǐ",
+   "hanViet": "cấm chỉ",
+   "pos": "Động từ",
+   "vi": "cấm",
+   "example": {
+    "hanzi": "禁止吸烟",
+    "pinyin": "jìnzhǐ xīyān",
+    "vi": "cấm hút thuốc"
+   }
+  },
+  {
+   "hanzi": "小心",
+   "pinyin": "xiǎoxīn",
+   "hanViet": "tiểu tâm",
+   "pos": "Động từ",
+   "vi": "cẩn thận",
+   "example": {
+    "hanzi": "小心地滑",
+    "pinyin": "xiǎoxīn dì huá",
+    "vi": "cẩn thận sàn trơn"
+   }
+  },
+  {
+   "hanzi": "勿",
+   "pinyin": "wù",
+   "hanViet": "vật",
+   "pos": "Phó từ",
+   "vi": "đừng (văn viết)",
+   "example": {
+    "hanzi": "请勿拍照",
+    "pinyin": "qǐng wù pāizhào",
+    "vi": "xin đừng chụp ảnh"
+   }
+  },
+  {
+   "hanzi": "此",
+   "pinyin": "cǐ",
+   "hanViet": "thử",
+   "pos": "Đại từ",
+   "vi": "này, đây",
+   "example": {
+    "hanzi": "此处",
+    "pinyin": "cǐ chù",
+    "vi": "nơi này"
+   }
+  },
+  {
+   "hanzi": "出口",
+   "pinyin": "chūkǒu",
+   "hanViet": "xuất khẩu",
+   "pos": "Danh từ",
+   "vi": "lối ra",
+   "example": {
+    "hanzi": "安全出口",
+    "pinyin": "ānquán chūkǒu",
+    "vi": "lối thoát hiểm"
+   }
+  },
+  {
+   "hanzi": "节约",
+   "pinyin": "jiéyuē",
+   "hanViet": "tiết ước",
+   "pos": "Động từ",
+   "vi": "tiết kiệm",
+   "example": {
+    "hanzi": "节约用电",
+    "pinyin": "jiéyuē yòng diàn",
+    "vi": "tiết kiệm điện"
+   }
+  },
+  {
+   "hanzi": "暂停",
+   "pinyin": "zàntíng",
+   "hanViet": "tạm đình",
+   "pos": "Động từ",
+   "vi": "tạm ngừng",
+   "example": {
+    "hanzi": "暂停营业",
+    "pinyin": "zàntíng yíngyè",
+    "vi": "tạm ngừng kinh doanh"
+   }
+  },
+  {
+   "hanzi": "营业",
+   "pinyin": "yíngyè",
+   "hanViet": "doanh nghiệp",
+   "pos": "Động từ",
+   "vi": "kinh doanh, mở cửa",
+   "example": {
+    "hanzi": "营业时间",
+    "pinyin": "yíngyè shíjiān",
+    "vi": "giờ mở cửa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "暂停 nghĩa là gì?",
+   "options": [
+    "đừng (văn viết)",
+    "cấm",
+    "cẩn thận",
+    "tạm ngừng"
+   ],
+   "answer": 3,
+   "explain": "暂停 (zàntíng): tạm ngừng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Biển \"小心地滑\" thường thấy ở đâu?",
+   "options": [
+    "Nhà vệ sinh, sàn vừa lau",
+    "Thư viện",
+    "Bãi đỗ xe"
+   ],
+   "answer": 0,
+   "explain": "小心地滑 = cẩn thận sàn trơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"请勿拍照\" nghĩa là gì?",
+   "options": [
+    "Xin đừng chụp ảnh",
+    "Xin chụp ảnh ở đây",
+    "Chụp ảnh miễn phí"
+   ],
+   "answer": 0,
+   "explain": "勿 = 不要."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "暂停",
+     "tạm ngừng"
+    ],
+    [
+     "禁止",
+     "cấm"
+    ],
+    [
+     "勿",
+     "đừng (văn viết)"
+    ],
+    [
+     "小心",
+     "cẩn thận"
+    ]
+   ],
+   "explain": "暂停 tạm ngừng · 禁止 cấm · 勿 đừng (văn viết) · 小心 cẩn thận."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "入内。",
+   "options": [
+    "禁止",
+    "欢迎",
+    "小心"
+   ],
+   "answer": 0,
+   "vi": "Cấm vào.",
+   "explain": "禁止 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "电梯",
+    "暂停",
+    "使用"
+   ],
+   "vi": "Thang máy tạm ngừng sử dụng.",
+   "explain": "暂停 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "小心",
+   "answer": "xiǎoxīn",
+   "vi": "cẩn thận",
+   "explain": "小心 đọc là xiǎoxīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "此处不能停车，违者罚款二百元。",
+   "pinyin": "Cǐ chù bù néng tíng chē, wéizhě fákuǎn èrbǎi yuán.",
+   "vi": "Nơi này không được đỗ xe, vi phạm phạt 200 tệ."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk2-speaking-11",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 11,
+ "title": "Hỏi giá và mặc cả",
+ "desc": "Hỏi giá, chê đắt, mặc cả và chốt mua ở chợ.",
+ "grammar": "便宜一点儿",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "sh": {
+   "name": "老板",
+   "hanViet": "Chủ quầy",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "老板，这种苹果怎么卖？",
+   "pinyin": "Lǎobǎn, zhè zhǒng píngguǒ zěnme mài?",
+   "vi": "Chủ quầy ơi, loại táo này bán thế nào?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "十二块一斤，又甜又新鲜。",
+   "pinyin": "Shí'èr kuài yì jīn, yòu tián yòu xīnxiān.",
+   "vi": "Mười hai tệ một cân, vừa ngọt vừa tươi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太贵了！便宜一点儿吧，十块怎么样？",
+   "pinyin": "Tài guì le! Piányi yìdiǎnr ba, shí kuài zěnmeyàng?",
+   "vi": "Đắt quá! Rẻ chút đi, mười tệ được không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "十块不行，最少十一块。",
+   "pinyin": "Shí kuài bùxíng, zuì shǎo shíyī kuài.",
+   "vi": "Mười tệ không được, ít nhất mười một tệ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我买三斤，十块吧。",
+   "pinyin": "Wǒ mǎi sān jīn, shí kuài ba.",
+   "vi": "Tôi mua ba cân, mười tệ nhé."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "好吧好吧，三斤三十块。还要别的吗？",
+   "pinyin": "Hǎo ba hǎo ba, sān jīn sānshí kuài. Hái yào bié de ma?",
+   "vi": "Thôi được, ba cân ba mươi tệ. Còn lấy gì nữa không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "香蕉怎么卖？",
+   "pinyin": "Xiāngjiāo zěnme mài?",
+   "vi": "Chuối bán thế nào?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "六块一斤。这些给你算五块吧。",
+   "pinyin": "Liù kuài yì jīn. Zhèxiē gěi nǐ suàn wǔ kuài ba.",
+   "vi": "Sáu tệ một cân. Chỗ này tính cho cô năm tệ thôi."
+  }
+ ],
+ "lecture": [
+  "Hỏi giá: ……怎么卖？ / ……多少钱一斤？",
+  "Chê đắt và mặc cả: 太贵了，便宜一点儿吧 / ……块怎么样？",
+  "Mua nhiều để được giá: 我买……，……块吧.",
+  "Người bán hỏi thêm: 还要别的吗？ Đáp: 不要了，谢谢 / 再来……"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giá",
+   "formula": "N + 怎么卖？ · 多少钱一 + lượng từ？",
+   "examples": [
+    {
+     "hanzi": "西瓜怎么卖？",
+     "pinyin": "Xīguā zěnme mài?",
+     "vi": "Dưa hấu bán thế nào?"
+    },
+    {
+     "hanzi": "这个多少钱一个？",
+     "pinyin": "Zhège duōshao qián yí ge?",
+     "vi": "Cái này bao nhiêu tiền một cái?"
+    }
+   ]
+  },
+  {
+   "title": "Mặc cả",
+   "formula": "太贵了，便宜一点儿吧 · số tiền + 怎么样？",
+   "examples": [
+    {
+     "hanzi": "能便宜点儿吗？",
+     "pinyin": "Néng piányi diǎnr ma?",
+     "vi": "Có thể rẻ hơn chút không?"
+    },
+    {
+     "hanzi": "二十块卖不卖？",
+     "pinyin": "Èrshí kuài mài bu mài?",
+     "vi": "Hai mươi tệ có bán không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "斤 = 500 gam; ở chợ Trung Quốc giá rau quả hay tính theo 斤."
+ ],
+ "vocab": [
+  {
+   "hanzi": "老板",
+   "pinyin": "lǎobǎn",
+   "hanViet": "lão bản",
+   "pos": "Danh từ",
+   "vi": "chủ (cửa hàng)",
+   "example": {
+    "hanzi": "老板，买单！",
+    "pinyin": "Lǎobǎn, mǎidān!",
+    "vi": "Chủ quán, tính tiền!"
+   }
+  },
+  {
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "hanViet": "mại",
+   "pos": "Động từ",
+   "vi": "bán",
+   "example": {
+    "hanzi": "这个怎么卖？",
+    "pinyin": "Zhège zěnme mài?",
+    "vi": "Cái này bán thế nào?"
+   }
+  },
+  {
+   "hanzi": "斤",
+   "pinyin": "jīn",
+   "hanViet": "cân",
+   "pos": "Lượng từ",
+   "vi": "cân (500g)",
+   "example": {
+    "hanzi": "一斤苹果",
+    "pinyin": "yì jīn píngguǒ",
+    "vi": "một cân táo"
+   }
+  },
+  {
+   "hanzi": "甜",
+   "pinyin": "tián",
+   "hanViet": "điềm",
+   "pos": "Tính từ",
+   "vi": "ngọt",
+   "example": {
+    "hanzi": "这个西瓜很甜。",
+    "pinyin": "Zhège xīguā hěn tián.",
+    "vi": "Quả dưa này rất ngọt."
+   }
+  },
+  {
+   "hanzi": "新鲜",
+   "pinyin": "xīnxiān",
+   "hanViet": "tân tiên",
+   "pos": "Tính từ",
+   "vi": "tươi",
+   "example": {
+    "hanzi": "鱼很新鲜。",
+    "pinyin": "Yú hěn xīnxiān.",
+    "vi": "Cá rất tươi."
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "这里的东西很便宜。",
+    "pinyin": "Zhèlǐ de dōngxi hěn piányi.",
+    "vi": "Đồ ở đây rất rẻ."
+   }
+  },
+  {
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "hanViet": "hương tiêu",
+   "pos": "Danh từ",
+   "vi": "chuối",
+   "example": {
+    "hanzi": "我想买香蕉。",
+    "pinyin": "Wǒ xiǎng mǎi xiāngjiāo.",
+    "vi": "Tôi muốn mua chuối."
+   }
+  },
+  {
+   "hanzi": "算",
+   "pinyin": "suàn",
+   "hanViet": "toán",
+   "pos": "Động từ",
+   "vi": "tính",
+   "example": {
+    "hanzi": "给你算便宜点儿。",
+    "pinyin": "Gěi nǐ suàn piányi diǎnr.",
+    "vi": "Tính rẻ cho bạn chút."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuối cùng Tiểu Lan mua táo giá bao nhiêu một cân?",
+   "audio": "好吧好吧，三斤三十块。",
+   "options": [
+    "10 tệ",
+    "11 tệ",
+    "12 tệ"
+   ],
+   "answer": 0,
+   "explain": "三斤三十块 = 10 tệ một cân."
+  },
+  {
+   "type": "choice",
+   "prompt": "香蕉 nghĩa là gì?",
+   "options": [
+    "chủ (cửa hàng)",
+    "bán",
+    "chuối",
+    "ngọt"
+   ],
+   "answer": 2,
+   "explain": "香蕉 (xiāngjiāo): chuối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ở chợ, bạn muốn hỏi giá dưa hấu. Câu nào tự nhiên?",
+   "options": [
+    "西瓜怎么卖？",
+    "西瓜卖怎么？",
+    "你卖西瓜吗多少？"
+   ],
+   "answer": 0,
+   "explain": "N + 怎么卖？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn thấy giá đắt và muốn mặc cả. Bạn nói gì?",
+   "options": [
+    "太贵了，便宜一点儿吧！",
+    "太便宜了！",
+    "一点儿贵吧！"
+   ],
+   "answer": 0,
+   "explain": "Chê đắt: 太贵了，便宜一点儿吧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "算",
+     "tính"
+    ],
+    [
+     "新鲜",
+     "tươi"
+    ],
+    [
+     "卖",
+     "bán"
+    ],
+    [
+     "甜",
+     "ngọt"
+    ]
+   ],
+   "explain": "算 tính · 新鲜 tươi · 卖 bán · 甜 ngọt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "多少钱",
+    "一个"
+   ],
+   "vi": "Cái này bao nhiêu tiền một cái?",
+   "explain": "多少钱 + 一 + lượng từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "新鲜",
+   "answer": "xīnxiān",
+   "vi": "tươi",
+   "explain": "新鲜 đọc là xīnxiān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "太贵了！便宜一点儿吧，十块怎么样？",
+   "pinyin": "Tài guì le! Piányi yìdiǎnr ba, shí kuài zěnmeyàng?",
+   "vi": "Đắt quá! Rẻ chút đi, mười tệ được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好吧好吧，三斤三十块。还要别的吗？",
+   "pinyin": "Hǎo ba hǎo ba, sān jīn sānshí kuài. Hái yào bié de ma?",
+   "vi": "Thôi được, ba cân ba mươi tệ. Còn lấy gì nữa không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "六块一斤。这些给你算五块吧。",
+   "pinyin": "Liù kuài yì jīn. Zhèxiē gěi nǐ suàn wǔ kuài ba.",
+   "vi": "Sáu tệ một cân. Chỗ này tính cho cô năm tệ thôi."
+  }
+ ]
+}

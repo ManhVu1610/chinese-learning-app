@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-08",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 8,
+ "title": "Chữ dễ nhầm: 往 住 注",
+ "desc": "Phân biệt 往 (hướng về), 住 (ở), 注 (chú ý, rót) qua bộ thủ bên trái.",
+ "grammar": "往 住 注",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这三个字右边都是\"主\"，左边不一样：往、住、注。",
+   "pinyin": "Zhè sān ge zì yòubiān dōu shì \"zhǔ\", zuǒbiān bù yíyàng: wǎng, zhù, zhù.",
+   "vi": "Ba chữ này bên phải đều là \"主\", bên trái khác nhau: 往, 住, 注."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"往\"是双人旁，和走路有关，所以\"往前走\"\"往左拐\"用它。",
+   "pinyin": "\"Wǎng\" shì shuāngrénpáng, hé zǒulù yǒuguān, suǒyǐ \"wǎng qián zǒu\" \"wǎng zuǒ guǎi\" yòng tā.",
+   "vi": "\"往\" là bộ xích (hai người), liên quan đến đi lại, nên \"往前走\", \"往左拐\" dùng nó."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。\"住\"是单人旁，人住在房子里：住宿舍、住酒店。",
+   "pinyin": "Duì. \"Zhù\" shì dānrénpáng, rén zhù zài fángzi li: zhù sùshè, zhù jiǔdiàn.",
+   "vi": "Đúng. \"住\" là bộ nhân đứng, người ở trong nhà: 住宿舍, 住酒店."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"注\"是三点水，原来是倒水的意思，后来有\"注意\"\"注册\"。",
+   "pinyin": "\"Zhù\" shì sān diǎn shuǐ, yuánlái shì dào shuǐ de yìsi, hòulái yǒu \"zhùyì\" \"zhùcè\".",
+   "vi": "\"注\" là ba chấm thủy, vốn nghĩa là rót nước, sau có \"注意\", \"注册\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确。还有一个常见错误：有人把\"记住\"写成\"记注\"。",
+   "pinyin": "Wánquán zhèngquè. Hái yǒu yí ge chángjiàn cuòwù: yǒu rén bǎ \"jì zhù\" xiě chéng \"jì zhù\".",
+   "vi": "Hoàn toàn đúng. Còn một lỗi hay gặp: có người viết \"记住\" thành \"记注\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"记住\"的\"住\"是结果补语，表示留下来，所以用单人旁的\"住\"。",
+   "pinyin": "\"Jì zhù\" de \"zhù\" shì jiéguǒ bǔyǔ, biǎoshì liú xiàlái, suǒyǐ yòng dānrénpáng de \"zhù\".",
+   "vi": "\"住\" trong \"记住\" là bổ ngữ kết quả, biểu thị giữ lại, nên dùng \"住\" bộ nhân đứng."
+  }
+ ],
+ "lecture": [
+  "往 (彳): hướng về — 往前走, 往往, 以往.",
+  "住 (亻): ở; bổ ngữ \"giữ lại\" — 住宿舍, 记住, 站住.",
+  "注 (氵): chú ý, rót — 注意, 注册, 关注.",
+  "Lỗi hay gặp: 记注 ✗ → 记住 ✓; 主意 (ý kiến) ≠ 注意 (chú ý)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hướng về",
+   "formula": "往 + phương hướng + V",
+   "examples": [
+    {
+     "hanzi": "往：彳 → 主",
+     "pinyin": "wǎng",
+     "vi": "hướng về"
+    }
+   ]
+  },
+  {
+   "title": "Giữ lại (bổ ngữ)",
+   "formula": "V + 住：记住 · 站住 · 拿住",
+   "examples": [
+    {
+     "hanzi": "住：亻 → 主",
+     "pinyin": "zhù",
+     "vi": "ở; giữ lại"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "主意 (zhǔyi) = ý kiến, ý tưởng; 注意 (zhùyì) = chú ý — hai từ khác nhau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "hanViet": "vãng",
+   "pos": "Giới từ",
+   "vi": "hướng về",
+   "example": {
+    "hanzi": "往前走",
+    "pinyin": "wǎng qián zǒu",
+    "vi": "đi về phía trước"
+   }
+  },
+  {
+   "hanzi": "往往",
+   "pinyin": "wǎngwǎng",
+   "hanViet": "vãng vãng",
+   "pos": "Phó từ",
+   "vi": "thường thường",
+   "example": {
+    "hanzi": "往往这样",
+    "pinyin": "wǎngwǎng zhèyàng",
+    "vi": "thường như vậy"
+   }
+  },
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "hanViet": "trú",
+   "pos": "Động từ",
+   "vi": "ở",
+   "example": {
+    "hanzi": "住宿舍",
+    "pinyin": "zhù sùshè",
+    "vi": "ở ký túc xá"
+   }
+  },
+  {
+   "hanzi": "记住",
+   "pinyin": "jì zhù",
+   "hanViet": "ký trú",
+   "pos": "Động từ",
+   "vi": "nhớ kỹ",
+   "example": {
+    "hanzi": "记住生词",
+    "pinyin": "jì zhù shēngcí",
+    "vi": "nhớ từ mới"
+   }
+  },
+  {
+   "hanzi": "注意",
+   "pinyin": "zhùyì",
+   "hanViet": "chú ý",
+   "pos": "Động từ",
+   "vi": "chú ý",
+   "example": {
+    "hanzi": "注意安全",
+    "pinyin": "zhùyì ānquán",
+    "vi": "chú ý an toàn"
+   }
+  },
+  {
+   "hanzi": "注册",
+   "pinyin": "zhùcè",
+   "hanViet": "chú sách",
+   "pos": "Động từ",
+   "vi": "đăng ký",
+   "example": {
+    "hanzi": "注册账号",
+    "pinyin": "zhùcè zhànghào",
+    "vi": "đăng ký tài khoản"
+   }
+  },
+  {
+   "hanzi": "关注",
+   "pinyin": "guānzhù",
+   "hanViet": "quan chú",
+   "pos": "Động từ",
+   "vi": "quan tâm, theo dõi",
+   "example": {
+    "hanzi": "关注新闻",
+    "pinyin": "guānzhù xīnwén",
+    "vi": "theo dõi tin tức"
+   }
+  },
+  {
+   "hanzi": "主意",
+   "pinyin": "zhǔyi",
+   "hanViet": "chủ ý",
+   "pos": "Danh từ",
+   "vi": "ý kiến, ý tưởng",
+   "example": {
+    "hanzi": "好主意",
+    "pinyin": "hǎo zhǔyi",
+    "vi": "ý hay"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "关注 nghĩa là gì?",
+   "options": [
+    "đăng ký",
+    "chú ý",
+    "ý kiến",
+    "quan tâm"
+   ],
+   "answer": 3,
+   "explain": "关注 (guānzhù): quan tâm, theo dõi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đi về phía trước\" viết thế nào?",
+   "options": [
+    "往前走",
+    "住前走",
+    "注前走"
+   ],
+   "answer": 0,
+   "explain": "往 = hướng về."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Nhớ kỹ từ mới\" viết thế nào?",
+   "options": [
+    "记住生词",
+    "记注生词",
+    "记往生词"
+   ],
+   "answer": 0,
+   "explain": "记住 (bổ ngữ kết quả)."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "往往",
+     "thường thường"
+    ],
+    [
+     "注意",
+     "chú ý"
+    ],
+    [
+     "住",
+     "ở"
+    ],
+    [
+     "往",
+     "hướng về"
+    ]
+   ],
+   "explain": "往往 thường thường · 注意 chú ý · 住 ở · 往 hướng về."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Chú ý an toàn\" viết thế nào?",
+   "options": [
+    "注意安全",
+    "住意安全",
+    "主意安全"
+   ],
+   "answer": 0,
+   "explain": "注意 = chú ý."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我现在",
+   "after": "在学校宿舍。",
+   "options": [
+    "住",
+    "往",
+    "注"
+   ],
+   "answer": 0,
+   "vi": "Tôi hiện ở ký túc xá trường.",
+   "explain": "住 = ở."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这是",
+    "一个",
+    "好",
+    "主意"
+   ],
+   "vi": "Đây là một ý hay.",
+   "explain": "主意 = ý kiến."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "注册",
+   "answer": "zhùcè",
+   "vi": "đăng ký",
+   "explain": "注册 đọc là zhùcè."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "往往",
+   "answer": "wǎngwǎng",
+   "vi": "thường thường",
+   "explain": "往往 đọc là wǎngwǎng."
+  }
+ ]
+}

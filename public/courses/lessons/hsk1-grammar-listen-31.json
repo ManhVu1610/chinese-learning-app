@@ -1,0 +1,334 @@
+{
+ "id": "hsk1-grammar-listen-31",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 31,
+ "title": "Kế hoạch cuối tuần",
+ "desc": "Hỏi và nói về việc sẽ làm vào ngày mai, cuối tuần.",
+ "grammar": "明天 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，明天是星期六，你想做什么？",
+   "pinyin": "Xiǎo Lán, míngtiān shì xīngqīliù, nǐ xiǎng zuò shénme?",
+   "vi": "Tiểu Lan, mai là thứ Bảy, bạn muốn làm gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "明天上午我去商店买东西。",
+   "pinyin": "Míngtiān shàngwǔ wǒ qù shāngdiàn mǎi dōngxi.",
+   "vi": "Sáng mai mình đi cửa hàng mua đồ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "下午呢？",
+   "pinyin": "Xiàwǔ ne?",
+   "vi": "Còn buổi chiều?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "下午我在家看书。你呢？",
+   "pinyin": "Xiàwǔ wǒ zài jiā kàn shū. Nǐ ne?",
+   "vi": "Chiều mình ở nhà đọc sách. Còn bạn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我想去看电影。你想去吗？",
+   "pinyin": "Wǒ xiǎng qù kàn diànyǐng. Nǐ xiǎng qù ma?",
+   "vi": "Mình muốn đi xem phim. Bạn muốn đi không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好啊！几点去？",
+   "pinyin": "Hǎo a! Jǐ diǎn qù?",
+   "vi": "Được đó! Mấy giờ đi?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "晚上七点，我们在电影院前面见。",
+   "pinyin": "Wǎnshang qī diǎn, wǒmen zài diànyǐngyuàn qiánmiàn jiàn.",
+   "vi": "Bảy giờ tối, mình gặp nhau trước rạp chiếu phim."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好的，明天见！",
+   "pinyin": "Hǎo de, míngtiān jiàn!",
+   "vi": "Ừ, mai gặp nhé!"
+  }
+ ],
+ "lecture": [
+  "Tiếng Trung không chia động từ theo thì. Muốn nói việc tương lai, chỉ cần thêm từ chỉ thời gian: 明天, 下午, 星期六…",
+  "Từ chỉ thời gian đứng ở đầu câu hoặc ngay sau chủ ngữ, luôn trước động từ.",
+  "想 + V = muốn làm gì; hay dùng khi nói kế hoạch.",
+  "上午 buổi sáng, 下午 buổi chiều, 晚上 buổi tối."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói việc ngày mai",
+   "formula": "明天 + S + V / S + 明天 + V",
+   "examples": [
+    {
+     "hanzi": "明天我去商店。",
+     "pinyin": "Míngtiān wǒ qù shāngdiàn.",
+     "vi": "Ngày mai tôi đi cửa hàng."
+    },
+    {
+     "hanzi": "我明天在家看书。",
+     "pinyin": "Wǒ míngtiān zài jiā kàn shū.",
+     "vi": "Mai tôi ở nhà đọc sách."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi kế hoạch",
+   "formula": "S + 明天 + 想做什么？",
+   "examples": [
+    {
+     "hanzi": "你明天想做什么？",
+     "pinyin": "Nǐ míngtiān xiǎng zuò shénme?",
+     "vi": "Mai bạn muốn làm gì?"
+    }
+   ]
+  },
+  {
+   "title": "Buổi trong ngày",
+   "formula": "明天 + 上午 / 下午 / 晚上",
+   "examples": [
+    {
+     "hanzi": "明天下午我工作。",
+     "pinyin": "Míngtiān xiàwǔ wǒ gōngzuò.",
+     "vi": "Chiều mai tôi làm việc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không đặt thời gian ở cuối câu như tiếng Việt: nói 我明天去, không nói 我去明天.",
+  "明天见 = mai gặp nhé, dùng khi chào tạm biệt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "hanViet": "minh thiên",
+   "pos": "Danh từ",
+   "vi": "ngày mai",
+   "example": {
+    "hanzi": "明天是星期六。",
+    "pinyin": "Míngtiān shì xīngqīliù.",
+    "vi": "Mai là thứ Bảy."
+   }
+  },
+  {
+   "hanzi": "星期六",
+   "pinyin": "xīngqīliù",
+   "hanViet": "tinh kỳ lục",
+   "pos": "Danh từ",
+   "vi": "thứ Bảy",
+   "example": {
+    "hanzi": "星期六我不工作。",
+    "pinyin": "Xīngqīliù wǒ bù gōngzuò.",
+    "vi": "Thứ Bảy tôi không làm việc."
+   }
+  },
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "hanViet": "tưởng",
+   "pos": "Động từ năng nguyện",
+   "vi": "muốn",
+   "example": {
+    "hanzi": "我想喝茶。",
+    "pinyin": "Wǒ xiǎng hē chá.",
+    "vi": "Tôi muốn uống trà."
+   }
+  },
+  {
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "hanViet": "thượng ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi sáng",
+   "example": {
+    "hanzi": "上午我去学校。",
+    "pinyin": "Shàngwǔ wǒ qù xuéxiào.",
+    "vi": "Buổi sáng tôi đến trường."
+   }
+  },
+  {
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "hanViet": "hạ ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi chiều",
+   "example": {
+    "hanzi": "下午你在家吗？",
+    "pinyin": "Xiàwǔ nǐ zài jiā ma?",
+    "vi": "Chiều bạn có ở nhà không?"
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "商店在前面。",
+    "pinyin": "Shāngdiàn zài qiánmiàn.",
+    "vi": "Cửa hàng ở phía trước."
+   }
+  },
+  {
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "hanViet": "đông tây",
+   "pos": "Danh từ",
+   "vi": "đồ, đồ vật",
+   "example": {
+    "hanzi": "我去买东西。",
+    "pinyin": "Wǒ qù mǎi dōngxi.",
+    "vi": "Tôi đi mua đồ."
+   }
+  },
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "hanViet": "điện ảnh",
+   "pos": "Danh từ",
+   "vi": "phim",
+   "example": {
+    "hanzi": "我喜欢看电影。",
+    "pinyin": "Wǒ xǐhuan kàn diànyǐng.",
+    "vi": "Tôi thích xem phim."
+   }
+  },
+  {
+   "hanzi": "电影院",
+   "pinyin": "diànyǐngyuàn",
+   "hanViet": "điện ảnh viện",
+   "pos": "Danh từ",
+   "vi": "rạp chiếu phim",
+   "example": {
+    "hanzi": "电影院人很多。",
+    "pinyin": "Diànyǐngyuàn rén hěn duō.",
+    "vi": "Rạp chiếu phim rất đông người."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: sáng mai Tiểu Lan làm gì?",
+   "audio": "明天上午我去商店买东西。",
+   "options": [
+    "Đi xem phim",
+    "Đi cửa hàng mua đồ",
+    "Ở nhà đọc sách"
+   ],
+   "answer": 1,
+   "explain": "上午 buổi sáng; 去商店买东西 = đi cửa hàng mua đồ."
+  },
+  {
+   "type": "choice",
+   "prompt": "东西 nghĩa là gì?",
+   "options": [
+    "đồ",
+    "ngày mai",
+    "buổi sáng",
+    "muốn"
+   ],
+   "answer": 0,
+   "explain": "东西 (dōngxi): đồ, đồ vật."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "想做什么？",
+   "options": [
+    "明天",
+    "去",
+    "想"
+   ],
+   "answer": 0,
+   "vi": "Mai bạn muốn làm gì?",
+   "explain": "Từ chỉ thời gian đặt sau chủ ngữ, trước động từ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "明天",
+    "去",
+    "看电影"
+   ],
+   "vi": "Ngày mai tôi đi xem phim.",
+   "explain": "S + thời gian + V: 我明天去看电影。"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "下午",
+     "buổi chiều"
+    ],
+    [
+     "上午",
+     "buổi sáng"
+    ],
+    [
+     "商店",
+     "cửa hàng"
+    ],
+    [
+     "东西",
+     "đồ"
+    ]
+   ],
+   "explain": "下午 buổi chiều · 上午 buổi sáng · 商店 cửa hàng · 东西 đồ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我去商店明天。",
+    "我明天去商店。",
+    "去商店我明天。"
+   ],
+   "answer": 1,
+   "explain": "Thời gian đứng trước động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下午",
+   "answer": "xiàwǔ",
+   "vi": "buổi chiều",
+   "explain": "下午 đọc là xiàwǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，明天是星期六，你想做什么？",
+   "pinyin": "Xiǎo Lán, míngtiān shì xīngqīliù, nǐ xiǎng zuò shénme?",
+   "vi": "Tiểu Lan, mai là thứ Bảy, bạn muốn làm gì?"
+  }
+ ]
+}

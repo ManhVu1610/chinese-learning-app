@@ -7,6 +7,7 @@ import {
   BookHeart,
   FileText,
   Gamepad2,
+  GraduationCap,
   NotebookPen,
   Headphones,
   Keyboard,
@@ -48,6 +49,15 @@ export const featureGroups: FeatureGroup[] = ['learn', 'personal', 'drill', 'cha
 
 export const features: Feature[] = [
   // Học
+  {
+    key: 'courses',
+    to: '/courses',
+    icon: GraduationCap,
+    color: 'bg-brick-soft',
+    group: 'learn',
+    label: 'tools.courses',
+    desc: 'home.desc.courses',
+  },
   { key: 'vocab', to: '/vocabulary', icon: BookOpen, color: 'bg-sand', group: 'learn', label: 'nav.vocabulary', desc: 'home.desc.vocab' },
   {
     key: 'flashcard',

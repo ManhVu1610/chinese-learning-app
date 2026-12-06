@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-37",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 37,
+ "title": "Nhìn tranh viết câu: hoạt động",
+ "desc": "Nhìn tranh có người đang làm việc gì đó, dùng 正在……呢, 着, bổ ngữ để viết câu sinh động.",
+ "grammar": "看图造句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张图上，一个男孩在公园里放风筝。给的词是\"开心\"。",
+   "pinyin": "Zhè zhāng tú shang, yí ge nánhái zài gōngyuán li fàng fēngzheng. Gěi de cí shì \"kāixīn\".",
+   "vi": "Tranh này, một cậu bé đang thả diều trong công viên. Từ cho sẵn là \"开心\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"男孩在公园里放风筝，玩得非常开心。\"",
+   "pinyin": "\"Nánhái zài gōngyuán li fàng fēngzheng, wán de fēicháng kāixīn.\"",
+   "vi": "\"Cậu bé thả diều trong công viên, chơi rất vui.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，用了程度补语。如果给的词是动词，比如\"打扫\"，你可以用\"正在……呢\"。",
+   "pinyin": "Hěn hǎo, yòng le chéngdù bǔyǔ. Rúguǒ gěi de cí shì dòngcí, bǐrú \"dǎsǎo\", nǐ kěyǐ yòng \"zhèngzài… ne\".",
+   "vi": "Rất tốt, dùng bổ ngữ trình độ. Nếu từ là động từ như \"打扫\", có thể dùng \"正在……呢\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"妈妈正在厨房里打扫卫生呢。\"",
+   "pinyin": "\"Māma zhèngzài chúfáng li dǎsǎo wèishēng ne.\"",
+   "vi": "\"Mẹ đang dọn dẹp trong bếp.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。还可以加上原因或者目的，比如\"为了迎接客人，妈妈正在打扫房间\"。",
+   "pinyin": "Duì. Hái kěyǐ jiā shang yuányīn huòzhě mùdì, bǐrú \"wèile yíngjiē kèrén, māma zhèngzài dǎsǎo fángjiān\".",
+   "vi": "Đúng. Còn có thể thêm nguyên nhân hoặc mục đích, như \"为了迎接客人，妈妈正在打扫房间\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样句子更丰富了。",
+   "pinyin": "Zhèyàng jùzi gèng fēngfù le.",
+   "vi": "Như vậy câu phong phú hơn."
+  }
+ ],
+ "lecture": [
+  "Hành động đang diễn ra: 正在 + V + O + 呢.",
+  "Trạng thái kéo dài: V + 着 (站着, 拿着, 笑着).",
+  "Đánh giá hành động: V + 得 + Adj (跑得很快, 玩得很开心).",
+  "Thêm mục đích: 为了 + mục đích，S + V."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đang làm",
+   "formula": "S + 正在 + nơi chốn + V + O + 呢",
+   "examples": [
+    {
+     "hanzi": "妈妈正在厨房里打扫卫生呢。",
+     "pinyin": "Māma zhèngzài chúfáng li dǎsǎo wèishēng ne.",
+     "vi": "Mẹ đang dọn dẹp trong bếp."
+    }
+   ]
+  },
+  {
+   "title": "Bổ ngữ trình độ",
+   "formula": "S + V + O，V + 得 + 很 + Adj",
+   "examples": [
+    {
+     "hanzi": "男孩在公园里放风筝，玩得非常开心。",
+     "pinyin": "Nánhái zài gōngyuán li fàng fēngzheng, wán de fēicháng kāixīn.",
+     "vi": "Cậu bé thả diều trong công viên, chơi rất vui."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: \"他跑步得很快\" ✗ → \"他跑步跑得很快\" ✓ (lặp lại động từ khi có tân ngữ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "放风筝",
+   "pinyin": "fàng fēngzheng",
+   "hanViet": "phóng phong tranh",
+   "pos": "Động từ",
+   "vi": "thả diều",
+   "example": {
+    "hanzi": "在公园放风筝",
+    "pinyin": "zài gōngyuán fàng fēngzheng",
+    "vi": "thả diều ở công viên"
+   }
+  },
+  {
+   "hanzi": "开心",
+   "pinyin": "kāixīn",
+   "hanViet": "khai tâm",
+   "pos": "Tính từ",
+   "vi": "vui vẻ",
+   "example": {
+    "hanzi": "玩得很开心",
+    "pinyin": "wán de hěn kāixīn",
+    "vi": "chơi rất vui"
+   }
+  },
+  {
+   "hanzi": "卫生",
+   "pinyin": "wèishēng",
+   "hanViet": "vệ sinh",
+   "pos": "Danh từ",
+   "vi": "vệ sinh",
+   "example": {
+    "hanzi": "打扫卫生",
+    "pinyin": "dǎsǎo wèishēng",
+    "vi": "dọn vệ sinh"
+   }
+  },
+  {
+   "hanzi": "厨房",
+   "pinyin": "chúfáng",
+   "hanViet": "trù phòng",
+   "pos": "Danh từ",
+   "vi": "nhà bếp",
+   "example": {
+    "hanzi": "在厨房",
+    "pinyin": "zài chúfáng",
+    "vi": "ở trong bếp"
+   }
+  },
+  {
+   "hanzi": "迎接",
+   "pinyin": "yíngjiē",
+   "hanViet": "nghênh tiếp",
+   "pos": "Động từ",
+   "vi": "đón tiếp",
+   "example": {
+    "hanzi": "迎接客人",
+    "pinyin": "yíngjiē kèrén",
+    "vi": "đón khách"
+   }
+  },
+  {
+   "hanzi": "目的",
+   "pinyin": "mùdì",
+   "hanViet": "mục đích",
+   "pos": "Danh từ",
+   "vi": "mục đích",
+   "example": {
+    "hanzi": "学习的目的",
+    "pinyin": "xuéxí de mùdì",
+    "vi": "mục đích học tập"
+   }
+  },
+  {
+   "hanzi": "丰富",
+   "pinyin": "fēngfù",
+   "hanViet": "phong phú",
+   "pos": "Tính từ",
+   "vi": "phong phú",
+   "example": {
+    "hanzi": "内容丰富",
+    "pinyin": "nèiróng fēngfù",
+    "vi": "nội dung phong phú"
+   }
+  },
+  {
+   "hanzi": "正在",
+   "pinyin": "zhèngzài",
+   "hanViet": "chính tại",
+   "pos": "Phó từ",
+   "vi": "đang",
+   "example": {
+    "hanzi": "正在开会",
+    "pinyin": "zhèngzài kāihuì",
+    "vi": "đang họp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "厨房 nghĩa là gì?",
+   "options": [
+    "thả diều",
+    "vui vẻ",
+    "mục đích",
+    "nhà bếp"
+   ],
+   "answer": 3,
+   "explain": "厨房 (chúfáng): nhà bếp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他跑步跑得很快。",
+    "他跑步得很快。",
+    "他跑得步很快。"
+   ],
+   "answer": 0,
+   "explain": "Có tân ngữ thì lặp lại động từ trước 得."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "妈妈正在厨房里做饭呢。",
+    "妈妈正在做饭在厨房里呢。",
+    "妈妈在正厨房里做饭呢。"
+   ],
+   "answer": 0,
+   "explain": "正在 + nơi chốn + V + O + 呢."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "开心",
+     "vui vẻ"
+    ],
+    [
+     "丰富",
+     "phong phú"
+    ],
+    [
+     "正在",
+     "đang"
+    ],
+    [
+     "放风筝",
+     "thả diều"
+    ]
+   ],
+   "explain": "开心 vui vẻ · 丰富 phong phú · 正在 đang · 放风筝 thả diều."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ \"认真\", câu nào phù hợp tranh học sinh làm bài?",
+   "options": [
+    "同学们正在认真地做作业。",
+    "同学们认真正在做作业。",
+    "认真同学们做作业。"
+   ],
+   "answer": 0,
+   "explain": "认真地 + V."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "孩子们在海边玩",
+   "after": "很开心。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Bọn trẻ chơi ở bờ biển rất vui.",
+   "explain": "V + 得 + Adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "为了",
+    "迎接客人，",
+    "妈妈",
+    "正在打扫房间"
+   ],
+   "vi": "Để đón khách, mẹ đang dọn phòng.",
+   "explain": "为了 + mục đích，S + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "放风筝",
+   "answer": "fàng fēngzheng",
+   "vi": "thả diều",
+   "explain": "放风筝 đọc là fàng fēngzheng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "卫生",
+   "answer": "wèishēng",
+   "vi": "vệ sinh",
+   "explain": "卫生 đọc là wèishēng."
+  }
+ ]
+}

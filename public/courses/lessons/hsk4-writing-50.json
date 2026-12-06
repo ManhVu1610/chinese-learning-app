@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-50",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 50,
+ "title": "Viết bài so sánh hai lựa chọn",
+ "desc": "Viết đoạn so sánh hai lựa chọn: điểm giống, điểm khác, ưu nhược của mỗi bên và lựa chọn của mình.",
+ "grammar": "比较",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天的题目是\"住在城市好还是住在农村好\"。",
+   "pinyin": "Jīntiān de tímù shì \"zhù zài chéngshì hǎo háishi zhù zài nóngcūn hǎo\".",
+   "vi": "Đề hôm nay là \"Sống ở thành phố hay ở nông thôn tốt hơn\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我先写城市的优点：交通方便，工作机会多。",
+   "pinyin": "Wǒ xiān xiě chéngshì de yōudiǎn: jiāotōng fāngbiàn, gōngzuò jīhuì duō.",
+   "vi": "Em viết ưu điểm của thành phố trước: giao thông thuận tiện, nhiều cơ hội việc làm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "然后写农村：空气好，生活节奏慢。比较的时候可以用\"跟……相比\"。",
+   "pinyin": "Ránhòu xiě nóngcūn: kōngqì hǎo, shēnghuó jiézòu màn. Bǐjiào de shíhou kěyǐ yòng \"gēn… xiāngbǐ\".",
+   "vi": "Rồi viết nông thôn: không khí tốt, nhịp sống chậm. Khi so sánh có thể dùng \"跟……相比\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"跟城市相比，农村的空气更新鲜，但是生活没有城市方便。\"",
+   "pinyin": "\"Gēn chéngshì xiāngbǐ, nóngcūn de kōngqì gèng xīnxiān, dànshì shēnghuó méiyǒu chéngshì fāngbiàn.\"",
+   "vi": "\"So với thành phố, không khí nông thôn trong lành hơn, nhưng cuộc sống không tiện bằng thành phố.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，用了\"更\"和\"没有\"两种比较。最后要说你自己的选择和理由。",
+   "pinyin": "Hěn hǎo, yòng le \"gèng\" hé \"méiyǒu\" liǎng zhǒng bǐjiào. Zuìhòu yào shuō nǐ zìjǐ de xuǎnzé hé lǐyóu.",
+   "vi": "Rất tốt, dùng hai kiểu so sánh \"更\" và \"没有\". Cuối cùng phải nói lựa chọn và lý do của em."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"对我来说，年轻的时候住在城市更好，老了以后再回农村。\"",
+   "pinyin": "\"Duì wǒ lái shuō, niánqīng de shíhou zhù zài chéngshì gèng hǎo, lǎo le yǐhòu zài huí nóngcūn.\"",
+   "vi": "\"Đối với tôi, lúc trẻ sống ở thành phố tốt hơn, về già hãy về nông thôn.\""
+  }
+ ],
+ "lecture": [
+  "Mở: nêu hai lựa chọn — A 好还是 B 好?",
+  "Thân: ưu điểm A, ưu điểm B; 跟 A 相比，B……",
+  "So sánh: A 比 B 更……; A 没有 B 那么…….",
+  "Kết: 对我来说…… + lý do."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh với",
+   "formula": "跟 + A + 相比，B + 更 + Adj",
+   "examples": [
+    {
+     "hanzi": "跟城市相比，农村的空气更新鲜。",
+     "pinyin": "Gēn chéngshì xiāngbǐ, nóngcūn de kōngqì gèng xīnxiān.",
+     "vi": "So với thành phố, không khí nông thôn trong lành hơn."
+    }
+   ]
+  },
+  {
+   "title": "Không bằng",
+   "formula": "A + 没有 + B + (那么) + Adj",
+   "examples": [
+    {
+     "hanzi": "农村的生活没有城市那么方便。",
+     "pinyin": "Nóngcūn de shēnghuó méiyǒu chéngshì nàme fāngbiàn.",
+     "vi": "Cuộc sống nông thôn không tiện bằng thành phố."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: \"农村没有城市很方便\" ✗ → \"农村没有城市那么方便\" ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "城市",
+   "pinyin": "chéngshì",
+   "hanViet": "thành thị",
+   "pos": "Danh từ",
+   "vi": "thành phố",
+   "example": {
+    "hanzi": "住在城市",
+    "pinyin": "zhù zài chéngshì",
+    "vi": "sống ở thành phố"
+   }
+  },
+  {
+   "hanzi": "农村",
+   "pinyin": "nóngcūn",
+   "hanViet": "nông thôn",
+   "pos": "Danh từ",
+   "vi": "nông thôn",
+   "example": {
+    "hanzi": "回农村",
+    "pinyin": "huí nóngcūn",
+    "vi": "về nông thôn"
+   }
+  },
+  {
+   "hanzi": "交通",
+   "pinyin": "jiāotōng",
+   "hanViet": "giao thông",
+   "pos": "Danh từ",
+   "vi": "giao thông",
+   "example": {
+    "hanzi": "交通方便",
+    "pinyin": "jiāotōng fāngbiàn",
+    "vi": "giao thông thuận tiện"
+   }
+  },
+  {
+   "hanzi": "机会",
+   "pinyin": "jīhuì",
+   "hanViet": "cơ hội",
+   "pos": "Danh từ",
+   "vi": "cơ hội",
+   "example": {
+    "hanzi": "工作机会",
+    "pinyin": "gōngzuò jīhuì",
+    "vi": "cơ hội việc làm"
+   }
+  },
+  {
+   "hanzi": "节奏",
+   "pinyin": "jiézòu",
+   "hanViet": "tiết tấu",
+   "pos": "Danh từ",
+   "vi": "nhịp điệu",
+   "example": {
+    "hanzi": "生活节奏",
+    "pinyin": "shēnghuó jiézòu",
+    "vi": "nhịp sống"
+   }
+  },
+  {
+   "hanzi": "相比",
+   "pinyin": "xiāngbǐ",
+   "hanViet": "tương tỷ",
+   "pos": "Động từ",
+   "vi": "so với",
+   "example": {
+    "hanzi": "跟……相比",
+    "pinyin": "gēn… xiāngbǐ",
+    "vi": "so với…"
+   }
+  },
+  {
+   "hanzi": "新鲜",
+   "pinyin": "xīnxiān",
+   "hanViet": "tân tiên",
+   "pos": "Tính từ",
+   "vi": "tươi, trong lành",
+   "example": {
+    "hanzi": "空气新鲜",
+    "pinyin": "kōngqì xīnxiān",
+    "vi": "không khí trong lành"
+   }
+  },
+  {
+   "hanzi": "理由",
+   "pinyin": "lǐyóu",
+   "hanViet": "lý do",
+   "pos": "Danh từ",
+   "vi": "lý do",
+   "example": {
+    "hanzi": "说出理由",
+    "pinyin": "shuō chū lǐyóu",
+    "vi": "nói ra lý do"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "城市 nghĩa là gì?",
+   "options": [
+    "thành phố",
+    "tươi",
+    "giao thông",
+    "nhịp điệu"
+   ],
+   "answer": 0,
+   "explain": "城市 (chéngshì): thành phố."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "农村没有城市那么方便。",
+    "农村没有城市很方便。",
+    "农村不比城市很方便。"
+   ],
+   "answer": 0,
+   "explain": "没有 + B + 那么 + Adj."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "跟城市相比，农村的空气更新鲜。",
+    "跟城市相比，农村的空气很更新鲜。",
+    "相比跟城市，农村的空气更新鲜。"
+   ],
+   "answer": 0,
+   "explain": "跟……相比，……更 + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "农村",
+     "nông thôn"
+    ],
+    [
+     "新鲜",
+     "tươi"
+    ],
+    [
+     "相比",
+     "so với"
+    ],
+    [
+     "城市",
+     "thành phố"
+    ]
+   ],
+   "explain": "农村 nông thôn · 新鲜 tươi · 相比 so với · 城市 thành phố."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần kết bài so sánh nên có gì?",
+   "options": [
+    "Lựa chọn của mình và lý do",
+    "Chỉ liệt kê ưu điểm",
+    "Một câu hỏi mới"
+   ],
+   "answer": 0,
+   "explain": "对我来说 + lý do."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "对我",
+   "after": "，健康比钱更重要。",
+   "options": [
+    "来说",
+    "来看",
+    "说来"
+   ],
+   "answer": 0,
+   "vi": "Đối với tôi, sức khỏe quan trọng hơn tiền.",
+   "explain": "对……来说."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "城市的",
+    "工作机会",
+    "比农村",
+    "多得多"
+   ],
+   "vi": "Cơ hội việc làm ở thành phố nhiều hơn nông thôn rất nhiều.",
+   "explain": "A 比 B + Adj + 得多."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "交通",
+   "answer": "jiāotōng",
+   "vi": "giao thông",
+   "explain": "交通 đọc là jiāotōng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "相比",
+   "answer": "xiāngbǐ",
+   "vi": "so với",
+   "explain": "相比 đọc là xiāngbǐ."
+  }
+ ]
+}

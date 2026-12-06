@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-27",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 27,
+ "title": "Tả phòng ở",
+ "desc": "Tả phòng, vị trí đồ đạc và nhận xét về chỗ ở.",
+ "grammar": "……有……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，你的新房间怎么样？",
+   "pinyin": "Dàwèi, nǐ de xīn fángjiān zěnmeyàng?",
+   "vi": "Đại Vệ, phòng mới của bạn thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不太大，可是很干净，也很亮。",
+   "pinyin": "Bú tài dà, kěshì hěn gānjìng, yě hěn liàng.",
+   "vi": "Không to lắm, nhưng rất sạch, cũng sáng sủa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "房间里有什么？",
+   "pinyin": "Fángjiān li yǒu shénme?",
+   "vi": "Trong phòng có những gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有一张床、一个书桌和一个衣柜。床在窗户旁边。",
+   "pinyin": "Yǒu yì zhāng chuáng, yí ge shūzhuō hé yí ge yīguì. Chuáng zài chuānghu pángbiān.",
+   "vi": "Có một cái giường, một bàn học và một tủ quần áo. Giường ở cạnh cửa sổ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "书桌放在哪儿？",
+   "pinyin": "Shūzhuō fàng zài nǎr?",
+   "vi": "Bàn học đặt ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "在床对面。书桌上有电脑和台灯，墙上挂着一张地图。",
+   "pinyin": "Zài chuáng duìmiàn. Shūzhuō shang yǒu diànnǎo hé táidēng, qiáng shang guà zhe yì zhāng dìtú.",
+   "vi": "Đối diện giường. Trên bàn có máy tính và đèn bàn, trên tường treo một tấm bản đồ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "听起来很舒服！有空调吗？",
+   "pinyin": "Tīng qǐlai hěn shūfu! Yǒu kōngtiáo ma?",
+   "vi": "Nghe có vẻ thoải mái! Có điều hòa không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有，还有一个小阳台，可以看到公园。",
+   "pinyin": "Yǒu, hái yǒu yí ge xiǎo yángtái, kěyǐ kàndào gōngyuán.",
+   "vi": "Có, còn có một ban công nhỏ, nhìn ra công viên."
+  }
+ ],
+ "lecture": [
+  "Nhận xét chung: 不太大，可是很干净 / 很亮 / 很安静.",
+  "Liệt kê đồ: 房间里有 + số + lượng từ + đồ.",
+  "Vị trí: đồ + 在 + mốc + 旁边 / 对面 / 上 / 下.",
+  "Trạng thái: nơi + V + 着 + đồ: 墙上挂着地图."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liệt kê đồ đạc",
+   "formula": "nơi + 有 + 一张 / 一个 + N",
+   "examples": [
+    {
+     "hanzi": "客厅里有一个沙发。",
+     "pinyin": "Kètīng li yǒu yí ge shāfā.",
+     "vi": "Trong phòng khách có một cái sofa."
+    },
+    {
+     "hanzi": "桌子上有两本书。",
+     "pinyin": "Zhuōzi shang yǒu liǎng běn shū.",
+     "vi": "Trên bàn có hai quyển sách."
+    }
+   ]
+  },
+  {
+   "title": "Tả vị trí",
+   "formula": "đồ + 在 + mốc + phương vị",
+   "examples": [
+    {
+     "hanzi": "电视在沙发对面。",
+     "pinyin": "Diànshì zài shāfā duìmiàn.",
+     "vi": "Ti vi ở đối diện sofa."
+    },
+    {
+     "hanzi": "墙上挂着一张照片。",
+     "pinyin": "Qiáng shang guà zhe yì zhāng zhàopiàn.",
+     "vi": "Trên tường treo một tấm ảnh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lượng từ đồ đạc: 一张床 / 桌子, 一把椅子, 一个衣柜, 一台电脑."
+ ],
+ "vocab": [
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch sẽ",
+   "example": {
+    "hanzi": "房间很干净。",
+    "pinyin": "Fángjiān hěn gānjìng.",
+    "vi": "Phòng rất sạch."
+   }
+  },
+  {
+   "hanzi": "亮",
+   "pinyin": "liàng",
+   "hanViet": "lượng",
+   "pos": "Tính từ",
+   "vi": "sáng",
+   "example": {
+    "hanzi": "这个房间很亮。",
+    "pinyin": "Zhège fángjiān hěn liàng.",
+    "vi": "Phòng này rất sáng."
+   }
+  },
+  {
+   "hanzi": "床",
+   "pinyin": "chuáng",
+   "hanViet": "sàng",
+   "pos": "Danh từ",
+   "vi": "giường",
+   "example": {
+    "hanzi": "这张床很大。",
+    "pinyin": "Zhè zhāng chuáng hěn dà.",
+    "vi": "Cái giường này rất to."
+   }
+  },
+  {
+   "hanzi": "衣柜",
+   "pinyin": "yīguì",
+   "hanViet": "y quỹ",
+   "pos": "Danh từ",
+   "vi": "tủ quần áo",
+   "example": {
+    "hanzi": "衣服在衣柜里。",
+    "pinyin": "Yīfu zài yīguì li.",
+    "vi": "Quần áo ở trong tủ."
+   }
+  },
+  {
+   "hanzi": "墙",
+   "pinyin": "qiáng",
+   "hanViet": "tường",
+   "pos": "Danh từ",
+   "vi": "tường",
+   "example": {
+    "hanzi": "墙是白色的。",
+    "pinyin": "Qiáng shì báisè de.",
+    "vi": "Tường màu trắng."
+   }
+  },
+  {
+   "hanzi": "挂",
+   "pinyin": "guà",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "treo",
+   "example": {
+    "hanzi": "墙上挂着画。",
+    "pinyin": "Qiáng shang guà zhe huà.",
+    "vi": "Trên tường treo tranh."
+   }
+  },
+  {
+   "hanzi": "空调",
+   "pinyin": "kōngtiáo",
+   "hanViet": "không điều",
+   "pos": "Danh từ",
+   "vi": "điều hòa",
+   "example": {
+    "hanzi": "开空调吧。",
+    "pinyin": "Kāi kōngtiáo ba.",
+    "vi": "Bật điều hòa đi."
+   }
+  },
+  {
+   "hanzi": "阳台",
+   "pinyin": "yángtái",
+   "hanViet": "dương đài",
+   "pos": "Danh từ",
+   "vi": "ban công",
+   "example": {
+    "hanzi": "阳台上有花。",
+    "pinyin": "Yángtái shang yǒu huā.",
+    "vi": "Ban công có hoa."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Giường của Đại Vệ ở đâu?",
+   "audio": "床在窗户旁边。",
+   "options": [
+    "Cạnh cửa sổ",
+    "Đối diện bàn",
+    "Ngoài ban công"
+   ],
+   "answer": 0,
+   "explain": "床在窗户旁边."
+  },
+  {
+   "type": "choice",
+   "prompt": "亮 nghĩa là gì?",
+   "options": [
+    "sáng",
+    "tường",
+    "treo",
+    "điều hòa"
+   ],
+   "answer": 0,
+   "explain": "亮 (liàng): sáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn tả: trên tường treo một tấm ảnh. Câu nào đúng?",
+   "options": [
+    "墙上挂着一张照片。",
+    "墙上一张照片挂着。",
+    "照片挂墙上着。"
+   ],
+   "answer": 0,
+   "explain": "Nơi + V + 着 + vật."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nói \"Phòng không to lắm nhưng rất sạch\". Câu nào đúng?",
+   "options": [
+    "房间不太大，可是很干净。",
+    "房间很不大，可是干净。",
+    "房间太不大，很干净可是。"
+   ],
+   "answer": 0,
+   "explain": "不太 + Adj，可是 + 很 + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "亮",
+     "sáng"
+    ],
+    [
+     "床",
+     "giường"
+    ],
+    [
+     "阳台",
+     "ban công"
+    ],
+    [
+     "挂",
+     "treo"
+    ]
+   ],
+   "explain": "亮 sáng · 床 giường · 阳台 ban công · 挂 treo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "电视",
+    "在",
+    "沙发",
+    "对面"
+   ],
+   "vi": "Ti vi ở đối diện sofa.",
+   "explain": "Đồ + 在 + mốc + phương vị."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "干净",
+   "answer": "gānjìng",
+   "vi": "sạch sẽ",
+   "explain": "干净 đọc là gānjìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有一张床、一个书桌和一个衣柜。床在窗户旁边。",
+   "pinyin": "Yǒu yì zhāng chuáng, yí ge shūzhuō hé yí ge yīguì. Chuáng zài chuānghu pángbiān.",
+   "vi": "Có một cái giường, một bàn học và một tủ quần áo. Giường ở cạnh cửa sổ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在床对面。书桌上有电脑和台灯，墙上挂着一张地图。",
+   "pinyin": "Zài chuáng duìmiàn. Shūzhuō shang yǒu diànnǎo hé táidēng, qiáng shang guà zhe yì zhāng dìtú.",
+   "vi": "Đối diện giường. Trên bàn có máy tính và đèn bàn, trên tường treo một tấm bản đồ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有，还有一个小阳台，可以看到公园。",
+   "pinyin": "Yǒu, hái yǒu yí ge xiǎo yángtái, kěyǐ kàndào gōngyuán.",
+   "vi": "Có, còn có một ban công nhỏ, nhìn ra công viên."
+  }
+ ]
+}

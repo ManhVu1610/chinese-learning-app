@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-12",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 12,
+ "title": "Cuối tuần",
+ "desc": "Đọc đoạn kể hai ngày cuối tuần.",
+ "grammar": "星期六 · 星期天",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "这个周末我过得很好。",
+   "pinyin": "Zhège zhōumò wǒ guò de hěn hǎo.",
+   "vi": "Cuối tuần này tôi trải qua rất vui."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "星期六上午，我在家打扫房间。",
+   "pinyin": "Xīngqīliù shàngwǔ, wǒ zài jiā dǎsǎo fángjiān.",
+   "vi": "Sáng thứ Bảy, tôi ở nhà dọn phòng."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "下午我和朋友去公园跑步。",
+   "pinyin": "Xiàwǔ wǒ hé péngyou qù gōngyuán pǎobù.",
+   "vi": "Buổi chiều tôi với bạn đi công viên chạy bộ."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "星期天我去看爷爷奶奶。",
+   "pinyin": "Xīngqītiān wǒ qù kàn yéye nǎinai.",
+   "vi": "Chủ nhật tôi đi thăm ông bà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "奶奶做了很多好吃的菜。",
+   "pinyin": "Nǎinai zuò le hěn duō hǎochī de cài.",
+   "vi": "Bà nấu rất nhiều món ngon."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "晚上回家以后，我很累，可是很高兴。",
+   "pinyin": "Wǎnshang huí jiā yǐhòu, wǒ hěn lèi, kěshì hěn gāoxìng.",
+   "vi": "Tối về nhà, tôi rất mệt nhưng rất vui."
+  }
+ ],
+ "lecture": [
+  "Bài khóa chia theo thời gian: 星期六上午 → 下午 → 星期天 → 晚上.",
+  "爷爷 ông nội, 奶奶 bà nội.",
+  "好吃的菜 = món ăn ngon (Adj + 的 + N)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tính từ bổ nghĩa danh từ",
+   "formula": "Adj + 的 + N",
+   "examples": [
+    {
+     "hanzi": "漂亮的衣服",
+     "pinyin": "piàoliang de yīfu",
+     "vi": "quần áo đẹp"
+    }
+   ]
+  },
+  {
+   "title": "Sau khi",
+   "formula": "V + 以后，……",
+   "examples": [
+    {
+     "hanzi": "下课以后，我去图书馆。",
+     "pinyin": "Xià kè yǐhòu, wǒ qù túshūguǎn.",
+     "vi": "Tan học xong, tôi đi thư viện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "过得很好 = trải qua tốt, sống vui (V + 得 + nhận xét)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "这个周末",
+    "pinyin": "zhège zhōumò",
+    "vi": "cuối tuần này"
+   }
+  },
+  {
+   "hanzi": "打扫",
+   "pinyin": "dǎsǎo",
+   "hanViet": "đả tảo",
+   "pos": "Động từ",
+   "vi": "dọn dẹp",
+   "example": {
+    "hanzi": "打扫房间",
+    "pinyin": "dǎsǎo fángjiān",
+    "vi": "dọn phòng"
+   }
+  },
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "hanViet": "phòng gian",
+   "pos": "Danh từ",
+   "vi": "phòng",
+   "example": {
+    "hanzi": "我的房间",
+    "pinyin": "wǒ de fángjiān",
+    "vi": "phòng tôi"
+   }
+  },
+  {
+   "hanzi": "公园",
+   "pinyin": "gōngyuán",
+   "hanViet": "công viên",
+   "pos": "Danh từ",
+   "vi": "công viên",
+   "example": {
+    "hanzi": "去公园",
+    "pinyin": "qù gōngyuán",
+    "vi": "đi công viên"
+   }
+  },
+  {
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "hanViet": "bào bộ",
+   "pos": "Động từ",
+   "vi": "chạy bộ",
+   "example": {
+    "hanzi": "去跑步",
+    "pinyin": "qù pǎobù",
+    "vi": "đi chạy bộ"
+   }
+  },
+  {
+   "hanzi": "爷爷",
+   "pinyin": "yéye",
+   "hanViet": "gia gia",
+   "pos": "Danh từ",
+   "vi": "ông nội",
+   "example": {
+    "hanzi": "我爷爷",
+    "pinyin": "wǒ yéye",
+    "vi": "ông nội tôi"
+   }
+  },
+  {
+   "hanzi": "奶奶",
+   "pinyin": "nǎinai",
+   "hanViet": "nãi nãi",
+   "pos": "Danh từ",
+   "vi": "bà nội",
+   "example": {
+    "hanzi": "奶奶好！",
+    "pinyin": "Nǎinai hǎo!",
+    "vi": "Cháu chào bà!"
+   }
+  },
+  {
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "hanViet": "lụy",
+   "pos": "Tính từ",
+   "vi": "mệt",
+   "example": {
+    "hanzi": "很累",
+    "pinyin": "hěn lèi",
+    "vi": "rất mệt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: chiều thứ Bảy Lý Hoa làm gì?",
+   "audio": "下午我和朋友去公园跑步。",
+   "options": [
+    "Dọn phòng",
+    "Chạy bộ ở công viên",
+    "Thăm ông bà"
+   ],
+   "answer": 1,
+   "explain": "去公园跑步 = đi công viên chạy bộ."
+  },
+  {
+   "type": "choice",
+   "prompt": "打扫 nghĩa là gì?",
+   "options": [
+    "ông nội",
+    "bà nội",
+    "dọn dẹp",
+    "chạy bộ"
+   ],
+   "answer": 2,
+   "explain": "打扫 (dǎsǎo): dọn dẹp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, Chủ nhật Lý Hoa đi đâu?",
+   "options": [
+    "Thăm ông bà",
+    "Đi siêu thị",
+    "Đi xem phim"
+   ],
+   "answer": 0,
+   "explain": "星期天我去看爷爷奶奶。"
+  },
+  {
+   "type": "choice",
+   "prompt": "Buổi tối Lý Hoa cảm thấy thế nào?",
+   "options": [
+    "Mệt nhưng vui",
+    "Buồn",
+    "Không mệt"
+   ],
+   "answer": 0,
+   "explain": "很累，可是很高兴."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "跑步",
+     "chạy bộ"
+    ],
+    [
+     "周末",
+     "cuối tuần"
+    ],
+    [
+     "房间",
+     "phòng"
+    ],
+    [
+     "公园",
+     "công viên"
+    ]
+   ],
+   "explain": "跑步 chạy bộ · 周末 cuối tuần · 房间 phòng · 公园 công viên."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "奶奶",
+    "做了",
+    "很多",
+    "好吃的菜"
+   ],
+   "vi": "Bà nấu rất nhiều món ngon.",
+   "explain": "Adj + 的 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "公园",
+   "answer": "gōngyuán",
+   "vi": "công viên",
+   "explain": "公园 đọc là gōngyuán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "晚上回家以后，我很累，可是很高兴。",
+   "pinyin": "Wǎnshang huí jiā yǐhòu, wǒ hěn lèi, kěshì hěn gāoxìng.",
+   "vi": "Tối về nhà, tôi rất mệt nhưng rất vui."
+  }
+ ]
+}

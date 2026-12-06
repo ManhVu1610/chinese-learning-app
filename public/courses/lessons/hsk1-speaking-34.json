@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-34",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 34,
+ "title": "Tả căn phòng",
+ "desc": "Tả phòng của mình: có gì, cái gì ở đâu.",
+ "grammar": "有 / 在",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，你的房间大吗？",
+   "pinyin": "Dàwèi, nǐ de fángjiān dà ma?",
+   "vi": "David, phòng bạn có rộng không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不太大。里面有一张床、一张桌子和两把椅子。",
+   "pinyin": "Bú tài dà. Lǐmiàn yǒu yì zhāng chuáng, yì zhāng zhuōzi hé liǎng bǎ yǐzi.",
+   "vi": "Không rộng lắm. Trong có một cái giường, một cái bàn và hai cái ghế."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "电脑在哪儿？",
+   "pinyin": "Diànnǎo zài nǎr?",
+   "vi": "Máy tính ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "电脑在桌子上。",
+   "pinyin": "Diànnǎo zài zhuōzi shang.",
+   "vi": "Máy tính ở trên bàn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "有窗户吗？",
+   "pinyin": "Yǒu chuānghu ma?",
+   "vi": "Có cửa sổ không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有，窗户前面有很多花。",
+   "pinyin": "Yǒu, chuānghu qiánmiàn yǒu hěn duō huā.",
+   "vi": "Có, trước cửa sổ có nhiều hoa."
+  }
+ ],
+ "lecture": [
+  "Nơi + 有 + vật: trong phòng có gì: 房间里有一张床.",
+  "Vật + 在 + nơi: vật ở đâu: 电脑在桌子上.",
+  "Lượng từ: 张 (giường, bàn), 把 (ghế), 个 (chung)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nơi có gì",
+   "formula": "Nơi + 有 + số + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "房间里有一张床。",
+     "pinyin": "Fángjiān lǐ yǒu yì zhāng chuáng.",
+     "vi": "Trong phòng có một cái giường."
+    }
+   ]
+  },
+  {
+   "title": "Vật ở đâu",
+   "formula": "N + 在 + nơi",
+   "examples": [
+    {
+     "hanzi": "书在床上。",
+     "pinyin": "Shū zài chuáng shang.",
+     "vi": "Sách ở trên giường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Có danh từ xác định (cái máy tính của tôi) dùng 在; giới thiệu vật mới dùng 有."
+ ],
+ "vocab": [
+  {
+   "hanzi": "床",
+   "pinyin": "chuáng",
+   "hanViet": "sàng",
+   "pos": "Danh từ",
+   "vi": "giường",
+   "example": {
+    "hanzi": "我的床很大。",
+    "pinyin": "Wǒ de chuáng hěn dà.",
+    "vi": "Giường tôi rất to."
+   }
+  },
+  {
+   "hanzi": "张",
+   "pinyin": "zhāng",
+   "hanViet": "trương",
+   "pos": "Lượng từ",
+   "vi": "cái (vật phẳng)",
+   "example": {
+    "hanzi": "一张桌子",
+    "pinyin": "yì zhāng zhuōzi",
+    "vi": "một cái bàn"
+   }
+  },
+  {
+   "hanzi": "把",
+   "pinyin": "bǎ",
+   "hanViet": "bả",
+   "pos": "Lượng từ",
+   "vi": "cái (có tay cầm)",
+   "example": {
+    "hanzi": "两把椅子",
+    "pinyin": "liǎng bǎ yǐzi",
+    "vi": "hai cái ghế"
+   }
+  },
+  {
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "hanViet": "ỷ tử",
+   "pos": "Danh từ",
+   "vi": "ghế",
+   "example": {
+    "hanzi": "这把椅子",
+    "pinyin": "zhè bǎ yǐzi",
+    "vi": "cái ghế này"
+   }
+  },
+  {
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "hanViet": "điện não",
+   "pos": "Danh từ",
+   "vi": "máy tính",
+   "example": {
+    "hanzi": "我的电脑是新的。",
+    "pinyin": "Wǒ de diànnǎo shì xīn de.",
+    "vi": "Máy tính tôi là đồ mới."
+   }
+  },
+  {
+   "hanzi": "里面",
+   "pinyin": "lǐmiàn",
+   "hanViet": "lý diện",
+   "pos": "Danh từ",
+   "vi": "bên trong",
+   "example": {
+    "hanzi": "里面有人吗？",
+    "pinyin": "Lǐmiàn yǒu rén ma?",
+    "vi": "Bên trong có người không?"
+   }
+  },
+  {
+   "hanzi": "窗户",
+   "pinyin": "chuānghu",
+   "hanViet": "song hộ",
+   "pos": "Danh từ",
+   "vi": "cửa sổ",
+   "example": {
+    "hanzi": "请开窗户。",
+    "pinyin": "Qǐng kāi chuānghu.",
+    "vi": "Mời mở cửa sổ."
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Danh từ",
+   "vi": "hoa",
+   "example": {
+    "hanzi": "这些花很漂亮。",
+    "pinyin": "Zhèxiē huā hěn piàoliang.",
+    "vi": "Những bông hoa này rất đẹp."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: máy tính ở đâu?",
+   "audio": "电脑在桌子上。",
+   "options": [
+    "Trên giường",
+    "Trên bàn",
+    "Dưới ghế"
+   ],
+   "answer": 1,
+   "explain": "桌子上 = trên bàn."
+  },
+  {
+   "type": "choice",
+   "prompt": "里面 nghĩa là gì?",
+   "options": [
+    "bên trong",
+    "máy tính",
+    "hoa",
+    "cửa sổ"
+   ],
+   "answer": 0,
+   "explain": "里面 (lǐmiàn): bên trong."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn tả \"Trong phòng tôi có hai cái ghế\". Nói thế nào?",
+   "options": [
+    "我房间里有两把椅子。",
+    "我房间里在两把椅子。",
+    "两把椅子有我房间。"
+   ],
+   "answer": 0,
+   "explain": "Nơi + 有 + số lượng + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Sách ở trên giường\" là câu nào?",
+   "options": [
+    "书在床上。",
+    "床上在书。",
+    "书有床上。"
+   ],
+   "answer": 0,
+   "explain": "N + 在 + nơi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "张",
+     "cái (vật phẳng)"
+    ],
+    [
+     "花",
+     "hoa"
+    ],
+    [
+     "里面",
+     "bên trong"
+    ],
+    [
+     "把",
+     "cái (có tay cầm)"
+    ]
+   ],
+   "explain": "张 cái (vật phẳng) · 花 hoa · 里面 bên trong · 把 cái (có tay cầm)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "房间里",
+    "有",
+    "一张",
+    "床"
+   ],
+   "vi": "Trong phòng có một cái giường.",
+   "explain": "Nơi + 有 + một + lượng từ + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "电脑",
+   "answer": "diànnǎo",
+   "vi": "máy tính",
+   "explain": "电脑 đọc là diànnǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，你的房间大吗？",
+   "pinyin": "Dàwèi, nǐ de fángjiān dà ma?",
+   "vi": "David, phòng bạn có rộng không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不太大。里面有一张床、一张桌子和两把椅子。",
+   "pinyin": "Bú tài dà. Lǐmiàn yǒu yì zhāng chuáng, yì zhāng zhuōzi hé liǎng bǎ yǐzi.",
+   "vi": "Không rộng lắm. Trong có một cái giường, một cái bàn và hai cái ghế."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有，窗户前面有很多花。",
+   "pinyin": "Yǒu, chuānghu qiánmiàn yǒu hěn duō huā.",
+   "vi": "Có, trước cửa sổ có nhiều hoa."
+  }
+ ]
+}

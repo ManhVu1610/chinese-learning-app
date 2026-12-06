@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-28",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 28,
+ "title": "Tại sao không đến",
+ "desc": "Hỏi lý do với 为什么 và 怎么 (kèm ngạc nhiên), trả lời bằng 因为.",
+ "grammar": "为什么 · 怎么",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王明，你怎么没来上课？",
+   "pinyin": "Wáng Míng, nǐ zěnme méi lái shàngkè?",
+   "vi": "Vương Minh, sao bạn lại không đến lớp?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我昨天晚上头疼，睡得很晚。",
+   "pinyin": "Wǒ zuótiān wǎnshang tóuténg, shuì de hěn wǎn.",
+   "vi": "Tối qua mình đau đầu, ngủ rất muộn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "为什么头疼？是不是感冒了？",
+   "pinyin": "Wèishénme tóuténg? Shì bu shì gǎnmào le?",
+   "vi": "Sao lại đau đầu? Có phải bị cảm không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不是，因为我玩儿了太长时间电脑。",
+   "pinyin": "Bú shì, yīnwèi wǒ wánr le tài cháng shíjiān diànnǎo.",
+   "vi": "Không, vì mình chơi máy tính lâu quá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你怎么又玩儿电脑了？考试快到了！",
+   "pinyin": "Nǐ zěnme yòu wánr diànnǎo le? Kǎoshì kuài dào le!",
+   "vi": "Sao bạn lại chơi máy tính nữa? Sắp thi rồi đó!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我知道。老师为什么不高兴？",
+   "pinyin": "Wǒ zhīdào. Lǎoshī wèishénme bù gāoxìng?",
+   "vi": "Mình biết. Sao cô giáo không vui?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "因为今天很多同学没交作业。",
+   "pinyin": "Yīnwèi jīntiān hěn duō tóngxué méi jiāo zuòyè.",
+   "vi": "Vì hôm nay nhiều bạn không nộp bài tập."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "哎呀，我也没交！",
+   "pinyin": "Āiyā, wǒ yě méi jiāo!",
+   "vi": "Ối, mình cũng chưa nộp!"
+  }
+ ],
+ "lecture": [
+  "为什么 hỏi nguyên nhân một cách trung tính: 老师为什么不高兴？",
+  "怎么 hỏi lý do kèm ngạc nhiên hoặc trách nhẹ: 你怎么没来？ (sao lại không đến?)",
+  "怎么 + 又 + V + 了: sao lại … nữa? 你怎么又玩儿电脑了？",
+  "Trả lời câu hỏi lý do bằng 因为…."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi nguyên nhân",
+   "formula": "S + 为什么 + V？",
+   "examples": [
+    {
+     "hanzi": "你为什么学汉语？",
+     "pinyin": "Nǐ wèishénme xué Hànyǔ?",
+     "vi": "Tại sao bạn học tiếng Hán?"
+    },
+    {
+     "hanzi": "他为什么不高兴？",
+     "pinyin": "Tā wèishénme bù gāoxìng?",
+     "vi": "Tại sao anh ấy không vui?"
+    }
+   ]
+  },
+  {
+   "title": "Ngạc nhiên, trách nhẹ",
+   "formula": "S + 怎么 + (没 / 又 / 才) + V？",
+   "examples": [
+    {
+     "hanzi": "你怎么才来？",
+     "pinyin": "Nǐ zěnme cái lái?",
+     "vi": "Sao giờ bạn mới đến?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "怎么 + V (không có 没, 又, 才) thường hỏi cách thức: 去车站怎么走？"
+ ],
+ "vocab": [
+  {
+   "hanzi": "头疼",
+   "pinyin": "tóuténg",
+   "hanViet": "đầu đông",
+   "pos": "Tính từ",
+   "vi": "đau đầu",
+   "example": {
+    "hanzi": "我有点儿头疼。",
+    "pinyin": "Wǒ yǒudiǎnr tóuténg.",
+    "vi": "Tôi hơi đau đầu."
+   }
+  },
+  {
+   "hanzi": "为什么",
+   "pinyin": "wèishénme",
+   "hanViet": "vị thập ma",
+   "pos": "Đại từ",
+   "vi": "tại sao",
+   "example": {
+    "hanzi": "为什么不去？",
+    "pinyin": "Wèishénme bú qù?",
+    "vi": "Sao không đi?"
+   }
+  },
+  {
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "hanViet": "chẩm ma",
+   "pos": "Đại từ",
+   "vi": "sao, thế nào",
+   "example": {
+    "hanzi": "你怎么了？",
+    "pinyin": "Nǐ zěnme le?",
+    "vi": "Bạn sao thế?"
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "我感冒了。",
+    "pinyin": "Wǒ gǎnmào le.",
+    "vi": "Tôi bị cảm rồi."
+   }
+  },
+  {
+   "hanzi": "玩儿",
+   "pinyin": "wánr",
+   "hanViet": "ngoạn",
+   "pos": "Động từ",
+   "vi": "chơi",
+   "example": {
+    "hanzi": "周末来我家玩儿吧。",
+    "pinyin": "Zhōumò lái wǒ jiā wánr ba.",
+    "vi": "Cuối tuần đến nhà tôi chơi nhé."
+   }
+  },
+  {
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "hanViet": "điện não",
+   "pos": "Danh từ",
+   "vi": "máy tính",
+   "example": {
+    "hanzi": "我用电脑工作。",
+    "pinyin": "Wǒ yòng diànnǎo gōngzuò.",
+    "vi": "Tôi làm việc bằng máy tính."
+   }
+  },
+  {
+   "hanzi": "又",
+   "pinyin": "yòu",
+   "hanViet": "hựu",
+   "pos": "Phó từ",
+   "vi": "lại (đã xảy ra)",
+   "example": {
+    "hanzi": "他又迟到了。",
+    "pinyin": "Tā yòu chídào le.",
+    "vi": "Anh ấy lại đến muộn."
+   }
+  },
+  {
+   "hanzi": "交",
+   "pinyin": "jiāo",
+   "hanViet": "giao",
+   "pos": "Động từ",
+   "vi": "nộp",
+   "example": {
+    "hanzi": "作业交了吗？",
+    "pinyin": "Zuòyè jiāo le ma?",
+    "vi": "Bài tập nộp chưa?"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "他是我的同学。",
+    "pinyin": "Tā shì wǒ de tóngxué.",
+    "vi": "Cậu ấy là bạn học của tôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Vương Minh đau đầu?",
+   "audio": "不是，因为我玩儿了太长时间电脑。",
+   "options": [
+    "Chơi máy tính quá lâu",
+    "Bị cảm",
+    "Học khuya"
+   ],
+   "answer": 0,
+   "explain": "玩儿了太长时间电脑 = chơi máy tính quá lâu."
+  },
+  {
+   "type": "choice",
+   "prompt": "为什么 nghĩa là gì?",
+   "options": [
+    "đau đầu",
+    "bị cảm",
+    "tại sao",
+    "sao"
+   ],
+   "answer": 2,
+   "explain": "为什么 (wèishénme): tại sao."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "学汉语？",
+   "options": [
+    "为什么",
+    "什么",
+    "怎么样"
+   ],
+   "answer": 0,
+   "vi": "Tại sao bạn học tiếng Hán?",
+   "explain": "Hỏi nguyên nhân: 为什么."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "怎么",
+    "才",
+    "来"
+   ],
+   "vi": "Sao giờ bạn mới đến?",
+   "explain": "S + 怎么 + 才 + V？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "电脑",
+     "máy tính"
+    ],
+    [
+     "又",
+     "lại (đã xảy ra)"
+    ],
+    [
+     "头疼",
+     "đau đầu"
+    ],
+    [
+     "感冒",
+     "bị cảm"
+    ]
+   ],
+   "explain": "电脑 máy tính · 又 lại (đã xảy ra) · 头疼 đau đầu · 感冒 bị cảm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngạc nhiên vì bạn không đến, hỏi thế nào?",
+   "options": [
+    "你怎么没来？",
+    "你怎么样没来？",
+    "你没来怎么？"
+   ],
+   "answer": 0,
+   "explain": "怎么 + 没 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "为什么",
+   "answer": "wèishénme",
+   "vi": "tại sao",
+   "explain": "为什么 đọc là wèishénme."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不是，因为我玩儿了太长时间电脑。",
+   "pinyin": "Bú shì, yīnwèi wǒ wánr le tài cháng shíjiān diànnǎo.",
+   "vi": "Không, vì mình chơi máy tính lâu quá."
+  }
+ ]
+}

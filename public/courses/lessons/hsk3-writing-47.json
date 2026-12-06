@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-47",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 47,
+ "title": "Viết bài giới thiệu thành phố",
+ "desc": "Viết đoạn văn 80 chữ giới thiệu thành phố: vị trí, thời tiết, món ăn, nơi nổi tiếng.",
+ "grammar": "城市",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "请你写一段话，介绍你的城市。先写什么？",
+   "pinyin": "Qǐng nǐ xiě yí duàn huà, jièshào nǐ de chéngshì. Xiān xiě shénme?",
+   "vi": "Em hãy viết một đoạn giới thiệu thành phố của em. Viết gì trước?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "先写城市的名字和位置：我的家乡是岘港，在越南的中部。",
+   "pinyin": "Xiān xiě chéngshì de míngzi hé wèizhi: wǒ de jiāxiāng shì Xiàngǎng, zài Yuènán de zhōngbù.",
+   "vi": "Viết tên và vị trí thành phố trước: Quê em là Đà Nẵng, ở miền Trung Việt Nam."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "好。然后写天气和有名的地方，再写好吃的东西。",
+   "pinyin": "Hǎo. Ránhòu xiě tiānqì hé yǒumíng de dìfang, zài xiě hǎochī de dōngxi.",
+   "vi": "Tốt. Sau đó viết thời tiết và nơi nổi tiếng, rồi đồ ăn ngon."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "岘港一年四季都不太冷，海边很漂亮，还有很多有名的桥。",
+   "pinyin": "Xiàngǎng yì nián sìjì dōu bú tài lěng, hǎibiān hěn piàoliang, hái yǒu hěn duō yǒumíng de qiáo.",
+   "vi": "Đà Nẵng quanh năm không lạnh lắm, bờ biển rất đẹp, còn có nhiều cây cầu nổi tiếng."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好。最后写你的感情，比如“欢迎大家来”。注意用上“不但……而且……”这样的句子。",
+   "pinyin": "Hěn hǎo. Zuìhòu xiě nǐ de gǎnqíng, bǐrú “huānyíng dàjiā lái”. Zhùyì yòng shang “búdàn… érqiě…” zhèyàng de jùzi.",
+   "vi": "Rất tốt. Cuối cùng viết tình cảm của em, như \"chào mừng mọi người đến\". Chú ý dùng câu như \"不但……而且……\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "岘港不但风景美，而且海鲜又新鲜又便宜。我很爱我的家乡，欢迎大家来岘港旅游！",
+   "pinyin": "Xiàngǎng búdàn fēngjǐng měi, érqiě hǎixiān yòu xīnxiān yòu piányi. Wǒ hěn ài wǒ de jiāxiāng, huānyíng dàjiā lái Xiàngǎng lǚyóu!",
+   "vi": "Đà Nẵng không những cảnh đẹp mà hải sản còn vừa tươi vừa rẻ. Em rất yêu quê hương, chào mừng mọi người đến Đà Nẵng du lịch!"
+  }
+ ],
+ "lecture": [
+  "Dàn ý: tên và vị trí → thời tiết → nơi nổi tiếng → món ăn → tình cảm, lời mời.",
+  "Dùng mẫu câu HSK 3 để bài phong phú: 不但……而且, 又……又, 越来越, 除了……还.",
+  "在 + nước + 的 + 北部 hoặc 中部 hoặc 南部: ở miền … của ….",
+  "Độ dài khoảng 60–80 chữ, chia 3–5 câu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vị trí",
+   "formula": "N + 在 + nước + 的 + phương hướng",
+   "examples": [
+    {
+     "hanzi": "河内在越南的北部。",
+     "pinyin": "Hénèi zài Yuènán de běibù.",
+     "vi": "Hà Nội ở miền Bắc Việt Nam."
+    }
+   ]
+  },
+  {
+   "title": "Vừa … vừa",
+   "formula": "N + 又 + Adj + 又 + Adj",
+   "examples": [
+    {
+     "hanzi": "这里的水果又多又便宜。",
+     "pinyin": "Zhèlǐ de shuǐguǒ yòu duō yòu piányi.",
+     "vi": "Hoa quả ở đây vừa nhiều vừa rẻ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tên thành phố Việt Nam: 河内 Hà Nội · 胡志明市 TP. Hồ Chí Minh · 岘港 Đà Nẵng · 顺化 Huế."
+ ],
+ "vocab": [
+  {
+   "hanzi": "城市",
+   "pinyin": "chéngshì",
+   "hanViet": "thành thị",
+   "pos": "Danh từ",
+   "vi": "thành phố",
+   "example": {
+    "hanzi": "大城市",
+    "pinyin": "dà chéngshì",
+    "vi": "thành phố lớn"
+   }
+  },
+  {
+   "hanzi": "家乡",
+   "pinyin": "jiāxiāng",
+   "hanViet": "gia hương",
+   "pos": "Danh từ",
+   "vi": "quê hương",
+   "example": {
+    "hanzi": "我的家乡",
+    "pinyin": "wǒ de jiāxiāng",
+    "vi": "quê tôi"
+   }
+  },
+  {
+   "hanzi": "位置",
+   "pinyin": "wèizhi",
+   "hanViet": "vị trí",
+   "pos": "Danh từ",
+   "vi": "vị trí",
+   "example": {
+    "hanzi": "地理位置",
+    "pinyin": "dìlǐ wèizhi",
+    "vi": "vị trí địa lý"
+   }
+  },
+  {
+   "hanzi": "中部",
+   "pinyin": "zhōngbù",
+   "hanViet": "trung bộ",
+   "pos": "Danh từ",
+   "vi": "miền Trung",
+   "example": {
+    "hanzi": "越南中部",
+    "pinyin": "Yuènán zhōngbù",
+    "vi": "miền Trung Việt Nam"
+   }
+  },
+  {
+   "hanzi": "有名",
+   "pinyin": "yǒumíng",
+   "hanViet": "hữu danh",
+   "pos": "Tính từ",
+   "vi": "nổi tiếng",
+   "example": {
+    "hanzi": "很有名",
+    "pinyin": "hěn yǒumíng",
+    "vi": "rất nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēngjǐng",
+   "hanViet": "phong cảnh",
+   "pos": "Danh từ",
+   "vi": "phong cảnh",
+   "example": {
+    "hanzi": "风景很美",
+    "pinyin": "fēngjǐng hěn měi",
+    "vi": "phong cảnh đẹp"
+   }
+  },
+  {
+   "hanzi": "海鲜",
+   "pinyin": "hǎixiān",
+   "hanViet": "hải tiên",
+   "pos": "Danh từ",
+   "vi": "hải sản",
+   "example": {
+    "hanzi": "吃海鲜",
+    "pinyin": "chī hǎixiān",
+    "vi": "ăn hải sản"
+   }
+  },
+  {
+   "hanzi": "四季",
+   "pinyin": "sìjì",
+   "hanViet": "tứ quý",
+   "pos": "Danh từ",
+   "vi": "bốn mùa",
+   "example": {
+    "hanzi": "一年四季",
+    "pinyin": "yì nián sìjì",
+    "vi": "quanh năm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "四季 nghĩa là gì?",
+   "options": [
+    "bốn mùa",
+    "hải sản",
+    "vị trí",
+    "nổi tiếng"
+   ],
+   "answer": 0,
+   "explain": "四季 (sìjì): bốn mùa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đà Nẵng viết bằng chữ Hán là gì?",
+   "options": [
+    "岘港",
+    "河内",
+    "顺化"
+   ],
+   "answer": 0,
+   "explain": "岘港 = Đà Nẵng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài giới thiệu thành phố nên bắt đầu bằng gì?",
+   "options": [
+    "Tên và vị trí",
+    "Lời mời",
+    "Món ăn"
+   ],
+   "answer": 0,
+   "explain": "Tên và vị trí trước."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "四季",
+     "bốn mùa"
+    ],
+    [
+     "城市",
+     "thành phố"
+    ],
+    [
+     "家乡",
+     "quê hương"
+    ],
+    [
+     "中部",
+     "miền Trung"
+    ]
+   ],
+   "explain": "四季 bốn mùa · 城市 thành phố · 家乡 quê hương · 中部 miền Trung."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ở miền Bắc Việt Nam\" viết thế nào?",
+   "options": [
+    "在越南的北部",
+    "在北部的越南",
+    "越南在北部"
+   ],
+   "answer": 0,
+   "explain": "在 + nước + 的 + 北部."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这里的水果",
+   "after": "多又便宜。",
+   "options": [
+    "又",
+    "也",
+    "还"
+   ],
+   "answer": 0,
+   "vi": "Hoa quả ở đây vừa nhiều vừa rẻ.",
+   "explain": "又……又……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "河内",
+    "在",
+    "越南的",
+    "北部"
+   ],
+   "vi": "Hà Nội ở miền Bắc Việt Nam.",
+   "explain": "N + 在 + nước + 的 + phương hướng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "中部",
+   "answer": "zhōngbù",
+   "vi": "miền Trung",
+   "explain": "中部 đọc là zhōngbù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "有名",
+   "answer": "yǒumíng",
+   "vi": "nổi tiếng",
+   "explain": "有名 đọc là yǒumíng."
+  }
+ ]
+}

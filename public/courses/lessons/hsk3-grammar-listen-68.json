@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-68",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 68,
+ "title": "Nghe: phỏng vấn xin việc",
+ "desc": "Luyện nghe phỏng vấn: giới thiệu bản thân, kinh nghiệm, điểm mạnh và mong muốn.",
+ "grammar": "面试",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "jl": {
+   "name": "经理",
+   "hanViet": "Giám đốc",
+   "color": "sky"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jl",
+   "hanzi": "请坐。请你简单介绍一下自己。",
+   "pinyin": "Qǐng zuò. Qǐng nǐ jiǎndān jièshào yíxià zìjǐ.",
+   "vi": "Mời ngồi. Em giới thiệu ngắn gọn về bản thân nhé."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我叫李华，今年二十三岁，大学学的是经济。",
+   "pinyin": "Wǒ jiào Lǐ Huá, jīnnián èrshísān suì, dàxué xué de shì jīngjì.",
+   "vi": "Em tên Lý Hoa, năm nay hai mươi ba tuổi, đại học em học kinh tế."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "你以前做过什么工作？",
+   "pinyin": "Nǐ yǐqián zuò guo shénme gōngzuò?",
+   "vi": "Trước đây em từng làm công việc gì?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我在一家公司实习过半年，主要负责整理资料。",
+   "pinyin": "Wǒ zài yì jiā gōngsī shíxí guo bàn nián, zhǔyào fùzé zhěnglǐ zīliào.",
+   "vi": "Em từng thực tập nửa năm ở một công ty, chủ yếu phụ trách sắp xếp tài liệu."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "你觉得自己有什么优点？",
+   "pinyin": "Nǐ juéde zìjǐ yǒu shénme yōudiǎn?",
+   "vi": "Em thấy mình có ưu điểm gì?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我很认真，也习惯跟别人一起工作。",
+   "pinyin": "Wǒ hěn rènzhēn, yě xíguàn gēn biérén yìqǐ gōngzuò.",
+   "vi": "Em rất cẩn thận, cũng quen làm việc cùng người khác."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "如果有时候需要加班，你可以吗？",
+   "pinyin": "Rúguǒ yǒu shíhou xūyào jiābān, nǐ kěyǐ ma?",
+   "vi": "Nếu đôi khi cần tăng ca, em có được không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "没问题。我希望能在这里学到更多东西。",
+   "pinyin": "Méi wèntí. Wǒ xīwàng néng zài zhèlǐ xuédào gèng duō dōngxi.",
+   "vi": "Không vấn đề ạ. Em hy vọng có thể học được nhiều hơn ở đây."
+  }
+ ],
+ "lecture": [
+  "Câu hỏi phỏng vấn: 介绍一下自己, 做过什么工作, 有什么优点/缺点, 为什么选择我们.",
+  "Trả lời kinh nghiệm: 在……实习/工作过 + thời gian, 负责……",
+  "Nêu điểm mạnh: 认真, 热情, 有责任心, 习惯……",
+  "Kết thúc bằng mong muốn: 希望能……"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kinh nghiệm",
+   "formula": "在 + nơi + V过 + thời gian",
+   "examples": [
+    {
+     "hanzi": "我在银行工作过两年。",
+     "pinyin": "Wǒ zài yínháng gōngzuò guo liǎng nián.",
+     "vi": "Tôi từng làm ở ngân hàng hai năm."
+    },
+    {
+     "hanzi": "他在北京留过学。",
+     "pinyin": "Tā zài Běijīng liú guo xué.",
+     "vi": "Anh ấy từng du học ở Bắc Kinh."
+    }
+   ]
+  },
+  {
+   "title": "Phụ trách",
+   "formula": "主要负责 + việc",
+   "examples": [
+    {
+     "hanzi": "我主要负责接电话。",
+     "pinyin": "Wǒ zhǔyào fùzé jiē diànhuà.",
+     "vi": "Tôi chủ yếu phụ trách nghe điện thoại."
+    },
+    {
+     "hanzi": "这件事由小王负责。",
+     "pinyin": "Zhè jiàn shì yóu Xiǎo Wáng fùzé.",
+     "vi": "Việc này do Tiểu Vương phụ trách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "学的是 + ngành: cách nói tự nhiên để giới thiệu chuyên ngành."
+ ],
+ "vocab": [
+  {
+   "hanzi": "面试",
+   "pinyin": "miànshì",
+   "hanViet": "diện thí",
+   "pos": "Động từ",
+   "vi": "phỏng vấn",
+   "example": {
+    "hanzi": "参加面试",
+    "pinyin": "cānjiā miànshì",
+    "vi": "tham gia phỏng vấn"
+   }
+  },
+  {
+   "hanzi": "简单",
+   "pinyin": "jiǎndān",
+   "hanViet": "giản đơn",
+   "pos": "Tính từ",
+   "vi": "đơn giản, ngắn gọn",
+   "example": {
+    "hanzi": "简单介绍",
+    "pinyin": "jiǎndān jièshào",
+    "vi": "giới thiệu ngắn"
+   }
+  },
+  {
+   "hanzi": "经济",
+   "pinyin": "jīngjì",
+   "hanViet": "kinh tế",
+   "pos": "Danh từ",
+   "vi": "kinh tế",
+   "example": {
+    "hanzi": "学经济",
+    "pinyin": "xué jīngjì",
+    "vi": "học kinh tế"
+   }
+  },
+  {
+   "hanzi": "实习",
+   "pinyin": "shíxí",
+   "hanViet": "thực tập",
+   "pos": "Động từ",
+   "vi": "thực tập",
+   "example": {
+    "hanzi": "在公司实习",
+    "pinyin": "zài gōngsī shíxí",
+    "vi": "thực tập ở công ty"
+   }
+  },
+  {
+   "hanzi": "负责",
+   "pinyin": "fùzé",
+   "hanViet": "phụ trách",
+   "pos": "Động từ",
+   "vi": "phụ trách",
+   "example": {
+    "hanzi": "负责工作",
+    "pinyin": "fùzé gōngzuò",
+    "vi": "phụ trách công việc"
+   }
+  },
+  {
+   "hanzi": "资料",
+   "pinyin": "zīliào",
+   "hanViet": "tư liệu",
+   "pos": "Danh từ",
+   "vi": "tài liệu",
+   "example": {
+    "hanzi": "整理资料",
+    "pinyin": "zhěnglǐ zīliào",
+    "vi": "sắp xếp tài liệu"
+   }
+  },
+  {
+   "hanzi": "优点",
+   "pinyin": "yōudiǎn",
+   "hanViet": "ưu điểm",
+   "pos": "Danh từ",
+   "vi": "ưu điểm",
+   "example": {
+    "hanzi": "很多优点",
+    "pinyin": "hěn duō yōudiǎn",
+    "vi": "nhiều ưu điểm"
+   }
+  },
+  {
+   "hanzi": "认真",
+   "pinyin": "rènzhēn",
+   "hanViet": "nhận chân",
+   "pos": "Tính từ",
+   "vi": "nghiêm túc, cẩn thận",
+   "example": {
+    "hanzi": "工作认真",
+    "pinyin": "gōngzuò rènzhēn",
+    "vi": "làm việc chăm chỉ"
+   }
+  },
+  {
+   "hanzi": "加班",
+   "pinyin": "jiābān",
+   "hanViet": "gia ban",
+   "pos": "Động từ",
+   "vi": "tăng ca",
+   "example": {
+    "hanzi": "经常加班",
+    "pinyin": "jīngcháng jiābān",
+    "vi": "thường xuyên tăng ca"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa từng thực tập bao lâu?",
+   "audio": "我在一家公司实习过半年，主要负责整理资料。",
+   "options": [
+    "Nửa năm",
+    "Một năm",
+    "Ba tháng"
+   ],
+   "answer": 0,
+   "explain": "实习过半年."
+  },
+  {
+   "type": "choice",
+   "prompt": "实习 nghĩa là gì?",
+   "options": [
+    "tài liệu",
+    "kinh tế",
+    "thực tập",
+    "phụ trách"
+   ],
+   "answer": 2,
+   "explain": "实习 (shíxí): thực tập."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我主要",
+   "after": "整理资料。",
+   "options": [
+    "负责",
+    "希望",
+    "习惯"
+   ],
+   "answer": 0,
+   "vi": "Tôi chủ yếu phụ trách sắp xếp tài liệu.",
+   "explain": "负责 + việc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请你",
+    "简单",
+    "介绍",
+    "一下",
+    "自己"
+   ],
+   "vi": "Em giới thiệu ngắn gọn về bản thân nhé.",
+   "explain": "简单 + V + 一下."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "认真",
+     "nghiêm túc"
+    ],
+    [
+     "简单",
+     "đơn giản"
+    ],
+    [
+     "加班",
+     "tăng ca"
+    ],
+    [
+     "实习",
+     "thực tập"
+    ]
+   ],
+   "explain": "认真 nghiêm túc · 简单 đơn giản · 加班 tăng ca · 实习 thực tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lý Hoa học ngành gì?",
+   "options": [
+    "Kinh tế",
+    "Tiếng Trung",
+    "Máy tính"
+   ],
+   "answer": 0,
+   "explain": "大学学的是经济."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "认真",
+   "answer": "rènzhēn",
+   "vi": "nghiêm túc",
+   "explain": "认真 đọc là rènzhēn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我在一家公司实习过半年，主要负责整理资料。",
+   "pinyin": "Wǒ zài yì jiā gōngsī shíxí guo bàn nián, zhǔyào fùzé zhěnglǐ zīliào.",
+   "vi": "Em từng thực tập nửa năm ở một công ty, chủ yếu phụ trách sắp xếp tài liệu."
+  }
+ ]
+}

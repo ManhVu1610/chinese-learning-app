@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-15",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 15,
+ "title": "Hôm nay không lạnh bằng hôm qua",
+ "desc": "So sánh kém với A 没有 B (那么) + tính từ.",
+ "grammar": "A 没有 B + adj",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，北京的冬天冷吗？",
+   "pinyin": "Dàwèi, Běijīng de dōngtiān lěng ma?",
+   "vi": "Đại Vệ, mùa đông Bắc Kinh có lạnh không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "很冷，可是没有哈尔滨冷。",
+   "pinyin": "Hěn lěng, kěshì méiyǒu Hā'ěrbīn lěng.",
+   "vi": "Rất lạnh, nhưng không lạnh bằng Cáp Nhĩ Tân."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "今天没有昨天冷，我们出去走走吧。",
+   "pinyin": "Jīntiān méiyǒu zuótiān lěng, wǒmen chūqu zǒuzou ba.",
+   "vi": "Hôm nay không lạnh bằng hôm qua, mình ra ngoài đi dạo nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好啊。你的自行车呢？",
+   "pinyin": "Hǎo a. Nǐ de zìxíngchē ne?",
+   "vi": "Được. Xe đạp của bạn đâu?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我的自行车没有你的新，有点儿旧了。",
+   "pinyin": "Wǒ de zìxíngchē méiyǒu nǐ de xīn, yǒudiǎnr jiù le.",
+   "vi": "Xe đạp của mình không mới bằng của bạn, hơi cũ rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "没关系，能骑就行。",
+   "pinyin": "Méi guānxi, néng qí jiù xíng.",
+   "vi": "Không sao, đạp được là được."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我骑得没有你那么快。",
+   "pinyin": "Wǒ qí de méiyǒu nǐ nàme kuài.",
+   "vi": "Mình đạp không nhanh bằng bạn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那我们慢慢骑吧。",
+   "pinyin": "Nà wǒmen mànmàn qí ba.",
+   "vi": "Vậy mình đạp từ từ thôi."
+  }
+ ],
+ "lecture": [
+  "A 没有 B + tính từ = A không … bằng B: 今天没有昨天冷.",
+  "Có thể thêm 那么 / 这么 trước tính từ để nhấn mạnh: 没有你那么快.",
+  "Sau 没有 không thêm mức chênh: 我没有他高三公分 ✗.",
+  "Đây là cách phủ định thường dùng của câu 比: 他比我高 → 我没有他高."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh kém",
+   "formula": "A + 没有 + B + (那么) + adj",
+   "examples": [
+    {
+     "hanzi": "我没有他高。",
+     "pinyin": "Wǒ méiyǒu tā gāo.",
+     "vi": "Tôi không cao bằng anh ấy."
+    },
+    {
+     "hanzi": "今天没有昨天冷。",
+     "pinyin": "Jīntiān méiyǒu zuótiān lěng.",
+     "vi": "Hôm nay không lạnh bằng hôm qua."
+    }
+   ]
+  },
+  {
+   "title": "Với 得",
+   "formula": "S + V + 得 + 没有 + B + (那么) + adj",
+   "examples": [
+    {
+     "hanzi": "我骑得没有你那么快。",
+     "pinyin": "Wǒ qí de méiyǒu nǐ nàme kuài.",
+     "vi": "Tôi đạp xe không nhanh bằng bạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "能…就行 = … được là được rồi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "hanViet": "đông thiên",
+   "pos": "Danh từ",
+   "vi": "mùa đông",
+   "example": {
+    "hanzi": "北京的冬天很冷。",
+    "pinyin": "Běijīng de dōngtiān hěn lěng.",
+    "vi": "Mùa đông Bắc Kinh rất lạnh."
+   }
+  },
+  {
+   "hanzi": "哈尔滨",
+   "pinyin": "Hā'ěrbīn",
+   "hanViet": "Cáp Nhĩ Tân",
+   "pos": "Danh từ",
+   "vi": "Cáp Nhĩ Tân",
+   "example": {
+    "hanzi": "哈尔滨在中国北方。",
+    "pinyin": "Hā'ěrbīn zài Zhōngguó běifāng.",
+    "vi": "Cáp Nhĩ Tân ở miền bắc Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "出去",
+   "pinyin": "chūqu",
+   "hanViet": "xuất khứ",
+   "pos": "Động từ",
+   "vi": "đi ra ngoài",
+   "example": {
+    "hanzi": "我们出去吃吧。",
+    "pinyin": "Wǒmen chūqu chī ba.",
+    "vi": "Mình ra ngoài ăn nhé."
+   }
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "hanViet": "tự hành xa",
+   "pos": "Danh từ",
+   "vi": "xe đạp",
+   "example": {
+    "hanzi": "我骑自行车上学。",
+    "pinyin": "Wǒ qí zìxíngchē shàngxué.",
+    "vi": "Tôi đạp xe đi học."
+   }
+  },
+  {
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "hanViet": "tân",
+   "pos": "Tính từ",
+   "vi": "mới",
+   "example": {
+    "hanzi": "这是新衣服。",
+    "pinyin": "Zhè shì xīn yīfu.",
+    "vi": "Đây là quần áo mới."
+   }
+  },
+  {
+   "hanzi": "旧",
+   "pinyin": "jiù",
+   "hanViet": "cựu",
+   "pos": "Tính từ",
+   "vi": "cũ",
+   "example": {
+    "hanzi": "我的手机很旧了。",
+    "pinyin": "Wǒ de shǒujī hěn jiù le.",
+    "vi": "Điện thoại của tôi cũ lắm rồi."
+   }
+  },
+  {
+   "hanzi": "骑",
+   "pinyin": "qí",
+   "hanViet": "kỵ",
+   "pos": "Động từ",
+   "vi": "cưỡi, đạp (xe)",
+   "example": {
+    "hanzi": "你会骑马吗？",
+    "pinyin": "Nǐ huì qí mǎ ma?",
+    "vi": "Bạn biết cưỡi ngựa không?"
+   }
+  },
+  {
+   "hanzi": "那么",
+   "pinyin": "nàme",
+   "hanViet": "na ma",
+   "pos": "Đại từ",
+   "vi": "như thế, đến thế",
+   "example": {
+    "hanzi": "没有你那么高",
+    "pinyin": "méiyǒu nǐ nàme gāo",
+    "vi": "không cao bằng bạn"
+   }
+  },
+  {
+   "hanzi": "行",
+   "pinyin": "xíng",
+   "hanViet": "hành",
+   "pos": "Tính từ",
+   "vi": "được",
+   "example": {
+    "hanzi": "这样就行。",
+    "pinyin": "Zhèyàng jiù xíng.",
+    "vi": "Như thế là được."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: So với hôm qua, hôm nay thế nào?",
+   "audio": "今天没有昨天冷，我们出去走走吧。",
+   "options": [
+    "Không lạnh bằng",
+    "Lạnh hơn",
+    "Lạnh như nhau"
+   ],
+   "answer": 0,
+   "explain": "没有昨天冷 = không lạnh bằng hôm qua."
+  },
+  {
+   "type": "choice",
+   "prompt": "自行车 nghĩa là gì?",
+   "options": [
+    "xe đạp",
+    "được",
+    "mùa đông",
+    "như thế"
+   ],
+   "answer": 0,
+   "explain": "自行车 (zìxíngchē): xe đạp."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "他高。",
+   "options": [
+    "没有",
+    "不是",
+    "不要"
+   ],
+   "answer": 0,
+   "vi": "Tôi không cao bằng anh ấy.",
+   "explain": "So sánh kém: A 没有 B + adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我的",
+    "自行车",
+    "没有",
+    "你的新"
+   ],
+   "vi": "Xe đạp của tôi không mới bằng của bạn.",
+   "explain": "A + 没有 + B + adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "骑",
+     "cưỡi"
+    ],
+    [
+     "旧",
+     "cũ"
+    ],
+    [
+     "那么",
+     "như thế"
+    ],
+    [
+     "冬天",
+     "mùa đông"
+    ]
+   ],
+   "explain": "骑 cưỡi · 旧 cũ · 那么 như thế · 冬天 mùa đông."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi không cao bằng anh ấy\" nói thế nào?",
+   "options": [
+    "我没有他高。",
+    "我比他不高。",
+    "我没有比他高三公分。"
+   ],
+   "answer": 0,
+   "explain": "A 没有 B + adj, không thêm mức chênh."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "出去",
+   "answer": "chūqu",
+   "vi": "đi ra ngoài",
+   "explain": "出去 đọc là chūqu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的自行车没有你的新，有点儿旧了。",
+   "pinyin": "Wǒ de zìxíngchē méiyǒu nǐ de xīn, yǒudiǎnr jiù le.",
+   "vi": "Xe đạp của mình không mới bằng của bạn, hơi cũ rồi."
+  }
+ ]
+}

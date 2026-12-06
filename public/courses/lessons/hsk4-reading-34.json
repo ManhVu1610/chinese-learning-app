@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-34",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 34,
+ "title": "Văn hóa: chữ Hán thú vị",
+ "desc": "Đọc bài về cấu tạo chữ Hán: chữ tượng hình, chữ hội ý và mẹo nhớ chữ.",
+ "grammar": "汉字",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "文化",
+   "hanViet": "Văn hóa",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wh",
+   "hanzi": "很多外国人觉得汉字很难，因为它不像字母那样可以直接拼读。",
+   "pinyin": "Hěn duō wàiguórén juéde Hànzì hěn nán, yīnwèi tā bú xiàng zìmǔ nàyàng kěyǐ zhíjiē pīndú.",
+   "vi": "Nhiều người nước ngoài thấy chữ Hán khó, vì nó không thể đánh vần trực tiếp như chữ cái."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "但是如果了解了汉字是怎么造出来的，学起来就会有意思得多。",
+   "pinyin": "Dànshì rúguǒ liǎojiě le Hànzì shì zěnme zào chūlái de, xué qǐlái jiù huì yǒu yìsi de duō.",
+   "vi": "Nhưng nếu hiểu chữ Hán được tạo ra thế nào, học sẽ thú vị hơn nhiều."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "最早的汉字大多是从图画变来的，比如\"日\"像太阳，\"山\"像三座山峰。",
+   "pinyin": "Zuì zǎo de Hànzì dàduō shì cóng túhuà biàn lái de, bǐrú \"rì\" xiàng tàiyáng, \"shān\" xiàng sān zuò shānfēng.",
+   "vi": "Chữ Hán sớm nhất phần lớn biến đổi từ tranh vẽ, ví dụ \"日\" giống mặt trời, \"山\" giống ba ngọn núi."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "后来，人们把两个字放在一起，表示新的意思。",
+   "pinyin": "Hòulái, rénmen bǎ liǎng ge zì fàng zài yìqǐ, biǎoshì xīn de yìsi.",
+   "vi": "Sau đó, người ta ghép hai chữ lại để biểu thị nghĩa mới."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "比如一个\"人\"靠在\"木\"旁边，就是\"休\"，意思是休息。",
+   "pinyin": "Bǐrú yí ge \"rén\" kào zài \"mù\" pángbiān, jiù shì \"xiū\", yìsi shì xiūxi.",
+   "vi": "Ví dụ một chữ \"人\" dựa bên chữ \"木\" là \"休\", nghĩa là nghỉ ngơi."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "\"日\"和\"月\"放在一起是\"明\"，太阳和月亮都很亮，所以是\"明亮\"的意思。",
+   "pinyin": "\"Rì\" hé \"yuè\" fàng zài yìqǐ shì \"míng\", tàiyáng hé yuèliang dōu hěn liàng, suǒyǐ shì \"míngliàng\" de yìsi.",
+   "vi": "\"日\" và \"月\" ghép lại là \"明\", mặt trời và mặt trăng đều sáng nên mang nghĩa \"sáng\"."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "其实，现在百分之八十以上的汉字是形声字：一部分表示意思，另一部分表示读音。",
+   "pinyin": "Qíshí, xiànzài bǎi fēn zhī bāshí yǐshàng de Hànzì shì xíngshēngzì: yí bùfen biǎoshì yìsi, lìng yí bùfen biǎoshì dúyīn.",
+   "vi": "Thực ra, hiện nay hơn 80% chữ Hán là chữ hình thanh: một phần biểu thị nghĩa, phần kia biểu thị âm đọc."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "例如\"妈\"，左边的\"女\"说明和女性有关，右边的\"马\"提示读音。掌握了这个规律，记汉字就容易多了。",
+   "pinyin": "Lìrú \"mā\", zuǒbiān de \"nǚ\" shuōmíng hé nǚxìng yǒuguān, yòubiān de \"mǎ\" tíshì dúyīn. Zhǎngwò le zhège guīlǜ, jì Hànzì jiù róngyì duō le.",
+   "vi": "Ví dụ \"妈\", bên trái \"女\" cho biết liên quan nữ giới, bên phải \"马\" gợi âm đọc. Nắm quy luật này, nhớ chữ Hán dễ hơn nhiều."
+  }
+ ],
+ "lecture": [
+  "Ba loại chữ: tượng hình (日, 山) → hội ý (休, 明) → hình thanh (妈).",
+  "Hình thanh chiếm hơn 80%: bộ nghĩa + bộ âm.",
+  "Mẹo: nhìn bộ thủ đoán nghĩa, nhìn phần âm đoán cách đọc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liên quan đến",
+   "formula": "和 / 跟 + N + 有关",
+   "examples": [
+    {
+     "hanzi": "这本书和中国历史有关。",
+     "pinyin": "Zhè běn shū hé Zhōngguó lìshǐ yǒuguān.",
+     "vi": "Cuốn sách này liên quan đến lịch sử Trung Quốc."
+    },
+    {
+     "hanzi": "他的病跟压力有关。",
+     "pinyin": "Tā de bìng gēn yālì yǒuguān.",
+     "vi": "Bệnh của anh ấy liên quan đến áp lực."
+    }
+   ]
+  },
+  {
+   "title": "Học (làm) lên thì",
+   "formula": "V + 起来 + đánh giá",
+   "examples": [
+    {
+     "hanzi": "这个菜做起来很简单。",
+     "pinyin": "Zhège cài zuò qǐlái hěn jiǎndān.",
+     "vi": "Món này làm thì rất đơn giản."
+    },
+    {
+     "hanzi": "汉字学起来不太容易。",
+     "pinyin": "Hànzì xué qǐlái bú tài róngyì.",
+     "vi": "Chữ Hán học thì không dễ lắm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "象形字 = chữ tượng hình; 会意字 = chữ hội ý; 形声字 = chữ hình thanh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "字母",
+   "pinyin": "zìmǔ",
+   "hanViet": "tự mẫu",
+   "pos": "Danh từ",
+   "vi": "chữ cái",
+   "example": {
+    "hanzi": "英文字母",
+    "pinyin": "Yīngwén zìmǔ",
+    "vi": "chữ cái tiếng Anh"
+   }
+  },
+  {
+   "hanzi": "了解",
+   "pinyin": "liǎojiě",
+   "hanViet": "liễu giải",
+   "pos": "Động từ",
+   "vi": "tìm hiểu, hiểu",
+   "example": {
+    "hanzi": "了解文化",
+    "pinyin": "liǎojiě wénhuà",
+    "vi": "hiểu văn hóa"
+   }
+  },
+  {
+   "hanzi": "图画",
+   "pinyin": "túhuà",
+   "hanViet": "đồ họa",
+   "pos": "Danh từ",
+   "vi": "tranh vẽ",
+   "example": {
+    "hanzi": "从图画变来",
+    "pinyin": "cóng túhuà biàn lái",
+    "vi": "biến từ tranh vẽ"
+   }
+  },
+  {
+   "hanzi": "表示",
+   "pinyin": "biǎoshì",
+   "hanViet": "biểu thị",
+   "pos": "Động từ",
+   "vi": "biểu thị",
+   "example": {
+    "hanzi": "表示意思",
+    "pinyin": "biǎoshì yìsi",
+    "vi": "biểu thị nghĩa"
+   }
+  },
+  {
+   "hanzi": "靠",
+   "pinyin": "kào",
+   "hanViet": "kháo",
+   "pos": "Động từ",
+   "vi": "dựa vào",
+   "example": {
+    "hanzi": "靠在树旁",
+    "pinyin": "kào zài shù páng",
+    "vi": "dựa bên cây"
+   }
+  },
+  {
+   "hanzi": "明亮",
+   "pinyin": "míngliàng",
+   "hanViet": "minh lượng",
+   "pos": "Tính từ",
+   "vi": "sáng sủa",
+   "example": {
+    "hanzi": "明亮的房间",
+    "pinyin": "míngliàng de fángjiān",
+    "vi": "căn phòng sáng sủa"
+   }
+  },
+  {
+   "hanzi": "读音",
+   "pinyin": "dúyīn",
+   "hanViet": "độc âm",
+   "pos": "Danh từ",
+   "vi": "cách đọc",
+   "example": {
+    "hanzi": "提示读音",
+    "pinyin": "tíshì dúyīn",
+    "vi": "gợi cách đọc"
+   }
+  },
+  {
+   "hanzi": "有关",
+   "pinyin": "yǒuguān",
+   "hanViet": "hữu quan",
+   "pos": "Động từ",
+   "vi": "liên quan",
+   "example": {
+    "hanzi": "和女性有关",
+    "pinyin": "hé nǚxìng yǒuguān",
+    "vi": "liên quan đến nữ giới"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "明亮 nghĩa là gì?",
+   "options": [
+    "sáng sủa",
+    "dựa vào",
+    "liên quan",
+    "cách đọc"
+   ],
+   "answer": 0,
+   "explain": "明亮 (míngliàng): sáng sủa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ \"休\" được tạo thành thế nào?",
+   "options": [
+    "Người dựa bên cây",
+    "Mặt trời và mặt trăng",
+    "Ba ngọn núi"
+   ],
+   "answer": 0,
+   "explain": "\"人\"靠在\"木\"旁边."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bao nhiêu phần trăm chữ Hán hiện nay là chữ hình thanh?",
+   "options": [
+    "Hơn 80%",
+    "Khoảng 20%",
+    "50%"
+   ],
+   "answer": 0,
+   "explain": "百分之八十以上."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "了解",
+     "tìm hiểu"
+    ],
+    [
+     "有关",
+     "liên quan"
+    ],
+    [
+     "明亮",
+     "sáng sủa"
+    ],
+    [
+     "图画",
+     "tranh vẽ"
+    ]
+   ],
+   "explain": "了解 tìm hiểu · 有关 liên quan · 明亮 sáng sủa · 图画 tranh vẽ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他的病跟压力",
+   "after": "。",
+   "options": [
+    "有关",
+    "表示",
+    "了解"
+   ],
+   "answer": 0,
+   "vi": "Bệnh của anh ấy liên quan đến áp lực.",
+   "explain": "跟……有关."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个菜",
+    "做起来",
+    "很",
+    "简单"
+   ],
+   "vi": "Món này làm thì rất đơn giản.",
+   "explain": "V + 起来."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "有关",
+   "answer": "yǒuguān",
+   "vi": "liên quan",
+   "explain": "有关 đọc là yǒuguān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "例如\"妈\"，左边的\"女\"说明和女性有关，右边的\"马\"提示读音。掌握了这个规律，记汉字就容易多了。",
+   "pinyin": "Lìrú \"mā\", zuǒbiān de \"nǚ\" shuōmíng hé nǚxìng yǒuguān, yòubiān de \"mǎ\" tíshì dúyīn. Zhǎngwò le zhège guīlǜ, jì Hànzì jiù róngyì duō le.",
+   "vi": "Ví dụ \"妈\", bên trái \"女\" cho biết liên quan nữ giới, bên phải \"马\" gợi âm đọc. Nắm quy luật này, nhớ chữ Hán dễ hơn nhiều."
+  }
+ ]
+}

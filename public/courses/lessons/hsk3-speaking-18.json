@@ -1,0 +1,331 @@
+{
+ "id": "hsk3-speaking-18",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 18,
+ "title": "Đi khám bệnh",
+ "desc": "Thực hành vai bệnh nhân: đăng ký khám, kể triệu chứng, hỏi cách dùng thuốc và kiêng cữ.",
+ "grammar": "看病",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "hs": {
+   "name": "护士",
+   "hanViet": "Y tá",
+   "color": "coral"
+  },
+  "ys": {
+   "name": "医生",
+   "hanViet": "Bác sĩ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hs",
+   "hanzi": "您好，看什么科？",
+   "pinyin": "Nín hǎo, kàn shénme kē?",
+   "vi": "Chào anh, anh khám khoa nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我肚子疼，还拉肚子，应该看哪个科？",
+   "pinyin": "Wǒ dùzi téng, hái lā dùzi, yīnggāi kàn nǎge kē?",
+   "vi": "Tôi đau bụng, còn bị tiêu chảy, nên khám khoa nào?"
+  },
+  {
+   "speaker": "hs",
+   "hanzi": "看内科。请先挂号，在二楼左边。",
+   "pinyin": "Kàn nèikē. Qǐng xiān guàhào, zài èr lóu zuǒbian.",
+   "vi": "Khám nội khoa. Xin anh đăng ký trước, ở bên trái tầng hai."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "你昨天吃了什么？",
+   "pinyin": "Nǐ zuótiān chī le shénme?",
+   "vi": "Hôm qua anh ăn gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "晚上在路边吃了烤肉，还喝了很多冰啤酒。",
+   "pinyin": "Wǎnshang zài lù biān chī le kǎoròu, hái hē le hěn duō bīng píjiǔ.",
+   "vi": "Tối tôi ăn thịt nướng vỉa hè, còn uống nhiều bia lạnh."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "可能是吃坏肚子了。这几天吃得清淡一点儿，别吃辣的。",
+   "pinyin": "Kěnéng shì chī huài dùzi le. Zhè jǐ tiān chī de qīngdàn yìdiǎnr, bié chī là de.",
+   "vi": "Có lẽ là ăn phải đồ hỏng rồi. Mấy hôm nay ăn nhạt một chút, đừng ăn cay."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这个药怎么吃？",
+   "pinyin": "Zhège yào zěnme chī?",
+   "vi": "Thuốc này uống thế nào ạ?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "一天三次，一次一包，饭前半小时吃。要是明天还不好，再来检查。",
+   "pinyin": "Yì tiān sān cì, yí cì yì bāo, fàn qián bàn xiǎoshí chī. Yàoshi míngtiān hái bù hǎo, zài lái jiǎnchá.",
+   "vi": "Ngày ba lần, mỗi lần một gói, uống trước bữa ăn nửa tiếng. Nếu mai vẫn chưa đỡ thì quay lại khám."
+  }
+ ],
+ "lecture": [
+  "Ở bệnh viện: 挂号 (đăng ký khám) → 看医生 → 拿药 (lấy thuốc).",
+  "Kể triệu chứng: bộ phận + 疼, 拉肚子, 发烧, 没胃口.",
+  "Hỏi cách dùng thuốc: 这个药怎么吃? 一天几次? 饭前还是饭后?",
+  "Hỏi kiêng: 有什么要注意的吗? 能不能吃……?"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi khoa",
+   "formula": "应该看哪个科？",
+   "examples": [
+    {
+     "hanzi": "我嗓子疼，应该看哪个科？",
+     "pinyin": "Wǒ sǎngzi téng, yīnggāi kàn nǎge kē?",
+     "vi": "Tôi đau họng, nên khám khoa nào?"
+    },
+    {
+     "hanzi": "请问在哪儿挂号？",
+     "pinyin": "Qǐngwèn zài nǎr guàhào?",
+     "vi": "Xin hỏi đăng ký khám ở đâu?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi kiêng cữ",
+   "formula": "有什么要注意的吗？/ 能不能 + V",
+   "examples": [
+    {
+     "hanzi": "我能不能喝咖啡？",
+     "pinyin": "Wǒ néng bu néng hē kāfēi?",
+     "vi": "Tôi có được uống cà phê không?"
+    },
+    {
+     "hanzi": "这几天要注意什么？",
+     "pinyin": "Zhè jǐ tiān yào zhùyì shénme?",
+     "vi": "Mấy hôm nay cần chú ý gì?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "吃坏肚子 = đau bụng vì ăn phải đồ không sạch."
+ ],
+ "vocab": [
+  {
+   "hanzi": "科",
+   "pinyin": "kē",
+   "hanViet": "khoa",
+   "pos": "Danh từ",
+   "vi": "khoa (bệnh viện)",
+   "example": {
+    "hanzi": "内科",
+    "pinyin": "nèikē",
+    "vi": "khoa nội"
+   }
+  },
+  {
+   "hanzi": "肚子",
+   "pinyin": "dùzi",
+   "hanViet": "đỗ tử",
+   "pos": "Danh từ",
+   "vi": "bụng",
+   "example": {
+    "hanzi": "肚子疼",
+    "pinyin": "dùzi téng",
+    "vi": "đau bụng"
+   }
+  },
+  {
+   "hanzi": "拉肚子",
+   "pinyin": "lā dùzi",
+   "hanViet": "lạp đỗ tử",
+   "pos": "Động từ",
+   "vi": "tiêu chảy",
+   "example": {
+    "hanzi": "拉肚子了",
+    "pinyin": "lā dùzi le",
+    "vi": "bị tiêu chảy"
+   }
+  },
+  {
+   "hanzi": "挂号",
+   "pinyin": "guàhào",
+   "hanViet": "quải hiệu",
+   "pos": "Động từ",
+   "vi": "đăng ký khám",
+   "example": {
+    "hanzi": "先挂号",
+    "pinyin": "xiān guàhào",
+    "vi": "đăng ký trước"
+   }
+  },
+  {
+   "hanzi": "烤肉",
+   "pinyin": "kǎoròu",
+   "hanViet": "khảo nhục",
+   "pos": "Danh từ",
+   "vi": "thịt nướng",
+   "example": {
+    "hanzi": "吃烤肉",
+    "pinyin": "chī kǎoròu",
+    "vi": "ăn thịt nướng"
+   }
+  },
+  {
+   "hanzi": "清淡",
+   "pinyin": "qīngdàn",
+   "hanViet": "thanh đạm",
+   "pos": "Tính từ",
+   "vi": "nhạt, thanh đạm",
+   "example": {
+    "hanzi": "吃得清淡",
+    "pinyin": "chī de qīngdàn",
+    "vi": "ăn thanh đạm"
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "别吃辣的",
+    "pinyin": "bié chī là de",
+    "vi": "đừng ăn cay"
+   }
+  },
+  {
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "hanViet": "bao",
+   "pos": "Lượng từ",
+   "vi": "gói",
+   "example": {
+    "hanzi": "一包药",
+    "pinyin": "yì bāo yào",
+    "vi": "một gói thuốc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ nên khám khoa nào?",
+   "audio": "看内科。请先挂号，在二楼左边。",
+   "options": [
+    "Khoa nội",
+    "Khoa ngoại",
+    "Khoa mắt"
+   ],
+   "answer": 0,
+   "explain": "看内科."
+  },
+  {
+   "type": "choice",
+   "prompt": "辣 nghĩa là gì?",
+   "options": [
+    "khoa (bệnh viện)",
+    "cay",
+    "thịt nướng",
+    "gói"
+   ],
+   "answer": 1,
+   "explain": "辣 (là): cay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi có được uống cà phê không. Bạn nói gì?",
+   "options": [
+    "我能不能喝咖啡？",
+    "咖啡喝我能不能？",
+    "你喝咖啡吗？"
+   ],
+   "answer": 0,
+   "explain": "能不能 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thuốc uống khi nào?",
+   "options": [
+    "Trước bữa ăn nửa tiếng",
+    "Sau bữa ăn",
+    "Trước khi ngủ"
+   ],
+   "answer": 0,
+   "explain": "饭前半小时吃."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "包",
+     "gói"
+    ],
+    [
+     "挂号",
+     "đăng ký khám"
+    ],
+    [
+     "辣",
+     "cay"
+    ],
+    [
+     "拉肚子",
+     "tiêu chảy"
+    ]
+   ],
+   "explain": "包 gói · 挂号 đăng ký khám · 辣 cay · 拉肚子 tiêu chảy."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这几天",
+    "要",
+    "注意",
+    "什么"
+   ],
+   "vi": "Mấy hôm nay cần chú ý gì?",
+   "explain": "Hỏi kiêng cữ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "拉肚子",
+   "answer": "lā dùzi",
+   "vi": "tiêu chảy",
+   "explain": "拉肚子 đọc là lā dùzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "晚上在路边吃了烤肉，还喝了很多冰啤酒。",
+   "pinyin": "Wǎnshang zài lù biān chī le kǎoròu, hái hē le hěn duō bīng píjiǔ.",
+   "vi": "Tối tôi ăn thịt nướng vỉa hè, còn uống nhiều bia lạnh."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可能是吃坏肚子了。这几天吃得清淡一点儿，别吃辣的。",
+   "pinyin": "Kěnéng shì chī huài dùzi le. Zhè jǐ tiān chī de qīngdàn yìdiǎnr, bié chī là de.",
+   "vi": "Có lẽ là ăn phải đồ hỏng rồi. Mấy hôm nay ăn nhạt một chút, đừng ăn cay."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一天三次，一次一包，饭前半小时吃。要是明天还不好，再来检查。",
+   "pinyin": "Yì tiān sān cì, yí cì yì bāo, fàn qián bàn xiǎoshí chī. Yàoshi míngtiān hái bù hǎo, zài lái jiǎnchá.",
+   "vi": "Ngày ba lần, mỗi lần một gói, uống trước bữa ăn nửa tiếng. Nếu mai vẫn chưa đỡ thì quay lại khám."
+  }
+ ]
+}

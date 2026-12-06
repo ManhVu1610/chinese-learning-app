@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-35",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 35,
+ "title": "Dấu câu tiếng Trung",
+ "desc": "Viết đúng dấu câu tiếng Trung: 。，、？！：“” và cách đặt trong ô.",
+ "grammar": "标点",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你的句号写成了“.”，中文的句号是一个小圆圈“。”。",
+   "pinyin": "Dàwèi, nǐ de jùhào xiě chéng le “.”, Zhōngwén de jùhào shì yí ge xiǎo yuánquān “。”.",
+   "vi": "David, dấu chấm em viết thành \".\", dấu chấm tiếng Trung là vòng tròn nhỏ \"。\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起！还有“、”，那是什么？",
+   "pinyin": "Duìbuqǐ! Hái yǒu “、”, nà shì shénme?",
+   "vi": "Em xin lỗi! Còn \"、\" là gì ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那是顿号，用在并列的词中间：苹果、香蕉、西瓜。",
+   "pinyin": "Nà shì dùnhào, yòng zài bìngliè de cí zhōngjiān: píngguǒ, xiāngjiāo, xīguā.",
+   "vi": "Đó là dấu ngắt, dùng giữa các từ ngang hàng: táo、chuối、dưa hấu."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "句子中间停一下用逗号“，”，问问题用问号“？”。",
+   "pinyin": "Jùzi zhōngjiān tíng yíxià yòng dòuhào “，”, wèn wèntí yòng wènhào “？”.",
+   "vi": "Giữa câu ngừng một chút dùng dấu phẩy \"，\", hỏi dùng dấu hỏi \"？\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。说话的内容用冒号和引号：他说：“我来了！”",
+   "pinyin": "Duì. Shuōhuà de nèiróng yòng màohào hé yǐnhào: tā shuō: “Wǒ lái le!”",
+   "vi": "Đúng. Nội dung lời nói dùng dấu hai chấm và ngoặc kép: Anh ấy nói: \"Tôi đến rồi!\""
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "在格子纸上，每个标点也要占一个格子。",
+   "pinyin": "Zài gézi zhǐ shang, měi ge biāodiǎn yě yào zhàn yí ge gézi.",
+   "vi": "Trên giấy ô, mỗi dấu câu cũng chiếm một ô."
+  }
+ ],
+ "lecture": [
+  "。句号 (chấm tròn) · ，逗号 (phẩy) · 、顿号 (ngắt giữa các từ liệt kê).",
+  "？问号 · ！叹号 (cảm thán) · ：冒号 · “”引号.",
+  "Trên giấy ô: mỗi dấu chiếm 1 ô; không đặt 。，、 ở đầu dòng.",
+  "Liệt kê từ dùng 、; liệt kê vế câu dùng ，."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liệt kê",
+   "formula": "A、B、C",
+   "examples": [
+    {
+     "hanzi": "我喜欢苹果、香蕉和西瓜。",
+     "pinyin": "Wǒ xǐhuan píngguǒ, xiāngjiāo hé xīguā.",
+     "vi": "Tôi thích táo, chuối và dưa hấu."
+    }
+   ]
+  },
+  {
+   "title": "Dẫn lời",
+   "formula": "S + 说：“……”",
+   "examples": [
+    {
+     "hanzi": "他说：“我来了！”",
+     "pinyin": "Tā shuō: “Wǒ lái le!”",
+     "vi": "Anh ấy nói: \"Tôi đến rồi!\""
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Dấu chấm tiếng Trung \"。\" rỗng ruột, không viết thành chấm đặc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "标点",
+   "pinyin": "biāodiǎn",
+   "hanViet": "tiêu điểm",
+   "pos": "Danh từ",
+   "vi": "dấu câu",
+   "example": {
+    "hanzi": "标点符号",
+    "pinyin": "biāodiǎn fúhào",
+    "vi": "dấu câu"
+   }
+  },
+  {
+   "hanzi": "句号",
+   "pinyin": "jùhào",
+   "hanViet": "cú hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu chấm",
+   "example": {
+    "hanzi": "写句号",
+    "pinyin": "xiě jùhào",
+    "vi": "viết dấu chấm"
+   }
+  },
+  {
+   "hanzi": "逗号",
+   "pinyin": "dòuhào",
+   "hanViet": "đậu hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu phẩy",
+   "example": {
+    "hanzi": "一个逗号",
+    "pinyin": "yí ge dòuhào",
+    "vi": "một dấu phẩy"
+   }
+  },
+  {
+   "hanzi": "问号",
+   "pinyin": "wènhào",
+   "hanViet": "vấn hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu hỏi",
+   "example": {
+    "hanzi": "加问号",
+    "pinyin": "jiā wènhào",
+    "vi": "thêm dấu hỏi"
+   }
+  },
+  {
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "hanViet": "hương tiêu",
+   "pos": "Danh từ",
+   "vi": "quả chuối",
+   "example": {
+    "hanzi": "吃香蕉",
+    "pinyin": "chī xiāngjiāo",
+    "vi": "ăn chuối"
+   }
+  },
+  {
+   "hanzi": "西瓜",
+   "pinyin": "xīguā",
+   "hanViet": "tây qua",
+   "pos": "Danh từ",
+   "vi": "dưa hấu",
+   "example": {
+    "hanzi": "一个西瓜",
+    "pinyin": "yí ge xīguā",
+    "vi": "một quả dưa hấu"
+   }
+  },
+  {
+   "hanzi": "格子",
+   "pinyin": "gézi",
+   "hanViet": "cách tử",
+   "pos": "Danh từ",
+   "vi": "ô (kẻ)",
+   "example": {
+    "hanzi": "格子纸",
+    "pinyin": "gézi zhǐ",
+    "vi": "giấy ô"
+   }
+  },
+  {
+   "hanzi": "内容",
+   "pinyin": "nèiróng",
+   "hanViet": "nội dung",
+   "pos": "Danh từ",
+   "vi": "nội dung",
+   "example": {
+    "hanzi": "文章内容",
+    "pinyin": "wénzhāng nèiróng",
+    "vi": "nội dung bài viết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "格子 nghĩa là gì?",
+   "options": [
+    "dấu phẩy",
+    "dấu câu",
+    "dấu chấm",
+    "ô (kẻ)"
+   ],
+   "answer": 3,
+   "explain": "格子 (gézi): ô (kẻ)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dấu chấm tiếng Trung viết thế nào?",
+   "options": [
+    "。",
+    ".",
+    "·"
+   ],
+   "answer": 0,
+   "explain": "句号 = 。."
+  },
+  {
+   "type": "choice",
+   "prompt": "Liệt kê \"táo, chuối, dưa hấu\" dùng dấu nào giữa các từ?",
+   "options": [
+    "、",
+    "，",
+    "。"
+   ],
+   "answer": 0,
+   "explain": "顿号 dùng giữa các từ ngang hàng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "格子",
+     "ô (kẻ)"
+    ],
+    [
+     "标点",
+     "dấu câu"
+    ],
+    [
+     "逗号",
+     "dấu phẩy"
+    ],
+    [
+     "句号",
+     "dấu chấm"
+    ]
+   ],
+   "explain": "格子 ô (kẻ) · 标点 dấu câu · 逗号 dấu phẩy · 句号 dấu chấm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dấu nào KHÔNG được đặt ở đầu dòng trên giấy ô?",
+   "options": [
+    "，",
+    "“",
+    "Chữ Hán"
+   ],
+   "answer": 0,
+   "explain": "。，、 không đặt đầu dòng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu đúng",
+   "before": "他说",
+   "after": "“我来了！”",
+   "options": [
+    "：",
+    "，",
+    "。"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy nói: \"Tôi đến rồi!\"",
+   "explain": "Dẫn lời dùng 冒号."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "喜欢",
+    "苹果、香蕉",
+    "和",
+    "西瓜"
+   ],
+   "vi": "Tôi thích táo, chuối và dưa hấu.",
+   "explain": "A、B 和 C."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "逗号",
+   "answer": "dòuhào",
+   "vi": "dấu phẩy",
+   "explain": "逗号 đọc là dòuhào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "西瓜",
+   "answer": "xīguā",
+   "vi": "dưa hấu",
+   "explain": "西瓜 đọc là xīguā."
+  }
+ ]
+}

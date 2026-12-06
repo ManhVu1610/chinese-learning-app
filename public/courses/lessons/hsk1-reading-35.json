@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-35",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 35,
+ "title": "Ngày nghỉ của mẹ",
+ "desc": "Đọc đoạn kể một ngày nghỉ hiếm hoi của mẹ.",
+ "grammar": "没 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "我妈妈是护士，工作很忙。",
+   "pinyin": "Wǒ māma shì hùshi, gōngzuò hěn máng.",
+   "vi": "Mẹ tôi là y tá, công việc rất bận."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "上个星期天，她终于休息了一天。",
+   "pinyin": "Shàng ge xīngqītiān, tā zhōngyú xiūxi le yì tiān.",
+   "vi": "Chủ nhật tuần trước, cuối cùng mẹ cũng được nghỉ một ngày."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "那天她没做饭，我们去饭馆吃。",
+   "pinyin": "Nà tiān tā méi zuò fàn, wǒmen qù fànguǎn chī.",
+   "vi": "Hôm đó mẹ không nấu cơm, cả nhà đi ăn nhà hàng."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "她也没打扫房间，我和爸爸打扫了。",
+   "pinyin": "Tā yě méi dǎsǎo fángjiān, wǒ hé bàba dǎsǎo le.",
+   "vi": "Mẹ cũng không dọn phòng, tôi với bố dọn."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "下午她看了一个电影，还睡了一个觉。",
+   "pinyin": "Xiàwǔ tā kàn le yí ge diànyǐng, hái shuì le yí ge jiào.",
+   "vi": "Buổi chiều mẹ xem một bộ phim, còn ngủ một giấc."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "妈妈说：“今天真舒服！”",
+   "pinyin": "Māma shuō: “Jīntiān zhēn shūfu!”",
+   "vi": "Mẹ nói: \"Hôm nay dễ chịu thật!\""
+  }
+ ],
+ "lecture": [
+  "Bài khóa đối lập việc mẹ không làm (没 + V) và việc mẹ đã làm (V + 了).",
+  "终于 = cuối cùng (sau thời gian chờ đợi).",
+  "睡了一个觉 = ngủ một giấc (睡觉 là động từ ly hợp, tách được)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không làm (việc đã qua)",
+   "formula": "S + 没 + V + O",
+   "examples": [
+    {
+     "hanzi": "我昨天没上班。",
+     "pinyin": "Wǒ zuótiān méi shàng bān.",
+     "vi": "Hôm qua tôi không đi làm."
+    }
+   ]
+  },
+  {
+   "title": "Cuối cùng",
+   "formula": "S + 终于 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他终于来了。",
+     "pinyin": "Tā zhōngyú lái le.",
+     "vi": "Cuối cùng anh ấy cũng đến."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Sau 没 không dùng 了: 她没做饭, không nói 她没做饭了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "护士",
+   "pinyin": "hùshi",
+   "hanViet": "hộ sĩ",
+   "pos": "Danh từ",
+   "vi": "y tá",
+   "example": {
+    "hanzi": "她是护士。",
+    "pinyin": "Tā shì hùshi.",
+    "vi": "Cô ấy là y tá."
+   }
+  },
+  {
+   "hanzi": "终于",
+   "pinyin": "zhōngyú",
+   "hanViet": "chung vu",
+   "pos": "Phó từ",
+   "vi": "cuối cùng",
+   "example": {
+    "hanzi": "终于到了",
+    "pinyin": "zhōngyú dào le",
+    "vi": "cuối cùng cũng tới"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ",
+   "example": {
+    "hanzi": "休息一天",
+    "pinyin": "xiūxi yì tiān",
+    "vi": "nghỉ một ngày"
+   }
+  },
+  {
+   "hanzi": "没",
+   "pinyin": "méi",
+   "hanViet": "một",
+   "pos": "Phó từ",
+   "vi": "không (việc đã qua)",
+   "example": {
+    "hanzi": "没去",
+    "pinyin": "méi qù",
+    "vi": "không đi"
+   }
+  },
+  {
+   "hanzi": "打扫",
+   "pinyin": "dǎsǎo",
+   "hanViet": "đả tảo",
+   "pos": "Động từ",
+   "vi": "dọn dẹp",
+   "example": {
+    "hanzi": "打扫房间",
+    "pinyin": "dǎsǎo fángjiān",
+    "vi": "dọn phòng"
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "睡一个觉",
+    "pinyin": "shuì yí ge jiào",
+    "vi": "ngủ một giấc"
+   }
+  },
+  {
+   "hanzi": "真",
+   "pinyin": "zhēn",
+   "hanViet": "chân",
+   "pos": "Phó từ",
+   "vi": "thật",
+   "example": {
+    "hanzi": "真好",
+    "pinyin": "zhēn hǎo",
+    "vi": "thật tốt"
+   }
+  },
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu",
+   "example": {
+    "hanzi": "很舒服",
+    "pinyin": "hěn shūfu",
+    "vi": "rất dễ chịu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: mẹ Lý Hoa làm nghề gì?",
+   "audio": "我妈妈是护士，工作很忙。",
+   "options": [
+    "Bác sĩ",
+    "Y tá",
+    "Giáo viên"
+   ],
+   "answer": 1,
+   "explain": "护士 = y tá."
+  },
+  {
+   "type": "choice",
+   "prompt": "真 nghĩa là gì?",
+   "options": [
+    "nghỉ",
+    "y tá",
+    "cuối cùng",
+    "thật"
+   ],
+   "answer": 3,
+   "explain": "真 (zhēn): thật."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, hôm đó ai dọn phòng?",
+   "options": [
+    "Mẹ",
+    "Lý Hoa và bố",
+    "Không ai dọn"
+   ],
+   "answer": 1,
+   "explain": "我和爸爸打扫了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào ĐÚNG về ngày nghỉ của mẹ?",
+   "options": [
+    "Mẹ nấu cơm cho cả nhà.",
+    "Mẹ xem phim và ngủ một giấc.",
+    "Mẹ đi làm buổi chiều."
+   ],
+   "answer": 1,
+   "explain": "她看了一个电影，还睡了一个觉."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "真",
+     "thật"
+    ],
+    [
+     "护士",
+     "y tá"
+    ],
+    [
+     "休息",
+     "nghỉ"
+    ],
+    [
+     "终于",
+     "cuối cùng"
+    ]
+   ],
+   "explain": "真 thật · 护士 y tá · 休息 nghỉ · 终于 cuối cùng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "昨天",
+    "没",
+    "上班"
+   ],
+   "vi": "Hôm qua tôi không đi làm.",
+   "explain": "S + thời gian + 没 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "终于",
+   "answer": "zhōngyú",
+   "vi": "cuối cùng",
+   "explain": "终于 đọc là zhōngyú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下午她看了一个电影，还睡了一个觉。",
+   "pinyin": "Xiàwǔ tā kàn le yí ge diànyǐng, hái shuì le yí ge jiào.",
+   "vi": "Buổi chiều mẹ xem một bộ phim, còn ngủ một giấc."
+  }
+ ]
+}

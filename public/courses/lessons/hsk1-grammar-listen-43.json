@@ -1,0 +1,324 @@
+{
+ "id": "hsk1-grammar-listen-43",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 43,
+ "title": "Phía trước, phía sau",
+ "desc": "Hỏi đường và chỉ vị trí bằng 前面, 后面.",
+ "grammar": "前面 / 后面",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lr": {
+   "name": "路人",
+   "hanViet": "Người qua đường",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "请问，银行在哪儿？",
+   "pinyin": "Qǐngwèn, yínháng zài nǎr?",
+   "vi": "Xin hỏi, ngân hàng ở đâu?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "银行在前面，饭馆后面。",
+   "pinyin": "Yínháng zài qiánmiàn, fànguǎn hòumiàn.",
+   "vi": "Ngân hàng ở phía trước, đằng sau nhà hàng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "远吗？",
+   "pinyin": "Yuǎn ma?",
+   "vi": "Có xa không?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "不远，走五分钟就到。",
+   "pinyin": "Bù yuǎn, zǒu wǔ fēnzhōng jiù dào.",
+   "vi": "Không xa, đi năm phút là tới."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "银行前面是什么？",
+   "pinyin": "Yínháng qiánmiàn shì shénme?",
+   "vi": "Phía trước ngân hàng là gì?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "是一个大超市。",
+   "pinyin": "Shì yí ge dà chāoshì.",
+   "vi": "Là một siêu thị lớn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的，谢谢您！",
+   "pinyin": "Hǎo de, xièxie nín!",
+   "vi": "Vâng, cảm ơn bác!"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "不客气。",
+   "pinyin": "Bú kèqi.",
+   "vi": "Không có gì."
+  }
+ ],
+ "lecture": [
+  "前面 = phía trước, 后面 = phía sau. Cũng có 左边 (bên trái), 右边 (bên phải).",
+  "Chỉ vị trí của vật: vật + 在 + nơi + 前面/后面: 银行在饭馆后面。",
+  "Nói ở chỗ nào có gì: nơi + 前面 + 是/有 + vật: 银行前面是超市。",
+  "Từ chỉ phương hướng đứng sau danh từ, khác tiếng Việt: 饭馆后面 = sau nhà hàng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vật ở đâu",
+   "formula": "A + 在 + B + 前面 / 后面",
+   "examples": [
+    {
+     "hanzi": "学校在医院后面。",
+     "pinyin": "Xuéxiào zài yīyuàn hòumiàn.",
+     "vi": "Trường ở sau bệnh viện."
+    },
+    {
+     "hanzi": "我在你前面。",
+     "pinyin": "Wǒ zài nǐ qiánmiàn.",
+     "vi": "Tôi ở trước bạn."
+    }
+   ]
+  },
+  {
+   "title": "Ở chỗ đó có gì",
+   "formula": "B + 前面 / 后面 + 有 / 是 + A",
+   "examples": [
+    {
+     "hanzi": "我家前面有一个商店。",
+     "pinyin": "Wǒ jiā qiánmiàn yǒu yí ge shāngdiàn.",
+     "vi": "Trước nhà tôi có một cửa hàng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 在后面饭馆; danh từ đứng trước từ chỉ phương hướng: 在饭馆后面.",
+  "请问 = xin hỏi, dùng mở đầu khi hỏi người lạ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "前面",
+   "pinyin": "qiánmiàn",
+   "hanViet": "tiền diện",
+   "pos": "Danh từ",
+   "vi": "phía trước",
+   "example": {
+    "hanzi": "前面有一个人。",
+    "pinyin": "Qiánmiàn yǒu yí ge rén.",
+    "vi": "Phía trước có một người."
+   }
+  },
+  {
+   "hanzi": "后面",
+   "pinyin": "hòumiàn",
+   "hanViet": "hậu diện",
+   "pos": "Danh từ",
+   "vi": "phía sau",
+   "example": {
+    "hanzi": "他坐在我后面。",
+    "pinyin": "Tā zuò zài wǒ hòumiàn.",
+    "vi": "Anh ấy ngồi sau tôi."
+   }
+  },
+  {
+   "hanzi": "请问",
+   "pinyin": "qǐngwèn",
+   "hanViet": "thỉnh vấn",
+   "pos": "Cụm từ",
+   "vi": "xin hỏi",
+   "example": {
+    "hanzi": "请问，你是王老师吗？",
+    "pinyin": "Qǐngwèn, nǐ shì Wáng lǎoshī ma?",
+    "vi": "Xin hỏi, ông là thầy Vương ạ?"
+   }
+  },
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "我去银行。",
+    "pinyin": "Wǒ qù yínháng.",
+    "vi": "Tôi đi ngân hàng."
+   }
+  },
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "超市里人很多。",
+    "pinyin": "Chāoshì lǐ rén hěn duō.",
+    "vi": "Trong siêu thị rất đông người."
+   }
+  },
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "hanViet": "đáo",
+   "pos": "Động từ",
+   "vi": "đến, tới",
+   "example": {
+    "hanzi": "我到了。",
+    "pinyin": "Wǒ dào le.",
+    "vi": "Tôi tới rồi."
+   }
+  },
+  {
+   "hanzi": "左边",
+   "pinyin": "zuǒbian",
+   "hanViet": "tả biên",
+   "pos": "Danh từ",
+   "vi": "bên trái",
+   "example": {
+    "hanzi": "医院在左边。",
+    "pinyin": "Yīyuàn zài zuǒbian.",
+    "vi": "Bệnh viện ở bên trái."
+   }
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "hanViet": "hữu biên",
+   "pos": "Danh từ",
+   "vi": "bên phải",
+   "example": {
+    "hanzi": "请往右边走。",
+    "pinyin": "Qǐng wǎng yòubian zǒu.",
+    "vi": "Mời đi về bên phải."
+   }
+  },
+  {
+   "hanzi": "不客气",
+   "pinyin": "bú kèqi",
+   "hanViet": "bất khách khí",
+   "pos": "Cụm từ",
+   "vi": "không có gì",
+   "example": {
+    "hanzi": "不客气，再见！",
+    "pinyin": "Bú kèqi, zàijiàn!",
+    "vi": "Không có gì, tạm biệt!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: ngân hàng ở đâu?",
+   "audio": "银行在前面，饭馆后面。",
+   "options": [
+    "Trước siêu thị",
+    "Sau nhà hàng",
+    "Cạnh trường học"
+   ],
+   "answer": 1,
+   "explain": "饭馆后面 = sau nhà hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "后面 nghĩa là gì?",
+   "options": [
+    "xin hỏi",
+    "phía sau",
+    "ngân hàng",
+    "đến"
+   ],
+   "answer": 1,
+   "explain": "后面 (hòumiàn): phía sau."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "学校在医院",
+   "after": "。",
+   "options": [
+    "后面",
+    "后",
+    "在"
+   ],
+   "answer": 0,
+   "vi": "Trường ở sau bệnh viện.",
+   "explain": "Từ chỉ phương hướng đứng sau danh từ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我家",
+    "前面",
+    "有",
+    "一个",
+    "商店"
+   ],
+   "vi": "Trước nhà tôi có một cửa hàng.",
+   "explain": "Nơi + 前面 + 有 + vật."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "请问",
+     "xin hỏi"
+    ],
+    [
+     "银行",
+     "ngân hàng"
+    ],
+    [
+     "后面",
+     "phía sau"
+    ],
+    [
+     "超市",
+     "siêu thị"
+    ]
+   ],
+   "explain": "请问 xin hỏi · 银行 ngân hàng · 后面 phía sau · 超市 siêu thị."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ngân hàng ở sau nhà hàng\" là câu nào?",
+   "options": [
+    "银行在后面饭馆。",
+    "银行在饭馆后面。",
+    "后面银行在饭馆。"
+   ],
+   "answer": 1,
+   "explain": "A + 在 + B + 后面."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "银行",
+   "answer": "yínháng",
+   "vi": "ngân hàng",
+   "explain": "银行 đọc là yínháng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "银行在前面，饭馆后面。",
+   "pinyin": "Yínháng zài qiánmiàn, fànguǎn hòumiàn.",
+   "vi": "Ngân hàng ở phía trước, đằng sau nhà hàng."
+  }
+ ]
+}

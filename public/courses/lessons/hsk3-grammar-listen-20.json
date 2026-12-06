@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-20",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 20,
+ "title": "Càng … càng …",
+ "desc": "越 A 越 B: B thay đổi theo A; cùng chủ ngữ hoặc khác chủ ngữ.",
+ "grammar": "越……越……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "小兰，雨越下越大了，我们等一会儿再走吧。",
+   "pinyin": "Xiǎolán, yǔ yuè xià yuè dà le, wǒmen děng yíhuìr zài zǒu ba.",
+   "vi": "Tiểu Lan, mưa càng lúc càng to, mình đợi chút rồi đi nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好。我们聊聊天儿。你觉得汉语怎么样？",
+   "pinyin": "Hǎo. Wǒmen liáoliao tiānr. Nǐ juéde Hànyǔ zěnmeyàng?",
+   "vi": "Được. Mình nói chuyện đi. Cậu thấy tiếng Hán thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "越学越有意思，可是越学越觉得自己知道得少。",
+   "pinyin": "Yuè xué yuè yǒu yìsi, kěshì yuè xué yuè juéde zìjǐ zhīdao de shǎo.",
+   "vi": "Càng học càng thú vị, nhưng càng học càng thấy mình biết ít."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我也是。这首中文歌我越听越喜欢。",
+   "pinyin": "Wǒ yě shì. Zhè shǒu Zhōngwén gē wǒ yuè tīng yuè xǐhuan.",
+   "vi": "Mình cũng vậy. Bài hát tiếng Trung này mình càng nghe càng thích."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你唱给我听听？",
+   "pinyin": "Nǐ chàng gěi wǒ tīngting?",
+   "vi": "Cậu hát cho mình nghe thử?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我越紧张越唱不好，下次吧。",
+   "pinyin": "Wǒ yuè jǐnzhāng yuè chàng bu hǎo, xià cì ba.",
+   "vi": "Mình càng hồi hộp càng hát không hay, lần sau nhé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好吧。你看，雨越来越小了。",
+   "pinyin": "Hǎo ba. Nǐ kàn, yǔ yuè lái yuè xiǎo le.",
+   "vi": "Được thôi. Nhìn kìa, mưa nhỏ dần rồi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那我们走吧，越早回家越好。",
+   "pinyin": "Nà wǒmen zǒu ba, yuè zǎo huí jiā yuè hǎo.",
+   "vi": "Vậy mình đi thôi, về nhà càng sớm càng tốt."
+  }
+ ],
+ "lecture": [
+  "越 A 越 B: càng A càng B (A là điều kiện, B thay đổi theo).",
+  "Cùng chủ ngữ: 雨越下越大, 我越听越喜欢.",
+  "Khác chủ ngữ: 你越说，他越生气.",
+  "越……越好: càng … càng tốt (越早越好, 越多越好)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng chủ ngữ",
+   "formula": "S + 越 + V/Adj + 越 + Adj/V",
+   "examples": [
+    {
+     "hanzi": "雨越下越大。",
+     "pinyin": "Yǔ yuè xià yuè dà.",
+     "vi": "Mưa càng lúc càng to."
+    },
+    {
+     "hanzi": "这本书我越看越喜欢。",
+     "pinyin": "Zhè běn shū wǒ yuè kàn yuè xǐhuan.",
+     "vi": "Quyển sách này tôi càng đọc càng thích."
+    }
+   ]
+  },
+  {
+   "title": "Càng … càng tốt",
+   "formula": "越 + Adj + 越好",
+   "examples": [
+    {
+     "hanzi": "越早越好。",
+     "pinyin": "Yuè zǎo yuè hǎo.",
+     "vi": "Càng sớm càng tốt."
+    },
+    {
+     "hanzi": "你越说，他越生气。",
+     "pinyin": "Nǐ yuè shuō, tā yuè shēngqì.",
+     "vi": "Bạn càng nói, anh ấy càng giận."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "越来越 là trường hợp đặc biệt của 越……越……: thay đổi theo thời gian."
+ ],
+ "vocab": [
+  {
+   "hanzi": "越",
+   "pinyin": "yuè",
+   "hanViet": "việt",
+   "pos": "Phó từ",
+   "vi": "càng",
+   "example": {
+    "hanzi": "越多越好",
+    "pinyin": "yuè duō yuè hǎo",
+    "vi": "càng nhiều càng tốt"
+   }
+  },
+  {
+   "hanzi": "雨",
+   "pinyin": "yǔ",
+   "hanViet": "vũ",
+   "pos": "Danh từ",
+   "vi": "mưa",
+   "example": {
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "vi": "mưa"
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "hanViet": "hữu ý tứ",
+   "pos": "Tính từ",
+   "vi": "thú vị",
+   "example": {
+    "hanzi": "很有意思",
+    "pinyin": "hěn yǒu yìsi",
+    "vi": "rất thú vị"
+   }
+  },
+  {
+   "hanzi": "首",
+   "pinyin": "shǒu",
+   "hanViet": "thủ",
+   "pos": "Lượng từ",
+   "vi": "bài (hát, thơ)",
+   "example": {
+    "hanzi": "一首歌",
+    "pinyin": "yì shǒu gē",
+    "vi": "một bài hát"
+   }
+  },
+  {
+   "hanzi": "歌",
+   "pinyin": "gē",
+   "hanViet": "ca",
+   "pos": "Danh từ",
+   "vi": "bài hát",
+   "example": {
+    "hanzi": "唱歌",
+    "pinyin": "chàng gē",
+    "vi": "hát"
+   }
+  },
+  {
+   "hanzi": "唱",
+   "pinyin": "chàng",
+   "hanViet": "xướng",
+   "pos": "Động từ",
+   "vi": "hát",
+   "example": {
+    "hanzi": "唱得很好",
+    "pinyin": "chàng de hěn hǎo",
+    "vi": "hát rất hay"
+   }
+  },
+  {
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "hanViet": "khẩn trương",
+   "pos": "Tính từ",
+   "vi": "hồi hộp, căng thẳng",
+   "example": {
+    "hanzi": "很紧张",
+    "pinyin": "hěn jǐnzhāng",
+    "vi": "rất hồi hộp"
+   }
+  },
+  {
+   "hanzi": "生气",
+   "pinyin": "shēngqì",
+   "hanViet": "sinh khí",
+   "pos": "Động từ",
+   "vi": "tức giận",
+   "example": {
+    "hanzi": "别生气",
+    "pinyin": "bié shēngqì",
+    "vi": "đừng giận"
+   }
+  },
+  {
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "hanViet": "tảo",
+   "pos": "Tính từ",
+   "vi": "sớm",
+   "example": {
+    "hanzi": "越早越好",
+    "pinyin": "yuè zǎo yuè hǎo",
+    "vi": "càng sớm càng tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na thấy học tiếng Hán thế nào?",
+   "audio": "越学越有意思，可是越学越觉得自己知道得少。",
+   "options": [
+    "Càng học càng thú vị",
+    "Càng học càng chán",
+    "Rất dễ"
+   ],
+   "answer": 0,
+   "explain": "越学越有意思."
+  },
+  {
+   "type": "choice",
+   "prompt": "有意思 nghĩa là gì?",
+   "options": [
+    "sớm",
+    "bài hát",
+    "bài (hát",
+    "thú vị"
+   ],
+   "answer": 3,
+   "explain": "有意思 (yǒu yìsi): thú vị."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "雨越下",
+   "after": "大了。",
+   "options": [
+    "越",
+    "更",
+    "很"
+   ],
+   "answer": 0,
+   "vi": "Mưa càng lúc càng to.",
+   "explain": "越 A 越 B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这首歌",
+    "我",
+    "越",
+    "听",
+    "越",
+    "喜欢"
+   ],
+   "vi": "Bài hát này tôi càng nghe càng thích.",
+   "explain": "越 V 越 V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "早",
+     "sớm"
+    ],
+    [
+     "唱",
+     "hát"
+    ],
+    [
+     "首",
+     "bài (hát"
+    ],
+    [
+     "生气",
+     "tức giận"
+    ]
+   ],
+   "explain": "早 sớm · 唱 hát · 首 bài (hát · 生气 tức giận."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Càng sớm càng tốt\" là câu nào?",
+   "options": [
+    "越早越好。",
+    "越来越早。",
+    "早越好越。"
+   ],
+   "answer": 0,
+   "explain": "越 + Adj + 越好."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "紧张",
+   "answer": "jǐnzhāng",
+   "vi": "hồi hộp",
+   "explain": "紧张 đọc là jǐnzhāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "越学越有意思，可是越学越觉得自己知道得少。",
+   "pinyin": "Yuè xué yuè yǒu yìsi, kěshì yuè xué yuè juéde zìjǐ zhīdao de shǎo.",
+   "vi": "Càng học càng thú vị, nhưng càng học càng thấy mình biết ít."
+  }
+ ]
+}

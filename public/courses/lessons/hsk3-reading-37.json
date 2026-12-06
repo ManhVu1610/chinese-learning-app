@@ -1,0 +1,308 @@
+{
+ "id": "hsk3-reading-37",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 37,
+ "title": "Đọc hóa đơn",
+ "desc": "Đọc một hóa đơn nhà hàng và tin nhắn chia tiền: món ăn, số lượng, giảm giá và tổng tiền.",
+ "grammar": "账单",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài văn",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "上个星期五，我和三个同事一起去公司旁边的饭馆吃晚饭。",
+   "pinyin": "Shàng ge xīngqīwǔ, wǒ hé sān ge tóngshì yìqǐ qù gōngsī pángbiān de fànguǎn chī wǎnfàn.",
+   "vi": "Thứ sáu tuần trước, tôi cùng ba đồng nghiệp đi ăn tối ở quán cạnh công ty."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "吃完以后，服务员给了我们一张账单，上面写得很清楚。",
+   "pinyin": "Chī wán yǐhòu, fúwùyuán gěi le wǒmen yì zhāng zhàngdān, shàngmiàn xiě de hěn qīngchu.",
+   "vi": "Ăn xong, nhân viên đưa chúng tôi một tờ hóa đơn, trên đó ghi rất rõ ràng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "宫保鸡丁一份四十二元，西红柿鸡蛋汤一份二十八元，米饭四碗一共八元。",
+   "pinyin": "Gōngbǎo jīdīng yí fèn sìshí'èr yuán, xīhóngshì jīdàn tāng yí fèn èrshíbā yuán, mǐfàn sì wǎn yígòng bā yuán.",
+   "vi": "Gà xào Cung Bảo một phần 42 tệ, canh cà chua trứng một phần 28 tệ, bốn bát cơm tổng cộng 8 tệ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "另外我们还点了一条鱼和两个青菜，加起来一共是两百元。",
+   "pinyin": "Lìngwài wǒmen hái diǎn le yì tiáo yú hé liǎng ge qīngcài, jiā qǐlái yígòng shì liǎng bǎi yuán.",
+   "vi": "Ngoài ra chúng tôi còn gọi một con cá và hai đĩa rau, cộng lại tổng cộng 200 tệ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "账单下面写着：今天是店庆，所有的菜打九折。",
+   "pinyin": "Zhàngdān xiàmiàn xiě zhe: jīntiān shì diànqìng, suǒyǒu de cài dǎ jiǔ zhé.",
+   "vi": "Phía dưới hóa đơn ghi: hôm nay là ngày kỷ niệm của quán, tất cả các món giảm 10%."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "所以我们最后只付了一百八十元，比原来便宜了二十元。",
+   "pinyin": "Suǒyǐ wǒmen zuìhòu zhǐ fù le yìbǎi bāshí yuán, bǐ yuánlái piányi le èrshí yuán.",
+   "vi": "Vì vậy cuối cùng chúng tôi chỉ trả 180 tệ, rẻ hơn ban đầu 20 tệ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "我先用手机付了钱，然后在同事群里发了消息：每个人四十五元。",
+   "pinyin": "Wǒ xiān yòng shǒujī fù le qián, ránhòu zài tóngshì qún li fā le xiāoxi: měi ge rén sìshíwǔ yuán.",
+   "vi": "Tôi trả tiền trước bằng điện thoại, sau đó nhắn vào nhóm đồng nghiệp: mỗi người 45 tệ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "大家很快就把钱转给了我，还说下次换别人请客。",
+   "pinyin": "Dàjiā hěn kuài jiù bǎ qián zhuǎn gěi le wǒ, hái shuō xià cì huàn biérén qǐngkè.",
+   "vi": "Mọi người nhanh chóng chuyển tiền cho tôi, còn nói lần sau đổi người khác mời."
+  }
+ ],
+ "lecture": [
+  "打九折 = giảm 10% (trả 90%); 打八折 = giảm 20%.",
+  "一共, 加起来 dùng khi tính tổng; 比原来 + Adj + 了 + số lượng chỉ mức chênh lệch.",
+  "Khi đọc hóa đơn, chú ý: tên món, số lượng, đơn giá, giảm giá, tổng tiền."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giảm giá",
+   "formula": "打 + số + 折",
+   "examples": [
+    {
+     "hanzi": "这件衣服打八折，只要两百元。",
+     "pinyin": "Zhè jiàn yīfu dǎ bā zhé, zhǐ yào liǎng bǎi yuán.",
+     "vi": "Cái áo này giảm 20%, chỉ cần 200 tệ."
+    },
+    {
+     "hanzi": "周末所有的书都打九折。",
+     "pinyin": "Zhōumò suǒyǒu de shū dōu dǎ jiǔ zhé.",
+     "vi": "Cuối tuần tất cả sách đều giảm 10%."
+    }
+   ]
+  },
+  {
+   "title": "So với trước",
+   "formula": "比原来 + Adj + 了 + số lượng",
+   "examples": [
+    {
+     "hanzi": "现在的房租比原来贵了五百元。",
+     "pinyin": "Xiànzài de fángzū bǐ yuánlái guì le wǔbǎi yuán.",
+     "vi": "Tiền thuê nhà bây giờ đắt hơn trước 500 tệ."
+    },
+    {
+     "hanzi": "他比原来瘦了五公斤。",
+     "pinyin": "Tā bǐ yuánlái shòu le wǔ gōngjīn.",
+     "vi": "Anh ấy gầy hơn trước 5 cân."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Ở Trung Quốc, trả tiền bằng điện thoại rất phổ biến; 转钱 / 转账 là chuyển khoản qua ứng dụng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "账单",
+   "pinyin": "zhàngdān",
+   "hanViet": "trướng đơn",
+   "pos": "Danh từ",
+   "vi": "hóa đơn",
+   "example": {
+    "hanzi": "一张账单",
+    "pinyin": "yì zhāng zhàngdān",
+    "vi": "một tờ hóa đơn"
+   }
+  },
+  {
+   "hanzi": "份",
+   "pinyin": "fèn",
+   "hanViet": "phần",
+   "pos": "Lượng từ",
+   "vi": "phần, suất",
+   "example": {
+    "hanzi": "一份米饭",
+    "pinyin": "yí fèn mǐfàn",
+    "vi": "một suất cơm"
+   }
+  },
+  {
+   "hanzi": "另外",
+   "pinyin": "lìngwài",
+   "hanViet": "lánh ngoại",
+   "pos": "Liên từ",
+   "vi": "ngoài ra",
+   "example": {
+    "hanzi": "另外还有",
+    "pinyin": "lìngwài hái yǒu",
+    "vi": "ngoài ra còn có"
+   }
+  },
+  {
+   "hanzi": "打折",
+   "pinyin": "dǎ zhé",
+   "hanViet": "đả chiết",
+   "pos": "Động từ",
+   "vi": "giảm giá",
+   "example": {
+    "hanzi": "打九折",
+    "pinyin": "dǎ jiǔ zhé",
+    "vi": "giảm 10%"
+   }
+  },
+  {
+   "hanzi": "原来",
+   "pinyin": "yuánlái",
+   "hanViet": "nguyên lai",
+   "pos": "Danh từ",
+   "vi": "ban đầu, trước đây",
+   "example": {
+    "hanzi": "比原来便宜",
+    "pinyin": "bǐ yuánlái piányi",
+    "vi": "rẻ hơn ban đầu"
+   }
+  },
+  {
+   "hanzi": "付",
+   "pinyin": "fù",
+   "hanViet": "phó",
+   "pos": "Động từ",
+   "vi": "trả (tiền)",
+   "example": {
+    "hanzi": "付钱",
+    "pinyin": "fù qián",
+    "vi": "trả tiền"
+   }
+  },
+  {
+   "hanzi": "转",
+   "pinyin": "zhuǎn",
+   "hanViet": "chuyển",
+   "pos": "Động từ",
+   "vi": "chuyển (tiền)",
+   "example": {
+    "hanzi": "把钱转给我",
+    "pinyin": "bǎ qián zhuǎn gěi wǒ",
+    "vi": "chuyển tiền cho tôi"
+   }
+  },
+  {
+   "hanzi": "请客",
+   "pinyin": "qǐngkè",
+   "hanViet": "thỉnh khách",
+   "pos": "Động từ",
+   "vi": "mời, bao",
+   "example": {
+    "hanzi": "今天我请客",
+    "pinyin": "jīntiān wǒ qǐngkè",
+    "vi": "hôm nay tôi mời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "打折 nghĩa là gì?",
+   "options": [
+    "hóa đơn",
+    "phần",
+    "trả (tiền)",
+    "giảm giá"
+   ],
+   "answer": 3,
+   "explain": "打折 (dǎ zhé): giảm giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối cùng cả nhóm trả bao nhiêu tiền?",
+   "options": [
+    "180 tệ",
+    "200 tệ",
+    "45 tệ"
+   ],
+   "answer": 0,
+   "explain": "打九折以后只付了一百八十元."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao hôm đó được giảm giá?",
+   "options": [
+    "Quán kỷ niệm ngày thành lập",
+    "Họ là khách quen",
+    "Họ gọi nhiều món"
+   ],
+   "answer": 0,
+   "explain": "今天是店庆，所有的菜打九折."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "份",
+     "phần"
+    ],
+    [
+     "转",
+     "chuyển (tiền)"
+    ],
+    [
+     "请客",
+     "mời"
+    ],
+    [
+     "账单",
+     "hóa đơn"
+    ]
+   ],
+   "explain": "份 phần · 转 chuyển (tiền) · 请客 mời · 账单 hóa đơn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这件衣服打八",
+   "after": "，只要两百元。",
+   "options": [
+    "折",
+    "价",
+    "钱"
+   ],
+   "answer": 0,
+   "vi": "Cái áo này giảm 20%, chỉ cần 200 tệ.",
+   "explain": "打 + số + 折."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "比原来",
+    "瘦了",
+    "五公斤"
+   ],
+   "vi": "Anh ấy gầy hơn trước 5 cân.",
+   "explain": "比原来 + Adj + 了 + số lượng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "账单",
+   "answer": "zhàngdān",
+   "vi": "hóa đơn",
+   "explain": "账单 đọc là zhàngdān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "宫保鸡丁一份四十二元，西红柿鸡蛋汤一份二十八元，米饭四碗一共八元。",
+   "pinyin": "Gōngbǎo jīdīng yí fèn sìshí'èr yuán, xīhóngshì jīdàn tāng yí fèn èrshíbā yuán, mǐfàn sì wǎn yígòng bā yuán.",
+   "vi": "Gà xào Cung Bảo một phần 42 tệ, canh cà chua trứng một phần 28 tệ, bốn bát cơm tổng cộng 8 tệ."
+  }
+ ]
+}

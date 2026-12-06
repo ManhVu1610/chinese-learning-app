@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-02",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 2,
+ "title": "Bộ Nạch 疒",
+ "desc": "Bộ 疒 liên quan đến bệnh tật; luyện chữ 病 疼 瘦 痛.",
+ "grammar": "疒",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "今天学“疒”，它和生病有关系。",
+   "pinyin": "Jīntiān xué “疒”, tā hé shēngbìng yǒu guānxi.",
+   "vi": "Hôm nay học 疒, nó liên quan đến bệnh tật."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“病”和“疼”都有“疒”，对吗？",
+   "pinyin": "“Bìng” hé “téng” dōu yǒu “疒”, duì ma?",
+   "vi": "\"病\" và \"疼\" đều có 疒, đúng không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“疒”有五笔：点、横、撇，再写左边的点和提。",
+   "pinyin": "Duì. “疒” yǒu wǔ bǐ: diǎn, héng, piě, zài xiě zuǒbian de diǎn hé tí.",
+   "vi": "Đúng. 疒 có năm nét: chấm, ngang, phẩy, rồi viết chấm và hất bên trái."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“瘦”也有“疒”吗？瘦不是病啊。",
+   "pinyin": "“Shòu” yě yǒu “疒” ma? Shòu bú shì bìng a.",
+   "vi": "\"瘦\" cũng có 疒 ạ? Gầy đâu phải bệnh."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "太瘦常常说明身体不太好，所以“瘦”也用“疒”。",
+   "pinyin": "Tài shòu chángcháng shuōmíng shēntǐ bú tài hǎo, suǒyǐ “shòu” yě yòng “疒”.",
+   "vi": "Quá gầy thường cho thấy sức khỏe không tốt lắm, nên \"瘦\" cũng dùng 疒."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：他病了，头很疼，人也瘦了。",
+   "pinyin": "Wǒ xiě yí jù: tā bìng le, tóu hěn téng, rén yě shòu le.",
+   "vi": "Em viết một câu: Anh ấy ốm rồi, đầu rất đau, người cũng gầy đi."
+  }
+ ],
+ "lecture": [
+  "疒 (bộ nạch) = bệnh; 5 nét: 丶 → 一 → 丿 → 丶 → ㇀.",
+  "病 (bệnh) = 疒 + 丙 · 疼 (đau) = 疒 + 冬 · 瘦 (gầy) = 疒 + 叟 · 痛 (đau) = 疒 + 甬.",
+  "Chữ có 疒 là cấu trúc bao nửa trái trên: viết 疒 trước, phần trong sau.",
+  "疼 và 痛 đều là đau; 疼 dùng nhiều trong khẩu ngữ (头疼, 肚子疼)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 疒",
+   "formula": "病 · 疼 · 瘦 · 痛",
+   "examples": [
+    {
+     "hanzi": "我头疼。",
+     "pinyin": "Wǒ tóu téng.",
+     "vi": "Tôi đau đầu."
+    }
+   ]
+  },
+  {
+   "title": "Thay đổi trạng thái",
+   "formula": "S + Adj + 了",
+   "examples": [
+    {
+     "hanzi": "他瘦了。",
+     "pinyin": "Tā shòu le.",
+     "vi": "Anh ấy gầy đi rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chú ý: 疼 có phần trong là 冬 (mùa đông), đừng viết thành 东."
+ ],
+ "vocab": [
+  {
+   "hanzi": "病",
+   "pinyin": "bìng",
+   "hanViet": "bệnh",
+   "pos": "Danh từ",
+   "vi": "bệnh",
+   "example": {
+    "hanzi": "生病",
+    "pinyin": "shēngbìng",
+    "vi": "bị ốm"
+   }
+  },
+  {
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "hanViet": "đông",
+   "pos": "Tính từ",
+   "vi": "đau",
+   "example": {
+    "hanzi": "头疼",
+    "pinyin": "tóu téng",
+    "vi": "đau đầu"
+   }
+  },
+  {
+   "hanzi": "瘦",
+   "pinyin": "shòu",
+   "hanViet": "sấu",
+   "pos": "Tính từ",
+   "vi": "gầy",
+   "example": {
+    "hanzi": "太瘦了",
+    "pinyin": "tài shòu le",
+    "vi": "gầy quá"
+   }
+  },
+  {
+   "hanzi": "痛",
+   "pinyin": "tòng",
+   "hanViet": "thống",
+   "pos": "Tính từ",
+   "vi": "đau",
+   "example": {
+    "hanzi": "很痛",
+    "pinyin": "hěn tòng",
+    "vi": "rất đau"
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "去医院",
+    "pinyin": "qù yīyuàn",
+    "vi": "đi bệnh viện"
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "发烧了",
+    "pinyin": "fāshāo le",
+    "vi": "bị sốt"
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "感冒了",
+    "pinyin": "gǎnmào le",
+    "vi": "bị cảm rồi"
+   }
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "hanViet": "thân thể",
+   "pos": "Danh từ",
+   "vi": "cơ thể, sức khỏe",
+   "example": {
+    "hanzi": "身体很好",
+    "pinyin": "shēntǐ hěn hǎo",
+    "vi": "sức khỏe tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "瘦 nghĩa là gì?",
+   "options": [
+    "gầy",
+    "cơ thể",
+    "sốt",
+    "bị cảm"
+   ],
+   "answer": 0,
+   "explain": "瘦 (shòu): gầy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 疒 liên quan đến gì?",
+   "options": [
+    "Bệnh tật",
+    "Nước",
+    "Cây cối"
+   ],
+   "answer": 0,
+   "explain": "疒 = bệnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 疼 có phần trong là gì?",
+   "options": [
+    "冬",
+    "东",
+    "冷"
+   ],
+   "answer": 0,
+   "explain": "疼 = 疒 + 冬."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "发烧",
+     "sốt"
+    ],
+    [
+     "瘦",
+     "gầy"
+    ],
+    [
+     "痛",
+     "đau"
+    ],
+    [
+     "身体",
+     "cơ thể"
+    ]
+   ],
+   "explain": "发烧 sốt · 瘦 gầy · 痛 đau · 身体 cơ thể."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có bộ 疒?",
+   "options": [
+    "怕",
+    "瘦",
+    "病"
+   ],
+   "answer": 0,
+   "explain": "怕 có bộ 忄, không có 疒."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我头很",
+   "after": "，想休息一下。",
+   "options": [
+    "疼",
+    "瘦",
+    "病"
+   ],
+   "answer": 0,
+   "vi": "Tôi đau đầu lắm, muốn nghỉ một chút.",
+   "explain": "头疼 = đau đầu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "病了",
+    "头",
+    "很疼"
+   ],
+   "vi": "Anh ấy ốm rồi, đầu rất đau.",
+   "explain": "S + 病了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医院",
+   "answer": "yīyuàn",
+   "vi": "bệnh viện",
+   "explain": "医院 đọc là yīyuàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "发烧",
+   "answer": "fāshāo",
+   "vi": "sốt",
+   "explain": "发烧 đọc là fāshāo."
+  }
+ ]
+}

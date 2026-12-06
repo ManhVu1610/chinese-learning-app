@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-speaking-14",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 14,
+ "title": "Thời gian biểu một ngày",
+ "desc": "Kể giờ giấc sinh hoạt hằng ngày.",
+ "grammar": "点 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "大卫，你每天几点起床？",
+   "pinyin": "Dàwèi, nǐ měi tiān jǐ diǎn qǐ chuáng?",
+   "vi": "David, hằng ngày bạn dậy lúc mấy giờ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我七点起床，七点半吃早饭。",
+   "pinyin": "Wǒ qī diǎn qǐ chuáng, qī diǎn bàn chī zǎofàn.",
+   "vi": "Mình dậy lúc bảy giờ, bảy rưỡi ăn sáng."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你几点去学校？",
+   "pinyin": "Nǐ jǐ diǎn qù xuéxiào?",
+   "vi": "Mấy giờ bạn đến trường?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "八点去学校，下午五点回家。",
+   "pinyin": "Bā diǎn qù xuéxiào, xiàwǔ wǔ diǎn huí jiā.",
+   "vi": "Tám giờ đến trường, năm giờ chiều về nhà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "晚上几点睡觉？",
+   "pinyin": "Wǎnshang jǐ diǎn shuìjiào?",
+   "vi": "Tối mấy giờ ngủ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "十一点。你呢？你也睡得晚吗？",
+   "pinyin": "Shíyī diǎn. Nǐ ne? Nǐ yě shuì de wǎn ma?",
+   "vi": "Mười một giờ. Còn bạn? Bạn cũng ngủ muộn à?"
+  }
+ ],
+ "lecture": [
+  "Kể giờ giấc: S + giờ + V: 我七点起床。",
+  "Giờ luôn đứng trước động từ, khác tiếng Việt (tôi dậy lúc bảy giờ).",
+  "Thêm buổi trước giờ: 下午五点, 晚上十一点."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Làm gì lúc mấy giờ",
+   "formula": "S + giờ + V",
+   "examples": [
+    {
+     "hanzi": "我六点起床。",
+     "pinyin": "Wǒ liù diǎn qǐ chuáng.",
+     "vi": "Tôi dậy lúc sáu giờ."
+    },
+    {
+     "hanzi": "她晚上十点睡觉。",
+     "pinyin": "Tā wǎnshang shí diǎn shuìjiào.",
+     "vi": "Cô ấy ngủ lúc mười giờ tối."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi giờ làm việc gì",
+   "formula": "S + 几点 + V？",
+   "examples": [
+    {
+     "hanzi": "你几点吃午饭？",
+     "pinyin": "Nǐ jǐ diǎn chī wǔfàn?",
+     "vi": "Bạn ăn trưa lúc mấy giờ?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我起床七点; giờ đặt trước động từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "每天",
+   "pinyin": "měi tiān",
+   "hanViet": "mỗi thiên",
+   "pos": "Danh từ",
+   "vi": "mỗi ngày",
+   "example": {
+    "hanzi": "我每天跑步。",
+    "pinyin": "Wǒ měi tiān pǎobù.",
+    "vi": "Tôi chạy bộ mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐ chuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "快起床！",
+    "pinyin": "Kuài qǐ chuáng!",
+    "vi": "Dậy nhanh lên!"
+   }
+  },
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "hanViet": "tảo phạn",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "早饭吃什么？",
+    "pinyin": "Zǎofàn chī shénme?",
+    "vi": "Bữa sáng ăn gì?"
+   }
+  },
+  {
+   "hanzi": "回家",
+   "pinyin": "huí jiā",
+   "hanViet": "hồi gia",
+   "pos": "Động từ",
+   "vi": "về nhà",
+   "example": {
+    "hanzi": "我五点回家。",
+    "pinyin": "Wǒ wǔ diǎn huí jiā.",
+    "vi": "Tôi về nhà lúc năm giờ."
+   }
+  },
+  {
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "hanViet": "hạ ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi chiều",
+   "example": {
+    "hanzi": "下午见！",
+    "pinyin": "Xiàwǔ jiàn!",
+    "vi": "Chiều gặp nhé!"
+   }
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "hanViet": "vãn thượng",
+   "pos": "Danh từ",
+   "vi": "buổi tối",
+   "example": {
+    "hanzi": "晚上好！",
+    "pinyin": "Wǎnshang hǎo!",
+    "vi": "Chào buổi tối!"
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "我想睡觉。",
+    "pinyin": "Wǒ xiǎng shuìjiào.",
+    "vi": "Tôi muốn ngủ."
+   }
+  },
+  {
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "hanViet": "học hiệu",
+   "pos": "Danh từ",
+   "vi": "trường học",
+   "example": {
+    "hanzi": "学校很大。",
+    "pinyin": "Xuéxiào hěn dà.",
+    "vi": "Trường rất rộng."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David về nhà lúc mấy giờ?",
+   "audio": "八点去学校，下午五点回家。",
+   "options": [
+    "8 giờ",
+    "5 giờ chiều",
+    "11 giờ"
+   ],
+   "answer": 1,
+   "explain": "下午五点回家 = 5 giờ chiều về nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "学校 nghĩa là gì?",
+   "options": [
+    "trường học",
+    "bữa sáng",
+    "thức dậy",
+    "buổi chiều"
+   ],
+   "answer": 0,
+   "explain": "学校 (xuéxiào): trường học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn kể \"Tôi dậy lúc 6 giờ\". Nói thế nào?",
+   "options": [
+    "我起床六点。",
+    "我六点起床。",
+    "六点我起床了吗。"
+   ],
+   "answer": 1,
+   "explain": "Giờ đứng trước động từ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hỏi \"Bạn ngủ lúc mấy giờ?\" thế nào?",
+   "options": [
+    "你几点睡觉？",
+    "你睡觉几点？",
+    "你多少点睡觉？"
+   ],
+   "answer": 0,
+   "explain": "S + 几点 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "早饭",
+     "bữa sáng"
+    ],
+    [
+     "起床",
+     "thức dậy"
+    ],
+    [
+     "晚上",
+     "buổi tối"
+    ],
+    [
+     "每天",
+     "mỗi ngày"
+    ]
+   ],
+   "explain": "早饭 bữa sáng · 起床 thức dậy · 晚上 buổi tối · 每天 mỗi ngày."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "晚上",
+    "十点",
+    "睡觉"
+   ],
+   "vi": "Cô ấy ngủ lúc mười giờ tối.",
+   "explain": "S + buổi + giờ + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "回家",
+   "answer": "huí jiā",
+   "vi": "về nhà",
+   "explain": "回家 đọc là huí jiā."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我七点起床，七点半吃早饭。",
+   "pinyin": "Wǒ qī diǎn qǐ chuáng, qī diǎn bàn chī zǎofàn.",
+   "vi": "Mình dậy lúc bảy giờ, bảy rưỡi ăn sáng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "八点去学校，下午五点回家。",
+   "pinyin": "Bā diǎn qù xuéxiào, xiàwǔ wǔ diǎn huí jiā.",
+   "vi": "Tám giờ đến trường, năm giờ chiều về nhà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "十一点。你呢？你也睡得晚吗？",
+   "pinyin": "Shíyī diǎn. Nǐ ne? Nǐ yě shuì de wǎn ma?",
+   "vi": "Mười một giờ. Còn bạn? Bạn cũng ngủ muộn à?"
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-24",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 24,
+ "title": "Hỏi đường và chỉ đường",
+ "desc": "Hỏi đường và chỉ đường chi tiết với mốc địa điểm, phương hướng và khoảng cách.",
+ "grammar": "怎么走",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lr": {
+   "name": "路人",
+   "hanViet": "Người qua đường",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "请问，去国家博物馆怎么走？",
+   "pinyin": "Qǐngwèn, qù Guójiā Bówùguǎn zěnme zǒu?",
+   "vi": "Xin hỏi, đến Bảo tàng Quốc gia đi thế nào?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "你从这儿一直往北走，走到第二个红绿灯。",
+   "pinyin": "Nǐ cóng zhèr yìzhí wǎng běi zǒu, zǒu dào dì èr ge hónglǜdēng.",
+   "vi": "Từ đây anh cứ đi thẳng về hướng bắc, đến đèn giao thông thứ hai."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "然后呢？",
+   "pinyin": "Ránhòu ne?",
+   "vi": "Rồi sao nữa ạ?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "过了红绿灯往东拐，你会看到一个大超市。",
+   "pinyin": "Guò le hónglǜdēng wǎng dōng guǎi, nǐ huì kàndào yí ge dà chāoshì.",
+   "vi": "Qua đèn giao thông thì rẽ sang hướng đông, anh sẽ thấy một siêu thị lớn."
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "博物馆就在超市对面。",
+   "pinyin": "Bówùguǎn jiù zài chāoshì duìmiàn.",
+   "vi": "Bảo tàng ngay đối diện siêu thị."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "离这儿远吗？走路要多长时间？",
+   "pinyin": "Lí zhèr yuǎn ma? Zǒu lù yào duō cháng shíjiān?",
+   "vi": "Có xa đây không ạ? Đi bộ mất bao lâu?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "大概一公里，走路十五分钟左右。你也可以坐两站公交车。",
+   "pinyin": "Dàgài yì gōnglǐ, zǒu lù shíwǔ fēnzhōng zuǒyòu. Nǐ yě kěyǐ zuò liǎng zhàn gōngjiāochē.",
+   "vi": "Khoảng một cây số, đi bộ chừng mười lăm phút. Anh cũng có thể đi xe buýt hai bến."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我走过去吧，谢谢您！",
+   "pinyin": "Wǒ zǒu guòqu ba, xièxie nín!",
+   "vi": "Tôi đi bộ qua vậy, cảm ơn ông!"
+  }
+ ],
+ "lecture": [
+  "Hỏi: 去……怎么走? / ……在哪儿? / 离这儿远吗?",
+  "Hướng: 往 + 东/南/西/北/前/左/右 + 走/拐; 一直往前走.",
+  "Mốc: 红绿灯, 路口, 十字路口, 超市, 银行; vị trí: 对面, 旁边, 后边.",
+  "Khoảng cách: 大概……公里, 走路……分钟, 坐……站."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chỉ hướng",
+   "formula": "从这儿 + 往 + hướng + 走，到…… + 往 + hướng + 拐",
+   "examples": [
+    {
+     "hanzi": "一直往前走，到路口往右拐。",
+     "pinyin": "Yìzhí wǎng qián zǒu, dào lùkǒu wǎng yòu guǎi.",
+     "vi": "Cứ đi thẳng, đến ngã tư rẽ phải."
+    },
+    {
+     "hanzi": "过了桥往左拐。",
+     "pinyin": "Guò le qiáo wǎng zuǒ guǎi.",
+     "vi": "Qua cầu thì rẽ trái."
+    }
+   ]
+  },
+  {
+   "title": "Vị trí mốc",
+   "formula": "A + 就在 + B + 对面/旁边",
+   "examples": [
+    {
+     "hanzi": "银行就在邮局旁边。",
+     "pinyin": "Yínháng jiù zài yóujú pángbiān.",
+     "vi": "Ngân hàng ngay cạnh bưu điện."
+    },
+    {
+     "hanzi": "车站在学校后边。",
+     "pinyin": "Chēzhàn zài xuéxiào hòubian.",
+     "vi": "Bến xe ở sau trường học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Miền bắc Trung Quốc hay chỉ đường bằng 东南西北; miền nam hay dùng 左右前后."
+ ],
+ "vocab": [
+  {
+   "hanzi": "博物馆",
+   "pinyin": "bówùguǎn",
+   "hanViet": "bác vật quán",
+   "pos": "Danh từ",
+   "vi": "bảo tàng",
+   "example": {
+    "hanzi": "参观博物馆",
+    "pinyin": "cānguān bówùguǎn",
+    "vi": "tham quan bảo tàng"
+   }
+  },
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "hanViet": "nhất trực",
+   "pos": "Phó từ",
+   "vi": "cứ thẳng, liên tục",
+   "example": {
+    "hanzi": "一直走",
+    "pinyin": "yìzhí zǒu",
+    "vi": "đi thẳng"
+   }
+  },
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "hanViet": "vãng",
+   "pos": "Giới từ",
+   "vi": "về phía",
+   "example": {
+    "hanzi": "往北走",
+    "pinyin": "wǎng běi zǒu",
+    "vi": "đi về hướng bắc"
+   }
+  },
+  {
+   "hanzi": "红绿灯",
+   "pinyin": "hónglǜdēng",
+   "hanViet": "hồng lục đăng",
+   "pos": "Danh từ",
+   "vi": "đèn giao thông",
+   "example": {
+    "hanzi": "第二个红绿灯",
+    "pinyin": "dì èr ge hónglǜdēng",
+    "vi": "đèn giao thông thứ hai"
+   }
+  },
+  {
+   "hanzi": "拐",
+   "pinyin": "guǎi",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "rẽ",
+   "example": {
+    "hanzi": "往东拐",
+    "pinyin": "wǎng dōng guǎi",
+    "vi": "rẽ sang đông"
+   }
+  },
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "大超市",
+    "pinyin": "dà chāoshì",
+    "vi": "siêu thị lớn"
+   }
+  },
+  {
+   "hanzi": "对面",
+   "pinyin": "duìmiàn",
+   "hanViet": "đối diện",
+   "pos": "Danh từ",
+   "vi": "đối diện",
+   "example": {
+    "hanzi": "在对面",
+    "pinyin": "zài duìmiàn",
+    "vi": "ở đối diện"
+   }
+  },
+  {
+   "hanzi": "公里",
+   "pinyin": "gōnglǐ",
+   "hanViet": "công lý",
+   "pos": "Lượng từ",
+   "vi": "cây số",
+   "example": {
+    "hanzi": "一公里",
+    "pinyin": "yì gōnglǐ",
+    "vi": "một cây số"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bảo tàng ở đâu?",
+   "audio": "博物馆就在超市对面。",
+   "options": [
+    "Đối diện siêu thị",
+    "Cạnh siêu thị",
+    "Sau siêu thị"
+   ],
+   "answer": 0,
+   "explain": "在超市对面."
+  },
+  {
+   "type": "choice",
+   "prompt": "红绿灯 nghĩa là gì?",
+   "options": [
+    "cứ thẳng",
+    "bảo tàng",
+    "đèn giao thông",
+    "cây số"
+   ],
+   "answer": 2,
+   "explain": "红绿灯 (hónglǜdēng): đèn giao thông."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn chỉ đường: đi thẳng, đến ngã tư rẽ phải. Bạn nói gì?",
+   "options": [
+    "一直往前走，到路口往右拐。",
+    "往右拐，一直往后走。",
+    "路口往前，右边拐走。"
+   ],
+   "answer": 0,
+   "explain": "往 + hướng + 走/拐."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đi bộ đến bảo tàng mất bao lâu?",
+   "options": [
+    "Khoảng 15 phút",
+    "Khoảng 5 phút",
+    "Khoảng 50 phút"
+   ],
+   "answer": 0,
+   "explain": "十五分钟左右."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "拐",
+     "rẽ"
+    ],
+    [
+     "一直",
+     "cứ thẳng"
+    ],
+    [
+     "博物馆",
+     "bảo tàng"
+    ],
+    [
+     "往",
+     "về phía"
+    ]
+   ],
+   "explain": "拐 rẽ · 一直 cứ thẳng · 博物馆 bảo tàng · 往 về phía."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "银行",
+    "就",
+    "在",
+    "邮局",
+    "旁边"
+   ],
+   "vi": "Ngân hàng ngay cạnh bưu điện.",
+   "explain": "就在 + mốc + vị trí."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "红绿灯",
+   "answer": "hónglǜdēng",
+   "vi": "đèn giao thông",
+   "explain": "红绿灯 đọc là hónglǜdēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你从这儿一直往北走，走到第二个红绿灯。",
+   "pinyin": "Nǐ cóng zhèr yìzhí wǎng běi zǒu, zǒu dào dì èr ge hónglǜdēng.",
+   "vi": "Từ đây anh cứ đi thẳng về hướng bắc, đến đèn giao thông thứ hai."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "过了红绿灯往东拐，你会看到一个大超市。",
+   "pinyin": "Guò le hónglǜdēng wǎng dōng guǎi, nǐ huì kàndào yí ge dà chāoshì.",
+   "vi": "Qua đèn giao thông thì rẽ sang hướng đông, anh sẽ thấy một siêu thị lớn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大概一公里，走路十五分钟左右。你也可以坐两站公交车。",
+   "pinyin": "Dàgài yì gōnglǐ, zǒu lù shíwǔ fēnzhōng zuǒyòu. Nǐ yě kěyǐ zuò liǎng zhàn gōngjiāochē.",
+   "vi": "Khoảng một cây số, đi bộ chừng mười lăm phút. Anh cũng có thể đi xe buýt hai bến."
+  }
+ ]
+}

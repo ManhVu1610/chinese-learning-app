@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-27",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 27,
+ "title": "Nếu … thì …",
+ "desc": "如果……(的话)，就……: giả thiết và kết quả.",
+ "grammar": "如果……就……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "安娜，周末你想做什么？",
+   "pinyin": "Ānnà, zhōumò nǐ xiǎng zuò shénme?",
+   "vi": "An Na, cuối tuần cậu muốn làm gì?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "如果天气好的话，我们就去公园野餐吧。",
+   "pinyin": "Rúguǒ tiānqì hǎo de huà, wǒmen jiù qù gōngyuán yěcān ba.",
+   "vi": "Nếu thời tiết đẹp thì mình đi công viên picnic nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "如果下雨呢？",
+   "pinyin": "Rúguǒ xià yǔ ne?",
+   "vi": "Nếu mưa thì sao?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "如果下雨，我们就在家看电影。",
+   "pinyin": "Rúguǒ xià yǔ, wǒmen jiù zài jiā kàn diànyǐng.",
+   "vi": "Nếu mưa thì mình ở nhà xem phim."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好。要是小王有空，也叫他一起来。",
+   "pinyin": "Hǎo. Yàoshi Xiǎo Wáng yǒu kòng, yě jiào tā yìqǐ lái.",
+   "vi": "Được. Nếu Tiểu Vương rảnh thì gọi cậu ấy đến cùng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我给他打电话。如果他来的话，我们多买点儿吃的。",
+   "pinyin": "Wǒ gěi tā dǎ diànhuà. Rúguǒ tā lái de huà, wǒmen duō mǎi diǎnr chī de.",
+   "vi": "Mình gọi cậu ấy. Nếu cậu ấy đến thì mình mua thêm đồ ăn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "如果我是你，我会带一个大一点儿的包。",
+   "pinyin": "Rúguǒ wǒ shì nǐ, wǒ huì dài yí ge dà yìdiǎnr de bāo.",
+   "vi": "Nếu mình là cậu, mình sẽ mang một cái túi to hơn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "哈哈，好主意！",
+   "pinyin": "Hāha, hǎo zhǔyi!",
+   "vi": "Haha, ý hay!"
+  }
+ ],
+ "lecture": [
+  "如果 A，(S) 就 B: nếu A thì B.",
+  "Có thể thêm 的话 cuối vế giả thiết: 如果……的话.",
+  "Khẩu ngữ dùng 要是 thay 如果; có thể bỏ 如果 chỉ giữ 的话: 下雨的话….",
+  "如果我是你…… : nếu tôi là bạn… (khuyên nhủ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giả thiết",
+   "formula": "如果 + A (+ 的话)，S + 就 + B",
+   "examples": [
+    {
+     "hanzi": "如果明天下雨，我就不去了。",
+     "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù le.",
+     "vi": "Nếu mai mưa thì tôi không đi nữa."
+    },
+    {
+     "hanzi": "如果你有时间的话，就来我家吧。",
+     "pinyin": "Rúguǒ nǐ yǒu shíjiān de huà, jiù lái wǒ jiā ba.",
+     "vi": "Nếu bạn có thời gian thì đến nhà tôi nhé."
+    }
+   ]
+  },
+  {
+   "title": "Khẩu ngữ",
+   "formula": "要是 + A，就 + B / A + 的话，B",
+   "examples": [
+    {
+     "hanzi": "要是你累了，就休息一下。",
+     "pinyin": "Yàoshi nǐ lèi le, jiù xiūxi yíxià.",
+     "vi": "Nếu mệt thì nghỉ một chút."
+    },
+    {
+     "hanzi": "有问题的话，给我打电话。",
+     "pinyin": "Yǒu wèntí de huà, gěi wǒ dǎ diànhuà.",
+     "vi": "Có vấn đề thì gọi cho tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "就 đứng sau chủ ngữ vế sau: 我们就去, không nói 就我们去."
+ ],
+ "vocab": [
+  {
+   "hanzi": "如果",
+   "pinyin": "rúguǒ",
+   "hanViet": "như quả",
+   "pos": "Liên từ",
+   "vi": "nếu",
+   "example": {
+    "hanzi": "如果你来",
+    "pinyin": "rúguǒ nǐ lái",
+    "vi": "nếu bạn đến"
+   }
+  },
+  {
+   "hanzi": "的话",
+   "pinyin": "de huà",
+   "hanViet": "đích thoại",
+   "pos": "Trợ từ",
+   "vi": "nếu … thì",
+   "example": {
+    "hanzi": "有空的话",
+    "pinyin": "yǒu kòng de huà",
+    "vi": "nếu rảnh"
+   }
+  },
+  {
+   "hanzi": "野餐",
+   "pinyin": "yěcān",
+   "hanViet": "dã xan",
+   "pos": "Động từ",
+   "vi": "picnic",
+   "example": {
+    "hanzi": "去野餐",
+    "pinyin": "qù yěcān",
+    "vi": "đi picnic"
+   }
+  },
+  {
+   "hanzi": "公园",
+   "pinyin": "gōngyuán",
+   "hanViet": "công viên",
+   "pos": "Danh từ",
+   "vi": "công viên",
+   "example": {
+    "hanzi": "在公园",
+    "pinyin": "zài gōngyuán",
+    "vi": "ở công viên"
+   }
+  },
+  {
+   "hanzi": "要是",
+   "pinyin": "yàoshi",
+   "hanViet": "yếu thị",
+   "pos": "Liên từ",
+   "vi": "nếu",
+   "example": {
+    "hanzi": "要是你不去",
+    "pinyin": "yàoshi nǐ bú qù",
+    "vi": "nếu bạn không đi"
+   }
+  },
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Động từ",
+   "vi": "rảnh",
+   "example": {
+    "hanzi": "明天有空",
+    "pinyin": "míngtiān yǒu kòng",
+    "vi": "mai rảnh"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "gọi, bảo",
+   "example": {
+    "hanzi": "叫他来",
+    "pinyin": "jiào tā lái",
+    "vi": "gọi anh ấy đến"
+   }
+  },
+  {
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "hanViet": "bao",
+   "pos": "Danh từ",
+   "vi": "túi, cặp",
+   "example": {
+    "hanzi": "大包",
+    "pinyin": "dà bāo",
+    "vi": "túi to"
+   }
+  },
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "hanViet": "điện ảnh",
+   "pos": "Danh từ",
+   "vi": "phim",
+   "example": {
+    "hanzi": "看电影",
+    "pinyin": "kàn diànyǐng",
+    "vi": "xem phim"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nếu trời mưa họ sẽ làm gì?",
+   "audio": "如果下雨，我们就在家看电影。",
+   "options": [
+    "Ở nhà xem phim",
+    "Đi picnic",
+    "Đi mua sắm"
+   ],
+   "answer": 0,
+   "explain": "如果下雨，就在家看电影."
+  },
+  {
+   "type": "choice",
+   "prompt": "的话 nghĩa là gì?",
+   "options": [
+    "nếu … thì",
+    "phim",
+    "rảnh",
+    "gọi"
+   ],
+   "answer": 0,
+   "explain": "的话 (de huà): nếu … thì."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "如果明天下雨，我",
+   "after": "不去了。",
+   "options": [
+    "就",
+    "才",
+    "再"
+   ],
+   "answer": 0,
+   "vi": "Nếu mai mưa thì tôi không đi nữa.",
+   "explain": "如果……就……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "有",
+    "问题",
+    "的话",
+    "给",
+    "我",
+    "打电话"
+   ],
+   "vi": "Có vấn đề thì gọi cho tôi.",
+   "explain": "……的话，……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "的话",
+     "nếu … thì"
+    ],
+    [
+     "有空",
+     "rảnh"
+    ],
+    [
+     "电影",
+     "phim"
+    ],
+    [
+     "叫",
+     "gọi"
+    ]
+   ],
+   "explain": "的话 nếu … thì · 有空 rảnh · 电影 phim · 叫 gọi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "如果你累了，就休息一下。",
+    "如果你累了，休息就一下。",
+    "就如果你累了，休息一下。"
+   ],
+   "answer": 0,
+   "explain": "如果 A，就 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "有空",
+   "answer": "yǒu kòng",
+   "vi": "rảnh",
+   "explain": "有空 đọc là yǒu kòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我给他打电话。如果他来的话，我们多买点儿吃的。",
+   "pinyin": "Wǒ gěi tā dǎ diànhuà. Rúguǒ tā lái de huà, wǒmen duō mǎi diǎnr chī de.",
+   "vi": "Mình gọi cậu ấy. Nếu cậu ấy đến thì mình mua thêm đồ ăn."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "id": "hsk1-speaking-33",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 33,
+ "title": "Tả người bạn",
+ "desc": "Tả ngoại hình, tính cách đơn giản của bạn bè.",
+ "grammar": "很 + Adj",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小兰，你的新朋友怎么样？",
+   "pinyin": "Xiǎo Lán, nǐ de xīn péngyou zěnmeyàng?",
+   "vi": "Tiểu Lan, bạn mới của con thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "她很漂亮，个子很高。",
+   "pinyin": "Tā hěn piàoliang, gèzi hěn gāo.",
+   "vi": "Bạn ấy rất xinh, dáng rất cao."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "她学习好吗？",
+   "pinyin": "Tā xuéxí hǎo ma?",
+   "vi": "Bạn ấy học giỏi không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "很好，她很聪明，也很认真。",
+   "pinyin": "Hěn hǎo, tā hěn cōngming, yě hěn rènzhēn.",
+   "vi": "Giỏi lắm, bạn ấy rất thông minh, cũng rất chăm chỉ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "她喜欢说话吗？",
+   "pinyin": "Tā xǐhuan shuō huà ma?",
+   "vi": "Bạn ấy có hay nói không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不太喜欢，她有点儿安静。",
+   "pinyin": "Bú tài xǐhuan, tā yǒudiǎnr ānjìng.",
+   "vi": "Không lắm, bạn ấy hơi trầm."
+  }
+ ],
+ "lecture": [
+  "Tả người: S + 很 + tính từ: 她很漂亮, 他很高.",
+  "Tiếng Trung không dùng 是 trước tính từ: không nói 她是漂亮.",
+  "个子很高 = dáng cao; 有点儿 + Adj = hơi…"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tả người",
+   "formula": "S + 很 + Adj",
+   "examples": [
+    {
+     "hanzi": "他很高。",
+     "pinyin": "Tā hěn gāo.",
+     "vi": "Anh ấy rất cao."
+    },
+    {
+     "hanzi": "我的老师很好。",
+     "pinyin": "Wǒ de lǎoshī hěn hǎo.",
+     "vi": "Thầy giáo tôi rất tốt."
+    }
+   ]
+  },
+  {
+   "title": "Nhiều nét",
+   "formula": "S + 很 + Adj1，也很 + Adj2",
+   "examples": [
+    {
+     "hanzi": "她很聪明，也很认真。",
+     "pinyin": "Tā hěn cōngming, yě hěn rènzhēn.",
+     "vi": "Cô ấy rất thông minh, cũng rất chăm chỉ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "很 ở đây thường đọc nhẹ, không nhấn mạnh như \"rất\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "hanViet": "phiêu lượng",
+   "pos": "Tính từ",
+   "vi": "xinh đẹp",
+   "example": {
+    "hanzi": "她很漂亮。",
+    "pinyin": "Tā hěn piàoliang.",
+    "vi": "Cô ấy rất xinh."
+   }
+  },
+  {
+   "hanzi": "个子",
+   "pinyin": "gèzi",
+   "hanViet": "cá tử",
+   "pos": "Danh từ",
+   "vi": "vóc dáng",
+   "example": {
+    "hanzi": "个子很高",
+    "pinyin": "gèzi hěn gāo",
+    "vi": "dáng cao"
+   }
+  },
+  {
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "hanViet": "cao",
+   "pos": "Tính từ",
+   "vi": "cao",
+   "example": {
+    "hanzi": "我哥哥很高。",
+    "pinyin": "Wǒ gēge hěn gāo.",
+    "vi": "Anh tôi rất cao."
+   }
+  },
+  {
+   "hanzi": "聪明",
+   "pinyin": "cōngming",
+   "hanViet": "thông minh",
+   "pos": "Tính từ",
+   "vi": "thông minh",
+   "example": {
+    "hanzi": "他很聪明。",
+    "pinyin": "Tā hěn cōngming.",
+    "vi": "Cậu ấy rất thông minh."
+   }
+  },
+  {
+   "hanzi": "认真",
+   "pinyin": "rènzhēn",
+   "hanViet": "nhận chân",
+   "pos": "Tính từ",
+   "vi": "chăm chỉ, nghiêm túc",
+   "example": {
+    "hanzi": "她学习很认真。",
+    "pinyin": "Tā xuéxí hěn rènzhēn.",
+    "vi": "Cô ấy học rất chăm."
+   }
+  },
+  {
+   "hanzi": "说话",
+   "pinyin": "shuō huà",
+   "hanViet": "thuyết thoại",
+   "pos": "Động từ",
+   "vi": "nói chuyện",
+   "example": {
+    "hanzi": "他不喜欢说话。",
+    "pinyin": "Tā bù xǐhuan shuō huà.",
+    "vi": "Anh ấy không thích nói chuyện."
+   }
+  },
+  {
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "hanViet": "hữu điểm nhi",
+   "pos": "Phó từ",
+   "vi": "hơi",
+   "example": {
+    "hanzi": "有点儿冷",
+    "pinyin": "yǒudiǎnr lěng",
+    "vi": "hơi lạnh"
+   }
+  },
+  {
+   "hanzi": "安静",
+   "pinyin": "ānjìng",
+   "hanViet": "an tĩnh",
+   "pos": "Tính từ",
+   "vi": "yên lặng, trầm",
+   "example": {
+    "hanzi": "图书馆很安静。",
+    "pinyin": "Túshūguǎn hěn ānjìng.",
+    "vi": "Thư viện rất yên tĩnh."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bạn mới của Tiểu Lan thế nào?",
+   "audio": "她很漂亮，个子很高。",
+   "options": [
+    "Thấp và vui tính",
+    "Xinh và cao",
+    "Béo và hay nói"
+   ],
+   "answer": 1,
+   "explain": "漂亮 = xinh; 个子很高 = dáng cao."
+  },
+  {
+   "type": "choice",
+   "prompt": "有点儿 nghĩa là gì?",
+   "options": [
+    "vóc dáng",
+    "hơi",
+    "thông minh",
+    "yên lặng"
+   ],
+   "answer": 1,
+   "explain": "有点儿 (yǒudiǎnr): hơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn khen thầy giáo rất tốt. Nói gì?",
+   "options": [
+    "我的老师很好。",
+    "我的老师是好。",
+    "我的老师好很。"
+   ],
+   "answer": 0,
+   "explain": "S + 很 + Adj, không dùng 是."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Anh ấy hơi trầm\" là câu nào?",
+   "options": [
+    "他有点儿安静。",
+    "他一点儿安静。",
+    "他安静有点儿。"
+   ],
+   "answer": 0,
+   "explain": "有点儿 + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "聪明",
+     "thông minh"
+    ],
+    [
+     "个子",
+     "vóc dáng"
+    ],
+    [
+     "有点儿",
+     "hơi"
+    ],
+    [
+     "高",
+     "cao"
+    ]
+   ],
+   "explain": "聪明 thông minh · 个子 vóc dáng · 有点儿 hơi · 高 cao."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "很",
+    "聪明"
+   ],
+   "vi": "Cô ấy rất thông minh.",
+   "explain": "S + 很 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "聪明",
+   "answer": "cōngming",
+   "vi": "thông minh",
+   "explain": "聪明 đọc là cōngming."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你的新朋友怎么样？",
+   "pinyin": "Xiǎo Lán, nǐ de xīn péngyou zěnmeyàng?",
+   "vi": "Tiểu Lan, bạn mới của con thế nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很好，她很聪明，也很认真。",
+   "pinyin": "Hěn hǎo, tā hěn cōngming, yě hěn rènzhēn.",
+   "vi": "Giỏi lắm, bạn ấy rất thông minh, cũng rất chăm chỉ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不太喜欢，她有点儿安静。",
+   "pinyin": "Bú tài xǐhuan, tā yǒudiǎnr ānjìng.",
+   "vi": "Không lắm, bạn ấy hơi trầm."
+  }
+ ]
+}

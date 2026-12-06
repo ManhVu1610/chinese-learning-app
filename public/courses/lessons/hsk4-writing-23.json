@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-23",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 23,
+ "title": "Viết câu hỏi tu từ",
+ "desc": "Viết câu hỏi tu từ để nhấn mạnh: 难道……吗, 不是……吗, 怎么能……呢, 哪儿……啊.",
+ "grammar": "反问",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "反问句不是真的要问问题，而是用问句的形式来强调。",
+   "pinyin": "Fǎnwènjù bú shì zhēn de yào wèn wèntí, ér shì yòng wènjù de xíngshì lái qiángdiào.",
+   "vi": "Câu hỏi tu từ không thật sự hỏi, mà dùng hình thức câu hỏi để nhấn mạnh."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如\"难道你不知道吗？\"意思是\"你应该知道\"。",
+   "pinyin": "Bǐrú \"nándào nǐ bù zhīdào ma?\" yìsi shì \"nǐ yīnggāi zhīdào\".",
+   "vi": "Ví dụ \"难道你不知道吗?\" nghĩa là \"bạn phải biết chứ\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。\"不是……吗\"也很常用：\"你不是说今天来吗？怎么没来？\"",
+   "pinyin": "Duì. \"Bú shì……ma\" yě hěn chángyòng: \"Nǐ bú shì shuō jīntiān lái ma? Zěnme méi lái?\"",
+   "vi": "Đúng. \"不是……吗\" cũng hay dùng: \"Chẳng phải cậu nói hôm nay đến sao? Sao không đến?\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"怎么能……呢\"是表示不应该吧？",
+   "pinyin": "Nà \"zěnme néng……ne\" shì biǎoshì bù yīnggāi ba?",
+   "vi": "Vậy \"怎么能……呢\" là biểu thị không nên đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对：\"你怎么能这样跟妈妈说话呢？\"就是\"你不应该这样说话\"。",
+   "pinyin": "Duì: \"Nǐ zěnme néng zhèyàng gēn māma shuōhuà ne?\" jiù shì \"nǐ bù yīnggāi zhèyàng shuōhuà\".",
+   "vi": "Đúng: \"Sao cậu có thể nói với mẹ như vậy?\" tức là \"cậu không nên nói như vậy\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "写的时候要注意句子结尾：用\"吗\"或者\"呢\"，还要加问号。",
+   "pinyin": "Xiě de shíhou yào zhùyì jùzi jiéwěi: yòng \"ma\" huòzhě \"ne\", hái yào jiā wènhào.",
+   "vi": "Khi viết phải chú ý cuối câu: dùng \"吗\" hoặc \"呢\", còn phải thêm dấu hỏi."
+  }
+ ],
+ "lecture": [
+  "难道 + (不) + V + 吗？: lẽ nào … (khẳng định điều ngược lại).",
+  "不是 + ……+ 吗？: chẳng phải … sao (nhắc điều đã biết).",
+  "怎么能 + V + 呢？: sao có thể … (không nên).",
+  "哪儿 + tính từ / V + 啊: đâu có … (phủ định nhẹ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lẽ nào",
+   "formula": "难道 + S + (不) + V + 吗？",
+   "examples": [
+    {
+     "hanzi": "难道你不知道明天考试吗？",
+     "pinyin": "Nándào nǐ bù zhīdào míngtiān kǎoshì ma?",
+     "vi": "Lẽ nào cậu không biết mai thi sao?"
+    }
+   ]
+  },
+  {
+   "title": "Sao có thể",
+   "formula": "S + 怎么能 + V + 呢？",
+   "examples": [
+    {
+     "hanzi": "你怎么能这样跟妈妈说话呢？",
+     "pinyin": "Nǐ zěnme néng zhèyàng gēn māma shuōhuà ne?",
+     "vi": "Sao cậu có thể nói với mẹ như vậy?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu tu từ phủ định → nghĩa khẳng định; câu tu từ khẳng định → nghĩa phủ định."
+ ],
+ "vocab": [
+  {
+   "hanzi": "反问",
+   "pinyin": "fǎnwèn",
+   "hanViet": "phản vấn",
+   "pos": "Động từ",
+   "vi": "hỏi ngược",
+   "example": {
+    "hanzi": "反问句",
+    "pinyin": "fǎnwènjù",
+    "vi": "câu hỏi tu từ"
+   }
+  },
+  {
+   "hanzi": "形式",
+   "pinyin": "xíngshì",
+   "hanViet": "hình thức",
+   "pos": "Danh từ",
+   "vi": "hình thức",
+   "example": {
+    "hanzi": "问句的形式",
+    "pinyin": "wènjù de xíngshì",
+    "vi": "hình thức câu hỏi"
+   }
+  },
+  {
+   "hanzi": "难道",
+   "pinyin": "nándào",
+   "hanViet": "nan đạo",
+   "pos": "Phó từ",
+   "vi": "lẽ nào",
+   "example": {
+    "hanzi": "难道不是吗",
+    "pinyin": "nándào bú shì ma",
+    "vi": "lẽ nào không phải"
+   }
+  },
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ",
+   "vi": "nên",
+   "example": {
+    "hanzi": "不应该",
+    "pinyin": "bù yīnggāi",
+    "vi": "không nên"
+   }
+  },
+  {
+   "hanzi": "结尾",
+   "pinyin": "jiéwěi",
+   "hanViet": "kết vĩ",
+   "pos": "Danh từ",
+   "vi": "cuối, kết",
+   "example": {
+    "hanzi": "句子结尾",
+    "pinyin": "jùzi jiéwěi",
+    "vi": "cuối câu"
+   }
+  },
+  {
+   "hanzi": "问号",
+   "pinyin": "wènhào",
+   "hanViet": "vấn hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu hỏi",
+   "example": {
+    "hanzi": "加问号",
+    "pinyin": "jiā wènhào",
+    "vi": "thêm dấu hỏi"
+   }
+  },
+  {
+   "hanzi": "这样",
+   "pinyin": "zhèyàng",
+   "hanViet": "giá dạng",
+   "pos": "Đại từ",
+   "vi": "như vậy",
+   "example": {
+    "hanzi": "这样说话",
+    "pinyin": "zhèyàng shuōhuà",
+    "vi": "nói như vậy"
+   }
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Động từ",
+   "vi": "thi",
+   "example": {
+    "hanzi": "明天考试",
+    "pinyin": "míngtiān kǎoshì",
+    "vi": "mai thi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "问号 nghĩa là gì?",
+   "options": [
+    "như vậy",
+    "nên",
+    "cuối",
+    "dấu hỏi"
+   ],
+   "answer": 3,
+   "explain": "问号 (wènhào): dấu hỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"难道你不知道吗？\" có nghĩa gì?",
+   "options": [
+    "Bạn phải biết chứ",
+    "Bạn không biết",
+    "Bạn có biết không"
+   ],
+   "answer": 0,
+   "explain": "Tu từ phủ định → khẳng định."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "你不是说今天来吗？",
+    "你是不说今天来吗？",
+    "不是你说今天来吗吧？"
+   ],
+   "answer": 0,
+   "explain": "不是……吗？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "应该",
+     "nên"
+    ],
+    [
+     "难道",
+     "lẽ nào"
+    ],
+    [
+     "考试",
+     "thi"
+    ],
+    [
+     "结尾",
+     "cuối"
+    ]
+   ],
+   "explain": "应该 nên · 难道 lẽ nào · 考试 thi · 结尾 cuối."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"你怎么能这样做呢？\" ý là gì?",
+   "options": [
+    "Bạn không nên làm vậy",
+    "Bạn làm thế nào",
+    "Bạn có thể làm"
+   ],
+   "answer": 0,
+   "explain": "怎么能……呢 = không nên."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "",
+   "after": "你不知道明天考试吗？",
+   "options": [
+    "难道",
+    "怎么",
+    "不是"
+   ],
+   "answer": 0,
+   "vi": "Lẽ nào cậu không biết mai thi sao?",
+   "explain": "难道……吗."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "怎么能",
+    "这样说话",
+    "呢"
+   ],
+   "vi": "Sao cậu có thể nói như vậy?",
+   "explain": "怎么能……呢."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "考试",
+   "answer": "kǎoshì",
+   "vi": "thi",
+   "explain": "考试 đọc là kǎoshì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "形式",
+   "answer": "xíngshì",
+   "vi": "hình thức",
+   "explain": "形式 đọc là xíngshì."
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-37",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 37,
+ "title": "Viết tin nhắn hẹn gặp",
+ "desc": "Viết tin nhắn ngắn hẹn gặp: thời gian, địa điểm, việc cần làm, lời nhắc.",
+ "grammar": "短信",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你想约朋友周末去看电影，写一条短信吧。",
+   "pinyin": "Dàwèi, nǐ xiǎng yuē péngyou zhōumò qù kàn diànyǐng, xiě yì tiáo duǎnxìn ba.",
+   "vi": "David, em muốn hẹn bạn cuối tuần đi xem phim, viết một tin nhắn nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "小明，星期六下午你有空吗？我们一起去看电影吧。",
+   "pinyin": "Xiǎomíng, xīngqīliù xiàwǔ nǐ yǒu kòng ma? Wǒmen yìqǐ qù kàn diànyǐng ba.",
+   "vi": "Tiểu Minh, chiều thứ bảy cậu rảnh không? Mình cùng đi xem phim nhé."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。要写清楚时间和地方。",
+   "pinyin": "Hěn hǎo. Yào xiě qīngchu shíjiān hé dìfang.",
+   "vi": "Rất tốt. Phải viết rõ thời gian và địa điểm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "电影三点开始，两点半在学校门口见。",
+   "pinyin": "Diànyǐng sān diǎn kāishǐ, liǎng diǎn bàn zài xuéxiào ménkǒu jiàn.",
+   "vi": "Phim bắt đầu lúc ba giờ, hai rưỡi gặp ở cổng trường."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后可以提醒一下，再写上名字。",
+   "pinyin": "Zuìhòu kěyǐ tíxǐng yíxià, zài xiě shang míngzi.",
+   "vi": "Cuối cùng có thể nhắc nhở một chút, rồi ghi tên."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "票我已经买好了，别迟到哦！——大卫",
+   "pinyin": "Piào wǒ yǐjīng mǎi hǎo le, bié chídào o! — Dàwèi",
+   "vi": "Vé mình mua rồi, đừng đến muộn nhé! — David"
+  }
+ ],
+ "lecture": [
+  "Tin nhắn hẹn: gọi tên → hỏi rảnh không → việc gì → thời gian → địa điểm → nhắc nhở → ký tên.",
+  "Mẫu hỏi: ……你有空吗？ · 我们一起……吧。",
+  "Mẫu hẹn: thời gian + 在 + nơi + 见.",
+  "Lời nhắc: 别迟到, 别忘了带……, 到了给我打电话."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Rủ rê",
+   "formula": "我们一起 + V + 吧",
+   "examples": [
+    {
+     "hanzi": "我们一起去看电影吧。",
+     "pinyin": "Wǒmen yìqǐ qù kàn diànyǐng ba.",
+     "vi": "Mình cùng đi xem phim nhé."
+    }
+   ]
+  },
+  {
+   "title": "Hẹn gặp",
+   "formula": "thời gian + 在 + nơi + 见",
+   "examples": [
+    {
+     "hanzi": "两点半在学校门口见。",
+     "pinyin": "Liǎng diǎn bàn zài xuéxiào ménkǒu jiàn.",
+     "vi": "Hai rưỡi gặp ở cổng trường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tin nhắn ngắn, câu đơn giản, không cần viết dài; nhớ đủ \"khi nào – ở đâu – làm gì\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "短信",
+   "pinyin": "duǎnxìn",
+   "hanViet": "đoản tín",
+   "pos": "Danh từ",
+   "vi": "tin nhắn",
+   "example": {
+    "hanzi": "发短信",
+    "pinyin": "fā duǎnxìn",
+    "vi": "gửi tin nhắn"
+   }
+  },
+  {
+   "hanzi": "约",
+   "pinyin": "yuē",
+   "hanViet": "ước",
+   "pos": "Động từ",
+   "vi": "hẹn",
+   "example": {
+    "hanzi": "约朋友",
+    "pinyin": "yuē péngyou",
+    "vi": "hẹn bạn"
+   }
+  },
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Động từ",
+   "vi": "rảnh",
+   "example": {
+    "hanzi": "你有空吗？",
+    "pinyin": "Nǐ yǒu kòng ma?",
+    "vi": "Bạn rảnh không?"
+   }
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "hanViet": "khai thủy",
+   "pos": "Động từ",
+   "vi": "bắt đầu",
+   "example": {
+    "hanzi": "三点开始",
+    "pinyin": "sān diǎn kāishǐ",
+    "vi": "bắt đầu lúc ba giờ"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cổng, cửa",
+   "example": {
+    "hanzi": "学校门口",
+    "pinyin": "xuéxiào ménkǒu",
+    "vi": "cổng trường"
+   }
+  },
+  {
+   "hanzi": "提醒",
+   "pinyin": "tíxǐng",
+   "hanViet": "đề tỉnh",
+   "pos": "Động từ",
+   "vi": "nhắc nhở",
+   "example": {
+    "hanzi": "提醒他",
+    "pinyin": "tíxǐng tā",
+    "vi": "nhắc anh ấy"
+   }
+  },
+  {
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "hanViet": "trì đáo",
+   "pos": "Động từ",
+   "vi": "đến muộn",
+   "example": {
+    "hanzi": "别迟到",
+    "pinyin": "bié chídào",
+    "vi": "đừng đến muộn"
+   }
+  },
+  {
+   "hanzi": "票",
+   "pinyin": "piào",
+   "hanViet": "phiếu",
+   "pos": "Danh từ",
+   "vi": "vé",
+   "example": {
+    "hanzi": "电影票",
+    "pinyin": "diànyǐng piào",
+    "vi": "vé xem phim"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "开始 nghĩa là gì?",
+   "options": [
+    "tin nhắn",
+    "hẹn",
+    "nhắc nhở",
+    "bắt đầu"
+   ],
+   "answer": 3,
+   "explain": "开始 (kāishǐ): bắt đầu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tin nhắn hẹn gặp cần có những thông tin nào?",
+   "options": [
+    "Thời gian, địa điểm, việc",
+    "Chỉ có tên",
+    "Chỉ có lời chúc"
+   ],
+   "answer": 0,
+   "explain": "Khi nào – ở đâu – làm gì."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào dùng để rủ rê?",
+   "options": [
+    "我们一起去吧。",
+    "我们一起去了。",
+    "我们一起去过。"
+   ],
+   "answer": 0,
+   "explain": "一起 + V + 吧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "约",
+     "hẹn"
+    ],
+    [
+     "迟到",
+     "đến muộn"
+    ],
+    [
+     "票",
+     "vé"
+    ],
+    [
+     "短信",
+     "tin nhắn"
+    ]
+   ],
+   "explain": "约 hẹn · 迟到 đến muộn · 票 vé · 短信 tin nhắn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Hai rưỡi gặp ở cổng trường\" viết thế nào?",
+   "options": [
+    "两点半在学校门口见。",
+    "在两点半学校门口见。",
+    "学校门口两点半在见。"
+   ],
+   "answer": 0,
+   "explain": "thời gian + 在 + nơi + 见."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "星期六下午你有",
+   "after": "吗？",
+   "options": [
+    "空",
+    "票",
+    "约"
+   ],
+   "answer": 0,
+   "vi": "Chiều thứ bảy bạn rảnh không?",
+   "explain": "有空 = rảnh."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "一起",
+    "去",
+    "看",
+    "电影",
+    "吧"
+   ],
+   "vi": "Mình cùng đi xem phim nhé.",
+   "explain": "一起 + V + 吧."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "短信",
+   "answer": "duǎnxìn",
+   "vi": "tin nhắn",
+   "explain": "短信 đọc là duǎnxìn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "开始",
+   "answer": "kāishǐ",
+   "vi": "bắt đầu",
+   "explain": "开始 đọc là kāishǐ."
+  }
+ ]
+}

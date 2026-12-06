@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-09",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 9,
+ "title": "Từ ghép hay viết sai",
+ "desc": "Sửa các lỗi chính tả hay gặp trong từ ghép HSK 4: 再/在, 的/得/地, 做/作, 象/像, 那/哪.",
+ "grammar": "错别字",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，你这篇作文写得不错，可是有几个错别字。你看这句：\"我再学校学习。\"",
+   "pinyin": "Měilíng, nǐ zhè piān zuòwén xiě de búcuò, kěshì yǒu jǐ ge cuòbiézì. Nǐ kàn zhè jù: \"Wǒ zài xuéxiào xuéxí.\"",
+   "vi": "Mỹ Linh, bài văn này viết khá tốt, nhưng có mấy lỗi chính tả. Em xem câu này: \"我再学校学习.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "啊，应该是\"在\"。\"在\"表示地方，\"再\"表示又一次。",
+   "pinyin": "À, yīnggāi shì \"zài\". \"Zài\" biǎoshì dìfang, \"zài\" biǎoshì yòu yí cì.",
+   "vi": "À, phải là \"在\". \"在\" chỉ nơi chốn, \"再\" chỉ lại một lần nữa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。还有这句：\"他长得很象他爸爸。\"",
+   "pinyin": "Duì. Hái yǒu zhè jù: \"Tā zhǎng de hěn xiàng tā bàba.\"",
+   "vi": "Đúng. Còn câu này: \"他长得很象他爸爸.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "应该用单人旁的\"像\"，表示相似。\"象\"是大象的\"象\"，还有\"印象\"\"现象\"。",
+   "pinyin": "Yīnggāi yòng dānrénpáng de \"xiàng\", biǎoshì xiāngsì. \"Xiàng\" shì dàxiàng de \"xiàng\", hái yǒu \"yìnxiàng\" \"xiànxiàng\".",
+   "vi": "Phải dùng \"像\" bộ nhân đứng, biểu thị giống. \"象\" là \"象\" trong con voi, còn có \"印象\", \"现象\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。最后一个：\"你住在那儿？\"如果是问句，要用\"哪\"。",
+   "pinyin": "Hěn hǎo. Zuìhòu yí ge: \"Nǐ zhù zài nàr?\" Rúguǒ shì wènjù, yào yòng \"nǎ\".",
+   "vi": "Rất tốt. Cái cuối: \"你住在那儿?\" Nếu là câu hỏi phải dùng \"哪\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。\"哪\"有口字旁，是用嘴问的。写完以后我一定再检查一遍。",
+   "pinyin": "Míngbai le. \"Nǎ\" yǒu kǒuzìpáng, shì yòng zuǐ wèn de. Xiě wán yǐhòu wǒ yídìng zài jiǎnchá yí biàn.",
+   "vi": "Em hiểu rồi. \"哪\" có bộ khẩu, là hỏi bằng miệng. Viết xong em nhất định kiểm tra lại một lượt."
+  }
+ ],
+ "lecture": [
+  "在 (ở, đang) ≠ 再 (lại, nữa): 在学校, 再见.",
+  "像 (giống) ≠ 象 (voi, hình tượng): 很像, 印象, 现象.",
+  "哪 (hỏi: nào, đâu) ≠ 那 (kia, đó): 哪儿? 那儿.",
+  "Viết xong phải đọc lại để tìm 错别字."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lại, nữa",
+   "formula": "再 + V (hành động lặp lại, chưa xảy ra)",
+   "examples": [
+    {
+     "hanzi": "再：一 → 冂 → 土",
+     "pinyin": "zài",
+     "vi": "lại, nữa"
+    }
+   ]
+  },
+  {
+   "title": "Giống",
+   "formula": "像 + N / A 像 B 一样",
+   "examples": [
+    {
+     "hanzi": "像：亻 → 象",
+     "pinyin": "xiàng",
+     "vi": "giống"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "错别字 = lỗi chính tả (viết sai chữ / dùng nhầm chữ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "错别字",
+   "pinyin": "cuòbiézì",
+   "hanViet": "thác biệt tự",
+   "pos": "Danh từ",
+   "vi": "lỗi chính tả",
+   "example": {
+    "hanzi": "改错别字",
+    "pinyin": "gǎi cuòbiézì",
+    "vi": "sửa lỗi chính tả"
+   }
+  },
+  {
+   "hanzi": "作文",
+   "pinyin": "zuòwén",
+   "hanViet": "tác văn",
+   "pos": "Danh từ",
+   "vi": "bài văn",
+   "example": {
+    "hanzi": "写作文",
+    "pinyin": "xiě zuòwén",
+    "vi": "viết bài văn"
+   }
+  },
+  {
+   "hanzi": "像",
+   "pinyin": "xiàng",
+   "hanViet": "tượng",
+   "pos": "Động từ",
+   "vi": "giống",
+   "example": {
+    "hanzi": "很像爸爸",
+    "pinyin": "hěn xiàng bàba",
+    "vi": "rất giống bố"
+   }
+  },
+  {
+   "hanzi": "印象",
+   "pinyin": "yìnxiàng",
+   "hanViet": "ấn tượng",
+   "pos": "Danh từ",
+   "vi": "ấn tượng",
+   "example": {
+    "hanzi": "第一印象",
+    "pinyin": "dì yī yìnxiàng",
+    "vi": "ấn tượng đầu"
+   }
+  },
+  {
+   "hanzi": "现象",
+   "pinyin": "xiànxiàng",
+   "hanViet": "hiện tượng",
+   "pos": "Danh từ",
+   "vi": "hiện tượng",
+   "example": {
+    "hanzi": "社会现象",
+    "pinyin": "shèhuì xiànxiàng",
+    "vi": "hiện tượng xã hội"
+   }
+  },
+  {
+   "hanzi": "相似",
+   "pinyin": "xiāngsì",
+   "hanViet": "tương tự",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "非常相似",
+    "pinyin": "fēicháng xiāngsì",
+    "vi": "rất giống nhau"
+   }
+  },
+  {
+   "hanzi": "检查",
+   "pinyin": "jiǎnchá",
+   "hanViet": "kiểm tra",
+   "pos": "Động từ",
+   "vi": "kiểm tra",
+   "example": {
+    "hanzi": "再检查一遍",
+    "pinyin": "zài jiǎnchá yí biàn",
+    "vi": "kiểm tra lại một lượt"
+   }
+  },
+  {
+   "hanzi": "问句",
+   "pinyin": "wènjù",
+   "hanViet": "vấn cú",
+   "pos": "Danh từ",
+   "vi": "câu hỏi",
+   "example": {
+    "hanzi": "写问句",
+    "pinyin": "xiě wènjù",
+    "vi": "viết câu hỏi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "相似 nghĩa là gì?",
+   "options": [
+    "giống",
+    "lỗi chính tả",
+    "giống nhau",
+    "bài văn"
+   ],
+   "answer": 2,
+   "explain": "相似 (xiāngsì): giống nhau."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Hẹn gặp lại\" viết thế nào?",
+   "options": [
+    "再见",
+    "在见",
+    "载见"
+   ],
+   "answer": 0,
+   "explain": "再 = lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ấn tượng đầu tiên\" viết thế nào?",
+   "options": [
+    "第一印象",
+    "第一印像",
+    "第一引象"
+   ],
+   "answer": 0,
+   "explain": "印象 dùng 象."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "问句",
+     "câu hỏi"
+    ],
+    [
+     "印象",
+     "ấn tượng"
+    ],
+    [
+     "检查",
+     "kiểm tra"
+    ],
+    [
+     "像",
+     "giống"
+    ]
+   ],
+   "explain": "问句 câu hỏi · 印象 ấn tượng · 检查 kiểm tra · 像 giống."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bạn ở đâu?\" viết thế nào?",
+   "options": [
+    "你住在哪儿？",
+    "你住在那儿？",
+    "你住再哪儿？"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi dùng 哪."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他长得很",
+   "after": "他爸爸。",
+   "options": [
+    "像",
+    "象",
+    "相"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy trông rất giống bố.",
+   "explain": "像 = giống."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "写完以后",
+    "我",
+    "再检查",
+    "一遍"
+   ],
+   "vi": "Viết xong tôi kiểm tra lại một lượt.",
+   "explain": "再 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "现象",
+   "answer": "xiànxiàng",
+   "vi": "hiện tượng",
+   "explain": "现象 đọc là xiànxiàng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "检查",
+   "answer": "jiǎnchá",
+   "vi": "kiểm tra",
+   "explain": "检查 đọc là jiǎnchá."
+  }
+ ]
+}

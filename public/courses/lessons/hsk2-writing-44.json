@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-44",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 44,
+ "title": "Viết về thời tiết",
+ "desc": "Viết đoạn văn về thời tiết và các mùa ở quê hương, so sánh với nơi đang sống.",
+ "grammar": "天气",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你的家乡天气怎么样？和北京一样吗？",
+   "pinyin": "Xiǎolán, nǐ de jiāxiāng tiānqì zěnmeyàng? Hé Běijīng yíyàng ma?",
+   "vi": "Tiểu Lan, thời tiết quê em thế nào? Giống Bắc Kinh không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我的家乡在越南南方，一年只有两个季节：雨季和旱季。",
+   "pinyin": "Wǒ de jiāxiāng zài Yuènán nánfāng, yì nián zhǐ yǒu liǎng ge jìjié: yǔjì hé hànjì.",
+   "vi": "Quê em ở miền Nam Việt Nam, một năm chỉ có hai mùa: mùa mưa và mùa khô."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那儿一年四季都很热，没有冬天，也从来不下雪。",
+   "pinyin": "Nàr yì nián sìjì dōu hěn rè, méiyǒu dōngtiān, yě cónglái bú xià xuě.",
+   "vi": "Ở đó quanh năm đều nóng, không có mùa đông, cũng chưa bao giờ có tuyết."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "北京呢？",
+   "pinyin": "Běijīng ne?",
+   "vi": "Còn Bắc Kinh?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "北京有春、夏、秋、冬四个季节。冬天比我家乡冷多了，常常零下十度。",
+   "pinyin": "Běijīng yǒu chūn, xià, qiū, dōng sì ge jìjié. Dōngtiān bǐ wǒ jiāxiāng lěng duō le, chángcháng língxià shí dù.",
+   "vi": "Bắc Kinh có bốn mùa xuân, hạ, thu, đông. Mùa đông lạnh hơn quê em nhiều, thường âm mười độ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我最喜欢北京的秋天，因为不冷也不热，天很蓝。",
+   "pinyin": "Wǒ zuì xǐhuan Běijīng de qiūtiān, yīnwèi bù lěng yě bú rè, tiān hěn lán.",
+   "vi": "Em thích nhất mùa thu Bắc Kinh, vì không lạnh không nóng, trời rất xanh."
+  }
+ ],
+ "lecture": [
+  "Bố cục: thời tiết quê hương → thời tiết nơi đang sống → so sánh (比) → mùa yêu thích và lý do.",
+  "Bốn mùa: 春天 夏天 秋天 冬天 · mùa mưa 雨季, mùa khô 旱季.",
+  "Nhiệt độ: 零下 + số + 度 · ……度左右.",
+  "不……也不……: không … cũng không …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh thời tiết",
+   "formula": "A + 比 + B + Adj + 多了",
+   "examples": [
+    {
+     "hanzi": "北京的冬天比河内冷多了。",
+     "pinyin": "Běijīng de dōngtiān bǐ Hénèi lěng duō le.",
+     "vi": "Mùa đông Bắc Kinh lạnh hơn Hà Nội nhiều."
+    }
+   ]
+  },
+  {
+   "title": "Không … cũng không",
+   "formula": "不 + Adj1 + 也不 + Adj2",
+   "examples": [
+    {
+     "hanzi": "秋天不冷也不热。",
+     "pinyin": "Qiūtiān bù lěng yě bú rè.",
+     "vi": "Mùa thu không lạnh cũng không nóng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "从来不 + V: chưa bao giờ (thói quen, sự thật): 这儿从来不下雪."
+ ],
+ "vocab": [
+  {
+   "hanzi": "家乡",
+   "pinyin": "jiāxiāng",
+   "hanViet": "gia hương",
+   "pos": "Danh từ",
+   "vi": "quê hương",
+   "example": {
+    "hanzi": "我的家乡",
+    "pinyin": "wǒ de jiāxiāng",
+    "vi": "quê tôi"
+   }
+  },
+  {
+   "hanzi": "季节",
+   "pinyin": "jìjié",
+   "hanViet": "quý tiết",
+   "pos": "Danh từ",
+   "vi": "mùa",
+   "example": {
+    "hanzi": "四个季节",
+    "pinyin": "sì ge jìjié",
+    "vi": "bốn mùa"
+   }
+  },
+  {
+   "hanzi": "南方",
+   "pinyin": "nánfāng",
+   "hanViet": "nam phương",
+   "pos": "Danh từ",
+   "vi": "miền Nam",
+   "example": {
+    "hanzi": "在南方",
+    "pinyin": "zài nánfāng",
+    "vi": "ở miền Nam"
+   }
+  },
+  {
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "hanViet": "đông thiên",
+   "pos": "Danh từ",
+   "vi": "mùa đông",
+   "example": {
+    "hanzi": "冬天很冷",
+    "pinyin": "dōngtiān hěn lěng",
+    "vi": "mùa đông rất lạnh"
+   }
+  },
+  {
+   "hanzi": "秋天",
+   "pinyin": "qiūtiān",
+   "hanViet": "thu thiên",
+   "pos": "Danh từ",
+   "vi": "mùa thu",
+   "example": {
+    "hanzi": "北京的秋天",
+    "pinyin": "Běijīng de qiūtiān",
+    "vi": "mùa thu Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "hanViet": "tòng lai",
+   "pos": "Phó từ",
+   "vi": "xưa nay, chưa bao giờ",
+   "example": {
+    "hanzi": "从来不迟到",
+    "pinyin": "cónglái bù chídào",
+    "vi": "chưa bao giờ đến muộn"
+   }
+  },
+  {
+   "hanzi": "蓝",
+   "pinyin": "lán",
+   "hanViet": "lam",
+   "pos": "Tính từ",
+   "vi": "xanh lam",
+   "example": {
+    "hanzi": "天很蓝",
+    "pinyin": "tiān hěn lán",
+    "vi": "trời rất xanh"
+   }
+  },
+  {
+   "hanzi": "四季",
+   "pinyin": "sìjì",
+   "hanViet": "tứ quý",
+   "pos": "Danh từ",
+   "vi": "bốn mùa",
+   "example": {
+    "hanzi": "一年四季",
+    "pinyin": "yì nián sìjì",
+    "vi": "quanh năm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "蓝 nghĩa là gì?",
+   "options": [
+    "mùa đông",
+    "mùa",
+    "mùa thu",
+    "xanh lam"
+   ],
+   "answer": 3,
+   "explain": "蓝 (lán): xanh lam."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mùa đông Bắc Kinh lạnh hơn nhiều\" viết thế nào?",
+   "options": [
+    "北京的冬天冷多了。",
+    "北京的冬天多冷了。",
+    "北京的冬天很冷多了。"
+   ],
+   "answer": 0,
+   "explain": "Adj + 多了."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Không lạnh cũng không nóng\" viết thế nào?",
+   "options": [
+    "不冷也不热",
+    "不冷还不热",
+    "没冷也没热"
+   ],
+   "answer": 0,
+   "explain": "不……也不……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "南方",
+     "miền Nam"
+    ],
+    [
+     "四季",
+     "bốn mùa"
+    ],
+    [
+     "秋天",
+     "mùa thu"
+    ],
+    [
+     "冬天",
+     "mùa đông"
+    ]
+   ],
+   "explain": "南方 miền Nam · 四季 bốn mùa · 秋天 mùa thu · 冬天 mùa đông."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ở đây chưa bao giờ có tuyết\" viết thế nào?",
+   "options": [
+    "这儿从来不下雪。",
+    "这儿从来下雪不。",
+    "这儿不从来下雪。"
+   ],
+   "answer": 0,
+   "explain": "从来不 + V."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "北京有四个",
+   "after": "节。",
+   "options": [
+    "季",
+    "春",
+    "天"
+   ],
+   "answer": 0,
+   "vi": "Bắc Kinh có bốn mùa.",
+   "explain": "季节 = mùa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "最",
+    "喜欢",
+    "北京",
+    "的",
+    "秋天"
+   ],
+   "vi": "Tôi thích nhất mùa thu Bắc Kinh.",
+   "explain": "最 + 喜欢."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "家乡",
+   "answer": "jiāxiāng",
+   "vi": "quê hương",
+   "explain": "家乡 đọc là jiāxiāng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "四季",
+   "answer": "sìjì",
+   "vi": "bốn mùa",
+   "explain": "四季 đọc là sìjì."
+  }
+ ]
+}

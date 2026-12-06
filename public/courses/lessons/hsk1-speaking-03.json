@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-03",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 3,
+ "title": "Bạn từ đâu đến",
+ "desc": "Hỏi và nói quốc tịch, quê quán.",
+ "grammar": "我是……人",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，你是哪国人？",
+   "pinyin": "Dàwèi, nǐ shì nǎ guó rén?",
+   "vi": "David, bạn là người nước nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我是美国人。你是北京人吗？",
+   "pinyin": "Wǒ shì Měiguó rén. Nǐ shì Běijīng rén ma?",
+   "vi": "Mình là người Mỹ. Bạn là người Bắc Kinh à?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不是，我是上海人。",
+   "pinyin": "Bú shì, wǒ shì Shànghǎi rén.",
+   "vi": "Không, mình là người Thượng Hải."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我的同学小兰是越南人。",
+   "pinyin": "Wǒ de tóngxué Xiǎo Lán shì Yuènán rén.",
+   "vi": "Bạn học của mình, Tiểu Lan, là người Việt Nam."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "她是越南哪儿的人？",
+   "pinyin": "Tā shì Yuènán nǎr de rén?",
+   "vi": "Bạn ấy là người ở đâu của Việt Nam?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她是河内人。",
+   "pinyin": "Tā shì Hénèi rén.",
+   "vi": "Bạn ấy là người Hà Nội."
+  }
+ ],
+ "lecture": [
+  "Nước / thành phố + 人 = người nước / thành phố đó: 越南人, 北京人.",
+  "Hỏi quốc tịch: 你是哪国人？ Hỏi quê: 你是哪儿的人？",
+  "国 trong tên nước: 中国, 美国, 法国, 英国."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói quốc tịch",
+   "formula": "S + 是 + tên nước + 人",
+   "examples": [
+    {
+     "hanzi": "我是越南人。",
+     "pinyin": "Wǒ shì Yuènán rén.",
+     "vi": "Tôi là người Việt Nam."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi người nước nào",
+   "formula": "S + 是 + 哪国人？",
+   "examples": [
+    {
+     "hanzi": "他是哪国人？",
+     "pinyin": "Tā shì nǎ guó rén?",
+     "vi": "Anh ấy là người nước nào?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "哪 (nǎ, nào) khác 那 (nà, kia); đọc đúng thanh để không bị hiểu nhầm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "hanViet": "ná",
+   "pos": "Đại từ",
+   "vi": "nào",
+   "example": {
+    "hanzi": "你是哪国人？",
+    "pinyin": "Nǐ shì nǎ guó rén?",
+    "vi": "Bạn là người nước nào?"
+   }
+  },
+  {
+   "hanzi": "国",
+   "pinyin": "guó",
+   "hanViet": "quốc",
+   "pos": "Danh từ",
+   "vi": "nước, quốc gia",
+   "example": {
+    "hanzi": "中国很大。",
+    "pinyin": "Zhōngguó hěn dà.",
+    "vi": "Trung Quốc rất rộng."
+   }
+  },
+  {
+   "hanzi": "人",
+   "pinyin": "rén",
+   "hanViet": "nhân",
+   "pos": "Danh từ",
+   "vi": "người",
+   "example": {
+    "hanzi": "我是越南人。",
+    "pinyin": "Wǒ shì Yuènán rén.",
+    "vi": "Tôi là người Việt Nam."
+   }
+  },
+  {
+   "hanzi": "美国",
+   "pinyin": "Měiguó",
+   "hanViet": "Mỹ Quốc",
+   "pos": "Danh từ riêng",
+   "vi": "nước Mỹ",
+   "example": {
+    "hanzi": "他是美国人。",
+    "pinyin": "Tā shì Měiguó rén.",
+    "vi": "Anh ấy là người Mỹ."
+   }
+  },
+  {
+   "hanzi": "越南",
+   "pinyin": "Yuènán",
+   "hanViet": "Việt Nam",
+   "pos": "Danh từ riêng",
+   "vi": "Việt Nam",
+   "example": {
+    "hanzi": "我爱越南。",
+    "pinyin": "Wǒ ài Yuènán.",
+    "vi": "Tôi yêu Việt Nam."
+   }
+  },
+  {
+   "hanzi": "河内",
+   "pinyin": "Hénèi",
+   "hanViet": "Hà Nội",
+   "pos": "Danh từ riêng",
+   "vi": "Hà Nội",
+   "example": {
+    "hanzi": "我住在河内。",
+    "pinyin": "Wǒ zhù zài Hénèi.",
+    "vi": "Tôi sống ở Hà Nội."
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "她是我同学。",
+    "pinyin": "Tā shì wǒ tóngxué.",
+    "vi": "Cô ấy là bạn học tôi."
+   }
+  },
+  {
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "hanViet": "ná nhi",
+   "pos": "Đại từ",
+   "vi": "đâu",
+   "example": {
+    "hanzi": "你去哪儿？",
+    "pinyin": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh là người ở đâu?",
+   "audio": "不是，我是上海人。",
+   "options": [
+    "Bắc Kinh",
+    "Thượng Hải",
+    "Hà Nội"
+   ],
+   "answer": 1,
+   "explain": "上海人 = người Thượng Hải."
+  },
+  {
+   "type": "choice",
+   "prompt": "哪儿 nghĩa là gì?",
+   "options": [
+    "đâu",
+    "Việt Nam",
+    "bạn học",
+    "nước"
+   ],
+   "answer": 0,
+   "explain": "哪儿 (nǎr): đâu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người lạ hỏi 你是哪国人？. Bạn trả lời gì?",
+   "options": [
+    "我是越南人。",
+    "我叫越南。",
+    "我在越南。"
+   ],
+   "answer": 0,
+   "explain": "Trả lời quốc tịch: 我是 + nước + 人."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Người nước nào\" nói thế nào?",
+   "options": [
+    "那国人",
+    "哪国人",
+    "什么人国"
+   ],
+   "answer": 1,
+   "explain": "哪 = nào (thanh 3)."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "国",
+     "nước"
+    ],
+    [
+     "越南",
+     "Việt Nam"
+    ],
+    [
+     "哪",
+     "nào"
+    ],
+    [
+     "哪儿",
+     "đâu"
+    ]
+   ],
+   "explain": "国 nước · 越南 Việt Nam · 哪 nào · 哪儿 đâu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "是",
+    "哪国",
+    "人"
+   ],
+   "vi": "Anh ấy là người nước nào?",
+   "explain": "S + 是 + 哪国人."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "越南",
+   "answer": "Yuènán",
+   "vi": "Việt Nam",
+   "explain": "越南 đọc là Yuènán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，你是哪国人？",
+   "pinyin": "Dàwèi, nǐ shì nǎ guó rén?",
+   "vi": "David, bạn là người nước nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我是美国人。你是北京人吗？",
+   "pinyin": "Wǒ shì Měiguó rén. Nǐ shì Běijīng rén ma?",
+   "vi": "Mình là người Mỹ. Bạn là người Bắc Kinh à?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的同学小兰是越南人。",
+   "pinyin": "Wǒ de tóngxué Xiǎo Lán shì Yuènán rén.",
+   "vi": "Bạn học của mình, Tiểu Lan, là người Việt Nam."
+  }
+ ]
+}

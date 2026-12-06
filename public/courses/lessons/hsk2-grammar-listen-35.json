@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-35",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 35,
+ "title": "Đã đến rồi",
+ "desc": "Dùng 已经……了 để nói việc đã xảy ra và 还没……呢 để nói việc chưa xảy ra.",
+ "grammar": "已经……了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "mom": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "小兰，已经七点了，快起床！",
+   "pinyin": "Xiǎolán, yǐjīng qī diǎn le, kuài qǐchuáng!",
+   "vi": "Tiểu Lan, đã bảy giờ rồi, mau dậy đi!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，我已经起来了，在刷牙呢。",
+   "pinyin": "Māma, wǒ yǐjīng qǐlai le, zài shuāyá ne.",
+   "vi": "Mẹ ơi, con dậy rồi, đang đánh răng ạ."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "早饭已经做好了，快来吃吧。",
+   "pinyin": "Zǎofàn yǐjīng zuò hǎo le, kuài lái chī ba.",
+   "vi": "Bữa sáng đã làm xong rồi, mau đến ăn đi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "爸爸呢？",
+   "pinyin": "Bàba ne?",
+   "vi": "Bố đâu ạ?"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "他已经去公司了。你的作业写完了吗？",
+   "pinyin": "Tā yǐjīng qù gōngsī le. Nǐ de zuòyè xiě wán le ma?",
+   "vi": "Bố đã đi công ty rồi. Bài tập của con làm xong chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "已经写完了，昨天晚上就写完了。",
+   "pinyin": "Yǐjīng xiě wán le, zuótiān wǎnshang jiù xiě wán le.",
+   "vi": "Xong rồi ạ, tối qua đã làm xong."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "好。外面已经不下雨了，你骑车去吧。",
+   "pinyin": "Hǎo. Wàimian yǐjīng bú xià yǔ le, nǐ qí chē qù ba.",
+   "vi": "Được. Bên ngoài hết mưa rồi, con đạp xe đi nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "知道了。我走了！",
+   "pinyin": "Zhīdào le. Wǒ zǒu le!",
+   "vi": "Con biết rồi. Con đi đây!"
+  }
+ ],
+ "lecture": [
+  "已经 + V / adj + 了 = đã … rồi: 他已经去公司了.",
+  "Với thời gian, tuổi, số lượng: 已经七点了, 已经三年了.",
+  "已经 + 不 + V + 了 = đã không … nữa: 已经不下雨了 (đã tạnh mưa).",
+  "Phủ định: 还没(有) + V + (呢) = vẫn chưa …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã … rồi",
+   "formula": "S + 已经 + V / adj + 了",
+   "examples": [
+    {
+     "hanzi": "他已经走了。",
+     "pinyin": "Tā yǐjīng zǒu le.",
+     "vi": "Anh ấy đã đi rồi."
+    },
+    {
+     "hanzi": "已经十二点了。",
+     "pinyin": "Yǐjīng shí'èr diǎn le.",
+     "vi": "Đã mười hai giờ rồi."
+    }
+   ]
+  },
+  {
+   "title": "Vẫn chưa",
+   "formula": "S + 还没(有) + V (+ 呢)",
+   "examples": [
+    {
+     "hanzi": "我还没吃饭呢。",
+     "pinyin": "Wǒ hái méi chī fàn ne.",
+     "vi": "Tôi vẫn chưa ăn cơm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "起床 = rời giường; 起来 = dậy, đứng lên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "hanViet": "dĩ kinh",
+   "pos": "Phó từ",
+   "vi": "đã",
+   "example": {
+    "hanzi": "我已经知道了。",
+    "pinyin": "Wǒ yǐjīng zhīdào le.",
+    "vi": "Tôi đã biết rồi."
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "快起床！",
+    "pinyin": "Kuài qǐchuáng!",
+    "vi": "Mau dậy đi!"
+   }
+  },
+  {
+   "hanzi": "起来",
+   "pinyin": "qǐlai",
+   "hanViet": "khởi lai",
+   "pos": "Động từ",
+   "vi": "dậy, đứng lên",
+   "example": {
+    "hanzi": "你起来了吗？",
+    "pinyin": "Nǐ qǐlai le ma?",
+    "vi": "Bạn dậy chưa?"
+   }
+  },
+  {
+   "hanzi": "刷牙",
+   "pinyin": "shuāyá",
+   "hanViet": "loát nha",
+   "pos": "Động từ",
+   "vi": "đánh răng",
+   "example": {
+    "hanzi": "我在刷牙。",
+    "pinyin": "Wǒ zài shuāyá.",
+    "vi": "Tôi đang đánh răng."
+   }
+  },
+  {
+   "hanzi": "做好",
+   "pinyin": "zuò hǎo",
+   "hanViet": "tố hảo",
+   "pos": "Động từ",
+   "vi": "làm xong",
+   "example": {
+    "hanzi": "饭做好了。",
+    "pinyin": "Fàn zuò hǎo le.",
+    "vi": "Cơm nấu xong rồi."
+   }
+  },
+  {
+   "hanzi": "公司",
+   "pinyin": "gōngsī",
+   "hanViet": "công ty",
+   "pos": "Danh từ",
+   "vi": "công ty",
+   "example": {
+    "hanzi": "他在公司上班。",
+    "pinyin": "Tā zài gōngsī shàngbān.",
+    "vi": "Anh ấy làm ở công ty."
+   }
+  },
+  {
+   "hanzi": "骑车",
+   "pinyin": "qí chē",
+   "hanViet": "kỵ xa",
+   "pos": "Động từ",
+   "vi": "đạp xe",
+   "example": {
+    "hanzi": "我骑车上学。",
+    "pinyin": "Wǒ qí chē shàngxué.",
+    "vi": "Tôi đạp xe đi học."
+   }
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "hanViet": "tẩu",
+   "pos": "Động từ",
+   "vi": "đi, rời đi",
+   "example": {
+    "hanzi": "我先走了。",
+    "pinyin": "Wǒ xiān zǒu le.",
+    "vi": "Tôi đi trước nhé."
+   }
+  },
+  {
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "hanViet": "ni",
+   "pos": "Trợ từ",
+   "vi": "nhỉ, đâu (hỏi); đang",
+   "example": {
+    "hanzi": "妈妈呢？",
+    "pinyin": "Māma ne?",
+    "vi": "Mẹ đâu?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bố Tiểu Lan đang ở đâu?",
+   "audio": "他已经去公司了。",
+   "options": [
+    "Đã đi công ty",
+    "Đang ăn sáng",
+    "Đang ngủ"
+   ],
+   "answer": 0,
+   "explain": "已经去公司了 = đã đi công ty rồi."
+  },
+  {
+   "type": "choice",
+   "prompt": "骑车 nghĩa là gì?",
+   "options": [
+    "công ty",
+    "đã",
+    "thức dậy",
+    "đạp xe"
+   ],
+   "answer": 3,
+   "explain": "骑车 (qí chē): đạp xe."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他",
+   "after": "走了。",
+   "options": [
+    "已经",
+    "还没",
+    "正在"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy đã đi rồi.",
+   "explain": "已经 + V + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "还没",
+    "吃饭",
+    "呢"
+   ],
+   "vi": "Tôi vẫn chưa ăn cơm.",
+   "explain": "S + 还没 + V + 呢."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "呢",
+     "nhỉ"
+    ],
+    [
+     "骑车",
+     "đạp xe"
+    ],
+    [
+     "已经",
+     "đã"
+    ],
+    [
+     "起来",
+     "dậy"
+    ]
+   ],
+   "explain": "呢 nhỉ · 骑车 đạp xe · 已经 đã · 起来 dậy."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đã mười hai giờ rồi\" nói thế nào?",
+   "options": [
+    "已经十二点了。",
+    "十二点已经。",
+    "已经了十二点。"
+   ],
+   "answer": 0,
+   "explain": "已经 + thời gian + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "骑车",
+   "answer": "qí chē",
+   "vi": "đạp xe",
+   "explain": "骑车 đọc là qí chē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他已经去公司了。你的作业写完了吗？",
+   "pinyin": "Tā yǐjīng qù gōngsī le. Nǐ de zuòyè xiě wán le ma?",
+   "vi": "Bố đã đi công ty rồi. Bài tập của con làm xong chưa?"
+  }
+ ]
+}

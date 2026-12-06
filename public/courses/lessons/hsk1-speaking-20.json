@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-20",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 20,
+ "title": "Hỏi đường",
+ "desc": "Hỏi chỗ ở đâu và hiểu chỉ dẫn đơn giản.",
+ "grammar": "在哪儿",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "lr": {
+   "name": "路人",
+   "hanViet": "Người qua đường",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "请问，地铁站在哪儿？",
+   "pinyin": "Qǐngwèn, dìtiězhàn zài nǎr?",
+   "vi": "Xin hỏi, ga tàu điện ngầm ở đâu?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "一直往前走，在银行旁边。",
+   "pinyin": "Yìzhí wǎng qián zǒu, zài yínháng pángbiān.",
+   "vi": "Đi thẳng về phía trước, ở cạnh ngân hàng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "远不远？",
+   "pinyin": "Yuǎn bu yuǎn?",
+   "vi": "Có xa không?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "不远，走路五分钟。",
+   "pinyin": "Bù yuǎn, zǒu lù wǔ fēnzhōng.",
+   "vi": "Không xa, đi bộ năm phút."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "左边还是右边？",
+   "pinyin": "Zuǒbian háishi yòubian?",
+   "vi": "Bên trái hay bên phải?"
+  },
+  {
+   "speaker": "lr",
+   "hanzi": "右边。你看，就在那儿！",
+   "pinyin": "Yòubian. Nǐ kàn, jiù zài nàr!",
+   "vi": "Bên phải. Nhìn kìa, ngay đằng kia!"
+  }
+ ],
+ "lecture": [
+  "Hỏi chỗ: 请问，+ nơi + 在哪儿？",
+  "Chỉ đường: 一直往前走 (đi thẳng), 往左拐 (rẽ trái), 往右拐 (rẽ phải).",
+  "Vị trí: 在 + nơi + 旁边 / 前面 / 后面."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi nơi ở đâu",
+   "formula": "请问，N + 在哪儿？",
+   "examples": [
+    {
+     "hanzi": "请问，洗手间在哪儿？",
+     "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+     "vi": "Xin hỏi, nhà vệ sinh ở đâu?"
+    }
+   ]
+  },
+  {
+   "title": "Chỉ hướng",
+   "formula": "往 + 前 / 左 / 右 + 走 / 拐",
+   "examples": [
+    {
+     "hanzi": "往右拐。",
+     "pinyin": "Wǎng yòu guǎi.",
+     "vi": "Rẽ phải."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mở đầu bằng 请问 khi hỏi người lạ cho lịch sự."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请问",
+   "pinyin": "qǐngwèn",
+   "hanViet": "thỉnh vấn",
+   "pos": "Cụm từ",
+   "vi": "xin hỏi",
+   "example": {
+    "hanzi": "请问，你是谁？",
+    "pinyin": "Qǐngwèn, nǐ shì shéi?",
+    "vi": "Xin hỏi, bạn là ai?"
+   }
+  },
+  {
+   "hanzi": "地铁站",
+   "pinyin": "dìtiězhàn",
+   "hanViet": "địa thiết trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu điện ngầm",
+   "example": {
+    "hanzi": "地铁站很近。",
+    "pinyin": "Dìtiězhàn hěn jìn.",
+    "vi": "Ga tàu điện ngầm rất gần."
+   }
+  },
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "hanViet": "nhất trực",
+   "pos": "Phó từ",
+   "vi": "thẳng; suốt",
+   "example": {
+    "hanzi": "一直走。",
+    "pinyin": "Yìzhí zǒu.",
+    "vi": "Đi thẳng."
+   }
+  },
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "hanViet": "vãng",
+   "pos": "Giới từ",
+   "vi": "về phía",
+   "example": {
+    "hanzi": "往前走。",
+    "pinyin": "Wǎng qián zǒu.",
+    "vi": "Đi về phía trước."
+   }
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "hanViet": "bàng biên",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "在我旁边。",
+    "pinyin": "Zài wǒ pángbiān.",
+    "vi": "Ở cạnh tôi."
+   }
+  },
+  {
+   "hanzi": "左边",
+   "pinyin": "zuǒbian",
+   "hanViet": "tả biên",
+   "pos": "Danh từ",
+   "vi": "bên trái",
+   "example": {
+    "hanzi": "在左边。",
+    "pinyin": "Zài zuǒbian.",
+    "vi": "Ở bên trái."
+   }
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "hanViet": "hữu biên",
+   "pos": "Danh từ",
+   "vi": "bên phải",
+   "example": {
+    "hanzi": "在右边。",
+    "pinyin": "Zài yòubian.",
+    "vi": "Ở bên phải."
+   }
+  },
+  {
+   "hanzi": "拐",
+   "pinyin": "guǎi",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "rẽ",
+   "example": {
+    "hanzi": "往左拐。",
+    "pinyin": "Wǎng zuǒ guǎi.",
+    "vi": "Rẽ trái."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: ga tàu điện ngầm ở đâu?",
+   "audio": "一直往前走，在银行旁边。",
+   "options": [
+    "Cạnh ngân hàng",
+    "Sau bệnh viện",
+    "Trước trường học"
+   ],
+   "answer": 0,
+   "explain": "在银行旁边 = ở cạnh ngân hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "一直 nghĩa là gì?",
+   "options": [
+    "bên trái",
+    "thẳng",
+    "bên cạnh",
+    "bên phải"
+   ],
+   "answer": 1,
+   "explain": "一直 (yìzhí): thẳng; suốt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn tìm nhà vệ sinh ở trung tâm thương mại. Hỏi gì?",
+   "options": [
+    "请问，洗手间在哪儿？",
+    "请问，洗手间是什么？",
+    "请问，哪儿洗手间？"
+   ],
+   "answer": 0,
+   "explain": "N + 在哪儿？"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Rẽ trái\" nói thế nào?",
+   "options": [
+    "往右拐",
+    "往左拐",
+    "往前走"
+   ],
+   "answer": 1,
+   "explain": "左 = trái."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "左边",
+     "bên trái"
+    ],
+    [
+     "往",
+     "về phía"
+    ],
+    [
+     "拐",
+     "rẽ"
+    ],
+    [
+     "旁边",
+     "bên cạnh"
+    ]
+   ],
+   "explain": "左边 bên trái · 往 về phía · 拐 rẽ · 旁边 bên cạnh."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一直",
+    "往",
+    "前",
+    "走"
+   ],
+   "vi": "Đi thẳng về phía trước.",
+   "explain": "一直 + 往前 + 走."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一直",
+   "answer": "yìzhí",
+   "vi": "thẳng",
+   "explain": "一直 đọc là yìzhí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请问，地铁站在哪儿？",
+   "pinyin": "Qǐngwèn, dìtiězhàn zài nǎr?",
+   "vi": "Xin hỏi, ga tàu điện ngầm ở đâu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一直往前走，在银行旁边。",
+   "pinyin": "Yìzhí wǎng qián zǒu, zài yínháng pángbiān.",
+   "vi": "Đi thẳng về phía trước, ở cạnh ngân hàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "右边。你看，就在那儿！",
+   "pinyin": "Yòubian. Nǐ kàn, jiù zài nàr!",
+   "vi": "Bên phải. Nhìn kìa, ngay đằng kia!"
+  }
+ ]
+}

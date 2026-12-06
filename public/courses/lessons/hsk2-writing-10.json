@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-10",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 10,
+ "title": "Bộ Thảo 艹",
+ "desc": "Bộ 艹 (cỏ) liên quan đến cây cỏ; luyện chữ 草 花 茶 药.",
+ "grammar": "艹",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“艹”是草的意思，和植物有关系。",
+   "pinyin": "“艹” shì cǎo de yìsi, hé zhíwù yǒu guānxi.",
+   "vi": "艹 nghĩa là cỏ, liên quan đến thực vật."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“花、草、茶”都是植物，都有“艹”！",
+   "pinyin": "“Huā, cǎo, chá” dōu shì zhíwù, dōu yǒu “艹”!",
+   "vi": "\"花, 草, 茶\" đều là thực vật, đều có 艹!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“药”也有，以前的药很多是用草做的。",
+   "pinyin": "“Yào” yě yǒu, yǐqián de yào hěn duō shì yòng cǎo zuò de.",
+   "vi": "\"药\" cũng có, thuốc ngày xưa phần lớn làm từ cỏ cây."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“艹”有三笔，对吗？",
+   "pinyin": "“艹” yǒu sān bǐ, duì ma?",
+   "vi": "艹 có ba nét, đúng không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对：横、竖、竖。中间的横要长一点儿。",
+   "pinyin": "Duì: héng, shù, shù. Zhōngjiān de héng yào cháng yìdiǎnr.",
+   "vi": "Đúng: ngang, sổ, sổ. Nét ngang phải dài một chút."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我感冒了，喝了茶，吃了药，现在好多了。",
+   "pinyin": "Wǒ gǎnmào le, hē le chá, chī le yào, xiànzài hǎo duō le.",
+   "vi": "Em bị cảm, uống trà, uống thuốc, giờ đỡ nhiều rồi."
+  }
+ ],
+ "lecture": [
+  "艹 (thảo) 3 nét: 一 丨 丨.",
+  "草 (cỏ) = 艹 + 早 · 花 (hoa) = 艹 + 化 · 茶 (trà) = 艹 + 人 + 木 · 药 (thuốc) = 艹 + 约.",
+  "Nhiều tên rau quả có 艹: 菜 (rau), 苹果 (táo), 葡萄 (nho).",
+  "Đừng nhầm 艹 (3 nét) với ⺮ (6 nét)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 艹",
+   "formula": "草 · 花 · 茶 · 药",
+   "examples": [
+    {
+     "hanzi": "我喜欢喝茶。",
+     "pinyin": "Wǒ xǐhuan hē chá.",
+     "vi": "Tôi thích uống trà."
+    }
+   ]
+  },
+  {
+   "title": "Đỡ hơn nhiều",
+   "formula": "Adj + 多了",
+   "examples": [
+    {
+     "hanzi": "现在好多了。",
+     "pinyin": "Xiànzài hǎo duō le.",
+     "vi": "Bây giờ đỡ nhiều rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "花 còn là động từ \"tiêu (tiền, thời gian)\": 花钱, 花时间."
+ ],
+ "vocab": [
+  {
+   "hanzi": "草",
+   "pinyin": "cǎo",
+   "hanViet": "thảo",
+   "pos": "Danh từ",
+   "vi": "cỏ",
+   "example": {
+    "hanzi": "草地",
+    "pinyin": "cǎodì",
+    "vi": "bãi cỏ"
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Danh từ",
+   "vi": "hoa",
+   "example": {
+    "hanzi": "一朵花",
+    "pinyin": "yì duǒ huā",
+    "vi": "một bông hoa"
+   }
+  },
+  {
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "hanViet": "trà",
+   "pos": "Danh từ",
+   "vi": "trà",
+   "example": {
+    "hanzi": "喝茶",
+    "pinyin": "hē chá",
+    "vi": "uống trà"
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "吃药",
+    "pinyin": "chī yào",
+    "vi": "uống thuốc"
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "我感冒了。",
+    "pinyin": "Wǒ gǎnmào le.",
+    "vi": "Tôi bị cảm rồi."
+   }
+  },
+  {
+   "hanzi": "植物",
+   "pinyin": "zhíwù",
+   "hanViet": "thực vật",
+   "pos": "Danh từ",
+   "vi": "thực vật",
+   "example": {
+    "hanzi": "植物园",
+    "pinyin": "zhíwùyuán",
+    "vi": "vườn thực vật"
+   }
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "hanViet": "bình quả",
+   "pos": "Danh từ",
+   "vi": "táo",
+   "example": {
+    "hanzi": "吃苹果",
+    "pinyin": "chī píngguǒ",
+    "vi": "ăn táo"
+   }
+  },
+  {
+   "hanzi": "中间",
+   "pinyin": "zhōngjiān",
+   "hanViet": "trung gian",
+   "pos": "Danh từ",
+   "vi": "ở giữa",
+   "example": {
+    "hanzi": "在中间",
+    "pinyin": "zài zhōngjiān",
+    "vi": "ở giữa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "中间 nghĩa là gì?",
+   "options": [
+    "hoa",
+    "ở giữa",
+    "táo",
+    "thuốc"
+   ],
+   "answer": 1,
+   "explain": "中间 (zhōngjiān): ở giữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "艹 liên quan đến nghĩa gì?",
+   "options": [
+    "Cây cỏ",
+    "Tre",
+    "Nước"
+   ],
+   "answer": 0,
+   "explain": "艹 = cỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"thuốc\"?",
+   "options": [
+    "药",
+    "茶",
+    "草"
+   ],
+   "answer": 0,
+   "explain": "药 = thuốc."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "感冒",
+     "bị cảm"
+    ],
+    [
+     "茶",
+     "trà"
+    ],
+    [
+     "草",
+     "cỏ"
+    ],
+    [
+     "药",
+     "thuốc"
+    ]
+   ],
+   "explain": "感冒 bị cảm · 茶 trà · 草 cỏ · 药 thuốc."
+  },
+  {
+   "type": "choice",
+   "prompt": "草 gồm những phần nào?",
+   "options": [
+    "艹 + 早",
+    "艹 + 日",
+    "⺮ + 早"
+   ],
+   "answer": 0,
+   "explain": "草 = 艹 + 早."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我感冒了，要吃",
+   "after": "。",
+   "options": [
+    "药",
+    "茶",
+    "花"
+   ],
+   "answer": 0,
+   "vi": "Tôi bị cảm, phải uống thuốc.",
+   "explain": "吃药 = uống thuốc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "现在",
+    "好",
+    "多",
+    "了"
+   ],
+   "vi": "Bây giờ đỡ nhiều rồi.",
+   "explain": "Adj + 多了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "感冒",
+   "answer": "gǎnmào",
+   "vi": "bị cảm",
+   "explain": "感冒 đọc là gǎnmào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "苹果",
+   "answer": "píngguǒ",
+   "vi": "táo",
+   "explain": "苹果 đọc là píngguǒ."
+  }
+ ]
+}

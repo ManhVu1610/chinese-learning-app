@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-grammar-listen-37",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 37,
+ "title": "Chỉ",
+ "desc": "Phó từ 只 (chỉ) giới hạn số lượng, phạm vi; 只是 (chỉ là).",
+ "grammar": "只",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "sj": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sj",
+   "hanzi": "欢迎光临！您想买什么？",
+   "pinyin": "Huānyíng guānglín! Nín xiǎng mǎi shénme?",
+   "vi": "Chào mừng quý khách! Chị muốn mua gì?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我想买一件毛衣，可是我只有两百块钱。",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn máoyī, kěshì wǒ zhǐ yǒu liǎng bǎi kuài qián.",
+   "vi": "Tôi muốn mua một chiếc áo len, nhưng tôi chỉ có hai trăm tệ."
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "这件只要一百八十块，今天打折。",
+   "pinyin": "Zhè jiàn zhǐ yào yìbǎi bāshí kuài, jīntiān dǎzhé.",
+   "vi": "Chiếc này chỉ một trăm tám mươi tệ, hôm nay giảm giá."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "有别的颜色吗？",
+   "pinyin": "Yǒu bié de yánsè ma?",
+   "vi": "Có màu khác không?"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "只有白色和灰色两种。",
+   "pinyin": "Zhǐ yǒu báisè hé huīsè liǎng zhǒng.",
+   "vi": "Chỉ có hai màu trắng và xám."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我只是看看，先不买。",
+   "pinyin": "Wǒ zhǐshì kànkan, xiān bù mǎi.",
+   "vi": "Tôi chỉ xem thôi, chưa mua."
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "没关系，打折只到明天。",
+   "pinyin": "Méi guānxi, dǎzhé zhǐ dào míngtiān.",
+   "vi": "Không sao, giảm giá chỉ đến ngày mai."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好的，谢谢。明天我再来。",
+   "pinyin": "Hǎo de, xièxie. Míngtiān wǒ zài lái.",
+   "vi": "Vâng, cảm ơn. Mai tôi lại đến."
+  }
+ ],
+ "lecture": [
+  "只 + V: chỉ (只有两百块, 只要一百八十块).",
+  "只 đứng trước động từ, không đứng trước danh từ: 只有一个人, không nói 只一个人有.",
+  "只是: chỉ là, chẳng qua (我只是看看).",
+  "只 + 到/在 + thời gian/nơi: chỉ đến, chỉ ở."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giới hạn",
+   "formula": "S + 只 + V + (số lượng) + O",
+   "examples": [
+    {
+     "hanzi": "我只有十块钱。",
+     "pinyin": "Wǒ zhǐ yǒu shí kuài qián.",
+     "vi": "Tôi chỉ có mười tệ."
+    },
+    {
+     "hanzi": "他只喝茶，不喝咖啡。",
+     "pinyin": "Tā zhǐ hē chá, bù hē kāfēi.",
+     "vi": "Anh ấy chỉ uống trà, không uống cà phê."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ là",
+   "formula": "S + 只是 + V/N",
+   "examples": [
+    {
+     "hanzi": "我只是问问。",
+     "pinyin": "Wǒ zhǐshì wènwen.",
+     "vi": "Tôi chỉ hỏi thôi."
+    },
+    {
+     "hanzi": "他只是我的同学。",
+     "pinyin": "Tā zhǐshì wǒ de tóngxué.",
+     "vi": "Anh ấy chỉ là bạn học của tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "只要 (liên từ: chỉ cần) khác 只 + 要 (chỉ cần trả, chỉ lấy): 这件只要一百块."
+ ],
+ "vocab": [
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "只有一个",
+    "pinyin": "zhǐ yǒu yí ge",
+    "vi": "chỉ có một cái"
+   }
+  },
+  {
+   "hanzi": "光临",
+   "pinyin": "guānglín",
+   "hanViet": "quang lâm",
+   "pos": "Động từ",
+   "vi": "ghé thăm",
+   "example": {
+    "hanzi": "欢迎光临",
+    "pinyin": "huānyíng guānglín",
+    "vi": "chào mừng quý khách"
+   }
+  },
+  {
+   "hanzi": "毛衣",
+   "pinyin": "máoyī",
+   "hanViet": "mao y",
+   "pos": "Danh từ",
+   "vi": "áo len",
+   "example": {
+    "hanzi": "一件毛衣",
+    "pinyin": "yí jiàn máoyī",
+    "vi": "một chiếc áo len"
+   }
+  },
+  {
+   "hanzi": "打折",
+   "pinyin": "dǎzhé",
+   "hanViet": "đả chiết",
+   "pos": "Động từ",
+   "vi": "giảm giá",
+   "example": {
+    "hanzi": "打八折",
+    "pinyin": "dǎ bā zhé",
+    "vi": "giảm 20%"
+   }
+  },
+  {
+   "hanzi": "别的",
+   "pinyin": "bié de",
+   "hanViet": "biệt đích",
+   "pos": "Đại từ",
+   "vi": "khác",
+   "example": {
+    "hanzi": "别的颜色",
+    "pinyin": "bié de yánsè",
+    "vi": "màu khác"
+   }
+  },
+  {
+   "hanzi": "白色",
+   "pinyin": "báisè",
+   "hanViet": "bạch sắc",
+   "pos": "Danh từ",
+   "vi": "màu trắng",
+   "example": {
+    "hanzi": "白色的",
+    "pinyin": "báisè de",
+    "vi": "màu trắng"
+   }
+  },
+  {
+   "hanzi": "灰色",
+   "pinyin": "huīsè",
+   "hanViet": "hôi sắc",
+   "pos": "Danh từ",
+   "vi": "màu xám",
+   "example": {
+    "hanzi": "灰色的毛衣",
+    "pinyin": "huīsè de máoyī",
+    "vi": "áo len xám"
+   }
+  },
+  {
+   "hanzi": "种",
+   "pinyin": "zhǒng",
+   "hanViet": "chủng",
+   "pos": "Lượng từ",
+   "vi": "loại",
+   "example": {
+    "hanzi": "两种",
+    "pinyin": "liǎng zhǒng",
+    "vi": "hai loại"
+   }
+  },
+  {
+   "hanzi": "只是",
+   "pinyin": "zhǐshì",
+   "hanViet": "chỉ thị",
+   "pos": "Phó từ",
+   "vi": "chỉ là",
+   "example": {
+    "hanzi": "只是看看",
+    "pinyin": "zhǐshì kànkan",
+    "vi": "chỉ xem thôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Áo len có những màu nào?",
+   "audio": "只有白色和灰色两种。",
+   "options": [
+    "Trắng và xám",
+    "Đỏ và đen",
+    "Chỉ màu trắng"
+   ],
+   "answer": 0,
+   "explain": "只有白色和灰色."
+  },
+  {
+   "type": "choice",
+   "prompt": "打折 nghĩa là gì?",
+   "options": [
+    "giảm giá",
+    "khác",
+    "ghé thăm",
+    "chỉ là"
+   ],
+   "answer": 0,
+   "explain": "打折 (dǎzhé): giảm giá."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "有两百块钱。",
+   "options": [
+    "只",
+    "就",
+    "才"
+   ],
+   "answer": 0,
+   "vi": "Tôi chỉ có hai trăm tệ.",
+   "explain": "只 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "只",
+    "喝",
+    "茶"
+   ],
+   "vi": "Anh ấy chỉ uống trà.",
+   "explain": "只 + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "打折",
+     "giảm giá"
+    ],
+    [
+     "只",
+     "chỉ"
+    ],
+    [
+     "只是",
+     "chỉ là"
+    ],
+    [
+     "光临",
+     "ghé thăm"
+    ]
+   ],
+   "explain": "打折 giảm giá · 只 chỉ · 只是 chỉ là · 光临 ghé thăm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我只有一个妹妹。",
+    "我有只一个妹妹。",
+    "只我有一个妹妹。"
+   ],
+   "answer": 0,
+   "explain": "只 đứng trước động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "白色",
+   "answer": "báisè",
+   "vi": "màu trắng",
+   "explain": "白色 đọc là báisè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想买一件毛衣，可是我只有两百块钱。",
+   "pinyin": "Wǒ xiǎng mǎi yí jiàn máoyī, kěshì wǒ zhǐ yǒu liǎng bǎi kuài qián.",
+   "vi": "Tôi muốn mua một chiếc áo len, nhưng tôi chỉ có hai trăm tệ."
+  }
+ ]
+}

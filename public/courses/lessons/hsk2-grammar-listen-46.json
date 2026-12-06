@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-grammar-listen-46",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 46,
+ "title": "Trên bàn có quyển sách",
+ "desc": "Câu tồn tại với 有, 是, 在: nơi chốn có gì, vật ở đâu.",
+ "grammar": "有 · 是 · 在",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  },
+  "mom": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，我的汉语书在哪儿？",
+   "pinyin": "Māma, wǒ de Hànyǔ shū zài nǎr?",
+   "vi": "Mẹ ơi, sách tiếng Trung của con ở đâu ạ?"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "桌子上有一本书，是不是你的？",
+   "pinyin": "Zhuōzi shang yǒu yì běn shū, shì bu shì nǐ de?",
+   "vi": "Trên bàn có một quyển sách, có phải của con không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不是，桌子上的是爸爸的书。",
+   "pinyin": "Bú shì, zhuōzi shang de shì bàba de shū.",
+   "vi": "Không ạ, cái trên bàn là sách của bố."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你看看椅子下面。",
+   "pinyin": "Nǐ kànkan yǐzi xiàmiàn.",
+   "vi": "Con xem thử dưới ghế đi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "椅子下面是我的书包！书在书包里吗？",
+   "pinyin": "Yǐzi xiàmiàn shì wǒ de shūbāo! Shū zài shūbāo li ma?",
+   "vi": "Dưới ghế là cặp sách của con! Sách có trong cặp không nhỉ?"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你打开看看。",
+   "pinyin": "Nǐ dǎkāi kànkan.",
+   "vi": "Con mở ra xem."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "在这儿！书包里有我的书，还有一个苹果。",
+   "pinyin": "Zài zhèr! Shūbāo li yǒu wǒ de shū, hái yǒu yí ge píngguǒ.",
+   "vi": "Đây rồi! Trong cặp có sách của con, còn có một quả táo."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "苹果是昨天的，别吃了。",
+   "pinyin": "Píngguǒ shì zuótiān de, bié chī le.",
+   "vi": "Táo từ hôm qua đấy, đừng ăn nữa."
+  }
+ ],
+ "lecture": [
+  "Nơi chốn + 有 + vật: ở đâu có gì (chưa biết rõ là gì): 桌子上有一本书.",
+  "Nơi chốn + 是 + vật: ở đó là cái gì (biết chắc chỉ có thứ đó): 椅子下面是书包.",
+  "Vật + 在 + nơi chốn: vật xác định ở đâu: 书在书包里.",
+  "Danh từ nơi chốn thường thêm 上, 里, 下面: 桌子上, 书包里."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ở đâu có gì",
+   "formula": "Nơi chốn + 有 / 是 + vật",
+   "examples": [
+    {
+     "hanzi": "教室里有很多学生。",
+     "pinyin": "Jiàoshì li yǒu hěn duō xuésheng.",
+     "vi": "Trong lớp có nhiều học sinh."
+    },
+    {
+     "hanzi": "学校旁边是医院。",
+     "pinyin": "Xuéxiào pángbiān shì yīyuàn.",
+     "vi": "Bên cạnh trường là bệnh viện."
+    }
+   ]
+  },
+  {
+   "title": "Vật ở đâu",
+   "formula": "Vật + 在 + nơi chốn",
+   "examples": [
+    {
+     "hanzi": "手机在桌子上。",
+     "pinyin": "Shǒujī zài zhuōzi shang.",
+     "vi": "Điện thoại ở trên bàn."
+    },
+    {
+     "hanzi": "妈妈在厨房里。",
+     "pinyin": "Māma zài chúfáng li.",
+     "vi": "Mẹ ở trong bếp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 有 + vật xác định: 桌子上有我的手机 vẫn dùng được, nhưng hỏi vị trí thì dùng 在."
+ ],
+ "vocab": [
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "hanViet": "trác tử",
+   "pos": "Danh từ",
+   "vi": "cái bàn",
+   "example": {
+    "hanzi": "桌子上有杯子。",
+    "pinyin": "Zhuōzi shang yǒu bēizi.",
+    "vi": "Trên bàn có cái cốc."
+   }
+  },
+  {
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "hanViet": "ỷ tử",
+   "pos": "Danh từ",
+   "vi": "cái ghế",
+   "example": {
+    "hanzi": "请坐在椅子上。",
+    "pinyin": "Qǐng zuò zài yǐzi shang.",
+    "vi": "Mời ngồi lên ghế."
+   }
+  },
+  {
+   "hanzi": "下面",
+   "pinyin": "xiàmiàn",
+   "hanViet": "hạ diện",
+   "pos": "Danh từ",
+   "vi": "phía dưới",
+   "example": {
+    "hanzi": "桌子下面有一只猫。",
+    "pinyin": "Zhuōzi xiàmiàn yǒu yì zhī māo.",
+    "vi": "Dưới bàn có một con mèo."
+   }
+  },
+  {
+   "hanzi": "书包",
+   "pinyin": "shūbāo",
+   "hanViet": "thư bao",
+   "pos": "Danh từ",
+   "vi": "cặp sách",
+   "example": {
+    "hanzi": "我的书包很重。",
+    "pinyin": "Wǒ de shūbāo hěn zhòng.",
+    "vi": "Cặp của tôi rất nặng."
+   }
+  },
+  {
+   "hanzi": "打开",
+   "pinyin": "dǎkāi",
+   "hanViet": "đả khai",
+   "pos": "Động từ",
+   "vi": "mở ra",
+   "example": {
+    "hanzi": "请打开书。",
+    "pinyin": "Qǐng dǎkāi shū.",
+    "vi": "Mời mở sách ra."
+   }
+  },
+  {
+   "hanzi": "里",
+   "pinyin": "lǐ",
+   "hanViet": "lý",
+   "pos": "Danh từ",
+   "vi": "trong",
+   "example": {
+    "hanzi": "房间里有人。",
+    "pinyin": "Fángjiān li yǒu rén.",
+    "vi": "Trong phòng có người."
+   }
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "hanViet": "bàng biên",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "我家旁边是超市。",
+    "pinyin": "Wǒ jiā pángbiān shì chāoshì.",
+    "vi": "Cạnh nhà tôi là siêu thị."
+   }
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "hanViet": "bình quả",
+   "pos": "Danh từ",
+   "vi": "quả táo",
+   "example": {
+    "hanzi": "我想吃苹果。",
+    "pinyin": "Wǒ xiǎng chī píngguǒ.",
+    "vi": "Tôi muốn ăn táo."
+   }
+  },
+  {
+   "hanzi": "厨房",
+   "pinyin": "chúfáng",
+   "hanViet": "trù phòng",
+   "pos": "Danh từ",
+   "vi": "nhà bếp",
+   "example": {
+    "hanzi": "妈妈在厨房做饭。",
+    "pinyin": "Māma zài chúfáng zuòfàn.",
+    "vi": "Mẹ nấu cơm trong bếp."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Dưới ghế là gì?",
+   "audio": "椅子下面是我的书包！",
+   "options": [
+    "Cặp sách",
+    "Quyển sách",
+    "Quả táo"
+   ],
+   "answer": 0,
+   "explain": "椅子下面是书包 = dưới ghế là cặp sách."
+  },
+  {
+   "type": "choice",
+   "prompt": "里 nghĩa là gì?",
+   "options": [
+    "cái bàn",
+    "cặp sách",
+    "trong",
+    "cái ghế"
+   ],
+   "answer": 2,
+   "explain": "里 (lǐ): trong."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "手机",
+   "after": "桌子上。",
+   "options": [
+    "在",
+    "有",
+    "是"
+   ],
+   "answer": 0,
+   "vi": "Điện thoại ở trên bàn.",
+   "explain": "Vật xác định + 在 + nơi chốn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "教室",
+    "里",
+    "有",
+    "很多",
+    "学生"
+   ],
+   "vi": "Trong lớp có nhiều học sinh.",
+   "explain": "Nơi chốn + 有 + vật."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "桌子",
+     "cái bàn"
+    ],
+    [
+     "椅子",
+     "cái ghế"
+    ],
+    [
+     "厨房",
+     "nhà bếp"
+    ],
+    [
+     "苹果",
+     "quả táo"
+    ]
+   ],
+   "explain": "桌子 cái bàn · 椅子 cái ghế · 厨房 nhà bếp · 苹果 quả táo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "学校旁边是医院。",
+    "医院是学校旁边。",
+    "学校旁边在医院。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn + 是 + vật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "书包",
+   "answer": "shūbāo",
+   "vi": "cặp sách",
+   "explain": "书包 đọc là shūbāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在这儿！书包里有我的书，还有一个苹果。",
+   "pinyin": "Zài zhèr! Shūbāo li yǒu wǒ de shū, hái yǒu yí ge píngguǒ.",
+   "vi": "Đây rồi! Trong cặp có sách của con, còn có một quả táo."
+  }
+ ]
+}

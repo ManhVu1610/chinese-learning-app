@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-66",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 66,
+ "title": "Nghe: đặt vé du lịch",
+ "desc": "Luyện nghe đặt vé tàu, vé máy bay: ngày đi, giờ, giá vé, chỗ ngồi.",
+ "grammar": "订票",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "sp": {
+   "name": "售票员",
+   "hanViet": "Nhân viên bán vé",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "您好，我想订两张去西安的火车票。",
+   "pinyin": "Nín hǎo, wǒ xiǎng dìng liǎng zhāng qù Xī'ān de huǒchē piào.",
+   "vi": "Chào anh, tôi muốn đặt hai vé tàu đi Tây An."
+  },
+  {
+   "speaker": "sp",
+   "hanzi": "哪天走？",
+   "pinyin": "Nǎ tiān zǒu?",
+   "vi": "Ngày nào đi ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "下星期五，十月十八号。",
+   "pinyin": "Xià xīngqīwǔ, shí yuè shíbā hào.",
+   "vi": "Thứ sáu tuần sau, ngày mười tám tháng mười."
+  },
+  {
+   "speaker": "sp",
+   "hanzi": "有上午八点的高铁和晚上九点的卧铺。",
+   "pinyin": "Yǒu shàngwǔ bā diǎn de gāotiě hé wǎnshang jiǔ diǎn de wòpù.",
+   "vi": "Có tàu cao tốc tám giờ sáng và tàu giường nằm chín giờ tối."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "高铁要多长时间？票价多少？",
+   "pinyin": "Gāotiě yào duō cháng shíjiān? Piàojià duōshao?",
+   "vi": "Tàu cao tốc mất bao lâu? Giá vé bao nhiêu?"
+  },
+  {
+   "speaker": "sp",
+   "hanzi": "五个小时左右，二等座五百一十五块一张。",
+   "pinyin": "Wǔ ge xiǎoshí zuǒyòu, èr děng zuò wǔbǎi yīshíwǔ kuài yì zhāng.",
+   "vi": "Khoảng năm tiếng, ghế hạng hai năm trăm mười lăm tệ một vé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那就订高铁吧，最好两个座位在一起。",
+   "pinyin": "Nà jiù dìng gāotiě ba, zuìhǎo liǎng ge zuòwèi zài yìqǐ.",
+   "vi": "Vậy đặt tàu cao tốc đi, tốt nhất hai ghế ngồi cạnh nhau."
+  },
+  {
+   "speaker": "sp",
+   "hanzi": "好的，七车厢十二A和十二B。",
+   "pinyin": "Hǎo de, qī chēxiāng shí'èr A hé shí'èr B.",
+   "vi": "Được ạ, toa bảy, ghế 12A và 12B."
+  }
+ ],
+ "lecture": [
+  "Đặt vé: 订票, 买票, 往返票 (vé khứ hồi), 单程票 (vé một chiều).",
+  "Phương tiện: 火车, 高铁 (tàu cao tốc), 卧铺 (giường nằm), 飞机, 航班 (chuyến bay).",
+  "Chỗ ngồi: 车厢 (toa), 座位 (chỗ ngồi), 一等座/二等座 (hạng nhất/hạng hai).",
+  "Khi nghe, ghi lại ngày, giờ, giá và số ghế."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đặt vé",
+   "formula": "订 + số + 张 + 去…… + 的 + 票",
+   "examples": [
+    {
+     "hanzi": "我订一张去上海的机票。",
+     "pinyin": "Wǒ dìng yì zhāng qù Shànghǎi de jīpiào.",
+     "vi": "Tôi đặt một vé máy bay đi Thượng Hải."
+    },
+    {
+     "hanzi": "还有明天的票吗？",
+     "pinyin": "Hái yǒu míngtiān de piào ma?",
+     "vi": "Còn vé ngày mai không?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi thời gian, giá",
+   "formula": "要多长时间？ / 多少钱一张？",
+   "examples": [
+    {
+     "hanzi": "坐飞机要多长时间？",
+     "pinyin": "Zuò fēijī yào duō cháng shíjiān?",
+     "vi": "Đi máy bay mất bao lâu?"
+    },
+    {
+     "hanzi": "往返票多少钱？",
+     "pinyin": "Wǎngfǎn piào duōshao qián?",
+     "vi": "Vé khứ hồi bao nhiêu tiền?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "最好 + V: tốt nhất là…, dùng để nêu mong muốn lịch sự."
+ ],
+ "vocab": [
+  {
+   "hanzi": "订票",
+   "pinyin": "dìng piào",
+   "hanViet": "đính phiếu",
+   "pos": "Động từ",
+   "vi": "đặt vé",
+   "example": {
+    "hanzi": "在网上订票",
+    "pinyin": "zài wǎng shang dìng piào",
+    "vi": "đặt vé trên mạng"
+   }
+  },
+  {
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "hanViet": "hỏa xa",
+   "pos": "Danh từ",
+   "vi": "tàu hỏa",
+   "example": {
+    "hanzi": "坐火车",
+    "pinyin": "zuò huǒchē",
+    "vi": "đi tàu hỏa"
+   }
+  },
+  {
+   "hanzi": "高铁",
+   "pinyin": "gāotiě",
+   "hanViet": "cao thiết",
+   "pos": "Danh từ",
+   "vi": "tàu cao tốc",
+   "example": {
+    "hanzi": "坐高铁",
+    "pinyin": "zuò gāotiě",
+    "vi": "đi tàu cao tốc"
+   }
+  },
+  {
+   "hanzi": "卧铺",
+   "pinyin": "wòpù",
+   "hanViet": "ngọa phô",
+   "pos": "Danh từ",
+   "vi": "giường nằm (tàu)",
+   "example": {
+    "hanzi": "卧铺票",
+    "pinyin": "wòpù piào",
+    "vi": "vé giường nằm"
+   }
+  },
+  {
+   "hanzi": "票价",
+   "pinyin": "piàojià",
+   "hanViet": "phiếu giá",
+   "pos": "Danh từ",
+   "vi": "giá vé",
+   "example": {
+    "hanzi": "票价不贵",
+    "pinyin": "piàojià bú guì",
+    "vi": "giá vé không đắt"
+   }
+  },
+  {
+   "hanzi": "座位",
+   "pinyin": "zuòwèi",
+   "hanViet": "tọa vị",
+   "pos": "Danh từ",
+   "vi": "chỗ ngồi",
+   "example": {
+    "hanzi": "靠窗的座位",
+    "pinyin": "kào chuāng de zuòwèi",
+    "vi": "chỗ cạnh cửa sổ"
+   }
+  },
+  {
+   "hanzi": "车厢",
+   "pinyin": "chēxiāng",
+   "hanViet": "xa sương",
+   "pos": "Danh từ",
+   "vi": "toa xe",
+   "example": {
+    "hanzi": "七号车厢",
+    "pinyin": "qī hào chēxiāng",
+    "vi": "toa số bảy"
+   }
+  },
+  {
+   "hanzi": "往返",
+   "pinyin": "wǎngfǎn",
+   "hanViet": "vãng phản",
+   "pos": "Động từ",
+   "vi": "khứ hồi",
+   "example": {
+    "hanzi": "往返票",
+    "pinyin": "wǎngfǎn piào",
+    "vi": "vé khứ hồi"
+   }
+  },
+  {
+   "hanzi": "最好",
+   "pinyin": "zuìhǎo",
+   "hanViet": "tối hảo",
+   "pos": "Phó từ",
+   "vi": "tốt nhất là",
+   "example": {
+    "hanzi": "最好早点儿去",
+    "pinyin": "zuìhǎo zǎo diǎnr qù",
+    "vi": "tốt nhất nên đi sớm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tàu cao tốc đi Tây An mất bao lâu?",
+   "audio": "五个小时左右，二等座五百一十五块一张。",
+   "options": [
+    "Khoảng năm tiếng",
+    "Khoảng chín tiếng",
+    "Khoảng tám tiếng"
+   ],
+   "answer": 0,
+   "explain": "五个小时左右."
+  },
+  {
+   "type": "choice",
+   "prompt": "卧铺 nghĩa là gì?",
+   "options": [
+    "giá vé",
+    "tàu cao tốc",
+    "giường nằm (tàu)",
+    "tốt nhất là"
+   ],
+   "answer": 2,
+   "explain": "卧铺 (wòpù): giường nằm (tàu)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我想",
+   "after": "两张去西安的火车票。",
+   "options": [
+    "订",
+    "开",
+    "坐"
+   ],
+   "answer": 0,
+   "vi": "Tôi muốn đặt hai vé tàu đi Tây An.",
+   "explain": "订票: đặt vé."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "还",
+    "有",
+    "明天",
+    "的",
+    "票",
+    "吗"
+   ],
+   "vi": "Còn vé ngày mai không?",
+   "explain": "Hỏi còn vé."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "往返",
+     "khứ hồi"
+    ],
+    [
+     "高铁",
+     "tàu cao tốc"
+    ],
+    [
+     "票价",
+     "giá vé"
+    ],
+    [
+     "车厢",
+     "toa xe"
+    ]
+   ],
+   "explain": "往返 khứ hồi · 高铁 tàu cao tốc · 票价 giá vé · 车厢 toa xe."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na chọn chuyến nào?",
+   "options": [
+    "Tàu cao tốc 8 giờ sáng",
+    "Tàu giường nằm 9 giờ tối",
+    "Máy bay"
+   ],
+   "answer": 0,
+   "explain": "那就订高铁吧."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "卧铺",
+   "answer": "wòpù",
+   "vi": "giường nằm (tàu)",
+   "explain": "卧铺 đọc là wòpù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "五个小时左右，二等座五百一十五块一张。",
+   "pinyin": "Wǔ ge xiǎoshí zuǒyòu, èr děng zuò wǔbǎi yīshíwǔ kuài yì zhāng.",
+   "vi": "Khoảng năm tiếng, ghế hạng hai năm trăm mười lăm tệ một vé."
+  }
+ ]
+}

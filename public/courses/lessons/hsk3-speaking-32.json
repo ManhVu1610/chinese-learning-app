@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-32",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 32,
+ "title": "Gọi điện thoại",
+ "desc": "Gọi điện: chào, xưng tên, hỏi người cần gặp, nói mục đích và kết thúc cuộc gọi.",
+ "grammar": "喂",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  },
+  "ms": {
+   "name": "秘书",
+   "hanViet": "Thư ký",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ms",
+   "hanzi": "喂，您好，华星公司。",
+   "pinyin": "Wéi, nín hǎo, Huáxīng gōngsī.",
+   "vi": "A lô, xin chào, công ty Hoa Tinh."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "您好，我是东方大学的李华，请问王经理在吗？",
+   "pinyin": "Nín hǎo, wǒ shì Dōngfāng Dàxué de Lǐ Huá, qǐngwèn Wáng jīnglǐ zài ma?",
+   "vi": "Xin chào, tôi là Lý Hoa ở Đại học Đông Phương, xin hỏi giám đốc Vương có ở đó không?"
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "请稍等，我帮您转一下。……对不起，他的电话占线。",
+   "pinyin": "Qǐng shāo děng, wǒ bāng nín zhuǎn yíxià. …… Duìbuqǐ, tā de diànhuà zhànxiàn.",
+   "vi": "Xin đợi một chút, tôi chuyển máy cho anh. … Xin lỗi, máy ông ấy đang bận."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "没关系，我过十分钟再打过来。",
+   "pinyin": "Méi guānxi, wǒ guò shí fēnzhōng zài dǎ guòlai.",
+   "vi": "Không sao, mười phút nữa tôi gọi lại."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "您找他有什么事吗？我可以先记下来。",
+   "pinyin": "Nín zhǎo tā yǒu shénme shì ma? Wǒ kěyǐ xiān jì xiàlai.",
+   "vi": "Anh tìm ông ấy có việc gì không? Tôi có thể ghi lại trước."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "是关于下个月实习的事。",
+   "pinyin": "Shì guānyú xià ge yuè shíxí de shì.",
+   "vi": "Là việc liên quan đến kỳ thực tập tháng sau."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "好的，我会告诉他的。您的电话号码是多少？",
+   "pinyin": "Hǎo de, wǒ huì gàosu tā de. Nín de diànhuà hàomǎ shì duōshao?",
+   "vi": "Vâng, tôi sẽ báo ông ấy. Số điện thoại của anh là bao nhiêu?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "一五零一二三四五六七八。谢谢，再见！",
+   "pinyin": "Yāo wǔ líng yāo èr sān sì wǔ liù qī bā. Xièxie, zàijiàn!",
+   "vi": "150 1234 5678. Cảm ơn, tạm biệt!"
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 喂，您好 + 我是…… + 请问……在吗?",
+  "Khi người cần gặp không rảnh: 他不在 / 占线 / 在开会.",
+  "Nói mục đích: 是关于……的事 / 我想问一下…….",
+  "Kết thúc: 那我……再打 / 谢谢，再见 / 麻烦您了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tìm người",
+   "formula": "请问 + người + 在吗？/ 我找 + người",
+   "examples": [
+    {
+     "hanzi": "请问张老师在吗？",
+     "pinyin": "Qǐngwèn Zhāng lǎoshī zài ma?",
+     "vi": "Xin hỏi thầy Trương có ở đó không?"
+    },
+    {
+     "hanzi": "我找一下李经理。",
+     "pinyin": "Wǒ zhǎo yíxià Lǐ jīnglǐ.",
+     "vi": "Tôi muốn gặp giám đốc Lý."
+    }
+   ]
+  },
+  {
+   "title": "Gọi lại",
+   "formula": "我 + thời gian + 再打过来 / 请他给我回个电话",
+   "examples": [
+    {
+     "hanzi": "我一会儿再打过来。",
+     "pinyin": "Wǒ yíhuìr zài dǎ guòlai.",
+     "vi": "Lát nữa tôi gọi lại."
+    },
+    {
+     "hanzi": "请他给我回个电话。",
+     "pinyin": "Qǐng tā gěi wǒ huí ge diànhuà.",
+     "vi": "Nhờ anh ấy gọi lại cho tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "喂 khi nghe điện thoại thường đọc wéi (thanh 2) cho mềm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "hanViet": "uy",
+   "pos": "Thán từ",
+   "vi": "a lô",
+   "example": {
+    "hanzi": "喂，你好",
+    "pinyin": "wéi, nǐ hǎo",
+    "vi": "a lô, xin chào"
+   }
+  },
+  {
+   "hanzi": "稍等",
+   "pinyin": "shāo děng",
+   "hanViet": "sảo đẳng",
+   "pos": "Động từ",
+   "vi": "đợi một chút",
+   "example": {
+    "hanzi": "请稍等",
+    "pinyin": "qǐng shāo děng",
+    "vi": "xin đợi chút"
+   }
+  },
+  {
+   "hanzi": "转",
+   "pinyin": "zhuǎn",
+   "hanViet": "chuyển",
+   "pos": "Động từ",
+   "vi": "chuyển (máy)",
+   "example": {
+    "hanzi": "转电话",
+    "pinyin": "zhuǎn diànhuà",
+    "vi": "chuyển máy"
+   }
+  },
+  {
+   "hanzi": "占线",
+   "pinyin": "zhànxiàn",
+   "hanViet": "chiếm tuyến",
+   "pos": "Động từ",
+   "vi": "máy bận",
+   "example": {
+    "hanzi": "电话占线",
+    "pinyin": "diànhuà zhànxiàn",
+    "vi": "máy đang bận"
+   }
+  },
+  {
+   "hanzi": "关于",
+   "pinyin": "guānyú",
+   "hanViet": "quan vu",
+   "pos": "Giới từ",
+   "vi": "về, liên quan",
+   "example": {
+    "hanzi": "关于工作",
+    "pinyin": "guānyú gōngzuò",
+    "vi": "về công việc"
+   }
+  },
+  {
+   "hanzi": "回电话",
+   "pinyin": "huí diànhuà",
+   "hanViet": "hồi điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi lại",
+   "example": {
+    "hanzi": "给我回电话",
+    "pinyin": "gěi wǒ huí diànhuà",
+    "vi": "gọi lại cho tôi"
+   }
+  },
+  {
+   "hanzi": "经理",
+   "pinyin": "jīnglǐ",
+   "hanViet": "kinh lý",
+   "pos": "Danh từ",
+   "vi": "giám đốc",
+   "example": {
+    "hanzi": "王经理",
+    "pinyin": "Wáng jīnglǐ",
+    "vi": "giám đốc Vương"
+   }
+  },
+  {
+   "hanzi": "秘书",
+   "pinyin": "mìshū",
+   "hanViet": "bí thư",
+   "pos": "Danh từ",
+   "vi": "thư ký",
+   "example": {
+    "hanzi": "经理的秘书",
+    "pinyin": "jīnglǐ de mìshū",
+    "vi": "thư ký giám đốc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Lý Hoa không nói chuyện được với giám đốc?",
+   "audio": "对不起，他的电话占线。",
+   "options": [
+    "Máy bận",
+    "Ông ấy đi vắng",
+    "Ông ấy đang họp"
+   ],
+   "answer": 0,
+   "explain": "占线: máy bận."
+  },
+  {
+   "type": "choice",
+   "prompt": "稍等 nghĩa là gì?",
+   "options": [
+    "gọi lại",
+    "chuyển (máy)",
+    "a lô",
+    "đợi một chút"
+   ],
+   "answer": 3,
+   "explain": "稍等 (shāo děng): đợi một chút."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nhờ người kia gọi lại. Bạn nói gì?",
+   "options": [
+    "请他给我回个电话。",
+    "我给他回电话。",
+    "他电话回我。"
+   ],
+   "answer": 0,
+   "explain": "请他给我回个电话."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lý Hoa gọi về việc gì?",
+   "options": [
+    "Thực tập tháng sau",
+    "Phỏng vấn",
+    "Mua hàng"
+   ],
+   "answer": 0,
+   "explain": "关于下个月实习的事."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "转",
+     "chuyển (máy)"
+    ],
+    [
+     "秘书",
+     "thư ký"
+    ],
+    [
+     "喂",
+     "a lô"
+    ],
+    [
+     "经理",
+     "giám đốc"
+    ]
+   ],
+   "explain": "转 chuyển (máy) · 秘书 thư ký · 喂 a lô · 经理 giám đốc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请问",
+    "张老师",
+    "在",
+    "吗"
+   ],
+   "vi": "Xin hỏi thầy Trương có ở đó không?",
+   "explain": "Tìm người qua điện thoại."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "占线",
+   "answer": "zhànxiàn",
+   "vi": "máy bận",
+   "explain": "占线 đọc là zhànxiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "您好，我是东方大学的李华，请问王经理在吗？",
+   "pinyin": "Nín hǎo, wǒ shì Dōngfāng Dàxué de Lǐ Huá, qǐngwèn Wáng jīnglǐ zài ma?",
+   "vi": "Xin chào, tôi là Lý Hoa ở Đại học Đông Phương, xin hỏi giám đốc Vương có ở đó không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请稍等，我帮您转一下。……对不起，他的电话占线。",
+   "pinyin": "Qǐng shāo děng, wǒ bāng nín zhuǎn yíxià. …… Duìbuqǐ, tā de diànhuà zhànxiàn.",
+   "vi": "Xin đợi một chút, tôi chuyển máy cho anh. … Xin lỗi, máy ông ấy đang bận."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的，我会告诉他的。您的电话号码是多少？",
+   "pinyin": "Hǎo de, wǒ huì gàosu tā de. Nín de diànhuà hàomǎ shì duōshao?",
+   "vi": "Vâng, tôi sẽ báo ông ấy. Số điện thoại của anh là bao nhiêu?"
+  }
+ ]
+}

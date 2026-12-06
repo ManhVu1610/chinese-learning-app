@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-20",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 20,
+ "title": "Tuy mệt nhưng vui",
+ "desc": "Nói hai ý trái ngược với 虽然……但是 / 可是……",
+ "grammar": "虽然……但是……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "安娜，你在中国生活习惯吗？",
+   "pinyin": "Ānnà, nǐ zài Zhōngguó shēnghuó xíguàn ma?",
+   "vi": "An Na, bạn sống ở Trung Quốc quen chưa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "虽然有点儿难，但是我很喜欢。",
+   "pinyin": "Suīrán yǒudiǎnr nán, dànshì wǒ hěn xǐhuan.",
+   "vi": "Tuy hơi khó nhưng mình rất thích."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "哪儿难？",
+   "pinyin": "Nǎr nán?",
+   "vi": "Khó chỗ nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "中国菜虽然很好吃，但是太辣了。",
+   "pinyin": "Zhōngguó cài suīrán hěn hǎochī, dànshì tài là le.",
+   "vi": "Món Trung Quốc tuy rất ngon nhưng cay quá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "哈哈，我也是。学汉语累不累？",
+   "pinyin": "Hāha, wǒ yě shì. Xué Hànyǔ lèi bu lèi?",
+   "vi": "Haha, mình cũng vậy. Học tiếng Hán có mệt không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "虽然很累，可是每天都有进步。",
+   "pinyin": "Suīrán hěn lèi, kěshì měi tiān dōu yǒu jìnbù.",
+   "vi": "Tuy mệt nhưng ngày nào cũng tiến bộ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你的房间虽然小，但是很干净。",
+   "pinyin": "Nǐ de fángjiān suīrán xiǎo, dànshì hěn gānjìng.",
+   "vi": "Phòng bạn tuy nhỏ nhưng rất sạch."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢！我每天都打扫。",
+   "pinyin": "Xièxie! Wǒ měi tiān dōu dǎsǎo.",
+   "vi": "Cảm ơn! Ngày nào mình cũng dọn."
+  }
+ ],
+ "lecture": [
+  "虽然 A，但是 / 可是 B = tuy A nhưng B.",
+  "虽然 có thể đứng trước hoặc sau chủ ngữ: 虽然房间小… / 房间虽然小…",
+  "Có thể bỏ 虽然, chỉ dùng 但是: 我想去，但是没有时间.",
+  "Không ghép 虽然 với 所以."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tuy … nhưng …",
+   "formula": "(S) 虽然 + A，但是 / 可是 + B",
+   "examples": [
+    {
+     "hanzi": "虽然很贵，但是质量很好。",
+     "pinyin": "Suīrán hěn guì, dànshì zhìliàng hěn hǎo.",
+     "vi": "Tuy đắt nhưng chất lượng rất tốt."
+    },
+    {
+     "hanzi": "他虽然很忙，可是常常给家里打电话。",
+     "pinyin": "Tā suīrán hěn máng, kěshì chángcháng gěi jiā lǐ dǎ diànhuà.",
+     "vi": "Anh ấy tuy bận nhưng thường gọi điện về nhà."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ dùng vế sau",
+   "formula": "A，但是 B",
+   "examples": [
+    {
+     "hanzi": "我想去，但是没有时间。",
+     "pinyin": "Wǒ xiǎng qù, dànshì méiyǒu shíjiān.",
+     "vi": "Tôi muốn đi nhưng không có thời gian."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "累不累 là câu hỏi chính phản: mệt hay không mệt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "生活",
+   "pinyin": "shēnghuó",
+   "hanViet": "sinh hoạt",
+   "pos": "Động từ",
+   "vi": "sống, cuộc sống",
+   "example": {
+    "hanzi": "我在北京生活。",
+    "pinyin": "Wǒ zài Běijīng shēnghuó.",
+    "vi": "Tôi sống ở Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "习惯",
+   "pinyin": "xíguàn",
+   "hanViet": "tập quán",
+   "pos": "Động từ",
+   "vi": "quen",
+   "example": {
+    "hanzi": "我习惯了。",
+    "pinyin": "Wǒ xíguàn le.",
+    "vi": "Tôi quen rồi."
+   }
+  },
+  {
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "hanViet": "tuy nhiên",
+   "pos": "Liên từ",
+   "vi": "tuy",
+   "example": {
+    "hanzi": "虽然很冷，但是很漂亮。",
+    "pinyin": "Suīrán hěn lěng, dànshì hěn piàoliang.",
+    "vi": "Tuy lạnh nhưng rất đẹp."
+   }
+  },
+  {
+   "hanzi": "难",
+   "pinyin": "nán",
+   "hanViet": "nan",
+   "pos": "Tính từ",
+   "vi": "khó",
+   "example": {
+    "hanzi": "汉字很难。",
+    "pinyin": "Hànzì hěn nán.",
+    "vi": "Chữ Hán rất khó."
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "我不吃辣的。",
+    "pinyin": "Wǒ bù chī là de.",
+    "vi": "Tôi không ăn cay."
+   }
+  },
+  {
+   "hanzi": "可是",
+   "pinyin": "kěshì",
+   "hanViet": "khả thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "我想买，可是没钱。",
+    "pinyin": "Wǒ xiǎng mǎi, kěshì méi qián.",
+    "vi": "Tôi muốn mua nhưng không có tiền."
+   }
+  },
+  {
+   "hanzi": "进步",
+   "pinyin": "jìnbù",
+   "hanViet": "tiến bộ",
+   "pos": "Động từ",
+   "vi": "tiến bộ",
+   "example": {
+    "hanzi": "你进步很大。",
+    "pinyin": "Nǐ jìnbù hěn dà.",
+    "vi": "Bạn tiến bộ nhiều."
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch",
+   "example": {
+    "hanzi": "房间很干净。",
+    "pinyin": "Fángjiān hěn gānjìng.",
+    "vi": "Phòng rất sạch."
+   }
+  },
+  {
+   "hanzi": "打扫",
+   "pinyin": "dǎsǎo",
+   "hanViet": "đả tảo",
+   "pos": "Động từ",
+   "vi": "quét dọn",
+   "example": {
+    "hanzi": "我在打扫房间。",
+    "pinyin": "Wǒ zài dǎsǎo fángjiān.",
+    "vi": "Tôi đang dọn phòng."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na thấy món Trung Quốc thế nào?",
+   "audio": "中国菜虽然很好吃，但是太辣了。",
+   "options": [
+    "Ngon nhưng cay quá",
+    "Không ngon",
+    "Ngọt quá"
+   ],
+   "answer": 0,
+   "explain": "虽然好吃，但是太辣 = tuy ngon nhưng cay quá."
+  },
+  {
+   "type": "choice",
+   "prompt": "虽然 nghĩa là gì?",
+   "options": [
+    "quét dọn",
+    "cay",
+    "khó",
+    "tuy"
+   ],
+   "answer": 3,
+   "explain": "虽然 (suīrán): tuy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "虽然很累，",
+   "after": "每天都有进步。",
+   "options": [
+    "但是",
+    "所以",
+    "因为"
+   ],
+   "answer": 0,
+   "vi": "Tuy mệt nhưng ngày nào cũng tiến bộ.",
+   "explain": "虽然 … 但是 …"
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "虽然",
+    "很贵",
+    "但是",
+    "很好吃"
+   ],
+   "vi": "Tuy đắt nhưng rất ngon.",
+   "explain": "虽然 A，但是 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "打扫",
+     "quét dọn"
+    ],
+    [
+     "可是",
+     "nhưng"
+    ],
+    [
+     "难",
+     "khó"
+    ],
+    [
+     "干净",
+     "sạch"
+    ]
+   ],
+   "explain": "打扫 quét dọn · 可是 nhưng · 难 khó · 干净 sạch."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "虽然下雨，但是他来了。",
+    "虽然下雨，所以他来了。",
+    "因为下雨，但是他来了。"
+   ],
+   "answer": 0,
+   "explain": "虽然 đi với 但是, không đi với 所以."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "虽然",
+   "answer": "suīrán",
+   "vi": "tuy",
+   "explain": "虽然 đọc là suīrán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "中国菜虽然很好吃，但是太辣了。",
+   "pinyin": "Zhōngguó cài suīrán hěn hǎochī, dànshì tài là le.",
+   "vi": "Món Trung Quốc tuy rất ngon nhưng cay quá."
+  }
+ ]
+}

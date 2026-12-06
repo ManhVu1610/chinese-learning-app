@@ -1,0 +1,327 @@
+{
+ "id": "hsk1-grammar-listen-12",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 12,
+ "title": "Mua trái cây",
+ "desc": "Hỏi giá, mặc cả nhẹ và trả tiền khi mua trái cây.",
+ "grammar": "多少钱",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "mai": {
+   "name": "卖水果的",
+   "hanViet": "Người bán hoa quả",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "你好，苹果多少钱一斤？",
+   "pinyin": "Nǐ hǎo, píngguǒ duōshao qián yì jīn?",
+   "vi": "Chào cô, táo bao nhiêu tiền một cân?"
+  },
+  {
+   "speaker": "mai",
+   "hanzi": "十块钱一斤。",
+   "pinyin": "Shí kuài qián yì jīn.",
+   "vi": "Mười tệ một cân."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太贵了！八块，可以吗？",
+   "pinyin": "Tài guì le! Bā kuài, kěyǐ ma?",
+   "vi": "Đắt quá! Tám tệ được không?"
+  },
+  {
+   "speaker": "mai",
+   "hanzi": "九块吧。你要几斤？",
+   "pinyin": "Jiǔ kuài ba. Nǐ yào jǐ jīn?",
+   "vi": "Chín tệ nhé. Cháu lấy mấy cân?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我要两斤。香蕉呢？",
+   "pinyin": "Wǒ yào liǎng jīn. Xiāngjiāo ne?",
+   "vi": "Cháu lấy hai cân. Còn chuối?"
+  },
+  {
+   "speaker": "mai",
+   "hanzi": "香蕉五块一斤。",
+   "pinyin": "Xiāngjiāo wǔ kuài yì jīn.",
+   "vi": "Chuối năm tệ một cân."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "也要一斤。一共多少钱？",
+   "pinyin": "Yě yào yì jīn. Yígòng duōshao qián?",
+   "vi": "Cũng lấy một cân. Tổng cộng bao nhiêu tiền?"
+  },
+  {
+   "speaker": "mai",
+   "hanzi": "一共二十三块。",
+   "pinyin": "Yígòng èrshísān kuài.",
+   "vi": "Tổng cộng hai mươi ba tệ."
+  }
+ ],
+ "lecture": [
+  "Hỏi giá: … 多少钱？ hoặc 多少钱一斤？ (bao nhiêu tiền một cân).",
+  "Tiền Trung Quốc: khi nói dùng 块 (kuài), khi viết là 元 (yuán).",
+  "斤 (jīn) là cân Trung Quốc, bằng 500 gam.",
+  "太…了 nghĩa là \"quá…\": 太贵了 = đắt quá."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giá",
+   "formula": "N + 多少钱（一 + lượng từ）？",
+   "examples": [
+    {
+     "hanzi": "苹果多少钱一斤？",
+     "pinyin": "Píngguǒ duōshao qián yì jīn?",
+     "vi": "Táo bao nhiêu tiền một cân?"
+    },
+    {
+     "hanzi": "这本书多少钱？",
+     "pinyin": "Zhè běn shū duōshao qián?",
+     "vi": "Quyển sách này bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "title": "Nói giá",
+   "formula": "số + 块（钱）",
+   "examples": [
+    {
+     "hanzi": "十块钱一斤。",
+     "pinyin": "Shí kuài qián yì jīn.",
+     "vi": "Mười tệ một cân."
+    },
+    {
+     "hanzi": "一共二十三块。",
+     "pinyin": "Yígòng èrshísān kuài.",
+     "vi": "Tổng cộng hai mươi ba tệ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "多少 hỏi số không giới hạn; 几 chỉ hỏi số nhỏ, nên hỏi giá dùng 多少钱.",
+  "块 là cách nói thường ngày; trên bảng giá ghi 元."
+ ],
+ "vocab": [
+  {
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "hanViet": "đa thiểu",
+   "pos": "Đại từ",
+   "vi": "bao nhiêu",
+   "example": {
+    "hanzi": "多少钱？",
+    "pinyin": "Duōshao qián?",
+    "vi": "Bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "hanViet": "tiền",
+   "pos": "Danh từ",
+   "vi": "tiền",
+   "example": {
+    "hanzi": "我没有钱。",
+    "pinyin": "Wǒ méiyǒu qián.",
+    "vi": "Tôi không có tiền."
+   }
+  },
+  {
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "hanViet": "khối",
+   "pos": "Lượng từ",
+   "vi": "đồng, tệ (khẩu ngữ)",
+   "example": {
+    "hanzi": "十块钱",
+    "pinyin": "shí kuài qián",
+    "vi": "mười tệ"
+   }
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "hanViet": "bình quả",
+   "pos": "Danh từ",
+   "vi": "quả táo",
+   "example": {
+    "hanzi": "我喜欢吃苹果。",
+    "pinyin": "Wǒ xǐhuan chī píngguǒ.",
+    "vi": "Tôi thích ăn táo."
+   }
+  },
+  {
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "hanViet": "hương tiêu",
+   "pos": "Danh từ",
+   "vi": "quả chuối",
+   "example": {
+    "hanzi": "香蕉很便宜。",
+    "pinyin": "Xiāngjiāo hěn piányi.",
+    "vi": "Chuối rất rẻ."
+   }
+  },
+  {
+   "hanzi": "斤",
+   "pinyin": "jīn",
+   "hanViet": "cân",
+   "pos": "Lượng từ",
+   "vi": "cân (500 g)",
+   "example": {
+    "hanzi": "两斤苹果",
+    "pinyin": "liǎng jīn píngguǒ",
+    "vi": "hai cân táo"
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了！",
+    "pinyin": "Tài guì le!",
+    "vi": "Đắt quá!"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共多少钱？",
+    "pinyin": "Yígòng duōshao qián?",
+    "vi": "Tổng cộng bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "hanViet": "khả dĩ",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể, được",
+   "example": {
+    "hanzi": "八块可以吗？",
+    "pinyin": "Bā kuài kěyǐ ma?",
+    "vi": "Tám tệ được không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn giá bạn nghe được",
+   "audio": "十块钱一斤。",
+   "options": [
+    "10 tệ một cân",
+    "4 tệ một cân",
+    "10 tệ hai cân"
+   ],
+   "answer": 0,
+   "explain": "十块钱一斤 = mười tệ một cân."
+  },
+  {
+   "type": "choice",
+   "prompt": "钱 nghĩa là gì?",
+   "options": [
+    "đắt",
+    "có thể",
+    "tiền",
+    "quả táo"
+   ],
+   "answer": 2,
+   "explain": "钱 (qián): tiền."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để hỏi giá",
+   "before": "这个",
+   "after": "钱？",
+   "options": [
+    "多少",
+    "几",
+    "什么"
+   ],
+   "answer": 0,
+   "vi": "Cái này bao nhiêu tiền?",
+   "explain": "Hỏi giá dùng 多少钱."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "苹果",
+    "多少钱",
+    "一斤"
+   ],
+   "vi": "Táo bao nhiêu tiền một cân?",
+   "explain": "N + 多少钱 + 一斤."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "斤",
+     "cân (500 g)"
+    ],
+    [
+     "一共",
+     "tổng cộng"
+    ],
+    [
+     "贵",
+     "đắt"
+    ],
+    [
+     "香蕉",
+     "quả chuối"
+    ]
+   ],
+   "explain": "斤 cân (500 g) · 一共 tổng cộng · 贵 đắt · 香蕉 quả chuối."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đắt quá!\" nói thế nào?",
+   "options": [
+    "太贵了！",
+    "很贵吗？",
+    "贵太了！"
+   ],
+   "answer": 0,
+   "explain": "Cấu trúc 太 + tính từ + 了 diễn tả \"quá…\"."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一共",
+   "answer": "yígòng",
+   "vi": "tổng cộng",
+   "explain": "一共 đọc là yígòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，苹果多少钱一斤？",
+   "pinyin": "Nǐ hǎo, píngguǒ duōshao qián yì jīn?",
+   "vi": "Chào cô, táo bao nhiêu tiền một cân?"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-19",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 19,
+ "title": "Bộ Thổ 土",
+ "desc": "Viết các chữ có bộ 土 về đất, nơi chốn và phân biệt 土 với 士.",
+ "grammar": "土",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“土”是地上的土，上面短，下面长。",
+   "pinyin": "“Tǔ” shì dì shang de tǔ, shàngmian duǎn, xiàmian cháng.",
+   "vi": "\"Thổ\" là đất trên mặt đất, nét trên ngắn, nét dưới dài."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "反过来是“士”吗？",
+   "pinyin": "Fǎn guòlai shì “shì” ma?",
+   "vi": "Ngược lại là chữ \"sĩ\" ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，上面长下面短是“士”。“地”左边是“土”。",
+   "pinyin": "Duì, shàngmian cháng xiàmian duǎn shì “shì”. “Dì” zuǒbian shì “tǔ”.",
+   "vi": "Đúng, trên dài dưới ngắn là \"sĩ\". Bên trái chữ \"địa\" là \"thổ\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“坐”是两个人坐在土上！",
+   "pinyin": "“Zuò” shì liǎng ge rén zuò zài tǔ shang!",
+   "vi": "\"Tọa\" là hai người ngồi trên đất!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“在”、“块”、“机场”的“场”也有“土”。",
+   "pinyin": "Hěn hǎo. “Zài”, “kuài”, “jīchǎng” de “chǎng” yě yǒu “tǔ”.",
+   "vi": "Rất tốt. \"Tại\", \"khối\", \"trường\" trong sân bay cũng có \"thổ\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我明天去机场，这个地方我不认识，要看地图。",
+   "pinyin": "Wǒ míngtiān qù jīchǎng, zhège dìfang wǒ bú rènshi, yào kàn dìtú.",
+   "vi": "Mai em ra sân bay, chỗ này em không biết, phải xem bản đồ."
+  }
+ ],
+ "lecture": [
+  "Bộ 土 (thổ) = đất, viết 3 nét: ngang ngắn, sổ, ngang dài.",
+  "土 (trên ngắn, dưới dài) khác 士 (trên dài, dưới ngắn).",
+  "土 bên trái viết hẹp, nét cuối thành nét hất: 地, 块, 场, 城.",
+  "坐 = 人 + 人 + 土: hai người ngồi trên đất."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đất bên trái",
+   "formula": "土 + phần phải",
+   "examples": [
+    {
+     "hanzi": "地方",
+     "pinyin": "dìfang",
+     "vi": "nơi, chỗ"
+    },
+    {
+     "hanzi": "机场",
+     "pinyin": "jīchǎng",
+     "vi": "sân bay"
+    }
+   ]
+  },
+  {
+   "title": "Ghép nghĩa",
+   "formula": "人 + 人 + 土 = 坐",
+   "examples": [
+    {
+     "hanzi": "坐",
+     "pinyin": "zuò",
+     "vi": "ngồi"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chữ 在 cũng có 土 ở góc dưới: viết ngang, phẩy, sổ, rồi mới đến 土."
+ ],
+ "vocab": [
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "hanViet": "địa phương",
+   "pos": "Danh từ",
+   "vi": "nơi, chỗ",
+   "example": {
+    "hanzi": "什么地方",
+    "pinyin": "shénme dìfang",
+    "vi": "chỗ nào"
+   }
+  },
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "hanViet": "tại",
+   "pos": "Giới từ",
+   "vi": "ở",
+   "example": {
+    "hanzi": "在家",
+    "pinyin": "zài jiā",
+    "vi": "ở nhà"
+   }
+  },
+  {
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "pos": "Động từ",
+   "vi": "ngồi; đi (xe)",
+   "example": {
+    "hanzi": "请坐",
+    "pinyin": "qǐng zuò",
+    "vi": "mời ngồi"
+   }
+  },
+  {
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "hanViet": "khối",
+   "pos": "Lượng từ",
+   "vi": "đồng (tiền); miếng",
+   "example": {
+    "hanzi": "十块钱",
+    "pinyin": "shí kuài qián",
+    "vi": "mười tệ"
+   }
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "hanViet": "cơ trường",
+   "pos": "Danh từ",
+   "vi": "sân bay",
+   "example": {
+    "hanzi": "去机场",
+    "pinyin": "qù jīchǎng",
+    "vi": "ra sân bay"
+   }
+  },
+  {
+   "hanzi": "地图",
+   "pinyin": "dìtú",
+   "hanViet": "địa đồ",
+   "pos": "Danh từ",
+   "vi": "bản đồ",
+   "example": {
+    "hanzi": "看地图",
+    "pinyin": "kàn dìtú",
+    "vi": "xem bản đồ"
+   }
+  },
+  {
+   "hanzi": "城市",
+   "pinyin": "chéngshì",
+   "hanViet": "thành thị",
+   "pos": "Danh từ",
+   "vi": "thành phố",
+   "example": {
+    "hanzi": "大城市",
+    "pinyin": "dà chéngshì",
+    "vi": "thành phố lớn"
+   }
+  },
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "hanViet": "địa thiết",
+   "pos": "Danh từ",
+   "vi": "tàu điện ngầm",
+   "example": {
+    "hanzi": "坐地铁",
+    "pinyin": "zuò dìtiě",
+    "vi": "đi tàu điện ngầm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "地图 nghĩa là gì?",
+   "options": [
+    "tàu điện ngầm",
+    "thành phố",
+    "bản đồ",
+    "nơi"
+   ],
+   "answer": 2,
+   "explain": "地图 (dìtú): bản đồ."
+  },
+  {
+   "type": "choice",
+   "prompt": "土 và 士 khác nhau thế nào?",
+   "options": [
+    "土 có nét dưới dài hơn",
+    "土 có nét trên dài hơn",
+    "Giống hệt nhau"
+   ],
+   "answer": 0,
+   "explain": "土 trên ngắn dưới dài; 士 trên dài dưới ngắn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 土 bên trái?",
+   "options": [
+    "地",
+    "他",
+    "池"
+   ],
+   "answer": 0,
+   "explain": "地 = 土 + 也; 他 có 亻; 池 có 氵."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "地铁",
+     "tàu điện ngầm"
+    ],
+    [
+     "块",
+     "đồng (tiền)"
+    ],
+    [
+     "地图",
+     "bản đồ"
+    ],
+    [
+     "机场",
+     "sân bay"
+    ]
+   ],
+   "explain": "地铁 tàu điện ngầm · 块 đồng (tiền) · 地图 bản đồ · 机场 sân bay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 坐 có mấy chữ 人?",
+   "options": [
+    "Một",
+    "Hai",
+    "Ba"
+   ],
+   "answer": 1,
+   "explain": "坐 = 人 + 人 + 土."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请",
+   "after": "。",
+   "options": [
+    "坐",
+    "座",
+    "做"
+   ],
+   "answer": 0,
+   "vi": "Mời ngồi.",
+   "explain": "坐 = ngồi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "在",
+    "哪个",
+    "城市"
+   ],
+   "vi": "Bạn ở thành phố nào?",
+   "explain": "你在哪个城市？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "城市",
+   "answer": "chéngshì",
+   "vi": "thành phố",
+   "explain": "城市 đọc là chéngshì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "机场",
+   "answer": "jīchǎng",
+   "vi": "sân bay",
+   "explain": "机场 đọc là jīchǎng."
+  }
+ ]
+}

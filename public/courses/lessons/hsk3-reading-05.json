@@ -1,0 +1,320 @@
+{
+ "id": "hsk3-reading-05",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 5,
+ "title": "Đánh giá quán ăn",
+ "desc": "Đọc các bình luận đánh giá nhà hàng trên mạng: khen, chê, gợi ý và chấm điểm.",
+ "grammar": "好评",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "p1": {
+   "name": "顾客甲",
+   "hanViet": "Khách A",
+   "color": "sky"
+  },
+  "p2": {
+   "name": "顾客乙",
+   "hanViet": "Khách B",
+   "color": "coral"
+  },
+  "p3": {
+   "name": "顾客丙",
+   "hanViet": "Khách C",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "p1",
+   "hanzi": "这家饭馆的环境很好，又干净又安静，很适合跟家人一起来。",
+   "pinyin": "Zhè jiā fànguǎn de huánjìng hěn hǎo, yòu gānjìng yòu ānjìng, hěn shìhé gēn jiārén yìqǐ lái.",
+   "vi": "Không gian quán này rất tốt, vừa sạch vừa yên tĩnh, rất hợp đến cùng gia đình."
+  },
+  {
+   "speaker": "p1",
+   "hanzi": "他们的烤鸭特别好吃，皮很脆，肉也不油。五星好评！",
+   "pinyin": "Tāmen de kǎoyā tèbié hǎochī, pí hěn cuì, ròu yě bù yóu. Wǔ xīng hǎopíng!",
+   "vi": "Vịt quay ở đây rất ngon, da giòn, thịt cũng không ngấy. Đánh giá năm sao!"
+  },
+  {
+   "speaker": "p2",
+   "hanzi": "菜的味道还可以，但是上菜太慢了，我们等了快一个小时。",
+   "pinyin": "Cài de wèidao hái kěyǐ, dànshì shàng cài tài màn le, wǒmen děng le kuài yí ge xiǎoshí.",
+   "vi": "Vị món ăn tạm được, nhưng lên món chậm quá, chúng tôi đợi gần một tiếng."
+  },
+  {
+   "speaker": "p2",
+   "hanzi": "服务员的态度也一般。给三星吧。",
+   "pinyin": "Fúwùyuán de tàidu yě yìbān. Gěi sān xīng ba.",
+   "vi": "Thái độ phục vụ cũng bình thường. Cho ba sao thôi."
+  },
+  {
+   "speaker": "p3",
+   "hanzi": "价格比别的饭馆贵一点儿，不过菜量很大，三个人点四个菜就够了。",
+   "pinyin": "Jiàgé bǐ bié de fànguǎn guì yìdiǎnr, búguò cài liàng hěn dà, sān ge rén diǎn sì ge cài jiù gòu le.",
+   "vi": "Giá đắt hơn quán khác một chút, nhưng món nhiều, ba người gọi bốn món là đủ."
+  },
+  {
+   "speaker": "p3",
+   "hanzi": "建议大家周末早点儿去，晚上六点以后人特别多，常常要排队。",
+   "pinyin": "Jiànyì dàjiā zhōumò zǎo diǎnr qù, wǎnshang liù diǎn yǐhòu rén tèbié duō, chángcháng yào pái duì.",
+   "vi": "Khuyên mọi người cuối tuần đi sớm, sau sáu giờ tối rất đông người, thường phải xếp hàng."
+  },
+  {
+   "speaker": "p3",
+   "hanzi": "停车也不太方便，最好坐地铁去。",
+   "pinyin": "Tíng chē yě bú tài fāngbiàn, zuìhǎo zuò dìtiě qù.",
+   "vi": "Đỗ xe cũng không tiện lắm, tốt nhất đi tàu điện ngầm."
+  },
+  {
+   "speaker": "p3",
+   "hanzi": "总的来说，我还会再来的。四星。",
+   "pinyin": "Zǒng de lái shuō, wǒ hái huì zài lái de. Sì xīng.",
+   "vi": "Nhìn chung, tôi sẽ còn quay lại. Bốn sao."
+  }
+ ],
+ "lecture": [
+  "Bình luận thường gồm: 环境, 味道, 服务, 价格 + điểm sao.",
+  "Khen: 特别好吃, 好评, 很适合……; chê: 太慢了, 一般, 不太方便.",
+  "Gợi ý: 建议大家…… / 最好…….",
+  "总的来说 = nhìn chung, dùng để kết luận."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đánh giá cân bằng",
+   "formula": "……还可以，但是/不过……",
+   "examples": [
+    {
+     "hanzi": "房间不大，不过很干净。",
+     "pinyin": "Fángjiān bú dà, búguò hěn gānjìng.",
+     "vi": "Phòng không to, nhưng rất sạch."
+    },
+    {
+     "hanzi": "价格有点儿贵，但是质量很好。",
+     "pinyin": "Jiàgé yǒudiǎnr guì, dànshì zhìliàng hěn hǎo.",
+     "vi": "Giá hơi đắt, nhưng chất lượng tốt."
+    }
+   ]
+  },
+  {
+   "title": "Kết luận",
+   "formula": "总的来说，……",
+   "examples": [
+    {
+     "hanzi": "总的来说，这次旅行很成功。",
+     "pinyin": "Zǒng de lái shuō, zhè cì lǚxíng hěn chénggōng.",
+     "vi": "Nhìn chung, chuyến đi lần này rất thành công."
+    },
+    {
+     "hanzi": "总的来说，我很满意。",
+     "pinyin": "Zǒng de lái shuō, wǒ hěn mǎnyì.",
+     "vi": "Nhìn chung, tôi rất hài lòng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "快一个小时 = gần một tiếng (快 = sắp, gần)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "hanViet": "phạn quán",
+   "pos": "Danh từ",
+   "vi": "quán ăn",
+   "example": {
+    "hanzi": "一家饭馆",
+    "pinyin": "yì jiā fànguǎn",
+    "vi": "một quán ăn"
+   }
+  },
+  {
+   "hanzi": "环境",
+   "pinyin": "huánjìng",
+   "hanViet": "hoàn cảnh",
+   "pos": "Danh từ",
+   "vi": "môi trường, không gian",
+   "example": {
+    "hanzi": "环境很好",
+    "pinyin": "huánjìng hěn hǎo",
+    "vi": "không gian đẹp"
+   }
+  },
+  {
+   "hanzi": "烤鸭",
+   "pinyin": "kǎoyā",
+   "hanViet": "khảo áp",
+   "pos": "Danh từ",
+   "vi": "vịt quay",
+   "example": {
+    "hanzi": "北京烤鸭",
+    "pinyin": "Běijīng kǎoyā",
+    "vi": "vịt quay Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "味道",
+   "pinyin": "wèidao",
+   "hanViet": "vị đạo",
+   "pos": "Danh từ",
+   "vi": "mùi vị",
+   "example": {
+    "hanzi": "味道不错",
+    "pinyin": "wèidao búcuò",
+    "vi": "vị ngon"
+   }
+  },
+  {
+   "hanzi": "一般",
+   "pinyin": "yìbān",
+   "hanViet": "nhất ban",
+   "pos": "Tính từ",
+   "vi": "bình thường",
+   "example": {
+    "hanzi": "服务一般",
+    "pinyin": "fúwù yìbān",
+    "vi": "phục vụ bình thường"
+   }
+  },
+  {
+   "hanzi": "排队",
+   "pinyin": "pái duì",
+   "hanViet": "bài đội",
+   "pos": "Động từ",
+   "vi": "xếp hàng",
+   "example": {
+    "hanzi": "要排队",
+    "pinyin": "yào pái duì",
+    "vi": "phải xếp hàng"
+   }
+  },
+  {
+   "hanzi": "停车",
+   "pinyin": "tíng chē",
+   "hanViet": "đình xa",
+   "pos": "Động từ",
+   "vi": "đỗ xe",
+   "example": {
+    "hanzi": "停车方便",
+    "pinyin": "tíng chē fāngbiàn",
+    "vi": "đỗ xe tiện"
+   }
+  },
+  {
+   "hanzi": "满意",
+   "pinyin": "mǎnyì",
+   "hanViet": "mãn ý",
+   "pos": "Tính từ",
+   "vi": "hài lòng",
+   "example": {
+    "hanzi": "很满意",
+    "pinyin": "hěn mǎnyì",
+    "vi": "rất hài lòng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "一般 nghĩa là gì?",
+   "options": [
+    "bình thường",
+    "vịt quay",
+    "mùi vị",
+    "môi trường"
+   ],
+   "answer": 0,
+   "explain": "一般 (yìbān): bình thường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khách B không hài lòng điều gì nhất?",
+   "options": [
+    "Lên món chậm",
+    "Giá đắt",
+    "Không gian ồn"
+   ],
+   "answer": 0,
+   "explain": "上菜太慢了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khách C khuyên nên đến quán bằng gì?",
+   "options": [
+    "Tàu điện ngầm",
+    "Ô tô",
+    "Taxi"
+   ],
+   "answer": 0,
+   "explain": "最好坐地铁去."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "味道",
+     "mùi vị"
+    ],
+    [
+     "排队",
+     "xếp hàng"
+    ],
+    [
+     "满意",
+     "hài lòng"
+    ],
+    [
+     "停车",
+     "đỗ xe"
+    ]
+   ],
+   "explain": "味道 mùi vị · 排队 xếp hàng · 满意 hài lòng · 停车 đỗ xe."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "，我很满意。",
+   "options": [
+    "总的来说",
+    "但是",
+    "因为"
+   ],
+   "answer": 0,
+   "vi": "Nhìn chung, tôi rất hài lòng.",
+   "explain": "总的来说: kết luận."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "房间",
+    "不大",
+    "不过",
+    "很",
+    "干净"
+   ],
+   "vi": "Phòng không to, nhưng rất sạch.",
+   "explain": "Đánh giá cân bằng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一般",
+   "answer": "yìbān",
+   "vi": "bình thường",
+   "explain": "一般 đọc là yìbān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "价格比别的饭馆贵一点儿，不过菜量很大，三个人点四个菜就够了。",
+   "pinyin": "Jiàgé bǐ bié de fànguǎn guì yìdiǎnr, búguò cài liàng hěn dà, sān ge rén diǎn sì ge cài jiù gòu le.",
+   "vi": "Giá đắt hơn quán khác một chút, nhưng món nhiều, ba người gọi bốn món là đủ."
+  }
+ ]
+}

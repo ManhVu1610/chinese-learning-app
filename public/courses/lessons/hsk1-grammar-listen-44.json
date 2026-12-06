@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-44",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 44,
+ "title": "Chờ một chút",
+ "desc": "Nhờ người khác và nói nhẹ nhàng bằng V + 一下.",
+ "grammar": "V + 一下",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ viên",
+   "color": "lilac"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "服务员，请等一下！",
+   "pinyin": "Fúwùyuán, qǐng děng yíxià!",
+   "vi": "Phục vụ ơi, chờ một chút!"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "您好，有什么事？",
+   "pinyin": "Nín hǎo, yǒu shénme shì?",
+   "vi": "Chào chị, có việc gì ạ?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我想看一下菜单。",
+   "pinyin": "Wǒ xiǎng kàn yíxià càidān.",
+   "vi": "Tôi muốn xem thực đơn một chút."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好的，给您。",
+   "pinyin": "Hǎo de, gěi nín.",
+   "vi": "Vâng, gửi chị."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "这个菜是什么？你介绍一下，好吗？",
+   "pinyin": "Zhège cài shì shénme? Nǐ jièshào yíxià, hǎo ma?",
+   "vi": "Món này là gì? Anh giới thiệu một chút được không?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "这是北京烤鸭，很有名。",
+   "pinyin": "Zhè shì Běijīng kǎoyā, hěn yǒumíng.",
+   "vi": "Đây là vịt quay Bắc Kinh, rất nổi tiếng."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "好，我要一个。我去一下洗手间。",
+   "pinyin": "Hǎo, wǒ yào yí ge. Wǒ qù yíxià xǐshǒujiān.",
+   "vi": "Được, cho tôi một phần. Tôi đi vệ sinh một chút."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "洗手间在那边。",
+   "pinyin": "Xǐshǒujiān zài nàbiān.",
+   "vi": "Nhà vệ sinh ở bên kia."
+  }
+ ],
+ "lecture": [
+  "V + 一下 = làm một chút, làm thử; khiến lời đề nghị nhẹ nhàng, lịch sự hơn.",
+  "请 + V + 一下 = mời/xin làm… một chút: 请等一下。",
+  "Có tân ngữ thì đặt sau 一下: 看一下菜单.",
+  "一下 đọc yíxià vì 一 đứng trước thanh 4 đổi sang thanh 2."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Làm một chút",
+   "formula": "V + 一下",
+   "examples": [
+    {
+     "hanzi": "请等一下。",
+     "pinyin": "Qǐng děng yíxià.",
+     "vi": "Xin chờ một chút."
+    },
+    {
+     "hanzi": "我看一下。",
+     "pinyin": "Wǒ kàn yíxià.",
+     "vi": "Để tôi xem một chút."
+    }
+   ]
+  },
+  {
+   "title": "Có tân ngữ",
+   "formula": "V + 一下 + O",
+   "examples": [
+    {
+     "hanzi": "你介绍一下你的朋友。",
+     "pinyin": "Nǐ jièshào yíxià nǐ de péngyou.",
+     "vi": "Bạn giới thiệu bạn mình một chút đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 一下等; 一下 luôn đứng sau động từ.",
+  "一下 thường dùng với động từ chỉ hành động ngắn: 等, 看, 听, 问, 说."
+ ],
+ "vocab": [
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "hanViet": "đẳng",
+   "pos": "Động từ",
+   "vi": "chờ, đợi",
+   "example": {
+    "hanzi": "我等你。",
+    "pinyin": "Wǒ děng nǐ.",
+    "vi": "Tôi đợi bạn."
+   }
+  },
+  {
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "hanViet": "nhất hạ",
+   "pos": "Lượng từ",
+   "vi": "một chút, một lát",
+   "example": {
+    "hanzi": "你来一下。",
+    "pinyin": "Nǐ lái yíxià.",
+    "vi": "Bạn lại đây một chút."
+   }
+  },
+  {
+   "hanzi": "服务员",
+   "pinyin": "fúwùyuán",
+   "hanViet": "phục vụ viên",
+   "pos": "Danh từ",
+   "vi": "nhân viên phục vụ",
+   "example": {
+    "hanzi": "服务员，买单！",
+    "pinyin": "Fúwùyuán, mǎi dān!",
+    "vi": "Phục vụ ơi, tính tiền!"
+   }
+  },
+  {
+   "hanzi": "菜单",
+   "pinyin": "càidān",
+   "hanViet": "thái đơn",
+   "pos": "Danh từ",
+   "vi": "thực đơn",
+   "example": {
+    "hanzi": "请给我菜单。",
+    "pinyin": "Qǐng gěi wǒ càidān.",
+    "vi": "Cho tôi thực đơn."
+   }
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Động từ",
+   "vi": "đưa, cho",
+   "example": {
+    "hanzi": "给你。",
+    "pinyin": "Gěi nǐ.",
+    "vi": "Đưa bạn."
+   }
+  },
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "hanViet": "giới thiệu",
+   "pos": "Động từ",
+   "vi": "giới thiệu",
+   "example": {
+    "hanzi": "我来介绍一下。",
+    "pinyin": "Wǒ lái jièshào yíxià.",
+    "vi": "Để tôi giới thiệu một chút."
+   }
+  },
+  {
+   "hanzi": "有名",
+   "pinyin": "yǒumíng",
+   "hanViet": "hữu danh",
+   "pos": "Tính từ",
+   "vi": "nổi tiếng",
+   "example": {
+    "hanzi": "他很有名。",
+    "pinyin": "Tā hěn yǒumíng.",
+    "vi": "Anh ấy rất nổi tiếng."
+   }
+  },
+  {
+   "hanzi": "洗手间",
+   "pinyin": "xǐshǒujiān",
+   "hanViet": "tẩy thủ gian",
+   "pos": "Danh từ",
+   "vi": "nhà vệ sinh",
+   "example": {
+    "hanzi": "洗手间在哪儿？",
+    "pinyin": "Xǐshǒujiān zài nǎr?",
+    "vi": "Nhà vệ sinh ở đâu?"
+   }
+  },
+  {
+   "hanzi": "那边",
+   "pinyin": "nàbiān",
+   "hanViet": "na biên",
+   "pos": "Đại từ",
+   "vi": "bên kia",
+   "example": {
+    "hanzi": "他在那边。",
+    "pinyin": "Tā zài nàbiān.",
+    "vi": "Anh ấy ở bên kia."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa muốn xem gì?",
+   "audio": "我想看一下菜单。",
+   "options": [
+    "Thực đơn",
+    "Hóa đơn",
+    "Điện thoại"
+   ],
+   "answer": 0,
+   "explain": "菜单 = thực đơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "有名 nghĩa là gì?",
+   "options": [
+    "nổi tiếng",
+    "thực đơn",
+    "nhà vệ sinh",
+    "một chút"
+   ],
+   "answer": 0,
+   "explain": "有名 (yǒumíng): nổi tiếng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请等",
+   "after": "！",
+   "options": [
+    "一下",
+    "一个",
+    "一点"
+   ],
+   "answer": 0,
+   "vi": "Xin chờ một chút!",
+   "explain": "V + 一下 = làm một chút."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "介绍",
+    "一下",
+    "你的朋友"
+   ],
+   "vi": "Bạn giới thiệu bạn mình một chút đi.",
+   "explain": "V + 一下 + tân ngữ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "介绍",
+     "giới thiệu"
+    ],
+    [
+     "洗手间",
+     "nhà vệ sinh"
+    ],
+    [
+     "一下",
+     "một chút"
+    ],
+    [
+     "有名",
+     "nổi tiếng"
+    ]
+   ],
+   "explain": "介绍 giới thiệu · 洗手间 nhà vệ sinh · 一下 một chút · 有名 nổi tiếng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "请一下等。",
+    "请等一下。",
+    "一下请等。"
+   ],
+   "answer": 1,
+   "explain": "一下 đứng sau động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "介绍",
+   "answer": "jièshào",
+   "vi": "giới thiệu",
+   "explain": "介绍 đọc là jièshào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这个菜是什么？你介绍一下，好吗？",
+   "pinyin": "Zhège cài shì shénme? Nǐ jièshào yíxià, hǎo ma?",
+   "vi": "Món này là gì? Anh giới thiệu một chút được không?"
+  }
+ ]
+}

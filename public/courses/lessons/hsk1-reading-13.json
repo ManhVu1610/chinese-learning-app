@@ -1,0 +1,286 @@
+{
+ "id": "hsk1-reading-13",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 13,
+ "title": "Sinh nhật bạn",
+ "desc": "Đọc thiệp mời dự sinh nhật.",
+ "grammar": "几月几号",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你好！",
+   "pinyin": "Xiǎo Lán, nǐ hǎo!",
+   "vi": "Tiểu Lan, chào bạn!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "十二月十号是我的生日。",
+   "pinyin": "Shí'èr yuè shí hào shì wǒ de shēngrì.",
+   "vi": "Ngày 10 tháng 12 là sinh nhật mình."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那天是星期六，晚上六点我在家请朋友们吃饭。",
+   "pinyin": "Nà tiān shì xīngqīliù, wǎnshang liù diǎn wǒ zài jiā qǐng péngyoumen chī fàn.",
+   "vi": "Hôm đó là thứ Bảy, sáu giờ tối mình mời các bạn ăn cơm ở nhà."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我家在学校东边，三号楼五零二。",
+   "pinyin": "Wǒ jiā zài xuéxiào dōngbian, sān hào lóu wǔ líng èr.",
+   "vi": "Nhà mình ở phía đông trường, tòa số 3, phòng 502."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "希望你能来！",
+   "pinyin": "Xīwàng nǐ néng lái!",
+   "vi": "Mong bạn đến được!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "王明",
+   "pinyin": "Wáng Míng",
+   "vi": "Vương Minh"
+  }
+ ],
+ "lecture": [
+  "Bài khóa là một tấm thiệp mời: ngày, thứ, giờ, địa chỉ, lời mong.",
+  "Đọc thiệp: tìm 4 thông tin chính: ngày nào, mấy giờ, ở đâu, làm gì.",
+  "请 + người + V = mời ai làm gì: 请朋友们吃饭.",
+  "希望 = mong, hy vọng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mời ai làm gì",
+   "formula": "S + 请 + người + V",
+   "examples": [
+    {
+     "hanzi": "我请你喝咖啡。",
+     "pinyin": "Wǒ qǐng nǐ hē kāfēi.",
+     "vi": "Tôi mời bạn uống cà phê."
+    }
+   ]
+  },
+  {
+   "title": "Địa chỉ",
+   "formula": "số + 号楼 + số phòng",
+   "examples": [
+    {
+     "hanzi": "我住六号楼三零一。",
+     "pinyin": "Wǒ zhù liù hào lóu sān líng yī.",
+     "vi": "Tôi ở tòa 6, phòng 301."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "那天 = hôm đó; 那 dùng chỉ thời gian đã nhắc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "生日",
+   "pinyin": "shēngrì",
+   "hanViet": "sinh nhật",
+   "pos": "Danh từ",
+   "vi": "sinh nhật",
+   "example": {
+    "hanzi": "我的生日",
+    "pinyin": "wǒ de shēngrì",
+    "vi": "sinh nhật tôi"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "ngày; số",
+   "example": {
+    "hanzi": "十号",
+    "pinyin": "shí hào",
+    "vi": "ngày 10"
+   }
+  },
+  {
+   "hanzi": "那天",
+   "pinyin": "nà tiān",
+   "hanViet": "na thiên",
+   "pos": "Danh từ",
+   "vi": "hôm đó",
+   "example": {
+    "hanzi": "那天很冷。",
+    "pinyin": "Nà tiān hěn lěng.",
+    "vi": "Hôm đó rất lạnh."
+   }
+  },
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "pos": "Động từ",
+   "vi": "mời",
+   "example": {
+    "hanzi": "请你吃饭",
+    "pinyin": "qǐng nǐ chī fàn",
+    "vi": "mời bạn ăn cơm"
+   }
+  },
+  {
+   "hanzi": "东边",
+   "pinyin": "dōngbian",
+   "hanViet": "đông biên",
+   "pos": "Danh từ",
+   "vi": "phía đông",
+   "example": {
+    "hanzi": "学校东边",
+    "pinyin": "xuéxiào dōngbian",
+    "vi": "phía đông trường"
+   }
+  },
+  {
+   "hanzi": "楼",
+   "pinyin": "lóu",
+   "hanViet": "lâu",
+   "pos": "Danh từ",
+   "vi": "tòa nhà",
+   "example": {
+    "hanzi": "三号楼",
+    "pinyin": "sān hào lóu",
+    "vi": "tòa số 3"
+   }
+  },
+  {
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "hanViet": "hy vọng",
+   "pos": "Động từ",
+   "vi": "mong",
+   "example": {
+    "hanzi": "希望你来。",
+    "pinyin": "Xīwàng nǐ lái.",
+    "vi": "Mong bạn đến."
+   }
+  },
+  {
+   "hanzi": "能",
+   "pinyin": "néng",
+   "hanViet": "năng",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể",
+   "example": {
+    "hanzi": "你能来吗？",
+    "pinyin": "Nǐ néng lái ma?",
+    "vi": "Bạn đến được không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: sinh nhật Vương Minh là ngày nào?",
+   "audio": "十二月十号是我的生日。",
+   "options": [
+    "Ngày 12 tháng 10",
+    "Ngày 10 tháng 12",
+    "Ngày 2 tháng 12"
+   ],
+   "answer": 1,
+   "explain": "十二月十号 = ngày 10 tháng 12."
+  },
+  {
+   "type": "choice",
+   "prompt": "东边 nghĩa là gì?",
+   "options": [
+    "phía đông",
+    "sinh nhật",
+    "có thể",
+    "mời"
+   ],
+   "answer": 0,
+   "explain": "东边 (dōngbian): phía đông."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo thiệp, bữa tối bắt đầu lúc mấy giờ?",
+   "options": [
+    "5 giờ",
+    "6 giờ",
+    "7 giờ"
+   ],
+   "answer": 1,
+   "explain": "晚上六点."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà Vương Minh ở đâu?",
+   "options": [
+    "Tòa 3, phòng 502",
+    "Tòa 5, phòng 302",
+    "Tòa 2, phòng 503"
+   ],
+   "answer": 0,
+   "explain": "三号楼五零二."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "请",
+     "mời"
+    ],
+    [
+     "能",
+     "có thể"
+    ],
+    [
+     "号",
+     "ngày"
+    ],
+    [
+     "希望",
+     "mong"
+    ]
+   ],
+   "explain": "请 mời · 能 có thể · 号 ngày · 希望 mong."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "请",
+    "你",
+    "喝",
+    "咖啡"
+   ],
+   "vi": "Tôi mời bạn uống cà phê.",
+   "explain": "S + 请 + người + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "东边",
+   "answer": "dōngbian",
+   "vi": "phía đông",
+   "explain": "东边 đọc là dōngbian."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那天是星期六，晚上六点我在家请朋友们吃饭。",
+   "pinyin": "Nà tiān shì xīngqīliù, wǎnshang liù diǎn wǒ zài jiā qǐng péngyoumen chī fàn.",
+   "vi": "Hôm đó là thứ Bảy, sáu giờ tối mình mời các bạn ăn cơm ở nhà."
+  }
+ ]
+}

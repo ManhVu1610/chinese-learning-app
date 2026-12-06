@@ -31,6 +31,9 @@ const StrokeOrder = lazy(() => import('./pages/StrokeOrder'))
 const Games = lazy(() => import('./pages/Games'))
 const Stories = lazy(() => import('./pages/Stories'))
 const StoryReader = lazy(() => import('./pages/StoryReader'))
+const Courses = lazy(() => import('./pages/Courses'))
+const CourseDetail = lazy(() => import('./pages/CourseDetail'))
+const Lesson = lazy(() => import('./pages/Lesson'))
 const ComingSoon = lazy(() => import('./components/ComingSoon'))
 
 function PageLoading() {
@@ -46,6 +49,9 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Layout />}>
               <Route index element={<Home />} />
+              <Route path="courses" element={<Courses />} />
+              <Route path="courses/:courseId" element={<CourseDetail />} />
+              <Route path="courses/:courseId/:lessonId" element={<Lesson />} />
               <Route path="vocabulary" element={<Vocabulary />} />
               <Route path="flashcard" element={<Flashcard />} />
               <Route path="test/*" element={<Test />} />

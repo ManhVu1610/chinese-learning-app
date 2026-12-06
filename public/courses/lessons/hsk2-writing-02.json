@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-02",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 2,
+ "title": "Bộ Đao 刂",
+ "desc": "Bộ 刂 (đao đứng) liên quan đến dao, cắt; luyện chữ 到 别 刚 前.",
+ "grammar": "刂",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天学“刂”，它是“刀”在右边的样子。",
+   "pinyin": "Jīntiān xué “刂”, tā shì “dāo” zài yòubian de yàngzi.",
+   "vi": "Hôm nay học 刂, đó là dạng của \"刀\" khi đứng bên phải."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“到、别、刚”都有“刂”。",
+   "pinyin": "“Dào, bié, gāng” dōu yǒu “刂”.",
+   "vi": "\"到, 别, 刚\" đều có 刂."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“刂”只有两笔：先写短竖，再写竖钩。",
+   "pinyin": "Duì. “刂” zhǐ yǒu liǎng bǐ: xiān xiě duǎn shù, zài xiě shù gōu.",
+   "vi": "Đúng. 刂 chỉ có hai nét: sổ ngắn trước, sổ móc sau."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“前”字下面也有“刂”吗？",
+   "pinyin": "“Qián” zì xiàmian yě yǒu “刂” ma?",
+   "vi": "Dưới chữ \"前\" cũng có 刂 à?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "有，左边是“月”，右边是“刂”。",
+   "pinyin": "Yǒu, zuǒbian shì “yuè”, yòubian shì “刂”.",
+   "vi": "Có, bên trái là 月, bên phải là 刂."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我写一遍：你别走，我刚到。",
+   "pinyin": "Wǒ xiě yí biàn: nǐ bié zǒu, wǒ gāng dào.",
+   "vi": "Em viết một lần: Bạn đừng đi, tôi vừa đến."
+  }
+ ],
+ "lecture": [
+  "刂 = 刀 (dao) khi đứng bên phải; 2 nét: 丨 ngắn → 亅.",
+  "到 (đến) = 至 + 刂 · 别 (đừng, khác) = 另 + 刂 · 刚 (vừa) = 冈 + 刂.",
+  "前 (trước) = 䒑 + 月 + 刂.",
+  "Nét sổ móc của 刂 dài hơn nét sổ ngắn, kéo xuống hết chiều cao chữ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 刂",
+   "formula": "到 · 别 · 刚 · 前",
+   "examples": [
+    {
+     "hanzi": "我刚到。",
+     "pinyin": "Wǒ gāng dào.",
+     "vi": "Tôi vừa đến."
+    }
+   ]
+  },
+  {
+   "title": "Đừng làm gì",
+   "formula": "别 + V",
+   "examples": [
+    {
+     "hanzi": "你别走。",
+     "pinyin": "Nǐ bié zǒu.",
+     "vi": "Bạn đừng đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Cùng nghĩa dao: 刀 đứng riêng hoặc ở dưới (分 có 刀 ở dưới)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "hanViet": "đáo",
+   "pos": "Động từ",
+   "vi": "đến",
+   "example": {
+    "hanzi": "到北京",
+    "pinyin": "dào Běijīng",
+    "vi": "đến Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "别",
+   "pinyin": "bié",
+   "hanViet": "biệt",
+   "pos": "Phó từ",
+   "vi": "đừng",
+   "example": {
+    "hanzi": "别说话",
+    "pinyin": "bié shuōhuà",
+    "vi": "đừng nói chuyện"
+   }
+  },
+  {
+   "hanzi": "刚",
+   "pinyin": "gāng",
+   "hanViet": "cương",
+   "pos": "Phó từ",
+   "vi": "vừa mới",
+   "example": {
+    "hanzi": "刚来",
+    "pinyin": "gāng lái",
+    "vi": "vừa đến"
+   }
+  },
+  {
+   "hanzi": "前",
+   "pinyin": "qián",
+   "hanViet": "tiền",
+   "pos": "Danh từ",
+   "vi": "phía trước",
+   "example": {
+    "hanzi": "前边",
+    "pinyin": "qiánbian",
+    "vi": "phía trước"
+   }
+  },
+  {
+   "hanzi": "刀",
+   "pinyin": "dāo",
+   "hanViet": "đao",
+   "pos": "Danh từ",
+   "vi": "con dao",
+   "example": {
+    "hanzi": "一把刀",
+    "pinyin": "yì bǎ dāo",
+    "vi": "một con dao"
+   }
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "hanViet": "phân",
+   "pos": "Lượng từ",
+   "vi": "phút, phân",
+   "example": {
+    "hanzi": "十分钟",
+    "pinyin": "shí fēnzhōng",
+    "vi": "mười phút"
+   }
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "hanViet": "tẩu",
+   "pos": "Động từ",
+   "vi": "đi",
+   "example": {
+    "hanzi": "走路",
+    "pinyin": "zǒulù",
+    "vi": "đi bộ"
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lần, lượt",
+   "example": {
+    "hanzi": "写一遍",
+    "pinyin": "xiě yí biàn",
+    "vi": "viết một lượt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "刚 nghĩa là gì?",
+   "options": [
+    "vừa mới",
+    "lần",
+    "phút",
+    "đi"
+   ],
+   "answer": 0,
+   "explain": "刚 (gāng): vừa mới."
+  },
+  {
+   "type": "choice",
+   "prompt": "刂 là dạng của chữ nào?",
+   "options": [
+    "刀",
+    "力",
+    "人"
+   ],
+   "answer": 0,
+   "explain": "刂 = 刀 khi đứng bên phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 刂?",
+   "options": [
+    "别",
+    "没",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "别 = 另 + 刂."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "分",
+     "phút"
+    ],
+    [
+     "刚",
+     "vừa mới"
+    ],
+    [
+     "前",
+     "phía trước"
+    ],
+    [
+     "别",
+     "đừng"
+    ]
+   ],
+   "explain": "分 phút · 刚 vừa mới · 前 phía trước · 别 đừng."
+  },
+  {
+   "type": "choice",
+   "prompt": "刂 có mấy nét?",
+   "options": [
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "丨 ngắn + 亅."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "到，你等一下。",
+   "options": [
+    "刚",
+    "别",
+    "前"
+   ],
+   "answer": 0,
+   "vi": "Tôi vừa đến, bạn đợi một chút.",
+   "explain": "刚 = vừa mới."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "别",
+    "走",
+    "我",
+    "刚",
+    "到"
+   ],
+   "vi": "Bạn đừng đi, tôi vừa đến.",
+   "explain": "别 + V · 刚 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "到",
+   "answer": "dào",
+   "vi": "đến",
+   "explain": "到 đọc là dào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "刚",
+   "answer": "gāng",
+   "vi": "vừa mới",
+   "explain": "刚 đọc là gāng."
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "id": "hsk3-writing-07",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 7,
+ "title": "Bộ Khuyển 犭",
+ "desc": "Bộ 犭 liên quan đến động vật; luyện chữ 狗 猫 独 猜.",
+ "grammar": "犭",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“犭”是“犬”在左边的样子，犬就是狗。",
+   "pinyin": "“犭” shì “quǎn” zài zuǒbian de yàngzi, quǎn jiù shì gǒu.",
+   "vi": "犭 là dạng của 犬 khi đứng bên trái, 犬 chính là chó."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "所以“狗、猫”都有“犭”。",
+   "pinyin": "Suǒyǐ “gǒu, māo” dōu yǒu “犭”.",
+   "vi": "Vì vậy \"狗, 猫\" đều có 犭."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“犭”有三笔：撇、弯钩、撇。中间的弯钩要写得有弧度。",
+   "pinyin": "Duì. “犭” yǒu sān bǐ: piě, wāngōu, piě. Zhōngjiān de wāngōu yào xiě de yǒu húdù.",
+   "vi": "Đúng. 犭 có ba nét: phẩy, móc cong, phẩy. Nét móc cong ở giữa phải có độ cong."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“独”和“猜”也有“犭”，可是和动物没关系啊。",
+   "pinyin": "“Dú” hé “cāi” yě yǒu “犭”, kěshì hé dòngwù méi guānxi a.",
+   "vi": "\"独\" và \"猜\" cũng có 犭, nhưng đâu liên quan đến động vật."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "有的字里“犭”已经看不出动物的意思了，记住字形就可以。“独”是一个人，“猜”是猜想。",
+   "pinyin": "Yǒu de zì li “犭” yǐjīng kàn bu chū dòngwù de yìsi le, jì zhù zìxíng jiù kěyǐ. “Dú” shì yí ge rén, “cāi” shì cāixiǎng.",
+   "vi": "Trong một số chữ, 犭 không còn mang nghĩa động vật, chỉ cần nhớ mặt chữ. \"独\" là một mình, \"猜\" là đoán."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：你猜猜，我养了一只猫还是一只狗？",
+   "pinyin": "Nǐ cāicai, wǒ yǎng le yì zhī māo háishi yì zhī gǒu?",
+   "vi": "Em viết một câu: Thầy đoán xem, em nuôi một con mèo hay một con chó?"
+  }
+ ],
+ "lecture": [
+  "犭 = 犬 (chó) khi đứng bên trái; 3 nét: 丿 → ㇓ móc cong → 丿.",
+  "狗 (cẩu) = 犭 + 句 · 猫 (miêu) = 犭 + 苗 · 独 (độc) = 犭 + 虫 · 猜 (sai) = 犭 + 青.",
+  "独 nghĩa một mình (独自, 单独); 猜 nghĩa đoán.",
+  "Lượng từ cho chó mèo: 一只猫, 一只狗 (hoặc 一条狗)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 犭",
+   "formula": "狗 · 猫 · 独 · 猜",
+   "examples": [
+    {
+     "hanzi": "我养了一只猫。",
+     "pinyin": "Wǒ yǎng le yì zhī māo.",
+     "vi": "Tôi nuôi một con mèo."
+    }
+   ]
+  },
+  {
+   "title": "Hay là (câu hỏi lựa chọn)",
+   "formula": "A + 还是 + B",
+   "examples": [
+    {
+     "hanzi": "你喜欢猫还是狗？",
+     "pinyin": "Nǐ xǐhuan māo háishi gǒu?",
+     "vi": "Bạn thích mèo hay chó?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "犬 đứng riêng hoặc ở dưới chữ (哭 có 犬 ở dưới), 犭 chỉ ở bên trái."
+ ],
+ "vocab": [
+  {
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "hanViet": "cẩu",
+   "pos": "Danh từ",
+   "vi": "con chó",
+   "example": {
+    "hanzi": "一只狗",
+    "pinyin": "yì zhī gǒu",
+    "vi": "một con chó"
+   }
+  },
+  {
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "hanViet": "miêu",
+   "pos": "Danh từ",
+   "vi": "con mèo",
+   "example": {
+    "hanzi": "小猫",
+    "pinyin": "xiǎo māo",
+    "vi": "mèo con"
+   }
+  },
+  {
+   "hanzi": "猜",
+   "pinyin": "cāi",
+   "hanViet": "sai",
+   "pos": "Động từ",
+   "vi": "đoán",
+   "example": {
+    "hanzi": "猜一猜",
+    "pinyin": "cāi yi cāi",
+    "vi": "đoán thử"
+   }
+  },
+  {
+   "hanzi": "独自",
+   "pinyin": "dúzì",
+   "hanViet": "độc tự",
+   "pos": "Phó từ",
+   "vi": "một mình",
+   "example": {
+    "hanzi": "独自旅行",
+    "pinyin": "dúzì lǚxíng",
+    "vi": "du lịch một mình"
+   }
+  },
+  {
+   "hanzi": "养",
+   "pinyin": "yǎng",
+   "hanViet": "dưỡng",
+   "pos": "Động từ",
+   "vi": "nuôi",
+   "example": {
+    "hanzi": "养狗",
+    "pinyin": "yǎng gǒu",
+    "vi": "nuôi chó"
+   }
+  },
+  {
+   "hanzi": "动物",
+   "pinyin": "dòngwù",
+   "hanViet": "động vật",
+   "pos": "Danh từ",
+   "vi": "động vật",
+   "example": {
+    "hanzi": "小动物",
+    "pinyin": "xiǎo dòngwù",
+    "vi": "thú nhỏ"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhī",
+   "hanViet": "chích",
+   "pos": "Lượng từ",
+   "vi": "con",
+   "example": {
+    "hanzi": "一只猫",
+    "pinyin": "yì zhī māo",
+    "vi": "một con mèo"
+   }
+  },
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "hanViet": "hoàn thị",
+   "pos": "Liên từ",
+   "vi": "hay là",
+   "example": {
+    "hanzi": "猫还是狗",
+    "pinyin": "māo háishi gǒu",
+    "vi": "mèo hay chó"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "狗 nghĩa là gì?",
+   "options": [
+    "hay là",
+    "một mình",
+    "con",
+    "con chó"
+   ],
+   "answer": 3,
+   "explain": "狗 (gǒu): con chó."
+  },
+  {
+   "type": "choice",
+   "prompt": "犭 là dạng của chữ nào?",
+   "options": [
+    "犬",
+    "大",
+    "太"
+   ],
+   "answer": 0,
+   "explain": "犭 = 犬 bên trái."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 猜 nghĩa là gì?",
+   "options": [
+    "Đoán",
+    "Nuôi",
+    "Chạy"
+   ],
+   "answer": 0,
+   "explain": "猜 = đoán."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "养",
+     "nuôi"
+    ],
+    [
+     "猜",
+     "đoán"
+    ],
+    [
+     "只",
+     "con"
+    ],
+    [
+     "狗",
+     "con chó"
+    ]
+   ],
+   "explain": "养 nuôi · 猜 đoán · 只 con · 狗 con chó."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng từ cho mèo là gì?",
+   "options": [
+    "只",
+    "本",
+    "张"
+   ],
+   "answer": 0,
+   "explain": "一只猫."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我养了一只",
+   "after": "。",
+   "options": [
+    "猫",
+    "猜",
+    "独"
+   ],
+   "answer": 0,
+   "vi": "Tôi nuôi một con mèo.",
+   "explain": "猫 = mèo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "喜欢",
+    "猫",
+    "还是",
+    "狗"
+   ],
+   "vi": "Bạn thích mèo hay chó?",
+   "explain": "A 还是 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "还是",
+   "answer": "háishi",
+   "vi": "hay là",
+   "explain": "还是 đọc là háishi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "动物",
+   "answer": "dòngwù",
+   "vi": "động vật",
+   "explain": "动物 đọc là dòngwù."
+  }
+ ]
+}

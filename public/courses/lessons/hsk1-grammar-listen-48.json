@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-48",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 48,
+ "title": "Ngày nghỉ",
+ "desc": "Nói về việc chưa làm, không làm trong ngày nghỉ bằng 没 + V.",
+ "grammar": "没 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "王明，你周末去哪儿玩儿了？",
+   "pinyin": "Wáng Míng, nǐ zhōumò qù nǎr wánr le?",
+   "vi": "Vương Minh, cuối tuần bạn đi đâu chơi?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我没去玩儿，在家学习了。",
+   "pinyin": "Wǒ méi qù wánr, zài jiā xuéxí le.",
+   "vi": "Mình không đi chơi, ở nhà học."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你没去看电影吗？",
+   "pinyin": "Nǐ méi qù kàn diànyǐng ma?",
+   "vi": "Bạn không đi xem phim à?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没去，因为下雨了。",
+   "pinyin": "Méi qù, yīnwèi xià yǔ le.",
+   "vi": "Không đi, vì trời mưa."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你给妈妈打电话了吗？",
+   "pinyin": "Nǐ gěi māma dǎ diànhuà le ma?",
+   "vi": "Bạn gọi điện cho mẹ chưa?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "还没打。今天晚上打。",
+   "pinyin": "Hái méi dǎ. Jīntiān wǎnshang dǎ.",
+   "vi": "Chưa gọi. Tối nay gọi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我也没出去，一直在睡觉。",
+   "pinyin": "Wǒ yě méi chūqu, yìzhí zài shuìjiào.",
+   "vi": "Mình cũng không ra ngoài, toàn ngủ thôi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "哈哈，那也很好！",
+   "pinyin": "Hāha, nà yě hěn hǎo!",
+   "vi": "Haha, thế cũng tốt mà!"
+  }
+ ],
+ "lecture": [
+  "没 + V dùng để phủ định việc đã qua (không làm, chưa làm).",
+  "不 + V dùng cho hiện tại, tương lai, thói quen hoặc ý muốn: 我不去 (tôi không đi).",
+  "Câu hỏi: 你没……吗？ = bạn không… à?",
+  "还没 + V = vẫn chưa làm (nhưng sẽ làm)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phủ định việc đã qua",
+   "formula": "S + 没 + V + O",
+   "examples": [
+    {
+     "hanzi": "我昨天没去学校。",
+     "pinyin": "Wǒ zuótiān méi qù xuéxiào.",
+     "vi": "Hôm qua tôi không đi học."
+    },
+    {
+     "hanzi": "他没吃早饭。",
+     "pinyin": "Tā méi chī zǎofàn.",
+     "vi": "Anh ấy chưa ăn sáng."
+    }
+   ]
+  },
+  {
+   "title": "So với 不",
+   "formula": "不 + V (bây giờ, sau này, ý muốn)",
+   "examples": [
+    {
+     "hanzi": "明天我不去。",
+     "pinyin": "Míngtiān wǒ bú qù.",
+     "vi": "Mai tôi không đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Sau 没 bỏ 了: 我没去, không nói 我没去了.",
+  "Với 有 chỉ dùng 没: 没有, không nói 不有."
+ ],
+ "vocab": [
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "周末你做什么？",
+    "pinyin": "Zhōumò nǐ zuò shénme?",
+    "vi": "Cuối tuần bạn làm gì?"
+   }
+  },
+  {
+   "hanzi": "没",
+   "pinyin": "méi",
+   "hanViet": "một",
+   "pos": "Phó từ",
+   "vi": "không, chưa (việc đã qua)",
+   "example": {
+    "hanzi": "我没看。",
+    "pinyin": "Wǒ méi kàn.",
+    "vi": "Tôi chưa xem."
+   }
+  },
+  {
+   "hanzi": "下雨",
+   "pinyin": "xià yǔ",
+   "hanViet": "hạ vũ",
+   "pos": "Động từ",
+   "vi": "mưa",
+   "example": {
+    "hanzi": "外面下雨了。",
+    "pinyin": "Wàimiàn xià yǔ le.",
+    "vi": "Bên ngoài mưa rồi."
+   }
+  },
+  {
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "hanViet": "đả điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi điện thoại",
+   "example": {
+    "hanzi": "我给你打电话。",
+    "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+    "vi": "Tôi gọi điện cho bạn."
+   }
+  },
+  {
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "hanViet": "ma ma",
+   "pos": "Danh từ",
+   "vi": "mẹ",
+   "example": {
+    "hanzi": "我妈妈是医生。",
+    "pinyin": "Wǒ māma shì yīshēng.",
+    "vi": "Mẹ tôi là bác sĩ."
+   }
+  },
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "hanViet": "nhất trực",
+   "pos": "Phó từ",
+   "vi": "suốt, luôn",
+   "example": {
+    "hanzi": "他一直在学习。",
+    "pinyin": "Tā yìzhí zài xuéxí.",
+    "vi": "Anh ấy học suốt."
+   }
+  },
+  {
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "hanViet": "học tập",
+   "pos": "Động từ",
+   "vi": "học",
+   "example": {
+    "hanzi": "我在学习。",
+    "pinyin": "Wǒ zài xuéxí.",
+    "vi": "Tôi đang học."
+   }
+  },
+  {
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "hanViet": "khán",
+   "pos": "Động từ",
+   "vi": "xem, nhìn",
+   "example": {
+    "hanzi": "看电视",
+    "pinyin": "kàn diànshì",
+    "vi": "xem ti vi"
+   }
+  },
+  {
+   "hanzi": "那",
+   "pinyin": "nà",
+   "hanViet": "na",
+   "pos": "Liên từ",
+   "vi": "thế thì, vậy",
+   "example": {
+    "hanzi": "那我们走吧。",
+    "pinyin": "Nà wǒmen zǒu ba.",
+    "vi": "Thế thì chúng ta đi thôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: vì sao Vương Minh không đi xem phim?",
+   "audio": "没去，因为下雨了。",
+   "options": [
+    "Vì bận học",
+    "Vì trời mưa",
+    "Vì bị ốm"
+   ],
+   "answer": 1,
+   "explain": "下雨了 = trời mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "下雨 nghĩa là gì?",
+   "options": [
+    "mẹ",
+    "xem",
+    "mưa",
+    "thế thì"
+   ],
+   "answer": 2,
+   "explain": "下雨 (xià yǔ): mưa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "昨天我",
+   "after": "去学校。",
+   "options": [
+    "没",
+    "不",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Hôm qua tôi không đi học.",
+   "explain": "Việc đã qua phủ định bằng 没."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "没",
+    "吃",
+    "早饭"
+   ],
+   "vi": "Anh ấy chưa ăn sáng.",
+   "explain": "S + 没 + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "打电话",
+     "gọi điện thoại"
+    ],
+    [
+     "看",
+     "xem"
+    ],
+    [
+     "周末",
+     "cuối tuần"
+    ],
+    [
+     "那",
+     "thế thì"
+    ]
+   ],
+   "explain": "打电话 gọi điện thoại · 看 xem · 周末 cuối tuần · 那 thế thì."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ngày mai tôi không đi\" là câu nào?",
+   "options": [
+    "明天我没去。",
+    "明天我不去。",
+    "明天我没有去。"
+   ],
+   "answer": 1,
+   "explain": "Tương lai phủ định bằng 不."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "妈妈",
+   "answer": "māma",
+   "vi": "mẹ",
+   "explain": "妈妈 đọc là māma."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "王明，你周末去哪儿玩儿了？",
+   "pinyin": "Wáng Míng, nǐ zhōumò qù nǎr wánr le?",
+   "vi": "Vương Minh, cuối tuần bạn đi đâu chơi?"
+  }
+ ]
+}

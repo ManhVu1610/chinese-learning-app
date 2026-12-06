@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-09",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 9,
+ "title": "Bộ Xích 彳",
+ "desc": "Bộ 彳 (nhân kép) liên quan đến đi lại, đường phố; luyện chữ 很 得 往 街.",
+ "grammar": "彳",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“彳”叫双人旁，它和走路、道路有关系。",
+   "pinyin": "“彳” jiào shuāngrénpáng, tā hé zǒulù, dàolù yǒu guānxi.",
+   "vi": "彳 gọi là bộ nhân kép, nó liên quan đến đi lại, đường sá."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "它和“亻”很像，只是多了一撇。",
+   "pinyin": "Tā hé “亻” hěn xiàng, zhǐshì duō le yì piě.",
+   "vi": "Nó rất giống 亻, chỉ thêm một nét phẩy."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。三笔：撇、撇、竖。“往、街”都和路有关系。",
+   "pinyin": "Duì. Sān bǐ: piě, piě, shù. “Wǎng, jiē” dōu hé lù yǒu guānxi.",
+   "vi": "Đúng. Ba nét: phẩy, phẩy, sổ. \"往, 街\" đều liên quan đến đường."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“很”和“得”也有“彳”，我以前常常写成“亻”。",
+   "pinyin": "“Hěn” hé “de” yě yǒu “彳”, wǒ yǐqián chángcháng xiě chéng “亻”.",
+   "vi": "\"很\" và \"得\" cũng có 彳, trước đây em hay viết thành 亻."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "这是很多人都会犯的错误。“街”是“彳”和“亍”中间放两个“土”。",
+   "pinyin": "Zhè shì hěn duō rén dōu huì fàn de cuòwù. “Jiē” shì “彳” hé “亍” zhōngjiān fàng liǎng ge “tǔ”.",
+   "vi": "Đây là lỗi nhiều người mắc. \"街\" là hai chữ 土 đặt giữa 彳 và 亍."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：往前走就是一条很热闹的街，走得很快也要十分钟。",
+   "pinyin": "Wǎng qián zǒu jiù shì yì tiáo hěn rènao de jiē, zǒu de hěn kuài yě yào shí fēnzhōng.",
+   "vi": "Em viết một câu: Đi thẳng về trước là một con phố rất náo nhiệt, đi nhanh cũng mất mười phút."
+  }
+ ],
+ "lecture": [
+  "彳 (xích) = bước chân trái; 3 nét: 丿 → 丿 → 丨.",
+  "很 (ngận) = 彳 + 艮 · 得 (đắc) = 彳 + 㝵 · 往 (vãng) = 彳 + 主 · 街 (nhai) = 彳 + 圭 + 亍.",
+  "Lỗi hay gặp: viết 很, 得 với 亻 (một phẩy) thay vì 彳 (hai phẩy).",
+  "往 + phương hướng + V: đi về hướng …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 彳",
+   "formula": "很 · 得 · 往 · 街",
+   "examples": [
+    {
+     "hanzi": "他跑得很快。",
+     "pinyin": "Tā pǎo de hěn kuài.",
+     "vi": "Anh ấy chạy rất nhanh."
+    }
+   ]
+  },
+  {
+   "title": "Đi về hướng",
+   "formula": "往 + 前 hoặc 左 hoặc 右 + V",
+   "examples": [
+    {
+     "hanzi": "往左走就到了。",
+     "pinyin": "Wǎng zuǒ zǒu jiù dào le.",
+     "vi": "Đi về bên trái là đến."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "行 cũng có 彳 bên trái: 行 = 彳 + 亍, nghĩa gốc là ngã tư đường."
+ ],
+ "vocab": [
+  {
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "hanViet": "ngận",
+   "pos": "Phó từ",
+   "vi": "rất",
+   "example": {
+    "hanzi": "很好",
+    "pinyin": "hěn hǎo",
+    "vi": "rất tốt"
+   }
+  },
+  {
+   "hanzi": "得",
+   "pinyin": "de",
+   "hanViet": "đắc",
+   "pos": "Trợ từ",
+   "vi": "(bổ ngữ mức độ)",
+   "example": {
+    "hanzi": "跑得快",
+    "pinyin": "pǎo de kuài",
+    "vi": "chạy nhanh"
+   }
+  },
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "hanViet": "vãng",
+   "pos": "Giới từ",
+   "vi": "về phía",
+   "example": {
+    "hanzi": "往前走",
+    "pinyin": "wǎng qián zǒu",
+    "vi": "đi thẳng"
+   }
+  },
+  {
+   "hanzi": "街",
+   "pinyin": "jiē",
+   "hanViet": "nhai",
+   "pos": "Danh từ",
+   "vi": "phố",
+   "example": {
+    "hanzi": "一条街",
+    "pinyin": "yì tiáo jiē",
+    "vi": "một con phố"
+   }
+  },
+  {
+   "hanzi": "热闹",
+   "pinyin": "rènao",
+   "hanViet": "nhiệt náo",
+   "pos": "Tính từ",
+   "vi": "náo nhiệt",
+   "example": {
+    "hanzi": "很热闹",
+    "pinyin": "hěn rènao",
+    "vi": "rất náo nhiệt"
+   }
+  },
+  {
+   "hanzi": "错误",
+   "pinyin": "cuòwù",
+   "hanViet": "thác ngộ",
+   "pos": "Danh từ",
+   "vi": "lỗi sai",
+   "example": {
+    "hanzi": "犯错误",
+    "pinyin": "fàn cuòwù",
+    "vi": "mắc lỗi"
+   }
+  },
+  {
+   "hanzi": "行",
+   "pinyin": "xíng",
+   "hanViet": "hành",
+   "pos": "Động từ",
+   "vi": "được, đi",
+   "example": {
+    "hanzi": "不行",
+    "pinyin": "bù xíng",
+    "vi": "không được"
+   }
+  },
+  {
+   "hanzi": "条",
+   "pinyin": "tiáo",
+   "hanViet": "điều",
+   "pos": "Lượng từ",
+   "vi": "con (đường, phố)",
+   "example": {
+    "hanzi": "一条路",
+    "pinyin": "yì tiáo lù",
+    "vi": "một con đường"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "错误 nghĩa là gì?",
+   "options": [
+    "về phía",
+    "rất",
+    "lỗi sai",
+    "(bổ ngữ mức độ)"
+   ],
+   "answer": 2,
+   "explain": "错误 (cuòwù): lỗi sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "彳 khác 亻 ở điểm nào?",
+   "options": [
+    "Thêm một nét phẩy",
+    "Thêm một nét ngang",
+    "Thêm một nét chấm"
+   ],
+   "answer": 0,
+   "explain": "彳 có hai phẩy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 很 dùng bộ nào?",
+   "options": [
+    "彳",
+    "亻",
+    "氵"
+   ],
+   "answer": 0,
+   "explain": "很 = 彳 + 艮."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "条",
+     "con (đường"
+    ],
+    [
+     "街",
+     "phố"
+    ],
+    [
+     "行",
+     "được"
+    ],
+    [
+     "往",
+     "về phía"
+    ]
+   ],
+   "explain": "条 con (đường · 街 phố · 行 được · 往 về phía."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 街 ở giữa có gì?",
+   "options": [
+    "Hai chữ 土",
+    "Hai chữ 口",
+    "Hai chữ 木"
+   ],
+   "answer": 0,
+   "explain": "街 = 彳 + 圭 + 亍."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "",
+   "after": "左走就到了。",
+   "options": [
+    "往",
+    "很",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Đi về bên trái là đến.",
+   "explain": "往 + phương hướng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "跑得",
+    "很",
+    "快"
+   ],
+   "vi": "Anh ấy chạy rất nhanh.",
+   "explain": "V + 得 + 很 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "错误",
+   "answer": "cuòwù",
+   "vi": "lỗi sai",
+   "explain": "错误 đọc là cuòwù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "热闹",
+   "answer": "rènao",
+   "vi": "náo nhiệt",
+   "explain": "热闹 đọc là rènao."
+  }
+ ]
+}

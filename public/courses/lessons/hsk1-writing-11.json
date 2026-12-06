@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-11",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 11,
+ "title": "Bộ Tâm 心 忄",
+ "desc": "Viết các chữ có bộ 心 và dạng đứng 忄 về suy nghĩ, cảm xúc.",
+ "grammar": "心 忄",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "老师，“想”下面是什么？",
+   "pinyin": "Lǎoshī, “xiǎng” xiàmian shì shénme?",
+   "vi": "Thưa cô, bên dưới chữ \"tưởng\" là gì ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "是“心”。想事情要用心。",
+   "pinyin": "Shì “xīn”. Xiǎng shìqing yào yòng xīn.",
+   "vi": "Là \"tâm\". Nghĩ việc phải dùng tâm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“您”下面也有“心”。",
+   "pinyin": "“Nín” xiàmian yě yǒu “xīn”.",
+   "vi": "Bên dưới \"nâm\" cũng có \"tâm\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，“你”加“心”就是“您”，很客气。",
+   "pinyin": "Duì, “nǐ” jiā “xīn” jiù shì “nín”, hěn kèqi.",
+   "vi": "Đúng, \"nhĩ\" thêm \"tâm\" là \"nâm\", rất lịch sự."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“忙”和“快”左边的是什么？",
+   "pinyin": "“Máng” hé “kuài” zuǒbian de shì shénme?",
+   "vi": "Bên trái \"mang\" và \"khoái\" là gì ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那是“竖心旁”，也是“心”。",
+   "pinyin": "Nà shì “shùxīnpáng”, yě shì “xīn”.",
+   "vi": "Đó là \"tâm đứng\", cũng là \"tâm\"."
+  }
+ ],
+ "lecture": [
+  "Bộ 心 (tâm) = trái tim, tấm lòng. Viết 4 nét: chấm, cong móc, chấm, chấm.",
+  "心 đứng dưới chữ: 想, 您, 怎, 意. Khi đứng bên trái biến thành 忄 (3 nét): 忙, 快, 慢.",
+  "忄 viết: chấm trái, chấm phải, rồi nét sổ dài.",
+  "Chữ có 心 hoặc 忄 thường chỉ suy nghĩ, tình cảm, tâm trạng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thêm tâm cho lịch sự",
+   "formula": "你 + 心 = 您",
+   "examples": [
+    {
+     "hanzi": "您好",
+     "pinyin": "nín hǎo",
+     "vi": "kính chào"
+    }
+   ]
+  },
+  {
+   "title": "Tâm đứng bên trái",
+   "formula": "忄 + phần phải",
+   "examples": [
+    {
+     "hanzi": "忙",
+     "pinyin": "máng",
+     "vi": "bận"
+    },
+    {
+     "hanzi": "快",
+     "pinyin": "kuài",
+     "vi": "nhanh"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "忙 = 忄 + 亡: lòng như mất đi vì quá bận. Mẹo nhớ dễ thuộc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "hanViet": "tưởng",
+   "pos": "Động từ",
+   "vi": "nghĩ; muốn; nhớ",
+   "example": {
+    "hanzi": "想家",
+    "pinyin": "xiǎng jiā",
+    "vi": "nhớ nhà"
+   }
+  },
+  {
+   "hanzi": "您",
+   "pinyin": "nín",
+   "hanViet": "nâm",
+   "pos": "Đại từ",
+   "vi": "ngài, ông, bà (kính trọng)",
+   "example": {
+    "hanzi": "您好",
+    "pinyin": "nín hǎo",
+    "vi": "kính chào"
+   }
+  },
+  {
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "hanViet": "chẩm ma",
+   "pos": "Đại từ",
+   "vi": "thế nào, sao",
+   "example": {
+    "hanzi": "怎么写",
+    "pinyin": "zěnme xiě",
+    "vi": "viết thế nào"
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "很忙",
+    "pinyin": "hěn máng",
+    "vi": "rất bận"
+   }
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "hanViet": "khoái",
+   "pos": "Tính từ",
+   "vi": "nhanh",
+   "example": {
+    "hanzi": "快一点儿",
+    "pinyin": "kuài yìdiǎnr",
+    "vi": "nhanh lên chút"
+   }
+  },
+  {
+   "hanzi": "慢",
+   "pinyin": "màn",
+   "hanViet": "mạn",
+   "pos": "Tính từ",
+   "vi": "chậm",
+   "example": {
+    "hanzi": "慢慢说",
+    "pinyin": "mànmàn shuō",
+    "vi": "nói từ từ"
+   }
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yìsi",
+   "hanViet": "ý tư",
+   "pos": "Danh từ",
+   "vi": "ý nghĩa",
+   "example": {
+    "hanzi": "什么意思",
+    "pinyin": "shénme yìsi",
+    "vi": "nghĩa là gì"
+   }
+  },
+  {
+   "hanzi": "小心",
+   "pinyin": "xiǎoxīn",
+   "hanViet": "tiểu tâm",
+   "pos": "Động từ",
+   "vi": "cẩn thận",
+   "example": {
+    "hanzi": "小心车",
+    "pinyin": "xiǎoxīn chē",
+    "vi": "cẩn thận xe"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "意思 nghĩa là gì?",
+   "options": [
+    "nghĩ",
+    "ngài",
+    "ý nghĩa",
+    "bận"
+   ],
+   "answer": 2,
+   "explain": "意思 (yìsi): ý nghĩa."
+  },
+  {
+   "type": "choice",
+   "prompt": "你 + 心 ghép thành chữ gì?",
+   "options": [
+    "您",
+    "想",
+    "怎"
+   ],
+   "answer": 0,
+   "explain": "你 + 心 = 您, cách xưng hô kính trọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "忄 là dạng của bộ nào?",
+   "options": [
+    "心",
+    "手",
+    "水"
+   ],
+   "answer": 0,
+   "explain": "忄 là tâm đứng, dạng của 心 khi ở bên trái."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "小心",
+     "cẩn thận"
+    ],
+    [
+     "快",
+     "nhanh"
+    ],
+    [
+     "您",
+     "ngài"
+    ],
+    [
+     "忙",
+     "bận"
+    ]
+   ],
+   "explain": "小心 cẩn thận · 快 nhanh · 您 ngài · 忙 bận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 忄?",
+   "options": [
+    "忙",
+    "汉",
+    "他"
+   ],
+   "answer": 0,
+   "explain": "忙 = 忄 + 亡; 汉 có 氵; 他 có 亻."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我很",
+   "after": "，没有时间。",
+   "options": [
+    "忙",
+    "亡",
+    "忘"
+   ],
+   "answer": 0,
+   "vi": "Tôi rất bận, không có thời gian.",
+   "explain": "忙 = bận."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "字",
+    "是什么",
+    "意思"
+   ],
+   "vi": "Chữ này nghĩa là gì?",
+   "explain": "这个字是什么意思？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "怎么",
+   "answer": "zěnme",
+   "vi": "thế nào",
+   "explain": "怎么 đọc là zěnme."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "小心",
+   "answer": "xiǎoxīn",
+   "vi": "cẩn thận",
+   "explain": "小心 đọc là xiǎoxīn."
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "id": "hsk1-reading-01",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 1,
+ "title": "Tôi là Tiểu Lan",
+ "desc": "Đọc đoạn tự giới thiệu ngắn và trả lời câu hỏi.",
+ "grammar": "我叫…… · 我是……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "你们好！我叫阮兰。",
+   "pinyin": "Nǐmen hǎo! Wǒ jiào Ruǎn Lán.",
+   "vi": "Chào các bạn! Mình tên Nguyễn Lan."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "朋友们都叫我小兰。",
+   "pinyin": "Péngyoumen dōu jiào wǒ Xiǎo Lán.",
+   "vi": "Bạn bè đều gọi mình là Tiểu Lan."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我是越南人，今年二十岁。",
+   "pinyin": "Wǒ shì Yuènán rén, jīnnián èrshí suì.",
+   "vi": "Mình là người Việt Nam, năm nay hai mươi tuổi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我是学生，在北京学习汉语。",
+   "pinyin": "Wǒ shì xuésheng, zài Běijīng xuéxí Hànyǔ.",
+   "vi": "Mình là học sinh, đang học tiếng Trung ở Bắc Kinh."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我喜欢看书，也喜欢喝茶。",
+   "pinyin": "Wǒ xǐhuan kàn shū, yě xǐhuan hē chá.",
+   "vi": "Mình thích đọc sách, cũng thích uống trà."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "认识你们很高兴！",
+   "pinyin": "Rènshi nǐmen hěn gāoxìng!",
+   "vi": "Rất vui được làm quen với các bạn!"
+  }
+ ],
+ "lecture": [
+  "Bài khóa là một đoạn tự giới thiệu. Đọc một lượt để nắm ý: tên, quê, tuổi, việc đang làm, sở thích.",
+  "们 thêm sau người để chỉ số nhiều: 朋友们 (các bạn), 你们 (các bạn).",
+  "都 = đều: 朋友们都叫我小兰.",
+  "Mẹo đọc: tìm động từ chính (叫, 是, 学习, 喜欢) trước, rồi đọc phần đi kèm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gọi ai là gì",
+   "formula": "S + 叫 + người + tên",
+   "examples": [
+    {
+     "hanzi": "大家都叫他小王。",
+     "pinyin": "Dàjiā dōu jiào tā Xiǎo Wáng.",
+     "vi": "Mọi người đều gọi anh ấy là Tiểu Vương."
+    }
+   ]
+  },
+  {
+   "title": "Số nhiều chỉ người",
+   "formula": "N (người) + 们",
+   "examples": [
+    {
+     "hanzi": "同学们好！",
+     "pinyin": "Tóngxuémen hǎo!",
+     "vi": "Chào các bạn học sinh!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "们 chỉ dùng với người; không nói 书们."
+ ],
+ "vocab": [
+  {
+   "hanzi": "你们",
+   "pinyin": "nǐmen",
+   "hanViet": "nhĩ môn",
+   "pos": "Đại từ",
+   "vi": "các bạn",
+   "example": {
+    "hanzi": "你们好！",
+    "pinyin": "Nǐmen hǎo!",
+    "vi": "Chào các bạn!"
+   }
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "hanViet": "bằng hữu",
+   "pos": "Danh từ",
+   "vi": "bạn bè",
+   "example": {
+    "hanzi": "我的朋友",
+    "pinyin": "wǒ de péngyou",
+    "vi": "bạn tôi"
+   }
+  },
+  {
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "hanViet": "đô",
+   "pos": "Phó từ",
+   "vi": "đều",
+   "example": {
+    "hanzi": "我们都是学生。",
+    "pinyin": "Wǒmen dōu shì xuésheng.",
+    "vi": "Chúng tôi đều là học sinh."
+   }
+  },
+  {
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "hanViet": "học sinh",
+   "pos": "Danh từ",
+   "vi": "học sinh",
+   "example": {
+    "hanzi": "我是学生。",
+    "pinyin": "Wǒ shì xuésheng.",
+    "vi": "Tôi là học sinh."
+   }
+  },
+  {
+   "hanzi": "北京",
+   "pinyin": "Běijīng",
+   "hanViet": "Bắc Kinh",
+   "pos": "Danh từ riêng",
+   "vi": "Bắc Kinh",
+   "example": {
+    "hanzi": "在北京",
+    "pinyin": "zài Běijīng",
+    "vi": "ở Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "hanViet": "Hán ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Trung",
+   "example": {
+    "hanzi": "学习汉语",
+    "pinyin": "xuéxí Hànyǔ",
+    "vi": "học tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "hanViet": "hỉ hoan",
+   "pos": "Động từ",
+   "vi": "thích",
+   "example": {
+    "hanzi": "我喜欢茶。",
+    "pinyin": "Wǒ xǐhuan chá.",
+    "vi": "Tôi thích trà."
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "quen biết",
+   "example": {
+    "hanzi": "认识你很高兴。",
+    "pinyin": "Rènshi nǐ hěn gāoxìng.",
+    "vi": "Rất vui được làm quen."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan bao nhiêu tuổi?",
+   "audio": "我是越南人，今年二十岁。",
+   "options": [
+    "12 tuổi",
+    "20 tuổi",
+    "22 tuổi"
+   ],
+   "answer": 1,
+   "explain": "二十岁 = hai mươi tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "认识 nghĩa là gì?",
+   "options": [
+    "đều",
+    "học sinh",
+    "bạn bè",
+    "quen biết"
+   ],
+   "answer": 3,
+   "explain": "认识 (rènshi): quen biết."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, Tiểu Lan đang học tiếng Trung ở đâu?",
+   "options": [
+    "Hà Nội",
+    "Bắc Kinh",
+    "Thượng Hải"
+   ],
+   "answer": 1,
+   "explain": "在北京学习汉语 = học tiếng Trung ở Bắc Kinh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, câu nào ĐÚNG?",
+   "options": [
+    "Tiểu Lan là giáo viên.",
+    "Tiểu Lan thích uống trà.",
+    "Tiểu Lan là người Trung Quốc."
+   ],
+   "answer": 1,
+   "explain": "我喜欢看书，也喜欢喝茶。"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "汉语",
+     "tiếng Trung"
+    ],
+    [
+     "学生",
+     "học sinh"
+    ],
+    [
+     "认识",
+     "quen biết"
+    ],
+    [
+     "北京",
+     "Bắc Kinh"
+    ]
+   ],
+   "explain": "汉语 tiếng Trung · 学生 học sinh · 认识 quen biết · 北京 Bắc Kinh."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "朋友们",
+    "都",
+    "叫",
+    "我",
+    "小兰"
+   ],
+   "vi": "Bạn bè đều gọi tôi là Tiểu Lan.",
+   "explain": "S + 都 + 叫 + người + tên."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "认识",
+   "answer": "rènshi",
+   "vi": "quen biết",
+   "explain": "认识 đọc là rènshi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我是学生，在北京学习汉语。",
+   "pinyin": "Wǒ shì xuésheng, zài Běijīng xuéxí Hànyǔ.",
+   "vi": "Mình là học sinh, đang học tiếng Trung ở Bắc Kinh."
+  }
+ ]
+}

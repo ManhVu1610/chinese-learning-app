@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-25",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 25,
+ "title": "Chữ đồng âm: 在 再",
+ "desc": "Phân biệt 在 (ở, đang) và 再 (lại, nữa) cùng âm zài; luyện câu với 再见, 正在.",
+ "grammar": "在 再",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“在”和“再”都读zài，可是意思完全不一样。",
+   "pinyin": "“Zài” hé “zài” dōu dú zài, kěshì yìsi wánquán bù yíyàng.",
+   "vi": "\"在\" và \"再\" đều đọc zài, nhưng nghĩa hoàn toàn khác nhau."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“在”是地方和正在，比如“我在家”“我在吃饭”。",
+   "pinyin": "“Zài” shì dìfang hé zhèngzài, bǐrú “wǒ zài jiā” “wǒ zài chī fàn”.",
+   "vi": "\"在\" là nơi chốn và đang, ví dụ \"tôi ở nhà\", \"tôi đang ăn\"."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“再”是又一次，还没发生的，比如“再见”“明天再来”。",
+   "pinyin": "Duì. “Zài” shì yòu yí cì, hái méi fāshēng de, bǐrú “zàijiàn” “míngtiān zài lái”.",
+   "vi": "Đúng. \"再\" là thêm một lần, việc chưa xảy ra, ví dụ \"tạm biệt\", \"mai lại đến\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "那“又”和“再”有什么不同？",
+   "pinyin": "Nà “yòu” hé “zài” yǒu shénme bù tóng?",
+   "vi": "Vậy \"又\" và \"再\" khác nhau thế nào ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“又”用在已经发生的事：他昨天又来了。“再”用在还没发生的事：他明天再来。",
+   "pinyin": "“Yòu” yòng zài yǐjīng fāshēng de shì: tā zuótiān yòu lái le. “Zài” yòng zài hái méi fāshēng de shì: tā míngtiān zài lái.",
+   "vi": "\"又\" dùng cho việc đã xảy ra: hôm qua anh ấy lại đến. \"再\" dùng cho việc chưa xảy ra: mai anh ấy lại đến."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：老师在办公室，请你下午再来找他。",
+   "pinyin": "Lǎoshī zài bàngōngshì, qǐng nǐ xiàwǔ zài lái zhǎo tā.",
+   "vi": "Em viết một câu: Thầy ở văn phòng, mời bạn chiều lại đến tìm thầy."
+  }
+ ],
+ "lecture": [
+  "在 (tại) = ở, đang: 在 + nơi chốn; 正在 + V.",
+  "再 (tái) = lại, nữa (chưa xảy ra): 再见, 再说一遍, 明天再去.",
+  "又 = lại (đã xảy ra): 他又迟到了.",
+  "Viết: 在 có 土 bên dưới; 再 có hai nét ngang kẹp giữa khung 冂."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ở, đang",
+   "formula": "S + 在 + nơi chốn · S + 正在 + V",
+   "examples": [
+    {
+     "hanzi": "我正在写作业。",
+     "pinyin": "Wǒ zhèngzài xiě zuòyè.",
+     "vi": "Tôi đang làm bài tập."
+    }
+   ]
+  },
+  {
+   "title": "Lại (chưa xảy ra)",
+   "formula": "S + 再 + V",
+   "examples": [
+    {
+     "hanzi": "请再说一遍。",
+     "pinyin": "Qǐng zài shuō yí biàn.",
+     "vi": "Xin nói lại một lần nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu \"Lát nữa nói\" là 一会儿再说, không viết 一会儿在说."
+ ],
+ "vocab": [
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "hanViet": "tại",
+   "pos": "Giới từ",
+   "vi": "ở",
+   "example": {
+    "hanzi": "在家",
+    "pinyin": "zài jiā",
+    "vi": "ở nhà"
+   }
+  },
+  {
+   "hanzi": "正在",
+   "pinyin": "zhèngzài",
+   "hanViet": "chính tại",
+   "pos": "Phó từ",
+   "vi": "đang",
+   "example": {
+    "hanzi": "正在吃饭",
+    "pinyin": "zhèngzài chī fàn",
+    "vi": "đang ăn cơm"
+   }
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "hanViet": "tái",
+   "pos": "Phó từ",
+   "vi": "lại, nữa",
+   "example": {
+    "hanzi": "再来",
+    "pinyin": "zài lái",
+    "vi": "lại đến"
+   }
+  },
+  {
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "hanViet": "tái kiến",
+   "pos": "Động từ",
+   "vi": "tạm biệt",
+   "example": {
+    "hanzi": "明天再见",
+    "pinyin": "míngtiān zàijiàn",
+    "vi": "mai gặp lại"
+   }
+  },
+  {
+   "hanzi": "又",
+   "pinyin": "yòu",
+   "hanViet": "hựu",
+   "pos": "Phó từ",
+   "vi": "lại (đã)",
+   "example": {
+    "hanzi": "又来了",
+    "pinyin": "yòu lái le",
+    "vi": "lại đến rồi"
+   }
+  },
+  {
+   "hanzi": "办公室",
+   "pinyin": "bàngōngshì",
+   "hanViet": "biện công thất",
+   "pos": "Danh từ",
+   "vi": "văn phòng",
+   "example": {
+    "hanzi": "在办公室",
+    "pinyin": "zài bàngōngshì",
+    "vi": "ở văn phòng"
+   }
+  },
+  {
+   "hanzi": "发生",
+   "pinyin": "fāshēng",
+   "hanViet": "phát sinh",
+   "pos": "Động từ",
+   "vi": "xảy ra",
+   "example": {
+    "hanzi": "发生了什么",
+    "pinyin": "fāshēng le shénme",
+    "vi": "đã xảy ra gì"
+   }
+  },
+  {
+   "hanzi": "一遍",
+   "pinyin": "yí biàn",
+   "hanViet": "nhất biến",
+   "pos": "Lượng từ",
+   "vi": "một lượt",
+   "example": {
+    "hanzi": "再说一遍",
+    "pinyin": "zài shuō yí biàn",
+    "vi": "nói lại một lượt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "再 nghĩa là gì?",
+   "options": [
+    "văn phòng",
+    "tạm biệt",
+    "lại",
+    "đang"
+   ],
+   "answer": 2,
+   "explain": "再 (zài): lại, nữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tạm biệt\" viết thế nào?",
+   "options": [
+    "再见",
+    "在见",
+    "又见"
+   ],
+   "answer": 0,
+   "explain": "再见."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他昨天又来了。",
+    "他昨天再来了。",
+    "他昨天在来了。"
+   ],
+   "answer": 0,
+   "explain": "Đã xảy ra dùng 又."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "再见",
+     "tạm biệt"
+    ],
+    [
+     "在",
+     "ở"
+    ],
+    [
+     "发生",
+     "xảy ra"
+    ],
+    [
+     "一遍",
+     "một lượt"
+    ]
+   ],
+   "explain": "再见 tạm biệt · 在 ở · 发生 xảy ra · 一遍 một lượt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 在 phía dưới có gì?",
+   "options": [
+    "土",
+    "冂",
+    "口"
+   ],
+   "answer": 0,
+   "explain": "在 có 土."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请",
+   "after": "说一遍。",
+   "options": [
+    "再",
+    "在",
+    "又"
+   ],
+   "answer": 0,
+   "vi": "Xin nói lại một lần nữa.",
+   "explain": "再 + V (chưa xảy ra)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "正在",
+    "写",
+    "作业"
+   ],
+   "vi": "Tôi đang làm bài tập.",
+   "explain": "正在 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "发生",
+   "answer": "fāshēng",
+   "vi": "xảy ra",
+   "explain": "发生 đọc là fāshēng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "正在",
+   "answer": "zhèngzài",
+   "vi": "đang",
+   "explain": "正在 đọc là zhèngzài."
+  }
+ ]
+}

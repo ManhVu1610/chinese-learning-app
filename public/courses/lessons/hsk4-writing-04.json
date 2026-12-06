@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-04",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 4,
+ "title": "Chữ dễ nhầm: 准 谁 难",
+ "desc": "Phân biệt các chữ có phần 隹 (准, 谁, 难, 推, 集) dựa vào bộ nghĩa bên trái.",
+ "grammar": "准 谁 难",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们看几个右边都有\"隹\"的字：准、谁、难、推。",
+   "pinyin": "Jīntiān wǒmen kàn jǐ ge yòubiān dōu yǒu \"zhuī\" de zì: zhǔn, shéi, nán, tuī.",
+   "vi": "Hôm nay ta xem mấy chữ bên phải đều có \"隹\": 准, 谁, 难, 推."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "它们长得很像，但是读音和意思完全不一样。",
+   "pinyin": "Tāmen zhǎng de hěn xiàng, dànshì dúyīn hé yìsi wánquán bù yíyàng.",
+   "vi": "Chúng trông rất giống, nhưng âm và nghĩa hoàn toàn khác."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "所以要看左边。\"准\"是两点水，\"谁\"是言字旁，\"难\"是\"又\"，\"推\"是提手旁。",
+   "pinyin": "Suǒyǐ yào kàn zuǒbiān. \"Zhǔn\" shì liǎng diǎn shuǐ, \"shéi\" shì yánzìpáng, \"nán\" shì \"yòu\", \"tuī\" shì tíshǒupáng.",
+   "vi": "Nên phải xem bên trái. \"准\" là hai chấm thủy, \"谁\" là bộ ngôn, \"难\" là \"又\", \"推\" là bộ thủ (tay)."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"谁\"是问人，所以和说话有关；\"推\"要用手，所以有提手旁。",
+   "pinyin": "\"Shéi\" shì wèn rén, suǒyǐ hé shuōhuà yǒuguān; \"tuī\" yào yòng shǒu, suǒyǐ yǒu tíshǒupáng.",
+   "vi": "\"谁\" là hỏi người nên liên quan đến lời nói; \"推\" phải dùng tay nên có bộ thủ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。注意\"准\"是两点，不是三点。很多人写成\"淮\"，那是淮河的\"淮\"。",
+   "pinyin": "Duì. Zhùyì \"zhǔn\" shì liǎng diǎn, bú shì sān diǎn. Hěn duō rén xiě chéng \"huái\", nà shì Huái Hé de \"huái\".",
+   "vi": "Đúng. Lưu ý \"准\" là hai chấm, không phải ba chấm. Nhiều người viết thành \"淮\", đó là \"淮\" trong sông Hoài."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了：准备、准时用两点水。",
+   "pinyin": "Míngbai le: zhǔnbèi, zhǔnshí yòng liǎng diǎn shuǐ.",
+   "vi": "Em hiểu rồi: 准备, 准时 dùng hai chấm thủy."
+  }
+ ],
+ "lecture": [
+  "隹 là phần chung; bên trái quyết định chữ.",
+  "准 (冫 hai chấm): 准备, 准时; không viết thành 淮 (ba chấm).",
+  "谁 (讠): hỏi người; 推 (扌): đẩy; 难 (又): khó.",
+  "集 (隹 trên 木): tập hợp — 集合, 市集."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hai chấm thủy",
+   "formula": "准 · 准备 · 准时 · 标准",
+   "examples": [
+    {
+     "hanzi": "准：冫 → 隹",
+     "pinyin": "zhǔn",
+     "vi": "chuẩn, đúng"
+    }
+   ]
+  },
+  {
+   "title": "Bộ tay",
+   "formula": "推 · 推荐 · 推迟",
+   "examples": [
+    {
+     "hanzi": "推：扌 → 隹",
+     "pinyin": "tuī",
+     "vi": "đẩy"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "难 thường đọc nán (khó); đọc nàn trong 灾难 (tai họa); trong 困难 đọc nhẹ kùnnan."
+ ],
+ "vocab": [
+  {
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "hanViet": "chuẩn bị",
+   "pos": "Động từ",
+   "vi": "chuẩn bị",
+   "example": {
+    "hanzi": "准备考试",
+    "pinyin": "zhǔnbèi kǎoshì",
+    "vi": "chuẩn bị thi"
+   }
+  },
+  {
+   "hanzi": "准时",
+   "pinyin": "zhǔnshí",
+   "hanViet": "chuẩn thời",
+   "pos": "Tính từ",
+   "vi": "đúng giờ",
+   "example": {
+    "hanzi": "准时到",
+    "pinyin": "zhǔnshí dào",
+    "vi": "đến đúng giờ"
+   }
+  },
+  {
+   "hanzi": "标准",
+   "pinyin": "biāozhǔn",
+   "hanViet": "tiêu chuẩn",
+   "pos": "Danh từ",
+   "vi": "tiêu chuẩn",
+   "example": {
+    "hanzi": "普通话很标准",
+    "pinyin": "pǔtōnghuà hěn biāozhǔn",
+    "vi": "tiếng phổ thông rất chuẩn"
+   }
+  },
+  {
+   "hanzi": "推",
+   "pinyin": "tuī",
+   "hanViet": "thôi",
+   "pos": "Động từ",
+   "vi": "đẩy",
+   "example": {
+    "hanzi": "推门",
+    "pinyin": "tuī mén",
+    "vi": "đẩy cửa"
+   }
+  },
+  {
+   "hanzi": "推迟",
+   "pinyin": "tuīchí",
+   "hanViet": "thôi trì",
+   "pos": "Động từ",
+   "vi": "hoãn",
+   "example": {
+    "hanzi": "会议推迟了",
+    "pinyin": "huìyì tuīchí le",
+    "vi": "cuộc họp bị hoãn"
+   }
+  },
+  {
+   "hanzi": "困难",
+   "pinyin": "kùnnan",
+   "hanViet": "khốn nan",
+   "pos": "Danh từ",
+   "vi": "khó khăn",
+   "example": {
+    "hanzi": "遇到困难",
+    "pinyin": "yùdào kùnnan",
+    "vi": "gặp khó khăn"
+   }
+  },
+  {
+   "hanzi": "集合",
+   "pinyin": "jíhé",
+   "hanViet": "tập hợp",
+   "pos": "Động từ",
+   "vi": "tập hợp",
+   "example": {
+    "hanzi": "早上八点集合",
+    "pinyin": "zǎoshang bā diǎn jíhé",
+    "vi": "tập hợp lúc 8 giờ sáng"
+   }
+  },
+  {
+   "hanzi": "长得像",
+   "pinyin": "zhǎng de xiàng",
+   "hanViet": "trưởng đắc tượng",
+   "pos": "Cụm từ",
+   "vi": "trông giống",
+   "example": {
+    "hanzi": "长得很像",
+    "pinyin": "zhǎng de hěn xiàng",
+    "vi": "trông rất giống"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "集合 nghĩa là gì?",
+   "options": [
+    "đẩy",
+    "hoãn",
+    "tập hợp",
+    "tiêu chuẩn"
+   ],
+   "answer": 2,
+   "explain": "集合 (jíhé): tập hợp."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Chuẩn bị\" viết thế nào?",
+   "options": [
+    "准备",
+    "淮备",
+    "谁备"
+   ],
+   "answer": 0,
+   "explain": "准 dùng 冫 hai chấm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ tay (扌)?",
+   "options": [
+    "推",
+    "准",
+    "谁"
+   ],
+   "answer": 0,
+   "explain": "推 = đẩy, dùng tay."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "准备",
+     "chuẩn bị"
+    ],
+    [
+     "准时",
+     "đúng giờ"
+    ],
+    [
+     "长得像",
+     "trông giống"
+    ],
+    [
+     "困难",
+     "khó khăn"
+    ]
+   ],
+   "explain": "准备 chuẩn bị · 准时 đúng giờ · 长得像 trông giống · 困难 khó khăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cuộc họp bị hoãn\" viết thế nào?",
+   "options": [
+    "会议推迟了。",
+    "会议准迟了。",
+    "会议难迟了。"
+   ],
+   "answer": 0,
+   "explain": "推迟 = hoãn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "明天早上八点",
+   "after": "时出发。",
+   "options": [
+    "准",
+    "推",
+    "谁"
+   ],
+   "answer": 0,
+   "vi": "Sáng mai 8 giờ xuất phát đúng giờ.",
+   "explain": "准时."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他的",
+    "普通话",
+    "非常",
+    "标准"
+   ],
+   "vi": "Tiếng phổ thông của anh ấy rất chuẩn.",
+   "explain": "标准."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "准备",
+   "answer": "zhǔnbèi",
+   "vi": "chuẩn bị",
+   "explain": "准备 đọc là zhǔnbèi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "标准",
+   "answer": "biāozhǔn",
+   "vi": "tiêu chuẩn",
+   "explain": "标准 đọc là biāozhǔn."
+  }
+ ]
+}

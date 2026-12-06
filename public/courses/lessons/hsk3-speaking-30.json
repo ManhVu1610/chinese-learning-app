@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-30",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 30,
+ "title": "Thuê nhà",
+ "desc": "Thực hành vai người thuê nhà: hỏi về căn hộ, thương lượng giá, ký hợp đồng.",
+ "grammar": "租房",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "zj": {
+   "name": "中介",
+   "hanViet": "Môi giới",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，我想在学校附近租一套一室一厅的房子。",
+   "pinyin": "Nǐ hǎo, wǒ xiǎng zài xuéxiào fùjìn zū yí tào yí shì yì tīng de fángzi.",
+   "vi": "Chào bạn, tôi muốn thuê một căn một phòng ngủ một phòng khách gần trường."
+  },
+  {
+   "speaker": "zj",
+   "hanzi": "您的预算是多少？",
+   "pinyin": "Nín de yùsuàn shì duōshao?",
+   "vi": "Ngân sách của anh là bao nhiêu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "每个月三千左右。最好有阳台，采光好一点儿。",
+   "pinyin": "Měi ge yuè sānqiān zuǒyòu. Zuìhǎo yǒu yángtái, cǎiguāng hǎo yìdiǎnr.",
+   "vi": "Khoảng ba nghìn mỗi tháng. Tốt nhất có ban công, đủ ánh sáng."
+  },
+  {
+   "speaker": "zj",
+   "hanzi": "这套怎么样？三千二，朝南，家具电器都有。",
+   "pinyin": "Zhè tào zěnmeyàng? Sānqiān èr, cháo nán, jiājù diànqì dōu yǒu.",
+   "vi": "Căn này thế nào? Ba nghìn hai, hướng nam, đồ đạc điện máy đầy đủ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "房子不错，可是比我的预算贵两百。能不能便宜一点儿？",
+   "pinyin": "Fángzi búcuò, kěshì bǐ wǒ de yùsuàn guì liǎngbǎi. Néng bu néng piányi yìdiǎnr?",
+   "vi": "Nhà ổn, nhưng đắt hơn ngân sách của tôi hai trăm. Có thể bớt chút không?"
+  },
+  {
+   "speaker": "zj",
+   "hanzi": "如果您签一年的合同，房东同意每月三千。",
+   "pinyin": "Rúguǒ nín qiān yì nián de hétong, fángdōng tóngyì měi yuè sānqiān.",
+   "vi": "Nếu anh ký hợp đồng một năm, chủ nhà đồng ý ba nghìn mỗi tháng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，那就签一年。什么时候能搬进去？",
+   "pinyin": "Hǎo, nà jiù qiān yì nián. Shénme shíhou néng bān jìnqu?",
+   "vi": "Được, vậy ký một năm. Khi nào có thể chuyển vào?"
+  },
+  {
+   "speaker": "zj",
+   "hanzi": "签完合同，交了押金，这个周末就能搬。",
+   "pinyin": "Qiān wán hétong, jiāo le yājīn, zhège zhōumò jiù néng bān.",
+   "vi": "Ký xong hợp đồng, nộp tiền cọc, cuối tuần này là chuyển được."
+  }
+ ],
+ "lecture": [
+  "Nêu yêu cầu: 我想租…… / 预算是…… / 最好有…….",
+  "Hỏi chi tiết: 朝哪儿? 有家具吗? 离……远吗?",
+  "Thương lượng: 比我的预算贵…… / 能不能便宜一点儿? / 如果……，可以……吗?",
+  "Chốt: 那就…… / 什么时候能搬进去?"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Yêu cầu",
+   "formula": "我想租 + loại nhà · 最好 + điều kiện",
+   "examples": [
+    {
+     "hanzi": "我想租一个离地铁近的房子。",
+     "pinyin": "Wǒ xiǎng zū yí ge lí dìtiě jìn de fángzi.",
+     "vi": "Tôi muốn thuê nhà gần tàu điện ngầm."
+    },
+    {
+     "hanzi": "最好能做饭。",
+     "pinyin": "Zuìhǎo néng zuò fàn.",
+     "vi": "Tốt nhất là nấu ăn được."
+    }
+   ]
+  },
+  {
+   "title": "Điều kiện thương lượng",
+   "formula": "如果 + điều kiện，(就) + kết quả",
+   "examples": [
+    {
+     "hanzi": "如果签两年，能便宜多少？",
+     "pinyin": "Rúguǒ qiān liǎng nián, néng piányi duōshao?",
+     "vi": "Nếu ký hai năm thì bớt được bao nhiêu?"
+    },
+    {
+     "hanzi": "如果我先交半年房租，可以打折吗？",
+     "pinyin": "Rúguǒ wǒ xiān jiāo bàn nián fángzū, kěyǐ dǎ zhé ma?",
+     "vi": "Nếu tôi trả trước nửa năm, có giảm giá không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "朝南 (hướng nam) được ưa chuộng ở Trung Quốc vì nhiều nắng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "hanViet": "phụ cận",
+   "pos": "Danh từ",
+   "vi": "gần, lân cận",
+   "example": {
+    "hanzi": "学校附近",
+    "pinyin": "xuéxiào fùjìn",
+    "vi": "gần trường"
+   }
+  },
+  {
+   "hanzi": "租",
+   "pinyin": "zū",
+   "hanViet": "tô",
+   "pos": "Động từ",
+   "vi": "thuê",
+   "example": {
+    "hanzi": "租房子",
+    "pinyin": "zū fángzi",
+    "vi": "thuê nhà"
+   }
+  },
+  {
+   "hanzi": "套",
+   "pinyin": "tào",
+   "hanViet": "sáo",
+   "pos": "Lượng từ",
+   "vi": "căn (nhà), bộ",
+   "example": {
+    "hanzi": "一套房子",
+    "pinyin": "yí tào fángzi",
+    "vi": "một căn nhà"
+   }
+  },
+  {
+   "hanzi": "预算",
+   "pinyin": "yùsuàn",
+   "hanViet": "dự toán",
+   "pos": "Danh từ",
+   "vi": "ngân sách",
+   "example": {
+    "hanzi": "预算不多",
+    "pinyin": "yùsuàn bù duō",
+    "vi": "ngân sách không nhiều"
+   }
+  },
+  {
+   "hanzi": "阳台",
+   "pinyin": "yángtái",
+   "hanViet": "dương đài",
+   "pos": "Danh từ",
+   "vi": "ban công",
+   "example": {
+    "hanzi": "有阳台",
+    "pinyin": "yǒu yángtái",
+    "vi": "có ban công"
+   }
+  },
+  {
+   "hanzi": "朝",
+   "pinyin": "cháo",
+   "hanViet": "triều",
+   "pos": "Giới từ",
+   "vi": "hướng về",
+   "example": {
+    "hanzi": "朝南",
+    "pinyin": "cháo nán",
+    "vi": "hướng nam"
+   }
+  },
+  {
+   "hanzi": "签",
+   "pinyin": "qiān",
+   "hanViet": "thiêm",
+   "pos": "Động từ",
+   "vi": "ký",
+   "example": {
+    "hanzi": "签合同",
+    "pinyin": "qiān hétong",
+    "vi": "ký hợp đồng"
+   }
+  },
+  {
+   "hanzi": "合同",
+   "pinyin": "hétong",
+   "hanViet": "hợp đồng",
+   "pos": "Danh từ",
+   "vi": "hợp đồng",
+   "example": {
+    "hanzi": "一年的合同",
+    "pinyin": "yì nián de hétong",
+    "vi": "hợp đồng một năm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nếu ký một năm, giá thuê mỗi tháng là bao nhiêu?",
+   "audio": "如果您签一年的合同，房东同意每月三千。",
+   "options": [
+    "3000 tệ",
+    "3200 tệ",
+    "2800 tệ"
+   ],
+   "answer": 0,
+   "explain": "每月三千."
+  },
+  {
+   "type": "choice",
+   "prompt": "签 nghĩa là gì?",
+   "options": [
+    "hợp đồng",
+    "ban công",
+    "hướng về",
+    "ký"
+   ],
+   "answer": 3,
+   "explain": "签 (qiān): ký."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn thuê nhà gần tàu điện ngầm. Bạn nói gì?",
+   "options": [
+    "我想租一个离地铁近的房子。",
+    "地铁离我想租房子。",
+    "我想坐地铁去房子。"
+   ],
+   "answer": 0,
+   "explain": "租 + nhà + điều kiện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi nào Đại Vệ có thể chuyển vào?",
+   "options": [
+    "Cuối tuần này",
+    "Tháng sau",
+    "Ngày mai"
+   ],
+   "answer": 0,
+   "explain": "这个周末就能搬."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "套",
+     "căn (nhà)"
+    ],
+    [
+     "合同",
+     "hợp đồng"
+    ],
+    [
+     "阳台",
+     "ban công"
+    ],
+    [
+     "签",
+     "ký"
+    ]
+   ],
+   "explain": "套 căn (nhà) · 合同 hợp đồng · 阳台 ban công · 签 ký."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "什么",
+    "时候",
+    "能",
+    "搬",
+    "进去"
+   ],
+   "vi": "Khi nào có thể chuyển vào?",
+   "explain": "Hỏi thời gian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "预算",
+   "answer": "yùsuàn",
+   "vi": "ngân sách",
+   "explain": "预算 đọc là yùsuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我想在学校附近租一套一室一厅的房子。",
+   "pinyin": "Nǐ hǎo, wǒ xiǎng zài xuéxiào fùjìn zū yí tào yí shì yì tīng de fángzi.",
+   "vi": "Chào bạn, tôi muốn thuê một căn một phòng ngủ một phòng khách gần trường."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "每个月三千左右。最好有阳台，采光好一点儿。",
+   "pinyin": "Měi ge yuè sānqiān zuǒyòu. Zuìhǎo yǒu yángtái, cǎiguāng hǎo yìdiǎnr.",
+   "vi": "Khoảng ba nghìn mỗi tháng. Tốt nhất có ban công, đủ ánh sáng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "房子不错，可是比我的预算贵两百。能不能便宜一点儿？",
+   "pinyin": "Fángzi búcuò, kěshì bǐ wǒ de yùsuàn guì liǎngbǎi. Néng bu néng piányi yìdiǎnr?",
+   "vi": "Nhà ổn, nhưng đắt hơn ngân sách của tôi hai trăm. Có thể bớt chút không?"
+  }
+ ]
+}

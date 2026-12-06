@@ -1,0 +1,310 @@
+{
+ "id": "hsk3-reading-01",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 1,
+ "title": "Email gửi thầy giáo",
+ "desc": "Đọc một email xin gặp thầy giáo: cách mở đầu, trình bày việc, đề xuất thời gian và kết thư.",
+ "grammar": "老师您好",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "yj": {
+   "name": "邮件",
+   "hanViet": "Email",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yj",
+   "hanzi": "王老师：您好！",
+   "pinyin": "Wáng lǎoshī: Nín hǎo!",
+   "vi": "Cô Vương: Em chào cô!"
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "我是三班的学生安娜。这个学期我选了您的汉语写作课。",
+   "pinyin": "Wǒ shì sān bān de xuésheng Ānnà. Zhège xuéqī wǒ xuǎn le nín de Hànyǔ xiězuò kè.",
+   "vi": "Em là An Na, học sinh lớp ba. Học kỳ này em chọn lớp viết tiếng Trung của cô."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "上周的作文我写得不太好，有几个语法问题还是不太明白。",
+   "pinyin": "Shàng zhōu de zuòwén wǒ xiě de bú tài hǎo, yǒu jǐ ge yǔfǎ wèntí háishi bú tài míngbai.",
+   "vi": "Bài văn tuần trước em viết chưa tốt lắm, có mấy vấn đề ngữ pháp em vẫn chưa hiểu rõ."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "我想找时间去您的办公室问一下，不知道您什么时候方便？",
+   "pinyin": "Wǒ xiǎng zhǎo shíjiān qù nín de bàngōngshì wèn yíxià, bù zhīdào nín shénme shíhou fāngbiàn?",
+   "vi": "Em muốn tìm lúc đến văn phòng cô hỏi một chút, không biết khi nào cô tiện ạ?"
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "我星期二和星期四下午都没有课。",
+   "pinyin": "Wǒ xīngqī'èr hé xīngqīsì xiàwǔ dōu méiyǒu kè.",
+   "vi": "Chiều thứ ba và thứ năm em đều không có tiết."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "如果这两天您不方便，其他时间也可以。",
+   "pinyin": "Rúguǒ zhè liǎng tiān nín bù fāngbiàn, qítā shíjiān yě kěyǐ.",
+   "vi": "Nếu hai hôm này cô không tiện, thời gian khác cũng được ạ."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "麻烦您了，谢谢！",
+   "pinyin": "Máfan nín le, xièxie!",
+   "vi": "Làm phiền cô, em cảm ơn ạ!"
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "学生：安娜　十月十二日",
+   "pinyin": "Xuésheng: Ānnà　shí yuè shí'èr rì",
+   "vi": "Học sinh: An Na, ngày 12 tháng 10"
+  }
+ ],
+ "lecture": [
+  "Cấu trúc email: lời chào (……您好) → tự giới thiệu → lý do viết → đề xuất → cảm ơn → ký tên, ngày.",
+  "Với thầy cô dùng 您, câu hỏi lịch sự: 不知道您……?",
+  "Khi đọc, tìm: ai viết, viết cho ai, muốn gì, đề xuất thời gian nào.",
+  "其他 = khác; 如果……也可以 nêu phương án linh hoạt."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi lịch sự",
+   "formula": "不知道 + 您 + câu hỏi？",
+   "examples": [
+    {
+     "hanzi": "不知道您明天有没有时间？",
+     "pinyin": "Bù zhīdào nín míngtiān yǒu méiyǒu shíjiān?",
+     "vi": "Không biết mai thầy có thời gian không ạ?"
+    },
+    {
+     "hanzi": "不知道这样可以吗？",
+     "pinyin": "Bù zhīdào zhèyàng kěyǐ ma?",
+     "vi": "Không biết như vậy có được không?"
+    }
+   ]
+  },
+  {
+   "title": "Phương án khác",
+   "formula": "如果……不方便，……也可以",
+   "examples": [
+    {
+     "hanzi": "如果您忙，下周也可以。",
+     "pinyin": "Rúguǒ nín máng, xià zhōu yě kěyǐ.",
+     "vi": "Nếu thầy bận, tuần sau cũng được."
+    },
+    {
+     "hanzi": "如果没有大的，小的也可以。",
+     "pinyin": "Rúguǒ méiyǒu dà de, xiǎo de yě kěyǐ.",
+     "vi": "Nếu không có cái to, cái nhỏ cũng được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Ngày tháng trong thư viết: 十月十二日 (日 trang trọng hơn 号)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "学期",
+   "pinyin": "xuéqī",
+   "hanViet": "học kỳ",
+   "pos": "Danh từ",
+   "vi": "học kỳ",
+   "example": {
+    "hanzi": "这个学期",
+    "pinyin": "zhège xuéqī",
+    "vi": "học kỳ này"
+   }
+  },
+  {
+   "hanzi": "选",
+   "pinyin": "xuǎn",
+   "hanViet": "tuyển",
+   "pos": "Động từ",
+   "vi": "chọn",
+   "example": {
+    "hanzi": "选课",
+    "pinyin": "xuǎn kè",
+    "vi": "chọn môn"
+   }
+  },
+  {
+   "hanzi": "写作",
+   "pinyin": "xiězuò",
+   "hanViet": "tả tác",
+   "pos": "Danh từ",
+   "vi": "viết văn",
+   "example": {
+    "hanzi": "写作课",
+    "pinyin": "xiězuò kè",
+    "vi": "lớp viết"
+   }
+  },
+  {
+   "hanzi": "作文",
+   "pinyin": "zuòwén",
+   "hanViet": "tác văn",
+   "pos": "Danh từ",
+   "vi": "bài văn",
+   "example": {
+    "hanzi": "写作文",
+    "pinyin": "xiě zuòwén",
+    "vi": "viết văn"
+   }
+  },
+  {
+   "hanzi": "明白",
+   "pinyin": "míngbai",
+   "hanViet": "minh bạch",
+   "pos": "Động từ",
+   "vi": "hiểu rõ",
+   "example": {
+    "hanzi": "不明白",
+    "pinyin": "bù míngbai",
+    "vi": "không hiểu"
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "tiện",
+   "example": {
+    "hanzi": "您方便吗",
+    "pinyin": "nín fāngbiàn ma",
+    "vi": "thầy có tiện không"
+   }
+  },
+  {
+   "hanzi": "其他",
+   "pinyin": "qítā",
+   "hanViet": "kỳ tha",
+   "pos": "Đại từ",
+   "vi": "khác",
+   "example": {
+    "hanzi": "其他时间",
+    "pinyin": "qítā shíjiān",
+    "vi": "thời gian khác"
+   }
+  },
+  {
+   "hanzi": "麻烦",
+   "pinyin": "máfan",
+   "hanViet": "ma phiền",
+   "pos": "Động từ",
+   "vi": "làm phiền",
+   "example": {
+    "hanzi": "麻烦您了",
+    "pinyin": "máfan nín le",
+    "vi": "làm phiền thầy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "麻烦 nghĩa là gì?",
+   "options": [
+    "viết văn",
+    "bài văn",
+    "chọn",
+    "làm phiền"
+   ],
+   "answer": 3,
+   "explain": "麻烦 (máfan): làm phiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na viết email để làm gì?",
+   "options": [
+    "Xin gặp cô để hỏi ngữ pháp",
+    "Xin nghỉ học",
+    "Nộp bài văn"
+   ],
+   "answer": 0,
+   "explain": "想去您的办公室问一下."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na rảnh vào lúc nào?",
+   "options": [
+    "Chiều thứ ba và thứ năm",
+    "Sáng thứ hai",
+    "Cuối tuần"
+   ],
+   "answer": 0,
+   "explain": "星期二和星期四下午都没有课."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "方便",
+     "tiện"
+    ],
+    [
+     "作文",
+     "bài văn"
+    ],
+    [
+     "麻烦",
+     "làm phiền"
+    ],
+    [
+     "明白",
+     "hiểu rõ"
+    ]
+   ],
+   "explain": "方便 tiện · 作文 bài văn · 麻烦 làm phiền · 明白 hiểu rõ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "您明天有没有时间？",
+   "options": [
+    "不知道",
+    "不明白",
+    "不方便"
+   ],
+   "answer": 0,
+   "vi": "Không biết mai thầy có thời gian không ạ?",
+   "explain": "不知道 + câu hỏi: hỏi lịch sự."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "如果",
+    "您",
+    "忙",
+    "下周",
+    "也可以"
+   ],
+   "vi": "Nếu thầy bận, tuần sau cũng được.",
+   "explain": "如果……也可以."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "麻烦",
+   "answer": "máfan",
+   "vi": "làm phiền",
+   "explain": "麻烦 đọc là máfan."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "上周的作文我写得不太好，有几个语法问题还是不太明白。",
+   "pinyin": "Shàng zhōu de zuòwén wǒ xiě de bú tài hǎo, yǒu jǐ ge yǔfǎ wèntí háishi bú tài míngbai.",
+   "vi": "Bài văn tuần trước em viết chưa tốt lắm, có mấy vấn đề ngữ pháp em vẫn chưa hiểu rõ."
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-05",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 5,
+ "title": "Một ngày của tôi",
+ "desc": "Đọc đoạn kể thời gian biểu một ngày.",
+ "grammar": "点 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "我每天早上六点半起床。",
+   "pinyin": "Wǒ měi tiān zǎoshang liù diǎn bàn qǐ chuáng.",
+   "vi": "Mỗi sáng tôi dậy lúc sáu rưỡi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "七点吃早饭，七点半去学校。",
+   "pinyin": "Qī diǎn chī zǎofàn, qī diǎn bàn qù xuéxiào.",
+   "vi": "Bảy giờ ăn sáng, bảy rưỡi đến trường."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "上午八点到十二点上课。",
+   "pinyin": "Shàngwǔ bā diǎn dào shí'èr diǎn shàng kè.",
+   "vi": "Buổi sáng học từ tám giờ đến mười hai giờ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "中午在学校吃饭，下午去图书馆看书。",
+   "pinyin": "Zhōngwǔ zài xuéxiào chī fàn, xiàwǔ qù túshūguǎn kàn shū.",
+   "vi": "Trưa ăn ở trường, chiều đến thư viện đọc sách."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "晚上我做作业，有时候看电视。",
+   "pinyin": "Wǎnshang wǒ zuò zuòyè, yǒu shíhou kàn diànshì.",
+   "vi": "Buổi tối tôi làm bài tập, đôi khi xem ti vi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "十一点我睡觉。",
+   "pinyin": "Shíyī diǎn wǒ shuìjiào.",
+   "vi": "Mười một giờ tôi đi ngủ."
+  }
+ ],
+ "lecture": [
+  "Bài khóa kể giờ giấc theo thứ tự trong ngày.",
+  "从 / Ø + giờ A + 到 + giờ B = từ A đến B: 八点到十二点.",
+  "有时候 = đôi khi."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từ giờ này đến giờ kia",
+   "formula": "giờ A + 到 + giờ B + V",
+   "examples": [
+    {
+     "hanzi": "我九点到五点工作。",
+     "pinyin": "Wǒ jiǔ diǎn dào wǔ diǎn gōngzuò.",
+     "vi": "Tôi làm việc từ chín giờ đến năm giờ."
+    }
+   ]
+  },
+  {
+   "title": "Đôi khi",
+   "formula": "有时候 + V",
+   "examples": [
+    {
+     "hanzi": "我有时候喝咖啡。",
+     "pinyin": "Wǒ yǒu shíhou hē kāfēi.",
+     "vi": "Đôi khi tôi uống cà phê."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Giờ đứng trước động từ: 十一点我睡觉 hoặc 我十一点睡觉 đều đúng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "每天",
+   "pinyin": "měi tiān",
+   "hanViet": "mỗi thiên",
+   "pos": "Danh từ",
+   "vi": "mỗi ngày",
+   "example": {
+    "hanzi": "每天学习",
+    "pinyin": "měi tiān xuéxí",
+    "vi": "học mỗi ngày"
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐ chuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "六点起床",
+    "pinyin": "liù diǎn qǐ chuáng",
+    "vi": "dậy lúc sáu giờ"
+   }
+  },
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "hanViet": "tảo phạn",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "吃早饭",
+    "pinyin": "chī zǎofàn",
+    "vi": "ăn sáng"
+   }
+  },
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "hanViet": "đáo",
+   "pos": "Giới từ",
+   "vi": "đến",
+   "example": {
+    "hanzi": "八点到十点",
+    "pinyin": "bā diǎn dào shí diǎn",
+    "vi": "từ tám đến mười giờ"
+   }
+  },
+  {
+   "hanzi": "上课",
+   "pinyin": "shàng kè",
+   "hanViet": "thượng khóa",
+   "pos": "Động từ",
+   "vi": "lên lớp",
+   "example": {
+    "hanzi": "我们上课吧。",
+    "pinyin": "Wǒmen shàng kè ba.",
+    "vi": "Chúng ta vào học nhé."
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "做作业",
+    "pinyin": "zuò zuòyè",
+    "vi": "làm bài tập"
+   }
+  },
+  {
+   "hanzi": "有时候",
+   "pinyin": "yǒu shíhou",
+   "hanViet": "hữu thời hậu",
+   "pos": "Phó từ",
+   "vi": "đôi khi",
+   "example": {
+    "hanzi": "有时候下雨",
+    "pinyin": "yǒu shíhou xià yǔ",
+    "vi": "đôi khi mưa"
+   }
+  },
+  {
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "hanViet": "điện thị",
+   "pos": "Danh từ",
+   "vi": "ti vi",
+   "example": {
+    "hanzi": "看电视",
+    "pinyin": "kàn diànshì",
+    "vi": "xem ti vi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David ăn sáng lúc mấy giờ?",
+   "audio": "七点吃早饭，七点半去学校。",
+   "options": [
+    "6:30",
+    "7:00",
+    "7:30"
+   ],
+   "answer": 1,
+   "explain": "七点吃早饭 = bảy giờ ăn sáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "上课 nghĩa là gì?",
+   "options": [
+    "lên lớp",
+    "bữa sáng",
+    "đến",
+    "thức dậy"
+   ],
+   "answer": 0,
+   "explain": "上课 (shàng kè): lên lớp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, buổi sáng David học từ mấy giờ đến mấy giờ?",
+   "options": [
+    "7 giờ đến 11 giờ",
+    "8 giờ đến 12 giờ",
+    "9 giờ đến 12 giờ"
+   ],
+   "answer": 1,
+   "explain": "八点到十二点上课。"
+  },
+  {
+   "type": "choice",
+   "prompt": "Buổi chiều David thường ở đâu?",
+   "options": [
+    "Thư viện",
+    "Nhà",
+    "Sân bóng"
+   ],
+   "answer": 0,
+   "explain": "下午去图书馆看书。"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "到",
+     "đến"
+    ],
+    [
+     "作业",
+     "bài tập"
+    ],
+    [
+     "电视",
+     "ti vi"
+    ],
+    [
+     "有时候",
+     "đôi khi"
+    ]
+   ],
+   "explain": "到 đến · 作业 bài tập · 电视 ti vi · 有时候 đôi khi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "九点",
+    "到",
+    "五点",
+    "工作"
+   ],
+   "vi": "Tôi làm việc từ chín giờ đến năm giờ.",
+   "explain": "Giờ A + 到 + giờ B + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "作业",
+   "answer": "zuòyè",
+   "vi": "bài tập",
+   "explain": "作业 đọc là zuòyè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "中午在学校吃饭，下午去图书馆看书。",
+   "pinyin": "Zhōngwǔ zài xuéxiào chī fàn, xiàwǔ qù túshūguǎn kàn shū.",
+   "vi": "Trưa ăn ở trường, chiều đến thư viện đọc sách."
+  }
+ ]
+}

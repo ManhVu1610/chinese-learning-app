@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-23",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 23,
+ "title": "Xin phép nghỉ",
+ "desc": "Xin nghỉ học, nghỉ làm: nói lý do, thời gian và hứa bù lại.",
+ "grammar": "请假",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Thầy Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "李老师，我想跟您请两天假。",
+   "pinyin": "Lǐ lǎoshī, wǒ xiǎng gēn nín qǐng liǎng tiān jià.",
+   "vi": "Thầy Lý, em muốn xin thầy nghỉ hai ngày."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "怎么了？有什么事吗？",
+   "pinyin": "Zěnme le? Yǒu shénme shì ma?",
+   "vi": "Sao thế? Có chuyện gì à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我妈妈从国外来看我，我要去机场接她，还想陪她玩儿两天。",
+   "pinyin": "Wǒ māma cóng guówài lái kàn wǒ, wǒ yào qù jīchǎng jiē tā, hái xiǎng péi tā wánr liǎng tiān.",
+   "vi": "Mẹ em từ nước ngoài sang thăm em, em phải ra sân bay đón, còn muốn đi chơi cùng mẹ hai ngày."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "哪两天？",
+   "pinyin": "Nǎ liǎng tiān?",
+   "vi": "Hai ngày nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这个星期四和星期五。",
+   "pinyin": "Zhège xīngqīsì hé xīngqīwǔ.",
+   "vi": "Thứ năm và thứ sáu tuần này ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "星期五有小考试，你知道吗？",
+   "pinyin": "Xīngqīwǔ yǒu xiǎo kǎoshì, nǐ zhīdào ma?",
+   "vi": "Thứ sáu có bài kiểm tra nhỏ, em biết không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "知道。我能下个星期一补考吗？课我会自己复习的。",
+   "pinyin": "Zhīdào. Wǒ néng xià ge xīngqīyī bǔkǎo ma? Kè wǒ huì zìjǐ fùxí de.",
+   "vi": "Em biết ạ. Em có thể thi bù vào thứ hai tuần sau không? Bài học em sẽ tự ôn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以。你写个请假条给我吧。祝你和妈妈玩儿得开心！",
+   "pinyin": "Kěyǐ. Nǐ xiě ge qǐngjiàtiáo gěi wǒ ba. Zhù nǐ hé māma wánr de kāixīn!",
+   "vi": "Được. Em viết đơn xin nghỉ nộp thầy nhé. Chúc em và mẹ chơi vui!"
+  }
+ ],
+ "lecture": [
+  "Xin nghỉ: 我想(跟您)请 + thời gian + 假.",
+  "Lý do: 因为…… / 我要…… / 我生病了.",
+  "Đề nghị bù: 我能……补考 / 补课吗？ / 我会自己复习的.",
+  "Thủ tục: 写请假条 (viết đơn xin nghỉ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin nghỉ",
+   "formula": "我想请 + số + 天 + 假",
+   "examples": [
+    {
+     "hanzi": "我想请一天假。",
+     "pinyin": "Wǒ xiǎng qǐng yì tiān jià.",
+     "vi": "Tôi muốn xin nghỉ một ngày."
+    },
+    {
+     "hanzi": "我明天请病假。",
+     "pinyin": "Wǒ míngtiān qǐng bìngjià.",
+     "vi": "Mai tôi xin nghỉ ốm."
+    }
+   ]
+  },
+  {
+   "title": "Hứa hẹn",
+   "formula": "我会 + V + 的",
+   "examples": [
+    {
+     "hanzi": "我会自己复习的。",
+     "pinyin": "Wǒ huì zìjǐ fùxí de.",
+     "vi": "Em sẽ tự ôn bài."
+    },
+    {
+     "hanzi": "我会按时回来的。",
+     "pinyin": "Wǒ huì ànshí huílai de.",
+     "vi": "Tôi sẽ về đúng giờ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "请假 là động từ ly hợp: thời gian chen vào giữa: 请两天假."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐngjià",
+   "hanViet": "thỉnh giá",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "我想请假。",
+    "pinyin": "Wǒ xiǎng qǐngjià.",
+    "vi": "Tôi muốn xin nghỉ."
+   }
+  },
+  {
+   "hanzi": "国外",
+   "pinyin": "guówài",
+   "hanViet": "quốc ngoại",
+   "pos": "Danh từ",
+   "vi": "nước ngoài",
+   "example": {
+    "hanzi": "他在国外工作。",
+    "pinyin": "Tā zài guówài gōngzuò.",
+    "vi": "Anh ấy làm việc ở nước ngoài."
+   }
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "hanViet": "bồi",
+   "pos": "Động từ",
+   "vi": "đi cùng, ở bên",
+   "example": {
+    "hanzi": "我陪你去。",
+    "pinyin": "Wǒ péi nǐ qù.",
+    "vi": "Tôi đi cùng bạn."
+   }
+  },
+  {
+   "hanzi": "补考",
+   "pinyin": "bǔkǎo",
+   "hanViet": "bổ khảo",
+   "pos": "Động từ",
+   "vi": "thi bù",
+   "example": {
+    "hanzi": "我要补考。",
+    "pinyin": "Wǒ yào bǔkǎo.",
+    "vi": "Tôi phải thi bù."
+   }
+  },
+  {
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "hanViet": "tự kỷ",
+   "pos": "Đại từ",
+   "vi": "tự mình",
+   "example": {
+    "hanzi": "我自己做。",
+    "pinyin": "Wǒ zìjǐ zuò.",
+    "vi": "Tôi tự làm."
+   }
+  },
+  {
+   "hanzi": "复习",
+   "pinyin": "fùxí",
+   "hanViet": "phục tập",
+   "pos": "Động từ",
+   "vi": "ôn tập",
+   "example": {
+    "hanzi": "我在复习课文。",
+    "pinyin": "Wǒ zài fùxí kèwén.",
+    "vi": "Tôi đang ôn bài khóa."
+   }
+  },
+  {
+   "hanzi": "请假条",
+   "pinyin": "qǐngjiàtiáo",
+   "hanViet": "thỉnh giá điều",
+   "pos": "Danh từ",
+   "vi": "đơn xin nghỉ",
+   "example": {
+    "hanzi": "请写请假条。",
+    "pinyin": "Qǐng xiě qǐngjiàtiáo.",
+    "vi": "Hãy viết đơn xin nghỉ."
+   }
+  },
+  {
+   "hanzi": "开心",
+   "pinyin": "kāixīn",
+   "hanViet": "khai tâm",
+   "pos": "Tính từ",
+   "vi": "vui vẻ",
+   "example": {
+    "hanzi": "祝你开心！",
+    "pinyin": "Zhù nǐ kāixīn!",
+    "vi": "Chúc bạn vui!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na xin nghỉ những ngày nào?",
+   "audio": "这个星期四和星期五。",
+   "options": [
+    "Thứ năm và thứ sáu",
+    "Thứ hai và thứ ba",
+    "Cả tuần"
+   ],
+   "answer": 0,
+   "explain": "星期四和星期五."
+  },
+  {
+   "type": "choice",
+   "prompt": "复习 nghĩa là gì?",
+   "options": [
+    "đơn xin nghỉ",
+    "thi bù",
+    "tự mình",
+    "ôn tập"
+   ],
+   "answer": 3,
+   "explain": "复习 (fùxí): ôn tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn bị ốm, muốn xin nghỉ một ngày. Bạn nói gì?",
+   "options": [
+    "我生病了，想请一天假。",
+    "我请假一天生病。",
+    "我想一天请假了。"
+   ],
+   "answer": 0,
+   "explain": "请 + thời gian + 假."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn hứa sẽ tự ôn bài. Câu nào đúng?",
+   "options": [
+    "我会自己复习的。",
+    "我自己会的复习。",
+    "复习我会的自己。"
+   ],
+   "answer": 0,
+   "explain": "会 + V + 的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "补考",
+     "thi bù"
+    ],
+    [
+     "陪",
+     "đi cùng"
+    ],
+    [
+     "开心",
+     "vui vẻ"
+    ],
+    [
+     "自己",
+     "tự mình"
+    ]
+   ],
+   "explain": "补考 thi bù · 陪 đi cùng · 开心 vui vẻ · 自己 tự mình."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "请",
+    "两天",
+    "假"
+   ],
+   "vi": "Tôi muốn xin nghỉ hai ngày.",
+   "explain": "Động từ ly hợp 请假."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "自己",
+   "answer": "zìjǐ",
+   "vi": "tự mình",
+   "explain": "自己 đọc là zìjǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我妈妈从国外来看我，我要去机场接她，还想陪她玩儿两天。",
+   "pinyin": "Wǒ māma cóng guówài lái kàn wǒ, wǒ yào qù jīchǎng jiē tā, hái xiǎng péi tā wánr liǎng tiān.",
+   "vi": "Mẹ em từ nước ngoài sang thăm em, em phải ra sân bay đón, còn muốn đi chơi cùng mẹ hai ngày."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "知道。我能下个星期一补考吗？课我会自己复习的。",
+   "pinyin": "Zhīdào. Wǒ néng xià ge xīngqīyī bǔkǎo ma? Kè wǒ huì zìjǐ fùxí de.",
+   "vi": "Em biết ạ. Em có thể thi bù vào thứ hai tuần sau không? Bài học em sẽ tự ôn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以。你写个请假条给我吧。祝你和妈妈玩儿得开心！",
+   "pinyin": "Kěyǐ. Nǐ xiě ge qǐngjiàtiáo gěi wǒ ba. Zhù nǐ hé māma wánr de kāixīn!",
+   "vi": "Được. Em viết đơn xin nghỉ nộp thầy nhé. Chúc em và mẹ chơi vui!"
+  }
+ ]
+}

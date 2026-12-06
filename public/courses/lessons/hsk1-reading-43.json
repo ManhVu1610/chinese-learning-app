@@ -1,0 +1,295 @@
+{
+ "id": "hsk1-reading-43",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 43,
+ "title": "Ôn: bài đọc tổng hợp HSK 1",
+ "desc": "Đọc một đoạn dài hơn gom nhiều chủ điểm HSK 1.",
+ "grammar": "tổng hợp",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "我来中国已经半年了。",
+   "pinyin": "Wǒ lái Zhōngguó yǐjīng bàn nián le.",
+   "vi": "Mình đến Trung Quốc được nửa năm rồi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "刚来的时候，我只会说“你好”和“谢谢”。",
+   "pinyin": "Gāng lái de shíhou, wǒ zhǐ huì shuō “nǐ hǎo” hé “xièxie”.",
+   "vi": "Lúc mới đến, mình chỉ biết nói \"xin chào\" và \"cảm ơn\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "现在我能跟中国朋友聊天儿，也能自己去商店买东西了。",
+   "pinyin": "Xiànzài wǒ néng gēn Zhōngguó péngyou liáotiānr, yě néng zìjǐ qù shāngdiàn mǎi dōngxi le.",
+   "vi": "Bây giờ mình có thể trò chuyện với bạn Trung Quốc, cũng tự đi cửa hàng mua đồ được rồi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我每天早上读汉语课文，晚上写汉字。",
+   "pinyin": "Wǒ měi tiān zǎoshang dú Hànyǔ kèwén, wǎnshang xiě Hànzì.",
+   "vi": "Mỗi sáng mình đọc bài khóa tiếng Trung, tối viết chữ Hán."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "下个月我要参加HSK一级考试。",
+   "pinyin": "Xià ge yuè wǒ yào cānjiā HSK yī jí kǎoshì.",
+   "vi": "Tháng sau mình sẽ thi HSK cấp 1."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我觉得我能考得很好！",
+   "pinyin": "Wǒ juéde wǒ néng kǎo de hěn hǎo!",
+   "vi": "Mình nghĩ mình có thể thi tốt!"
+  }
+ ],
+ "lecture": [
+  "Bài tổng hợp: thời gian (半年, 下个月), khả năng (会/能), thói quen (每天), dự định (要), ý kiến (觉得).",
+  "So sánh trước và nay: 刚来的时候 … 现在 …",
+  "能 = có thể (đủ khả năng / điều kiện); 会 = biết (kỹ năng học được)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trước và bây giờ",
+   "formula": "刚……的时候，……；现在……了",
+   "examples": [
+    {
+     "hanzi": "刚来的时候我不认识路，现在认识了。",
+     "pinyin": "Gāng lái de shíhou wǒ bú rènshi lù, xiànzài rènshi le.",
+     "vi": "Lúc mới đến tôi không biết đường, giờ biết rồi."
+    }
+   ]
+  },
+  {
+   "title": "Có thể",
+   "formula": "S + 能 + V",
+   "examples": [
+    {
+     "hanzi": "我能自己去。",
+     "pinyin": "Wǒ néng zìjǐ qù.",
+     "vi": "Tôi có thể tự đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "HSK 一级 = HSK cấp 1; 参加考试 = dự thi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "半年",
+   "pinyin": "bàn nián",
+   "hanViet": "bán niên",
+   "pos": "Danh từ",
+   "vi": "nửa năm",
+   "example": {
+    "hanzi": "已经半年了",
+    "pinyin": "yǐjīng bàn nián le",
+    "vi": "đã nửa năm rồi"
+   }
+  },
+  {
+   "hanzi": "刚",
+   "pinyin": "gāng",
+   "hanViet": "cương",
+   "pos": "Phó từ",
+   "vi": "vừa mới",
+   "example": {
+    "hanzi": "刚来",
+    "pinyin": "gāng lái",
+    "vi": "mới đến"
+   }
+  },
+  {
+   "hanzi": "能",
+   "pinyin": "néng",
+   "hanViet": "năng",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể",
+   "example": {
+    "hanzi": "我能去。",
+    "pinyin": "Wǒ néng qù.",
+    "vi": "Tôi có thể đi."
+   }
+  },
+  {
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "hanViet": "tự kỷ",
+   "pos": "Đại từ",
+   "vi": "tự mình",
+   "example": {
+    "hanzi": "自己做",
+    "pinyin": "zìjǐ zuò",
+    "vi": "tự làm"
+   }
+  },
+  {
+   "hanzi": "课文",
+   "pinyin": "kèwén",
+   "hanViet": "khóa văn",
+   "pos": "Danh từ",
+   "vi": "bài khóa",
+   "example": {
+    "hanzi": "读课文",
+    "pinyin": "dú kèwén",
+    "vi": "đọc bài khóa"
+   }
+  },
+  {
+   "hanzi": "参加",
+   "pinyin": "cānjiā",
+   "hanViet": "tham gia",
+   "pos": "Động từ",
+   "vi": "tham gia",
+   "example": {
+    "hanzi": "参加考试",
+    "pinyin": "cānjiā kǎoshì",
+    "vi": "dự thi"
+   }
+  },
+  {
+   "hanzi": "级",
+   "pinyin": "jí",
+   "hanViet": "cấp",
+   "pos": "Danh từ",
+   "vi": "cấp, bậc",
+   "example": {
+    "hanzi": "一级",
+    "pinyin": "yī jí",
+    "vi": "cấp 1"
+   }
+  },
+  {
+   "hanzi": "聊天儿",
+   "pinyin": "liáotiānr",
+   "hanViet": "liêu thiên nhi",
+   "pos": "Động từ",
+   "vi": "trò chuyện",
+   "example": {
+    "hanzi": "跟朋友聊天儿",
+    "pinyin": "gēn péngyou liáotiānr",
+    "vi": "trò chuyện với bạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đến Trung Quốc được bao lâu?",
+   "audio": "我来中国已经半年了。",
+   "options": [
+    "3 tháng",
+    "Nửa năm",
+    "1 năm"
+   ],
+   "answer": 1,
+   "explain": "半年 = nửa năm."
+  },
+  {
+   "type": "choice",
+   "prompt": "刚 nghĩa là gì?",
+   "options": [
+    "trò chuyện",
+    "vừa mới",
+    "có thể",
+    "tham gia"
+   ],
+   "answer": 1,
+   "explain": "刚 (gāng): vừa mới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, lúc mới đến Tiểu Lan biết nói gì?",
+   "options": [
+    "Chỉ \"xin chào\" và \"cảm ơn\"",
+    "Nói chuyện được với bạn",
+    "Không biết gì"
+   ],
+   "answer": 0,
+   "explain": "只会说“你好”和“谢谢”."
+  },
+  {
+   "type": "choice",
+   "prompt": "Buổi tối Tiểu Lan thường làm gì?",
+   "options": [
+    "Đọc bài khóa",
+    "Viết chữ Hán",
+    "Xem phim"
+   ],
+   "answer": 1,
+   "explain": "晚上写汉字."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "能",
+     "có thể"
+    ],
+    [
+     "刚",
+     "vừa mới"
+    ],
+    [
+     "级",
+     "cấp"
+    ],
+    [
+     "课文",
+     "bài khóa"
+    ]
+   ],
+   "explain": "能 có thể · 刚 vừa mới · 级 cấp · 课文 bài khóa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tháng sau Tiểu Lan sẽ làm gì?",
+   "options": [
+    "Về Việt Nam",
+    "Thi HSK cấp 1",
+    "Đi Thượng Hải"
+   ],
+   "answer": 1,
+   "explain": "参加HSK一级考试."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "能",
+    "自己",
+    "去"
+   ],
+   "vi": "Tôi có thể tự đi.",
+   "explain": "S + 能 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "课文",
+   "answer": "kèwén",
+   "vi": "bài khóa",
+   "explain": "课文 đọc là kèwén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "现在我能跟中国朋友聊天儿，也能自己去商店买东西了。",
+   "pinyin": "Xiànzài wǒ néng gēn Zhōngguó péngyou liáotiānr, yě néng zìjǐ qù shāngdiàn mǎi dōngxi le.",
+   "vi": "Bây giờ mình có thể trò chuyện với bạn Trung Quốc, cũng tự đi cửa hàng mua đồ được rồi."
+  }
+ ]
+}

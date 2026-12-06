@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-10",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 10,
+ "title": "Mua vé tàu",
+ "desc": "Mua vé tàu: nói ngày, giờ, số lượng, loại ghế và hỏi giá.",
+ "grammar": "一张票",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sh": {
+   "name": "售票员",
+   "hanViet": "Nhân viên bán vé",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，我要买一张去上海的火车票。",
+   "pinyin": "Nǐ hǎo, wǒ yào mǎi yì zhāng qù Shànghǎi de huǒchē piào.",
+   "vi": "Chào chị, tôi muốn mua một vé tàu đi Thượng Hải."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "哪天走？",
+   "pinyin": "Nǎ tiān zǒu?",
+   "vi": "Ngày nào đi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这个星期五，上午的。",
+   "pinyin": "Zhège xīngqīwǔ, shàngwǔ de.",
+   "vi": "Thứ sáu tuần này, chuyến buổi sáng."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "上午有八点和十点半的，您要哪一趟？",
+   "pinyin": "Shàngwǔ yǒu bā diǎn hé shí diǎn bàn de, nín yào nǎ yí tàng?",
+   "vi": "Buổi sáng có chuyến tám giờ và mười rưỡi, anh muốn chuyến nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "十点半的吧。有靠窗户的座位吗？",
+   "pinyin": "Shí diǎn bàn de ba. Yǒu kào chuānghu de zuòwèi ma?",
+   "vi": "Chuyến mười rưỡi. Có ghế cạnh cửa sổ không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "有。二等座五百五十三块。",
+   "pinyin": "Yǒu. Èr děng zuò wǔbǎi wǔshísān kuài.",
+   "vi": "Có. Ghế hạng hai năm trăm năm mươi ba tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的。坐几个小时能到？",
+   "pinyin": "Hǎo de. Zuò jǐ ge xiǎoshí néng dào?",
+   "vi": "Được. Ngồi mấy tiếng thì tới?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "四个半小时。请给我看一下您的护照。",
+   "pinyin": "Sì ge bàn xiǎoshí. Qǐng gěi wǒ kàn yíxià nín de hùzhào.",
+   "vi": "Bốn tiếng rưỡi. Cho tôi xem hộ chiếu của anh."
+  }
+ ],
+ "lecture": [
+  "Nói yêu cầu: 我要买 + số + 张 + 去……的 + 票.",
+  "Nói thời gian: ngày + buổi + 的: 星期五上午的.",
+  "Chọn: 要哪一趟？ → giờ + 的吧.",
+  "Hỏi thêm: 有……的座位吗？ / 多少钱？ / 几个小时能到？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mua vé",
+   "formula": "我要买 + số + 张 + 去 + nơi + 的票",
+   "examples": [
+    {
+     "hanzi": "我要两张去北京的票。",
+     "pinyin": "Wǒ yào liǎng zhāng qù Běijīng de piào.",
+     "vi": "Tôi muốn hai vé đi Bắc Kinh."
+    },
+    {
+     "hanzi": "我想买明天的电影票。",
+     "pinyin": "Wǒ xiǎng mǎi míngtiān de diànyǐng piào.",
+     "vi": "Tôi muốn mua vé xem phim ngày mai."
+    }
+   ]
+  },
+  {
+   "title": "Chọn loại",
+   "formula": "要 + giờ / loại + 的",
+   "examples": [
+    {
+     "hanzi": "我要下午三点的。",
+     "pinyin": "Wǒ yào xiàwǔ sān diǎn de.",
+     "vi": "Tôi lấy chuyến ba giờ chiều."
+    },
+    {
+     "hanzi": "有便宜一点儿的吗？",
+     "pinyin": "Yǒu piányi yìdiǎnr de ma?",
+     "vi": "Có loại rẻ hơn không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "的 thay cho danh từ đã biết: 十点半的 = 十点半的火车."
+ ],
+ "vocab": [
+  {
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "hanViet": "hỏa xa",
+   "pos": "Danh từ",
+   "vi": "tàu hỏa",
+   "example": {
+    "hanzi": "坐火车去。",
+    "pinyin": "Zuò huǒchē qù.",
+    "vi": "Đi bằng tàu hỏa."
+   }
+  },
+  {
+   "hanzi": "张",
+   "pinyin": "zhāng",
+   "hanViet": "trương",
+   "pos": "Lượng từ",
+   "vi": "tấm, tờ (vé, giấy)",
+   "example": {
+    "hanzi": "一张票",
+    "pinyin": "yì zhāng piào",
+    "vi": "một vé"
+   }
+  },
+  {
+   "hanzi": "趟",
+   "pinyin": "tàng",
+   "hanViet": "thảng",
+   "pos": "Lượng từ",
+   "vi": "chuyến",
+   "example": {
+    "hanzi": "下一趟车几点？",
+    "pinyin": "Xià yí tàng chē jǐ diǎn?",
+    "vi": "Chuyến sau mấy giờ?"
+   }
+  },
+  {
+   "hanzi": "靠",
+   "pinyin": "kào",
+   "hanViet": "kháo",
+   "pos": "Động từ",
+   "vi": "sát, dựa vào",
+   "example": {
+    "hanzi": "靠窗户的座位",
+    "pinyin": "kào chuānghu de zuòwèi",
+    "vi": "ghế cạnh cửa sổ"
+   }
+  },
+  {
+   "hanzi": "座位",
+   "pinyin": "zuòwèi",
+   "hanViet": "tọa vị",
+   "pos": "Danh từ",
+   "vi": "chỗ ngồi",
+   "example": {
+    "hanzi": "这个座位有人吗？",
+    "pinyin": "Zhège zuòwèi yǒu rén ma?",
+    "vi": "Ghế này có ai ngồi không?"
+   }
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "hanViet": "đẳng",
+   "pos": "Danh từ",
+   "vi": "hạng",
+   "example": {
+    "hanzi": "一等座",
+    "pinyin": "yī děng zuò",
+    "vi": "ghế hạng nhất"
+   }
+  },
+  {
+   "hanzi": "护照",
+   "pinyin": "hùzhào",
+   "hanViet": "hộ chiếu",
+   "pos": "Danh từ",
+   "vi": "hộ chiếu",
+   "example": {
+    "hanzi": "我的护照呢？",
+    "pinyin": "Wǒ de hùzhào ne?",
+    "vi": "Hộ chiếu của tôi đâu?"
+   }
+  },
+  {
+   "hanzi": "星期五",
+   "pinyin": "xīngqīwǔ",
+   "hanViet": "tinh kỳ ngũ",
+   "pos": "Danh từ",
+   "vi": "thứ sáu",
+   "example": {
+    "hanzi": "星期五见。",
+    "pinyin": "Xīngqīwǔ jiàn.",
+    "vi": "Hẹn thứ sáu."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ chọn chuyến mấy giờ?",
+   "audio": "十点半的吧。有靠窗户的座位吗？",
+   "options": [
+    "10:30",
+    "8:00",
+    "12:00"
+   ],
+   "answer": 0,
+   "explain": "十点半的 = chuyến 10 giờ 30."
+  },
+  {
+   "type": "choice",
+   "prompt": "星期五 nghĩa là gì?",
+   "options": [
+    "tấm",
+    "thứ sáu",
+    "hộ chiếu",
+    "sát"
+   ],
+   "answer": 1,
+   "explain": "星期五 (xīngqīwǔ): thứ sáu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn mua hai vé đi Bắc Kinh. Câu nào đúng?",
+   "options": [
+    "我要两张去北京的票。",
+    "我要二张票北京去。",
+    "去北京我要票两张。"
+   ],
+   "answer": 0,
+   "explain": "Số + 张 + 去……的票; trước lượng từ dùng 两."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn hỏi có vé rẻ hơn không. Bạn nói gì?",
+   "options": [
+    "有便宜一点儿的吗？",
+    "有一点儿便宜吗？",
+    "便宜有吗？"
+   ],
+   "answer": 0,
+   "explain": "Adj + 一点儿 + 的 = loại … hơn."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "座位",
+     "chỗ ngồi"
+    ],
+    [
+     "趟",
+     "chuyến"
+    ],
+    [
+     "火车",
+     "tàu hỏa"
+    ],
+    [
+     "靠",
+     "sát"
+    ]
+   ],
+   "explain": "座位 chỗ ngồi · 趟 chuyến · 火车 tàu hỏa · 靠 sát."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "坐",
+    "几个",
+    "小时",
+    "能",
+    "到"
+   ],
+   "vi": "Ngồi mấy tiếng thì tới?",
+   "explain": "Hỏi thời gian di chuyển."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "火车",
+   "answer": "huǒchē",
+   "vi": "tàu hỏa",
+   "explain": "火车 đọc là huǒchē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我要买一张去上海的火车票。",
+   "pinyin": "Nǐ hǎo, wǒ yào mǎi yì zhāng qù Shànghǎi de huǒchē piào.",
+   "vi": "Chào chị, tôi muốn mua một vé tàu đi Thượng Hải."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "上午有八点和十点半的，您要哪一趟？",
+   "pinyin": "Shàngwǔ yǒu bā diǎn hé shí diǎn bàn de, nín yào nǎ yí tàng?",
+   "vi": "Buổi sáng có chuyến tám giờ và mười rưỡi, anh muốn chuyến nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "四个半小时。请给我看一下您的护照。",
+   "pinyin": "Sì ge bàn xiǎoshí. Qǐng gěi wǒ kàn yíxià nín de hùzhào.",
+   "vi": "Bốn tiếng rưỡi. Cho tôi xem hộ chiếu của anh."
+  }
+ ]
+}

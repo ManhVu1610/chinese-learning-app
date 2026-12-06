@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-33",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 33,
+ "title": "Cấu trúc bao quanh",
+ "desc": "Viết đúng thứ tự các chữ bao quanh: ngoài trước, trong sau, đóng đáy cuối.",
+ "grammar": "包围结构",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天学包围结构，比如“国”和“回”。",
+   "pinyin": "Jīntiān xué bāowéi jiégòu, bǐrú “guó” hé “huí”.",
+   "vi": "Hôm nay học cấu trúc bao quanh, ví dụ \"quốc\" và \"hồi\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“国”外面是“口”，里面是“玉”。",
+   "pinyin": "“Guó” wàimian shì “kǒu”, lǐmiàn shì “yù”.",
+   "vi": "Bên ngoài \"quốc\" là \"khẩu\", bên trong là \"ngọc\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。先写外面，再写里面，最后关门。",
+   "pinyin": "Duì. Xiān xiě wàimian, zài xiě lǐmiàn, zuìhòu guān mén.",
+   "vi": "Đúng. Viết bên ngoài trước, rồi bên trong, cuối cùng \"đóng cửa\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“关门”就是最后写下面的一横吧？",
+   "pinyin": "“Guān mén” jiù shì zuìhòu xiě xiàmian de yì héng ba?",
+   "vi": "\"Đóng cửa\" là nét ngang dưới cùng viết sau cùng phải không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“医院”的“医”是三面包围，开口在右边。",
+   "pinyin": "Duì. “Yīyuàn” de “yī” shì sān miàn bāowéi, kāikǒu zài yòubian.",
+   "vi": "Đúng. \"Y\" trong bệnh viện bao ba mặt, mở ở bên phải."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“同学”的“同”开口在下面。",
+   "pinyin": "“Tóngxué” de “tóng” kāikǒu zài xiàmian.",
+   "vi": "\"Đồng\" trong bạn học mở ở bên dưới."
+  }
+ ],
+ "lecture": [
+  "Bao kín bốn phía (国, 回, 四, 因): viết khung trái và trên, rồi phần trong, nét ngang đáy viết sau cùng.",
+  "Bao ba phía, mở bên phải (医, 区): viết nét ngang trên, phần trong, rồi nét gập trái – dưới.",
+  "Bao ba phía, mở bên dưới (同, 用, 问): viết khung ngoài trước, phần trong sau.",
+  "Bao trái – dưới (这, 进, 远): ngược lại, phần trong viết trước, 辶 viết sau cùng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ngoài – trong – đóng đáy",
+   "formula": "口 + 玉 → 国",
+   "examples": [
+    {
+     "hanzi": "中国",
+     "pinyin": "Zhōngguó",
+     "vi": "Trung Quốc"
+    },
+    {
+     "hanzi": "回家",
+     "pinyin": "huí jiā",
+     "vi": "về nhà"
+    }
+   ]
+  },
+  {
+   "title": "Mở bên phải",
+   "formula": "匚 + 矢 → 医",
+   "examples": [
+    {
+     "hanzi": "医院",
+     "pinyin": "yīyuàn",
+     "vi": "bệnh viện"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo nhớ: \"vào nhà trước, rồi mới đóng cửa\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "国家",
+   "pinyin": "guójiā",
+   "hanViet": "quốc gia",
+   "pos": "Danh từ",
+   "vi": "đất nước",
+   "example": {
+    "hanzi": "哪个国家",
+    "pinyin": "nǎge guójiā",
+    "vi": "nước nào"
+   }
+  },
+  {
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "hanViet": "Trung Quốc",
+   "pos": "Danh từ",
+   "vi": "Trung Quốc",
+   "example": {
+    "hanzi": "去中国",
+    "pinyin": "qù Zhōngguó",
+    "vi": "đi Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "回家",
+   "pinyin": "huí jiā",
+   "hanViet": "hồi gia",
+   "pos": "Động từ",
+   "vi": "về nhà",
+   "example": {
+    "hanzi": "几点回家",
+    "pinyin": "jǐ diǎn huí jiā",
+    "vi": "mấy giờ về nhà"
+   }
+  },
+  {
+   "hanzi": "四",
+   "pinyin": "sì",
+   "hanViet": "tứ",
+   "pos": "Số từ",
+   "vi": "bốn",
+   "example": {
+    "hanzi": "四个人",
+    "pinyin": "sì ge rén",
+    "vi": "bốn người"
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "去医院",
+    "pinyin": "qù yīyuàn",
+    "vi": "đi bệnh viện"
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "看医生",
+    "pinyin": "kàn yīshēng",
+    "vi": "đi khám bác sĩ"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "我的同学",
+    "pinyin": "wǒ de tóngxué",
+    "vi": "bạn học của tôi"
+   }
+  },
+  {
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "hanViet": "nhân vị",
+   "pos": "Liên từ",
+   "vi": "bởi vì",
+   "example": {
+    "hanzi": "因为下雨",
+    "pinyin": "yīnwèi xià yǔ",
+    "vi": "vì trời mưa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "同学 nghĩa là gì?",
+   "options": [
+    "Trung Quốc",
+    "bạn học",
+    "bốn",
+    "bởi vì"
+   ],
+   "answer": 1,
+   "explain": "同学 (tóngxué): bạn học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 国 viết theo thứ tự nào?",
+   "options": [
+    "Ngoài, trong, đóng đáy",
+    "Trong trước, ngoài sau",
+    "Đóng đáy trước"
+   ],
+   "answer": 0,
+   "explain": "Vào nhà trước, đóng cửa sau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 医 mở ở phía nào?",
+   "options": [
+    "Bên phải",
+    "Bên dưới",
+    "Bên trên"
+   ],
+   "answer": 0,
+   "explain": "医 bao trên, trái, dưới; mở bên phải."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "四",
+     "bốn"
+    ],
+    [
+     "中国",
+     "Trung Quốc"
+    ],
+    [
+     "同学",
+     "bạn học"
+    ],
+    [
+     "回家",
+     "về nhà"
+    ]
+   ],
+   "explain": "四 bốn · 中国 Trung Quốc · 同学 bạn học · 回家 về nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào bao kín cả bốn phía?",
+   "options": [
+    "回",
+    "同",
+    "医"
+   ],
+   "answer": 0,
+   "explain": "回 có khung 口 bao kín."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我是中",
+   "after": "人。",
+   "options": [
+    "国",
+    "图",
+    "围"
+   ],
+   "answer": 0,
+   "vi": "Tôi là người Trung Quốc.",
+   "explain": "中国 = Trung Quốc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "今天",
+    "去",
+    "医院"
+   ],
+   "vi": "Hôm nay tôi đi bệnh viện.",
+   "explain": "S + thời gian + 去 + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "回家",
+   "answer": "huí jiā",
+   "vi": "về nhà",
+   "explain": "回家 đọc là huí jiā."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医生",
+   "answer": "yīshēng",
+   "vi": "bác sĩ",
+   "explain": "医生 đọc là yīshēng."
+  }
+ ]
+}

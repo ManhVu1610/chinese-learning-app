@@ -1,0 +1,283 @@
+{
+ "id": "hsk1-reading-11",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 11,
+ "title": "Lớp học tiếng Trung",
+ "desc": "Đọc đoạn tả lớp học, cô giáo và bạn học.",
+ "grammar": "老师 · 同学",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "我们班有十五个学生。",
+   "pinyin": "Wǒmen bān yǒu shíwǔ ge xuésheng.",
+   "vi": "Lớp mình có mười lăm học sinh."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "同学们来自很多国家：越南、美国、日本和韩国。",
+   "pinyin": "Tóngxuémen láizì hěn duō guójiā: Yuènán, Měiguó, Rìběn hé Hánguó.",
+   "vi": "Các bạn đến từ nhiều nước: Việt Nam, Mỹ, Nhật Bản và Hàn Quốc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我们的老师姓李，她是北京人。",
+   "pinyin": "Wǒmen de lǎoshī xìng Lǐ, tā shì Běijīng rén.",
+   "vi": "Cô giáo của bọn mình họ Lý, cô là người Bắc Kinh."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "李老师上课很认真，也很有意思。",
+   "pinyin": "Lǐ lǎoshī shàng kè hěn rènzhēn, yě hěn yǒu yìsi.",
+   "vi": "Cô Lý dạy rất nghiêm túc, cũng rất thú vị."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "每天我们学十个新汉字。",
+   "pinyin": "Měi tiān wǒmen xué shí ge xīn Hànzì.",
+   "vi": "Mỗi ngày bọn mình học mười chữ Hán mới."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "汉语不容易，可是我很喜欢。",
+   "pinyin": "Hànyǔ bù róngyì, kěshì wǒ hěn xǐhuan.",
+   "vi": "Tiếng Trung không dễ nhưng mình rất thích."
+  }
+ ],
+ "lecture": [
+  "Bài khóa tả lớp học: số học sinh, quốc tịch, giáo viên, việc học.",
+  "来自 + nơi = đến từ (văn viết); văn nói: 从……来.",
+  "姓 + họ: 老师姓李."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đến từ đâu",
+   "formula": "S + 来自 + nơi",
+   "examples": [
+    {
+     "hanzi": "他来自日本。",
+     "pinyin": "Tā láizì Rìběn.",
+     "vi": "Anh ấy đến từ Nhật Bản."
+    }
+   ]
+  },
+  {
+   "title": "Không… nhưng…",
+   "formula": "A 不 + Adj，可是 + B",
+   "examples": [
+    {
+     "hanzi": "这个菜不便宜，可是很好吃。",
+     "pinyin": "Zhège cài bù piányi, kěshì hěn hǎochī.",
+     "vi": "Món này không rẻ nhưng rất ngon."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "上课 vừa nghĩa là \"vào học\" vừa là \"dạy học / học trên lớp\" tùy ngữ cảnh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Danh từ",
+   "vi": "lớp",
+   "example": {
+    "hanzi": "我们班",
+    "pinyin": "wǒmen bān",
+    "vi": "lớp chúng tôi"
+   }
+  },
+  {
+   "hanzi": "来自",
+   "pinyin": "láizì",
+   "hanViet": "lai tự",
+   "pos": "Động từ",
+   "vi": "đến từ",
+   "example": {
+    "hanzi": "来自越南",
+    "pinyin": "láizì Yuènán",
+    "vi": "đến từ Việt Nam"
+   }
+  },
+  {
+   "hanzi": "国家",
+   "pinyin": "guójiā",
+   "hanViet": "quốc gia",
+   "pos": "Danh từ",
+   "vi": "đất nước",
+   "example": {
+    "hanzi": "很多国家",
+    "pinyin": "hěn duō guójiā",
+    "vi": "nhiều nước"
+   }
+  },
+  {
+   "hanzi": "日本",
+   "pinyin": "Rìběn",
+   "hanViet": "Nhật Bản",
+   "pos": "Danh từ riêng",
+   "vi": "Nhật Bản",
+   "example": {
+    "hanzi": "日本人",
+    "pinyin": "Rìběn rén",
+    "vi": "người Nhật"
+   }
+  },
+  {
+   "hanzi": "姓",
+   "pinyin": "xìng",
+   "hanViet": "tính",
+   "pos": "Động từ",
+   "vi": "họ là",
+   "example": {
+    "hanzi": "他姓王。",
+    "pinyin": "Tā xìng Wáng.",
+    "vi": "Anh ấy họ Vương."
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "hanViet": "hữu ý tư",
+   "pos": "Tính từ",
+   "vi": "thú vị",
+   "example": {
+    "hanzi": "很有意思",
+    "pinyin": "hěn yǒu yìsi",
+    "vi": "rất thú vị"
+   }
+  },
+  {
+   "hanzi": "汉字",
+   "pinyin": "Hànzì",
+   "hanViet": "Hán tự",
+   "pos": "Danh từ",
+   "vi": "chữ Hán",
+   "example": {
+    "hanzi": "学汉字",
+    "pinyin": "xué Hànzì",
+    "vi": "học chữ Hán"
+   }
+  },
+  {
+   "hanzi": "容易",
+   "pinyin": "róngyì",
+   "hanViet": "dung dị",
+   "pos": "Tính từ",
+   "vi": "dễ",
+   "example": {
+    "hanzi": "不容易",
+    "pinyin": "bù róngyì",
+    "vi": "không dễ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: lớp của Tiểu Lan có bao nhiêu học sinh?",
+   "audio": "我们班有十五个学生。",
+   "options": [
+    "5",
+    "15",
+    "50"
+   ],
+   "answer": 1,
+   "explain": "十五 = 15."
+  },
+  {
+   "type": "choice",
+   "prompt": "汉字 nghĩa là gì?",
+   "options": [
+    "lớp",
+    "đến từ",
+    "chữ Hán",
+    "Nhật Bản"
+   ],
+   "answer": 2,
+   "explain": "汉字 (Hànzì): chữ Hán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, cô giáo là người ở đâu?",
+   "options": [
+    "Thượng Hải",
+    "Bắc Kinh",
+    "Việt Nam"
+   ],
+   "answer": 1,
+   "explain": "她是北京人."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỗi ngày lớp học bao nhiêu chữ Hán mới?",
+   "options": [
+    "5 chữ",
+    "10 chữ",
+    "15 chữ"
+   ],
+   "answer": 1,
+   "explain": "十个新汉字."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "容易",
+     "dễ"
+    ],
+    [
+     "姓",
+     "họ là"
+    ],
+    [
+     "来自",
+     "đến từ"
+    ],
+    [
+     "日本",
+     "Nhật Bản"
+    ]
+   ],
+   "explain": "容易 dễ · 姓 họ là · 来自 đến từ · 日本 Nhật Bản."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "来自",
+    "日本"
+   ],
+   "vi": "Anh ấy đến từ Nhật Bản.",
+   "explain": "S + 来自 + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "国家",
+   "answer": "guójiā",
+   "vi": "đất nước",
+   "explain": "国家 đọc là guójiā."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "同学们来自很多国家：越南、美国、日本和韩国。",
+   "pinyin": "Tóngxuémen láizì hěn duō guójiā: Yuènán, Měiguó, Rìběn hé Hánguó.",
+   "vi": "Các bạn đến từ nhiều nước: Việt Nam, Mỹ, Nhật Bản và Hàn Quốc."
+  }
+ ]
+}

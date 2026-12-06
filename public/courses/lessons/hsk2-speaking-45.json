@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-45",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 45,
+ "title": "Ở ngân hàng",
+ "desc": "Đổi tiền, rút tiền, mở tài khoản: các câu cần nói ở quầy ngân hàng.",
+ "grammar": "换钱",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "yh": {
+   "name": "银行职员",
+   "hanViet": "Nhân viên ngân hàng",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yh",
+   "hanzi": "您好，请问您办什么业务？",
+   "pinyin": "Nín hǎo, qǐngwèn nín bàn shénme yèwù?",
+   "vi": "Xin chào, chị muốn làm giao dịch gì ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你好，我想换钱，把美元换成人民币。",
+   "pinyin": "Nǐ hǎo, wǒ xiǎng huàn qián, bǎ Měiyuán huàn chéng Rénmínbì.",
+   "vi": "Chào anh, tôi muốn đổi tiền, đổi đô la Mỹ sang nhân dân tệ."
+  },
+  {
+   "speaker": "yh",
+   "hanzi": "您要换多少？",
+   "pinyin": "Nín yào huàn duōshao?",
+   "vi": "Chị muốn đổi bao nhiêu?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "五百美元。今天的汇率是多少？",
+   "pinyin": "Wǔbǎi Měiyuán. Jīntiān de huìlǜ shì duōshao?",
+   "vi": "Năm trăm đô. Tỷ giá hôm nay là bao nhiêu?"
+  },
+  {
+   "speaker": "yh",
+   "hanzi": "一美元换七块一毛二。请给我看一下您的护照，再填一下这张表。",
+   "pinyin": "Yì Měiyuán huàn qī kuài yì máo èr. Qǐng gěi wǒ kàn yíxià nín de hùzhào, zài tián yíxià zhè zhāng biǎo.",
+   "vi": "Một đô đổi bảy tệ một hào hai. Cho tôi xem hộ chiếu, rồi điền tờ đơn này."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好的。另外，我还想办一张银行卡。",
+   "pinyin": "Hǎo de. Lìngwài, wǒ hái xiǎng bàn yì zhāng yínhángkǎ.",
+   "vi": "Vâng. Ngoài ra, tôi còn muốn làm một thẻ ngân hàng."
+  },
+  {
+   "speaker": "yh",
+   "hanzi": "可以，办卡需要您的手机号码，请输入密码。",
+   "pinyin": "Kěyǐ, bàn kǎ xūyào nín de shǒujī hàomǎ, qǐng shūrù mìmǎ.",
+   "vi": "Được, làm thẻ cần số điện thoại của chị, xin nhập mật khẩu."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好了。谢谢你！",
+   "pinyin": "Hǎo le. Xièxie nǐ!",
+   "vi": "Xong rồi. Cảm ơn anh!"
+  }
+ ],
+ "lecture": [
+  "Nhân viên hỏi: 您办什么业务？",
+  "Đổi tiền: 我想把 A 换成 B / 今天的汇率是多少？",
+  "Thủ tục: 给我看一下护照 / 填一下这张表 / 输入密码 / 签字.",
+  "Dịch vụ khác: 办银行卡, 取钱 (rút tiền), 存钱 (gửi tiền)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đổi tiền",
+   "formula": "把 + A + 换成 + B",
+   "examples": [
+    {
+     "hanzi": "我想把越南盾换成人民币。",
+     "pinyin": "Wǒ xiǎng bǎ Yuènán dùn huàn chéng Rénmínbì.",
+     "vi": "Tôi muốn đổi đồng Việt Nam sang nhân dân tệ."
+    },
+    {
+     "hanzi": "一百美元能换多少人民币？",
+     "pinyin": "Yìbǎi Měiyuán néng huàn duōshao Rénmínbì?",
+     "vi": "Một trăm đô đổi được bao nhiêu tệ?"
+    }
+   ]
+  },
+  {
+   "title": "Nói giao dịch",
+   "formula": "我想 + 取钱 / 存钱 / 办卡",
+   "examples": [
+    {
+     "hanzi": "我想取两千块钱。",
+     "pinyin": "Wǒ xiǎng qǔ liǎngqiān kuài qián.",
+     "vi": "Tôi muốn rút hai nghìn tệ."
+    },
+    {
+     "hanzi": "我想存一点儿钱。",
+     "pinyin": "Wǒ xiǎng cún yìdiǎnr qián.",
+     "vi": "Tôi muốn gửi một ít tiền."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không bao giờ nói mật khẩu cho người khác; tự nhập trên máy."
+ ],
+ "vocab": [
+  {
+   "hanzi": "换钱",
+   "pinyin": "huàn qián",
+   "hanViet": "hoán tiền",
+   "pos": "Động từ",
+   "vi": "đổi tiền",
+   "example": {
+    "hanzi": "我想换钱。",
+    "pinyin": "Wǒ xiǎng huàn qián.",
+    "vi": "Tôi muốn đổi tiền."
+   }
+  },
+  {
+   "hanzi": "美元",
+   "pinyin": "Měiyuán",
+   "hanViet": "Mỹ nguyên",
+   "pos": "Danh từ",
+   "vi": "đô la Mỹ",
+   "example": {
+    "hanzi": "一百美元",
+    "pinyin": "yìbǎi Měiyuán",
+    "vi": "một trăm đô la"
+   }
+  },
+  {
+   "hanzi": "人民币",
+   "pinyin": "Rénmínbì",
+   "hanViet": "Nhân dân tệ",
+   "pos": "Danh từ",
+   "vi": "nhân dân tệ",
+   "example": {
+    "hanzi": "你有人民币吗？",
+    "pinyin": "Nǐ yǒu Rénmínbì ma?",
+    "vi": "Bạn có nhân dân tệ không?"
+   }
+  },
+  {
+   "hanzi": "汇率",
+   "pinyin": "huìlǜ",
+   "hanViet": "hối suất",
+   "pos": "Danh từ",
+   "vi": "tỷ giá",
+   "example": {
+    "hanzi": "今天汇率是多少？",
+    "pinyin": "Jīntiān huìlǜ shì duōshao?",
+    "vi": "Tỷ giá hôm nay bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "填",
+   "pinyin": "tián",
+   "hanViet": "điền",
+   "pos": "Động từ",
+   "vi": "điền",
+   "example": {
+    "hanzi": "请填表。",
+    "pinyin": "Qǐng tián biǎo.",
+    "vi": "Xin điền đơn."
+   }
+  },
+  {
+   "hanzi": "表",
+   "pinyin": "biǎo",
+   "hanViet": "biểu",
+   "pos": "Danh từ",
+   "vi": "bảng, tờ khai",
+   "example": {
+    "hanzi": "这张表怎么填？",
+    "pinyin": "Zhè zhāng biǎo zěnme tián?",
+    "vi": "Tờ đơn này điền thế nào?"
+   }
+  },
+  {
+   "hanzi": "取钱",
+   "pinyin": "qǔ qián",
+   "hanViet": "thủ tiền",
+   "pos": "Động từ",
+   "vi": "rút tiền",
+   "example": {
+    "hanzi": "我去银行取钱。",
+    "pinyin": "Wǒ qù yínháng qǔ qián.",
+    "vi": "Tôi đi ngân hàng rút tiền."
+   }
+  },
+  {
+   "hanzi": "密码",
+   "pinyin": "mìmǎ",
+   "hanViet": "mật mã",
+   "pos": "Danh từ",
+   "vi": "mật khẩu",
+   "example": {
+    "hanzi": "请输入密码。",
+    "pinyin": "Qǐng shūrù mìmǎ.",
+    "vi": "Xin nhập mật khẩu."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na muốn đổi bao nhiêu tiền?",
+   "audio": "五百美元。今天的汇率是多少？",
+   "options": [
+    "500 đô la",
+    "100 đô la",
+    "5000 tệ"
+   ],
+   "answer": 0,
+   "explain": "五百美元 = 500 đô la."
+  },
+  {
+   "type": "choice",
+   "prompt": "填 nghĩa là gì?",
+   "options": [
+    "đổi tiền",
+    "mật khẩu",
+    "rút tiền",
+    "điền"
+   ],
+   "answer": 3,
+   "explain": "填 (tián): điền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn đổi đô la sang nhân dân tệ. Câu nào đúng?",
+   "options": [
+    "我想把美元换成人民币。",
+    "我想换美元把人民币。",
+    "我想人民币换成美元把。"
+   ],
+   "answer": 0,
+   "explain": "把 A 换成 B."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn rút tiền. Bạn nói gì?",
+   "options": [
+    "我想取钱。",
+    "我想存钱。",
+    "我想换卡。"
+   ],
+   "answer": 0,
+   "explain": "取钱 = rút tiền."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "密码",
+     "mật khẩu"
+    ],
+    [
+     "美元",
+     "đô la Mỹ"
+    ],
+    [
+     "汇率",
+     "tỷ giá"
+    ],
+    [
+     "换钱",
+     "đổi tiền"
+    ]
+   ],
+   "explain": "密码 mật khẩu · 美元 đô la Mỹ · 汇率 tỷ giá · 换钱 đổi tiền."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天的",
+    "汇率",
+    "是",
+    "多少"
+   ],
+   "vi": "Tỷ giá hôm nay là bao nhiêu?",
+   "explain": "Hỏi tỷ giá."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "人民币",
+   "answer": "Rénmínbì",
+   "vi": "nhân dân tệ",
+   "explain": "人民币 đọc là Rénmínbì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我想换钱，把美元换成人民币。",
+   "pinyin": "Nǐ hǎo, wǒ xiǎng huàn qián, bǎ Měiyuán huàn chéng Rénmínbì.",
+   "vi": "Chào anh, tôi muốn đổi tiền, đổi đô la Mỹ sang nhân dân tệ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一美元换七块一毛二。请给我看一下您的护照，再填一下这张表。",
+   "pinyin": "Yì Měiyuán huàn qī kuài yì máo èr. Qǐng gěi wǒ kàn yíxià nín de hùzhào, zài tián yíxià zhè zhāng biǎo.",
+   "vi": "Một đô đổi bảy tệ một hào hai. Cho tôi xem hộ chiếu, rồi điền tờ đơn này."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以，办卡需要您的手机号码，请输入密码。",
+   "pinyin": "Kěyǐ, bàn kǎ xūyào nín de shǒujī hàomǎ, qǐng shūrù mìmǎ.",
+   "vi": "Được, làm thẻ cần số điện thoại của chị, xin nhập mật khẩu."
+  }
+ ]
+}

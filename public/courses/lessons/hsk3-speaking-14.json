@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-14",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 14,
+ "title": "Đưa ra lời khuyên",
+ "desc": "Khuyên ai đó nên hoặc không nên làm gì, với 最好, 应该, 还是……吧, 别.",
+ "grammar": "你最好……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "张丽，我最近晚上总是睡不着，白天上课没精神。",
+   "pinyin": "Zhāng Lì, wǒ zuìjìn wǎnshang zǒngshì shuì bu zháo, báitiān shàng kè méi jīngshen.",
+   "vi": "Trương Lệ, dạo này tối nào mình cũng không ngủ được, ban ngày lên lớp chẳng có tinh thần."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "你是不是睡觉前一直玩儿手机？",
+   "pinyin": "Nǐ shì bu shì shuì jiào qián yìzhí wánr shǒujī?",
+   "vi": "Có phải trước khi ngủ cậu cứ chơi điện thoại không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对，常常玩儿到一两点。",
+   "pinyin": "Duì, chángcháng wánr dào yī liǎng diǎn.",
+   "vi": "Đúng, thường chơi đến một hai giờ."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "那你最好十一点以前把手机放下。",
+   "pinyin": "Nà nǐ zuìhǎo shíyī diǎn yǐqián bǎ shǒujī fàng xià.",
+   "vi": "Thế tốt nhất là cậu bỏ điện thoại xuống trước mười một giờ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "可是我睡不着的时候很无聊。",
+   "pinyin": "Kěshì wǒ shuì bu zháo de shíhou hěn wúliáo.",
+   "vi": "Nhưng lúc không ngủ được mình thấy chán lắm."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "你可以看看书或者听听音乐。另外，下午别喝咖啡了。",
+   "pinyin": "Nǐ kěyǐ kànkan shū huòzhě tīngting yīnyuè. Lìngwài, xiàwǔ bié hē kāfēi le.",
+   "vi": "Cậu có thể đọc sách hoặc nghe nhạc. Ngoài ra, buổi chiều đừng uống cà phê nữa."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，我试试。还有别的办法吗？",
+   "pinyin": "Hǎo, wǒ shìshi. Hái yǒu bié de bànfǎ ma?",
+   "vi": "Được, mình thử xem. Còn cách nào khác không?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "每天运动半个小时，晚上就容易睡着了。",
+   "pinyin": "Měi tiān yùndòng bàn ge xiǎoshí, wǎnshang jiù róngyì shuì zháo le.",
+   "vi": "Mỗi ngày tập thể dục nửa tiếng, buổi tối sẽ dễ ngủ."
+  }
+ ],
+ "lecture": [
+  "Khuyên mạnh: 你应该……; mềm: 你最好…… / 你可以…… / 还是……吧.",
+  "Khuyên không nên: 别…… / 不要…… / 最好不要…….",
+  "Nêu thêm ý: 另外 (ngoài ra), 还有.",
+  "Nêu lợi ích: ……，就……了 (làm vậy thì sẽ …)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nên làm",
+   "formula": "你最好/应该 + V",
+   "examples": [
+    {
+     "hanzi": "你最好早点儿睡。",
+     "pinyin": "Nǐ zuìhǎo zǎo diǎnr shuì.",
+     "vi": "Tốt nhất bạn nên ngủ sớm."
+    },
+    {
+     "hanzi": "你应该去看看医生。",
+     "pinyin": "Nǐ yīnggāi qù kànkan yīshēng.",
+     "vi": "Bạn nên đi khám bác sĩ."
+    }
+   ]
+  },
+  {
+   "title": "Không nên",
+   "formula": "别/最好不要 + V",
+   "examples": [
+    {
+     "hanzi": "别喝太多酒。",
+     "pinyin": "Bié hē tài duō jiǔ.",
+     "vi": "Đừng uống quá nhiều rượu."
+    },
+    {
+     "hanzi": "你最好不要一个人去。",
+     "pinyin": "Nǐ zuìhǎo bú yào yí ge rén qù.",
+     "vi": "Tốt nhất bạn đừng đi một mình."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "睡不着 = không ngủ được (bổ ngữ khả năng với 着 zháo)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "总是",
+   "pinyin": "zǒngshì",
+   "hanViet": "tổng thị",
+   "pos": "Phó từ",
+   "vi": "luôn luôn",
+   "example": {
+    "hanzi": "总是迟到",
+    "pinyin": "zǒngshì chídào",
+    "vi": "luôn đến muộn"
+   }
+  },
+  {
+   "hanzi": "睡不着",
+   "pinyin": "shuì bu zháo",
+   "hanViet": "thụy bất trứ",
+   "pos": "Động từ",
+   "vi": "không ngủ được",
+   "example": {
+    "hanzi": "晚上睡不着",
+    "pinyin": "wǎnshang shuì bu zháo",
+    "vi": "tối không ngủ được"
+   }
+  },
+  {
+   "hanzi": "精神",
+   "pinyin": "jīngshen",
+   "hanViet": "tinh thần",
+   "pos": "Danh từ",
+   "vi": "tinh thần, sức sống",
+   "example": {
+    "hanzi": "没精神",
+    "pinyin": "méi jīngshen",
+    "vi": "uể oải"
+   }
+  },
+  {
+   "hanzi": "最好",
+   "pinyin": "zuìhǎo",
+   "hanViet": "tối hảo",
+   "pos": "Phó từ",
+   "vi": "tốt nhất là",
+   "example": {
+    "hanzi": "最好别去",
+    "pinyin": "zuìhǎo bié qù",
+    "vi": "tốt nhất đừng đi"
+   }
+  },
+  {
+   "hanzi": "无聊",
+   "pinyin": "wúliáo",
+   "hanViet": "vô liêu",
+   "pos": "Tính từ",
+   "vi": "buồn chán",
+   "example": {
+    "hanzi": "很无聊",
+    "pinyin": "hěn wúliáo",
+    "vi": "rất chán"
+   }
+  },
+  {
+   "hanzi": "另外",
+   "pinyin": "lìngwài",
+   "hanViet": "lánh ngoại",
+   "pos": "Liên từ",
+   "vi": "ngoài ra",
+   "example": {
+    "hanzi": "另外还有",
+    "pinyin": "lìngwài hái yǒu",
+    "vi": "ngoài ra còn có"
+   }
+  },
+  {
+   "hanzi": "办法",
+   "pinyin": "bànfǎ",
+   "hanViet": "biện pháp",
+   "pos": "Danh từ",
+   "vi": "cách, biện pháp",
+   "example": {
+    "hanzi": "好办法",
+    "pinyin": "hǎo bànfǎ",
+    "vi": "cách hay"
+   }
+  },
+  {
+   "hanzi": "容易",
+   "pinyin": "róngyì",
+   "hanViet": "dung dị",
+   "pos": "Tính từ",
+   "vi": "dễ",
+   "example": {
+    "hanzi": "很容易",
+    "pinyin": "hěn róngyì",
+    "vi": "rất dễ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh thường chơi điện thoại đến mấy giờ?",
+   "audio": "对，常常玩儿到一两点。",
+   "options": [
+    "Một hai giờ sáng",
+    "Mười một giờ",
+    "Mười hai giờ"
+   ],
+   "answer": 0,
+   "explain": "玩儿到一两点."
+  },
+  {
+   "type": "choice",
+   "prompt": "容易 nghĩa là gì?",
+   "options": [
+    "dễ",
+    "tinh thần",
+    "không ngủ được",
+    "buồn chán"
+   ],
+   "answer": 0,
+   "explain": "容易 (róngyì): dễ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mình bị ho mấy ngày. Bạn khuyên thế nào?",
+   "options": [
+    "你应该去看看医生。",
+    "你别去看医生。",
+    "你看医生了吗？我不知道。"
+   ],
+   "answer": 0,
+   "explain": "应该 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trương Lệ khuyên buổi chiều không nên làm gì?",
+   "options": [
+    "Uống cà phê",
+    "Tập thể dục",
+    "Đọc sách"
+   ],
+   "answer": 0,
+   "explain": "下午别喝咖啡了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "精神",
+     "tinh thần"
+    ],
+    [
+     "睡不着",
+     "không ngủ được"
+    ],
+    [
+     "另外",
+     "ngoài ra"
+    ],
+    [
+     "总是",
+     "luôn luôn"
+    ]
+   ],
+   "explain": "精神 tinh thần · 睡不着 không ngủ được · 另外 ngoài ra · 总是 luôn luôn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "最好",
+    "早点儿",
+    "睡"
+   ],
+   "vi": "Tốt nhất bạn nên ngủ sớm.",
+   "explain": "最好 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "最好",
+   "answer": "zuìhǎo",
+   "vi": "tốt nhất là",
+   "explain": "最好 đọc là zuìhǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "张丽，我最近晚上总是睡不着，白天上课没精神。",
+   "pinyin": "Zhāng Lì, wǒ zuìjìn wǎnshang zǒngshì shuì bu zháo, báitiān shàng kè méi jīngshen.",
+   "vi": "Trương Lệ, dạo này tối nào mình cũng không ngủ được, ban ngày lên lớp chẳng có tinh thần."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你可以看看书或者听听音乐。另外，下午别喝咖啡了。",
+   "pinyin": "Nǐ kěyǐ kànkan shū huòzhě tīngting yīnyuè. Lìngwài, xiàwǔ bié hē kāfēi le.",
+   "vi": "Cậu có thể đọc sách hoặc nghe nhạc. Ngoài ra, buổi chiều đừng uống cà phê nữa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "每天运动半个小时，晚上就容易睡着了。",
+   "pinyin": "Měi tiān yùndòng bàn ge xiǎoshí, wǎnshang jiù róngyì shuì zháo le.",
+   "vi": "Mỗi ngày tập thể dục nửa tiếng, buổi tối sẽ dễ ngủ."
+  }
+ ]
+}

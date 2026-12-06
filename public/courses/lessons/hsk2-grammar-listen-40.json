@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-40",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 40,
+ "title": "Mẹ bảo tôi đi ngủ",
+ "desc": "Câu kiêm ngữ với 让, 叫 (bảo, để) và 请 (mời).",
+ "grammar": "让 · 叫 · 请",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "小兰，你怎么这么早回家？",
+   "pinyin": "Xiǎolán, nǐ zěnme zhème zǎo huí jiā?",
+   "vi": "Tiểu Lan, sao bạn về nhà sớm thế?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈让我早点儿回去，今天家里有客人。",
+   "pinyin": "Māma ràng wǒ zǎo diǎnr huíqu, jīntiān jiā lǐ yǒu kèrén.",
+   "vi": "Mẹ bảo mình về sớm, hôm nay nhà có khách."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "是谁？",
+   "pinyin": "Shì shéi?",
+   "vi": "Ai vậy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是爸爸的朋友。爸爸请他来家里吃饭。",
+   "pinyin": "Shì bàba de péngyou. Bàba qǐng tā lái jiā lǐ chī fàn.",
+   "vi": "Là bạn của bố. Bố mời chú ấy đến nhà ăn cơm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那你快走吧。老师叫我们明天带词典，别忘了。",
+   "pinyin": "Nà nǐ kuài zǒu ba. Lǎoshī jiào wǒmen míngtiān dài cídiǎn, bié wàng le.",
+   "vi": "Vậy bạn về nhanh đi. Cô dặn mai mang từ điển, đừng quên nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢你告诉我！",
+   "pinyin": "Xièxie nǐ gàosu wǒ!",
+   "vi": "Cảm ơn bạn đã nhắc mình!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不客气。你妈妈做的菜一定很好吃，下次请我去吧！",
+   "pinyin": "Bú kèqi. Nǐ māma zuò de cài yídìng hěn hǎochī, xià cì qǐng wǒ qù ba!",
+   "vi": "Không có gì. Món mẹ bạn nấu chắc ngon lắm, lần sau mời mình nhé!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "没问题，我让妈妈给你做饺子。",
+   "pinyin": "Méi wèntí, wǒ ràng māma gěi nǐ zuò jiǎozi.",
+   "vi": "Không thành vấn đề, mình nhờ mẹ làm sủi cảo cho bạn."
+  }
+ ],
+ "lecture": [
+  "Câu kiêm ngữ: S + 让 / 叫 / 请 + người + V. Người ở giữa vừa là tân ngữ của 让 vừa là chủ ngữ của V.",
+  "让 = bảo, để, cho phép; 叫 = bảo (khẩu ngữ); 请 = mời, nhờ (lịch sự).",
+  "Phủ định đặt trước 让 / 叫: 妈妈不让我出去 (mẹ không cho tôi ra ngoài).",
+  "请 + người + V còn nghĩa là mời (và trả tiền): 我请你喝咖啡."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bảo, để ai làm gì",
+   "formula": "S + 让 / 叫 + người + V",
+   "examples": [
+    {
+     "hanzi": "老师让我们写作业。",
+     "pinyin": "Lǎoshī ràng wǒmen xiě zuòyè.",
+     "vi": "Cô giáo bảo chúng tôi làm bài."
+    },
+    {
+     "hanzi": "妈妈不让我玩儿手机。",
+     "pinyin": "Māma bú ràng wǒ wánr shǒujī.",
+     "vi": "Mẹ không cho tôi chơi điện thoại."
+    }
+   ]
+  },
+  {
+   "title": "Mời ai làm gì",
+   "formula": "S + 请 + người + V",
+   "examples": [
+    {
+     "hanzi": "我请你喝咖啡。",
+     "pinyin": "Wǒ qǐng nǐ hē kāfēi.",
+     "vi": "Tôi mời bạn uống cà phê."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "告诉 + người + việc: 他告诉我明天考试."
+ ],
+ "vocab": [
+  {
+   "hanzi": "让",
+   "pinyin": "ràng",
+   "hanViet": "nhượng",
+   "pos": "Động từ",
+   "vi": "bảo, để",
+   "example": {
+    "hanzi": "让我想想。",
+    "pinyin": "Ràng wǒ xiǎngxiang.",
+    "vi": "Để tôi nghĩ đã."
+   }
+  },
+  {
+   "hanzi": "客人",
+   "pinyin": "kèrén",
+   "hanViet": "khách nhân",
+   "pos": "Danh từ",
+   "vi": "khách",
+   "example": {
+    "hanzi": "家里来客人了。",
+    "pinyin": "Jiā lǐ lái kèrén le.",
+    "vi": "Nhà có khách đến."
+   }
+  },
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "pos": "Động từ",
+   "vi": "mời; xin",
+   "example": {
+    "hanzi": "请你吃饭。",
+    "pinyin": "Qǐng nǐ chī fàn.",
+    "vi": "Mời bạn ăn cơm."
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "bảo, gọi",
+   "example": {
+    "hanzi": "妈妈叫你回家。",
+    "pinyin": "Māma jiào nǐ huí jiā.",
+    "vi": "Mẹ bảo bạn về nhà."
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đới",
+   "pos": "Động từ",
+   "vi": "mang",
+   "example": {
+    "hanzi": "别忘了带书。",
+    "pinyin": "Bié wàng le dài shū.",
+    "vi": "Đừng quên mang sách."
+   }
+  },
+  {
+   "hanzi": "词典",
+   "pinyin": "cídiǎn",
+   "hanViet": "từ điển",
+   "pos": "Danh từ",
+   "vi": "từ điển",
+   "example": {
+    "hanzi": "这本词典很有用。",
+    "pinyin": "Zhè běn cídiǎn hěn yǒuyòng.",
+    "vi": "Cuốn từ điển này rất hữu ích."
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho biết",
+   "example": {
+    "hanzi": "请告诉我。",
+    "pinyin": "Qǐng gàosu wǒ.",
+    "vi": "Xin cho tôi biết."
+   }
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "hanViet": "nhất định",
+   "pos": "Phó từ",
+   "vi": "chắc chắn",
+   "example": {
+    "hanzi": "他一定会来。",
+    "pinyin": "Tā yídìng huì lái.",
+    "vi": "Anh ấy chắc chắn sẽ đến."
+   }
+  },
+  {
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "hanViet": "vong",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "我忘了。",
+    "pinyin": "Wǒ wàng le.",
+    "vi": "Tôi quên mất."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Tiểu Lan về nhà sớm?",
+   "audio": "妈妈让我早点儿回去，今天家里有客人。",
+   "options": [
+    "Nhà có khách",
+    "Bị ốm",
+    "Phải làm bài"
+   ],
+   "answer": 0,
+   "explain": "家里有客人 = nhà có khách."
+  },
+  {
+   "type": "choice",
+   "prompt": "客人 nghĩa là gì?",
+   "options": [
+    "mời",
+    "mang",
+    "bảo",
+    "khách"
+   ],
+   "answer": 3,
+   "explain": "客人 (kèrén): khách."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "你喝咖啡。",
+   "options": [
+    "请",
+    "在",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Tôi mời bạn uống cà phê.",
+   "explain": "请 + người + V = mời."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "老师",
+    "让我们",
+    "写",
+    "作业"
+   ],
+   "vi": "Cô giáo bảo chúng tôi làm bài.",
+   "explain": "S + 让 + người + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "告诉",
+     "nói cho biết"
+    ],
+    [
+     "一定",
+     "chắc chắn"
+    ],
+    [
+     "带",
+     "mang"
+    ],
+    [
+     "叫",
+     "bảo"
+    ]
+   ],
+   "explain": "告诉 nói cho biết · 一定 chắc chắn · 带 mang · 叫 bảo."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mẹ không cho tôi chơi điện thoại\" nói thế nào?",
+   "options": [
+    "妈妈不让我玩儿手机。",
+    "妈妈让不我玩儿手机。",
+    "不妈妈让我玩儿手机。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định đặt trước 让."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "客人",
+   "answer": "kèrén",
+   "vi": "khách",
+   "explain": "客人 đọc là kèrén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不客气。你妈妈做的菜一定很好吃，下次请我去吧！",
+   "pinyin": "Bú kèqi. Nǐ māma zuò de cài yídìng hěn hǎochī, xià cì qǐng wǒ qù ba!",
+   "vi": "Không có gì. Món mẹ bạn nấu chắc ngon lắm, lần sau mời mình nhé!"
+  }
+ ]
+}

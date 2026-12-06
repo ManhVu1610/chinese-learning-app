@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-25",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 25,
+ "title": "Kỹ năng của bạn",
+ "desc": "Nói mình biết làm gì, chưa biết làm gì.",
+ "grammar": "会 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "大卫，你会说汉语吗？",
+   "pinyin": "Dàwèi, nǐ huì shuō Hànyǔ ma?",
+   "vi": "David, bạn biết nói tiếng Trung không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "会一点儿。我还会说法语。",
+   "pinyin": "Huì yìdiǎnr. Wǒ hái huì shuō Fǎyǔ.",
+   "vi": "Biết một chút. Mình còn biết nói tiếng Pháp."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你会做中国菜吗？",
+   "pinyin": "Nǐ huì zuò Zhōngguó cài ma?",
+   "vi": "Bạn biết nấu món Trung Quốc không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不会，可是我很想学。",
+   "pinyin": "Bú huì, kěshì wǒ hěn xiǎng xué.",
+   "vi": "Không biết, nhưng mình rất muốn học."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我会做饺子，我教你吧！",
+   "pinyin": "Wǒ huì zuò jiǎozi, wǒ jiāo nǐ ba!",
+   "vi": "Mình biết làm sủi cảo, để mình dạy bạn!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好了！谢谢你！",
+   "pinyin": "Tài hǎo le! Xièxie nǐ!",
+   "vi": "Tuyệt quá! Cảm ơn bạn!"
+  }
+ ],
+ "lecture": [
+  "会 + V = biết làm gì (kỹ năng học được): 会说汉语, 会游泳.",
+  "Trả lời ngắn: 会 / 不会 / 会一点儿.",
+  "还会 = còn biết; 可是 = nhưng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Biết làm gì",
+   "formula": "S + 会 + V + O",
+   "examples": [
+    {
+     "hanzi": "我会开车。",
+     "pinyin": "Wǒ huì kāi chē.",
+     "vi": "Tôi biết lái xe."
+    }
+   ]
+  },
+  {
+   "title": "Không biết làm gì",
+   "formula": "S + 不会 + V + O",
+   "examples": [
+    {
+     "hanzi": "他不会游泳。",
+     "pinyin": "Tā bú huì yóuyǒng.",
+     "vi": "Anh ấy không biết bơi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Trả lời câu 你会……吗 bằng 会 hoặc 不会, không trả lời 是."
+ ],
+ "vocab": [
+  {
+   "hanzi": "会",
+   "pinyin": "huì",
+   "hanViet": "hội",
+   "pos": "Động từ năng nguyện",
+   "vi": "biết (làm gì)",
+   "example": {
+    "hanzi": "我会写汉字。",
+    "pinyin": "Wǒ huì xiě Hànzì.",
+    "vi": "Tôi biết viết chữ Hán."
+   }
+  },
+  {
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "hanViet": "thuyết",
+   "pos": "Động từ",
+   "vi": "nói",
+   "example": {
+    "hanzi": "说汉语",
+    "pinyin": "shuō Hànyǔ",
+    "vi": "nói tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "法语",
+   "pinyin": "Fǎyǔ",
+   "hanViet": "Pháp ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Pháp",
+   "example": {
+    "hanzi": "他会说法语。",
+    "pinyin": "Tā huì shuō Fǎyǔ.",
+    "vi": "Anh ấy biết nói tiếng Pháp."
+   }
+  },
+  {
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "hanViet": "tố",
+   "pos": "Động từ",
+   "vi": "làm, nấu",
+   "example": {
+    "hanzi": "做饭",
+    "pinyin": "zuò fàn",
+    "vi": "nấu cơm"
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "món ăn",
+   "example": {
+    "hanzi": "中国菜",
+    "pinyin": "Zhōngguó cài",
+    "vi": "món Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "可是",
+   "pinyin": "kěshì",
+   "hanViet": "khả thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "我想去，可是没有时间。",
+    "pinyin": "Wǒ xiǎng qù, kěshì méiyǒu shíjiān.",
+    "vi": "Tôi muốn đi nhưng không có thời gian."
+   }
+  },
+  {
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "hanViet": "giảo tử",
+   "pos": "Danh từ",
+   "vi": "sủi cảo",
+   "example": {
+    "hanzi": "我喜欢吃饺子。",
+    "pinyin": "Wǒ xǐhuan chī jiǎozi.",
+    "vi": "Tôi thích ăn sủi cảo."
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "我教你。",
+    "pinyin": "Wǒ jiāo nǐ.",
+    "vi": "Tôi dạy bạn."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David còn biết nói tiếng gì?",
+   "audio": "会一点儿。我还会说法语。",
+   "options": [
+    "Tiếng Anh",
+    "Tiếng Pháp",
+    "Tiếng Việt"
+   ],
+   "answer": 1,
+   "explain": "法语 = tiếng Pháp."
+  },
+  {
+   "type": "choice",
+   "prompt": "法语 nghĩa là gì?",
+   "options": [
+    "nhưng",
+    "làm",
+    "tiếng Pháp",
+    "nói"
+   ],
+   "answer": 2,
+   "explain": "法语 (Fǎyǔ): tiếng Pháp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người ta hỏi 你会游泳吗？ mà bạn không biết bơi. Đáp gì?",
+   "options": [
+    "不会。",
+    "不是。",
+    "没有。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định 会 bằng 不会."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi biết lái xe\" là câu nào?",
+   "options": [
+    "我会开车。",
+    "我开会车。",
+    "我是开车。"
+   ],
+   "answer": 0,
+   "explain": "S + 会 + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "做",
+     "làm"
+    ],
+    [
+     "会",
+     "biết (làm gì)"
+    ],
+    [
+     "饺子",
+     "sủi cảo"
+    ],
+    [
+     "教",
+     "dạy"
+    ]
+   ],
+   "explain": "做 làm · 会 biết (làm gì) · 饺子 sủi cảo · 教 dạy."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "会",
+    "写",
+    "汉字"
+   ],
+   "vi": "Tôi biết viết chữ Hán.",
+   "explain": "S + 会 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "可是",
+   "answer": "kěshì",
+   "vi": "nhưng",
+   "explain": "可是 đọc là kěshì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，你会说汉语吗？",
+   "pinyin": "Dàwèi, nǐ huì shuō Hànyǔ ma?",
+   "vi": "David, bạn biết nói tiếng Trung không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "会一点儿。我还会说法语。",
+   "pinyin": "Huì yìdiǎnr. Wǒ hái huì shuō Fǎyǔ.",
+   "vi": "Biết một chút. Mình còn biết nói tiếng Pháp."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会做饺子，我教你吧！",
+   "pinyin": "Wǒ huì zuò jiǎozi, wǒ jiāo nǐ ba!",
+   "vi": "Mình biết làm sủi cảo, để mình dạy bạn!"
+  }
+ ]
+}

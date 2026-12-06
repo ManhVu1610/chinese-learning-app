@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-grammar-listen-48",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 48,
+ "title": "Đợi một chút",
+ "desc": "V + 一下 để nói làm gì trong thời gian ngắn hoặc làm nhẹ nhàng, lịch sự.",
+ "grammar": "V + 一下",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Nhân viên bán hàng",
+   "color": "sage"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "你好，这件衣服我可以试一下吗？",
+   "pinyin": "Nǐ hǎo, zhè jiàn yīfu wǒ kěyǐ shì yíxià ma?",
+   "vi": "Chào chị, bộ đồ này tôi mặc thử một chút được không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "当然可以。请等一下，我给你拿小号的。",
+   "pinyin": "Dāngrán kěyǐ. Qǐng děng yíxià, wǒ gěi nǐ ná xiǎo hào de.",
+   "vi": "Tất nhiên được. Chị đợi một chút, tôi lấy cỡ nhỏ cho chị."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好的。我先看一下别的颜色。",
+   "pinyin": "Hǎo de. Wǒ xiān kàn yíxià bié de yánsè.",
+   "vi": "Được ạ. Tôi xem qua màu khác trước."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "给你。试衣间在那边。",
+   "pinyin": "Gěi nǐ. Shìyījiān zài nàbiān.",
+   "vi": "Của chị đây. Phòng thử đồ ở bên kia."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "有点儿大。能不能换一下？",
+   "pinyin": "Yǒudiǎnr dà. Néng bu néng huàn yíxià?",
+   "vi": "Hơi rộng. Đổi giúp tôi được không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "没问题。你再试试这件。",
+   "pinyin": "Méi wèntí. Nǐ zài shìshi zhè jiàn.",
+   "vi": "Không vấn đề gì. Chị thử lại cái này xem."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这件正好。我想问一下，多少钱？",
+   "pinyin": "Zhè jiàn zhènghǎo. Wǒ xiǎng wèn yíxià, duōshao qián?",
+   "vi": "Cái này vừa khít. Cho tôi hỏi chút, bao nhiêu tiền?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "两百块。请您到这边付一下钱。",
+   "pinyin": "Liǎng bǎi kuài. Qǐng nín dào zhèbiān fù yíxià qián.",
+   "vi": "Hai trăm tệ. Mời chị qua bên này thanh toán."
+  }
+ ],
+ "lecture": [
+  "V + 一下: làm một lần, trong thời gian ngắn: 等一下, 看一下.",
+  "V + 一下 làm câu nhờ vả, đề nghị nghe nhẹ nhàng, lịch sự: 介绍一下, 问一下.",
+  "Có tân ngữ: V + 一下 + O: 看一下别的颜色; động từ ly hợp: 付一下钱.",
+  "Nghĩa gần với lặp động từ: 试一下 ≈ 试试."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Làm một chút",
+   "formula": "V + 一下 (+ O)",
+   "examples": [
+    {
+     "hanzi": "请等一下。",
+     "pinyin": "Qǐng děng yíxià.",
+     "vi": "Xin đợi một chút."
+    },
+    {
+     "hanzi": "我来介绍一下。",
+     "pinyin": "Wǒ lái jièshào yíxià.",
+     "vi": "Để tôi giới thiệu một chút."
+    }
+   ]
+  },
+  {
+   "title": "Nhờ, đề nghị lịch sự",
+   "formula": "能 / 可以 + V + 一下 + 吗？",
+   "examples": [
+    {
+     "hanzi": "你能帮我一下吗？",
+     "pinyin": "Nǐ néng bāng wǒ yíxià ma?",
+     "vi": "Bạn giúp tôi một chút được không?"
+    },
+    {
+     "hanzi": "我可以用一下你的笔吗？",
+     "pinyin": "Wǒ kěyǐ yòng yíxià nǐ de bǐ ma?",
+     "vi": "Tôi mượn bút bạn một chút được không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đã có 一下 thì không lặp động từ nữa: 看看一下 ✗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "试",
+   "pinyin": "shì",
+   "hanViet": "thí",
+   "pos": "Động từ",
+   "vi": "thử",
+   "example": {
+    "hanzi": "我可以试一下吗？",
+    "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+    "vi": "Tôi thử một chút được không?"
+   }
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "hanViet": "đẳng",
+   "pos": "Động từ",
+   "vi": "đợi",
+   "example": {
+    "hanzi": "请等一下。",
+    "pinyin": "Qǐng děng yíxià.",
+    "vi": "Xin đợi một chút."
+   }
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "hanViet": "nã",
+   "pos": "Động từ",
+   "vi": "cầm, lấy",
+   "example": {
+    "hanzi": "帮我拿一下书。",
+    "pinyin": "Bāng wǒ ná yíxià shū.",
+    "vi": "Lấy giúp tôi quyển sách."
+   }
+  },
+  {
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "hanViet": "nhan sắc",
+   "pos": "Danh từ",
+   "vi": "màu sắc",
+   "example": {
+    "hanzi": "你喜欢什么颜色？",
+    "pinyin": "Nǐ xǐhuan shénme yánsè?",
+    "vi": "Bạn thích màu gì?"
+   }
+  },
+  {
+   "hanzi": "换",
+   "pinyin": "huàn",
+   "hanViet": "hoán",
+   "pos": "Động từ",
+   "vi": "đổi",
+   "example": {
+    "hanzi": "我想换一件。",
+    "pinyin": "Wǒ xiǎng huàn yí jiàn.",
+    "vi": "Tôi muốn đổi cái khác."
+   }
+  },
+  {
+   "hanzi": "正好",
+   "pinyin": "zhènghǎo",
+   "hanViet": "chính hảo",
+   "pos": "Tính từ",
+   "vi": "vừa đúng",
+   "example": {
+    "hanzi": "这双鞋正好。",
+    "pinyin": "Zhè shuāng xié zhènghǎo.",
+    "vi": "Đôi giày này vừa vặn."
+   }
+  },
+  {
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "hanViet": "vấn",
+   "pos": "Động từ",
+   "vi": "hỏi",
+   "example": {
+    "hanzi": "我想问一下。",
+    "pinyin": "Wǒ xiǎng wèn yíxià.",
+    "vi": "Tôi muốn hỏi chút."
+   }
+  },
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "hanViet": "giới thiệu",
+   "pos": "Động từ",
+   "vi": "giới thiệu",
+   "example": {
+    "hanzi": "请介绍一下你自己。",
+    "pinyin": "Qǐng jièshào yíxià nǐ zìjǐ.",
+    "vi": "Hãy giới thiệu bản thân."
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "tất nhiên",
+   "example": {
+    "hanzi": "当然可以。",
+    "pinyin": "Dāngrán kěyǐ.",
+    "vi": "Tất nhiên là được."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bộ đồ đầu tiên thế nào?",
+   "audio": "有点儿大。能不能换一下？",
+   "options": [
+    "Hơi rộng",
+    "Hơi chật",
+    "Vừa khít"
+   ],
+   "answer": 0,
+   "explain": "有点儿大 = hơi rộng, to."
+  },
+  {
+   "type": "choice",
+   "prompt": "拿 nghĩa là gì?",
+   "options": [
+    "đổi",
+    "giới thiệu",
+    "cầm",
+    "tất nhiên"
+   ],
+   "answer": 2,
+   "explain": "拿 (ná): cầm, lấy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请等",
+   "after": "，我马上来。",
+   "options": [
+    "一下",
+    "一个",
+    "一次"
+   ],
+   "answer": 0,
+   "vi": "Xin đợi một chút, tôi đến ngay.",
+   "explain": "V + 一下: làm trong thời gian ngắn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "来",
+    "介绍",
+    "一下"
+   ],
+   "vi": "Để tôi giới thiệu một chút.",
+   "explain": "V + 一下."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "颜色",
+     "màu sắc"
+    ],
+    [
+     "介绍",
+     "giới thiệu"
+    ],
+    [
+     "试",
+     "thử"
+    ],
+    [
+     "当然",
+     "tất nhiên"
+    ]
+   ],
+   "explain": "颜色 màu sắc · 介绍 giới thiệu · 试 thử · 当然 tất nhiên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我可以用一下你的笔吗？",
+    "我可以用用一下你的笔吗？",
+    "我可以一下用你的笔吗？"
+   ],
+   "answer": 0,
+   "explain": "V + 一下 + O; không lặp động từ cùng 一下."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "当然",
+   "answer": "dāngrán",
+   "vi": "tất nhiên",
+   "explain": "当然 đọc là dāngrán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "当然可以。请等一下，我给你拿小号的。",
+   "pinyin": "Dāngrán kěyǐ. Qǐng děng yíxià, wǒ gěi nǐ ná xiǎo hào de.",
+   "vi": "Tất nhiên được. Chị đợi một chút, tôi lấy cỡ nhỏ cho chị."
+  }
+ ]
+}

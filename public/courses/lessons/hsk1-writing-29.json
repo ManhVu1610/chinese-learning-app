@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-29",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 29,
+ "title": "Bộ Bối 贝",
+ "desc": "Viết các chữ có bộ 贝 về tiền bạc, mua bán và phân biệt 贝 với 见.",
+ "grammar": "贝",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“贝”是贝壳。很久以前，人们用贝壳当钱。",
+   "pinyin": "“Bèi” shì bèiké. Hěn jiǔ yǐqián, rénmen yòng bèiké dāng qián.",
+   "vi": "\"Bối\" là vỏ sò. Rất lâu trước đây, người ta dùng vỏ sò làm tiền."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "所以“贵”下面有“贝”，很贵就是要很多钱！",
+   "pinyin": "Suǒyǐ “guì” xiàmian yǒu “bèi”, hěn guì jiù shì yào hěn duō qián!",
+   "vi": "Vì thế dưới \"quý\" có \"bối\", đắt là phải tốn nhiều tiền!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“购物”的“购”和“学费”的“费”也有“贝”。",
+   "pinyin": "Duì. “Gòuwù” de “gòu” hé “xuéfèi” de “fèi” yě yǒu “bèi”.",
+   "vi": "Đúng. \"Cấu\" trong mua sắm và \"phí\" trong học phí cũng có \"bối\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“服务员”的“员”下面也是“贝”。",
+   "pinyin": "“Fúwùyuán” de “yuán” xiàmian yě shì “bèi”.",
+   "vi": "Dưới \"viên\" trong nhân viên phục vụ cũng là \"bối\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。你知道“比赛”的“赛”吗？",
+   "pinyin": "Hěn hǎo. Nǐ zhīdào “bǐsài” de “sài” ma?",
+   "vi": "Rất tốt. Em biết \"tái\" trong thi đấu không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "知道，下面也有“贝”，赢了比赛有钱拿！",
+   "pinyin": "Zhīdào, xiàmian yě yǒu “bèi”, yíng le bǐsài yǒu qián ná!",
+   "vi": "Biết ạ, bên dưới cũng có \"bối\", thắng trận thì có tiền thưởng!"
+  }
+ ],
+ "lecture": [
+  "Bộ 贝 (bối) = vỏ sò, viết 4 nét: sổ, ngang gập, phẩy, chấm.",
+  "Ngày xưa vỏ sò được dùng làm tiền, nên chữ có 贝 thường liên quan đến tiền, của cải: 贵, 费, 购, 货.",
+  "贝 (cuối là phẩy và chấm) khác 见 (cuối là phẩy và nét cong móc): 见 = nhìn thấy.",
+  "贝 có thể đứng dưới (贵, 费, 员) hoặc bên trái (购, 贴)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tiền ở dưới",
+   "formula": "phần trên + 贝",
+   "examples": [
+    {
+     "hanzi": "贵",
+     "pinyin": "guì",
+     "vi": "đắt"
+    },
+    {
+     "hanzi": "服务员",
+     "pinyin": "fúwùyuán",
+     "vi": "nhân viên phục vụ"
+    }
+   ]
+  },
+  {
+   "title": "Tiền bên trái",
+   "formula": "贝 + phần phải",
+   "examples": [
+    {
+     "hanzi": "购物",
+     "pinyin": "gòuwù",
+     "vi": "mua sắm"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hỏi giá: 这个贵吗？ Trả lời: 不贵，很便宜。"
+ ],
+ "vocab": [
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了",
+    "pinyin": "tài guì le",
+    "vi": "đắt quá"
+   }
+  },
+  {
+   "hanzi": "服务员",
+   "pinyin": "fúwùyuán",
+   "hanViet": "phục vụ viên",
+   "pos": "Danh từ",
+   "vi": "nhân viên phục vụ",
+   "example": {
+    "hanzi": "叫服务员",
+    "pinyin": "jiào fúwùyuán",
+    "vi": "gọi phục vụ"
+   }
+  },
+  {
+   "hanzi": "学费",
+   "pinyin": "xuéfèi",
+   "hanViet": "học phí",
+   "pos": "Danh từ",
+   "vi": "học phí",
+   "example": {
+    "hanzi": "交学费",
+    "pinyin": "jiāo xuéfèi",
+    "vi": "nộp học phí"
+   }
+  },
+  {
+   "hanzi": "宝贝",
+   "pinyin": "bǎobèi",
+   "hanViet": "bảo bối",
+   "pos": "Danh từ",
+   "vi": "báu vật; cưng",
+   "example": {
+    "hanzi": "我的宝贝",
+    "pinyin": "wǒ de bǎobèi",
+    "vi": "cục cưng của tôi"
+   }
+  },
+  {
+   "hanzi": "购物",
+   "pinyin": "gòuwù",
+   "hanViet": "cấu vật",
+   "pos": "Động từ",
+   "vi": "mua sắm",
+   "example": {
+    "hanzi": "去购物",
+    "pinyin": "qù gòuwù",
+    "vi": "đi mua sắm"
+   }
+  },
+  {
+   "hanzi": "售货员",
+   "pinyin": "shòuhuòyuán",
+   "hanViet": "thụ hóa viên",
+   "pos": "Danh từ",
+   "vi": "nhân viên bán hàng",
+   "example": {
+    "hanzi": "问售货员",
+    "pinyin": "wèn shòuhuòyuán",
+    "vi": "hỏi người bán hàng"
+   }
+  },
+  {
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "hanViet": "tỷ tái",
+   "pos": "Danh từ",
+   "vi": "cuộc thi đấu",
+   "example": {
+    "hanzi": "看比赛",
+    "pinyin": "kàn bǐsài",
+    "vi": "xem thi đấu"
+   }
+  },
+  {
+   "hanzi": "祝贺",
+   "pinyin": "zhùhè",
+   "hanViet": "chúc hạ",
+   "pos": "Động từ",
+   "vi": "chúc mừng",
+   "example": {
+    "hanzi": "祝贺你",
+    "pinyin": "zhùhè nǐ",
+    "vi": "chúc mừng bạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "购物 nghĩa là gì?",
+   "options": [
+    "cuộc thi đấu",
+    "mua sắm",
+    "đắt",
+    "học phí"
+   ],
+   "answer": 1,
+   "explain": "购物 (gòuwù): mua sắm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày xưa 贝 (vỏ sò) được dùng làm gì?",
+   "options": [
+    "Làm tiền",
+    "Làm bút",
+    "Làm nhà"
+   ],
+   "answer": 0,
+   "explain": "Vì thế chữ có 贝 thường liên quan đến tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 贝?",
+   "options": [
+    "贵",
+    "虫",
+    "见"
+   ],
+   "answer": 0,
+   "explain": "贵 có 贝 ở dưới; 见 trông giống nhưng là chữ khác."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "比赛",
+     "cuộc thi đấu"
+    ],
+    [
+     "服务员",
+     "nhân viên phục vụ"
+    ],
+    [
+     "祝贺",
+     "chúc mừng"
+    ],
+    [
+     "贵",
+     "đắt"
+    ]
+   ],
+   "explain": "比赛 cuộc thi đấu · 服务员 nhân viên phục vụ · 祝贺 chúc mừng · 贵 đắt."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Nhân viên phục vụ\" viết thế nào?",
+   "options": [
+    "服务员",
+    "服务圆",
+    "服物员"
+   ],
+   "answer": 0,
+   "explain": "服务员, chữ 员 có 贝 ở dưới."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这个太",
+   "after": "了。",
+   "options": [
+    "贵",
+    "责",
+    "员"
+   ],
+   "answer": 0,
+   "vi": "Cái này đắt quá.",
+   "explain": "贵 = đắt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "喜欢",
+    "看",
+    "比赛"
+   ],
+   "vi": "Tôi thích xem thi đấu.",
+   "explain": "S + 喜欢 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "宝贝",
+   "answer": "bǎobèi",
+   "vi": "báu vật",
+   "explain": "宝贝 đọc là bǎobèi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "学费",
+   "answer": "xuéfèi",
+   "vi": "học phí",
+   "explain": "学费 đọc là xuéfèi."
+  }
+ ]
+}

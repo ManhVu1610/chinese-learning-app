@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-49",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 49,
+ "title": "Hướng về",
+ "desc": "Giới từ 向 (về phía, với ai): chỉ phương hướng và đối tượng của hành động.",
+ "grammar": "向",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lu": {
+   "name": "路人",
+   "hanViet": "Người qua đường",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "您好，请问银行在哪儿？",
+   "pinyin": "Nín hǎo, qǐngwèn yínháng zài nǎr?",
+   "vi": "Chào anh, xin hỏi ngân hàng ở đâu?"
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "你向前走两百米，然后向左拐。",
+   "pinyin": "Nǐ xiàng qián zǒu liǎng bǎi mǐ, ránhòu xiàng zuǒ guǎi.",
+   "vi": "Bạn đi về phía trước hai trăm mét, rồi rẽ trái."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "向左拐以后呢？",
+   "pinyin": "Xiàng zuǒ guǎi yǐhòu ne?",
+   "vi": "Rẽ trái rồi sao nữa?"
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "银行就在你的右边，门口有一棵大树。",
+   "pinyin": "Yínháng jiù zài nǐ de yòubian, ménkǒu yǒu yì kē dà shù.",
+   "vi": "Ngân hàng ở ngay bên phải bạn, trước cửa có một cây to."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢您！我得向您学习，您说得真清楚。",
+   "pinyin": "Xièxie nín! Wǒ děi xiàng nín xuéxí, nín shuō de zhēn qīngchu.",
+   "vi": "Cảm ơn anh! Tôi phải học hỏi anh, anh nói rõ thật."
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "不客气。你是留学生吧？代我向你的老师问好。",
+   "pinyin": "Bú kèqi. Nǐ shì liúxuéshēng ba? Dài wǒ xiàng nǐ de lǎoshī wènhǎo.",
+   "vi": "Không có gì. Bạn là du học sinh à? Cho tôi gửi lời hỏi thăm thầy giáo của bạn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "哈哈，好的。我会向他介绍您这个热心人。",
+   "pinyin": "Hāha, hǎo de. Wǒ huì xiàng tā jièshào nín zhège rèxīn rén.",
+   "vi": "Haha, vâng. Tôi sẽ giới thiệu với thầy về người nhiệt tình như anh."
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "再见！",
+   "pinyin": "Zàijiàn!",
+   "vi": "Tạm biệt!"
+  }
+ ],
+ "lecture": [
+  "向 + phương hướng + V: đi về phía (向前走, 向左拐).",
+  "向 + người + V: hướng tới ai (向老师问好, 向他学习, 向他介绍).",
+  "向……学习: học hỏi ai; 向……问好: gửi lời hỏi thăm ai.",
+  "Khẩu ngữ hỏi đường hay dùng 往 thay 向 cho phương hướng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phương hướng",
+   "formula": "向 + 前/后/左/右/东/西 + V",
+   "examples": [
+    {
+     "hanzi": "向前走。",
+     "pinyin": "Xiàng qián zǒu.",
+     "vi": "Đi về phía trước."
+    },
+    {
+     "hanzi": "向右拐。",
+     "pinyin": "Xiàng yòu guǎi.",
+     "vi": "Rẽ phải."
+    }
+   ]
+  },
+  {
+   "title": "Đối tượng",
+   "formula": "向 + người + V",
+   "examples": [
+    {
+     "hanzi": "我们要向他学习。",
+     "pinyin": "Wǒmen yào xiàng tā xuéxí.",
+     "vi": "Chúng ta phải học hỏi anh ấy."
+    },
+    {
+     "hanzi": "请代我向你父母问好。",
+     "pinyin": "Qǐng dài wǒ xiàng nǐ fùmǔ wènhǎo.",
+     "vi": "Cho tôi gửi lời hỏi thăm bố mẹ bạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu 代我向……问好 dùng khi chia tay, rất lịch sự."
+ ],
+ "vocab": [
+  {
+   "hanzi": "向",
+   "pinyin": "xiàng",
+   "hanViet": "hướng",
+   "pos": "Giới từ",
+   "vi": "về phía, với",
+   "example": {
+    "hanzi": "向前走",
+    "pinyin": "xiàng qián zǒu",
+    "vi": "đi về phía trước"
+   }
+  },
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "去银行",
+    "pinyin": "qù yínháng",
+    "vi": "đi ngân hàng"
+   }
+  },
+  {
+   "hanzi": "米",
+   "pinyin": "mǐ",
+   "hanViet": "mễ",
+   "pos": "Lượng từ",
+   "vi": "mét",
+   "example": {
+    "hanzi": "两百米",
+    "pinyin": "liǎng bǎi mǐ",
+    "vi": "hai trăm mét"
+   }
+  },
+  {
+   "hanzi": "左",
+   "pinyin": "zuǒ",
+   "hanViet": "tả",
+   "pos": "Danh từ",
+   "vi": "bên trái",
+   "example": {
+    "hanzi": "向左",
+    "pinyin": "xiàng zuǒ",
+    "vi": "sang trái"
+   }
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "hanViet": "hữu biên",
+   "pos": "Danh từ",
+   "vi": "bên phải",
+   "example": {
+    "hanzi": "在右边",
+    "pinyin": "zài yòubian",
+    "vi": "ở bên phải"
+   }
+  },
+  {
+   "hanzi": "棵",
+   "pinyin": "kē",
+   "hanViet": "khỏa",
+   "pos": "Lượng từ",
+   "vi": "cây (lượng từ)",
+   "example": {
+    "hanzi": "一棵树",
+    "pinyin": "yì kē shù",
+    "vi": "một cái cây"
+   }
+  },
+  {
+   "hanzi": "问好",
+   "pinyin": "wènhǎo",
+   "hanViet": "vấn hảo",
+   "pos": "Động từ",
+   "vi": "hỏi thăm",
+   "example": {
+    "hanzi": "向你问好",
+    "pinyin": "xiàng nǐ wènhǎo",
+    "vi": "hỏi thăm bạn"
+   }
+  },
+  {
+   "hanzi": "留学生",
+   "pinyin": "liúxuéshēng",
+   "hanViet": "lưu học sinh",
+   "pos": "Danh từ",
+   "vi": "du học sinh",
+   "example": {
+    "hanzi": "外国留学生",
+    "pinyin": "wàiguó liúxuéshēng",
+    "vi": "du học sinh nước ngoài"
+   }
+  },
+  {
+   "hanzi": "热心",
+   "pinyin": "rèxīn",
+   "hanViet": "nhiệt tâm",
+   "pos": "Tính từ",
+   "vi": "nhiệt tình",
+   "example": {
+    "hanzi": "很热心",
+    "pinyin": "hěn rèxīn",
+    "vi": "rất nhiệt tình"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trước cửa ngân hàng có gì?",
+   "audio": "银行就在你的右边，门口有一棵大树。",
+   "options": [
+    "Một cây to",
+    "Một cái hồ",
+    "Một trạm xe buýt"
+   ],
+   "answer": 0,
+   "explain": "门口有一棵大树."
+  },
+  {
+   "type": "choice",
+   "prompt": "银行 nghĩa là gì?",
+   "options": [
+    "bên phải",
+    "cây (lượng từ)",
+    "ngân hàng",
+    "mét"
+   ],
+   "answer": 2,
+   "explain": "银行 (yínháng): ngân hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "前走两百米。",
+   "options": [
+    "向",
+    "在",
+    "从"
+   ],
+   "answer": 0,
+   "vi": "Bạn đi về phía trước hai trăm mét.",
+   "explain": "向 + hướng + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "要",
+    "向",
+    "他",
+    "学习"
+   ],
+   "vi": "Chúng ta phải học hỏi anh ấy.",
+   "explain": "向 + người + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "留学生",
+     "du học sinh"
+    ],
+    [
+     "向",
+     "về phía"
+    ],
+    [
+     "银行",
+     "ngân hàng"
+    ],
+    [
+     "热心",
+     "nhiệt tình"
+    ]
+   ],
+   "explain": "留学生 du học sinh · 向 về phía · 银行 ngân hàng · 热心 nhiệt tình."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"代我向你的老师问好\" nghĩa là gì?",
+   "options": [
+    "Gửi lời hỏi thăm thầy giáo bạn",
+    "Tôi muốn gặp thầy bạn",
+    "Thầy bạn rất tốt"
+   ],
+   "answer": 0,
+   "explain": "向……问好."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "热心",
+   "answer": "rèxīn",
+   "vi": "nhiệt tình",
+   "explain": "热心 đọc là rèxīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不客气。你是留学生吧？代我向你的老师问好。",
+   "pinyin": "Bú kèqi. Nǐ shì liúxuéshēng ba? Dài wǒ xiàng nǐ de lǎoshī wènhǎo.",
+   "vi": "Không có gì. Bạn là du học sinh à? Cho tôi gửi lời hỏi thăm thầy giáo của bạn."
+  }
+ ]
+}

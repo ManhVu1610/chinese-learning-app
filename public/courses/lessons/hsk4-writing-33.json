@@ -1,0 +1,305 @@
+{
+ "id": "hsk4-writing-33",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 33,
+ "title": "Ôn: câu phức",
+ "desc": "Ôn lại các cặp liên từ đã học: 不仅……而且, 即使……也, 无论……都, 既然……就, 与其……不如, 只有/只要, 由于, 尽管……却.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，这几课我们学了很多关联词。今天我们一起复习一下。",
+   "pinyin": "Měilíng, zhè jǐ kè wǒmen xué le hěn duō guānliáncí. Jīntiān wǒmen yìqǐ fùxí yíxià.",
+   "vi": "Mỹ Linh, mấy bài này chúng ta học nhiều từ nối. Hôm nay cùng ôn lại nhé."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好的。我最容易弄错的是\"只有……才\"和\"只要……就\"。",
+   "pinyin": "Hǎo de. Wǒ zuì róngyì nòngcuò de shì \"zhǐyǒu… cái\" hé \"zhǐyào… jiù\".",
+   "vi": "Vâng. Em dễ nhầm nhất là \"只有……才\" và \"只要……就\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "记住：只有后面是唯一的条件，用\"才\"；只要后面是足够的条件，用\"就\"。",
+   "pinyin": "Jìzhù: zhǐyǒu hòumiàn shì wéiyī de tiáojiàn, yòng \"cái\"; zhǐyào hòumiàn shì zúgòu de tiáojiàn, yòng \"jiù\".",
+   "vi": "Nhớ nhé: sau 只有 là điều kiện duy nhất, dùng \"才\"; sau 只要 là điều kiện đủ, dùng \"就\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"即使\"和\"既然\"呢？它们的发音也差不多。",
+   "pinyin": "Nà \"jíshǐ\" hé \"jìrán\" ne? Tāmen de fāyīn yě chàbuduō.",
+   "vi": "Còn \"即使\" và \"既然\" thì sao ạ? Phát âm cũng gần giống."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"即使\"是假设，后面用\"也\"；\"既然\"是已经发生的事实，后面用\"就\"。",
+   "pinyin": "\"Jíshǐ\" shì jiǎshè, hòumiàn yòng \"yě\"; \"jìrán\" shì yǐjīng fāshēng de shìshí, hòumiàn yòng \"jiù\".",
+   "vi": "\"即使\" là giả định, sau dùng \"也\"; \"既然\" là sự thật đã xảy ra, sau dùng \"就\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。我来写一句：\"既然你已经决定了，我就支持你。\"",
+   "pinyin": "Míngbai le. Wǒ lái xiě yí jù: \"Jìrán nǐ yǐjīng juédìng le, wǒ jiù zhīchí nǐ.\"",
+   "vi": "Em hiểu rồi. Em viết một câu: \"Đã quyết định rồi thì tôi ủng hộ bạn.\""
+  }
+ ],
+ "lecture": [
+  "不仅/不但……而且/还 — tăng tiến; 即使……也 — giả định nhượng bộ.",
+  "无论/不管……都 — mọi điều kiện; 既然……就 — sự thật rồi suy ra.",
+  "与其……不如 — chọn vế sau; 只有……才 / 只要……就 — điều kiện.",
+  "由于……因此 — nguyên nhân; 尽管……却/还是 — chuyển ý."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giả định hay sự thật",
+   "formula": "即使 + giả định，也……　既然 + sự thật，就……",
+   "examples": [
+    {
+     "hanzi": "即使明天下雨，比赛也会照常进行。",
+     "pinyin": "Jíshǐ míngtiān xià yǔ, bǐsài yě huì zhàocháng jìnxíng.",
+     "vi": "Dù mai có mưa, trận đấu vẫn diễn ra như thường."
+    }
+   ]
+  },
+  {
+   "title": "Điều kiện duy nhất hay điều kiện đủ",
+   "formula": "只有……才……　只要……就……",
+   "examples": [
+    {
+     "hanzi": "只要每天坚持练习，你的汉字就会越写越好。",
+     "pinyin": "Zhǐyào měitiān jiānchí liànxí, nǐ de Hànzì jiù huì yuè xiě yuè hǎo.",
+     "vi": "Chỉ cần ngày nào cũng kiên trì luyện, chữ Hán của bạn sẽ ngày càng đẹp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo: mỗi cặp liên từ có \"bạn đi kèm\" cố định — đừng ghép 只有 với 就, hay 即使 với 就."
+ ],
+ "vocab": [
+  {
+   "hanzi": "关联词",
+   "pinyin": "guānliáncí",
+   "hanViet": "quan liên từ",
+   "pos": "Danh từ",
+   "vi": "từ nối",
+   "example": {
+    "hanzi": "学习关联词",
+    "pinyin": "xuéxí guānliáncí",
+    "vi": "học từ nối"
+   }
+  },
+  {
+   "hanzi": "弄错",
+   "pinyin": "nòngcuò",
+   "hanViet": "lộng thác",
+   "pos": "Động từ",
+   "vi": "làm nhầm",
+   "example": {
+    "hanzi": "别弄错了",
+    "pinyin": "bié nòngcuò le",
+    "vi": "đừng nhầm"
+   }
+  },
+  {
+   "hanzi": "唯一",
+   "pinyin": "wéiyī",
+   "hanViet": "duy nhất",
+   "pos": "Tính từ",
+   "vi": "duy nhất",
+   "example": {
+    "hanzi": "唯一的条件",
+    "pinyin": "wéiyī de tiáojiàn",
+    "vi": "điều kiện duy nhất"
+   }
+  },
+  {
+   "hanzi": "足够",
+   "pinyin": "zúgòu",
+   "hanViet": "túc cấu",
+   "pos": "Tính từ",
+   "vi": "đủ",
+   "example": {
+    "hanzi": "足够的时间",
+    "pinyin": "zúgòu de shíjiān",
+    "vi": "đủ thời gian"
+   }
+  },
+  {
+   "hanzi": "假设",
+   "pinyin": "jiǎshè",
+   "hanViet": "giả thiết",
+   "pos": "Động từ",
+   "vi": "giả định",
+   "example": {
+    "hanzi": "假设一下",
+    "pinyin": "jiǎshè yíxià",
+    "vi": "giả định thử"
+   }
+  },
+  {
+   "hanzi": "支持",
+   "pinyin": "zhīchí",
+   "hanViet": "chi trì",
+   "pos": "Động từ",
+   "vi": "ủng hộ",
+   "example": {
+    "hanzi": "支持你",
+    "pinyin": "zhīchí nǐ",
+    "vi": "ủng hộ bạn"
+   }
+  },
+  {
+   "hanzi": "照常",
+   "pinyin": "zhàocháng",
+   "hanViet": "chiếu thường",
+   "pos": "Phó từ",
+   "vi": "như thường lệ",
+   "example": {
+    "hanzi": "照常上班",
+    "pinyin": "zhàocháng shàngbān",
+    "vi": "đi làm như thường"
+   }
+  },
+  {
+   "hanzi": "决定",
+   "pinyin": "juédìng",
+   "hanViet": "quyết định",
+   "pos": "Động từ",
+   "vi": "quyết định",
+   "example": {
+    "hanzi": "已经决定了",
+    "pinyin": "yǐjīng juédìng le",
+    "vi": "đã quyết định rồi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "照常 nghĩa là gì?",
+   "options": [
+    "làm nhầm",
+    "như thường lệ",
+    "đủ",
+    "quyết định"
+   ],
+   "answer": 1,
+   "explain": "照常 (zhàocháng): như thường lệ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "只有多练习，才能写好。",
+    "只有多练习，就能写好。",
+    "只要多练习，才能写好。"
+   ],
+   "answer": 0,
+   "explain": "只有 đi với 才."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "既然你来了，就多坐一会儿吧。",
+    "即使你来了，就多坐一会儿吧。",
+    "既然你来了，也多坐一会儿吧。"
+   ],
+   "answer": 0,
+   "explain": "既然 đi với 就."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "足够",
+     "đủ"
+    ],
+    [
+     "弄错",
+     "làm nhầm"
+    ],
+    [
+     "照常",
+     "như thường lệ"
+    ],
+    [
+     "唯一",
+     "duy nhất"
+    ]
+   ],
+   "explain": "足够 đủ · 弄错 làm nhầm · 照常 như thường lệ · 唯一 duy nhất."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn cặp đúng: \"___ 坐车，___ 走路，反正很近。\"",
+   "options": [
+    "与其……不如",
+    "不仅……而且",
+    "尽管……却"
+   ],
+   "answer": 0,
+   "explain": "与其 A 不如 B: chọn B."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "无论天气怎么样，他",
+   "after": "坚持跑步。",
+   "options": [
+    "都",
+    "就",
+    "才"
+   ],
+   "answer": 0,
+   "vi": "Dù thời tiết thế nào, anh ấy đều kiên trì chạy bộ.",
+   "explain": "无论……都."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "即使",
+    "再忙，",
+    "我",
+    "也会给你",
+    "打电话"
+   ],
+   "vi": "Dù bận đến mấy, tôi cũng sẽ gọi cho bạn.",
+   "explain": "即使……也……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "假设",
+   "answer": "jiǎshè",
+   "vi": "giả định",
+   "explain": "假设 đọc là jiǎshè."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "决定",
+   "answer": "juédìng",
+   "vi": "quyết định",
+   "explain": "决定 đọc là juédìng."
+  }
+ ]
+}

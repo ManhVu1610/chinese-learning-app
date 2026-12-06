@@ -1,0 +1,312 @@
+{
+ "id": "hsk1-grammar-listen-30",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 30,
+ "title": "Đang làm gì đấy",
+ "desc": "Nói việc đang diễn ra lúc này.",
+ "grammar": "在 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "喂，大卫，你在做什么呢？",
+   "pinyin": "Wéi, Dàwèi, nǐ zài zuò shénme ne?",
+   "vi": "Alô, David, bạn đang làm gì đấy?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我在看电视。你呢？",
+   "pinyin": "Wǒ zài kàn diànshì. Nǐ ne?",
+   "vi": "Mình đang xem TV. Còn bạn?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我在做饭。李华呢？",
+   "pinyin": "Wǒ zài zuò fàn. Lǐ Huá ne?",
+   "vi": "Mình đang nấu cơm. Còn Lý Hoa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她在睡觉呢。",
+   "pinyin": "Tā zài shuìjiào ne.",
+   "vi": "Cô ấy đang ngủ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你妈妈在家吗？",
+   "pinyin": "Nǐ māma zài jiā ma?",
+   "vi": "Mẹ bạn có ở nhà không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "在，她在打电话。",
+   "pinyin": "Zài, tā zài dǎ diànhuà.",
+   "vi": "Có, mẹ mình đang gọi điện thoại."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那我一会儿再打给你。",
+   "pinyin": "Nà wǒ yíhuìr zài dǎ gěi nǐ.",
+   "vi": "Vậy lát nữa mình gọi lại cho bạn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，拜拜！",
+   "pinyin": "Hǎo, bàibai!",
+   "vi": "Ừ, bye bye!"
+  }
+ ],
+ "lecture": [
+  "在 + động từ = đang làm gì: 我在看电视.",
+  "Có thể thêm 呢 cuối câu cho tự nhiên: 她在睡觉呢.",
+  "Hỏi đang làm gì: 你在做什么(呢)？",
+  "Phân biệt: 在 + nơi chốn = ở đâu (bài 15); 在 + động từ = đang làm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đang làm",
+   "formula": "S + 在 + V + O (+ 呢)",
+   "examples": [
+    {
+     "hanzi": "我在看电视。",
+     "pinyin": "Wǒ zài kàn diànshì.",
+     "vi": "Tôi đang xem TV."
+    },
+    {
+     "hanzi": "她在睡觉呢。",
+     "pinyin": "Tā zài shuìjiào ne.",
+     "vi": "Cô ấy đang ngủ."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi đang làm gì",
+   "formula": "S + 在 + 做什么（呢）？",
+   "examples": [
+    {
+     "hanzi": "你在做什么呢？",
+     "pinyin": "Nǐ zài zuò shénme ne?",
+     "vi": "Bạn đang làm gì đấy?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu đang diễn ra không dùng 了: 我在吃了 ✗ → 我在吃饭 ✓.",
+  "Phủ định: 没在 + V: 我没在睡觉 (tôi không đang ngủ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "hanViet": "điện thị",
+   "pos": "Danh từ",
+   "vi": "tivi",
+   "example": {
+    "hanzi": "我在看电视。",
+    "pinyin": "Wǒ zài kàn diànshì.",
+    "vi": "Tôi đang xem TV."
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "她在睡觉。",
+    "pinyin": "Tā zài shuìjiào.",
+    "vi": "Cô ấy đang ngủ."
+   }
+  },
+  {
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "hanViet": "đả điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi điện thoại",
+   "example": {
+    "hanzi": "他在打电话。",
+    "pinyin": "Tā zài dǎ diànhuà.",
+    "vi": "Anh ấy đang gọi điện thoại."
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu cơm",
+   "example": {
+    "hanzi": "我在做饭。",
+    "pinyin": "Wǒ zài zuò fàn.",
+    "vi": "Tôi đang nấu cơm."
+   }
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "hanViet": "tái",
+   "pos": "Phó từ",
+   "vi": "lại, nữa",
+   "example": {
+    "hanzi": "我一会儿再来。",
+    "pinyin": "Wǒ yíhuìr zài lái.",
+    "vi": "Lát nữa tôi lại đến."
+   }
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Giới từ",
+   "vi": "cho",
+   "example": {
+    "hanzi": "我打给你。",
+    "pinyin": "Wǒ dǎ gěi nǐ.",
+    "vi": "Tôi gọi cho bạn."
+   }
+  },
+  {
+   "hanzi": "拜拜",
+   "pinyin": "bàibai",
+   "hanViet": "bái bái",
+   "pos": "Thán từ",
+   "vi": "bye bye",
+   "example": {
+    "hanzi": "拜拜！",
+    "pinyin": "Bàibai!",
+    "vi": "Tạm biệt!"
+   }
+  },
+  {
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "hanViet": "ni",
+   "pos": "Trợ từ",
+   "vi": "đấy (đang diễn ra)",
+   "example": {
+    "hanzi": "他在看书呢。",
+    "pinyin": "Tā zài kàn shū ne.",
+    "vi": "Anh ấy đang đọc sách đấy."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa đang làm gì?",
+   "audio": "她在睡觉呢。",
+   "options": [
+    "Đang ngủ",
+    "Đang nấu cơm",
+    "Đang xem TV"
+   ],
+   "answer": 0,
+   "explain": "睡觉 (shuìjiào) là ngủ."
+  },
+  {
+   "type": "choice",
+   "prompt": "拜拜 nghĩa là gì?",
+   "options": [
+    "đấy (đang diễn ra)",
+    "lại",
+    "cho",
+    "bye bye"
+   ],
+   "answer": 3,
+   "explain": "拜拜 (bàibai): bye bye."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "看电视。",
+   "options": [
+    "在",
+    "了",
+    "是"
+   ],
+   "answer": 0,
+   "vi": "Tôi đang xem TV.",
+   "explain": "在 + động từ = đang làm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "在",
+    "做",
+    "什么",
+    "呢"
+   ],
+   "vi": "Bạn đang làm gì đấy?",
+   "explain": "S + 在 + 做什么 + 呢."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "打电话",
+     "gọi điện thoại"
+    ],
+    [
+     "呢",
+     "đấy (đang diễn ra)"
+    ],
+    [
+     "再",
+     "lại"
+    ],
+    [
+     "拜拜",
+     "bye bye"
+    ]
+   ],
+   "explain": "打电话 gọi điện thoại · 呢 đấy (đang diễn ra) · 再 lại · 拜拜 bye bye."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mẹ tôi đang gọi điện\" là câu nào?",
+   "options": [
+    "我妈妈在打电话。",
+    "我妈妈打电话在。",
+    "我妈妈打了电话在。"
+   ],
+   "answer": 0,
+   "explain": "在 đứng trước cụm động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "睡觉",
+   "answer": "shuìjiào",
+   "vi": "ngủ",
+   "explain": "睡觉 đọc là shuìjiào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "喂，大卫，你在做什么呢？",
+   "pinyin": "Wéi, Dàwèi, nǐ zài zuò shénme ne?",
+   "vi": "Alô, David, bạn đang làm gì đấy?"
+  }
+ ]
+}

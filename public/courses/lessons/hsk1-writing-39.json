@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-39",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 39,
+ "title": "Viết thiệp chúc mừng",
+ "desc": "Viết thiệp sinh nhật, năm mới với lời chúc ngắn và đúng bố cục.",
+ "grammar": "祝你……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "老师，下个星期是妈妈的生日，我想给她写一张卡片。",
+   "pinyin": "Lǎoshī, xià ge xīngqī shì māma de shēngrì, wǒ xiǎng gěi tā xiě yì zhāng kǎpiàn.",
+   "vi": "Thưa cô, tuần sau là sinh nhật mẹ, em muốn viết tặng mẹ một tấm thiệp."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好啊。先写“亲爱的妈妈”。",
+   "pinyin": "Hǎo a. Xiān xiě “qīn'ài de māma”.",
+   "vi": "Hay đấy. Viết \"Mẹ yêu quý\" trước."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "然后写“祝您生日快乐，身体健康！”",
+   "pinyin": "Ránhòu xiě “zhù nín shēngrì kuàilè, shēntǐ jiànkāng!”",
+   "vi": "Sau đó viết \"Chúc mẹ sinh nhật vui vẻ, mạnh khỏe!\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“祝”有“礻”，不是“衤”，别写错。",
+   "pinyin": "Hěn hǎo. “Zhù” yǒu “礻”, bú shì “衤”, bié xiě cuò.",
+   "vi": "Rất tốt. \"Chúc\" có bộ 礻, không phải 衤, đừng viết sai."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "最后写“爱您的女儿小兰”。",
+   "pinyin": "Zuìhòu xiě “ài nín de nǚ'ér Xiǎolán”.",
+   "vi": "Cuối cùng viết \"Con gái yêu mẹ, Tiểu Lan\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "妈妈一定很高兴！新年的时候也可以写“新年快乐”。",
+   "pinyin": "Māma yídìng hěn gāoxìng! Xīnnián de shíhou yě kěyǐ xiě “xīnnián kuàilè”.",
+   "vi": "Mẹ chắc chắn sẽ rất vui! Dịp năm mới cũng có thể viết \"Chúc mừng năm mới\"."
+  }
+ ],
+ "lecture": [
+  "Bố cục thiệp: 亲爱的 + người nhận + \"：\" → 祝 + 你/您 + lời chúc → ký tên ở góc dưới phải.",
+  "Lời chúc thường gặp: 生日快乐, 新年快乐, 身体健康, 学习进步.",
+  "祝 = 礻 + 兄: bộ 礻 (4 nét) liên quan đến lễ nghi, cầu chúc; không viết thành 衤.",
+  "Ký tên kiểu thân mật: 爱你的 + tên (người yêu thương bạn)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời chúc",
+   "formula": "祝 + 你 / 您 + lời chúc",
+   "examples": [
+    {
+     "hanzi": "祝你生日快乐",
+     "pinyin": "zhù nǐ shēngrì kuàilè",
+     "vi": "chúc bạn sinh nhật vui vẻ"
+    }
+   ]
+  },
+  {
+   "title": "Mở đầu thiệp",
+   "formula": "亲爱的 + người nhận：",
+   "examples": [
+    {
+     "hanzi": "亲爱的妈妈",
+     "pinyin": "qīn'ài de māma",
+     "vi": "mẹ yêu quý"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Với thầy cô, người lớn dùng 您 thay cho 你 để thể hiện sự kính trọng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "祝",
+   "pinyin": "zhù",
+   "hanViet": "chúc",
+   "pos": "Động từ",
+   "vi": "chúc",
+   "example": {
+    "hanzi": "祝你快乐",
+    "pinyin": "zhù nǐ kuàilè",
+    "vi": "chúc bạn vui vẻ"
+   }
+  },
+  {
+   "hanzi": "快乐",
+   "pinyin": "kuàilè",
+   "hanViet": "khoái lạc",
+   "pos": "Tính từ",
+   "vi": "vui vẻ",
+   "example": {
+    "hanzi": "生日快乐",
+    "pinyin": "shēngrì kuàilè",
+    "vi": "sinh nhật vui vẻ"
+   }
+  },
+  {
+   "hanzi": "新年",
+   "pinyin": "xīnnián",
+   "hanViet": "tân niên",
+   "pos": "Danh từ",
+   "vi": "năm mới",
+   "example": {
+    "hanzi": "新年快乐",
+    "pinyin": "xīnnián kuàilè",
+    "vi": "chúc mừng năm mới"
+   }
+  },
+  {
+   "hanzi": "健康",
+   "pinyin": "jiànkāng",
+   "hanViet": "kiện khang",
+   "pos": "Tính từ",
+   "vi": "khỏe mạnh",
+   "example": {
+    "hanzi": "身体健康",
+    "pinyin": "shēntǐ jiànkāng",
+    "vi": "mạnh khỏe"
+   }
+  },
+  {
+   "hanzi": "卡片",
+   "pinyin": "kǎpiàn",
+   "hanViet": "tạp phiến",
+   "pos": "Danh từ",
+   "vi": "tấm thiệp",
+   "example": {
+    "hanzi": "写卡片",
+    "pinyin": "xiě kǎpiàn",
+    "vi": "viết thiệp"
+   }
+  },
+  {
+   "hanzi": "亲爱的",
+   "pinyin": "qīn'ài de",
+   "hanViet": "thân ái",
+   "pos": "Tính từ",
+   "vi": "thân yêu",
+   "example": {
+    "hanzi": "亲爱的朋友",
+    "pinyin": "qīn'ài de péngyou",
+    "vi": "bạn thân mến"
+   }
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "hanViet": "nhất định",
+   "pos": "Phó từ",
+   "vi": "nhất định, chắc chắn",
+   "example": {
+    "hanzi": "一定来",
+    "pinyin": "yídìng lái",
+    "vi": "nhất định đến"
+   }
+  },
+  {
+   "hanzi": "女儿",
+   "pinyin": "nǚ'ér",
+   "hanViet": "nữ nhi",
+   "pos": "Danh từ",
+   "vi": "con gái",
+   "example": {
+    "hanzi": "我的女儿",
+    "pinyin": "wǒ de nǚ'ér",
+    "vi": "con gái tôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "一定 nghĩa là gì?",
+   "options": [
+    "khỏe mạnh",
+    "năm mới",
+    "nhất định",
+    "thân yêu"
+   ],
+   "answer": 2,
+   "explain": "一定 (yídìng): nhất định, chắc chắn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 祝 có bộ gì?",
+   "options": [
+    "礻",
+    "衤",
+    "亻"
+   ],
+   "answer": 0,
+   "explain": "祝 = 礻 + 兄."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thiệp chúc mừng năm mới viết câu nào?",
+   "options": [
+    "新年快乐",
+    "生日快乐",
+    "新年见"
+   ],
+   "answer": 0,
+   "explain": "新年快乐 = chúc mừng năm mới."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "健康",
+     "khỏe mạnh"
+    ],
+    [
+     "祝",
+     "chúc"
+    ],
+    [
+     "亲爱的",
+     "thân yêu"
+    ],
+    [
+     "快乐",
+     "vui vẻ"
+    ]
+   ],
+   "explain": "健康 khỏe mạnh · 祝 chúc · 亲爱的 thân yêu · 快乐 vui vẻ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào hợp để mở đầu thiệp tặng mẹ?",
+   "options": [
+    "亲爱的妈妈：",
+    "妈妈好吗？",
+    "谢谢妈妈。"
+   ],
+   "answer": 0,
+   "explain": "Mở đầu bằng 亲爱的 + người nhận + dấu hai chấm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "祝你生日快",
+   "after": "！",
+   "options": [
+    "乐",
+    "东",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Chúc bạn sinh nhật vui vẻ!",
+   "explain": "快乐 = vui vẻ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "祝",
+    "您",
+    "身体",
+    "健康"
+   ],
+   "vi": "Chúc ngài mạnh khỏe.",
+   "explain": "祝 + người + lời chúc."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "卡片",
+   "answer": "kǎpiàn",
+   "vi": "tấm thiệp",
+   "explain": "卡片 đọc là kǎpiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "女儿",
+   "answer": "nǚ'ér",
+   "vi": "con gái",
+   "explain": "女儿 đọc là nǚ'ér."
+  }
+ ]
+}

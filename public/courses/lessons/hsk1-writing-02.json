@@ -1,0 +1,301 @@
+{
+ "id": "hsk1-writing-02",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 2,
+ "title": "Viết số đếm",
+ "desc": "Viết các chữ số từ một đến mười và ghép số lớn.",
+ "grammar": "一 到 十",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你会写一到十吗？",
+   "pinyin": "Xiǎo Lán, nǐ huì xiě yī dào shí ma?",
+   "vi": "Tiểu Lan, em biết viết từ một đến mười không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "会。一、二、三最容易。",
+   "pinyin": "Huì. Yī, èr, sān zuì róngyì.",
+   "vi": "Biết ạ. Một, hai, ba là dễ nhất."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“四”和“五”呢？",
+   "pinyin": "“Sì” hé “wǔ” ne?",
+   "vi": "Còn \"bốn\" và \"năm\"?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“四”有五笔，“五”有四笔，很有意思！",
+   "pinyin": "“Sì” yǒu wǔ bǐ, “wǔ” yǒu sì bǐ, hěn yǒu yìsi!",
+   "vi": "\"Bốn\" có năm nét, \"năm\" có bốn nét, thú vị ghê!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那“二十五”怎么写？",
+   "pinyin": "Nà “èrshíwǔ” zěnme xiě?",
+   "vi": "Thế \"hai mươi lăm\" viết thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "写“二”、“十”、“五”就可以了。",
+   "pinyin": "Xiě “èr”, “shí”, “wǔ” jiù kěyǐ le.",
+   "vi": "Viết \"hai\", \"mười\", \"năm\" là được ạ."
+  }
+ ],
+ "lecture": [
+  "Mười chữ số: 一 二 三 四 五 六 七 八 九 十.",
+  "二 và 三: nét trên ngắn, nét dưới dài nhất.",
+  "Số lớn ghép như nói: 二十五 = 2 × 10 + 5; 九十九 = 99.",
+  "四 viết khung ngoài trước, nét trong sau, đóng đáy cuối cùng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ghép số hàng chục",
+   "formula": "số + 十 + số",
+   "examples": [
+    {
+     "hanzi": "三十七",
+     "pinyin": "sānshíqī",
+     "vi": "ba mươi bảy"
+    },
+    {
+     "hanzi": "六十",
+     "pinyin": "liùshí",
+     "vi": "sáu mươi"
+    }
+   ]
+  },
+  {
+   "title": "Khung: ngoài trước, trong sau, đóng đáy cuối",
+   "formula": "口 → nét trong → 一",
+   "examples": [
+    {
+     "hanzi": "四",
+     "pinyin": "sì",
+     "vi": "bốn"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "七 và 九 dễ nhầm: 七 nét gập ở dưới sang phải; 九 phẩy trước rồi nét gập móc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "二",
+   "pinyin": "èr",
+   "hanViet": "nhị",
+   "pos": "Số từ",
+   "vi": "hai",
+   "example": {
+    "hanzi": "二月",
+    "pinyin": "èr yuè",
+    "vi": "tháng hai"
+   }
+  },
+  {
+   "hanzi": "三",
+   "pinyin": "sān",
+   "hanViet": "tam",
+   "pos": "Số từ",
+   "vi": "ba",
+   "example": {
+    "hanzi": "三个",
+    "pinyin": "sān ge",
+    "vi": "ba cái"
+   }
+  },
+  {
+   "hanzi": "四",
+   "pinyin": "sì",
+   "hanViet": "tứ",
+   "pos": "Số từ",
+   "vi": "bốn",
+   "example": {
+    "hanzi": "四本书",
+    "pinyin": "sì běn shū",
+    "vi": "bốn cuốn sách"
+   }
+  },
+  {
+   "hanzi": "五",
+   "pinyin": "wǔ",
+   "hanViet": "ngũ",
+   "pos": "Số từ",
+   "vi": "năm",
+   "example": {
+    "hanzi": "五点",
+    "pinyin": "wǔ diǎn",
+    "vi": "năm giờ"
+   }
+  },
+  {
+   "hanzi": "六",
+   "pinyin": "liù",
+   "hanViet": "lục",
+   "pos": "Số từ",
+   "vi": "sáu",
+   "example": {
+    "hanzi": "六岁",
+    "pinyin": "liù suì",
+    "vi": "sáu tuổi"
+   }
+  },
+  {
+   "hanzi": "七",
+   "pinyin": "qī",
+   "hanViet": "thất",
+   "pos": "Số từ",
+   "vi": "bảy",
+   "example": {
+    "hanzi": "七天",
+    "pinyin": "qī tiān",
+    "vi": "bảy ngày"
+   }
+  },
+  {
+   "hanzi": "九",
+   "pinyin": "jiǔ",
+   "hanViet": "cửu",
+   "pos": "Số từ",
+   "vi": "chín",
+   "example": {
+    "hanzi": "九月",
+    "pinyin": "jiǔ yuè",
+    "vi": "tháng chín"
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "hanViet": "hữu ý tư",
+   "pos": "Tính từ",
+   "vi": "thú vị",
+   "example": {
+    "hanzi": "很有意思",
+    "pinyin": "hěn yǒu yìsi",
+    "vi": "rất thú vị"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "四 nghĩa là gì?",
+   "options": [
+    "bốn",
+    "thú vị",
+    "bảy",
+    "chín"
+   ],
+   "answer": 0,
+   "explain": "四 (sì): bốn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Số 37 viết thế nào?",
+   "options": [
+    "三七十",
+    "三十七",
+    "七十三"
+   ],
+   "answer": 1,
+   "explain": "三十七 = 3 × 10 + 7."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 四 có mấy nét?",
+   "options": [
+    "4 nét",
+    "5 nét",
+    "6 nét"
+   ],
+   "answer": 1,
+   "explain": "四 có 5 nét."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "七",
+     "bảy"
+    ],
+    [
+     "四",
+     "bốn"
+    ],
+    [
+     "五",
+     "năm"
+    ],
+    [
+     "三",
+     "ba"
+    ]
+   ],
+   "explain": "七 bảy · 四 bốn · 五 năm · 三 ba."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào là số 9?",
+   "options": [
+    "七",
+    "九",
+    "力"
+   ],
+   "answer": 1,
+   "explain": "九 jiǔ = chín."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我今年二十",
+   "after": "岁。",
+   "options": [
+    "五",
+    "吾",
+    "午"
+   ],
+   "answer": 0,
+   "vi": "Năm nay tôi hai mươi lăm tuổi.",
+   "explain": "Số 5 là 五."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "有",
+    "三",
+    "本书"
+   ],
+   "vi": "Tôi có ba cuốn sách.",
+   "explain": "S + 有 + số + lượng từ + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "有意思",
+   "answer": "yǒu yìsi",
+   "vi": "thú vị",
+   "explain": "有意思 đọc là yǒu yìsi."
+  }
+ ]
+}

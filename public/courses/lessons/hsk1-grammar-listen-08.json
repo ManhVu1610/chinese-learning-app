@@ -1,0 +1,328 @@
+{
+ "id": "hsk1-grammar-listen-08",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 8,
+ "title": "Ngày sinh nhật",
+ "desc": "Hỏi và nói ngày tháng, ngày sinh nhật.",
+ "grammar": "月 · 日 / 号",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你的生日是几月几号？",
+   "pinyin": "Xiǎo Lán, nǐ de shēngrì shì jǐ yuè jǐ hào?",
+   "vi": "Tiểu Lan, sinh nhật bạn là ngày mấy tháng mấy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我的生日是九月十号。",
+   "pinyin": "Wǒ de shēngrì shì jiǔ yuè shí hào.",
+   "vi": "Sinh nhật mình là ngày 10 tháng 9."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天几月几号？",
+   "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+   "vi": "Hôm nay là ngày mấy tháng mấy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "今天九月八号。",
+   "pinyin": "Jīntiān jiǔ yuè bā hào.",
+   "vi": "Hôm nay là ngày 8 tháng 9."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "后天是你的生日！",
+   "pinyin": "Hòutiān shì nǐ de shēngrì!",
+   "vi": "Ngày kia là sinh nhật bạn rồi!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对！你的生日呢？",
+   "pinyin": "Duì! Nǐ de shēngrì ne?",
+   "vi": "Đúng! Còn sinh nhật bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我的生日是一月二十号。",
+   "pinyin": "Wǒ de shēngrì shì yī yuè èrshí hào.",
+   "vi": "Sinh nhật mình là ngày 20 tháng 1."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，明年一月我们一起吃饭！",
+   "pinyin": "Hǎo, míngnián yī yuè wǒmen yìqǐ chīfàn!",
+   "vi": "Được, tháng 1 năm sau chúng mình cùng đi ăn nhé!"
+  }
+ ],
+ "lecture": [
+  "Tiếng Trung nói ngày tháng từ lớn đến nhỏ: năm → tháng → ngày (ngược với tiếng Việt).",
+  "Tháng: số + 月: 一月 tháng 1, 九月 tháng 9. Ngày: số + 号 (nói) hoặc 日 (viết).",
+  "Hỏi ngày: 几月几号？",
+  "Câu nói ngày tháng thường bỏ 是: 今天九月八号."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói ngày tháng",
+   "formula": "số + 月 + số + 号",
+   "examples": [
+    {
+     "hanzi": "九月十号",
+     "pinyin": "jiǔ yuè shí hào",
+     "vi": "ngày 10 tháng 9"
+    },
+    {
+     "hanzi": "一月二十号",
+     "pinyin": "yī yuè èrshí hào",
+     "vi": "ngày 20 tháng 1"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi ngày",
+   "formula": "… + 是 + 几月几号？",
+   "examples": [
+    {
+     "hanzi": "你的生日是几月几号？",
+     "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+     "vi": "Sinh nhật bạn là ngày nào?"
+    },
+    {
+     "hanzi": "今天几月几号？",
+     "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+     "vi": "Hôm nay ngày mấy tháng mấy?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 十号九月 theo thứ tự tiếng Việt; tháng luôn đứng trước ngày.",
+  "号 dùng khi nói, 日 dùng khi viết; nghĩa như nhau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "生日",
+   "pinyin": "shēngrì",
+   "hanViet": "sinh nhật",
+   "pos": "Danh từ",
+   "vi": "sinh nhật",
+   "example": {
+    "hanzi": "生日快乐！",
+    "pinyin": "Shēngrì kuàilè!",
+    "vi": "Chúc mừng sinh nhật!"
+   }
+  },
+  {
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "hanViet": "nguyệt",
+   "pos": "Danh từ",
+   "vi": "tháng",
+   "example": {
+    "hanzi": "九月",
+    "pinyin": "jiǔ yuè",
+    "vi": "tháng chín"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "ngày (trong tháng)",
+   "example": {
+    "hanzi": "十号",
+    "pinyin": "shí hào",
+    "vi": "ngày mồng mười"
+   }
+  },
+  {
+   "hanzi": "日",
+   "pinyin": "rì",
+   "hanViet": "nhật",
+   "pos": "Danh từ",
+   "vi": "ngày",
+   "example": {
+    "hanzi": "五月一日",
+    "pinyin": "wǔ yuè yī rì",
+    "vi": "ngày 1 tháng 5"
+   }
+  },
+  {
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "hanViet": "kim thiên",
+   "pos": "Danh từ",
+   "vi": "hôm nay",
+   "example": {
+    "hanzi": "今天很好。",
+    "pinyin": "Jīntiān hěn hǎo.",
+    "vi": "Hôm nay rất tốt."
+   }
+  },
+  {
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "hanViet": "minh thiên",
+   "pos": "Danh từ",
+   "vi": "ngày mai",
+   "example": {
+    "hanzi": "明天见！",
+    "pinyin": "Míngtiān jiàn!",
+    "vi": "Mai gặp nhé!"
+   }
+  },
+  {
+   "hanzi": "后天",
+   "pinyin": "hòutiān",
+   "hanViet": "hậu thiên",
+   "pos": "Danh từ",
+   "vi": "ngày kia",
+   "example": {
+    "hanzi": "后天是我的生日。",
+    "pinyin": "Hòutiān shì wǒ de shēngrì.",
+    "vi": "Ngày kia là sinh nhật tôi."
+   }
+  },
+  {
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "hanViet": "minh niên",
+   "pos": "Danh từ",
+   "vi": "năm sau",
+   "example": {
+    "hanzi": "明年我去中国。",
+    "pinyin": "Míngnián wǒ qù Zhōngguó.",
+    "vi": "Năm sau tôi đi Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "九",
+   "pinyin": "jiǔ",
+   "hanViet": "cửu",
+   "pos": "Số từ",
+   "vi": "chín",
+   "example": {
+    "hanzi": "九月",
+    "pinyin": "jiǔ yuè",
+    "vi": "tháng chín"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn ngày bạn nghe được",
+   "audio": "我的生日是九月十号。",
+   "options": [
+    "Ngày 10 tháng 9",
+    "Ngày 9 tháng 10",
+    "Ngày 19 tháng 10"
+   ],
+   "answer": 0,
+   "explain": "九月十号 = ngày 10 tháng 9 (tháng trước, ngày sau)."
+  },
+  {
+   "type": "choice",
+   "prompt": "后天 nghĩa là gì?",
+   "options": [
+    "ngày kia",
+    "ngày",
+    "sinh nhật",
+    "năm sau"
+   ],
+   "answer": 0,
+   "explain": "后天 (hòutiān): ngày kia."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "今天几月几",
+   "after": "？",
+   "options": [
+    "号",
+    "月",
+    "年"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay ngày mấy tháng mấy?",
+   "explain": "Hỏi ngày dùng 几号."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我的生日",
+    "是",
+    "五月",
+    "一号"
+   ],
+   "vi": "Sinh nhật tôi là ngày 1 tháng 5.",
+   "explain": "Tháng đứng trước ngày: 五月一号."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "生日",
+     "sinh nhật"
+    ],
+    [
+     "月",
+     "tháng"
+    ],
+    [
+     "日",
+     "ngày"
+    ],
+    [
+     "号",
+     "ngày (trong tháng)"
+    ]
+   ],
+   "explain": "生日 sinh nhật · 月 tháng · 日 ngày · 号 ngày (trong tháng)."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ngày 3 tháng 2\" nói thế nào?",
+   "options": [
+    "三号二月",
+    "二月三号",
+    "二三号月"
+   ],
+   "answer": 1,
+   "explain": "Tiếng Trung nói tháng trước, ngày sau: 二月三号."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "明年",
+   "answer": "míngnián",
+   "vi": "năm sau",
+   "explain": "明年 đọc là míngnián."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你的生日是几月几号？",
+   "pinyin": "Xiǎo Lán, nǐ de shēngrì shì jǐ yuè jǐ hào?",
+   "vi": "Tiểu Lan, sinh nhật bạn là ngày mấy tháng mấy?"
+  }
+ ]
+}

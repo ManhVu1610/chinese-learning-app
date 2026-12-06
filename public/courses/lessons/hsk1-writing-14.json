@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-14",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 14,
+ "title": "Bộ Miên 宀",
+ "desc": "Viết các chữ có bộ 宀 liên quan đến nhà cửa, phòng ốc.",
+ "grammar": "宀",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“宀”像房子的屋顶，叫“宝盖”。",
+   "pinyin": "“宀” xiàng fángzi de wūdǐng, jiào “bǎogài”.",
+   "vi": "\"宀\" giống mái nhà, gọi là \"bảo cái\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“家”上面是屋顶，下面是“豕”，是猪吗？",
+   "pinyin": "“Jiā” shàngmian shì wūdǐng, xiàmian shì “shǐ”, shì zhū ma?",
+   "vi": "\"Gia\" trên là mái nhà, dưới là \"thỉ\", là con lợn ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，以前人们在家里养猪。",
+   "pinyin": "Duì, yǐqián rénmen zài jiā lǐ yǎng zhū.",
+   "vi": "Đúng, ngày xưa người ta nuôi lợn trong nhà."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“字”是孩子在屋子里学写字。",
+   "pinyin": "“Zì” shì háizi zài wūzi lǐ xué xiě zì.",
+   "vi": "\"Tự\" là đứa trẻ trong nhà học viết chữ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“教室”和“宿舍”也有“宀”。",
+   "pinyin": "Hěn hǎo. “Jiàoshì” hé “sùshè” yě yǒu “宀”.",
+   "vi": "Rất tốt. \"Phòng học\" và \"ký túc xá\" cũng có 宀."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "教室里很安静，大家在写字。",
+   "pinyin": "Jiàoshì lǐ hěn ānjìng, dàjiā zài xiě zì.",
+   "vi": "Trong lớp rất yên tĩnh, mọi người đang viết chữ."
+  }
+ ],
+ "lecture": [
+  "Bộ 宀 (miên) = mái nhà. Viết 3 nét: chấm, chấm trái, ngang gập móc.",
+  "宀 luôn nằm trên cùng và phải đủ rộng để che phần bên dưới: 家, 字, 安, 室, 完.",
+  "安 = 宀 + 女: người phụ nữ ở trong nhà → bình an.",
+  "Chữ có 宀 thường liên quan đến nhà, phòng, nơi ở."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mái nhà che bên trên",
+   "formula": "宀 + phần dưới",
+   "examples": [
+    {
+     "hanzi": "家",
+     "pinyin": "jiā",
+     "vi": "nhà"
+    },
+    {
+     "hanzi": "教室",
+     "pinyin": "jiàoshì",
+     "vi": "phòng học"
+    }
+   ]
+  },
+  {
+   "title": "Ghép nghĩa",
+   "formula": "宀 + 女 = 安",
+   "examples": [
+    {
+     "hanzi": "安静",
+     "pinyin": "ānjìng",
+     "vi": "yên tĩnh"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phân biệt 宀 (có chấm trên đầu) với 冖 (không có chấm, như trong 学)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "hanViet": "gia",
+   "pos": "Danh từ",
+   "vi": "nhà, gia đình",
+   "example": {
+    "hanzi": "回家",
+    "pinyin": "huí jiā",
+    "vi": "về nhà"
+   }
+  },
+  {
+   "hanzi": "字",
+   "pinyin": "zì",
+   "hanViet": "tự",
+   "pos": "Danh từ",
+   "vi": "chữ",
+   "example": {
+    "hanzi": "汉字",
+    "pinyin": "Hànzì",
+    "vi": "chữ Hán"
+   }
+  },
+  {
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "hanViet": "giáo thất",
+   "pos": "Danh từ",
+   "vi": "phòng học",
+   "example": {
+    "hanzi": "在教室",
+    "pinyin": "zài jiàoshì",
+    "vi": "ở phòng học"
+   }
+  },
+  {
+   "hanzi": "客气",
+   "pinyin": "kèqi",
+   "hanViet": "khách khí",
+   "pos": "Tính từ",
+   "vi": "khách sáo",
+   "example": {
+    "hanzi": "不客气",
+    "pinyin": "bú kèqi",
+    "vi": "không có gì"
+   }
+  },
+  {
+   "hanzi": "安静",
+   "pinyin": "ānjìng",
+   "hanViet": "an tĩnh",
+   "pos": "Tính từ",
+   "vi": "yên tĩnh",
+   "example": {
+    "hanzi": "请安静",
+    "pinyin": "qǐng ānjìng",
+    "vi": "xin giữ trật tự"
+   }
+  },
+  {
+   "hanzi": "完",
+   "pinyin": "wán",
+   "hanViet": "hoàn",
+   "pos": "Động từ",
+   "vi": "xong, hết",
+   "example": {
+    "hanzi": "写完",
+    "pinyin": "xiě wán",
+    "vi": "viết xong"
+   }
+  },
+  {
+   "hanzi": "宿舍",
+   "pinyin": "sùshè",
+   "hanViet": "túc xá",
+   "pos": "Danh từ",
+   "vi": "ký túc xá",
+   "example": {
+    "hanzi": "学生宿舍",
+    "pinyin": "xuésheng sùshè",
+    "vi": "ký túc xá sinh viên"
+   }
+  },
+  {
+   "hanzi": "宝宝",
+   "pinyin": "bǎobao",
+   "hanViet": "bảo bảo",
+   "pos": "Danh từ",
+   "vi": "em bé",
+   "example": {
+    "hanzi": "小宝宝",
+    "pinyin": "xiǎo bǎobao",
+    "vi": "em bé nhỏ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "宝宝 nghĩa là gì?",
+   "options": [
+    "em bé",
+    "phòng học",
+    "chữ",
+    "yên tĩnh"
+   ],
+   "answer": 0,
+   "explain": "宝宝 (bǎobao): em bé."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 宀 giống cái gì?",
+   "options": [
+    "Mái nhà",
+    "Cánh cửa",
+    "Chiếc xe"
+   ],
+   "answer": 0,
+   "explain": "宀 là mái nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bên dưới chữ 家 là gì?",
+   "options": [
+    "豕 (lợn)",
+    "犬 (chó)",
+    "马 (ngựa)"
+   ],
+   "answer": 0,
+   "explain": "家 = 宀 + 豕."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "教室",
+     "phòng học"
+    ],
+    [
+     "字",
+     "chữ"
+    ],
+    [
+     "完",
+     "xong"
+    ],
+    [
+     "家",
+     "nhà"
+    ]
+   ],
+   "explain": "教室 phòng học · 字 chữ · 完 xong · 家 nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "宀 + 女 ghép thành chữ gì?",
+   "options": [
+    "安",
+    "好",
+    "字"
+   ],
+   "answer": 0,
+   "explain": "安 = 宀 + 女: bình an."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "有五口人。",
+   "options": [
+    "家",
+    "字",
+    "安"
+   ],
+   "answer": 0,
+   "vi": "Nhà tôi có năm người.",
+   "explain": "家 = nhà."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "在",
+    "教室",
+    "上课"
+   ],
+   "vi": "Chúng tôi học ở phòng học.",
+   "explain": "S + 在 + nơi chốn + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "客气",
+   "answer": "kèqi",
+   "vi": "khách sáo",
+   "explain": "客气 đọc là kèqi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "安静",
+   "answer": "ānjìng",
+   "vi": "yên tĩnh",
+   "explain": "安静 đọc là ānjìng."
+  }
+ ]
+}

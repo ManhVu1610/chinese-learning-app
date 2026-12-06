@@ -1,0 +1,315 @@
+{
+ "id": "hsk1-writing-27",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 27,
+ "title": "Bộ Thảo 艹",
+ "desc": "Viết các chữ có bộ 艹 về hoa cỏ, rau quả, trà.",
+ "grammar": "艹",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“艹”叫“草字头”，和花草有关系。",
+   "pinyin": "“艹” jiào “cǎozìtóu”, hé huācǎo yǒu guānxi.",
+   "vi": "\"艹\" gọi là \"thảo đầu\", liên quan đến hoa cỏ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“茶”和“菜”上面都有“艹”，茶是叶子做的。",
+   "pinyin": "“Chá” hé “cài” shàngmian dōu yǒu “艹”, chá shì yèzi zuò de.",
+   "vi": "Trên \"trà\" và \"thái\" đều có 艹, trà làm từ lá cây."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“苹果”、“香蕉”的“蕉”也有。",
+   "pinyin": "Duì. “Píngguǒ”, “xiāngjiāo” de “jiāo” yě yǒu.",
+   "vi": "Đúng. \"Bình\" trong táo, \"tiêu\" trong chuối cũng có."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“药”也有“艹”，以前的药是草做的吗？",
+   "pinyin": "“Yào” yě yǒu “艹”, yǐqián de yào shì cǎo zuò de ma?",
+   "vi": "\"Dược\" cũng có 艹, ngày xưa thuốc làm từ cỏ ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "是的，很多中药是草。",
+   "pinyin": "Shì de, hěn duō zhōngyào shì cǎo.",
+   "vi": "Đúng vậy, nhiều vị thuốc Bắc là cây cỏ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那“英语”的“英”为什么有“艹”？",
+   "pinyin": "Nà “Yīngyǔ” de “Yīng” wèishénme yǒu “艹”?",
+   "vi": "Thế \"anh\" trong tiếng Anh sao lại có 艹 ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“英”本来是花的意思。",
+   "pinyin": "“Yīng” běnlái shì huā de yìsi.",
+   "vi": "\"Anh\" vốn có nghĩa là bông hoa."
+  }
+ ],
+ "lecture": [
+  "Bộ 艹 (thảo) = cỏ, viết 3 nét: ngang, sổ, sổ. Luôn đứng trên cùng.",
+  "Chữ có 艹 liên quan đến cây cỏ, hoa, rau, quả: 草, 花, 茶, 菜, 苹, 蕉, 药.",
+  "艹 viết dẹt và rộng, nét ngang dài để che phần bên dưới.",
+  "花 = 艹 + 化 (gợi âm huà → huā)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cỏ ở trên",
+   "formula": "艹 + phần dưới",
+   "examples": [
+    {
+     "hanzi": "茶",
+     "pinyin": "chá",
+     "vi": "trà"
+    },
+    {
+     "hanzi": "菜",
+     "pinyin": "cài",
+     "vi": "rau; món ăn"
+    }
+   ]
+  },
+  {
+   "title": "Gợi âm",
+   "formula": "艹 + 化 = 花",
+   "examples": [
+    {
+     "hanzi": "花",
+     "pinyin": "huā",
+     "vi": "hoa"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phân biệt 艹 (cỏ, 3 nét) với ⺮ (tre, 6 nét) sẽ học ở bài sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "hanViet": "trà",
+   "pos": "Danh từ",
+   "vi": "trà",
+   "example": {
+    "hanzi": "喝茶",
+    "pinyin": "hē chá",
+    "vi": "uống trà"
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "rau; món ăn",
+   "example": {
+    "hanzi": "做菜",
+    "pinyin": "zuò cài",
+    "vi": "nấu ăn"
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Danh từ",
+   "vi": "hoa",
+   "example": {
+    "hanzi": "一朵花",
+    "pinyin": "yì duǒ huā",
+    "vi": "một bông hoa"
+   }
+  },
+  {
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "hanViet": "bình quả",
+   "pos": "Danh từ",
+   "vi": "quả táo",
+   "example": {
+    "hanzi": "吃苹果",
+    "pinyin": "chī píngguǒ",
+    "vi": "ăn táo"
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "吃药",
+    "pinyin": "chī yào",
+    "vi": "uống thuốc"
+   }
+  },
+  {
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "hanViet": "Anh ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Anh",
+   "example": {
+    "hanzi": "说英语",
+    "pinyin": "shuō Yīngyǔ",
+    "vi": "nói tiếng Anh"
+   }
+  },
+  {
+   "hanzi": "草地",
+   "pinyin": "cǎodì",
+   "hanViet": "thảo địa",
+   "pos": "Danh từ",
+   "vi": "bãi cỏ",
+   "example": {
+    "hanzi": "在草地上",
+    "pinyin": "zài cǎodì shang",
+    "vi": "trên bãi cỏ"
+   }
+  },
+  {
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "hanViet": "hương tiêu",
+   "pos": "Danh từ",
+   "vi": "quả chuối",
+   "example": {
+    "hanzi": "两个香蕉",
+    "pinyin": "liǎng ge xiāngjiāo",
+    "vi": "hai quả chuối"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "菜 nghĩa là gì?",
+   "options": [
+    "rau",
+    "thuốc",
+    "tiếng Anh",
+    "bãi cỏ"
+   ],
+   "answer": 0,
+   "explain": "菜 (cài): rau; món ăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 艹 liên quan đến gì?",
+   "options": [
+    "Hoa cỏ",
+    "Lửa",
+    "Tay"
+   ],
+   "answer": 0,
+   "explain": "艹 = cỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 艹?",
+   "options": [
+    "茶",
+    "条",
+    "余"
+   ],
+   "answer": 0,
+   "explain": "茶 có 艹 ở trên."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "菜",
+     "rau"
+    ],
+    [
+     "花",
+     "hoa"
+    ],
+    [
+     "香蕉",
+     "quả chuối"
+    ],
+    [
+     "英语",
+     "tiếng Anh"
+    ]
+   ],
+   "explain": "菜 rau · 花 hoa · 香蕉 quả chuối · 英语 tiếng Anh."
+  },
+  {
+   "type": "choice",
+   "prompt": "艹 ghép với phần nào thành chữ 花?",
+   "options": [
+    "化",
+    "华",
+    "比"
+   ],
+   "answer": 0,
+   "explain": "花 = 艹 + 化."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我想喝",
+   "after": "。",
+   "options": [
+    "茶",
+    "查",
+    "察"
+   ],
+   "answer": 0,
+   "vi": "Tôi muốn uống trà.",
+   "explain": "茶 = trà."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "喜欢",
+    "吃",
+    "苹果"
+   ],
+   "vi": "Tôi thích ăn táo.",
+   "explain": "S + 喜欢 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "苹果",
+   "answer": "píngguǒ",
+   "vi": "quả táo",
+   "explain": "苹果 đọc là píngguǒ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "草地",
+   "answer": "cǎodì",
+   "vi": "bãi cỏ",
+   "explain": "草地 đọc là cǎodì."
+  }
+ ]
+}

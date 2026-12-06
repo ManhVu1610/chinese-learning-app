@@ -1,0 +1,309 @@
+{
+ "id": "hsk2-reading-42",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 42,
+ "title": "Chuyển nhà",
+ "desc": "Đọc bài kể chuyện chuyển nhà: lý do, nhà mới, ai giúp đỡ.",
+ "grammar": "搬家",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lj": {
+   "name": "李杰",
+   "hanViet": "Lý Kiệt",
+   "color": "teal"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lj",
+   "hanzi": "上个周末我搬家了，从学校旁边搬到了公司附近。",
+   "pinyin": "Shàng ge zhōumò wǒ bānjiā le, cóng xuéxiào pángbiān bān dào le gōngsī fùjìn.",
+   "vi": "Cuối tuần trước tôi chuyển nhà, từ cạnh trường đến gần công ty."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "以前我每天坐一个多小时的车去上班，太累了。",
+   "pinyin": "Yǐqián wǒ měitiān zuò yí ge duō xiǎoshí de chē qù shàngbān, tài lèi le.",
+   "vi": "Trước đây mỗi ngày tôi đi xe hơn một tiếng đi làm, mệt quá."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "现在走路十分钟就到公司了。",
+   "pinyin": "Xiànzài zǒulù shí fēnzhōng jiù dào gōngsī le.",
+   "vi": "Bây giờ đi bộ mười phút là đến công ty."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "新家在六楼，有两个房间，一个客厅，还有一个小厨房。",
+   "pinyin": "Xīn jiā zài liù lóu, yǒu liǎng ge fángjiān, yí ge kètīng, hái yǒu yí ge xiǎo chúfáng.",
+   "vi": "Nhà mới ở tầng sáu, có hai phòng, một phòng khách và một bếp nhỏ."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "房间比以前大，也比以前干净，可是房租贵了一点儿。",
+   "pinyin": "Fángjiān bǐ yǐqián dà, yě bǐ yǐqián gānjìng, kěshì fángzū guì le yìdiǎnr.",
+   "vi": "Phòng to hơn trước, cũng sạch hơn, nhưng tiền thuê đắt hơn một chút."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "搬家那天，我的三个同事都来帮忙了。",
+   "pinyin": "Bānjiā nà tiān, wǒ de sān ge tóngshì dōu lái bāngmáng le.",
+   "vi": "Hôm chuyển nhà, ba đồng nghiệp đều đến giúp."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "我们从早上九点搬到下午三点，把东西都搬上了楼。",
+   "pinyin": "Wǒmen cóng zǎoshang jiǔ diǎn bān dào xiàwǔ sān diǎn, bǎ dōngxi dōu bān shàng le lóu.",
+   "vi": "Chúng tôi chuyển từ chín giờ sáng đến ba giờ chiều, đưa hết đồ lên lầu."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "晚上我请他们在新家吃了饭，大家都说我的新家很不错。",
+   "pinyin": "Wǎnshang wǒ qǐng tāmen zài xīn jiā chī le fàn, dàjiā dōu shuō wǒ de xīn jiā hěn búcuò.",
+   "vi": "Buổi tối tôi mời họ ăn cơm ở nhà mới, mọi người đều khen nhà mới đẹp."
+  }
+ ],
+ "lecture": [
+  "从 A 搬到 B: chuyển từ A đến B.",
+  "A 比 B + Adj: so sánh hơn (比以前大).",
+  "把 + vật + V + 上/下 + nơi: đưa vật lên/xuống.",
+  "请 + người + V: mời ai làm gì."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chuyển chỗ",
+   "formula": "从 + A + 搬到 + B",
+   "examples": [
+    {
+     "hanzi": "他从上海搬到了北京。",
+     "pinyin": "Tā cóng Shànghǎi bān dào le Běijīng.",
+     "vi": "Anh ấy chuyển từ Thượng Hải đến Bắc Kinh."
+    },
+    {
+     "hanzi": "我们下个月搬到新家。",
+     "pinyin": "Wǒmen xià ge yuè bān dào xīn jiā.",
+     "vi": "Tháng sau chúng tôi chuyển đến nhà mới."
+    }
+   ]
+  },
+  {
+   "title": "So sánh",
+   "formula": "A + 比 + B + Adj (+ 一点儿)",
+   "examples": [
+    {
+     "hanzi": "今天比昨天热一点儿。",
+     "pinyin": "Jīntiān bǐ zuótiān rè yìdiǎnr.",
+     "vi": "Hôm nay nóng hơn hôm qua một chút."
+    },
+    {
+     "hanzi": "他比我高。",
+     "pinyin": "Tā bǐ wǒ gāo.",
+     "vi": "Anh ấy cao hơn tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu hỏi so sánh nhà cũ – nhà mới hay xoay quanh: xa gần, to nhỏ, giá cả."
+ ],
+ "vocab": [
+  {
+   "hanzi": "搬家",
+   "pinyin": "bānjiā",
+   "hanViet": "ban gia",
+   "pos": "Động từ",
+   "vi": "chuyển nhà",
+   "example": {
+    "hanzi": "我要搬家了。",
+    "pinyin": "Wǒ yào bānjiā le.",
+    "vi": "Tôi sắp chuyển nhà."
+   }
+  },
+  {
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "hanViet": "phụ cận",
+   "pos": "Danh từ",
+   "vi": "gần đây",
+   "example": {
+    "hanzi": "学校附近",
+    "pinyin": "xuéxiào fùjìn",
+    "vi": "gần trường"
+   }
+  },
+  {
+   "hanzi": "客厅",
+   "pinyin": "kètīng",
+   "hanViet": "khách sảnh",
+   "pos": "Danh từ",
+   "vi": "phòng khách",
+   "example": {
+    "hanzi": "在客厅看电视",
+    "pinyin": "zài kètīng kàn diànshì",
+    "vi": "xem tivi ở phòng khách"
+   }
+  },
+  {
+   "hanzi": "厨房",
+   "pinyin": "chúfáng",
+   "hanViet": "trù phòng",
+   "pos": "Danh từ",
+   "vi": "nhà bếp",
+   "example": {
+    "hanzi": "厨房很小",
+    "pinyin": "chúfáng hěn xiǎo",
+    "vi": "bếp rất nhỏ"
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch sẽ",
+   "example": {
+    "hanzi": "房间很干净",
+    "pinyin": "fángjiān hěn gānjìng",
+    "vi": "phòng rất sạch"
+   }
+  },
+  {
+   "hanzi": "房租",
+   "pinyin": "fángzū",
+   "hanViet": "phòng tô",
+   "pos": "Danh từ",
+   "vi": "tiền thuê nhà",
+   "example": {
+    "hanzi": "房租多少钱？",
+    "pinyin": "Fángzū duōshao qián?",
+    "vi": "Tiền thuê bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "同事",
+   "pinyin": "tóngshì",
+   "hanViet": "đồng sự",
+   "pos": "Danh từ",
+   "vi": "đồng nghiệp",
+   "example": {
+    "hanzi": "我的同事",
+    "pinyin": "wǒ de tóngshì",
+    "vi": "đồng nghiệp tôi"
+   }
+  },
+  {
+   "hanzi": "帮忙",
+   "pinyin": "bāngmáng",
+   "hanViet": "bang mang",
+   "pos": "Động từ",
+   "vi": "giúp đỡ",
+   "example": {
+    "hanzi": "请你帮个忙。",
+    "pinyin": "Qǐng nǐ bāng ge máng.",
+    "vi": "Nhờ bạn giúp một chút."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bây giờ Lý Kiệt đi làm mất bao lâu?",
+   "audio": "现在走路十分钟就到公司了。",
+   "options": [
+    "Đi bộ mười phút",
+    "Đi xe một tiếng",
+    "Đi xe mười phút"
+   ],
+   "answer": 0,
+   "explain": "走路十分钟."
+  },
+  {
+   "type": "choice",
+   "prompt": "干净 nghĩa là gì?",
+   "options": [
+    "sạch sẽ",
+    "giúp đỡ",
+    "đồng nghiệp",
+    "nhà bếp"
+   ],
+   "answer": 0,
+   "explain": "干净 (gānjìng): sạch sẽ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều gì ở nhà mới kém hơn trước?",
+   "options": [
+    "Tiền thuê đắt hơn",
+    "Phòng nhỏ hơn",
+    "Xa công ty hơn"
+   ],
+   "answer": 0,
+   "explain": "房租贵了一点儿."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai đến giúp chuyển nhà?",
+   "options": [
+    "Ba đồng nghiệp",
+    "Bố mẹ",
+    "Bạn cùng lớp"
+   ],
+   "answer": 0,
+   "explain": "三个同事都来帮忙了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "附近",
+     "gần đây"
+    ],
+    [
+     "同事",
+     "đồng nghiệp"
+    ],
+    [
+     "干净",
+     "sạch sẽ"
+    ],
+    [
+     "厨房",
+     "nhà bếp"
+    ]
+   ],
+   "explain": "附近 gần đây · 同事 đồng nghiệp · 干净 sạch sẽ · 厨房 nhà bếp."
+  },
+  {
+   "type": "fill",
+   "prompt": "Điền từ thích hợp",
+   "before": "今天",
+   "after": "昨天热一点儿。",
+   "options": [
+    "比",
+    "跟",
+    "和"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay nóng hơn hôm qua một chút.",
+   "explain": "A 比 B + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "厨房",
+   "answer": "chúfáng",
+   "vi": "nhà bếp",
+   "explain": "厨房 đọc là chúfáng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "新家在六楼，有两个房间，一个客厅，还有一个小厨房。",
+   "pinyin": "Xīn jiā zài liù lóu, yǒu liǎng ge fángjiān, yí ge kètīng, hái yǒu yí ge xiǎo chúfáng.",
+   "vi": "Nhà mới ở tầng sáu, có hai phòng, một phòng khách và một bếp nhỏ."
+  }
+ ]
+}

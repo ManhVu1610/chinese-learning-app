@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-42",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 42,
+ "title": "Nói về việc học tiếng Trung",
+ "desc": "Chia sẻ kinh nghiệm học tiếng Trung: khó khăn, phương pháp, mục tiêu và lời khuyên.",
+ "grammar": "学汉语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wa": {
+   "name": "王老师",
+   "hanViet": "Cô Vương",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wa",
+   "hanzi": "大卫，你学汉语多长时间了？",
+   "pinyin": "Dàwèi, nǐ xué Hànyǔ duō cháng shíjiān le?",
+   "vi": "Đại Vệ, em học tiếng Trung bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "两年多了。刚开始的时候，我觉得声调最难。",
+   "pinyin": "Liǎng nián duō le. Gāng kāishǐ de shíhou, wǒ juéde shēngdiào zuì nán.",
+   "vi": "Hơn hai năm rồi ạ. Lúc mới bắt đầu, em thấy thanh điệu khó nhất."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "现在呢？",
+   "pinyin": "Xiànzài ne?",
+   "vi": "Còn bây giờ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "现在觉得听力比较难，中国人说话太快了。",
+   "pinyin": "Xiànzài juéde tīnglì bǐjiào nán, Zhōngguórén shuōhuà tài kuài le.",
+   "vi": "Bây giờ thấy nghe khá khó, người Trung Quốc nói nhanh quá."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "你用什么方法提高听力？",
+   "pinyin": "Nǐ yòng shénme fāngfǎ tígāo tīnglì?",
+   "vi": "Em dùng phương pháp gì để nâng cao khả năng nghe?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我每天看半个小时中文电视剧，先看有字幕的，再看没有字幕的。",
+   "pinyin": "Wǒ měi tiān kàn bàn ge xiǎoshí Zhōngwén diànshìjù, xiān kàn yǒu zìmù de, zài kàn méiyǒu zìmù de.",
+   "vi": "Mỗi ngày em xem nửa tiếng phim truyền hình Trung Quốc, xem bản có phụ đề trước, rồi xem bản không phụ đề."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "这个方法很好。你的目标是什么？",
+   "pinyin": "Zhège fāngfǎ hěn hǎo. Nǐ de mùbiāo shì shénme?",
+   "vi": "Cách này rất tốt. Mục tiêu của em là gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今年考过HSK四级，明年去中国的大学读研究生。",
+   "pinyin": "Jīnnián kǎo guò HSK sì jí, míngnián qù Zhōngguó de dàxué dú yánjiūshēng.",
+   "vi": "Năm nay thi đỗ HSK 4, năm sau sang đại học Trung Quốc học cao học."
+  }
+ ],
+ "lecture": [
+  "Thời gian học: 学了……了 / ……多长时间了?",
+  "Khó khăn: 觉得……最难 / ……比较难，因为…….",
+  "Phương pháp: 我用……的方法 / 每天……; 先……再…….",
+  "Mục tiêu: 我的目标是…… / 我打算……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phương pháp",
+   "formula": "用 + phương pháp + 提高 + kỹ năng",
+   "examples": [
+    {
+     "hanzi": "我用写日记的方法提高写作。",
+     "pinyin": "Wǒ yòng xiě rìjì de fāngfǎ tígāo xiězuò.",
+     "vi": "Tôi dùng cách viết nhật ký để nâng cao kỹ năng viết."
+    },
+    {
+     "hanzi": "多听多说是最好的方法。",
+     "pinyin": "Duō tīng duō shuō shì zuì hǎo de fāngfǎ.",
+     "vi": "Nghe nhiều nói nhiều là cách tốt nhất."
+    }
+   ]
+  },
+  {
+   "title": "Mục tiêu",
+   "formula": "我的目标是 + V",
+   "examples": [
+    {
+     "hanzi": "我的目标是明年考过HSK五级。",
+     "pinyin": "Wǒ de mùbiāo shì míngnián kǎo guò HSK wǔ jí.",
+     "vi": "Mục tiêu của tôi là năm sau đỗ HSK 5."
+    },
+    {
+     "hanzi": "我希望能用汉语工作。",
+     "pinyin": "Wǒ xīwàng néng yòng Hànyǔ gōngzuò.",
+     "vi": "Tôi mong có thể làm việc bằng tiếng Trung."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "考过 = thi đỗ (vượt qua kỳ thi); 考了 chỉ là đã thi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "声调",
+   "pinyin": "shēngdiào",
+   "hanViet": "thanh điệu",
+   "pos": "Danh từ",
+   "vi": "thanh điệu",
+   "example": {
+    "hanzi": "四个声调",
+    "pinyin": "sì ge shēngdiào",
+    "vi": "bốn thanh điệu"
+   }
+  },
+  {
+   "hanzi": "听力",
+   "pinyin": "tīnglì",
+   "hanViet": "thính lực",
+   "pos": "Danh từ",
+   "vi": "kỹ năng nghe",
+   "example": {
+    "hanzi": "练听力",
+    "pinyin": "liàn tīnglì",
+    "vi": "luyện nghe"
+   }
+  },
+  {
+   "hanzi": "方法",
+   "pinyin": "fāngfǎ",
+   "hanViet": "phương pháp",
+   "pos": "Danh từ",
+   "vi": "phương pháp",
+   "example": {
+    "hanzi": "学习方法",
+    "pinyin": "xuéxí fāngfǎ",
+    "vi": "phương pháp học"
+   }
+  },
+  {
+   "hanzi": "电视剧",
+   "pinyin": "diànshìjù",
+   "hanViet": "điện thị kịch",
+   "pos": "Danh từ",
+   "vi": "phim truyền hình",
+   "example": {
+    "hanzi": "看电视剧",
+    "pinyin": "kàn diànshìjù",
+    "vi": "xem phim truyền hình"
+   }
+  },
+  {
+   "hanzi": "字幕",
+   "pinyin": "zìmù",
+   "hanViet": "tự mạc",
+   "pos": "Danh từ",
+   "vi": "phụ đề",
+   "example": {
+    "hanzi": "中文字幕",
+    "pinyin": "Zhōngwén zìmù",
+    "vi": "phụ đề tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "目标",
+   "pinyin": "mùbiāo",
+   "hanViet": "mục tiêu",
+   "pos": "Danh từ",
+   "vi": "mục tiêu",
+   "example": {
+    "hanzi": "我的目标",
+    "pinyin": "wǒ de mùbiāo",
+    "vi": "mục tiêu của tôi"
+   }
+  },
+  {
+   "hanzi": "研究生",
+   "pinyin": "yánjiūshēng",
+   "hanViet": "nghiên cứu sinh",
+   "pos": "Danh từ",
+   "vi": "học viên cao học",
+   "example": {
+    "hanzi": "读研究生",
+    "pinyin": "dú yánjiūshēng",
+    "vi": "học cao học"
+   }
+  },
+  {
+   "hanzi": "级",
+   "pinyin": "jí",
+   "hanViet": "cấp",
+   "pos": "Danh từ",
+   "vi": "cấp, bậc",
+   "example": {
+    "hanzi": "HSK四级",
+    "pinyin": "HSK sì jí",
+    "vi": "HSK cấp 4"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bây giờ Đại Vệ thấy kỹ năng nào khó?",
+   "audio": "现在觉得听力比较难，中国人说话太快了。",
+   "options": [
+    "Nghe",
+    "Thanh điệu",
+    "Viết chữ"
+   ],
+   "answer": 0,
+   "explain": "听力比较难."
+  },
+  {
+   "type": "choice",
+   "prompt": "字幕 nghĩa là gì?",
+   "options": [
+    "phụ đề",
+    "cấp",
+    "học viên cao học",
+    "phim truyền hình"
+   ],
+   "answer": 0,
+   "explain": "字幕 (zìmù): phụ đề."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói mục tiêu năm sau đỗ HSK 5. Bạn nói gì?",
+   "options": [
+    "我的目标是明年考过HSK五级。",
+    "我明年的HSK五级是目标。",
+    "HSK五级考过我的目标。"
+   ],
+   "answer": 0,
+   "explain": "我的目标是 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đại Vệ luyện nghe bằng cách nào?",
+   "options": [
+    "Xem phim truyền hình Trung Quốc",
+    "Nghe radio",
+    "Học với gia sư"
+   ],
+   "answer": 0,
+   "explain": "看中文电视剧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "听力",
+     "kỹ năng nghe"
+    ],
+    [
+     "研究生",
+     "học viên cao học"
+    ],
+    [
+     "字幕",
+     "phụ đề"
+    ],
+    [
+     "电视剧",
+     "phim truyền hình"
+    ]
+   ],
+   "explain": "听力 kỹ năng nghe · 研究生 học viên cao học · 字幕 phụ đề · 电视剧 phim truyền hình."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "多听",
+    "多说",
+    "是",
+    "最好的",
+    "方法"
+   ],
+   "vi": "Nghe nhiều nói nhiều là cách tốt nhất.",
+   "explain": "Nêu phương pháp."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "字幕",
+   "answer": "zìmù",
+   "vi": "phụ đề",
+   "explain": "字幕 đọc là zìmù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "两年多了。刚开始的时候，我觉得声调最难。",
+   "pinyin": "Liǎng nián duō le. Gāng kāishǐ de shíhou, wǒ juéde shēngdiào zuì nán.",
+   "vi": "Hơn hai năm rồi ạ. Lúc mới bắt đầu, em thấy thanh điệu khó nhất."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我每天看半个小时中文电视剧，先看有字幕的，再看没有字幕的。",
+   "pinyin": "Wǒ měi tiān kàn bàn ge xiǎoshí Zhōngwén diànshìjù, xiān kàn yǒu zìmù de, zài kàn méiyǒu zìmù de.",
+   "vi": "Mỗi ngày em xem nửa tiếng phim truyền hình Trung Quốc, xem bản có phụ đề trước, rồi xem bản không phụ đề."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今年考过HSK四级，明年去中国的大学读研究生。",
+   "pinyin": "Jīnnián kǎo guò HSK sì jí, míngnián qù Zhōngguó de dàxué dú yánjiūshēng.",
+   "vi": "Năm nay thi đỗ HSK 4, năm sau sang đại học Trung Quốc học cao học."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-29",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 29,
+ "title": "Nói về công việc",
+ "desc": "Kể công việc: làm ở đâu, làm gì, giờ làm, cảm nhận về công việc.",
+ "grammar": "我在……工作",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，你现在在哪儿工作？",
+   "pinyin": "Wáng Míng, nǐ xiànzài zài nǎr gōngzuò?",
+   "vi": "Vương Minh, bây giờ bạn làm ở đâu?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我在一家电脑公司工作，做销售。",
+   "pinyin": "Wǒ zài yì jiā diànnǎo gōngsī gōngzuò, zuò xiāoshòu.",
+   "vi": "Mình làm ở một công ty máy tính, làm bán hàng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "工作忙吗？每天几点上班？",
+   "pinyin": "Gōngzuò máng ma? Měi tiān jǐ diǎn shàngbān?",
+   "vi": "Công việc có bận không? Mỗi ngày mấy giờ đi làm?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "九点上班，六点下班，有时候要出差。",
+   "pinyin": "Jiǔ diǎn shàngbān, liù diǎn xiàbān, yǒushíhou yào chūchāi.",
+   "vi": "Chín giờ vào làm, sáu giờ tan, đôi khi phải đi công tác."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你喜欢这个工作吗？",
+   "pinyin": "Nǐ xǐhuan zhège gōngzuò ma?",
+   "vi": "Bạn có thích công việc này không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "挺喜欢的。同事们都很友好，工资也不错。",
+   "pinyin": "Tǐng xǐhuan de. Tóngshìmen dōu hěn yǒuhǎo, gōngzī yě búcuò.",
+   "vi": "Khá thích. Đồng nghiệp đều thân thiện, lương cũng khá."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "真羡慕你！我还在找工作呢。",
+   "pinyin": "Zhēn xiànmù nǐ! Wǒ hái zài zhǎo gōngzuò ne.",
+   "vi": "Ghen tị với bạn thật! Mình vẫn đang tìm việc đây."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "别着急，我们公司正在招人，你可以试试。",
+   "pinyin": "Bié zháojí, wǒmen gōngsī zhèngzài zhāo rén, nǐ kěyǐ shìshi.",
+   "vi": "Đừng lo, công ty mình đang tuyển người, bạn có thể thử."
+  }
+ ],
+ "lecture": [
+  "Hỏi: 你在哪儿工作？ / 你做什么工作？ / 你的工作怎么样？",
+  "Trả lời: 我在 + nơi + 工作，做 + công việc.",
+  "Giờ làm: 几点上班 / 下班; 出差 (đi công tác); 加班 (tăng ca).",
+  "Cảm nhận: 挺 + Adj + 的 (khá …): 挺喜欢的, 挺忙的."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói nơi làm và công việc",
+   "formula": "我在 + nơi + 工作，做 + N",
+   "examples": [
+    {
+     "hanzi": "我在学校工作，做老师。",
+     "pinyin": "Wǒ zài xuéxiào gōngzuò, zuò lǎoshī.",
+     "vi": "Tôi làm ở trường, làm giáo viên."
+    },
+    {
+     "hanzi": "她在医院当护士。",
+     "pinyin": "Tā zài yīyuàn dāng hùshi.",
+     "vi": "Cô ấy làm y tá ở bệnh viện."
+    }
+   ]
+  },
+  {
+   "title": "Mức độ khẩu ngữ",
+   "formula": "挺 + Adj / V + 的",
+   "examples": [
+    {
+     "hanzi": "工作挺忙的。",
+     "pinyin": "Gōngzuò tǐng máng de.",
+     "vi": "Công việc khá bận."
+    },
+    {
+     "hanzi": "我挺喜欢这个城市的。",
+     "pinyin": "Wǒ tǐng xǐhuan zhège chéngshì de.",
+     "vi": "Tôi khá thích thành phố này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "家 là lượng từ cho công ty, cửa hàng: 一家公司, 一家饭馆."
+ ],
+ "vocab": [
+  {
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "hanViet": "gia",
+   "pos": "Lượng từ",
+   "vi": "(công ty, cửa hàng)",
+   "example": {
+    "hanzi": "一家银行",
+    "pinyin": "yì jiā yínháng",
+    "vi": "một ngân hàng"
+   }
+  },
+  {
+   "hanzi": "销售",
+   "pinyin": "xiāoshòu",
+   "hanViet": "tiêu thụ",
+   "pos": "Danh từ",
+   "vi": "bán hàng, sales",
+   "example": {
+    "hanzi": "他做销售工作。",
+    "pinyin": "Tā zuò xiāoshòu gōngzuò.",
+    "vi": "Anh ấy làm sales."
+   }
+  },
+  {
+   "hanzi": "出差",
+   "pinyin": "chūchāi",
+   "hanViet": "xuất sai",
+   "pos": "Động từ",
+   "vi": "đi công tác",
+   "example": {
+    "hanzi": "下周我要出差。",
+    "pinyin": "Xià zhōu wǒ yào chūchāi.",
+    "vi": "Tuần sau tôi phải đi công tác."
+   }
+  },
+  {
+   "hanzi": "挺",
+   "pinyin": "tǐng",
+   "hanViet": "đĩnh",
+   "pos": "Phó từ",
+   "vi": "khá, rất",
+   "example": {
+    "hanzi": "挺好的。",
+    "pinyin": "Tǐng hǎo de.",
+    "vi": "Khá tốt."
+   }
+  },
+  {
+   "hanzi": "友好",
+   "pinyin": "yǒuhǎo",
+   "hanViet": "hữu hảo",
+   "pos": "Tính từ",
+   "vi": "thân thiện",
+   "example": {
+    "hanzi": "大家都很友好。",
+    "pinyin": "Dàjiā dōu hěn yǒuhǎo.",
+    "vi": "Mọi người đều thân thiện."
+   }
+  },
+  {
+   "hanzi": "工资",
+   "pinyin": "gōngzī",
+   "hanViet": "công tư",
+   "pos": "Danh từ",
+   "vi": "lương",
+   "example": {
+    "hanzi": "工资很高。",
+    "pinyin": "Gōngzī hěn gāo.",
+    "vi": "Lương rất cao."
+   }
+  },
+  {
+   "hanzi": "羡慕",
+   "pinyin": "xiànmù",
+   "hanViet": "tiện mộ",
+   "pos": "Động từ",
+   "vi": "ngưỡng mộ, ghen tị",
+   "example": {
+    "hanzi": "我很羡慕你。",
+    "pinyin": "Wǒ hěn xiànmù nǐ.",
+    "vi": "Tôi rất ghen tị với bạn."
+   }
+  },
+  {
+   "hanzi": "招人",
+   "pinyin": "zhāo rén",
+   "hanViet": "chiêu nhân",
+   "pos": "Động từ",
+   "vi": "tuyển người",
+   "example": {
+    "hanzi": "公司在招人。",
+    "pinyin": "Gōngsī zài zhāo rén.",
+    "vi": "Công ty đang tuyển người."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh làm công việc gì?",
+   "audio": "我在一家电脑公司工作，做销售。",
+   "options": [
+    "Bán hàng",
+    "Kỹ sư",
+    "Kế toán"
+   ],
+   "answer": 0,
+   "explain": "做销售 = làm bán hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "友好 nghĩa là gì?",
+   "options": [
+    "ngưỡng mộ",
+    "thân thiện",
+    "(công ty",
+    "đi công tác"
+   ],
+   "answer": 1,
+   "explain": "友好 (yǒuhǎo): thân thiện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi người mới quen làm nghề gì. Câu nào đúng?",
+   "options": [
+    "你做什么工作？",
+    "你工作什么做？",
+    "你是工作什么？"
+   ],
+   "answer": 0,
+   "explain": "你做什么工作？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn nói \"Công việc khá bận\". Câu nào tự nhiên?",
+   "options": [
+    "工作挺忙的。",
+    "工作忙挺的。",
+    "挺工作忙。"
+   ],
+   "answer": 0,
+   "explain": "挺 + Adj + 的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "羡慕",
+     "ngưỡng mộ"
+    ],
+    [
+     "销售",
+     "bán hàng"
+    ],
+    [
+     "招人",
+     "tuyển người"
+    ],
+    [
+     "家",
+     "(công ty"
+    ]
+   ],
+   "explain": "羡慕 ngưỡng mộ · 销售 bán hàng · 招人 tuyển người · 家 (công ty."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "在",
+    "学校",
+    "工作"
+   ],
+   "vi": "Tôi làm việc ở trường.",
+   "explain": "在 + nơi + 工作."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "友好",
+   "answer": "yǒuhǎo",
+   "vi": "thân thiện",
+   "explain": "友好 đọc là yǒuhǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "九点上班，六点下班，有时候要出差。",
+   "pinyin": "Jiǔ diǎn shàngbān, liù diǎn xiàbān, yǒushíhou yào chūchāi.",
+   "vi": "Chín giờ vào làm, sáu giờ tan, đôi khi phải đi công tác."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "挺喜欢的。同事们都很友好，工资也不错。",
+   "pinyin": "Tǐng xǐhuan de. Tóngshìmen dōu hěn yǒuhǎo, gōngzī yě búcuò.",
+   "vi": "Khá thích. Đồng nghiệp đều thân thiện, lương cũng khá."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "别着急，我们公司正在招人，你可以试试。",
+   "pinyin": "Bié zháojí, wǒmen gōngsī zhèngzài zhāo rén, nǐ kěyǐ shìshi.",
+   "vi": "Đừng lo, công ty mình đang tuyển người, bạn có thể thử."
+  }
+ ]
+}

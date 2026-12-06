@@ -1,0 +1,308 @@
+{
+ "id": "hsk2-reading-44",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 44,
+ "title": "Đơn xin nghỉ",
+ "desc": "Đọc đơn xin nghỉ học: lý do, thời gian nghỉ, lời hứa bù bài.",
+ "grammar": "请假",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jt": {
+   "name": "请假条",
+   "hanViet": "Đơn xin nghỉ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jt",
+   "hanzi": "请假条",
+   "pinyin": "Qǐngjià tiáo",
+   "vi": "Đơn xin nghỉ"
+  },
+  {
+   "speaker": "jt",
+   "hanzi": "张老师：您好！",
+   "pinyin": "Zhāng lǎoshī: Nín hǎo!",
+   "vi": "Kính gửi cô Trương!"
+  },
+  {
+   "speaker": "jt",
+   "hanzi": "我是二班的学生阮明。我从昨天晚上开始发烧，现在还有点儿头疼。",
+   "pinyin": "Wǒ shì èr bān de xuésheng Ruǎn Míng. Wǒ cóng zuótiān wǎnshang kāishǐ fāshāo, xiànzài hái yǒudiǎnr tóu téng.",
+   "vi": "Em là Nguyễn Minh, học sinh lớp hai. Em bị sốt từ tối qua, giờ vẫn hơi đau đầu."
+  },
+  {
+   "speaker": "jt",
+   "hanzi": "医生说我需要休息两天，所以我想请两天假。",
+   "pinyin": "Yīshēng shuō wǒ xūyào xiūxi liǎng tiān, suǒyǐ wǒ xiǎng qǐng liǎng tiān jià.",
+   "vi": "Bác sĩ nói em cần nghỉ hai ngày, nên em xin nghỉ hai ngày."
+  },
+  {
+   "speaker": "jt",
+   "hanzi": "请假时间是十一月五号和六号。",
+   "pinyin": "Qǐngjià shíjiān shì shíyī yuè wǔ hào hé liù hào.",
+   "vi": "Thời gian nghỉ là ngày 5 và 6 tháng 11."
+  },
+  {
+   "speaker": "jt",
+   "hanzi": "这两天的作业，我会请同学帮我带回家。",
+   "pinyin": "Zhè liǎng tiān de zuòyè, wǒ huì qǐng tóngxué bāng wǒ dài huí jiā.",
+   "vi": "Bài tập hai ngày này em sẽ nhờ bạn mang về nhà giúp."
+  },
+  {
+   "speaker": "jt",
+   "hanzi": "病好了以后，我一定把没学的课补上。",
+   "pinyin": "Bìng hǎo le yǐhòu, wǒ yídìng bǎ méi xué de kè bǔ shàng.",
+   "vi": "Khỏi bệnh rồi em nhất định học bù những bài chưa học."
+  },
+  {
+   "speaker": "jt",
+   "hanzi": "谢谢老师！学生：阮明，十一月四日。",
+   "pinyin": "Xièxie lǎoshī! Xuésheng: Ruǎn Míng, shíyī yuè sì rì.",
+   "vi": "Em cảm ơn cô! Học sinh: Nguyễn Minh, ngày 4 tháng 11."
+  }
+ ],
+ "lecture": [
+  "Đơn xin nghỉ gồm: người nhận, người viết, lý do, thời gian nghỉ, lời hứa.",
+  "请 + số ngày + 假: xin nghỉ mấy ngày (请两天假).",
+  "从……开始: bắt đầu từ ….",
+  "把 + O + 补上: bù lại …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin nghỉ",
+   "formula": "请 + (thời gian) + 假",
+   "examples": [
+    {
+     "hanzi": "我想请一天假。",
+     "pinyin": "Wǒ xiǎng qǐng yì tiān jià.",
+     "vi": "Tôi muốn xin nghỉ một ngày."
+    },
+    {
+     "hanzi": "他今天请假了。",
+     "pinyin": "Tā jīntiān qǐngjià le.",
+     "vi": "Hôm nay anh ấy xin nghỉ."
+    }
+   ]
+  },
+  {
+   "title": "Bắt đầu từ",
+   "formula": "从 + thời gian + 开始 + V",
+   "examples": [
+    {
+     "hanzi": "从明天开始，我每天跑步。",
+     "pinyin": "Cóng míngtiān kāishǐ, wǒ měitiān pǎobù.",
+     "vi": "Từ mai tôi chạy bộ mỗi ngày."
+    },
+    {
+     "hanzi": "他从八岁开始学钢琴。",
+     "pinyin": "Tā cóng bā suì kāishǐ xué gāngqín.",
+     "vi": "Anh ấy học piano từ năm tám tuổi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "请假 là động từ ly hợp: chèn thời gian vào giữa → 请两天假, không nói 请假两天."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐngjià",
+   "hanViet": "thỉnh giả",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "跟老师请假",
+    "pinyin": "gēn lǎoshī qǐngjià",
+    "vi": "xin phép thầy nghỉ"
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "孩子发烧了。",
+    "pinyin": "Háizi fāshāo le.",
+    "vi": "Con bị sốt."
+   }
+  },
+  {
+   "hanzi": "头疼",
+   "pinyin": "tóu téng",
+   "hanViet": "đầu đông",
+   "pos": "Tính từ",
+   "vi": "đau đầu",
+   "example": {
+    "hanzi": "我有点儿头疼。",
+    "pinyin": "Wǒ yǒudiǎnr tóu téng.",
+    "vi": "Tôi hơi đau đầu."
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "去看医生",
+    "pinyin": "qù kàn yīshēng",
+    "vi": "đi khám bác sĩ"
+   }
+  },
+  {
+   "hanzi": "需要",
+   "pinyin": "xūyào",
+   "hanViet": "nhu yếu",
+   "pos": "Động từ",
+   "vi": "cần",
+   "example": {
+    "hanzi": "需要休息",
+    "pinyin": "xūyào xiūxi",
+    "vi": "cần nghỉ ngơi"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "好好休息",
+    "pinyin": "hǎohǎo xiūxi",
+    "vi": "nghỉ ngơi cho tốt"
+   }
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "hanViet": "nhất định",
+   "pos": "Phó từ",
+   "vi": "nhất định",
+   "example": {
+    "hanzi": "一定来",
+    "pinyin": "yídìng lái",
+    "vi": "nhất định đến"
+   }
+  },
+  {
+   "hanzi": "补",
+   "pinyin": "bǔ",
+   "hanViet": "bổ",
+   "pos": "Động từ",
+   "vi": "bù",
+   "example": {
+    "hanzi": "补课",
+    "pinyin": "bǔ kè",
+    "vi": "học bù"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nguyễn Minh xin nghỉ mấy ngày?",
+   "audio": "医生说我需要休息两天，所以我想请两天假。",
+   "options": [
+    "Hai ngày",
+    "Một ngày",
+    "Ba ngày"
+   ],
+   "answer": 0,
+   "explain": "请两天假."
+  },
+  {
+   "type": "choice",
+   "prompt": "一定 nghĩa là gì?",
+   "options": [
+    "bác sĩ",
+    "sốt",
+    "cần",
+    "nhất định"
+   ],
+   "answer": 3,
+   "explain": "一定 (yídìng): nhất định."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Nguyễn Minh xin nghỉ?",
+   "options": [
+    "Bị sốt",
+    "Về quê",
+    "Đi du lịch"
+   ],
+   "answer": 0,
+   "explain": "从昨天晚上开始发烧."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài tập sẽ được giải quyết thế nào?",
+   "options": [
+    "Nhờ bạn mang về",
+    "Cô giáo gửi mail",
+    "Không làm"
+   ],
+   "answer": 0,
+   "explain": "请同学帮我带回家."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "头疼",
+     "đau đầu"
+    ],
+    [
+     "补",
+     "bù"
+    ],
+    [
+     "需要",
+     "cần"
+    ],
+    [
+     "医生",
+     "bác sĩ"
+    ]
+   ],
+   "explain": "头疼 đau đầu · 补 bù · 需要 cần · 医生 bác sĩ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "请",
+    "一天",
+    "假"
+   ],
+   "vi": "Tôi muốn xin nghỉ một ngày.",
+   "explain": "请 + thời gian + 假."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "请假",
+   "answer": "qǐngjià",
+   "vi": "xin nghỉ",
+   "explain": "请假 đọc là qǐngjià."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我是二班的学生阮明。我从昨天晚上开始发烧，现在还有点儿头疼。",
+   "pinyin": "Wǒ shì èr bān de xuésheng Ruǎn Míng. Wǒ cóng zuótiān wǎnshang kāishǐ fāshāo, xiànzài hái yǒudiǎnr tóu téng.",
+   "vi": "Em là Nguyễn Minh, học sinh lớp hai. Em bị sốt từ tối qua, giờ vẫn hơi đau đầu."
+  }
+ ]
+}

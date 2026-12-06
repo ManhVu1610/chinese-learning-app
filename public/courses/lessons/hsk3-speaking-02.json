@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-speaking-02",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 2,
+ "title": "Nói về gia đình",
+ "desc": "Giới thiệu các thành viên gia đình, nghề nghiệp, tính cách và quan hệ giữa mọi người.",
+ "grammar": "我家",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "安娜，你家有几口人？",
+   "pinyin": "Ānnà, nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "An Na, nhà cậu có mấy người?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "五口人：爸爸、妈妈、哥哥、妹妹和我。",
+   "pinyin": "Wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+   "vi": "Năm người: bố, mẹ, anh trai, em gái và mình."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你爸爸妈妈做什么工作？",
+   "pinyin": "Nǐ bàba māma zuò shénme gōngzuò?",
+   "vi": "Bố mẹ cậu làm nghề gì?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我爸爸是医生，妈妈在中学教数学，她对学生特别耐心。",
+   "pinyin": "Wǒ bàba shì yīshēng, māma zài zhōngxué jiāo shùxué, tā duì xuésheng tèbié nàixīn.",
+   "vi": "Bố mình là bác sĩ, mẹ dạy toán ở trường trung học, mẹ rất kiên nhẫn với học sinh."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你哥哥呢？",
+   "pinyin": "Nǐ gēge ne?",
+   "vi": "Còn anh trai cậu?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "哥哥已经结婚了，他有一个两岁的儿子，非常可爱。",
+   "pinyin": "Gēge yǐjīng jié hūn le, tā yǒu yí ge liǎng suì de érzi, fēicháng kě'ài.",
+   "vi": "Anh mình lấy vợ rồi, anh có một con trai hai tuổi, rất đáng yêu."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你跟谁的关系最好？",
+   "pinyin": "Nǐ gēn shéi de guānxi zuì hǎo?",
+   "vi": "Cậu thân với ai nhất?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "跟妹妹。我们只差两岁，什么话都可以说。",
+   "pinyin": "Gēn mèimei. Wǒmen zhǐ chà liǎng suì, shénme huà dōu kěyǐ shuō.",
+   "vi": "Với em gái. Bọn mình chỉ cách nhau hai tuổi, chuyện gì cũng nói được."
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 我家有……口人, 分别是…….",
+  "Mỗi người một câu: nghề nghiệp (是/在……工作) + một nét tính cách.",
+  "Quan hệ: 跟……的关系很好, 差……岁, 比我大/小……岁.",
+  "Kết: cảm nghĩ về gia đình: 我很爱我的家."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nghề nghiệp",
+   "formula": "N + 是 + nghề / 在 + nơi + V",
+   "examples": [
+    {
+     "hanzi": "我妈妈是护士。",
+     "pinyin": "Wǒ māma shì hùshi.",
+     "vi": "Mẹ tôi là y tá."
+    },
+    {
+     "hanzi": "我姐姐在银行上班。",
+     "pinyin": "Wǒ jiějie zài yínháng shàngbān.",
+     "vi": "Chị tôi làm ở ngân hàng."
+    }
+   ]
+  },
+  {
+   "title": "Quan hệ, tuổi",
+   "formula": "A 比 B 大/小 + số + 岁 · A 跟 B 差 + số + 岁",
+   "examples": [
+    {
+     "hanzi": "哥哥比我大五岁。",
+     "pinyin": "Gēge bǐ wǒ dà wǔ suì.",
+     "vi": "Anh tôi hơn tôi năm tuổi."
+    },
+    {
+     "hanzi": "我跟妹妹差两岁。",
+     "pinyin": "Wǒ gēn mèimei chà liǎng suì.",
+     "vi": "Tôi với em gái cách nhau hai tuổi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "口 chỉ dùng khi đếm người trong nhà: 几口人; nơi khác dùng 个."
+ ],
+ "vocab": [
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "(người trong nhà)",
+   "example": {
+    "hanzi": "五口人",
+    "pinyin": "wǔ kǒu rén",
+    "vi": "năm người"
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "教数学",
+    "pinyin": "jiāo shùxué",
+    "vi": "dạy toán"
+   }
+  },
+  {
+   "hanzi": "数学",
+   "pinyin": "shùxué",
+   "hanViet": "số học",
+   "pos": "Danh từ",
+   "vi": "toán học",
+   "example": {
+    "hanzi": "学数学",
+    "pinyin": "xué shùxué",
+    "vi": "học toán"
+   }
+  },
+  {
+   "hanzi": "耐心",
+   "pinyin": "nàixīn",
+   "hanViet": "nại tâm",
+   "pos": "Tính từ",
+   "vi": "kiên nhẫn",
+   "example": {
+    "hanzi": "很耐心",
+    "pinyin": "hěn nàixīn",
+    "vi": "rất kiên nhẫn"
+   }
+  },
+  {
+   "hanzi": "结婚",
+   "pinyin": "jié hūn",
+   "hanViet": "kết hôn",
+   "pos": "Động từ",
+   "vi": "kết hôn",
+   "example": {
+    "hanzi": "已经结婚了",
+    "pinyin": "yǐjīng jié hūn le",
+    "vi": "đã kết hôn"
+   }
+  },
+  {
+   "hanzi": "可爱",
+   "pinyin": "kě'ài",
+   "hanViet": "khả ái",
+   "pos": "Tính từ",
+   "vi": "đáng yêu",
+   "example": {
+    "hanzi": "很可爱",
+    "pinyin": "hěn kě'ài",
+    "vi": "rất đáng yêu"
+   }
+  },
+  {
+   "hanzi": "关系",
+   "pinyin": "guānxi",
+   "hanViet": "quan hệ",
+   "pos": "Danh từ",
+   "vi": "quan hệ",
+   "example": {
+    "hanzi": "关系很好",
+    "pinyin": "guānxi hěn hǎo",
+    "vi": "quan hệ tốt"
+   }
+  },
+  {
+   "hanzi": "差",
+   "pinyin": "chà",
+   "hanViet": "sai",
+   "pos": "Động từ",
+   "vi": "chênh, kém",
+   "example": {
+    "hanzi": "差两岁",
+    "pinyin": "chà liǎng suì",
+    "vi": "cách hai tuổi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mẹ An Na làm nghề gì?",
+   "audio": "我爸爸是医生，妈妈在中学教数学，她对学生特别耐心。",
+   "options": [
+    "Giáo viên toán",
+    "Bác sĩ",
+    "Y tá"
+   ],
+   "answer": 0,
+   "explain": "在中学教数学."
+  },
+  {
+   "type": "choice",
+   "prompt": "数学 nghĩa là gì?",
+   "options": [
+    "toán học",
+    "chênh",
+    "đáng yêu",
+    "quan hệ"
+   ],
+   "answer": 0,
+   "explain": "数学 (shùxué): toán học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói anh trai hơn bạn ba tuổi. Bạn nói gì?",
+   "options": [
+    "哥哥比我大三岁。",
+    "哥哥比我三岁大。",
+    "哥哥大我比三岁。"
+   ],
+   "answer": 0,
+   "explain": "A 比 B 大 + số + 岁."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na thân nhất với ai?",
+   "options": [
+    "Em gái",
+    "Anh trai",
+    "Mẹ"
+   ],
+   "answer": 0,
+   "explain": "跟妹妹."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可爱",
+     "đáng yêu"
+    ],
+    [
+     "数学",
+     "toán học"
+    ],
+    [
+     "耐心",
+     "kiên nhẫn"
+    ],
+    [
+     "教",
+     "dạy"
+    ]
+   ],
+   "explain": "可爱 đáng yêu · 数学 toán học · 耐心 kiên nhẫn · 教 dạy."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "家",
+    "有",
+    "五",
+    "口",
+    "人"
+   ],
+   "vi": "Nhà tôi có năm người.",
+   "explain": "有 + số + 口人."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "数学",
+   "answer": "shùxué",
+   "vi": "toán học",
+   "explain": "数学 đọc là shùxué."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我爸爸是医生，妈妈在中学教数学，她对学生特别耐心。",
+   "pinyin": "Wǒ bàba shì yīshēng, māma zài zhōngxué jiāo shùxué, tā duì xuésheng tèbié nàixīn.",
+   "vi": "Bố mình là bác sĩ, mẹ dạy toán ở trường trung học, mẹ rất kiên nhẫn với học sinh."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哥哥已经结婚了，他有一个两岁的儿子，非常可爱。",
+   "pinyin": "Gēge yǐjīng jié hūn le, tā yǒu yí ge liǎng suì de érzi, fēicháng kě'ài.",
+   "vi": "Anh mình lấy vợ rồi, anh có một con trai hai tuổi, rất đáng yêu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "跟妹妹。我们只差两岁，什么话都可以说。",
+   "pinyin": "Gēn mèimei. Wǒmen zhǐ chà liǎng suì, shénme huà dōu kěyǐ shuō.",
+   "vi": "Với em gái. Bọn mình chỉ cách nhau hai tuổi, chuyện gì cũng nói được."
+  }
+ ]
+}

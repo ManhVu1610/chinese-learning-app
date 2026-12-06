@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-06",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 6,
+ "title": "Tôi đang ăn cơm",
+ "desc": "Dùng 正在 / 在 … 呢 để nói việc đang diễn ra, cả ở hiện tại và quá khứ.",
+ "grammar": "正在……呢",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "喂，小兰，你在做什么呢？",
+   "pinyin": "Wéi, Xiǎolán, nǐ zài zuò shénme ne?",
+   "vi": "A lô, Tiểu Lan, bạn đang làm gì đấy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我正在做饭呢。你呢？",
+   "pinyin": "Wǒ zhèngzài zuò fàn ne. Nǐ ne?",
+   "vi": "Mình đang nấu cơm. Còn bạn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我在看足球比赛，中国队正在踢呢。",
+   "pinyin": "Wǒ zài kàn zúqiú bǐsài, Zhōngguó duì zhèngzài tī ne.",
+   "vi": "Mình đang xem trận bóng, đội Trung Quốc đang đá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你妹妹呢？",
+   "pinyin": "Nǐ mèimei ne?",
+   "vi": "Em gái bạn đâu?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "她在房间里睡觉呢。",
+   "pinyin": "Tā zài fángjiān lǐ shuìjiào ne.",
+   "vi": "Nó đang ngủ trong phòng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "昨天晚上我给你打电话的时候，你在做什么？",
+   "pinyin": "Zuótiān wǎnshang wǒ gěi nǐ dǎ diànhuà de shíhou, nǐ zài zuò shénme?",
+   "vi": "Tối qua lúc mình gọi cho bạn, bạn đang làm gì?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我正在洗澡呢，没听见。对不起！",
+   "pinyin": "Wǒ zhèngzài xǐzǎo ne, méi tīngjiàn. Duìbuqǐ!",
+   "vi": "Lúc đó mình đang tắm, không nghe thấy. Xin lỗi nhé!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "没关系。饭好了，我先挂了！",
+   "pinyin": "Méi guānxi. Fàn hǎo le, wǒ xiān guà le!",
+   "vi": "Không sao. Cơm chín rồi, mình cúp máy trước nhé!"
+  }
+ ],
+ "lecture": [
+  "正在 / 在 / 正 + V + (呢) = đang làm: 我正在做饭呢.",
+  "Có thể chỉ dùng 呢 cuối câu: 他睡觉呢 (anh ấy đang ngủ).",
+  "Cũng dùng cho một thời điểm trong quá khứ: 你打电话的时候，我正在洗澡.",
+  "Phủ định: 没(在) + V: 我没在睡觉."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đang làm",
+   "formula": "S + (正)在 + V + O + (呢)",
+   "examples": [
+    {
+     "hanzi": "我在写作业呢。",
+     "pinyin": "Wǒ zài xiě zuòyè ne.",
+     "vi": "Tôi đang làm bài tập."
+    },
+    {
+     "hanzi": "他们正在开会。",
+     "pinyin": "Tāmen zhèngzài kāihuì.",
+     "vi": "Họ đang họp."
+    }
+   ]
+  },
+  {
+   "title": "Đang làm vào lúc đó",
+   "formula": "…的时候，S + 正在 + V",
+   "examples": [
+    {
+     "hanzi": "你来的时候，我正在吃饭。",
+     "pinyin": "Nǐ lái de shíhou, wǒ zhèngzài chī fàn.",
+     "vi": "Lúc bạn đến, tôi đang ăn cơm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "喂 (wéi) dùng khi nhấc máy điện thoại; 挂 = cúp máy."
+ ],
+ "vocab": [
+  {
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "hanViet": "uy",
+   "pos": "Thán từ",
+   "vi": "a lô",
+   "example": {
+    "hanzi": "喂，你好！",
+    "pinyin": "Wéi, nǐ hǎo!",
+    "vi": "A lô, xin chào!"
+   }
+  },
+  {
+   "hanzi": "正在",
+   "pinyin": "zhèngzài",
+   "hanViet": "chính tại",
+   "pos": "Phó từ",
+   "vi": "đang",
+   "example": {
+    "hanzi": "我正在上课。",
+    "pinyin": "Wǒ zhèngzài shàngkè.",
+    "vi": "Tôi đang học."
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu cơm",
+   "example": {
+    "hanzi": "妈妈在做饭。",
+    "pinyin": "Māma zài zuò fàn.",
+    "vi": "Mẹ đang nấu cơm."
+   }
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "hanViet": "túc cầu",
+   "pos": "Danh từ",
+   "vi": "bóng đá",
+   "example": {
+    "hanzi": "他喜欢踢足球。",
+    "pinyin": "Tā xǐhuan tī zúqiú.",
+    "vi": "Anh ấy thích đá bóng."
+   }
+  },
+  {
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "hanViet": "tỷ tái",
+   "pos": "Danh từ",
+   "vi": "trận đấu",
+   "example": {
+    "hanzi": "比赛几点开始？",
+    "pinyin": "Bǐsài jǐ diǎn kāishǐ?",
+    "vi": "Trận đấu mấy giờ bắt đầu?"
+   }
+  },
+  {
+   "hanzi": "踢",
+   "pinyin": "tī",
+   "hanViet": "thích",
+   "pos": "Động từ",
+   "vi": "đá",
+   "example": {
+    "hanzi": "我们去踢球吧。",
+    "pinyin": "Wǒmen qù tī qiú ba.",
+    "vi": "Chúng ta đi đá bóng nhé."
+   }
+  },
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "hanViet": "phòng gian",
+   "pos": "Danh từ",
+   "vi": "căn phòng",
+   "example": {
+    "hanzi": "我的房间很小。",
+    "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+    "vi": "Phòng tôi rất nhỏ."
+   }
+  },
+  {
+   "hanzi": "洗澡",
+   "pinyin": "xǐzǎo",
+   "hanViet": "tẩy táo",
+   "pos": "Động từ",
+   "vi": "tắm",
+   "example": {
+    "hanzi": "我每天晚上洗澡。",
+    "pinyin": "Wǒ měi tiān wǎnshang xǐzǎo.",
+    "vi": "Tối nào tôi cũng tắm."
+   }
+  },
+  {
+   "hanzi": "听见",
+   "pinyin": "tīngjiàn",
+   "hanViet": "thính kiến",
+   "pos": "Động từ",
+   "vi": "nghe thấy",
+   "example": {
+    "hanzi": "你听见了吗？",
+    "pinyin": "Nǐ tīngjiàn le ma?",
+    "vi": "Bạn nghe thấy không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đang làm gì?",
+   "audio": "我正在做饭呢。",
+   "options": [
+    "Nấu cơm",
+    "Xem bóng đá",
+    "Ngủ"
+   ],
+   "answer": 0,
+   "explain": "做饭 = nấu cơm."
+  },
+  {
+   "type": "choice",
+   "prompt": "足球 nghĩa là gì?",
+   "options": [
+    "nấu cơm",
+    "bóng đá",
+    "đá",
+    "đang"
+   ],
+   "answer": 1,
+   "explain": "足球 (zúqiú): bóng đá."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你来的时候，我正",
+   "after": "吃饭。",
+   "options": [
+    "在",
+    "着",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Lúc bạn đến, tôi đang ăn cơm.",
+   "explain": "正在 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他们",
+    "正在",
+    "开会",
+    "呢"
+   ],
+   "vi": "Họ đang họp.",
+   "explain": "S + 正在 + V + 呢."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "正在",
+     "đang"
+    ],
+    [
+     "踢",
+     "đá"
+    ],
+    [
+     "做饭",
+     "nấu cơm"
+    ],
+    [
+     "房间",
+     "căn phòng"
+    ]
+   ],
+   "explain": "正在 đang · 踢 đá · 做饭 nấu cơm · 房间 căn phòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào nghĩa là \"Em gái đang ngủ\"?",
+   "options": [
+    "妹妹在睡觉呢。",
+    "妹妹睡觉了吗？",
+    "妹妹睡过觉。"
+   ],
+   "answer": 0,
+   "explain": "在 + V + 呢 = đang."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "洗澡",
+   "answer": "xǐzǎo",
+   "vi": "tắm",
+   "explain": "洗澡 đọc là xǐzǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "昨天晚上我给你打电话的时候，你在做什么？",
+   "pinyin": "Zuótiān wǎnshang wǒ gěi nǐ dǎ diànhuà de shíhou, nǐ zài zuò shénme?",
+   "vi": "Tối qua lúc mình gọi cho bạn, bạn đang làm gì?"
+  }
+ ]
+}

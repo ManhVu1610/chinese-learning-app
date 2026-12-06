@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-grammar-listen-45",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 45,
+ "title": "Rẽ trái đi thẳng",
+ "desc": "Giới từ 往 và 向 chỉ hướng di chuyển khi hỏi và chỉ đường.",
+ "grammar": "往 · 向",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "sh": {
+   "name": "路人",
+   "hanViet": "Người qua đường",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "请问，去火车站怎么走？",
+   "pinyin": "Qǐngwèn, qù huǒchēzhàn zěnme zǒu?",
+   "vi": "Xin hỏi, đến ga tàu đi thế nào ạ?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "你往前走，到第二个路口往左拐。",
+   "pinyin": "Nǐ wǎng qián zǒu, dào dì-èr ge lùkǒu wǎng zuǒ guǎi.",
+   "vi": "Bạn đi thẳng về phía trước, đến ngã tư thứ hai thì rẽ trái."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "往左拐以后呢？",
+   "pinyin": "Wǎng zuǒ guǎi yǐhòu ne?",
+   "vi": "Rẽ trái rồi sao nữa ạ?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "再一直往前走，火车站就在你的右边。",
+   "pinyin": "Zài yìzhí wǎng qián zǒu, huǒchēzhàn jiù zài nǐ de yòubian.",
+   "vi": "Lại đi thẳng tiếp, ga tàu ở ngay bên phải bạn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "远不远？走路要多长时间？",
+   "pinyin": "Yuǎn bu yuǎn? Zǒulù yào duō cháng shíjiān?",
+   "vi": "Có xa không ạ? Đi bộ mất bao lâu?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "不远，十分钟就到了。你看，就是向东那条路。",
+   "pinyin": "Bù yuǎn, shí fēnzhōng jiù dào le. Nǐ kàn, jiù shì xiàng dōng nà tiáo lù.",
+   "vi": "Không xa, mười phút là đến. Bạn xem, chính là con đường về phía đông kia."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "明白了，谢谢您！",
+   "pinyin": "Míngbai le, xièxie nín!",
+   "vi": "Tôi hiểu rồi, cảm ơn bác!"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "不客气。过马路的时候要小心。",
+   "pinyin": "Bú kèqi. Guò mǎlù de shíhou yào xiǎoxīn.",
+   "vi": "Không có gì. Lúc qua đường phải cẩn thận nhé."
+  }
+ ],
+ "lecture": [
+  "往 + phương hướng + động từ: đi về phía nào: 往前走, 往左拐.",
+  "向 + phương hướng/người + động từ: hướng về: 向东走, 向老师学习.",
+  "Chỉ hướng di chuyển thì 往 và 向 thường dùng thay nhau được.",
+  "向 còn dùng với người: 向他问好, 往 thì không."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đi về phía nào",
+   "formula": "往 + 前 / 后 / 左 / 右 + V",
+   "examples": [
+    {
+     "hanzi": "一直往前走。",
+     "pinyin": "Yìzhí wǎng qián zǒu.",
+     "vi": "Cứ đi thẳng về phía trước."
+    },
+    {
+     "hanzi": "到路口往右拐。",
+     "pinyin": "Dào lùkǒu wǎng yòu guǎi.",
+     "vi": "Đến ngã tư thì rẽ phải."
+    }
+   ]
+  },
+  {
+   "title": "Hướng về ai, phía nào",
+   "formula": "向 + hướng / người + V",
+   "examples": [
+    {
+     "hanzi": "向东走五分钟。",
+     "pinyin": "Xiàng dōng zǒu wǔ fēnzhōng.",
+     "vi": "Đi về phía đông năm phút."
+    },
+    {
+     "hanzi": "我们要向他学习。",
+     "pinyin": "Wǒmen yào xiàng tā xuéxí.",
+     "vi": "Chúng ta phải học tập anh ấy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hỏi đường: 去……怎么走？ Trả lời: 往……走, 到……往……拐."
+ ],
+ "vocab": [
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "hanViet": "vãng",
+   "pos": "Giới từ",
+   "vi": "về phía",
+   "example": {
+    "hanzi": "往前走。",
+    "pinyin": "Wǎng qián zǒu.",
+    "vi": "Đi về phía trước."
+   }
+  },
+  {
+   "hanzi": "向",
+   "pinyin": "xiàng",
+   "hanViet": "hướng",
+   "pos": "Giới từ",
+   "vi": "hướng về",
+   "example": {
+    "hanzi": "向左看。",
+    "pinyin": "Xiàng zuǒ kàn.",
+    "vi": "Nhìn sang trái."
+   }
+  },
+  {
+   "hanzi": "拐",
+   "pinyin": "guǎi",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "rẽ",
+   "example": {
+    "hanzi": "在这儿往右拐。",
+    "pinyin": "Zài zhèr wǎng yòu guǎi.",
+    "vi": "Rẽ phải ở đây."
+   }
+  },
+  {
+   "hanzi": "路口",
+   "pinyin": "lùkǒu",
+   "hanViet": "lộ khẩu",
+   "pos": "Danh từ",
+   "vi": "ngã tư, giao lộ",
+   "example": {
+    "hanzi": "前面有一个路口。",
+    "pinyin": "Qiánmiàn yǒu yí ge lùkǒu.",
+    "vi": "Phía trước có một ngã tư."
+   }
+  },
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "hanViet": "nhất trực",
+   "pos": "Phó từ",
+   "vi": "thẳng; luôn luôn",
+   "example": {
+    "hanzi": "一直走就到了。",
+    "pinyin": "Yìzhí zǒu jiù dào le.",
+    "vi": "Cứ đi thẳng là tới."
+   }
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "hanViet": "hữu biên",
+   "pos": "Danh từ",
+   "vi": "bên phải",
+   "example": {
+    "hanzi": "银行在右边。",
+    "pinyin": "Yínháng zài yòubian.",
+    "vi": "Ngân hàng ở bên phải."
+   }
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "hanViet": "hỏa xa trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu hỏa",
+   "example": {
+    "hanzi": "火车站很远。",
+    "pinyin": "Huǒchēzhàn hěn yuǎn.",
+    "vi": "Ga tàu rất xa."
+   }
+  },
+  {
+   "hanzi": "马路",
+   "pinyin": "mǎlù",
+   "hanViet": "mã lộ",
+   "pos": "Danh từ",
+   "vi": "đường cái",
+   "example": {
+    "hanzi": "过马路要小心。",
+    "pinyin": "Guò mǎlù yào xiǎoxīn.",
+    "vi": "Qua đường phải cẩn thận."
+   }
+  },
+  {
+   "hanzi": "小心",
+   "pinyin": "xiǎoxīn",
+   "hanViet": "tiểu tâm",
+   "pos": "Động từ",
+   "vi": "cẩn thận",
+   "example": {
+    "hanzi": "小心！车来了。",
+    "pinyin": "Xiǎoxīn! Chē lái le.",
+    "vi": "Cẩn thận! Xe tới kìa."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đến ngã tư thứ hai thì làm gì?",
+   "audio": "你往前走，到第二个路口往左拐。",
+   "options": [
+    "Rẽ trái",
+    "Rẽ phải",
+    "Quay lại"
+   ],
+   "answer": 0,
+   "explain": "往左拐 = rẽ trái."
+  },
+  {
+   "type": "choice",
+   "prompt": "一直 nghĩa là gì?",
+   "options": [
+    "hướng về",
+    "về phía",
+    "ga tàu hỏa",
+    "thẳng"
+   ],
+   "answer": 3,
+   "explain": "一直 (yìzhí): thẳng; luôn luôn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "一直",
+   "after": "前走。",
+   "options": [
+    "往",
+    "在",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Cứ đi thẳng về phía trước.",
+   "explain": "往 + hướng + 走."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "到",
+    "路口",
+    "往",
+    "右",
+    "拐"
+   ],
+   "vi": "Đến ngã tư thì rẽ phải.",
+   "explain": "往 + 右 + 拐."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "马路",
+     "đường cái"
+    ],
+    [
+     "拐",
+     "rẽ"
+    ],
+    [
+     "路口",
+     "ngã tư"
+    ],
+    [
+     "右边",
+     "bên phải"
+    ]
+   ],
+   "explain": "马路 đường cái · 拐 rẽ · 路口 ngã tư · 右边 bên phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我们要向他学习。",
+    "我们要往他学习。",
+    "我们向要他学习。"
+   ],
+   "answer": 0,
+   "explain": "Hướng về người dùng 向, không dùng 往."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "右边",
+   "answer": "yòubian",
+   "vi": "bên phải",
+   "explain": "右边 đọc là yòubian."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不远，十分钟就到了。你看，就是向东那条路。",
+   "pinyin": "Bù yuǎn, shí fēnzhōng jiù dào le. Nǐ kàn, jiù shì xiàng dōng nà tiáo lù.",
+   "vi": "Không xa, mười phút là đến. Bạn xem, chính là con đường về phía đông kia."
+  }
+ ]
+}

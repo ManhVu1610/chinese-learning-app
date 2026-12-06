@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-speaking-22",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 22,
+ "title": "Để lại lời nhắn",
+ "desc": "Nhờ chuyển lời, để lại số điện thoại và nội dung cần nhắn.",
+ "grammar": "请他回电话",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "ms": {
+   "name": "秘书",
+   "hanViet": "Thư ký",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ms",
+   "hanzi": "您好，这里是东方公司。",
+   "pinyin": "Nín hǎo, zhèlǐ shì Dōngfāng Gōngsī.",
+   "vi": "Xin chào, đây là công ty Đông Phương."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "您好，我找张经理。",
+   "pinyin": "Nín hǎo, wǒ zhǎo Zhāng jīnglǐ.",
+   "vi": "Chào chị, tôi tìm giám đốc Trương."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "对不起，张经理在开会，您要留言吗？",
+   "pinyin": "Duìbuqǐ, Zhāng jīnglǐ zài kāihuì, nín yào liúyán ma?",
+   "vi": "Xin lỗi, giám đốc Trương đang họp, anh có muốn để lại lời nhắn không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的。我叫大卫，是他的朋友。请您告诉他，明天的会改到下午三点了。",
+   "pinyin": "Hǎo de. Wǒ jiào Dàwèi, shì tā de péngyou. Qǐng nín gàosu tā, míngtiān de huì gǎi dào xiàwǔ sān diǎn le.",
+   "vi": "Vâng. Tôi tên Đại Vệ, là bạn anh ấy. Nhờ chị nói với anh ấy, cuộc họp ngày mai chuyển sang ba giờ chiều."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "明天的会改到下午三点。还有别的吗？",
+   "pinyin": "Míngtiān de huì gǎi dào xiàwǔ sān diǎn. Hái yǒu bié de ma?",
+   "vi": "Họp ngày mai chuyển sang ba giờ chiều. Còn gì nữa không ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "请他开完会给我回个电话。我的号码是一三九一二三四五六七八。",
+   "pinyin": "Qǐng tā kāi wán huì gěi wǒ huí ge diànhuà. Wǒ de hàomǎ shì yāo sān jiǔ yāo èr sān sì wǔ liù qī bā.",
+   "vi": "Nhờ anh ấy họp xong gọi lại cho tôi. Số của tôi là 139-1234-5678."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "好，我记下来了，一定转告他。",
+   "pinyin": "Hǎo, wǒ jì xiàlai le, yídìng zhuǎngào tā.",
+   "vi": "Vâng, tôi ghi lại rồi, nhất định sẽ chuyển lời."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "麻烦您了，谢谢！",
+   "pinyin": "Máfan nín le, xièxie!",
+   "vi": "Làm phiền chị rồi, cảm ơn!"
+  }
+ ],
+ "lecture": [
+  "Người nghe: ……不在 / 在开会，您要留言吗？",
+  "Để lời nhắn: 请您告诉他…… / 请他给我回电话.",
+  "Để số: 我的号码是…… (đọc từng số, 1 = yāo).",
+  "Kết thúc: 麻烦您了 / 谢谢您."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhờ chuyển lời",
+   "formula": "请您告诉 + người + nội dung",
+   "examples": [
+    {
+     "hanzi": "请告诉他我明天不去了。",
+     "pinyin": "Qǐng gàosu tā wǒ míngtiān bú qù le.",
+     "vi": "Nhờ nói với anh ấy mai tôi không đi nữa."
+    },
+    {
+     "hanzi": "请转告她，我来过了。",
+     "pinyin": "Qǐng zhuǎngào tā, wǒ lái guo le.",
+     "vi": "Nhờ chuyển lời cô ấy rằng tôi đã đến."
+    }
+   ]
+  },
+  {
+   "title": "Nhờ gọi lại",
+   "formula": "请 + người + 给我回 (个) 电话",
+   "examples": [
+    {
+     "hanzi": "请他下午给我回个电话。",
+     "pinyin": "Qǐng tā xiàwǔ gěi wǒ huí ge diànhuà.",
+     "vi": "Nhờ anh ấy chiều gọi lại cho tôi."
+    },
+    {
+     "hanzi": "她回来以后请给我打电话。",
+     "pinyin": "Tā huílai yǐhòu qǐng gěi wǒ dǎ diànhuà.",
+     "vi": "Khi cô ấy về, nhờ gọi cho tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "麻烦您了 dùng khi nhờ người khác việc gì, lịch sự hơn 谢谢."
+ ],
+ "vocab": [
+  {
+   "hanzi": "公司",
+   "pinyin": "gōngsī",
+   "hanViet": "công ty",
+   "pos": "Danh từ",
+   "vi": "công ty",
+   "example": {
+    "hanzi": "你在哪个公司工作？",
+    "pinyin": "Nǐ zài nǎge gōngsī gōngzuò?",
+    "vi": "Bạn làm ở công ty nào?"
+   }
+  },
+  {
+   "hanzi": "开会",
+   "pinyin": "kāihuì",
+   "hanViet": "khai hội",
+   "pos": "Động từ",
+   "vi": "họp",
+   "example": {
+    "hanzi": "经理在开会。",
+    "pinyin": "Jīnglǐ zài kāihuì.",
+    "vi": "Giám đốc đang họp."
+   }
+  },
+  {
+   "hanzi": "留言",
+   "pinyin": "liúyán",
+   "hanViet": "lưu ngôn",
+   "pos": "Động từ",
+   "vi": "để lại lời nhắn",
+   "example": {
+    "hanzi": "您要留言吗？",
+    "pinyin": "Nín yào liúyán ma?",
+    "vi": "Ông muốn để lại lời nhắn không?"
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho",
+   "example": {
+    "hanzi": "请告诉我。",
+    "pinyin": "Qǐng gàosu wǒ.",
+    "vi": "Xin hãy nói cho tôi."
+   }
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "hanViet": "cải",
+   "pos": "Động từ",
+   "vi": "đổi, sửa",
+   "example": {
+    "hanzi": "时间改了。",
+    "pinyin": "Shíjiān gǎi le.",
+    "vi": "Thời gian đổi rồi."
+   }
+  },
+  {
+   "hanzi": "记",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "ghi, nhớ",
+   "example": {
+    "hanzi": "我记下来了。",
+    "pinyin": "Wǒ jì xiàlai le.",
+    "vi": "Tôi ghi lại rồi."
+   }
+  },
+  {
+   "hanzi": "转告",
+   "pinyin": "zhuǎngào",
+   "hanViet": "chuyển cáo",
+   "pos": "Động từ",
+   "vi": "chuyển lời",
+   "example": {
+    "hanzi": "我会转告他。",
+    "pinyin": "Wǒ huì zhuǎngào tā.",
+    "vi": "Tôi sẽ chuyển lời anh ấy."
+   }
+  },
+  {
+   "hanzi": "麻烦",
+   "pinyin": "máfan",
+   "hanViet": "ma phiền",
+   "pos": "Động từ",
+   "vi": "làm phiền",
+   "example": {
+    "hanzi": "麻烦你了。",
+    "pinyin": "Máfan nǐ le.",
+    "vi": "Làm phiền bạn rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuộc họp ngày mai đổi sang mấy giờ?",
+   "audio": "请您告诉他，明天的会改到下午三点了。",
+   "options": [
+    "3 giờ chiều",
+    "3 giờ sáng",
+    "Ngày kia"
+   ],
+   "answer": 0,
+   "explain": "改到下午三点 = đổi sang 3 giờ chiều."
+  },
+  {
+   "type": "choice",
+   "prompt": "开会 nghĩa là gì?",
+   "options": [
+    "họp",
+    "nói cho",
+    "công ty",
+    "làm phiền"
+   ],
+   "answer": 0,
+   "explain": "开会 (kāihuì): họp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nhờ thư ký bảo giám đốc gọi lại. Bạn nói gì?",
+   "options": [
+    "请他给我回个电话。",
+    "请我给他回电话。",
+    "他回电话给请我。"
+   ],
+   "answer": 0,
+   "explain": "请 + người + 给我回电话."
+  },
+  {
+   "type": "choice",
+   "prompt": "Sau khi nhờ người khác giúp, bạn nói gì cho lịch sự?",
+   "options": [
+    "麻烦您了，谢谢！",
+    "你麻烦了！",
+    "没关系！"
+   ],
+   "answer": 0,
+   "explain": "麻烦您了 = làm phiền ông/bà rồi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "记",
+     "ghi"
+    ],
+    [
+     "告诉",
+     "nói cho"
+    ],
+    [
+     "公司",
+     "công ty"
+    ],
+    [
+     "开会",
+     "họp"
+    ]
+   ],
+   "explain": "记 ghi · 告诉 nói cho · 公司 công ty · 开会 họp."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "告诉",
+    "他",
+    "我",
+    "明天",
+    "不去了"
+   ],
+   "vi": "Nhờ nói với anh ấy mai tôi không đi nữa.",
+   "explain": "请告诉 + người + nội dung."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "留言",
+   "answer": "liúyán",
+   "vi": "để lại lời nhắn",
+   "explain": "留言 đọc là liúyán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，张经理在开会，您要留言吗？",
+   "pinyin": "Duìbuqǐ, Zhāng jīnglǐ zài kāihuì, nín yào liúyán ma?",
+   "vi": "Xin lỗi, giám đốc Trương đang họp, anh có muốn để lại lời nhắn không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的。我叫大卫，是他的朋友。请您告诉他，明天的会改到下午三点了。",
+   "pinyin": "Hǎo de. Wǒ jiào Dàwèi, shì tā de péngyou. Qǐng nín gàosu tā, míngtiān de huì gǎi dào xiàwǔ sān diǎn le.",
+   "vi": "Vâng. Tôi tên Đại Vệ, là bạn anh ấy. Nhờ chị nói với anh ấy, cuộc họp ngày mai chuyển sang ba giờ chiều."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请他开完会给我回个电话。我的号码是一三九一二三四五六七八。",
+   "pinyin": "Qǐng tā kāi wán huì gěi wǒ huí ge diànhuà. Wǒ de hàomǎ shì yāo sān jiǔ yāo èr sān sì wǔ liù qī bā.",
+   "vi": "Nhờ anh ấy họp xong gọi lại cho tôi. Số của tôi là 139-1234-5678."
+  }
+ ]
+}

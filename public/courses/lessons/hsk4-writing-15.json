@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-15",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 15,
+ "title": "Viết câu 被 nâng cao",
+ "desc": "Viết câu bị động 被 có hoặc không có người thực hiện, với bổ ngữ, phủ định, và cách dùng 让/叫 trong khẩu ngữ.",
+ "grammar": "被",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "\"被\"字句常常表示不好的事情，比如东西被偷了、人被批评了。",
+   "pinyin": "\"Bèi\" zì jù chángcháng biǎoshì bù hǎo de shìqing, bǐrú dōngxi bèi tōu le, rén bèi pīpíng le.",
+   "vi": "Câu chữ \"被\" thường diễn tả việc không hay, như đồ bị trộm, người bị phê bình."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "结构是\"东西 + 被 + 人 + 动词 + 其他\"，对吗？",
+   "pinyin": "Jiégòu shì \"dōngxi + bèi + rén + dòngcí + qítā\", duì ma?",
+   "vi": "Cấu trúc là \"vật + 被 + người + động từ + thành phần khác\", đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。如果不知道是谁做的，\"被\"后面的人可以不说：我的自行车被偷了。",
+   "pinyin": "Duì. Rúguǒ bù zhīdào shì shéi zuò de, \"bèi\" hòumiàn de rén kěyǐ bù shuō: Wǒ de zìxíngchē bèi tōu le.",
+   "vi": "Đúng. Nếu không biết ai làm, có thể không nói người sau \"被\": Xe đạp của tôi bị trộm rồi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "口语里也可以用\"让\"和\"叫\"吧？",
+   "pinyin": "Kǒuyǔ li yě kěyǐ yòng \"ràng\" hé \"jiào\" ba?",
+   "vi": "Trong khẩu ngữ cũng dùng \"让\" và \"叫\" được chứ ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以，但是用\"让、叫\"的时候，后面的人一定要说出来：\"蛋糕让弟弟吃完了。\"",
+   "pinyin": "Kěyǐ, dànshì yòng \"ràng, jiào\" de shíhou, hòumiàn de rén yídìng yào shuō chūlái: \"Dàngāo ràng dìdi chī wán le.\"",
+   "vi": "Được, nhưng khi dùng \"让, 叫\", người phía sau nhất định phải nói ra: \"Bánh bị em trai ăn hết rồi.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "否定也放在\"被\"前面：\"我的护照没被拿走。\"",
+   "pinyin": "Fǒudìng yě fàng zài \"bèi\" qiánmiàn: \"Wǒ de hùzhào méi bèi ná zǒu.\"",
+   "vi": "Phủ định cũng đặt trước \"被\": \"Hộ chiếu của tôi không bị lấy mất.\""
+  }
+ ],
+ "lecture": [
+  "Cấu trúc: O + 被 + (S) + V + bổ ngữ / 了.",
+  "被 có thể lược người thực hiện; 让/叫 thì không được lược.",
+  "Phủ định và phó từ thời gian (没, 已经, 又) đứng trước 被.",
+  "Thường diễn tả việc bất lợi; văn viết trang trọng dùng 被 nhiều hơn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bị động lược người",
+   "formula": "O + 被 + V + 了",
+   "examples": [
+    {
+     "hanzi": "我的自行车被偷了。",
+     "pinyin": "Wǒ de zìxíngchē bèi tōu le.",
+     "vi": "Xe đạp của tôi bị trộm rồi."
+    }
+   ]
+  },
+  {
+   "title": "Bị động khẩu ngữ",
+   "formula": "O + 让 / 叫 + người + V + 了",
+   "examples": [
+    {
+     "hanzi": "蛋糕让弟弟吃完了。",
+     "pinyin": "Dàngāo ràng dìdi chī wán le.",
+     "vi": "Bánh bị em trai ăn hết rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: \"我的钱包被了偷\" ✗ → \"我的钱包被偷了\" ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "偷",
+   "pinyin": "tōu",
+   "hanViet": "thâu",
+   "pos": "Động từ",
+   "vi": "trộm",
+   "example": {
+    "hanzi": "被偷了",
+    "pinyin": "bèi tōu le",
+    "vi": "bị trộm"
+   }
+  },
+  {
+   "hanzi": "批评",
+   "pinyin": "pīpíng",
+   "hanViet": "phê bình",
+   "pos": "Động từ",
+   "vi": "phê bình",
+   "example": {
+    "hanzi": "被老师批评",
+    "pinyin": "bèi lǎoshī pīpíng",
+    "vi": "bị thầy phê bình"
+   }
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "hanViet": "tự hành xa",
+   "pos": "Danh từ",
+   "vi": "xe đạp",
+   "example": {
+    "hanzi": "骑自行车",
+    "pinyin": "qí zìxíngchē",
+    "vi": "đi xe đạp"
+   }
+  },
+  {
+   "hanzi": "护照",
+   "pinyin": "hùzhào",
+   "hanViet": "hộ chiếu",
+   "pos": "Danh từ",
+   "vi": "hộ chiếu",
+   "example": {
+    "hanzi": "拿护照",
+    "pinyin": "ná hùzhào",
+    "vi": "cầm hộ chiếu"
+   }
+  },
+  {
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "hanViet": "đản cao",
+   "pos": "Danh từ",
+   "vi": "bánh ngọt",
+   "example": {
+    "hanzi": "生日蛋糕",
+    "pinyin": "shēngrì dàngāo",
+    "vi": "bánh sinh nhật"
+   }
+  },
+  {
+   "hanzi": "拿走",
+   "pinyin": "ná zǒu",
+   "hanViet": "nã tẩu",
+   "pos": "Động từ",
+   "vi": "lấy đi",
+   "example": {
+    "hanzi": "被拿走了",
+    "pinyin": "bèi ná zǒu le",
+    "vi": "bị lấy đi"
+   }
+  },
+  {
+   "hanzi": "口语",
+   "pinyin": "kǒuyǔ",
+   "hanViet": "khẩu ngữ",
+   "pos": "Danh từ",
+   "vi": "khẩu ngữ",
+   "example": {
+    "hanzi": "口语里",
+    "pinyin": "kǒuyǔ li",
+    "vi": "trong khẩu ngữ"
+   }
+  },
+  {
+   "hanzi": "结构",
+   "pinyin": "jiégòu",
+   "hanViet": "kết cấu",
+   "pos": "Danh từ",
+   "vi": "cấu trúc",
+   "example": {
+    "hanzi": "句子结构",
+    "pinyin": "jùzi jiégòu",
+    "vi": "cấu trúc câu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "护照 nghĩa là gì?",
+   "options": [
+    "hộ chiếu",
+    "cấu trúc",
+    "khẩu ngữ",
+    "trộm"
+   ],
+   "answer": 0,
+   "explain": "护照 (hùzhào): hộ chiếu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我的钱包被偷了。",
+    "我的钱包被了偷。",
+    "被我的钱包偷了。"
+   ],
+   "answer": 0,
+   "explain": "O + 被 + V + 了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào SAI?",
+   "options": [
+    "蛋糕让吃完了。",
+    "蛋糕让弟弟吃完了。",
+    "蛋糕被吃完了。"
+   ],
+   "answer": 0,
+   "explain": "让 phải có người thực hiện."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "口语",
+     "khẩu ngữ"
+    ],
+    [
+     "自行车",
+     "xe đạp"
+    ],
+    [
+     "拿走",
+     "lấy đi"
+    ],
+    [
+     "偷",
+     "trộm"
+    ]
+   ],
+   "explain": "口语 khẩu ngữ · 自行车 xe đạp · 拿走 lấy đi · 偷 trộm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我的护照没被拿走。",
+    "我的护照被没拿走。",
+    "我的护照被拿走没。"
+   ],
+   "answer": 0,
+   "explain": "没 trước 被."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他上课迟到，",
+   "after": "老师批评了。",
+   "options": [
+    "被",
+    "把",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy đi học muộn, bị thầy phê bình.",
+   "explain": "被 + người + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我的自行车",
+    "昨天",
+    "被",
+    "偷了"
+   ],
+   "vi": "Xe đạp của tôi bị trộm hôm qua.",
+   "explain": "O + 被 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "护照",
+   "answer": "hùzhào",
+   "vi": "hộ chiếu",
+   "explain": "护照 đọc là hùzhào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "批评",
+   "answer": "pīpíng",
+   "vi": "phê bình",
+   "explain": "批评 đọc là pīpíng."
+  }
+ ]
+}

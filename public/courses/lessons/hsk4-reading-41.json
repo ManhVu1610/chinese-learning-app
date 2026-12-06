@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-41",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 41,
+ "title": "Tản văn: con đường đến trường",
+ "desc": "Đọc tản văn về con đường đến trường thời thơ ấu và những người bạn đồng hành.",
+ "grammar": "上学路",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "sw": {
+   "name": "散文",
+   "hanViet": "Tản văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sw",
+   "hanzi": "小时候，我家离学校有五公里，中间要翻过一座小山，过一条小河。",
+   "pinyin": "Xiǎo shíhou, wǒ jiā lí xuéxiào yǒu wǔ gōnglǐ, zhōngjiān yào fān guò yí zuò xiǎo shān, guò yì tiáo xiǎo hé.",
+   "vi": "Hồi nhỏ nhà tôi cách trường năm cây số, giữa đường phải vượt một ngọn đồi nhỏ, qua một con suối."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "每天天还没亮，我就和村里的几个小伙伴一起出发了。",
+   "pinyin": "Měi tiān tiān hái méi liàng, wǒ jiù hé cūn li de jǐ ge xiǎo huǒbàn yìqǐ chūfā le.",
+   "vi": "Mỗi ngày trời còn chưa sáng, tôi đã cùng mấy đứa bạn trong làng lên đường."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "春天，我们一边走一边摘路边的野花；夏天，我们在小河里抓小鱼，常常因此迟到。",
+   "pinyin": "Chūntiān, wǒmen yìbiān zǒu yìbiān zhāi lù biān de yěhuā; xiàtiān, wǒmen zài xiǎo hé li zhuā xiǎo yú, chángcháng yīncǐ chídào.",
+   "vi": "Mùa xuân, chúng tôi vừa đi vừa hái hoa dại ven đường; mùa hè, bắt cá con dưới suối, thường vì thế mà đến muộn."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "冬天最难熬。风像刀子一样刮在脸上，手冻得连笔都拿不住。",
+   "pinyin": "Dōngtiān zuì nán áo. Fēng xiàng dāozi yíyàng guā zài liǎn shang, shǒu dòng de lián bǐ dōu ná bu zhù.",
+   "vi": "Mùa đông khó chịu nhất. Gió quất vào mặt như dao, tay lạnh cóng đến cầm bút cũng không nổi."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "有一次下大雪，河上的小桥被冲坏了。大哥哥阿明二话没说，把我们一个一个背过了河。",
+   "pinyin": "Yǒu yí cì xià dà xuě, hé shang de xiǎo qiáo bèi chōng huài le. Dà gēge Āmíng èr huà méi shuō, bǎ wǒmen yí ge yí ge bēi guò le hé.",
+   "vi": "Có lần tuyết lớn, cây cầu nhỏ trên suối bị cuốn hỏng. Anh A Minh lớn nhất chẳng nói hai lời, cõng từng đứa chúng tôi qua suối."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "那天他的鞋全湿了，脚冻得通红，却一直笑着说\"不冷不冷\"。",
+   "pinyin": "Nà tiān tā de xié quán shī le, jiǎo dòng de tōnghóng, què yìzhí xiào zhe shuō \"bù lěng bù lěng\".",
+   "vi": "Hôm đó giày anh ướt sũng, chân lạnh đỏ ửng, nhưng anh cứ cười nói \"không lạnh, không lạnh\"."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "现在，村里修了公路，孩子们坐校车上学，再也不用走那条山路了。",
+   "pinyin": "Xiànzài, cūn li xiū le gōnglù, háizimen zuò xiàochē shàngxué, zài yě búyòng zǒu nà tiáo shānlù le.",
+   "vi": "Bây giờ làng đã làm đường lớn, bọn trẻ đi xe buýt trường học, không phải đi con đường núi ấy nữa."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "可是我常常想念那条路，因为路上有我最快乐的童年，和最温暖的友情。",
+   "pinyin": "Kěshì wǒ chángcháng xiǎngniàn nà tiáo lù, yīnwèi lù shang yǒu wǒ zuì kuàilè de tóngnián, hé zuì wēnnuǎn de yǒuqíng.",
+   "vi": "Nhưng tôi thường nhớ con đường ấy, vì trên đường có tuổi thơ vui nhất và tình bạn ấm áp nhất của tôi."
+  }
+ ],
+ "lecture": [
+  "Tản văn theo mùa: xuân → hạ → đông → một kỷ niệm đặc biệt → hiện tại → cảm xúc.",
+  "Chi tiết nhân vật: 二话没说, 一直笑着说\"不冷不冷\".",
+  "Đối lập: con đường vất vả ↔ tuổi thơ vui vẻ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vừa … vừa …",
+   "formula": "一边 + V1 + 一边 + V2",
+   "examples": [
+    {
+     "hanzi": "他一边听音乐一边写作业。",
+     "pinyin": "Tā yìbiān tīng yīnyuè yìbiān xiě zuòyè.",
+     "vi": "Cậu ấy vừa nghe nhạc vừa làm bài tập."
+    },
+    {
+     "hanzi": "我们一边走一边聊。",
+     "pinyin": "Wǒmen yìbiān zǒu yìbiān liáo.",
+     "vi": "Chúng tôi vừa đi vừa trò chuyện."
+    }
+   ]
+  },
+  {
+   "title": "Không cần … nữa",
+   "formula": "再也不用 + V + 了",
+   "examples": [
+    {
+     "hanzi": "有了洗衣机，再也不用手洗了。",
+     "pinyin": "Yǒu le xǐyījī, zài yě búyòng shǒu xǐ le.",
+     "vi": "Có máy giặt rồi, không cần giặt tay nữa."
+    },
+    {
+     "hanzi": "搬家以后，我再也不用挤公交了。",
+     "pinyin": "Bānjiā yǐhòu, wǒ zài yě búyòng jǐ gōngjiāo le.",
+     "vi": "Chuyển nhà rồi, tôi không phải chen xe buýt nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "二话没说 = không nói hai lời (làm ngay); 难熬 = khó chịu đựng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "翻",
+   "pinyin": "fān",
+   "hanViet": "phiên",
+   "pos": "Động từ",
+   "vi": "vượt qua (núi)",
+   "example": {
+    "hanzi": "翻过一座山",
+    "pinyin": "fān guò yí zuò shān",
+    "vi": "vượt qua một ngọn núi"
+   }
+  },
+  {
+   "hanzi": "伙伴",
+   "pinyin": "huǒbàn",
+   "hanViet": "hỏa bạn",
+   "pos": "Danh từ",
+   "vi": "bạn đồng hành",
+   "example": {
+    "hanzi": "小伙伴",
+    "pinyin": "xiǎo huǒbàn",
+    "vi": "bạn nhỏ"
+   }
+  },
+  {
+   "hanzi": "摘",
+   "pinyin": "zhāi",
+   "hanViet": "trích",
+   "pos": "Động từ",
+   "vi": "hái",
+   "example": {
+    "hanzi": "摘野花",
+    "pinyin": "zhāi yěhuā",
+    "vi": "hái hoa dại"
+   }
+  },
+  {
+   "hanzi": "抓",
+   "pinyin": "zhuā",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "bắt",
+   "example": {
+    "hanzi": "抓小鱼",
+    "pinyin": "zhuā xiǎo yú",
+    "vi": "bắt cá con"
+   }
+  },
+  {
+   "hanzi": "冻",
+   "pinyin": "dòng",
+   "hanViet": "đống",
+   "pos": "Động từ",
+   "vi": "lạnh cóng",
+   "example": {
+    "hanzi": "手冻了",
+    "pinyin": "shǒu dòng le",
+    "vi": "tay cóng"
+   }
+  },
+  {
+   "hanzi": "背",
+   "pinyin": "bēi",
+   "hanViet": "bối",
+   "pos": "Động từ",
+   "vi": "cõng",
+   "example": {
+    "hanzi": "背过河",
+    "pinyin": "bēi guò hé",
+    "vi": "cõng qua sông"
+   }
+  },
+  {
+   "hanzi": "修",
+   "pinyin": "xiū",
+   "hanViet": "tu",
+   "pos": "Động từ",
+   "vi": "xây, sửa",
+   "example": {
+    "hanzi": "修公路",
+    "pinyin": "xiū gōnglù",
+    "vi": "làm đường lớn"
+   }
+  },
+  {
+   "hanzi": "友情",
+   "pinyin": "yǒuqíng",
+   "hanViet": "hữu tình",
+   "pos": "Danh từ",
+   "vi": "tình bạn",
+   "example": {
+    "hanzi": "温暖的友情",
+    "pinyin": "wēnnuǎn de yǒuqíng",
+    "vi": "tình bạn ấm áp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "背 nghĩa là gì?",
+   "options": [
+    "cõng",
+    "xây",
+    "hái",
+    "lạnh cóng"
+   ],
+   "answer": 0,
+   "explain": "背 (bēi): cõng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà tác giả cách trường bao xa?",
+   "options": [
+    "Năm km",
+    "Một km",
+    "Mười km"
+   ],
+   "answer": 0,
+   "explain": "离学校有五公里."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi cầu bị hỏng, anh A Minh đã làm gì?",
+   "options": [
+    "Cõng từng đứa qua suối",
+    "Gọi người lớn đến",
+    "Dẫn mọi người về nhà"
+   ],
+   "answer": 0,
+   "explain": "一个一个背过了河."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "背",
+     "cõng"
+    ],
+    [
+     "修",
+     "xây"
+    ],
+    [
+     "伙伴",
+     "bạn đồng hành"
+    ],
+    [
+     "友情",
+     "tình bạn"
+    ]
+   ],
+   "explain": "背 cõng · 修 xây · 伙伴 bạn đồng hành · 友情 tình bạn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "大哥哥把我们一个一个",
+   "after": "过了河。",
+   "options": [
+    "背",
+    "抓",
+    "摘"
+   ],
+   "answer": 0,
+   "vi": "Anh lớn cõng từng đứa chúng tôi qua suối.",
+   "explain": "背 + qua."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "一边听音乐",
+    "一边",
+    "写作业"
+   ],
+   "vi": "Cậu ấy vừa nghe nhạc vừa làm bài tập.",
+   "explain": "一边……一边……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "友情",
+   "answer": "yǒuqíng",
+   "vi": "tình bạn",
+   "explain": "友情 đọc là yǒuqíng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有一次下大雪，河上的小桥被冲坏了。大哥哥阿明二话没说，把我们一个一个背过了河。",
+   "pinyin": "Yǒu yí cì xià dà xuě, hé shang de xiǎo qiáo bèi chōng huài le. Dà gēge Āmíng èr huà méi shuō, bǎ wǒmen yí ge yí ge bēi guò le hé.",
+   "vi": "Có lần tuyết lớn, cây cầu nhỏ trên suối bị cuốn hỏng. Anh A Minh lớn nhất chẳng nói hai lời, cõng từng đứa chúng tôi qua suối."
+  }
+ ]
+}

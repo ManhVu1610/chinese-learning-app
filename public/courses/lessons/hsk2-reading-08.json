@@ -1,0 +1,308 @@
+{
+ "id": "hsk2-reading-08",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 8,
+ "title": "Bản tin thời tiết",
+ "desc": "Đọc bản tin thời tiết vài ngày tới và lời khuyên kèm theo.",
+ "grammar": "会……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "yb": {
+   "name": "天气预报",
+   "hanViet": "Dự báo thời tiết",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yb",
+   "hanzi": "下面是北京未来三天的天气预报。",
+   "pinyin": "Xiàmiàn shì Běijīng wèilái sān tiān de tiānqì yùbào.",
+   "vi": "Sau đây là dự báo thời tiết Bắc Kinh ba ngày tới."
+  },
+  {
+   "speaker": "yb",
+   "hanzi": "明天，星期四，晴，最高气温十八度，最低五度，有三到四级北风。",
+   "pinyin": "Míngtiān, xīngqīsì, qíng, zuì gāo qìwēn shíbā dù, zuì dī wǔ dù, yǒu sān dào sì jí běi fēng.",
+   "vi": "Ngày mai, thứ năm, nắng, nhiệt độ cao nhất 18 độ, thấp nhất 5 độ, gió bắc cấp 3 đến 4."
+  },
+  {
+   "speaker": "yb",
+   "hanzi": "后天，星期五，多云转阴，下午可能会下小雨，气温和明天差不多。",
+   "pinyin": "Hòutiān, xīngqīwǔ, duōyún zhuǎn yīn, xiàwǔ kěnéng huì xià xiǎo yǔ, qìwēn hé míngtiān chàbuduō.",
+   "vi": "Ngày kia, thứ sáu, nhiều mây chuyển âm u, chiều có thể mưa nhỏ, nhiệt độ gần như ngày mai."
+  },
+  {
+   "speaker": "yb",
+   "hanzi": "星期六，会有大风，气温会下降八到十度，最低零下三度。",
+   "pinyin": "Xīngqīliù, huì yǒu dà fēng, qìwēn huì xiàjiàng bā dào shí dù, zuì dī língxià sān dù.",
+   "vi": "Thứ bảy, sẽ có gió to, nhiệt độ sẽ giảm 8 đến 10 độ, thấp nhất âm 3 độ."
+  },
+  {
+   "speaker": "yb",
+   "hanzi": "早晚比较冷，白天和晚上温差很大。",
+   "pinyin": "Zǎowǎn bǐjiào lěng, báitiān hé wǎnshang wēnchā hěn dà.",
+   "vi": "Sáng sớm và tối khá lạnh, chênh lệch nhiệt độ ngày đêm lớn."
+  },
+  {
+   "speaker": "yb",
+   "hanzi": "请大家注意：星期五出门最好带伞。",
+   "pinyin": "Qǐng dàjiā zhùyì: xīngqīwǔ chūmén zuìhǎo dài sǎn.",
+   "vi": "Mọi người chú ý: thứ sáu ra ngoài tốt nhất mang ô."
+  },
+  {
+   "speaker": "yb",
+   "hanzi": "星期六要多穿衣服，老人和孩子最好少出门。",
+   "pinyin": "Xīngqīliù yào duō chuān yīfu, lǎorén hé háizi zuìhǎo shǎo chūmén.",
+   "vi": "Thứ bảy phải mặc thêm áo, người già và trẻ em tốt nhất hạn chế ra ngoài."
+  },
+  {
+   "speaker": "yb",
+   "hanzi": "开车的朋友请注意安全。",
+   "pinyin": "Kāichē de péngyou qǐng zhùyì ānquán.",
+   "vi": "Các bạn lái xe xin chú ý an toàn."
+  }
+ ],
+ "lecture": [
+  "Bản tin theo ngày: 明天 → 后天 → 星期六; mỗi ngày: trời, nhiệt độ cao/thấp, gió.",
+  "Từ thời tiết: 晴, 多云, 阴, 下雨, 大风; ……转…… = chuyển sang.",
+  "Dự đoán: 会 / 可能会 + V; thay đổi: 下降 (giảm), 上升 (tăng).",
+  "Lời khuyên: 最好 + V; 注意安全."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhiệt độ",
+   "formula": "最高 / 最低 + (气温) + số + 度",
+   "examples": [
+    {
+     "hanzi": "今天最高气温三十度。",
+     "pinyin": "Jīntiān zuì gāo qìwēn sānshí dù.",
+     "vi": "Hôm nay nhiệt độ cao nhất 30 độ."
+    },
+    {
+     "hanzi": "晚上最低零下两度。",
+     "pinyin": "Wǎnshang zuì dī língxià liǎng dù.",
+     "vi": "Tối thấp nhất âm hai độ."
+    }
+   ]
+  },
+  {
+   "title": "Thay đổi thời tiết",
+   "formula": "A 转 B · 气温会下降 / 上升 + số + 度",
+   "examples": [
+    {
+     "hanzi": "晴转多云。",
+     "pinyin": "Qíng zhuǎn duōyún.",
+     "vi": "Nắng chuyển nhiều mây."
+    },
+    {
+     "hanzi": "明天气温会上升五度。",
+     "pinyin": "Míngtiān qìwēn huì shàngshēng wǔ dù.",
+     "vi": "Mai nhiệt độ sẽ tăng năm độ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề đọc hay hỏi: ngày nào mưa, ngày nào lạnh nhất, nên mang gì."
+ ],
+ "vocab": [
+  {
+   "hanzi": "未来",
+   "pinyin": "wèilái",
+   "hanViet": "vị lai",
+   "pos": "Danh từ",
+   "vi": "sắp tới, tương lai",
+   "example": {
+    "hanzi": "未来三天",
+    "pinyin": "wèilái sān tiān",
+    "vi": "ba ngày tới"
+   }
+  },
+  {
+   "hanzi": "气温",
+   "pinyin": "qìwēn",
+   "hanViet": "khí ôn",
+   "pos": "Danh từ",
+   "vi": "nhiệt độ không khí",
+   "example": {
+    "hanzi": "气温很高。",
+    "pinyin": "Qìwēn hěn gāo.",
+    "vi": "Nhiệt độ rất cao."
+   }
+  },
+  {
+   "hanzi": "后天",
+   "pinyin": "hòutiān",
+   "hanViet": "hậu thiên",
+   "pos": "Danh từ",
+   "vi": "ngày kia",
+   "example": {
+    "hanzi": "后天见。",
+    "pinyin": "Hòutiān jiàn.",
+    "vi": "Ngày kia gặp."
+   }
+  },
+  {
+   "hanzi": "多云",
+   "pinyin": "duōyún",
+   "hanViet": "đa vân",
+   "pos": "Tính từ",
+   "vi": "nhiều mây",
+   "example": {
+    "hanzi": "明天多云。",
+    "pinyin": "Míngtiān duōyún.",
+    "vi": "Mai nhiều mây."
+   }
+  },
+  {
+   "hanzi": "阴",
+   "pinyin": "yīn",
+   "hanViet": "âm",
+   "pos": "Tính từ",
+   "vi": "âm u",
+   "example": {
+    "hanzi": "天阴了。",
+    "pinyin": "Tiān yīn le.",
+    "vi": "Trời âm u rồi."
+   }
+  },
+  {
+   "hanzi": "下降",
+   "pinyin": "xiàjiàng",
+   "hanViet": "hạ giáng",
+   "pos": "Động từ",
+   "vi": "giảm",
+   "example": {
+    "hanzi": "气温下降了。",
+    "pinyin": "Qìwēn xiàjiàng le.",
+    "vi": "Nhiệt độ giảm rồi."
+   }
+  },
+  {
+   "hanzi": "比较",
+   "pinyin": "bǐjiào",
+   "hanViet": "tỷ giảo",
+   "pos": "Phó từ",
+   "vi": "khá, tương đối",
+   "example": {
+    "hanzi": "比较冷",
+    "pinyin": "bǐjiào lěng",
+    "vi": "khá lạnh"
+   }
+  },
+  {
+   "hanzi": "安全",
+   "pinyin": "ānquán",
+   "hanViet": "an toàn",
+   "pos": "Tính từ",
+   "vi": "an toàn",
+   "example": {
+    "hanzi": "注意安全",
+    "pinyin": "zhùyì ānquán",
+    "vi": "chú ý an toàn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thứ sáu thời tiết thế nào?",
+   "audio": "后天，星期五，多云转阴，下午可能会下小雨",
+   "options": [
+    "Âm u, chiều có thể mưa nhỏ",
+    "Nắng to",
+    "Có tuyết"
+   ],
+   "answer": 0,
+   "explain": "多云转阴，可能会下小雨."
+  },
+  {
+   "type": "choice",
+   "prompt": "比较 nghĩa là gì?",
+   "options": [
+    "giảm",
+    "âm u",
+    "an toàn",
+    "khá"
+   ],
+   "answer": 3,
+   "explain": "比较 (bǐjiào): khá, tương đối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày nào lạnh nhất trong ba ngày?",
+   "options": [
+    "Thứ bảy",
+    "Thứ năm",
+    "Thứ sáu"
+   ],
+   "answer": 0,
+   "explain": "星期六……最低零下三度."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bản tin khuyên thứ sáu nên làm gì?",
+   "options": [
+    "Mang ô khi ra ngoài",
+    "Không lái xe",
+    "Ở nhà cả ngày"
+   ],
+   "answer": 0,
+   "explain": "星期五出门最好带伞."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "气温",
+     "nhiệt độ không khí"
+    ],
+    [
+     "阴",
+     "âm u"
+    ],
+    [
+     "后天",
+     "ngày kia"
+    ],
+    [
+     "未来",
+     "sắp tới"
+    ]
+   ],
+   "explain": "气温 nhiệt độ không khí · 阴 âm u · 后天 ngày kia · 未来 sắp tới."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "气温",
+    "会",
+    "上升",
+    "五度"
+   ],
+   "vi": "Mai nhiệt độ sẽ tăng năm độ.",
+   "explain": "气温会上升 + số độ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "多云",
+   "answer": "duōyún",
+   "vi": "nhiều mây",
+   "explain": "多云 đọc là duōyún."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "明天，星期四，晴，最高气温十八度，最低五度，有三到四级北风。",
+   "pinyin": "Míngtiān, xīngqīsì, qíng, zuì gāo qìwēn shíbā dù, zuì dī wǔ dù, yǒu sān dào sì jí běi fēng.",
+   "vi": "Ngày mai, thứ năm, nắng, nhiệt độ cao nhất 18 độ, thấp nhất 5 độ, gió bắc cấp 3 đến 4."
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-32",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 32,
+ "title": "Nhà hàng gần trường",
+ "desc": "Đọc lời giới thiệu một quán ăn gần trường.",
+ "grammar": "饭馆",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "学校南边有一个小饭馆，叫“好味道”。",
+   "pinyin": "Xuéxiào nánbian yǒu yí ge xiǎo fànguǎn, jiào “Hǎo Wèidao”.",
+   "vi": "Phía nam trường có một quán nhỏ tên \"Hảo Vị Đạo\"."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "饭馆早上七点开门，晚上十点关门。",
+   "pinyin": "Fànguǎn zǎoshang qī diǎn kāi mén, wǎnshang shí diǎn guān mén.",
+   "vi": "Quán mở cửa bảy giờ sáng, đóng cửa mười giờ tối."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "这里的饺子和面条最有名。",
+   "pinyin": "Zhèlǐ de jiǎozi hé miàntiáo zuì yǒumíng.",
+   "vi": "Sủi cảo và mì ở đây nổi tiếng nhất."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "一碗牛肉面十五块，一盘饺子十二块。",
+   "pinyin": "Yì wǎn niúròu miàn shíwǔ kuài, yì pán jiǎozi shí'èr kuài.",
+   "vi": "Một bát mì bò mười lăm tệ, một đĩa sủi cảo mười hai tệ."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "老板很热情，常常跟学生聊天儿。",
+   "pinyin": "Lǎobǎn hěn rèqíng, chángcháng gēn xuésheng liáotiānr.",
+   "vi": "Ông chủ rất nhiệt tình, thường trò chuyện với sinh viên."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "中午人很多，你最好早点儿去。",
+   "pinyin": "Zhōngwǔ rén hěn duō, nǐ zuìhǎo zǎo diǎnr qù.",
+   "vi": "Buổi trưa rất đông, bạn tốt nhất nên đi sớm một chút."
+  }
+ ],
+ "lecture": [
+  "Bài khóa giống một bài review quán ăn: vị trí, giờ mở, món nổi tiếng, giá, lời khuyên.",
+  "最有名 = nổi tiếng nhất; 最好 + V = tốt nhất nên…",
+  "Lượng từ đồ ăn: 碗 (bát), 盘 (đĩa)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời khuyên",
+   "formula": "你最好 + V",
+   "examples": [
+    {
+     "hanzi": "你最好早点儿睡觉。",
+     "pinyin": "Nǐ zuìhǎo zǎo diǎnr shuìjiào.",
+     "vi": "Bạn tốt nhất nên ngủ sớm một chút."
+    }
+   ]
+  },
+  {
+   "title": "Giờ mở / đóng cửa",
+   "formula": "giờ + 开门 / 关门",
+   "examples": [
+    {
+     "hanzi": "商店九点开门。",
+     "pinyin": "Shāngdiàn jiǔ diǎn kāi mén.",
+     "vi": "Cửa hàng chín giờ mở cửa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "跟 + người + 聊天儿 = trò chuyện với ai."
+ ],
+ "vocab": [
+  {
+   "hanzi": "南边",
+   "pinyin": "nánbian",
+   "hanViet": "nam biên",
+   "pos": "Danh từ",
+   "vi": "phía nam",
+   "example": {
+    "hanzi": "学校南边",
+    "pinyin": "xuéxiào nánbian",
+    "vi": "phía nam trường"
+   }
+  },
+  {
+   "hanzi": "开门",
+   "pinyin": "kāi mén",
+   "hanViet": "khai môn",
+   "pos": "Động từ",
+   "vi": "mở cửa",
+   "example": {
+    "hanzi": "几点开门？",
+    "pinyin": "Jǐ diǎn kāi mén?",
+    "vi": "Mấy giờ mở cửa?"
+   }
+  },
+  {
+   "hanzi": "关门",
+   "pinyin": "guān mén",
+   "hanViet": "quan môn",
+   "pos": "Động từ",
+   "vi": "đóng cửa",
+   "example": {
+    "hanzi": "十点关门",
+    "pinyin": "shí diǎn guān mén",
+    "vi": "mười giờ đóng cửa"
+   }
+  },
+  {
+   "hanzi": "有名",
+   "pinyin": "yǒumíng",
+   "hanViet": "hữu danh",
+   "pos": "Tính từ",
+   "vi": "nổi tiếng",
+   "example": {
+    "hanzi": "最有名",
+    "pinyin": "zuì yǒumíng",
+    "vi": "nổi tiếng nhất"
+   }
+  },
+  {
+   "hanzi": "盘",
+   "pinyin": "pán",
+   "hanViet": "bàn",
+   "pos": "Lượng từ",
+   "vi": "đĩa",
+   "example": {
+    "hanzi": "一盘饺子",
+    "pinyin": "yì pán jiǎozi",
+    "vi": "một đĩa sủi cảo"
+   }
+  },
+  {
+   "hanzi": "老板",
+   "pinyin": "lǎobǎn",
+   "hanViet": "lão bản",
+   "pos": "Danh từ",
+   "vi": "ông chủ",
+   "example": {
+    "hanzi": "饭馆老板",
+    "pinyin": "fànguǎn lǎobǎn",
+    "vi": "chủ quán"
+   }
+  },
+  {
+   "hanzi": "热情",
+   "pinyin": "rèqíng",
+   "hanViet": "nhiệt tình",
+   "pos": "Tính từ",
+   "vi": "nhiệt tình",
+   "example": {
+    "hanzi": "很热情",
+    "pinyin": "hěn rèqíng",
+    "vi": "rất nhiệt tình"
+   }
+  },
+  {
+   "hanzi": "最好",
+   "pinyin": "zuìhǎo",
+   "hanViet": "tối hảo",
+   "pos": "Phó từ",
+   "vi": "tốt nhất nên",
+   "example": {
+    "hanzi": "你最好去",
+    "pinyin": "nǐ zuìhǎo qù",
+    "vi": "bạn tốt nhất nên đi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: quán đóng cửa lúc mấy giờ?",
+   "audio": "饭馆早上七点开门，晚上十点关门。",
+   "options": [
+    "7 giờ tối",
+    "10 giờ tối",
+    "12 giờ đêm"
+   ],
+   "answer": 1,
+   "explain": "晚上十点关门."
+  },
+  {
+   "type": "choice",
+   "prompt": "开门 nghĩa là gì?",
+   "options": [
+    "ông chủ",
+    "đóng cửa",
+    "phía nam",
+    "mở cửa"
+   ],
+   "answer": 3,
+   "explain": "开门 (kāi mén): mở cửa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, một bát mì bò giá bao nhiêu?",
+   "options": [
+    "12 tệ",
+    "15 tệ",
+    "50 tệ"
+   ],
+   "answer": 1,
+   "explain": "一碗牛肉面十五块."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tác giả khuyên gì?",
+   "options": [
+    "Đi sớm vì trưa đông",
+    "Đừng ăn sủi cảo",
+    "Gọi điện đặt bàn"
+   ],
+   "answer": 0,
+   "explain": "中午人很多，你最好早点儿去."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "关门",
+     "đóng cửa"
+    ],
+    [
+     "最好",
+     "tốt nhất nên"
+    ],
+    [
+     "南边",
+     "phía nam"
+    ],
+    [
+     "热情",
+     "nhiệt tình"
+    ]
+   ],
+   "explain": "关门 đóng cửa · 最好 tốt nhất nên · 南边 phía nam · 热情 nhiệt tình."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "最好",
+    "早点儿",
+    "睡觉"
+   ],
+   "vi": "Bạn tốt nhất nên ngủ sớm một chút.",
+   "explain": "你最好 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "开门",
+   "answer": "kāi mén",
+   "vi": "mở cửa",
+   "explain": "开门 đọc là kāi mén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "学校南边有一个小饭馆，叫“好味道”。",
+   "pinyin": "Xuéxiào nánbian yǒu yí ge xiǎo fànguǎn, jiào “Hǎo Wèidao”.",
+   "vi": "Phía nam trường có một quán nhỏ tên \"Hảo Vị Đạo\"."
+  }
+ ]
+}

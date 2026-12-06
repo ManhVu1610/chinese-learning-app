@@ -1,0 +1,312 @@
+{
+ "id": "hsk2-reading-04",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 4,
+ "title": "Tin nhắn hẹn gặp",
+ "desc": "Đọc chuỗi tin nhắn WeChat: hẹn, đổi giờ, đổi chỗ và xác nhận.",
+ "grammar": "……见",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，明天下午三点在学校门口见，一起去买书，好吗？",
+   "pinyin": "Dàwèi, míngtiān xiàwǔ sān diǎn zài xuéxiào ménkǒu jiàn, yìqǐ qù mǎi shū, hǎo ma?",
+   "vi": "Đại Vệ, ba giờ chiều mai gặp ở cổng trường, cùng đi mua sách nhé?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的！不过我两点半才下课，三点可能来不及。三点半行吗？",
+   "pinyin": "Hǎo de! Búguò wǒ liǎng diǎn bàn cái xiàkè, sān diǎn kěnéng lái bu jí. Sān diǎn bàn xíng ma?",
+   "vi": "Được! Nhưng hai rưỡi mình mới tan học, ba giờ e không kịp. Ba rưỡi được không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "行。那我们直接在书店见吧，书店在地铁站旁边。",
+   "pinyin": "Xíng. Nà wǒmen zhíjiē zài shūdiàn jiàn ba, shūdiàn zài dìtiězhàn pángbiān.",
+   "vi": "Được. Vậy mình gặp thẳng ở hiệu sách nhé, hiệu sách cạnh ga tàu điện ngầm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "是新开的那家吗？",
+   "pinyin": "Shì xīn kāi de nà jiā ma?",
+   "vi": "Có phải hiệu mới mở không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，叫\"书香\"，二楼还有咖啡馆。",
+   "pinyin": "Duì, jiào \"Shūxiāng\", èr lóu hái yǒu kāfēiguǎn.",
+   "vi": "Đúng, tên là \"Thư Hương\", tầng hai còn có quán cà phê."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好了，买完书我们可以去喝杯咖啡。",
+   "pinyin": "Tài hǎo le, mǎi wán shū wǒmen kěyǐ qù hē bēi kāfēi.",
+   "vi": "Tuyệt quá, mua sách xong mình có thể đi uống cà phê."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好主意！我请你。",
+   "pinyin": "Hǎo zhǔyi! Wǒ qǐng nǐ.",
+   "vi": "Ý hay! Mình mời."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那明天三点半书店见，不见不散！",
+   "pinyin": "Nà míngtiān sān diǎn bàn shūdiàn jiàn, bú jiàn bú sàn!",
+   "vi": "Vậy ba rưỡi mai gặp ở hiệu sách, không gặp không về!"
+  }
+ ],
+ "lecture": [
+  "Tin nhắn ngắn, hay lược chủ ngữ và dùng 吧, 吗 cuối câu.",
+  "Theo dõi thay đổi: giờ hẹn 3:00 → 3:30; địa điểm cổng trường → hiệu sách.",
+  "来不及 = không kịp; 来得及 = kịp.",
+  "才 + V: muộn hơn mong đợi (两点半才下课)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đổi giờ hẹn",
+   "formula": "……可能来不及，+ giờ mới + 行吗？",
+   "examples": [
+    {
+     "hanzi": "七点来不及，八点行吗？",
+     "pinyin": "Qī diǎn lái bu jí, bā diǎn xíng ma?",
+     "vi": "Bảy giờ không kịp, tám giờ được không?"
+    },
+    {
+     "hanzi": "我可能晚一点儿到。",
+     "pinyin": "Wǒ kěnéng wǎn yìdiǎnr dào.",
+     "vi": "Tôi có thể đến muộn một chút."
+    }
+   ]
+  },
+  {
+   "title": "Chốt hẹn",
+   "formula": "thời gian + nơi + 见",
+   "examples": [
+    {
+     "hanzi": "明天十点公园见。",
+     "pinyin": "Míngtiān shí diǎn gōngyuán jiàn.",
+     "vi": "Mười giờ mai gặp ở công viên."
+    },
+    {
+     "hanzi": "周六晚上饭馆见。",
+     "pinyin": "Zhōuliù wǎnshang fànguǎn jiàn.",
+     "vi": "Tối thứ bảy gặp ở quán ăn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu hỏi đọc tin nhắn thường hỏi thông tin CUỐI CÙNG đã chốt, không phải đề xuất đầu tiên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cổng",
+   "example": {
+    "hanzi": "学校门口",
+    "pinyin": "xuéxiào ménkǒu",
+    "vi": "cổng trường"
+   }
+  },
+  {
+   "hanzi": "下课",
+   "pinyin": "xiàkè",
+   "hanViet": "hạ khóa",
+   "pos": "Động từ",
+   "vi": "tan học",
+   "example": {
+    "hanzi": "几点下课？",
+    "pinyin": "Jǐ diǎn xiàkè?",
+    "vi": "Mấy giờ tan học?"
+   }
+  },
+  {
+   "hanzi": "来不及",
+   "pinyin": "lái bu jí",
+   "hanViet": "lai bất cập",
+   "pos": "Động từ",
+   "vi": "không kịp",
+   "example": {
+    "hanzi": "快走，来不及了！",
+    "pinyin": "Kuài zǒu, lái bu jí le!",
+    "vi": "Đi nhanh, không kịp rồi!"
+   }
+  },
+  {
+   "hanzi": "直接",
+   "pinyin": "zhíjiē",
+   "hanViet": "trực tiếp",
+   "pos": "Tính từ",
+   "vi": "thẳng, trực tiếp",
+   "example": {
+    "hanzi": "直接去吧。",
+    "pinyin": "Zhíjiē qù ba.",
+    "vi": "Đi thẳng tới luôn."
+   }
+  },
+  {
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "hanViet": "thư điếm",
+   "pos": "Danh từ",
+   "vi": "hiệu sách",
+   "example": {
+    "hanzi": "新开的书店",
+    "pinyin": "xīn kāi de shūdiàn",
+    "vi": "hiệu sách mới mở"
+   }
+  },
+  {
+   "hanzi": "楼",
+   "pinyin": "lóu",
+   "hanViet": "lâu",
+   "pos": "Danh từ",
+   "vi": "tầng",
+   "example": {
+    "hanzi": "二楼",
+    "pinyin": "èr lóu",
+    "vi": "tầng hai"
+   }
+  },
+  {
+   "hanzi": "咖啡馆",
+   "pinyin": "kāfēiguǎn",
+   "hanViet": "già phê quán",
+   "pos": "Danh từ",
+   "vi": "quán cà phê",
+   "example": {
+    "hanzi": "去咖啡馆",
+    "pinyin": "qù kāfēiguǎn",
+    "vi": "đi quán cà phê"
+   }
+  },
+  {
+   "hanzi": "不见不散",
+   "pinyin": "bú jiàn bú sàn",
+   "hanViet": "bất kiến bất tán",
+   "pos": "Cụm từ",
+   "vi": "không gặp không về",
+   "example": {
+    "hanzi": "不见不散！",
+    "pinyin": "Bú jiàn bú sàn!",
+    "vi": "Không gặp không về!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Đại Vệ muốn đổi giờ?",
+   "audio": "不过我两点半才下课，三点可能来不及。",
+   "options": [
+    "2:30 mới tan học",
+    "Phải đi làm",
+    "Bị ốm"
+   ],
+   "answer": 0,
+   "explain": "两点半才下课."
+  },
+  {
+   "type": "choice",
+   "prompt": "咖啡馆 nghĩa là gì?",
+   "options": [
+    "thẳng",
+    "hiệu sách",
+    "quán cà phê",
+    "không kịp"
+   ],
+   "answer": 2,
+   "explain": "咖啡馆 (kāfēiguǎn): quán cà phê."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối cùng hai người hẹn gặp mấy giờ, ở đâu?",
+   "options": [
+    "3:30, ở hiệu sách",
+    "3:00, cổng trường",
+    "3:30, cổng trường"
+   ],
+   "answer": 0,
+   "explain": "三点半书店见."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tầng hai hiệu sách có gì?",
+   "options": [
+    "Quán cà phê",
+    "Rạp phim",
+    "Thư viện"
+   ],
+   "answer": 0,
+   "explain": "二楼还有咖啡馆."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "门口",
+     "cổng"
+    ],
+    [
+     "下课",
+     "tan học"
+    ],
+    [
+     "不见不散",
+     "không gặp không về"
+    ],
+    [
+     "楼",
+     "tầng"
+    ]
+   ],
+   "explain": "门口 cổng · 下课 tan học · 不见不散 không gặp không về · 楼 tầng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "十点",
+    "公园",
+    "见"
+   ],
+   "vi": "Mười giờ mai gặp ở công viên.",
+   "explain": "Thời gian + nơi + 见."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "门口",
+   "answer": "ménkǒu",
+   "vi": "cổng",
+   "explain": "门口 đọc là ménkǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的！不过我两点半才下课，三点可能来不及。三点半行吗？",
+   "pinyin": "Hǎo de! Búguò wǒ liǎng diǎn bàn cái xiàkè, sān diǎn kěnéng lái bu jí. Sān diǎn bàn xíng ma?",
+   "vi": "Được! Nhưng hai rưỡi mình mới tan học, ba giờ e không kịp. Ba rưỡi được không?"
+  }
+ ]
+}

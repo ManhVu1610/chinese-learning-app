@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-24",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 24,
+ "title": "Nói sở thích",
+ "desc": "Hỏi và kể sở thích, việc thích làm.",
+ "grammar": "喜欢 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你喜欢做什么？",
+   "pinyin": "Xiǎo Lán, nǐ xǐhuan zuò shénme?",
+   "vi": "Tiểu Lan, bạn thích làm gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我喜欢看书，也喜欢听音乐。",
+   "pinyin": "Wǒ xǐhuan kàn shū, yě xǐhuan tīng yīnyuè.",
+   "vi": "Mình thích đọc sách, cũng thích nghe nhạc."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你喜欢看电影吗？",
+   "pinyin": "Nǐ xǐhuan kàn diànyǐng ma?",
+   "vi": "Bạn thích xem phim không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "很喜欢！你呢？",
+   "pinyin": "Hěn xǐhuan! Nǐ ne?",
+   "vi": "Rất thích! Còn bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我不太喜欢看电影，我喜欢踢足球。",
+   "pinyin": "Wǒ bú tài xǐhuan kàn diànyǐng, wǒ xǐhuan tī zúqiú.",
+   "vi": "Mình không thích xem phim lắm, mình thích đá bóng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "周末我们一起去看足球比赛吧！",
+   "pinyin": "Zhōumò wǒmen yìqǐ qù kàn zúqiú bǐsài ba!",
+   "vi": "Cuối tuần mình cùng đi xem trận bóng nhé!"
+  }
+ ],
+ "lecture": [
+  "喜欢 + V = thích làm gì: 喜欢看书.",
+  "Mức độ: 很喜欢 (rất thích), 不太喜欢 (không thích lắm), 不喜欢 (không thích).",
+  "Hỏi lại: 你呢？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói sở thích",
+   "formula": "S + 喜欢 + V + O",
+   "examples": [
+    {
+     "hanzi": "我喜欢听音乐。",
+     "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+     "vi": "Tôi thích nghe nhạc."
+    }
+   ]
+  },
+  {
+   "title": "Mức độ thích",
+   "formula": "很 / 不太 / 不 + 喜欢",
+   "examples": [
+    {
+     "hanzi": "我不太喜欢运动。",
+     "pinyin": "Wǒ bú tài xǐhuan yùndòng.",
+     "vi": "Tôi không thích thể thao lắm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "踢足球 (đá bóng) dùng 踢; 打篮球 (chơi bóng rổ) dùng 打."
+ ],
+ "vocab": [
+  {
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "hanViet": "hỉ hoan",
+   "pos": "Động từ",
+   "vi": "thích",
+   "example": {
+    "hanzi": "我喜欢你。",
+    "pinyin": "Wǒ xǐhuan nǐ.",
+    "vi": "Tôi thích bạn."
+   }
+  },
+  {
+   "hanzi": "看书",
+   "pinyin": "kàn shū",
+   "hanViet": "khán thư",
+   "pos": "Động từ",
+   "vi": "đọc sách",
+   "example": {
+    "hanzi": "我喜欢看书。",
+    "pinyin": "Wǒ xǐhuan kàn shū.",
+    "vi": "Tôi thích đọc sách."
+   }
+  },
+  {
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "hanViet": "thính",
+   "pos": "Động từ",
+   "vi": "nghe",
+   "example": {
+    "hanzi": "听音乐",
+    "pinyin": "tīng yīnyuè",
+    "vi": "nghe nhạc"
+   }
+  },
+  {
+   "hanzi": "音乐",
+   "pinyin": "yīnyuè",
+   "hanViet": "âm nhạc",
+   "pos": "Danh từ",
+   "vi": "âm nhạc",
+   "example": {
+    "hanzi": "这个音乐很好听。",
+    "pinyin": "Zhège yīnyuè hěn hǎotīng.",
+    "vi": "Bản nhạc này rất hay."
+   }
+  },
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "hanViet": "điện ảnh",
+   "pos": "Danh từ",
+   "vi": "phim",
+   "example": {
+    "hanzi": "看电影",
+    "pinyin": "kàn diànyǐng",
+    "vi": "xem phim"
+   }
+  },
+  {
+   "hanzi": "踢",
+   "pinyin": "tī",
+   "hanViet": "thích",
+   "pos": "Động từ",
+   "vi": "đá",
+   "example": {
+    "hanzi": "踢足球",
+    "pinyin": "tī zúqiú",
+    "vi": "đá bóng"
+   }
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "hanViet": "túc cầu",
+   "pos": "Danh từ",
+   "vi": "bóng đá",
+   "example": {
+    "hanzi": "我喜欢足球。",
+    "pinyin": "Wǒ xǐhuan zúqiú.",
+    "vi": "Tôi thích bóng đá."
+   }
+  },
+  {
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "hanViet": "tỷ tái",
+   "pos": "Danh từ",
+   "vi": "trận đấu",
+   "example": {
+    "hanzi": "今天有比赛。",
+    "pinyin": "Jīntiān yǒu bǐsài.",
+    "vi": "Hôm nay có trận đấu."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David thích làm gì?",
+   "audio": "我不太喜欢看电影，我喜欢踢足球。",
+   "options": [
+    "Xem phim",
+    "Đá bóng",
+    "Nghe nhạc"
+   ],
+   "answer": 1,
+   "explain": "踢足球 = đá bóng."
+  },
+  {
+   "type": "choice",
+   "prompt": "音乐 nghĩa là gì?",
+   "options": [
+    "đọc sách",
+    "thích",
+    "âm nhạc",
+    "trận đấu"
+   ],
+   "answer": 2,
+   "explain": "音乐 (yīnyuè): âm nhạc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mới quen muốn biết sở thích của bạn. Họ sẽ hỏi gì?",
+   "options": [
+    "你喜欢做什么？",
+    "你做什么工作？",
+    "你去哪儿？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi sở thích: 你喜欢做什么？"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi không thích thể thao lắm\" là câu nào?",
+   "options": [
+    "我很喜欢运动。",
+    "我不太喜欢运动。",
+    "我太不喜欢运动。"
+   ],
+   "answer": 1,
+   "explain": "不太 = không… lắm."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "电影",
+     "phim"
+    ],
+    [
+     "看书",
+     "đọc sách"
+    ],
+    [
+     "喜欢",
+     "thích"
+    ],
+    [
+     "听",
+     "nghe"
+    ]
+   ],
+   "explain": "电影 phim · 看书 đọc sách · 喜欢 thích · 听 nghe."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "喜欢",
+    "听",
+    "音乐"
+   ],
+   "vi": "Tôi thích nghe nhạc.",
+   "explain": "S + 喜欢 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "音乐",
+   "answer": "yīnyuè",
+   "vi": "âm nhạc",
+   "explain": "音乐 đọc là yīnyuè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我喜欢看书，也喜欢听音乐。",
+   "pinyin": "Wǒ xǐhuan kàn shū, yě xǐhuan tīng yīnyuè.",
+   "vi": "Mình thích đọc sách, cũng thích nghe nhạc."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我不太喜欢看电影，我喜欢踢足球。",
+   "pinyin": "Wǒ bú tài xǐhuan kàn diànyǐng, wǒ xǐhuan tī zúqiú.",
+   "vi": "Mình không thích xem phim lắm, mình thích đá bóng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "周末我们一起去看足球比赛吧！",
+   "pinyin": "Zhōumò wǒmen yìqǐ qù kàn zúqiú bǐsài ba!",
+   "vi": "Cuối tuần mình cùng đi xem trận bóng nhé!"
+  }
+ ]
+}

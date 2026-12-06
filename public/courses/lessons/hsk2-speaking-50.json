@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-50",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 50,
+ "title": "Ôn tổng hợp nói HSK 2",
+ "desc": "Tổng ôn kỹ năng nói HSK 2: trả lời câu hỏi cá nhân, xử lý tình huống, kể và nêu ý kiến.",
+ "grammar": "đề thi",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "考官",
+   "hanViet": "Giám khảo",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "你好，请先介绍一下你自己。",
+   "pinyin": "Nǐ hǎo, qǐng xiān jièshào yíxià nǐ zìjǐ.",
+   "vi": "Chào em, trước hết hãy giới thiệu bản thân."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老师好！我叫大卫，是英国人，今年二十三岁，在北京学了一年汉语了。",
+   "pinyin": "Lǎoshī hǎo! Wǒ jiào Dàwèi, shì Yīngguó rén, jīnnián èrshísān suì, zài Běijīng xué le yì nián Hànyǔ le.",
+   "vi": "Em chào thầy! Em tên Đại Vệ, người Anh, năm nay hai mươi ba tuổi, đã học tiếng Hán ở Bắc Kinh một năm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你平时周末喜欢做什么？",
+   "pinyin": "Nǐ píngshí zhōumò xǐhuan zuò shénme?",
+   "vi": "Cuối tuần em thường thích làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我喜欢踢足球，有时候也跟朋友去爬山。因为运动对身体好，还能认识新朋友。",
+   "pinyin": "Wǒ xǐhuan tī zúqiú, yǒushíhou yě gēn péngyou qù pá shān. Yīnwèi yùndòng duì shēntǐ hǎo, hái néng rènshi xīn péngyou.",
+   "vi": "Em thích đá bóng, đôi khi cũng đi leo núi với bạn. Vì vận động tốt cho sức khỏe, còn quen được bạn mới."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "如果你的朋友生病了，你会怎么做？",
+   "pinyin": "Rúguǒ nǐ de péngyou shēngbìng le, nǐ huì zěnme zuò?",
+   "vi": "Nếu bạn em bị ốm, em sẽ làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我会先陪他去医院，然后给他买点儿水果，告诉他多喝水，好好儿休息。",
+   "pinyin": "Wǒ huì xiān péi tā qù yīyuàn, ránhòu gěi tā mǎi diǎnr shuǐguǒ, gàosu tā duō hē shuǐ, hǎohāor xiūxi.",
+   "vi": "Em sẽ đưa bạn đi bệnh viện trước, sau đó mua ít hoa quả, dặn bạn uống nhiều nước, nghỉ ngơi cho tốt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你觉得在城市生活好还是在农村生活好？",
+   "pinyin": "Nǐ juéde zài chéngshì shēnghuó hǎo háishi zài nóngcūn shēnghuó hǎo?",
+   "vi": "Em thấy sống ở thành phố tốt hay ở nông thôn tốt?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我觉得各有好处。城市比农村方便，可是农村比城市安静，空气也更好。",
+   "pinyin": "Wǒ juéde gè yǒu hǎochu. Chéngshì bǐ nóngcūn fāngbiàn, kěshì nóngcūn bǐ chéngshì ānjìng, kōngqì yě gèng hǎo.",
+   "vi": "Em thấy mỗi nơi có cái hay. Thành phố tiện hơn nông thôn, nhưng nông thôn yên tĩnh hơn, không khí cũng tốt hơn."
+  }
+ ],
+ "lecture": [
+  "Phần 1: giới thiệu bản thân: tên, quốc tịch, tuổi, thời gian học (học + thời gian + 了).",
+  "Phần 2: trả lời câu hỏi cá nhân, thêm lý do với 因为 để câu trả lời dài hơn.",
+  "Phần 3: xử lý tình huống 如果……，你会怎么做？ → 我会先……，然后…….",
+  "Phần 4: nêu ý kiến, so sánh: 我觉得…… / A 比 B + Adj / 各有好处."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trả lời tình huống",
+   "formula": "如果……，我会 + 先 V1，然后 V2",
+   "examples": [
+    {
+     "hanzi": "如果下雨，我会在家看书。",
+     "pinyin": "Rúguǒ xià yǔ, wǒ huì zài jiā kàn shū.",
+     "vi": "Nếu mưa, tôi sẽ ở nhà đọc sách."
+    },
+    {
+     "hanzi": "我会先问问老师，然后自己再试试。",
+     "pinyin": "Wǒ huì xiān wènwen lǎoshī, ránhòu zìjǐ zài shìshi.",
+     "vi": "Tôi sẽ hỏi thầy trước, rồi tự thử lại."
+    }
+   ]
+  },
+  {
+   "title": "Nêu ý kiến cân bằng",
+   "formula": "我觉得各有好处。A 比 B……，可是 B 比 A……",
+   "examples": [
+    {
+     "hanzi": "坐地铁比坐车快，可是坐车比坐地铁舒服。",
+     "pinyin": "Zuò dìtiě bǐ zuò chē kuài, kěshì zuò chē bǐ zuò dìtiě shūfu.",
+     "vi": "Đi tàu điện ngầm nhanh hơn đi xe, nhưng đi xe thoải mái hơn."
+    },
+    {
+     "hanzi": "我觉得两个都不错。",
+     "pinyin": "Wǒ juéde liǎng ge dōu búcuò.",
+     "vi": "Tôi thấy cả hai đều khá tốt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chúc mừng bạn đã hoàn thành lộ trình Luyện nói HSK 2! Hãy luyện trả lời mỗi câu ít nhất 3 câu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "平时",
+   "pinyin": "píngshí",
+   "hanViet": "bình thời",
+   "pos": "Danh từ",
+   "vi": "ngày thường",
+   "example": {
+    "hanzi": "平时你几点睡？",
+    "pinyin": "Píngshí nǐ jǐ diǎn shuì?",
+    "vi": "Ngày thường bạn ngủ lúc mấy giờ?"
+   }
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "hanViet": "túc cầu",
+   "pos": "Danh từ",
+   "vi": "bóng đá",
+   "example": {
+    "hanzi": "踢足球",
+    "pinyin": "tī zúqiú",
+    "vi": "đá bóng"
+   }
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "hanViet": "bồi",
+   "pos": "Động từ",
+   "vi": "đi cùng",
+   "example": {
+    "hanzi": "我陪你去医院。",
+    "pinyin": "Wǒ péi nǐ qù yīyuàn.",
+    "vi": "Tôi đưa bạn đi bệnh viện."
+   }
+  },
+  {
+   "hanzi": "城市",
+   "pinyin": "chéngshì",
+   "hanViet": "thành thị",
+   "pos": "Danh từ",
+   "vi": "thành phố",
+   "example": {
+    "hanzi": "我住在城市。",
+    "pinyin": "Wǒ zhù zài chéngshì.",
+    "vi": "Tôi sống ở thành phố."
+   }
+  },
+  {
+   "hanzi": "农村",
+   "pinyin": "nóngcūn",
+   "hanViet": "nông thôn",
+   "pos": "Danh từ",
+   "vi": "nông thôn",
+   "example": {
+    "hanzi": "农村很安静。",
+    "pinyin": "Nóngcūn hěn ānjìng.",
+    "vi": "Nông thôn rất yên tĩnh."
+   }
+  },
+  {
+   "hanzi": "生活",
+   "pinyin": "shēnghuó",
+   "hanViet": "sinh hoạt",
+   "pos": "Động từ",
+   "vi": "sống, sinh hoạt",
+   "example": {
+    "hanzi": "我在北京生活。",
+    "pinyin": "Wǒ zài Běijīng shēnghuó.",
+    "vi": "Tôi sống ở Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "tiện lợi",
+   "example": {
+    "hanzi": "这儿交通很方便。",
+    "pinyin": "Zhèr jiāotōng hěn fāngbiàn.",
+    "vi": "Giao thông ở đây rất tiện."
+   }
+  },
+  {
+   "hanzi": "空气",
+   "pinyin": "kōngqì",
+   "hanViet": "không khí",
+   "pos": "Danh từ",
+   "vi": "không khí",
+   "example": {
+    "hanzi": "这里空气很好。",
+    "pinyin": "Zhèlǐ kōngqì hěn hǎo.",
+    "vi": "Không khí ở đây rất tốt."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đã học tiếng Hán bao lâu?",
+   "audio": "在北京学了一年汉语了。",
+   "options": [
+    "Một năm",
+    "Hai năm",
+    "Ba tháng"
+   ],
+   "answer": 0,
+   "explain": "学了一年汉语了 = học được một năm."
+  },
+  {
+   "type": "choice",
+   "prompt": "平时 nghĩa là gì?",
+   "options": [
+    "ngày thường",
+    "tiện lợi",
+    "đi cùng",
+    "nông thôn"
+   ],
+   "answer": 0,
+   "explain": "平时 (píngshí): ngày thường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giám khảo hỏi \"如果你的朋友生病了，你会怎么做？\". Câu trả lời nào phù hợp nhất?",
+   "options": [
+    "我会先陪他去医院，然后给他买点儿水果。",
+    "我会不知道。",
+    "我朋友很好。"
+   ],
+   "answer": 0,
+   "explain": "如果……，我会先……然后……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn nêu ý kiến cân bằng về hai lựa chọn. Câu mở đầu nào hợp?",
+   "options": [
+    "我觉得各有好处。",
+    "你说得不对。",
+    "我不知道，别问我。"
+   ],
+   "answer": 0,
+   "explain": "各有好处 = mỗi bên có cái hay."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "足球",
+     "bóng đá"
+    ],
+    [
+     "方便",
+     "tiện lợi"
+    ],
+    [
+     "生活",
+     "sống"
+    ],
+    [
+     "平时",
+     "ngày thường"
+    ]
+   ],
+   "explain": "足球 bóng đá · 方便 tiện lợi · 生活 sống · 平时 ngày thường."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "城市",
+    "比",
+    "农村",
+    "方便"
+   ],
+   "vi": "Thành phố tiện hơn nông thôn.",
+   "explain": "A 比 B + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "足球",
+   "answer": "zúqiú",
+   "vi": "bóng đá",
+   "explain": "足球 đọc là zúqiú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师好！我叫大卫，是英国人，今年二十三岁，在北京学了一年汉语了。",
+   "pinyin": "Lǎoshī hǎo! Wǒ jiào Dàwèi, shì Yīngguó rén, jīnnián èrshísān suì, zài Běijīng xué le yì nián Hànyǔ le.",
+   "vi": "Em chào thầy! Em tên Đại Vệ, người Anh, năm nay hai mươi ba tuổi, đã học tiếng Hán ở Bắc Kinh một năm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我喜欢踢足球，有时候也跟朋友去爬山。因为运动对身体好，还能认识新朋友。",
+   "pinyin": "Wǒ xǐhuan tī zúqiú, yǒushíhou yě gēn péngyou qù pá shān. Yīnwèi yùndòng duì shēntǐ hǎo, hái néng rènshi xīn péngyou.",
+   "vi": "Em thích đá bóng, đôi khi cũng đi leo núi với bạn. Vì vận động tốt cho sức khỏe, còn quen được bạn mới."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会先陪他去医院，然后给他买点儿水果，告诉他多喝水，好好儿休息。",
+   "pinyin": "Wǒ huì xiān péi tā qù yīyuàn, ránhòu gěi tā mǎi diǎnr shuǐguǒ, gàosu tā duō hē shuǐ, hǎohāor xiūxi.",
+   "vi": "Em sẽ đưa bạn đi bệnh viện trước, sau đó mua ít hoa quả, dặn bạn uống nhiều nước, nghỉ ngơi cho tốt."
+  }
+ ]
+}

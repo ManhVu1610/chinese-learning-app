@@ -1,0 +1,307 @@
+{
+ "id": "hsk2-reading-10",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 10,
+ "title": "Hướng dẫn dùng thuốc",
+ "desc": "Đọc tờ hướng dẫn thuốc: công dụng, liều dùng, lưu ý và cách bảo quản.",
+ "grammar": "一天……次",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "sm": {
+   "name": "说明书",
+   "hanViet": "Hướng dẫn",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sm",
+   "hanzi": "感冒药说明书",
+   "pinyin": "Gǎnmào yào shuōmíngshū",
+   "vi": "Hướng dẫn sử dụng thuốc cảm"
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "作用：用于感冒引起的头疼、发烧、嗓子疼、流鼻涕。",
+   "pinyin": "Zuòyòng: yòng yú gǎnmào yǐnqǐ de tóu téng, fāshāo, sǎngzi téng, liú bítì.",
+   "vi": "Công dụng: dùng cho đau đầu, sốt, đau họng, chảy nước mũi do cảm."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "用法：大人一天三次，一次两片；十二岁以下的孩子一次一片。",
+   "pinyin": "Yòngfǎ: dàrén yì tiān sān cì, yí cì liǎng piàn; shí'èr suì yǐxià de háizi yí cì yí piàn.",
+   "vi": "Cách dùng: người lớn một ngày ba lần, mỗi lần hai viên; trẻ dưới 12 tuổi mỗi lần một viên."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "饭后半小时用温水吃。",
+   "pinyin": "Fàn hòu bàn xiǎoshí yòng wēnshuǐ chī.",
+   "vi": "Uống với nước ấm sau ăn nửa tiếng."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "注意：吃药期间不能喝酒，不要开车。",
+   "pinyin": "Zhùyì: chī yào qījiān bù néng hē jiǔ, búyào kāichē.",
+   "vi": "Lưu ý: trong thời gian uống thuốc không được uống rượu, không nên lái xe."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "如果吃了三天还没有好，请去医院看医生。",
+   "pinyin": "Rúguǒ chī le sān tiān hái méiyǒu hǎo, qǐng qù yīyuàn kàn yīshēng.",
+   "vi": "Nếu uống ba ngày vẫn chưa khỏi, xin đến bệnh viện khám bác sĩ."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "三岁以下的孩子不能吃。",
+   "pinyin": "Sān suì yǐxià de háizi bù néng chī.",
+   "vi": "Trẻ dưới ba tuổi không được dùng."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "请放在孩子拿不到的地方。",
+   "pinyin": "Qǐng fàng zài háizi ná bu dào de dìfang.",
+   "vi": "Xin để ở nơi trẻ em không lấy được."
+  }
+ ],
+ "lecture": [
+  "Tờ hướng dẫn chia mục: 作用 (công dụng), 用法 (cách dùng), 注意 (lưu ý).",
+  "Liều: 一天 + số + 次，一次 + số + 片; theo tuổi: ……岁以下 / 以上.",
+  "Thời điểm: 饭前 / 饭后 + thời gian.",
+  "Cấm và khuyên: 不能 (không được), 不要 (không nên)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phạm vi tuổi",
+   "formula": "số + 岁 + 以下 / 以上 + 的 + người",
+   "examples": [
+    {
+     "hanzi": "六十岁以上的老人",
+     "pinyin": "liùshí suì yǐshàng de lǎorén",
+     "vi": "người già trên 60 tuổi"
+    },
+    {
+     "hanzi": "十八岁以下不能喝酒。",
+     "pinyin": "Shíbā suì yǐxià bù néng hē jiǔ.",
+     "vi": "Dưới 18 tuổi không được uống rượu."
+    }
+   ]
+  },
+  {
+   "title": "Điều kiện",
+   "formula": "如果 + A，(就) 请 + B",
+   "examples": [
+    {
+     "hanzi": "如果不舒服，请马上告诉医生。",
+     "pinyin": "Rúguǒ bù shūfu, qǐng mǎshàng gàosu yīshēng.",
+     "vi": "Nếu khó chịu, xin báo ngay cho bác sĩ."
+    },
+    {
+     "hanzi": "如果有问题，请给我打电话。",
+     "pinyin": "Rúguǒ yǒu wèntí, qǐng gěi wǒ dǎ diànhuà.",
+     "vi": "Nếu có vấn đề, xin gọi cho tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "拿不到 = không với lấy được (bổ ngữ khả năng)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "说明书",
+   "pinyin": "shuōmíngshū",
+   "hanViet": "thuyết minh thư",
+   "pos": "Danh từ",
+   "vi": "tờ hướng dẫn",
+   "example": {
+    "hanzi": "看说明书",
+    "pinyin": "kàn shuōmíngshū",
+    "vi": "đọc hướng dẫn"
+   }
+  },
+  {
+   "hanzi": "作用",
+   "pinyin": "zuòyòng",
+   "hanViet": "tác dụng",
+   "pos": "Danh từ",
+   "vi": "tác dụng",
+   "example": {
+    "hanzi": "有什么作用？",
+    "pinyin": "Yǒu shénme zuòyòng?",
+    "vi": "Có tác dụng gì?"
+   }
+  },
+  {
+   "hanzi": "引起",
+   "pinyin": "yǐnqǐ",
+   "hanViet": "dẫn khởi",
+   "pos": "Động từ",
+   "vi": "gây ra",
+   "example": {
+    "hanzi": "感冒引起的发烧",
+    "pinyin": "gǎnmào yǐnqǐ de fāshāo",
+    "vi": "sốt do cảm"
+   }
+  },
+  {
+   "hanzi": "用法",
+   "pinyin": "yòngfǎ",
+   "hanViet": "dụng pháp",
+   "pos": "Danh từ",
+   "vi": "cách dùng",
+   "example": {
+    "hanzi": "用法很简单。",
+    "pinyin": "Yòngfǎ hěn jiǎndān.",
+    "vi": "Cách dùng rất đơn giản."
+   }
+  },
+  {
+   "hanzi": "以下",
+   "pinyin": "yǐxià",
+   "hanViet": "dĩ hạ",
+   "pos": "Danh từ",
+   "vi": "dưới, trở xuống",
+   "example": {
+    "hanzi": "十岁以下",
+    "pinyin": "shí suì yǐxià",
+    "vi": "dưới mười tuổi"
+   }
+  },
+  {
+   "hanzi": "温水",
+   "pinyin": "wēnshuǐ",
+   "hanViet": "ôn thủy",
+   "pos": "Danh từ",
+   "vi": "nước ấm",
+   "example": {
+    "hanzi": "喝温水",
+    "pinyin": "hē wēnshuǐ",
+    "vi": "uống nước ấm"
+   }
+  },
+  {
+   "hanzi": "期间",
+   "pinyin": "qījiān",
+   "hanViet": "kỳ gian",
+   "pos": "Danh từ",
+   "vi": "trong thời gian",
+   "example": {
+    "hanzi": "吃药期间",
+    "pinyin": "chī yào qījiān",
+    "vi": "trong thời gian uống thuốc"
+   }
+  },
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "hanViet": "địa phương",
+   "pos": "Danh từ",
+   "vi": "chỗ, nơi",
+   "example": {
+    "hanzi": "放在高的地方",
+    "pinyin": "fàng zài gāo de dìfang",
+    "vi": "để ở chỗ cao"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trẻ dưới 12 tuổi mỗi lần uống mấy viên?",
+   "audio": "大人一天三次，一次两片；十二岁以下的孩子一次一片。",
+   "options": [
+    "Một viên",
+    "Hai viên",
+    "Ba viên"
+   ],
+   "answer": 0,
+   "explain": "十二岁以下的孩子一次一片."
+  },
+  {
+   "type": "choice",
+   "prompt": "地方 nghĩa là gì?",
+   "options": [
+    "tác dụng",
+    "chỗ",
+    "trong thời gian",
+    "cách dùng"
+   ],
+   "answer": 1,
+   "explain": "地方 (dìfang): chỗ, nơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Một người lớn uống thuốc này một ngày tổng cộng mấy viên?",
+   "options": [
+    "6 viên",
+    "3 viên",
+    "2 viên"
+   ],
+   "answer": 0,
+   "explain": "3 lần × 2 viên = 6."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo hướng dẫn, khi nào phải đi khám bác sĩ?",
+   "options": [
+    "Uống ba ngày vẫn chưa khỏi",
+    "Sau khi ăn",
+    "Khi thấy buồn ngủ"
+   ],
+   "answer": 0,
+   "explain": "如果吃了三天还没有好，请去医院."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "以下",
+     "dưới"
+    ],
+    [
+     "引起",
+     "gây ra"
+    ],
+    [
+     "说明书",
+     "tờ hướng dẫn"
+    ],
+    [
+     "用法",
+     "cách dùng"
+    ]
+   ],
+   "explain": "以下 dưới · 引起 gây ra · 说明书 tờ hướng dẫn · 用法 cách dùng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "十八岁",
+    "以下",
+    "不能",
+    "喝酒"
+   ],
+   "vi": "Dưới 18 tuổi không được uống rượu.",
+   "explain": "số tuổi + 以下."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "说明书",
+   "answer": "shuōmíngshū",
+   "vi": "tờ hướng dẫn",
+   "explain": "说明书 đọc là shuōmíngshū."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "用法：大人一天三次，一次两片；十二岁以下的孩子一次一片。",
+   "pinyin": "Yòngfǎ: dàrén yì tiān sān cì, yí cì liǎng piàn; shí'èr suì yǐxià de háizi yí cì yí piàn.",
+   "vi": "Cách dùng: người lớn một ngày ba lần, mỗi lần hai viên; trẻ dưới 12 tuổi mỗi lần một viên."
+  }
+ ]
+}

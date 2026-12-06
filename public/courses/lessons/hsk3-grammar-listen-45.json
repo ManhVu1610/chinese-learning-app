@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-45",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 45,
+ "title": "Ôn tập: phó từ và động từ năng nguyện",
+ "desc": "Ôn 一直, 终于, 才/就, 又/再, 只, 几乎, 一定, 必须, 应该/得, 敢, 愿意.",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "王明，你怎么现在才来？",
+   "pinyin": "Wáng Míng, nǐ zěnme xiànzài cái lái?",
+   "vi": "Vương Minh, sao giờ em mới đến?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对不起，公共汽车一直不来，我等了半个小时才等到。",
+   "pinyin": "Duìbuqǐ, gōnggòng qìchē yìzhí bù lái, wǒ děng le bàn ge xiǎoshí cái děng dào.",
+   "vi": "Em xin lỗi, xe buýt mãi không đến, em đợi nửa tiếng mới có xe."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你又迟到了。明天你必须七点出门。",
+   "pinyin": "Nǐ yòu chídào le. Míngtiān nǐ bìxū qī diǎn chūmén.",
+   "vi": "Em lại đến muộn rồi. Mai em bắt buộc phải ra khỏi nhà lúc bảy giờ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，我一定早点儿出门。",
+   "pinyin": "Hǎo, wǒ yídìng zǎo diǎnr chūmén.",
+   "vi": "Vâng, em nhất định ra khỏi nhà sớm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "作业做完了吗？",
+   "pinyin": "Zuòyè zuò wán le ma?",
+   "vi": "Bài tập làm xong chưa?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "做了三个小时，终于做完了，只有一道题不会。",
+   "pinyin": "Zuò le sān ge xiǎoshí, zhōngyú zuò wán le, zhǐ yǒu yí dào tí bú huì.",
+   "vi": "Làm ba tiếng, cuối cùng cũng xong, chỉ có một câu không biết làm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你应该来问我，别不敢问。",
+   "pinyin": "Nǐ yīnggāi lái wèn wǒ, bié bù gǎn wèn.",
+   "vi": "Em nên đến hỏi thầy, đừng ngại không dám hỏi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，我很愿意下课以后再来问您。",
+   "pinyin": "Hǎo, wǒ hěn yuànyì xià kè yǐhòu zài lái wèn nín.",
+   "vi": "Vâng, em rất sẵn lòng tan học sẽ lại đến hỏi thầy."
+  }
+ ],
+ "lecture": [
+  "Thời gian, tần suất: 一直 (liên tục) · 终于 (cuối cùng cũng) · 才 (muộn) / 就 (sớm) · 又 (đã lại) / 再 (sẽ lại).",
+  "Phạm vi, mức độ: 只 (chỉ) · 几乎 (hầu như) · 特别/尤其.",
+  "Thái độ: 一定/肯定 (chắc chắn) · 必须 (bắt buộc) · 应该 (nên) · 得 děi (phải).",
+  "Ý muốn: 敢 (dám) · 愿意 (sẵn lòng)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phân biệt 才 và 就",
+   "formula": "thời gian + 才 + V · thời gian + 就 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他九点才来。",
+     "pinyin": "Tā jiǔ diǎn cái lái.",
+     "vi": "Chín giờ anh ấy mới đến."
+    },
+    {
+     "hanzi": "他七点就来了。",
+     "pinyin": "Tā qī diǎn jiù lái le.",
+     "vi": "Bảy giờ anh ấy đã đến rồi."
+    }
+   ]
+  },
+  {
+   "title": "Phân biệt 又 và 再",
+   "formula": "又 + V + 了 (đã) · 再 + V (sẽ)",
+   "examples": [
+    {
+     "hanzi": "你又迟到了。",
+     "pinyin": "Nǐ yòu chídào le.",
+     "vi": "Bạn lại đến muộn rồi."
+    },
+    {
+     "hanzi": "明天再来吧。",
+     "pinyin": "Míngtiān zài lái ba.",
+     "vi": "Mai hãy đến lại nhé."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phó từ đứng sau chủ ngữ, trước động từ: 我一定来, không nói 一定我来."
+ ],
+ "vocab": [
+  {
+   "hanzi": "公共汽车",
+   "pinyin": "gōnggòng qìchē",
+   "hanViet": "công cộng khí xa",
+   "pos": "Danh từ",
+   "vi": "xe buýt",
+   "example": {
+    "hanzi": "坐公共汽车",
+    "pinyin": "zuò gōnggòng qìchē",
+    "vi": "đi xe buýt"
+   }
+  },
+  {
+   "hanzi": "等",
+   "pinyin": "děng",
+   "hanViet": "đẳng",
+   "pos": "Động từ",
+   "vi": "đợi",
+   "example": {
+    "hanzi": "等车",
+    "pinyin": "děng chē",
+    "vi": "đợi xe"
+   }
+  },
+  {
+   "hanzi": "出门",
+   "pinyin": "chūmén",
+   "hanViet": "xuất môn",
+   "pos": "Động từ",
+   "vi": "ra khỏi nhà",
+   "example": {
+    "hanzi": "早点儿出门",
+    "pinyin": "zǎo diǎnr chūmén",
+    "vi": "ra khỏi nhà sớm"
+   }
+  },
+  {
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "hanViet": "trì đáo",
+   "pos": "Động từ",
+   "vi": "đến muộn",
+   "example": {
+    "hanzi": "又迟到了",
+    "pinyin": "yòu chídào le",
+    "vi": "lại muộn rồi"
+   }
+  },
+  {
+   "hanzi": "必须",
+   "pinyin": "bìxū",
+   "hanViet": "tất tu",
+   "pos": "Phó từ",
+   "vi": "bắt buộc",
+   "example": {
+    "hanzi": "必须来",
+    "pinyin": "bìxū lái",
+    "vi": "bắt buộc đến"
+   }
+  },
+  {
+   "hanzi": "终于",
+   "pinyin": "zhōngyú",
+   "hanViet": "chung ư",
+   "pos": "Phó từ",
+   "vi": "cuối cùng cũng",
+   "example": {
+    "hanzi": "终于做完了",
+    "pinyin": "zhōngyú zuò wán le",
+    "vi": "cuối cùng cũng xong"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "只有一道题",
+    "pinyin": "zhǐ yǒu yí dào tí",
+    "vi": "chỉ có một câu"
+   }
+  },
+  {
+   "hanzi": "敢",
+   "pinyin": "gǎn",
+   "hanViet": "cảm",
+   "pos": "Động từ năng nguyện",
+   "vi": "dám",
+   "example": {
+    "hanzi": "不敢问",
+    "pinyin": "bù gǎn wèn",
+    "vi": "không dám hỏi"
+   }
+  },
+  {
+   "hanzi": "愿意",
+   "pinyin": "yuànyì",
+   "hanViet": "nguyện ý",
+   "pos": "Động từ năng nguyện",
+   "vi": "sẵn lòng",
+   "example": {
+    "hanzi": "愿意帮忙",
+    "pinyin": "yuànyì bāngmáng",
+    "vi": "sẵn lòng giúp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh đợi xe buýt bao lâu?",
+   "audio": "对不起，公共汽车一直不来，我等了半个小时才等到。",
+   "options": [
+    "Nửa tiếng",
+    "Một tiếng",
+    "Mười phút"
+   ],
+   "answer": 0,
+   "explain": "等了半个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "必须 nghĩa là gì?",
+   "options": [
+    "đợi",
+    "xe buýt",
+    "chỉ",
+    "bắt buộc"
+   ],
+   "answer": 3,
+   "explain": "必须 (bìxū): bắt buộc."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "做了三个小时，",
+   "after": "做完了。",
+   "options": [
+    "终于",
+    "一直",
+    "几乎"
+   ],
+   "answer": 0,
+   "vi": "Làm ba tiếng, cuối cùng cũng xong.",
+   "explain": "终于 = cuối cùng cũng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "你",
+    "必须",
+    "七点",
+    "出门"
+   ],
+   "vi": "Mai bạn bắt buộc phải ra khỏi nhà lúc bảy giờ.",
+   "explain": "必须 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "敢",
+     "dám"
+    ],
+    [
+     "出门",
+     "ra khỏi nhà"
+    ],
+    [
+     "迟到",
+     "đến muộn"
+    ],
+    [
+     "终于",
+     "cuối cùng cũng"
+    ]
+   ],
+   "explain": "敢 dám · 出门 ra khỏi nhà · 迟到 đến muộn · 终于 cuối cùng cũng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他九点才来。",
+    "他九点才来了。",
+    "他才九点来了。"
+   ],
+   "answer": 0,
+   "explain": "Câu với 才 không có 了 cuối."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "迟到",
+   "answer": "chídào",
+   "vi": "đến muộn",
+   "explain": "迟到 đọc là chídào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，公共汽车一直不来，我等了半个小时才等到。",
+   "pinyin": "Duìbuqǐ, gōnggòng qìchē yìzhí bù lái, wǒ děng le bàn ge xiǎoshí cái děng dào.",
+   "vi": "Em xin lỗi, xe buýt mãi không đến, em đợi nửa tiếng mới có xe."
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "id": "hsk3-speaking-36",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 36,
+ "title": "Họp ở văn phòng",
+ "desc": "Tham gia cuộc họp: báo cáo ngắn, đưa ý kiến, phân công việc và chốt hạn.",
+ "grammar": "开会",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jl": {
+   "name": "经理",
+   "hanViet": "Giám đốc",
+   "color": "sky"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  },
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jl",
+   "hanzi": "今天开会主要讨论下个月的活动。李华，你先说说准备得怎么样了。",
+   "pinyin": "Jīntiān kāi huì zhǔyào tǎolùn xià ge yuè de huódòng. Lǐ Huá, nǐ xiān shuōshuo zhǔnbèi de zěnmeyàng le.",
+   "vi": "Hôm nay họp chủ yếu bàn hoạt động tháng sau. Lý Hoa, anh nói trước tình hình chuẩn bị thế nào."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "场地已经订好了，邀请信也发出去了，现在有八十个人报名。",
+   "pinyin": "Chǎngdì yǐjīng dìng hǎo le, yāoqǐngxìn yě fā chūqu le, xiànzài yǒu bāshí ge rén bàomíng.",
+   "vi": "Địa điểm đã đặt xong, thư mời cũng gửi đi rồi, hiện có tám mươi người đăng ký."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "很好。张丽，你有什么建议？",
+   "pinyin": "Hěn hǎo. Zhāng Lì, nǐ yǒu shénme jiànyì?",
+   "vi": "Tốt lắm. Trương Lệ, chị có đề xuất gì không?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "我建议加一个抽奖活动，这样参加的人会更多。",
+   "pinyin": "Wǒ jiànyì jiā yí ge chōujiǎng huódòng, zhèyàng cānjiā de rén huì gèng duō.",
+   "vi": "Tôi đề xuất thêm hoạt động bốc thăm trúng thưởng, như vậy người tham gia sẽ đông hơn."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "这个主意不错。礼物由你负责准备。",
+   "pinyin": "Zhège zhǔyi búcuò. Lǐwù yóu nǐ fùzé zhǔnbèi.",
+   "vi": "Ý này hay. Quà do chị phụ trách chuẩn bị."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "没问题。我什么时候要准备好？",
+   "pinyin": "Méi wèntí. Wǒ shénme shíhou yào zhǔnbèi hǎo?",
+   "vi": "Không vấn đề. Tôi phải chuẩn bị xong khi nào?"
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "下周三以前。李华，你负责联系客人。",
+   "pinyin": "Xià zhōusān yǐqián. Lǐ Huá, nǐ fùzé liánxì kèrén.",
+   "vi": "Trước thứ tư tuần sau. Lý Hoa, anh phụ trách liên hệ khách."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "好，今天就到这儿，散会！",
+   "pinyin": "Hǎo, jīntiān jiù dào zhèr, sàn huì!",
+   "vi": "Được, hôm nay đến đây thôi, tan họp!"
+  }
+ ],
+ "lecture": [
+  "Báo cáo: ……已经……了, 现在…….",
+  "Đề xuất: 我建议…… / 我觉得可以……，这样…….",
+  "Phân công: 由 + người + 负责 + việc / 你负责…….",
+  "Hạn: ……以前要……好; kết thúc: 今天就到这儿 / 散会."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đề xuất",
+   "formula": "我建议 + V，这样 + kết quả",
+   "examples": [
+    {
+     "hanzi": "我建议早点儿开始，这样时间更充足。",
+     "pinyin": "Wǒ jiànyì zǎo diǎnr kāishǐ, zhèyàng shíjiān gèng chōngzú.",
+     "vi": "Tôi đề xuất bắt đầu sớm hơn, như vậy thời gian dư dả hơn."
+    },
+    {
+     "hanzi": "我建议大家一起讨论一下。",
+     "pinyin": "Wǒ jiànyì dàjiā yìqǐ tǎolùn yíxià.",
+     "vi": "Tôi đề nghị mọi người cùng bàn một chút."
+    }
+   ]
+  },
+  {
+   "title": "Phân công",
+   "formula": "由 + người + 负责 + việc",
+   "examples": [
+    {
+     "hanzi": "这个项目由小王负责。",
+     "pinyin": "Zhège xiàngmù yóu Xiǎo Wáng fùzé.",
+     "vi": "Dự án này do Tiểu Vương phụ trách."
+    },
+    {
+     "hanzi": "会议记录由我来写。",
+     "pinyin": "Huìyì jìlù yóu wǒ lái xiě.",
+     "vi": "Biên bản họp do tôi viết."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "散会 = tan họp, chỉ người chủ trì mới nói."
+ ],
+ "vocab": [
+  {
+   "hanzi": "讨论",
+   "pinyin": "tǎolùn",
+   "hanViet": "thảo luận",
+   "pos": "Động từ",
+   "vi": "thảo luận",
+   "example": {
+    "hanzi": "讨论问题",
+    "pinyin": "tǎolùn wèntí",
+    "vi": "thảo luận vấn đề"
+   }
+  },
+  {
+   "hanzi": "场地",
+   "pinyin": "chǎngdì",
+   "hanViet": "trường địa",
+   "pos": "Danh từ",
+   "vi": "địa điểm (tổ chức)",
+   "example": {
+    "hanzi": "订场地",
+    "pinyin": "dìng chǎngdì",
+    "vi": "đặt địa điểm"
+   }
+  },
+  {
+   "hanzi": "报名",
+   "pinyin": "bàomíng",
+   "hanViet": "báo danh",
+   "pos": "Động từ",
+   "vi": "đăng ký",
+   "example": {
+    "hanzi": "报名参加",
+    "pinyin": "bàomíng cānjiā",
+    "vi": "đăng ký tham gia"
+   }
+  },
+  {
+   "hanzi": "建议",
+   "pinyin": "jiànyì",
+   "hanViet": "kiến nghị",
+   "pos": "Động từ",
+   "vi": "đề xuất",
+   "example": {
+    "hanzi": "我建议",
+    "pinyin": "wǒ jiànyì",
+    "vi": "tôi đề xuất"
+   }
+  },
+  {
+   "hanzi": "抽奖",
+   "pinyin": "chōujiǎng",
+   "hanViet": "trừu tưởng",
+   "pos": "Động từ",
+   "vi": "bốc thăm trúng thưởng",
+   "example": {
+    "hanzi": "抽奖活动",
+    "pinyin": "chōujiǎng huódòng",
+    "vi": "hoạt động bốc thăm"
+   }
+  },
+  {
+   "hanzi": "由",
+   "pinyin": "yóu",
+   "hanViet": "do",
+   "pos": "Giới từ",
+   "vi": "do (ai làm)",
+   "example": {
+    "hanzi": "由他负责",
+    "pinyin": "yóu tā fùzé",
+    "vi": "do anh ấy phụ trách"
+   }
+  },
+  {
+   "hanzi": "联系",
+   "pinyin": "liánxì",
+   "hanViet": "liên hệ",
+   "pos": "Động từ",
+   "vi": "liên hệ",
+   "example": {
+    "hanzi": "联系客人",
+    "pinyin": "liánxì kèrén",
+    "vi": "liên hệ khách"
+   }
+  },
+  {
+   "hanzi": "散会",
+   "pinyin": "sàn huì",
+   "hanViet": "tán hội",
+   "pos": "Động từ",
+   "vi": "tan họp",
+   "example": {
+    "hanzi": "现在散会",
+    "pinyin": "xiànzài sàn huì",
+    "vi": "giờ tan họp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hiện có bao nhiêu người đăng ký?",
+   "audio": "场地已经订好了，邀请信也发出去了，现在有八十个人报名。",
+   "options": [
+    "80 người",
+    "18 người",
+    "800 người"
+   ],
+   "answer": 0,
+   "explain": "八十个人报名."
+  },
+  {
+   "type": "choice",
+   "prompt": "场地 nghĩa là gì?",
+   "options": [
+    "bốc thăm trúng thưởng",
+    "do (ai làm)",
+    "địa điểm (tổ chức)",
+    "liên hệ"
+   ],
+   "answer": 2,
+   "explain": "场地 (chǎngdì): địa điểm (tổ chức)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn đề xuất cả nhóm bàn thêm. Bạn nói gì?",
+   "options": [
+    "我建议大家一起讨论一下。",
+    "大家讨论我建议。",
+    "你们别讨论了。"
+   ],
+   "answer": 0,
+   "explain": "我建议 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trương Lệ phải chuẩn bị quà trước khi nào?",
+   "options": [
+    "Trước thứ tư tuần sau",
+    "Trước thứ sáu",
+    "Ngày mai"
+   ],
+   "answer": 0,
+   "explain": "下周三以前."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "散会",
+     "tan họp"
+    ],
+    [
+     "讨论",
+     "thảo luận"
+    ],
+    [
+     "场地",
+     "địa điểm (tổ chức)"
+    ],
+    [
+     "联系",
+     "liên hệ"
+    ]
+   ],
+   "explain": "散会 tan họp · 讨论 thảo luận · 场地 địa điểm (tổ chức) · 联系 liên hệ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "项目",
+    "由",
+    "小王",
+    "负责"
+   ],
+   "vi": "Dự án này do Tiểu Vương phụ trách.",
+   "explain": "由 + người + 负责."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "建议",
+   "answer": "jiànyì",
+   "vi": "đề xuất",
+   "explain": "建议 đọc là jiànyì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天开会主要讨论下个月的活动。李华，你先说说准备得怎么样了。",
+   "pinyin": "Jīntiān kāi huì zhǔyào tǎolùn xià ge yuè de huódòng. Lǐ Huá, nǐ xiān shuōshuo zhǔnbèi de zěnmeyàng le.",
+   "vi": "Hôm nay họp chủ yếu bàn hoạt động tháng sau. Lý Hoa, anh nói trước tình hình chuẩn bị thế nào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "场地已经订好了，邀请信也发出去了，现在有八十个人报名。",
+   "pinyin": "Chǎngdì yǐjīng dìng hǎo le, yāoqǐngxìn yě fā chūqu le, xiànzài yǒu bāshí ge rén bàomíng.",
+   "vi": "Địa điểm đã đặt xong, thư mời cũng gửi đi rồi, hiện có tám mươi người đăng ký."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我建议加一个抽奖活动，这样参加的人会更多。",
+   "pinyin": "Wǒ jiànyì jiā yí ge chōujiǎng huódòng, zhèyàng cānjiā de rén huì gèng duō.",
+   "vi": "Tôi đề xuất thêm hoạt động bốc thăm trúng thưởng, như vậy người tham gia sẽ đông hơn."
+  }
+ ]
+}

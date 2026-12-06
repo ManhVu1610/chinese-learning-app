@@ -1,0 +1,341 @@
+{
+ "id": "hsk2-grammar-listen-61",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 61,
+ "title": "Ôn: 了, 过, 着",
+ "desc": "Ôn ba trợ từ động thái: 了 (hoàn thành), 过 (đã từng), 着 (trạng thái kéo dài).",
+ "grammar": "ôn tập",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，你去过长城吗？",
+   "pinyin": "Dàwèi, nǐ qù guo Chángchéng ma?",
+   "vi": "Đại Vệ, bạn đã từng đến Vạn Lý Trường Thành chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "去过一次。上个月我和朋友去了。",
+   "pinyin": "Qù guo yí cì. Shàng ge yuè wǒ hé péngyou qù le.",
+   "vi": "Đã đến một lần. Tháng trước mình đi với bạn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你们拍了很多照片吧？",
+   "pinyin": "Nǐmen pāi le hěn duō zhàopiàn ba?",
+   "vi": "Các bạn chụp nhiều ảnh lắm nhỉ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "拍了一百多张。你看，这张里我穿着红衣服。",
+   "pinyin": "Pāi le yìbǎi duō zhāng. Nǐ kàn, zhè zhāng li wǒ chuān zhe hóng yīfu.",
+   "vi": "Chụp hơn một trăm tấm. Bạn xem, tấm này mình mặc áo đỏ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "旁边站着的是谁？",
+   "pinyin": "Pángbiān zhàn zhe de shì shéi?",
+   "vi": "Người đứng bên cạnh là ai?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "是我的同学。他以前没来过中国。",
+   "pinyin": "Shì wǒ de tóngxué. Tā yǐqián méi lái guo Zhōngguó.",
+   "vi": "Là bạn cùng lớp mình. Trước đây cậu ấy chưa từng đến Trung Quốc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "长城上人多吗？",
+   "pinyin": "Chángchéng shang rén duō ma?",
+   "vi": "Trên Trường Thành có đông người không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "很多！我们爬了三个小时，累坏了。",
+   "pinyin": "Hěn duō! Wǒmen pá le sān ge xiǎoshí, lèi huài le.",
+   "vi": "Đông lắm! Bọn mình leo ba tiếng, mệt rã rời."
+  }
+ ],
+ "lecture": [
+  "了: V + 了 chỉ hành động đã hoàn thành: 去了, 拍了一百多张. Phủ định: 没 + V (bỏ 了).",
+  "过: V + 过 chỉ kinh nghiệm đã từng: 去过长城. Phủ định: 没 + V + 过.",
+  "着: V + 着 chỉ trạng thái đang duy trì: 穿着红衣服, 站着.",
+  "Câu tồn tại: Nơi chốn + V + 着 + N: 墙上挂着一张画."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hoàn thành và kinh nghiệm",
+   "formula": "V + 了 (+ số lượng + O) · V + 过 + O",
+   "examples": [
+    {
+     "hanzi": "我买了三本书。",
+     "pinyin": "Wǒ mǎi le sān běn shū.",
+     "vi": "Tôi đã mua ba quyển sách."
+    },
+    {
+     "hanzi": "我没吃过北京烤鸭。",
+     "pinyin": "Wǒ méi chī guo Běijīng kǎoyā.",
+     "vi": "Tôi chưa từng ăn vịt quay Bắc Kinh."
+    }
+   ]
+  },
+  {
+   "title": "Trạng thái kéo dài",
+   "formula": "V + 着 (+ O)",
+   "examples": [
+    {
+     "hanzi": "门开着。",
+     "pinyin": "Mén kāi zhe.",
+     "vi": "Cửa đang mở."
+    },
+    {
+     "hanzi": "他笑着说：\"没关系。\"",
+     "pinyin": "Tā xiào zhe shuō: \"Méi guānxi.\"",
+     "vi": "Anh ấy cười nói: \"Không sao.\""
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hỏi kinh nghiệm: V + 过 + O + 吗 / 没有？ Hỏi hoàn thành: V + 了 + O + 吗 / 没有？"
+ ],
+ "vocab": [
+  {
+   "hanzi": "了",
+   "pinyin": "le",
+   "hanViet": "liễu",
+   "pos": "Trợ từ",
+   "vi": "(đã) hoàn thành",
+   "example": {
+    "hanzi": "我吃了饭。",
+    "pinyin": "Wǒ chī le fàn.",
+    "vi": "Tôi đã ăn cơm."
+   }
+  },
+  {
+   "hanzi": "过",
+   "pinyin": "guo",
+   "hanViet": "quá",
+   "pos": "Trợ từ",
+   "vi": "đã từng",
+   "example": {
+    "hanzi": "我去过上海。",
+    "pinyin": "Wǒ qù guo Shànghǎi.",
+    "vi": "Tôi từng đến Thượng Hải."
+   }
+  },
+  {
+   "hanzi": "着",
+   "pinyin": "zhe",
+   "hanViet": "trước",
+   "pos": "Trợ từ",
+   "vi": "đang (trạng thái)",
+   "example": {
+    "hanzi": "他穿着白衬衫。",
+    "pinyin": "Tā chuān zhe bái chènshān.",
+    "vi": "Anh ấy mặc áo sơ mi trắng."
+   }
+  },
+  {
+   "hanzi": "长城",
+   "pinyin": "Chángchéng",
+   "hanViet": "Trường Thành",
+   "pos": "Danh từ",
+   "vi": "Vạn Lý Trường Thành",
+   "example": {
+    "hanzi": "我想去长城。",
+    "pinyin": "Wǒ xiǎng qù Chángchéng.",
+    "vi": "Tôi muốn đi Trường Thành."
+   }
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "hanViet": "trạm",
+   "pos": "Động từ",
+   "vi": "đứng",
+   "example": {
+    "hanzi": "别站着，坐吧。",
+    "pinyin": "Bié zhàn zhe, zuò ba.",
+    "vi": "Đừng đứng, ngồi đi."
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "他是我的同学。",
+    "pinyin": "Tā shì wǒ de tóngxué.",
+    "vi": "Cậu ấy là bạn học của tôi."
+   }
+  },
+  {
+   "hanzi": "爬",
+   "pinyin": "pá",
+   "hanViet": "ba",
+   "pos": "Động từ",
+   "vi": "leo, bò",
+   "example": {
+    "hanzi": "我们去爬山吧。",
+    "pinyin": "Wǒmen qù pá shān ba.",
+    "vi": "Chúng ta đi leo núi đi."
+   }
+  },
+  {
+   "hanzi": "红",
+   "pinyin": "hóng",
+   "hanViet": "hồng",
+   "pos": "Tính từ",
+   "vi": "đỏ",
+   "example": {
+    "hanzi": "她喜欢红色。",
+    "pinyin": "Tā xǐhuan hóngsè.",
+    "vi": "Cô ấy thích màu đỏ."
+   }
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "hanViet": "tiếu",
+   "pos": "Động từ",
+   "vi": "cười",
+   "example": {
+    "hanzi": "她笑了。",
+    "pinyin": "Tā xiào le.",
+    "vi": "Cô ấy cười rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đã đến Trường Thành mấy lần?",
+   "audio": "去过一次。上个月我和朋友去了。",
+   "options": [
+    "Một lần",
+    "Hai lần",
+    "Chưa từng"
+   ],
+   "answer": 0,
+   "explain": "去过一次 = đã đến một lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "站 nghĩa là gì?",
+   "options": [
+    "đỏ",
+    "Vạn Lý Trường Thành",
+    "đứng",
+    "(đã) hoàn thành"
+   ],
+   "answer": 2,
+   "explain": "站 (zhàn): đứng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我没吃",
+   "after": "北京烤鸭。",
+   "options": [
+    "过",
+    "着",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Tôi chưa từng ăn vịt quay Bắc Kinh.",
+   "explain": "Kinh nghiệm: 没 + V + 过."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "门开",
+   "after": "呢。",
+   "options": [
+    "着",
+    "过",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Cửa đang mở.",
+   "explain": "Trạng thái kéo dài: V + 着."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "过",
+     "đã từng"
+    ],
+    [
+     "长城",
+     "Vạn Lý Trường Thành"
+    ],
+    [
+     "了",
+     "(đã) hoàn thành"
+    ],
+    [
+     "爬",
+     "leo"
+    ]
+   ],
+   "explain": "过 đã từng · 长城 Vạn Lý Trường Thành · 了 (đã) hoàn thành · 爬 leo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "买了",
+    "三本",
+    "书"
+   ],
+   "vi": "Tôi đã mua ba quyển sách.",
+   "explain": "V + 了 + số lượng + O."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "昨天我没去学校。",
+    "昨天我没去了学校。",
+    "昨天我不去过学校。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định hành động đã qua: 没 + V, bỏ 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "长城",
+   "answer": "Chángchéng",
+   "vi": "Vạn Lý Trường Thành",
+   "explain": "长城 đọc là Chángchéng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "拍了一百多张。你看，这张里我穿着红衣服。",
+   "pinyin": "Pāi le yìbǎi duō zhāng. Nǐ kàn, zhè zhāng li wǒ chuān zhe hóng yīfu.",
+   "vi": "Chụp hơn một trăm tấm. Bạn xem, tấm này mình mặc áo đỏ."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-42",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 42,
+ "title": "Khen ngợi người khác",
+ "desc": "Khen ngoại hình, năng lực, đồ vật và đáp lại lời khen khiêm tốn.",
+ "grammar": "你真……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "安娜，你今天穿得真漂亮！这件衣服是新买的吗？",
+   "pinyin": "Ānnà, nǐ jīntiān chuān de zhēn piàoliang! Zhè jiàn yīfu shì xīn mǎi de ma?",
+   "vi": "An Na, hôm nay bạn mặc đẹp thật! Bộ này mới mua à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢！是我妈妈送给我的。",
+   "pinyin": "Xièxie! Shì wǒ māma sòng gěi wǒ de.",
+   "vi": "Cảm ơn! Mẹ mình tặng đấy."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你妈妈真有眼光。对了，听说你的画儿得奖了？",
+   "pinyin": "Nǐ māma zhēn yǒu yǎnguāng. Duì le, tīngshuō nǐ de huàr dé jiǎng le?",
+   "vi": "Mẹ bạn có mắt thẩm mỹ thật. À, nghe nói tranh của bạn đoạt giải à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "只是一个小比赛，没什么。",
+   "pinyin": "Zhǐshì yí ge xiǎo bǐsài, méi shénme.",
+   "vi": "Chỉ là một cuộc thi nhỏ thôi, không có gì."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你太谦虚了！你画得那么好，真让人羡慕。",
+   "pinyin": "Nǐ tài qiānxū le! Nǐ huà de nàme hǎo, zhēn ràng rén xiànmù.",
+   "vi": "Bạn khiêm tốn quá! Bạn vẽ đẹp thế, thật khiến người ta ngưỡng mộ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "哪里哪里，我还要多练习。你的汉字也写得很好啊。",
+   "pinyin": "Nǎlǐ nǎlǐ, wǒ hái yào duō liànxí. Nǐ de Hànzì yě xiě de hěn hǎo a.",
+   "vi": "Đâu có, mình còn phải luyện nhiều. Chữ Hán của bạn cũng viết đẹp mà."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "跟你比还差得远呢。",
+   "pinyin": "Gēn nǐ bǐ hái chà de yuǎn ne.",
+   "vi": "So với bạn còn kém xa."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你别这么说，我们互相学习吧！",
+   "pinyin": "Nǐ bié zhème shuō, wǒmen hùxiāng xuéxí ba!",
+   "vi": "Bạn đừng nói vậy, chúng ta cùng học hỏi lẫn nhau nhé!"
+  }
+ ],
+ "lecture": [
+  "Khen: 你真 + Adj / V + 得 + 真 / 很 + Adj / 真让人羡慕.",
+  "Khen đồ vật: 这件衣服真好看 / 你真有眼光.",
+  "Đáp lời khen: 谢谢 / 哪里哪里 / 还差得远呢 / 没什么.",
+  "Đáp khi người kia khiêm tốn: 你太谦虚了！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khen năng lực",
+   "formula": "S + V + 得 + 真 / 那么 + Adj",
+   "examples": [
+    {
+     "hanzi": "你唱得真好听！",
+     "pinyin": "Nǐ chàng de zhēn hǎotīng!",
+     "vi": "Bạn hát hay thật!"
+    },
+    {
+     "hanzi": "他做饭做得那么好吃。",
+     "pinyin": "Tā zuò fàn zuò de nàme hǎochī.",
+     "vi": "Anh ấy nấu ăn ngon thế."
+    }
+   ]
+  },
+  {
+   "title": "Đáp khiêm tốn",
+   "formula": "哪里哪里 · 还差得远呢 · 没什么",
+   "examples": [
+    {
+     "hanzi": "哪里哪里，我只是运气好。",
+     "pinyin": "Nǎlǐ nǎlǐ, wǒ zhǐshì yùnqi hǎo.",
+     "vi": "Đâu có, tôi chỉ may mắn thôi."
+    },
+    {
+     "hanzi": "还差得远呢。",
+     "pinyin": "Hái chà de yuǎn ne.",
+     "vi": "Còn kém xa lắm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Người Trung Quốc thường khiêm tốn khi được khen; đáp 谢谢 vẫn rất tự nhiên với giới trẻ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "眼光",
+   "pinyin": "yǎnguāng",
+   "hanViet": "nhãn quang",
+   "pos": "Danh từ",
+   "vi": "con mắt (thẩm mỹ)",
+   "example": {
+    "hanzi": "你很有眼光。",
+    "pinyin": "Nǐ hěn yǒu yǎnguāng.",
+    "vi": "Bạn có con mắt thẩm mỹ."
+   }
+  },
+  {
+   "hanzi": "得奖",
+   "pinyin": "dé jiǎng",
+   "hanViet": "đắc tưởng",
+   "pos": "Động từ",
+   "vi": "đoạt giải",
+   "example": {
+    "hanzi": "她得奖了。",
+    "pinyin": "Tā dé jiǎng le.",
+    "vi": "Cô ấy đoạt giải."
+   }
+  },
+  {
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "hanViet": "tỷ tái",
+   "pos": "Danh từ",
+   "vi": "cuộc thi, trận đấu",
+   "example": {
+    "hanzi": "比赛几点开始？",
+    "pinyin": "Bǐsài jǐ diǎn kāishǐ?",
+    "vi": "Trận đấu mấy giờ bắt đầu?"
+   }
+  },
+  {
+   "hanzi": "谦虚",
+   "pinyin": "qiānxū",
+   "hanViet": "khiêm hư",
+   "pos": "Tính từ",
+   "vi": "khiêm tốn",
+   "example": {
+    "hanzi": "他很谦虚。",
+    "pinyin": "Tā hěn qiānxū.",
+    "vi": "Anh ấy rất khiêm tốn."
+   }
+  },
+  {
+   "hanzi": "让",
+   "pinyin": "ràng",
+   "hanViet": "nhượng",
+   "pos": "Động từ",
+   "vi": "khiến, làm cho",
+   "example": {
+    "hanzi": "真让人高兴。",
+    "pinyin": "Zhēn ràng rén gāoxìng.",
+    "vi": "Thật khiến người ta vui."
+   }
+  },
+  {
+   "hanzi": "练习",
+   "pinyin": "liànxí",
+   "hanViet": "luyện tập",
+   "pos": "Động từ",
+   "vi": "luyện tập",
+   "example": {
+    "hanzi": "我每天练习汉字。",
+    "pinyin": "Wǒ měi tiān liànxí Hànzì.",
+    "vi": "Tôi luyện chữ Hán mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "差",
+   "pinyin": "chà",
+   "hanViet": "sai",
+   "pos": "Tính từ",
+   "vi": "kém, thiếu",
+   "example": {
+    "hanzi": "还差得远。",
+    "pinyin": "Hái chà de yuǎn.",
+    "vi": "Còn kém xa."
+   }
+  },
+  {
+   "hanzi": "互相",
+   "pinyin": "hùxiāng",
+   "hanViet": "hỗ tương",
+   "pos": "Phó từ",
+   "vi": "lẫn nhau",
+   "example": {
+    "hanzi": "互相帮助。",
+    "pinyin": "Hùxiāng bāngzhù.",
+    "vi": "Giúp đỡ lẫn nhau."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bộ quần áo của An Na là của ai tặng?",
+   "audio": "谢谢！是我妈妈送给我的。",
+   "options": [
+    "Mẹ",
+    "Bạn",
+    "Vương Minh"
+   ],
+   "answer": 0,
+   "explain": "妈妈送给我的 = mẹ tặng."
+  },
+  {
+   "type": "choice",
+   "prompt": "让 nghĩa là gì?",
+   "options": [
+    "khiến",
+    "lẫn nhau",
+    "kém",
+    "khiêm tốn"
+   ],
+   "answer": 0,
+   "explain": "让 (ràng): khiến, làm cho."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mình hát rất hay. Bạn khen thế nào?",
+   "options": [
+    "你唱得真好听！",
+    "你真唱好听得！",
+    "你唱真好听得！"
+   ],
+   "answer": 0,
+   "explain": "V + 得 + 真 + Adj."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn được khen và muốn đáp khiêm tốn. Câu nào phù hợp?",
+   "options": [
+    "哪里哪里，还差得远呢。",
+    "对，我最好。",
+    "你说得不对。"
+   ],
+   "answer": 0,
+   "explain": "Khiêm tốn: 哪里哪里."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "得奖",
+     "đoạt giải"
+    ],
+    [
+     "差",
+     "kém"
+    ],
+    [
+     "让",
+     "khiến"
+    ],
+    [
+     "谦虚",
+     "khiêm tốn"
+    ]
+   ],
+   "explain": "得奖 đoạt giải · 差 kém · 让 khiến · 谦虚 khiêm tốn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "太",
+    "谦虚",
+    "了"
+   ],
+   "vi": "Bạn khiêm tốn quá.",
+   "explain": "太 + Adj + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "练习",
+   "answer": "liànxí",
+   "vi": "luyện tập",
+   "explain": "练习 đọc là liànxí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "安娜，你今天穿得真漂亮！这件衣服是新买的吗？",
+   "pinyin": "Ānnà, nǐ jīntiān chuān de zhēn piàoliang! Zhè jiàn yīfu shì xīn mǎi de ma?",
+   "vi": "An Na, hôm nay bạn mặc đẹp thật! Bộ này mới mua à?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你妈妈真有眼光。对了，听说你的画儿得奖了？",
+   "pinyin": "Nǐ māma zhēn yǒu yǎnguāng. Duì le, tīngshuō nǐ de huàr dé jiǎng le?",
+   "vi": "Mẹ bạn có mắt thẩm mỹ thật. À, nghe nói tranh của bạn đoạt giải à?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哪里哪里，我还要多练习。你的汉字也写得很好啊。",
+   "pinyin": "Nǎlǐ nǎlǐ, wǒ hái yào duō liànxí. Nǐ de Hànzì yě xiě de hěn hǎo a.",
+   "vi": "Đâu có, mình còn phải luyện nhiều. Chữ Hán của bạn cũng viết đẹp mà."
+  }
+ ]
+}

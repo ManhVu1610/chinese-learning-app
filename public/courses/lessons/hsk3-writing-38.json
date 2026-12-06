@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-38",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 38,
+ "title": "Viết câu 不但……而且……",
+ "desc": "Viết câu tăng tiến với 不但……而且…… (không những … mà còn …) và vị trí với chủ ngữ.",
+ "grammar": "不但……而且",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "你的新同屋怎么样？用“不但……而且……”介绍一下。",
+   "pinyin": "Nǐ de xīn tóngwū zěnmeyàng? Yòng “búdàn… érqiě…” jièshào yíxià.",
+   "vi": "Bạn cùng phòng mới của em thế nào? Dùng \"不但……而且……\" giới thiệu xem."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "她不但很漂亮，而且很热情。",
+   "pinyin": "Tā búdàn hěn piàoliang, érqiě hěn rèqíng.",
+   "vi": "Cô ấy không những xinh mà còn rất nhiệt tình."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好。后面常常加“也、还”：她不但会说汉语，而且还会说日语。",
+   "pinyin": "Hěn hǎo. Hòumiàn chángcháng jiā “yě, hái”: tā búdàn huì shuō Hànyǔ, érqiě hái huì shuō Rìyǔ.",
+   "vi": "Rất tốt. Vế sau hay thêm \"也, 还\": cô ấy không những biết tiếng Trung mà còn biết tiếng Nhật."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "如果两个主语不一样呢？",
+   "pinyin": "Rúguǒ liǎng ge zhǔyǔ bù yíyàng ne?",
+   "vi": "Nếu hai chủ ngữ khác nhau thì sao ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“不但”放在第一个主语前面：不但我喜欢她，而且我的朋友们也喜欢她。",
+   "pinyin": "“Búdàn” fàng zài dì yī ge zhǔyǔ qiánmiàn: búdàn wǒ xǐhuan tā, érqiě wǒ de péngyoumen yě xǐhuan tā.",
+   "vi": "\"不但\" đặt trước chủ ngữ thứ nhất: không chỉ em thích cô ấy, mà bạn bè em cũng thích cô ấy."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：这家超市不但东西多，而且价格也便宜，不但我常来，而且我妈妈也常来。",
+   "pinyin": "Zhè jiā chāoshì búdàn dōngxi duō, érqiě jiàgé yě piányi, búdàn wǒ cháng lái, érqiě wǒ māma yě cháng lái.",
+   "vi": "Em viết một câu: Siêu thị này không những nhiều đồ mà giá cũng rẻ, không chỉ em hay đến mà mẹ em cũng hay đến."
+  }
+ ],
+ "lecture": [
+  "Cùng chủ ngữ: S + 不但 + A，而且 (+ 也 hoặc 还) + B.",
+  "Khác chủ ngữ: 不但 + S1 + V，而且 + S2 + 也 + V.",
+  "B thường ở mức cao hơn A (tăng tiến).",
+  "不但 có thể thay bằng 不仅; 而且 có thể dùng một mình nối hai ý."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng chủ ngữ",
+   "formula": "S + 不但 + A，而且 + B",
+   "examples": [
+    {
+     "hanzi": "这个苹果不但大，而且甜。",
+     "pinyin": "Zhège píngguǒ búdàn dà, érqiě tián.",
+     "vi": "Quả táo này không những to mà còn ngọt."
+    }
+   ]
+  },
+  {
+   "title": "Khác chủ ngữ",
+   "formula": "不但 + S1 + V，而且 + S2 + 也 + V",
+   "examples": [
+    {
+     "hanzi": "不但学生喜欢他，而且老师也喜欢他。",
+     "pinyin": "Búdàn xuésheng xǐhuan tā, érqiě lǎoshī yě xǐhuan tā.",
+     "vi": "Không chỉ học sinh mà giáo viên cũng thích anh ấy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi hay gặp: 我不但喜欢她，而且我的朋友也喜欢 (sai vị trí 不但 khi khác chủ ngữ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "不但",
+   "pinyin": "búdàn",
+   "hanViet": "bất đãn",
+   "pos": "Liên từ",
+   "vi": "không những",
+   "example": {
+    "hanzi": "不但好看",
+    "pinyin": "búdàn hǎokàn",
+    "vi": "không những đẹp"
+   }
+  },
+  {
+   "hanzi": "而且",
+   "pinyin": "érqiě",
+   "hanViet": "nhi thả",
+   "pos": "Liên từ",
+   "vi": "mà còn",
+   "example": {
+    "hanzi": "而且便宜",
+    "pinyin": "érqiě piányi",
+    "vi": "mà còn rẻ"
+   }
+  },
+  {
+   "hanzi": "同屋",
+   "pinyin": "tóngwū",
+   "hanViet": "đồng ốc",
+   "pos": "Danh từ",
+   "vi": "bạn cùng phòng",
+   "example": {
+    "hanzi": "我的同屋",
+    "pinyin": "wǒ de tóngwū",
+    "vi": "bạn cùng phòng tôi"
+   }
+  },
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "hanViet": "phiêu lượng",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "很漂亮",
+    "pinyin": "hěn piàoliang",
+    "vi": "rất đẹp"
+   }
+  },
+  {
+   "hanzi": "热情",
+   "pinyin": "rèqíng",
+   "hanViet": "nhiệt tình",
+   "pos": "Tính từ",
+   "vi": "nhiệt tình",
+   "example": {
+    "hanzi": "很热情",
+    "pinyin": "hěn rèqíng",
+    "vi": "rất nhiệt tình"
+   }
+  },
+  {
+   "hanzi": "日语",
+   "pinyin": "Rìyǔ",
+   "hanViet": "nhật ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Nhật",
+   "example": {
+    "hanzi": "说日语",
+    "pinyin": "shuō Rìyǔ",
+    "vi": "nói tiếng Nhật"
+   }
+  },
+  {
+   "hanzi": "价格",
+   "pinyin": "jiàgé",
+   "hanViet": "giá cách",
+   "pos": "Danh từ",
+   "vi": "giá cả",
+   "example": {
+    "hanzi": "价格便宜",
+    "pinyin": "jiàgé piányi",
+    "vi": "giá rẻ"
+   }
+  },
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "hanViet": "giới thiệu",
+   "pos": "Động từ",
+   "vi": "giới thiệu",
+   "example": {
+    "hanzi": "介绍一下",
+    "pinyin": "jièshào yíxià",
+    "vi": "giới thiệu một chút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "价格 nghĩa là gì?",
+   "options": [
+    "giới thiệu",
+    "đẹp",
+    "giá cả",
+    "tiếng Nhật"
+   ],
+   "answer": 2,
+   "explain": "价格 (jiàgé): giá cả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng khi hai chủ ngữ khác nhau?",
+   "options": [
+    "不但我喜欢，而且他也喜欢。",
+    "我不但喜欢，而且他也喜欢。",
+    "我喜欢不但，而且他也喜欢。"
+   ],
+   "answer": 0,
+   "explain": "不但 trước S1."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vế sau của 不但 thường dùng gì?",
+   "options": [
+    "而且",
+    "但是",
+    "所以"
+   ],
+   "answer": 0,
+   "explain": "不但……而且……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "日语",
+     "tiếng Nhật"
+    ],
+    [
+     "而且",
+     "mà còn"
+    ],
+    [
+     "热情",
+     "nhiệt tình"
+    ],
+    [
+     "价格",
+     "giá cả"
+    ]
+   ],
+   "explain": "日语 tiếng Nhật · 而且 mà còn · 热情 nhiệt tình · 价格 giá cả."
+  },
+  {
+   "type": "choice",
+   "prompt": "而且 có thể đi với từ nào ở vế sau?",
+   "options": [
+    "也 hoặc 还",
+    "就 hoặc 才",
+    "都 hoặc 再"
+   ],
+   "answer": 0,
+   "explain": "而且 + 也/还."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这个苹果不但大，",
+   "after": "且甜。",
+   "options": [
+    "而",
+    "也",
+    "还"
+   ],
+   "answer": 0,
+   "vi": "Quả táo này không những to mà còn ngọt.",
+   "explain": "而且."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "不但会说汉语",
+    "而且",
+    "还会说日语"
+   ],
+   "vi": "Cô ấy không những biết tiếng Trung mà còn biết tiếng Nhật.",
+   "explain": "不但……而且还……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不但",
+   "answer": "búdàn",
+   "vi": "không những",
+   "explain": "不但 đọc là búdàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "日语",
+   "answer": "Rìyǔ",
+   "vi": "tiếng Nhật",
+   "explain": "日语 đọc là Rìyǔ."
+  }
+ ]
+}

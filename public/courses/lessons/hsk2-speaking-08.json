@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-speaking-08",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 8,
+ "title": "Chỉ đường cho người khác",
+ "desc": "Chỉ đường rõ ràng theo từng bước với 往, 到, 就.",
+ "grammar": "往……拐",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "sh": {
+   "name": "游客",
+   "hanViet": "Du khách",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sh",
+   "hanzi": "小姐，打扰一下，博物馆怎么走？",
+   "pinyin": "Xiǎojiě, dǎrǎo yíxià, bówùguǎn zěnme zǒu?",
+   "vi": "Cô ơi, làm phiền chút, bảo tàng đi thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "博物馆不远。您先往前走，过两个路口。",
+   "pinyin": "Bówùguǎn bù yuǎn. Nín xiān wǎng qián zǒu, guò liǎng ge lùkǒu.",
+   "vi": "Bảo tàng không xa. Ông cứ đi thẳng về phía trước, qua hai ngã tư."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "过两个路口，然后呢？",
+   "pinyin": "Guò liǎng ge lùkǒu, ránhòu ne?",
+   "vi": "Qua hai ngã tư, rồi sao nữa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "然后往左拐，能看到一个大公园。",
+   "pinyin": "Ránhòu wǎng zuǒ guǎi, néng kàndào yí ge dà gōngyuán.",
+   "vi": "Sau đó rẽ trái, sẽ thấy một công viên lớn."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "博物馆在公园里吗？",
+   "pinyin": "Bówùguǎn zài gōngyuán li ma?",
+   "vi": "Bảo tàng ở trong công viên à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不是，在公园旁边，白色的楼就是。",
+   "pinyin": "Bú shì, zài gōngyuán pángbiān, báisè de lóu jiù shì.",
+   "vi": "Không, ở cạnh công viên, tòa nhà màu trắng chính là nó."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "明白了，谢谢你！",
+   "pinyin": "Míngbai le, xièxie nǐ!",
+   "vi": "Hiểu rồi, cảm ơn cô!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不客气。如果找不到，可以再问问别人。",
+   "pinyin": "Bú kèqi. Rúguǒ zhǎo bu dào, kěyǐ zài wènwen biérén.",
+   "vi": "Không có gì. Nếu không tìm thấy, ông có thể hỏi thêm người khác."
+  }
+ ],
+ "lecture": [
+  "Chia bước: 先……，然后……，……就到了.",
+  "Hướng và mốc: 往前 / 往左 / 往右 + 走 / 拐; 过 + số + 路口; 看到…….",
+  "Xác định: ……就是 / ……就在…….",
+  "Kết thúc thân thiện: 不客气 / 很近，很好找."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chỉ từng bước",
+   "formula": "先 + 往……走，然后 + 往……拐",
+   "examples": [
+    {
+     "hanzi": "先往前走，然后往右拐。",
+     "pinyin": "Xiān wǎng qián zǒu, ránhòu wǎng yòu guǎi.",
+     "vi": "Đi thẳng trước, rồi rẽ phải."
+    },
+    {
+     "hanzi": "过一个路口就到了。",
+     "pinyin": "Guò yí ge lùkǒu jiù dào le.",
+     "vi": "Qua một ngã tư là đến."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ mốc",
+   "formula": "nơi + 在 + mốc + 旁边 / 对面 / 后面",
+   "examples": [
+    {
+     "hanzi": "医院在银行旁边。",
+     "pinyin": "Yīyuàn zài yínháng pángbiān.",
+     "vi": "Bệnh viện ở cạnh ngân hàng."
+    },
+    {
+     "hanzi": "红色的楼就是。",
+     "pinyin": "Hóngsè de lóu jiù shì.",
+     "vi": "Tòa nhà màu đỏ chính là nó."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chỉ đường hay dùng màu sắc, cửa hàng nổi bật làm mốc để người nghe dễ nhớ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "打扰",
+   "pinyin": "dǎrǎo",
+   "hanViet": "đả nhiễu",
+   "pos": "Động từ",
+   "vi": "làm phiền",
+   "example": {
+    "hanzi": "打扰一下。",
+    "pinyin": "Dǎrǎo yíxià.",
+    "vi": "Làm phiền một chút."
+   }
+  },
+  {
+   "hanzi": "博物馆",
+   "pinyin": "bówùguǎn",
+   "hanViet": "bác vật quán",
+   "pos": "Danh từ",
+   "vi": "bảo tàng",
+   "example": {
+    "hanzi": "我们去博物馆吧。",
+    "pinyin": "Wǒmen qù bówùguǎn ba.",
+    "vi": "Chúng ta đi bảo tàng đi."
+   }
+  },
+  {
+   "hanzi": "过",
+   "pinyin": "guò",
+   "hanViet": "quá",
+   "pos": "Động từ",
+   "vi": "đi qua",
+   "example": {
+    "hanzi": "过马路要小心。",
+    "pinyin": "Guò mǎlù yào xiǎoxīn.",
+    "vi": "Qua đường phải cẩn thận."
+   }
+  },
+  {
+   "hanzi": "看到",
+   "pinyin": "kàndào",
+   "hanViet": "khán đáo",
+   "pos": "Động từ",
+   "vi": "nhìn thấy",
+   "example": {
+    "hanzi": "你看到他了吗？",
+    "pinyin": "Nǐ kàndào tā le ma?",
+    "vi": "Bạn thấy anh ấy chưa?"
+   }
+  },
+  {
+   "hanzi": "白色",
+   "pinyin": "báisè",
+   "hanViet": "bạch sắc",
+   "pos": "Danh từ",
+   "vi": "màu trắng",
+   "example": {
+    "hanzi": "白色的衣服",
+    "pinyin": "báisè de yīfu",
+    "vi": "quần áo màu trắng"
+   }
+  },
+  {
+   "hanzi": "明白",
+   "pinyin": "míngbai",
+   "hanViet": "minh bạch",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "我明白了。",
+    "pinyin": "Wǒ míngbai le.",
+    "vi": "Tôi hiểu rồi."
+   }
+  },
+  {
+   "hanzi": "不客气",
+   "pinyin": "bú kèqi",
+   "hanViet": "bất khách khí",
+   "pos": "Cụm từ",
+   "vi": "không có gì",
+   "example": {
+    "hanzi": "不客气！",
+    "pinyin": "Bú kèqi!",
+    "vi": "Không có gì!"
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "tìm",
+   "example": {
+    "hanzi": "我在找钥匙。",
+    "pinyin": "Wǒ zài zhǎo yàoshi.",
+    "vi": "Tôi đang tìm chìa khóa."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bảo tàng ở đâu?",
+   "audio": "不是，在公园旁边，白色的楼就是。",
+   "options": [
+    "Cạnh công viên",
+    "Trong công viên",
+    "Đối diện trường"
+   ],
+   "answer": 0,
+   "explain": "在公园旁边 = ở cạnh công viên."
+  },
+  {
+   "type": "choice",
+   "prompt": "不客气 nghĩa là gì?",
+   "options": [
+    "hiểu",
+    "màu trắng",
+    "tìm",
+    "không có gì"
+   ],
+   "answer": 3,
+   "explain": "不客气 (bú kèqi): không có gì."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn chỉ đường: \"Qua một ngã tư là đến\". Câu nào đúng?",
+   "options": [
+    "过一个路口就到了。",
+    "一个路口过就到了。",
+    "到了过一个路口。"
+   ],
+   "answer": 0,
+   "explain": "过 + số + 路口 + 就到了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người lạ cảm ơn bạn đã chỉ đường. Bạn đáp lại thế nào?",
+   "options": [
+    "不客气！",
+    "对不起！",
+    "没有！"
+   ],
+   "answer": 0,
+   "explain": "Đáp lời cảm ơn: 不客气."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "博物馆",
+     "bảo tàng"
+    ],
+    [
+     "白色",
+     "màu trắng"
+    ],
+    [
+     "过",
+     "đi qua"
+    ],
+    [
+     "打扰",
+     "làm phiền"
+    ]
+   ],
+   "explain": "博物馆 bảo tàng · 白色 màu trắng · 过 đi qua · 打扰 làm phiền."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "先",
+    "往前",
+    "走",
+    "然后",
+    "往右",
+    "拐"
+   ],
+   "vi": "Đi thẳng trước, rồi rẽ phải.",
+   "explain": "先……然后……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "白色",
+   "answer": "báisè",
+   "vi": "màu trắng",
+   "explain": "白色 đọc là báisè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "博物馆不远。您先往前走，过两个路口。",
+   "pinyin": "Bówùguǎn bù yuǎn. Nín xiān wǎng qián zǒu, guò liǎng ge lùkǒu.",
+   "vi": "Bảo tàng không xa. Ông cứ đi thẳng về phía trước, qua hai ngã tư."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不是，在公园旁边，白色的楼就是。",
+   "pinyin": "Bú shì, zài gōngyuán pángbiān, báisè de lóu jiù shì.",
+   "vi": "Không, ở cạnh công viên, tòa nhà màu trắng chính là nó."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不客气。如果找不到，可以再问问别人。",
+   "pinyin": "Bú kèqi. Rúguǒ zhǎo bu dào, kěyǐ zài wènwen biérén.",
+   "vi": "Không có gì. Nếu không tìm thấy, ông có thể hỏi thêm người khác."
+  }
+ ]
+}

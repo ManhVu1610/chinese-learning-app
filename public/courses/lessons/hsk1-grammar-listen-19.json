@@ -1,0 +1,316 @@
+{
+ "id": "hsk1-grammar-listen-19",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 19,
+ "title": "Dạo này bận không",
+ "desc": "Hỏi thăm và miêu tả trạng thái bằng tính từ.",
+ "grammar": "很 + tính từ",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "李华，最近忙吗？",
+   "pinyin": "Lǐ Huá, zuìjìn máng ma?",
+   "vi": "Lý Hoa, dạo này em có bận không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "很忙，我每天都有课。",
+   "pinyin": "Hěn máng, wǒ měi tiān dōu yǒu kè.",
+   "vi": "Rất bận ạ, ngày nào em cũng có tiết học."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "累不累？",
+   "pinyin": "Lèi bu lèi?",
+   "vi": "Có mệt không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "有点儿累，但是很高兴。",
+   "pinyin": "Yǒudiǎnr lèi, dànshì hěn gāoxìng.",
+   "vi": "Hơi mệt, nhưng rất vui ạ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你的汉语很好！",
+   "pinyin": "Nǐ de Hànyǔ hěn hǎo!",
+   "vi": "Tiếng Trung của em rất tốt!"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "哪里哪里，还不太好。老师忙吗？",
+   "pinyin": "Nǎli nǎli, hái bú tài hǎo. Lǎoshī máng ma?",
+   "vi": "Đâu có ạ, vẫn chưa tốt lắm. Thầy có bận không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我不忙，这个星期很轻松。",
+   "pinyin": "Wǒ bù máng, zhège xīngqī hěn qīngsōng.",
+   "vi": "Thầy không bận, tuần này rất nhẹ nhàng."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "太好了！",
+   "pinyin": "Tài hǎo le!",
+   "vi": "Tốt quá ạ!"
+  }
+ ],
+ "lecture": [
+  "Câu tính từ không dùng 是: 我很忙 = Tôi rất bận (không nói 我是忙).",
+  "Câu khẳng định thường có 很 trước tính từ, kể cả khi không nhấn mạnh \"rất\".",
+  "Phủ định: 不 + tính từ: 我不忙. Hỏi: … 吗？ hoặc Adj 不 Adj: 累不累？",
+  "有点儿 + tính từ = hơi… (thường ý không hài lòng): 有点儿累."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu tính từ",
+   "formula": "S + 很 + Adj",
+   "examples": [
+    {
+     "hanzi": "我很忙。",
+     "pinyin": "Wǒ hěn máng.",
+     "vi": "Tôi rất bận."
+    },
+    {
+     "hanzi": "汉语很有意思。",
+     "pinyin": "Hànyǔ hěn yǒu yìsi.",
+     "vi": "Tiếng Trung rất thú vị."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định và hỏi",
+   "formula": "S + 不 + Adj / S + Adj + 吗？",
+   "examples": [
+    {
+     "hanzi": "我不累。",
+     "pinyin": "Wǒ bú lèi.",
+     "vi": "Tôi không mệt."
+    },
+    {
+     "hanzi": "你忙吗？",
+     "pinyin": "Nǐ máng ma?",
+     "vi": "Bạn có bận không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi hay gặp: 我是很忙 ✗ → 我很忙 ✓.",
+  "哪里哪里 là cách khiêm tốn đáp lại lời khen."
+ ],
+ "vocab": [
+  {
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "hanViet": "tối cận",
+   "pos": "Danh từ",
+   "vi": "dạo này, gần đây",
+   "example": {
+    "hanzi": "你最近好吗？",
+    "pinyin": "Nǐ zuìjìn hǎo ma?",
+    "vi": "Dạo này bạn khỏe không?"
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "我很忙。",
+    "pinyin": "Wǒ hěn máng.",
+    "vi": "Tôi rất bận."
+   }
+  },
+  {
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "hanViet": "lụy",
+   "pos": "Tính từ",
+   "vi": "mệt",
+   "example": {
+    "hanzi": "你累吗？",
+    "pinyin": "Nǐ lèi ma?",
+    "vi": "Bạn mệt không?"
+   }
+  },
+  {
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "hanViet": "ngận",
+   "pos": "Phó từ",
+   "vi": "rất",
+   "example": {
+    "hanzi": "很好",
+    "pinyin": "hěn hǎo",
+    "vi": "rất tốt"
+   }
+  },
+  {
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "hanViet": "hữu điểm nhi",
+   "pos": "Phó từ",
+   "vi": "hơi, có chút",
+   "example": {
+    "hanzi": "有点儿冷。",
+    "pinyin": "Yǒudiǎnr lěng.",
+    "vi": "Hơi lạnh."
+   }
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "hanViet": "đãn thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "很累，但是很高兴。",
+    "pinyin": "Hěn lèi, dànshì hěn gāoxìng.",
+    "vi": "Rất mệt nhưng rất vui."
+   }
+  },
+  {
+   "hanzi": "每天",
+   "pinyin": "měi tiān",
+   "hanViet": "mỗi thiên",
+   "pos": "Danh từ",
+   "vi": "mỗi ngày",
+   "example": {
+    "hanzi": "我每天学习汉语。",
+    "pinyin": "Wǒ měi tiān xuéxí Hànyǔ.",
+    "vi": "Mỗi ngày tôi học tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "太好了",
+   "pinyin": "tài hǎo le",
+   "hanViet": "thái hảo liễu",
+   "pos": "Cụm từ",
+   "vi": "tốt quá",
+   "example": {
+    "hanzi": "太好了！",
+    "pinyin": "Tài hǎo le!",
+    "vi": "Tốt quá!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "我有点儿累。",
+   "options": [
+    "我很累。",
+    "我有点儿累。",
+    "我不累。"
+   ],
+   "answer": 1,
+   "explain": "有点儿累 = hơi mệt."
+  },
+  {
+   "type": "choice",
+   "prompt": "但是 nghĩa là gì?",
+   "options": [
+    "tốt quá",
+    "mỗi ngày",
+    "nhưng",
+    "dạo này"
+   ],
+   "answer": 2,
+   "explain": "但是 (dànshì): nhưng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "忙。",
+   "options": [
+    "很",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Tôi rất bận.",
+   "explain": "Câu tính từ dùng 很, không dùng 是."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "最近",
+    "忙",
+    "吗"
+   ],
+   "vi": "Dạo này bạn bận không?",
+   "explain": "Thời gian đứng sau chủ ngữ; 吗 ở cuối."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "太好了",
+     "tốt quá"
+    ],
+    [
+     "很",
+     "rất"
+    ],
+    [
+     "但是",
+     "nhưng"
+    ],
+    [
+     "有点儿",
+     "hơi"
+    ]
+   ],
+   "explain": "太好了 tốt quá · 很 rất · 但是 nhưng · 有点儿 hơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我是很高兴。",
+    "我很高兴。",
+    "我高兴是。"
+   ],
+   "answer": 1,
+   "explain": "Trước tính từ không dùng 是."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "每天",
+   "answer": "měi tiān",
+   "vi": "mỗi ngày",
+   "explain": "每天 đọc là měi tiān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哪里哪里，还不太好。老师忙吗？",
+   "pinyin": "Nǎli nǎli, hái bú tài hǎo. Lǎoshī máng ma?",
+   "vi": "Đâu có ạ, vẫn chưa tốt lắm. Thầy có bận không?"
+  }
+ ]
+}

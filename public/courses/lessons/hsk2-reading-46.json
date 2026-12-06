@@ -1,0 +1,311 @@
+{
+ "id": "hsk2-reading-46",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 46,
+ "title": "Ôn: tin nhắn và thông báo",
+ "desc": "Ôn đọc tin nhắn ngắn và thông báo: ai gửi, nội dung chính, thời gian, địa điểm.",
+ "grammar": "ôn tập",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dx": {
+   "name": "短信",
+   "hanViet": "Tin nhắn",
+   "color": "sky"
+  },
+  "tz": {
+   "name": "通知",
+   "hanViet": "Thông báo",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dx",
+   "hanzi": "妈妈：我今天晚上加班，九点以后回家，你们先吃饭吧。",
+   "pinyin": "Māma: Wǒ jīntiān wǎnshang jiābān, jiǔ diǎn yǐhòu huí jiā, nǐmen xiān chī fàn ba.",
+   "vi": "Mẹ: Tối nay mẹ tăng ca, sau chín giờ mới về, các con ăn cơm trước đi."
+  },
+  {
+   "speaker": "dx",
+   "hanzi": "小王：明天的会改到下午三点了，在二楼会议室。",
+   "pinyin": "Xiǎo Wáng: Míngtiān de huì gǎi dào xiàwǔ sān diǎn le, zài èr lóu huìyìshì.",
+   "vi": "Tiểu Vương: Cuộc họp mai đổi sang ba giờ chiều, ở phòng họp tầng hai."
+  },
+  {
+   "speaker": "dx",
+   "hanzi": "丽丽：我在电影院门口等你，电影七点半开始，别迟到！",
+   "pinyin": "Lìli: Wǒ zài diànyǐngyuàn ménkǒu děng nǐ, diànyǐng qī diǎn bàn kāishǐ, bié chídào!",
+   "vi": "Lệ Lệ: Mình đợi cậu ở cửa rạp, phim bắt đầu bảy rưỡi, đừng đến muộn!"
+  },
+  {
+   "speaker": "dx",
+   "hanzi": "快递：您的包裹已经放在小区门口的超市了，请来拿。",
+   "pinyin": "Kuàidì: Nín de bāoguǒ yǐjīng fàng zài xiǎoqū ménkǒu de chāoshì le, qǐng lái ná.",
+   "vi": "Chuyển phát: Bưu kiện của bạn đã để ở siêu thị cổng khu, mời đến lấy."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "通知：本周五下午图书馆不开门，请同学们周六再来借书。",
+   "pinyin": "Tōngzhī: Běn zhōuwǔ xiàwǔ túshūguǎn bù kāimén, qǐng tóngxuémen zhōuliù zài lái jiè shū.",
+   "vi": "Thông báo: Chiều thứ sáu này thư viện đóng cửa, các bạn thứ bảy hãy đến mượn sách."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "通知：明天早上八点到十点停水，请大家提前准备。",
+   "pinyin": "Tōngzhī: Míngtiān zǎoshang bā diǎn dào shí diǎn tíng shuǐ, qǐng dàjiā tíqián zhǔnbèi.",
+   "vi": "Thông báo: Sáng mai từ tám đến mười giờ cúp nước, mọi người chuẩn bị trước."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "通知：下星期一上午九点在学校操场开运动会，请穿运动服。",
+   "pinyin": "Tōngzhī: Xià xīngqīyī shàngwǔ jiǔ diǎn zài xuéxiào cāochǎng kāi yùndònghuì, qǐng chuān yùndòngfú.",
+   "vi": "Thông báo: Chín giờ sáng thứ hai tuần sau tổ chức hội thao ở sân trường, xin mặc đồ thể thao."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "通知：电梯坏了，正在修理，请走楼梯。",
+   "pinyin": "Tōngzhī: Diàntī huài le, zhèngzài xiūlǐ, qǐng zǒu lóutī.",
+   "vi": "Thông báo: Thang máy hỏng, đang sửa, xin đi cầu thang bộ."
+  }
+ ],
+ "lecture": [
+  "Tin nhắn: tên người gửi đứng đầu, tiếp theo là việc chính.",
+  "Thông báo: tìm 4 ý: chuyện gì, khi nào, ở đâu, cần làm gì.",
+  "Từ khóa thời gian: 改到 (đổi sang), 以后, 提前, 本周, 下星期.",
+  "Câu mệnh lệnh nhẹ: 请 + V, 别 + V."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đổi lịch",
+   "formula": "N + 改到 + thời gian/địa điểm",
+   "examples": [
+    {
+     "hanzi": "考试改到星期三了。",
+     "pinyin": "Kǎoshì gǎi dào xīngqīsān le.",
+     "vi": "Kỳ thi đổi sang thứ tư."
+    },
+    {
+     "hanzi": "晚饭改到七点吧。",
+     "pinyin": "Wǎnfàn gǎi dào qī diǎn ba.",
+     "vi": "Bữa tối đổi sang bảy giờ nhé."
+    }
+   ]
+  },
+  {
+   "title": "Nhắc nhở",
+   "formula": "请 + V · 别 + V",
+   "examples": [
+    {
+     "hanzi": "请关门。",
+     "pinyin": "Qǐng guān mén.",
+     "vi": "Xin đóng cửa."
+    },
+    {
+     "hanzi": "别忘了带伞。",
+     "pinyin": "Bié wàng le dài sǎn.",
+     "vi": "Đừng quên mang ô."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề HSK 2 hay đổi cách nói: 不开门 = 关门, 坏了 = 不能用."
+ ],
+ "vocab": [
+  {
+   "hanzi": "加班",
+   "pinyin": "jiābān",
+   "hanViet": "gia ban",
+   "pos": "Động từ",
+   "vi": "tăng ca",
+   "example": {
+    "hanzi": "今天要加班。",
+    "pinyin": "Jīntiān yào jiābān.",
+    "vi": "Hôm nay phải tăng ca."
+   }
+  },
+  {
+   "hanzi": "会议室",
+   "pinyin": "huìyìshì",
+   "hanViet": "hội nghị thất",
+   "pos": "Danh từ",
+   "vi": "phòng họp",
+   "example": {
+    "hanzi": "在会议室开会",
+    "pinyin": "zài huìyìshì kāihuì",
+    "vi": "họp ở phòng họp"
+   }
+  },
+  {
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "hanViet": "trì đáo",
+   "pos": "Động từ",
+   "vi": "đến muộn",
+   "example": {
+    "hanzi": "别迟到。",
+    "pinyin": "Bié chídào.",
+    "vi": "Đừng đến muộn."
+   }
+  },
+  {
+   "hanzi": "快递",
+   "pinyin": "kuàidì",
+   "hanViet": "khoái đệ",
+   "pos": "Danh từ",
+   "vi": "chuyển phát nhanh",
+   "example": {
+    "hanzi": "收快递",
+    "pinyin": "shōu kuàidì",
+    "vi": "nhận hàng chuyển phát"
+   }
+  },
+  {
+   "hanzi": "停水",
+   "pinyin": "tíng shuǐ",
+   "hanViet": "đình thủy",
+   "pos": "Động từ",
+   "vi": "cúp nước",
+   "example": {
+    "hanzi": "明天停水。",
+    "pinyin": "Míngtiān tíng shuǐ.",
+    "vi": "Ngày mai cúp nước."
+   }
+  },
+  {
+   "hanzi": "操场",
+   "pinyin": "cāochǎng",
+   "hanViet": "thao trường",
+   "pos": "Danh từ",
+   "vi": "sân trường",
+   "example": {
+    "hanzi": "在操场跑步",
+    "pinyin": "zài cāochǎng pǎobù",
+    "vi": "chạy bộ ở sân trường"
+   }
+  },
+  {
+   "hanzi": "电梯",
+   "pinyin": "diàntī",
+   "hanViet": "điện thê",
+   "pos": "Danh từ",
+   "vi": "thang máy",
+   "example": {
+    "hanzi": "坐电梯",
+    "pinyin": "zuò diàntī",
+    "vi": "đi thang máy"
+   }
+  },
+  {
+   "hanzi": "修理",
+   "pinyin": "xiūlǐ",
+   "hanViet": "tu lý",
+   "pos": "Động từ",
+   "vi": "sửa chữa",
+   "example": {
+    "hanzi": "修理电脑",
+    "pinyin": "xiūlǐ diànnǎo",
+    "vi": "sửa máy tính"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuộc họp ngày mai mấy giờ?",
+   "audio": "小王：明天的会改到下午三点了，在二楼会议室。",
+   "options": [
+    "Ba giờ chiều",
+    "Chín giờ sáng",
+    "Hai giờ chiều"
+   ],
+   "answer": 0,
+   "explain": "改到下午三点."
+  },
+  {
+   "type": "choice",
+   "prompt": "操场 nghĩa là gì?",
+   "options": [
+    "tăng ca",
+    "phòng họp",
+    "sân trường",
+    "sửa chữa"
+   ],
+   "answer": 2,
+   "explain": "操场 (cāochǎng): sân trường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bưu kiện được để ở đâu?",
+   "options": [
+    "Siêu thị cổng khu",
+    "Phòng bảo vệ",
+    "Trước cửa nhà"
+   ],
+   "answer": 0,
+   "explain": "放在小区门口的超市."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hội thao cần mặc gì?",
+   "options": [
+    "Đồ thể thao",
+    "Đồng phục",
+    "Áo khoác"
+   ],
+   "answer": 0,
+   "explain": "请穿运动服."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "加班",
+     "tăng ca"
+    ],
+    [
+     "停水",
+     "cúp nước"
+    ],
+    [
+     "修理",
+     "sửa chữa"
+    ],
+    [
+     "操场",
+     "sân trường"
+    ]
+   ],
+   "explain": "加班 tăng ca · 停水 cúp nước · 修理 sửa chữa · 操场 sân trường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao phải đi cầu thang bộ?",
+   "options": [
+    "Thang máy hỏng",
+    "Cúp điện",
+    "Đông người"
+   ],
+   "answer": 0,
+   "explain": "电梯坏了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "快递",
+   "answer": "kuàidì",
+   "vi": "chuyển phát nhanh",
+   "explain": "快递 đọc là kuàidì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "通知：下星期一上午九点在学校操场开运动会，请穿运动服。",
+   "pinyin": "Tōngzhī: Xià xīngqīyī shàngwǔ jiǔ diǎn zài xuéxiào cāochǎng kāi yùndònghuì, qǐng chuān yùndòngfú.",
+   "vi": "Thông báo: Chín giờ sáng thứ hai tuần sau tổ chức hội thao ở sân trường, xin mặc đồ thể thao."
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "id": "hsk1-grammar-listen-04",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 4,
+ "title": "Chào hỏi và cảm ơn",
+ "desc": "Chào hỏi, cảm ơn, xin lỗi và tạm biệt lịch sự.",
+ "grammar": "你好 / 谢谢",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王老师，您好！",
+   "pinyin": "Wáng lǎoshī, nín hǎo!",
+   "vi": "Em chào thầy Vương ạ!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你好，小兰！你身体好吗？",
+   "pinyin": "Nǐ hǎo, Xiǎo Lán! Nǐ shēntǐ hǎo ma?",
+   "vi": "Chào Tiểu Lan! Em có khỏe không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我很好，谢谢您。您呢？",
+   "pinyin": "Wǒ hěn hǎo, xièxie nín. Nín ne?",
+   "vi": "Em rất khỏe, cảm ơn thầy. Còn thầy ạ?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我也很好。这是你的书。",
+   "pinyin": "Wǒ yě hěn hǎo. Zhè shì nǐ de shū.",
+   "vi": "Thầy cũng khỏe. Đây là sách của em."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢老师！",
+   "pinyin": "Xièxie lǎoshī!",
+   "vi": "Em cảm ơn thầy!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不客气。",
+   "pinyin": "Bú kèqi.",
+   "vi": "Không có gì."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对不起，我要走了。老师再见！",
+   "pinyin": "Duìbuqǐ, wǒ yào zǒu le. Lǎoshī zàijiàn!",
+   "vi": "Xin lỗi, em phải đi rồi. Chào thầy ạ!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没关系，再见！",
+   "pinyin": "Méi guānxi, zàijiàn!",
+   "vi": "Không sao, tạm biệt!"
+  }
+ ],
+ "lecture": [
+  "你好 là lời chào chung; với người lớn tuổi hoặc thầy cô dùng 您好 (nín hǎo) cho lịch sự.",
+  "Hỏi thăm sức khỏe: 你身体好吗？ Trả lời: 我很好 (rất khỏe), 还可以 (cũng được).",
+  "Cảm ơn: 谢谢; đáp lại: 不客气 hoặc 不用谢.",
+  "Xin lỗi: 对不起; đáp lại: 没关系 (không sao).",
+  "Tạm biệt: 再见, nghĩa đen là \"hẹn gặp lại\"."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chào lịch sự",
+   "formula": "Tên/chức danh + 好",
+   "examples": [
+    {
+     "hanzi": "老师好！",
+     "pinyin": "Lǎoshī hǎo!",
+     "vi": "Em chào thầy/cô!"
+    },
+    {
+     "hanzi": "王老师，您好！",
+     "pinyin": "Wáng lǎoshī, nín hǎo!",
+     "vi": "Em chào thầy Vương!"
+    }
+   ]
+  },
+  {
+   "title": "Cảm ơn – đáp lại",
+   "formula": "谢谢 → 不客气",
+   "examples": [
+    {
+     "hanzi": "谢谢你！",
+     "pinyin": "Xièxie nǐ!",
+     "vi": "Cảm ơn bạn!"
+    },
+    {
+     "hanzi": "不客气。",
+     "pinyin": "Bú kèqi.",
+     "vi": "Không có gì."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "您 là cách nói kính trọng của 你, không dùng 您们.",
+  "不客气 đọc bú kèqi vì 不 đứng trước thanh 4."
+ ],
+ "vocab": [
+  {
+   "hanzi": "您",
+   "pinyin": "nín",
+   "hanViet": "nâm",
+   "pos": "Đại từ",
+   "vi": "ông, bà, ngài (kính trọng)",
+   "example": {
+    "hanzi": "您好！",
+    "pinyin": "Nín hǎo!",
+    "vi": "Chào ông/bà!"
+   }
+  },
+  {
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "hanViet": "tạ tạ",
+   "pos": "Động từ",
+   "vi": "cảm ơn",
+   "example": {
+    "hanzi": "谢谢你！",
+    "pinyin": "Xièxie nǐ!",
+    "vi": "Cảm ơn bạn!"
+   }
+  },
+  {
+   "hanzi": "不客气",
+   "pinyin": "bú kèqi",
+   "hanViet": "bất khách khí",
+   "pos": "Cụm từ",
+   "vi": "không có gì",
+   "example": {
+    "hanzi": "不客气，再见！",
+    "pinyin": "Bú kèqi, zàijiàn!",
+    "vi": "Không có gì, tạm biệt!"
+   }
+  },
+  {
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "hanViet": "đối bất khởi",
+   "pos": "Động từ",
+   "vi": "xin lỗi",
+   "example": {
+    "hanzi": "对不起，我来晚了。",
+    "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+    "vi": "Xin lỗi, tôi đến muộn."
+   }
+  },
+  {
+   "hanzi": "没关系",
+   "pinyin": "méi guānxi",
+   "hanViet": "một quan hệ",
+   "pos": "Cụm từ",
+   "vi": "không sao",
+   "example": {
+    "hanzi": "没关系，没关系。",
+    "pinyin": "Méi guānxi, méi guānxi.",
+    "vi": "Không sao đâu."
+   }
+  },
+  {
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "hanViet": "tái kiến",
+   "pos": "Động từ",
+   "vi": "tạm biệt",
+   "example": {
+    "hanzi": "老师再见！",
+    "pinyin": "Lǎoshī zàijiàn!",
+    "vi": "Chào thầy ạ!"
+   }
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "hanViet": "thân thể",
+   "pos": "Danh từ",
+   "vi": "cơ thể, sức khỏe",
+   "example": {
+    "hanzi": "你身体好吗？",
+    "pinyin": "Nǐ shēntǐ hǎo ma?",
+    "vi": "Bạn có khỏe không?"
+   }
+  },
+  {
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "hanViet": "hảo",
+   "pos": "Tính từ",
+   "vi": "tốt, khỏe",
+   "example": {
+    "hanzi": "我很好。",
+    "pinyin": "Wǒ hěn hǎo.",
+    "vi": "Tôi rất khỏe."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu đáp lại phù hợp",
+   "audio": "谢谢你！",
+   "options": [
+    "没关系。",
+    "不客气。",
+    "再见。"
+   ],
+   "answer": 1,
+   "explain": "Đáp lại lời cảm ơn dùng 不客气 (không có gì)."
+  },
+  {
+   "type": "choice",
+   "prompt": "身体 nghĩa là gì?",
+   "options": [
+    "xin lỗi",
+    "không sao",
+    "cơ thể",
+    "không có gì"
+   ],
+   "answer": 2,
+   "explain": "身体 (shēntǐ): cơ thể, sức khỏe."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn câu đáp lại",
+   "before": "对不起！",
+   "after": "！",
+   "options": [
+    "不客气",
+    "没关系",
+    "谢谢"
+   ],
+   "answer": 1,
+   "vi": "Xin lỗi! – Không sao!",
+   "explain": "Đáp lại lời xin lỗi dùng 没关系."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "身体",
+    "好",
+    "吗"
+   ],
+   "vi": "Bạn có khỏe không?",
+   "explain": "Câu hỏi có/không: thêm 吗 ở cuối câu."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "您",
+     "ông"
+    ],
+    [
+     "谢谢",
+     "cảm ơn"
+    ],
+    [
+     "好",
+     "tốt"
+    ],
+    [
+     "再见",
+     "tạm biệt"
+    ]
+   ],
+   "explain": "您 ông · 谢谢 cảm ơn · 好 tốt · 再见 tạm biệt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chào thầy giáo thế nào cho lịch sự?",
+   "options": [
+    "你好！",
+    "老师好！",
+    "再见！"
+   ],
+   "answer": 1,
+   "explain": "Với thầy cô, dùng chức danh + 好: 老师好！"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "谢谢",
+   "answer": "xièxie",
+   "vi": "cảm ơn",
+   "explain": "谢谢 đọc là xièxie."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，我要走了。老师再见！",
+   "pinyin": "Duìbuqǐ, wǒ yào zǒu le. Lǎoshī zàijiàn!",
+   "vi": "Xin lỗi, em phải đi rồi. Chào thầy ạ!"
+  }
+ ]
+}

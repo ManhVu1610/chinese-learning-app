@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-18",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 18,
+ "title": "Tính từ lặp lại",
+ "desc": "Tính từ lặp lại AA, AABB, ABAB làm tăng mức độ và tả sinh động.",
+ "grammar": "AA · AABB",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "安娜，看看这张照片，你能说说这个小女孩吗？",
+   "pinyin": "Ānnà, kànkan zhè zhāng zhàopiàn, nǐ néng shuōshuo zhège xiǎo nǚhái ma?",
+   "vi": "An Na, xem bức ảnh này, em tả cô bé này được không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "她有大大的眼睛、长长的头发，脸红红的。",
+   "pinyin": "Tā yǒu dàdà de yǎnjing, chángcháng de tóufa, liǎn hónghóng de.",
+   "vi": "Cô bé có đôi mắt to tròn, mái tóc dài dài, khuôn mặt hồng hồng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！她穿得怎么样？",
+   "pinyin": "Hěn hǎo! Tā chuān de zěnmeyàng?",
+   "vi": "Rất tốt! Cô bé mặc thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "她穿得干干净净的，高高兴兴地去上学。",
+   "pinyin": "Tā chuān de gāngānjìngjìng de, gāogāoxìngxìng de qù shàngxué.",
+   "vi": "Cô bé ăn mặc sạch sẽ tinh tươm, vui vẻ đi học."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你的描述非常生动。天气呢？",
+   "pinyin": "Nǐ de miáoshù fēicháng shēngdòng. Tiānqì ne?",
+   "vi": "Em tả rất sinh động. Còn thời tiết?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "天蓝蓝的，太阳暖暖的，是一个漂漂亮亮的春天。",
+   "pinyin": "Tiān lánlán de, tàiyáng nuǎnnuǎn de, shì yí ge piàopiàoliàngliàng de chūntiān.",
+   "vi": "Trời xanh ngắt, nắng ấm áp, một mùa xuân thật đẹp."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "写作文的时候也可以这样用。",
+   "pinyin": "Xiě zuòwén de shíhou yě kěyǐ zhèyàng yòng.",
+   "vi": "Khi viết văn cũng có thể dùng như vậy."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我明白了，谢谢老师！",
+   "pinyin": "Wǒ míngbai le, xièxie lǎoshī!",
+   "vi": "Em hiểu rồi, cảm ơn thầy!"
+  }
+ ],
+ "lecture": [
+  "Tính từ một âm tiết: AA + 的 (大大的, 红红的) — tăng mức độ, sinh động.",
+  "Tính từ hai âm tiết: AABB (干干净净, 高高兴兴, 漂漂亮亮).",
+  "Làm trạng ngữ: AABB + 地 + V (高高兴兴地去上学).",
+  "Tính từ lặp lại không đi với 很, 非常: không nói 很大大的."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lặp một âm tiết",
+   "formula": "AA + 的 + N / N + AA + 的",
+   "examples": [
+    {
+     "hanzi": "她有大大的眼睛。",
+     "pinyin": "Tā yǒu dàdà de yǎnjing.",
+     "vi": "Cô ấy có đôi mắt to."
+    },
+    {
+     "hanzi": "天蓝蓝的。",
+     "pinyin": "Tiān lánlán de.",
+     "vi": "Trời xanh ngắt."
+    }
+   ]
+  },
+  {
+   "title": "Lặp hai âm tiết",
+   "formula": "AABB + 的 / AABB + 地 + V",
+   "examples": [
+    {
+     "hanzi": "房间干干净净的。",
+     "pinyin": "Fángjiān gāngānjìngjìng de.",
+     "vi": "Căn phòng sạch sẽ tinh tươm."
+    },
+    {
+     "hanzi": "孩子们高高兴兴地回家了。",
+     "pinyin": "Háizimen gāogāoxìngxìng de huí jiā le.",
+     "vi": "Bọn trẻ vui vẻ về nhà."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Một số tính từ lặp ABAB với nghĩa \"làm cho\": 高兴高兴 (vui lên một chút), 凉快凉快 (mát mẻ chút)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "女孩",
+   "pinyin": "nǚhái",
+   "hanViet": "nữ hài",
+   "pos": "Danh từ",
+   "vi": "cô bé",
+   "example": {
+    "hanzi": "小女孩",
+    "pinyin": "xiǎo nǚhái",
+    "vi": "cô bé nhỏ"
+   }
+  },
+  {
+   "hanzi": "脸",
+   "pinyin": "liǎn",
+   "hanViet": "kiểm",
+   "pos": "Danh từ",
+   "vi": "khuôn mặt",
+   "example": {
+    "hanzi": "圆脸",
+    "pinyin": "yuán liǎn",
+    "vi": "mặt tròn"
+   }
+  },
+  {
+   "hanzi": "红",
+   "pinyin": "hóng",
+   "hanViet": "hồng",
+   "pos": "Tính từ",
+   "vi": "đỏ",
+   "example": {
+    "hanzi": "红红的",
+    "pinyin": "hónghóng de",
+    "vi": "đỏ hồng"
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch sẽ",
+   "example": {
+    "hanzi": "干干净净",
+    "pinyin": "gāngānjìngjìng",
+    "vi": "sạch sẽ tinh tươm"
+   }
+  },
+  {
+   "hanzi": "生动",
+   "pinyin": "shēngdòng",
+   "hanViet": "sinh động",
+   "pos": "Tính từ",
+   "vi": "sinh động",
+   "example": {
+    "hanzi": "很生动",
+    "pinyin": "hěn shēngdòng",
+    "vi": "rất sinh động"
+   }
+  },
+  {
+   "hanzi": "蓝",
+   "pinyin": "lán",
+   "hanViet": "lam",
+   "pos": "Tính từ",
+   "vi": "xanh lam",
+   "example": {
+    "hanzi": "蓝蓝的天",
+    "pinyin": "lánlán de tiān",
+    "vi": "trời xanh ngắt"
+   }
+  },
+  {
+   "hanzi": "太阳",
+   "pinyin": "tàiyáng",
+   "hanViet": "thái dương",
+   "pos": "Danh từ",
+   "vi": "mặt trời",
+   "example": {
+    "hanzi": "太阳出来了",
+    "pinyin": "tàiyáng chūlai le",
+    "vi": "mặt trời lên rồi"
+   }
+  },
+  {
+   "hanzi": "暖",
+   "pinyin": "nuǎn",
+   "hanViet": "noãn",
+   "pos": "Tính từ",
+   "vi": "ấm",
+   "example": {
+    "hanzi": "暖暖的",
+    "pinyin": "nuǎnnuǎn de",
+    "vi": "ấm áp"
+   }
+  },
+  {
+   "hanzi": "作文",
+   "pinyin": "zuòwén",
+   "hanViet": "tác văn",
+   "pos": "Danh từ",
+   "vi": "bài văn",
+   "example": {
+    "hanzi": "写作文",
+    "pinyin": "xiě zuòwén",
+    "vi": "viết văn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cô bé đi học thế nào?",
+   "audio": "她穿得干干净净的，高高兴兴地去上学。",
+   "options": [
+    "Vui vẻ",
+    "Buồn bã",
+    "Vội vàng"
+   ],
+   "answer": 0,
+   "explain": "高高兴兴地去上学."
+  },
+  {
+   "type": "choice",
+   "prompt": "作文 nghĩa là gì?",
+   "options": [
+    "bài văn",
+    "sinh động",
+    "cô bé",
+    "mặt trời"
+   ],
+   "answer": 0,
+   "explain": "作文 (zuòwén): bài văn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "房间",
+   "after": "的。",
+   "options": [
+    "干干净净",
+    "干净干净",
+    "很干干净净"
+   ],
+   "answer": 0,
+   "vi": "Căn phòng sạch sẽ tinh tươm.",
+   "explain": "Tính từ hai âm tiết lặp AABB."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "孩子们",
+    "高高兴兴",
+    "地",
+    "回家",
+    "了"
+   ],
+   "vi": "Bọn trẻ vui vẻ về nhà.",
+   "explain": "AABB + 地 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "太阳",
+     "mặt trời"
+    ],
+    [
+     "暖",
+     "ấm"
+    ],
+    [
+     "干净",
+     "sạch sẽ"
+    ],
+    [
+     "作文",
+     "bài văn"
+    ]
+   ],
+   "explain": "太阳 mặt trời · 暖 ấm · 干净 sạch sẽ · 作文 bài văn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào sai?",
+   "options": [
+    "她有很大大的眼睛。",
+    "她有大大的眼睛。",
+    "她的眼睛大大的。"
+   ],
+   "answer": 0,
+   "explain": "Tính từ lặp lại không đi với 很."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "干净",
+   "answer": "gānjìng",
+   "vi": "sạch sẽ",
+   "explain": "干净 đọc là gānjìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "天蓝蓝的，太阳暖暖的，是一个漂漂亮亮的春天。",
+   "pinyin": "Tiān lánlán de, tàiyáng nuǎnnuǎn de, shì yí ge piàopiàoliàngliàng de chūntiān.",
+   "vi": "Trời xanh ngắt, nắng ấm áp, một mùa xuân thật đẹp."
+  }
+ ]
+}

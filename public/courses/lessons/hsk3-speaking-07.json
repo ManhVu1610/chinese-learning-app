@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-07",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 7,
+ "title": "Nói về thời tiết và mùa",
+ "desc": "Nói về thời tiết hôm nay, dự báo và mùa yêu thích, kèm lý do.",
+ "grammar": "季节",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "今天真冷啊！听天气预报说，晚上可能会下雪。",
+   "pinyin": "Jīntiān zhēn lěng a! Tīng tiānqì yùbào shuō, wǎnshang kěnéng huì xià xuě.",
+   "vi": "Hôm nay lạnh thật! Nghe dự báo thời tiết nói tối nay có thể có tuyết."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "是啊，最低温度零下五度。你习惯北京的冬天吗？",
+   "pinyin": "Shì a, zuì dī wēndù língxià wǔ dù. Nǐ xíguàn Běijīng de dōngtiān ma?",
+   "vi": "Đúng vậy, nhiệt độ thấp nhất âm năm độ. Cậu quen mùa đông Bắc Kinh chưa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "还不太习惯。我们那儿冬天不下雪，也没这么冷。",
+   "pinyin": "Hái bú tài xíguàn. Wǒmen nàr dōngtiān bú xià xuě, yě méi zhème lěng.",
+   "vi": "Vẫn chưa quen lắm. Chỗ mình mùa đông không có tuyết, cũng không lạnh thế này."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你最喜欢哪个季节？",
+   "pinyin": "Nǐ zuì xǐhuan nǎge jìjié?",
+   "vi": "Cậu thích mùa nào nhất?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我最喜欢秋天，不冷不热，天很蓝，很适合出去玩儿。",
+   "pinyin": "Wǒ zuì xǐhuan qiūtiān, bù lěng bú rè, tiān hěn lán, hěn shìhé chūqu wánr.",
+   "vi": "Mình thích nhất mùa thu, không lạnh không nóng, trời rất xanh, rất hợp để đi chơi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我喜欢冬天，因为可以去滑雪。",
+   "pinyin": "Wǒ xǐhuan dōngtiān, yīnwèi kěyǐ qù huá xuě.",
+   "vi": "Mình thích mùa đông, vì có thể đi trượt tuyết."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "北京的春天怎么样？",
+   "pinyin": "Běijīng de chūntiān zěnmeyàng?",
+   "vi": "Mùa xuân ở Bắc Kinh thế nào?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "春天风比较大，有时候刮沙尘，不过花都开了，很漂亮。",
+   "pinyin": "Chūntiān fēng bǐjiào dà, yǒu shíhou guā shāchén, búguò huā dōu kāi le, hěn piàoliang.",
+   "vi": "Mùa xuân gió khá to, đôi khi có bão cát, nhưng hoa nở hết, rất đẹp."
+  }
+ ],
+ "lecture": [
+  "Nói thời tiết: 晴天, 阴天, 下雨, 下雪, 刮风; nhiệt độ: ……度, 零下……度.",
+  "Dự báo: 听天气预报说……, 可能会…….",
+  "Mùa yêu thích: 最喜欢……天, 因为……; mô tả: 不冷不热, 适合…….",
+  "Cấu trúc 不A不B: không A cũng không B (vừa phải)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dự báo",
+   "formula": "天气预报说 + 可能会 + V",
+   "examples": [
+    {
+     "hanzi": "天气预报说明天会下雨。",
+     "pinyin": "Tiānqì yùbào shuō míngtiān huì xià yǔ.",
+     "vi": "Dự báo nói mai sẽ mưa."
+    },
+    {
+     "hanzi": "下午可能会刮大风。",
+     "pinyin": "Xiàwǔ kěnéng huì guā dà fēng.",
+     "vi": "Chiều có thể có gió to."
+    }
+   ]
+  },
+  {
+   "title": "Vừa phải",
+   "formula": "不 + A + 不 + B",
+   "examples": [
+    {
+     "hanzi": "这儿的夏天不冷不热。",
+     "pinyin": "Zhèr de xiàtiān bù lěng bú rè.",
+     "vi": "Mùa hè ở đây không lạnh không nóng."
+    },
+    {
+     "hanzi": "这双鞋不大不小，正合适。",
+     "pinyin": "Zhè shuāng xié bú dà bù xiǎo, zhèng héshì.",
+     "vi": "Đôi giày này không to không nhỏ, vừa vặn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "零下 đặt trước số để chỉ nhiệt độ âm: 零下五度 = -5°C."
+ ],
+ "vocab": [
+  {
+   "hanzi": "天气预报",
+   "pinyin": "tiānqì yùbào",
+   "hanViet": "thiên khí dự báo",
+   "pos": "Danh từ",
+   "vi": "dự báo thời tiết",
+   "example": {
+    "hanzi": "看天气预报",
+    "pinyin": "kàn tiānqì yùbào",
+    "vi": "xem dự báo thời tiết"
+   }
+  },
+  {
+   "hanzi": "下雪",
+   "pinyin": "xià xuě",
+   "hanViet": "hạ tuyết",
+   "pos": "Động từ",
+   "vi": "có tuyết",
+   "example": {
+    "hanzi": "下大雪",
+    "pinyin": "xià dà xuě",
+    "vi": "tuyết rơi dày"
+   }
+  },
+  {
+   "hanzi": "温度",
+   "pinyin": "wēndù",
+   "hanViet": "ôn độ",
+   "pos": "Danh từ",
+   "vi": "nhiệt độ",
+   "example": {
+    "hanzi": "温度很高",
+    "pinyin": "wēndù hěn gāo",
+    "vi": "nhiệt độ cao"
+   }
+  },
+  {
+   "hanzi": "季节",
+   "pinyin": "jìjié",
+   "hanViet": "quý tiết",
+   "pos": "Danh từ",
+   "vi": "mùa",
+   "example": {
+    "hanzi": "四个季节",
+    "pinyin": "sì ge jìjié",
+    "vi": "bốn mùa"
+   }
+  },
+  {
+   "hanzi": "秋天",
+   "pinyin": "qiūtiān",
+   "hanViet": "thu thiên",
+   "pos": "Danh từ",
+   "vi": "mùa thu",
+   "example": {
+    "hanzi": "秋天很美",
+    "pinyin": "qiūtiān hěn měi",
+    "vi": "mùa thu rất đẹp"
+   }
+  },
+  {
+   "hanzi": "适合",
+   "pinyin": "shìhé",
+   "hanViet": "thích hợp",
+   "pos": "Động từ",
+   "vi": "phù hợp",
+   "example": {
+    "hanzi": "适合旅游",
+    "pinyin": "shìhé lǚyóu",
+    "vi": "hợp đi du lịch"
+   }
+  },
+  {
+   "hanzi": "刮风",
+   "pinyin": "guā fēng",
+   "hanViet": "quát phong",
+   "pos": "Động từ",
+   "vi": "nổi gió",
+   "example": {
+    "hanzi": "外面刮风了",
+    "pinyin": "wàimiàn guā fēng le",
+    "vi": "ngoài trời nổi gió"
+   }
+  },
+  {
+   "hanzi": "比较",
+   "pinyin": "bǐjiào",
+   "hanViet": "tỉ giảo",
+   "pos": "Phó từ",
+   "vi": "khá, tương đối",
+   "example": {
+    "hanzi": "比较冷",
+    "pinyin": "bǐjiào lěng",
+    "vi": "khá lạnh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhiệt độ thấp nhất là bao nhiêu?",
+   "audio": "是啊，最低温度零下五度。你习惯北京的冬天吗？",
+   "options": [
+    "-5°C",
+    "5°C",
+    "-15°C"
+   ],
+   "answer": 0,
+   "explain": "零下五度."
+  },
+  {
+   "type": "choice",
+   "prompt": "天气预报 nghĩa là gì?",
+   "options": [
+    "khá",
+    "mùa",
+    "nổi gió",
+    "dự báo thời tiết"
+   ],
+   "answer": 3,
+   "explain": "天气预报 (tiānqì yùbào): dự báo thời tiết."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói dự báo bảo mai có mưa. Bạn nói gì?",
+   "options": [
+    "天气预报说明天会下雨。",
+    "明天天气预报下雨会。",
+    "下雨说天气预报明天。"
+   ],
+   "answer": 0,
+   "explain": "天气预报说 + sự việc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Vương Minh thích mùa đông?",
+   "options": [
+    "Có thể đi trượt tuyết",
+    "Không lạnh không nóng",
+    "Hoa nở"
+   ],
+   "answer": 0,
+   "explain": "可以去滑雪."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "秋天",
+     "mùa thu"
+    ],
+    [
+     "温度",
+     "nhiệt độ"
+    ],
+    [
+     "刮风",
+     "nổi gió"
+    ],
+    [
+     "天气预报",
+     "dự báo thời tiết"
+    ]
+   ],
+   "explain": "秋天 mùa thu · 温度 nhiệt độ · 刮风 nổi gió · 天气预报 dự báo thời tiết."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "秋天",
+    "很",
+    "适合",
+    "出去",
+    "玩儿"
+   ],
+   "vi": "Mùa thu rất hợp để đi chơi.",
+   "explain": "适合 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "刮风",
+   "answer": "guā fēng",
+   "vi": "nổi gió",
+   "explain": "刮风 đọc là guā fēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是啊，最低温度零下五度。你习惯北京的冬天吗？",
+   "pinyin": "Shì a, zuì dī wēndù língxià wǔ dù. Nǐ xíguàn Běijīng de dōngtiān ma?",
+   "vi": "Đúng vậy, nhiệt độ thấp nhất âm năm độ. Cậu quen mùa đông Bắc Kinh chưa?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我最喜欢秋天，不冷不热，天很蓝，很适合出去玩儿。",
+   "pinyin": "Wǒ zuì xǐhuan qiūtiān, bù lěng bú rè, tiān hěn lán, hěn shìhé chūqu wánr.",
+   "vi": "Mình thích nhất mùa thu, không lạnh không nóng, trời rất xanh, rất hợp để đi chơi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "春天风比较大，有时候刮沙尘，不过花都开了，很漂亮。",
+   "pinyin": "Chūntiān fēng bǐjiào dà, yǒu shíhou guā shāchén, búguò huā dōu kāi le, hěn piàoliang.",
+   "vi": "Mùa xuân gió khá to, đôi khi có bão cát, nhưng hoa nở hết, rất đẹp."
+  }
+ ]
+}

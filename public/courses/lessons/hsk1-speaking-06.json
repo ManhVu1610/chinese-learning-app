@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-06",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 6,
+ "title": "Nói nghề nghiệp",
+ "desc": "Hỏi và nói công việc của mình và người khác.",
+ "grammar": "我是……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "zh": {
+   "name": "张平",
+   "hanViet": "Trương Bình",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "李华，你做什么工作？",
+   "pinyin": "Lǐ Huá, nǐ zuò shénme gōngzuò?",
+   "vi": "Lý Hoa, chị làm nghề gì?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我是医生，在医院工作。你呢？",
+   "pinyin": "Wǒ shì yīshēng, zài yīyuàn gōngzuò. Nǐ ne?",
+   "vi": "Tôi là bác sĩ, làm ở bệnh viện. Còn anh?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "我是老师，教汉语。",
+   "pinyin": "Wǒ shì lǎoshī, jiāo Hànyǔ.",
+   "vi": "Tôi là giáo viên, dạy tiếng Trung."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你太太也是老师吗？",
+   "pinyin": "Nǐ tàitai yě shì lǎoshī ma?",
+   "vi": "Vợ anh cũng là giáo viên à?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "不是，她是司机，开出租车。",
+   "pinyin": "Bú shì, tā shì sījī, kāi chūzūchē.",
+   "vi": "Không, cô ấy là tài xế, lái taxi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "真好！你们工作都很忙吧？",
+   "pinyin": "Zhēn hǎo! Nǐmen gōngzuò dōu hěn máng ba?",
+   "vi": "Hay thật! Công việc của hai người đều bận nhỉ?"
+  }
+ ],
+ "lecture": [
+  "Hỏi nghề: 你做什么工作？ Trả lời: 我是 + nghề.",
+  "Nói nơi làm: 我在 + nơi + 工作。",
+  "Một số nghề: 老师, 医生, 学生, 司机, 服务员."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói nghề",
+   "formula": "S + 是 + nghề",
+   "examples": [
+    {
+     "hanzi": "我爸爸是医生。",
+     "pinyin": "Wǒ bàba shì yīshēng.",
+     "vi": "Bố tôi là bác sĩ."
+    }
+   ]
+  },
+  {
+   "title": "Nói nơi làm việc",
+   "formula": "S + 在 + nơi + 工作",
+   "examples": [
+    {
+     "hanzi": "她在饭店工作。",
+     "pinyin": "Tā zài fàndiàn gōngzuò.",
+     "vi": "Cô ấy làm ở khách sạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "你做什么工作？ tự nhiên hơn 你是什么工作？"
+ ],
+ "vocab": [
+  {
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "hanViet": "công tác",
+   "pos": "Danh từ / Động từ",
+   "vi": "công việc; làm việc",
+   "example": {
+    "hanzi": "你的工作忙吗？",
+    "pinyin": "Nǐ de gōngzuò máng ma?",
+    "vi": "Công việc của bạn bận không?"
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "他是医生。",
+    "pinyin": "Tā shì yīshēng.",
+    "vi": "Anh ấy là bác sĩ."
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "医院在前面。",
+    "pinyin": "Yīyuàn zài qiánmiàn.",
+    "vi": "Bệnh viện ở phía trước."
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "他教英语。",
+    "pinyin": "Tā jiāo Yīngyǔ.",
+    "vi": "Anh ấy dạy tiếng Anh."
+   }
+  },
+  {
+   "hanzi": "太太",
+   "pinyin": "tàitai",
+   "hanViet": "thái thái",
+   "pos": "Danh từ",
+   "vi": "vợ; bà",
+   "example": {
+    "hanzi": "王太太好！",
+    "pinyin": "Wáng tàitai hǎo!",
+    "vi": "Chào bà Vương!"
+   }
+  },
+  {
+   "hanzi": "司机",
+   "pinyin": "sījī",
+   "hanViet": "tư cơ",
+   "pos": "Danh từ",
+   "vi": "tài xế",
+   "example": {
+    "hanzi": "司机，去机场。",
+    "pinyin": "Sījī, qù jīchǎng.",
+    "vi": "Bác tài, đi sân bay."
+   }
+  },
+  {
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "hanViet": "khai",
+   "pos": "Động từ",
+   "vi": "lái; mở",
+   "example": {
+    "hanzi": "我会开车。",
+    "pinyin": "Wǒ huì kāi chē.",
+    "vi": "Tôi biết lái xe."
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "我今天很忙。",
+    "pinyin": "Wǒ jīntiān hěn máng.",
+    "vi": "Hôm nay tôi rất bận."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa làm nghề gì?",
+   "audio": "我是医生，在医院工作。",
+   "options": [
+    "Giáo viên",
+    "Bác sĩ",
+    "Tài xế"
+   ],
+   "answer": 1,
+   "explain": "医生 = bác sĩ."
+  },
+  {
+   "type": "choice",
+   "prompt": "教 nghĩa là gì?",
+   "options": [
+    "bác sĩ",
+    "dạy",
+    "tài xế",
+    "bận"
+   ],
+   "answer": 1,
+   "explain": "教 (jiāo): dạy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi nghề của người mới quen. Nói thế nào?",
+   "options": [
+    "你做什么工作？",
+    "你工作吗什么？",
+    "你是什么人？"
+   ],
+   "answer": 0,
+   "explain": "你做什么工作？ là câu hỏi nghề tự nhiên nhất."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nói \"Tôi làm ở bệnh viện\" thế nào?",
+   "options": [
+    "我工作在医院。",
+    "我在医院工作。",
+    "我医院在工作。"
+   ],
+   "answer": 1,
+   "explain": "在 + nơi đứng trước 工作."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "医生",
+     "bác sĩ"
+    ],
+    [
+     "医院",
+     "bệnh viện"
+    ],
+    [
+     "开",
+     "lái"
+    ],
+    [
+     "司机",
+     "tài xế"
+    ]
+   ],
+   "explain": "医生 bác sĩ · 医院 bệnh viện · 开 lái · 司机 tài xế."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "在",
+    "饭店",
+    "工作"
+   ],
+   "vi": "Cô ấy làm ở khách sạn.",
+   "explain": "S + 在 + nơi + 工作."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医院",
+   "answer": "yīyuàn",
+   "vi": "bệnh viện",
+   "explain": "医院 đọc là yīyuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我是医生，在医院工作。你呢？",
+   "pinyin": "Wǒ shì yīshēng, zài yīyuàn gōngzuò. Nǐ ne?",
+   "vi": "Tôi là bác sĩ, làm ở bệnh viện. Còn anh?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不是，她是司机，开出租车。",
+   "pinyin": "Bú shì, tā shì sījī, kāi chūzūchē.",
+   "vi": "Không, cô ấy là tài xế, lái taxi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "真好！你们工作都很忙吧？",
+   "pinyin": "Zhēn hǎo! Nǐmen gōngzuò dōu hěn máng ba?",
+   "vi": "Hay thật! Công việc của hai người đều bận nhỉ?"
+  }
+ ]
+}

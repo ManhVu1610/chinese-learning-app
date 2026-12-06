@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-07",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 7,
+ "title": "Gọi điện cho mẹ",
+ "desc": "Đọc đoạn kể cuộc gọi về nhà cuối tuần.",
+ "grammar": "给……打电话",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "每个星期天晚上，我都给妈妈打电话。",
+   "pinyin": "Měi ge xīngqītiān wǎnshang, wǒ dōu gěi māma dǎ diànhuà.",
+   "vi": "Tối chủ nhật nào mình cũng gọi điện cho mẹ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈问我：“你好吗？吃饭了吗？”",
+   "pinyin": "Māma wèn wǒ: “Nǐ hǎo ma? Chī fàn le ma?”",
+   "vi": "Mẹ hỏi mình: \"Con khỏe không? Ăn cơm chưa?\""
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我告诉妈妈：“我很好，汉语也学得不错。”",
+   "pinyin": "Wǒ gàosu māma: “Wǒ hěn hǎo, Hànyǔ yě xué de búcuò.”",
+   "vi": "Mình nói với mẹ: \"Con khỏe, tiếng Trung cũng học khá tốt.\""
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈说家里下雨了，有点儿冷。",
+   "pinyin": "Māma shuō jiā lǐ xià yǔ le, yǒudiǎnr lěng.",
+   "vi": "Mẹ nói ở nhà trời mưa, hơi lạnh."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我们说了一个小时。",
+   "pinyin": "Wǒmen shuō le yí ge xiǎoshí.",
+   "vi": "Mẹ con mình nói chuyện một tiếng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我很想妈妈。",
+   "pinyin": "Wǒ hěn xiǎng māma.",
+   "vi": "Mình rất nhớ mẹ."
+  }
+ ],
+ "lecture": [
+  "Bài khóa có lời nói trực tiếp trong ngoặc kép “……”.",
+  "给 + người + 打电话 = gọi điện cho ai.",
+  "每……都…… = mỗi… đều…: 每个星期天都打电话.",
+  "想 + người = nhớ ai."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gọi điện cho ai",
+   "formula": "S + 给 + người + 打电话",
+   "examples": [
+    {
+     "hanzi": "我给朋友打电话。",
+     "pinyin": "Wǒ gěi péngyou dǎ diànhuà.",
+     "vi": "Tôi gọi điện cho bạn."
+    }
+   ]
+  },
+  {
+   "title": "Mỗi… đều…",
+   "formula": "每 + (个) + thời gian + 都 + V",
+   "examples": [
+    {
+     "hanzi": "我每天都学习汉语。",
+     "pinyin": "Wǒ měi tiān dōu xuéxí Hànyǔ.",
+     "vi": "Ngày nào tôi cũng học tiếng Trung."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "告诉 + người + nội dung = nói cho ai biết điều gì."
+ ],
+ "vocab": [
+  {
+   "hanzi": "每",
+   "pinyin": "měi",
+   "hanViet": "mỗi",
+   "pos": "Đại từ",
+   "vi": "mỗi",
+   "example": {
+    "hanzi": "每个人",
+    "pinyin": "měi ge rén",
+    "vi": "mỗi người"
+   }
+  },
+  {
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "hanViet": "tinh kỳ thiên",
+   "pos": "Danh từ",
+   "vi": "chủ nhật",
+   "example": {
+    "hanzi": "星期天晚上",
+    "pinyin": "xīngqītiān wǎnshang",
+    "vi": "tối chủ nhật"
+   }
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Giới từ",
+   "vi": "cho",
+   "example": {
+    "hanzi": "给妈妈",
+    "pinyin": "gěi māma",
+    "vi": "cho mẹ"
+   }
+  },
+  {
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "hanViet": "đả điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi điện",
+   "example": {
+    "hanzi": "打电话给我",
+    "pinyin": "dǎ diànhuà gěi wǒ",
+    "vi": "gọi cho tôi"
+   }
+  },
+  {
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "hanViet": "vấn",
+   "pos": "Động từ",
+   "vi": "hỏi",
+   "example": {
+    "hanzi": "妈妈问我。",
+    "pinyin": "Māma wèn wǒ.",
+    "vi": "Mẹ hỏi tôi."
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho biết",
+   "example": {
+    "hanzi": "告诉你",
+    "pinyin": "gàosu nǐ",
+    "vi": "nói cho bạn biết"
+   }
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "hanViet": "tiểu thời",
+   "pos": "Danh từ",
+   "vi": "tiếng đồng hồ",
+   "example": {
+    "hanzi": "一个小时",
+    "pinyin": "yí ge xiǎoshí",
+    "vi": "một tiếng"
+   }
+  },
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "hanViet": "tưởng",
+   "pos": "Động từ",
+   "vi": "nhớ",
+   "example": {
+    "hanzi": "我想家。",
+    "pinyin": "Wǒ xiǎng jiā.",
+    "vi": "Tôi nhớ nhà."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hai mẹ con nói chuyện bao lâu?",
+   "audio": "我们说了一个小时。",
+   "options": [
+    "30 phút",
+    "1 tiếng",
+    "2 tiếng"
+   ],
+   "answer": 1,
+   "explain": "一个小时 = một tiếng."
+  },
+  {
+   "type": "choice",
+   "prompt": "每 nghĩa là gì?",
+   "options": [
+    "nhớ",
+    "gọi điện",
+    "tiếng đồng hồ",
+    "mỗi"
+   ],
+   "answer": 3,
+   "explain": "每 (měi): mỗi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, Tiểu Lan gọi cho mẹ khi nào?",
+   "options": [
+    "Mỗi sáng",
+    "Tối chủ nhật hằng tuần",
+    "Mỗi thứ Bảy"
+   ],
+   "answer": 1,
+   "explain": "每个星期天晚上."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ở nhà Tiểu Lan thời tiết thế nào?",
+   "options": [
+    "Nắng nóng",
+    "Mưa, hơi lạnh",
+    "Có tuyết"
+   ],
+   "answer": 1,
+   "explain": "下雨了，有点儿冷."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "问",
+     "hỏi"
+    ],
+    [
+     "给",
+     "cho"
+    ],
+    [
+     "小时",
+     "tiếng đồng hồ"
+    ],
+    [
+     "每",
+     "mỗi"
+    ]
+   ],
+   "explain": "问 hỏi · 给 cho · 小时 tiếng đồng hồ · 每 mỗi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "给",
+    "妈妈",
+    "打电话"
+   ],
+   "vi": "Tôi gọi điện cho mẹ.",
+   "explain": "S + 给 + người + 打电话."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "小时",
+   "answer": "xiǎoshí",
+   "vi": "tiếng đồng hồ",
+   "explain": "小时 đọc là xiǎoshí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我告诉妈妈：“我很好，汉语也学得不错。”",
+   "pinyin": "Wǒ gàosu māma: “Wǒ hěn hǎo, Hànyǔ yě xué de búcuò.”",
+   "vi": "Mình nói với mẹ: \"Con khỏe, tiếng Trung cũng học khá tốt.\""
+  }
+ ]
+}

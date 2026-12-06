@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-21",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 21,
+ "title": "Đặt phòng khách sạn",
+ "desc": "Gọi điện đặt phòng: loại phòng, ngày ở, giá, bữa sáng và yêu cầu đặc biệt.",
+ "grammar": "订房间",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  },
+  "qt": {
+   "name": "前台",
+   "hanViet": "Lễ tân",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "qt",
+   "hanzi": "您好，长城酒店，请问有什么可以帮您？",
+   "pinyin": "Nín hǎo, Chángchéng jiǔdiàn, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+   "vi": "Xin chào, khách sạn Trường Thành, tôi có thể giúp gì cho anh?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我想订一个房间，下个月三号到六号，住三个晚上。",
+   "pinyin": "Wǒ xiǎng dìng yí ge fángjiān, xià ge yuè sān hào dào liù hào, zhù sān ge wǎnshang.",
+   "vi": "Tôi muốn đặt một phòng, từ mùng ba đến mùng sáu tháng sau, ở ba đêm."
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "您要单人间还是双人间？",
+   "pinyin": "Nín yào dānrénjiān háishi shuāngrénjiān?",
+   "vi": "Anh muốn phòng đơn hay phòng đôi?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "双人间。一个晚上多少钱？",
+   "pinyin": "Shuāngrénjiān. Yí ge wǎnshang duōshao qián?",
+   "vi": "Phòng đôi. Một đêm bao nhiêu tiền?"
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "四百八，包括两份早餐。",
+   "pinyin": "Sìbǎi bā, bāokuò liǎng fèn zǎocān.",
+   "vi": "Bốn trăm tám mươi, bao gồm hai suất ăn sáng."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "可以。我希望房间安静一点儿，最好在高层。",
+   "pinyin": "Kěyǐ. Wǒ xīwàng fángjiān ānjìng yìdiǎnr, zuìhǎo zài gāocéng.",
+   "vi": "Được. Tôi mong phòng yên tĩnh một chút, tốt nhất ở tầng cao."
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "没问题。请告诉我您的姓名和电话号码。",
+   "pinyin": "Méi wèntí. Qǐng gàosu wǒ nín de xìngmíng hé diànhuà hàomǎ.",
+   "vi": "Không vấn đề. Xin anh cho biết họ tên và số điện thoại."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我叫李华，电话是一三九八八六六七七五五。",
+   "pinyin": "Wǒ jiào Lǐ Huá, diànhuà shì yāo sān jiǔ bā bā liù liù qī qī wǔ wǔ.",
+   "vi": "Tôi là Lý Hoa, điện thoại là 139 8866 7755."
+  }
+ ],
+ "lecture": [
+  "Nêu thời gian: 从……号到……号, 住……个晚上.",
+  "Loại phòng: 单人间 (đơn), 双人间 (đôi), 标准间 (tiêu chuẩn).",
+  "Hỏi giá, bữa sáng: 一个晚上多少钱? 包括早餐吗?",
+  "Yêu cầu: 我希望…… / 最好…… (安静, 高层, 不吸烟)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đặt phòng",
+   "formula": "我想订 + số + 个 + 房间，住 + số + 个晚上",
+   "examples": [
+    {
+     "hanzi": "我想订两个标准间。",
+     "pinyin": "Wǒ xiǎng dìng liǎng ge biāozhǔnjiān.",
+     "vi": "Tôi muốn đặt hai phòng tiêu chuẩn."
+    },
+    {
+     "hanzi": "我住两个晚上。",
+     "pinyin": "Wǒ zhù liǎng ge wǎnshang.",
+     "vi": "Tôi ở hai đêm."
+    }
+   ]
+  },
+  {
+   "title": "Yêu cầu",
+   "formula": "我希望 + yêu cầu · 最好 + yêu cầu",
+   "examples": [
+    {
+     "hanzi": "我希望房间能看到海。",
+     "pinyin": "Wǒ xīwàng fángjiān néng kàndào hǎi.",
+     "vi": "Tôi mong phòng nhìn ra biển."
+    },
+    {
+     "hanzi": "最好是不吸烟的房间。",
+     "pinyin": "Zuìhǎo shì bù xīyān de fángjiān.",
+     "vi": "Tốt nhất là phòng không hút thuốc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đọc số điện thoại từng chữ số, số 1 đọc là yāo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "订",
+   "pinyin": "dìng",
+   "hanViet": "đính",
+   "pos": "Động từ",
+   "vi": "đặt trước",
+   "example": {
+    "hanzi": "订房间",
+    "pinyin": "dìng fángjiān",
+    "vi": "đặt phòng"
+   }
+  },
+  {
+   "hanzi": "单人间",
+   "pinyin": "dānrénjiān",
+   "hanViet": "đơn nhân gian",
+   "pos": "Danh từ",
+   "vi": "phòng đơn",
+   "example": {
+    "hanzi": "一个单人间",
+    "pinyin": "yí ge dānrénjiān",
+    "vi": "một phòng đơn"
+   }
+  },
+  {
+   "hanzi": "双人间",
+   "pinyin": "shuāngrénjiān",
+   "hanViet": "song nhân gian",
+   "pos": "Danh từ",
+   "vi": "phòng đôi",
+   "example": {
+    "hanzi": "订双人间",
+    "pinyin": "dìng shuāngrénjiān",
+    "vi": "đặt phòng đôi"
+   }
+  },
+  {
+   "hanzi": "早餐",
+   "pinyin": "zǎocān",
+   "hanViet": "tảo xan",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "吃早餐",
+    "pinyin": "chī zǎocān",
+    "vi": "ăn sáng"
+   }
+  },
+  {
+   "hanzi": "份",
+   "pinyin": "fèn",
+   "hanViet": "phần",
+   "pos": "Lượng từ",
+   "vi": "suất, phần",
+   "example": {
+    "hanzi": "两份早餐",
+    "pinyin": "liǎng fèn zǎocān",
+    "vi": "hai suất ăn sáng"
+   }
+  },
+  {
+   "hanzi": "高层",
+   "pinyin": "gāocéng",
+   "hanViet": "cao tầng",
+   "pos": "Danh từ",
+   "vi": "tầng cao",
+   "example": {
+    "hanzi": "住在高层",
+    "pinyin": "zhù zài gāocéng",
+    "vi": "ở tầng cao"
+   }
+  },
+  {
+   "hanzi": "姓名",
+   "pinyin": "xìngmíng",
+   "hanViet": "tính danh",
+   "pos": "Danh từ",
+   "vi": "họ tên",
+   "example": {
+    "hanzi": "写姓名",
+    "pinyin": "xiě xìngmíng",
+    "vi": "viết họ tên"
+   }
+  },
+  {
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "hanViet": "hiệu mã",
+   "pos": "Danh từ",
+   "vi": "số",
+   "example": {
+    "hanzi": "电话号码",
+    "pinyin": "diànhuà hàomǎ",
+    "vi": "số điện thoại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa ở mấy đêm?",
+   "audio": "我想订一个房间，下个月三号到六号，住三个晚上。",
+   "options": [
+    "Ba đêm",
+    "Sáu đêm",
+    "Hai đêm"
+   ],
+   "answer": 0,
+   "explain": "住三个晚上."
+  },
+  {
+   "type": "choice",
+   "prompt": "号码 nghĩa là gì?",
+   "options": [
+    "số",
+    "đặt trước",
+    "suất",
+    "bữa sáng"
+   ],
+   "answer": 0,
+   "explain": "号码 (hàomǎ): số."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn phòng không hút thuốc. Bạn nói gì?",
+   "options": [
+    "最好是不吸烟的房间。",
+    "我要吸烟的房间。",
+    "房间吸烟最好。"
+   ],
+   "answer": 0,
+   "explain": "最好 + yêu cầu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giá phòng một đêm là bao nhiêu?",
+   "options": [
+    "480 tệ",
+    "408 tệ",
+    "840 tệ"
+   ],
+   "answer": 0,
+   "explain": "四百八."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "双人间",
+     "phòng đôi"
+    ],
+    [
+     "份",
+     "suất"
+    ],
+    [
+     "号码",
+     "số"
+    ],
+    [
+     "单人间",
+     "phòng đơn"
+    ]
+   ],
+   "explain": "双人间 phòng đôi · 份 suất · 号码 số · 单人间 phòng đơn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "订",
+    "两个",
+    "标准间"
+   ],
+   "vi": "Tôi muốn đặt hai phòng tiêu chuẩn.",
+   "explain": "订 + số + phòng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "早餐",
+   "answer": "zǎocān",
+   "vi": "bữa sáng",
+   "explain": "早餐 đọc là zǎocān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想订一个房间，下个月三号到六号，住三个晚上。",
+   "pinyin": "Wǒ xiǎng dìng yí ge fángjiān, xià ge yuè sān hào dào liù hào, zhù sān ge wǎnshang.",
+   "vi": "Tôi muốn đặt một phòng, từ mùng ba đến mùng sáu tháng sau, ở ba đêm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以。我希望房间安静一点儿，最好在高层。",
+   "pinyin": "Kěyǐ. Wǒ xīwàng fángjiān ānjìng yìdiǎnr, zuìhǎo zài gāocéng.",
+   "vi": "Được. Tôi mong phòng yên tĩnh một chút, tốt nhất ở tầng cao."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我叫李华，电话是一三九八八六六七七五五。",
+   "pinyin": "Wǒ jiào Lǐ Huá, diànhuà shì yāo sān jiǔ bā bā liù liù qī qī wǔ wǔ.",
+   "vi": "Tôi là Lý Hoa, điện thoại là 139 8866 7755."
+  }
+ ]
+}

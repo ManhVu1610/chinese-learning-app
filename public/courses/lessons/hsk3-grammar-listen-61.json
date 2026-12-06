@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-grammar-listen-61",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 61,
+ "title": "Số ước lượng",
+ "desc": "Nói số ước lượng với 左右 (khoảng), 多 (hơn), 几 (vài) và hai số liền nhau.",
+ "grammar": "左右 · 多",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wa": {
+   "name": "王老师",
+   "hanViet": "Cô Vương",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wa",
+   "hanzi": "大卫，你们班有多少个学生？",
+   "pinyin": "Dàwèi, nǐmen bān yǒu duōshao ge xuésheng?",
+   "vi": "Đại Vệ, lớp em có bao nhiêu học sinh?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "二十多个，大概二十五个左右。",
+   "pinyin": "Èrshí duō ge, dàgài èrshíwǔ ge zuǒyòu.",
+   "vi": "Hơn hai mươi, khoảng hai mươi lăm người ạ."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "你每天学习几个小时汉语？",
+   "pinyin": "Nǐ měi tiān xuéxí jǐ ge xiǎoshí Hànyǔ?",
+   "vi": "Mỗi ngày em học tiếng Trung mấy tiếng?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "三四个小时吧。周末学得更多。",
+   "pinyin": "Sān sì ge xiǎoshí ba. Zhōumò xué de gèng duō.",
+   "vi": "Khoảng ba bốn tiếng ạ. Cuối tuần học nhiều hơn."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "你来中国多长时间了？",
+   "pinyin": "Nǐ lái Zhōngguó duō cháng shíjiān le?",
+   "vi": "Em đến Trung Quốc bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一年多了。我认识了几十个中国朋友。",
+   "pinyin": "Yì nián duō le. Wǒ rènshi le jǐ shí ge Zhōngguó péngyou.",
+   "vi": "Hơn một năm rồi ạ. Em quen mấy chục người bạn Trung Quốc."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "真不错！你的汉语进步很快。",
+   "pinyin": "Zhēn búcuò! Nǐ de Hànyǔ jìnbù hěn kuài.",
+   "vi": "Giỏi lắm! Tiếng Trung của em tiến bộ rất nhanh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢老师！我会继续努力的。",
+   "pinyin": "Xièxie lǎoshī! Wǒ huì jìxù nǔlì de.",
+   "vi": "Cảm ơn cô! Em sẽ tiếp tục cố gắng."
+  }
+ ],
+ "lecture": [
+  "Số + lượng từ + 左右: khoảng (25个左右, 八点左右).",
+  "Số tròn chục + 多 + lượng từ: hơn (二十多个); số lẻ + lượng từ + 多: 一年多.",
+  "几 + lượng từ / 几十: vài, mấy chục (几个人, 几十个).",
+  "Hai số liền nhau: 三四个 (ba bốn), 七八天 (bảy tám ngày)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khoảng",
+   "formula": "số + lượng từ (+ N) + 左右",
+   "examples": [
+    {
+     "hanzi": "我八点左右到。",
+     "pinyin": "Wǒ bā diǎn zuǒyòu dào.",
+     "vi": "Tôi đến khoảng tám giờ."
+    },
+    {
+     "hanzi": "这件衣服两百块左右。",
+     "pinyin": "Zhè jiàn yīfu liǎng bǎi kuài zuǒyòu.",
+     "vi": "Chiếc áo này khoảng hai trăm tệ."
+    }
+   ]
+  },
+  {
+   "title": "Hơn",
+   "formula": "số + 多 + lượng từ",
+   "examples": [
+    {
+     "hanzi": "我们等了二十多分钟。",
+     "pinyin": "Wǒmen děng le èrshí duō fēnzhōng.",
+     "vi": "Chúng tôi đợi hơn hai mươi phút."
+    },
+    {
+     "hanzi": "他学了三年多汉语。",
+     "pinyin": "Tā xué le sān nián duō Hànyǔ.",
+     "vi": "Anh ấy học tiếng Trung hơn ba năm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "大概 có thể đi cùng 左右 để nhấn mạnh sự ước chừng: 大概二十五个左右."
+ ],
+ "vocab": [
+  {
+   "hanzi": "左右",
+   "pinyin": "zuǒyòu",
+   "hanViet": "tả hữu",
+   "pos": "Danh từ",
+   "vi": "khoảng, chừng",
+   "example": {
+    "hanzi": "十点左右",
+    "pinyin": "shí diǎn zuǒyòu",
+    "vi": "khoảng mười giờ"
+   }
+  },
+  {
+   "hanzi": "大概",
+   "pinyin": "dàgài",
+   "hanViet": "đại khái",
+   "pos": "Phó từ",
+   "vi": "khoảng, có lẽ",
+   "example": {
+    "hanzi": "大概三天",
+    "pinyin": "dàgài sān tiān",
+    "vi": "khoảng ba ngày"
+   }
+  },
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Danh từ",
+   "vi": "lớp",
+   "example": {
+    "hanzi": "我们班",
+    "pinyin": "wǒmen bān",
+    "vi": "lớp chúng tôi"
+   }
+  },
+  {
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "hanViet": "đa thiểu",
+   "pos": "Đại từ",
+   "vi": "bao nhiêu",
+   "example": {
+    "hanzi": "多少钱",
+    "pinyin": "duōshao qián",
+    "vi": "bao nhiêu tiền"
+   }
+  },
+  {
+   "hanzi": "进步",
+   "pinyin": "jìnbù",
+   "hanViet": "tiến bộ",
+   "pos": "Động từ",
+   "vi": "tiến bộ",
+   "example": {
+    "hanzi": "进步很快",
+    "pinyin": "jìnbù hěn kuài",
+    "vi": "tiến bộ nhanh"
+   }
+  },
+  {
+   "hanzi": "继续",
+   "pinyin": "jìxù",
+   "hanViet": "kế tục",
+   "pos": "Động từ",
+   "vi": "tiếp tục",
+   "example": {
+    "hanzi": "继续学习",
+    "pinyin": "jìxù xuéxí",
+    "vi": "tiếp tục học"
+   }
+  },
+  {
+   "hanzi": "努力",
+   "pinyin": "nǔlì",
+   "hanViet": "nỗ lực",
+   "pos": "Tính từ",
+   "vi": "cố gắng",
+   "example": {
+    "hanzi": "很努力",
+    "pinyin": "hěn nǔlì",
+    "vi": "rất cố gắng"
+   }
+  },
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "周末愉快",
+    "pinyin": "zhōumò yúkuài",
+    "vi": "cuối tuần vui vẻ"
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "quen biết",
+   "example": {
+    "hanzi": "认识朋友",
+    "pinyin": "rènshi péngyou",
+    "vi": "quen bạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỗi ngày Đại Vệ học bao lâu?",
+   "audio": "三四个小时吧。周末学得更多。",
+   "options": [
+    "Ba bốn tiếng",
+    "Hai tiếng",
+    "Bảy tám tiếng"
+   ],
+   "answer": 0,
+   "explain": "三四个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "进步 nghĩa là gì?",
+   "options": [
+    "cuối tuần",
+    "bao nhiêu",
+    "tiến bộ",
+    "khoảng"
+   ],
+   "answer": 2,
+   "explain": "进步 (jìnbù): tiến bộ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我们等了二十",
+   "after": "分钟。",
+   "options": [
+    "多",
+    "几",
+    "左"
+   ],
+   "answer": 0,
+   "vi": "Chúng tôi đợi hơn hai mươi phút.",
+   "explain": "Số tròn chục + 多."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "八点",
+    "左右",
+    "到"
+   ],
+   "vi": "Tôi đến khoảng tám giờ.",
+   "explain": "Số + 左右."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "大概",
+     "khoảng"
+    ],
+    [
+     "多少",
+     "bao nhiêu"
+    ],
+    [
+     "努力",
+     "cố gắng"
+    ],
+    [
+     "进步",
+     "tiến bộ"
+    ]
+   ],
+   "explain": "大概 khoảng · 多少 bao nhiêu · 努力 cố gắng · 进步 tiến bộ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"一年多\" nghĩa là gì?",
+   "options": [
+    "Hơn một năm",
+    "Gần một năm",
+    "Một vài năm"
+   ],
+   "answer": 0,
+   "explain": "Số lẻ + lượng từ + 多."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "多少",
+   "answer": "duōshao",
+   "vi": "bao nhiêu",
+   "explain": "多少 đọc là duōshao."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一年多了。我认识了几十个中国朋友。",
+   "pinyin": "Yì nián duō le. Wǒ rènshi le jǐ shí ge Zhōngguó péngyou.",
+   "vi": "Hơn một năm rồi ạ. Em quen mấy chục người bạn Trung Quốc."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk2-writing-46",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 46,
+ "title": "Ôn: chữ và từ HSK 2",
+ "desc": "Ôn chữ dễ viết sai và từ vựng trọng tâm HSK 2 theo nhóm bộ thủ.",
+ "grammar": "ôn tập",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，我们复习容易写错的字。“已经”的“已”和“自己”的“己”怎么分？",
+   "pinyin": "Xiǎolán, wǒmen fùxí róngyì xiě cuò de zì. “Yǐjīng” de “yǐ” hé “zìjǐ” de “jǐ” zěnme fēn?",
+   "vi": "Tiểu Lan, ôn những chữ dễ viết sai. 已 trong 已经 và 己 trong 自己 phân biệt thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“己开已半巳全封”。“已”的口开一半。",
+   "pinyin": "“Jǐ kāi yǐ bàn sì quán fēng”. “Yǐ” de kǒu kāi yíbàn.",
+   "vi": "\"己 mở, 已 nửa, 巳 kín\". Chữ 已 hở một nửa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“衬衫”和“祝你”的偏旁呢？",
+   "pinyin": "“Chènshān” hé “zhù nǐ” de piānpáng ne?",
+   "vi": "Còn bộ của \"衬衫\" và \"祝你\"?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“衬衫”是“衤”，两个点；“祝”是“礻”，一个点。",
+   "pinyin": "“Chènshān” shì “衤”, liǎng ge diǎn; “zhù” shì “礻”, yí ge diǎn.",
+   "vi": "\"衬衫\" là 衤, hai chấm; \"祝\" là 礻, một chấm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“的、地、得”呢？",
+   "pinyin": "“De, de, de” ne?",
+   "vi": "Còn \"的, 地, 得\"?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "名词前用“的”，动词前用“地”，动词后用“得”。",
+   "pinyin": "Míngcí qián yòng “de”, dòngcí qián yòng “de”, dòngcí hòu yòng “de”.",
+   "vi": "Trước danh từ dùng 的, trước động từ dùng 地, sau động từ dùng 得."
+  }
+ ],
+ "lecture": [
+  "Cặp dễ nhầm: 己/已 · 衤/礻 · 人/入/八 · 买/卖 · 土/士 · 广/厂.",
+  "的 (定语 + N) · 地 (状语 + V) · 得 (V + 补语).",
+  "Bộ chỉ nghĩa giúp chọn đúng chữ đồng âm: 晴 (trời nắng, 日) vs 请 (mời, 讠).",
+  "Viết 辶 sau cùng; 国 đóng đáy sau cùng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ba chữ de",
+   "formula": "的 + N · 地 + V · V + 得",
+   "examples": [
+    {
+     "hanzi": "他高兴地说：“我写得很好！”",
+     "pinyin": "Tā gāoxìng de shuō: “Wǒ xiě de hěn hǎo!”",
+     "vi": "Anh ấy vui vẻ nói: \"Tôi viết rất đẹp!\""
+    }
+   ]
+  },
+  {
+   "title": "Chọn chữ theo bộ",
+   "formula": "đồng âm → xem bộ thủ",
+   "examples": [
+    {
+     "hanzi": "今天是晴天。请进！",
+     "pinyin": "Jīntiān shì qíngtiān. Qǐng jìn!",
+     "vi": "Hôm nay trời nắng. Mời vào!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Trước khi nộp bài, đọc lại một lượt và tìm các cặp chữ dễ nhầm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "容易",
+   "pinyin": "róngyì",
+   "hanViet": "dung dị",
+   "pos": "Tính từ",
+   "vi": "dễ",
+   "example": {
+    "hanzi": "很容易",
+    "pinyin": "hěn róngyì",
+    "vi": "rất dễ"
+   }
+  },
+  {
+   "hanzi": "偏旁",
+   "pinyin": "piānpáng",
+   "hanViet": "thiên bàng",
+   "pos": "Danh từ",
+   "vi": "bộ thủ (thành phần)",
+   "example": {
+    "hanzi": "偏旁部首",
+    "pinyin": "piānpáng bùshǒu",
+    "vi": "bộ thủ"
+   }
+  },
+  {
+   "hanzi": "名词",
+   "pinyin": "míngcí",
+   "hanViet": "danh từ",
+   "pos": "Danh từ",
+   "vi": "danh từ",
+   "example": {
+    "hanzi": "一个名词",
+    "pinyin": "yí ge míngcí",
+    "vi": "một danh từ"
+   }
+  },
+  {
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "hanViet": "cao hứng",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "很高兴",
+    "pinyin": "hěn gāoxìng",
+    "vi": "rất vui"
+   }
+  },
+  {
+   "hanzi": "地",
+   "pinyin": "de",
+   "hanViet": "địa",
+   "pos": "Trợ từ",
+   "vi": "(trước động từ)",
+   "example": {
+    "hanzi": "慢慢地走",
+    "pinyin": "mànmàn de zǒu",
+    "vi": "đi chầm chậm"
+   }
+  },
+  {
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "hanViet": "tự kỷ",
+   "pos": "Đại từ",
+   "vi": "tự mình",
+   "example": {
+    "hanzi": "自己做",
+    "pinyin": "zìjǐ zuò",
+    "vi": "tự làm"
+   }
+  },
+  {
+   "hanzi": "一半",
+   "pinyin": "yíbàn",
+   "hanViet": "nhất bán",
+   "pos": "Số từ",
+   "vi": "một nửa",
+   "example": {
+    "hanzi": "一半一半",
+    "pinyin": "yíbàn yíbàn",
+    "vi": "mỗi bên một nửa"
+   }
+  },
+  {
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "hanViet": "mại",
+   "pos": "Động từ",
+   "vi": "bán",
+   "example": {
+    "hanzi": "卖东西",
+    "pinyin": "mài dōngxi",
+    "vi": "bán đồ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "自己 nghĩa là gì?",
+   "options": [
+    "dễ",
+    "bộ thủ (thành phần)",
+    "tự mình",
+    "bán"
+   ],
+   "answer": 2,
+   "explain": "自己 (zìjǐ): tự mình."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他高兴地说。",
+    "他高兴得说。",
+    "他高兴的说。"
+   ],
+   "answer": 0,
+   "explain": "地 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 衤?",
+   "options": [
+    "裤",
+    "礼",
+    "福"
+   ],
+   "answer": 0,
+   "explain": "裤 = 衤 + 库."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "容易",
+     "dễ"
+    ],
+    [
+     "地",
+     "(trước động từ)"
+    ],
+    [
+     "卖",
+     "bán"
+    ],
+    [
+     "自己",
+     "tự mình"
+    ]
+   ],
+   "explain": "容易 dễ · 地 (trước động từ) · 卖 bán · 自己 tự mình."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: \"Hôm nay trời nắng\" = 今天是___天.",
+   "options": [
+    "晴",
+    "请",
+    "情"
+   ],
+   "answer": 0,
+   "explain": "晴 có bộ 日."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: \"Tôi đã ăn rồi\" = 我___经吃了.",
+   "options": [
+    "已",
+    "己",
+    "巳"
+   ],
+   "answer": 0,
+   "explain": "已经 = đã."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这是我",
+   "after": "书。",
+   "options": [
+    "的",
+    "地",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Đây là sách của tôi.",
+   "explain": "的 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "偏旁",
+   "answer": "piānpáng",
+   "vi": "bộ thủ (thành phần)",
+   "explain": "偏旁 đọc là piānpáng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一半",
+   "answer": "yíbàn",
+   "vi": "một nửa",
+   "explain": "一半 đọc là yíbàn."
+  }
+ ]
+}

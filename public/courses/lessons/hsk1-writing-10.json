@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-10",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 10,
+ "title": "Bộ Tử 子",
+ "desc": "Viết các chữ có bộ 子 về trẻ em, học hành và đồ vật quen thuộc.",
+ "grammar": "子",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“子”像一个小孩子，有头，有手。",
+   "pinyin": "“Zǐ” xiàng yí ge xiǎo háizi, yǒu tóu, yǒu shǒu.",
+   "vi": "Chữ \"tử\" giống một đứa trẻ, có đầu, có tay."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“女”和“子”在一起是“好”。",
+   "pinyin": "“Nǚ” hé “zǐ” zài yìqǐ shì “hǎo”.",
+   "vi": "\"Nữ\" và \"tử\" ghép lại là \"hảo\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。有女儿，有儿子，很好！",
+   "pinyin": "Duì. Yǒu nǚ'ér, yǒu érzi, hěn hǎo!",
+   "vi": "Đúng. Có con gái, có con trai, thật tốt!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“学”和“字”下面也是“子”。",
+   "pinyin": "“Xué” hé “zì” xiàmian yě shì “zǐ”.",
+   "vi": "Bên dưới \"học\" và \"tự\" cũng là \"tử\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "孩子在家里学写字。",
+   "pinyin": "Háizi zài jiā lǐ xué xiě zì.",
+   "vi": "Đứa trẻ ở nhà học viết chữ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“杯子”、“桌子”的“子”读轻声，对吗？",
+   "pinyin": "“Bēizi”, “zhuōzi” de “zi” dú qīngshēng, duì ma?",
+   "vi": "Chữ \"tử\" trong cốc, bàn đọc thanh nhẹ, đúng không ạ?"
+  }
+ ],
+ "lecture": [
+  "Bộ 子 (tử) = đứa trẻ. Viết 3 nét: ngang gập, sổ móc, ngang (hất lên khi ở bên trái).",
+  "好 = 女 + 子; 字 = 宀 + 子 (trẻ trong nhà); 学 = ⺍ + 冖 + 子 (trẻ đi học).",
+  "子 đứng bên trái (như 孩) viết hẹp, nét cuối thành nét hất.",
+  "Hậu tố 子 trong 杯子, 桌子, 椅子 đọc thanh nhẹ zi."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ghép nghĩa",
+   "formula": "女 + 子 = 好",
+   "examples": [
+    {
+     "hanzi": "你好",
+     "pinyin": "nǐ hǎo",
+     "vi": "xin chào"
+    }
+   ]
+  },
+  {
+   "title": "Hậu tố 子 (thanh nhẹ)",
+   "formula": "danh từ + 子",
+   "examples": [
+    {
+     "hanzi": "杯子",
+     "pinyin": "bēizi",
+     "vi": "cái cốc"
+    },
+    {
+     "hanzi": "桌子",
+     "pinyin": "zhuōzi",
+     "vi": "cái bàn"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "子 ở giữa trên dưới (学, 字) viết ngắn, nét ngang cuối kéo dài để đỡ cả chữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "字",
+   "pinyin": "zì",
+   "hanViet": "tự",
+   "pos": "Danh từ",
+   "vi": "chữ",
+   "example": {
+    "hanzi": "写字",
+    "pinyin": "xiě zì",
+    "vi": "viết chữ"
+   }
+  },
+  {
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "hanViet": "học tập",
+   "pos": "Động từ",
+   "vi": "học",
+   "example": {
+    "hanzi": "学习汉语",
+    "pinyin": "xuéxí Hànyǔ",
+    "vi": "học tiếng Hán"
+   }
+  },
+  {
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "hanViet": "hài tử",
+   "pos": "Danh từ",
+   "vi": "đứa trẻ, con",
+   "example": {
+    "hanzi": "三个孩子",
+    "pinyin": "sān ge háizi",
+    "vi": "ba đứa con"
+   }
+  },
+  {
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "hanViet": "nhi tử",
+   "pos": "Danh từ",
+   "vi": "con trai",
+   "example": {
+    "hanzi": "我的儿子",
+    "pinyin": "wǒ de érzi",
+    "vi": "con trai tôi"
+   }
+  },
+  {
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "hanViet": "hảo",
+   "pos": "Tính từ",
+   "vi": "tốt, hay",
+   "example": {
+    "hanzi": "很好",
+    "pinyin": "hěn hǎo",
+    "vi": "rất tốt"
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cái cốc",
+   "example": {
+    "hanzi": "一个杯子",
+    "pinyin": "yí ge bēizi",
+    "vi": "một cái cốc"
+   }
+  },
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "hanViet": "trác tử",
+   "pos": "Danh từ",
+   "vi": "cái bàn",
+   "example": {
+    "hanzi": "桌子上",
+    "pinyin": "zhuōzi shang",
+    "vi": "trên bàn"
+   }
+  },
+  {
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "hanViet": "ỷ tử",
+   "pos": "Danh từ",
+   "vi": "cái ghế",
+   "example": {
+    "hanzi": "坐椅子",
+    "pinyin": "zuò yǐzi",
+    "vi": "ngồi ghế"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "椅子 nghĩa là gì?",
+   "options": [
+    "học",
+    "cái ghế",
+    "cái bàn",
+    "con trai"
+   ],
+   "answer": 1,
+   "explain": "椅子 (yǐzi): cái ghế."
+  },
+  {
+   "type": "choice",
+   "prompt": "女 + 子 ghép thành chữ gì?",
+   "options": [
+    "好",
+    "字",
+    "学"
+   ],
+   "answer": 0,
+   "explain": "女 + 子 = 好 (tốt)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ ở trên chữ 字 là gì?",
+   "options": [
+    "宀 (mái nhà)",
+    "艹 (cỏ)",
+    "亠 (đầu)"
+   ],
+   "answer": 0,
+   "explain": "字 = 宀 + 子: trẻ học trong nhà."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "好",
+     "tốt"
+    ],
+    [
+     "孩子",
+     "đứa trẻ"
+    ],
+    [
+     "字",
+     "chữ"
+    ],
+    [
+     "儿子",
+     "con trai"
+    ]
+   ],
+   "explain": "好 tốt · 孩子 đứa trẻ · 字 chữ · 儿子 con trai."
+  },
+  {
+   "type": "choice",
+   "prompt": "子 trong 桌子 đọc thế nào?",
+   "options": [
+    "zǐ thanh 3",
+    "zi thanh nhẹ",
+    "zì thanh 4"
+   ],
+   "answer": 1,
+   "explain": "Hậu tố 子 đọc thanh nhẹ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我有一个儿",
+   "after": "。",
+   "options": [
+    "子",
+    "字",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Tôi có một con trai.",
+   "explain": "儿子 = con trai."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "孩子",
+    "在",
+    "学",
+    "写字"
+   ],
+   "vi": "Đứa trẻ đang học viết chữ.",
+   "explain": "S + 在 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "椅子",
+   "answer": "yǐzi",
+   "vi": "cái ghế",
+   "explain": "椅子 đọc là yǐzi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "学习",
+   "answer": "xuéxí",
+   "vi": "học",
+   "explain": "学习 đọc là xuéxí."
+  }
+ ]
+}

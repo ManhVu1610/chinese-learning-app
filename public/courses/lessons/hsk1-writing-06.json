@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-06",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 6,
+ "title": "Bộ Thủy 氵",
+ "desc": "Viết các chữ có bộ 氵 liên quan đến nước.",
+ "grammar": "氵",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这三点叫“三点水”，跟水有关系。",
+   "pinyin": "Zhè sān diǎn jiào “sān diǎn shuǐ”, gēn shuǐ yǒu guānxi.",
+   "vi": "Ba chấm này gọi là \"ba chấm thủy\", liên quan đến nước."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“汉语”的“汉”也有三点水，为什么？",
+   "pinyin": "“Hànyǔ” de “Hàn” yě yǒu sān diǎn shuǐ, wèi shénme?",
+   "vi": "Chữ \"Hán\" trong \"tiếng Hán\" cũng có ba chấm thủy, sao vậy ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“汉”以前是一条河的名字。",
+   "pinyin": "“Hàn” yǐqián shì yì tiáo hé de míngzi.",
+   "vi": "\"Hán\" trước đây là tên một con sông."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "原来是这样。“洗”、“海”也有。",
+   "pinyin": "Yuánlái shì zhèyàng. “Xǐ”, “hǎi” yě yǒu.",
+   "vi": "Ra vậy. \"Rửa\", \"biển\" cũng có."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“没”也有，但是意思跟水没关系。",
+   "pinyin": "Duì. “Méi” yě yǒu, dànshì yìsi gēn shuǐ méi guānxi.",
+   "vi": "Đúng. \"Một\" cũng có, nhưng nghĩa không liên quan đến nước."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我会小心的！",
+   "pinyin": "Wǒ huì xiǎoxīn de!",
+   "vi": "Em sẽ chú ý ạ!"
+  }
+ ],
+ "lecture": [
+  "Bộ 氵 (ba chấm thủy) là dạng của 水 khi đứng bên trái.",
+  "Chữ có 氵 thường liên quan đến nước: 河 sông, 海 biển, 洗 rửa, 汤 canh.",
+  "Viết 氵: chấm, chấm, hất (từ dưới lên).",
+  "Có ngoại lệ: 没 (không có) mang bộ 氵 nhưng không còn nghĩa nước."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có bộ 氵",
+   "formula": "氵 + phần bên phải",
+   "examples": [
+    {
+     "hanzi": "洗手",
+     "pinyin": "xǐ shǒu",
+     "vi": "rửa tay"
+    },
+    {
+     "hanzi": "大海",
+     "pinyin": "dà hǎi",
+     "vi": "biển lớn"
+    }
+   ]
+  },
+  {
+   "title": "Bộ đầy đủ khi đứng riêng",
+   "formula": "水 = nước",
+   "examples": [
+    {
+     "hanzi": "喝水",
+     "pinyin": "hē shuǐ",
+     "vi": "uống nước"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Bộ chỉ gợi ý nghĩa, không phải lúc nào cũng đúng: hãy học cả từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "hanViet": "thủy",
+   "pos": "Danh từ",
+   "vi": "nước",
+   "example": {
+    "hanzi": "一杯水",
+    "pinyin": "yì bēi shuǐ",
+    "vi": "một cốc nước"
+   }
+  },
+  {
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "hanViet": "Hán ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Trung",
+   "example": {
+    "hanzi": "学汉语",
+    "pinyin": "xué Hànyǔ",
+    "vi": "học tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "河",
+   "pinyin": "hé",
+   "hanViet": "hà",
+   "pos": "Danh từ",
+   "vi": "sông",
+   "example": {
+    "hanzi": "一条河",
+    "pinyin": "yì tiáo hé",
+    "vi": "một con sông"
+   }
+  },
+  {
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "hanViet": "tẩy",
+   "pos": "Động từ",
+   "vi": "rửa, giặt",
+   "example": {
+    "hanzi": "洗衣服",
+    "pinyin": "xǐ yīfu",
+    "vi": "giặt quần áo"
+   }
+  },
+  {
+   "hanzi": "海",
+   "pinyin": "hǎi",
+   "hanViet": "hải",
+   "pos": "Danh từ",
+   "vi": "biển",
+   "example": {
+    "hanzi": "去海边",
+    "pinyin": "qù hǎibiān",
+    "vi": "ra biển"
+   }
+  },
+  {
+   "hanzi": "没",
+   "pinyin": "méi",
+   "hanViet": "một",
+   "pos": "Phó từ",
+   "vi": "không (có)",
+   "example": {
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "vi": "không có"
+   }
+  },
+  {
+   "hanzi": "汤",
+   "pinyin": "tāng",
+   "hanViet": "thang",
+   "pos": "Danh từ",
+   "vi": "canh",
+   "example": {
+    "hanzi": "喝汤",
+    "pinyin": "hē tāng",
+    "vi": "ăn canh"
+   }
+  },
+  {
+   "hanzi": "关系",
+   "pinyin": "guānxi",
+   "hanViet": "quan hệ",
+   "pos": "Danh từ",
+   "vi": "quan hệ, liên quan",
+   "example": {
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "vi": "không sao"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "洗 nghĩa là gì?",
+   "options": [
+    "tiếng Trung",
+    "rửa",
+    "không (có)",
+    "quan hệ"
+   ],
+   "answer": 1,
+   "explain": "洗 (xǐ): rửa, giặt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 氵 thường liên quan đến gì?",
+   "options": [
+    "Lửa",
+    "Nước",
+    "Người"
+   ],
+   "answer": 1,
+   "explain": "氵 là dạng của 水."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 氵?",
+   "options": [
+    "洗",
+    "他",
+    "吃"
+   ],
+   "answer": 0,
+   "explain": "洗 = rửa, có bộ 氵."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "汉语",
+     "tiếng Trung"
+    ],
+    [
+     "河",
+     "sông"
+    ],
+    [
+     "汤",
+     "canh"
+    ],
+    [
+     "没",
+     "không (có)"
+    ]
+   ],
+   "explain": "汉语 tiếng Trung · 河 sông · 汤 canh · 没 không (có)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 氵 gồm mấy nét?",
+   "options": [
+    "2 nét",
+    "3 nét",
+    "4 nét"
+   ],
+   "answer": 1,
+   "explain": "Chấm, chấm, hất: 3 nét."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "吃饭以前要",
+   "after": "手。",
+   "options": [
+    "洗",
+    "先",
+    "西"
+   ],
+   "answer": 0,
+   "vi": "Trước khi ăn phải rửa tay.",
+   "explain": "洗 = rửa (bộ 氵)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "喝",
+    "水"
+   ],
+   "vi": "Tôi muốn uống nước.",
+   "explain": "S + 想 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "关系",
+   "answer": "guānxi",
+   "vi": "quan hệ",
+   "explain": "关系 đọc là guānxi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "汉语",
+   "answer": "Hànyǔ",
+   "vi": "tiếng Trung",
+   "explain": "汉语 đọc là Hànyǔ."
+  }
+ ]
+}

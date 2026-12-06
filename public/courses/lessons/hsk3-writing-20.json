@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-20",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 20,
+ "title": "Bộ Tiểu 小 ⺌",
+ "desc": "Bộ 小 và ⺌ liên quan đến nhỏ, ít; luyện chữ 少 尝 尖 当.",
+ "grammar": "小 ⺌",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“小”在字的上面时，常常写成“⺌”，比如“尝、当、光”。",
+   "pinyin": "“Xiǎo” zài zì de shàngmiàn shí, chángcháng xiě chéng “⺌”, bǐrú “cháng, dāng, guāng”.",
+   "vi": "Khi 小 ở phía trên chữ, thường viết thành ⺌, ví dụ \"尝, 当, 光\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“少”和“小”很像，就多了一撇。",
+   "pinyin": "“Shǎo” hé “xiǎo” hěn xiàng, jiù duō le yì piě.",
+   "vi": "\"少\" và \"小\" rất giống, chỉ thêm một nét phẩy."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。还有“尖”，上面小，下面大，就是“尖”。",
+   "pinyin": "Duì. Hái yǒu “jiān”, shàngmiàn xiǎo, xiàmiàn dà, jiù shì “jiān”.",
+   "vi": "Đúng. Còn có \"尖\", trên nhỏ dưới to, chính là \"nhọn\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "这个字很有意思！“尝”怎么写？",
+   "pinyin": "Zhège zì hěn yǒu yìsi! “Cháng” zěnme xiě?",
+   "vi": "Chữ này thú vị quá! \"尝\" viết thế nào ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "先写“⺌”，再写秃宝盖“冖”，最后写“云”。",
+   "pinyin": "Xiān xiě “⺌”, zài xiě tūbǎogài “冖”, zuìhòu xiě “yún”.",
+   "vi": "Viết ⺌ trước, rồi bộ mịch 冖, cuối cùng viết 云."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：当然要尝一尝这个菜，不过我只吃一点点，少吃一点儿。",
+   "pinyin": "Dāngrán yào cháng yi cháng zhège cài, búguò wǒ zhǐ chī yìdiǎndiǎn, shǎo chī yìdiǎnr.",
+   "vi": "Em viết một câu: Đương nhiên phải nếm thử món này, nhưng em chỉ ăn chút xíu, ăn ít thôi."
+  }
+ ],
+ "lecture": [
+  "小 (tiểu) 3 nét: 亅 → 丿 → 丶 (giữa trước, hai bên sau).",
+  "⺌ là dạng 小 khi đứng trên: 尝 · 当 · 光 · 党.",
+  "少 (thiểu) = 小 + 丿 · 尖 (tiêm) = 小 + 大 · 尝 (thường) = ⺌ + 冖 + 云 · 当 (đương) = ⺌ + 彐.",
+  "尝一尝 = nếm thử; 当然 = đương nhiên."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 小 hoặc ⺌",
+   "formula": "少 · 尖 · 尝 · 当",
+   "examples": [
+    {
+     "hanzi": "你尝一尝这个菜。",
+     "pinyin": "Nǐ cháng yi cháng zhège cài.",
+     "vi": "Bạn nếm thử món này đi."
+    }
+   ]
+  },
+  {
+   "title": "Làm thử (lặp động từ)",
+   "formula": "V + 一 + V",
+   "examples": [
+    {
+     "hanzi": "我看一看。",
+     "pinyin": "Wǒ kàn yi kàn.",
+     "vi": "Tôi xem thử."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "少 có hai âm: shǎo (ít) và shào (trẻ, 少年)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "hanViet": "thiểu",
+   "pos": "Tính từ",
+   "vi": "ít",
+   "example": {
+    "hanzi": "很少",
+    "pinyin": "hěn shǎo",
+    "vi": "rất ít"
+   }
+  },
+  {
+   "hanzi": "尝",
+   "pinyin": "cháng",
+   "hanViet": "thường",
+   "pos": "Động từ",
+   "vi": "nếm",
+   "example": {
+    "hanzi": "尝一尝",
+    "pinyin": "cháng yi cháng",
+    "vi": "nếm thử"
+   }
+  },
+  {
+   "hanzi": "尖",
+   "pinyin": "jiān",
+   "hanViet": "tiêm",
+   "pos": "Tính từ",
+   "vi": "nhọn",
+   "example": {
+    "hanzi": "很尖",
+    "pinyin": "hěn jiān",
+    "vi": "rất nhọn"
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "đương nhiên",
+   "example": {
+    "hanzi": "当然可以",
+    "pinyin": "dāngrán kěyǐ",
+    "vi": "đương nhiên được"
+   }
+  },
+  {
+   "hanzi": "光",
+   "pinyin": "guāng",
+   "hanViet": "quang",
+   "pos": "Danh từ",
+   "vi": "ánh sáng",
+   "example": {
+    "hanzi": "阳光",
+    "pinyin": "yángguāng",
+    "vi": "ánh nắng"
+   }
+  },
+  {
+   "hanzi": "当时",
+   "pinyin": "dāngshí",
+   "hanViet": "đương thời",
+   "pos": "Danh từ",
+   "vi": "lúc đó",
+   "example": {
+    "hanzi": "当时我在家",
+    "pinyin": "dāngshí wǒ zài jiā",
+    "vi": "lúc đó tôi ở nhà"
+   }
+  },
+  {
+   "hanzi": "不过",
+   "pinyin": "búguò",
+   "hanViet": "bất quá",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "不过很贵",
+    "pinyin": "búguò hěn guì",
+    "vi": "nhưng rất đắt"
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "món ăn",
+   "example": {
+    "hanzi": "点菜",
+    "pinyin": "diǎn cài",
+    "vi": "gọi món"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "尖 nghĩa là gì?",
+   "options": [
+    "lúc đó",
+    "nhọn",
+    "ánh sáng",
+    "nhưng"
+   ],
+   "answer": 1,
+   "explain": "尖 (jiān): nhọn."
+  },
+  {
+   "type": "choice",
+   "prompt": "⺌ là dạng của chữ nào?",
+   "options": [
+    "小",
+    "少",
+    "大"
+   ],
+   "answer": 0,
+   "explain": "⺌ = 小 khi ở trên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 尖 gồm những phần nào?",
+   "options": [
+    "小 + 大",
+    "少 + 大",
+    "小 + 土"
+   ],
+   "answer": 0,
+   "explain": "尖 = trên nhỏ dưới to."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "当时",
+     "lúc đó"
+    ],
+    [
+     "当然",
+     "đương nhiên"
+    ],
+    [
+     "菜",
+     "món ăn"
+    ],
+    [
+     "光",
+     "ánh sáng"
+    ]
+   ],
+   "explain": "当时 lúc đó · 当然 đương nhiên · 菜 món ăn · 光 ánh sáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Viết chữ 小, nét nào trước?",
+   "options": [
+    "Nét móc giữa",
+    "Nét phẩy trái",
+    "Nét chấm phải"
+   ],
+   "answer": 0,
+   "explain": "Giữa trước hai bên sau."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "你",
+   "after": "一尝这个菜。",
+   "options": [
+    "尝",
+    "当",
+    "少"
+   ],
+   "answer": 0,
+   "vi": "Bạn nếm thử món này đi.",
+   "explain": "尝一尝 = nếm thử."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "当然",
+    "可以",
+    "你",
+    "来吧"
+   ],
+   "vi": "Đương nhiên được, bạn đến đi.",
+   "explain": "当然 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "当时",
+   "answer": "dāngshí",
+   "vi": "lúc đó",
+   "explain": "当时 đọc là dāngshí."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "当然",
+   "answer": "dāngrán",
+   "vi": "đương nhiên",
+   "explain": "当然 đọc là dāngrán."
+  }
+ ]
+}

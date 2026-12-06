@@ -1,0 +1,311 @@
+{
+ "id": "hsk3-reading-08",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 8,
+ "title": "Lịch trình du lịch",
+ "desc": "Đọc lịch trình tour ba ngày: điểm tham quan, giờ giấc, ăn ở và chi phí.",
+ "grammar": "行程",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "xc": {
+   "name": "行程表",
+   "hanViet": "Lịch trình",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "xc",
+   "hanzi": "西安三日游行程",
+   "pinyin": "Xī'ān sān rì yóu xíngchéng",
+   "vi": "Lịch trình tour Tây An ba ngày"
+  },
+  {
+   "speaker": "xc",
+   "hanzi": "第一天：上午九点在酒店门口集合，坐大巴去参观兵马俑，中午在附近吃午饭。",
+   "pinyin": "Dì yī tiān: Shàngwǔ jiǔ diǎn zài jiǔdiàn ménkǒu jíhé, zuò dàbā qù cānguān Bīngmǎyǒng, zhōngwǔ zài fùjìn chī wǔfàn.",
+   "vi": "Ngày một: Chín giờ sáng tập trung ở cổng khách sạn, đi xe khách đến tham quan Binh Mã Dũng, trưa ăn cơm gần đó."
+  },
+  {
+   "speaker": "xc",
+   "hanzi": "下午去华清池，晚上自由活动。",
+   "pinyin": "Xiàwǔ qù Huáqīngchí, wǎnshang zìyóu huódòng.",
+   "vi": "Chiều đến Hoa Thanh Trì, tối tự do."
+  },
+  {
+   "speaker": "xc",
+   "hanzi": "第二天：上午参观大雁塔和陕西历史博物馆，下午在城墙上骑自行车。",
+   "pinyin": "Dì èr tiān: Shàngwǔ cānguān Dàyàn Tǎ hé Shǎnxī Lìshǐ Bówùguǎn, xiàwǔ zài chéngqiáng shang qí zìxíngchē.",
+   "vi": "Ngày hai: Sáng tham quan tháp Đại Nhạn và Bảo tàng Lịch sử Thiểm Tây, chiều đạp xe trên tường thành."
+  },
+  {
+   "speaker": "xc",
+   "hanzi": "晚上去回民街，可以尝到很多西安的小吃。",
+   "pinyin": "Wǎnshang qù Huímín Jiē, kěyǐ chángdào hěn duō Xī'ān de xiǎochī.",
+   "vi": "Tối đến phố Hồi Dân, có thể nếm nhiều món ăn vặt Tây An."
+  },
+  {
+   "speaker": "xc",
+   "hanzi": "第三天：上午自由购物，十二点以前退房，下午两点送大家去火车站。",
+   "pinyin": "Dì sān tiān: Shàngwǔ zìyóu gòuwù, shí'èr diǎn yǐqián tuì fáng, xiàwǔ liǎng diǎn sòng dàjiā qù huǒchēzhàn.",
+   "vi": "Ngày ba: Sáng tự do mua sắm, trả phòng trước mười hai giờ, hai giờ chiều đưa mọi người ra ga tàu."
+  },
+  {
+   "speaker": "xc",
+   "hanzi": "价格：每人一千二百元，包括酒店、门票和早餐，不包括午饭和晚饭。",
+   "pinyin": "Jiàgé: měi rén yìqiān èrbǎi yuán, bāokuò jiǔdiàn, ménpiào hé zǎocān, bù bāokuò wǔfàn hé wǎnfàn.",
+   "vi": "Giá: 1200 tệ mỗi người, bao gồm khách sạn, vé vào cửa và bữa sáng, không bao gồm bữa trưa và tối."
+  },
+  {
+   "speaker": "xc",
+   "hanzi": "报名请在出发前一周联系导游小张。",
+   "pinyin": "Bàomíng qǐng zài chūfā qián yì zhōu liánxì dǎoyóu Xiǎo Zhāng.",
+   "vi": "Đăng ký xin liên hệ hướng dẫn viên Tiểu Trương một tuần trước khi khởi hành."
+  }
+ ],
+ "lecture": [
+  "Lịch trình chia theo ngày và buổi: 上午, 中午, 下午, 晚上.",
+  "Từ khóa: 集合 (tập trung), 参观 (tham quan), 自由活动 (tự do), 退房, 送…….",
+  "Giá: 包括…… / 不包括…… — câu hỏi đề thi rất hay hỏi phần này.",
+  "Khi đọc, gạch dưới giờ và địa điểm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bao gồm",
+   "formula": "包括 + A、B 和 C，不包括 + D",
+   "examples": [
+    {
+     "hanzi": "票价包括早餐，不包括晚餐。",
+     "pinyin": "Piàojià bāokuò zǎocān, bù bāokuò wǎncān.",
+     "vi": "Giá vé bao gồm bữa sáng, không bao gồm bữa tối."
+    },
+    {
+     "hanzi": "一共十个人，包括两个孩子。",
+     "pinyin": "Yígòng shí ge rén, bāokuò liǎng ge háizi.",
+     "vi": "Tổng cộng mười người, bao gồm hai đứa trẻ."
+    }
+   ]
+  },
+  {
+   "title": "Trước một mốc",
+   "formula": "在 + sự kiện + 前 + thời gian",
+   "examples": [
+    {
+     "hanzi": "请在出发前一天准备好行李。",
+     "pinyin": "Qǐng zài chūfā qián yì tiān zhǔnbèi hǎo xíngli.",
+     "vi": "Xin chuẩn bị hành lý một ngày trước khi đi."
+    },
+    {
+     "hanzi": "考试前一周要多复习。",
+     "pinyin": "Kǎoshì qián yì zhōu yào duō fùxí.",
+     "vi": "Một tuần trước kỳ thi cần ôn nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "兵马俑 (Binh Mã Dũng) là điểm du lịch nổi tiếng nhất Tây An."
+ ],
+ "vocab": [
+  {
+   "hanzi": "行程",
+   "pinyin": "xíngchéng",
+   "hanViet": "hành trình",
+   "pos": "Danh từ",
+   "vi": "lịch trình",
+   "example": {
+    "hanzi": "行程安排",
+    "pinyin": "xíngchéng ānpái",
+    "vi": "sắp xếp lịch trình"
+   }
+  },
+  {
+   "hanzi": "集合",
+   "pinyin": "jíhé",
+   "hanViet": "tập hợp",
+   "pos": "Động từ",
+   "vi": "tập trung",
+   "example": {
+    "hanzi": "九点集合",
+    "pinyin": "jiǔ diǎn jíhé",
+    "vi": "chín giờ tập trung"
+   }
+  },
+  {
+   "hanzi": "参观",
+   "pinyin": "cānguān",
+   "hanViet": "tham quan",
+   "pos": "Động từ",
+   "vi": "tham quan",
+   "example": {
+    "hanzi": "参观博物馆",
+    "pinyin": "cānguān bówùguǎn",
+    "vi": "tham quan bảo tàng"
+   }
+  },
+  {
+   "hanzi": "自由",
+   "pinyin": "zìyóu",
+   "hanViet": "tự do",
+   "pos": "Tính từ",
+   "vi": "tự do",
+   "example": {
+    "hanzi": "自由活动",
+    "pinyin": "zìyóu huódòng",
+    "vi": "hoạt động tự do"
+   }
+  },
+  {
+   "hanzi": "小吃",
+   "pinyin": "xiǎochī",
+   "hanViet": "tiểu cật",
+   "pos": "Danh từ",
+   "vi": "đồ ăn vặt",
+   "example": {
+    "hanzi": "西安小吃",
+    "pinyin": "Xī'ān xiǎochī",
+    "vi": "đồ ăn vặt Tây An"
+   }
+  },
+  {
+   "hanzi": "购物",
+   "pinyin": "gòuwù",
+   "hanViet": "cấu vật",
+   "pos": "Động từ",
+   "vi": "mua sắm",
+   "example": {
+    "hanzi": "去购物",
+    "pinyin": "qù gòuwù",
+    "vi": "đi mua sắm"
+   }
+  },
+  {
+   "hanzi": "门票",
+   "pinyin": "ménpiào",
+   "hanViet": "môn phiếu",
+   "pos": "Danh từ",
+   "vi": "vé vào cửa",
+   "example": {
+    "hanzi": "买门票",
+    "pinyin": "mǎi ménpiào",
+    "vi": "mua vé vào cửa"
+   }
+  },
+  {
+   "hanzi": "导游",
+   "pinyin": "dǎoyóu",
+   "hanViet": "đạo du",
+   "pos": "Danh từ",
+   "vi": "hướng dẫn viên",
+   "example": {
+    "hanzi": "当导游",
+    "pinyin": "dāng dǎoyóu",
+    "vi": "làm hướng dẫn viên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "门票 nghĩa là gì?",
+   "options": [
+    "mua sắm",
+    "đồ ăn vặt",
+    "hướng dẫn viên",
+    "vé vào cửa"
+   ],
+   "answer": 3,
+   "explain": "门票 (ménpiào): vé vào cửa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày thứ hai buổi chiều làm gì?",
+   "options": [
+    "Đạp xe trên tường thành",
+    "Tham quan Binh Mã Dũng",
+    "Mua sắm"
+   ],
+   "answer": 0,
+   "explain": "下午在城墙上骑自行车."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giá tour KHÔNG bao gồm gì?",
+   "options": [
+    "Bữa trưa và bữa tối",
+    "Khách sạn",
+    "Vé vào cửa"
+   ],
+   "answer": 0,
+   "explain": "不包括午饭和晚饭."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "集合",
+     "tập trung"
+    ],
+    [
+     "小吃",
+     "đồ ăn vặt"
+    ],
+    [
+     "参观",
+     "tham quan"
+    ],
+    [
+     "行程",
+     "lịch trình"
+    ]
+   ],
+   "explain": "集合 tập trung · 小吃 đồ ăn vặt · 参观 tham quan · 行程 lịch trình."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "票价",
+   "after": "早餐，不包括晚餐。",
+   "options": [
+    "包括",
+    "参观",
+    "集合"
+   ],
+   "answer": 0,
+   "vi": "Giá vé bao gồm bữa sáng, không bao gồm bữa tối.",
+   "explain": "包括: bao gồm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "在",
+    "出发",
+    "前一天",
+    "准备好",
+    "行李"
+   ],
+   "vi": "Xin chuẩn bị hành lý một ngày trước khi đi.",
+   "explain": "在 + sự kiện + 前."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "导游",
+   "answer": "dǎoyóu",
+   "vi": "hướng dẫn viên",
+   "explain": "导游 đọc là dǎoyóu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "第一天：上午九点在酒店门口集合，坐大巴去参观兵马俑，中午在附近吃午饭。",
+   "pinyin": "Dì yī tiān: Shàngwǔ jiǔ diǎn zài jiǔdiàn ménkǒu jíhé, zuò dàbā qù cānguān Bīngmǎyǒng, zhōngwǔ zài fùjìn chī wǔfàn.",
+   "vi": "Ngày một: Chín giờ sáng tập trung ở cổng khách sạn, đi xe khách đến tham quan Binh Mã Dũng, trưa ăn cơm gần đó."
+  }
+ ]
+}

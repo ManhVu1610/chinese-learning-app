@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-01",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 1,
+ "title": "Ôn tập: ngữ pháp HSK 3",
+ "desc": "Ôn nhanh các điểm ngữ pháp trọng tâm HSK 3 (把, 被, bổ ngữ, so sánh, câu phức) trước khi vào HSK 4.",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lz": {
+   "name": "李哲",
+   "hanViet": "Lý Triết",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lz",
+   "hanzi": "安娜，下个月就要考HSK四级了，你准备得怎么样了？",
+   "pinyin": "Ānnà, xià ge yuè jiù yào kǎo HSK sì jí le, nǐ zhǔnbèi de zěnmeyàng le?",
+   "vi": "An Na, tháng sau là thi HSK 4 rồi, cậu chuẩn bị thế nào rồi?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "还行吧。我先把三级的语法复习了一遍，觉得比以前清楚多了。",
+   "pinyin": "Hái xíng ba. Wǒ xiān bǎ sān jí de yǔfǎ fùxí le yí biàn, juéde bǐ yǐqián qīngchu duō le.",
+   "vi": "Cũng tạm. Mình ôn lại ngữ pháp cấp 3 một lượt trước, thấy rõ hơn trước nhiều."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "那我考考你：“我的手机被弟弟弄坏了”，换成“把”字句怎么说？",
+   "pinyin": "Nà wǒ kǎokao nǐ: “Wǒ de shǒujī bèi dìdi nòng huài le”, huàn chéng “bǎ” zì jù zěnme shuō?",
+   "vi": "Vậy mình kiểm tra cậu nhé: \"Điện thoại mình bị em trai làm hỏng\", đổi sang câu 把 nói thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "弟弟把我的手机弄坏了。这个太简单了！",
+   "pinyin": "Dìdi bǎ wǒ de shǒujī nòng huài le. Zhège tài jiǎndān le!",
+   "vi": "Em trai làm hỏng điện thoại của mình. Câu này dễ quá!"
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "好，再来一个：“虽然很累”，后面怎么接？",
+   "pinyin": "Hǎo, zài lái yí ge: “Suīrán hěn lèi”, hòumiàn zěnme jiē?",
+   "vi": "Được, thêm một câu: \"Tuy rất mệt\", phía sau nối thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "虽然很累，但是我还是坚持每天听半个小时录音。",
+   "pinyin": "Suīrán hěn lèi, dànshì wǒ háishi jiānchí měi tiān tīng bàn ge xiǎoshí lùyīn.",
+   "vi": "Tuy rất mệt, nhưng mình vẫn kiên trì nghe ghi âm nửa tiếng mỗi ngày."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "不错！听力越听越有感觉。四级的句子更长，所以基础一定要打好。",
+   "pinyin": "Búcuò! Tīnglì yuè tīng yuè yǒu gǎnjué. Sì jí de jùzi gèng cháng, suǒyǐ jīchǔ yídìng yào dǎ hǎo.",
+   "vi": "Tốt lắm! Nghe càng nghe càng có cảm giác. Câu cấp 4 dài hơn, nên nền tảng nhất định phải vững."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你说得对。只要每天坚持，我相信一定能考过。",
+   "pinyin": "Nǐ shuō de duì. Zhǐyào měi tiān jiānchí, wǒ xiāngxìn yídìng néng kǎo guò.",
+   "vi": "Cậu nói đúng. Chỉ cần kiên trì mỗi ngày, mình tin chắc sẽ thi đỗ."
+  }
+ ],
+ "lecture": [
+  "Câu 把 và 被 chuyển đổi: A 把 B V了 = B 被 A V了.",
+  "Câu phức HSK 3: 虽然……但是 · 只要……就 · 越……越 · 不但……而且.",
+  "Bổ ngữ: kết quả (弄坏), khả năng (考得过), mức độ (清楚多了).",
+  "HSK 4 câu dài hơn, nhiều liên từ hơn; nền tảng HSK 3 rất quan trọng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đổi 被 sang 把",
+   "formula": "B + 被 + A + V了 → A + 把 + B + V了",
+   "examples": [
+    {
+     "hanzi": "杯子被我打破了。",
+     "pinyin": "Bēizi bèi wǒ dǎ pò le.",
+     "vi": "Cái cốc bị tôi làm vỡ."
+    },
+    {
+     "hanzi": "我把杯子打破了。",
+     "pinyin": "Wǒ bǎ bēizi dǎ pò le.",
+     "vi": "Tôi làm vỡ cái cốc."
+    }
+   ]
+  },
+  {
+   "title": "So sánh mức độ",
+   "formula": "A + 比 + B + Adj + 多了",
+   "examples": [
+    {
+     "hanzi": "今天比昨天暖和多了。",
+     "pinyin": "Jīntiān bǐ zuótiān nuǎnhuo duō le.",
+     "vi": "Hôm nay ấm hơn hôm qua nhiều."
+    },
+    {
+     "hanzi": "他的汉语比以前流利多了。",
+     "pinyin": "Tā de Hànyǔ bǐ yǐqián liúlì duō le.",
+     "vi": "Tiếng Trung của anh ấy trôi chảy hơn trước nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề nghe HSK 4 có 45 câu, khoảng 30 phút; đoạn hội thoại dài hơn HSK 3."
+ ],
+ "vocab": [
+  {
+   "hanzi": "语法",
+   "pinyin": "yǔfǎ",
+   "hanViet": "ngữ pháp",
+   "pos": "Danh từ",
+   "vi": "ngữ pháp",
+   "example": {
+    "hanzi": "复习语法",
+    "pinyin": "fùxí yǔfǎ",
+    "vi": "ôn ngữ pháp"
+   }
+  },
+  {
+   "hanzi": "弄",
+   "pinyin": "nòng",
+   "hanViet": "lộng",
+   "pos": "Động từ",
+   "vi": "làm (cho)",
+   "example": {
+    "hanzi": "弄坏了",
+    "pinyin": "nòng huài le",
+    "vi": "làm hỏng rồi"
+   }
+  },
+  {
+   "hanzi": "简单",
+   "pinyin": "jiǎndān",
+   "hanViet": "giản đơn",
+   "pos": "Tính từ",
+   "vi": "đơn giản",
+   "example": {
+    "hanzi": "很简单",
+    "pinyin": "hěn jiǎndān",
+    "vi": "rất đơn giản"
+   }
+  },
+  {
+   "hanzi": "坚持",
+   "pinyin": "jiānchí",
+   "hanViet": "kiên trì",
+   "pos": "Động từ",
+   "vi": "kiên trì",
+   "example": {
+    "hanzi": "坚持运动",
+    "pinyin": "jiānchí yùndòng",
+    "vi": "kiên trì tập luyện"
+   }
+  },
+  {
+   "hanzi": "录音",
+   "pinyin": "lùyīn",
+   "hanViet": "lục âm",
+   "pos": "Danh từ",
+   "vi": "ghi âm",
+   "example": {
+    "hanzi": "听录音",
+    "pinyin": "tīng lùyīn",
+    "vi": "nghe ghi âm"
+   }
+  },
+  {
+   "hanzi": "感觉",
+   "pinyin": "gǎnjué",
+   "hanViet": "cảm giác",
+   "pos": "Danh từ",
+   "vi": "cảm giác",
+   "example": {
+    "hanzi": "有感觉",
+    "pinyin": "yǒu gǎnjué",
+    "vi": "có cảm giác"
+   }
+  },
+  {
+   "hanzi": "基础",
+   "pinyin": "jīchǔ",
+   "hanViet": "cơ sở",
+   "pos": "Danh từ",
+   "vi": "nền tảng",
+   "example": {
+    "hanzi": "打好基础",
+    "pinyin": "dǎ hǎo jīchǔ",
+    "vi": "xây nền vững"
+   }
+  },
+  {
+   "hanzi": "相信",
+   "pinyin": "xiāngxìn",
+   "hanViet": "tương tín",
+   "pos": "Động từ",
+   "vi": "tin",
+   "example": {
+    "hanzi": "我相信你",
+    "pinyin": "wǒ xiāngxìn nǐ",
+    "vi": "tôi tin bạn"
+   }
+  },
+  {
+   "hanzi": "考过",
+   "pinyin": "kǎo guò",
+   "hanViet": "khảo quá",
+   "pos": "Động từ",
+   "vi": "thi đỗ",
+   "example": {
+    "hanzi": "考过四级",
+    "pinyin": "kǎo guò sì jí",
+    "vi": "thi đỗ cấp 4"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na mỗi ngày làm gì?",
+   "audio": "虽然很累，但是我还是坚持每天听半个小时录音。",
+   "options": [
+    "Nghe ghi âm nửa tiếng",
+    "Đọc sách một tiếng",
+    "Viết chữ nửa tiếng"
+   ],
+   "answer": 0,
+   "explain": "每天听半个小时录音."
+  },
+  {
+   "type": "choice",
+   "prompt": "相信 nghĩa là gì?",
+   "options": [
+    "thi đỗ",
+    "kiên trì",
+    "đơn giản",
+    "tin"
+   ],
+   "answer": 3,
+   "explain": "相信 (xiāngxìn): tin."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "弟弟",
+   "after": "我的手机弄坏了。",
+   "options": [
+    "把",
+    "被",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Em trai làm hỏng điện thoại của tôi.",
+   "explain": "A 把 B V了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "比昨天",
+    "暖和",
+    "多了"
+   ],
+   "vi": "Hôm nay ấm hơn hôm qua nhiều.",
+   "explain": "比……Adj + 多了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "感觉",
+     "cảm giác"
+    ],
+    [
+     "基础",
+     "nền tảng"
+    ],
+    [
+     "考过",
+     "thi đỗ"
+    ],
+    [
+     "录音",
+     "ghi âm"
+    ]
+   ],
+   "explain": "感觉 cảm giác · 基础 nền tảng · 考过 thi đỗ · 录音 ghi âm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Lý Triết, vì sao phải xây nền tảng vững?",
+   "options": [
+    "Câu cấp 4 dài hơn",
+    "Đề cấp 4 ít câu hơn",
+    "Cấp 4 không có nghe"
+   ],
+   "answer": 0,
+   "explain": "四级的句子更长."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "基础",
+   "answer": "jīchǔ",
+   "vi": "nền tảng",
+   "explain": "基础 đọc là jīchǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那我考考你：“我的手机被弟弟弄坏了”，换成“把”字句怎么说？",
+   "pinyin": "Nà wǒ kǎokao nǐ: “Wǒ de shǒujī bèi dìdi nòng huài le”, huàn chéng “bǎ” zì jù zěnme shuō?",
+   "vi": "Vậy mình kiểm tra cậu nhé: \"Điện thoại mình bị em trai làm hỏng\", đổi sang câu 把 nói thế nào?"
+  }
+ ]
+}

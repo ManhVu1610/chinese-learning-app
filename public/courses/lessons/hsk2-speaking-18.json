@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-18",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 18,
+ "title": "Dự báo thời tiết",
+ "desc": "Nói dự đoán thời tiết với 会, 可能, 听说, và khuyên mang đồ phù hợp.",
+ "grammar": "会下雨",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，明天我们去海边，你看天气预报了吗？",
+   "pinyin": "Xiǎolán, míngtiān wǒmen qù hǎibiān, nǐ kàn tiānqì yùbào le ma?",
+   "vi": "Tiểu Lan, mai chúng ta đi biển, bạn xem dự báo thời tiết chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "看了。天气预报说明天上午是晴天，下午可能会下雨。",
+   "pinyin": "Kàn le. Tiānqì yùbào shuō míngtiān shàngwǔ shì qíngtiān, xiàwǔ kěnéng huì xià yǔ.",
+   "vi": "Xem rồi. Dự báo nói sáng mai trời nắng, chiều có thể sẽ mưa."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "会下大雨吗？",
+   "pinyin": "Huì xià dà yǔ ma?",
+   "vi": "Có mưa to không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "应该不会，是小雨。不过风会很大。",
+   "pinyin": "Yīnggāi bú huì, shì xiǎo yǔ. Búguò fēng huì hěn dà.",
+   "vi": "Chắc không đâu, mưa nhỏ thôi. Nhưng gió sẽ rất to."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那我们早点儿出发，中午以前回来。",
+   "pinyin": "Nà wǒmen zǎo diǎnr chūfā, zhōngwǔ yǐqián huílai.",
+   "vi": "Vậy chúng ta xuất phát sớm, về trước buổi trưa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好主意。别忘了带伞，以防万一。",
+   "pinyin": "Hǎo zhǔyi. Bié wàng le dài sǎn, yǐ fáng wàn yī.",
+   "vi": "Ý hay. Đừng quên mang ô, phòng khi cần."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "上午太阳很大，我还要带帽子。",
+   "pinyin": "Shàngwǔ tàiyáng hěn dà, wǒ hái yào dài màozi.",
+   "vi": "Buổi sáng nắng to, mình còn phải mang mũ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，也多带点儿水。明天见！",
+   "pinyin": "Duì, yě duō dài diǎnr shuǐ. Míngtiān jiàn!",
+   "vi": "Đúng, mang thêm nước nữa. Mai gặp!"
+  }
+ ],
+ "lecture": [
+  "Nguồn tin: 天气预报说…… / 听说…….",
+  "Dự đoán: 会 + V (sẽ): 会下雨; 可能 (会) + V (có thể); 应该不会 (chắc không).",
+  "Khuyên: 别忘了带…… / 要多穿衣服 / 带伞.",
+  "Mức độ: 大雨 / 小雨, 风很大."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dự đoán",
+   "formula": "(明天) + 会 / 可能会 + V",
+   "examples": [
+    {
+     "hanzi": "明天会很冷。",
+     "pinyin": "Míngtiān huì hěn lěng.",
+     "vi": "Mai sẽ rất lạnh."
+    },
+    {
+     "hanzi": "晚上可能会下雪。",
+     "pinyin": "Wǎnshang kěnéng huì xià xuě.",
+     "vi": "Tối nay có thể sẽ có tuyết."
+    }
+   ]
+  },
+  {
+   "title": "Dẫn nguồn tin",
+   "formula": "天气预报说 / 听说 + mệnh đề",
+   "examples": [
+    {
+     "hanzi": "天气预报说明天有雨。",
+     "pinyin": "Tiānqì yùbào shuō míngtiān yǒu yǔ.",
+     "vi": "Dự báo nói mai có mưa."
+    },
+    {
+     "hanzi": "听说周末会降温。",
+     "pinyin": "Tīngshuō zhōumò huì jiàngwēn.",
+     "vi": "Nghe nói cuối tuần sẽ giảm nhiệt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "会 ở đây là \"sẽ\" (khả năng xảy ra), khác 会 \"biết làm\" (会游泳)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "天气预报",
+   "pinyin": "tiānqì yùbào",
+   "hanViet": "thiên khí dự báo",
+   "pos": "Danh từ",
+   "vi": "dự báo thời tiết",
+   "example": {
+    "hanzi": "你看天气预报了吗？",
+    "pinyin": "Nǐ kàn tiānqì yùbào le ma?",
+    "vi": "Bạn xem dự báo thời tiết chưa?"
+   }
+  },
+  {
+   "hanzi": "海边",
+   "pinyin": "hǎibiān",
+   "hanViet": "hải biên",
+   "pos": "Danh từ",
+   "vi": "bờ biển",
+   "example": {
+    "hanzi": "我们去海边吧。",
+    "pinyin": "Wǒmen qù hǎibiān ba.",
+    "vi": "Chúng ta đi biển đi."
+   }
+  },
+  {
+   "hanzi": "会",
+   "pinyin": "huì",
+   "hanViet": "hội",
+   "pos": "Động từ",
+   "vi": "sẽ (dự đoán)",
+   "example": {
+    "hanzi": "明天会下雨。",
+    "pinyin": "Míngtiān huì xià yǔ.",
+    "vi": "Mai sẽ mưa."
+   }
+  },
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ",
+   "vi": "chắc là; nên",
+   "example": {
+    "hanzi": "他应该到了。",
+    "pinyin": "Tā yīnggāi dào le.",
+    "vi": "Chắc anh ấy đến rồi."
+   }
+  },
+  {
+   "hanzi": "出发",
+   "pinyin": "chūfā",
+   "hanViet": "xuất phát",
+   "pos": "Động từ",
+   "vi": "xuất phát",
+   "example": {
+    "hanzi": "我们八点出发。",
+    "pinyin": "Wǒmen bā diǎn chūfā.",
+    "vi": "Chúng ta xuất phát lúc tám giờ."
+   }
+  },
+  {
+   "hanzi": "太阳",
+   "pinyin": "tàiyáng",
+   "hanViet": "thái dương",
+   "pos": "Danh từ",
+   "vi": "mặt trời",
+   "example": {
+    "hanzi": "太阳出来了。",
+    "pinyin": "Tàiyáng chūlai le.",
+    "vi": "Mặt trời lên rồi."
+   }
+  },
+  {
+   "hanzi": "帽子",
+   "pinyin": "màozi",
+   "hanViet": "mạo tử",
+   "pos": "Danh từ",
+   "vi": "mũ",
+   "example": {
+    "hanzi": "戴上帽子。",
+    "pinyin": "Dài shang màozi.",
+    "vi": "Đội mũ vào."
+   }
+  },
+  {
+   "hanzi": "降温",
+   "pinyin": "jiàngwēn",
+   "hanViet": "giáng ôn",
+   "pos": "Động từ",
+   "vi": "giảm nhiệt độ",
+   "example": {
+    "hanzi": "明天要降温了。",
+    "pinyin": "Míngtiān yào jiàngwēn le.",
+    "vi": "Mai sẽ giảm nhiệt."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chiều mai thời tiết thế nào?",
+   "audio": "天气预报说明天上午是晴天，下午可能会下雨。",
+   "options": [
+    "Có thể mưa",
+    "Nắng to",
+    "Có tuyết"
+   ],
+   "answer": 0,
+   "explain": "下午可能会下雨 = chiều có thể mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "帽子 nghĩa là gì?",
+   "options": [
+    "dự báo thời tiết",
+    "mũ",
+    "xuất phát",
+    "giảm nhiệt độ"
+   ],
+   "answer": 1,
+   "explain": "帽子 (màozi): mũ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói \"Dự báo nói mai có mưa\". Câu nào đúng?",
+   "options": [
+    "天气预报说明天有雨。",
+    "明天天气预报有雨说。",
+    "天气预报明天说雨有。"
+   ],
+   "answer": 0,
+   "explain": "天气预报说 + mệnh đề."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn khuyên bạn mình mang ô. Bạn nói gì?",
+   "options": [
+    "别忘了带伞。",
+    "伞别带了忘。",
+    "你忘了伞吗带。"
+   ],
+   "answer": 0,
+   "explain": "别忘了 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "降温",
+     "giảm nhiệt độ"
+    ],
+    [
+     "应该",
+     "chắc là"
+    ],
+    [
+     "帽子",
+     "mũ"
+    ],
+    [
+     "会",
+     "sẽ (dự đoán)"
+    ]
+   ],
+   "explain": "降温 giảm nhiệt độ · 应该 chắc là · 帽子 mũ · 会 sẽ (dự đoán)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "晚上",
+    "可能",
+    "会",
+    "下雪"
+   ],
+   "vi": "Tối nay có thể sẽ có tuyết.",
+   "explain": "可能会 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "海边",
+   "answer": "hǎibiān",
+   "vi": "bờ biển",
+   "explain": "海边 đọc là hǎibiān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，明天我们去海边，你看天气预报了吗？",
+   "pinyin": "Xiǎolán, míngtiān wǒmen qù hǎibiān, nǐ kàn tiānqì yùbào le ma?",
+   "vi": "Tiểu Lan, mai chúng ta đi biển, bạn xem dự báo thời tiết chưa?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "看了。天气预报说明天上午是晴天，下午可能会下雨。",
+   "pinyin": "Kàn le. Tiānqì yùbào shuō míngtiān shàngwǔ shì qíngtiān, xiàwǔ kěnéng huì xià yǔ.",
+   "vi": "Xem rồi. Dự báo nói sáng mai trời nắng, chiều có thể sẽ mưa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "应该不会，是小雨。不过风会很大。",
+   "pinyin": "Yīnggāi bú huì, shì xiǎo yǔ. Búguò fēng huì hěn dà.",
+   "vi": "Chắc không đâu, mưa nhỏ thôi. Nhưng gió sẽ rất to."
+  }
+ ]
+}

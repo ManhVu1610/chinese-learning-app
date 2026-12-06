@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-48",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 48,
+ "title": "Trả lời câu hỏi mở",
+ "desc": "Trả lời câu hỏi mở kiểu HSKK: nêu ý kiến ngay, lý do, ví dụ cá nhân, kết luận gọn.",
+ "grammar": "你怎么看",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "考官",
+   "hanViet": "Giám khảo",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "请回答：你认为学习外语最重要的是什么？请说明理由。",
+   "pinyin": "Qǐng huídá: Nǐ rènwéi xuéxí wàiyǔ zuì zhòngyào de shì shénme? Qǐng shuōmíng lǐyóu.",
+   "vi": "Mời trả lời: Em cho rằng điều quan trọng nhất khi học ngoại ngữ là gì? Hãy nêu lý do."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我认为学习外语最重要的是多说。",
+   "pinyin": "Wǒ rènwéi xuéxí wàiyǔ zuì zhòngyào de shì duō shuō.",
+   "vi": "Em cho rằng điều quan trọng nhất khi học ngoại ngữ là nói nhiều."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "首先，语言是用来交流的。如果只会看书，不敢开口，学得再多也用不上。",
+   "pinyin": "Shǒuxiān, yǔyán shì yòng lái jiāoliú de. Rúguǒ zhǐ huì kàn shū, bù gǎn kāikǒu, xué de zài duō yě yòng bu shàng.",
+   "vi": "Trước hết, ngôn ngữ dùng để giao tiếp. Nếu chỉ biết đọc sách mà không dám mở miệng, học nhiều đến mấy cũng không dùng được."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "其次，多说能发现自己的问题，比如发音和语法错误，然后及时改正。",
+   "pinyin": "Qícì, duō shuō néng fāxiàn zìjǐ de wèntí, bǐrú fāyīn hé yǔfǎ cuòwù, ránhòu jíshí gǎizhèng.",
+   "vi": "Tiếp theo, nói nhiều giúp phát hiện vấn đề của mình, ví dụ lỗi phát âm và ngữ pháp, rồi kịp thời sửa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "拿我自己来说，刚来中国的时候我很害怕说错，后来每天跟同事聊天，半年以后口语进步了很多。",
+   "pinyin": "Ná wǒ zìjǐ lái shuō, gāng lái Zhōngguó de shíhou wǒ hěn hàipà shuō cuò, hòulái měi tiān gēn tóngshì liáotiān, bàn nián yǐhòu kǒuyǔ jìnbù le hěn duō.",
+   "vi": "Lấy bản thân em làm ví dụ, lúc mới đến Trung Quốc em rất sợ nói sai, sau đó ngày nào cũng trò chuyện với đồng nghiệp, nửa năm sau khẩu ngữ tiến bộ nhiều."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "当然，听和读也很重要，但是只有多说，才能真正学会一门语言。",
+   "pinyin": "Dāngrán, tīng hé dú yě hěn zhòngyào, dànshì zhǐyǒu duō shuō, cái néng zhēnzhèng xuéhuì yì mén yǔyán.",
+   "vi": "Tất nhiên, nghe và đọc cũng rất quan trọng, nhưng chỉ có nói nhiều mới thực sự học được một ngôn ngữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这就是我的看法，谢谢。",
+   "pinyin": "Zhè jiù shì wǒ de kànfǎ, xièxie.",
+   "vi": "Đó là quan điểm của em, cảm ơn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好的，回答得很完整。",
+   "pinyin": "Hǎo de, huídá de hěn wánzhěng.",
+   "vi": "Được, trả lời rất đầy đủ."
+  }
+ ],
+ "lecture": [
+  "Trả lời ngay câu hỏi ở câu đầu: 我认为……最重要的是…….",
+  "Hai lý do có trình tự: 首先……其次…….",
+  "Ví dụ cá nhân: 拿我自己来说，……",
+  "Kết: 当然……，但是只有……才…… / 这就是我的看法."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy làm ví dụ",
+   "formula": "拿 + N + 来说，……",
+   "examples": [
+    {
+     "hanzi": "拿我们公司来说，一半的员工是外国人。",
+     "pinyin": "Ná wǒmen gōngsī lái shuō, yíbàn de yuángōng shì wàiguó rén.",
+     "vi": "Lấy công ty chúng tôi làm ví dụ, một nửa nhân viên là người nước ngoài."
+    },
+    {
+     "hanzi": "拿北京来说，冬天非常干燥。",
+     "pinyin": "Ná Běijīng lái shuō, dōngtiān fēicháng gānzào.",
+     "vi": "Lấy Bắc Kinh làm ví dụ, mùa đông rất hanh khô."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ có … mới",
+   "formula": "只有 + điều kiện，才 + kết quả",
+   "examples": [
+    {
+     "hanzi": "只有多练习，才能说得流利。",
+     "pinyin": "Zhǐyǒu duō liànxí, cái néng shuō de liúlì.",
+     "vi": "Chỉ có luyện nhiều mới nói lưu loát được."
+    },
+    {
+     "hanzi": "只有努力，才会成功。",
+     "pinyin": "Zhǐyǒu nǔlì, cái huì chénggōng.",
+     "vi": "Chỉ có cố gắng mới thành công."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "开口 = mở miệng (nói); 及时 = kịp thời; 改正 = sửa chữa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "理由",
+   "pinyin": "lǐyóu",
+   "hanViet": "lý do",
+   "pos": "Danh từ",
+   "vi": "lý do",
+   "example": {
+    "hanzi": "说明理由",
+    "pinyin": "shuōmíng lǐyóu",
+    "vi": "nêu lý do"
+   }
+  },
+  {
+   "hanzi": "开口",
+   "pinyin": "kāikǒu",
+   "hanViet": "khai khẩu",
+   "pos": "Động từ",
+   "vi": "mở miệng nói",
+   "example": {
+    "hanzi": "不敢开口",
+    "pinyin": "bù gǎn kāikǒu",
+    "vi": "không dám nói"
+   }
+  },
+  {
+   "hanzi": "语法",
+   "pinyin": "yǔfǎ",
+   "hanViet": "ngữ pháp",
+   "pos": "Danh từ",
+   "vi": "ngữ pháp",
+   "example": {
+    "hanzi": "语法错误",
+    "pinyin": "yǔfǎ cuòwù",
+    "vi": "lỗi ngữ pháp"
+   }
+  },
+  {
+   "hanzi": "及时",
+   "pinyin": "jíshí",
+   "hanViet": "cập thời",
+   "pos": "Phó từ",
+   "vi": "kịp thời",
+   "example": {
+    "hanzi": "及时改正",
+    "pinyin": "jíshí gǎizhèng",
+    "vi": "sửa kịp thời"
+   }
+  },
+  {
+   "hanzi": "改正",
+   "pinyin": "gǎizhèng",
+   "hanViet": "cải chính",
+   "pos": "Động từ",
+   "vi": "sửa chữa",
+   "example": {
+    "hanzi": "改正错误",
+    "pinyin": "gǎizhèng cuòwù",
+    "vi": "sửa lỗi"
+   }
+  },
+  {
+   "hanzi": "害怕",
+   "pinyin": "hàipà",
+   "hanViet": "hại phạ",
+   "pos": "Động từ",
+   "vi": "sợ",
+   "example": {
+    "hanzi": "害怕说错",
+    "pinyin": "hàipà shuō cuò",
+    "vi": "sợ nói sai"
+   }
+  },
+  {
+   "hanzi": "只有",
+   "pinyin": "zhǐyǒu",
+   "hanViet": "chỉ hữu",
+   "pos": "Liên từ",
+   "vi": "chỉ có",
+   "example": {
+    "hanzi": "只有……才……",
+    "pinyin": "zhǐyǒu……cái……",
+    "vi": "chỉ có … mới …"
+   }
+  },
+  {
+   "hanzi": "完整",
+   "pinyin": "wánzhěng",
+   "hanViet": "hoàn chỉnh",
+   "pos": "Tính từ",
+   "vi": "đầy đủ",
+   "example": {
+    "hanzi": "回答完整",
+    "pinyin": "huídá wánzhěng",
+    "vi": "trả lời đầy đủ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Theo Mỹ Linh, điều quan trọng nhất khi học ngoại ngữ là gì?",
+   "audio": "我认为学习外语最重要的是多说。",
+   "options": [
+    "Nói nhiều",
+    "Đọc nhiều",
+    "Học ngữ pháp"
+   ],
+   "answer": 0,
+   "explain": "多说."
+  },
+  {
+   "type": "choice",
+   "prompt": "语法 nghĩa là gì?",
+   "options": [
+    "sửa chữa",
+    "chỉ có",
+    "đầy đủ",
+    "ngữ pháp"
+   ],
+   "answer": 3,
+   "explain": "语法 (yǔfǎ): ngữ pháp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn đưa ví dụ về Bắc Kinh. Bạn nói gì?",
+   "options": [
+    "拿北京来说，冬天非常干燥。",
+    "北京拿来说，冬天干燥。",
+    "来说北京拿冬天。"
+   ],
+   "answer": 0,
+   "explain": "拿……来说."
+  },
+  {
+   "type": "choice",
+   "prompt": "Sau bao lâu khẩu ngữ Mỹ Linh tiến bộ nhiều?",
+   "options": [
+    "Nửa năm",
+    "Một tháng",
+    "Hai năm"
+   ],
+   "answer": 0,
+   "explain": "半年以后."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "语法",
+     "ngữ pháp"
+    ],
+    [
+     "开口",
+     "mở miệng nói"
+    ],
+    [
+     "只有",
+     "chỉ có"
+    ],
+    [
+     "改正",
+     "sửa chữa"
+    ]
+   ],
+   "explain": "语法 ngữ pháp · 开口 mở miệng nói · 只有 chỉ có · 改正 sửa chữa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "只有",
+    "多练习",
+    "才能",
+    "说得流利"
+   ],
+   "vi": "Chỉ có luyện nhiều mới nói lưu loát được.",
+   "explain": "只有……才……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "及时",
+   "answer": "jíshí",
+   "vi": "kịp thời",
+   "explain": "及时 đọc là jíshí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "首先，语言是用来交流的。如果只会看书，不敢开口，学得再多也用不上。",
+   "pinyin": "Shǒuxiān, yǔyán shì yòng lái jiāoliú de. Rúguǒ zhǐ huì kàn shū, bù gǎn kāikǒu, xué de zài duō yě yòng bu shàng.",
+   "vi": "Trước hết, ngôn ngữ dùng để giao tiếp. Nếu chỉ biết đọc sách mà không dám mở miệng, học nhiều đến mấy cũng không dùng được."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "其次，多说能发现自己的问题，比如发音和语法错误，然后及时改正。",
+   "pinyin": "Qícì, duō shuō néng fāxiàn zìjǐ de wèntí, bǐrú fāyīn hé yǔfǎ cuòwù, ránhòu jíshí gǎizhèng.",
+   "vi": "Tiếp theo, nói nhiều giúp phát hiện vấn đề của mình, ví dụ lỗi phát âm và ngữ pháp, rồi kịp thời sửa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "拿我自己来说，刚来中国的时候我很害怕说错，后来每天跟同事聊天，半年以后口语进步了很多。",
+   "pinyin": "Ná wǒ zìjǐ lái shuō, gāng lái Zhōngguó de shíhou wǒ hěn hàipà shuō cuò, hòulái měi tiān gēn tóngshì liáotiān, bàn nián yǐhòu kǒuyǔ jìnbù le hěn duō.",
+   "vi": "Lấy bản thân em làm ví dụ, lúc mới đến Trung Quốc em rất sợ nói sai, sau đó ngày nào cũng trò chuyện với đồng nghiệp, nửa năm sau khẩu ngữ tiến bộ nhiều."
+  }
+ ]
+}

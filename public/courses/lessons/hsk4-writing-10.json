@@ -1,0 +1,303 @@
+{
+ "id": "hsk4-writing-10",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 10,
+ "title": "Ôn: chữ HSK 4",
+ "desc": "Ôn chữ hình thanh và các cặp chữ dễ nhầm bài 2–9.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们复习一下最近学的易错字。我说词语，你说用哪个字。",
+   "pinyin": "Jīntiān wǒmen fùxí yíxià zuìjìn xué de yìcuòzì. Wǒ shuō cíyǔ, nǐ shuō yòng nǎ ge zì.",
+   "vi": "Hôm nay ta ôn các chữ dễ sai vừa học. Cô nói từ, em nói dùng chữ nào."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好的，老师请说。",
+   "pinyin": "Hǎo de, lǎoshī qǐng shuō.",
+   "vi": "Vâng, cô nói đi ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"已经\"和\"自己\"。",
+   "pinyin": "\"Yǐjīng\" hé \"zìjǐ\".",
+   "vi": "\"已经\" và \"自己\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "已经的\"已\"半封口，自己的\"己\"开口。还有，准备用两点水，鼓励用有\"力\"的\"励\"。",
+   "pinyin": "Yǐjīng de \"yǐ\" bàn fēngkǒu, zìjǐ de \"jǐ\" kāikǒu. Hái yǒu, zhǔnbèi yòng liǎng diǎn shuǐ, gǔlì yòng yǒu \"lì\" de \"lì\".",
+   "vi": "\"已\" trong 已经 đóng nửa, \"己\" trong 自己 mở. Còn nữa, 准备 dùng hai chấm thủy, 鼓励 dùng \"励\" có \"力\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！那\"戴眼镜、带雨伞、代表\"呢？",
+   "pinyin": "Hěn hǎo! Nà \"dài yǎnjìng, dài yǔsǎn, dàibiǎo\" ne?",
+   "vi": "Rất tốt! Thế \"戴眼镜, 带雨伞, 代表\" thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "戴在身上用\"戴\"，拿着走用\"带\"，替别人用\"代\"。我觉得只要想想意思，就不容易写错了。",
+   "pinyin": "Dài zài shēn shang yòng \"dài\", ná zhe zǒu yòng \"dài\", tì biérén yòng \"dài\". Wǒ juéde zhǐyào xiǎngxiang yìsi, jiù bù róngyì xiě cuò le.",
+   "vi": "Đeo lên người dùng \"戴\", cầm theo dùng \"带\", thay người khác dùng \"代\". Em thấy chỉ cần nghĩ về nghĩa là khó viết sai."
+  }
+ ],
+ "lecture": [
+  "己/已; 准/谁/推; 历/厉/励; 做/作/坐/座.",
+  "带/戴/代; 往/住/注; 在/再; 像/象; 那/哪.",
+  "Nguyên tắc: nghĩa của từ → bộ thủ → chữ đúng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nghĩa quyết định bộ thủ",
+   "formula": "氵 nước · 讠 lời · 亻 người · 扌 tay",
+   "examples": [
+    {
+     "hanzi": "推：扌 → 隹",
+     "pinyin": "tuī",
+     "vi": "đẩy (dùng tay)"
+    }
+   ]
+  },
+  {
+   "title": "Cặp đồng âm",
+   "formula": "在/再 · 做/作 · 带/戴",
+   "examples": [
+    {
+     "hanzi": "带：卅 → 冖 → 巾",
+     "pinyin": "dài",
+     "vi": "mang theo"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Trước khi nộp bài viết, dành 1 phút soát 错别字."
+ ],
+ "vocab": [
+  {
+   "hanzi": "易错字",
+   "pinyin": "yìcuòzì",
+   "hanViet": "dị thác tự",
+   "pos": "Danh từ",
+   "vi": "chữ dễ sai",
+   "example": {
+    "hanzi": "常见易错字",
+    "pinyin": "chángjiàn yìcuòzì",
+    "vi": "chữ dễ sai thường gặp"
+   }
+  },
+  {
+   "hanzi": "封口",
+   "pinyin": "fēngkǒu",
+   "hanViet": "phong khẩu",
+   "pos": "Động từ",
+   "vi": "đóng miệng",
+   "example": {
+    "hanzi": "半封口",
+    "pinyin": "bàn fēngkǒu",
+    "vi": "đóng nửa"
+   }
+  },
+  {
+   "hanzi": "开口",
+   "pinyin": "kāikǒu",
+   "hanViet": "khai khẩu",
+   "pos": "Động từ",
+   "vi": "mở miệng",
+   "example": {
+    "hanzi": "开口大",
+    "pinyin": "kāikǒu dà",
+    "vi": "miệng mở rộng"
+   }
+  },
+  {
+   "hanzi": "雨伞",
+   "pinyin": "yǔsǎn",
+   "hanViet": "vũ tán",
+   "pos": "Danh từ",
+   "vi": "ô, dù",
+   "example": {
+    "hanzi": "带雨伞",
+    "pinyin": "dài yǔsǎn",
+    "vi": "mang ô"
+   }
+  },
+  {
+   "hanzi": "替",
+   "pinyin": "tì",
+   "hanViet": "thế",
+   "pos": "Động từ",
+   "vi": "thay",
+   "example": {
+    "hanzi": "替别人",
+    "pinyin": "tì biérén",
+    "vi": "thay người khác"
+   }
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yìsi",
+   "hanViet": "ý tứ",
+   "pos": "Danh từ",
+   "vi": "nghĩa",
+   "example": {
+    "hanzi": "想想意思",
+    "pinyin": "xiǎngxiang yìsi",
+    "vi": "nghĩ về nghĩa"
+   }
+  },
+  {
+   "hanzi": "容易",
+   "pinyin": "róngyì",
+   "hanViet": "dung dị",
+   "pos": "Tính từ",
+   "vi": "dễ",
+   "example": {
+    "hanzi": "不容易",
+    "pinyin": "bù róngyì",
+    "vi": "không dễ"
+   }
+  },
+  {
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "hanViet": "tối cận",
+   "pos": "Danh từ",
+   "vi": "gần đây",
+   "example": {
+    "hanzi": "最近学的",
+    "pinyin": "zuìjìn xué de",
+    "vi": "vừa học gần đây"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "最近 nghĩa là gì?",
+   "options": [
+    "đóng miệng",
+    "gần đây",
+    "dễ",
+    "ô"
+   ],
+   "answer": 1,
+   "explain": "最近 (zuìjìn): gần đây."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào viết đúng?",
+   "options": [
+    "我已经准备好了。",
+    "我己经准备好了。",
+    "我已经淮备好了。"
+   ],
+   "answer": 0,
+   "explain": "已经 + 准备."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào viết đúng?",
+   "options": [
+    "老师鼓励我们多练习。",
+    "老师鼓历我们多练习。",
+    "老师鼓厉我们多练习。"
+   ],
+   "answer": 0,
+   "explain": "鼓励."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "替",
+     "thay"
+    ],
+    [
+     "开口",
+     "mở miệng"
+    ],
+    [
+     "易错字",
+     "chữ dễ sai"
+    ],
+    [
+     "雨伞",
+     "ô"
+    ]
+   ],
+   "explain": "替 thay · 开口 mở miệng · 易错字 chữ dễ sai · 雨伞 ô."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào viết đúng?",
+   "options": [
+    "他戴着一块手表。",
+    "他带着一块手表。",
+    "他代着一块手表。"
+   ],
+   "answer": 0,
+   "explain": "Đeo đồng hồ → 戴."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请大家",
+   "after": "意安全。",
+   "options": [
+    "注",
+    "住",
+    "往"
+   ],
+   "answer": 0,
+   "vi": "Mọi người chú ý an toàn.",
+   "explain": "注意."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "明天",
+    "再来",
+    "吧"
+   ],
+   "vi": "Mai bạn lại đến nhé.",
+   "explain": "再 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "容易",
+   "answer": "róngyì",
+   "vi": "dễ",
+   "explain": "容易 đọc là róngyì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "易错字",
+   "answer": "yìcuòzì",
+   "vi": "chữ dễ sai",
+   "explain": "易错字 đọc là yìcuòzì."
+  }
+ ]
+}

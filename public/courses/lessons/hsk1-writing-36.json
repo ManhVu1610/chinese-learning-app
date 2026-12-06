@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-36",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 36,
+ "title": "Viết giờ và số điện thoại",
+ "desc": "Viết và đọc giờ giấc, số điện thoại theo cách người Trung Quốc dùng.",
+ "grammar": "点 · 号码",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "老师，中文怎么写时间？",
+   "pinyin": "Lǎoshī, Zhōngwén zěnme xiě shíjiān?",
+   "vi": "Thưa cô, tiếng Trung viết giờ thế nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“点”是小时，“分”是分钟。七点半就是七点三十分。",
+   "pinyin": "“Diǎn” shì xiǎoshí, “fēn” shì fēnzhōng. Qī diǎn bàn jiù shì qī diǎn sānshí fēn.",
+   "vi": "\"Điểm\" là giờ, \"phân\" là phút. Bảy giờ rưỡi là bảy giờ ba mươi phút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "两点要说“两点”，不说“二点”，对吗？",
+   "pinyin": "Liǎng diǎn yào shuō “liǎng diǎn”, bù shuō “èr diǎn”, duì ma?",
+   "vi": "Hai giờ phải nói \"liǎng diǎn\", không nói \"èr diǎn\", đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。你的电话号码是多少？",
+   "pinyin": "Duì. Nǐ de diànhuà hàomǎ shì duōshao?",
+   "vi": "Đúng. Số điện thoại của em là bao nhiêu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一三九，一二七八，四五六零。",
+   "pinyin": "Yāo sān jiǔ, yāo èr qī bā, sì wǔ liù líng.",
+   "vi": "Một ba chín, một hai bảy tám, bốn năm sáu không."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，号码里的“一”常常读“yāo”。",
+   "pinyin": "Hěn hǎo, hàomǎ lǐ de “yī” chángcháng dú “yāo”.",
+   "vi": "Rất tốt, chữ \"một\" trong số điện thoại thường đọc là \"yāo\"."
+  }
+ ],
+ "lecture": [
+  "Giờ = số + 点; phút = số + 分: 八点十分 = 8:10. 半 = rưỡi: 七点半 = 7:30.",
+  "差 = kém: 差五分九点 = 9 giờ kém 5. 一刻 = 15 phút.",
+  "2 giờ nói 两点, không nói 二点.",
+  "Số điện thoại đọc từng chữ số; số 1 thường đọc yāo để khỏi nhầm với 7 (qī)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Buổi + giờ",
+   "formula": "上午 / 下午 / 晚上 + … 点",
+   "examples": [
+    {
+     "hanzi": "下午三点",
+     "pinyin": "xiàwǔ sān diǎn",
+     "vi": "3 giờ chiều"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi số điện thoại",
+   "formula": "你的电话号码是多少？",
+   "examples": [
+    {
+     "hanzi": "电话号码",
+     "pinyin": "diànhuà hàomǎ",
+     "vi": "số điện thoại"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Buổi trong ngày đứng trước giờ: 晚上八点 = 8 giờ tối."
+ ],
+ "vocab": [
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Lượng từ",
+   "vi": "giờ",
+   "example": {
+    "hanzi": "几点",
+    "pinyin": "jǐ diǎn",
+    "vi": "mấy giờ"
+   }
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "hanViet": "phân",
+   "pos": "Lượng từ",
+   "vi": "phút",
+   "example": {
+    "hanzi": "十分",
+    "pinyin": "shí fēn",
+    "vi": "mười phút"
+   }
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "hanViet": "bán",
+   "pos": "Số từ",
+   "vi": "rưỡi, nửa",
+   "example": {
+    "hanzi": "两点半",
+    "pinyin": "liǎng diǎn bàn",
+    "vi": "hai giờ rưỡi"
+   }
+  },
+  {
+   "hanzi": "差",
+   "pinyin": "chà",
+   "hanViet": "sai",
+   "pos": "Động từ",
+   "vi": "kém",
+   "example": {
+    "hanzi": "差十分",
+    "pinyin": "chà shí fēn",
+    "vi": "kém mười phút"
+   }
+  },
+  {
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "hanViet": "điện thoại",
+   "pos": "Danh từ",
+   "vi": "điện thoại",
+   "example": {
+    "hanzi": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "vi": "gọi điện"
+   }
+  },
+  {
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "hanViet": "hiệu mã",
+   "pos": "Danh từ",
+   "vi": "số (điện thoại, phòng)",
+   "example": {
+    "hanzi": "房间号码",
+    "pinyin": "fángjiān hàomǎ",
+    "vi": "số phòng"
+   }
+  },
+  {
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "hanViet": "thượng ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi sáng",
+   "example": {
+    "hanzi": "上午十点",
+    "pinyin": "shàngwǔ shí diǎn",
+    "vi": "10 giờ sáng"
+   }
+  },
+  {
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "hanViet": "hạ ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi chiều",
+   "example": {
+    "hanzi": "下午有课",
+    "pinyin": "xiàwǔ yǒu kè",
+    "vi": "chiều có tiết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "分 nghĩa là gì?",
+   "options": [
+    "điện thoại",
+    "số (điện thoại",
+    "phút",
+    "buổi sáng"
+   ],
+   "answer": 2,
+   "explain": "分 (fēn): phút."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"7:30\" viết thế nào?",
+   "options": [
+    "七点半",
+    "七半点",
+    "半七点"
+   ],
+   "answer": 0,
+   "explain": "Số + 点 + 半."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"2 giờ\" nói thế nào?",
+   "options": [
+    "两点",
+    "二点",
+    "双点"
+   ],
+   "answer": 0,
+   "explain": "Trước lượng từ 点 dùng 两."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "下午",
+     "buổi chiều"
+    ],
+    [
+     "点",
+     "giờ"
+    ],
+    [
+     "分",
+     "phút"
+    ],
+    [
+     "上午",
+     "buổi sáng"
+    ]
+   ],
+   "explain": "下午 buổi chiều · 点 giờ · 分 phút · 上午 buổi sáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Số 1 trong số điện thoại thường đọc thế nào?",
+   "options": [
+    "yāo",
+    "yī",
+    "yì"
+   ],
+   "answer": 0,
+   "explain": "Đọc yāo để không nhầm với qī (7)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我早上七",
+   "after": "起床。",
+   "options": [
+    "点",
+    "店",
+    "站"
+   ],
+   "answer": 0,
+   "vi": "Tôi dậy lúc 7 giờ sáng.",
+   "explain": "七点 = 7 giờ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你的",
+    "电话号码",
+    "是",
+    "多少"
+   ],
+   "vi": "Số điện thoại của bạn là bao nhiêu?",
+   "explain": "你的电话号码是多少？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下午",
+   "answer": "xiàwǔ",
+   "vi": "buổi chiều",
+   "explain": "下午 đọc là xiàwǔ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "号码",
+   "answer": "hàomǎ",
+   "vi": "số (điện thoại",
+   "explain": "号码 đọc là hàomǎ."
+  }
+ ]
+}

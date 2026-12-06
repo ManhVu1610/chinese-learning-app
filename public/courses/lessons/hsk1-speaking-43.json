@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-speaking-43",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 43,
+ "title": "Ôn: thời gian",
+ "desc": "Ôn hỏi và nói thứ, ngày, giờ trong một cuộc hẹn.",
+ "grammar": "几点 · 星期",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "李华，今天几月几号？",
+   "pinyin": "Lǐ Huá, jīntiān jǐ yuè jǐ hào?",
+   "vi": "Lý Hoa, hôm nay ngày mấy tháng mấy?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "十二月五号，星期六。",
+   "pinyin": "Shí'èr yuè wǔ hào, xīngqīliù.",
+   "vi": "Ngày 5 tháng 12, thứ Bảy."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下个星期三有汉语考试，你知道吗？",
+   "pinyin": "Xià ge xīngqīsān yǒu Hànyǔ kǎoshì, nǐ zhīdào ma?",
+   "vi": "Thứ Tư tuần sau có thi tiếng Trung, bạn biết không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "知道。几点考？",
+   "pinyin": "Zhīdào. Jǐ diǎn kǎo?",
+   "vi": "Biết. Mấy giờ thi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "上午九点半。我们八点半在图书馆见，一起复习吧。",
+   "pinyin": "Shàngwǔ jiǔ diǎn bàn. Wǒmen bā diǎn bàn zài túshūguǎn jiàn, yìqǐ fùxí ba.",
+   "vi": "Chín rưỡi sáng. Mình gặp nhau ở thư viện lúc tám rưỡi, cùng ôn bài nhé."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "好，不见不散！",
+   "pinyin": "Hǎo, bú jiàn bú sàn!",
+   "vi": "Được, không gặp không về!"
+  }
+ ],
+ "lecture": [
+  "Bài ôn: ngày tháng, thứ, giờ và hẹn gặp.",
+  "Thứ tự thời gian: tháng → ngày → thứ → buổi → giờ.",
+  "下个星期 = tuần sau; 上个星期 = tuần trước."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ngày tháng thứ",
+   "formula": "số + 月 + số + 号，星期 + số",
+   "examples": [
+    {
+     "hanzi": "今天三月八号，星期一。",
+     "pinyin": "Jīntiān sān yuè bā hào, xīngqīyī.",
+     "vi": "Hôm nay ngày 8 tháng 3, thứ Hai."
+    }
+   ]
+  },
+  {
+   "title": "Hẹn giờ và chỗ",
+   "formula": "giờ + 在 + nơi + 见",
+   "examples": [
+    {
+     "hanzi": "八点半在图书馆见。",
+     "pinyin": "Bā diǎn bàn zài túshūguǎn jiàn.",
+     "vi": "Tám rưỡi gặp ở thư viện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thời gian luôn đứng trước động từ trong câu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "hanViet": "nguyệt",
+   "pos": "Danh từ",
+   "vi": "tháng",
+   "example": {
+    "hanzi": "几月",
+    "pinyin": "jǐ yuè",
+    "vi": "tháng mấy"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "ngày",
+   "example": {
+    "hanzi": "五号",
+    "pinyin": "wǔ hào",
+    "vi": "ngày 5"
+   }
+  },
+  {
+   "hanzi": "下个星期",
+   "pinyin": "xià ge xīngqī",
+   "hanViet": "hạ cá tinh kỳ",
+   "pos": "Danh từ",
+   "vi": "tuần sau",
+   "example": {
+    "hanzi": "下个星期见。",
+    "pinyin": "Xià ge xīngqī jiàn.",
+    "vi": "Tuần sau gặp."
+   }
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Danh từ",
+   "vi": "kỳ thi",
+   "example": {
+    "hanzi": "汉语考试",
+    "pinyin": "Hànyǔ kǎoshì",
+    "vi": "thi tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "hanViet": "tri đạo",
+   "pos": "Động từ",
+   "vi": "biết",
+   "example": {
+    "hanzi": "我知道。",
+    "pinyin": "Wǒ zhīdào.",
+    "vi": "Tôi biết."
+   }
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "hanViet": "bán",
+   "pos": "Số từ",
+   "vi": "rưỡi",
+   "example": {
+    "hanzi": "九点半",
+    "pinyin": "jiǔ diǎn bàn",
+    "vi": "chín rưỡi"
+   }
+  },
+  {
+   "hanzi": "复习",
+   "pinyin": "fùxí",
+   "hanViet": "phục tập",
+   "pos": "Động từ",
+   "vi": "ôn bài",
+   "example": {
+    "hanzi": "一起复习",
+    "pinyin": "yìqǐ fùxí",
+    "vi": "cùng ôn bài"
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "在图书馆",
+    "pinyin": "zài túshūguǎn",
+    "vi": "ở thư viện"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hôm nay là ngày nào?",
+   "audio": "十二月五号，星期六。",
+   "options": [
+    "Ngày 5 tháng 12, thứ Sáu",
+    "Ngày 5 tháng 12, thứ Bảy",
+    "Ngày 12 tháng 5, thứ Bảy"
+   ],
+   "answer": 1,
+   "explain": "十二月五号 = ngày 5 tháng 12; 星期六 = thứ Bảy."
+  },
+  {
+   "type": "choice",
+   "prompt": "号 nghĩa là gì?",
+   "options": [
+    "thư viện",
+    "ngày",
+    "tuần sau",
+    "rưỡi"
+   ],
+   "answer": 1,
+   "explain": "号 (hào): ngày."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: kỳ thi bắt đầu lúc mấy giờ?",
+   "audio": "上午九点半。",
+   "options": [
+    "8:30",
+    "9:00",
+    "9:30"
+   ],
+   "answer": 2,
+   "explain": "九点半 = chín rưỡi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Thứ Tư tuần sau\" nói thế nào?",
+   "options": [
+    "下个星期三",
+    "上个星期三",
+    "星期三下个"
+   ],
+   "answer": 0,
+   "explain": "下个星期 = tuần sau."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "下个星期",
+     "tuần sau"
+    ],
+    [
+     "号",
+     "ngày"
+    ],
+    [
+     "复习",
+     "ôn bài"
+    ],
+    [
+     "知道",
+     "biết"
+    ]
+   ],
+   "explain": "下个星期 tuần sau · 号 ngày · 复习 ôn bài · 知道 biết."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "八点半",
+    "在",
+    "图书馆",
+    "见"
+   ],
+   "vi": "Tám rưỡi gặp ở thư viện.",
+   "explain": "Giờ + 在 + nơi + 见."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "知道",
+   "answer": "zhīdào",
+   "vi": "biết",
+   "explain": "知道 đọc là zhīdào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "李华，今天几月几号？",
+   "pinyin": "Lǐ Huá, jīntiān jǐ yuè jǐ hào?",
+   "vi": "Lý Hoa, hôm nay ngày mấy tháng mấy?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下个星期三有汉语考试，你知道吗？",
+   "pinyin": "Xià ge xīngqīsān yǒu Hànyǔ kǎoshì, nǐ zhīdào ma?",
+   "vi": "Thứ Tư tuần sau có thi tiếng Trung, bạn biết không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "上午九点半。我们八点半在图书馆见，一起复习吧。",
+   "pinyin": "Shàngwǔ jiǔ diǎn bàn. Wǒmen bā diǎn bàn zài túshūguǎn jiàn, yìqǐ fùxí ba.",
+   "vi": "Chín rưỡi sáng. Mình gặp nhau ở thư viện lúc tám rưỡi, cùng ôn bài nhé."
+  }
+ ]
+}

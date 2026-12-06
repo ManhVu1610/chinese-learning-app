@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-30",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 30,
+ "title": "Viết câu so sánh 比 và 没有",
+ "desc": "Viết câu so sánh hơn với 比, so sánh kém với 没有, và mức chênh lệch.",
+ "grammar": "比",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "比较两个东西，可以用“比”：今天比昨天冷。",
+   "pinyin": "Bǐjiào liǎng ge dōngxi, kěyǐ yòng “bǐ”: jīntiān bǐ zuótiān lěng.",
+   "vi": "So sánh hai thứ có thể dùng 比: hôm nay lạnh hơn hôm qua."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“比”的句子里不能用“很”，对吗？不能说“今天比昨天很冷”。",
+   "pinyin": "“Bǐ” de jùzi li bù néng yòng “hěn”, duì ma? Bù néng shuō “jīntiān bǐ zuótiān hěn lěng”.",
+   "vi": "Câu có 比 không được dùng 很, đúng không ạ? Không được nói \"今天比昨天很冷\"."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。可以用“更、还”或者在后面加“多了、一点儿、两度”。",
+   "pinyin": "Duì. Kěyǐ yòng “gèng, hái” huòzhě zài hòumiàn jiā “duō le, yìdiǎnr, liǎng dù”.",
+   "vi": "Đúng. Có thể dùng \"更, 还\" hoặc thêm phía sau \"多了, 一点儿, 两度\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "今天比昨天冷多了。今天比昨天冷两度。那否定呢？",
+   "pinyin": "Jīntiān bǐ zuótiān lěng duō le. Jīntiān bǐ zuótiān lěng liǎng dù. Nà fǒudìng ne?",
+   "vi": "Hôm nay lạnh hơn hôm qua nhiều. Hôm nay lạnh hơn hôm qua hai độ. Còn phủ định?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "否定用“没有”：昨天没有今天冷。也可以说“没有今天这么冷”。",
+   "pinyin": "Fǒudìng yòng “méiyǒu”: zuótiān méiyǒu jīntiān lěng. Yě kěyǐ shuō “méiyǒu jīntiān zhème lěng”.",
+   "vi": "Phủ định dùng 没有: hôm qua không lạnh bằng hôm nay. Cũng có thể nói \"không lạnh như hôm nay\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：哥哥比我高十厘米，可是他没有我跑得快。",
+   "pinyin": "Gēge bǐ wǒ gāo shí límǐ, kěshì tā méiyǒu wǒ pǎo de kuài.",
+   "vi": "Em viết một câu: Anh trai cao hơn em 10 cm, nhưng anh ấy chạy không nhanh bằng em."
+  }
+ ],
+ "lecture": [
+  "So sánh hơn: A + 比 + B + Adj (+ 一点儿 / 多了 / số lượng).",
+  "Trước Adj có thể dùng 更, 还; KHÔNG dùng 很, 非常, 太.",
+  "So sánh kém: A + 没有 + B + (这么 hoặc 那么) + Adj.",
+  "Với V + 得: A + 比 + B + V得 + Adj (他比我跑得快) hoặc A + V得 + 比 + B + Adj."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh hơn",
+   "formula": "A + 比 + B + Adj + số lượng",
+   "examples": [
+    {
+     "hanzi": "我比妹妹大三岁。",
+     "pinyin": "Wǒ bǐ mèimei dà sān suì.",
+     "vi": "Tôi lớn hơn em gái ba tuổi."
+    }
+   ]
+  },
+  {
+   "title": "So sánh kém",
+   "formula": "A + 没有 + B + Adj",
+   "examples": [
+    {
+     "hanzi": "这本书没有那本有意思。",
+     "pinyin": "Zhè běn shū méiyǒu nà běn yǒu yìsi.",
+     "vi": "Cuốn này không thú vị bằng cuốn kia."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu so sánh ngang bằng: A + 跟 + B + 一样 + Adj (我跟他一样高)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "比",
+   "pinyin": "bǐ",
+   "hanViet": "tỉ",
+   "pos": "Giới từ",
+   "vi": "so với, hơn",
+   "example": {
+    "hanzi": "比我高",
+    "pinyin": "bǐ wǒ gāo",
+    "vi": "cao hơn tôi"
+   }
+  },
+  {
+   "hanzi": "更",
+   "pinyin": "gèng",
+   "hanViet": "cánh",
+   "pos": "Phó từ",
+   "vi": "càng, hơn",
+   "example": {
+    "hanzi": "更好",
+    "pinyin": "gèng hǎo",
+    "vi": "tốt hơn"
+   }
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "hanViet": "một hữu",
+   "pos": "Động từ",
+   "vi": "không bằng",
+   "example": {
+    "hanzi": "没有他高",
+    "pinyin": "méiyǒu tā gāo",
+    "vi": "không cao bằng anh ấy"
+   }
+  },
+  {
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "hanViet": "nhất dạng",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "一样高",
+    "pinyin": "yíyàng gāo",
+    "vi": "cao bằng nhau"
+   }
+  },
+  {
+   "hanzi": "度",
+   "pinyin": "dù",
+   "hanViet": "độ",
+   "pos": "Lượng từ",
+   "vi": "độ",
+   "example": {
+    "hanzi": "二十度",
+    "pinyin": "èrshí dù",
+    "vi": "20 độ"
+   }
+  },
+  {
+   "hanzi": "厘米",
+   "pinyin": "límǐ",
+   "hanViet": "li mễ",
+   "pos": "Lượng từ",
+   "vi": "xen-ti-mét",
+   "example": {
+    "hanzi": "十厘米",
+    "pinyin": "shí límǐ",
+    "vi": "10 cm"
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "hanViet": "hữu ý tứ",
+   "pos": "Tính từ",
+   "vi": "thú vị",
+   "example": {
+    "hanzi": "很有意思",
+    "pinyin": "hěn yǒu yìsi",
+    "vi": "rất thú vị"
+   }
+  },
+  {
+   "hanzi": "比较",
+   "pinyin": "bǐjiào",
+   "hanViet": "tỉ giảo",
+   "pos": "Phó từ",
+   "vi": "tương đối",
+   "example": {
+    "hanzi": "比较忙",
+    "pinyin": "bǐjiào máng",
+    "vi": "khá bận"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "有意思 nghĩa là gì?",
+   "options": [
+    "tương đối",
+    "độ",
+    "xen-ti-mét",
+    "thú vị"
+   ],
+   "answer": 3,
+   "explain": "有意思 (yǒu yìsi): thú vị."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "今天比昨天冷多了。",
+    "今天比昨天很冷。",
+    "今天比昨天太冷了。"
+   ],
+   "answer": 0,
+   "explain": "Không dùng 很 trong câu 比."
+  },
+  {
+   "type": "choice",
+   "prompt": "So sánh kém dùng từ nào?",
+   "options": [
+    "没有",
+    "不比",
+    "不有"
+   ],
+   "answer": 0,
+   "explain": "A + 没有 + B + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "没有",
+     "không bằng"
+    ],
+    [
+     "比较",
+     "tương đối"
+    ],
+    [
+     "度",
+     "độ"
+    ],
+    [
+     "有意思",
+     "thú vị"
+    ]
+   ],
+   "explain": "没有 không bằng · 比较 tương đối · 度 độ · 有意思 thú vị."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi lớn hơn em gái ba tuổi\" viết thế nào?",
+   "options": [
+    "我比妹妹大三岁。",
+    "我比妹妹三岁大。",
+    "我大三岁比妹妹。"
+   ],
+   "answer": 0,
+   "explain": "Số lượng đặt sau Adj."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这本书",
+   "after": "那本有意思。",
+   "options": [
+    "没有",
+    "不是",
+    "不比了"
+   ],
+   "answer": 0,
+   "vi": "Cuốn này không thú vị bằng cuốn kia.",
+   "explain": "A + 没有 + B + Adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "哥哥",
+    "比我",
+    "高",
+    "十厘米"
+   ],
+   "vi": "Anh trai cao hơn tôi 10 cm.",
+   "explain": "A + 比 + B + Adj + số lượng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一样",
+   "answer": "yíyàng",
+   "vi": "giống nhau",
+   "explain": "一样 đọc là yíyàng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "厘米",
+   "answer": "límǐ",
+   "vi": "xen-ti-mét",
+   "explain": "厘米 đọc là límǐ."
+  }
+ ]
+}

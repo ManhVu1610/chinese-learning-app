@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-41",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 41,
+ "title": "Viết câu với 着 và 过",
+ "desc": "Viết câu với 着 (trạng thái đang tiếp diễn) và 过 (trải nghiệm đã từng), phân biệt với 了.",
+ "grammar": "着 过",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "你去过长城吗？",
+   "pinyin": "Nǐ qù guo Chángchéng ma?",
+   "vi": "Em đã từng đi Vạn Lý Trường Thành chưa?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "去过，去年去过一次。可是我还没吃过北京烤鸭。",
+   "pinyin": "Qù guo, qùnián qù guo yí cì. Kěshì wǒ hái méi chī guo Běijīng kǎoyā.",
+   "vi": "Đi rồi ạ, năm ngoái đi một lần. Nhưng em chưa từng ăn vịt quay Bắc Kinh."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“过”表示以前有过这个经历。否定用“没……过”，“过”不能去掉。",
+   "pinyin": "“Guo” biǎoshì yǐqián yǒu guo zhège jīnglì. Fǒudìng yòng “méi… guo”, “guo” bù néng qù diào.",
+   "vi": "\"过\" biểu thị trước đây có trải nghiệm này. Phủ định dùng \"没……过\", không được bỏ 过."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "那“着”呢？“门开着”是什么意思？",
+   "pinyin": "Nà “zhe” ne? “Mén kāi zhe” shì shénme yìsi?",
+   "vi": "Còn \"着\"? \"门开着\" nghĩa là gì ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“着”表示状态一直在持续：门开着，灯亮着。也可以说“墙上挂着一张画”。",
+   "pinyin": "“Zhe” biǎoshì zhuàngtài yìzhí zài chíxù: mén kāi zhe, dēng liàng zhe. Yě kěyǐ shuō “qiáng shang guà zhe yì zhāng huà”.",
+   "vi": "\"着\" biểu thị trạng thái đang duy trì: cửa đang mở, đèn đang sáng. Cũng có thể nói \"trên tường treo một bức tranh\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：教室的门开着，墙上挂着一张中国地图，我以前没见过这么大的地图。",
+   "pinyin": "Jiàoshì de mén kāi zhe, qiáng shang guà zhe yì zhāng Zhōngguó dìtú, wǒ yǐqián méi jiàn guo zhème dà de dìtú.",
+   "vi": "Em viết một câu: Cửa lớp đang mở, trên tường treo một tấm bản đồ Trung Quốc, trước đây em chưa từng thấy bản đồ to thế."
+  }
+ ],
+ "lecture": [
+  "V + 过: đã từng (trải nghiệm); phủ định 没 + V + 过.",
+  "V + 着: trạng thái kéo dài (门开着); câu tồn tại: nơi chốn + V着 + số lượng + N.",
+  "V1 + 着 + V2: làm V2 trong trạng thái V1 (笑着说, 站着吃).",
+  "了 chỉ hoàn thành; 过 chỉ từng trải; 着 chỉ trạng thái."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã từng",
+   "formula": "S + V + 过 + O",
+   "examples": [
+    {
+     "hanzi": "我看过这个电影。",
+     "pinyin": "Wǒ kàn guo zhège diànyǐng.",
+     "vi": "Tôi đã từng xem bộ phim này."
+    }
+   ]
+  },
+  {
+   "title": "Câu tồn tại",
+   "formula": "Nơi chốn + V + 着 + số lượng + N",
+   "examples": [
+    {
+     "hanzi": "桌子上放着几本书。",
+     "pinyin": "Zhuōzi shang fàng zhe jǐ běn shū.",
+     "vi": "Trên bàn đặt mấy quyển sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi hay gặp: 我没去长城 (chưa đi lần này) và 我没去过长城 (chưa từng đi) khác nghĩa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "过",
+   "pinyin": "guo",
+   "hanViet": "quá",
+   "pos": "Trợ từ",
+   "vi": "đã từng",
+   "example": {
+    "hanzi": "去过",
+    "pinyin": "qù guo",
+    "vi": "đã từng đi"
+   }
+  },
+  {
+   "hanzi": "着",
+   "pinyin": "zhe",
+   "hanViet": "trứ",
+   "pos": "Trợ từ",
+   "vi": "đang (trạng thái)",
+   "example": {
+    "hanzi": "开着",
+    "pinyin": "kāi zhe",
+    "vi": "đang mở"
+   }
+  },
+  {
+   "hanzi": "长城",
+   "pinyin": "Chángchéng",
+   "hanViet": "trường thành",
+   "pos": "Danh từ",
+   "vi": "Vạn Lý Trường Thành",
+   "example": {
+    "hanzi": "爬长城",
+    "pinyin": "pá Chángchéng",
+    "vi": "leo Trường Thành"
+   }
+  },
+  {
+   "hanzi": "烤鸭",
+   "pinyin": "kǎoyā",
+   "hanViet": "khảo áp",
+   "pos": "Danh từ",
+   "vi": "vịt quay",
+   "example": {
+    "hanzi": "北京烤鸭",
+    "pinyin": "Běijīng kǎoyā",
+    "vi": "vịt quay Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "经历",
+   "pinyin": "jīnglì",
+   "hanViet": "kinh lịch",
+   "pos": "Danh từ",
+   "vi": "trải nghiệm",
+   "example": {
+    "hanzi": "有经历",
+    "pinyin": "yǒu jīnglì",
+    "vi": "có trải nghiệm"
+   }
+  },
+  {
+   "hanzi": "挂",
+   "pinyin": "guà",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "treo",
+   "example": {
+    "hanzi": "挂着",
+    "pinyin": "guà zhe",
+    "vi": "đang treo"
+   }
+  },
+  {
+   "hanzi": "墙",
+   "pinyin": "qiáng",
+   "hanViet": "tường",
+   "pos": "Danh từ",
+   "vi": "bức tường",
+   "example": {
+    "hanzi": "墙上",
+    "pinyin": "qiáng shang",
+    "vi": "trên tường"
+   }
+  },
+  {
+   "hanzi": "地图",
+   "pinyin": "dìtú",
+   "hanViet": "địa đồ",
+   "pos": "Danh từ",
+   "vi": "bản đồ",
+   "example": {
+    "hanzi": "一张地图",
+    "pinyin": "yì zhāng dìtú",
+    "vi": "một tấm bản đồ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "挂 nghĩa là gì?",
+   "options": [
+    "treo",
+    "bức tường",
+    "Vạn Lý Trường Thành",
+    "trải nghiệm"
+   ],
+   "answer": 0,
+   "explain": "挂 (guà): treo."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi chưa từng ăn vịt quay\" viết thế nào?",
+   "options": [
+    "我没吃过烤鸭。",
+    "我没吃烤鸭过。",
+    "我不吃过烤鸭。"
+   ],
+   "answer": 0,
+   "explain": "没 + V + 过."
+  },
+  {
+   "type": "choice",
+   "prompt": "门开着 nghĩa là gì?",
+   "options": [
+    "Cửa đang mở",
+    "Cửa đã từng mở",
+    "Cửa vừa mở xong"
+   ],
+   "answer": 0,
+   "explain": "着 = trạng thái."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "挂",
+     "treo"
+    ],
+    [
+     "墙",
+     "bức tường"
+    ],
+    [
+     "着",
+     "đang (trạng thái)"
+    ],
+    [
+     "地图",
+     "bản đồ"
+    ]
+   ],
+   "explain": "挂 treo · 墙 bức tường · 着 đang (trạng thái) · 地图 bản đồ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu tồn tại nào đúng?",
+   "options": [
+    "墙上挂着一张画。",
+    "墙上挂过一张画着。",
+    "一张画挂墙上着。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn + V着 + N."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我看",
+   "after": "这个电影。",
+   "options": [
+    "过",
+    "着",
+    "在"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã từng xem bộ phim này.",
+   "explain": "V + 过."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "桌子上",
+    "放着",
+    "几本",
+    "书"
+   ],
+   "vi": "Trên bàn đặt mấy quyển sách.",
+   "explain": "Nơi chốn + V着 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "地图",
+   "answer": "dìtú",
+   "vi": "bản đồ",
+   "explain": "地图 đọc là dìtú."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "长城",
+   "answer": "Chángchéng",
+   "vi": "Vạn Lý Trường Thành",
+   "explain": "长城 đọc là Chángchéng."
+  }
+ ]
+}

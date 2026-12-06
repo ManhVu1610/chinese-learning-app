@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-speaking-55",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 55,
+ "title": "Luyện thuật lại câu",
+ "desc": "Luyện kỹ năng nghe – nhắc lại câu (复述) như phần 1 của HSKK sơ cấp: nghe một câu và nói lại chính xác.",
+ "grammar": "复述",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wa": {
+   "name": "王老师",
+   "hanViet": "Cô Vương",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wa",
+   "hanzi": "大卫，现在我们练习听后重复。我说一句，你重复一句。",
+   "pinyin": "Dàwèi, xiànzài wǒmen liànxí tīng hòu chóngfù. Wǒ shuō yí jù, nǐ chóngfù yí jù.",
+   "vi": "Đại Vệ, giờ chúng ta luyện nghe rồi nhắc lại. Cô nói một câu, em nhắc lại một câu."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "第一句：我每天早上七点起床。",
+   "pinyin": "Dì yī jù: Wǒ měi tiān zǎoshang qī diǎn qǐ chuáng.",
+   "vi": "Câu một: Mỗi sáng tôi dậy lúc bảy giờ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我每天早上七点起床。",
+   "pinyin": "Wǒ měi tiān zǎoshang qī diǎn qǐ chuáng.",
+   "vi": "Mỗi sáng tôi dậy lúc bảy giờ."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "很好。第二句：这件衣服比那件便宜一百块。",
+   "pinyin": "Hěn hǎo. Dì èr jù: Zhè jiàn yīfu bǐ nà jiàn piányi yìbǎi kuài.",
+   "vi": "Tốt lắm. Câu hai: Chiếc áo này rẻ hơn chiếc kia một trăm tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这件衣服比那件……便宜一百块。",
+   "pinyin": "Zhè jiàn yīfu bǐ nà jiàn…… piányi yìbǎi kuài.",
+   "vi": "Chiếc áo này rẻ hơn chiếc kia … một trăm tệ."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "不错，但是中间别停。第三句：如果明天不下雨，我们就去公园散步。",
+   "pinyin": "Búcuò, dànshì zhōngjiān bié tíng. Dì sān jù: Rúguǒ míngtiān bú xià yǔ, wǒmen jiù qù gōngyuán sànbù.",
+   "vi": "Khá lắm, nhưng đừng ngắt giữa câu. Câu ba: Nếu mai không mưa, chúng ta sẽ đi dạo công viên."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "如果明天不下雨，我们就去公园散步。",
+   "pinyin": "Rúguǒ míngtiān bú xià yǔ, wǒmen jiù qù gōngyuán sànbù.",
+   "vi": "Nếu mai không mưa, chúng ta sẽ đi dạo công viên."
+  },
+  {
+   "speaker": "wa",
+   "hanzi": "非常好！注意听结构，记住关键词就容易多了。",
+   "pinyin": "Fēicháng hǎo! Zhùyì tīng jiégòu, jìzhù guānjiàncí jiù róngyì duō le.",
+   "vi": "Rất tốt! Chú ý nghe cấu trúc, nhớ từ khóa sẽ dễ hơn nhiều."
+  }
+ ],
+ "lecture": [
+  "Phần nghe – nhắc lại: mỗi câu nghe một lần, nhắc lại ngay, không xem chữ.",
+  "Mẹo: nhận ra cấu trúc (比, 如果……就, 虽然……但是) rồi điền từ khóa vào.",
+  "Nói liền mạch, không ngắt giữa cụm từ; giữ đúng thanh điệu.",
+  "Nếu quên một từ, vẫn nói tiếp cả câu thay vì dừng lại."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhớ theo khung",
+   "formula": "如果 + A，就 + B · A 比 B + Adj + số lượng",
+   "examples": [
+    {
+     "hanzi": "虽然很累，但是我很开心。",
+     "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn kāixīn.",
+     "vi": "Tuy rất mệt nhưng tôi rất vui."
+    },
+    {
+     "hanzi": "他比我高五公分。",
+     "pinyin": "Tā bǐ wǒ gāo wǔ gōngfēn.",
+     "vi": "Anh ấy cao hơn tôi năm phân."
+    }
+   ]
+  },
+  {
+   "title": "Nhóm từ theo cụm",
+   "formula": "[thời gian] + [chủ ngữ] + [nơi] + [V + O]",
+   "examples": [
+    {
+     "hanzi": "明天下午 / 我 / 在图书馆 / 看书。",
+     "pinyin": "Míngtiān xiàwǔ / wǒ / zài túshūguǎn / kàn shū.",
+     "vi": "Chiều mai / tôi / ở thư viện / đọc sách."
+    },
+    {
+     "hanzi": "上个月 / 他们 / 去上海 / 出差了。",
+     "pinyin": "Shàng ge yuè / tāmen / qù Shànghǎi / chūchāi le.",
+     "vi": "Tháng trước / họ / đi Thượng Hải / công tác."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đây là dạng bài 听后重复 trong HSKK sơ cấp (tương ứng trình độ HSK 1–3)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "nhắc lại",
+   "example": {
+    "hanzi": "重复一遍",
+    "pinyin": "chóngfù yí biàn",
+    "vi": "nhắc lại một lần"
+   }
+  },
+  {
+   "hanzi": "句",
+   "pinyin": "jù",
+   "hanViet": "cú",
+   "pos": "Lượng từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "一句话",
+    "pinyin": "yí jù huà",
+    "vi": "một câu"
+   }
+  },
+  {
+   "hanzi": "中间",
+   "pinyin": "zhōngjiān",
+   "hanViet": "trung gian",
+   "pos": "Danh từ",
+   "vi": "ở giữa",
+   "example": {
+    "hanzi": "中间别停",
+    "pinyin": "zhōngjiān bié tíng",
+    "vi": "đừng ngắt giữa chừng"
+   }
+  },
+  {
+   "hanzi": "结构",
+   "pinyin": "jiégòu",
+   "hanViet": "kết cấu",
+   "pos": "Danh từ",
+   "vi": "cấu trúc",
+   "example": {
+    "hanzi": "句子结构",
+    "pinyin": "jùzi jiégòu",
+    "vi": "cấu trúc câu"
+   }
+  },
+  {
+   "hanzi": "记住",
+   "pinyin": "jìzhù",
+   "hanViet": "ký trụ",
+   "pos": "Động từ",
+   "vi": "nhớ kỹ",
+   "example": {
+    "hanzi": "记住生词",
+    "pinyin": "jìzhù shēngcí",
+    "vi": "nhớ kỹ từ mới"
+   }
+  },
+  {
+   "hanzi": "关键词",
+   "pinyin": "guānjiàncí",
+   "hanViet": "quan kiện từ",
+   "pos": "Danh từ",
+   "vi": "từ khóa",
+   "example": {
+    "hanzi": "找关键词",
+    "pinyin": "zhǎo guānjiàncí",
+    "vi": "tìm từ khóa"
+   }
+  },
+  {
+   "hanzi": "散步",
+   "pinyin": "sànbù",
+   "hanViet": "tán bộ",
+   "pos": "Động từ",
+   "vi": "đi dạo",
+   "example": {
+    "hanzi": "去公园散步",
+    "pinyin": "qù gōngyuán sànbù",
+    "vi": "đi dạo công viên"
+   }
+  },
+  {
+   "hanzi": "公分",
+   "pinyin": "gōngfēn",
+   "hanViet": "công phân",
+   "pos": "Lượng từ",
+   "vi": "xen-ti-mét",
+   "example": {
+    "hanzi": "五公分",
+    "pinyin": "wǔ gōngfēn",
+    "vi": "năm phân"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "这件衣服比那件便宜一百块。",
+   "options": [
+    "这件衣服比那件便宜一百块。",
+    "这件衣服比那件贵一百块。",
+    "那件衣服比这件便宜一百块。"
+   ],
+   "answer": 0,
+   "explain": "Chú ý 这件/那件 và 便宜."
+  },
+  {
+   "type": "choice",
+   "prompt": "结构 nghĩa là gì?",
+   "options": [
+    "cấu trúc",
+    "nhắc lại",
+    "ở giữa",
+    "nhớ kỹ"
+   ],
+   "answer": 0,
+   "explain": "结构 (jiégòu): cấu trúc."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "如果明天不下雨，我们就去公园散步。",
+   "options": [
+    "如果明天不下雨，我们就去公园散步。",
+    "如果明天下雨，我们就去公园散步。",
+    "明天不下雨，我们去公园跑步。"
+   ],
+   "answer": 0,
+   "explain": "Chú ý 不 và 散步."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi nhắc lại câu, điều gì nên tránh?",
+   "options": [
+    "Ngắt giữa cụm từ",
+    "Giữ thanh điệu",
+    "Nói liền mạch"
+   ],
+   "answer": 0,
+   "explain": "中间别停."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "散步",
+     "đi dạo"
+    ],
+    [
+     "结构",
+     "cấu trúc"
+    ],
+    [
+     "关键词",
+     "từ khóa"
+    ],
+    [
+     "句",
+     "câu"
+    ]
+   ],
+   "explain": "散步 đi dạo · 结构 cấu trúc · 关键词 từ khóa · 句 câu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天下午",
+    "我",
+    "在",
+    "图书馆",
+    "看书"
+   ],
+   "vi": "Chiều mai tôi đọc sách ở thư viện.",
+   "explain": "Thời gian + chủ ngữ + nơi + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "散步",
+   "answer": "sànbù",
+   "vi": "đi dạo",
+   "explain": "散步 đọc là sànbù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，现在我们练习听后重复。我说一句，你重复一句。",
+   "pinyin": "Dàwèi, xiànzài wǒmen liànxí tīng hòu chóngfù. Wǒ shuō yí jù, nǐ chóngfù yí jù.",
+   "vi": "Đại Vệ, giờ chúng ta luyện nghe rồi nhắc lại. Cô nói một câu, em nhắc lại một câu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不错，但是中间别停。第三句：如果明天不下雨，我们就去公园散步。",
+   "pinyin": "Búcuò, dànshì zhōngjiān bié tíng. Dì sān jù: Rúguǒ míngtiān bú xià yǔ, wǒmen jiù qù gōngyuán sànbù.",
+   "vi": "Khá lắm, nhưng đừng ngắt giữa câu. Câu ba: Nếu mai không mưa, chúng ta sẽ đi dạo công viên."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "非常好！注意听结构，记住关键词就容易多了。",
+   "pinyin": "Fēicháng hǎo! Zhùyì tīng jiégòu, jìzhù guānjiàncí jiù róngyì duō le.",
+   "vi": "Rất tốt! Chú ý nghe cấu trúc, nhớ từ khóa sẽ dễ hơn nhiều."
+  }
+ ]
+}

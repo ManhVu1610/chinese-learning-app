@@ -1,0 +1,310 @@
+{
+ "id": "hsk3-reading-02",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 2,
+ "title": "Nhật ký du học",
+ "desc": "Đọc một trang nhật ký của du học sinh: sự việc trong ngày, cảm xúc và suy nghĩ.",
+ "grammar": "日记",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "rj": {
+   "name": "日记",
+   "hanViet": "Nhật ký",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "rj",
+   "hanzi": "九月三日　星期六　晴",
+   "pinyin": "Jiǔ yuè sān rì　xīngqīliù　qíng",
+   "vi": "Ngày 3 tháng 9, thứ bảy, trời nắng"
+  },
+  {
+   "speaker": "rj",
+   "hanzi": "今天是我来北京的第一天。飞机晚了两个小时，到宿舍的时候已经是下午了。",
+   "pinyin": "Jīntiān shì wǒ lái Běijīng de dì yī tiān. Fēijī wǎn le liǎng ge xiǎoshí, dào sùshè de shíhou yǐjīng shì xiàwǔ le.",
+   "vi": "Hôm nay là ngày đầu tiên tôi đến Bắc Kinh. Máy bay trễ hai tiếng, lúc đến ký túc xá đã là buổi chiều."
+  },
+  {
+   "speaker": "rj",
+   "hanzi": "我的同屋是一个韩国女孩儿，她叫金美英，汉语说得比我好多了。",
+   "pinyin": "Wǒ de tóngwū shì yí ge Hánguó nǚháir, tā jiào Jīn Měiyīng, Hànyǔ shuō de bǐ wǒ hǎo duō le.",
+   "vi": "Bạn cùng phòng của tôi là một cô gái Hàn Quốc, tên Kim Mỹ Anh, nói tiếng Trung giỏi hơn tôi nhiều."
+  },
+  {
+   "speaker": "rj",
+   "hanzi": "她带我去食堂吃了晚饭，还告诉我附近哪儿有超市和银行。",
+   "pinyin": "Tā dài wǒ qù shítáng chī le wǎnfàn, hái gàosu wǒ fùjìn nǎr yǒu chāoshì hé yínháng.",
+   "vi": "Cô ấy dẫn tôi đến căng tin ăn tối, còn chỉ cho tôi gần đây chỗ nào có siêu thị và ngân hàng."
+  },
+  {
+   "speaker": "rj",
+   "hanzi": "在超市买东西的时候，我听不懂售货员说的话，有点儿着急。",
+   "pinyin": "Zài chāoshì mǎi dōngxi de shíhou, wǒ tīng bu dǒng shòuhuòyuán shuō de huà, yǒudiǎnr zháojí.",
+   "vi": "Lúc mua đồ ở siêu thị, tôi nghe không hiểu lời người bán hàng, hơi sốt ruột."
+  },
+  {
+   "speaker": "rj",
+   "hanzi": "美英笑着说：\"别担心，一个月以后你就习惯了。\"",
+   "pinyin": "Měiyīng xiào zhe shuō: \"Bié dānxīn, yí ge yuè yǐhòu nǐ jiù xíguàn le.\"",
+   "vi": "Mỹ Anh cười nói: \"Đừng lo, một tháng sau cậu sẽ quen thôi.\""
+  },
+  {
+   "speaker": "rj",
+   "hanzi": "虽然今天很累，但是我觉得很兴奋。",
+   "pinyin": "Suīrán jīntiān hěn lèi, dànshì wǒ juéde hěn xīngfèn.",
+   "vi": "Tuy hôm nay rất mệt, nhưng tôi thấy rất phấn khởi."
+  },
+  {
+   "speaker": "rj",
+   "hanzi": "我希望在这里学好汉语，交到很多朋友。",
+   "pinyin": "Wǒ xīwàng zài zhèlǐ xué hǎo Hànyǔ, jiāo dào hěn duō péngyou.",
+   "vi": "Tôi mong ở đây sẽ học giỏi tiếng Trung, kết được nhiều bạn."
+  }
+ ],
+ "lecture": [
+  "Nhật ký mở đầu bằng ngày, thứ, thời tiết.",
+  "Kể theo thời gian: 到……的时候, 后来, ……以后.",
+  "Cảm xúc: 着急, 兴奋, 累; dùng 虽然……但是 để nói hai cảm xúc.",
+  "Khi đọc, ghi lại: ai, ở đâu, chuyện gì, cảm nghĩ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thứ tự trong ngày",
+   "formula": "第一天 · ……的时候 · ……以后",
+   "examples": [
+    {
+     "hanzi": "我到学校的时候，已经八点了。",
+     "pinyin": "Wǒ dào xuéxiào de shíhou, yǐjīng bā diǎn le.",
+     "vi": "Lúc tôi đến trường đã tám giờ."
+    },
+    {
+     "hanzi": "一个星期以后，我就习惯了。",
+     "pinyin": "Yí ge xīngqī yǐhòu, wǒ jiù xíguàn le.",
+     "vi": "Một tuần sau tôi đã quen."
+    }
+   ]
+  },
+  {
+   "title": "Hai cảm xúc",
+   "formula": "虽然 + A，但是 + B",
+   "examples": [
+    {
+     "hanzi": "虽然工作很忙，但是很有意思。",
+     "pinyin": "Suīrán gōngzuò hěn máng, dànshì hěn yǒu yìsi.",
+     "vi": "Tuy công việc bận nhưng rất thú vị."
+    },
+    {
+     "hanzi": "虽然下雨了，但是我们还是去了。",
+     "pinyin": "Suīrán xià yǔ le, dànshì wǒmen háishi qù le.",
+     "vi": "Tuy trời mưa nhưng chúng tôi vẫn đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "晴 = trời nắng; 阴 = trời âm u; 雨 = mưa — hay gặp ở đầu nhật ký."
+ ],
+ "vocab": [
+  {
+   "hanzi": "日记",
+   "pinyin": "rìjì",
+   "hanViet": "nhật ký",
+   "pos": "Danh từ",
+   "vi": "nhật ký",
+   "example": {
+    "hanzi": "写日记",
+    "pinyin": "xiě rìjì",
+    "vi": "viết nhật ký"
+   }
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Tính từ",
+   "vi": "nắng, quang đãng",
+   "example": {
+    "hanzi": "晴天",
+    "pinyin": "qíngtiān",
+    "vi": "ngày nắng"
+   }
+  },
+  {
+   "hanzi": "同屋",
+   "pinyin": "tóngwū",
+   "hanViet": "đồng ốc",
+   "pos": "Danh từ",
+   "vi": "bạn cùng phòng",
+   "example": {
+    "hanzi": "我的同屋",
+    "pinyin": "wǒ de tóngwū",
+    "vi": "bạn cùng phòng tôi"
+   }
+  },
+  {
+   "hanzi": "食堂",
+   "pinyin": "shítáng",
+   "hanViet": "thực đường",
+   "pos": "Danh từ",
+   "vi": "căng tin",
+   "example": {
+    "hanzi": "去食堂",
+    "pinyin": "qù shítáng",
+    "vi": "đi căng tin"
+   }
+  },
+  {
+   "hanzi": "售货员",
+   "pinyin": "shòuhuòyuán",
+   "hanViet": "thụ hóa viên",
+   "pos": "Danh từ",
+   "vi": "người bán hàng",
+   "example": {
+    "hanzi": "问售货员",
+    "pinyin": "wèn shòuhuòyuán",
+    "vi": "hỏi người bán hàng"
+   }
+  },
+  {
+   "hanzi": "着急",
+   "pinyin": "zháojí",
+   "hanViet": "trứ cấp",
+   "pos": "Tính từ",
+   "vi": "sốt ruột",
+   "example": {
+    "hanzi": "有点儿着急",
+    "pinyin": "yǒudiǎnr zháojí",
+    "vi": "hơi sốt ruột"
+   }
+  },
+  {
+   "hanzi": "习惯",
+   "pinyin": "xíguàn",
+   "hanViet": "tập quán",
+   "pos": "Động từ",
+   "vi": "quen",
+   "example": {
+    "hanzi": "习惯了",
+    "pinyin": "xíguàn le",
+    "vi": "quen rồi"
+   }
+  },
+  {
+   "hanzi": "兴奋",
+   "pinyin": "xīngfèn",
+   "hanViet": "hưng phấn",
+   "pos": "Tính từ",
+   "vi": "phấn khởi",
+   "example": {
+    "hanzi": "很兴奋",
+    "pinyin": "hěn xīngfèn",
+    "vi": "rất phấn khởi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "同屋 nghĩa là gì?",
+   "options": [
+    "bạn cùng phòng",
+    "phấn khởi",
+    "sốt ruột",
+    "quen"
+   ],
+   "answer": 0,
+   "explain": "同屋 (tóngwū): bạn cùng phòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Máy bay của người viết trễ bao lâu?",
+   "options": [
+    "Hai tiếng",
+    "Một tiếng",
+    "Ba tiếng"
+   ],
+   "answer": 0,
+   "explain": "飞机晚了两个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn cùng phòng là người nước nào?",
+   "options": [
+    "Hàn Quốc",
+    "Nhật Bản",
+    "Trung Quốc"
+   ],
+   "answer": 0,
+   "explain": "一个韩国女孩儿."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "着急",
+     "sốt ruột"
+    ],
+    [
+     "同屋",
+     "bạn cùng phòng"
+    ],
+    [
+     "食堂",
+     "căng tin"
+    ],
+    [
+     "晴",
+     "nắng"
+    ]
+   ],
+   "explain": "着急 sốt ruột · 同屋 bạn cùng phòng · 食堂 căng tin · 晴 nắng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "今天很累，但是我觉得很兴奋。",
+   "options": [
+    "虽然",
+    "因为",
+    "如果"
+   ],
+   "answer": 0,
+   "vi": "Tuy hôm nay rất mệt nhưng tôi thấy rất phấn khởi.",
+   "explain": "虽然……但是."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一个月",
+    "以后",
+    "你",
+    "就",
+    "习惯了"
+   ],
+   "vi": "Một tháng sau bạn sẽ quen.",
+   "explain": "……以后 + 就."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "兴奋",
+   "answer": "xīngfèn",
+   "vi": "phấn khởi",
+   "explain": "兴奋 đọc là xīngfèn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天是我来北京的第一天。飞机晚了两个小时，到宿舍的时候已经是下午了。",
+   "pinyin": "Jīntiān shì wǒ lái Běijīng de dì yī tiān. Fēijī wǎn le liǎng ge xiǎoshí, dào sùshè de shíhou yǐjīng shì xiàwǔ le.",
+   "vi": "Hôm nay là ngày đầu tiên tôi đến Bắc Kinh. Máy bay trễ hai tiếng, lúc đến ký túc xá đã là buổi chiều."
+  }
+ ]
+}

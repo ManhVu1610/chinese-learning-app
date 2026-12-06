@@ -1,0 +1,309 @@
+{
+ "id": "hsk3-reading-04",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 4,
+ "title": "Quảng cáo tuyển dụng",
+ "desc": "Đọc tin tuyển dụng: vị trí, yêu cầu, thời gian làm việc, lương và cách nộp hồ sơ.",
+ "grammar": "招聘",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "gg": {
+   "name": "招聘",
+   "hanViet": "Tin tuyển dụng",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "gg",
+   "hanzi": "快乐咖啡馆招聘服务员",
+   "pinyin": "Kuàilè Kāfēiguǎn zhāopìn fúwùyuán",
+   "vi": "Quán cà phê Khoái Lạc tuyển nhân viên phục vụ"
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "要求：十八到二十五岁，身体健康，性格热情。",
+   "pinyin": "Yāoqiú: shíbā dào èrshíwǔ suì, shēntǐ jiànkāng, xìnggé rèqíng.",
+   "vi": "Yêu cầu: 18 đến 25 tuổi, sức khỏe tốt, tính cách nhiệt tình."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "会说简单的英语，有工作经验的优先。",
+   "pinyin": "Huì shuō jiǎndān de Yīngyǔ, yǒu gōngzuò jīngyàn de yōuxiān.",
+   "vi": "Biết nói tiếng Anh đơn giản, có kinh nghiệm làm việc được ưu tiên."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "工作时间：每周工作五天，每天八小时，周末需要上班。",
+   "pinyin": "Gōngzuò shíjiān: měi zhōu gōngzuò wǔ tiān, měi tiān bā xiǎoshí, zhōumò xūyào shàngbān.",
+   "vi": "Thời gian làm việc: mỗi tuần làm năm ngày, mỗi ngày tám tiếng, cuối tuần cần đi làm."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "工资：每月四千五百元，工作满一年以后可以加工资。",
+   "pinyin": "Gōngzī: měi yuè sìqiān wǔbǎi yuán, gōngzuò mǎn yì nián yǐhòu kěyǐ jiā gōngzī.",
+   "vi": "Lương: 4500 tệ mỗi tháng, làm đủ một năm có thể được tăng lương."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "公司提供免费午饭，还有一次免费旅游。",
+   "pinyin": "Gōngsī tígōng miǎnfèi wǔfàn, hái yǒu yí cì miǎnfèi lǚyóu.",
+   "vi": "Công ty cung cấp bữa trưa miễn phí, còn có một chuyến du lịch miễn phí."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "有兴趣的人请把个人简历发到我们的邮箱，或者直接来店里面试。",
+   "pinyin": "Yǒu xìngqù de rén qǐng bǎ gèrén jiǎnlì fā dào wǒmen de yóuxiāng, huòzhě zhíjiē lái diàn li miànshì.",
+   "vi": "Ai quan tâm xin gửi sơ yếu lý lịch vào email của chúng tôi, hoặc đến thẳng quán phỏng vấn."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "联系人：刘经理　电话：010-8866 5432",
+   "pinyin": "Liánxì rén: Liú jīnglǐ　diànhuà: líng yāo líng bā bā liù liù wǔ sì sān èr",
+   "vi": "Người liên hệ: quản lý Lưu, điện thoại: 010-8866 5432"
+  }
+ ],
+ "lecture": [
+  "Bố cục tin tuyển dụng: vị trí → 要求 (yêu cầu) → 工作时间 → 工资 → phúc lợi → cách ứng tuyển → liên hệ.",
+  "优先 = ưu tiên (không bắt buộc).",
+  "元 dùng trong văn viết, 块 dùng trong khẩu ngữ.",
+  "Câu hỏi đề thi thường hỏi: yêu cầu tuổi, lương, có phải làm cuối tuần không."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Yêu cầu",
+   "formula": "要求：điều kiện，……的优先",
+   "examples": [
+    {
+     "hanzi": "会开车的优先。",
+     "pinyin": "Huì kāi chē de yōuxiān.",
+     "vi": "Người biết lái xe được ưu tiên."
+    },
+    {
+     "hanzi": "要求有两年以上工作经验。",
+     "pinyin": "Yāoqiú yǒu liǎng nián yǐshàng gōngzuò jīngyàn.",
+     "vi": "Yêu cầu có trên hai năm kinh nghiệm."
+    }
+   ]
+  },
+  {
+   "title": "Đủ thời gian",
+   "formula": "V + 满 + thời gian + 以后",
+   "examples": [
+    {
+     "hanzi": "工作满三年以后可以休假。",
+     "pinyin": "Gōngzuò mǎn sān nián yǐhòu kěyǐ xiūjià.",
+     "vi": "Làm đủ ba năm thì được nghỉ phép."
+    },
+    {
+     "hanzi": "孩子满六岁就可以上学了。",
+     "pinyin": "Háizi mǎn liù suì jiù kěyǐ shàng xué le.",
+     "vi": "Trẻ đủ sáu tuổi là được đi học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "简历 = sơ yếu lý lịch, CV."
+ ],
+ "vocab": [
+  {
+   "hanzi": "招聘",
+   "pinyin": "zhāopìn",
+   "hanViet": "chiêu sính",
+   "pos": "Động từ",
+   "vi": "tuyển dụng",
+   "example": {
+    "hanzi": "招聘员工",
+    "pinyin": "zhāopìn yuángōng",
+    "vi": "tuyển nhân viên"
+   }
+  },
+  {
+   "hanzi": "要求",
+   "pinyin": "yāoqiú",
+   "hanViet": "yêu cầu",
+   "pos": "Danh từ",
+   "vi": "yêu cầu",
+   "example": {
+    "hanzi": "工作要求",
+    "pinyin": "gōngzuò yāoqiú",
+    "vi": "yêu cầu công việc"
+   }
+  },
+  {
+   "hanzi": "优先",
+   "pinyin": "yōuxiān",
+   "hanViet": "ưu tiên",
+   "pos": "Động từ",
+   "vi": "ưu tiên",
+   "example": {
+    "hanzi": "有经验优先",
+    "pinyin": "yǒu jīngyàn yōuxiān",
+    "vi": "có kinh nghiệm ưu tiên"
+   }
+  },
+  {
+   "hanzi": "元",
+   "pinyin": "yuán",
+   "hanViet": "nguyên",
+   "pos": "Lượng từ",
+   "vi": "tệ (văn viết)",
+   "example": {
+    "hanzi": "一百元",
+    "pinyin": "yìbǎi yuán",
+    "vi": "một trăm tệ"
+   }
+  },
+  {
+   "hanzi": "满",
+   "pinyin": "mǎn",
+   "hanViet": "mãn",
+   "pos": "Động từ",
+   "vi": "đủ",
+   "example": {
+    "hanzi": "满一年",
+    "pinyin": "mǎn yì nián",
+    "vi": "đủ một năm"
+   }
+  },
+  {
+   "hanzi": "提供",
+   "pinyin": "tígōng",
+   "hanViet": "đề cung",
+   "pos": "Động từ",
+   "vi": "cung cấp",
+   "example": {
+    "hanzi": "提供午饭",
+    "pinyin": "tígōng wǔfàn",
+    "vi": "cung cấp bữa trưa"
+   }
+  },
+  {
+   "hanzi": "简历",
+   "pinyin": "jiǎnlì",
+   "hanViet": "giản lịch",
+   "pos": "Danh từ",
+   "vi": "sơ yếu lý lịch",
+   "example": {
+    "hanzi": "发简历",
+    "pinyin": "fā jiǎnlì",
+    "vi": "gửi CV"
+   }
+  },
+  {
+   "hanzi": "兴趣",
+   "pinyin": "xìngqù",
+   "hanViet": "hứng thú",
+   "pos": "Danh từ",
+   "vi": "hứng thú",
+   "example": {
+    "hanzi": "有兴趣",
+    "pinyin": "yǒu xìngqù",
+    "vi": "có hứng thú"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "简历 nghĩa là gì?",
+   "options": [
+    "tệ (văn viết)",
+    "đủ",
+    "sơ yếu lý lịch",
+    "ưu tiên"
+   ],
+   "answer": 2,
+   "explain": "简历 (jiǎnlì): sơ yếu lý lịch."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người ứng tuyển cần bao nhiêu tuổi?",
+   "options": [
+    "18–25 tuổi",
+    "20–30 tuổi",
+    "Trên 25 tuổi"
+   ],
+   "answer": 0,
+   "explain": "十八到二十五岁."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều nào KHÔNG đúng với công việc này?",
+   "options": [
+    "Không phải làm cuối tuần",
+    "Lương 4500 tệ",
+    "Có bữa trưa miễn phí"
+   ],
+   "answer": 0,
+   "explain": "周末需要上班."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "招聘",
+     "tuyển dụng"
+    ],
+    [
+     "要求",
+     "yêu cầu"
+    ],
+    [
+     "兴趣",
+     "hứng thú"
+    ],
+    [
+     "提供",
+     "cung cấp"
+    ]
+   ],
+   "explain": "招聘 tuyển dụng · 要求 yêu cầu · 兴趣 hứng thú · 提供 cung cấp."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "工作",
+   "after": "一年以后可以加工资。",
+   "options": [
+    "满",
+    "多",
+    "完"
+   ],
+   "answer": 0,
+   "vi": "Làm đủ một năm có thể được tăng lương.",
+   "explain": "V + 满 + thời gian."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "会",
+    "开车",
+    "的",
+    "优先"
+   ],
+   "vi": "Người biết lái xe được ưu tiên.",
+   "explain": "……的优先."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "招聘",
+   "answer": "zhāopìn",
+   "vi": "tuyển dụng",
+   "explain": "招聘 đọc là zhāopìn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有兴趣的人请把个人简历发到我们的邮箱，或者直接来店里面试。",
+   "pinyin": "Yǒu xìngqù de rén qǐng bǎ gèrén jiǎnlì fā dào wǒmen de yóuxiāng, huòzhě zhíjiē lái diàn li miànshì.",
+   "vi": "Ai quan tâm xin gửi sơ yếu lý lịch vào email của chúng tôi, hoặc đến thẳng quán phỏng vấn."
+  }
+ ]
+}

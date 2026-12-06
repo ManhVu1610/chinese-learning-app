@@ -1,0 +1,329 @@
+{
+ "id": "hsk1-grammar-listen-54",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 54,
+ "title": "Học mấy năm rồi",
+ "desc": "Nói năm, tuổi và đã học bao lâu với 年.",
+ "grammar": "年",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "大卫，你学汉语学了几年了？",
+   "pinyin": "Dàwèi, nǐ xué Hànyǔ xué le jǐ nián le?",
+   "vi": "David, bạn học tiếng Trung mấy năm rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "两年了。我二零二四年开始学。",
+   "pinyin": "Liǎng nián le. Wǒ èr líng èr sì nián kāishǐ xué.",
+   "vi": "Hai năm rồi. Mình bắt đầu học năm 2024."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你今年多大？",
+   "pinyin": "Nǐ jīnnián duō dà?",
+   "vi": "Năm nay bạn bao nhiêu tuổi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我今年二十三岁。",
+   "pinyin": "Wǒ jīnnián èrshísān suì.",
+   "vi": "Năm nay mình hai mươi ba tuổi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "明年你想做什么？",
+   "pinyin": "Míngnián nǐ xiǎng zuò shénme?",
+   "vi": "Sang năm bạn muốn làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "明年我想去中国工作。",
+   "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó gōngzuò.",
+   "vi": "Sang năm mình muốn sang Trung Quốc làm việc."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "去年你去中国了吗？",
+   "pinyin": "Qùnián nǐ qù Zhōngguó le ma?",
+   "vi": "Năm ngoái bạn đi Trung Quốc chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "去了，在上海住了一个月。",
+   "pinyin": "Qù le, zài Shànghǎi zhù le yí ge yuè.",
+   "vi": "Đi rồi, ở Thượng Hải một tháng."
+  }
+ ],
+ "lecture": [
+  "Đọc năm từng chữ số + 年: 2024 → 二零二四年.",
+  "去年 năm ngoái, 今年 năm nay, 明年 năm sau.",
+  "Số năm (khoảng thời gian) dùng 年 trực tiếp, không cần 个: 两年, 三年.",
+  "学了两年了 = đã học hai năm (và vẫn đang học)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đọc năm",
+   "formula": "chữ số từng số + 年",
+   "examples": [
+    {
+     "hanzi": "二零二六年",
+     "pinyin": "èr líng èr liù nián",
+     "vi": "năm 2026"
+    }
+   ]
+  },
+  {
+   "title": "Đã làm bao lâu",
+   "formula": "S + V + 了 + số + 年 + 了",
+   "examples": [
+    {
+     "hanzi": "我学了两年了。",
+     "pinyin": "Wǒ xué le liǎng nián le.",
+     "vi": "Tôi đã học hai năm rồi."
+    }
+   ]
+  },
+  {
+   "title": "Năm nào",
+   "formula": "去年 / 今年 / 明年 + V",
+   "examples": [
+    {
+     "hanzi": "明年我去中国。",
+     "pinyin": "Míngnián wǒ qù Zhōngguó.",
+     "vi": "Sang năm tôi đi Trung Quốc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 两个年; khác với 两个月 (tháng cần 个).",
+  "年 đọc năm thì đọc từng số; nói số năm thì đọc như số đếm: 二十年."
+ ],
+ "vocab": [
+  {
+   "hanzi": "年",
+   "pinyin": "nián",
+   "hanViet": "niên",
+   "pos": "Danh từ",
+   "vi": "năm",
+   "example": {
+    "hanzi": "一年有十二个月。",
+    "pinyin": "Yì nián yǒu shí'èr ge yuè.",
+    "vi": "Một năm có mười hai tháng."
+   }
+  },
+  {
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "hanViet": "kim niên",
+   "pos": "Danh từ",
+   "vi": "năm nay",
+   "example": {
+    "hanzi": "今年我很忙。",
+    "pinyin": "Jīnnián wǒ hěn máng.",
+    "vi": "Năm nay tôi rất bận."
+   }
+  },
+  {
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "hanViet": "minh niên",
+   "pos": "Danh từ",
+   "vi": "năm sau",
+   "example": {
+    "hanzi": "明年见！",
+    "pinyin": "Míngnián jiàn!",
+    "vi": "Hẹn năm sau!"
+   }
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "hanViet": "khứ niên",
+   "pos": "Danh từ",
+   "vi": "năm ngoái",
+   "example": {
+    "hanzi": "去年我在北京。",
+    "pinyin": "Qùnián wǒ zài Běijīng.",
+    "vi": "Năm ngoái tôi ở Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "hanViet": "khai thủy",
+   "pos": "Động từ",
+   "vi": "bắt đầu",
+   "example": {
+    "hanzi": "电影开始了。",
+    "pinyin": "Diànyǐng kāishǐ le.",
+    "vi": "Phim bắt đầu rồi."
+   }
+  },
+  {
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "hanViet": "tuế",
+   "pos": "Lượng từ",
+   "vi": "tuổi",
+   "example": {
+    "hanzi": "你几岁？",
+    "pinyin": "Nǐ jǐ suì?",
+    "vi": "Em mấy tuổi?"
+   }
+  },
+  {
+   "hanzi": "多大",
+   "pinyin": "duō dà",
+   "hanViet": "đa đại",
+   "pos": "Cụm từ",
+   "vi": "bao nhiêu tuổi",
+   "example": {
+    "hanzi": "你多大了？",
+    "pinyin": "Nǐ duō dà le?",
+    "vi": "Bạn bao nhiêu tuổi rồi?"
+   }
+  },
+  {
+   "hanzi": "学",
+   "pinyin": "xué",
+   "hanViet": "học",
+   "pos": "Động từ",
+   "vi": "học",
+   "example": {
+    "hanzi": "我学汉语。",
+    "pinyin": "Wǒ xué Hànyǔ.",
+    "vi": "Tôi học tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "上海",
+   "pinyin": "Shànghǎi",
+   "hanViet": "Thượng Hải",
+   "pos": "Danh từ riêng",
+   "vi": "Thượng Hải",
+   "example": {
+    "hanzi": "他在上海工作。",
+    "pinyin": "Tā zài Shànghǎi gōngzuò.",
+    "vi": "Anh ấy làm việc ở Thượng Hải."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David học tiếng Trung bao lâu rồi?",
+   "audio": "两年了。我二零二四年开始学。",
+   "options": [
+    "1 năm",
+    "2 năm",
+    "3 năm"
+   ],
+   "answer": 1,
+   "explain": "两年 = hai năm."
+  },
+  {
+   "type": "choice",
+   "prompt": "今年 nghĩa là gì?",
+   "options": [
+    "năm nay",
+    "Thượng Hải",
+    "học",
+    "năm"
+   ],
+   "answer": 0,
+   "explain": "今年 (jīnnián): năm nay."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我学了两",
+   "after": "了。",
+   "options": [
+    "年",
+    "个年",
+    "岁"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã học hai năm rồi.",
+   "explain": "年 không cần lượng từ 个."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明年",
+    "我",
+    "去",
+    "中国"
+   ],
+   "vi": "Sang năm tôi đi Trung Quốc.",
+   "explain": "Thời gian + S + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "年",
+     "năm"
+    ],
+    [
+     "去年",
+     "năm ngoái"
+    ],
+    [
+     "岁",
+     "tuổi"
+    ],
+    [
+     "今年",
+     "năm nay"
+    ]
+   ],
+   "explain": "年 năm · 去年 năm ngoái · 岁 tuổi · 今年 năm nay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Năm 2026 đọc thế nào?",
+   "options": [
+    "两千二十六年",
+    "二零二六年",
+    "二十二十六年"
+   ],
+   "answer": 1,
+   "explain": "Đọc năm từng chữ số: 二零二六年."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "上海",
+   "answer": "Shànghǎi",
+   "vi": "Thượng Hải",
+   "explain": "上海 đọc là Shànghǎi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "两年了。我二零二四年开始学。",
+   "pinyin": "Liǎng nián le. Wǒ èr líng èr sì nián kāishǐ xué.",
+   "vi": "Hai năm rồi. Mình bắt đầu học năm 2024."
+  }
+ ]
+}

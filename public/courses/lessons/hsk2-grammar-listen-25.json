@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-25",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 25,
+ "title": "Trà hay cà phê",
+ "desc": "Phân biệt 还是 (hỏi chọn một) và 或者 (nêu khả năng trong câu kể).",
+ "grammar": "还是 · 或者",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，周末你想去公园还是去博物馆？",
+   "pinyin": "Wáng Míng, zhōumò nǐ xiǎng qù gōngyuán háishi qù bówùguǎn?",
+   "vi": "Vương Minh, cuối tuần bạn muốn đi công viên hay bảo tàng?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "都可以。星期六或者星期天都行。",
+   "pinyin": "Dōu kěyǐ. Xīngqīliù huòzhě xīngqītiān dōu xíng.",
+   "vi": "Đi đâu cũng được. Thứ Bảy hoặc Chủ nhật đều được."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那我们星期六去公园吧。坐地铁还是打车？",
+   "pinyin": "Nà wǒmen xīngqīliù qù gōngyuán ba. Zuò dìtiě háishi dǎchē?",
+   "vi": "Vậy thứ Bảy mình đi công viên nhé. Đi tàu điện ngầm hay taxi?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "坐地铁吧，便宜。中午我们吃面条或者饺子。",
+   "pinyin": "Zuò dìtiě ba, piányi. Zhōngwǔ wǒmen chī miàntiáo huòzhě jiǎozi.",
+   "vi": "Đi tàu điện đi, rẻ. Trưa mình ăn mì hoặc sủi cảo."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你喜欢吃面条还是饺子？",
+   "pinyin": "Nǐ xǐhuan chī miàntiáo háishi jiǎozi?",
+   "vi": "Bạn thích ăn mì hay sủi cảo?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我都喜欢。你叫小兰或者大卫一起来吧。",
+   "pinyin": "Wǒ dōu xǐhuan. Nǐ jiào Xiǎolán huòzhě Dàwèi yìqǐ lái ba.",
+   "vi": "Mình thích cả hai. Bạn rủ Tiểu Lan hoặc Đại Vệ cùng đi nhé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好，我问问他们。我们几点见？",
+   "pinyin": "Hǎo, wǒ wènwen tāmen. Wǒmen jǐ diǎn jiàn?",
+   "vi": "Được, mình hỏi họ. Mấy giờ mình gặp?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "九点或者九点半，你定吧。",
+   "pinyin": "Jiǔ diǎn huòzhě jiǔ diǎn bàn, nǐ dìng ba.",
+   "vi": "Chín giờ hoặc chín rưỡi, bạn quyết đi."
+  }
+ ],
+ "lecture": [
+  "还是 dùng trong câu hỏi, yêu cầu người nghe chọn một: 坐地铁还是打车？",
+  "或者 dùng trong câu kể, nêu các khả năng đều được: 星期六或者星期天都行.",
+  "Câu hỏi có 还是 đã là câu hỏi, không thêm 吗.",
+  "Trả lời \"cái nào cũng được\": 都可以 / 都行."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi chọn một",
+   "formula": "A + 还是 + B？",
+   "examples": [
+    {
+     "hanzi": "你去还是我去？",
+     "pinyin": "Nǐ qù háishi wǒ qù?",
+     "vi": "Bạn đi hay tôi đi?"
+    },
+    {
+     "hanzi": "你要红的还是白的？",
+     "pinyin": "Nǐ yào hóng de háishi bái de?",
+     "vi": "Bạn lấy cái đỏ hay cái trắng?"
+    }
+   ]
+  },
+  {
+   "title": "Nêu khả năng",
+   "formula": "A + 或者 + B",
+   "examples": [
+    {
+     "hanzi": "明天或者后天我给你打电话。",
+     "pinyin": "Míngtiān huòzhě hòutiān wǒ gěi nǐ dǎ diànhuà.",
+     "vi": "Mai hoặc ngày kia tôi gọi cho bạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 你喝茶还是咖啡吗？ ✗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "公园",
+   "pinyin": "gōngyuán",
+   "hanViet": "công viên",
+   "pos": "Danh từ",
+   "vi": "công viên",
+   "example": {
+    "hanzi": "我们去公园散步。",
+    "pinyin": "Wǒmen qù gōngyuán sànbù.",
+    "vi": "Chúng tôi đi dạo công viên."
+   }
+  },
+  {
+   "hanzi": "博物馆",
+   "pinyin": "bówùguǎn",
+   "hanViet": "bác vật quán",
+   "pos": "Danh từ",
+   "vi": "bảo tàng",
+   "example": {
+    "hanzi": "博物馆星期一休息。",
+    "pinyin": "Bówùguǎn xīngqīyī xiūxi.",
+    "vi": "Bảo tàng nghỉ thứ Hai."
+   }
+  },
+  {
+   "hanzi": "或者",
+   "pinyin": "huòzhě",
+   "hanViet": "hoặc giả",
+   "pos": "Liên từ",
+   "vi": "hoặc",
+   "example": {
+    "hanzi": "喝茶或者喝咖啡都行。",
+    "pinyin": "Hē chá huòzhě hē kāfēi dōu xíng.",
+    "vi": "Uống trà hay cà phê đều được."
+   }
+  },
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "hanViet": "hoàn thị",
+   "pos": "Liên từ",
+   "vi": "hay là (câu hỏi)",
+   "example": {
+    "hanzi": "你去还是不去？",
+    "pinyin": "Nǐ qù háishi bú qù?",
+    "vi": "Bạn đi hay không đi?"
+   }
+  },
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "hanViet": "địa thiết",
+   "pos": "Danh từ",
+   "vi": "tàu điện ngầm",
+   "example": {
+    "hanzi": "坐地铁很方便。",
+    "pinyin": "Zuò dìtiě hěn fāngbiàn.",
+    "vi": "Đi tàu điện ngầm rất tiện."
+   }
+  },
+  {
+   "hanzi": "打车",
+   "pinyin": "dǎchē",
+   "hanViet": "đả xa",
+   "pos": "Động từ",
+   "vi": "bắt taxi",
+   "example": {
+    "hanzi": "我们打车去吧。",
+    "pinyin": "Wǒmen dǎchē qù ba.",
+    "vi": "Chúng ta bắt taxi đi nhé."
+   }
+  },
+  {
+   "hanzi": "面条",
+   "pinyin": "miàntiáo",
+   "hanViet": "miến điều",
+   "pos": "Danh từ",
+   "vi": "mì sợi",
+   "example": {
+    "hanzi": "我想吃面条。",
+    "pinyin": "Wǒ xiǎng chī miàntiáo.",
+    "vi": "Tôi muốn ăn mì."
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "gọi, rủ",
+   "example": {
+    "hanzi": "叫他一起来吧。",
+    "pinyin": "Jiào tā yìqǐ lái ba.",
+    "vi": "Rủ cậu ấy cùng đến nhé."
+   }
+  },
+  {
+   "hanzi": "定",
+   "pinyin": "dìng",
+   "hanViet": "định",
+   "pos": "Động từ",
+   "vi": "quyết định",
+   "example": {
+    "hanzi": "时间你定吧。",
+    "pinyin": "Shíjiān nǐ dìng ba.",
+    "vi": "Thời gian bạn quyết nhé."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thứ Bảy họ quyết định đi đâu?",
+   "audio": "那我们星期六去公园吧。",
+   "options": [
+    "Công viên",
+    "Bảo tàng",
+    "Siêu thị"
+   ],
+   "answer": 0,
+   "explain": "去公园 = đi công viên."
+  },
+  {
+   "type": "choice",
+   "prompt": "或者 nghĩa là gì?",
+   "options": [
+    "bắt taxi",
+    "bảo tàng",
+    "hoặc",
+    "mì sợi"
+   ],
+   "answer": 2,
+   "explain": "或者 (huòzhě): hoặc."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你要红的",
+   "after": "白的？",
+   "options": [
+    "还是",
+    "或者",
+    "和"
+   ],
+   "answer": 0,
+   "vi": "Bạn lấy cái đỏ hay cái trắng?",
+   "explain": "Câu hỏi chọn một: 还是."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "或者",
+    "后天",
+    "我给你打电话"
+   ],
+   "vi": "Mai hoặc ngày kia tôi gọi cho bạn.",
+   "explain": "A 或者 B trong câu kể."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "还是",
+     "hay là (câu hỏi)"
+    ],
+    [
+     "博物馆",
+     "bảo tàng"
+    ],
+    [
+     "公园",
+     "công viên"
+    ],
+    [
+     "定",
+     "quyết định"
+    ]
+   ],
+   "explain": "还是 hay là (câu hỏi) · 博物馆 bảo tàng · 公园 công viên · 定 quyết định."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "你喝茶还是喝咖啡？",
+    "你喝茶或者喝咖啡？",
+    "你喝茶还是喝咖啡吗？"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi lựa chọn dùng 还是, không thêm 吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "地铁",
+   "answer": "dìtiě",
+   "vi": "tàu điện ngầm",
+   "explain": "地铁 đọc là dìtiě."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "坐地铁吧，便宜。中午我们吃面条或者饺子。",
+   "pinyin": "Zuò dìtiě ba, piányi. Zhōngwǔ wǒmen chī miàntiáo huòzhě jiǎozi.",
+   "vi": "Đi tàu điện đi, rẻ. Trưa mình ăn mì hoặc sủi cảo."
+  }
+ ]
+}

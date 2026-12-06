@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-13",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 13,
+ "title": "Bộ Ngôn 讠",
+ "desc": "Viết các chữ có bộ 讠 liên quan đến lời nói.",
+ "grammar": "讠",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“讠”是“言”，和说话有关系。",
+   "pinyin": "“讠” shì “yán”, hé shuōhuà yǒu guānxi.",
+   "vi": "\"讠\" là \"ngôn\", liên quan đến lời nói."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“说”、“话”、“语”都有“讠”。",
+   "pinyin": "“Shuō”, “huà”, “yǔ” dōu yǒu “讠”.",
+   "vi": "\"Thuyết\", \"thoại\", \"ngữ\" đều có 讠."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“请”和“谢谢”呢？",
+   "pinyin": "“Qǐng” hé “xièxie” ne?",
+   "vi": "Còn \"thỉnh\" và \"tạ tạ\"?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "也有！说“请”和“谢谢”都要用嘴。",
+   "pinyin": "Yě yǒu! Shuō “qǐng” hé “xièxie” dōu yào yòng zuǐ.",
+   "vi": "Cũng có! Nói \"mời\" và \"cảm ơn\" đều phải dùng miệng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那“谁”呢？",
+   "pinyin": "Nà “shéi” ne?",
+   "vi": "Thế còn \"thùy\"?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "问“你是谁”也要说话，所以有“讠”。",
+   "pinyin": "Wèn “nǐ shì shéi” yě yào shuōhuà, suǒyǐ yǒu “讠”.",
+   "vi": "Hỏi \"bạn là ai\" cũng phải nói, nên có 讠."
+  }
+ ],
+ "lecture": [
+  "Bộ 讠 (ngôn) là dạng giản thể của 言 khi đứng bên trái. Viết 2 nét: chấm, ngang gập hất.",
+  "Chữ có 讠 liên quan đến nói, lời, ngôn ngữ: 说, 话, 语, 请, 谢, 认, 识, 谁, 课.",
+  "请 = 讠 + 青: 青 gợi âm qīng → qǐng.",
+  "讠 chỉ chiếm khoảng một phần ba bề rộng chữ, phần bên phải viết rộng hơn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời nói bên trái",
+   "formula": "讠 + phần phải",
+   "examples": [
+    {
+     "hanzi": "说话",
+     "pinyin": "shuōhuà",
+     "vi": "nói chuyện"
+    },
+    {
+     "hanzi": "汉语",
+     "pinyin": "Hànyǔ",
+     "vi": "tiếng Hán"
+    }
+   ]
+  },
+  {
+   "title": "Âm đọc từ phần phải",
+   "formula": "讠 + 青 = 请",
+   "examples": [
+    {
+     "hanzi": "请进",
+     "pinyin": "qǐng jìn",
+     "vi": "mời vào"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "讠 và 氵 dễ nhầm: 讠 có 2 nét, 氵 có 3 nét."
+ ],
+ "vocab": [
+  {
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "hanViet": "thuyết",
+   "pos": "Động từ",
+   "vi": "nói",
+   "example": {
+    "hanzi": "说汉语",
+    "pinyin": "shuō Hànyǔ",
+    "vi": "nói tiếng Hán"
+   }
+  },
+  {
+   "hanzi": "话",
+   "pinyin": "huà",
+   "hanViet": "thoại",
+   "pos": "Danh từ",
+   "vi": "lời nói",
+   "example": {
+    "hanzi": "说话",
+    "pinyin": "shuōhuà",
+    "vi": "nói chuyện"
+   }
+  },
+  {
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "hanViet": "Hán ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Hán",
+   "example": {
+    "hanzi": "学汉语",
+    "pinyin": "xué Hànyǔ",
+    "vi": "học tiếng Hán"
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "quen biết",
+   "example": {
+    "hanzi": "认识你",
+    "pinyin": "rènshi nǐ",
+    "vi": "quen bạn"
+   }
+  },
+  {
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "hanViet": "thùy",
+   "pos": "Đại từ",
+   "vi": "ai",
+   "example": {
+    "hanzi": "他是谁",
+    "pinyin": "tā shì shéi",
+    "vi": "anh ấy là ai"
+   }
+  },
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "pos": "Động từ",
+   "vi": "mời; xin",
+   "example": {
+    "hanzi": "请坐",
+    "pinyin": "qǐng zuò",
+    "vi": "mời ngồi"
+   }
+  },
+  {
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "hanViet": "tạ tạ",
+   "pos": "Động từ",
+   "vi": "cảm ơn",
+   "example": {
+    "hanzi": "谢谢你",
+    "pinyin": "xièxie nǐ",
+    "vi": "cảm ơn bạn"
+   }
+  },
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "hanViet": "khóa",
+   "pos": "Danh từ",
+   "vi": "tiết học, bài học",
+   "example": {
+    "hanzi": "上课",
+    "pinyin": "shàngkè",
+    "vi": "lên lớp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "谁 nghĩa là gì?",
+   "options": [
+    "ai",
+    "nói",
+    "tiết học",
+    "quen biết"
+   ],
+   "answer": 0,
+   "explain": "谁 (shéi): ai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 讠 liên quan đến gì?",
+   "options": [
+    "Lời nói",
+    "Nước",
+    "Cây cối"
+   ],
+   "answer": 0,
+   "explain": "讠 là dạng của 言 (lời nói)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có bộ 讠?",
+   "options": [
+    "说",
+    "话",
+    "汉"
+   ],
+   "answer": 2,
+   "explain": "汉 có bộ 氵 (nước)."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "认识",
+     "quen biết"
+    ],
+    [
+     "课",
+     "tiết học"
+    ],
+    [
+     "话",
+     "lời nói"
+    ],
+    [
+     "谢谢",
+     "cảm ơn"
+    ]
+   ],
+   "explain": "认识 quen biết · 课 tiết học · 话 lời nói · 谢谢 cảm ơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "讠 ghép với phần nào thành chữ 请?",
+   "options": [
+    "青",
+    "清",
+    "情"
+   ],
+   "answer": 0,
+   "explain": "请 = 讠 + 青."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我会说汉",
+   "after": "。",
+   "options": [
+    "语",
+    "吾",
+    "五"
+   ],
+   "answer": 0,
+   "vi": "Tôi biết nói tiếng Hán.",
+   "explain": "汉语 = tiếng Hán, 语 có bộ 讠."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "很",
+    "高兴",
+    "认识",
+    "你"
+   ],
+   "vi": "Rất vui được quen bạn.",
+   "explain": "很高兴认识你。"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "认识",
+   "answer": "rènshi",
+   "vi": "quen biết",
+   "explain": "认识 đọc là rènshi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "汉语",
+   "answer": "Hànyǔ",
+   "vi": "tiếng Hán",
+   "explain": "汉语 đọc là Hànyǔ."
+  }
+ ]
+}

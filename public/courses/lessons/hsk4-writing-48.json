@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-48",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 48,
+ "title": "Viết bài tả người",
+ "desc": "Tả một người: ngoại hình, tính cách, một câu chuyện minh họa và tình cảm của người viết.",
+ "grammar": "人物",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "写人物的时候，不要只写外貌，更重要的是性格。",
+   "pinyin": "Xiě rénwù de shíhou, búyào zhǐ xiě wàimào, gèng zhòngyào de shì xìnggé.",
+   "vi": "Khi tả người, đừng chỉ tả ngoại hình, quan trọng hơn là tính cách."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想写我的奶奶。她个子不高，头发全白了，总是笑眯眯的。",
+   "pinyin": "Wǒ xiǎng xiě wǒ de nǎinai. Tā gèzi bù gāo, tóufa quán bái le, zǒngshì xiàomīmī de.",
+   "vi": "Em muốn tả bà nội. Bà không cao, tóc bạc trắng, lúc nào cũng cười híp mắt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "外貌写得很生动。她是什么样的人？",
+   "pinyin": "Wàimào xiě de hěn shēngdòng. Tā shì shénme yàng de rén?",
+   "vi": "Ngoại hình viết rất sinh động. Bà là người thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "她很勤劳，也很节约。",
+   "pinyin": "Tā hěn qínláo, yě hěn jiéyuē.",
+   "vi": "Bà rất cần cù, cũng rất tiết kiệm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "光说\"很勤劳\"不够，要用一件小事来证明。比如\"她每天五点就起床，在院子里种菜\"。",
+   "pinyin": "Guāng shuō \"hěn qínláo\" bú gòu, yào yòng yí jiàn xiǎo shì lái zhèngmíng. Bǐrú \"tā měitiān wǔ diǎn jiù qǐchuáng, zài yuànzi li zhòng cài\".",
+   "vi": "Chỉ nói \"rất cần cù\" thì chưa đủ, phải dùng một chuyện nhỏ để chứng minh. Ví dụ \"bà ngày nào cũng 5 giờ đã dậy, trồng rau trong sân\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后写我的感情：\"奶奶是我最敬佩的人。\"",
+   "pinyin": "Zuìhòu xiě wǒ de gǎnqíng: \"Nǎinai shì wǒ zuì jìngpèi de rén.\"",
+   "vi": "Cuối cùng viết tình cảm: \"Bà là người em kính phục nhất.\""
+  }
+ ],
+ "lecture": [
+  "Ngoại hình: 个子, 头发, 眼睛, 总是笑眯眯的.",
+  "Tính cách: 勤劳, 节约, 热情, 幽默, 严格, 善良.",
+  "Minh họa: một chuyện nhỏ chứng minh tính cách.",
+  "Kết: tình cảm của mình — 敬佩, 感谢, 想念."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tả ngoại hình",
+   "formula": "S + 个子 + Adj，头发 + Adj，总是 + ……的",
+   "examples": [
+    {
+     "hanzi": "她个子不高，头发全白了，总是笑眯眯的。",
+     "pinyin": "Tā gèzi bù gāo, tóufa quán bái le, zǒngshì xiàomīmī de.",
+     "vi": "Bà không cao, tóc bạc trắng, lúc nào cũng cười híp mắt."
+    }
+   ]
+  },
+  {
+   "title": "Chứng minh tính cách",
+   "formula": "S + 每天 + giờ + 就 + V",
+   "examples": [
+    {
+     "hanzi": "她每天五点就起床，在院子里种菜。",
+     "pinyin": "Tā měitiān wǔ diǎn jiù qǐchuáng, zài yuànzi li zhòng cài.",
+     "vi": "Bà ngày nào cũng 5 giờ đã dậy, trồng rau trong sân."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo: \"就\" sau thời gian nhấn mạnh \"sớm\"; \"才\" nhấn mạnh \"muộn\" (十点才起床)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "人物",
+   "pinyin": "rénwù",
+   "hanViet": "nhân vật",
+   "pos": "Danh từ",
+   "vi": "nhân vật",
+   "example": {
+    "hanzi": "写人物",
+    "pinyin": "xiě rénwù",
+    "vi": "tả người"
+   }
+  },
+  {
+   "hanzi": "外貌",
+   "pinyin": "wàimào",
+   "hanViet": "ngoại mạo",
+   "pos": "Danh từ",
+   "vi": "ngoại hình",
+   "example": {
+    "hanzi": "外貌特点",
+    "pinyin": "wàimào tèdiǎn",
+    "vi": "đặc điểm ngoại hình"
+   }
+  },
+  {
+   "hanzi": "性格",
+   "pinyin": "xìnggé",
+   "hanViet": "tính cách",
+   "pos": "Danh từ",
+   "vi": "tính cách",
+   "example": {
+    "hanzi": "性格开朗",
+    "pinyin": "xìnggé kāilǎng",
+    "vi": "tính cách cởi mở"
+   }
+  },
+  {
+   "hanzi": "勤劳",
+   "pinyin": "qínláo",
+   "hanViet": "cần lao",
+   "pos": "Tính từ",
+   "vi": "cần cù",
+   "example": {
+    "hanzi": "勤劳的奶奶",
+    "pinyin": "qínláo de nǎinai",
+    "vi": "bà nội cần cù"
+   }
+  },
+  {
+   "hanzi": "节约",
+   "pinyin": "jiéyuē",
+   "hanViet": "tiết ước",
+   "pos": "Động từ",
+   "vi": "tiết kiệm",
+   "example": {
+    "hanzi": "节约用水",
+    "pinyin": "jiéyuē yòng shuǐ",
+    "vi": "tiết kiệm nước"
+   }
+  },
+  {
+   "hanzi": "生动",
+   "pinyin": "shēngdòng",
+   "hanViet": "sinh động",
+   "pos": "Tính từ",
+   "vi": "sinh động",
+   "example": {
+    "hanzi": "写得生动",
+    "pinyin": "xiě de shēngdòng",
+    "vi": "viết sinh động"
+   }
+  },
+  {
+   "hanzi": "证明",
+   "pinyin": "zhèngmíng",
+   "hanViet": "chứng minh",
+   "pos": "Động từ",
+   "vi": "chứng minh",
+   "example": {
+    "hanzi": "用事实证明",
+    "pinyin": "yòng shìshí zhèngmíng",
+    "vi": "chứng minh bằng sự thật"
+   }
+  },
+  {
+   "hanzi": "敬佩",
+   "pinyin": "jìngpèi",
+   "hanViet": "kính bội",
+   "pos": "Động từ",
+   "vi": "kính phục",
+   "example": {
+    "hanzi": "最敬佩的人",
+    "pinyin": "zuì jìngpèi de rén",
+    "vi": "người kính phục nhất"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "性格 nghĩa là gì?",
+   "options": [
+    "tiết kiệm",
+    "chứng minh",
+    "kính phục",
+    "tính cách"
+   ],
+   "answer": 3,
+   "explain": "性格 (xìnggé): tính cách."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài tả người, phần nào quan trọng hơn?",
+   "options": [
+    "Tính cách và chuyện minh họa",
+    "Chỉ ngoại hình",
+    "Chỉ tên tuổi"
+   ],
+   "answer": 0,
+   "explain": "Tính cách + chuyện nhỏ chứng minh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "奶奶每天五点就起床了。",
+    "奶奶每天五点才就起床了。",
+    "奶奶就每天五点起床了。"
+   ],
+   "answer": 0,
+   "explain": "Thời gian + 就: sớm."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "性格",
+     "tính cách"
+    ],
+    [
+     "外貌",
+     "ngoại hình"
+    ],
+    [
+     "证明",
+     "chứng minh"
+    ],
+    [
+     "节约",
+     "tiết kiệm"
+    ]
+   ],
+   "explain": "性格 tính cách · 外貌 ngoại hình · 证明 chứng minh · 节约 tiết kiệm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "奶奶是我最敬佩的人。",
+    "奶奶是我敬佩最的人。",
+    "奶奶最是我敬佩的人。"
+   ],
+   "answer": 0,
+   "explain": "最 + V/Adj + 的 + N."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "我的爸爸个子很高，",
+   "after": "戴着一副眼镜。",
+   "options": [
+    "总是",
+    "总共",
+    "一共"
+   ],
+   "answer": 0,
+   "vi": "Bố tôi cao, lúc nào cũng đeo một cặp kính.",
+   "explain": "总是: luôn luôn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "是一个",
+    "非常热情的",
+    "人"
+   ],
+   "vi": "Cô ấy là một người rất nhiệt tình.",
+   "explain": "是 + 一个 + Adj + 的 + 人."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "勤劳",
+   "answer": "qínláo",
+   "vi": "cần cù",
+   "explain": "勤劳 đọc là qínláo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "证明",
+   "answer": "zhèngmíng",
+   "vi": "chứng minh",
+   "explain": "证明 đọc là zhèngmíng."
+  }
+ ]
+}

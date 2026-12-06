@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-42",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 42,
+ "title": "Nghị luận: đọc sách giấy hay sách điện tử",
+ "desc": "Đọc bài nghị luận so sánh sách giấy và sách điện tử, nhận ra luận điểm và lập luận của tác giả.",
+ "grammar": "纸书和电子书",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "yl": {
+   "name": "议论文",
+   "hanViet": "Nghị luận",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yl",
+   "hanzi": "随着手机和电子阅读器的普及，越来越多的人开始读电子书。",
+   "pinyin": "Suízhe shǒujī hé diànzǐ yuèdúqì de pǔjí, yuè lái yuè duō de rén kāishǐ dú diànzǐshū.",
+   "vi": "Theo sự phổ biến của điện thoại và máy đọc sách, ngày càng nhiều người bắt đầu đọc sách điện tử."
+  },
+  {
+   "speaker": "yl",
+   "hanzi": "有人担心，纸书会不会因此消失？我认为不会，两者完全可以同时存在。",
+   "pinyin": "Yǒu rén dānxīn, zhǐshū huì bu huì yīncǐ xiāoshī? Wǒ rènwéi bú huì, liǎng zhě wánquán kěyǐ tóngshí cúnzài.",
+   "vi": "Có người lo sách giấy liệu có vì thế mà biến mất? Tôi cho rằng không, cả hai hoàn toàn có thể cùng tồn tại."
+  },
+  {
+   "speaker": "yl",
+   "hanzi": "电子书的优点很明显：价格便宜，携带方便，一个阅读器里可以装几千本书。",
+   "pinyin": "Diànzǐshū de yōudiǎn hěn míngxiǎn: jiàgé piányi, xiédài fāngbiàn, yí ge yuèdúqì li kěyǐ zhuāng jǐ qiān běn shū.",
+   "vi": "Ưu điểm của sách điện tử rất rõ: giá rẻ, mang theo tiện, một máy đọc chứa được mấy nghìn cuốn."
+  },
+  {
+   "speaker": "yl",
+   "hanzi": "遇到不认识的字，还可以马上查词典，对学外语的人特别有帮助。",
+   "pinyin": "Yùdào bú rènshi de zì, hái kěyǐ mǎshàng chá cídiǎn, duì xué wàiyǔ de rén tèbié yǒu bāngzhù.",
+   "vi": "Gặp chữ không biết còn tra từ điển ngay được, đặc biệt có ích cho người học ngoại ngữ."
+  },
+  {
+   "speaker": "yl",
+   "hanzi": "但是纸书也有电子书代替不了的地方。研究发现，读纸书时，人们对内容的记忆更深。",
+   "pinyin": "Dànshì zhǐshū yě yǒu diànzǐshū dàitì bu liǎo de dìfang. Yánjiū fāxiàn, dú zhǐshū shí, rénmen duì nèiróng de jìyì gèng shēn.",
+   "vi": "Nhưng sách giấy cũng có điểm sách điện tử không thay thế được. Nghiên cứu phát hiện, khi đọc sách giấy, người ta nhớ nội dung sâu hơn."
+  },
+  {
+   "speaker": "yl",
+   "hanzi": "而且，翻书的声音、纸张的味道，都是一种特别的阅读体验。",
+   "pinyin": "Érqiě, fān shū de shēngyīn, zhǐzhāng de wèidào, dōu shì yì zhǒng tèbié de yuèdú tǐyàn.",
+   "vi": "Hơn nữa, tiếng lật trang, mùi giấy đều là một trải nghiệm đọc đặc biệt."
+  },
+  {
+   "speaker": "yl",
+   "hanzi": "长时间看屏幕，眼睛也容易累。所以很多人读小说用电子书，读专业书还是喜欢纸书。",
+   "pinyin": "Cháng shíjiān kàn píngmù, yǎnjing yě róngyì lèi. Suǒyǐ hěn duō rén dú xiǎoshuō yòng diànzǐshū, dú zhuānyè shū háishi xǐhuan zhǐshū.",
+   "vi": "Nhìn màn hình lâu, mắt cũng dễ mỏi. Nên nhiều người đọc tiểu thuyết bằng sách điện tử, đọc sách chuyên ngành vẫn thích sách giấy."
+  },
+  {
+   "speaker": "yl",
+   "hanzi": "总之，读什么样的书并不重要，重要的是我们一直在读书。",
+   "pinyin": "Zǒngzhī, dú shénme yàng de shū bìng bú zhòngyào, zhòngyào de shì wǒmen yìzhí zài dú shū.",
+   "vi": "Tóm lại, đọc loại sách nào không quan trọng, quan trọng là chúng ta luôn đọc sách."
+  }
+ ],
+ "lecture": [
+  "Nghị luận: nêu vấn đề → luận điểm (我认为……) → luận cứ 1 (ưu điểm A) → luận cứ 2 (ưu điểm B) → thực tế → kết luận (总之).",
+  "Luận điểm tác giả: hai loại sách cùng tồn tại.",
+  "Câu kết nâng ý: quan trọng là luôn đọc sách."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không … nổi (thay thế)",
+   "formula": "V + 不了 / 得了",
+   "examples": [
+    {
+     "hanzi": "这件事你一个人做不了。",
+     "pinyin": "Zhè jiàn shì nǐ yí ge rén zuò bu liǎo.",
+     "vi": "Việc này một mình cậu làm không nổi."
+    },
+    {
+     "hanzi": "什么也代替不了妈妈做的饭。",
+     "pinyin": "Shénme yě dàitì bu liǎo māma zuò de fàn.",
+     "vi": "Không gì thay được cơm mẹ nấu."
+    }
+   ]
+  },
+  {
+   "title": "Cả hai",
+   "formula": "两者 (văn viết) = cả hai",
+   "examples": [
+    {
+     "hanzi": "两者各有优点。",
+     "pinyin": "Liǎng zhě gè yǒu yōudiǎn.",
+     "vi": "Cả hai đều có ưu điểm riêng."
+    },
+    {
+     "hanzi": "工作和家庭，两者都很重要。",
+     "pinyin": "Gōngzuò hé jiātíng, liǎng zhě dōu hěn zhòngyào.",
+     "vi": "Công việc và gia đình, cả hai đều quan trọng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "议论文 = văn nghị luận; 普及 = phổ biến rộng rãi; 携带 = mang theo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "普及",
+   "pinyin": "pǔjí",
+   "hanViet": "phổ cập",
+   "pos": "Động từ",
+   "vi": "phổ biến",
+   "example": {
+    "hanzi": "手机普及",
+    "pinyin": "shǒujī pǔjí",
+    "vi": "điện thoại phổ biến"
+   }
+  },
+  {
+   "hanzi": "消失",
+   "pinyin": "xiāoshī",
+   "hanViet": "tiêu thất",
+   "pos": "Động từ",
+   "vi": "biến mất",
+   "example": {
+    "hanzi": "不会消失",
+    "pinyin": "bú huì xiāoshī",
+    "vi": "sẽ không biến mất"
+   }
+  },
+  {
+   "hanzi": "存在",
+   "pinyin": "cúnzài",
+   "hanViet": "tồn tại",
+   "pos": "Động từ",
+   "vi": "tồn tại",
+   "example": {
+    "hanzi": "同时存在",
+    "pinyin": "tóngshí cúnzài",
+    "vi": "cùng tồn tại"
+   }
+  },
+  {
+   "hanzi": "优点",
+   "pinyin": "yōudiǎn",
+   "hanViet": "ưu điểm",
+   "pos": "Danh từ",
+   "vi": "ưu điểm",
+   "example": {
+    "hanzi": "很多优点",
+    "pinyin": "hěn duō yōudiǎn",
+    "vi": "nhiều ưu điểm"
+   }
+  },
+  {
+   "hanzi": "携带",
+   "pinyin": "xiédài",
+   "hanViet": "huề đới",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "携带方便",
+    "pinyin": "xiédài fāngbiàn",
+    "vi": "mang theo tiện"
+   }
+  },
+  {
+   "hanzi": "查",
+   "pinyin": "chá",
+   "hanViet": "tra",
+   "pos": "Động từ",
+   "vi": "tra cứu",
+   "example": {
+    "hanzi": "查词典",
+    "pinyin": "chá cídiǎn",
+    "vi": "tra từ điển"
+   }
+  },
+  {
+   "hanzi": "体验",
+   "pinyin": "tǐyàn",
+   "hanViet": "thể nghiệm",
+   "pos": "Danh từ",
+   "vi": "trải nghiệm",
+   "example": {
+    "hanzi": "阅读体验",
+    "pinyin": "yuèdú tǐyàn",
+    "vi": "trải nghiệm đọc"
+   }
+  },
+  {
+   "hanzi": "小说",
+   "pinyin": "xiǎoshuō",
+   "hanViet": "tiểu thuyết",
+   "pos": "Danh từ",
+   "vi": "tiểu thuyết",
+   "example": {
+    "hanzi": "读小说",
+    "pinyin": "dú xiǎoshuō",
+    "vi": "đọc tiểu thuyết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "携带 nghĩa là gì?",
+   "options": [
+    "mang theo",
+    "tiểu thuyết",
+    "trải nghiệm",
+    "ưu điểm"
+   ],
+   "answer": 0,
+   "explain": "携带 (xiédài): mang theo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Quan điểm của tác giả là gì?",
+   "options": [
+    "Sách giấy và điện tử cùng tồn tại",
+    "Sách giấy sẽ biến mất",
+    "Chỉ nên đọc sách giấy"
+   ],
+   "answer": 0,
+   "explain": "两者完全可以同时存在."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo nghiên cứu, đọc sách giấy có ưu điểm gì?",
+   "options": [
+    "Nhớ nội dung sâu hơn",
+    "Rẻ hơn",
+    "Mang theo tiện"
+   ],
+   "answer": 0,
+   "explain": "对内容的记忆更深."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "消失",
+     "biến mất"
+    ],
+    [
+     "体验",
+     "trải nghiệm"
+    ],
+    [
+     "携带",
+     "mang theo"
+    ],
+    [
+     "优点",
+     "ưu điểm"
+    ]
+   ],
+   "explain": "消失 biến mất · 体验 trải nghiệm · 携带 mang theo · 优点 ưu điểm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "电子书价格便宜，",
+   "after": "方便。",
+   "options": [
+    "携带",
+    "消失",
+    "存在"
+   ],
+   "answer": 0,
+   "vi": "Sách điện tử giá rẻ, mang theo tiện.",
+   "explain": "携带方便."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "什么也",
+    "代替不了",
+    "妈妈",
+    "做的饭"
+   ],
+   "vi": "Không gì thay được cơm mẹ nấu.",
+   "explain": "V + 不了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "携带",
+   "answer": "xiédài",
+   "vi": "mang theo",
+   "explain": "携带 đọc là xiédài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "但是纸书也有电子书代替不了的地方。研究发现，读纸书时，人们对内容的记忆更深。",
+   "pinyin": "Dànshì zhǐshū yě yǒu diànzǐshū dàitì bu liǎo de dìfang. Yánjiū fāxiàn, dú zhǐshū shí, rénmen duì nèiróng de jìyì gèng shēn.",
+   "vi": "Nhưng sách giấy cũng có điểm sách điện tử không thay thế được. Nghiên cứu phát hiện, khi đọc sách giấy, người ta nhớ nội dung sâu hơn."
+  }
+ ]
+}

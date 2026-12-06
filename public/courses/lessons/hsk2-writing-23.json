@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-23",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 23,
+ "title": "Chữ dễ nhầm: 人 入 八",
+ "desc": "Phân biệt 人 (người), 入 (vào), 八 (tám) và các chữ có chúng.",
+ "grammar": "人 · 入 · 八",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“人、入、八”都是两笔，可是很不一样。",
+   "pinyin": "“Rén, rù, bā” dōu shì liǎng bǐ, kěshì hěn bù yíyàng.",
+   "vi": "\"人, 入, 八\" đều hai nét nhưng rất khác nhau."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“人”是撇长，捺从撇的中间开始。",
+   "pinyin": "“Rén” shì piě cháng, nà cóng piě de zhōngjiān kāishǐ.",
+   "vi": "\"人\" nét phẩy dài, nét mác bắt đầu từ giữa nét phẩy."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“入”呢？是捺长，撇短，撇靠在捺上。",
+   "pinyin": "“Rù” ne? Shì nà cháng, piě duǎn, piě kào zài nà shang.",
+   "vi": "Còn \"入\"? Mác dài, phẩy ngắn, phẩy tựa vào nét mác."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“八”的两笔不碰在一起。",
+   "pinyin": "“Bā” de liǎng bǐ bú pèng zài yìqǐ.",
+   "vi": "Hai nét của \"八\" không chạm nhau."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确！“入口”是进去的地方，“出口”是出来的地方。",
+   "pinyin": "Wánquán zhèngquè! “Rùkǒu” shì jìnqu de dìfang, “chūkǒu” shì chūlai de dìfang.",
+   "vi": "Hoàn toàn chính xác! \"入口\" là lối vào, \"出口\" là lối ra."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "八个人从入口进去了。",
+   "pinyin": "Bā ge rén cóng rùkǒu jìnqu le.",
+   "vi": "Tám người đã đi vào từ lối vào."
+  }
+ ],
+ "lecture": [
+  "人 (rén): phẩy dài, mác bắt đầu từ giữa phẩy.",
+  "入 (rù): phẩy ngắn tựa vào mác dài; đỉnh nhọn lệch phải.",
+  "八 (bā): hai nét tách rời, không chạm nhau.",
+  "Chữ có 人/入/八: 个 (人 trên), 全 (入 trên), 分 (八 trên)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vào – ra",
+   "formula": "入口 · 出口",
+   "examples": [
+    {
+     "hanzi": "入口在哪儿？",
+     "pinyin": "Rùkǒu zài nǎr?",
+     "vi": "Lối vào ở đâu?"
+    }
+   ]
+  },
+  {
+   "title": "Đi vào từ đâu",
+   "formula": "从 + nơi + 进去/出来",
+   "examples": [
+    {
+     "hanzi": "我们从这儿进去。",
+     "pinyin": "Wǒmen cóng zhèr jìnqu.",
+     "vi": "Chúng ta vào từ đây."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "全 (toàn) có 入 trên đầu, không phải 人: 全家, 全部."
+ ],
+ "vocab": [
+  {
+   "hanzi": "人",
+   "pinyin": "rén",
+   "hanViet": "nhân",
+   "pos": "Danh từ",
+   "vi": "người",
+   "example": {
+    "hanzi": "中国人",
+    "pinyin": "Zhōngguó rén",
+    "vi": "người Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "入口",
+   "pinyin": "rùkǒu",
+   "hanViet": "nhập khẩu",
+   "pos": "Danh từ",
+   "vi": "lối vào",
+   "example": {
+    "hanzi": "地铁入口",
+    "pinyin": "dìtiě rùkǒu",
+    "vi": "lối vào tàu điện"
+   }
+  },
+  {
+   "hanzi": "出口",
+   "pinyin": "chūkǒu",
+   "hanViet": "xuất khẩu",
+   "pos": "Danh từ",
+   "vi": "lối ra",
+   "example": {
+    "hanzi": "出口在左边",
+    "pinyin": "chūkǒu zài zuǒbian",
+    "vi": "lối ra bên trái"
+   }
+  },
+  {
+   "hanzi": "八",
+   "pinyin": "bā",
+   "hanViet": "bát",
+   "pos": "Số từ",
+   "vi": "tám",
+   "example": {
+    "hanzi": "八个",
+    "pinyin": "bā ge",
+    "vi": "tám cái"
+   }
+  },
+  {
+   "hanzi": "全",
+   "pinyin": "quán",
+   "hanViet": "toàn",
+   "pos": "Tính từ",
+   "vi": "toàn bộ",
+   "example": {
+    "hanzi": "全家",
+    "pinyin": "quán jiā",
+    "vi": "cả nhà"
+   }
+  },
+  {
+   "hanzi": "正确",
+   "pinyin": "zhèngquè",
+   "hanViet": "chính xác",
+   "pos": "Tính từ",
+   "vi": "đúng",
+   "example": {
+    "hanzi": "很正确",
+    "pinyin": "hěn zhèngquè",
+    "vi": "rất đúng"
+   }
+  },
+  {
+   "hanzi": "进去",
+   "pinyin": "jìnqu",
+   "hanViet": "tiến khứ",
+   "pos": "Động từ",
+   "vi": "đi vào",
+   "example": {
+    "hanzi": "进去吧",
+    "pinyin": "jìnqu ba",
+    "vi": "vào đi"
+   }
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "hanViet": "phân",
+   "pos": "Động từ",
+   "vi": "chia",
+   "example": {
+    "hanzi": "分开",
+    "pinyin": "fēnkāi",
+    "vi": "tách ra"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "正确 nghĩa là gì?",
+   "options": [
+    "đi vào",
+    "tám",
+    "toàn bộ",
+    "đúng"
+   ],
+   "answer": 3,
+   "explain": "正确 (zhèngquè): đúng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có hai nét không chạm nhau?",
+   "options": [
+    "八",
+    "人",
+    "入"
+   ],
+   "answer": 0,
+   "explain": "八: hai nét tách rời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"vào\"?",
+   "options": [
+    "入",
+    "人",
+    "八"
+   ],
+   "answer": 0,
+   "explain": "入 = vào."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "八",
+     "tám"
+    ],
+    [
+     "出口",
+     "lối ra"
+    ],
+    [
+     "分",
+     "chia"
+    ],
+    [
+     "全",
+     "toàn bộ"
+    ]
+   ],
+   "explain": "八 tám · 出口 lối ra · 分 chia · 全 toàn bộ."
+  },
+  {
+   "type": "choice",
+   "prompt": "全 có phần nào trên đầu?",
+   "options": [
+    "入",
+    "人",
+    "八"
+   ],
+   "answer": 0,
+   "explain": "全 = 入 + 王."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "地铁",
+   "after": "口在哪儿？",
+   "options": [
+    "入",
+    "人",
+    "八"
+   ],
+   "answer": 0,
+   "vi": "Lối vào tàu điện ở đâu?",
+   "explain": "入口 = lối vào."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "从",
+    "这儿",
+    "进去"
+   ],
+   "vi": "Chúng ta vào từ đây.",
+   "explain": "从 + nơi + 进去."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "进去",
+   "answer": "jìnqu",
+   "vi": "đi vào",
+   "explain": "进去 đọc là jìnqu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "入口",
+   "answer": "rùkǒu",
+   "vi": "lối vào",
+   "explain": "入口 đọc là rùkǒu."
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-17",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 17,
+ "title": "Cái này đẹp nhất",
+ "desc": "Dùng 最 để nói \"nhất\" và 更 để nói \"còn … hơn\".",
+ "grammar": "最 · 更",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，这家饭馆的菜你最喜欢哪个？",
+   "pinyin": "Dàwèi, zhè jiā fànguǎn de cài nǐ zuì xǐhuan nǎge?",
+   "vi": "Đại Vệ, món ở quán này bạn thích món nào nhất?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我最喜欢宫保鸡丁。你呢？",
+   "pinyin": "Wǒ zuì xǐhuan gōngbǎo jīdīng. Nǐ ne?",
+   "vi": "Mình thích gà xào Cung Bảo nhất. Còn bạn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我也喜欢，可是我更喜欢鱼香肉丝。",
+   "pinyin": "Wǒ yě xǐhuan, kěshì wǒ gèng xǐhuan yúxiāng ròusī.",
+   "vi": "Mình cũng thích, nhưng mình thích thịt xào Ngư Hương hơn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这儿的菜贵吗？",
+   "pinyin": "Zhèr de cài guì ma?",
+   "vi": "Đồ ăn ở đây có đắt không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不贵。这是附近最便宜的饭馆。",
+   "pinyin": "Bú guì. Zhè shì fùjìn zuì piányi de fànguǎn.",
+   "vi": "Không đắt. Đây là quán rẻ nhất quanh đây."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "昨天的饭馆很好吃，这家更好吃！",
+   "pinyin": "Zuótiān de fànguǎn hěn hǎochī, zhè jiā gèng hǎochī!",
+   "vi": "Quán hôm qua ngon, quán này còn ngon hơn!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对，所以我最常来这儿。",
+   "pinyin": "Duì, suǒyǐ wǒ zuì cháng lái zhèr.",
+   "vi": "Đúng thế, nên mình hay đến đây nhất."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下次我们再来吧。",
+   "pinyin": "Xià cì wǒmen zài lái ba.",
+   "vi": "Lần sau mình lại đến nhé."
+  }
+ ],
+ "lecture": [
+  "最 + tính từ / động từ tâm lý = nhất: 最便宜, 最喜欢.",
+  "最 + adj + 的 + danh từ: 附近最便宜的饭馆.",
+  "更 + adj = còn … hơn (so với cái vừa nói): 这家更好吃.",
+  "更 dùng được trong câu 比 (他比我更高), còn 很 thì không."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhất",
+   "formula": "最 + adj / V + (的 + N)",
+   "examples": [
+    {
+     "hanzi": "他是我们班最高的。",
+     "pinyin": "Tā shì wǒmen bān zuì gāo de.",
+     "vi": "Cậu ấy cao nhất lớp chúng tôi."
+    },
+    {
+     "hanzi": "我最喜欢春天。",
+     "pinyin": "Wǒ zuì xǐhuan chūntiān.",
+     "vi": "Tôi thích mùa xuân nhất."
+    }
+   ]
+  },
+  {
+   "title": "Còn hơn",
+   "formula": "A 很 adj，B 更 adj",
+   "examples": [
+    {
+     "hanzi": "这个很好，那个更好。",
+     "pinyin": "Zhège hěn hǎo, nàge gèng hǎo.",
+     "vi": "Cái này tốt, cái kia còn tốt hơn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "宫保鸡丁 và 鱼香肉丝 là hai món Tứ Xuyên quen thuộc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "hanViet": "phạn quán",
+   "pos": "Danh từ",
+   "vi": "quán ăn",
+   "example": {
+    "hanzi": "这家饭馆很有名。",
+    "pinyin": "Zhè jiā fànguǎn hěn yǒumíng.",
+    "vi": "Quán này rất nổi tiếng."
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "món ăn",
+   "example": {
+    "hanzi": "你想吃什么菜？",
+    "pinyin": "Nǐ xiǎng chī shénme cài?",
+    "vi": "Bạn muốn ăn món gì?"
+   }
+  },
+  {
+   "hanzi": "最",
+   "pinyin": "zuì",
+   "hanViet": "tối",
+   "pos": "Phó từ",
+   "vi": "nhất",
+   "example": {
+    "hanzi": "我最喜欢你。",
+    "pinyin": "Wǒ zuì xǐhuan nǐ.",
+    "vi": "Tôi thích bạn nhất."
+   }
+  },
+  {
+   "hanzi": "更",
+   "pinyin": "gèng",
+   "hanViet": "cánh",
+   "pos": "Phó từ",
+   "vi": "càng, còn hơn",
+   "example": {
+    "hanzi": "明天会更冷。",
+    "pinyin": "Míngtiān huì gèng lěng.",
+    "vi": "Mai sẽ còn lạnh hơn."
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了！",
+    "pinyin": "Tài guì le!",
+    "vi": "Đắt quá!"
+   }
+  },
+  {
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "hanViet": "phụ cận",
+   "pos": "Danh từ",
+   "vi": "gần đây",
+   "example": {
+    "hanzi": "附近有银行吗？",
+    "pinyin": "Fùjìn yǒu yínháng ma?",
+    "vi": "Gần đây có ngân hàng không?"
+   }
+  },
+  {
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "hanViet": "hảo cật",
+   "pos": "Tính từ",
+   "vi": "ngon",
+   "example": {
+    "hanzi": "这个菜很好吃。",
+    "pinyin": "Zhège cài hěn hǎochī.",
+    "vi": "Món này rất ngon."
+   }
+  },
+  {
+   "hanzi": "常",
+   "pinyin": "cháng",
+   "hanViet": "thường",
+   "pos": "Phó từ",
+   "vi": "thường",
+   "example": {
+    "hanzi": "我常来这儿。",
+    "pinyin": "Wǒ cháng lái zhèr.",
+    "vi": "Tôi thường đến đây."
+   }
+  },
+  {
+   "hanzi": "春天",
+   "pinyin": "chūntiān",
+   "hanViet": "xuân thiên",
+   "pos": "Danh từ",
+   "vi": "mùa xuân",
+   "example": {
+    "hanzi": "春天很舒服。",
+    "pinyin": "Chūntiān hěn shūfu.",
+    "vi": "Mùa xuân rất dễ chịu."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ thích món nào nhất?",
+   "audio": "我最喜欢宫保鸡丁。",
+   "options": [
+    "Gà xào Cung Bảo",
+    "Thịt xào Ngư Hương",
+    "Vịt quay"
+   ],
+   "answer": 0,
+   "explain": "宫保鸡丁 = gà xào Cung Bảo."
+  },
+  {
+   "type": "choice",
+   "prompt": "菜 nghĩa là gì?",
+   "options": [
+    "ngon",
+    "nhất",
+    "món ăn",
+    "thường"
+   ],
+   "answer": 2,
+   "explain": "菜 (cài): món ăn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这个很好，那个",
+   "after": "好。",
+   "options": [
+    "更",
+    "最",
+    "很"
+   ],
+   "answer": 0,
+   "vi": "Cái này tốt, cái kia còn tốt hơn.",
+   "explain": "So với cái vừa nói: 更."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这是",
+    "附近",
+    "最便宜的",
+    "饭馆"
+   ],
+   "vi": "Đây là quán ăn rẻ nhất gần đây.",
+   "explain": "最 + adj + 的 + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "更",
+     "càng"
+    ],
+    [
+     "最",
+     "nhất"
+    ],
+    [
+     "饭馆",
+     "quán ăn"
+    ],
+    [
+     "贵",
+     "đắt"
+    ]
+   ],
+   "explain": "更 càng · 最 nhất · 饭馆 quán ăn · 贵 đắt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他比我更高。",
+    "他比我很高。",
+    "他比我最高。"
+   ],
+   "answer": 0,
+   "explain": "Trong câu 比 có thể dùng 更."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "春天",
+   "answer": "chūntiān",
+   "vi": "mùa xuân",
+   "explain": "春天 đọc là chūntiān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，这家饭馆的菜你最喜欢哪个？",
+   "pinyin": "Dàwèi, zhè jiā fànguǎn de cài nǐ zuì xǐhuan nǎge?",
+   "vi": "Đại Vệ, món ở quán này bạn thích món nào nhất?"
+  }
+ ]
+}

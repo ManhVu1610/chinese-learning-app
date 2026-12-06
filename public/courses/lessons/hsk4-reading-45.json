@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-45",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 45,
+ "title": "Ôn: nhân vật, tản văn, nghị luận",
+ "desc": "Ôn cách đọc ba thể loại bài 37–44: bài về nhân vật, tản văn và nghị luận.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài văn",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "HSK四级阅读里，除了实用文本和故事，还经常出现人物介绍、散文和议论文。",
+   "pinyin": "HSK sì jí yuèdú li, chúle shíyòng wénběn hé gùshi, hái jīngcháng chūxiàn rénwù jièshào, sǎnwén hé yìlùnwén.",
+   "vi": "Trong phần đọc HSK 4, ngoài văn bản thực dụng và truyện, còn hay xuất hiện bài giới thiệu nhân vật, tản văn và nghị luận."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "读人物文章时，要抓住三点：他做了什么选择，遇到了什么困难，最后取得了什么成绩。",
+   "pinyin": "Dú rénwù wénzhāng shí, yào zhuā zhù sān diǎn: tā zuò le shénme xuǎnzé, yùdào le shénme kùnnan, zuìhòu qǔdé le shénme chéngjì.",
+   "vi": "Đọc bài về nhân vật, cần nắm ba điểm: họ đã lựa chọn gì, gặp khó khăn gì, cuối cùng đạt thành tích gì."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "人物说的话常常最能表现他的性格，也最容易被考到。",
+   "pinyin": "Rénwù shuō de huà chángcháng zuì néng biǎoxiàn tā de xìnggé, yě zuì róngyì bèi kǎo dào.",
+   "vi": "Lời nhân vật thường thể hiện rõ nhất tính cách của họ, cũng dễ được hỏi nhất."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "散文的语言很美，常常用比喻，比如\"像下雨一样\"\"像金色的海浪\"。",
+   "pinyin": "Sǎnwén de yǔyán hěn měi, chángcháng yòng bǐyù, bǐrú \"xiàng xià yǔ yíyàng\" \"xiàng jīnsè de hǎilàng\".",
+   "vi": "Ngôn ngữ tản văn rất đẹp, hay dùng so sánh, như \"như mưa rơi\", \"như sóng biển vàng\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "散文写的是景物，表达的却是感情，所以要注意最后一段的\"原来\"\"其实\"。",
+   "pinyin": "Sǎnwén xiě de shì jǐngwù, biǎodá de què shì gǎnqíng, suǒyǐ yào zhùyì zuìhòu yí duàn de \"yuánlái\" \"qíshí\".",
+   "vi": "Tản văn viết về cảnh vật nhưng bày tỏ tình cảm, nên phải chú ý \"原来\", \"其实\" ở đoạn cuối."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "议论文的关键是找到作者的观点，常用的标志有\"我认为\"\"在我看来\"\"问题在于\"。",
+   "pinyin": "Yìlùnwén de guānjiàn shì zhǎodào zuòzhě de guāndiǎn, chángyòng de biāozhì yǒu \"wǒ rènwéi\" \"zài wǒ kàn lái\" \"wèntí zàiyú\".",
+   "vi": "Mấu chốt của nghị luận là tìm quan điểm tác giả, dấu hiệu hay dùng có \"我认为\", \"在我看来\", \"问题在于\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "注意：文章里提到的\"有人认为\"不一定是作者的观点，有时候作者正是要反驳它。",
+   "pinyin": "Zhùyì: wénzhāng li tídào de \"yǒu rén rènwéi\" bù yídìng shì zuòzhě de guāndiǎn, yǒu shíhou zuòzhě zhèng shì yào fǎnbó tā.",
+   "vi": "Lưu ý: \"có người cho rằng\" trong bài chưa chắc là quan điểm tác giả, có khi tác giả chính là muốn bác bỏ nó."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "分清楚别人的观点和作者的观点，是读懂议论文的第一步。",
+   "pinyin": "Fēn qīngchu biérén de guāndiǎn hé zuòzhě de guāndiǎn, shì dú dǒng yìlùnwén de dì yī bù.",
+   "vi": "Phân biệt rõ quan điểm người khác với quan điểm tác giả là bước đầu để đọc hiểu nghị luận."
+  }
+ ],
+ "lecture": [
+  "Nhân vật: lựa chọn → khó khăn → thành tích; chú ý lời nhân vật.",
+  "Tản văn: tả cảnh để nói tình; chú ý đoạn cuối.",
+  "Nghị luận: phân biệt 有人认为 (ý kiến khác) với 我认为 (tác giả)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không nhất thiết",
+   "formula": "不一定 + V / tính từ",
+   "examples": [
+    {
+     "hanzi": "贵的东西不一定好。",
+     "pinyin": "Guì de dōngxi bù yídìng hǎo.",
+     "vi": "Đồ đắt chưa chắc đã tốt."
+    },
+    {
+     "hanzi": "他今天不一定会来。",
+     "pinyin": "Tā jīntiān bù yídìng huì lái.",
+     "vi": "Hôm nay anh ấy chưa chắc sẽ đến."
+    }
+   ]
+  },
+  {
+   "title": "Chính là",
+   "formula": "正是 + N / V (nhấn mạnh)",
+   "examples": [
+    {
+     "hanzi": "这正是我想要的。",
+     "pinyin": "Zhè zhèng shì wǒ xiǎng yào de.",
+     "vi": "Đây chính là thứ tôi muốn."
+    },
+    {
+     "hanzi": "正是因为困难，才更要坚持。",
+     "pinyin": "Zhèng shì yīnwèi kùnnan, cái gèng yào jiānchí.",
+     "vi": "Chính vì khó khăn nên càng phải kiên trì."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "散文 = tản văn; 议论文 = nghị luận; 反驳 = bác bỏ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "抓住",
+   "pinyin": "zhuā zhù",
+   "hanViet": "trảo trú",
+   "pos": "Động từ",
+   "vi": "nắm bắt",
+   "example": {
+    "hanzi": "抓住重点",
+    "pinyin": "zhuā zhù zhòngdiǎn",
+    "vi": "nắm trọng tâm"
+   }
+  },
+  {
+   "hanzi": "选择",
+   "pinyin": "xuǎnzé",
+   "hanViet": "tuyển trạch",
+   "pos": "Danh từ",
+   "vi": "lựa chọn",
+   "example": {
+    "hanzi": "做选择",
+    "pinyin": "zuò xuǎnzé",
+    "vi": "đưa ra lựa chọn"
+   }
+  },
+  {
+   "hanzi": "性格",
+   "pinyin": "xìnggé",
+   "hanViet": "tính cách",
+   "pos": "Danh từ",
+   "vi": "tính cách",
+   "example": {
+    "hanzi": "表现性格",
+    "pinyin": "biǎoxiàn xìnggé",
+    "vi": "thể hiện tính cách"
+   }
+  },
+  {
+   "hanzi": "景物",
+   "pinyin": "jǐngwù",
+   "hanViet": "cảnh vật",
+   "pos": "Danh từ",
+   "vi": "cảnh vật",
+   "example": {
+    "hanzi": "描写景物",
+    "pinyin": "miáoxiě jǐngwù",
+    "vi": "tả cảnh vật"
+   }
+  },
+  {
+   "hanzi": "感情",
+   "pinyin": "gǎnqíng",
+   "hanViet": "cảm tình",
+   "pos": "Danh từ",
+   "vi": "tình cảm",
+   "example": {
+    "hanzi": "表达感情",
+    "pinyin": "biǎodá gǎnqíng",
+    "vi": "bày tỏ tình cảm"
+   }
+  },
+  {
+   "hanzi": "标志",
+   "pinyin": "biāozhì",
+   "hanViet": "tiêu chí",
+   "pos": "Danh từ",
+   "vi": "dấu hiệu",
+   "example": {
+    "hanzi": "常用的标志",
+    "pinyin": "chángyòng de biāozhì",
+    "vi": "dấu hiệu thường dùng"
+   }
+  },
+  {
+   "hanzi": "反驳",
+   "pinyin": "fǎnbó",
+   "hanViet": "phản bác",
+   "pos": "Động từ",
+   "vi": "bác bỏ",
+   "example": {
+    "hanzi": "反驳观点",
+    "pinyin": "fǎnbó guāndiǎn",
+    "vi": "bác bỏ quan điểm"
+   }
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "hanViet": "phân",
+   "pos": "Động từ",
+   "vi": "phân biệt",
+   "example": {
+    "hanzi": "分清楚",
+    "pinyin": "fēn qīngchu",
+    "vi": "phân biệt rõ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "感情 nghĩa là gì?",
+   "options": [
+    "nắm bắt",
+    "phân biệt",
+    "bác bỏ",
+    "tình cảm"
+   ],
+   "answer": 3,
+   "explain": "感情 (gǎnqíng): tình cảm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đọc bài về nhân vật cần nắm những điểm nào?",
+   "options": [
+    "Lựa chọn, khó khăn, thành tích",
+    "Tên, tuổi, quê",
+    "Màu sắc, mùi vị"
+   ],
+   "answer": 0,
+   "explain": "选择、困难、成绩."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"有人认为……\" trong bài nghị luận nghĩa là gì?",
+   "options": [
+    "Chưa chắc là quan điểm tác giả",
+    "Luôn là quan điểm tác giả",
+    "Là kết luận"
+   ],
+   "answer": 0,
+   "explain": "不一定是作者的观点."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "分",
+     "phân biệt"
+    ],
+    [
+     "选择",
+     "lựa chọn"
+    ],
+    [
+     "景物",
+     "cảnh vật"
+    ],
+    [
+     "抓住",
+     "nắm bắt"
+    ]
+   ],
+   "explain": "分 phân biệt · 选择 lựa chọn · 景物 cảnh vật · 抓住 nắm bắt."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "贵的东西",
+   "after": "好。",
+   "options": [
+    "不一定",
+    "正是",
+    "抓住"
+   ],
+   "answer": 0,
+   "vi": "Đồ đắt chưa chắc đã tốt.",
+   "explain": "不一定."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这",
+    "正是",
+    "我",
+    "想要的"
+   ],
+   "vi": "Đây chính là thứ tôi muốn.",
+   "explain": "正是."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "性格",
+   "answer": "xìnggé",
+   "vi": "tính cách",
+   "explain": "性格 đọc là xìnggé."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "读人物文章时，要抓住三点：他做了什么选择，遇到了什么困难，最后取得了什么成绩。",
+   "pinyin": "Dú rénwù wénzhāng shí, yào zhuā zhù sān diǎn: tā zuò le shénme xuǎnzé, yùdào le shénme kùnnan, zuìhòu qǔdé le shénme chéngjì.",
+   "vi": "Đọc bài về nhân vật, cần nắm ba điểm: họ đã lựa chọn gì, gặp khó khăn gì, cuối cùng đạt thành tích gì."
+  }
+ ]
+}

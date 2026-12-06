@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-37",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 37,
+ "title": "Bữa tối cuối tuần",
+ "desc": "Đọc đoạn kể bữa tối cả nhóm bạn cùng nấu.",
+ "grammar": "一起 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "星期六晚上，我们五个朋友在我家一起做饭。",
+   "pinyin": "Xīngqīliù wǎnshang, wǒmen wǔ ge péngyou zài wǒ jiā yìqǐ zuò fàn.",
+   "vi": "Tối thứ Bảy, năm người bạn bọn mình cùng nấu cơm ở nhà mình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "大卫买菜，王明洗菜，李华做鱼。",
+   "pinyin": "Dàwèi mǎi cài, Wáng Míng xǐ cài, Lǐ Huá zuò yú.",
+   "vi": "David đi chợ, Vương Minh rửa rau, Lý Hoa nấu cá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我做了越南春卷，大家都说很好吃。",
+   "pinyin": "Wǒ zuò le Yuènán chūnjuǎn, dàjiā dōu shuō hěn hǎochī.",
+   "vi": "Mình làm nem rán Việt Nam, mọi người đều khen ngon."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "山本带来了一个大蛋糕。",
+   "pinyin": "Shānběn dài lái le yí ge dà dàngāo.",
+   "vi": "Yamamoto mang đến một cái bánh gato to."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我们一边吃饭一边聊天儿，非常开心。",
+   "pinyin": "Wǒmen yìbiān chī fàn yìbiān liáotiānr, fēicháng kāixīn.",
+   "vi": "Bọn mình vừa ăn vừa trò chuyện, cực kỳ vui."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "十点多大家才回家。",
+   "pinyin": "Shí diǎn duō dàjiā cái huí jiā.",
+   "vi": "Hơn mười giờ mọi người mới về."
+  }
+ ],
+ "lecture": [
+  "Bài khóa phân công từng người: A 买菜，B 洗菜，C 做鱼.",
+  "一边 A 一边 B = vừa A vừa B (hai việc cùng lúc).",
+  "非常 = vô cùng, mạnh hơn 很."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vừa… vừa… (hai hành động)",
+   "formula": "一边 + V1 + 一边 + V2",
+   "examples": [
+    {
+     "hanzi": "他一边听音乐一边写作业。",
+     "pinyin": "Tā yìbiān tīng yīnyuè yìbiān xiě zuòyè.",
+     "vi": "Anh ấy vừa nghe nhạc vừa làm bài tập."
+    }
+   ]
+  },
+  {
+   "title": "Rất, vô cùng",
+   "formula": "非常 + Adj",
+   "examples": [
+    {
+     "hanzi": "今天非常热。",
+     "pinyin": "Jīntiān fēicháng rè.",
+     "vi": "Hôm nay vô cùng nóng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一边……一边…… dùng cho hành động; 又……又…… dùng cho tính chất."
+ ],
+ "vocab": [
+  {
+   "hanzi": "买菜",
+   "pinyin": "mǎi cài",
+   "hanViet": "mãi thái",
+   "pos": "Động từ",
+   "vi": "đi chợ, mua thức ăn",
+   "example": {
+    "hanzi": "去买菜",
+    "pinyin": "qù mǎi cài",
+    "vi": "đi chợ"
+   }
+  },
+  {
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "hanViet": "tẩy",
+   "pos": "Động từ",
+   "vi": "rửa",
+   "example": {
+    "hanzi": "洗菜",
+    "pinyin": "xǐ cài",
+    "vi": "rửa rau"
+   }
+  },
+  {
+   "hanzi": "春卷",
+   "pinyin": "chūnjuǎn",
+   "hanViet": "xuân quyển",
+   "pos": "Danh từ",
+   "vi": "nem cuốn, chả giò",
+   "example": {
+    "hanzi": "越南春卷",
+    "pinyin": "Yuènán chūnjuǎn",
+    "vi": "nem Việt Nam"
+   }
+  },
+  {
+   "hanzi": "带来",
+   "pinyin": "dài lái",
+   "hanViet": "đái lai",
+   "pos": "Động từ",
+   "vi": "mang đến",
+   "example": {
+    "hanzi": "带来礼物",
+    "pinyin": "dài lái lǐwù",
+    "vi": "mang quà đến"
+   }
+  },
+  {
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "hanViet": "đản cao",
+   "pos": "Danh từ",
+   "vi": "bánh gato",
+   "example": {
+    "hanzi": "生日蛋糕",
+    "pinyin": "shēngrì dàngāo",
+    "vi": "bánh sinh nhật"
+   }
+  },
+  {
+   "hanzi": "一边",
+   "pinyin": "yìbiān",
+   "hanViet": "nhất biên",
+   "pos": "Phó từ",
+   "vi": "vừa (làm)",
+   "example": {
+    "hanzi": "一边吃一边说",
+    "pinyin": "yìbiān chī yìbiān shuō",
+    "vi": "vừa ăn vừa nói"
+   }
+  },
+  {
+   "hanzi": "聊天儿",
+   "pinyin": "liáotiānr",
+   "hanViet": "liêu thiên nhi",
+   "pos": "Động từ",
+   "vi": "trò chuyện",
+   "example": {
+    "hanzi": "和朋友聊天儿",
+    "pinyin": "hé péngyou liáotiānr",
+    "vi": "trò chuyện với bạn"
+   }
+  },
+  {
+   "hanzi": "非常",
+   "pinyin": "fēicháng",
+   "hanViet": "phi thường",
+   "pos": "Phó từ",
+   "vi": "vô cùng",
+   "example": {
+    "hanzi": "非常好",
+    "pinyin": "fēicháng hǎo",
+    "vi": "vô cùng tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan làm món gì?",
+   "audio": "我做了越南春卷，大家都说很好吃。",
+   "options": [
+    "Cá",
+    "Nem rán Việt Nam",
+    "Bánh gato"
+   ],
+   "answer": 1,
+   "explain": "越南春卷 = nem Việt Nam."
+  },
+  {
+   "type": "choice",
+   "prompt": "带来 nghĩa là gì?",
+   "options": [
+    "đi chợ",
+    "rửa",
+    "vừa (làm)",
+    "mang đến"
+   ],
+   "answer": 3,
+   "explain": "带来 (dài lái): mang đến."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, ai rửa rau?",
+   "options": [
+    "David",
+    "Vương Minh",
+    "Lý Hoa"
+   ],
+   "answer": 1,
+   "explain": "王明洗菜."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mọi người về nhà lúc nào?",
+   "options": [
+    "Hơn 8 giờ",
+    "Hơn 10 giờ",
+    "12 giờ đêm"
+   ],
+   "answer": 1,
+   "explain": "十点多大家才回家."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "洗",
+     "rửa"
+    ],
+    [
+     "聊天儿",
+     "trò chuyện"
+    ],
+    [
+     "非常",
+     "vô cùng"
+    ],
+    [
+     "买菜",
+     "đi chợ"
+    ]
+   ],
+   "explain": "洗 rửa · 聊天儿 trò chuyện · 非常 vô cùng · 买菜 đi chợ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "一边",
+    "听音乐",
+    "一边",
+    "写作业"
+   ],
+   "vi": "Anh ấy vừa nghe nhạc vừa làm bài tập.",
+   "explain": "一边 + V1 + 一边 + V2."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "买菜",
+   "answer": "mǎi cài",
+   "vi": "đi chợ",
+   "explain": "买菜 đọc là mǎi cài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "星期六晚上，我们五个朋友在我家一起做饭。",
+   "pinyin": "Xīngqīliù wǎnshang, wǒmen wǔ ge péngyou zài wǒ jiā yìqǐ zuò fàn.",
+   "vi": "Tối thứ Bảy, năm người bạn bọn mình cùng nấu cơm ở nhà mình."
+  }
+ ]
+}

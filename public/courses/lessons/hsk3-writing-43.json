@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-43",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 43,
+ "title": "Ôn: viết câu HSK 3",
+ "desc": "Ôn tổng hợp các mẫu câu HSK 3: 把, 被, 比, bổ ngữ, liên từ, 着 过, và cách tránh lỗi thường gặp.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "我们来改错。“我把作业写。”哪儿错了？",
+   "pinyin": "Wǒmen lái gǎi cuò. “Wǒ bǎ zuòyè xiě.” Nǎr cuò le?",
+   "vi": "Chúng ta sửa lỗi nhé. \"我把作业写。\" sai ở đâu?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "动词后面少了东西，应该是“我把作业写完了”。",
+   "pinyin": "Dòngcí hòumiàn shǎo le dōngxi, yīnggāi shì “wǒ bǎ zuòyè xiě wán le”.",
+   "vi": "Sau động từ thiếu thành phần, phải là \"我把作业写完了\"."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“今天比昨天很热。”呢？",
+   "pinyin": "Duì. “Jīntiān bǐ zuótiān hěn rè.” Ne?",
+   "vi": "Đúng. Còn \"今天比昨天很热。\"?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“比”的句子不能用“很”，应该是“今天比昨天热多了”。",
+   "pinyin": "“Bǐ” de jùzi bù néng yòng “hěn”, yīnggāi shì “jīntiān bǐ zuótiān rè duō le”.",
+   "vi": "Câu 比 không dùng 很, phải là \"今天比昨天热多了\"."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好。“他回来家了。”和“我没听懂了。”呢？",
+   "pinyin": "Hěn hǎo. “Tā huílái jiā le.” hé “wǒ méi tīng dǒng le.” ne?",
+   "vi": "Rất tốt. Còn \"他回来家了。\" và \"我没听懂了。\"?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "应该是“他回家来了”，地方在“来”前面；“我没听懂”，有“没”就不用“了”。",
+   "pinyin": "Yīnggāi shì “tā huí jiā lái le”, dìfang zài “lái” qiánmiàn; “wǒ méi tīng dǒng”, yǒu “méi” jiù bú yòng “le”.",
+   "vi": "Phải là \"他回家来了\", nơi chốn trước 来; \"我没听懂\", có 没 thì không dùng 了."
+  }
+ ],
+ "lecture": [
+  "Câu 把: sau động từ phải có thành phần khác; 没 đặt trước 把.",
+  "Câu 比: không dùng 很, 非常; dùng 更, 还, 多了, 一点儿.",
+  "Bổ ngữ xu hướng: nơi chốn đặt trước 来 hoặc 去.",
+  "Phủ định với 没: bỏ 了, nhưng giữ 过 (没去过)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lỗi 把",
+   "formula": "我把作业写 → 我把作业写完了",
+   "examples": [
+    {
+     "hanzi": "我把房间打扫干净了。",
+     "pinyin": "Wǒ bǎ fángjiān dǎsǎo gānjìng le.",
+     "vi": "Tôi dọn phòng sạch sẽ rồi."
+    }
+   ]
+  },
+  {
+   "title": "Lỗi 比",
+   "formula": "比……很 → 比……多了",
+   "examples": [
+    {
+     "hanzi": "哥哥比我高多了。",
+     "pinyin": "Gēge bǐ wǒ gāo duō le.",
+     "vi": "Anh trai cao hơn tôi nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Sau khi viết, đọc to câu một lần: câu sai thường nghe không tự nhiên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "改错",
+   "pinyin": "gǎi cuò",
+   "hanViet": "cải thác",
+   "pos": "Động từ",
+   "vi": "sửa lỗi",
+   "example": {
+    "hanzi": "改错句",
+    "pinyin": "gǎi cuò jù",
+    "vi": "sửa câu sai"
+   }
+  },
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ",
+   "vi": "nên, phải",
+   "example": {
+    "hanzi": "应该是",
+    "pinyin": "yīnggāi shì",
+    "vi": "phải là"
+   }
+  },
+  {
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "hanViet": "thiểu",
+   "pos": "Động từ",
+   "vi": "thiếu",
+   "example": {
+    "hanzi": "少了一个字",
+    "pinyin": "shǎo le yí ge zì",
+    "vi": "thiếu một chữ"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "热多了",
+    "pinyin": "rè duō le",
+    "vi": "nóng hơn nhiều"
+   }
+  },
+  {
+   "hanzi": "打扫",
+   "pinyin": "dǎsǎo",
+   "hanViet": "đả tảo",
+   "pos": "Động từ",
+   "vi": "quét dọn",
+   "example": {
+    "hanzi": "打扫房间",
+    "pinyin": "dǎsǎo fángjiān",
+    "vi": "dọn phòng"
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch",
+   "example": {
+    "hanzi": "打扫干净",
+    "pinyin": "dǎsǎo gānjìng",
+    "vi": "dọn sạch"
+   }
+  },
+  {
+   "hanzi": "句子",
+   "pinyin": "jùzi",
+   "hanViet": "cú tử",
+   "pos": "Danh từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "写句子",
+    "pinyin": "xiě jùzi",
+    "vi": "viết câu"
+   }
+  },
+  {
+   "hanzi": "自然",
+   "pinyin": "zìrán",
+   "hanViet": "tự nhiên",
+   "pos": "Tính từ",
+   "vi": "tự nhiên",
+   "example": {
+    "hanzi": "很自然",
+    "pinyin": "hěn zìrán",
+    "vi": "rất tự nhiên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "应该 nghĩa là gì?",
+   "options": [
+    "tự nhiên",
+    "nên",
+    "thiếu",
+    "sạch"
+   ],
+   "answer": 1,
+   "explain": "应该 (yīnggāi): nên, phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我把作业写完了。",
+    "我把作业写。",
+    "我把写完作业了。"
+   ],
+   "answer": 0,
+   "explain": "把 + O + V + 完."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他回家来了。",
+    "他回来家了。",
+    "他家回来了。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn trước 来."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "少",
+     "thiếu"
+    ],
+    [
+     "应该",
+     "nên"
+    ],
+    [
+     "句子",
+     "câu"
+    ],
+    [
+     "打扫",
+     "quét dọn"
+    ]
+   ],
+   "explain": "少 thiếu · 应该 nên · 句子 câu · 打扫 quét dọn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我没去过上海。",
+    "我没去上海过。",
+    "我没去过了上海。"
+   ],
+   "answer": 0,
+   "explain": "没 + V + 过 + O."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "哥哥比我高",
+   "after": "了。",
+   "options": [
+    "多",
+    "很",
+    "非常"
+   ],
+   "answer": 0,
+   "vi": "Anh trai cao hơn tôi nhiều.",
+   "explain": "比……Adj + 多了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "把房间",
+    "打扫",
+    "干净了"
+   ],
+   "vi": "Tôi dọn phòng sạch sẽ rồi.",
+   "explain": "把 + O + V + bổ ngữ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "打扫",
+   "answer": "dǎsǎo",
+   "vi": "quét dọn",
+   "explain": "打扫 đọc là dǎsǎo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "应该",
+   "answer": "yīnggāi",
+   "vi": "nên",
+   "explain": "应该 đọc là yīnggāi."
+  }
+ ]
+}

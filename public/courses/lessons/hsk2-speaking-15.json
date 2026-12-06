@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-15",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 15,
+ "title": "Khen món ăn",
+ "desc": "Nhận xét món ăn, khen đầu bếp, mời người khác ăn thêm.",
+ "grammar": "真好吃",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "mom": {
+   "name": "阿姨",
+   "hanViet": "Dì (mẹ bạn)",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "小王，别客气，多吃点儿！",
+   "pinyin": "Xiǎo Wáng, bié kèqi, duō chī diǎnr!",
+   "vi": "Tiểu Vương, đừng khách sáo, ăn nhiều vào!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "谢谢阿姨！这个鱼做得真好吃，又香又嫩。",
+   "pinyin": "Xièxie āyí! Zhège yú zuò de zhēn hǎochī, yòu xiāng yòu nèn.",
+   "vi": "Cảm ơn dì! Món cá này nấu ngon thật, vừa thơm vừa mềm."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你喜欢就好。再尝尝这个汤。",
+   "pinyin": "Nǐ xǐhuan jiù hǎo. Zài chángchang zhège tāng.",
+   "vi": "Cháu thích là được. Nếm thử canh này nữa."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "嗯，汤也很好喝，一点儿也不咸。",
+   "pinyin": "Ńg, tāng yě hěn hǎohē, yìdiǎnr yě bù xián.",
+   "vi": "Ừm, canh cũng rất ngon, không mặn chút nào."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "这是我的拿手菜。你再吃一碗米饭吧。",
+   "pinyin": "Zhè shì wǒ de náshǒu cài. Nǐ zài chī yì wǎn mǐfàn ba.",
+   "vi": "Đây là món tủ của dì. Cháu ăn thêm bát cơm nữa đi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不了不了，我已经吃饱了。",
+   "pinyin": "Bù le bù le, wǒ yǐjīng chī bǎo le.",
+   "vi": "Thôi ạ, cháu no rồi."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "那吃点儿水果吧。",
+   "pinyin": "Nà chī diǎnr shuǐguǒ ba.",
+   "vi": "Vậy ăn chút hoa quả đi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好的。阿姨，您做菜做得比饭馆儿还好！",
+   "pinyin": "Hǎo de. Āyí, nín zuò cài zuò de bǐ fànguǎnr hái hǎo!",
+   "vi": "Vâng ạ. Dì nấu ăn còn ngon hơn nhà hàng!"
+  }
+ ],
+ "lecture": [
+  "Khen: 真好吃 / 又……又…… / 做得真好.",
+  "Khen thêm chi tiết: 很香, 很嫩, 不咸不淡, 正好.",
+  "Chủ nhà mời: 多吃点儿 / 别客气 / 再尝尝.",
+  "Từ chối khi no: 不了，我吃饱了 / 我吃得太多了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khen món",
+   "formula": "又 + Adj1 + 又 + Adj2",
+   "examples": [
+    {
+     "hanzi": "这个菜又便宜又好吃。",
+     "pinyin": "Zhège cài yòu piányi yòu hǎochī.",
+     "vi": "Món này vừa rẻ vừa ngon."
+    },
+    {
+     "hanzi": "面条又长又细。",
+     "pinyin": "Miàntiáo yòu cháng yòu xì.",
+     "vi": "Sợi mì vừa dài vừa mảnh."
+    }
+   ]
+  },
+  {
+   "title": "Nhấn mạnh phủ định",
+   "formula": "一点儿也不 + Adj",
+   "examples": [
+    {
+     "hanzi": "一点儿也不辣。",
+     "pinyin": "Yìdiǎnr yě bú là.",
+     "vi": "Không cay chút nào."
+    },
+    {
+     "hanzi": "我一点儿也不累。",
+     "pinyin": "Wǒ yìdiǎnr yě bú lèi.",
+     "vi": "Tôi không mệt chút nào."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lời khen nấu ăn rất được coi trọng khi được mời đến nhà người Trung Quốc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "客气",
+   "pinyin": "kèqi",
+   "hanViet": "khách khí",
+   "pos": "Tính từ",
+   "vi": "khách sáo",
+   "example": {
+    "hanzi": "别客气。",
+    "pinyin": "Bié kèqi.",
+    "vi": "Đừng khách sáo."
+   }
+  },
+  {
+   "hanzi": "阿姨",
+   "pinyin": "āyí",
+   "hanViet": "a di",
+   "pos": "Danh từ",
+   "vi": "cô, dì",
+   "example": {
+    "hanzi": "阿姨好！",
+    "pinyin": "Āyí hǎo!",
+    "vi": "Cháu chào cô!"
+   }
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "hanViet": "ngư",
+   "pos": "Danh từ",
+   "vi": "cá",
+   "example": {
+    "hanzi": "我喜欢吃鱼。",
+    "pinyin": "Wǒ xǐhuan chī yú.",
+    "vi": "Tôi thích ăn cá."
+   }
+  },
+  {
+   "hanzi": "香",
+   "pinyin": "xiāng",
+   "hanViet": "hương",
+   "pos": "Tính từ",
+   "vi": "thơm",
+   "example": {
+    "hanzi": "饭很香。",
+    "pinyin": "Fàn hěn xiāng.",
+    "vi": "Cơm rất thơm."
+   }
+  },
+  {
+   "hanzi": "汤",
+   "pinyin": "tāng",
+   "hanViet": "thang",
+   "pos": "Danh từ",
+   "vi": "canh, súp",
+   "example": {
+    "hanzi": "喝点儿汤吧。",
+    "pinyin": "Hē diǎnr tāng ba.",
+    "vi": "Uống chút canh đi."
+   }
+  },
+  {
+   "hanzi": "咸",
+   "pinyin": "xián",
+   "hanViet": "hàm",
+   "pos": "Tính từ",
+   "vi": "mặn",
+   "example": {
+    "hanzi": "这个菜太咸了。",
+    "pinyin": "Zhège cài tài xián le.",
+    "vi": "Món này mặn quá."
+   }
+  },
+  {
+   "hanzi": "饱",
+   "pinyin": "bǎo",
+   "hanViet": "bão",
+   "pos": "Tính từ",
+   "vi": "no",
+   "example": {
+    "hanzi": "我吃饱了。",
+    "pinyin": "Wǒ chī bǎo le.",
+    "vi": "Tôi no rồi."
+   }
+  },
+  {
+   "hanzi": "拿手菜",
+   "pinyin": "náshǒu cài",
+   "hanViet": "nã thủ thái",
+   "pos": "Danh từ",
+   "vi": "món tủ",
+   "example": {
+    "hanzi": "这是妈妈的拿手菜。",
+    "pinyin": "Zhè shì māma de náshǒu cài.",
+    "vi": "Đây là món tủ của mẹ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh khen món cá thế nào?",
+   "audio": "这个鱼做得真好吃，又香又嫩。",
+   "options": [
+    "Vừa thơm vừa mềm",
+    "Vừa cay vừa mặn",
+    "Vừa rẻ vừa nhiều"
+   ],
+   "answer": 0,
+   "explain": "又香又嫩 = vừa thơm vừa mềm."
+  },
+  {
+   "type": "choice",
+   "prompt": "香 nghĩa là gì?",
+   "options": [
+    "thơm",
+    "món tủ",
+    "no",
+    "khách sáo"
+   ],
+   "answer": 0,
+   "explain": "香 (xiāng): thơm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Chủ nhà mời bạn ăn thêm nhưng bạn đã no. Bạn nói gì?",
+   "options": [
+    "不了，我已经吃饱了。",
+    "我没饱，再来！",
+    "我不吃你的菜。"
+   ],
+   "answer": 0,
+   "explain": "Từ chối lịch sự: 不了，我吃饱了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn khen món ăn vừa rẻ vừa ngon. Câu nào đúng?",
+   "options": [
+    "这个菜又便宜又好吃。",
+    "这个菜又便宜好吃又。",
+    "这个菜便宜又又好吃。"
+   ],
+   "answer": 0,
+   "explain": "又 + Adj1 + 又 + Adj2."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "饱",
+     "no"
+    ],
+    [
+     "鱼",
+     "cá"
+    ],
+    [
+     "咸",
+     "mặn"
+    ],
+    [
+     "客气",
+     "khách sáo"
+    ]
+   ],
+   "explain": "饱 no · 鱼 cá · 咸 mặn · 客气 khách sáo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "汤",
+    "一点儿",
+    "也",
+    "不",
+    "咸"
+   ],
+   "vi": "Canh không mặn chút nào.",
+   "explain": "一点儿也不 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "阿姨",
+   "answer": "āyí",
+   "vi": "cô",
+   "explain": "阿姨 đọc là āyí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "谢谢阿姨！这个鱼做得真好吃，又香又嫩。",
+   "pinyin": "Xièxie āyí! Zhège yú zuò de zhēn hǎochī, yòu xiāng yòu nèn.",
+   "vi": "Cảm ơn dì! Món cá này nấu ngon thật, vừa thơm vừa mềm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这是我的拿手菜。你再吃一碗米饭吧。",
+   "pinyin": "Zhè shì wǒ de náshǒu cài. Nǐ zài chī yì wǎn mǐfàn ba.",
+   "vi": "Đây là món tủ của dì. Cháu ăn thêm bát cơm nữa đi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的。阿姨，您做菜做得比饭馆儿还好！",
+   "pinyin": "Hǎo de. Āyí, nín zuò cài zuò de bǐ fànguǎnr hái hǎo!",
+   "vi": "Vâng ạ. Dì nấu ăn còn ngon hơn nhà hàng!"
+  }
+ ]
+}

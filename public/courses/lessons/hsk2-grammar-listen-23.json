@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-23",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 23,
+ "title": "Trước tiên, sau đó",
+ "desc": "Nói trình tự các việc với 先……然后（再）…… và 最后.",
+ "grammar": "先……然后……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，饺子怎么包？",
+   "pinyin": "Wáng Míng, jiǎozi zěnme bāo?",
+   "vi": "Vương Minh, sủi cảo gói thế nào?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "很简单。先拿一张饺子皮，然后放一点儿肉。",
+   "pinyin": "Hěn jiǎndān. Xiān ná yì zhāng jiǎozi pí, ránhòu fàng yìdiǎnr ròu.",
+   "vi": "Đơn giản lắm. Trước tiên cầm một miếng vỏ, sau đó cho một ít thịt."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "然后呢？",
+   "pinyin": "Ránhòu ne?",
+   "vi": "Sau đó thì sao?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "最后用手捏好，就做好了。",
+   "pinyin": "Zuìhòu yòng shǒu niē hǎo, jiù zuò hǎo le.",
+   "vi": "Cuối cùng dùng tay bóp kín là xong."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我们先包饺子，然后去买饮料，好吗？",
+   "pinyin": "Wǒmen xiān bāo jiǎozi, ránhòu qù mǎi yǐnliào, hǎo ma?",
+   "vi": "Mình gói sủi cảo trước, rồi đi mua đồ uống nhé?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好。先洗手吧！",
+   "pinyin": "Hǎo. Xiān xǐ shǒu ba!",
+   "vi": "Được. Rửa tay trước đã!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我已经洗了。你先教我，然后我自己试试。",
+   "pinyin": "Wǒ yǐjīng xǐ le. Nǐ xiān jiāo wǒ, ránhòu wǒ zìjǐ shìshi.",
+   "vi": "Mình rửa rồi. Bạn dạy mình trước, rồi mình tự thử."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没问题，你看好了！",
+   "pinyin": "Méi wèntí, nǐ kàn hǎo le!",
+   "vi": "Không thành vấn đề, bạn nhìn kỹ nhé!"
+  }
+ ],
+ "lecture": [
+  "先 V1，然后 V2 = trước tiên V1, sau đó V2.",
+  "Có thể thêm 再 cho rõ trình tự: 先…，然后再….",
+  "Ba bước trở lên: 先…，然后…，最后….",
+  "先 đứng sau chủ ngữ: 我先走了 (tôi đi trước nhé)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình tự",
+   "formula": "S + 先 + V1，然后 (再) + V2",
+   "examples": [
+    {
+     "hanzi": "我先洗澡，然后吃饭。",
+     "pinyin": "Wǒ xiān xǐzǎo, ránhòu chī fàn.",
+     "vi": "Tôi tắm trước rồi ăn cơm."
+    },
+    {
+     "hanzi": "你先去，然后我再去。",
+     "pinyin": "Nǐ xiān qù, ránhòu wǒ zài qù.",
+     "vi": "Bạn đi trước, sau đó tôi đi."
+    }
+   ]
+  },
+  {
+   "title": "Ba bước",
+   "formula": "先…，然后…，最后…",
+   "examples": [
+    {
+     "hanzi": "先买票，然后进站，最后上车。",
+     "pinyin": "Xiān mǎi piào, ránhòu jìn zhàn, zuìhòu shàng chē.",
+     "vi": "Mua vé trước, rồi vào ga, cuối cùng lên tàu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "包饺子 = gói sủi cảo, món không thể thiếu dịp Tết ở miền bắc Trung Quốc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "hanViet": "giảo tử",
+   "pos": "Danh từ",
+   "vi": "sủi cảo",
+   "example": {
+    "hanzi": "我喜欢吃饺子。",
+    "pinyin": "Wǒ xǐhuan chī jiǎozi.",
+    "vi": "Tôi thích ăn sủi cảo."
+   }
+  },
+  {
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "hanViet": "bao",
+   "pos": "Động từ",
+   "vi": "gói",
+   "example": {
+    "hanzi": "一起包饺子吧。",
+    "pinyin": "Yìqǐ bāo jiǎozi ba.",
+    "vi": "Cùng gói sủi cảo nhé."
+   }
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "hanViet": "tiên",
+   "pos": "Phó từ",
+   "vi": "trước",
+   "example": {
+    "hanzi": "你先走吧。",
+    "pinyin": "Nǐ xiān zǒu ba.",
+    "vi": "Bạn đi trước đi."
+   }
+  },
+  {
+   "hanzi": "然后",
+   "pinyin": "ránhòu",
+   "hanViet": "nhiên hậu",
+   "pos": "Liên từ",
+   "vi": "sau đó",
+   "example": {
+    "hanzi": "然后我们去哪儿？",
+    "pinyin": "Ránhòu wǒmen qù nǎr?",
+    "vi": "Sau đó chúng ta đi đâu?"
+   }
+  },
+  {
+   "hanzi": "最后",
+   "pinyin": "zuìhòu",
+   "hanViet": "tối hậu",
+   "pos": "Danh từ",
+   "vi": "cuối cùng",
+   "example": {
+    "hanzi": "最后一个问题。",
+    "pinyin": "Zuìhòu yí ge wèntí.",
+    "vi": "Câu hỏi cuối cùng."
+   }
+  },
+  {
+   "hanzi": "肉",
+   "pinyin": "ròu",
+   "hanViet": "nhục",
+   "pos": "Danh từ",
+   "vi": "thịt",
+   "example": {
+    "hanzi": "我不吃肉。",
+    "pinyin": "Wǒ bù chī ròu.",
+    "vi": "Tôi không ăn thịt."
+   }
+  },
+  {
+   "hanzi": "饮料",
+   "pinyin": "yǐnliào",
+   "hanViet": "ẩm liệu",
+   "pos": "Danh từ",
+   "vi": "đồ uống",
+   "example": {
+    "hanzi": "你要什么饮料？",
+    "pinyin": "Nǐ yào shénme yǐnliào?",
+    "vi": "Bạn uống gì?"
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "她教我汉语。",
+    "pinyin": "Tā jiāo wǒ Hànyǔ.",
+    "vi": "Cô ấy dạy tôi tiếng Hán."
+   }
+  },
+  {
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "hanViet": "tự kỷ",
+   "pos": "Đại từ",
+   "vi": "tự mình",
+   "example": {
+    "hanzi": "我自己做。",
+    "pinyin": "Wǒ zìjǐ zuò.",
+    "vi": "Tôi tự làm."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Họ định làm việc gì trước?",
+   "audio": "我们先包饺子，然后去买饮料，好吗？",
+   "options": [
+    "Gói sủi cảo",
+    "Mua đồ uống",
+    "Rửa bát"
+   ],
+   "answer": 0,
+   "explain": "先包饺子 = gói sủi cảo trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "自己 nghĩa là gì?",
+   "options": [
+    "cuối cùng",
+    "thịt",
+    "sau đó",
+    "tự mình"
+   ],
+   "answer": 3,
+   "explain": "自己 (zìjǐ): tự mình."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我先洗澡，",
+   "after": "吃饭。",
+   "options": [
+    "然后",
+    "所以",
+    "但是"
+   ],
+   "answer": 0,
+   "vi": "Tôi tắm trước rồi ăn cơm.",
+   "explain": "先 … 然后 …"
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "先去",
+    "然后",
+    "我再去"
+   ],
+   "vi": "Bạn đi trước, sau đó tôi đi.",
+   "explain": "先 V1，然后 S 再 V2."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "然后",
+     "sau đó"
+    ],
+    [
+     "肉",
+     "thịt"
+    ],
+    [
+     "自己",
+     "tự mình"
+    ],
+    [
+     "最后",
+     "cuối cùng"
+    ]
+   ],
+   "explain": "然后 sau đó · 肉 thịt · 自己 tự mình · 最后 cuối cùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng trật tự?",
+   "options": [
+    "我先吃饭，然后看书。",
+    "我吃饭先，然后看书。",
+    "我先吃饭，看书然后。"
+   ],
+   "answer": 0,
+   "explain": "S + 先 + V1，然后 + V2."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "饮料",
+   "answer": "yǐnliào",
+   "vi": "đồ uống",
+   "explain": "饮料 đọc là yǐnliào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很简单。先拿一张饺子皮，然后放一点儿肉。",
+   "pinyin": "Hěn jiǎndān. Xiān ná yì zhāng jiǎozi pí, ránhòu fàng yìdiǎnr ròu.",
+   "vi": "Đơn giản lắm. Trước tiên cầm một miếng vỏ, sau đó cho một ít thịt."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-31",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 31,
+ "title": "Cấu trúc trái – phải",
+ "desc": "Viết cân đối các chữ ghép trái – phải và trái – giữa – phải.",
+ "grammar": "左右结构",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "很多汉字分左右两个部分，比如“你”和“明”。",
+   "pinyin": "Hěn duō Hànzì fēn zuǒ yòu liǎng ge bùfen, bǐrú “nǐ” hé “míng”.",
+   "vi": "Nhiều chữ Hán chia làm hai phần trái phải, ví dụ \"nhĩ\" và \"minh\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "先写左边，再写右边，对吗？",
+   "pinyin": "Xiān xiě zuǒbian, zài xiě yòubian, duì ma?",
+   "vi": "Viết bên trái trước, rồi bên phải, đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。左边常常小一点儿，右边大一点儿。",
+   "pinyin": "Duì. Zuǒbian chángcháng xiǎo yìdiǎnr, yòubian dà yìdiǎnr.",
+   "vi": "Đúng. Bên trái thường nhỏ hơn, bên phải to hơn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“树”有三个部分：左边、中间、右边。",
+   "pinyin": "“Shù” yǒu sān ge bùfen: zuǒbian, zhōngjiān, yòubian.",
+   "vi": "\"Thụ\" có ba phần: trái, giữa, phải."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，“班”也一样。三个部分要写得一样高。",
+   "pinyin": "Duì, “bān” yě yíyàng. Sān ge bùfen yào xiě de yíyàng gāo.",
+   "vi": "Đúng, \"ban\" cũng vậy. Ba phần phải viết cao bằng nhau."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我明白了，每个部分都要写得窄一点儿。",
+   "pinyin": "Wǒ míngbai le, měi ge bùfen dōu yào xiě de zhǎi yìdiǎnr.",
+   "vi": "Em hiểu rồi, mỗi phần đều phải viết hẹp lại."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc trái – phải: viết phần trái trước, phần phải sau.",
+  "Phần trái là bộ thủ thường hẹp (你, 他, 妈, 说); hai phần giống nhau thì chia đều (朋, 林).",
+  "Cấu trúc trái – giữa – phải: 树, 班, 谢. Ba phần cao bằng nhau, mỗi phần hẹp lại.",
+  "Nét cuối của phần trái thường đổi thành nét hất hoặc chấm để nhường chỗ cho phần phải."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trái hẹp, phải rộng",
+   "formula": "亻 + 尔 = 你",
+   "examples": [
+    {
+     "hanzi": "你们",
+     "pinyin": "nǐmen",
+     "vi": "các bạn"
+    }
+   ]
+  },
+  {
+   "title": "Ba phần ngang nhau",
+   "formula": "木 + 又 + 寸 = 树",
+   "examples": [
+    {
+     "hanzi": "树",
+     "pinyin": "shù",
+     "vi": "cây"
+    },
+    {
+     "hanzi": "班",
+     "pinyin": "bān",
+     "vi": "lớp"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Cả chữ vẫn nằm trong một ô vuông: chia nhỏ từng phần, đừng viết to ra ngoài ô."
+ ],
+ "vocab": [
+  {
+   "hanzi": "左边",
+   "pinyin": "zuǒbian",
+   "hanViet": "tả biên",
+   "pos": "Danh từ",
+   "vi": "bên trái",
+   "example": {
+    "hanzi": "在左边",
+    "pinyin": "zài zuǒbian",
+    "vi": "ở bên trái"
+   }
+  },
+  {
+   "hanzi": "右边",
+   "pinyin": "yòubian",
+   "hanViet": "hữu biên",
+   "pos": "Danh từ",
+   "vi": "bên phải",
+   "example": {
+    "hanzi": "在右边",
+    "pinyin": "zài yòubian",
+    "vi": "ở bên phải"
+   }
+  },
+  {
+   "hanzi": "明白",
+   "pinyin": "míngbai",
+   "hanViet": "minh bạch",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "我明白了",
+    "pinyin": "wǒ míngbai le",
+    "vi": "tôi hiểu rồi"
+   }
+  },
+  {
+   "hanzi": "树",
+   "pinyin": "shù",
+   "hanViet": "thụ",
+   "pos": "Danh từ",
+   "vi": "cây",
+   "example": {
+    "hanzi": "一棵树",
+    "pinyin": "yì kē shù",
+    "vi": "một cái cây"
+   }
+  },
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Danh từ",
+   "vi": "lớp",
+   "example": {
+    "hanzi": "我们班",
+    "pinyin": "wǒmen bān",
+    "vi": "lớp chúng tôi"
+   }
+  },
+  {
+   "hanzi": "汉字",
+   "pinyin": "Hànzì",
+   "hanViet": "Hán tự",
+   "pos": "Danh từ",
+   "vi": "chữ Hán",
+   "example": {
+    "hanzi": "写汉字",
+    "pinyin": "xiě Hànzì",
+    "vi": "viết chữ Hán"
+   }
+  },
+  {
+   "hanzi": "部分",
+   "pinyin": "bùfen",
+   "hanViet": "bộ phận",
+   "pos": "Danh từ",
+   "vi": "phần",
+   "example": {
+    "hanzi": "两个部分",
+    "pinyin": "liǎng ge bùfen",
+    "vi": "hai phần"
+   }
+  },
+  {
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "hanViet": "nhất dạng",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "一样高",
+    "pinyin": "yíyàng gāo",
+    "vi": "cao bằng nhau"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "部分 nghĩa là gì?",
+   "options": [
+    "phần",
+    "bên trái",
+    "bên phải",
+    "hiểu"
+   ],
+   "answer": 0,
+   "explain": "部分 (bùfen): phần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ trái – phải viết theo thứ tự nào?",
+   "options": [
+    "Trái trước, phải sau",
+    "Phải trước, trái sau",
+    "Trên trước, dưới sau"
+   ],
+   "answer": 0,
+   "explain": "Quy tắc: trái trước phải sau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có cấu trúc trái – giữa – phải?",
+   "options": [
+    "树",
+    "明",
+    "好"
+   ],
+   "answer": 0,
+   "explain": "树 = 木 + 又 + 寸."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "班",
+     "lớp"
+    ],
+    [
+     "部分",
+     "phần"
+    ],
+    [
+     "右边",
+     "bên phải"
+    ],
+    [
+     "汉字",
+     "chữ Hán"
+    ]
+   ],
+   "explain": "班 lớp · 部分 phần · 右边 bên phải · 汉字 chữ Hán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong chữ 你, phần nào hẹp hơn?",
+   "options": [
+    "Bên trái 亻",
+    "Bên phải 尔",
+    "Bằng nhau"
+   ],
+   "answer": 0,
+   "explain": "Bộ thủ bên trái viết hẹp."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "白了。",
+   "options": [
+    "明",
+    "朋",
+    "月"
+   ],
+   "answer": 0,
+   "vi": "Tôi hiểu rồi.",
+   "explain": "明白 = hiểu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "书",
+    "在",
+    "桌子",
+    "右边"
+   ],
+   "vi": "Sách ở bên phải cái bàn.",
+   "explain": "N + 在 + nơi + 右边."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "右边",
+   "answer": "yòubian",
+   "vi": "bên phải",
+   "explain": "右边 đọc là yòubian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "部分",
+   "answer": "bùfen",
+   "vi": "phần",
+   "explain": "部分 đọc là bùfen."
+  }
+ ]
+}

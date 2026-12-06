@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-36",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 36,
+ "title": "Đưa ra lời khuyên",
+ "desc": "Khuyên bạn bè với 应该, 最好, 要, 别 và đáp lại lời khuyên.",
+ "grammar": "应该 · 最好",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "安娜，我最近晚上总是睡不着，白天特别累。",
+   "pinyin": "Ānnà, wǒ zuìjìn wǎnshang zǒngshì shuì bu zháo, báitiān tèbié lèi.",
+   "vi": "An Na, dạo này tối nào mình cũng không ngủ được, ban ngày mệt lắm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你睡觉以前做什么？",
+   "pinyin": "Nǐ shuìjiào yǐqián zuò shénme?",
+   "vi": "Trước khi ngủ bạn làm gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "常常玩儿手机，有时候还喝咖啡。",
+   "pinyin": "Chángcháng wánr shǒujī, yǒushíhou hái hē kāfēi.",
+   "vi": "Hay chơi điện thoại, đôi khi còn uống cà phê."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那你应该少玩儿手机。晚上最好别喝咖啡。",
+   "pinyin": "Nà nǐ yīnggāi shǎo wánr shǒujī. Wǎnshang zuìhǎo bié hē kāfēi.",
+   "vi": "Vậy bạn nên chơi điện thoại ít đi. Buổi tối tốt nhất đừng uống cà phê."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "还有别的办法吗？",
+   "pinyin": "Hái yǒu bié de bànfǎ ma?",
+   "vi": "Còn cách nào khác không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你可以试试睡觉前喝一杯热牛奶，或者听听音乐。",
+   "pinyin": "Nǐ kěyǐ shìshi shuìjiào qián hē yì bēi rè niúnǎi, huòzhě tīngting yīnyuè.",
+   "vi": "Bạn có thể thử uống cốc sữa nóng trước khi ngủ, hoặc nghe nhạc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好主意，我今天晚上就试试。",
+   "pinyin": "Hǎo zhǔyi, wǒ jīntiān wǎnshang jiù shìshi.",
+   "vi": "Ý hay, tối nay mình thử luôn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "如果还睡不好，你应该去看看医生。",
+   "pinyin": "Rúguǒ hái shuì bu hǎo, nǐ yīnggāi qù kànkan yīshēng.",
+   "vi": "Nếu vẫn ngủ không ngon thì bạn nên đi khám bác sĩ."
+  }
+ ],
+ "lecture": [
+  "Khuyên mạnh: 你应该 + V / 你要 + V.",
+  "Khuyên nhẹ: 你最好 + V / 你可以试试 + V.",
+  "Khuyên không làm: 别 + V / 最好别 + V / 不应该 + V.",
+  "Đáp lại: 好主意 / 你说得对 / 我试试吧."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khuyên nên",
+   "formula": "你应该 / 最好 + V",
+   "examples": [
+    {
+     "hanzi": "你应该多运动。",
+     "pinyin": "Nǐ yīnggāi duō yùndòng.",
+     "vi": "Bạn nên vận động nhiều hơn."
+    },
+    {
+     "hanzi": "你最好早点儿去。",
+     "pinyin": "Nǐ zuìhǎo zǎo diǎnr qù.",
+     "vi": "Tốt nhất bạn đi sớm chút."
+    }
+   ]
+  },
+  {
+   "title": "Gợi ý thử",
+   "formula": "你可以试试 + V",
+   "examples": [
+    {
+     "hanzi": "你可以试试这个办法。",
+     "pinyin": "Nǐ kěyǐ shìshi zhège bànfǎ.",
+     "vi": "Bạn có thể thử cách này."
+    },
+    {
+     "hanzi": "你可以试试少吃点儿。",
+     "pinyin": "Nǐ kěyǐ shìshi shǎo chī diǎnr.",
+     "vi": "Bạn có thể thử ăn ít đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "睡不着 = không ngủ được (bổ ngữ khả năng), khác 不睡 = không ngủ (không muốn)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "总是",
+   "pinyin": "zǒngshì",
+   "hanViet": "tổng thị",
+   "pos": "Phó từ",
+   "vi": "luôn luôn",
+   "example": {
+    "hanzi": "他总是迟到。",
+    "pinyin": "Tā zǒngshì chídào.",
+    "vi": "Anh ấy luôn đến muộn."
+   }
+  },
+  {
+   "hanzi": "睡不着",
+   "pinyin": "shuì bu zháo",
+   "hanViet": "thụy bất trứ",
+   "pos": "Động từ",
+   "vi": "không ngủ được",
+   "example": {
+    "hanzi": "我睡不着。",
+    "pinyin": "Wǒ shuì bu zháo.",
+    "vi": "Tôi không ngủ được."
+   }
+  },
+  {
+   "hanzi": "白天",
+   "pinyin": "báitiān",
+   "hanViet": "bạch thiên",
+   "pos": "Danh từ",
+   "vi": "ban ngày",
+   "example": {
+    "hanzi": "白天很热。",
+    "pinyin": "Báitiān hěn rè.",
+    "vi": "Ban ngày rất nóng."
+   }
+  },
+  {
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "hanViet": "già phê",
+   "pos": "Danh từ",
+   "vi": "cà phê",
+   "example": {
+    "hanzi": "我喝咖啡。",
+    "pinyin": "Wǒ hē kāfēi.",
+    "vi": "Tôi uống cà phê."
+   }
+  },
+  {
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "hanViet": "thiểu",
+   "pos": "Tính từ",
+   "vi": "ít",
+   "example": {
+    "hanzi": "少吃点儿。",
+    "pinyin": "Shǎo chī diǎnr.",
+    "vi": "Ăn ít thôi."
+   }
+  },
+  {
+   "hanzi": "杯",
+   "pinyin": "bēi",
+   "hanViet": "bôi",
+   "pos": "Lượng từ",
+   "vi": "cốc, ly",
+   "example": {
+    "hanzi": "一杯茶",
+    "pinyin": "yì bēi chá",
+    "vi": "một cốc trà"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "喝杯热水。",
+    "pinyin": "Hē bēi rè shuǐ.",
+    "vi": "Uống cốc nước nóng."
+   }
+  },
+  {
+   "hanzi": "主意",
+   "pinyin": "zhǔyi",
+   "hanViet": "chủ ý",
+   "pos": "Danh từ",
+   "vi": "ý tưởng",
+   "example": {
+    "hanzi": "好主意！",
+    "pinyin": "Hǎo zhǔyi!",
+    "vi": "Ý hay!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na khuyên buổi tối đừng làm gì?",
+   "audio": "晚上最好别喝咖啡。",
+   "options": [
+    "Uống cà phê",
+    "Chơi điện thoại",
+    "Uống sữa"
+   ],
+   "answer": 0,
+   "explain": "最好别喝咖啡."
+  },
+  {
+   "type": "choice",
+   "prompt": "睡不着 nghĩa là gì?",
+   "options": [
+    "ít",
+    "cốc",
+    "không ngủ được",
+    "nóng"
+   ],
+   "answer": 2,
+   "explain": "睡不着 (shuì bu zháo): không ngủ được."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mình hay mệt, bạn khuyên nên vận động nhiều. Bạn nói gì?",
+   "options": [
+    "你应该多运动。",
+    "你多应该运动。",
+    "你运动应该多。"
+   ],
+   "answer": 0,
+   "explain": "应该 + 多 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn được khuyên một cách hay. Bạn đáp lại thế nào?",
+   "options": [
+    "好主意，我试试。",
+    "不好，你别说。",
+    "我不知道你。"
+   ],
+   "answer": 0,
+   "explain": "Đáp lại lời khuyên: 好主意."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主意",
+     "ý tưởng"
+    ],
+    [
+     "总是",
+     "luôn luôn"
+    ],
+    [
+     "睡不着",
+     "không ngủ được"
+    ],
+    [
+     "热",
+     "nóng"
+    ]
+   ],
+   "explain": "主意 ý tưởng · 总是 luôn luôn · 睡不着 không ngủ được · 热 nóng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "最好",
+    "早点儿",
+    "去"
+   ],
+   "vi": "Tốt nhất bạn đi sớm chút.",
+   "explain": "最好 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "咖啡",
+   "answer": "kāfēi",
+   "vi": "cà phê",
+   "explain": "咖啡 đọc là kāfēi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "安娜，我最近晚上总是睡不着，白天特别累。",
+   "pinyin": "Ānnà, wǒ zuìjìn wǎnshang zǒngshì shuì bu zháo, báitiān tèbié lèi.",
+   "vi": "An Na, dạo này tối nào mình cũng không ngủ được, ban ngày mệt lắm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那你应该少玩儿手机。晚上最好别喝咖啡。",
+   "pinyin": "Nà nǐ yīnggāi shǎo wánr shǒujī. Wǎnshang zuìhǎo bié hē kāfēi.",
+   "vi": "Vậy bạn nên chơi điện thoại ít đi. Buổi tối tốt nhất đừng uống cà phê."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你可以试试睡觉前喝一杯热牛奶，或者听听音乐。",
+   "pinyin": "Nǐ kěyǐ shìshi shuìjiào qián hē yì bēi rè niúnǎi, huòzhě tīngting yīnyuè.",
+   "vi": "Bạn có thể thử uống cốc sữa nóng trước khi ngủ, hoặc nghe nhạc."
+  }
+ ]
+}

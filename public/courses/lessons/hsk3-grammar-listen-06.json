@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-06",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 6,
+ "title": "Bổ ngữ xu hướng kép",
+ "desc": "Bổ ngữ xu hướng kép 上来, 下去, 出来, 回去, 起来…; vị trí tân ngữ.",
+ "grammar": "V + 上来 / 下去",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，你看，那只小猫爬到树上去了！",
+   "pinyin": "Dàwèi, nǐ kàn, nà zhī xiǎo māo pá dào shù shang qu le!",
+   "vi": "David, nhìn kìa, con mèo nhỏ trèo lên cây rồi!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "它下不来了吧？我爬上去把它抱下来。",
+   "pinyin": "Tā xià bu lái le ba? Wǒ pá shàngqu bǎ tā bào xiàlai.",
+   "vi": "Nó không xuống được rồi nhỉ? Mình trèo lên bế nó xuống."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "小心点儿！",
+   "pinyin": "Xiǎoxīn diǎnr!",
+   "vi": "Cẩn thận nhé!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好了，我把它抱下来了。它跑回家去了。",
+   "pinyin": "Hǎo le, wǒ bǎ tā bào xiàlai le. Tā pǎo huí jiā qu le.",
+   "vi": "Xong rồi, mình bế nó xuống rồi. Nó chạy về nhà rồi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你真厉害！快坐下来休息一下。",
+   "pinyin": "Nǐ zhēn lìhai! Kuài zuò xiàlai xiūxi yíxià.",
+   "vi": "Cậu giỏi thật! Mau ngồi xuống nghỉ một chút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我从包里拿出来一瓶水，你要喝吗？",
+   "pinyin": "Wǒ cóng bāo li ná chūlai yì píng shuǐ, nǐ yào hē ma?",
+   "vi": "Mình lấy từ trong túi ra một chai nước, cậu uống không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢！你看，又有一只鸟飞过来了。",
+   "pinyin": "Xièxie! Nǐ kàn, yòu yǒu yì zhī niǎo fēi guòlai le.",
+   "vi": "Cảm ơn! Nhìn kìa, lại có một con chim bay tới."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "它们好像在开会呢！",
+   "pinyin": "Tāmen hǎoxiàng zài kāihuì ne!",
+   "vi": "Chúng như đang họp vậy!"
+  }
+ ],
+ "lecture": [
+  "Bổ ngữ xu hướng kép = V + (上/下/进/出/回/过/起) + 来/去.",
+  "爬上去 (trèo lên), 抱下来 (bế xuống), 拿出来 (lấy ra), 飞过来 (bay tới), 站起来 (đứng dậy).",
+  "Tân ngữ nơi chốn đặt trước 来/去: 跑回家去, 走进教室来.",
+  "Tân ngữ sự vật có thể trước hoặc sau 来/去: 拿出来一瓶水 / 拿出一瓶水来."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xu hướng kép",
+   "formula": "S + V + 上/下/出/回/过 + 来/去",
+   "examples": [
+    {
+     "hanzi": "他走进来了。",
+     "pinyin": "Tā zǒu jìnlai le.",
+     "vi": "Anh ấy đi vào rồi."
+    },
+    {
+     "hanzi": "请站起来。",
+     "pinyin": "Qǐng zhàn qǐlai.",
+     "vi": "Xin đứng dậy."
+    }
+   ]
+  },
+  {
+   "title": "Có tân ngữ nơi chốn",
+   "formula": "S + V + 上/下/回 + nơi + 来/去",
+   "examples": [
+    {
+     "hanzi": "猫跑回家去了。",
+     "pinyin": "Māo pǎo huí jiā qu le.",
+     "vi": "Con mèo chạy về nhà rồi."
+    },
+    {
+     "hanzi": "他走进教室来了。",
+     "pinyin": "Tā zǒu jìn jiàoshì lai le.",
+     "vi": "Anh ấy đi vào lớp rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "起来 còn nghĩa \"bắt đầu\": 笑起来 (bật cười), 下起雨来 (bắt đầu mưa)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "hanViet": "miêu",
+   "pos": "Danh từ",
+   "vi": "con mèo",
+   "example": {
+    "hanzi": "一只猫",
+    "pinyin": "yì zhī māo",
+    "vi": "một con mèo"
+   }
+  },
+  {
+   "hanzi": "爬",
+   "pinyin": "pá",
+   "hanViet": "ba",
+   "pos": "Động từ",
+   "vi": "trèo, bò",
+   "example": {
+    "hanzi": "爬树",
+    "pinyin": "pá shù",
+    "vi": "trèo cây"
+   }
+  },
+  {
+   "hanzi": "树",
+   "pinyin": "shù",
+   "hanViet": "thụ",
+   "pos": "Danh từ",
+   "vi": "cây",
+   "example": {
+    "hanzi": "大树",
+    "pinyin": "dà shù",
+    "vi": "cây to"
+   }
+  },
+  {
+   "hanzi": "抱",
+   "pinyin": "bào",
+   "hanViet": "bão",
+   "pos": "Động từ",
+   "vi": "bế, ôm",
+   "example": {
+    "hanzi": "抱孩子",
+    "pinyin": "bào háizi",
+    "vi": "bế con"
+   }
+  },
+  {
+   "hanzi": "小心",
+   "pinyin": "xiǎoxīn",
+   "hanViet": "tiểu tâm",
+   "pos": "Động từ",
+   "vi": "cẩn thận",
+   "example": {
+    "hanzi": "小心车！",
+    "pinyin": "Xiǎoxīn chē!",
+    "vi": "Cẩn thận xe!"
+   }
+  },
+  {
+   "hanzi": "厉害",
+   "pinyin": "lìhai",
+   "hanViet": "lệ hại",
+   "pos": "Tính từ",
+   "vi": "giỏi, ghê gớm",
+   "example": {
+    "hanzi": "你真厉害！",
+    "pinyin": "Nǐ zhēn lìhai!",
+    "vi": "Bạn giỏi thật!"
+   }
+  },
+  {
+   "hanzi": "瓶",
+   "pinyin": "píng",
+   "hanViet": "bình",
+   "pos": "Lượng từ",
+   "vi": "chai, lọ",
+   "example": {
+    "hanzi": "一瓶水",
+    "pinyin": "yì píng shuǐ",
+    "vi": "một chai nước"
+   }
+  },
+  {
+   "hanzi": "鸟",
+   "pinyin": "niǎo",
+   "hanViet": "điểu",
+   "pos": "Danh từ",
+   "vi": "con chim",
+   "example": {
+    "hanzi": "小鸟",
+    "pinyin": "xiǎo niǎo",
+    "vi": "chim nhỏ"
+   }
+  },
+  {
+   "hanzi": "好像",
+   "pinyin": "hǎoxiàng",
+   "hanViet": "hảo tượng",
+   "pos": "Phó từ",
+   "vi": "hình như, dường như",
+   "example": {
+    "hanzi": "好像要下雨",
+    "pinyin": "hǎoxiàng yào xià yǔ",
+    "vi": "hình như sắp mưa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Con mèo chạy đi đâu?",
+   "audio": "好了，我把它抱下来了。它跑回家去了。",
+   "options": [
+    "Về nhà",
+    "Lên cây",
+    "Vào trường"
+   ],
+   "answer": 0,
+   "explain": "跑回家去了."
+  },
+  {
+   "type": "choice",
+   "prompt": "抱 nghĩa là gì?",
+   "options": [
+    "cây",
+    "bế",
+    "giỏi",
+    "trèo"
+   ],
+   "answer": 1,
+   "explain": "抱 (bào): bế, ôm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我从包里拿",
+   "after": "一瓶水。",
+   "options": [
+    "出来",
+    "上去",
+    "回来"
+   ],
+   "answer": 0,
+   "vi": "Tôi lấy từ trong túi ra một chai nước.",
+   "explain": "拿出来 = lấy ra."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "猫",
+    "跑",
+    "回",
+    "家",
+    "去",
+    "了"
+   ],
+   "vi": "Con mèo chạy về nhà rồi.",
+   "explain": "V + 回 + nơi + 去."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "爬",
+     "trèo"
+    ],
+    [
+     "厉害",
+     "giỏi"
+    ],
+    [
+     "树",
+     "cây"
+    ],
+    [
+     "瓶",
+     "chai"
+    ]
+   ],
+   "explain": "爬 trèo · 厉害 giỏi · 树 cây · 瓶 chai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他走进教室来了。",
+    "他走进来教室了。",
+    "他走教室进来了。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn đặt trước 来/去."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "好像",
+   "answer": "hǎoxiàng",
+   "vi": "hình như",
+   "explain": "好像 đọc là hǎoxiàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好了，我把它抱下来了。它跑回家去了。",
+   "pinyin": "Hǎo le, wǒ bǎ tā bào xiàlai le. Tā pǎo huí jiā qu le.",
+   "vi": "Xong rồi, mình bế nó xuống rồi. Nó chạy về nhà rồi."
+  }
+ ]
+}

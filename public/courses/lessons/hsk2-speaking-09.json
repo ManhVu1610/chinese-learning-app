@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-09",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 9,
+ "title": "Đi taxi",
+ "desc": "Nói điểm đến, hỏi thời gian, nhờ dừng xe và trả tiền khi đi taxi.",
+ "grammar": "师傅，去……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "sj": {
+   "name": "司机",
+   "hanViet": "Tài xế",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sj",
+   "hanzi": "您好，去哪儿？",
+   "pinyin": "Nín hǎo, qù nǎr?",
+   "vi": "Chào cô, đi đâu ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "师傅，去北京饭店。要多长时间？",
+   "pinyin": "Shīfu, qù Běijīng Fàndiàn. Yào duō cháng shíjiān?",
+   "vi": "Bác tài, đến khách sạn Bắc Kinh. Mất bao lâu ạ?"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "现在路上车多，大概半个小时。",
+   "pinyin": "Xiànzài lù shang chē duō, dàgài bàn ge xiǎoshí.",
+   "vi": "Bây giờ đường đông xe, khoảng nửa tiếng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我有点儿着急，能快一点儿吗？",
+   "pinyin": "Wǒ yǒudiǎnr zháojí, néng kuài yìdiǎnr ma?",
+   "vi": "Tôi hơi vội, có thể nhanh hơn chút được không?"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "好，我走小路，可能快一点儿。",
+   "pinyin": "Hǎo, wǒ zǒu xiǎo lù, kěnéng kuài yìdiǎnr.",
+   "vi": "Được, tôi đi đường nhỏ, có thể nhanh hơn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "师傅，前面那个门口停一下，就到了。",
+   "pinyin": "Shīfu, qiánmiàn nàge ménkǒu tíng yíxià, jiù dào le.",
+   "vi": "Bác tài, dừng ở cổng phía trước, đến rồi ạ."
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "好的。一共四十二块。",
+   "pinyin": "Hǎo de. Yígòng sìshí'èr kuài.",
+   "vi": "Được. Tổng cộng bốn mươi hai tệ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我用手机付吧。请给我一张发票。",
+   "pinyin": "Wǒ yòng shǒujī fù ba. Qǐng gěi wǒ yì zhāng fāpiào.",
+   "vi": "Tôi trả bằng điện thoại nhé. Cho tôi xin một hóa đơn."
+  }
+ ],
+ "lecture": [
+  "Gọi tài xế: 师傅 (cách gọi lịch sự với người làm nghề).",
+  "Nói điểm đến: 师傅，去 + nơi. / 我要去 + nơi.",
+  "Nhờ: 能快一点儿吗？ / 在……停一下 / 就在这儿下.",
+  "Trả tiền: 用手机付 / 付现金; xin hóa đơn: 给我一张发票."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói điểm đến",
+   "formula": "师傅，(我) 去 + nơi",
+   "examples": [
+    {
+     "hanzi": "师傅，去机场。",
+     "pinyin": "Shīfu, qù jīchǎng.",
+     "vi": "Bác tài, ra sân bay."
+    },
+    {
+     "hanzi": "师傅，我去火车站，快点儿。",
+     "pinyin": "Shīfu, wǒ qù huǒchēzhàn, kuài diǎnr.",
+     "vi": "Bác tài, tôi đến ga tàu, nhanh chút nhé."
+    }
+   ]
+  },
+  {
+   "title": "Nhờ dừng xe",
+   "formula": "在 + nơi + 停一下",
+   "examples": [
+    {
+     "hanzi": "在红绿灯那儿停一下。",
+     "pinyin": "Zài hónglǜdēng nàr tíng yíxià.",
+     "vi": "Dừng ở chỗ đèn giao thông."
+    },
+    {
+     "hanzi": "就在这儿下吧。",
+     "pinyin": "Jiù zài zhèr xià ba.",
+     "vi": "Xuống ngay đây nhé."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "发票 là hóa đơn chính thức, cần khi công tác hoặc để tìm đồ bỏ quên trên xe."
+ ],
+ "vocab": [
+  {
+   "hanzi": "师傅",
+   "pinyin": "shīfu",
+   "hanViet": "sư phụ",
+   "pos": "Danh từ",
+   "vi": "bác (gọi tài xế, thợ)",
+   "example": {
+    "hanzi": "师傅，您好！",
+    "pinyin": "Shīfu, nín hǎo!",
+    "vi": "Chào bác!"
+   }
+  },
+  {
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "hanViet": "xuất tô xa",
+   "pos": "Danh từ",
+   "vi": "taxi",
+   "example": {
+    "hanzi": "我们打出租车吧。",
+    "pinyin": "Wǒmen dǎ chūzūchē ba.",
+    "vi": "Chúng ta bắt taxi đi."
+   }
+  },
+  {
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "hanViet": "phạn điếm",
+   "pos": "Danh từ",
+   "vi": "khách sạn, nhà hàng",
+   "example": {
+    "hanzi": "这家饭店很大。",
+    "pinyin": "Zhè jiā fàndiàn hěn dà.",
+    "vi": "Khách sạn này rất lớn."
+   }
+  },
+  {
+   "hanzi": "停",
+   "pinyin": "tíng",
+   "hanViet": "đình",
+   "pos": "Động từ",
+   "vi": "dừng",
+   "example": {
+    "hanzi": "在这儿停车。",
+    "pinyin": "Zài zhèr tíng chē.",
+    "vi": "Dừng xe ở đây."
+   }
+  },
+  {
+   "hanzi": "前面",
+   "pinyin": "qiánmiàn",
+   "hanViet": "tiền diện",
+   "pos": "Danh từ",
+   "vi": "phía trước",
+   "example": {
+    "hanzi": "前面有一个超市。",
+    "pinyin": "Qiánmiàn yǒu yí ge chāoshì.",
+    "vi": "Phía trước có siêu thị."
+   }
+  },
+  {
+   "hanzi": "付",
+   "pinyin": "fù",
+   "hanViet": "phó",
+   "pos": "Động từ",
+   "vi": "trả (tiền)",
+   "example": {
+    "hanzi": "我来付钱。",
+    "pinyin": "Wǒ lái fù qián.",
+    "vi": "Để tôi trả tiền."
+   }
+  },
+  {
+   "hanzi": "发票",
+   "pinyin": "fāpiào",
+   "hanViet": "phát phiếu",
+   "pos": "Danh từ",
+   "vi": "hóa đơn",
+   "example": {
+    "hanzi": "请给我发票。",
+    "pinyin": "Qǐng gěi wǒ fāpiào.",
+    "vi": "Cho tôi hóa đơn."
+   }
+  },
+  {
+   "hanzi": "可能",
+   "pinyin": "kěnéng",
+   "hanViet": "khả năng",
+   "pos": "Phó từ",
+   "vi": "có thể, có lẽ",
+   "example": {
+    "hanzi": "他可能不来了。",
+    "pinyin": "Tā kěnéng bù lái le.",
+    "vi": "Có lẽ anh ấy không đến."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đi taxi mất khoảng bao lâu?",
+   "audio": "现在路上车多，大概半个小时。",
+   "options": [
+    "Nửa tiếng",
+    "Một tiếng",
+    "Mười phút"
+   ],
+   "answer": 0,
+   "explain": "半个小时 = nửa tiếng."
+  },
+  {
+   "type": "choice",
+   "prompt": "付 nghĩa là gì?",
+   "options": [
+    "khách sạn",
+    "bác (gọi tài xế",
+    "trả (tiền)",
+    "taxi"
+   ],
+   "answer": 2,
+   "explain": "付 (fù): trả (tiền)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Lên taxi, bạn muốn ra sân bay. Bạn nói gì?",
+   "options": [
+    "师傅，去机场。",
+    "师傅，机场去吗？",
+    "机场，我是师傅。"
+   ],
+   "answer": 0,
+   "explain": "师傅，去 + nơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn xuống xe ở chỗ đèn giao thông. Câu nào đúng?",
+   "options": [
+    "在红绿灯那儿停一下。",
+    "停一下红绿灯在。",
+    "红绿灯停在一下。"
+   ],
+   "answer": 0,
+   "explain": "在 + nơi + 停一下."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可能",
+     "có thể"
+    ],
+    [
+     "停",
+     "dừng"
+    ],
+    [
+     "发票",
+     "hóa đơn"
+    ],
+    [
+     "饭店",
+     "khách sạn"
+    ]
+   ],
+   "explain": "可能 có thể · 停 dừng · 发票 hóa đơn · 饭店 khách sạn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "给",
+    "我",
+    "一张",
+    "发票"
+   ],
+   "vi": "Cho tôi xin một hóa đơn.",
+   "explain": "给 + người + vật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "前面",
+   "answer": "qiánmiàn",
+   "vi": "phía trước",
+   "explain": "前面 đọc là qiánmiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "师傅，去北京饭店。要多长时间？",
+   "pinyin": "Shīfu, qù Běijīng Fàndiàn. Yào duō cháng shíjiān?",
+   "vi": "Bác tài, đến khách sạn Bắc Kinh. Mất bao lâu ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "师傅，前面那个门口停一下，就到了。",
+   "pinyin": "Shīfu, qiánmiàn nàge ménkǒu tíng yíxià, jiù dào le.",
+   "vi": "Bác tài, dừng ở cổng phía trước, đến rồi ạ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我用手机付吧。请给我一张发票。",
+   "pinyin": "Wǒ yòng shǒujī fù ba. Qǐng gěi wǒ yì zhāng fāpiào.",
+   "vi": "Tôi trả bằng điện thoại nhé. Cho tôi xin một hóa đơn."
+  }
+ ]
+}

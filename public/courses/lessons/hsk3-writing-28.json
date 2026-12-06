@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-28",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 28,
+ "title": "Viết câu chữ 把",
+ "desc": "Viết câu chữ 把 để nói xử lý đối tượng: S + 把 + O + V + thành phần khác.",
+ "grammar": "把",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "今天写“把”字句。“我关了门”，用“把”怎么说？",
+   "pinyin": "Jīntiān xiě “bǎ” zì jù. “Wǒ guān le mén”, yòng “bǎ” zěnme shuō?",
+   "vi": "Hôm nay viết câu chữ 把. \"Tôi đóng cửa rồi\", dùng 把 nói thế nào?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我把门关了。“把”后面放东西，再放动词。",
+   "pinyin": "Wǒ bǎ mén guān le. “Bǎ” hòumiàn fàng dōngxi, zài fàng dòngcí.",
+   "vi": "Em đóng cửa rồi. Sau 把 đặt đồ vật, rồi mới đến động từ."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。还要注意：动词后面要有别的成分，不能只写“我把门关”。",
+   "pinyin": "Duì. Hái yào zhùyì: dòngcí hòumiàn yào yǒu bié de chéngfèn, bù néng zhǐ xiě “wǒ bǎ mén guān”.",
+   "vi": "Đúng. Còn phải chú ý: sau động từ phải có thành phần khác, không thể chỉ viết \"我把门关\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "可以加“了、好、完、到、在”这些词，对吗？",
+   "pinyin": "Kěyǐ jiā “le, hǎo, wán, dào, zài” zhèxiē cí, duì ma?",
+   "vi": "Có thể thêm các từ \"了, 好, 完, 到, 在\", đúng không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。否定词“没、不”要放在“把”前面：我没把作业写完。",
+   "pinyin": "Duì. Fǒudìngcí “méi, bù” yào fàng zài “bǎ” qiánmiàn: wǒ méi bǎ zuòyè xiě wán.",
+   "vi": "Đúng. Từ phủ định \"没, 不\" phải đặt trước 把: em chưa làm xong bài tập."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：请把这本书放在桌子上，我还没把它看完。",
+   "pinyin": "Qǐng bǎ zhè běn shū fàng zài zhuōzi shang, wǒ hái méi bǎ tā kàn wán.",
+   "vi": "Em viết một câu: Hãy đặt cuốn sách này lên bàn, em vẫn chưa đọc xong nó."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc: S + 把 + O (xác định) + V + 了 hoặc bổ ngữ (完 好 到 在 给…).",
+  "O sau 把 phải là vật cụ thể, đã biết (这本书, 门), không dùng 一本书.",
+  "Phủ định và trợ động từ đặt trước 把: 没把, 不把, 要把, 能把.",
+  "Lỗi hay gặp: 我把作业写 (thiếu thành phần sau V) · 我把没作业写完 (sai vị trí 没)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu chữ 把",
+   "formula": "S + 把 + O + V + 在 + nơi chốn",
+   "examples": [
+    {
+     "hanzi": "我把手机放在包里了。",
+     "pinyin": "Wǒ bǎ shǒujī fàng zài bāo li le.",
+     "vi": "Tôi để điện thoại vào túi rồi."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định",
+   "formula": "S + 没 + 把 + O + V + bổ ngữ",
+   "examples": [
+    {
+     "hanzi": "他没把作业写完。",
+     "pinyin": "Tā méi bǎ zuòyè xiě wán.",
+     "vi": "Cậu ấy chưa làm xong bài tập."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề HSK 3 phần sắp xếp câu rất hay ra câu chữ 把: tìm 把 + tân ngữ trước, rồi đặt động từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "把",
+   "pinyin": "bǎ",
+   "hanViet": "bả",
+   "pos": "Giới từ",
+   "vi": "(đưa tân ngữ lên trước)",
+   "example": {
+    "hanzi": "把门关上",
+    "pinyin": "bǎ mén guān shang",
+    "vi": "đóng cửa lại"
+   }
+  },
+  {
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "hanViet": "phóng",
+   "pos": "Động từ",
+   "vi": "đặt, để",
+   "example": {
+    "hanzi": "放在这儿",
+    "pinyin": "fàng zài zhèr",
+    "vi": "để ở đây"
+   }
+  },
+  {
+   "hanzi": "关",
+   "pinyin": "guān",
+   "hanViet": "quan",
+   "pos": "Động từ",
+   "vi": "đóng, tắt",
+   "example": {
+    "hanzi": "关灯",
+    "pinyin": "guān dēng",
+    "vi": "tắt đèn"
+   }
+  },
+  {
+   "hanzi": "完",
+   "pinyin": "wán",
+   "hanViet": "hoàn",
+   "pos": "Động từ",
+   "vi": "xong",
+   "example": {
+    "hanzi": "写完",
+    "pinyin": "xiě wán",
+    "vi": "viết xong"
+   }
+  },
+  {
+   "hanzi": "成分",
+   "pinyin": "chéngfèn",
+   "hanViet": "thành phần",
+   "pos": "Danh từ",
+   "vi": "thành phần",
+   "example": {
+    "hanzi": "句子成分",
+    "pinyin": "jùzi chéngfèn",
+    "vi": "thành phần câu"
+   }
+  },
+  {
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "hanViet": "trác tử",
+   "pos": "Danh từ",
+   "vi": "cái bàn",
+   "example": {
+    "hanzi": "桌子上",
+    "pinyin": "zhuōzi shang",
+    "vi": "trên bàn"
+   }
+  },
+  {
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "hanViet": "bao",
+   "pos": "Danh từ",
+   "vi": "túi, cặp",
+   "example": {
+    "hanzi": "书包",
+    "pinyin": "shūbāo",
+    "vi": "cặp sách"
+   }
+  },
+  {
+   "hanzi": "打扫",
+   "pinyin": "dǎsǎo",
+   "hanViet": "đả tảo",
+   "pos": "Động từ",
+   "vi": "quét dọn",
+   "example": {
+    "hanzi": "打扫房间",
+    "pinyin": "dǎsǎo fángjiān",
+    "vi": "dọn phòng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "放 nghĩa là gì?",
+   "options": [
+    "đặt",
+    "(đưa tân ngữ lên trước)",
+    "túi",
+    "đóng"
+   ],
+   "answer": 0,
+   "explain": "放 (fàng): đặt, để."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我把门关上了。",
+    "我把门关。",
+    "我关把门了。"
+   ],
+   "answer": 0,
+   "explain": "Sau V phải có thành phần khác."
+  },
+  {
+   "type": "choice",
+   "prompt": "没 đặt ở đâu trong câu chữ 把?",
+   "options": [
+    "Trước 把",
+    "Sau 把",
+    "Sau động từ"
+   ],
+   "answer": 0,
+   "explain": "没 + 把."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "包",
+     "túi"
+    ],
+    [
+     "关",
+     "đóng"
+    ],
+    [
+     "桌子",
+     "cái bàn"
+    ],
+    [
+     "完",
+     "xong"
+    ]
+   ],
+   "explain": "包 túi · 关 đóng · 桌子 cái bàn · 完 xong."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tân ngữ sau 把 phải thế nào?",
+   "options": [
+    "Cụ thể, đã xác định",
+    "Bất kỳ",
+    "Không cần"
+   ],
+   "answer": 0,
+   "explain": "O xác định."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "手机放在包里了。",
+   "options": [
+    "把",
+    "被",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Tôi để điện thoại vào túi rồi.",
+   "explain": "S + 把 + O + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "没",
+    "把作业",
+    "写完"
+   ],
+   "vi": "Cậu ấy chưa làm xong bài tập.",
+   "explain": "没 + 把 + O + V + 完."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "打扫",
+   "answer": "dǎsǎo",
+   "vi": "quét dọn",
+   "explain": "打扫 đọc là dǎsǎo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "成分",
+   "answer": "chéngfèn",
+   "vi": "thành phần",
+   "explain": "成分 đọc là chéngfèn."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-17",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 17,
+ "title": "Khiếu nại dịch vụ",
+ "desc": "Khiếu nại có lý: mô tả vấn đề, đưa bằng chứng, nêu yêu cầu giải quyết.",
+ "grammar": "投诉",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "jl": {
+   "name": "大堂经理",
+   "hanViet": "Quản lý sảnh",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "你好，我要投诉。我预订的是海景房，可是给我的房间对着停车场。",
+   "pinyin": "Nǐ hǎo, wǒ yào tóusù. Wǒ yùdìng de shì hǎijǐng fáng, kěshì gěi wǒ de fángjiān duì zhe tíngchēchǎng.",
+   "vi": "Chào anh, tôi muốn khiếu nại. Tôi đặt phòng view biển, nhưng phòng đưa tôi lại nhìn ra bãi đỗ xe."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "非常抱歉。请问您的房间号是多少？",
+   "pinyin": "Fēicháng bàoqiàn. Qǐngwèn nín de fángjiān hào shì duōshao?",
+   "vi": "Rất xin lỗi. Xin hỏi số phòng của chị là bao nhiêu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "八一二。这是我的预订确认单，上面写得很清楚。",
+   "pinyin": "Bā yāo èr. Zhè shì wǒ de yùdìng quèrèn dān, shàngmiàn xiě de hěn qīngchu.",
+   "vi": "812. Đây là phiếu xác nhận đặt phòng, trên đó ghi rất rõ."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "我查一下……确实是我们的错误，前台安排错了。",
+   "pinyin": "Wǒ chá yíxià…… Quèshí shì wǒmen de cuòwù, qiántái ānpái cuò le.",
+   "vi": "Để tôi kiểm tra… Đúng là lỗi của chúng tôi, lễ tân sắp xếp nhầm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "而且房间的热水也有问题，洗澡的时候一会儿冷一会儿热。",
+   "pinyin": "Érqiě fángjiān de rèshuǐ yě yǒu wèntí, xǐzǎo de shíhou yíhuìr lěng yíhuìr rè.",
+   "vi": "Hơn nữa nước nóng trong phòng cũng có vấn đề, lúc tắm lúc lạnh lúc nóng."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "实在对不起。我马上给您换一间海景房，还给您免费升级成套房。",
+   "pinyin": "Shízài duìbuqǐ. Wǒ mǎshàng gěi nín huàn yì jiān hǎijǐng fáng, hái gěi nín miǎnfèi shēngjí chéng tàofáng.",
+   "vi": "Thật sự xin lỗi. Tôi lập tức đổi cho chị phòng view biển, còn nâng cấp miễn phí lên phòng suite."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好的，希望以后不要再出现这样的问题。",
+   "pinyin": "Hǎo de, xīwàng yǐhòu búyào zài chūxiàn zhèyàng de wèntí.",
+   "vi": "Được, mong sau này đừng xảy ra vấn đề như thế nữa."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "一定改进。今晚的晚餐也由我们请客，再次向您道歉。",
+   "pinyin": "Yídìng gǎijìn. Jīn wǎn de wǎncān yě yóu wǒmen qǐngkè, zàicì xiàng nín dàoqiàn.",
+   "vi": "Nhất định cải tiến. Bữa tối nay cũng do chúng tôi mời, một lần nữa xin lỗi chị."
+  }
+ ],
+ "lecture": [
+  "Khiếu nại: 我要投诉 → mô tả (我预订的是……，可是……) → bằng chứng (这是……，上面写得很清楚) → vấn đề thêm (而且……) → mong muốn (希望……).",
+  "Giữ bình tĩnh, nói rõ sự thật, tránh từ ngữ thô lỗ.",
+  "Phía dịch vụ: 非常抱歉, 确实是我们的错误, 马上给您……, 一定改进.",
+  "一会儿 A 一会儿 B = lúc A lúc B (không ổn định)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lúc thế này lúc thế kia",
+   "formula": "一会儿 + A，一会儿 + B",
+   "examples": [
+    {
+     "hanzi": "这几天天气一会儿冷一会儿热。",
+     "pinyin": "Zhè jǐ tiān tiānqì yíhuìr lěng yíhuìr rè.",
+     "vi": "Mấy hôm nay thời tiết lúc lạnh lúc nóng."
+    },
+    {
+     "hanzi": "孩子一会儿哭一会儿笑。",
+     "pinyin": "Háizi yíhuìr kū yíhuìr xiào.",
+     "vi": "Đứa trẻ lúc khóc lúc cười."
+    }
+   ]
+  },
+  {
+   "title": "Do ai làm",
+   "formula": "由 + người + V",
+   "examples": [
+    {
+     "hanzi": "这次会议由王经理主持。",
+     "pinyin": "Zhè cì huìyì yóu Wáng jīnglǐ zhǔchí.",
+     "vi": "Cuộc họp lần này do giám đốc Vương chủ trì."
+    },
+    {
+     "hanzi": "费用由公司负责。",
+     "pinyin": "Fèiyòng yóu gōngsī fùzé.",
+     "vi": "Chi phí do công ty chịu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "海景房 = phòng view biển; 套房 = phòng suite; 前台 = lễ tân."
+ ],
+ "vocab": [
+  {
+   "hanzi": "投诉",
+   "pinyin": "tóusù",
+   "hanViet": "đầu tố",
+   "pos": "Động từ",
+   "vi": "khiếu nại",
+   "example": {
+    "hanzi": "我要投诉",
+    "pinyin": "wǒ yào tóusù",
+    "vi": "tôi muốn khiếu nại"
+   }
+  },
+  {
+   "hanzi": "预订",
+   "pinyin": "yùdìng",
+   "hanViet": "dự đính",
+   "pos": "Động từ",
+   "vi": "đặt trước",
+   "example": {
+    "hanzi": "预订房间",
+    "pinyin": "yùdìng fángjiān",
+    "vi": "đặt phòng"
+   }
+  },
+  {
+   "hanzi": "确认",
+   "pinyin": "quèrèn",
+   "hanViet": "xác nhận",
+   "pos": "Động từ",
+   "vi": "xác nhận",
+   "example": {
+    "hanzi": "确认单",
+    "pinyin": "quèrèn dān",
+    "vi": "phiếu xác nhận"
+   }
+  },
+  {
+   "hanzi": "前台",
+   "pinyin": "qiántái",
+   "hanViet": "tiền đài",
+   "pos": "Danh từ",
+   "vi": "lễ tân",
+   "example": {
+    "hanzi": "问前台",
+    "pinyin": "wèn qiántái",
+    "vi": "hỏi lễ tân"
+   }
+  },
+  {
+   "hanzi": "升级",
+   "pinyin": "shēngjí",
+   "hanViet": "thăng cấp",
+   "pos": "Động từ",
+   "vi": "nâng cấp",
+   "example": {
+    "hanzi": "免费升级",
+    "pinyin": "miǎnfèi shēngjí",
+    "vi": "nâng cấp miễn phí"
+   }
+  },
+  {
+   "hanzi": "出现",
+   "pinyin": "chūxiàn",
+   "hanViet": "xuất hiện",
+   "pos": "Động từ",
+   "vi": "xuất hiện, xảy ra",
+   "example": {
+    "hanzi": "出现问题",
+    "pinyin": "chūxiàn wèntí",
+    "vi": "xảy ra vấn đề"
+   }
+  },
+  {
+   "hanzi": "改进",
+   "pinyin": "gǎijìn",
+   "hanViet": "cải tiến",
+   "pos": "Động từ",
+   "vi": "cải tiến",
+   "example": {
+    "hanzi": "改进服务",
+    "pinyin": "gǎijìn fúwù",
+    "vi": "cải thiện dịch vụ"
+   }
+  },
+  {
+   "hanzi": "道歉",
+   "pinyin": "dàoqiàn",
+   "hanViet": "đạo khiểm",
+   "pos": "Động từ",
+   "vi": "xin lỗi",
+   "example": {
+    "hanzi": "向您道歉",
+    "pinyin": "xiàng nín dàoqiàn",
+    "vi": "xin lỗi chị"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Phòng của Mỹ Linh nhìn ra đâu?",
+   "audio": "我预订的是海景房，可是给我的房间对着停车场。",
+   "options": [
+    "Bãi đỗ xe",
+    "Biển",
+    "Vườn hoa"
+   ],
+   "answer": 0,
+   "explain": "对着停车场."
+  },
+  {
+   "type": "choice",
+   "prompt": "预订 nghĩa là gì?",
+   "options": [
+    "lễ tân",
+    "xác nhận",
+    "đặt trước",
+    "cải tiến"
+   ],
+   "answer": 2,
+   "explain": "预订 (yùdìng): đặt trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói thời tiết thất thường. Bạn nói gì?",
+   "options": [
+    "天气一会儿冷一会儿热。",
+    "天气冷热一会儿。",
+    "一会儿天气冷热。"
+   ],
+   "answer": 0,
+   "explain": "一会儿 A 一会儿 B."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khách sạn bồi thường thế nào?",
+   "options": [
+    "Đổi phòng view biển, nâng cấp suite, mời bữa tối",
+    "Hoàn tiền một nửa",
+    "Tặng vé máy bay"
+   ],
+   "answer": 0,
+   "explain": "换海景房，升级套房，晚餐请客."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "前台",
+     "lễ tân"
+    ],
+    [
+     "升级",
+     "nâng cấp"
+    ],
+    [
+     "预订",
+     "đặt trước"
+    ],
+    [
+     "投诉",
+     "khiếu nại"
+    ]
+   ],
+   "explain": "前台 lễ tân · 升级 nâng cấp · 预订 đặt trước · 投诉 khiếu nại."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这次会议",
+    "由",
+    "王经理",
+    "主持"
+   ],
+   "vi": "Cuộc họp lần này do giám đốc Vương chủ trì.",
+   "explain": "由 + người + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "道歉",
+   "answer": "dàoqiàn",
+   "vi": "xin lỗi",
+   "explain": "道歉 đọc là dàoqiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我要投诉。我预订的是海景房，可是给我的房间对着停车场。",
+   "pinyin": "Nǐ hǎo, wǒ yào tóusù. Wǒ yùdìng de shì hǎijǐng fáng, kěshì gěi wǒ de fángjiān duì zhe tíngchēchǎng.",
+   "vi": "Chào anh, tôi muốn khiếu nại. Tôi đặt phòng view biển, nhưng phòng đưa tôi lại nhìn ra bãi đỗ xe."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "而且房间的热水也有问题，洗澡的时候一会儿冷一会儿热。",
+   "pinyin": "Érqiě fángjiān de rèshuǐ yě yǒu wèntí, xǐzǎo de shíhou yíhuìr lěng yíhuìr rè.",
+   "vi": "Hơn nữa nước nóng trong phòng cũng có vấn đề, lúc tắm lúc lạnh lúc nóng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "实在对不起。我马上给您换一间海景房，还给您免费升级成套房。",
+   "pinyin": "Shízài duìbuqǐ. Wǒ mǎshàng gěi nín huàn yì jiān hǎijǐng fáng, hái gěi nín miǎnfèi shēngjí chéng tàofáng.",
+   "vi": "Thật sự xin lỗi. Tôi lập tức đổi cho chị phòng view biển, còn nâng cấp miễn phí lên phòng suite."
+  }
+ ]
+}

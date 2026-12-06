@@ -1,0 +1,309 @@
+{
+ "id": "hsk2-reading-37",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 37,
+ "title": "Một trận bóng đá",
+ "desc": "Đọc bài kể một trận bóng đá giữa hai lớp: diễn biến, tỉ số, thắng thua.",
+ "grammar": "赢 · 输",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大伟",
+   "hanViet": "Đại Vĩ",
+   "color": "green"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "昨天下午，我们班和三班踢了一场足球比赛。",
+   "pinyin": "Zuótiān xiàwǔ, wǒmen bān hé sān bān tī le yì chǎng zúqiú bǐsài.",
+   "vi": "Chiều qua lớp tôi đá một trận bóng với lớp ba."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "三班的同学踢得很好，去年他们赢了所有的比赛。",
+   "pinyin": "Sān bān de tóngxué tī de hěn hǎo, qùnián tāmen yíng le suǒyǒu de bǐsài.",
+   "vi": "Các bạn lớp ba đá rất giỏi, năm ngoái họ thắng tất cả các trận."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "比赛开始十分钟，三班就进了一个球。",
+   "pinyin": "Bǐsài kāishǐ shí fēnzhōng, sān bān jiù jìn le yí ge qiú.",
+   "vi": "Trận đấu bắt đầu mười phút, lớp ba đã ghi một bàn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们有点儿着急，可是大家没有放弃。",
+   "pinyin": "Wǒmen yǒudiǎnr zháojí, kěshì dàjiā méiyǒu fàngqì.",
+   "vi": "Chúng tôi hơi sốt ruột, nhưng mọi người không bỏ cuộc."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下半场，小王跑得非常快，帮我们进了第一个球。",
+   "pinyin": "Xià bàn chǎng, Xiǎo Wáng pǎo de fēicháng kuài, bāng wǒmen jìn le dì yī ge qiú.",
+   "vi": "Hiệp hai, Tiểu Vương chạy rất nhanh, giúp chúng tôi ghi bàn đầu tiên."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "比赛快结束的时候，我又进了一个球，二比一！",
+   "pinyin": "Bǐsài kuài jiéshù de shíhou, wǒ yòu jìn le yí ge qiú, èr bǐ yī!",
+   "vi": "Lúc trận đấu sắp kết thúc, tôi lại ghi thêm một bàn, hai một!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们赢了！三班输了，但是他们也说我们踢得不错。",
+   "pinyin": "Wǒmen yíng le! Sān bān shū le, dànshì tāmen yě shuō wǒmen tī de búcuò.",
+   "vi": "Chúng tôi thắng rồi! Lớp ba thua, nhưng họ cũng khen chúng tôi đá hay."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这是我第一次觉得，只要努力，就有希望。",
+   "pinyin": "Zhè shì wǒ dì yī cì juéde, zhǐyào nǔlì, jiù yǒu xīwàng.",
+   "vi": "Đây là lần đầu tôi cảm thấy chỉ cần cố gắng là có hy vọng."
+  }
+ ],
+ "lecture": [
+  "赢 thắng ↔ 输 thua: 我们赢了 = 三班输了.",
+  "Tỉ số: 二比一 (2:1).",
+  "快……的时候: lúc sắp ….",
+  "只要……就……: chỉ cần … thì …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thắng thua",
+   "formula": "A + 赢/输 + (了) + B/比赛",
+   "examples": [
+    {
+     "hanzi": "我们赢了这场比赛。",
+     "pinyin": "Wǒmen yíng le zhè chǎng bǐsài.",
+     "vi": "Chúng tôi thắng trận này."
+    },
+    {
+     "hanzi": "他打球很少输。",
+     "pinyin": "Tā dǎ qiú hěn shǎo shū.",
+     "vi": "Anh ấy chơi bóng ít khi thua."
+    }
+   ]
+  },
+  {
+   "title": "Tỉ số",
+   "formula": "số + 比 + số",
+   "examples": [
+    {
+     "hanzi": "现在三比二。",
+     "pinyin": "Xiànzài sān bǐ èr.",
+     "vi": "Bây giờ là ba hai."
+    },
+    {
+     "hanzi": "中国队一比零赢了。",
+     "pinyin": "Zhōngguó duì yī bǐ líng yíng le.",
+     "vi": "Đội Trung Quốc thắng một không."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đọc bài thể thao cần xác định: ai ghi bàn, lúc nào, tỉ số cuối, ai thắng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "赢",
+   "pinyin": "yíng",
+   "hanViet": "doanh",
+   "pos": "Động từ",
+   "vi": "thắng",
+   "example": {
+    "hanzi": "我们赢了。",
+    "pinyin": "Wǒmen yíng le.",
+    "vi": "Chúng tôi thắng rồi."
+   }
+  },
+  {
+   "hanzi": "输",
+   "pinyin": "shū",
+   "hanViet": "thâu",
+   "pos": "Động từ",
+   "vi": "thua",
+   "example": {
+    "hanzi": "他们输了。",
+    "pinyin": "Tāmen shū le.",
+    "vi": "Họ thua rồi."
+   }
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "hanViet": "túc cầu",
+   "pos": "Danh từ",
+   "vi": "bóng đá",
+   "example": {
+    "hanzi": "踢足球",
+    "pinyin": "tī zúqiú",
+    "vi": "đá bóng"
+   }
+  },
+  {
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "hanViet": "tỉ tái",
+   "pos": "Danh từ",
+   "vi": "trận đấu, cuộc thi",
+   "example": {
+    "hanzi": "一场比赛",
+    "pinyin": "yì chǎng bǐsài",
+    "vi": "một trận đấu"
+   }
+  },
+  {
+   "hanzi": "进球",
+   "pinyin": "jìn qiú",
+   "hanViet": "tiến cầu",
+   "pos": "Động từ",
+   "vi": "ghi bàn",
+   "example": {
+    "hanzi": "他进了一个球。",
+    "pinyin": "Tā jìn le yí ge qiú.",
+    "vi": "Anh ấy ghi một bàn."
+   }
+  },
+  {
+   "hanzi": "放弃",
+   "pinyin": "fàngqì",
+   "hanViet": "phóng khí",
+   "pos": "Động từ",
+   "vi": "bỏ cuộc",
+   "example": {
+    "hanzi": "不要放弃。",
+    "pinyin": "Búyào fàngqì.",
+    "vi": "Đừng bỏ cuộc."
+   }
+  },
+  {
+   "hanzi": "结束",
+   "pinyin": "jiéshù",
+   "hanViet": "kết thúc",
+   "pos": "Động từ",
+   "vi": "kết thúc",
+   "example": {
+    "hanzi": "比赛结束了。",
+    "pinyin": "Bǐsài jiéshù le.",
+    "vi": "Trận đấu kết thúc rồi."
+   }
+  },
+  {
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "hanViet": "hy vọng",
+   "pos": "Danh từ",
+   "vi": "hy vọng",
+   "example": {
+    "hanzi": "有希望",
+    "pinyin": "yǒu xīwàng",
+    "vi": "có hy vọng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tỉ số cuối cùng là bao nhiêu?",
+   "audio": "比赛快结束的时候，我又进了一个球，二比一！",
+   "options": [
+    "Hai một",
+    "Một một",
+    "Một hai"
+   ],
+   "answer": 0,
+   "explain": "二比一."
+  },
+  {
+   "type": "choice",
+   "prompt": "比赛 nghĩa là gì?",
+   "options": [
+    "thắng",
+    "thua",
+    "bỏ cuộc",
+    "trận đấu"
+   ],
+   "answer": 3,
+   "explain": "比赛 (bǐsài): trận đấu, cuộc thi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai ghi bàn đầu tiên cho lớp của Đại Vĩ?",
+   "options": [
+    "Tiểu Vương",
+    "Đại Vĩ",
+    "Lớp ba"
+   ],
+   "answer": 0,
+   "explain": "小王……帮我们进了第一个球."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đội nào thua?",
+   "options": [
+    "Lớp ba",
+    "Lớp của Đại Vĩ",
+    "Hòa"
+   ],
+   "answer": 0,
+   "explain": "三班输了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "输",
+     "thua"
+    ],
+    [
+     "结束",
+     "kết thúc"
+    ],
+    [
+     "希望",
+     "hy vọng"
+    ],
+    [
+     "赢",
+     "thắng"
+    ]
+   ],
+   "explain": "输 thua · 结束 kết thúc · 希望 hy vọng · 赢 thắng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Điền từ thích hợp",
+   "before": "我们",
+   "after": "了这场比赛，大家都很高兴。",
+   "options": [
+    "赢",
+    "输",
+    "踢"
+   ],
+   "answer": 0,
+   "vi": "Chúng tôi thắng trận này, mọi người đều vui.",
+   "explain": "赢 thắng, 输 thua."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "足球",
+   "answer": "zúqiú",
+   "vi": "bóng đá",
+   "explain": "足球 đọc là zúqiú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们赢了！三班输了，但是他们也说我们踢得不错。",
+   "pinyin": "Wǒmen yíng le! Sān bān shū le, dànshì tāmen yě shuō wǒmen tī de búcuò.",
+   "vi": "Chúng tôi thắng rồi! Lớp ba thua, nhưng họ cũng khen chúng tôi đá hay."
+  }
+ ]
+}

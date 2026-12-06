@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-speaking-13",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 13,
+ "title": "Nhờ giúp đỡ",
+ "desc": "Nhờ người khác giúp một việc cụ thể một cách lịch sự, rồi cảm ơn.",
+ "grammar": "能帮我……吗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "ls": {
+   "name": "李叔叔",
+   "hanViet": "Chú Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "李叔叔，打扰一下，您现在有空吗？",
+   "pinyin": "Lǐ shūshu, dǎrǎo yíxià, nín xiànzài yǒu kòng ma?",
+   "vi": "Chú Lý, làm phiền chú một chút, giờ chú có rảnh không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "有空，什么事？",
+   "pinyin": "Yǒu kòng, shénme shì?",
+   "vi": "Rảnh, có việc gì vậy?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我的电脑突然打不开了，您能帮我看看吗？",
+   "pinyin": "Wǒ de diànnǎo tūrán dǎ bu kāi le, nín néng bāng wǒ kànkan ma?",
+   "vi": "Máy tính của cháu tự nhiên không mở được, chú xem giúp cháu được không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没问题，拿过来吧。……是电池的问题，充一会儿电就好了。",
+   "pinyin": "Méi wèntí, ná guòlai ba. …… Shì diànchí de wèntí, chōng yíhuìr diàn jiù hǎo le.",
+   "vi": "Không vấn đề, mang lại đây. … Là do pin, sạc một lát là được."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "原来是这样！麻烦您了。",
+   "pinyin": "Yuánlái shì zhèyàng! Máfan nín le.",
+   "vi": "Thì ra là vậy! Làm phiền chú quá."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "不麻烦。还有别的事吗？",
+   "pinyin": "Bù máfan. Hái yǒu bié de shì ma?",
+   "vi": "Không phiền gì. Còn việc gì nữa không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "还有一件事，您能不能教我怎么用这个软件？",
+   "pinyin": "Hái yǒu yí jiàn shì, nín néng bu néng jiāo wǒ zěnme yòng zhège ruǎnjiàn?",
+   "vi": "Còn một việc nữa, chú có thể dạy cháu cách dùng phần mềm này không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以，很简单，我给你演示一遍。",
+   "pinyin": "Kěyǐ, hěn jiǎndān, wǒ gěi nǐ yǎnshì yí biàn.",
+   "vi": "Được, đơn giản lắm, chú làm mẫu cho cháu một lượt."
+  }
+ ],
+ "lecture": [
+  "Mở lời: 打扰一下 / 不好意思 / 您现在有空吗?",
+  "Nhờ: 能帮我……吗? / 能不能……? / 麻烦你……",
+  "Cảm ơn: 麻烦您了 / 太谢谢了; người giúp đáp: 不麻烦 / 小事一桩.",
+  "Nêu việc cụ thể ngay sau lời mở để người nghe dễ hiểu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời nhờ",
+   "formula": "能(不能) + 帮我 + V + 吗？",
+   "examples": [
+    {
+     "hanzi": "你能帮我拿一下行李吗？",
+     "pinyin": "Nǐ néng bāng wǒ ná yíxià xíngli ma?",
+     "vi": "Bạn cầm giúp tôi hành lý được không?"
+    },
+    {
+     "hanzi": "能不能借我一支笔？",
+     "pinyin": "Néng bu néng jiè wǒ yì zhī bǐ?",
+     "vi": "Cho tôi mượn một cây bút được không?"
+    }
+   ]
+  },
+  {
+   "title": "Phiền",
+   "formula": "麻烦你 + V",
+   "examples": [
+    {
+     "hanzi": "麻烦你帮我开一下门。",
+     "pinyin": "Máfan nǐ bāng wǒ kāi yíxià mén.",
+     "vi": "Phiền bạn mở cửa giúp tôi."
+    },
+    {
+     "hanzi": "麻烦您再说一遍。",
+     "pinyin": "Máfan nín zài shuō yí biàn.",
+     "vi": "Phiền ông nói lại một lần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "原来是这样 = thì ra là vậy, dùng khi vừa hiểu nguyên nhân."
+ ],
+ "vocab": [
+  {
+   "hanzi": "打扰",
+   "pinyin": "dǎrǎo",
+   "hanViet": "đả nhiễu",
+   "pos": "Động từ",
+   "vi": "làm phiền",
+   "example": {
+    "hanzi": "打扰一下",
+    "pinyin": "dǎrǎo yíxià",
+    "vi": "làm phiền chút"
+   }
+  },
+  {
+   "hanzi": "突然",
+   "pinyin": "tūrán",
+   "hanViet": "đột nhiên",
+   "pos": "Phó từ",
+   "vi": "đột nhiên",
+   "example": {
+    "hanzi": "突然下雨了",
+    "pinyin": "tūrán xià yǔ le",
+    "vi": "đột nhiên mưa"
+   }
+  },
+  {
+   "hanzi": "电池",
+   "pinyin": "diànchí",
+   "hanViet": "điện trì",
+   "pos": "Danh từ",
+   "vi": "pin",
+   "example": {
+    "hanzi": "电池没电了",
+    "pinyin": "diànchí méi diàn le",
+    "vi": "pin hết rồi"
+   }
+  },
+  {
+   "hanzi": "充电",
+   "pinyin": "chōng diàn",
+   "hanViet": "sung điện",
+   "pos": "Động từ",
+   "vi": "sạc điện",
+   "example": {
+    "hanzi": "给手机充电",
+    "pinyin": "gěi shǒujī chōng diàn",
+    "vi": "sạc điện thoại"
+   }
+  },
+  {
+   "hanzi": "原来",
+   "pinyin": "yuánlái",
+   "hanViet": "nguyên lai",
+   "pos": "Phó từ",
+   "vi": "thì ra",
+   "example": {
+    "hanzi": "原来是你",
+    "pinyin": "yuánlái shì nǐ",
+    "vi": "thì ra là bạn"
+   }
+  },
+  {
+   "hanzi": "麻烦",
+   "pinyin": "máfan",
+   "hanViet": "ma phiền",
+   "pos": "Động từ",
+   "vi": "làm phiền",
+   "example": {
+    "hanzi": "麻烦你了",
+    "pinyin": "máfan nǐ le",
+    "vi": "phiền bạn rồi"
+   }
+  },
+  {
+   "hanzi": "软件",
+   "pinyin": "ruǎnjiàn",
+   "hanViet": "nhuyễn kiện",
+   "pos": "Danh từ",
+   "vi": "phần mềm",
+   "example": {
+    "hanzi": "用软件",
+    "pinyin": "yòng ruǎnjiàn",
+    "vi": "dùng phần mềm"
+   }
+  },
+  {
+   "hanzi": "演示",
+   "pinyin": "yǎnshì",
+   "hanViet": "diễn thị",
+   "pos": "Động từ",
+   "vi": "làm mẫu",
+   "example": {
+    "hanzi": "演示一遍",
+    "pinyin": "yǎnshì yí biàn",
+    "vi": "làm mẫu một lượt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Máy tính của An Na bị làm sao?",
+   "audio": "是电池的问题，充一会儿电就好了。",
+   "options": [
+    "Hết pin",
+    "Bị virus",
+    "Màn hình hỏng"
+   ],
+   "answer": 0,
+   "explain": "电池的问题."
+  },
+  {
+   "type": "choice",
+   "prompt": "原来 nghĩa là gì?",
+   "options": [
+    "thì ra",
+    "làm phiền",
+    "làm mẫu",
+    "sạc điện"
+   ],
+   "answer": 0,
+   "explain": "原来 (yuánlái): thì ra."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nhờ người lạ cầm hành lý giúp. Bạn nói gì?",
+   "options": [
+    "不好意思，你能帮我拿一下行李吗？",
+    "你拿我的行李！",
+    "行李你拿不拿？"
+   ],
+   "answer": 0,
+   "explain": "Mở lời + 能帮我……吗."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người giúp đáp lời cảm ơn thế nào?",
+   "options": [
+    "不麻烦。",
+    "麻烦了。",
+    "对不起。"
+   ],
+   "answer": 0,
+   "explain": "不麻烦: không phiền."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "充电",
+     "sạc điện"
+    ],
+    [
+     "演示",
+     "làm mẫu"
+    ],
+    [
+     "突然",
+     "đột nhiên"
+    ],
+    [
+     "软件",
+     "phần mềm"
+    ]
+   ],
+   "explain": "充电 sạc điện · 演示 làm mẫu · 突然 đột nhiên · 软件 phần mềm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "麻烦",
+    "你",
+    "帮",
+    "我",
+    "开一下",
+    "门"
+   ],
+   "vi": "Phiền bạn mở cửa giúp tôi.",
+   "explain": "麻烦你 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "原来",
+   "answer": "yuánlái",
+   "vi": "thì ra",
+   "explain": "原来 đọc là yuánlái."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的电脑突然打不开了，您能帮我看看吗？",
+   "pinyin": "Wǒ de diànnǎo tūrán dǎ bu kāi le, nín néng bāng wǒ kànkan ma?",
+   "vi": "Máy tính của cháu tự nhiên không mở được, chú xem giúp cháu được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "没问题，拿过来吧。……是电池的问题，充一会儿电就好了。",
+   "pinyin": "Méi wèntí, ná guòlai ba. …… Shì diànchí de wèntí, chōng yíhuìr diàn jiù hǎo le.",
+   "vi": "Không vấn đề, mang lại đây. … Là do pin, sạc một lát là được."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "还有一件事，您能不能教我怎么用这个软件？",
+   "pinyin": "Hái yǒu yí jiàn shì, nín néng bu néng jiāo wǒ zěnme yòng zhège ruǎnjiàn?",
+   "vi": "Còn một việc nữa, chú có thể dạy cháu cách dùng phần mềm này không?"
+  }
+ ]
+}

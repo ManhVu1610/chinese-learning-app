@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-10",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 10,
+ "title": "Đánh giá khách sạn",
+ "desc": "Đọc ba lời đánh giá khách sạn trên mạng và so sánh ưu nhược điểm theo từng người.",
+ "grammar": "酒店评价",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "pj": {
+   "name": "评价",
+   "hanViet": "Đánh giá",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "pj",
+   "hanzi": "用户A（五星）：酒店位置非常好，走路五分钟就到地铁站，周围吃饭也很方便。",
+   "pinyin": "Yònghù A (wǔ xīng): Jiǔdiàn wèizhì fēicháng hǎo, zǒulù wǔ fēnzhōng jiù dào dìtiězhàn, zhōuwéi chī fàn yě hěn fāngbiàn.",
+   "vi": "Người dùng A (5 sao): Vị trí khách sạn rất tốt, đi bộ năm phút là tới ga tàu điện, ăn uống xung quanh cũng tiện."
+  },
+  {
+   "speaker": "pj",
+   "hanzi": "前台服务员很热情，还帮我们免费保管了行李。下次来还住这里。",
+   "pinyin": "Qiántái fúwùyuán hěn rèqíng, hái bāng wǒmen miǎnfèi bǎoguǎn le xíngli. Xià cì lái hái zhù zhèlǐ.",
+   "vi": "Nhân viên lễ tân rất nhiệt tình, còn giữ hành lý miễn phí cho chúng tôi. Lần sau đến vẫn ở đây."
+  },
+  {
+   "speaker": "pj",
+   "hanzi": "用户B（三星）：房间干净，床也舒服，但是隔音效果太差了。",
+   "pinyin": "Yònghù B (sān xīng): Fángjiān gānjìng, chuáng yě shūfu, dànshì géyīn xiàoguǒ tài chà le.",
+   "vi": "Người dùng B (3 sao): Phòng sạch, giường cũng êm, nhưng cách âm quá kém."
+  },
+  {
+   "speaker": "pj",
+   "hanzi": "隔壁房间的人说话我都听得清清楚楚，晚上一直睡不好。",
+   "pinyin": "Gébì fángjiān de rén shuōhuà wǒ dōu tīng de qīngqīngchǔchǔ, wǎnshang yìzhí shuì bu hǎo.",
+   "vi": "Người phòng bên nói gì tôi cũng nghe rõ mồn một, cả đêm ngủ không ngon."
+  },
+  {
+   "speaker": "pj",
+   "hanzi": "用户C（四星）：价格比同一地区的其他酒店便宜一些，性价比很高。",
+   "pinyin": "Yònghù C (sì xīng): Jiàgé bǐ tóng yí dìqū de qítā jiǔdiàn piányi yìxiē, xìngjiàbǐ hěn gāo.",
+   "vi": "Người dùng C (4 sao): Giá rẻ hơn một chút so với khách sạn khác cùng khu vực, đáng đồng tiền."
+  },
+  {
+   "speaker": "pj",
+   "hanzi": "早餐种类不算多，不过味道还可以。唯一的缺点是电梯太少，早上要等很久。",
+   "pinyin": "Zǎocān zhǒnglèi bú suàn duō, búguò wèidào hái kěyǐ. Wéiyī de quēdiǎn shì diàntī tài shǎo, zǎoshang yào děng hěn jiǔ.",
+   "vi": "Bữa sáng không nhiều món, nhưng vị cũng được. Nhược điểm duy nhất là ít thang máy, buổi sáng phải đợi lâu."
+  },
+  {
+   "speaker": "pj",
+   "hanzi": "酒店回复：感谢各位的评价！关于隔音问题，我们下个月将更换所有房间的窗户。",
+   "pinyin": "Jiǔdiàn huífù: Gǎnxiè gèwèi de píngjià! Guānyú géyīn wèntí, wǒmen xià ge yuè jiāng gēnghuàn suǒyǒu fángjiān de chuānghu.",
+   "vi": "Khách sạn phản hồi: Cảm ơn quý khách đã đánh giá! Về vấn đề cách âm, tháng sau chúng tôi sẽ thay toàn bộ cửa sổ các phòng."
+  },
+  {
+   "speaker": "pj",
+   "hanzi": "欢迎大家再次入住，我们会继续努力提高服务质量。",
+   "pinyin": "Huānyíng dàjiā zàicì rùzhù, wǒmen huì jìxù nǔlì tígāo fúwù zhìliàng.",
+   "vi": "Hoan nghênh quý khách quay lại, chúng tôi sẽ tiếp tục cố gắng nâng cao chất lượng dịch vụ."
+  }
+ ],
+ "lecture": [
+  "So sánh nhiều ý kiến: mỗi người khen gì, chê gì.",
+  "Từ đánh giá: 性价比高, 隔音差, 唯一的缺点是…….",
+  "Phản hồi của khách sạn: 关于……，我们将……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Về …",
+   "formula": "关于 + vấn đề，……",
+   "examples": [
+    {
+     "hanzi": "关于这个问题，我们明天再讨论。",
+     "pinyin": "Guānyú zhège wèntí, wǒmen míngtiān zài tǎolùn.",
+     "vi": "Về vấn đề này, mai chúng ta bàn tiếp."
+    },
+    {
+     "hanzi": "我看了一本关于中国历史的书。",
+     "pinyin": "Wǒ kàn le yì běn guānyú Zhōngguó lìshǐ de shū.",
+     "vi": "Tôi đọc một cuốn sách về lịch sử Trung Quốc."
+    }
+   ]
+  },
+  {
+   "title": "Lặp tính từ (nhấn mạnh)",
+   "formula": "AABB: 清清楚楚, 干干净净, 高高兴兴",
+   "examples": [
+    {
+     "hanzi": "他把房间打扫得干干净净。",
+     "pinyin": "Tā bǎ fángjiān dǎsǎo de gāngānjìngjìng.",
+     "vi": "Anh ấy dọn phòng sạch sẽ tinh tươm."
+    },
+    {
+     "hanzi": "孩子们高高兴兴地去上学了。",
+     "pinyin": "Háizimen gāogāoxìngxìng de qù shàngxué le.",
+     "vi": "Bọn trẻ vui vẻ đi học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "性价比 = tỷ lệ chất lượng/giá; 隔壁 = phòng (nhà) bên cạnh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "位置",
+   "pinyin": "wèizhì",
+   "hanViet": "vị trí",
+   "pos": "Danh từ",
+   "vi": "vị trí",
+   "example": {
+    "hanzi": "位置很好",
+    "pinyin": "wèizhì hěn hǎo",
+    "vi": "vị trí rất tốt"
+   }
+  },
+  {
+   "hanzi": "保管",
+   "pinyin": "bǎoguǎn",
+   "hanViet": "bảo quản",
+   "pos": "Động từ",
+   "vi": "trông giữ",
+   "example": {
+    "hanzi": "保管行李",
+    "pinyin": "bǎoguǎn xíngli",
+    "vi": "giữ hành lý"
+   }
+  },
+  {
+   "hanzi": "隔音",
+   "pinyin": "géyīn",
+   "hanViet": "cách âm",
+   "pos": "Động từ",
+   "vi": "cách âm",
+   "example": {
+    "hanzi": "隔音效果",
+    "pinyin": "géyīn xiàoguǒ",
+    "vi": "hiệu quả cách âm"
+   }
+  },
+  {
+   "hanzi": "效果",
+   "pinyin": "xiàoguǒ",
+   "hanViet": "hiệu quả",
+   "pos": "Danh từ",
+   "vi": "hiệu quả",
+   "example": {
+    "hanzi": "效果很差",
+    "pinyin": "xiàoguǒ hěn chà",
+    "vi": "hiệu quả rất kém"
+   }
+  },
+  {
+   "hanzi": "隔壁",
+   "pinyin": "gébì",
+   "hanViet": "cách bích",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "隔壁房间",
+    "pinyin": "gébì fángjiān",
+    "vi": "phòng bên cạnh"
+   }
+  },
+  {
+   "hanzi": "性价比",
+   "pinyin": "xìngjiàbǐ",
+   "hanViet": "tính giá tỷ",
+   "pos": "Danh từ",
+   "vi": "đáng giá tiền",
+   "example": {
+    "hanzi": "性价比高",
+    "pinyin": "xìngjiàbǐ gāo",
+    "vi": "đáng đồng tiền"
+   }
+  },
+  {
+   "hanzi": "唯一",
+   "pinyin": "wéiyī",
+   "hanViet": "duy nhất",
+   "pos": "Tính từ",
+   "vi": "duy nhất",
+   "example": {
+    "hanzi": "唯一的缺点",
+    "pinyin": "wéiyī de quēdiǎn",
+    "vi": "nhược điểm duy nhất"
+   }
+  },
+  {
+   "hanzi": "关于",
+   "pinyin": "guānyú",
+   "hanViet": "quan ư",
+   "pos": "Giới từ",
+   "vi": "về",
+   "example": {
+    "hanzi": "关于这个问题",
+    "pinyin": "guānyú zhège wèntí",
+    "vi": "về vấn đề này"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "关于 nghĩa là gì?",
+   "options": [
+    "trông giữ",
+    "về",
+    "duy nhất",
+    "hiệu quả"
+   ],
+   "answer": 1,
+   "explain": "关于 (guānyú): về."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người dùng B không hài lòng điều gì?",
+   "options": [
+    "Cách âm kém",
+    "Giá quá đắt",
+    "Xa ga tàu"
+   ],
+   "answer": 0,
+   "explain": "隔音效果太差了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khách sạn sẽ làm gì để giải quyết vấn đề cách âm?",
+   "options": [
+    "Thay cửa sổ",
+    "Giảm giá phòng",
+    "Thêm thang máy"
+   ],
+   "answer": 0,
+   "explain": "更换所有房间的窗户."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "隔壁",
+     "bên cạnh"
+    ],
+    [
+     "隔音",
+     "cách âm"
+    ],
+    [
+     "位置",
+     "vị trí"
+    ],
+    [
+     "效果",
+     "hiệu quả"
+    ]
+   ],
+   "explain": "隔壁 bên cạnh · 隔音 cách âm · 位置 vị trí · 效果 hiệu quả."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "这个问题，我们明天再讨论。",
+   "options": [
+    "关于",
+    "唯一",
+    "隔壁"
+   ],
+   "answer": 0,
+   "vi": "Về vấn đề này, mai chúng ta bàn tiếp.",
+   "explain": "关于 + vấn đề."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "把房间",
+    "打扫得",
+    "干干净净"
+   ],
+   "vi": "Anh ấy dọn phòng sạch sẽ tinh tươm.",
+   "explain": "AABB nhấn mạnh."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "位置",
+   "answer": "wèizhì",
+   "vi": "vị trí",
+   "explain": "位置 đọc là wèizhì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "用户A（五星）：酒店位置非常好，走路五分钟就到地铁站，周围吃饭也很方便。",
+   "pinyin": "Yònghù A (wǔ xīng): Jiǔdiàn wèizhì fēicháng hǎo, zǒulù wǔ fēnzhōng jiù dào dìtiězhàn, zhōuwéi chī fàn yě hěn fāngbiàn.",
+   "vi": "Người dùng A (5 sao): Vị trí khách sạn rất tốt, đi bộ năm phút là tới ga tàu điện, ăn uống xung quanh cũng tiện."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-62",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 62,
+ "title": "Nghe: mua sắm online",
+ "desc": "Luyện nghe nói chuyện mua hàng trên mạng: đặt hàng, giao hàng, đổi trả, đánh giá.",
+ "grammar": "网购",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "kf": {
+   "name": "客服",
+   "hanViet": "Nhân viên CSKH",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "kf",
+   "hanzi": "您好，这里是客服中心，请问有什么可以帮您？",
+   "pinyin": "Nín hǎo, zhèlǐ shì kèfú zhōngxīn, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+   "vi": "Xin chào, đây là trung tâm chăm sóc khách hàng, tôi có thể giúp gì ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你好，我上周在网上买了一双鞋，今天收到了，可是尺码不对。",
+   "pinyin": "Nǐ hǎo, wǒ shàng zhōu zài wǎngshàng mǎi le yì shuāng xié, jīntiān shōudào le, kěshì chǐmǎ bú duì.",
+   "vi": "Chào bạn, tuần trước tôi mua một đôi giày trên mạng, hôm nay nhận được nhưng sai cỡ."
+  },
+  {
+   "speaker": "kf",
+   "hanzi": "非常抱歉。请问您的订单号是多少？",
+   "pinyin": "Fēicháng bàoqiàn. Qǐngwèn nín de dìngdān hào shì duōshao?",
+   "vi": "Rất xin lỗi. Xin hỏi mã đơn hàng của chị là bao nhiêu?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "是 8 3 5 0 2 6。我买的是三十七号，寄来的是三十九号。",
+   "pinyin": "Shì bā sān wǔ líng èr liù. Wǒ mǎi de shì sānshíqī hào, jì lái de shì sānshíjiǔ hào.",
+   "vi": "Là 835026. Tôi mua cỡ 37, gửi đến cỡ 39."
+  },
+  {
+   "speaker": "kf",
+   "hanzi": "是我们的错误。您可以免费换货，快递员明天下午上门取件。",
+   "pinyin": "Shì wǒmen de cuòwù. Nín kěyǐ miǎnfèi huàn huò, kuàidìyuán míngtiān xiàwǔ shàngmén qǔ jiàn.",
+   "vi": "Là lỗi của chúng tôi. Chị được đổi hàng miễn phí, chiều mai nhân viên giao hàng đến tận nhà lấy."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "新的什么时候能到？",
+   "pinyin": "Xīn de shénme shíhou néng dào?",
+   "vi": "Đôi mới bao giờ đến?"
+  },
+  {
+   "speaker": "kf",
+   "hanzi": "收到退回的鞋以后，三天之内给您寄出。另外送您一张二十元的优惠券。",
+   "pinyin": "Shōudào tuìhuí de xié yǐhòu, sān tiān zhī nèi gěi nín jì chū. Lìngwài sòng nín yì zhāng èrshí yuán de yōuhuìquàn.",
+   "vi": "Sau khi nhận giày gửi trả, trong ba ngày sẽ gửi cho chị. Ngoài ra tặng chị một phiếu giảm giá 20 tệ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好的，谢谢。",
+   "pinyin": "Hǎo de, xièxie.",
+   "vi": "Được, cảm ơn."
+  }
+ ],
+ "lecture": [
+  "Từ mua sắm online: 网购, 下单 (đặt hàng), 订单 (đơn hàng), 快递 (chuyển phát), 收货 (nhận hàng).",
+  "Đổi trả: 退货 (trả hàng), 换货 (đổi hàng), 退款 (hoàn tiền), 上门取件 (lấy hàng tận nhà).",
+  "Khuyến mãi: 打折, 优惠券 (phiếu giảm giá), 包邮 (miễn phí ship), 好评 / 差评 (đánh giá tốt / xấu).",
+  "Khi nghe chú ý: số (mã đơn, cỡ giày), thời gian giao, cách giải quyết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thời hạn",
+   "formula": "……以后，số + 天之内 + V",
+   "examples": [
+    {
+     "hanzi": "七天之内可以免费退货。",
+     "pinyin": "Qī tiān zhī nèi kěyǐ miǎnfèi tuì huò.",
+     "vi": "Trong vòng bảy ngày được trả hàng miễn phí."
+    },
+    {
+     "hanzi": "下单以后，两天之内发货。",
+     "pinyin": "Xià dān yǐhòu, liǎng tiān zhī nèi fā huò.",
+     "vi": "Sau khi đặt hàng, gửi hàng trong vòng hai ngày."
+    }
+   ]
+  },
+  {
+   "title": "Mô tả vấn đề",
+   "formula": "我买的是 A，寄来的是 B",
+   "examples": [
+    {
+     "hanzi": "我买的是红色的，寄来的是蓝色的。",
+     "pinyin": "Wǒ mǎi de shì hóngsè de, jì lái de shì lánsè de.",
+     "vi": "Tôi mua màu đỏ, gửi đến màu xanh."
+    },
+    {
+     "hanzi": "我订的是两本，只收到了一本。",
+     "pinyin": "Wǒ dìng de shì liǎng běn, zhǐ shōudào le yì běn.",
+     "vi": "Tôi đặt hai cuốn, chỉ nhận được một."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "客服 = chăm sóc khách hàng; 尺码 = cỡ (quần áo, giày)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "网购",
+   "pinyin": "wǎnggòu",
+   "hanViet": "võng cấu",
+   "pos": "Động từ",
+   "vi": "mua online",
+   "example": {
+    "hanzi": "喜欢网购",
+    "pinyin": "xǐhuan wǎnggòu",
+    "vi": "thích mua online"
+   }
+  },
+  {
+   "hanzi": "尺码",
+   "pinyin": "chǐmǎ",
+   "hanViet": "xích mã",
+   "pos": "Danh từ",
+   "vi": "cỡ, size",
+   "example": {
+    "hanzi": "尺码不对",
+    "pinyin": "chǐmǎ bú duì",
+    "vi": "sai cỡ"
+   }
+  },
+  {
+   "hanzi": "抱歉",
+   "pinyin": "bàoqiàn",
+   "hanViet": "bão khiểm",
+   "pos": "Tính từ",
+   "vi": "xin lỗi, áy náy",
+   "example": {
+    "hanzi": "非常抱歉",
+    "pinyin": "fēicháng bàoqiàn",
+    "vi": "rất xin lỗi"
+   }
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "hanViet": "đính đơn",
+   "pos": "Danh từ",
+   "vi": "đơn hàng",
+   "example": {
+    "hanzi": "订单号",
+    "pinyin": "dìngdān hào",
+    "vi": "mã đơn"
+   }
+  },
+  {
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "gửi (bưu điện)",
+   "example": {
+    "hanzi": "寄包裹",
+    "pinyin": "jì bāoguǒ",
+    "vi": "gửi bưu kiện"
+   }
+  },
+  {
+   "hanzi": "免费",
+   "pinyin": "miǎnfèi",
+   "hanViet": "miễn phí",
+   "pos": "Tính từ",
+   "vi": "miễn phí",
+   "example": {
+    "hanzi": "免费换货",
+    "pinyin": "miǎnfèi huàn huò",
+    "vi": "đổi hàng miễn phí"
+   }
+  },
+  {
+   "hanzi": "快递",
+   "pinyin": "kuàidì",
+   "hanViet": "khoái đệ",
+   "pos": "Danh từ",
+   "vi": "chuyển phát nhanh",
+   "example": {
+    "hanzi": "收快递",
+    "pinyin": "shōu kuàidì",
+    "vi": "nhận hàng"
+   }
+  },
+  {
+   "hanzi": "优惠券",
+   "pinyin": "yōuhuìquàn",
+   "hanViet": "ưu huệ khoán",
+   "pos": "Danh từ",
+   "vi": "phiếu giảm giá",
+   "example": {
+    "hanzi": "用优惠券",
+    "pinyin": "yòng yōuhuìquàn",
+    "vi": "dùng phiếu giảm giá"
+   }
+  },
+  {
+   "hanzi": "退货",
+   "pinyin": "tuì huò",
+   "hanViet": "thoái hóa",
+   "pos": "Động từ",
+   "vi": "trả hàng",
+   "example": {
+    "hanzi": "申请退货",
+    "pinyin": "shēnqǐng tuì huò",
+    "vi": "yêu cầu trả hàng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na mua giày cỡ bao nhiêu?",
+   "audio": "我买的是三十七号，寄来的是三十九号。",
+   "options": [
+    "Cỡ 37",
+    "Cỡ 39",
+    "Cỡ 38"
+   ],
+   "answer": 0,
+   "explain": "买的是三十七号."
+  },
+  {
+   "type": "choice",
+   "prompt": "快递 nghĩa là gì?",
+   "options": [
+    "miễn phí",
+    "mua online",
+    "đơn hàng",
+    "chuyển phát nhanh"
+   ],
+   "answer": 3,
+   "explain": "快递 (kuàidì): chuyển phát nhanh."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "七天之",
+   "after": "可以免费退货。",
+   "options": [
+    "内",
+    "外",
+    "上"
+   ],
+   "answer": 0,
+   "vi": "Trong vòng bảy ngày được trả hàng miễn phí.",
+   "explain": "……之内 = trong vòng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我买的是红色的",
+    "寄来的",
+    "是",
+    "蓝色的"
+   ],
+   "vi": "Tôi mua màu đỏ, gửi đến màu xanh.",
+   "explain": "我买的是 A，寄来的是 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "快递",
+     "chuyển phát nhanh"
+    ],
+    [
+     "尺码",
+     "cỡ"
+    ],
+    [
+     "抱歉",
+     "xin lỗi"
+    ],
+    [
+     "退货",
+     "trả hàng"
+    ]
+   ],
+   "explain": "快递 chuyển phát nhanh · 尺码 cỡ · 抱歉 xin lỗi · 退货 trả hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cửa hàng bù cho An Na thứ gì?",
+   "options": [
+    "Phiếu giảm giá 20 tệ",
+    "Một đôi tất",
+    "Hoàn tiền gấp đôi"
+   ],
+   "answer": 0,
+   "explain": "送您一张二十元的优惠券."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "抱歉",
+   "answer": "bàoqiàn",
+   "vi": "xin lỗi",
+   "explain": "抱歉 đọc là bàoqiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是 8 3 5 0 2 6。我买的是三十七号，寄来的是三十九号。",
+   "pinyin": "Shì bā sān wǔ líng èr liù. Wǒ mǎi de shì sānshíqī hào, jì lái de shì sānshíjiǔ hào.",
+   "vi": "Là 835026. Tôi mua cỡ 37, gửi đến cỡ 39."
+  }
+ ]
+}

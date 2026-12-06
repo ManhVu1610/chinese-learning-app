@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-26",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 26,
+ "title": "Viết câu với 过",
+ "desc": "Viết câu kể kinh nghiệm đã từng làm với 过 và 没……过.",
+ "grammar": "过",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你去过北京吗？用“过”写一写。",
+   "pinyin": "Xiǎolán, nǐ qù guo Běijīng ma? Yòng “guo” xiě yi xiě.",
+   "vi": "Tiểu Lan, em đã từng đến Bắc Kinh chưa? Dùng \"过\" viết thử."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我去过北京，还吃过北京烤鸭。",
+   "pinyin": "Wǒ qù guo Běijīng, hái chī guo Běijīng kǎoyā.",
+   "vi": "Em đã từng đến Bắc Kinh, còn từng ăn vịt quay Bắc Kinh."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。没去过的地方呢？",
+   "pinyin": "Hěn hǎo. Méi qù guo de dìfang ne?",
+   "vi": "Rất tốt. Còn nơi chưa từng đến?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我没去过上海。否定用“没……过”，“过”不能去掉。",
+   "pinyin": "Wǒ méi qù guo Shànghǎi. Fǒudìng yòng “méi... guo”, “guo” bù néng qùdiào.",
+   "vi": "Em chưa từng đến Thượng Hải. Phủ định dùng \"没……过\", không bỏ \"过\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“过”的部首是“辶”，写的时候先写“寸”。",
+   "pinyin": "Duì. “Guò” de bùshǒu shì “辶”, xiě de shíhou xiān xiě “cùn”.",
+   "vi": "Đúng. Bộ của \"过\" là 辶, khi viết thì viết 寸 trước."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我还没看过中国电影，下次想看一看。",
+   "pinyin": "Wǒ hái méi kàn guo Zhōngguó diànyǐng, xià cì xiǎng kàn yi kàn.",
+   "vi": "Em chưa từng xem phim Trung Quốc, lần sau muốn xem thử."
+  }
+ ],
+ "lecture": [
+  "V + 过: đã từng (kinh nghiệm), đọc nhẹ guo.",
+  "Phủ định: 没 + V + 过 — giữ 过 (khác với 了).",
+  "Câu hỏi: V过……吗？ / V过……没有？",
+  "过 = 寸 + 辶: viết 寸 trước, 辶 sau cùng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã từng",
+   "formula": "S + V + 过 + O",
+   "examples": [
+    {
+     "hanzi": "我去过北京。",
+     "pinyin": "Wǒ qù guo Běijīng.",
+     "vi": "Tôi đã từng đến Bắc Kinh."
+    }
+   ]
+  },
+  {
+   "title": "Chưa từng",
+   "formula": "S + 没 + V + 过 + O",
+   "examples": [
+    {
+     "hanzi": "我没吃过烤鸭。",
+     "pinyin": "Wǒ méi chī guo kǎoyā.",
+     "vi": "Tôi chưa từng ăn vịt quay."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "So sánh: 我没去 (không đi, lần này) ≠ 我没去过 (chưa bao giờ đi)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "过",
+   "pinyin": "guo",
+   "hanViet": "quá",
+   "pos": "Trợ từ",
+   "vi": "đã từng",
+   "example": {
+    "hanzi": "去过",
+    "pinyin": "qù guo",
+    "vi": "đã từng đi"
+   }
+  },
+  {
+   "hanzi": "烤鸭",
+   "pinyin": "kǎoyā",
+   "hanViet": "khảo áp",
+   "pos": "Danh từ",
+   "vi": "vịt quay",
+   "example": {
+    "hanzi": "吃烤鸭",
+    "pinyin": "chī kǎoyā",
+    "vi": "ăn vịt quay"
+   }
+  },
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "hanViet": "địa phương",
+   "pos": "Danh từ",
+   "vi": "nơi, chỗ",
+   "example": {
+    "hanzi": "这个地方",
+    "pinyin": "zhège dìfang",
+    "vi": "nơi này"
+   }
+  },
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "hanViet": "điện ảnh",
+   "pos": "Danh từ",
+   "vi": "phim",
+   "example": {
+    "hanzi": "看电影",
+    "pinyin": "kàn diànyǐng",
+    "vi": "xem phim"
+   }
+  },
+  {
+   "hanzi": "下次",
+   "pinyin": "xià cì",
+   "hanViet": "hạ thứ",
+   "pos": "Danh từ",
+   "vi": "lần sau",
+   "example": {
+    "hanzi": "下次见",
+    "pinyin": "xià cì jiàn",
+    "vi": "lần sau gặp"
+   }
+  },
+  {
+   "hanzi": "上海",
+   "pinyin": "Shànghǎi",
+   "hanViet": "Thượng Hải",
+   "pos": "Danh từ",
+   "vi": "Thượng Hải",
+   "example": {
+    "hanzi": "去上海",
+    "pinyin": "qù Shànghǎi",
+    "vi": "đi Thượng Hải"
+   }
+  },
+  {
+   "hanzi": "还没",
+   "pinyin": "hái méi",
+   "hanViet": "hoàn một",
+   "pos": "Phó từ",
+   "vi": "vẫn chưa",
+   "example": {
+    "hanzi": "还没来",
+    "pinyin": "hái méi lái",
+    "vi": "vẫn chưa đến"
+   }
+  },
+  {
+   "hanzi": "寸",
+   "pinyin": "cùn",
+   "hanViet": "thốn",
+   "pos": "Danh từ",
+   "vi": "tấc",
+   "example": {
+    "hanzi": "一寸",
+    "pinyin": "yí cùn",
+    "vi": "một tấc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "上海 nghĩa là gì?",
+   "options": [
+    "vẫn chưa",
+    "đã từng",
+    "Thượng Hải",
+    "lần sau"
+   ],
+   "answer": 2,
+   "explain": "上海 (Shànghǎi): Thượng Hải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我没去过上海。",
+    "我没去上海过。",
+    "我不去过上海。"
+   ],
+   "answer": 0,
+   "explain": "没 + V + 过."
+  },
+  {
+   "type": "choice",
+   "prompt": "过 biểu thị gì?",
+   "options": [
+    "Kinh nghiệm đã từng",
+    "Đang làm",
+    "Sắp làm"
+   ],
+   "answer": 0,
+   "explain": "V + 过 = đã từng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "烤鸭",
+     "vịt quay"
+    ],
+    [
+     "寸",
+     "tấc"
+    ],
+    [
+     "过",
+     "đã từng"
+    ],
+    [
+     "地方",
+     "nơi"
+    ]
+   ],
+   "explain": "烤鸭 vịt quay · 寸 tấc · 过 đã từng · 地方 nơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi viết 过, viết phần nào trước?",
+   "options": [
+    "寸",
+    "辶",
+    "Cùng lúc"
+   ],
+   "answer": 0,
+   "explain": "辶 viết sau cùng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "你吃",
+   "after": "北京烤鸭吗？",
+   "options": [
+    "过",
+    "着",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Bạn từng ăn vịt quay Bắc Kinh chưa?",
+   "explain": "V + 过 + O + 吗."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "没",
+    "看",
+    "过",
+    "中国",
+    "电影"
+   ],
+   "vi": "Tôi chưa từng xem phim Trung Quốc.",
+   "explain": "没 + V + 过."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下次",
+   "answer": "xià cì",
+   "vi": "lần sau",
+   "explain": "下次 đọc là xià cì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "地方",
+   "answer": "dìfang",
+   "vi": "nơi",
+   "explain": "地方 đọc là dìfang."
+  }
+ ]
+}

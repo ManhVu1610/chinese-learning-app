@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-writing-05",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 5,
+ "title": "Bộ Khẩu 口",
+ "desc": "Viết các chữ có bộ 口 liên quan đến miệng, nói, ăn.",
+ "grammar": "口",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“口”是嘴的意思。你们说说，哪些字有“口”？",
+   "pinyin": "“Kǒu” shì zuǐ de yìsi. Nǐmen shuōshuo, nǎxiē zì yǒu “kǒu”?",
+   "vi": "\"Khẩu\" nghĩa là cái miệng. Các em thử nói, chữ nào có bộ \"khẩu\"?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“吃”和“喝”！都用嘴。",
+   "pinyin": "“Chī” hé “hē”! Dōu yòng zuǐ.",
+   "vi": "\"Ăn\" và \"uống\"! Đều dùng miệng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。还有“叫”和“唱”。",
+   "pinyin": "Hěn hǎo. Hái yǒu “jiào” hé “chàng”.",
+   "vi": "Rất tốt. Còn \"gọi\" và \"hát\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“吗”和“呢”也有“口”。",
+   "pinyin": "“Ma” hé “ne” yě yǒu “kǒu”.",
+   "vi": "\"Ma\" và \"ne\" cũng có bộ \"khẩu\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，它们是说话的时候用的。",
+   "pinyin": "Duì, tāmen shì shuō huà de shíhou yòng de.",
+   "vi": "Đúng, chúng dùng khi nói chuyện."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "原来是这样！",
+   "pinyin": "Yuánlái shì zhèyàng!",
+   "vi": "Hóa ra là vậy!"
+  }
+ ],
+ "lecture": [
+  "Bộ 口 (khẩu) = cái miệng. Chữ có 口 thường liên quan đến ăn, uống, nói, kêu.",
+  "吃 ăn, 喝 uống, 叫 gọi, 唱 hát, 吗 / 呢 / 吧 trợ từ khi nói.",
+  "口 viết 3 nét: sổ, ngang gập, ngang đóng đáy.",
+  "口 đứng bên trái thì viết nhỏ, hơi cao."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có bộ 口 bên trái",
+   "formula": "口 + phần bên phải",
+   "examples": [
+    {
+     "hanzi": "吃饭",
+     "pinyin": "chī fàn",
+     "vi": "ăn cơm"
+    },
+    {
+     "hanzi": "喝水",
+     "pinyin": "hē shuǐ",
+     "vi": "uống nước"
+    }
+   ]
+  },
+  {
+   "title": "Trợ từ cuối câu có 口",
+   "formula": "吗 / 呢 / 吧",
+   "examples": [
+    {
+     "hanzi": "你好吗？",
+     "pinyin": "Nǐ hǎo ma?",
+     "vi": "Bạn khỏe không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "口 còn là lượng từ đếm người trong nhà: 三口人."
+ ],
+ "vocab": [
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Danh từ",
+   "vi": "miệng; người (trong nhà)",
+   "example": {
+    "hanzi": "三口人",
+    "pinyin": "sān kǒu rén",
+    "vi": "ba người"
+   }
+  },
+  {
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "hanViet": "cật",
+   "pos": "Động từ",
+   "vi": "ăn",
+   "example": {
+    "hanzi": "吃饭",
+    "pinyin": "chī fàn",
+    "vi": "ăn cơm"
+   }
+  },
+  {
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "hanViet": "hát",
+   "pos": "Động từ",
+   "vi": "uống",
+   "example": {
+    "hanzi": "喝茶",
+    "pinyin": "hē chá",
+    "vi": "uống trà"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "gọi, tên là",
+   "example": {
+    "hanzi": "我叫小兰。",
+    "pinyin": "Wǒ jiào Xiǎo Lán.",
+    "vi": "Tôi tên Tiểu Lan."
+   }
+  },
+  {
+   "hanzi": "唱",
+   "pinyin": "chàng",
+   "hanViet": "xướng",
+   "pos": "Động từ",
+   "vi": "hát",
+   "example": {
+    "hanzi": "唱歌",
+    "pinyin": "chàng gē",
+    "vi": "hát"
+   }
+  },
+  {
+   "hanzi": "吗",
+   "pinyin": "ma",
+   "hanViet": "ma",
+   "pos": "Trợ từ",
+   "vi": "(trợ từ hỏi)",
+   "example": {
+    "hanzi": "好吗？",
+    "pinyin": "Hǎo ma?",
+    "vi": "Được không?"
+   }
+  },
+  {
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "hanViet": "ni",
+   "pos": "Trợ từ",
+   "vi": "còn… thì sao",
+   "example": {
+    "hanzi": "你呢？",
+    "pinyin": "Nǐ ne?",
+    "vi": "Còn bạn?"
+   }
+  },
+  {
+   "hanzi": "嘴",
+   "pinyin": "zuǐ",
+   "hanViet": "chủy",
+   "pos": "Danh từ",
+   "vi": "miệng",
+   "example": {
+    "hanzi": "张嘴",
+    "pinyin": "zhāng zuǐ",
+    "vi": "há miệng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "唱 nghĩa là gì?",
+   "options": [
+    "hát",
+    "uống",
+    "gọi",
+    "ăn"
+   ],
+   "answer": 0,
+   "explain": "唱 (chàng): hát."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có bộ 口?",
+   "options": [
+    "吃",
+    "喝",
+    "他"
+   ],
+   "answer": 2,
+   "explain": "他 có bộ 亻."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 口 thường liên quan đến gì?",
+   "options": [
+    "Miệng: ăn, uống, nói",
+    "Cây cối",
+    "Nước"
+   ],
+   "answer": 0,
+   "explain": "口 = cái miệng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "叫",
+     "gọi"
+    ],
+    [
+     "吗",
+     "(trợ từ hỏi)"
+    ],
+    [
+     "嘴",
+     "miệng"
+    ],
+    [
+     "呢",
+     "còn… thì sao"
+    ]
+   ],
+   "explain": "叫 gọi · 吗 (trợ từ hỏi) · 嘴 miệng · 呢 còn… thì sao."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 口 có mấy nét?",
+   "options": [
+    "2 nét",
+    "3 nét",
+    "4 nét"
+   ],
+   "answer": 1,
+   "explain": "Sổ, ngang gập, ngang: 3 nét."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "你",
+   "after": "什么名字？",
+   "options": [
+    "叫",
+    "收",
+    "斗"
+   ],
+   "answer": 0,
+   "vi": "Bạn tên là gì?",
+   "explain": "叫 = tên là, có bộ 口."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "喜欢",
+    "唱歌"
+   ],
+   "vi": "Tôi thích hát.",
+   "explain": "S + 喜欢 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "唱",
+   "answer": "chàng",
+   "vi": "hát",
+   "explain": "唱 đọc là chàng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "嘴",
+   "answer": "zuǐ",
+   "vi": "miệng",
+   "explain": "嘴 đọc là zuǐ."
+  }
+ ]
+}

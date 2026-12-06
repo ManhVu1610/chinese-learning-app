@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-grammar-listen-55",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 55,
+ "title": "Chỉ có một mình",
+ "desc": "Phó từ 只 và 就 để nói \"chỉ\", nhấn mạnh số lượng ít hoặc phạm vi hẹp.",
+ "grammar": "只 · 就",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，周末你家里有人吗？",
+   "pinyin": "Dàwèi, zhōumò nǐ jiā li yǒu rén ma?",
+   "vi": "Đại Vệ, cuối tuần nhà bạn có ai không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "只有我一个人。爸爸妈妈去旅游了。",
+   "pinyin": "Zhǐ yǒu wǒ yí ge rén. Bàba māma qù lǚyóu le.",
+   "vi": "Chỉ có mình mình. Bố mẹ đi du lịch rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你一个人吃什么呢？",
+   "pinyin": "Nǐ yí ge rén chī shénme ne?",
+   "vi": "Bạn ở một mình thì ăn gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "冰箱里就有两个鸡蛋，我只会做鸡蛋面。",
+   "pinyin": "Bīngxiāng li jiù yǒu liǎng ge jīdàn, wǒ zhǐ huì zuò jīdàn miàn.",
+   "vi": "Trong tủ lạnh chỉ có hai quả trứng, mình chỉ biết nấu mì trứng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那来我家吃饭吧！我妈妈做的菜特别好吃。",
+   "pinyin": "Nà lái wǒ jiā chīfàn ba! Wǒ māma zuò de cài tèbié hǎochī.",
+   "vi": "Vậy đến nhà mình ăn cơm đi! Mẹ mình nấu ngon cực."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好了！要带什么吗？",
+   "pinyin": "Tài hǎo le! Yào dài shénme ma?",
+   "vi": "Tuyệt quá! Có cần mang gì không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "什么都不用带，你只要人来就行。",
+   "pinyin": "Shénme dōu búyòng dài, nǐ zhǐyào rén lái jiù xíng.",
+   "vi": "Không cần mang gì cả, bạn chỉ cần người đến là được."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那我就带一点儿水果吧。",
+   "pinyin": "Nà wǒ jiù dài yìdiǎnr shuǐguǒ ba.",
+   "vi": "Vậy mình mang chút hoa quả thôi."
+  }
+ ],
+ "lecture": [
+  "只 + động từ: chỉ (giới hạn phạm vi): 只有, 只会, 只喝.",
+  "就 + động từ / số lượng: chỉ (khẩu ngữ, nhấn mạnh ít): 就有两个.",
+  "只 đứng trước động từ, không đứng trực tiếp trước danh từ: 只我 ✗ → 只有我.",
+  "就 còn nghĩa \"thì, liền\": 那我就带水果吧."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chỉ (phạm vi)",
+   "formula": "只 + V (+ O)",
+   "examples": [
+    {
+     "hanzi": "我只喝茶，不喝咖啡。",
+     "pinyin": "Wǒ zhǐ hē chá, bù hē kāfēi.",
+     "vi": "Tôi chỉ uống trà, không uống cà phê."
+    },
+    {
+     "hanzi": "教室里只有三个学生。",
+     "pinyin": "Jiàoshì li zhǐ yǒu sān ge xuésheng.",
+     "vi": "Trong lớp chỉ có ba học sinh."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ (nhấn mạnh ít)",
+   "formula": "就 + V / số lượng",
+   "examples": [
+    {
+     "hanzi": "我就要一个。",
+     "pinyin": "Wǒ jiù yào yí ge.",
+     "vi": "Tôi chỉ lấy một cái."
+    },
+    {
+     "hanzi": "他就会说\"你好\"。",
+     "pinyin": "Tā jiù huì shuō \"nǐ hǎo\".",
+     "vi": "Anh ấy chỉ biết nói \"xin chào\"."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "只 dùng cả văn viết lẫn khẩu ngữ; 就 với nghĩa \"chỉ\" chủ yếu trong khẩu ngữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "我只有十块钱。",
+    "pinyin": "Wǒ zhǐ yǒu shí kuài qián.",
+    "vi": "Tôi chỉ có mười tệ."
+   }
+  },
+  {
+   "hanzi": "就",
+   "pinyin": "jiù",
+   "hanViet": "tựu",
+   "pos": "Phó từ",
+   "vi": "chỉ; thì, liền",
+   "example": {
+    "hanzi": "我就要这个。",
+    "pinyin": "Wǒ jiù yào zhège.",
+    "vi": "Tôi chỉ cần cái này."
+   }
+  },
+  {
+   "hanzi": "旅游",
+   "pinyin": "lǚyóu",
+   "hanViet": "lữ du",
+   "pos": "Động từ",
+   "vi": "du lịch",
+   "example": {
+    "hanzi": "我想去旅游。",
+    "pinyin": "Wǒ xiǎng qù lǚyóu.",
+    "vi": "Tôi muốn đi du lịch."
+   }
+  },
+  {
+   "hanzi": "冰箱",
+   "pinyin": "bīngxiāng",
+   "hanViet": "băng tương",
+   "pos": "Danh từ",
+   "vi": "tủ lạnh",
+   "example": {
+    "hanzi": "冰箱里有水。",
+    "pinyin": "Bīngxiāng li yǒu shuǐ.",
+    "vi": "Trong tủ lạnh có nước."
+   }
+  },
+  {
+   "hanzi": "面",
+   "pinyin": "miàn",
+   "hanViet": "diện",
+   "pos": "Danh từ",
+   "vi": "mì",
+   "example": {
+    "hanzi": "我喜欢吃面。",
+    "pinyin": "Wǒ xǐhuan chī miàn.",
+    "vi": "Tôi thích ăn mì."
+   }
+  },
+  {
+   "hanzi": "特别",
+   "pinyin": "tèbié",
+   "hanViet": "đặc biệt",
+   "pos": "Phó từ",
+   "vi": "đặc biệt, cực kỳ",
+   "example": {
+    "hanzi": "今天特别冷。",
+    "pinyin": "Jīntiān tèbié lěng.",
+    "vi": "Hôm nay lạnh cực."
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đới",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "带上你的书。",
+    "pinyin": "Dài shang nǐ de shū.",
+    "vi": "Mang sách của bạn theo."
+   }
+  },
+  {
+   "hanzi": "不用",
+   "pinyin": "búyòng",
+   "hanViet": "bất dụng",
+   "pos": "Phó từ",
+   "vi": "không cần",
+   "example": {
+    "hanzi": "不用谢。",
+    "pinyin": "Búyòng xiè.",
+    "vi": "Không cần cảm ơn."
+   }
+  },
+  {
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "hanViet": "thủy quả",
+   "pos": "Danh từ",
+   "vi": "hoa quả",
+   "example": {
+    "hanzi": "多吃水果。",
+    "pinyin": "Duō chī shuǐguǒ.",
+    "vi": "Ăn nhiều hoa quả."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuối tuần nhà Đại Vệ có ai?",
+   "audio": "只有我一个人。爸爸妈妈去旅游了。",
+   "options": [
+    "Chỉ mình Đại Vệ",
+    "Cả nhà",
+    "Bố và Đại Vệ"
+   ],
+   "answer": 0,
+   "explain": "只有我一个人 = chỉ có mình tôi."
+  },
+  {
+   "type": "choice",
+   "prompt": "冰箱 nghĩa là gì?",
+   "options": [
+    "tủ lạnh",
+    "chỉ",
+    "du lịch",
+    "mì"
+   ],
+   "answer": 0,
+   "explain": "冰箱 (bīngxiāng): tủ lạnh."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "喝茶，不喝咖啡。",
+   "options": [
+    "只",
+    "都",
+    "也"
+   ],
+   "answer": 0,
+   "vi": "Tôi chỉ uống trà, không uống cà phê.",
+   "explain": "只 + động từ = chỉ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "教室里",
+    "只有",
+    "三个",
+    "学生"
+   ],
+   "vi": "Trong lớp chỉ có ba học sinh.",
+   "explain": "只有 + số lượng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "带",
+     "mang theo"
+    ],
+    [
+     "不用",
+     "không cần"
+    ],
+    [
+     "水果",
+     "hoa quả"
+    ],
+    [
+     "特别",
+     "đặc biệt"
+    ]
+   ],
+   "explain": "带 mang theo · 不用 không cần · 水果 hoa quả · 特别 đặc biệt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "只有我一个人在家。",
+    "只我一个人在家。",
+    "我一个人只在家有。"
+   ],
+   "answer": 0,
+   "explain": "只 đứng trước động từ (有), không đứng thẳng trước danh từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "冰箱",
+   "answer": "bīngxiāng",
+   "vi": "tủ lạnh",
+   "explain": "冰箱 đọc là bīngxiāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那来我家吃饭吧！我妈妈做的菜特别好吃。",
+   "pinyin": "Nà lái wǒ jiā chīfàn ba! Wǒ māma zuò de cài tèbié hǎochī.",
+   "vi": "Vậy đến nhà mình ăn cơm đi! Mẹ mình nấu ngon cực."
+  }
+ ]
+}

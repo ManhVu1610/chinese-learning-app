@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-speaking-23",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 23,
+ "title": "Mời bạn đến nhà",
+ "desc": "Mời khách vào nhà, mời ngồi, mời uống nước.",
+ "grammar": "请 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你来了！请进！",
+   "pinyin": "Xiǎo Lán, nǐ lái le! Qǐng jìn!",
+   "vi": "Tiểu Lan, bạn đến rồi! Mời vào!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你好！这是给你的水果。",
+   "pinyin": "Nǐ hǎo! Zhè shì gěi nǐ de shuǐguǒ.",
+   "vi": "Chào bạn! Đây là hoa quả tặng bạn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你太客气了！请坐。",
+   "pinyin": "Nǐ tài kèqi le! Qǐng zuò.",
+   "vi": "Bạn khách sáo quá! Mời ngồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你喝茶还是喝水？",
+   "pinyin": "Nǐ hē chá háishi hē shuǐ?",
+   "vi": "Bạn uống trà hay nước?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "喝水吧，谢谢。",
+   "pinyin": "Hē shuǐ ba, xièxie.",
+   "vi": "Nước nhé, cảm ơn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "请喝水。我妈妈在做饭，一会儿一起吃！",
+   "pinyin": "Qǐng hē shuǐ. Wǒ māma zài zuò fàn, yíhuìr yìqǐ chī!",
+   "vi": "Mời uống nước. Mẹ mình đang nấu cơm, lát nữa cùng ăn nhé!"
+  }
+ ],
+ "lecture": [
+  "Lời mời quen thuộc: 请进 (mời vào), 请坐 (mời ngồi), 请喝水 (mời uống nước).",
+  "Khi nhận quà: 你太客气了！ (bạn khách sáo quá).",
+  "Hỏi khách chọn: A 还是 B？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mời",
+   "formula": "请 + V (+ O)",
+   "examples": [
+    {
+     "hanzi": "请进！",
+     "pinyin": "Qǐng jìn!",
+     "vi": "Mời vào!"
+    },
+    {
+     "hanzi": "请喝茶。",
+     "pinyin": "Qǐng hē chá.",
+     "vi": "Mời uống trà."
+    }
+   ]
+  },
+  {
+   "title": "Mời chọn",
+   "formula": "你 + V + A + 还是 + B？",
+   "examples": [
+    {
+     "hanzi": "你喝咖啡还是喝茶？",
+     "pinyin": "Nǐ hē kāfēi háishi hē chá?",
+     "vi": "Bạn uống cà phê hay trà?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khách nhận lời mời nên đáp 谢谢 hoặc 好，谢谢."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "pos": "Động từ",
+   "vi": "mời",
+   "example": {
+    "hanzi": "请坐。",
+    "pinyin": "Qǐng zuò.",
+    "vi": "Mời ngồi."
+   }
+  },
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "hanViet": "tiến",
+   "pos": "Động từ",
+   "vi": "vào",
+   "example": {
+    "hanzi": "请进！",
+    "pinyin": "Qǐng jìn!",
+    "vi": "Mời vào!"
+   }
+  },
+  {
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "pos": "Động từ",
+   "vi": "ngồi",
+   "example": {
+    "hanzi": "请坐这儿。",
+    "pinyin": "Qǐng zuò zhèr.",
+    "vi": "Mời ngồi đây."
+   }
+  },
+  {
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "hanViet": "thủy quả",
+   "pos": "Danh từ",
+   "vi": "hoa quả",
+   "example": {
+    "hanzi": "我买了水果。",
+    "pinyin": "Wǒ mǎi le shuǐguǒ.",
+    "vi": "Tôi đã mua hoa quả."
+   }
+  },
+  {
+   "hanzi": "客气",
+   "pinyin": "kèqi",
+   "hanViet": "khách khí",
+   "pos": "Tính từ",
+   "vi": "khách sáo",
+   "example": {
+    "hanzi": "别客气。",
+    "pinyin": "Bié kèqi.",
+    "vi": "Đừng khách sáo."
+   }
+  },
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "hanViet": "hoàn thị",
+   "pos": "Liên từ",
+   "vi": "hay là",
+   "example": {
+    "hanzi": "你去还是我去？",
+    "pinyin": "Nǐ qù háishi wǒ qù?",
+    "vi": "Bạn đi hay tôi đi?"
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu cơm",
+   "example": {
+    "hanzi": "我会做饭。",
+    "pinyin": "Wǒ huì zuò fàn.",
+    "vi": "Tôi biết nấu cơm."
+   }
+  },
+  {
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "hanViet": "nhất hội nhi",
+   "pos": "Danh từ",
+   "vi": "lát nữa",
+   "example": {
+    "hanzi": "一会儿见。",
+    "pinyin": "Yíhuìr jiàn.",
+    "vi": "Lát nữa gặp."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan muốn uống gì?",
+   "audio": "喝水吧，谢谢。",
+   "options": [
+    "Trà",
+    "Nước",
+    "Cà phê"
+   ],
+   "answer": 1,
+   "explain": "喝水 = uống nước."
+  },
+  {
+   "type": "choice",
+   "prompt": "还是 nghĩa là gì?",
+   "options": [
+    "nấu cơm",
+    "hoa quả",
+    "khách sáo",
+    "hay là"
+   ],
+   "answer": 3,
+   "explain": "还是 (háishi): hay là."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Khách đến nhà, đang đứng ở cửa. Bạn nói gì?",
+   "options": [
+    "请进！",
+    "请走！",
+    "请回！"
+   ],
+   "answer": 0,
+   "explain": "请进 = mời vào."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khách mang quà đến. Bạn đáp lại thế nào?",
+   "options": [
+    "你太客气了！",
+    "没关系！",
+    "对不起！"
+   ],
+   "answer": 0,
+   "explain": "你太客气了 = bạn khách sáo quá."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "水果",
+     "hoa quả"
+    ],
+    [
+     "坐",
+     "ngồi"
+    ],
+    [
+     "一会儿",
+     "lát nữa"
+    ],
+    [
+     "客气",
+     "khách sáo"
+    ]
+   ],
+   "explain": "水果 hoa quả · 坐 ngồi · 一会儿 lát nữa · 客气 khách sáo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "喝茶",
+    "还是",
+    "喝水"
+   ],
+   "vi": "Bạn uống trà hay nước?",
+   "explain": "A + 还是 + B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "做饭",
+   "answer": "zuò fàn",
+   "vi": "nấu cơm",
+   "explain": "做饭 đọc là zuò fàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你来了！请进！",
+   "pinyin": "Xiǎo Lán, nǐ lái le! Qǐng jìn!",
+   "vi": "Tiểu Lan, bạn đến rồi! Mời vào!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好！这是给你的水果。",
+   "pinyin": "Nǐ hǎo! Zhè shì gěi nǐ de shuǐguǒ.",
+   "vi": "Chào bạn! Đây là hoa quả tặng bạn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请喝水。我妈妈在做饭，一会儿一起吃！",
+   "pinyin": "Qǐng hē shuǐ. Wǒ māma zài zuò fàn, yíhuìr yìqǐ chī!",
+   "vi": "Mời uống nước. Mẹ mình đang nấu cơm, lát nữa cùng ăn nhé!"
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "id": "hsk1-grammar-listen-47",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 47,
+ "title": "Xin lỗi",
+ "desc": "Xin lỗi và đáp lại lời xin lỗi.",
+ "grammar": "对不起 / 没关系",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "对不起，我来晚了。",
+   "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+   "vi": "Xin lỗi, mình đến muộn."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "没关系，我也刚到。",
+   "pinyin": "Méi guānxi, wǒ yě gāng dào.",
+   "vi": "Không sao, mình cũng vừa tới."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "路上车太多了。",
+   "pinyin": "Lù shang chē tài duō le.",
+   "vi": "Trên đường xe nhiều quá."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "没事儿。我们进去吧。",
+   "pinyin": "Méi shìr. Wǒmen jìnqu ba.",
+   "vi": "Không sao đâu. Mình vào thôi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "哎呀，对不起，我的水……",
+   "pinyin": "Āiyā, duìbuqǐ, wǒ de shuǐ...",
+   "vi": "Ôi, xin lỗi, nước của mình…"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "没关系，不是你的错。",
+   "pinyin": "Méi guānxi, bú shì nǐ de cuò.",
+   "vi": "Không sao, không phải lỗi của bạn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "真不好意思。",
+   "pinyin": "Zhēn bù hǎoyìsi.",
+   "vi": "Thật ngại quá."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "别这么说，我们是朋友嘛。",
+   "pinyin": "Bié zhème shuō, wǒmen shì péngyou ma.",
+   "vi": "Đừng nói thế, mình là bạn mà."
+  }
+ ],
+ "lecture": [
+  "对不起 = xin lỗi, dùng khi mình có lỗi.",
+  "Đáp lại: 没关系 (không sao), 没事儿 (không có gì, thân mật).",
+  "不好意思 = ngại quá, nhẹ hơn 对不起, cũng dùng khi làm phiền ai.",
+  "对不起 + lý do: 对不起，我来晚了。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin lỗi kèm lý do",
+   "formula": "对不起，+ việc mình làm",
+   "examples": [
+    {
+     "hanzi": "对不起，我来晚了。",
+     "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+     "vi": "Xin lỗi, tôi đến muộn."
+    }
+   ]
+  },
+  {
+   "title": "Đáp lời xin lỗi",
+   "formula": "没关系 / 没事儿",
+   "examples": [
+    {
+     "hanzi": "没关系，我也刚到。",
+     "pinyin": "Méi guānxi, wǒ yě gāng dào.",
+     "vi": "Không sao, tôi cũng vừa đến."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không dùng 不客气 để đáp 对不起; 不客气 đáp 谢谢.",
+  "不好意思 còn dùng để mở lời nhờ vả: 不好意思，请问……"
+ ],
+ "vocab": [
+  {
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "hanViet": "đối bất khởi",
+   "pos": "Cụm từ",
+   "vi": "xin lỗi",
+   "example": {
+    "hanzi": "对不起，我错了。",
+    "pinyin": "Duìbuqǐ, wǒ cuò le.",
+    "vi": "Xin lỗi, tôi sai rồi."
+   }
+  },
+  {
+   "hanzi": "没关系",
+   "pinyin": "méi guānxi",
+   "hanViet": "một quan hệ",
+   "pos": "Cụm từ",
+   "vi": "không sao",
+   "example": {
+    "hanzi": "没关系，你不用担心。",
+    "pinyin": "Méi guānxi, nǐ búyòng dānxīn.",
+    "vi": "Không sao, bạn không cần lo."
+   }
+  },
+  {
+   "hanzi": "刚",
+   "pinyin": "gāng",
+   "hanViet": "cương",
+   "pos": "Phó từ",
+   "vi": "vừa mới",
+   "example": {
+    "hanzi": "我刚到家。",
+    "pinyin": "Wǒ gāng dào jiā.",
+    "vi": "Tôi vừa về đến nhà."
+   }
+  },
+  {
+   "hanzi": "路",
+   "pinyin": "lù",
+   "hanViet": "lộ",
+   "pos": "Danh từ",
+   "vi": "đường",
+   "example": {
+    "hanzi": "路上人很多。",
+    "pinyin": "Lù shang rén hěn duō.",
+    "vi": "Trên đường đông người."
+   }
+  },
+  {
+   "hanzi": "车",
+   "pinyin": "chē",
+   "hanViet": "xa",
+   "pos": "Danh từ",
+   "vi": "xe",
+   "example": {
+    "hanzi": "我的车在外面。",
+    "pinyin": "Wǒ de chē zài wàimiàn.",
+    "vi": "Xe tôi ở bên ngoài."
+   }
+  },
+  {
+   "hanzi": "多",
+   "pinyin": "duō",
+   "hanViet": "đa",
+   "pos": "Tính từ",
+   "vi": "nhiều",
+   "example": {
+    "hanzi": "这儿人很多。",
+    "pinyin": "Zhèr rén hěn duō.",
+    "vi": "Ở đây đông người."
+   }
+  },
+  {
+   "hanzi": "错",
+   "pinyin": "cuò",
+   "hanViet": "thác",
+   "pos": "Danh từ",
+   "vi": "lỗi; sai",
+   "example": {
+    "hanzi": "这是我的错。",
+    "pinyin": "Zhè shì wǒ de cuò.",
+    "vi": "Đây là lỗi của tôi."
+   }
+  },
+  {
+   "hanzi": "不好意思",
+   "pinyin": "bù hǎoyìsi",
+   "hanViet": "bất hảo ý tư",
+   "pos": "Cụm từ",
+   "vi": "ngại quá, xin lỗi",
+   "example": {
+    "hanzi": "不好意思，我先走了。",
+    "pinyin": "Bù hǎoyìsi, wǒ xiān zǒu le.",
+    "vi": "Ngại quá, tôi về trước."
+   }
+  },
+  {
+   "hanzi": "别",
+   "pinyin": "bié",
+   "hanViet": "biệt",
+   "pos": "Phó từ",
+   "vi": "đừng",
+   "example": {
+    "hanzi": "别走！",
+    "pinyin": "Bié zǒu!",
+    "vi": "Đừng đi!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa đáp thế nào?",
+   "audio": "没关系，我也刚到。",
+   "options": [
+    "Không sao, mình cũng vừa tới",
+    "Bạn đến muộn quá",
+    "Mình đợi lâu rồi"
+   ],
+   "answer": 0,
+   "explain": "没关系 = không sao; 刚到 = vừa tới."
+  },
+  {
+   "type": "choice",
+   "prompt": "别 nghĩa là gì?",
+   "options": [
+    "đừng",
+    "ngại quá",
+    "lỗi",
+    "vừa mới"
+   ],
+   "answer": 0,
+   "explain": "别 (bié): đừng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "A: 对不起！B:",
+   "after": "。",
+   "options": [
+    "没关系",
+    "不客气",
+    "谢谢"
+   ],
+   "answer": 0,
+   "vi": "A: Xin lỗi! B: Không sao.",
+   "explain": "Đáp 对不起 bằng 没关系."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "对不起",
+    "我",
+    "来",
+    "晚了"
+   ],
+   "vi": "Xin lỗi, tôi đến muộn.",
+   "explain": "对不起 + việc mình làm."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "不好意思",
+     "ngại quá"
+    ],
+    [
+     "对不起",
+     "xin lỗi"
+    ],
+    [
+     "没关系",
+     "không sao"
+    ],
+    [
+     "路",
+     "đường"
+    ]
+   ],
+   "explain": "不好意思 ngại quá · 对不起 xin lỗi · 没关系 không sao · 路 đường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn nói 谢谢, người kia nên đáp gì?",
+   "options": [
+    "没关系。",
+    "不客气。",
+    "对不起。"
+   ],
+   "answer": 1,
+   "explain": "不客气 đáp lời cảm ơn; 没关系 đáp lời xin lỗi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "对不起",
+   "answer": "duìbuqǐ",
+   "vi": "xin lỗi",
+   "explain": "对不起 đọc là duìbuqǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哎呀，对不起，我的水……",
+   "pinyin": "Āiyā, duìbuqǐ, wǒ de shuǐ...",
+   "vi": "Ôi, xin lỗi, nước của mình…"
+  }
+ ]
+}

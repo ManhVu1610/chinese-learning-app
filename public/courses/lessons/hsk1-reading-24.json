@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-24",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 24,
+ "title": "Mùa đông ở Bắc Kinh",
+ "desc": "Đọc đoạn tả thời tiết và sinh hoạt mùa đông.",
+ "grammar": "很冷",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "北京的冬天很冷，常常零下十度。",
+   "pinyin": "Běijīng de dōngtiān hěn lěng, chángcháng língxià shí dù.",
+   "vi": "Mùa đông Bắc Kinh rất lạnh, thường âm mười độ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "外面很冷，可是房间里很暖和。",
+   "pinyin": "Wàimiàn hěn lěng, kěshì fángjiān lǐ hěn nuǎnhuo.",
+   "vi": "Bên ngoài rất lạnh, nhưng trong phòng rất ấm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "出门的时候，我要穿很多衣服。",
+   "pinyin": "Chū mén de shíhou, wǒ yào chuān hěn duō yīfu.",
+   "vi": "Lúc ra ngoài, tôi phải mặc rất nhiều áo."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "十二月的时候，下了第一场雪。",
+   "pinyin": "Shí'èr yuè de shíhou, xià le dì-yī chǎng xuě.",
+   "vi": "Vào tháng 12, có trận tuyết đầu tiên."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这是我第一次看到雪，太漂亮了！",
+   "pinyin": "Zhè shì wǒ dì-yī cì kàn dào xuě, tài piàoliang le!",
+   "vi": "Đây là lần đầu tôi thấy tuyết, đẹp quá!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "冬天我最喜欢吃火锅。",
+   "pinyin": "Dōngtiān wǒ zuì xǐhuan chī huǒguō.",
+   "vi": "Mùa đông tôi thích ăn lẩu nhất."
+  }
+ ],
+ "lecture": [
+  "Đọc nhiệt độ: 零下十度 = âm mười độ; 二十度 = hai mươi độ.",
+  "……的时候 = vào lúc, khi: 出门的时候, 十二月的时候.",
+  "下雪 = tuyết rơi; 一场雪 = một trận tuyết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhiệt độ",
+   "formula": "(零下) + số + 度",
+   "examples": [
+    {
+     "hanzi": "今天二十五度。",
+     "pinyin": "Jīntiān èrshíwǔ dù.",
+     "vi": "Hôm nay hai mươi lăm độ."
+    }
+   ]
+  },
+  {
+   "title": "So sánh hai nơi",
+   "formula": "A 很 + Adj，可是 B 很 + Adj",
+   "examples": [
+    {
+     "hanzi": "外面很热，可是里面很凉快。",
+     "pinyin": "Wàimiàn hěn rè, kěshì lǐmiàn hěn liángkuai.",
+     "vi": "Ngoài trời nóng, nhưng bên trong mát."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "第一次 + V = lần đầu tiên làm gì."
+ ],
+ "vocab": [
+  {
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "hanViet": "đông thiên",
+   "pos": "Danh từ",
+   "vi": "mùa đông",
+   "example": {
+    "hanzi": "冬天很冷。",
+    "pinyin": "Dōngtiān hěn lěng.",
+    "vi": "Mùa đông rất lạnh."
+   }
+  },
+  {
+   "hanzi": "零下",
+   "pinyin": "língxià",
+   "hanViet": "linh hạ",
+   "pos": "Danh từ",
+   "vi": "dưới không độ",
+   "example": {
+    "hanzi": "零下五度",
+    "pinyin": "língxià wǔ dù",
+    "vi": "âm năm độ"
+   }
+  },
+  {
+   "hanzi": "度",
+   "pinyin": "dù",
+   "hanViet": "độ",
+   "pos": "Lượng từ",
+   "vi": "độ",
+   "example": {
+    "hanzi": "三十度",
+    "pinyin": "sānshí dù",
+    "vi": "ba mươi độ"
+   }
+  },
+  {
+   "hanzi": "外面",
+   "pinyin": "wàimiàn",
+   "hanViet": "ngoại diện",
+   "pos": "Danh từ",
+   "vi": "bên ngoài",
+   "example": {
+    "hanzi": "外面下雨了。",
+    "pinyin": "Wàimiàn xià yǔ le.",
+    "vi": "Bên ngoài mưa rồi."
+   }
+  },
+  {
+   "hanzi": "暖和",
+   "pinyin": "nuǎnhuo",
+   "hanViet": "noãn hòa",
+   "pos": "Tính từ",
+   "vi": "ấm áp",
+   "example": {
+    "hanzi": "很暖和",
+    "pinyin": "hěn nuǎnhuo",
+    "vi": "rất ấm"
+   }
+  },
+  {
+   "hanzi": "雪",
+   "pinyin": "xuě",
+   "hanViet": "tuyết",
+   "pos": "Danh từ",
+   "vi": "tuyết",
+   "example": {
+    "hanzi": "下雪了",
+    "pinyin": "xià xuě le",
+    "vi": "tuyết rơi rồi"
+   }
+  },
+  {
+   "hanzi": "第一次",
+   "pinyin": "dì-yī cì",
+   "hanViet": "đệ nhất thứ",
+   "pos": "Cụm từ",
+   "vi": "lần đầu tiên",
+   "example": {
+    "hanzi": "第一次来",
+    "pinyin": "dì-yī cì lái",
+    "vi": "lần đầu đến"
+   }
+  },
+  {
+   "hanzi": "火锅",
+   "pinyin": "huǒguō",
+   "hanViet": "hỏa oa",
+   "pos": "Danh từ",
+   "vi": "lẩu",
+   "example": {
+    "hanzi": "吃火锅",
+    "pinyin": "chī huǒguō",
+    "vi": "ăn lẩu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: mùa đông Bắc Kinh thường bao nhiêu độ?",
+   "audio": "北京的冬天很冷，常常零下十度。",
+   "options": [
+    "10 độ",
+    "Âm 10 độ",
+    "Âm 1 độ"
+   ],
+   "answer": 1,
+   "explain": "零下十度 = âm mười độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "外面 nghĩa là gì?",
+   "options": [
+    "dưới không độ",
+    "mùa đông",
+    "bên ngoài",
+    "lẩu"
+   ],
+   "answer": 2,
+   "explain": "外面 (wàimiàn): bên ngoài."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, trong phòng thế nào?",
+   "options": [
+    "Rất lạnh",
+    "Rất ấm",
+    "Rất ẩm"
+   ],
+   "answer": 1,
+   "explain": "房间里很暖和."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mùa đông David thích ăn gì nhất?",
+   "options": [
+    "Lẩu",
+    "Sủi cảo",
+    "Kem"
+   ],
+   "answer": 0,
+   "explain": "最喜欢吃火锅."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "暖和",
+     "ấm áp"
+    ],
+    [
+     "零下",
+     "dưới không độ"
+    ],
+    [
+     "冬天",
+     "mùa đông"
+    ],
+    [
+     "度",
+     "độ"
+    ]
+   ],
+   "explain": "暖和 ấm áp · 零下 dưới không độ · 冬天 mùa đông · 度 độ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这是",
+    "我",
+    "第一次",
+    "看到",
+    "雪"
+   ],
+   "vi": "Đây là lần đầu tôi thấy tuyết.",
+   "explain": "第一次 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "外面",
+   "answer": "wàimiàn",
+   "vi": "bên ngoài",
+   "explain": "外面 đọc là wàimiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "北京的冬天很冷，常常零下十度。",
+   "pinyin": "Běijīng de dōngtiān hěn lěng, chángcháng língxià shí dù.",
+   "vi": "Mùa đông Bắc Kinh rất lạnh, thường âm mười độ."
+  }
+ ]
+}

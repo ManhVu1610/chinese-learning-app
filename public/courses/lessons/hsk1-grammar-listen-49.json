@@ -1,0 +1,334 @@
+{
+ "id": "hsk1-grammar-listen-49",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 49,
+ "title": "Hỏi số điện thoại",
+ "desc": "Hỏi, đọc và ghi số điện thoại, số phòng.",
+ "grammar": "đọc số",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你的手机号码是多少？",
+   "pinyin": "Xiǎo Lán, nǐ de shǒujī hàomǎ shì duōshao?",
+   "vi": "Tiểu Lan, số di động của bạn là bao nhiêu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "一三九，八七六五，四三二一。",
+   "pinyin": "Yāo sān jiǔ, bā qī liù wǔ, sì sān èr yāo.",
+   "vi": "139 8765 4321."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，请再说一遍。",
+   "pinyin": "Duìbuqǐ, qǐng zài shuō yí biàn.",
+   "vi": "Xin lỗi, bạn nói lại lần nữa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "一三九，八七六五，四三二一。你写一下。",
+   "pinyin": "Yāo sān jiǔ, bā qī liù wǔ, sì sān èr yāo. Nǐ xiě yíxià.",
+   "vi": "139 8765 4321. Bạn ghi lại đi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好了。你住在几号房间？",
+   "pinyin": "Hǎo le. Nǐ zhù zài jǐ hào fángjiān?",
+   "vi": "Xong rồi. Bạn ở phòng số mấy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "三零七号。",
+   "pinyin": "Sān líng qī hào.",
+   "vi": "Phòng 307."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "晚上我给你打电话。",
+   "pinyin": "Wǎnshang wǒ gěi nǐ dǎ diànhuà.",
+   "vi": "Tối mình gọi cho bạn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，我等你的电话。",
+   "pinyin": "Hǎo, wǒ děng nǐ de diànhuà.",
+   "vi": "Ừ, mình chờ điện thoại của bạn."
+  }
+ ],
+ "lecture": [
+  "Số điện thoại, số phòng đọc từng chữ số một: 307 → 三零七.",
+  "Trong số điện thoại, số 1 thường đọc là yāo để khỏi nhầm với 七 (qī).",
+  "Số 0 đọc là 零 (líng).",
+  "Hỏi số: ……号码是多少？ Hỏi phòng: 几号房间？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi số",
+   "formula": "N + 号码 + 是多少？",
+   "examples": [
+    {
+     "hanzi": "你的电话号码是多少？",
+     "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+     "vi": "Số điện thoại của bạn là bao nhiêu?"
+    }
+   ]
+  },
+  {
+   "title": "Đọc từng chữ số",
+   "formula": "一 (yāo) · 零 (líng)",
+   "examples": [
+    {
+     "hanzi": "一一零",
+     "pinyin": "yāo yāo líng",
+     "vi": "110"
+    },
+    {
+     "hanzi": "二零五号房间",
+     "pinyin": "èr líng wǔ hào fángjiān",
+     "vi": "phòng 205"
+    }
+   ]
+  },
+  {
+   "title": "Gọi điện cho ai",
+   "formula": "S + 给 + người + 打电话",
+   "examples": [
+    {
+     "hanzi": "我给你打电话。",
+     "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+     "vi": "Tôi gọi điện cho bạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hỏi số điện thoại dùng 多少, không dùng 几.",
+  "再说一遍 = nói lại một lần nữa; rất hữu ích khi chưa nghe rõ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "号码",
+   "pinyin": "hàomǎ",
+   "hanViet": "hiệu mã",
+   "pos": "Danh từ",
+   "vi": "số (điện thoại…)",
+   "example": {
+    "hanzi": "这是我的号码。",
+    "pinyin": "Zhè shì wǒ de hàomǎ.",
+    "vi": "Đây là số của tôi."
+   }
+  },
+  {
+   "hanzi": "零",
+   "pinyin": "líng",
+   "hanViet": "linh",
+   "pos": "Số từ",
+   "vi": "số không",
+   "example": {
+    "hanzi": "二零二六年",
+    "pinyin": "èr líng èr liù nián",
+    "vi": "năm 2026"
+   }
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "hanViet": "tái",
+   "pos": "Phó từ",
+   "vi": "lại, nữa",
+   "example": {
+    "hanzi": "请再来。",
+    "pinyin": "Qǐng zài lái.",
+    "vi": "Mời lại đến nữa."
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lần (từ đầu đến cuối)",
+   "example": {
+    "hanzi": "再读一遍。",
+    "pinyin": "Zài dú yí biàn.",
+    "vi": "Đọc lại một lần."
+   }
+  },
+  {
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "hanViet": "tả",
+   "pos": "Động từ",
+   "vi": "viết",
+   "example": {
+    "hanzi": "我会写汉字。",
+    "pinyin": "Wǒ huì xiě Hànzì.",
+    "vi": "Tôi biết viết chữ Hán."
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "số; ngày",
+   "example": {
+    "hanzi": "你住几号？",
+    "pinyin": "Nǐ zhù jǐ hào?",
+    "vi": "Bạn ở số mấy?"
+   }
+  },
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "hanViet": "phòng gian",
+   "pos": "Danh từ",
+   "vi": "phòng",
+   "example": {
+    "hanzi": "我的房间很小。",
+    "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+    "vi": "Phòng tôi rất nhỏ."
+   }
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Giới từ",
+   "vi": "cho, với (ai)",
+   "example": {
+    "hanzi": "我给他写信。",
+    "pinyin": "Wǒ gěi tā xiě xìn.",
+    "vi": "Tôi viết thư cho anh ấy."
+   }
+  },
+  {
+   "hanzi": "八",
+   "pinyin": "bā",
+   "hanViet": "bát",
+   "pos": "Số từ",
+   "vi": "tám",
+   "example": {
+    "hanzi": "八个人",
+    "pinyin": "bā ge rén",
+    "vi": "tám người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan ở phòng số mấy?",
+   "audio": "三零七号。",
+   "options": [
+    "370",
+    "307",
+    "317"
+   ],
+   "answer": 1,
+   "explain": "三零七 = 307, đọc từng chữ số."
+  },
+  {
+   "type": "choice",
+   "prompt": "零 nghĩa là gì?",
+   "options": [
+    "viết",
+    "số",
+    "số không",
+    "lại"
+   ],
+   "answer": 2,
+   "explain": "零 (líng): số không."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你的电话号码是",
+   "after": "？",
+   "options": [
+    "多少",
+    "几",
+    "什么时候"
+   ],
+   "answer": 0,
+   "vi": "Số điện thoại của bạn là bao nhiêu?",
+   "explain": "Hỏi số dùng 多少."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "给",
+    "你",
+    "打电话"
+   ],
+   "vi": "Tôi gọi điện cho bạn.",
+   "explain": "S + 给 + người + 打电话."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "给",
+     "cho"
+    ],
+    [
+     "号码",
+     "số (điện thoại…)"
+    ],
+    [
+     "零",
+     "số không"
+    ],
+    [
+     "八",
+     "tám"
+    ]
+   ],
+   "explain": "给 cho · 号码 số (điện thoại…) · 零 số không · 八 tám."
+  },
+  {
+   "type": "choice",
+   "prompt": "Số 110 trong điện thoại thường đọc thế nào?",
+   "options": [
+    "yī yī líng",
+    "yāo yāo líng",
+    "yìbǎi yīshí"
+   ],
+   "answer": 1,
+   "explain": "Đọc từng chữ số, 1 đọc là yāo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "号码",
+   "answer": "hàomǎ",
+   "vi": "số (điện thoại…)",
+   "explain": "号码 đọc là hàomǎ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一三九，八七六五，四三二一。你写一下。",
+   "pinyin": "Yāo sān jiǔ, bā qī liù wǔ, sì sān èr yāo. Nǐ xiě yíxià.",
+   "vi": "139 8765 4321. Bạn ghi lại đi."
+  }
+ ]
+}

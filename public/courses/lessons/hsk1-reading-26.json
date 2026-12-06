@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-26",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 26,
+ "title": "Kế hoạch ngày mai",
+ "desc": "Đọc đoạn ghi chép kế hoạch một ngày.",
+ "grammar": "明天 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "明天是星期六，我不上课。",
+   "pinyin": "Míngtiān shì xīngqīliù, wǒ bú shàng kè.",
+   "vi": "Mai là thứ Bảy, mình không đi học."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "上午九点，我要去银行换钱。",
+   "pinyin": "Shàngwǔ jiǔ diǎn, wǒ yào qù yínháng huàn qián.",
+   "vi": "Chín giờ sáng, mình phải đi ngân hàng đổi tiền."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "十一点和王明一起去书店买书。",
+   "pinyin": "Shíyī diǎn hé Wáng Míng yìqǐ qù shūdiàn mǎi shū.",
+   "vi": "Mười một giờ cùng Vương Minh đi hiệu sách mua sách."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "下午我想在家休息，给妈妈打电话。",
+   "pinyin": "Xiàwǔ wǒ xiǎng zài jiā xiūxi, gěi māma dǎ diànhuà.",
+   "vi": "Buổi chiều mình muốn ở nhà nghỉ, gọi điện cho mẹ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "晚上七点，我们班的同学一起吃饭。",
+   "pinyin": "Wǎnshang qī diǎn, wǒmen bān de tóngxué yìqǐ chī fàn.",
+   "vi": "Bảy giờ tối, các bạn lớp mình cùng đi ăn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "明天会很忙，可是很有意思！",
+   "pinyin": "Míngtiān huì hěn máng, kěshì hěn yǒu yìsi!",
+   "vi": "Mai sẽ rất bận nhưng rất vui!"
+  }
+ ],
+ "lecture": [
+  "Bài khóa nói về tương lai, không dùng 了; dùng 要 (phải, sẽ), 想 (muốn), 会 (sẽ).",
+  "Mỗi câu bắt đầu bằng thời gian, giúp đọc nhanh tìm thông tin.",
+  "去 + nơi + V = đi đâu làm gì."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Việc sẽ làm",
+   "formula": "thời gian + S + 要 / 想 + V",
+   "examples": [
+    {
+     "hanzi": "明天我要去医院。",
+     "pinyin": "Míngtiān wǒ yào qù yīyuàn.",
+     "vi": "Mai tôi phải đi bệnh viện."
+    }
+   ]
+  },
+  {
+   "title": "Dự đoán",
+   "formula": "会 + Adj / V",
+   "examples": [
+    {
+     "hanzi": "明天会下雨。",
+     "pinyin": "Míngtiān huì xià yǔ.",
+     "vi": "Mai sẽ mưa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "要 + V vừa có nghĩa \"muốn\" vừa có nghĩa \"phải, sẽ\" tùy ngữ cảnh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "换钱",
+   "pinyin": "huàn qián",
+   "hanViet": "hoán tiền",
+   "pos": "Động từ",
+   "vi": "đổi tiền",
+   "example": {
+    "hanzi": "去银行换钱",
+    "pinyin": "qù yínháng huàn qián",
+    "vi": "đi ngân hàng đổi tiền"
+   }
+  },
+  {
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "hanViet": "thư điếm",
+   "pos": "Danh từ",
+   "vi": "hiệu sách",
+   "example": {
+    "hanzi": "去书店",
+    "pinyin": "qù shūdiàn",
+    "vi": "đi hiệu sách"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "在家休息",
+    "pinyin": "zài jiā xiūxi",
+    "vi": "nghỉ ở nhà"
+   }
+  },
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Danh từ",
+   "vi": "lớp",
+   "example": {
+    "hanzi": "我们班",
+    "pinyin": "wǒmen bān",
+    "vi": "lớp chúng tôi"
+   }
+  },
+  {
+   "hanzi": "会",
+   "pinyin": "huì",
+   "hanViet": "hội",
+   "pos": "Động từ năng nguyện",
+   "vi": "sẽ",
+   "example": {
+    "hanzi": "会很忙",
+    "pinyin": "huì hěn máng",
+    "vi": "sẽ rất bận"
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "很忙",
+    "pinyin": "hěn máng",
+    "vi": "rất bận"
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "hanViet": "hữu ý tư",
+   "pos": "Tính từ",
+   "vi": "thú vị, vui",
+   "example": {
+    "hanzi": "很有意思",
+    "pinyin": "hěn yǒu yìsi",
+    "vi": "rất thú vị"
+   }
+  },
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "去银行",
+    "pinyin": "qù yínháng",
+    "vi": "đi ngân hàng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: mười một giờ Tiểu Lan làm gì?",
+   "audio": "十一点和王明一起去书店买书。",
+   "options": [
+    "Đổi tiền",
+    "Mua sách",
+    "Ăn cơm"
+   ],
+   "answer": 1,
+   "explain": "去书店买书 = đi hiệu sách mua sách."
+  },
+  {
+   "type": "choice",
+   "prompt": "忙 nghĩa là gì?",
+   "options": [
+    "thú vị",
+    "đổi tiền",
+    "bận",
+    "sẽ"
+   ],
+   "answer": 2,
+   "explain": "忙 (máng): bận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, buổi chiều Tiểu Lan định làm gì?",
+   "options": [
+    "Ở nhà nghỉ, gọi cho mẹ",
+    "Đi ngân hàng",
+    "Đi xem phim"
+   ],
+   "answer": 0,
+   "explain": "下午我想在家休息，给妈妈打电话."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bữa tối với lớp lúc mấy giờ?",
+   "options": [
+    "6 giờ",
+    "7 giờ",
+    "9 giờ"
+   ],
+   "answer": 1,
+   "explain": "晚上七点."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "书店",
+     "hiệu sách"
+    ],
+    [
+     "银行",
+     "ngân hàng"
+    ],
+    [
+     "换钱",
+     "đổi tiền"
+    ],
+    [
+     "休息",
+     "nghỉ ngơi"
+    ]
+   ],
+   "explain": "书店 hiệu sách · 银行 ngân hàng · 换钱 đổi tiền · 休息 nghỉ ngơi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "我",
+    "要",
+    "去",
+    "医院"
+   ],
+   "vi": "Mai tôi phải đi bệnh viện.",
+   "explain": "Thời gian + S + 要 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "有意思",
+   "answer": "yǒu yìsi",
+   "vi": "thú vị",
+   "explain": "有意思 đọc là yǒu yìsi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下午我想在家休息，给妈妈打电话。",
+   "pinyin": "Xiàwǔ wǒ xiǎng zài jiā xiūxi, gěi māma dǎ diànhuà.",
+   "vi": "Buổi chiều mình muốn ở nhà nghỉ, gọi điện cho mẹ."
+  }
+ ]
+}

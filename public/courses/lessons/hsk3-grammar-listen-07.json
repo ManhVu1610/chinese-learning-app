@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-07",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 7,
+ "title": "Bổ ngữ khả năng",
+ "desc": "Bổ ngữ khả năng V + 得/不 + bổ ngữ: có thể hay không thể đạt kết quả.",
+ "grammar": "V + 得 / 不 + 补语",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，黑板上的字你看得见吗？",
+   "pinyin": "Wáng Míng, hēibǎn shang de zì nǐ kàn de jiàn ma?",
+   "vi": "Vương Minh, chữ trên bảng cậu nhìn thấy được không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "太小了，我看不见。我的眼镜忘在家里了。",
+   "pinyin": "Tài xiǎo le, wǒ kàn bu jiàn. Wǒ de yǎnjìng wàng zài jiā li le.",
+   "vi": "Nhỏ quá, mình không nhìn thấy. Mình để quên kính ở nhà rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那你坐到前面来吧。老师说的话你听得懂吗？",
+   "pinyin": "Nà nǐ zuò dào qiánmian lai ba. Lǎoshī shuō de huà nǐ tīng de dǒng ma?",
+   "vi": "Vậy cậu ngồi lên trước đi. Lời thầy nói cậu nghe hiểu được không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "听得懂，可是今天的作业太多了，我一个晚上做不完。",
+   "pinyin": "Tīng de dǒng, kěshì jīntiān de zuòyè tài duō le, wǒ yí ge wǎnshang zuò bu wán.",
+   "vi": "Hiểu được, nhưng bài tập hôm nay nhiều quá, mình một tối làm không xong."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我帮你吧。这个箱子你拿得动吗？",
+   "pinyin": "Wǒ bāng nǐ ba. Zhège xiāngzi nǐ ná de dòng ma?",
+   "vi": "Mình giúp cậu. Cái hộp này cậu xách nổi không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "太重了，拿不动。我们一起拿吧。",
+   "pinyin": "Tài zhòng le, ná bu dòng. Wǒmen yìqǐ ná ba.",
+   "vi": "Nặng quá, xách không nổi. Mình cùng xách nhé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好。放学以前回得来吗？",
+   "pinyin": "Hǎo. Fàngxué yǐqián huí de lái ma?",
+   "vi": "Được. Trước giờ tan học về kịp không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "回得来，很近。",
+   "pinyin": "Huí de lái, hěn jìn.",
+   "vi": "Về kịp, gần lắm."
+  }
+ ],
+ "lecture": [
+  "Khẳng định: V + 得 + bổ ngữ (看得见, 听得懂, 拿得动).",
+  "Phủ định: V + 不 + bổ ngữ (看不见, 做不完, 拿不动).",
+  "Câu hỏi: V得……吗？ hoặc V得……V不……？ (看得见看不见？).",
+  "动 làm bổ ngữ: có đủ sức làm chuyển động (拿不动, 走不动)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có thể",
+   "formula": "S + V + 得 + 补语",
+   "examples": [
+    {
+     "hanzi": "我听得懂。",
+     "pinyin": "Wǒ tīng de dǒng.",
+     "vi": "Tôi nghe hiểu được."
+    },
+    {
+     "hanzi": "这个箱子我拿得动。",
+     "pinyin": "Zhège xiāngzi wǒ ná de dòng.",
+     "vi": "Cái hộp này tôi xách nổi."
+    }
+   ]
+  },
+  {
+   "title": "Không thể",
+   "formula": "S + V + 不 + 补语",
+   "examples": [
+    {
+     "hanzi": "字太小，我看不见。",
+     "pinyin": "Zì tài xiǎo, wǒ kàn bu jiàn.",
+     "vi": "Chữ nhỏ quá, tôi không nhìn thấy."
+    },
+    {
+     "hanzi": "作业太多，我做不完。",
+     "pinyin": "Zuòyè tài duō, wǒ zuò bu wán.",
+     "vi": "Bài tập nhiều quá, tôi làm không xong."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "没看见 (không thấy — thực tế) khác 看不见 (không thể thấy — khả năng)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "黑板",
+   "pinyin": "hēibǎn",
+   "hanViet": "hắc bản",
+   "pos": "Danh từ",
+   "vi": "bảng đen",
+   "example": {
+    "hanzi": "看黑板",
+    "pinyin": "kàn hēibǎn",
+    "vi": "nhìn bảng"
+   }
+  },
+  {
+   "hanzi": "眼镜",
+   "pinyin": "yǎnjìng",
+   "hanViet": "nhãn kính",
+   "pos": "Danh từ",
+   "vi": "kính mắt",
+   "example": {
+    "hanzi": "戴眼镜",
+    "pinyin": "dài yǎnjìng",
+    "vi": "đeo kính"
+   }
+  },
+  {
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "hanViet": "vong",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "忘在家里",
+    "pinyin": "wàng zài jiā li",
+    "vi": "để quên ở nhà"
+   }
+  },
+  {
+   "hanzi": "前面",
+   "pinyin": "qiánmian",
+   "hanViet": "tiền diện",
+   "pos": "Danh từ",
+   "vi": "phía trước",
+   "example": {
+    "hanzi": "坐前面",
+    "pinyin": "zuò qiánmian",
+    "vi": "ngồi phía trước"
+   }
+  },
+  {
+   "hanzi": "箱子",
+   "pinyin": "xiāngzi",
+   "hanViet": "tương tử",
+   "pos": "Danh từ",
+   "vi": "cái hộp, va li",
+   "example": {
+    "hanzi": "一个箱子",
+    "pinyin": "yí ge xiāngzi",
+    "vi": "một cái hộp"
+   }
+  },
+  {
+   "hanzi": "重",
+   "pinyin": "zhòng",
+   "hanViet": "trọng",
+   "pos": "Tính từ",
+   "vi": "nặng",
+   "example": {
+    "hanzi": "很重",
+    "pinyin": "hěn zhòng",
+    "vi": "rất nặng"
+   }
+  },
+  {
+   "hanzi": "动",
+   "pinyin": "dòng",
+   "hanViet": "động",
+   "pos": "Động từ",
+   "vi": "động, chuyển động",
+   "example": {
+    "hanzi": "拿不动",
+    "pinyin": "ná bu dòng",
+    "vi": "xách không nổi"
+   }
+  },
+  {
+   "hanzi": "放学",
+   "pinyin": "fàngxué",
+   "hanViet": "phóng học",
+   "pos": "Động từ",
+   "vi": "tan học",
+   "example": {
+    "hanzi": "放学以后",
+    "pinyin": "fàngxué yǐhòu",
+    "vi": "sau khi tan học"
+   }
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "hanViet": "cận",
+   "pos": "Tính từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "很近",
+    "pinyin": "hěn jìn",
+    "vi": "rất gần"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Vương Minh không nhìn thấy chữ?",
+   "audio": "太小了，我看不见。我的眼镜忘在家里了。",
+   "options": [
+    "Quên kính ở nhà",
+    "Ngồi quá xa",
+    "Bảng bẩn"
+   ],
+   "answer": 0,
+   "explain": "眼镜忘在家里了."
+  },
+  {
+   "type": "choice",
+   "prompt": "黑板 nghĩa là gì?",
+   "options": [
+    "động",
+    "cái hộp",
+    "bảng đen",
+    "phía trước"
+   ],
+   "answer": 2,
+   "explain": "黑板 (hēibǎn): bảng đen."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "作业太多了，我一个晚上做",
+   "after": "完。",
+   "options": [
+    "不",
+    "得",
+    "没"
+   ],
+   "answer": 0,
+   "vi": "Bài tập nhiều quá, một tối tôi làm không xong.",
+   "explain": "V不完."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "箱子",
+    "我",
+    "拿",
+    "不",
+    "动"
+   ],
+   "vi": "Cái hộp này tôi xách không nổi.",
+   "explain": "V不动."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "箱子",
+     "cái hộp"
+    ],
+    [
+     "近",
+     "gần"
+    ],
+    [
+     "黑板",
+     "bảng đen"
+    ],
+    [
+     "忘",
+     "quên"
+    ]
+   ],
+   "explain": "箱子 cái hộp · 近 gần · 黑板 bảng đen · 忘 quên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào nghĩa là \"tôi nghe hiểu được\"?",
+   "options": [
+    "我听得懂。",
+    "我听懂得。",
+    "我得听懂。"
+   ],
+   "answer": 0,
+   "explain": "V + 得 + 补语."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "眼镜",
+   "answer": "yǎnjìng",
+   "vi": "kính mắt",
+   "explain": "眼镜 đọc là yǎnjìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "听得懂，可是今天的作业太多了，我一个晚上做不完。",
+   "pinyin": "Tīng de dǒng, kěshì jīntiān de zuòyè tài duō le, wǒ yí ge wǎnshang zuò bu wán.",
+   "vi": "Hiểu được, nhưng bài tập hôm nay nhiều quá, mình một tối làm không xong."
+  }
+ ]
+}

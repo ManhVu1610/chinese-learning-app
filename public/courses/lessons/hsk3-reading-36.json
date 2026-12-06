@@ -1,0 +1,308 @@
+{
+ "id": "hsk3-reading-36",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 36,
+ "title": "Đọc thời gian biểu",
+ "desc": "Đọc thời gian biểu của một trại hè: lịch hoạt động trong ngày, ghi chú và thay đổi.",
+ "grammar": "时间表",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "sj": {
+   "name": "时间表",
+   "hanViet": "Thời gian biểu",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sj",
+   "hanzi": "夏令营每日时间表",
+   "pinyin": "Xiàlìngyíng měi rì shíjiānbiǎo",
+   "vi": "Thời gian biểu hằng ngày của trại hè"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "六点半　起床、洗漱",
+   "pinyin": "Liù diǎn bàn　qǐ chuáng, xǐshù",
+   "vi": "6:30 Thức dậy, vệ sinh cá nhân"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "七点到七点半　早饭；七点半到八点　晨练（下雨在体育馆）",
+   "pinyin": "Qī diǎn dào qī diǎn bàn　zǎofàn; qī diǎn bàn dào bā diǎn　chénliàn (xià yǔ zài tǐyùguǎn)",
+   "vi": "7:00–7:30 Ăn sáng; 7:30–8:00 Tập thể dục sáng (trời mưa tập ở nhà thi đấu)"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "八点半到十一点半　汉语课（中间休息二十分钟）",
+   "pinyin": "Bā diǎn bàn dào shíyī diǎn bàn　Hànyǔ kè (zhōngjiān xiūxi èrshí fēnzhōng)",
+   "vi": "8:30–11:30 Học tiếng Trung (giữa giờ nghỉ 20 phút)"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "十二点　午饭；十二点半到两点　午休",
+   "pinyin": "Shí'èr diǎn　wǔfàn; shí'èr diǎn bàn dào liǎng diǎn　wǔxiū",
+   "vi": "12:00 Ăn trưa; 12:30–14:00 Nghỉ trưa"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "两点半到四点半　文化活动（星期一书法、星期三剪纸、星期五包饺子）",
+   "pinyin": "Liǎng diǎn bàn dào sì diǎn bàn　wénhuà huódòng (xīngqīyī shūfǎ, xīngqīsān jiǎnzhǐ, xīngqīwǔ bāo jiǎozi)",
+   "vi": "14:30–16:30 Hoạt động văn hóa (thứ hai thư pháp, thứ tư cắt giấy, thứ sáu gói sủi cảo)"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "六点　晚饭；七点到八点半　自由活动",
+   "pinyin": "Liù diǎn　wǎnfàn; qī diǎn dào bā diǎn bàn　zìyóu huódòng",
+   "vi": "18:00 Ăn tối; 19:00–20:30 Tự do"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "十点　熄灯。注意：星期六全天去长城，早上六点出发。",
+   "pinyin": "Shí diǎn　xī dēng. Zhùyì: xīngqīliù quántiān qù Chángchéng, zǎoshang liù diǎn chūfā.",
+   "vi": "22:00 Tắt đèn. Lưu ý: thứ bảy cả ngày đi Trường Thành, xuất phát lúc 6 giờ sáng."
+  }
+ ],
+ "lecture": [
+  "Thời gian biểu: đọc theo cột giờ – hoạt động; chú ý ghi chú trong ngoặc ( ).",
+  "……到…… = từ … đến …; tính thời lượng: 8:30–11:30 = ba tiếng.",
+  "Ngoại lệ thường nằm ở phần 注意 hoặc trong ngoặc: 下雨在体育馆, 星期六…….",
+  "Câu hỏi hay hỏi: hoạt động lúc mấy giờ, thứ mấy làm gì, ngày nào đặc biệt."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khoảng thời gian",
+   "formula": "giờ + 到 + giờ + hoạt động",
+   "examples": [
+    {
+     "hanzi": "九点到十点开会。",
+     "pinyin": "Jiǔ diǎn dào shí diǎn kāi huì.",
+     "vi": "Chín đến mười giờ họp."
+    },
+    {
+     "hanzi": "商店从早上八点开到晚上十点。",
+     "pinyin": "Shāngdiàn cóng zǎoshang bā diǎn kāi dào wǎnshang shí diǎn.",
+     "vi": "Cửa hàng mở từ tám giờ sáng đến mười giờ tối."
+    }
+   ]
+  },
+  {
+   "title": "Trường hợp đặc biệt",
+   "formula": "(如果)下雨 + 在 + nơi khác",
+   "examples": [
+    {
+     "hanzi": "下雨的话，活动改在室内。",
+     "pinyin": "Xià yǔ dehuà, huódòng gǎi zài shìnèi.",
+     "vi": "Nếu mưa, hoạt động chuyển vào trong nhà."
+    },
+    {
+     "hanzi": "周末全天开放。",
+     "pinyin": "Zhōumò quántiān kāifàng.",
+     "vi": "Cuối tuần mở cửa cả ngày."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "熄灯 = tắt đèn (giờ đi ngủ ở ký túc xá, trại); 全天 = cả ngày."
+ ],
+ "vocab": [
+  {
+   "hanzi": "夏令营",
+   "pinyin": "xiàlìngyíng",
+   "hanViet": "hạ lệnh doanh",
+   "pos": "Danh từ",
+   "vi": "trại hè",
+   "example": {
+    "hanzi": "参加夏令营",
+    "pinyin": "cānjiā xiàlìngyíng",
+    "vi": "tham gia trại hè"
+   }
+  },
+  {
+   "hanzi": "时间表",
+   "pinyin": "shíjiānbiǎo",
+   "hanViet": "thời gian biểu",
+   "pos": "Danh từ",
+   "vi": "thời gian biểu",
+   "example": {
+    "hanzi": "看时间表",
+    "pinyin": "kàn shíjiānbiǎo",
+    "vi": "xem thời gian biểu"
+   }
+  },
+  {
+   "hanzi": "体育馆",
+   "pinyin": "tǐyùguǎn",
+   "hanViet": "thể dục quán",
+   "pos": "Danh từ",
+   "vi": "nhà thi đấu",
+   "example": {
+    "hanzi": "在体育馆",
+    "pinyin": "zài tǐyùguǎn",
+    "vi": "ở nhà thi đấu"
+   }
+  },
+  {
+   "hanzi": "午休",
+   "pinyin": "wǔxiū",
+   "hanViet": "ngọ hưu",
+   "pos": "Động từ",
+   "vi": "nghỉ trưa",
+   "example": {
+    "hanzi": "午休时间",
+    "pinyin": "wǔxiū shíjiān",
+    "vi": "giờ nghỉ trưa"
+   }
+  },
+  {
+   "hanzi": "书法",
+   "pinyin": "shūfǎ",
+   "hanViet": "thư pháp",
+   "pos": "Danh từ",
+   "vi": "thư pháp",
+   "example": {
+    "hanzi": "学书法",
+    "pinyin": "xué shūfǎ",
+    "vi": "học thư pháp"
+   }
+  },
+  {
+   "hanzi": "剪纸",
+   "pinyin": "jiǎnzhǐ",
+   "hanViet": "tiễn chỉ",
+   "pos": "Danh từ",
+   "vi": "cắt giấy",
+   "example": {
+    "hanzi": "学剪纸",
+    "pinyin": "xué jiǎnzhǐ",
+    "vi": "học cắt giấy"
+   }
+  },
+  {
+   "hanzi": "熄灯",
+   "pinyin": "xī dēng",
+   "hanViet": "tức đăng",
+   "pos": "Động từ",
+   "vi": "tắt đèn",
+   "example": {
+    "hanzi": "十点熄灯",
+    "pinyin": "shí diǎn xī dēng",
+    "vi": "mười giờ tắt đèn"
+   }
+  },
+  {
+   "hanzi": "全天",
+   "pinyin": "quántiān",
+   "hanViet": "toàn thiên",
+   "pos": "Danh từ",
+   "vi": "cả ngày",
+   "example": {
+    "hanzi": "全天开放",
+    "pinyin": "quántiān kāifàng",
+    "vi": "mở cửa cả ngày"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "时间表 nghĩa là gì?",
+   "options": [
+    "thư pháp",
+    "cắt giấy",
+    "thời gian biểu",
+    "tắt đèn"
+   ],
+   "answer": 2,
+   "explain": "时间表 (shíjiānbiǎo): thời gian biểu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lớp tiếng Trung kéo dài bao lâu (tính cả nghỉ)?",
+   "options": [
+    "Ba tiếng",
+    "Hai tiếng",
+    "Bốn tiếng"
+   ],
+   "answer": 0,
+   "explain": "8:30–11:30."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thứ tư buổi chiều có hoạt động gì?",
+   "options": [
+    "Cắt giấy",
+    "Thư pháp",
+    "Gói sủi cảo"
+   ],
+   "answer": 0,
+   "explain": "星期三剪纸."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "全天",
+     "cả ngày"
+    ],
+    [
+     "夏令营",
+     "trại hè"
+    ],
+    [
+     "时间表",
+     "thời gian biểu"
+    ],
+    [
+     "熄灯",
+     "tắt đèn"
+    ]
+   ],
+   "explain": "全天 cả ngày · 夏令营 trại hè · 时间表 thời gian biểu · 熄灯 tắt đèn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "九点",
+   "after": "十点开会。",
+   "options": [
+    "到",
+    "从",
+    "在"
+   ],
+   "answer": 0,
+   "vi": "Chín đến mười giờ họp.",
+   "explain": "giờ + 到 + giờ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "周末",
+    "全天",
+    "开放"
+   ],
+   "vi": "Cuối tuần mở cửa cả ngày.",
+   "explain": "全天 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "熄灯",
+   "answer": "xī dēng",
+   "vi": "tắt đèn",
+   "explain": "熄灯 đọc là xī dēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "两点半到四点半　文化活动（星期一书法、星期三剪纸、星期五包饺子）",
+   "pinyin": "Liǎng diǎn bàn dào sì diǎn bàn　wénhuà huódòng (xīngqīyī shūfǎ, xīngqīsān jiǎnzhǐ, xīngqīwǔ bāo jiǎozi)",
+   "vi": "14:30–16:30 Hoạt động văn hóa (thứ hai thư pháp, thứ tư cắt giấy, thứ sáu gói sủi cảo)"
+  }
+ ]
+}

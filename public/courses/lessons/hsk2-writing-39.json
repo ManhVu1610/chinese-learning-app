@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-39",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 39,
+ "title": "Viết nhật ký",
+ "desc": "Viết nhật ký một ngày: ngày tháng, thời tiết, việc đã làm theo thứ tự, cảm nghĩ.",
+ "grammar": "日记",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你写过日记吗？中文日记第一行写日期和天气。",
+   "pinyin": "Dàwèi, nǐ xiě guo rìjì ma? Zhōngwén rìjì dì yī háng xiě rìqī hé tiānqì.",
+   "vi": "David, em viết nhật ký bao giờ chưa? Nhật ký tiếng Trung dòng đầu ghi ngày tháng và thời tiết."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "十二月五日，星期六，晴。",
+   "pinyin": "Shí'èr yuè wǔ rì, xīngqīliù, qíng.",
+   "vi": "Ngày 5 tháng 12, thứ bảy, nắng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。然后按时间写今天做了什么。",
+   "pinyin": "Hěn hǎo. Ránhòu àn shíjiān xiě jīntiān zuò le shénme.",
+   "vi": "Rất tốt. Sau đó viết theo thời gian hôm nay làm gì."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天早上我先去跑步，然后和朋友一起吃了早饭。下午我去书店买了两本书。",
+   "pinyin": "Jīntiān zǎoshang wǒ xiān qù pǎobù, ránhòu hé péngyou yìqǐ chī le zǎofàn. Xiàwǔ wǒ qù shūdiàn mǎi le liǎng běn shū.",
+   "vi": "Sáng nay em đi chạy bộ trước, sau đó ăn sáng với bạn. Chiều em đến hiệu sách mua hai quyển sách."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后写写你的感受。",
+   "pinyin": "Zuìhòu xiěxie nǐ de gǎnshòu.",
+   "vi": "Cuối cùng viết cảm nghĩ của em."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天过得很充实，我很高兴。",
+   "pinyin": "Jīntiān guò de hěn chōngshí, wǒ hěn gāoxìng.",
+   "vi": "Hôm nay trôi qua rất trọn vẹn, em rất vui."
+  }
+ ],
+ "lecture": [
+  "Dòng đầu: 月 + 日 + 星期 + thời tiết (晴, 阴, 雨, 雪).",
+  "Thân bài: kể theo thời gian 早上 → 中午 → 下午 → 晚上; dùng 先……然后……最后.",
+  "Việc đã làm dùng V了; kết bài nêu cảm nghĩ (高兴, 累, 有意思).",
+  "Nhật ký viết ngôi thứ nhất 我, câu ngắn, đúng thứ tự."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình tự",
+   "formula": "先 + V1，然后 + V2，最后 + V3",
+   "examples": [
+    {
+     "hanzi": "我先跑步，然后吃早饭。",
+     "pinyin": "Wǒ xiān pǎobù, ránhòu chī zǎofàn.",
+     "vi": "Tôi chạy bộ trước, sau đó ăn sáng."
+    }
+   ]
+  },
+  {
+   "title": "Cảm nghĩ",
+   "formula": "今天过得 + Adj",
+   "examples": [
+    {
+     "hanzi": "今天过得很开心。",
+     "pinyin": "Jīntiān guò de hěn kāixīn.",
+     "vi": "Hôm nay trôi qua rất vui."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đầu đoạn văn tiếng Trung lùi vào hai ô."
+ ],
+ "vocab": [
+  {
+   "hanzi": "日记",
+   "pinyin": "rìjì",
+   "hanViet": "nhật ký",
+   "pos": "Danh từ",
+   "vi": "nhật ký",
+   "example": {
+    "hanzi": "写日记",
+    "pinyin": "xiě rìjì",
+    "vi": "viết nhật ký"
+   }
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Tính từ",
+   "vi": "nắng",
+   "example": {
+    "hanzi": "天气晴",
+    "pinyin": "tiānqì qíng",
+    "vi": "trời nắng"
+   }
+  },
+  {
+   "hanzi": "按",
+   "pinyin": "àn",
+   "hanViet": "án",
+   "pos": "Giới từ",
+   "vi": "theo",
+   "example": {
+    "hanzi": "按时间",
+    "pinyin": "àn shíjiān",
+    "vi": "theo thời gian"
+   }
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "hanViet": "tiên",
+   "pos": "Phó từ",
+   "vi": "trước",
+   "example": {
+    "hanzi": "先走",
+    "pinyin": "xiān zǒu",
+    "vi": "đi trước"
+   }
+  },
+  {
+   "hanzi": "然后",
+   "pinyin": "ránhòu",
+   "hanViet": "nhiên hậu",
+   "pos": "Liên từ",
+   "vi": "sau đó",
+   "example": {
+    "hanzi": "然后呢",
+    "pinyin": "ránhòu ne",
+    "vi": "sau đó thì sao"
+   }
+  },
+  {
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "hanViet": "thư điếm",
+   "pos": "Danh từ",
+   "vi": "hiệu sách",
+   "example": {
+    "hanzi": "去书店",
+    "pinyin": "qù shūdiàn",
+    "vi": "đến hiệu sách"
+   }
+  },
+  {
+   "hanzi": "感受",
+   "pinyin": "gǎnshòu",
+   "hanViet": "cảm thụ",
+   "pos": "Danh từ",
+   "vi": "cảm nhận",
+   "example": {
+    "hanzi": "我的感受",
+    "pinyin": "wǒ de gǎnshòu",
+    "vi": "cảm nhận của tôi"
+   }
+  },
+  {
+   "hanzi": "充实",
+   "pinyin": "chōngshí",
+   "hanViet": "sung thực",
+   "pos": "Tính từ",
+   "vi": "trọn vẹn, đầy đủ",
+   "example": {
+    "hanzi": "很充实",
+    "pinyin": "hěn chōngshí",
+    "vi": "rất trọn vẹn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "感受 nghĩa là gì?",
+   "options": [
+    "trước",
+    "theo",
+    "cảm nhận",
+    "hiệu sách"
+   ],
+   "answer": 2,
+   "explain": "感受 (gǎnshòu): cảm nhận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dòng đầu nhật ký ghi gì?",
+   "options": [
+    "Ngày tháng và thời tiết",
+    "Tên người đọc",
+    "Lời chúc"
+   ],
+   "answer": 0,
+   "explain": "日期 + 天气."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thân bài nhật ký sắp xếp thế nào?",
+   "options": [
+    "Theo thời gian",
+    "Theo bảng chữ cái",
+    "Ngẫu nhiên"
+   ],
+   "answer": 0,
+   "explain": "早上 → 下午 → 晚上."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "先",
+     "trước"
+    ],
+    [
+     "日记",
+     "nhật ký"
+    ],
+    [
+     "书店",
+     "hiệu sách"
+    ],
+    [
+     "晴",
+     "nắng"
+    ]
+   ],
+   "explain": "先 trước · 日记 nhật ký · 书店 hiệu sách · 晴 nắng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đầu đoạn văn lùi vào mấy ô?",
+   "options": [
+    "Hai ô",
+    "Một ô",
+    "Không lùi"
+   ],
+   "answer": 0,
+   "explain": "Lùi hai ô."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我先去跑步，",
+   "after": "和朋友吃早饭。",
+   "options": [
+    "然后",
+    "所以",
+    "但是"
+   ],
+   "answer": 0,
+   "vi": "Tôi chạy bộ trước, sau đó ăn sáng với bạn.",
+   "explain": "先……然后……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "过",
+    "得",
+    "很",
+    "开心"
+   ],
+   "vi": "Hôm nay trôi qua rất vui.",
+   "explain": "过得 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "感受",
+   "answer": "gǎnshòu",
+   "vi": "cảm nhận",
+   "explain": "感受 đọc là gǎnshòu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "充实",
+   "answer": "chōngshí",
+   "vi": "trọn vẹn",
+   "explain": "充实 đọc là chōngshí."
+  }
+ ]
+}

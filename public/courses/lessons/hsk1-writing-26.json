@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-writing-26",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 26,
+ "title": "Bộ Lực 力",
+ "desc": "Viết các chữ có bộ 力 về sức lực, giúp đỡ và phân biệt 力 với 刀.",
+ "grammar": "力",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“力”是力气。“田”加“力”是什么字？",
+   "pinyin": "“Lì” shì lìqi. “Tián” jiā “lì” shì shénme zì?",
+   "vi": "\"Lực\" là sức lực. \"Điền\" thêm \"lực\" là chữ gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是“男”！男人在田里用力工作。",
+   "pinyin": "Shì “nán”! Nánrén zài tián lǐ yònglì gōngzuò.",
+   "vi": "Là \"nam\"! Đàn ông dùng sức làm việc ngoài ruộng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“动物”的“动”、“帮助”的“助”也有“力”。",
+   "pinyin": "Duì. “Dòngwù” de “dòng”, “bāngzhù” de “zhù” yě yǒu “lì”.",
+   "vi": "Đúng. \"Động\" trong động vật, \"trợ\" trong giúp đỡ cũng có \"lực\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“加”是“力”加“口”。",
+   "pinyin": "“Jiā” shì “lì” jiā “kǒu”.",
+   "vi": "\"Gia\" là \"lực\" thêm \"khẩu\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。考试要努力，加油！",
+   "pinyin": "Hěn hǎo. Kǎoshì yào nǔlì, jiāyóu!",
+   "vi": "Rất tốt. Thi phải cố gắng, cố lên!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢老师的帮助，我会努力的！",
+   "pinyin": "Xièxie lǎoshī de bāngzhù, wǒ huì nǔlì de!",
+   "vi": "Cảm ơn cô đã giúp đỡ, em sẽ cố gắng!"
+  }
+ ],
+ "lecture": [
+  "Bộ 力 (lực) = sức mạnh, viết 2 nét: ngang gập móc, phẩy.",
+  "力 khác 刀: nét phẩy của 力 xuyên qua nét ngang, của 刀 thì không.",
+  "男 = 田 + 力 (sức lực trên ruộng); 加 = 力 + 口; 动 = 云 + 力; 助 = 且 + 力.",
+  "Chữ có 力 thường liên quan đến sức lực, cố gắng, hoạt động."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ghép nghĩa",
+   "formula": "田 + 力 = 男",
+   "examples": [
+    {
+     "hanzi": "男生",
+     "pinyin": "nánshēng",
+     "vi": "nam sinh"
+    }
+   ]
+  },
+  {
+   "title": "Lực bên phải",
+   "formula": "phần trái + 力",
+   "examples": [
+    {
+     "hanzi": "帮助",
+     "pinyin": "bāngzhù",
+     "vi": "giúp đỡ"
+    },
+    {
+     "hanzi": "动物",
+     "pinyin": "dòngwù",
+     "vi": "động vật"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "加油 nghĩa đen là \"đổ thêm dầu\", dùng để cổ vũ: cố lên!"
+ ],
+ "vocab": [
+  {
+   "hanzi": "男生",
+   "pinyin": "nánshēng",
+   "hanViet": "nam sinh",
+   "pos": "Danh từ",
+   "vi": "học sinh nam",
+   "example": {
+    "hanzi": "三个男生",
+    "pinyin": "sān ge nánshēng",
+    "vi": "ba bạn nam"
+   }
+  },
+  {
+   "hanzi": "加油",
+   "pinyin": "jiāyóu",
+   "hanViet": "gia du",
+   "pos": "Động từ",
+   "vi": "cố lên",
+   "example": {
+    "hanzi": "加油！",
+    "pinyin": "jiāyóu!",
+    "vi": "cố lên!"
+   }
+  },
+  {
+   "hanzi": "办公室",
+   "pinyin": "bàngōngshì",
+   "hanViet": "biện công thất",
+   "pos": "Danh từ",
+   "vi": "văn phòng",
+   "example": {
+    "hanzi": "在办公室",
+    "pinyin": "zài bàngōngshì",
+    "vi": "ở văn phòng"
+   }
+  },
+  {
+   "hanzi": "帮助",
+   "pinyin": "bāngzhù",
+   "hanViet": "bang trợ",
+   "pos": "Động từ",
+   "vi": "giúp đỡ",
+   "example": {
+    "hanzi": "帮助朋友",
+    "pinyin": "bāngzhù péngyou",
+    "vi": "giúp bạn bè"
+   }
+  },
+  {
+   "hanzi": "动物",
+   "pinyin": "dòngwù",
+   "hanViet": "động vật",
+   "pos": "Danh từ",
+   "vi": "động vật",
+   "example": {
+    "hanzi": "喜欢动物",
+    "pinyin": "xǐhuan dòngwù",
+    "vi": "thích động vật"
+   }
+  },
+  {
+   "hanzi": "努力",
+   "pinyin": "nǔlì",
+   "hanViet": "nỗ lực",
+   "pos": "Tính từ",
+   "vi": "cố gắng",
+   "example": {
+    "hanzi": "很努力",
+    "pinyin": "hěn nǔlì",
+    "vi": "rất cố gắng"
+   }
+  },
+  {
+   "hanzi": "力气",
+   "pinyin": "lìqi",
+   "hanViet": "lực khí",
+   "pos": "Danh từ",
+   "vi": "sức lực",
+   "example": {
+    "hanzi": "有力气",
+    "pinyin": "yǒu lìqi",
+    "vi": "có sức"
+   }
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "hanViet": "vận động",
+   "pos": "Động từ",
+   "vi": "tập thể dục",
+   "example": {
+    "hanzi": "去运动",
+    "pinyin": "qù yùndòng",
+    "vi": "đi tập thể dục"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "努力 nghĩa là gì?",
+   "options": [
+    "sức lực",
+    "học sinh nam",
+    "cố gắng",
+    "động vật"
+   ],
+   "answer": 2,
+   "explain": "努力 (nǔlì): cố gắng."
+  },
+  {
+   "type": "choice",
+   "prompt": "田 + 力 ghép thành chữ gì?",
+   "options": [
+    "男",
+    "加",
+    "动"
+   ],
+   "answer": 0,
+   "explain": "男 = 田 + 力."
+  },
+  {
+   "type": "choice",
+   "prompt": "力 khác 刀 thế nào?",
+   "options": [
+    "Nét phẩy của 力 xuyên qua nét ngang",
+    "力 có thêm một chấm",
+    "力 viết 3 nét"
+   ],
+   "answer": 0,
+   "explain": "Cả hai đều 2 nét; chỉ khác chỗ nét phẩy."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "加油",
+     "cố lên"
+    ],
+    [
+     "运动",
+     "tập thể dục"
+    ],
+    [
+     "男生",
+     "học sinh nam"
+    ],
+    [
+     "办公室",
+     "văn phòng"
+    ]
+   ],
+   "explain": "加油 cố lên · 运动 tập thể dục · 男生 học sinh nam · 办公室 văn phòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 力 bên phải?",
+   "options": [
+    "动",
+    "到",
+    "别"
+   ],
+   "answer": 0,
+   "explain": "动 = 云 + 力; 到 và 别 có 刂."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "考试要努",
+   "after": "。",
+   "options": [
+    "力",
+    "历",
+    "办"
+   ],
+   "answer": 0,
+   "vi": "Thi phải cố gắng.",
+   "explain": "努力 = cố gắng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "谢谢",
+    "你的",
+    "帮助"
+   ],
+   "vi": "Cảm ơn sự giúp đỡ của bạn.",
+   "explain": "谢谢你的帮助。"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "运动",
+   "answer": "yùndòng",
+   "vi": "tập thể dục",
+   "explain": "运动 đọc là yùndòng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "力气",
+   "answer": "lìqi",
+   "vi": "sức lực",
+   "explain": "力气 đọc là lìqi."
+  }
+ ]
+}

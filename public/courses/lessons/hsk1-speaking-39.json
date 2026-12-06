@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-39",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 39,
+ "title": "Hỏi ý kiến",
+ "desc": "Hỏi và nói ý kiến, cảm nhận của mình.",
+ "grammar": "觉得……怎么样",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你觉得这件衣服怎么样？",
+   "pinyin": "Xiǎo Lán, nǐ juéde zhè jiàn yīfu zěnmeyàng?",
+   "vi": "Tiểu Lan, bạn thấy chiếc áo này thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我觉得颜色很好看。",
+   "pinyin": "Wǒ juéde yánsè hěn hǎokàn.",
+   "vi": "Mình thấy màu rất đẹp."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "大不大？",
+   "pinyin": "Dà bu dà?",
+   "vi": "Có rộng không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我觉得有点儿大，你试试小的吧。",
+   "pinyin": "Wǒ juéde yǒudiǎnr dà, nǐ shìshi xiǎo de ba.",
+   "vi": "Mình thấy hơi rộng, bạn thử cỡ nhỏ đi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这件呢？",
+   "pinyin": "Zhè jiàn ne?",
+   "vi": "Cái này thì sao?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "很好！我觉得你穿红色很好看。",
+   "pinyin": "Hěn hǎo! Wǒ juéde nǐ chuān hóngsè hěn hǎokàn.",
+   "vi": "Tốt lắm! Mình thấy bạn mặc màu đỏ rất hợp."
+  }
+ ],
+ "lecture": [
+  "Hỏi ý kiến: 你觉得 + N + 怎么样？",
+  "Nói ý kiến: 我觉得 + nhận xét.",
+  "Gợi ý nhẹ: ……吧: 你试试小的吧."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi ý kiến",
+   "formula": "你觉得 + N + 怎么样？",
+   "examples": [
+    {
+     "hanzi": "你觉得这个电影怎么样？",
+     "pinyin": "Nǐ juéde zhège diànyǐng zěnmeyàng?",
+     "vi": "Bạn thấy bộ phim này thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Nói ý kiến",
+   "formula": "我觉得 + nhận xét",
+   "examples": [
+    {
+     "hanzi": "我觉得很有意思。",
+     "pinyin": "Wǒ juéde hěn yǒu yìsi.",
+     "vi": "Tôi thấy rất thú vị."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "试试 = thử xem; lặp động từ làm câu nhẹ nhàng hơn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "觉得",
+   "pinyin": "juéde",
+   "hanViet": "giác đắc",
+   "pos": "Động từ",
+   "vi": "cảm thấy",
+   "example": {
+    "hanzi": "我觉得很好。",
+    "pinyin": "Wǒ juéde hěn hǎo.",
+    "vi": "Tôi thấy rất tốt."
+   }
+  },
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "hanViet": "y phục",
+   "pos": "Danh từ",
+   "vi": "quần áo",
+   "example": {
+    "hanzi": "这件衣服",
+    "pinyin": "zhè jiàn yīfu",
+    "vi": "chiếc áo này"
+   }
+  },
+  {
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "hanViet": "nhan sắc",
+   "pos": "Danh từ",
+   "vi": "màu sắc",
+   "example": {
+    "hanzi": "什么颜色？",
+    "pinyin": "Shénme yánsè?",
+    "vi": "Màu gì?"
+   }
+  },
+  {
+   "hanzi": "好看",
+   "pinyin": "hǎokàn",
+   "hanViet": "hảo khán",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "很好看",
+    "pinyin": "hěn hǎokàn",
+    "vi": "rất đẹp"
+   }
+  },
+  {
+   "hanzi": "试",
+   "pinyin": "shì",
+   "hanViet": "thí",
+   "pos": "Động từ",
+   "vi": "thử",
+   "example": {
+    "hanzi": "试试这件。",
+    "pinyin": "Shìshi zhè jiàn.",
+    "vi": "Thử cái này xem."
+   }
+  },
+  {
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "hanViet": "xuyên",
+   "pos": "Động từ",
+   "vi": "mặc",
+   "example": {
+    "hanzi": "穿衣服",
+    "pinyin": "chuān yīfu",
+    "vi": "mặc quần áo"
+   }
+  },
+  {
+   "hanzi": "红色",
+   "pinyin": "hóngsè",
+   "hanViet": "hồng sắc",
+   "pos": "Danh từ",
+   "vi": "màu đỏ",
+   "example": {
+    "hanzi": "我喜欢红色。",
+    "pinyin": "Wǒ xǐhuan hóngsè.",
+    "vi": "Tôi thích màu đỏ."
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "hanViet": "hữu ý tư",
+   "pos": "Tính từ",
+   "vi": "thú vị",
+   "example": {
+    "hanzi": "这本书很有意思。",
+    "pinyin": "Zhè běn shū hěn yǒu yìsi.",
+    "vi": "Cuốn sách này rất thú vị."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan thấy chiếc áo đầu tiên thế nào?",
+   "audio": "我觉得有点儿大，你试试小的吧。",
+   "options": [
+    "Hơi rộng",
+    "Hơi chật",
+    "Rất đẹp"
+   ],
+   "answer": 0,
+   "explain": "有点儿大 = hơi rộng."
+  },
+  {
+   "type": "choice",
+   "prompt": "红色 nghĩa là gì?",
+   "options": [
+    "đẹp",
+    "màu sắc",
+    "màu đỏ",
+    "mặc"
+   ],
+   "answer": 2,
+   "explain": "红色 (hóngsè): màu đỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Xem phim xong, bạn muốn hỏi bạn mình thấy thế nào. Nói gì?",
+   "options": [
+    "你觉得这个电影怎么样？",
+    "你觉得这个电影吗？",
+    "你这个电影觉得什么？"
+   ],
+   "answer": 0,
+   "explain": "你觉得 + N + 怎么样？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn nói \"Tôi thấy rất thú vị\". Câu nào đúng?",
+   "options": [
+    "我觉得很有意思。",
+    "我很觉得有意思。",
+    "我有意思觉得。"
+   ],
+   "answer": 0,
+   "explain": "我觉得 + nhận xét."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "好看",
+     "đẹp"
+    ],
+    [
+     "觉得",
+     "cảm thấy"
+    ],
+    [
+     "穿",
+     "mặc"
+    ],
+    [
+     "衣服",
+     "quần áo"
+    ]
+   ],
+   "explain": "好看 đẹp · 觉得 cảm thấy · 穿 mặc · 衣服 quần áo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "觉得",
+    "这件衣服",
+    "怎么样"
+   ],
+   "vi": "Bạn thấy chiếc áo này thế nào?",
+   "explain": "你觉得 + N + 怎么样？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "好看",
+   "answer": "hǎokàn",
+   "vi": "đẹp",
+   "explain": "好看 đọc là hǎokàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你觉得这件衣服怎么样？",
+   "pinyin": "Xiǎo Lán, nǐ juéde zhè jiàn yīfu zěnmeyàng?",
+   "vi": "Tiểu Lan, bạn thấy chiếc áo này thế nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我觉得有点儿大，你试试小的吧。",
+   "pinyin": "Wǒ juéde yǒudiǎnr dà, nǐ shìshi xiǎo de ba.",
+   "vi": "Mình thấy hơi rộng, bạn thử cỡ nhỏ đi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很好！我觉得你穿红色很好看。",
+   "pinyin": "Hěn hǎo! Wǒ juéde nǐ chuān hóngsè hěn hǎokàn.",
+   "vi": "Tốt lắm! Mình thấy bạn mặc màu đỏ rất hợp."
+  }
+ ]
+}

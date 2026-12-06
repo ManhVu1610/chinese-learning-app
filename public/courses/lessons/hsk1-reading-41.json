@@ -1,0 +1,295 @@
+{
+ "id": "hsk1-reading-41",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 41,
+ "title": "Ôn: một tuần của tôi",
+ "desc": "Đọc nhật ký một tuần và tìm việc theo ngày.",
+ "grammar": "了 · 在",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "这个星期我很忙。",
+   "pinyin": "Zhège xīngqī wǒ hěn máng.",
+   "vi": "Tuần này tôi rất bận."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "星期一和星期二，我在学校上课，晚上在图书馆学习。",
+   "pinyin": "Xīngqīyī hé xīngqī'èr, wǒ zài xuéxiào shàng kè, wǎnshang zài túshūguǎn xuéxí.",
+   "vi": "Thứ Hai và thứ Ba, tôi học ở trường, tối học ở thư viện."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "星期三我去医院看了生病的奶奶。",
+   "pinyin": "Xīngqīsān wǒ qù yīyuàn kàn le shēngbìng de nǎinai.",
+   "vi": "Thứ Tư tôi đến bệnh viện thăm bà bị ốm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "星期四下午，我和朋友踢了足球。",
+   "pinyin": "Xīngqīsì xiàwǔ, wǒ hé péngyou tī le zúqiú.",
+   "vi": "Chiều thứ Năm, tôi đá bóng với bạn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "星期五我考了汉语，考得不错。",
+   "pinyin": "Xīngqīwǔ wǒ kǎo le Hànyǔ, kǎo de búcuò.",
+   "vi": "Thứ Sáu tôi thi tiếng Trung, làm bài khá tốt."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "现在是星期六，我在家休息。",
+   "pinyin": "Xiànzài shì xīngqīliù, wǒ zài jiā xiūxi.",
+   "vi": "Bây giờ là thứ Bảy, tôi đang nghỉ ở nhà."
+  }
+ ],
+ "lecture": [
+  "Bài ôn: đọc nhật ký theo thứ trong tuần.",
+  "在 + nơi + V: làm gì ở đâu; V + 了: việc đã xong.",
+  "Mẹo làm bài: nối mỗi thứ với một việc, ghi ra giấy."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Làm gì ở đâu",
+   "formula": "S + 在 + nơi + V",
+   "examples": [
+    {
+     "hanzi": "我在家休息。",
+     "pinyin": "Wǒ zài jiā xiūxi.",
+     "vi": "Tôi nghỉ ở nhà."
+    }
+   ]
+  },
+  {
+   "title": "Việc đã xong theo ngày",
+   "formula": "thứ + S + V + 了 + O",
+   "examples": [
+    {
+     "hanzi": "星期二我买了一本书。",
+     "pinyin": "Xīngqī'èr wǒ mǎi le yì běn shū.",
+     "vi": "Thứ Ba tôi đã mua một cuốn sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "生病的奶奶 = bà bị ốm (V + 的 + N)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "星期二",
+   "pinyin": "xīngqī'èr",
+   "hanViet": "tinh kỳ nhị",
+   "pos": "Danh từ",
+   "vi": "thứ Ba",
+   "example": {
+    "hanzi": "星期二上课",
+    "pinyin": "xīngqī'èr shàng kè",
+    "vi": "thứ Ba đi học"
+   }
+  },
+  {
+   "hanzi": "星期三",
+   "pinyin": "xīngqīsān",
+   "hanViet": "tinh kỳ tam",
+   "pos": "Danh từ",
+   "vi": "thứ Tư",
+   "example": {
+    "hanzi": "星期三见",
+    "pinyin": "xīngqīsān jiàn",
+    "vi": "thứ Tư gặp"
+   }
+  },
+  {
+   "hanzi": "星期四",
+   "pinyin": "xīngqīsì",
+   "hanViet": "tinh kỳ tứ",
+   "pos": "Danh từ",
+   "vi": "thứ Năm",
+   "example": {
+    "hanzi": "星期四下午",
+    "pinyin": "xīngqīsì xiàwǔ",
+    "vi": "chiều thứ Năm"
+   }
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "hanViet": "sinh bệnh",
+   "pos": "Động từ",
+   "vi": "bị ốm",
+   "example": {
+    "hanzi": "她生病了。",
+    "pinyin": "Tā shēngbìng le.",
+    "vi": "Bà ấy bị ốm."
+   }
+  },
+  {
+   "hanzi": "踢足球",
+   "pinyin": "tī zúqiú",
+   "hanViet": "thích túc cầu",
+   "pos": "Động từ",
+   "vi": "đá bóng",
+   "example": {
+    "hanzi": "去踢足球",
+    "pinyin": "qù tī zúqiú",
+    "vi": "đi đá bóng"
+   }
+  },
+  {
+   "hanzi": "考",
+   "pinyin": "kǎo",
+   "hanViet": "khảo",
+   "pos": "Động từ",
+   "vi": "thi",
+   "example": {
+    "hanzi": "考汉语",
+    "pinyin": "kǎo Hànyǔ",
+    "vi": "thi tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "不错",
+   "pinyin": "búcuò",
+   "hanViet": "bất thác",
+   "pos": "Tính từ",
+   "vi": "khá tốt",
+   "example": {
+    "hanzi": "考得不错",
+    "pinyin": "kǎo de búcuò",
+    "vi": "thi khá tốt"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ",
+   "example": {
+    "hanzi": "在家休息",
+    "pinyin": "zài jiā xiūxi",
+    "vi": "nghỉ ở nhà"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: thứ Tư Vương Minh làm gì?",
+   "audio": "星期三我去医院看了生病的奶奶。",
+   "options": [
+    "Đá bóng",
+    "Thăm bà ở bệnh viện",
+    "Đi thi"
+   ],
+   "answer": 1,
+   "explain": "去医院看了生病的奶奶."
+  },
+  {
+   "type": "choice",
+   "prompt": "考 nghĩa là gì?",
+   "options": [
+    "thi",
+    "khá tốt",
+    "thứ Năm",
+    "đá bóng"
+   ],
+   "answer": 0,
+   "explain": "考 (kǎo): thi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo nhật ký, ngày nào Vương Minh đá bóng?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Năm",
+    "Thứ Bảy"
+   ],
+   "answer": 1,
+   "explain": "星期四下午，我和朋友踢了足球."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài thi tiếng Trung thế nào?",
+   "options": [
+    "Khá tốt",
+    "Rất tệ",
+    "Chưa thi"
+   ],
+   "answer": 0,
+   "explain": "考得不错."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "考",
+     "thi"
+    ],
+    [
+     "不错",
+     "khá tốt"
+    ],
+    [
+     "星期三",
+     "thứ Tư"
+    ],
+    [
+     "休息",
+     "nghỉ"
+    ]
+   ],
+   "explain": "考 thi · 不错 khá tốt · 星期三 thứ Tư · 休息 nghỉ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bây giờ Vương Minh đang ở đâu?",
+   "options": [
+    "Thư viện",
+    "Nhà",
+    "Bệnh viện"
+   ],
+   "answer": 1,
+   "explain": "我在家休息."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "星期二",
+    "我",
+    "买了",
+    "一本书"
+   ],
+   "vi": "Thứ Ba tôi đã mua một cuốn sách.",
+   "explain": "Thứ + S + V + 了 + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "踢足球",
+   "answer": "tī zúqiú",
+   "vi": "đá bóng",
+   "explain": "踢足球 đọc là tī zúqiú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "星期一和星期二，我在学校上课，晚上在图书馆学习。",
+   "pinyin": "Xīngqīyī hé xīngqī'èr, wǒ zài xuéxiào shàng kè, wǎnshang zài túshūguǎn xuéxí.",
+   "vi": "Thứ Hai và thứ Ba, tôi học ở trường, tối học ở thư viện."
+  }
+ ]
+}

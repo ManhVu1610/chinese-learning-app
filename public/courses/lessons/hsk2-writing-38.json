@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-38",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 38,
+ "title": "Viết thông báo ngắn",
+ "desc": "Viết thông báo ngắn: tiêu đề, việc gì, thời gian, địa điểm, yêu cầu, người thông báo.",
+ "grammar": "通知",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你是班长，请写一个通知，告诉同学们明天去参观博物馆。",
+   "pinyin": "Xiǎolán, nǐ shì bānzhǎng, qǐng xiě yí ge tōngzhī, gàosu tóngxuémen míngtiān qù cānguān bówùguǎn.",
+   "vi": "Tiểu Lan, em là lớp trưởng, viết một thông báo cho các bạn biết mai đi tham quan bảo tàng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "第一行中间写“通知”两个字。",
+   "pinyin": "Dì yī háng zhōngjiān xiě “tōngzhī” liǎng ge zì.",
+   "vi": "Dòng đầu viết hai chữ \"通知\" ở giữa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。然后写什么？",
+   "pinyin": "Duì. Ránhòu xiě shénme?",
+   "vi": "Đúng. Sau đó viết gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "明天上午八点，全班同学在学校门口集合，一起坐车去博物馆参观。",
+   "pinyin": "Míngtiān shàngwǔ bā diǎn, quán bān tóngxué zài xuéxiào ménkǒu jíhé, yìqǐ zuò chē qù bówùguǎn cānguān.",
+   "vi": "Tám giờ sáng mai, cả lớp tập trung ở cổng trường, cùng đi xe đến bảo tàng tham quan."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。再写要求，比如带什么。",
+   "pinyin": "Hěn hǎo. Zài xiě yāoqiú, bǐrú dài shénme.",
+   "vi": "Rất tốt. Viết thêm yêu cầu, ví dụ mang theo gì."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "请带好学生证和水，不要迟到。最后在右下角写“二班班长”和日期。",
+   "pinyin": "Qǐng dài hǎo xuéshengzhèng hé shuǐ, búyào chídào. Zuìhòu zài yòu xiàjiǎo xiě “èr bān bānzhǎng” hé rìqī.",
+   "vi": "Xin mang thẻ học sinh và nước, không đến muộn. Cuối cùng góc dưới phải ghi \"Lớp trưởng lớp 2\" và ngày."
+  }
+ ],
+ "lecture": [
+  "Bố cục: 通知 (giữa dòng đầu) → nội dung (thời gian, địa điểm, việc) → yêu cầu → người thông báo + ngày (góc dưới phải).",
+  "Mẫu: thời gian + 在 + nơi + 集合 · 请 + V · 不要 + V.",
+  "Dùng 全班同学, 大家 để gọi chung người đọc.",
+  "Câu ngắn, rõ, mỗi ý một câu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Yêu cầu",
+   "formula": "请 + V · 不要 + V",
+   "examples": [
+    {
+     "hanzi": "请带好学生证。",
+     "pinyin": "Qǐng dài hǎo xuéshengzhèng.",
+     "vi": "Xin mang theo thẻ học sinh."
+    }
+   ]
+  },
+  {
+   "title": "Tập trung",
+   "formula": "thời gian + 在 + nơi + 集合",
+   "examples": [
+    {
+     "hanzi": "八点在学校门口集合。",
+     "pinyin": "Bā diǎn zài xuéxiào ménkǒu jíhé.",
+     "vi": "Tám giờ tập trung ở cổng trường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Ngày tháng viết: 2026年12月5日, đặt dưới tên người thông báo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "通知",
+   "pinyin": "tōngzhī",
+   "hanViet": "thông tri",
+   "pos": "Danh từ",
+   "vi": "thông báo",
+   "example": {
+    "hanzi": "写通知",
+    "pinyin": "xiě tōngzhī",
+    "vi": "viết thông báo"
+   }
+  },
+  {
+   "hanzi": "班长",
+   "pinyin": "bānzhǎng",
+   "hanViet": "ban trưởng",
+   "pos": "Danh từ",
+   "vi": "lớp trưởng",
+   "example": {
+    "hanzi": "我们班长",
+    "pinyin": "wǒmen bānzhǎng",
+    "vi": "lớp trưởng chúng tôi"
+   }
+  },
+  {
+   "hanzi": "参观",
+   "pinyin": "cānguān",
+   "hanViet": "tham quan",
+   "pos": "Động từ",
+   "vi": "tham quan",
+   "example": {
+    "hanzi": "参观博物馆",
+    "pinyin": "cānguān bówùguǎn",
+    "vi": "tham quan bảo tàng"
+   }
+  },
+  {
+   "hanzi": "博物馆",
+   "pinyin": "bówùguǎn",
+   "hanViet": "bác vật quán",
+   "pos": "Danh từ",
+   "vi": "bảo tàng",
+   "example": {
+    "hanzi": "去博物馆",
+    "pinyin": "qù bówùguǎn",
+    "vi": "đến bảo tàng"
+   }
+  },
+  {
+   "hanzi": "集合",
+   "pinyin": "jíhé",
+   "hanViet": "tập hợp",
+   "pos": "Động từ",
+   "vi": "tập trung",
+   "example": {
+    "hanzi": "在门口集合",
+    "pinyin": "zài ménkǒu jíhé",
+    "vi": "tập trung ở cổng"
+   }
+  },
+  {
+   "hanzi": "要求",
+   "pinyin": "yāoqiú",
+   "hanViet": "yêu cầu",
+   "pos": "Danh từ",
+   "vi": "yêu cầu",
+   "example": {
+    "hanzi": "有什么要求",
+    "pinyin": "yǒu shénme yāoqiú",
+    "vi": "có yêu cầu gì"
+   }
+  },
+  {
+   "hanzi": "学生证",
+   "pinyin": "xuéshengzhèng",
+   "hanViet": "học sinh chứng",
+   "pos": "Danh từ",
+   "vi": "thẻ học sinh",
+   "example": {
+    "hanzi": "带学生证",
+    "pinyin": "dài xuéshengzhèng",
+    "vi": "mang thẻ học sinh"
+   }
+  },
+  {
+   "hanzi": "日期",
+   "pinyin": "rìqī",
+   "hanViet": "nhật kỳ",
+   "pos": "Danh từ",
+   "vi": "ngày tháng",
+   "example": {
+    "hanzi": "写日期",
+    "pinyin": "xiě rìqī",
+    "vi": "ghi ngày"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "学生证 nghĩa là gì?",
+   "options": [
+    "ngày tháng",
+    "bảo tàng",
+    "thẻ học sinh",
+    "yêu cầu"
+   ],
+   "answer": 2,
+   "explain": "学生证 (xuéshengzhèng): thẻ học sinh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ \"通知\" đặt ở đâu?",
+   "options": [
+    "Giữa dòng đầu",
+    "Góc dưới phải",
+    "Cuối bài"
+   ],
+   "answer": 0,
+   "explain": "Tiêu đề ở giữa dòng đầu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tên người thông báo đặt ở đâu?",
+   "options": [
+    "Góc dưới phải",
+    "Dòng đầu",
+    "Giữa bài"
+   ],
+   "answer": 0,
+   "explain": "Người thông báo + ngày ở góc dưới phải."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "要求",
+     "yêu cầu"
+    ],
+    [
+     "班长",
+     "lớp trưởng"
+    ],
+    [
+     "集合",
+     "tập trung"
+    ],
+    [
+     "学生证",
+     "thẻ học sinh"
+    ]
+   ],
+   "explain": "要求 yêu cầu · 班长 lớp trưởng · 集合 tập trung · 学生证 thẻ học sinh."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tám giờ tập trung ở cổng trường\" viết thế nào?",
+   "options": [
+    "八点在学校门口集合。",
+    "在八点学校门口集合。",
+    "八点集合在学校门口。"
+   ],
+   "answer": 0,
+   "explain": "thời gian + 在 + nơi + V."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请带好学生证，不要",
+   "after": "到。",
+   "options": [
+    "迟",
+    "集",
+    "参"
+   ],
+   "answer": 0,
+   "vi": "Xin mang thẻ học sinh, đừng đến muộn.",
+   "explain": "迟到 = đến muộn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "我们",
+    "去",
+    "参观",
+    "博物馆"
+   ],
+   "vi": "Ngày mai chúng ta đi tham quan bảo tàng.",
+   "explain": "去 + V + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "通知",
+   "answer": "tōngzhī",
+   "vi": "thông báo",
+   "explain": "通知 đọc là tōngzhī."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "要求",
+   "answer": "yāoqiú",
+   "vi": "yêu cầu",
+   "explain": "要求 đọc là yāoqiú."
+  }
+ ]
+}

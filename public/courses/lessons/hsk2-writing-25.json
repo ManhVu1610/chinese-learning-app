@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-25",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 25,
+ "title": "Viết câu với 了",
+ "desc": "Viết câu kể việc đã xong với 了 và câu thay đổi trạng thái với 了 cuối câu.",
+ "grammar": "了",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，用“了”写一句话，说说你昨天做了什么。",
+   "pinyin": "Dàwèi, yòng “le” xiě yí jù huà, shuōshuo nǐ zuótiān zuò le shénme.",
+   "vi": "David, dùng \"了\" viết một câu, kể hôm qua em đã làm gì."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我昨天买了一本书。",
+   "pinyin": "Wǒ zuótiān mǎi le yì běn shū.",
+   "vi": "Hôm qua em đã mua một quyển sách."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“了”放在动词后边。否定呢？",
+   "pinyin": "Hěn hǎo. “Le” fàng zài dòngcí hòubian. Fǒudìng ne?",
+   "vi": "Rất tốt. \"了\" đặt sau động từ. Còn phủ định?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我昨天没买书。“没”的句子不用“了”。",
+   "pinyin": "Wǒ zuótiān méi mǎi shū. “Méi” de jùzi bú yòng “le”.",
+   "vi": "Hôm qua em không mua sách. Câu có \"没\" không dùng \"了\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。句子最后的“了”表示变化，比如“天冷了”。",
+   "pinyin": "Duì. Jùzi zuìhòu de “le” biǎoshì biànhuà, bǐrú “tiān lěng le”.",
+   "vi": "Đúng. \"了\" cuối câu biểu thị thay đổi, ví dụ \"trời lạnh rồi\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我明白了：我会写汉字了！",
+   "pinyin": "Wǒ míngbai le: wǒ huì xiě Hànzì le!",
+   "vi": "Em hiểu rồi: em biết viết chữ Hán rồi!"
+  }
+ ],
+ "lecture": [
+  "V + 了 + số lượng + O: việc đã hoàn thành (买了一本书).",
+  "Phủ định: 没 + V, bỏ 了 (没买书, không viết 没买了书).",
+  "了 cuối câu: thay đổi trạng thái (天冷了, 我会写了).",
+  "Câu hỏi: ……了吗？ / ……了没有？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã hoàn thành",
+   "formula": "S + V + 了 + số lượng + O",
+   "examples": [
+    {
+     "hanzi": "我买了一本书。",
+     "pinyin": "Wǒ mǎi le yì běn shū.",
+     "vi": "Tôi đã mua một quyển sách."
+    }
+   ]
+  },
+  {
+   "title": "Thay đổi",
+   "formula": "S + Adj/V + 了",
+   "examples": [
+    {
+     "hanzi": "天冷了。",
+     "pinyin": "Tiān lěng le.",
+     "vi": "Trời lạnh rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi hay gặp: viết 我没去了. Đúng: 我没去."
+ ],
+ "vocab": [
+  {
+   "hanzi": "了",
+   "pinyin": "le",
+   "hanViet": "liễu",
+   "pos": "Trợ từ",
+   "vi": "rồi, đã",
+   "example": {
+    "hanzi": "吃了",
+    "pinyin": "chī le",
+    "vi": "ăn rồi"
+   }
+  },
+  {
+   "hanzi": "句子",
+   "pinyin": "jùzi",
+   "hanViet": "cú tử",
+   "pos": "Danh từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "写句子",
+    "pinyin": "xiě jùzi",
+    "vi": "viết câu"
+   }
+  },
+  {
+   "hanzi": "动词",
+   "pinyin": "dòngcí",
+   "hanViet": "động từ",
+   "pos": "Danh từ",
+   "vi": "động từ",
+   "example": {
+    "hanzi": "一个动词",
+    "pinyin": "yí ge dòngcí",
+    "vi": "một động từ"
+   }
+  },
+  {
+   "hanzi": "否定",
+   "pinyin": "fǒudìng",
+   "hanViet": "phủ định",
+   "pos": "Động từ",
+   "vi": "phủ định",
+   "example": {
+    "hanzi": "否定句",
+    "pinyin": "fǒudìngjù",
+    "vi": "câu phủ định"
+   }
+  },
+  {
+   "hanzi": "变化",
+   "pinyin": "biànhuà",
+   "hanViet": "biến hóa",
+   "pos": "Danh từ",
+   "vi": "thay đổi",
+   "example": {
+    "hanzi": "有变化",
+    "pinyin": "yǒu biànhuà",
+    "vi": "có thay đổi"
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "hanViet": "lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh",
+   "example": {
+    "hanzi": "天冷了",
+    "pinyin": "tiān lěng le",
+    "vi": "trời lạnh rồi"
+   }
+  },
+  {
+   "hanzi": "本",
+   "pinyin": "běn",
+   "hanViet": "bản",
+   "pos": "Lượng từ",
+   "vi": "quyển",
+   "example": {
+    "hanzi": "一本书",
+    "pinyin": "yì běn shū",
+    "vi": "một quyển sách"
+   }
+  },
+  {
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "hanViet": "tạc thiên",
+   "pos": "Danh từ",
+   "vi": "hôm qua",
+   "example": {
+    "hanzi": "昨天晚上",
+    "pinyin": "zuótiān wǎnshang",
+    "vi": "tối qua"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "动词 nghĩa là gì?",
+   "options": [
+    "lạnh",
+    "phủ định",
+    "động từ",
+    "câu"
+   ],
+   "answer": 2,
+   "explain": "动词 (dòngcí): động từ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我昨天没去。",
+    "我昨天没去了。",
+    "我昨天不去了。"
+   ],
+   "answer": 0,
+   "explain": "没 + V, không dùng 了."
+  },
+  {
+   "type": "choice",
+   "prompt": "了 trong \"天冷了\" biểu thị gì?",
+   "options": [
+    "Thay đổi",
+    "Hoàn thành",
+    "Tương lai"
+   ],
+   "answer": 0,
+   "explain": "了 cuối câu = thay đổi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "否定",
+     "phủ định"
+    ],
+    [
+     "了",
+     "rồi"
+    ],
+    [
+     "本",
+     "quyển"
+    ],
+    [
+     "昨天",
+     "hôm qua"
+    ]
+   ],
+   "explain": "否定 phủ định · 了 rồi · 本 quyển · 昨天 hôm qua."
+  },
+  {
+   "type": "choice",
+   "prompt": "了 trong \"买了一本书\" đặt ở đâu?",
+   "options": [
+    "Sau động từ",
+    "Trước động từ",
+    "Cuối câu"
+   ],
+   "answer": 0,
+   "explain": "V + 了."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我昨天买",
+   "after": "一本书。",
+   "options": [
+    "了",
+    "过",
+    "着"
+   ],
+   "answer": 0,
+   "vi": "Hôm qua tôi đã mua một quyển sách.",
+   "explain": "V + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "昨天",
+    "买",
+    "了",
+    "一本",
+    "书"
+   ],
+   "vi": "Hôm qua tôi đã mua một quyển sách.",
+   "explain": "V + 了 + số lượng + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "变化",
+   "answer": "biànhuà",
+   "vi": "thay đổi",
+   "explain": "变化 đọc là biànhuà."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "句子",
+   "answer": "jùzi",
+   "vi": "câu",
+   "explain": "句子 đọc là jùzi."
+  }
+ ]
+}

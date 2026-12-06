@@ -1,0 +1,330 @@
+{
+ "id": "hsk1-grammar-listen-06",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 6,
+ "title": "Nhà bạn có mấy người",
+ "desc": "Hỏi và trả lời nhà có mấy người, gồm những ai.",
+ "grammar": "几口人",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你家有几口人？",
+   "pinyin": "Xiǎo Lán, nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "Tiểu Lan, nhà bạn có mấy người?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我家有五口人。",
+   "pinyin": "Wǒ jiā yǒu wǔ kǒu rén.",
+   "vi": "Nhà mình có năm người."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "都有谁？",
+   "pinyin": "Dōu yǒu shéi?",
+   "vi": "Gồm những ai?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "爸爸、妈妈、姐姐、弟弟和我。",
+   "pinyin": "Bàba, māma, jiějie, dìdi hé wǒ.",
+   "vi": "Bố, mẹ, chị gái, em trai và mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你弟弟几岁？",
+   "pinyin": "Nǐ dìdi jǐ suì?",
+   "vi": "Em trai bạn mấy tuổi?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他八岁。你家呢？",
+   "pinyin": "Tā bā suì. Nǐ jiā ne?",
+   "vi": "Nó tám tuổi. Còn nhà bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我家有三口人，爸爸、妈妈和我。",
+   "pinyin": "Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ.",
+   "vi": "Nhà mình có ba người: bố, mẹ và mình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你家在哪儿？",
+   "pinyin": "Nǐ jiā zài nǎr?",
+   "vi": "Nhà bạn ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我家在美国。",
+   "pinyin": "Wǒ jiā zài Měiguó.",
+   "vi": "Nhà mình ở Mỹ."
+  }
+ ],
+ "lecture": [
+  "几 (jǐ) hỏi số lượng nhỏ (thường dưới 10): 几口人, 几岁.",
+  "口 (kǒu) là lượng từ đếm người trong gia đình: 五口人 = năm người.",
+  "和 (hé) nối các danh từ: 爸爸和妈妈 = bố và mẹ. Không dùng 和 để nối hai câu.",
+  "Số 1–10: 一 二 三 四 五 六 七 八 九 十."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi số người",
+   "formula": "N + 有 + 几口人？",
+   "examples": [
+    {
+     "hanzi": "你家有几口人？",
+     "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "vi": "Nhà bạn có mấy người?"
+    },
+    {
+     "hanzi": "我家有四口人。",
+     "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+     "vi": "Nhà tôi có bốn người."
+    }
+   ]
+  },
+  {
+   "title": "Liệt kê",
+   "formula": "A、B 和 C",
+   "examples": [
+    {
+     "hanzi": "爸爸、妈妈和我",
+     "pinyin": "bàba, māma hé wǒ",
+     "vi": "bố, mẹ và tôi"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "几 dùng cho số nhỏ; số lớn hơn dùng 多少 (bài 35).",
+  "和 chỉ nối danh từ: không nói 我是学生和我很好."
+ ],
+ "vocab": [
+  {
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "hanViet": "gia",
+   "pos": "Danh từ",
+   "vi": "nhà, gia đình",
+   "example": {
+    "hanzi": "我家在河内。",
+    "pinyin": "Wǒ jiā zài Hénèi.",
+    "vi": "Nhà tôi ở Hà Nội."
+   }
+  },
+  {
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "hanViet": "kỷ",
+   "pos": "Đại từ",
+   "vi": "mấy",
+   "example": {
+    "hanzi": "你家有几口人？",
+    "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "vi": "Nhà bạn có mấy người?"
+   }
+  },
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "người (đếm người trong nhà)",
+   "example": {
+    "hanzi": "我家有三口人。",
+    "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+    "vi": "Nhà tôi có ba người."
+   }
+  },
+  {
+   "hanzi": "和",
+   "pinyin": "hé",
+   "hanViet": "hòa",
+   "pos": "Liên từ",
+   "vi": "và",
+   "example": {
+    "hanzi": "我和你",
+    "pinyin": "wǒ hé nǐ",
+    "vi": "tôi và bạn"
+   }
+  },
+  {
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "hanViet": "tuế",
+   "pos": "Lượng từ",
+   "vi": "tuổi",
+   "example": {
+    "hanzi": "我弟弟八岁。",
+    "pinyin": "Wǒ dìdi bā suì.",
+    "vi": "Em trai tôi tám tuổi."
+   }
+  },
+  {
+   "hanzi": "三",
+   "pinyin": "sān",
+   "hanViet": "tam",
+   "pos": "Số từ",
+   "vi": "ba",
+   "example": {
+    "hanzi": "三个人",
+    "pinyin": "sān ge rén",
+    "vi": "ba người"
+   }
+  },
+  {
+   "hanzi": "五",
+   "pinyin": "wǔ",
+   "hanViet": "ngũ",
+   "pos": "Số từ",
+   "vi": "năm",
+   "example": {
+    "hanzi": "五口人",
+    "pinyin": "wǔ kǒu rén",
+    "vi": "năm người"
+   }
+  },
+  {
+   "hanzi": "八",
+   "pinyin": "bā",
+   "hanViet": "bát",
+   "pos": "Số từ",
+   "vi": "tám",
+   "example": {
+    "hanzi": "他八岁。",
+    "pinyin": "Tā bā suì.",
+    "vi": "Nó tám tuổi."
+   }
+  },
+  {
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "hanViet": "thùy",
+   "pos": "Đại từ",
+   "vi": "ai",
+   "example": {
+    "hanzi": "他是谁？",
+    "pinyin": "Tā shì shéi?",
+    "vi": "Anh ấy là ai?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn đáp án đúng: nhà Tiểu Lan có mấy người?",
+   "audio": "我家有五口人。",
+   "options": [
+    "三口人",
+    "四口人",
+    "五口人"
+   ],
+   "answer": 2,
+   "explain": "五 (wǔ) là năm: nhà có năm người."
+  },
+  {
+   "type": "choice",
+   "prompt": "和 nghĩa là gì?",
+   "options": [
+    "người (đếm người trong nhà)",
+    "và",
+    "ba",
+    "mấy"
+   ],
+   "answer": 1,
+   "explain": "和 (hé): và."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你家有",
+   "after": "口人？",
+   "options": [
+    "几",
+    "什么",
+    "谁"
+   ],
+   "answer": 0,
+   "vi": "Nhà bạn có mấy người?",
+   "explain": "Hỏi số lượng nhỏ dùng 几."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我家",
+    "有",
+    "三",
+    "口",
+    "人"
+   ],
+   "vi": "Nhà tôi có ba người.",
+   "explain": "N + 有 + số + 口 + 人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "几",
+     "mấy"
+    ],
+    [
+     "三",
+     "ba"
+    ],
+    [
+     "口",
+     "người (đếm người trong nhà)"
+    ],
+    [
+     "五",
+     "năm"
+    ]
+   ],
+   "explain": "几 mấy · 三 ba · 口 người (đếm người trong nhà) · 五 năm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "爸爸和妈妈都很好。",
+    "爸爸和妈妈和很好。",
+    "和爸爸妈妈很好。"
+   ],
+   "answer": 0,
+   "explain": "和 nối hai danh từ 爸爸 và 妈妈; 都 đứng trước tính từ/động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "岁",
+   "answer": "suì",
+   "vi": "tuổi",
+   "explain": "岁 đọc là suì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我家有三口人，爸爸、妈妈和我。",
+   "pinyin": "Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ.",
+   "vi": "Nhà mình có ba người: bố, mẹ và mình."
+  }
+ ]
+}

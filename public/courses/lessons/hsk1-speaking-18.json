@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-18",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 18,
+ "title": "Mặc cả nhẹ nhàng",
+ "desc": "Chê đắt, xin bớt giá và chốt mua.",
+ "grammar": "便宜一点儿",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sy": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "这双鞋多少钱？",
+   "pinyin": "Zhè shuāng xié duōshao qián?",
+   "vi": "Đôi giày này bao nhiêu tiền?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "三百块。",
+   "pinyin": "Sānbǎi kuài.",
+   "vi": "Ba trăm tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太贵了！便宜一点儿吧。",
+   "pinyin": "Tài guì le! Piányi yìdiǎnr ba.",
+   "vi": "Đắt quá! Rẻ hơn chút đi."
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "两百八，怎么样？",
+   "pinyin": "Liǎngbǎi bā, zěnmeyàng?",
+   "vi": "Hai trăm tám, thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "两百五，可以吗？",
+   "pinyin": "Liǎngbǎi wǔ, kěyǐ ma?",
+   "vi": "Hai trăm rưỡi được không?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "好吧，两百五卖给你。",
+   "pinyin": "Hǎo ba, liǎngbǎi wǔ mài gěi nǐ.",
+   "vi": "Thôi được, hai trăm rưỡi bán cho anh."
+  }
+ ],
+ "lecture": [
+  "Chê đắt: 太贵了！ Xin bớt: 便宜一点儿吧 / 便宜一点儿，可以吗？",
+  "Đề nghị giá: số tiền + 可以吗？ / 怎么样？",
+  "两百八 = 280 (nói tắt, bỏ 十); 两百五 = 250."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin bớt giá",
+   "formula": "便宜一点儿 + 吧 / 可以吗？",
+   "examples": [
+    {
+     "hanzi": "便宜一点儿，可以吗？",
+     "pinyin": "Piányi yìdiǎnr, kěyǐ ma?",
+     "vi": "Rẻ hơn chút được không?"
+    }
+   ]
+  },
+  {
+   "title": "Đề nghị giá",
+   "formula": "số tiền + 怎么样 / 可以吗？",
+   "examples": [
+    {
+     "hanzi": "一百块，怎么样？",
+     "pinyin": "Yìbǎi kuài, zěnmeyàng?",
+     "vi": "Một trăm tệ thế nào?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一点儿 đứng sau tính từ: 便宜一点儿, không nói 一点儿便宜."
+ ],
+ "vocab": [
+  {
+   "hanzi": "双",
+   "pinyin": "shuāng",
+   "hanViet": "song",
+   "pos": "Lượng từ",
+   "vi": "đôi",
+   "example": {
+    "hanzi": "一双鞋",
+    "pinyin": "yì shuāng xié",
+    "vi": "một đôi giày"
+   }
+  },
+  {
+   "hanzi": "鞋",
+   "pinyin": "xié",
+   "hanViet": "hài",
+   "pos": "Danh từ",
+   "vi": "giày",
+   "example": {
+    "hanzi": "这双鞋很好看。",
+    "pinyin": "Zhè shuāng xié hěn hǎokàn.",
+    "vi": "Đôi giày này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了！",
+    "pinyin": "Tài guì le!",
+    "vi": "Đắt quá!"
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "便宜一点儿吧。",
+    "pinyin": "Piányi yìdiǎnr ba.",
+    "vi": "Rẻ hơn chút đi."
+   }
+  },
+  {
+   "hanzi": "百",
+   "pinyin": "bǎi",
+   "hanViet": "bách",
+   "pos": "Số từ",
+   "vi": "trăm",
+   "example": {
+    "hanzi": "三百",
+    "pinyin": "sānbǎi",
+    "vi": "ba trăm"
+   }
+  },
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "hanViet": "khả dĩ",
+   "pos": "Động từ năng nguyện",
+   "vi": "được, có thể",
+   "example": {
+    "hanzi": "可以吗？",
+    "pinyin": "Kěyǐ ma?",
+    "vi": "Được không?"
+   }
+  },
+  {
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "hanViet": "mại",
+   "pos": "Động từ",
+   "vi": "bán",
+   "example": {
+    "hanzi": "这儿卖水果。",
+    "pinyin": "Zhèr mài shuǐguǒ.",
+    "vi": "Ở đây bán hoa quả."
+   }
+  },
+  {
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "hanViet": "chẩm ma dạng",
+   "pos": "Đại từ",
+   "vi": "thế nào",
+   "example": {
+    "hanzi": "这个怎么样？",
+    "pinyin": "Zhège zěnmeyàng?",
+    "vi": "Cái này thế nào?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: cuối cùng đôi giày bán giá bao nhiêu?",
+   "audio": "好吧，两百五卖给你。",
+   "options": [
+    "200 tệ",
+    "250 tệ",
+    "280 tệ"
+   ],
+   "answer": 1,
+   "explain": "两百五 = 250."
+  },
+  {
+   "type": "choice",
+   "prompt": "卖 nghĩa là gì?",
+   "options": [
+    "đôi",
+    "bán",
+    "trăm",
+    "thế nào"
+   ],
+   "answer": 1,
+   "explain": "卖 (mài): bán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người bán báo giá cao. Bạn muốn xin bớt. Nói gì?",
+   "options": [
+    "便宜一点儿吧。",
+    "贵一点儿吧。",
+    "一点儿便宜吧。"
+   ],
+   "answer": 0,
+   "explain": "Adj + 一点儿 + 吧."
+  },
+  {
+   "type": "choice",
+   "prompt": "买 (mǎi) và 卖 (mài) khác nhau thế nào?",
+   "options": [
+    "买 là mua, 卖 là bán",
+    "买 là bán, 卖 là mua",
+    "Giống nhau"
+   ],
+   "answer": 0,
+   "explain": "买 thanh 3 = mua; 卖 thanh 4 = bán."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "怎么样",
+     "thế nào"
+    ],
+    [
+     "便宜",
+     "rẻ"
+    ],
+    [
+     "卖",
+     "bán"
+    ],
+    [
+     "贵",
+     "đắt"
+    ]
+   ],
+   "explain": "怎么样 thế nào · 便宜 rẻ · 卖 bán · 贵 đắt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "便宜",
+    "一点儿",
+    "可以",
+    "吗"
+   ],
+   "vi": "Rẻ hơn chút được không?",
+   "explain": "Adj + 一点儿 + 可以吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "便宜",
+   "answer": "piányi",
+   "vi": "rẻ",
+   "explain": "便宜 đọc là piányi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "太贵了！便宜一点儿吧。",
+   "pinyin": "Tài guì le! Piányi yìdiǎnr ba.",
+   "vi": "Đắt quá! Rẻ hơn chút đi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "两百八，怎么样？",
+   "pinyin": "Liǎngbǎi bā, zěnmeyàng?",
+   "vi": "Hai trăm tám, thế nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好吧，两百五卖给你。",
+   "pinyin": "Hǎo ba, liǎngbǎi wǔ mài gěi nǐ.",
+   "vi": "Thôi được, hai trăm rưỡi bán cho anh."
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-grammar-listen-44",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 44,
+ "title": "Gọi điện cho bạn",
+ "desc": "Giới từ 给 (cho, đến ai) và 为 (vì, cho ai) đứng trước động từ.",
+ "grammar": "给 · 为",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，明天是小兰的生日，你知道吗？",
+   "pinyin": "Dàwèi, míngtiān shì Xiǎolán de shēngrì, nǐ zhīdào ma?",
+   "vi": "Đại Vệ, mai là sinh nhật Tiểu Lan, bạn biết không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "知道！我已经给她买了礼物。",
+   "pinyin": "Zhīdào! Wǒ yǐjīng gěi tā mǎi le lǐwù.",
+   "vi": "Biết chứ! Mình đã mua quà cho bạn ấy rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我想为她做一个蛋糕。",
+   "pinyin": "Wǒ xiǎng wèi tā zuò yí ge dàngāo.",
+   "vi": "Mình muốn làm một cái bánh cho bạn ấy."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好了。晚上我给她打电话，问她想去哪儿吃饭。",
+   "pinyin": "Tài hǎo le. Wǎnshang wǒ gěi tā dǎ diànhuà, wèn tā xiǎng qù nǎr chīfàn.",
+   "vi": "Tuyệt quá. Tối mình gọi điện cho bạn ấy, hỏi bạn ấy muốn đi ăn ở đâu."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "别告诉她蛋糕的事儿。",
+   "pinyin": "Bié gàosu tā dàngāo de shìr.",
+   "vi": "Đừng nói với bạn ấy chuyện cái bánh nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "放心。你也给我发一个你家的地址吧。",
+   "pinyin": "Fàngxīn. Nǐ yě gěi wǒ fā yí ge nǐ jiā de dìzhǐ ba.",
+   "vi": "Yên tâm. Bạn cũng gửi cho mình địa chỉ nhà bạn nhé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好，我马上发给你。",
+   "pinyin": "Hǎo, wǒ mǎshàng fā gěi nǐ.",
+   "vi": "Được, mình gửi cho bạn ngay."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们都为小兰高兴，她今年考上了大学。",
+   "pinyin": "Wǒmen dōu wèi Xiǎolán gāoxìng, tā jīnnián kǎoshàng le dàxué.",
+   "vi": "Ai cũng mừng cho Tiểu Lan, năm nay bạn ấy đỗ đại học rồi."
+  }
+ ],
+ "lecture": [
+  "给 + người + động từ: làm gì cho ai, hoặc hướng hành động đến ai: 给她打电话.",
+  "给 cũng đứng sau động từ: 发给你, 送给他, 交给老师.",
+  "为 + người/việc + động từ: làm gì vì ai, cho ai (trang trọng hơn): 为她做蛋糕.",
+  "为……高兴: vui mừng cho ai."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Làm cho ai, hướng đến ai",
+   "formula": "A + 给 + B + V",
+   "examples": [
+    {
+     "hanzi": "我给妈妈打电话。",
+     "pinyin": "Wǒ gěi māma dǎ diànhuà.",
+     "vi": "Tôi gọi điện cho mẹ."
+    },
+    {
+     "hanzi": "他给我写了一封信。",
+     "pinyin": "Tā gěi wǒ xiě le yì fēng xìn.",
+     "vi": "Anh ấy viết cho tôi một bức thư."
+    }
+   ]
+  },
+  {
+   "title": "Vì ai, cho ai",
+   "formula": "A + 为 + B + V",
+   "examples": [
+    {
+     "hanzi": "妈妈为我们做饭。",
+     "pinyin": "Māma wèi wǒmen zuòfàn.",
+     "vi": "Mẹ nấu cơm cho chúng tôi."
+    },
+    {
+     "hanzi": "我为你高兴。",
+     "pinyin": "Wǒ wèi nǐ gāoxìng.",
+     "vi": "Tôi mừng cho bạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "给 dùng nhiều trong khẩu ngữ; 为 hay đi với tâm trạng (高兴, 担心) và việc làm có mục đích."
+ ],
+ "vocab": [
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Giới từ",
+   "vi": "cho, đến",
+   "example": {
+    "hanzi": "我给你打电话。",
+    "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+    "vi": "Tôi gọi cho bạn."
+   }
+  },
+  {
+   "hanzi": "为",
+   "pinyin": "wèi",
+   "hanViet": "vị",
+   "pos": "Giới từ",
+   "vi": "vì, cho",
+   "example": {
+    "hanzi": "我为你高兴。",
+    "pinyin": "Wǒ wèi nǐ gāoxìng.",
+    "vi": "Tôi mừng cho bạn."
+   }
+  },
+  {
+   "hanzi": "礼物",
+   "pinyin": "lǐwù",
+   "hanViet": "lễ vật",
+   "pos": "Danh từ",
+   "vi": "quà",
+   "example": {
+    "hanzi": "这是给你的礼物。",
+    "pinyin": "Zhè shì gěi nǐ de lǐwù.",
+    "vi": "Đây là quà cho bạn."
+   }
+  },
+  {
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "hanViet": "đả điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi điện",
+   "example": {
+    "hanzi": "晚上给我打电话。",
+    "pinyin": "Wǎnshang gěi wǒ dǎ diànhuà.",
+    "vi": "Tối gọi điện cho tôi."
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho biết",
+   "example": {
+    "hanzi": "请告诉我。",
+    "pinyin": "Qǐng gàosu wǒ.",
+    "vi": "Xin hãy nói cho tôi biết."
+   }
+  },
+  {
+   "hanzi": "放心",
+   "pinyin": "fàngxīn",
+   "hanViet": "phóng tâm",
+   "pos": "Động từ",
+   "vi": "yên tâm",
+   "example": {
+    "hanzi": "你放心吧。",
+    "pinyin": "Nǐ fàngxīn ba.",
+    "vi": "Bạn yên tâm đi."
+   }
+  },
+  {
+   "hanzi": "发",
+   "pinyin": "fā",
+   "hanViet": "phát",
+   "pos": "Động từ",
+   "vi": "gửi (tin nhắn)",
+   "example": {
+    "hanzi": "我给你发短信。",
+    "pinyin": "Wǒ gěi nǐ fā duǎnxìn.",
+    "vi": "Tôi nhắn tin cho bạn."
+   }
+  },
+  {
+   "hanzi": "地址",
+   "pinyin": "dìzhǐ",
+   "hanViet": "địa chỉ",
+   "pos": "Danh từ",
+   "vi": "địa chỉ",
+   "example": {
+    "hanzi": "你的地址是什么？",
+    "pinyin": "Nǐ de dìzhǐ shì shénme?",
+    "vi": "Địa chỉ của bạn là gì?"
+   }
+  },
+  {
+   "hanzi": "马上",
+   "pinyin": "mǎshàng",
+   "hanViet": "mã thượng",
+   "pos": "Phó từ",
+   "vi": "ngay lập tức",
+   "example": {
+    "hanzi": "我马上来。",
+    "pinyin": "Wǒ mǎshàng lái.",
+    "vi": "Tôi đến ngay."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na muốn làm gì cho Tiểu Lan?",
+   "audio": "我想为她做一个蛋糕。",
+   "options": [
+    "Làm bánh ngọt",
+    "Mua hoa",
+    "Gọi điện"
+   ],
+   "answer": 0,
+   "explain": "为她做一个蛋糕 = làm một cái bánh cho bạn ấy."
+  },
+  {
+   "type": "choice",
+   "prompt": "发 nghĩa là gì?",
+   "options": [
+    "gửi (tin nhắn)",
+    "gọi điện",
+    "địa chỉ",
+    "vì"
+   ],
+   "answer": 0,
+   "explain": "发 (fā): gửi (tin nhắn)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "晚上我",
+   "after": "她打电话。",
+   "options": [
+    "给",
+    "对",
+    "在"
+   ],
+   "answer": 0,
+   "vi": "Tối tôi gọi điện cho cô ấy.",
+   "explain": "给 + người + 打电话."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "都",
+    "为",
+    "你",
+    "高兴"
+   ],
+   "vi": "Chúng tôi đều mừng cho bạn.",
+   "explain": "为 + người + 高兴."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "放心",
+     "yên tâm"
+    ],
+    [
+     "地址",
+     "địa chỉ"
+    ],
+    [
+     "为",
+     "vì"
+    ],
+    [
+     "发",
+     "gửi (tin nhắn)"
+    ]
+   ],
+   "explain": "放心 yên tâm · 地址 địa chỉ · 为 vì · 发 gửi (tin nhắn)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我马上发给你。",
+    "我马上给发你。",
+    "我给马上你发。"
+   ],
+   "answer": 0,
+   "explain": "V + 给 + người: 发给你."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "放心",
+   "answer": "fàngxīn",
+   "vi": "yên tâm",
+   "explain": "放心 đọc là fàngxīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "太好了。晚上我给她打电话，问她想去哪儿吃饭。",
+   "pinyin": "Tài hǎo le. Wǎnshang wǒ gěi tā dǎ diànhuà, wèn tā xiǎng qù nǎr chīfàn.",
+   "vi": "Tuyệt quá. Tối mình gọi điện cho bạn ấy, hỏi bạn ấy muốn đi ăn ở đâu."
+  }
+ ]
+}

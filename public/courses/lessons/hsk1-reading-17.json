@@ -1,0 +1,283 @@
+{
+ "id": "hsk1-reading-17",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 17,
+ "title": "Mua quần áo",
+ "desc": "Đọc đoạn kể đi mua áo và nhận xét giá, cỡ.",
+ "grammar": "太……了",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "上个星期天，我去商店买衣服。",
+   "pinyin": "Shàng ge xīngqītiān, wǒ qù shāngdiàn mǎi yīfu.",
+   "vi": "Chủ nhật tuần trước, tôi đi cửa hàng mua quần áo."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我看了一件红色的大衣，很漂亮。",
+   "pinyin": "Wǒ kàn le yí jiàn hóngsè de dàyī, hěn piàoliang.",
+   "vi": "Tôi xem một chiếc áo khoác màu đỏ, rất đẹp."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "可是它太贵了，要八百块。",
+   "pinyin": "Kěshì tā tài guì le, yào bābǎi kuài.",
+   "vi": "Nhưng nó đắt quá, tận tám trăm tệ."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "后来我看了一件白色的，只要三百块。",
+   "pinyin": "Hòulái wǒ kàn le yí jiàn báisè de, zhǐ yào sānbǎi kuài.",
+   "vi": "Sau đó tôi xem một chiếc màu trắng, chỉ ba trăm tệ."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我穿了一下，有点儿大，换了一件小的。",
+   "pinyin": "Wǒ chuān le yíxià, yǒudiǎnr dà, huàn le yí jiàn xiǎo de.",
+   "vi": "Tôi mặc thử, hơi rộng, đổi sang chiếc nhỏ hơn."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "最后我买了那件白色的大衣。",
+   "pinyin": "Zuìhòu wǒ mǎi le nà jiàn báisè de dàyī.",
+   "vi": "Cuối cùng tôi mua chiếc áo khoác trắng đó."
+  }
+ ],
+ "lecture": [
+  "Bài khóa kể theo trình tự: 先 (đầu tiên) → 后来 (sau đó) → 最后 (cuối cùng).",
+  "太……了 = quá… (chê); 只要 + giá = chỉ cần, chỉ có…",
+  "白色的 = cái màu trắng (的 thay cho danh từ đã nói)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình tự",
+   "formula": "……，后来……，最后……",
+   "examples": [
+    {
+     "hanzi": "我先吃饭，后来看书，最后睡觉。",
+     "pinyin": "Wǒ xiān chī fàn, hòulái kàn shū, zuìhòu shuìjiào.",
+     "vi": "Tôi ăn cơm trước, sau đó đọc sách, cuối cùng đi ngủ."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ (giá)",
+   "formula": "只要 + số tiền",
+   "examples": [
+    {
+     "hanzi": "这本书只要十块。",
+     "pinyin": "Zhè běn shū zhǐ yào shí kuài.",
+     "vi": "Cuốn sách này chỉ mười tệ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "上个星期天 = chủ nhật tuần trước; 下个 = tuần sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "红色",
+   "pinyin": "hóngsè",
+   "hanViet": "hồng sắc",
+   "pos": "Danh từ",
+   "vi": "màu đỏ",
+   "example": {
+    "hanzi": "红色的衣服",
+    "pinyin": "hóngsè de yīfu",
+    "vi": "áo màu đỏ"
+   }
+  },
+  {
+   "hanzi": "大衣",
+   "pinyin": "dàyī",
+   "hanViet": "đại y",
+   "pos": "Danh từ",
+   "vi": "áo khoác dài",
+   "example": {
+    "hanzi": "一件大衣",
+    "pinyin": "yí jiàn dàyī",
+    "vi": "một chiếc áo khoác"
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了",
+    "pinyin": "tài guì le",
+    "vi": "đắt quá"
+   }
+  },
+  {
+   "hanzi": "后来",
+   "pinyin": "hòulái",
+   "hanViet": "hậu lai",
+   "pos": "Danh từ",
+   "vi": "sau đó",
+   "example": {
+    "hanzi": "后来他走了。",
+    "pinyin": "Hòulái tā zǒu le.",
+    "vi": "Sau đó anh ấy đi."
+   }
+  },
+  {
+   "hanzi": "只要",
+   "pinyin": "zhǐ yào",
+   "hanViet": "chỉ yếu",
+   "pos": "Cụm từ",
+   "vi": "chỉ cần, chỉ tốn",
+   "example": {
+    "hanzi": "只要五块",
+    "pinyin": "zhǐ yào wǔ kuài",
+    "vi": "chỉ năm tệ"
+   }
+  },
+  {
+   "hanzi": "换",
+   "pinyin": "huàn",
+   "hanViet": "hoán",
+   "pos": "Động từ",
+   "vi": "đổi",
+   "example": {
+    "hanzi": "换一件",
+    "pinyin": "huàn yí jiàn",
+    "vi": "đổi cái khác"
+   }
+  },
+  {
+   "hanzi": "最后",
+   "pinyin": "zuìhòu",
+   "hanViet": "tối hậu",
+   "pos": "Danh từ",
+   "vi": "cuối cùng",
+   "example": {
+    "hanzi": "最后一天",
+    "pinyin": "zuìhòu yì tiān",
+    "vi": "ngày cuối cùng"
+   }
+  },
+  {
+   "hanzi": "白色",
+   "pinyin": "báisè",
+   "hanViet": "bạch sắc",
+   "pos": "Danh từ",
+   "vi": "màu trắng",
+   "example": {
+    "hanzi": "白色的",
+    "pinyin": "báisè de",
+    "vi": "cái màu trắng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: chiếc áo đỏ giá bao nhiêu?",
+   "audio": "可是它太贵了，要八百块。",
+   "options": [
+    "300 tệ",
+    "800 tệ",
+    "180 tệ"
+   ],
+   "answer": 1,
+   "explain": "八百块 = 800 tệ."
+  },
+  {
+   "type": "choice",
+   "prompt": "大衣 nghĩa là gì?",
+   "options": [
+    "sau đó",
+    "đắt",
+    "áo khoác dài",
+    "cuối cùng"
+   ],
+   "answer": 2,
+   "explain": "大衣 (dàyī): áo khoác dài."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, cuối cùng Lý Hoa mua áo màu gì?",
+   "options": [
+    "Đỏ",
+    "Trắng",
+    "Đen"
+   ],
+   "answer": 1,
+   "explain": "最后我买了那件白色的大衣."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Lý Hoa đổi áo?",
+   "options": [
+    "Màu không đẹp",
+    "Hơi rộng",
+    "Quá đắt"
+   ],
+   "answer": 1,
+   "explain": "有点儿大，换了一件小的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "后来",
+     "sau đó"
+    ],
+    [
+     "只要",
+     "chỉ cần"
+    ],
+    [
+     "大衣",
+     "áo khoác dài"
+    ],
+    [
+     "红色",
+     "màu đỏ"
+    ]
+   ],
+   "explain": "后来 sau đó · 只要 chỉ cần · 大衣 áo khoác dài · 红色 màu đỏ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这本书",
+    "只要",
+    "十块"
+   ],
+   "vi": "Cuốn sách này chỉ mười tệ.",
+   "explain": "N + 只要 + giá."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "最后",
+   "answer": "zuìhòu",
+   "vi": "cuối cùng",
+   "explain": "最后 đọc là zuìhòu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我穿了一下，有点儿大，换了一件小的。",
+   "pinyin": "Wǒ chuān le yíxià, yǒudiǎnr dà, huàn le yí jiàn xiǎo de.",
+   "vi": "Tôi mặc thử, hơi rộng, đổi sang chiếc nhỏ hơn."
+  }
+ ]
+}

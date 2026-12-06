@@ -1,0 +1,321 @@
+{
+ "id": "hsk2-grammar-listen-11",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 11,
+ "title": "Mang lên đây, đem về đi",
+ "desc": "Dùng bổ ngữ xu hướng đơn V + 来 / 去 để nói hướng của hành động.",
+ "grammar": "V + 来 / 去",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王明，你在楼上吗？我在楼下。",
+   "pinyin": "Wáng Míng, nǐ zài lóu shàng ma? Wǒ zài lóu xià.",
+   "vi": "Vương Minh, bạn ở trên lầu à? Mình ở dưới lầu."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "在。你上来吧，门开着。",
+   "pinyin": "Zài. Nǐ shànglai ba, mén kāi zhe.",
+   "vi": "Ừ. Bạn lên đi, cửa đang mở."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我拿着很多东西，你下来帮我一下，好吗？",
+   "pinyin": "Wǒ ná zhe hěn duō dōngxi, nǐ xiàlai bāng wǒ yíxià, hǎo ma?",
+   "vi": "Mình đang cầm nhiều đồ, bạn xuống giúp mình một chút được không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，我马上下去。",
+   "pinyin": "Hǎo, wǒ mǎshàng xiàqu.",
+   "vi": "Được, mình xuống ngay."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这些水果是我妈妈买的，你拿去吃吧。",
+   "pinyin": "Zhèxiē shuǐguǒ shì wǒ māma mǎi de, nǐ ná qu chī ba.",
+   "vi": "Chỗ hoa quả này mẹ mình mua, bạn cầm đi ăn nhé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "谢谢！你进来坐一会儿吧。",
+   "pinyin": "Xièxie! Nǐ jìnlai zuò yíhuìr ba.",
+   "vi": "Cảm ơn! Bạn vào ngồi một lúc đi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不了，我妈妈让我早点儿回去。",
+   "pinyin": "Bù le, wǒ māma ràng wǒ zǎo diǎnr huíqu.",
+   "vi": "Thôi, mẹ mình bảo về sớm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那我送你出去。",
+   "pinyin": "Nà wǒ sòng nǐ chūqu.",
+   "vi": "Vậy mình tiễn bạn ra."
+  }
+ ],
+ "lecture": [
+  "V + 来: hành động hướng về phía người nói (上来, 下来, 进来).",
+  "V + 去: hành động rời xa người nói (上去, 下去, 出去, 回去).",
+  "Người ở trên lầu nói 你上来吧; người ở dưới lầu nói 你下来吧.",
+  "Tân ngữ chỉ nơi chốn đặt giữa động từ và 来 / 去: 回家去, 进教室来."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Về phía người nói",
+   "formula": "V + 来",
+   "examples": [
+    {
+     "hanzi": "你上来吧。",
+     "pinyin": "Nǐ shànglai ba.",
+     "vi": "Bạn lên đây đi."
+    },
+    {
+     "hanzi": "请进来。",
+     "pinyin": "Qǐng jìnlai.",
+     "vi": "Mời vào."
+    }
+   ]
+  },
+  {
+   "title": "Rời xa người nói",
+   "formula": "V + 去",
+   "examples": [
+    {
+     "hanzi": "我马上下去。",
+     "pinyin": "Wǒ mǎshàng xiàqu.",
+     "vi": "Tôi xuống ngay."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nơi chốn đứng giữa: 他回家去了 (anh ấy về nhà rồi)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "楼上",
+   "pinyin": "lóu shàng",
+   "hanViet": "lâu thượng",
+   "pos": "Danh từ",
+   "vi": "trên lầu",
+   "example": {
+    "hanzi": "他住在楼上。",
+    "pinyin": "Tā zhù zài lóu shàng.",
+    "vi": "Anh ấy ở tầng trên."
+   }
+  },
+  {
+   "hanzi": "楼下",
+   "pinyin": "lóu xià",
+   "hanViet": "lâu hạ",
+   "pos": "Danh từ",
+   "vi": "dưới lầu",
+   "example": {
+    "hanzi": "我在楼下等你。",
+    "pinyin": "Wǒ zài lóu xià děng nǐ.",
+    "vi": "Tôi đợi bạn dưới lầu."
+   }
+  },
+  {
+   "hanzi": "上来",
+   "pinyin": "shànglai",
+   "hanViet": "thượng lai",
+   "pos": "Động từ",
+   "vi": "lên (về phía người nói)",
+   "example": {
+    "hanzi": "你上来吧。",
+    "pinyin": "Nǐ shànglai ba.",
+    "vi": "Bạn lên đây đi."
+   }
+  },
+  {
+   "hanzi": "下去",
+   "pinyin": "xiàqu",
+   "hanViet": "hạ khứ",
+   "pos": "Động từ",
+   "vi": "xuống (rời xa người nói)",
+   "example": {
+    "hanzi": "我下去看看。",
+    "pinyin": "Wǒ xiàqu kànkan.",
+    "vi": "Tôi xuống xem thử."
+   }
+  },
+  {
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "hanViet": "đông tây",
+   "pos": "Danh từ",
+   "vi": "đồ vật",
+   "example": {
+    "hanzi": "你买了什么东西？",
+    "pinyin": "Nǐ mǎi le shénme dōngxi?",
+    "vi": "Bạn mua đồ gì vậy?"
+   }
+  },
+  {
+   "hanzi": "马上",
+   "pinyin": "mǎshàng",
+   "hanViet": "mã thượng",
+   "pos": "Phó từ",
+   "vi": "ngay lập tức",
+   "example": {
+    "hanzi": "我马上来。",
+    "pinyin": "Wǒ mǎshàng lái.",
+    "vi": "Tôi đến ngay."
+   }
+  },
+  {
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "hanViet": "thủy quả",
+   "pos": "Danh từ",
+   "vi": "hoa quả",
+   "example": {
+    "hanzi": "多吃水果。",
+    "pinyin": "Duō chī shuǐguǒ.",
+    "vi": "Ăn nhiều hoa quả."
+   }
+  },
+  {
+   "hanzi": "进来",
+   "pinyin": "jìnlai",
+   "hanViet": "tiến lai",
+   "pos": "Động từ",
+   "vi": "đi vào (về phía người nói)",
+   "example": {
+    "hanzi": "请进来坐。",
+    "pinyin": "Qǐng jìnlai zuò.",
+    "vi": "Mời vào ngồi."
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "tiễn; tặng",
+   "example": {
+    "hanzi": "我送你回家。",
+    "pinyin": "Wǒ sòng nǐ huí jiā.",
+    "vi": "Tôi đưa bạn về nhà."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh bảo Tiểu Lan làm gì?",
+   "audio": "在。你上来吧，门开着。",
+   "options": [
+    "Đi lên lầu",
+    "Đi xuống lầu",
+    "Đi về nhà"
+   ],
+   "answer": 0,
+   "explain": "上来 = lên đây."
+  },
+  {
+   "type": "choice",
+   "prompt": "水果 nghĩa là gì?",
+   "options": [
+    "dưới lầu",
+    "tiễn",
+    "hoa quả",
+    "xuống (rời xa người nói)"
+   ],
+   "answer": 2,
+   "explain": "水果 (shuǐguǒ): hoa quả."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "老师在教室里说：“请进",
+   "after": "。”",
+   "options": [
+    "来",
+    "去",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Cô giáo trong lớp nói: \"Mời vào.\"",
+   "explain": "Hướng về phía người nói: 来."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "马上",
+    "下去"
+   ],
+   "vi": "Tôi xuống ngay.",
+   "explain": "S + 马上 + V去."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "进来",
+     "đi vào (về phía người nói)"
+    ],
+    [
+     "下去",
+     "xuống (rời xa người nói)"
+    ],
+    [
+     "水果",
+     "hoa quả"
+    ],
+    [
+     "马上",
+     "ngay lập tức"
+    ]
+   ],
+   "explain": "进来 đi vào (về phía người nói) · 下去 xuống (rời xa người nói) · 水果 hoa quả · 马上 ngay lập tức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn ở dưới lầu, gọi bạn trên lầu xuống thế nào?",
+   "options": [
+    "你下来吧。",
+    "你下去吧。",
+    "你上去吧。"
+   ],
+   "answer": 0,
+   "explain": "Hướng về phía người nói (dưới lầu): 下来."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下去",
+   "answer": "xiàqu",
+   "vi": "xuống (rời xa người nói)",
+   "explain": "下去 đọc là xiàqu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我拿着很多东西，你下来帮我一下，好吗？",
+   "pinyin": "Wǒ ná zhe hěn duō dōngxi, nǐ xiàlai bāng wǒ yíxià, hǎo ma?",
+   "vi": "Mình đang cầm nhiều đồ, bạn xuống giúp mình một chút được không?"
+  }
+ ]
+}

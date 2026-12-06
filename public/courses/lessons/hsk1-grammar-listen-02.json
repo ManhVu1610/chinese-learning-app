@@ -1,0 +1,316 @@
+{
+ "id": "hsk1-grammar-listen-02",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 2,
+ "title": "Hỏi tên",
+ "desc": "Hỏi và nói tên của mình và của người khác.",
+ "grammar": "叫 / 什么",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "你好！你叫什么名字？",
+   "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+   "vi": "Chào bạn! Bạn tên là gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我叫大卫。你呢？",
+   "pinyin": "Wǒ jiào Dàwèi. Nǐ ne?",
+   "vi": "Mình tên là David. Còn bạn?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我叫小兰。",
+   "pinyin": "Wǒ jiào Xiǎo Lán.",
+   "vi": "Mình tên là Tiểu Lan."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "他叫什么名字？",
+   "pinyin": "Tā jiào shénme míngzi?",
+   "vi": "Anh ấy tên là gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他叫王明，他是我们的老师。",
+   "pinyin": "Tā jiào Wáng Míng, tā shì wǒmen de lǎoshī.",
+   "vi": "Anh ấy tên là Vương Minh, là thầy giáo của chúng mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她呢？她叫什么？",
+   "pinyin": "Tā ne? Tā jiào shénme?",
+   "vi": "Còn cô ấy? Cô ấy tên gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "她叫李华，她是我同学。",
+   "pinyin": "Tā jiào Lǐ Huá, tā shì wǒ tóngxué.",
+   "vi": "Cô ấy tên là Lý Hoa, là bạn cùng lớp của mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "认识你们很高兴！",
+   "pinyin": "Rènshi nǐmen hěn gāoxìng!",
+   "vi": "Rất vui được làm quen với các bạn!"
+  }
+ ],
+ "lecture": [
+  "叫 (jiào) dùng để nói tên: 我叫小兰 = Tôi tên là Tiểu Lan.",
+  "Hỏi tên dùng 什么 (gì): 你叫什么名字？ Từ để hỏi đứng đúng vị trí của thông tin cần hỏi, không đưa lên đầu câu.",
+  "Câu đã có 什么 thì không thêm 吗 ở cuối.",
+  "他 (anh ấy) và 她 (cô ấy) đọc giống nhau là tā, chỉ khác khi viết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói tên",
+   "formula": "S + 叫 + tên",
+   "examples": [
+    {
+     "hanzi": "我叫大卫。",
+     "pinyin": "Wǒ jiào Dàwèi.",
+     "vi": "Tôi tên là David."
+    },
+    {
+     "hanzi": "她叫李华。",
+     "pinyin": "Tā jiào Lǐ Huá.",
+     "vi": "Cô ấy tên là Lý Hoa."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi tên",
+   "formula": "S + 叫 + 什么（名字）？",
+   "examples": [
+    {
+     "hanzi": "你叫什么名字？",
+     "pinyin": "Nǐ jiào shénme míngzi?",
+     "vi": "Bạn tên là gì?"
+    },
+    {
+     "hanzi": "他叫什么？",
+     "pinyin": "Tā jiào shénme?",
+     "vi": "Anh ấy tên gì?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 什么你叫名字？ Từ để hỏi giữ nguyên vị trí của câu trả lời.",
+  "Câu có 什么 không thêm 吗: 你叫什么名字吗？ là sai."
+ ],
+ "vocab": [
+  {
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "hanViet": "thập ma",
+   "pos": "Đại từ",
+   "vi": "gì, cái gì",
+   "example": {
+    "hanzi": "你叫什么？",
+    "pinyin": "Nǐ jiào shénme?",
+    "vi": "Bạn tên gì?"
+   }
+  },
+  {
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "hanViet": "danh tự",
+   "pos": "Danh từ",
+   "vi": "tên",
+   "example": {
+    "hanzi": "我的名字叫小兰。",
+    "pinyin": "Wǒ de míngzi jiào Xiǎo Lán.",
+    "vi": "Tên tôi là Tiểu Lan."
+   }
+  },
+  {
+   "hanzi": "他",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "pos": "Đại từ",
+   "vi": "anh ấy, ông ấy",
+   "example": {
+    "hanzi": "他是老师。",
+    "pinyin": "Tā shì lǎoshī.",
+    "vi": "Anh ấy là giáo viên."
+   }
+  },
+  {
+   "hanzi": "她",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "pos": "Đại từ",
+   "vi": "cô ấy, bà ấy",
+   "example": {
+    "hanzi": "她叫李华。",
+    "pinyin": "Tā jiào Lǐ Huá.",
+    "vi": "Cô ấy tên là Lý Hoa."
+   }
+  },
+  {
+   "hanzi": "我们",
+   "pinyin": "wǒmen",
+   "hanViet": "ngã môn",
+   "pos": "Đại từ",
+   "vi": "chúng tôi, chúng ta",
+   "example": {
+    "hanzi": "我们是学生。",
+    "pinyin": "Wǒmen shì xuésheng.",
+    "vi": "Chúng tôi là học sinh."
+   }
+  },
+  {
+   "hanzi": "你们",
+   "pinyin": "nǐmen",
+   "hanViet": "nễ môn",
+   "pos": "Đại từ",
+   "vi": "các bạn",
+   "example": {
+    "hanzi": "你们好！",
+    "pinyin": "Nǐmen hǎo!",
+    "vi": "Chào các bạn!"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn cùng lớp",
+   "example": {
+    "hanzi": "他是我同学。",
+    "pinyin": "Tā shì wǒ tóngxué.",
+    "vi": "Anh ấy là bạn cùng lớp tôi."
+   }
+  },
+  {
+   "hanzi": "的",
+   "pinyin": "de",
+   "hanViet": "đích",
+   "pos": "Trợ từ",
+   "vi": "của",
+   "example": {
+    "hanzi": "这是我的书。",
+    "pinyin": "Zhè shì wǒ de shū.",
+    "vi": "Đây là sách của tôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "你叫什么名字？",
+   "options": [
+    "你是老师吗？",
+    "你叫什么名字？",
+    "他叫什么？"
+   ],
+   "answer": 1,
+   "explain": "Câu nghe hỏi tên của \"bạn\": 你叫什么名字？"
+  },
+  {
+   "type": "choice",
+   "prompt": "他 nghĩa là gì?",
+   "options": [
+    "anh ấy",
+    "của",
+    "các bạn",
+    "bạn cùng lớp"
+   ],
+   "answer": 0,
+   "explain": "他 (tā): anh ấy, ông ấy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "她叫",
+   "after": "名字？",
+   "options": [
+    "什么",
+    "吗",
+    "呢"
+   ],
+   "answer": 0,
+   "vi": "Cô ấy tên là gì?",
+   "explain": "Hỏi tên dùng 什么: 她叫什么名字？"
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "叫",
+    "什么",
+    "名字"
+   ],
+   "vi": "Anh ấy tên là gì?",
+   "explain": "Chủ ngữ + 叫 + 什么 + 名字."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "你们",
+     "các bạn"
+    ],
+    [
+     "他",
+     "anh ấy"
+    ],
+    [
+     "她",
+     "cô ấy"
+    ],
+    [
+     "名字",
+     "tên"
+    ]
+   ],
+   "explain": "你们 các bạn · 他 anh ấy · 她 cô ấy · 名字 tên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng ngữ pháp?",
+   "options": [
+    "你叫什么名字吗？",
+    "你叫什么名字？",
+    "什么你叫名字？"
+   ],
+   "answer": 1,
+   "explain": "Câu có 什么 không thêm 吗, và 什么 đứng ở vị trí của câu trả lời."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "什么",
+   "answer": "shénme",
+   "vi": "gì",
+   "explain": "什么 đọc là shénme."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他叫王明，他是我们的老师。",
+   "pinyin": "Tā jiào Wáng Míng, tā shì wǒmen de lǎoshī.",
+   "vi": "Anh ấy tên là Vương Minh, là thầy giáo của chúng mình."
+  }
+ ]
+}

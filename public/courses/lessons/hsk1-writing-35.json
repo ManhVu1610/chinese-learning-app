@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-35",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 35,
+ "title": "Viết ngày tháng",
+ "desc": "Viết ngày tháng năm theo thứ tự tiếng Trung và đọc năm đúng cách.",
+ "grammar": "年 月 日",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "中文写日期，先写年，再写月，最后写日。",
+   "pinyin": "Zhōngwén xiě rìqī, xiān xiě nián, zài xiě yuè, zuìhòu xiě rì.",
+   "vi": "Tiếng Trung viết ngày tháng: năm trước, rồi tháng, cuối cùng là ngày."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "和越南语不一样！今天是二〇二六年十二月五日。",
+   "pinyin": "Hé Yuènányǔ bù yíyàng! Jīntiān shì èr líng èr liù nián shí'èr yuè wǔ rì.",
+   "vi": "Khác tiếng Việt! Hôm nay là ngày 5 tháng 12 năm 2026."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。说话的时候常常用“号”：十二月五号。",
+   "pinyin": "Duì. Shuōhuà de shíhou chángcháng yòng “hào”: shí'èr yuè wǔ hào.",
+   "vi": "Đúng. Khi nói thường dùng \"hào\": mùng 5 tháng 12."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "年份要一个数字一个数字地读吧？",
+   "pinyin": "Niánfèn yào yí ge shùzì yí ge shùzì de dú ba?",
+   "vi": "Năm phải đọc từng chữ số một phải không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。今天星期几？",
+   "pinyin": "Duì. Jīntiān xīngqī jǐ?",
+   "vi": "Đúng. Hôm nay thứ mấy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "今天星期六。我的生日是三月八号。",
+   "pinyin": "Jīntiān xīngqīliù. Wǒ de shēngrì shì sān yuè bā hào.",
+   "vi": "Hôm nay thứ Bảy. Sinh nhật em là ngày 8 tháng 3."
+  }
+ ],
+ "lecture": [
+  "Thứ tự tiếng Trung: năm – tháng – ngày (从大到小), ngược với tiếng Việt.",
+  "Năm đọc từng chữ số: 2026年 = èr líng èr liù nián. Số 0 trong năm viết 〇 hoặc 0.",
+  "日 dùng trong văn viết, 号 dùng khi nói: 十二月五日 = 十二月五号.",
+  "Thứ trong tuần: 星期一 … 星期六; Chủ nhật là 星期天 hoặc 星期日."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Năm – tháng – ngày",
+   "formula": "… 年 … 月 … 日",
+   "examples": [
+    {
+     "hanzi": "二〇二六年",
+     "pinyin": "èr líng èr liù nián",
+     "vi": "năm 2026"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi ngày, hỏi thứ",
+   "formula": "几月几号？ 星期几？",
+   "examples": [
+    {
+     "hanzi": "星期六",
+     "pinyin": "xīngqīliù",
+     "vi": "thứ Bảy"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Viết ngày đầy đủ: 2026年12月5日 星期六."
+ ],
+ "vocab": [
+  {
+   "hanzi": "年",
+   "pinyin": "nián",
+   "hanViet": "niên",
+   "pos": "Danh từ",
+   "vi": "năm",
+   "example": {
+    "hanzi": "一年",
+    "pinyin": "yì nián",
+    "vi": "một năm"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "ngày (khi nói); số",
+   "example": {
+    "hanzi": "五号",
+    "pinyin": "wǔ hào",
+    "vi": "mùng 5"
+   }
+  },
+  {
+   "hanzi": "日期",
+   "pinyin": "rìqī",
+   "hanViet": "nhật kỳ",
+   "pos": "Danh từ",
+   "vi": "ngày tháng",
+   "example": {
+    "hanzi": "写日期",
+    "pinyin": "xiě rìqī",
+    "vi": "viết ngày tháng"
+   }
+  },
+  {
+   "hanzi": "星期六",
+   "pinyin": "xīngqīliù",
+   "hanViet": "tinh kỳ lục",
+   "pos": "Danh từ",
+   "vi": "thứ Bảy",
+   "example": {
+    "hanzi": "星期六见",
+    "pinyin": "xīngqīliù jiàn",
+    "vi": "thứ Bảy gặp"
+   }
+  },
+  {
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "hanViet": "tinh kỳ thiên",
+   "pos": "Danh từ",
+   "vi": "Chủ nhật",
+   "example": {
+    "hanzi": "星期天休息",
+    "pinyin": "xīngqītiān xiūxi",
+    "vi": "Chủ nhật nghỉ"
+   }
+  },
+  {
+   "hanzi": "生日",
+   "pinyin": "shēngrì",
+   "hanViet": "sinh nhật",
+   "pos": "Danh từ",
+   "vi": "sinh nhật",
+   "example": {
+    "hanzi": "生日快乐",
+    "pinyin": "shēngrì kuàilè",
+    "vi": "chúc mừng sinh nhật"
+   }
+  },
+  {
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "hanViet": "kim niên",
+   "pos": "Danh từ",
+   "vi": "năm nay",
+   "example": {
+    "hanzi": "今年二十岁",
+    "pinyin": "jīnnián èrshí suì",
+    "vi": "năm nay 20 tuổi"
+   }
+  },
+  {
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "hanViet": "minh niên",
+   "pos": "Danh từ",
+   "vi": "năm sau",
+   "example": {
+    "hanzi": "明年见",
+    "pinyin": "míngnián jiàn",
+    "vi": "năm sau gặp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "今年 nghĩa là gì?",
+   "options": [
+    "ngày tháng",
+    "năm",
+    "ngày (khi nói)",
+    "năm nay"
+   ],
+   "answer": 3,
+   "explain": "今年 (jīnnián): năm nay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tiếng Trung viết ngày tháng theo thứ tự nào?",
+   "options": [
+    "Năm – tháng – ngày",
+    "Ngày – tháng – năm",
+    "Tháng – ngày – năm"
+   ],
+   "answer": 0,
+   "explain": "Từ lớn đến nhỏ: 年 → 月 → 日."
+  },
+  {
+   "type": "choice",
+   "prompt": "Năm 2026 đọc thế nào cho chuẩn?",
+   "options": [
+    "èr líng èr liù nián",
+    "liǎng qiān èrshíliù nián",
+    "èr qiān líng èrshíliù nián"
+   ],
+   "answer": 0,
+   "explain": "Năm đọc từng chữ số."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "今年",
+     "năm nay"
+    ],
+    [
+     "年",
+     "năm"
+    ],
+    [
+     "日期",
+     "ngày tháng"
+    ],
+    [
+     "号",
+     "ngày (khi nói)"
+    ]
+   ],
+   "explain": "今年 năm nay · 年 năm · 日期 ngày tháng · 号 ngày (khi nói)."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Chủ nhật\" viết thế nào?",
+   "options": [
+    "星期天",
+    "星期七",
+    "星期八"
+   ],
+   "answer": 0,
+   "explain": "Chủ nhật là 星期天 hoặc 星期日."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我的生日是三月八",
+   "after": "。",
+   "options": [
+    "号",
+    "好",
+    "吗"
+   ],
+   "answer": 0,
+   "vi": "Sinh nhật tôi là ngày 8 tháng 3.",
+   "explain": "号 = ngày (khi nói)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "是",
+    "十二月",
+    "五号"
+   ],
+   "vi": "Hôm nay là ngày 5 tháng 12.",
+   "explain": "今天是十二月五号。"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "星期六",
+   "answer": "xīngqīliù",
+   "vi": "thứ Bảy",
+   "explain": "星期六 đọc là xīngqīliù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "生日",
+   "answer": "shēngrì",
+   "vi": "sinh nhật",
+   "explain": "生日 đọc là shēngrì."
+  }
+ ]
+}

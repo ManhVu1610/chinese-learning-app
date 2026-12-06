@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-12",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 12,
+ "title": "Bộ Điểu 鸟",
+ "desc": "Bộ 鸟 liên quan đến loài chim; luyện chữ 鸟 鸡 鸭 鹅.",
+ "grammar": "鸟",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“鸟”是象形字，上面是头，下面是身体和尾巴。",
+   "pinyin": "“Niǎo” shì xiàngxíngzì, shàngmiàn shì tóu, xiàmiàn shì shēntǐ hé wěiba.",
+   "vi": "\"鸟\" là chữ tượng hình, trên là đầu, dưới là thân và đuôi."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“鸡、鸭、鹅”的右边都是“鸟”，它们都是鸟类。",
+   "pinyin": "“Jī, yā, é” de yòubian dōu shì “niǎo”, tāmen dōu shì niǎolèi.",
+   "vi": "Bên phải \"鸡, 鸭, 鹅\" đều là 鸟, chúng đều là loài chim."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“鸟”五笔：撇、横折钩、点、竖折折钩、横。",
+   "pinyin": "Duì. “Niǎo” wǔ bǐ: piě, héngzhégōu, diǎn, shùzhézhégōu, héng.",
+   "vi": "Đúng. 鸟 có năm nét: phẩy, ngang gập móc, chấm, sổ gập gập móc, ngang."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“鸟”和“乌”很像，怎么区别？",
+   "pinyin": "“Niǎo” hé “wū” hěn xiàng, zěnme qūbié?",
+   "vi": "\"鸟\" và \"乌\" rất giống, phân biệt thế nào ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“乌”少了一点。乌鸦全身是黑的，看不见眼睛，所以没有那一点。",
+   "pinyin": "“Wū” shǎo le yì diǎn. Wūyā quánshēn shì hēi de, kàn bu jiàn yǎnjing, suǒyǐ méiyǒu nà yì diǎn.",
+   "vi": "\"乌\" thiếu một chấm. Con quạ toàn thân đen, không thấy mắt, nên không có chấm đó."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：奶奶家养了很多鸡和鸭，树上还有几只小鸟。",
+   "pinyin": "Nǎinai jiā yǎng le hěn duō jī hé yā, shù shang hái yǒu jǐ zhī xiǎo niǎo.",
+   "vi": "Em viết một câu: Nhà bà nuôi nhiều gà và vịt, trên cây còn có mấy con chim nhỏ."
+  }
+ ],
+ "lecture": [
+  "鸟 (điểu) = chim; 5 nét. Chấm trong 鸟 là mắt chim.",
+  "鸡 (kê) = 又 + 鸟 · 鸭 (áp) = 甲 + 鸟 · 鹅 (nga) = 我 + 鸟.",
+  "乌 (ô, quạ, màu đen) = 鸟 bỏ chấm.",
+  "Lượng từ: 一只鸟, 一只鸡."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 鸟",
+   "formula": "鸡 · 鸭 · 鹅 · 鸟",
+   "examples": [
+    {
+     "hanzi": "树上有一只鸟。",
+     "pinyin": "Shù shang yǒu yì zhī niǎo.",
+     "vi": "Trên cây có một con chim."
+    }
+   ]
+  },
+  {
+   "title": "Còn có",
+   "formula": "…，还有 + N",
+   "examples": [
+    {
+     "hanzi": "我家有鸡，还有鸭。",
+     "pinyin": "Wǒ jiā yǒu jī, hái yǒu yā.",
+     "vi": "Nhà tôi có gà, còn có vịt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "鸡蛋 = trứng gà; 烤鸭 = vịt quay, món nổi tiếng của Bắc Kinh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "鸟",
+   "pinyin": "niǎo",
+   "hanViet": "điểu",
+   "pos": "Danh từ",
+   "vi": "chim",
+   "example": {
+    "hanzi": "小鸟",
+    "pinyin": "xiǎo niǎo",
+    "vi": "chim nhỏ"
+   }
+  },
+  {
+   "hanzi": "鸡",
+   "pinyin": "jī",
+   "hanViet": "kê",
+   "pos": "Danh từ",
+   "vi": "gà",
+   "example": {
+    "hanzi": "一只鸡",
+    "pinyin": "yì zhī jī",
+    "vi": "một con gà"
+   }
+  },
+  {
+   "hanzi": "鸭",
+   "pinyin": "yā",
+   "hanViet": "áp",
+   "pos": "Danh từ",
+   "vi": "vịt",
+   "example": {
+    "hanzi": "烤鸭",
+    "pinyin": "kǎoyā",
+    "vi": "vịt quay"
+   }
+  },
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "hanViet": "kê đản",
+   "pos": "Danh từ",
+   "vi": "trứng gà",
+   "example": {
+    "hanzi": "两个鸡蛋",
+    "pinyin": "liǎng ge jīdàn",
+    "vi": "hai quả trứng"
+   }
+  },
+  {
+   "hanzi": "尾巴",
+   "pinyin": "wěiba",
+   "hanViet": "vĩ ba",
+   "pos": "Danh từ",
+   "vi": "cái đuôi",
+   "example": {
+    "hanzi": "长尾巴",
+    "pinyin": "cháng wěiba",
+    "vi": "đuôi dài"
+   }
+  },
+  {
+   "hanzi": "区别",
+   "pinyin": "qūbié",
+   "hanViet": "khu biệt",
+   "pos": "Danh từ",
+   "vi": "sự khác biệt",
+   "example": {
+    "hanzi": "有区别",
+    "pinyin": "yǒu qūbié",
+    "vi": "có khác biệt"
+   }
+  },
+  {
+   "hanzi": "眼睛",
+   "pinyin": "yǎnjing",
+   "hanViet": "nhãn tình",
+   "pos": "Danh từ",
+   "vi": "mắt",
+   "example": {
+    "hanzi": "大眼睛",
+    "pinyin": "dà yǎnjing",
+    "vi": "mắt to"
+   }
+  },
+  {
+   "hanzi": "树",
+   "pinyin": "shù",
+   "hanViet": "thụ",
+   "pos": "Danh từ",
+   "vi": "cây",
+   "example": {
+    "hanzi": "树上",
+    "pinyin": "shù shang",
+    "vi": "trên cây"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "鸡 nghĩa là gì?",
+   "options": [
+    "sự khác biệt",
+    "mắt",
+    "gà",
+    "cái đuôi"
+   ],
+   "answer": 2,
+   "explain": "鸡 (jī): gà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chấm trong chữ 鸟 tượng trưng cho gì?",
+   "options": [
+    "Mắt chim",
+    "Cánh chim",
+    "Mỏ chim"
+   ],
+   "answer": 0,
+   "explain": "Chấm là mắt."
+  },
+  {
+   "type": "choice",
+   "prompt": "乌 khác 鸟 thế nào?",
+   "options": [
+    "Thiếu một chấm",
+    "Thêm một nét ngang",
+    "Không khác"
+   ],
+   "answer": 0,
+   "explain": "乌 = 鸟 bỏ chấm."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "尾巴",
+     "cái đuôi"
+    ],
+    [
+     "鸟",
+     "chim"
+    ],
+    [
+     "鸭",
+     "vịt"
+    ],
+    [
+     "鸡蛋",
+     "trứng gà"
+    ]
+   ],
+   "explain": "尾巴 cái đuôi · 鸟 chim · 鸭 vịt · 鸡蛋 trứng gà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 鸟?",
+   "options": [
+    "鸭",
+    "甲",
+    "明"
+   ],
+   "answer": 0,
+   "explain": "鸭 = 甲 + 鸟."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我早上吃了两个",
+   "after": "蛋。",
+   "options": [
+    "鸡",
+    "鸟",
+    "鸭"
+   ],
+   "answer": 0,
+   "vi": "Sáng tôi ăn hai quả trứng gà.",
+   "explain": "鸡蛋 = trứng gà."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "树上",
+    "有",
+    "一只",
+    "鸟"
+   ],
+   "vi": "Trên cây có một con chim.",
+   "explain": "有 + 一只 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "眼睛",
+   "answer": "yǎnjing",
+   "vi": "mắt",
+   "explain": "眼睛 đọc là yǎnjing."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "尾巴",
+   "answer": "wěiba",
+   "vi": "cái đuôi",
+   "explain": "尾巴 đọc là wěiba."
+  }
+ ]
+}

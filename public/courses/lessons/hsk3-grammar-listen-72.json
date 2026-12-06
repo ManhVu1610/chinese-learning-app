@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-72",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 72,
+ "title": "Ôn tập: câu 把 và 被",
+ "desc": "Ôn câu chữ 把 (xử lý đối tượng) và câu bị động 被 (đối tượng chịu tác động).",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，你把我的雨伞放在哪儿了？",
+   "pinyin": "Wáng Míng, nǐ bǎ wǒ de yǔsǎn fàng zài nǎr le?",
+   "vi": "Vương Minh, cậu để ô của mình ở đâu rồi?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对不起，你的雨伞被我忘在教室里了。",
+   "pinyin": "Duìbuqǐ, nǐ de yǔsǎn bèi wǒ wàng zài jiàoshì li le.",
+   "vi": "Xin lỗi, ô của cậu bị mình để quên trong lớp rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "没关系，明天你把它拿回来吧。",
+   "pinyin": "Méi guānxi, míngtiān nǐ bǎ tā ná huílai ba.",
+   "vi": "Không sao, mai cậu mang nó về nhé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好的。对了，我的自行车被人借走了。",
+   "pinyin": "Hǎo de. Duì le, wǒ de zìxíngchē bèi rén jiè zǒu le.",
+   "vi": "Được. À đúng rồi, xe đạp của mình bị người ta mượn đi rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那你怎么回家？",
+   "pinyin": "Nà nǐ zěnme huí jiā?",
+   "vi": "Thế cậu về nhà bằng gì?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "坐公交车。你能把你的手机借给我用一下吗？",
+   "pinyin": "Zuò gōngjiāochē. Nǐ néng bǎ nǐ de shǒujī jiè gěi wǒ yòng yíxià ma?",
+   "vi": "Đi xe buýt. Cậu cho mình mượn điện thoại dùng một chút được không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "可以，可是我的手机快没电了。",
+   "pinyin": "Kěyǐ, kěshì wǒ de shǒujī kuài méi diàn le.",
+   "vi": "Được, nhưng điện thoại mình sắp hết pin rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没事，我只打一个电话。",
+   "pinyin": "Méi shì, wǒ zhǐ dǎ yí ge diànhuà.",
+   "vi": "Không sao, mình chỉ gọi một cuộc."
+  }
+ ],
+ "lecture": [
+  "把: S + 把 + O + V + thành phần khác (在/到/给/回来/完…).",
+  "被: O + 被 + (người) + V + thành phần khác; người làm có thể lược đi: 被借走了.",
+  "Cả hai đều cần động từ có thành phần đi sau, không đứng trơ trọi.",
+  "Phủ định và động từ năng nguyện đặt trước 把/被: 没把……, 能把……"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu 把",
+   "formula": "S + 把 + O + V + 在/给/回来",
+   "examples": [
+    {
+     "hanzi": "请把书放在桌子上。",
+     "pinyin": "Qǐng bǎ shū fàng zài zhuōzi shang.",
+     "vi": "Hãy đặt sách lên bàn."
+    },
+    {
+     "hanzi": "他没把作业交给老师。",
+     "pinyin": "Tā méi bǎ zuòyè jiāo gěi lǎoshī.",
+     "vi": "Anh ấy chưa nộp bài cho thầy."
+    }
+   ]
+  },
+  {
+   "title": "Câu 被",
+   "formula": "O + 被 + người + V + 了",
+   "examples": [
+    {
+     "hanzi": "我的蛋糕被弟弟吃完了。",
+     "pinyin": "Wǒ de dàngāo bèi dìdi chī wán le.",
+     "vi": "Bánh của tôi bị em trai ăn hết rồi."
+    },
+    {
+     "hanzi": "窗户被风吹开了。",
+     "pinyin": "Chuānghu bèi fēng chuī kāi le.",
+     "vi": "Cửa sổ bị gió thổi bung ra."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu 把 và câu 被 chuyển đổi được: 我把杯子打破了 → 杯子被我打破了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "把",
+   "pinyin": "bǎ",
+   "hanViet": "bả",
+   "pos": "Giới từ",
+   "vi": "(đưa tân ngữ lên trước)",
+   "example": {
+    "hanzi": "把书放好",
+    "pinyin": "bǎ shū fàng hǎo",
+    "vi": "cất sách cẩn thận"
+   }
+  },
+  {
+   "hanzi": "被",
+   "pinyin": "bèi",
+   "hanViet": "bị",
+   "pos": "Giới từ",
+   "vi": "bị, được",
+   "example": {
+    "hanzi": "被借走了",
+    "pinyin": "bèi jiè zǒu le",
+    "vi": "bị mượn đi rồi"
+   }
+  },
+  {
+   "hanzi": "雨伞",
+   "pinyin": "yǔsǎn",
+   "hanViet": "vũ tản",
+   "pos": "Danh từ",
+   "vi": "ô, dù",
+   "example": {
+    "hanzi": "带雨伞",
+    "pinyin": "dài yǔsǎn",
+    "vi": "mang ô"
+   }
+  },
+  {
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "hanViet": "vong",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "忘在家里",
+    "pinyin": "wàng zài jiā li",
+    "vi": "để quên ở nhà"
+   }
+  },
+  {
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "hanViet": "giáo thất",
+   "pos": "Danh từ",
+   "vi": "phòng học",
+   "example": {
+    "hanzi": "在教室里",
+    "pinyin": "zài jiàoshì li",
+    "vi": "trong phòng học"
+   }
+  },
+  {
+   "hanzi": "公交车",
+   "pinyin": "gōngjiāochē",
+   "hanViet": "công giao xa",
+   "pos": "Danh từ",
+   "vi": "xe buýt",
+   "example": {
+    "hanzi": "坐公交车",
+    "pinyin": "zuò gōngjiāochē",
+    "vi": "đi xe buýt"
+   }
+  },
+  {
+   "hanzi": "电",
+   "pinyin": "diàn",
+   "hanViet": "điện",
+   "pos": "Danh từ",
+   "vi": "điện, pin",
+   "example": {
+    "hanzi": "没电了",
+    "pinyin": "méi diàn le",
+    "vi": "hết pin"
+   }
+  },
+  {
+   "hanzi": "窗户",
+   "pinyin": "chuānghu",
+   "hanViet": "song hộ",
+   "pos": "Danh từ",
+   "vi": "cửa sổ",
+   "example": {
+    "hanzi": "打开窗户",
+    "pinyin": "dǎkāi chuānghu",
+    "vi": "mở cửa sổ"
+   }
+  },
+  {
+   "hanzi": "吹",
+   "pinyin": "chuī",
+   "hanViet": "xuy",
+   "pos": "Động từ",
+   "vi": "thổi",
+   "example": {
+    "hanzi": "风吹",
+    "pinyin": "fēng chuī",
+    "vi": "gió thổi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chiếc ô của An Na ở đâu?",
+   "audio": "对不起，你的雨伞被我忘在教室里了。",
+   "options": [
+    "Trong lớp học",
+    "Ở nhà",
+    "Trên xe buýt"
+   ],
+   "answer": 0,
+   "explain": "忘在教室里."
+  },
+  {
+   "type": "choice",
+   "prompt": "被 nghĩa là gì?",
+   "options": [
+    "bị",
+    "(đưa tân ngữ lên trước)",
+    "xe buýt",
+    "quên"
+   ],
+   "answer": 0,
+   "explain": "被 (bèi): bị, được."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我的自行车",
+   "after": "人借走了。",
+   "options": [
+    "被",
+    "把",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Xe đạp của tôi bị người ta mượn đi rồi.",
+   "explain": "O + 被 + người + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "把",
+    "书",
+    "放在",
+    "桌子上"
+   ],
+   "vi": "Hãy đặt sách lên bàn.",
+   "explain": "把 + O + V + 在."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "教室",
+     "phòng học"
+    ],
+    [
+     "窗户",
+     "cửa sổ"
+    ],
+    [
+     "被",
+     "bị"
+    ],
+    [
+     "雨伞",
+     "ô"
+    ]
+   ],
+   "explain": "教室 phòng học · 窗户 cửa sổ · 被 bị · 雨伞 ô."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他没把作业交给老师。",
+    "他把没作业交给老师。",
+    "他把作业没交给老师。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định đặt trước 把."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "雨伞",
+   "answer": "yǔsǎn",
+   "vi": "ô",
+   "explain": "雨伞 đọc là yǔsǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "坐公交车。你能把你的手机借给我用一下吗？",
+   "pinyin": "Zuò gōngjiāochē. Nǐ néng bǎ nǐ de shǒujī jiè gěi wǒ yòng yíxià ma?",
+   "vi": "Đi xe buýt. Cậu cho mình mượn điện thoại dùng một chút được không?"
+  }
+ ]
+}

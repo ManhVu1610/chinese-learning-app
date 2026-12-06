@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
+import { useCourseProgress } from '../courses/progress'
 import { featureGroups, features, type Feature } from '../data/features'
 import { useFlashcard } from '../hooks/useFlashcard'
 import { useGrammarProgress } from '../hooks/useGrammarProgress'
@@ -23,6 +24,7 @@ export default function Home() {
   const { saved } = useSavedWords()
   const { sets } = useNotebook()
   const { learned } = useGrammarProgress()
+  const { progress: course, totalXp } = useCourseProgress()
   const s = stats()
   // Đường dẫn "Nhóm" ở các trang trỏ về /#nhóm: cuộn tới đúng nhóm.
   const { hash } = useLocation()
@@ -44,6 +46,14 @@ export default function Home() {
   const groups = useMemo(() => featureGroups.map((g) => ({ group: g, items: features.filter((f) => f.group === g) })), [])
 
   const today: { key: string; icon: LucideIcon; color: string; value: string; to: string; cta: string }[] = [
+    {
+      key: 'course',
+      icon: GraduationCap,
+      color: 'bg-brick-soft',
+      value: `${totalXp} XP`,
+      to: course.current ? `/courses/${course.current.course}/${course.current.lesson}` : '/courses',
+      cta: course.current ? t('home.continue') : t('home.open'),
+    },
     {
       key: 'due',
       icon: Layers,

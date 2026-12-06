@@ -1,0 +1,283 @@
+{
+ "id": "hsk1-reading-31",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 31,
+ "title": "Đi xem phim",
+ "desc": "Đọc đoạn kể buổi đi xem phim cùng bạn.",
+ "grammar": "几点 · 电影",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "星期五晚上，我和小兰去看电影。",
+   "pinyin": "Xīngqīwǔ wǎnshang, wǒ hé Xiǎo Lán qù kàn diànyǐng.",
+   "vi": "Tối thứ Sáu, tôi và Tiểu Lan đi xem phim."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "电影七点半开始，我们七点就到了。",
+   "pinyin": "Diànyǐng qī diǎn bàn kāishǐ, wǒmen qī diǎn jiù dào le.",
+   "vi": "Phim bắt đầu lúc bảy rưỡi, chúng tôi bảy giờ đã đến."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我买了两张票和两杯可乐。",
+   "pinyin": "Wǒ mǎi le liǎng zhāng piào hé liǎng bēi kělè.",
+   "vi": "Tôi mua hai vé và hai cốc cô-ca."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这是一个中国电影，有中文字幕。",
+   "pinyin": "Zhè shì yí ge Zhōngguó diànyǐng, yǒu Zhōngwén zìmù.",
+   "vi": "Đây là một bộ phim Trung Quốc, có phụ đề tiếng Trung."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我听懂了一些，小兰都听懂了。",
+   "pinyin": "Wǒ tīng dǒng le yìxiē, Xiǎo Lán dōu tīng dǒng le.",
+   "vi": "Tôi nghe hiểu được một ít, Tiểu Lan hiểu hết."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "电影九点半结束，我们一起走路回学校。",
+   "pinyin": "Diànyǐng jiǔ diǎn bàn jiéshù, wǒmen yìqǐ zǒu lù huí xuéxiào.",
+   "vi": "Phim kết thúc lúc chín rưỡi, chúng tôi cùng đi bộ về trường."
+  }
+ ],
+ "lecture": [
+  "Đọc kỹ các con số thời gian: bắt đầu, đến nơi, kết thúc.",
+  "张 dùng cho vé: 两张票; 杯 cho cốc: 两杯可乐.",
+  "开始 = bắt đầu; 结束 = kết thúc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bắt đầu / kết thúc",
+   "formula": "N + giờ + 开始 / 结束",
+   "examples": [
+    {
+     "hanzi": "会议十点开始。",
+     "pinyin": "Huìyì shí diǎn kāishǐ.",
+     "vi": "Cuộc họp bắt đầu lúc mười giờ."
+    }
+   ]
+  },
+  {
+   "title": "Hiểu một phần / hiểu hết",
+   "formula": "听懂了一些 / 都听懂了",
+   "examples": [
+    {
+     "hanzi": "我都看懂了。",
+     "pinyin": "Wǒ dōu kàn dǒng le.",
+     "vi": "Tôi đọc hiểu hết rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phim kéo dài từ 7:30 đến 9:30 là hai tiếng (两个小时)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "hanViet": "điện ảnh",
+   "pos": "Danh từ",
+   "vi": "phim",
+   "example": {
+    "hanzi": "看电影",
+    "pinyin": "kàn diànyǐng",
+    "vi": "xem phim"
+   }
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "hanViet": "khai thủy",
+   "pos": "Động từ",
+   "vi": "bắt đầu",
+   "example": {
+    "hanzi": "开始上课",
+    "pinyin": "kāishǐ shàng kè",
+    "vi": "bắt đầu vào học"
+   }
+  },
+  {
+   "hanzi": "票",
+   "pinyin": "piào",
+   "hanViet": "phiếu",
+   "pos": "Danh từ",
+   "vi": "vé",
+   "example": {
+    "hanzi": "两张票",
+    "pinyin": "liǎng zhāng piào",
+    "vi": "hai vé"
+   }
+  },
+  {
+   "hanzi": "可乐",
+   "pinyin": "kělè",
+   "hanViet": "khả lạc",
+   "pos": "Danh từ",
+   "vi": "cô-ca",
+   "example": {
+    "hanzi": "喝可乐",
+    "pinyin": "hē kělè",
+    "vi": "uống cô-ca"
+   }
+  },
+  {
+   "hanzi": "中文",
+   "pinyin": "Zhōngwén",
+   "hanViet": "Trung văn",
+   "pos": "Danh từ",
+   "vi": "tiếng Trung",
+   "example": {
+    "hanzi": "中文字幕",
+    "pinyin": "Zhōngwén zìmù",
+    "vi": "phụ đề tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "字幕",
+   "pinyin": "zìmù",
+   "hanViet": "tự mạc",
+   "pos": "Danh từ",
+   "vi": "phụ đề",
+   "example": {
+    "hanzi": "有字幕",
+    "pinyin": "yǒu zìmù",
+    "vi": "có phụ đề"
+   }
+  },
+  {
+   "hanzi": "听懂",
+   "pinyin": "tīng dǒng",
+   "hanViet": "thính đổng",
+   "pos": "Động từ",
+   "vi": "nghe hiểu",
+   "example": {
+    "hanzi": "你听懂了吗？",
+    "pinyin": "Nǐ tīng dǒng le ma?",
+    "vi": "Bạn nghe hiểu chưa?"
+   }
+  },
+  {
+   "hanzi": "结束",
+   "pinyin": "jiéshù",
+   "hanViet": "kết thúc",
+   "pos": "Động từ",
+   "vi": "kết thúc",
+   "example": {
+    "hanzi": "结束了",
+    "pinyin": "jiéshù le",
+    "vi": "kết thúc rồi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: phim bắt đầu lúc mấy giờ?",
+   "audio": "电影七点半开始，我们七点就到了。",
+   "options": [
+    "7:00",
+    "7:30",
+    "9:30"
+   ],
+   "answer": 1,
+   "explain": "七点半 = bảy rưỡi."
+  },
+  {
+   "type": "choice",
+   "prompt": "听懂 nghĩa là gì?",
+   "options": [
+    "nghe hiểu",
+    "phim",
+    "bắt đầu",
+    "vé"
+   ],
+   "answer": 0,
+   "explain": "听懂 (tīng dǒng): nghe hiểu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, David mua những gì?",
+   "options": [
+    "Hai vé và hai cốc cô-ca",
+    "Một vé và bỏng ngô",
+    "Hai vé và trà"
+   ],
+   "answer": 0,
+   "explain": "两张票和两杯可乐."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phim dài bao lâu?",
+   "options": [
+    "1 tiếng",
+    "2 tiếng",
+    "3 tiếng"
+   ],
+   "answer": 1,
+   "explain": "7:30 đến 9:30 là hai tiếng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "中文",
+     "tiếng Trung"
+    ],
+    [
+     "听懂",
+     "nghe hiểu"
+    ],
+    [
+     "开始",
+     "bắt đầu"
+    ],
+    [
+     "字幕",
+     "phụ đề"
+    ]
+   ],
+   "explain": "中文 tiếng Trung · 听懂 nghe hiểu · 开始 bắt đầu · 字幕 phụ đề."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "电影",
+    "九点半",
+    "结束"
+   ],
+   "vi": "Phim kết thúc lúc chín rưỡi.",
+   "explain": "N + giờ + 结束."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "结束",
+   "answer": "jiéshù",
+   "vi": "kết thúc",
+   "explain": "结束 đọc là jiéshù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "电影九点半结束，我们一起走路回学校。",
+   "pinyin": "Diànyǐng jiǔ diǎn bàn jiéshù, wǒmen yìqǐ zǒu lù huí xuéxiào.",
+   "vi": "Phim kết thúc lúc chín rưỡi, chúng tôi cùng đi bộ về trường."
+  }
+ ]
+}

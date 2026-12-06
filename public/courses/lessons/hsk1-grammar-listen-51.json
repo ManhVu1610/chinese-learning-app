@@ -1,0 +1,327 @@
+{
+ "id": "hsk1-grammar-listen-51",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 51,
+ "title": "Cửa hàng mở lúc mấy giờ",
+ "desc": "Hỏi và nói giờ mở, đóng cửa bằng 几点.",
+ "grammar": "几点",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sy": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "请问，你们几点开门？",
+   "pinyin": "Qǐngwèn, nǐmen jǐ diǎn kāi mén?",
+   "vi": "Xin hỏi, cửa hàng mở cửa lúc mấy giờ?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "早上八点开门。",
+   "pinyin": "Zǎoshang bā diǎn kāi mén.",
+   "vi": "Tám giờ sáng mở cửa."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "晚上几点关门？",
+   "pinyin": "Wǎnshang jǐ diǎn guān mén?",
+   "vi": "Buổi tối mấy giờ đóng cửa?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "晚上十点。",
+   "pinyin": "Wǎnshang shí diǎn.",
+   "vi": "Mười giờ tối."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "星期天也开吗？",
+   "pinyin": "Xīngqītiān yě kāi ma?",
+   "vi": "Chủ nhật cũng mở à?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "开，每天都开。",
+   "pinyin": "Kāi, měi tiān dōu kāi.",
+   "vi": "Mở, ngày nào cũng mở."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "现在几点了？",
+   "pinyin": "Xiànzài jǐ diǎn le?",
+   "vi": "Bây giờ mấy giờ rồi?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "九点四十五分。",
+   "pinyin": "Jiǔ diǎn sìshíwǔ fēn.",
+   "vi": "Chín giờ bốn mươi lăm phút."
+  }
+ ],
+ "lecture": [
+  "几点 = mấy giờ. Hỏi giờ làm việc gì: S + 几点 + V？",
+  "Giờ đọc: số + 点 + số + 分: 九点四十五分.",
+  "半 = rưỡi: 八点半. 早上 sáng sớm, 晚上 buổi tối.",
+  "Thời gian đứng trước động từ: 八点开门, không nói 开门八点."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giờ làm gì",
+   "formula": "S + 几点 + V？",
+   "examples": [
+    {
+     "hanzi": "你几点起床？",
+     "pinyin": "Nǐ jǐ diǎn qǐ chuáng?",
+     "vi": "Bạn dậy lúc mấy giờ?"
+    },
+    {
+     "hanzi": "银行几点关门？",
+     "pinyin": "Yínháng jǐ diǎn guān mén?",
+     "vi": "Ngân hàng mấy giờ đóng cửa?"
+    }
+   ]
+  },
+  {
+   "title": "Nói giờ",
+   "formula": "số + 点 (+ số + 分)",
+   "examples": [
+    {
+     "hanzi": "现在三点十分。",
+     "pinyin": "Xiànzài sān diǎn shí fēn.",
+     "vi": "Bây giờ ba giờ mười phút."
+    },
+    {
+     "hanzi": "我七点半吃早饭。",
+     "pinyin": "Wǒ qī diǎn bàn chī zǎofàn.",
+     "vi": "Tôi ăn sáng lúc bảy rưỡi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "2 giờ nói 两点, không nói 二点.",
+  "现在几点了？ có 了 để nhấn \"đã mấy giờ rồi\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "几点",
+   "pinyin": "jǐ diǎn",
+   "hanViet": "kỷ điểm",
+   "pos": "Cụm từ",
+   "vi": "mấy giờ",
+   "example": {
+    "hanzi": "现在几点？",
+    "pinyin": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?"
+   }
+  },
+  {
+   "hanzi": "开门",
+   "pinyin": "kāi mén",
+   "hanViet": "khai môn",
+   "pos": "Động từ",
+   "vi": "mở cửa",
+   "example": {
+    "hanzi": "商店九点开门。",
+    "pinyin": "Shāngdiàn jiǔ diǎn kāi mén.",
+    "vi": "Cửa hàng chín giờ mở cửa."
+   }
+  },
+  {
+   "hanzi": "关门",
+   "pinyin": "guān mén",
+   "hanViet": "quan môn",
+   "pos": "Động từ",
+   "vi": "đóng cửa",
+   "example": {
+    "hanzi": "银行关门了。",
+    "pinyin": "Yínháng guān mén le.",
+    "vi": "Ngân hàng đóng cửa rồi."
+   }
+  },
+  {
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "hanViet": "tảo thượng",
+   "pos": "Danh từ",
+   "vi": "buổi sáng sớm",
+   "example": {
+    "hanzi": "早上好！",
+    "pinyin": "Zǎoshang hǎo!",
+    "vi": "Chào buổi sáng!"
+   }
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Lượng từ",
+   "vi": "giờ",
+   "example": {
+    "hanzi": "三点",
+    "pinyin": "sān diǎn",
+    "vi": "ba giờ"
+   }
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "hanViet": "phân",
+   "pos": "Lượng từ",
+   "vi": "phút",
+   "example": {
+    "hanzi": "十分",
+    "pinyin": "shí fēn",
+    "vi": "mười phút"
+   }
+  },
+  {
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "hanViet": "tinh kỳ thiên",
+   "pos": "Danh từ",
+   "vi": "chủ nhật",
+   "example": {
+    "hanzi": "星期天我休息。",
+    "pinyin": "Xīngqītiān wǒ xiūxi.",
+    "vi": "Chủ nhật tôi nghỉ."
+   }
+  },
+  {
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "hanViet": "lưỡng",
+   "pos": "Số từ",
+   "vi": "hai (đi với lượng từ)",
+   "example": {
+    "hanzi": "两点",
+    "pinyin": "liǎng diǎn",
+    "vi": "hai giờ"
+   }
+  },
+  {
+   "hanzi": "每",
+   "pinyin": "měi",
+   "hanViet": "mỗi",
+   "pos": "Đại từ",
+   "vi": "mỗi",
+   "example": {
+    "hanzi": "每个人",
+    "pinyin": "měi ge rén",
+    "vi": "mỗi người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: cửa hàng mở cửa lúc mấy giờ?",
+   "audio": "早上八点开门。",
+   "options": [
+    "7 giờ",
+    "8 giờ",
+    "10 giờ"
+   ],
+   "answer": 1,
+   "explain": "八点 = tám giờ."
+  },
+  {
+   "type": "choice",
+   "prompt": "开门 nghĩa là gì?",
+   "options": [
+    "mấy giờ",
+    "giờ",
+    "mở cửa",
+    "buổi sáng sớm"
+   ],
+   "answer": 2,
+   "explain": "开门 (kāi mén): mở cửa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "起床？",
+   "options": [
+    "几点",
+    "多少",
+    "什么"
+   ],
+   "answer": 0,
+   "vi": "Bạn dậy lúc mấy giờ?",
+   "explain": "Hỏi giờ dùng 几点."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "银行",
+    "几点",
+    "关门"
+   ],
+   "vi": "Ngân hàng mấy giờ đóng cửa?",
+   "explain": "S + 几点 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "星期天",
+     "chủ nhật"
+    ],
+    [
+     "开门",
+     "mở cửa"
+    ],
+    [
+     "点",
+     "giờ"
+    ],
+    [
+     "每",
+     "mỗi"
+    ]
+   ],
+   "explain": "星期天 chủ nhật · 开门 mở cửa · 点 giờ · 每 mỗi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"2 giờ\" nói thế nào?",
+   "options": [
+    "二点",
+    "两点",
+    "二时"
+   ],
+   "answer": 1,
+   "explain": "Giờ dùng 两点."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "关门",
+   "answer": "guān mén",
+   "vi": "đóng cửa",
+   "explain": "关门 đọc là guān mén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请问，你们几点开门？",
+   "pinyin": "Qǐngwèn, nǐmen jǐ diǎn kāi mén?",
+   "vi": "Xin hỏi, cửa hàng mở cửa lúc mấy giờ?"
+  }
+ ]
+}

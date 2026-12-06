@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-21",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 21,
+ "title": "Chữ hình thanh HSK 3",
+ "desc": "Hiểu chữ hình thanh: một phần chỉ nghĩa, một phần chỉ âm; dùng để đoán và nhớ chữ HSK 3.",
+ "grammar": "形声字",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "汉字里大部分是形声字：一部分表示意思，一部分表示读音。",
+   "pinyin": "Hànzì li dà bùfen shì xíngshēngzì: yí bùfen biǎoshì yìsi, yí bùfen biǎoshì dúyīn.",
+   "vi": "Phần lớn chữ Hán là chữ hình thanh: một phần chỉ nghĩa, một phần chỉ âm."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "比如“清、晴、请、情”，右边都是“青”，读音都差不多。",
+   "pinyin": "Bǐrú “qīng, qíng, qǐng, qíng”, yòubian dōu shì “qīng”, dúyīn dōu chàbuduō.",
+   "vi": "Ví dụ \"清, 晴, 请, 情\", bên phải đều là 青, âm đọc đều gần giống."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。左边不一样，意思就不一样：水清、天晴、请人、心情。",
+   "pinyin": "Duì. Zuǒbian bù yíyàng, yìsi jiù bù yíyàng: shuǐ qīng, tiān qíng, qǐng rén, xīnqíng.",
+   "vi": "Đúng. Bên trái khác thì nghĩa khác: nước trong, trời nắng, mời người, tâm trạng."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“饱、跑、抱、包”也是一样，右边都是“包”。",
+   "pinyin": "“Bǎo, pǎo, bào, bāo” yě shì yíyàng, yòubian dōu shì “bāo”.",
+   "vi": "\"饱, 跑, 抱, 包\" cũng vậy, bên phải đều là 包."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好。吃饱用“饣”，跑步用“⻊”，拥抱用“扌”。看偏旁就能猜意思。",
+   "pinyin": "Hěn hǎo. Chī bǎo yòng “饣”, pǎobù yòng “⻊”, yōngbào yòng “扌”. Kàn piānpáng jiù néng cāi yìsi.",
+   "vi": "Rất tốt. Ăn no dùng 饣, chạy dùng ⻊, ôm dùng 扌. Nhìn bộ là đoán được nghĩa."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：今天天晴，心情很好，我请朋友去河边跑步。",
+   "pinyin": "Jīntiān tiān qíng, xīnqíng hěn hǎo, wǒ qǐng péngyou qù hé biān pǎobù.",
+   "vi": "Em viết một câu: Hôm nay trời nắng, tâm trạng rất tốt, em rủ bạn ra bờ sông chạy bộ."
+  }
+ ],
+ "lecture": [
+  "Chữ hình thanh = hình bàng (chỉ nghĩa) + thanh bàng (chỉ âm).",
+  "Nhóm 青: 清 (trong, 氵) · 晴 (nắng, 日) · 请 (mời, 讠) · 情 (tình, 忄) · 睛 (mắt, 目).",
+  "Nhóm 包: 饱 (no, 饣) · 跑 (chạy, ⻊) · 抱 (ôm, 扌) · 泡 (ngâm, 氵).",
+  "Khi viết sai bộ, nghĩa sẽ sai: 天睛 là sai, phải là 天晴."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhóm thanh bàng 青",
+   "formula": "清 · 晴 · 请 · 情 · 睛",
+   "examples": [
+    {
+     "hanzi": "今天天晴了。",
+     "pinyin": "Jīntiān tiān qíng le.",
+     "vi": "Hôm nay trời nắng rồi."
+    }
+   ]
+  },
+  {
+   "title": "Nhóm thanh bàng 包",
+   "formula": "饱 · 跑 · 抱 · 泡",
+   "examples": [
+    {
+     "hanzi": "我吃饱了。",
+     "pinyin": "Wǒ chī bǎo le.",
+     "vi": "Tôi ăn no rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thanh bàng chỉ gợi âm, không phải lúc nào cũng đọc giống hệt (青 qīng, 请 qǐng, 晴 qíng)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "形声字",
+   "pinyin": "xíngshēngzì",
+   "hanViet": "hình thanh tự",
+   "pos": "Danh từ",
+   "vi": "chữ hình thanh",
+   "example": {
+    "hanzi": "学形声字",
+    "pinyin": "xué xíngshēngzì",
+    "vi": "học chữ hình thanh"
+   }
+  },
+  {
+   "hanzi": "读音",
+   "pinyin": "dúyīn",
+   "hanViet": "độc âm",
+   "pos": "Danh từ",
+   "vi": "âm đọc",
+   "example": {
+    "hanzi": "读音一样",
+    "pinyin": "dúyīn yíyàng",
+    "vi": "âm đọc giống nhau"
+   }
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "hanViet": "thanh sở",
+   "pos": "Tính từ",
+   "vi": "rõ ràng",
+   "example": {
+    "hanzi": "说清楚",
+    "pinyin": "shuō qīngchu",
+    "vi": "nói rõ"
+   }
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Tính từ",
+   "vi": "nắng, quang",
+   "example": {
+    "hanzi": "晴天",
+    "pinyin": "qíngtiān",
+    "vi": "trời nắng"
+   }
+  },
+  {
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "hanViet": "tâm tình",
+   "pos": "Danh từ",
+   "vi": "tâm trạng",
+   "example": {
+    "hanzi": "心情很好",
+    "pinyin": "xīnqíng hěn hǎo",
+    "vi": "tâm trạng tốt"
+   }
+  },
+  {
+   "hanzi": "饱",
+   "pinyin": "bǎo",
+   "hanViet": "bão",
+   "pos": "Tính từ",
+   "vi": "no",
+   "example": {
+    "hanzi": "吃饱了",
+    "pinyin": "chī bǎo le",
+    "vi": "ăn no rồi"
+   }
+  },
+  {
+   "hanzi": "抱",
+   "pinyin": "bào",
+   "hanViet": "bão",
+   "pos": "Động từ",
+   "vi": "ôm",
+   "example": {
+    "hanzi": "抱孩子",
+    "pinyin": "bào háizi",
+    "vi": "bế con"
+   }
+  },
+  {
+   "hanzi": "偏旁",
+   "pinyin": "piānpáng",
+   "hanViet": "thiên bàng",
+   "pos": "Danh từ",
+   "vi": "bộ thủ, thành phần chữ",
+   "example": {
+    "hanzi": "看偏旁",
+    "pinyin": "kàn piānpáng",
+    "vi": "nhìn bộ thủ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "偏旁 nghĩa là gì?",
+   "options": [
+    "bộ thủ",
+    "chữ hình thanh",
+    "tâm trạng",
+    "nắng"
+   ],
+   "answer": 0,
+   "explain": "偏旁 (piānpáng): bộ thủ, thành phần chữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong chữ hình thanh, phần thanh bàng cho biết gì?",
+   "options": [
+    "Âm đọc",
+    "Nghĩa",
+    "Số nét"
+   ],
+   "answer": 0,
+   "explain": "Thanh bàng chỉ âm."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Trời nắng\" viết thế nào?",
+   "options": [
+    "天晴",
+    "天睛",
+    "天清"
+   ],
+   "answer": 0,
+   "explain": "晴 có bộ 日."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "清楚",
+     "rõ ràng"
+    ],
+    [
+     "心情",
+     "tâm trạng"
+    ],
+    [
+     "偏旁",
+     "bộ thủ"
+    ],
+    [
+     "读音",
+     "âm đọc"
+    ]
+   ],
+   "explain": "清楚 rõ ràng · 心情 tâm trạng · 偏旁 bộ thủ · 读音 âm đọc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"ôm\"?",
+   "options": [
+    "抱",
+    "饱",
+    "跑"
+   ],
+   "answer": 0,
+   "explain": "抱 có bộ 扌."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我吃",
+   "after": "了，不想吃了。",
+   "options": [
+    "饱",
+    "跑",
+    "抱"
+   ],
+   "answer": 0,
+   "vi": "Tôi ăn no rồi, không muốn ăn nữa.",
+   "explain": "饱 có bộ 饣."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "天晴",
+    "心情",
+    "很好"
+   ],
+   "vi": "Hôm nay trời nắng, tâm trạng rất tốt.",
+   "explain": "晴 · 情."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "清楚",
+   "answer": "qīngchu",
+   "vi": "rõ ràng",
+   "explain": "清楚 đọc là qīngchu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "偏旁",
+   "answer": "piānpáng",
+   "vi": "bộ thủ",
+   "explain": "偏旁 đọc là piānpáng."
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "id": "hsk3-speaking-33",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 33,
+ "title": "Nhờ chuyển lời",
+ "desc": "Nhờ người khác chuyển lời và thuật lại lời nhắn cho đúng nội dung.",
+ "grammar": "转告",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  },
+  "xl": {
+   "name": "小林",
+   "hanViet": "Tiểu Lâm",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "张丽，你见到小林的时候，能帮我转告她一件事吗？",
+   "pinyin": "Zhāng Lì, nǐ jiàndào Xiǎo Lín de shíhou, néng bāng wǒ zhuǎngào tā yí jiàn shì ma?",
+   "vi": "Trương Lệ, khi gặp Tiểu Lâm, cậu chuyển lời giúp mình một việc được không?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "当然可以，什么事？",
+   "pinyin": "Dāngrán kěyǐ, shénme shì?",
+   "vi": "Đương nhiên được, việc gì vậy?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "明天的会改到下午三点了，地点也换了，在三楼会议室。",
+   "pinyin": "Míngtiān de huì gǎi dào xiàwǔ sān diǎn le, dìdiǎn yě huàn le, zài sān lóu huìyìshì.",
+   "vi": "Cuộc họp mai đổi sang ba giờ chiều, địa điểm cũng đổi, ở phòng họp tầng ba."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "下午三点，三楼会议室，对吧？",
+   "pinyin": "Xiàwǔ sān diǎn, sān lóu huìyìshì, duì ba?",
+   "vi": "Ba giờ chiều, phòng họp tầng ba, đúng không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对。另外让她带上上次的报告。",
+   "pinyin": "Duì. Lìngwài ràng tā dài shang shàng cì de bàogào.",
+   "vi": "Đúng. Ngoài ra bảo cô ấy mang theo bản báo cáo lần trước."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好的。……小林，王明让我告诉你，明天的会改到下午三点，在三楼会议室。",
+   "pinyin": "Hǎo de. …… Xiǎo Lín, Wáng Míng ràng wǒ gàosu nǐ, míngtiān de huì gǎi dào xiàwǔ sān diǎn, zài sān lóu huìyìshì.",
+   "vi": "Được. … Tiểu Lâm, Vương Minh nhờ mình báo cậu, cuộc họp mai đổi sang ba giờ chiều, ở phòng họp tầng ba."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "他还说，让你带上上次的报告。",
+   "pinyin": "Tā hái shuō, ràng nǐ dài shang shàng cì de bàogào.",
+   "vi": "Cậu ấy còn nói, bảo cậu mang theo báo cáo lần trước."
+  },
+  {
+   "speaker": "xl",
+   "hanzi": "知道了，谢谢你帮我转告。",
+   "pinyin": "Zhīdào le, xièxie nǐ bāng wǒ zhuǎngào.",
+   "vi": "Biết rồi, cảm ơn cậu đã chuyển lời."
+  }
+ ],
+ "lecture": [
+  "Nhờ chuyển lời: 能帮我转告他……吗? / 请你告诉他…….",
+  "Xác nhận lại thông tin: lặp lại điểm chính + 对吧?",
+  "Thuật lại: A让我告诉你…… / A说…… / 他还说…….",
+  "Khi thuật lại, đổi đại từ: 我 → 他, 你 → 我 cho đúng người."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhờ chuyển",
+   "formula": "帮我转告 + người + nội dung",
+   "examples": [
+    {
+     "hanzi": "请帮我转告他，我今天不能去了。",
+     "pinyin": "Qǐng bāng wǒ zhuǎngào tā, wǒ jīntiān bù néng qù le.",
+     "vi": "Nhờ bạn chuyển lời anh ấy, hôm nay tôi không đi được."
+    },
+    {
+     "hanzi": "你告诉她，别等我了。",
+     "pinyin": "Nǐ gàosu tā, bié děng wǒ le.",
+     "vi": "Bạn bảo cô ấy đừng đợi tôi."
+    }
+   ]
+  },
+  {
+   "title": "Thuật lại",
+   "formula": "A + 让我告诉你 / A + 说 + nội dung",
+   "examples": [
+    {
+     "hanzi": "老师让我告诉你，明天考试。",
+     "pinyin": "Lǎoshī ràng wǒ gàosu nǐ, míngtiān kǎoshì.",
+     "vi": "Cô giáo bảo tôi báo bạn mai thi."
+    },
+    {
+     "hanzi": "他说他晚一点儿到。",
+     "pinyin": "Tā shuō tā wǎn yìdiǎnr dào.",
+     "vi": "Anh ấy nói anh ấy đến muộn chút."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "带上: mang theo bên mình; 上 là bổ ngữ chỉ gắn kèm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "转告",
+   "pinyin": "zhuǎngào",
+   "hanViet": "chuyển cáo",
+   "pos": "Động từ",
+   "vi": "chuyển lời",
+   "example": {
+    "hanzi": "帮我转告",
+    "pinyin": "bāng wǒ zhuǎngào",
+    "vi": "chuyển lời giúp tôi"
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "đương nhiên",
+   "example": {
+    "hanzi": "当然可以",
+    "pinyin": "dāngrán kěyǐ",
+    "vi": "đương nhiên được"
+   }
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "hanViet": "cải",
+   "pos": "Động từ",
+   "vi": "đổi, sửa",
+   "example": {
+    "hanzi": "改时间",
+    "pinyin": "gǎi shíjiān",
+    "vi": "đổi thời gian"
+   }
+  },
+  {
+   "hanzi": "地点",
+   "pinyin": "dìdiǎn",
+   "hanViet": "địa điểm",
+   "pos": "Danh từ",
+   "vi": "địa điểm",
+   "example": {
+    "hanzi": "开会地点",
+    "pinyin": "kāi huì dìdiǎn",
+    "vi": "địa điểm họp"
+   }
+  },
+  {
+   "hanzi": "会议室",
+   "pinyin": "huìyìshì",
+   "hanViet": "hội nghị thất",
+   "pos": "Danh từ",
+   "vi": "phòng họp",
+   "example": {
+    "hanzi": "在会议室",
+    "pinyin": "zài huìyìshì",
+    "vi": "trong phòng họp"
+   }
+  },
+  {
+   "hanzi": "带上",
+   "pinyin": "dài shang",
+   "hanViet": "đới thượng",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "带上护照",
+    "pinyin": "dài shang hùzhào",
+    "vi": "mang theo hộ chiếu"
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho biết",
+   "example": {
+    "hanzi": "告诉你",
+    "pinyin": "gàosu nǐ",
+    "vi": "nói cho bạn"
+   }
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "hanViet": "tri đạo",
+   "pos": "Động từ",
+   "vi": "biết",
+   "example": {
+    "hanzi": "我知道了",
+    "pinyin": "wǒ zhīdào le",
+    "vi": "tôi biết rồi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuộc họp ngày mai đổi sang mấy giờ?",
+   "audio": "明天的会改到下午三点了，地点也换了，在三楼会议室。",
+   "options": [
+    "3 giờ chiều",
+    "3 giờ sáng",
+    "Tầng ba"
+   ],
+   "answer": 0,
+   "explain": "改到下午三点."
+  },
+  {
+   "type": "choice",
+   "prompt": "告诉 nghĩa là gì?",
+   "options": [
+    "đương nhiên",
+    "nói cho biết",
+    "địa điểm",
+    "biết"
+   ],
+   "answer": 1,
+   "explain": "告诉 (gàosu): nói cho biết."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Thầy giáo nhờ bạn báo cho bạn cùng lớp mai thi. Bạn nói gì với bạn ấy?",
+   "options": [
+    "老师让我告诉你，明天考试。",
+    "我让老师告诉你考试。",
+    "你告诉老师明天考试。"
+   ],
+   "answer": 0,
+   "explain": "A让我告诉你."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tiểu Lâm cần mang gì?",
+   "options": [
+    "Báo cáo lần trước",
+    "Máy tính",
+    "Hộ chiếu"
+   ],
+   "answer": 0,
+   "explain": "带上上次的报告."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "地点",
+     "địa điểm"
+    ],
+    [
+     "当然",
+     "đương nhiên"
+    ],
+    [
+     "告诉",
+     "nói cho biết"
+    ],
+    [
+     "改",
+     "đổi"
+    ]
+   ],
+   "explain": "地点 địa điểm · 当然 đương nhiên · 告诉 nói cho biết · 改 đổi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "帮",
+    "我",
+    "转告",
+    "他"
+   ],
+   "vi": "Nhờ bạn chuyển lời anh ấy giúp tôi.",
+   "explain": "帮我转告 + người."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "地点",
+   "answer": "dìdiǎn",
+   "vi": "địa điểm",
+   "explain": "地点 đọc là dìdiǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "张丽，你见到小林的时候，能帮我转告她一件事吗？",
+   "pinyin": "Zhāng Lì, nǐ jiàndào Xiǎo Lín de shíhou, néng bāng wǒ zhuǎngào tā yí jiàn shì ma?",
+   "vi": "Trương Lệ, khi gặp Tiểu Lâm, cậu chuyển lời giúp mình một việc được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "明天的会改到下午三点了，地点也换了，在三楼会议室。",
+   "pinyin": "Míngtiān de huì gǎi dào xiàwǔ sān diǎn le, dìdiǎn yě huàn le, zài sān lóu huìyìshì.",
+   "vi": "Cuộc họp mai đổi sang ba giờ chiều, địa điểm cũng đổi, ở phòng họp tầng ba."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的。……小林，王明让我告诉你，明天的会改到下午三点，在三楼会议室。",
+   "pinyin": "Hǎo de. …… Xiǎo Lín, Wáng Míng ràng wǒ gàosu nǐ, míngtiān de huì gǎi dào xiàwǔ sān diǎn, zài sān lóu huìyìshì.",
+   "vi": "Được. … Tiểu Lâm, Vương Minh nhờ mình báo cậu, cuộc họp mai đổi sang ba giờ chiều, ở phòng họp tầng ba."
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "id": "hsk1-reading-09",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 9,
+ "title": "Đi siêu thị",
+ "desc": "Đọc đoạn kể một lần đi siêu thị mua đồ.",
+ "grammar": "买了……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "今天下午，我和儿子去超市买东西。",
+   "pinyin": "Jīntiān xiàwǔ, wǒ hé érzi qù chāoshì mǎi dōngxi.",
+   "vi": "Chiều nay tôi và con trai đi siêu thị mua đồ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "超市很大，东西也很多。",
+   "pinyin": "Chāoshì hěn dà, dōngxi yě hěn duō.",
+   "vi": "Siêu thị rất rộng, đồ cũng rất nhiều."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "我买了两斤苹果、一些鸡蛋和牛奶。",
+   "pinyin": "Wǒ mǎi le liǎng jīn píngguǒ, yìxiē jīdàn hé niúnǎi.",
+   "vi": "Tôi mua hai cân táo, ít trứng và sữa."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "儿子想买很多糖，我只给他买了一个。",
+   "pinyin": "Érzi xiǎng mǎi hěn duō táng, wǒ zhǐ gěi tā mǎi le yí ge.",
+   "vi": "Con trai muốn mua nhiều kẹo, tôi chỉ mua cho nó một cái."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "一共花了八十六块钱。",
+   "pinyin": "Yígòng huā le bāshíliù kuài qián.",
+   "vi": "Tổng cộng tiêu hết tám mươi sáu tệ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "我们坐公共汽车回家。",
+   "pinyin": "Wǒmen zuò gōnggòng qìchē huí jiā.",
+   "vi": "Chúng tôi đi xe buýt về nhà."
+  }
+ ],
+ "lecture": [
+  "Bài khóa kể việc đã làm (了) và liệt kê đồ đã mua bằng dấu 、 và 和.",
+  "一些 = một ít, vài: 一些鸡蛋.",
+  "只 (zhǐ) = chỉ; 给 + người + V = làm gì cho ai: 给他买了一个.",
+  "花 + tiền = tiêu tiền."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liệt kê",
+   "formula": "A、B 和 C",
+   "examples": [
+    {
+     "hanzi": "我买了苹果、香蕉和牛奶。",
+     "pinyin": "Wǒ mǎi le píngguǒ, xiāngjiāo hé niúnǎi.",
+     "vi": "Tôi đã mua táo, chuối và sữa."
+    }
+   ]
+  },
+  {
+   "title": "Làm cho ai",
+   "formula": "S + 给 + người + V + O",
+   "examples": [
+    {
+     "hanzi": "妈妈给我买了一本书。",
+     "pinyin": "Māma gěi wǒ mǎi le yì běn shū.",
+     "vi": "Mẹ mua cho tôi một cuốn sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Dấu 、 (dấu ngắt liệt kê) chỉ có trong tiếng Trung, dùng giữa các danh từ cùng loại."
+ ],
+ "vocab": [
+  {
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "hanViet": "nhi tử",
+   "pos": "Danh từ",
+   "vi": "con trai",
+   "example": {
+    "hanzi": "我的儿子",
+    "pinyin": "wǒ de érzi",
+    "vi": "con trai tôi"
+   }
+  },
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "去超市",
+    "pinyin": "qù chāoshì",
+    "vi": "đi siêu thị"
+   }
+  },
+  {
+   "hanzi": "一些",
+   "pinyin": "yìxiē",
+   "hanViet": "nhất ta",
+   "pos": "Lượng từ",
+   "vi": "một ít, vài",
+   "example": {
+    "hanzi": "一些水果",
+    "pinyin": "yìxiē shuǐguǒ",
+    "vi": "một ít hoa quả"
+   }
+  },
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "hanViet": "kê đản",
+   "pos": "Danh từ",
+   "vi": "trứng gà",
+   "example": {
+    "hanzi": "买鸡蛋",
+    "pinyin": "mǎi jīdàn",
+    "vi": "mua trứng"
+   }
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "hanViet": "ngưu nãi",
+   "pos": "Danh từ",
+   "vi": "sữa",
+   "example": {
+    "hanzi": "喝牛奶",
+    "pinyin": "hē niúnǎi",
+    "vi": "uống sữa"
+   }
+  },
+  {
+   "hanzi": "糖",
+   "pinyin": "táng",
+   "hanViet": "đường",
+   "pos": "Danh từ",
+   "vi": "kẹo; đường",
+   "example": {
+    "hanzi": "吃糖",
+    "pinyin": "chī táng",
+    "vi": "ăn kẹo"
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Động từ",
+   "vi": "tiêu (tiền)",
+   "example": {
+    "hanzi": "花钱",
+    "pinyin": "huā qián",
+    "vi": "tiêu tiền"
+   }
+  },
+  {
+   "hanzi": "公共汽车",
+   "pinyin": "gōnggòng qìchē",
+   "hanViet": "công cộng khí xa",
+   "pos": "Danh từ",
+   "vi": "xe buýt",
+   "example": {
+    "hanzi": "坐公共汽车",
+    "pinyin": "zuò gōnggòng qìchē",
+    "vi": "đi xe buýt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hết tổng cộng bao nhiêu tiền?",
+   "audio": "一共花了八十六块钱。",
+   "options": [
+    "68 tệ",
+    "86 tệ",
+    "96 tệ"
+   ],
+   "answer": 1,
+   "explain": "八十六 = 86."
+  },
+  {
+   "type": "choice",
+   "prompt": "糖 nghĩa là gì?",
+   "options": [
+    "một ít",
+    "con trai",
+    "kẹo",
+    "siêu thị"
+   ],
+   "answer": 2,
+   "explain": "糖 (táng): kẹo; đường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, mẹ mua mấy cân táo?",
+   "options": [
+    "1 cân",
+    "2 cân",
+    "3 cân"
+   ],
+   "answer": 1,
+   "explain": "两斤苹果."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hai mẹ con về nhà bằng gì?",
+   "options": [
+    "Taxi",
+    "Xe buýt",
+    "Đi bộ"
+   ],
+   "answer": 1,
+   "explain": "坐公共汽车回家."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "公共汽车",
+     "xe buýt"
+    ],
+    [
+     "鸡蛋",
+     "trứng gà"
+    ],
+    [
+     "花",
+     "tiêu (tiền)"
+    ],
+    [
+     "一些",
+     "một ít"
+    ]
+   ],
+   "explain": "公共汽车 xe buýt · 鸡蛋 trứng gà · 花 tiêu (tiền) · 一些 một ít."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "妈妈",
+    "给",
+    "我",
+    "买了",
+    "一本书"
+   ],
+   "vi": "Mẹ mua cho tôi một cuốn sách.",
+   "explain": "S + 给 + người + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "鸡蛋",
+   "answer": "jīdàn",
+   "vi": "trứng gà",
+   "explain": "鸡蛋 đọc là jīdàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "儿子想买很多糖，我只给他买了一个。",
+   "pinyin": "Érzi xiǎng mǎi hěn duō táng, wǒ zhǐ gěi tā mǎi le yí ge.",
+   "vi": "Con trai muốn mua nhiều kẹo, tôi chỉ mua cho nó một cái."
+  }
+ ]
+}

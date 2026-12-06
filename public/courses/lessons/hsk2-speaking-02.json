@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-02",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 2,
+ "title": "Nói về sở thích",
+ "desc": "Hỏi và kể về sở thích, mức độ thích và tần suất.",
+ "grammar": "我喜欢……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你有什么爱好？",
+   "pinyin": "Xiǎolán, nǐ yǒu shénme àihào?",
+   "vi": "Tiểu Lan, bạn có sở thích gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我喜欢唱歌，也喜欢看电影。你呢？",
+   "pinyin": "Wǒ xǐhuan chàng gē, yě xǐhuan kàn diànyǐng. Nǐ ne?",
+   "vi": "Mình thích hát, cũng thích xem phim. Còn bạn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我最喜欢打篮球，每个星期打三次。",
+   "pinyin": "Wǒ zuì xǐhuan dǎ lánqiú, měi ge xīngqī dǎ sān cì.",
+   "vi": "Mình thích nhất là chơi bóng rổ, mỗi tuần chơi ba lần."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你打得好吗？",
+   "pinyin": "Nǐ dǎ de hǎo ma?",
+   "vi": "Bạn chơi giỏi không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "还可以。你喜欢什么电影？",
+   "pinyin": "Hái kěyǐ. Nǐ xǐhuan shénme diànyǐng?",
+   "vi": "Cũng được. Bạn thích phim gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我对中国电影很感兴趣，常常看。",
+   "pinyin": "Wǒ duì Zhōngguó diànyǐng hěn gǎn xìngqù, chángcháng kàn.",
+   "vi": "Mình rất hứng thú với phim Trung Quốc, hay xem lắm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我不太喜欢看电影，可是很喜欢听音乐。",
+   "pinyin": "Wǒ bú tài xǐhuan kàn diànyǐng, kěshì hěn xǐhuan tīng yīnyuè.",
+   "vi": "Mình không thích xem phim lắm, nhưng rất thích nghe nhạc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那下次我们一起去听音乐会吧！",
+   "pinyin": "Nà xià cì wǒmen yìqǐ qù tīng yīnyuèhuì ba!",
+   "vi": "Vậy lần sau mình cùng đi nghe hòa nhạc nhé!"
+  }
+ ],
+ "lecture": [
+  "Hỏi: 你有什么爱好？ / 你喜欢做什么？ / 你喜欢什么……？",
+  "Mức độ: 最喜欢 > 很喜欢 > 喜欢 > 不太喜欢 > 不喜欢.",
+  "Tần suất: 常常, 每个星期……次, 有时候, 很少.",
+  "Nói thêm: 对……感兴趣 để đa dạng câu trả lời."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói sở thích",
+   "formula": "S + (最 / 很 / 不太) + 喜欢 + V(O)",
+   "examples": [
+    {
+     "hanzi": "我很喜欢游泳。",
+     "pinyin": "Wǒ hěn xǐhuan yóuyǒng.",
+     "vi": "Tôi rất thích bơi."
+    },
+    {
+     "hanzi": "她不太喜欢吃辣的。",
+     "pinyin": "Tā bú tài xǐhuan chī là de.",
+     "vi": "Cô ấy không thích ăn cay lắm."
+    }
+   ]
+  },
+  {
+   "title": "Nói tần suất",
+   "formula": "每 + thời gian + V + 几次 · 常常 / 有时候 + V",
+   "examples": [
+    {
+     "hanzi": "我每天跑步一次。",
+     "pinyin": "Wǒ měi tiān pǎobù yí cì.",
+     "vi": "Mỗi ngày tôi chạy bộ một lần."
+    },
+    {
+     "hanzi": "我有时候去爬山。",
+     "pinyin": "Wǒ yǒushíhou qù pá shān.",
+     "vi": "Thỉnh thoảng tôi đi leo núi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi trả lời, thêm lý do để câu dài và tự nhiên: 因为……很有意思."
+ ],
+ "vocab": [
+  {
+   "hanzi": "爱好",
+   "pinyin": "àihào",
+   "hanViet": "ái hảo",
+   "pos": "Danh từ",
+   "vi": "sở thích",
+   "example": {
+    "hanzi": "我的爱好是读书。",
+    "pinyin": "Wǒ de àihào shì dú shū.",
+    "vi": "Sở thích của tôi là đọc sách."
+   }
+  },
+  {
+   "hanzi": "唱歌",
+   "pinyin": "chàng gē",
+   "hanViet": "xướng ca",
+   "pos": "Động từ",
+   "vi": "hát",
+   "example": {
+    "hanzi": "她唱歌很好听。",
+    "pinyin": "Tā chàng gē hěn hǎotīng.",
+    "vi": "Cô ấy hát rất hay."
+   }
+  },
+  {
+   "hanzi": "篮球",
+   "pinyin": "lánqiú",
+   "hanViet": "lam cầu",
+   "pos": "Danh từ",
+   "vi": "bóng rổ",
+   "example": {
+    "hanzi": "他每天打篮球。",
+    "pinyin": "Tā měi tiān dǎ lánqiú.",
+    "vi": "Anh ấy chơi bóng rổ mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "常常",
+   "pinyin": "chángcháng",
+   "hanViet": "thường thường",
+   "pos": "Phó từ",
+   "vi": "thường",
+   "example": {
+    "hanzi": "我常常去公园。",
+    "pinyin": "Wǒ chángcháng qù gōngyuán.",
+    "vi": "Tôi thường đi công viên."
+   }
+  },
+  {
+   "hanzi": "音乐",
+   "pinyin": "yīnyuè",
+   "hanViet": "âm nhạc",
+   "pos": "Danh từ",
+   "vi": "âm nhạc",
+   "example": {
+    "hanzi": "我喜欢听音乐。",
+    "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+    "vi": "Tôi thích nghe nhạc."
+   }
+  },
+  {
+   "hanzi": "音乐会",
+   "pinyin": "yīnyuèhuì",
+   "hanViet": "âm nhạc hội",
+   "pos": "Danh từ",
+   "vi": "buổi hòa nhạc",
+   "example": {
+    "hanzi": "明天有音乐会。",
+    "pinyin": "Míngtiān yǒu yīnyuèhuì.",
+    "vi": "Mai có buổi hòa nhạc."
+   }
+  },
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "hanViet": "thứ",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "一个星期两次",
+    "pinyin": "yí ge xīngqī liǎng cì",
+    "vi": "một tuần hai lần"
+   }
+  },
+  {
+   "hanzi": "下次",
+   "pinyin": "xià cì",
+   "hanViet": "hạ thứ",
+   "pos": "Danh từ",
+   "vi": "lần sau",
+   "example": {
+    "hanzi": "下次见！",
+    "pinyin": "Xià cì jiàn!",
+    "vi": "Hẹn lần sau!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh chơi bóng rổ mỗi tuần mấy lần?",
+   "audio": "我最喜欢打篮球，每个星期打三次。",
+   "options": [
+    "Ba lần",
+    "Hai lần",
+    "Mỗi ngày"
+   ],
+   "answer": 0,
+   "explain": "每个星期打三次 = mỗi tuần ba lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "篮球 nghĩa là gì?",
+   "options": [
+    "bóng rổ",
+    "lần sau",
+    "buổi hòa nhạc",
+    "lần"
+   ],
+   "answer": 0,
+   "explain": "篮球 (lánqiú): bóng rổ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mới quen muốn hỏi sở thích của đối phương. Câu nào hợp?",
+   "options": [
+    "你有什么爱好？",
+    "你爱好吗？",
+    "你是什么爱好？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi sở thích: 你有什么爱好？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn không thích xem phim lắm. Bạn nói thế nào cho nhẹ nhàng?",
+   "options": [
+    "我不太喜欢看电影。",
+    "我很不看电影。",
+    "我没喜欢电影。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định nhẹ: 不太喜欢."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "音乐会",
+     "buổi hòa nhạc"
+    ],
+    [
+     "篮球",
+     "bóng rổ"
+    ],
+    [
+     "常常",
+     "thường"
+    ],
+    [
+     "唱歌",
+     "hát"
+    ]
+   ],
+   "explain": "音乐会 buổi hòa nhạc · 篮球 bóng rổ · 常常 thường · 唱歌 hát."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "每天",
+    "跑步",
+    "一次"
+   ],
+   "vi": "Mỗi ngày tôi chạy bộ một lần.",
+   "explain": "每天 + V + 次数."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下次",
+   "answer": "xià cì",
+   "vi": "lần sau",
+   "explain": "下次 đọc là xià cì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我喜欢唱歌，也喜欢看电影。你呢？",
+   "pinyin": "Wǒ xǐhuan chàng gē, yě xǐhuan kàn diànyǐng. Nǐ ne?",
+   "vi": "Mình thích hát, cũng thích xem phim. Còn bạn?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我最喜欢打篮球，每个星期打三次。",
+   "pinyin": "Wǒ zuì xǐhuan dǎ lánqiú, měi ge xīngqī dǎ sān cì.",
+   "vi": "Mình thích nhất là chơi bóng rổ, mỗi tuần chơi ba lần."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我不太喜欢看电影，可是很喜欢听音乐。",
+   "pinyin": "Wǒ bú tài xǐhuan kàn diànyǐng, kěshì hěn xǐhuan tīng yīnyuè.",
+   "vi": "Mình không thích xem phim lắm, nhưng rất thích nghe nhạc."
+  }
+ ]
+}

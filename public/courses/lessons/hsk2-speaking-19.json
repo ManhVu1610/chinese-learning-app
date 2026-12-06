@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-19",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 19,
+ "title": "Đi khám bệnh",
+ "desc": "Mô tả triệu chứng, thời gian bị bệnh và hiểu lời dặn của bác sĩ.",
+ "grammar": "哪儿不舒服",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ys": {
+   "name": "医生",
+   "hanViet": "Bác sĩ",
+   "color": "sage"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ys",
+   "hanzi": "请坐。你哪儿不舒服？",
+   "pinyin": "Qǐng zuò. Nǐ nǎr bù shūfu?",
+   "vi": "Mời ngồi. Cháu thấy khó chịu ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "医生，我头疼，嗓子也疼，还有点儿咳嗽。",
+   "pinyin": "Yīshēng, wǒ tóu téng, sǎngzi yě téng, hái yǒudiǎnr késou.",
+   "vi": "Bác sĩ, cháu đau đầu, đau họng, còn hơi ho."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "这样多长时间了？",
+   "pinyin": "Zhèyàng duō cháng shíjiān le?",
+   "vi": "Bị như vậy bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "两天了。昨天晚上还发烧了。",
+   "pinyin": "Liǎng tiān le. Zuótiān wǎnshang hái fāshāo le.",
+   "vi": "Hai ngày rồi ạ. Tối qua còn bị sốt."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "我看看。张开嘴，说\"啊\"。……嗓子有点儿红。你吃药了吗？",
+   "pinyin": "Wǒ kànkan. Zhāngkāi zuǐ, shuō \"a\"... Sǎngzi yǒudiǎnr hóng. Nǐ chī yào le ma?",
+   "vi": "Để bác xem. Há miệng, nói \"a\"… Họng hơi đỏ. Cháu uống thuốc chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "还没有。严重吗？",
+   "pinyin": "Hái méiyǒu. Yánzhòng ma?",
+   "vi": "Chưa ạ. Có nghiêm trọng không ạ?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "不严重，是感冒。我给你开点儿药，多喝水，好好儿休息。",
+   "pinyin": "Bù yánzhòng, shì gǎnmào. Wǒ gěi nǐ kāi diǎnr yào, duō hē shuǐ, hǎohāor xiūxi.",
+   "vi": "Không nghiêm trọng, là cảm. Bác kê ít thuốc, uống nhiều nước, nghỉ ngơi cho tốt."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢医生！",
+   "pinyin": "Xièxie yīshēng!",
+   "vi": "Cảm ơn bác sĩ!"
+  }
+ ],
+ "lecture": [
+  "Bác sĩ hỏi: 你哪儿不舒服？ / 多长时间了？ / 吃药了吗？",
+  "Tả triệu chứng: bộ phận + 疼: 头疼, 肚子疼, 嗓子疼; 发烧, 咳嗽, 拉肚子.",
+  "Thời gian bị bệnh: số + 天 / 个星期 + 了.",
+  "Hỏi lại: 严重吗？ / 要打针吗？ / 什么时候能好？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tả triệu chứng",
+   "formula": "Bộ phận cơ thể + 疼 · 有点儿 + triệu chứng",
+   "examples": [
+    {
+     "hanzi": "我肚子疼。",
+     "pinyin": "Wǒ dùzi téng.",
+     "vi": "Tôi đau bụng."
+    },
+    {
+     "hanzi": "我有点儿发烧。",
+     "pinyin": "Wǒ yǒudiǎnr fāshāo.",
+     "vi": "Tôi hơi sốt."
+    }
+   ]
+  },
+  {
+   "title": "Nói thời gian kéo dài",
+   "formula": "(bệnh) + khoảng thời gian + 了",
+   "examples": [
+    {
+     "hanzi": "咳嗽三天了。",
+     "pinyin": "Késou sān tiān le.",
+     "vi": "Ho ba ngày rồi."
+    },
+    {
+     "hanzi": "我头疼一个星期了。",
+     "pinyin": "Wǒ tóu téng yí ge xīngqī le.",
+     "vi": "Tôi đau đầu một tuần rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "了 cuối câu cho biết tình trạng vẫn đang tiếp diễn đến bây giờ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "不舒服",
+   "pinyin": "bù shūfu",
+   "hanViet": "bất thư phục",
+   "pos": "Tính từ",
+   "vi": "khó chịu, mệt",
+   "example": {
+    "hanzi": "我有点儿不舒服。",
+    "pinyin": "Wǒ yǒudiǎnr bù shūfu.",
+    "vi": "Tôi hơi mệt."
+   }
+  },
+  {
+   "hanzi": "头",
+   "pinyin": "tóu",
+   "hanViet": "đầu",
+   "pos": "Danh từ",
+   "vi": "đầu",
+   "example": {
+    "hanzi": "我头疼。",
+    "pinyin": "Wǒ tóu téng.",
+    "vi": "Tôi đau đầu."
+   }
+  },
+  {
+   "hanzi": "嗓子",
+   "pinyin": "sǎngzi",
+   "hanViet": "tảng tử",
+   "pos": "Danh từ",
+   "vi": "họng",
+   "example": {
+    "hanzi": "嗓子疼。",
+    "pinyin": "Sǎngzi téng.",
+    "vi": "Đau họng."
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "我要去看医生。",
+    "pinyin": "Wǒ yào qù kàn yīshēng.",
+    "vi": "Tôi phải đi khám bác sĩ."
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "你吃药了吗？",
+    "pinyin": "Nǐ chī yào le ma?",
+    "vi": "Bạn uống thuốc chưa?"
+   }
+  },
+  {
+   "hanzi": "严重",
+   "pinyin": "yánzhòng",
+   "hanViet": "nghiêm trọng",
+   "pos": "Tính từ",
+   "vi": "nghiêm trọng",
+   "example": {
+    "hanzi": "问题很严重。",
+    "pinyin": "Wèntí hěn yánzhòng.",
+    "vi": "Vấn đề rất nghiêm trọng."
+   }
+  },
+  {
+   "hanzi": "开药",
+   "pinyin": "kāi yào",
+   "hanViet": "khai dược",
+   "pos": "Động từ",
+   "vi": "kê thuốc",
+   "example": {
+    "hanzi": "医生给我开了药。",
+    "pinyin": "Yīshēng gěi wǒ kāi le yào.",
+    "vi": "Bác sĩ kê thuốc cho tôi."
+   }
+  },
+  {
+   "hanzi": "肚子",
+   "pinyin": "dùzi",
+   "hanViet": "đỗ tử",
+   "pos": "Danh từ",
+   "vi": "bụng",
+   "example": {
+    "hanzi": "肚子饿了。",
+    "pinyin": "Dùzi è le.",
+    "vi": "Đói bụng rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ bị như vậy bao lâu rồi?",
+   "audio": "两天了。昨天晚上还发烧了。",
+   "options": [
+    "Hai ngày",
+    "Một tuần",
+    "Một ngày"
+   ],
+   "answer": 0,
+   "explain": "两天了 = hai ngày rồi."
+  },
+  {
+   "type": "choice",
+   "prompt": "严重 nghĩa là gì?",
+   "options": [
+    "bụng",
+    "kê thuốc",
+    "nghiêm trọng",
+    "khó chịu"
+   ],
+   "answer": 2,
+   "explain": "严重 (yánzhòng): nghiêm trọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bác sĩ hỏi bạn bị gì, bạn đau bụng. Bạn nói gì?",
+   "options": [
+    "我肚子疼。",
+    "我疼肚子。",
+    "肚子我疼了吗。"
+   ],
+   "answer": 0,
+   "explain": "Bộ phận + 疼."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn hỏi bệnh có nghiêm trọng không. Câu nào đúng?",
+   "options": [
+    "严重吗？",
+    "严重了没？",
+    "你严重吗医生？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi ngắn: 严重吗？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "肚子",
+     "bụng"
+    ],
+    [
+     "医生",
+     "bác sĩ"
+    ],
+    [
+     "严重",
+     "nghiêm trọng"
+    ],
+    [
+     "药",
+     "thuốc"
+    ]
+   ],
+   "explain": "肚子 bụng · 医生 bác sĩ · 严重 nghiêm trọng · 药 thuốc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "咳嗽",
+    "三天",
+    "了"
+   ],
+   "vi": "Tôi ho ba ngày rồi.",
+   "explain": "Triệu chứng + thời gian + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "严重",
+   "answer": "yánzhòng",
+   "vi": "nghiêm trọng",
+   "explain": "严重 đọc là yánzhòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "医生，我头疼，嗓子也疼，还有点儿咳嗽。",
+   "pinyin": "Yīshēng, wǒ tóu téng, sǎngzi yě téng, hái yǒudiǎnr késou.",
+   "vi": "Bác sĩ, cháu đau đầu, đau họng, còn hơi ho."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我看看。张开嘴，说\"啊\"。……嗓子有点儿红。你吃药了吗？",
+   "pinyin": "Wǒ kànkan. Zhāngkāi zuǐ, shuō \"a\"... Sǎngzi yǒudiǎnr hóng. Nǐ chī yào le ma?",
+   "vi": "Để bác xem. Há miệng, nói \"a\"… Họng hơi đỏ. Cháu uống thuốc chưa?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不严重，是感冒。我给你开点儿药，多喝水，好好儿休息。",
+   "pinyin": "Bù yánzhòng, shì gǎnmào. Wǒ gěi nǐ kāi diǎnr yào, duō hē shuǐ, hǎohāor xiūxi.",
+   "vi": "Không nghiêm trọng, là cảm. Bác kê ít thuốc, uống nhiều nước, nghỉ ngơi cho tốt."
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-33",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 33,
+ "title": "Chiếc điện thoại mới",
+ "desc": "Đọc đoạn kể mua điện thoại mới và dùng nó làm gì.",
+ "grammar": "手机",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "我的旧手机坏了，上个星期我买了一个新的。",
+   "pinyin": "Wǒ de jiù shǒujī huài le, shàng ge xīngqī wǒ mǎi le yí ge xīn de.",
+   "vi": "Điện thoại cũ của tôi hỏng rồi, tuần trước tôi mua một cái mới."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "新手机是黑色的，又轻又快。",
+   "pinyin": "Xīn shǒujī shì hēisè de, yòu qīng yòu kuài.",
+   "vi": "Điện thoại mới màu đen, vừa nhẹ vừa nhanh."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "它不便宜，要三千多块。",
+   "pinyin": "Tā bù piányi, yào sānqiān duō kuài.",
+   "vi": "Nó không rẻ, hơn ba nghìn tệ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我用它打电话、听音乐，也用它学汉语。",
+   "pinyin": "Wǒ yòng tā dǎ diànhuà, tīng yīnyuè, yě yòng tā xué Hànyǔ.",
+   "vi": "Tôi dùng nó để gọi điện, nghe nhạc, cũng dùng để học tiếng Trung."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "在中国，买东西也可以用手机付钱。",
+   "pinyin": "Zài Zhōngguó, mǎi dōngxi yě kěyǐ yòng shǒujī fù qián.",
+   "vi": "Ở Trung Quốc, mua đồ cũng có thể trả tiền bằng điện thoại."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "现在我每天都离不开它。",
+   "pinyin": "Xiànzài wǒ měi tiān dōu lí bu kāi tā.",
+   "vi": "Bây giờ ngày nào tôi cũng không rời được nó."
+  }
+ ],
+ "lecture": [
+  "用 + vật + V = dùng cái gì để làm gì: 用手机学汉语.",
+  "旧 cũ ↔ 新 mới; 坏了 = hỏng rồi.",
+  "三千多 = hơn ba nghìn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dùng gì để làm gì",
+   "formula": "S + 用 + vật + V + O",
+   "examples": [
+    {
+     "hanzi": "我用电脑写作业。",
+     "pinyin": "Wǒ yòng diànnǎo xiě zuòyè.",
+     "vi": "Tôi dùng máy tính làm bài tập."
+    }
+   ]
+  },
+  {
+   "title": "Hơn (số tròn)",
+   "formula": "số tròn + 多 + lượng từ",
+   "examples": [
+    {
+     "hanzi": "他有一百多本书。",
+     "pinyin": "Tā yǒu yìbǎi duō běn shū.",
+     "vi": "Anh ấy có hơn một trăm cuốn sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "离不开 = không rời được, không thể thiếu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "旧",
+   "pinyin": "jiù",
+   "hanViet": "cựu",
+   "pos": "Tính từ",
+   "vi": "cũ",
+   "example": {
+    "hanzi": "旧衣服",
+    "pinyin": "jiù yīfu",
+    "vi": "quần áo cũ"
+   }
+  },
+  {
+   "hanzi": "坏",
+   "pinyin": "huài",
+   "hanViet": "hoại",
+   "pos": "Tính từ",
+   "vi": "hỏng, xấu",
+   "example": {
+    "hanzi": "电脑坏了",
+    "pinyin": "diànnǎo huài le",
+    "vi": "máy tính hỏng rồi"
+   }
+  },
+  {
+   "hanzi": "黑色",
+   "pinyin": "hēisè",
+   "hanViet": "hắc sắc",
+   "pos": "Danh từ",
+   "vi": "màu đen",
+   "example": {
+    "hanzi": "黑色的",
+    "pinyin": "hēisè de",
+    "vi": "màu đen"
+   }
+  },
+  {
+   "hanzi": "轻",
+   "pinyin": "qīng",
+   "hanViet": "khinh",
+   "pos": "Tính từ",
+   "vi": "nhẹ",
+   "example": {
+    "hanzi": "很轻",
+    "pinyin": "hěn qīng",
+    "vi": "rất nhẹ"
+   }
+  },
+  {
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "hanViet": "thiên",
+   "pos": "Số từ",
+   "vi": "nghìn",
+   "example": {
+    "hanzi": "三千",
+    "pinyin": "sānqiān",
+    "vi": "ba nghìn"
+   }
+  },
+  {
+   "hanzi": "用",
+   "pinyin": "yòng",
+   "hanViet": "dụng",
+   "pos": "Động từ",
+   "vi": "dùng",
+   "example": {
+    "hanzi": "用手机",
+    "pinyin": "yòng shǒujī",
+    "vi": "dùng điện thoại"
+   }
+  },
+  {
+   "hanzi": "付钱",
+   "pinyin": "fù qián",
+   "hanViet": "phó tiền",
+   "pos": "Động từ",
+   "vi": "trả tiền",
+   "example": {
+    "hanzi": "用手机付钱",
+    "pinyin": "yòng shǒujī fù qián",
+    "vi": "trả bằng điện thoại"
+   }
+  },
+  {
+   "hanzi": "离不开",
+   "pinyin": "lí bu kāi",
+   "hanViet": "ly bất khai",
+   "pos": "Cụm từ",
+   "vi": "không rời được",
+   "example": {
+    "hanzi": "离不开手机",
+    "pinyin": "lí bu kāi shǒujī",
+    "vi": "không rời được điện thoại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: điện thoại mới màu gì?",
+   "audio": "新手机是黑色的，又轻又快。",
+   "options": [
+    "Trắng",
+    "Đen",
+    "Đỏ"
+   ],
+   "answer": 1,
+   "explain": "黑色 = màu đen."
+  },
+  {
+   "type": "choice",
+   "prompt": "付钱 nghĩa là gì?",
+   "options": [
+    "hỏng",
+    "trả tiền",
+    "nhẹ",
+    "không rời được"
+   ],
+   "answer": 1,
+   "explain": "付钱 (fù qián): trả tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, vì sao Vương Minh mua điện thoại mới?",
+   "options": [
+    "Điện thoại cũ hỏng",
+    "Muốn đổi màu",
+    "Được tặng tiền"
+   ],
+   "answer": 0,
+   "explain": "旧手机坏了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điện thoại mới giá khoảng bao nhiêu?",
+   "options": [
+    "Hơn 300 tệ",
+    "Hơn 3000 tệ",
+    "Hơn 30000 tệ"
+   ],
+   "answer": 1,
+   "explain": "三千多块."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "轻",
+     "nhẹ"
+    ],
+    [
+     "坏",
+     "hỏng"
+    ],
+    [
+     "付钱",
+     "trả tiền"
+    ],
+    [
+     "黑色",
+     "màu đen"
+    ]
+   ],
+   "explain": "轻 nhẹ · 坏 hỏng · 付钱 trả tiền · 黑色 màu đen."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "用",
+    "电脑",
+    "写",
+    "作业"
+   ],
+   "vi": "Tôi dùng máy tính làm bài tập.",
+   "explain": "S + 用 + vật + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "付钱",
+   "answer": "fù qián",
+   "vi": "trả tiền",
+   "explain": "付钱 đọc là fù qián."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的旧手机坏了，上个星期我买了一个新的。",
+   "pinyin": "Wǒ de jiù shǒujī huài le, shàng ge xīngqī wǒ mǎi le yí ge xīn de.",
+   "vi": "Điện thoại cũ của tôi hỏng rồi, tuần trước tôi mua một cái mới."
+  }
+ ]
+}

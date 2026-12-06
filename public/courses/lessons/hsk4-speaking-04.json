@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-04",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 4,
+ "title": "Nói về thói quen sinh hoạt",
+ "desc": "Kể về thói quen hằng ngày, thói quen tốt và xấu, cách thay đổi thói quen.",
+ "grammar": "习惯",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "你每天几点起床？",
+   "pinyin": "Nǐ měi tiān jǐ diǎn qǐchuáng?",
+   "vi": "Mỗi ngày cậu dậy lúc mấy giờ?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我习惯六点起床，先跑半个小时步，然后吃早饭。",
+   "pinyin": "Wǒ xíguàn liù diǎn qǐchuáng, xiān pǎo bàn ge xiǎoshí bù, ránhòu chī zǎofàn.",
+   "vi": "Mình quen dậy lúc 6 giờ, chạy bộ nửa tiếng trước, sau đó ăn sáng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你真自律！我总是起不来，经常不吃早饭就去上班。",
+   "pinyin": "Nǐ zhēn zìlǜ! Wǒ zǒngshì qǐ bu lái, jīngcháng bù chī zǎofàn jiù qù shàngbān.",
+   "vi": "Cậu kỷ luật thật! Mình luôn không dậy nổi, thường không ăn sáng đã đi làm."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "是不是晚上睡得太晚了？",
+   "pinyin": "Shì bu shì wǎnshang shuì de tài wǎn le?",
+   "vi": "Có phải tối ngủ muộn quá không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对，我睡觉前总要玩一两个小时手机，这个坏习惯怎么也改不了。",
+   "pinyin": "Duì, wǒ shuìjiào qián zǒng yào wán yì liǎng ge xiǎoshí shǒujī, zhège huài xíguàn zěnme yě gǎi bu liǎo.",
+   "vi": "Đúng, trước khi ngủ mình luôn chơi điện thoại một hai tiếng, thói quen xấu này sửa mãi không được."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "你可以试试把手机放在客厅，养成看书的习惯。",
+   "pinyin": "Nǐ kěyǐ shìshi bǎ shǒujī fàng zài kètīng, yǎngchéng kàn shū de xíguàn.",
+   "vi": "Cậu có thể thử để điện thoại ở phòng khách, tập thói quen đọc sách."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好主意。听说养成一个新习惯需要二十一天。",
+   "pinyin": "Hǎo zhǔyi. Tīngshuō yǎngchéng yí ge xīn xíguàn xūyào èrshíyī tiān.",
+   "vi": "Ý hay. Nghe nói hình thành một thói quen mới cần 21 ngày."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "那就从今天开始吧，我每天提醒你！",
+   "pinyin": "Nà jiù cóng jīntiān kāishǐ ba, wǒ měi tiān tíxǐng nǐ!",
+   "vi": "Vậy bắt đầu từ hôm nay nhé, ngày nào mình cũng nhắc cậu!"
+  }
+ ],
+ "lecture": [
+  "Kể thói quen: 我习惯……, 我总是……, 我经常……, 每天……",
+  "Thói quen xấu: 这个坏习惯怎么也改不了 / 改不过来.",
+  "Khuyên thay đổi: 你可以试试……, 养成……的习惯, 从今天开始.",
+  "Dùng trình tự: 先……然后……最后 để kể thói quen buổi sáng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hình thành thói quen",
+   "formula": "养成 + ……的习惯",
+   "examples": [
+    {
+     "hanzi": "他从小就养成了早睡早起的习惯。",
+     "pinyin": "Tā cóng xiǎo jiù yǎngchéng le zǎo shuì zǎo qǐ de xíguàn.",
+     "vi": "Anh ấy từ nhỏ đã hình thành thói quen ngủ sớm dậy sớm."
+    },
+    {
+     "hanzi": "我想养成每天写日记的习惯。",
+     "pinyin": "Wǒ xiǎng yǎngchéng měi tiān xiě rìjì de xíguàn.",
+     "vi": "Tôi muốn tập thói quen viết nhật ký mỗi ngày."
+    }
+   ]
+  },
+  {
+   "title": "Không sửa được",
+   "formula": "怎么也 + 改不了 / 改不过来",
+   "examples": [
+    {
+     "hanzi": "他抽烟的习惯怎么也改不了。",
+     "pinyin": "Tā chōuyān de xíguàn zěnme yě gǎi bu liǎo.",
+     "vi": "Thói quen hút thuốc của anh ấy sửa mãi không được."
+    },
+    {
+     "hanzi": "说话快的毛病我一直改不过来。",
+     "pinyin": "Shuōhuà kuài de máobìng wǒ yìzhí gǎi bu guòlái.",
+     "vi": "Tật nói nhanh tôi mãi không sửa được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "自律 = tự giác, kỷ luật; 毛病 = tật xấu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "习惯",
+   "pinyin": "xíguàn",
+   "hanViet": "tập quán",
+   "pos": "Danh từ",
+   "vi": "thói quen",
+   "example": {
+    "hanzi": "好习惯",
+    "pinyin": "hǎo xíguàn",
+    "vi": "thói quen tốt"
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "早起床",
+    "pinyin": "zǎo qǐchuáng",
+    "vi": "dậy sớm"
+   }
+  },
+  {
+   "hanzi": "自律",
+   "pinyin": "zìlǜ",
+   "hanViet": "tự luật",
+   "pos": "Tính từ",
+   "vi": "kỷ luật, tự giác",
+   "example": {
+    "hanzi": "很自律",
+    "pinyin": "hěn zìlǜ",
+    "vi": "rất kỷ luật"
+   }
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "hanViet": "cải",
+   "pos": "Động từ",
+   "vi": "sửa, thay đổi",
+   "example": {
+    "hanzi": "改习惯",
+    "pinyin": "gǎi xíguàn",
+    "vi": "bỏ thói quen"
+   }
+  },
+  {
+   "hanzi": "养成",
+   "pinyin": "yǎngchéng",
+   "hanViet": "dưỡng thành",
+   "pos": "Động từ",
+   "vi": "hình thành, tập",
+   "example": {
+    "hanzi": "养成习惯",
+    "pinyin": "yǎngchéng xíguàn",
+    "vi": "tập thói quen"
+   }
+  },
+  {
+   "hanzi": "客厅",
+   "pinyin": "kètīng",
+   "hanViet": "khách sảnh",
+   "pos": "Danh từ",
+   "vi": "phòng khách",
+   "example": {
+    "hanzi": "在客厅",
+    "pinyin": "zài kètīng",
+    "vi": "ở phòng khách"
+   }
+  },
+  {
+   "hanzi": "提醒",
+   "pinyin": "tíxǐng",
+   "hanViet": "đề tỉnh",
+   "pos": "Động từ",
+   "vi": "nhắc",
+   "example": {
+    "hanzi": "提醒你",
+    "pinyin": "tíxǐng nǐ",
+    "vi": "nhắc bạn"
+   }
+  },
+  {
+   "hanzi": "日记",
+   "pinyin": "rìjì",
+   "hanViet": "nhật ký",
+   "pos": "Danh từ",
+   "vi": "nhật ký",
+   "example": {
+    "hanzi": "写日记",
+    "pinyin": "xiě rìjì",
+    "vi": "viết nhật ký"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thói quen xấu của Mỹ Linh là gì?",
+   "audio": "我睡觉前总要玩一两个小时手机，这个坏习惯怎么也改不了。",
+   "options": [
+    "Chơi điện thoại trước khi ngủ",
+    "Ăn đêm",
+    "Uống nhiều cà phê"
+   ],
+   "answer": 0,
+   "explain": "睡觉前玩手机."
+  },
+  {
+   "type": "choice",
+   "prompt": "提醒 nghĩa là gì?",
+   "options": [
+    "sửa",
+    "hình thành",
+    "nhắc",
+    "kỷ luật"
+   ],
+   "answer": 2,
+   "explain": "提醒 (tíxǐng): nhắc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn khuyên bạn bè tập đọc sách. Bạn nói gì?",
+   "options": [
+    "你可以试试养成看书的习惯。",
+    "你看书习惯养成。",
+    "习惯你看书吗？"
+   ],
+   "answer": 0,
+   "explain": "养成 + ……的习惯."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo lời Mỹ Linh, hình thành thói quen mới cần bao lâu?",
+   "options": [
+    "21 ngày",
+    "7 ngày",
+    "3 tháng"
+   ],
+   "answer": 0,
+   "explain": "需要二十一天."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "习惯",
+     "thói quen"
+    ],
+    [
+     "起床",
+     "thức dậy"
+    ],
+    [
+     "日记",
+     "nhật ký"
+    ],
+    [
+     "客厅",
+     "phòng khách"
+    ]
+   ],
+   "explain": "习惯 thói quen · 起床 thức dậy · 日记 nhật ký · 客厅 phòng khách."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他从小",
+    "就养成了",
+    "早睡早起的",
+    "习惯"
+   ],
+   "vi": "Anh ấy từ nhỏ đã có thói quen ngủ sớm dậy sớm.",
+   "explain": "养成……的习惯."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "习惯",
+   "answer": "xíguàn",
+   "vi": "thói quen",
+   "explain": "习惯 đọc là xíguàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我习惯六点起床，先跑半个小时步，然后吃早饭。",
+   "pinyin": "Wǒ xíguàn liù diǎn qǐchuáng, xiān pǎo bàn ge xiǎoshí bù, ránhòu chī zǎofàn.",
+   "vi": "Mình quen dậy lúc 6 giờ, chạy bộ nửa tiếng trước, sau đó ăn sáng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你真自律！我总是起不来，经常不吃早饭就去上班。",
+   "pinyin": "Nǐ zhēn zìlǜ! Wǒ zǒngshì qǐ bu lái, jīngcháng bù chī zǎofàn jiù qù shàngbān.",
+   "vi": "Cậu kỷ luật thật! Mình luôn không dậy nổi, thường không ăn sáng đã đi làm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，我睡觉前总要玩一两个小时手机，这个坏习惯怎么也改不了。",
+   "pinyin": "Duì, wǒ shuìjiào qián zǒng yào wán yì liǎng ge xiǎoshí shǒujī, zhège huài xíguàn zěnme yě gǎi bu liǎo.",
+   "vi": "Đúng, trước khi ngủ mình luôn chơi điện thoại một hai tiếng, thói quen xấu này sửa mãi không được."
+  }
+ ]
+}

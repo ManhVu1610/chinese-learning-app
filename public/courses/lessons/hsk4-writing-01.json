@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-01",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 1,
+ "title": "Ôn tập: viết câu HSK 3",
+ "desc": "Ôn các mẫu câu viết HSK 3 (把, 被, 比, bổ ngữ) và làm quen hai dạng đề viết HSK 4.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，HSK四级的写作有两部分：第一部分是把词语排成句子，第二部分是看图，用词造句。",
+   "pinyin": "Měilíng, HSK sì jí de xiězuò yǒu liǎng bùfen: dì yī bùfen shì bǎ cíyǔ pái chéng jùzi, dì èr bùfen shì kàn tú, yòng cí zàojù.",
+   "vi": "Mỹ Linh, phần viết HSK 4 có hai phần: phần một là xếp từ thành câu, phần hai là nhìn tranh, dùng từ đặt câu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我们先复习三级学过的句型吧，比如\"把\"字句和\"被\"字句。",
+   "pinyin": "Nà wǒmen xiān fùxí sān jí xué guo de jùxíng ba, bǐrú \"bǎ\" zì jù hé \"bèi\" zì jù.",
+   "vi": "Vậy mình ôn trước các mẫu câu đã học ở HSK 3 nhé, như câu chữ \"把\" và câu chữ \"被\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好。请你用\"把\"说一句。",
+   "pinyin": "Hǎo. Qǐng nǐ yòng \"bǎ\" shuō yí jù.",
+   "vi": "Được. Em đặt một câu với \"把\" đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我把作业交给老师了。用\"被\"就是：作业被我交给老师了。",
+   "pinyin": "Wǒ bǎ zuòyè jiāo gěi lǎoshī le. Yòng \"bèi\" jiù shì: zuòyè bèi wǒ jiāo gěi lǎoshī le.",
+   "vi": "Em đã nộp bài tập cho cô. Dùng \"被\" thì là: Bài tập đã được em nộp cho cô."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。比较句呢？",
+   "pinyin": "Hěn hǎo. Bǐjiào jù ne?",
+   "vi": "Rất tốt. Còn câu so sánh?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "今天比昨天冷多了。我的汉语没有她说得流利。",
+   "pinyin": "Jīntiān bǐ zuótiān lěng duō le. Wǒ de Hànyǔ méiyǒu tā shuō de liúlì.",
+   "vi": "Hôm nay lạnh hơn hôm qua nhiều. Tiếng Trung của em không lưu loát bằng bạn ấy."
+  }
+ ],
+ "lecture": [
+  "Viết HSK 4 phần 1: xếp từ cho sẵn thành câu (10 câu).",
+  "Viết HSK 4 phần 2: nhìn tranh, dùng từ cho sẵn đặt câu (5 câu).",
+  "Câu 把: S + 把 + O + V + thành phần khác; câu 被: O + 被 + S + V + thành phần khác.",
+  "Câu so sánh: A 比 B + tính từ + 多了 / 一点儿; A 没有 B + tính từ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu 把",
+   "formula": "S + 把 + O + V + 给 / 在 / 到 / 了",
+   "examples": [
+    {
+     "hanzi": "我把作业交给老师了。",
+     "pinyin": "Wǒ bǎ zuòyè jiāo gěi lǎoshī le.",
+     "vi": "Em đã nộp bài tập cho cô."
+    }
+   ]
+  },
+  {
+   "title": "So sánh hơn nhiều",
+   "formula": "A + 比 + B + tính từ + 多了",
+   "examples": [
+    {
+     "hanzi": "今天比昨天冷多了。",
+     "pinyin": "Jīntiān bǐ zuótiān lěng duō le.",
+     "vi": "Hôm nay lạnh hơn hôm qua nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu 把 và 被 luôn cần thành phần sau động từ, không viết \"我把作业交\" rồi dừng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "写作",
+   "pinyin": "xiězuò",
+   "hanViet": "tả tác",
+   "pos": "Danh từ",
+   "vi": "phần viết, sáng tác",
+   "example": {
+    "hanzi": "写作考试",
+    "pinyin": "xiězuò kǎoshì",
+    "vi": "bài thi viết"
+   }
+  },
+  {
+   "hanzi": "词语",
+   "pinyin": "cíyǔ",
+   "hanViet": "từ ngữ",
+   "pos": "Danh từ",
+   "vi": "từ ngữ",
+   "example": {
+    "hanzi": "排列词语",
+    "pinyin": "páiliè cíyǔ",
+    "vi": "xếp từ ngữ"
+   }
+  },
+  {
+   "hanzi": "造句",
+   "pinyin": "zàojù",
+   "hanViet": "tạo cú",
+   "pos": "Động từ",
+   "vi": "đặt câu",
+   "example": {
+    "hanzi": "用词造句",
+    "pinyin": "yòng cí zàojù",
+    "vi": "dùng từ đặt câu"
+   }
+  },
+  {
+   "hanzi": "句型",
+   "pinyin": "jùxíng",
+   "hanViet": "cú hình",
+   "pos": "Danh từ",
+   "vi": "mẫu câu",
+   "example": {
+    "hanzi": "常用句型",
+    "pinyin": "chángyòng jùxíng",
+    "vi": "mẫu câu thường dùng"
+   }
+  },
+  {
+   "hanzi": "交",
+   "pinyin": "jiāo",
+   "hanViet": "giao",
+   "pos": "Động từ",
+   "vi": "nộp, giao",
+   "example": {
+    "hanzi": "交作业",
+    "pinyin": "jiāo zuòyè",
+    "vi": "nộp bài tập"
+   }
+  },
+  {
+   "hanzi": "比较",
+   "pinyin": "bǐjiào",
+   "hanViet": "tỷ giảo",
+   "pos": "Động từ",
+   "vi": "so sánh",
+   "example": {
+    "hanzi": "比较句",
+    "pinyin": "bǐjiào jù",
+    "vi": "câu so sánh"
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "hanViet": "lưu lợi",
+   "pos": "Tính từ",
+   "vi": "lưu loát",
+   "example": {
+    "hanzi": "说得流利",
+    "pinyin": "shuō de liúlì",
+    "vi": "nói lưu loát"
+   }
+  },
+  {
+   "hanzi": "复习",
+   "pinyin": "fùxí",
+   "hanViet": "phục tập",
+   "pos": "Động từ",
+   "vi": "ôn tập",
+   "example": {
+    "hanzi": "复习句型",
+    "pinyin": "fùxí jùxíng",
+    "vi": "ôn mẫu câu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "复习 nghĩa là gì?",
+   "options": [
+    "đặt câu",
+    "mẫu câu",
+    "từ ngữ",
+    "ôn tập"
+   ],
+   "answer": 3,
+   "explain": "复习 (fùxí): ôn tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần viết HSK 4 gồm những dạng nào?",
+   "options": [
+    "Xếp từ thành câu và nhìn tranh đặt câu",
+    "Viết chữ theo pinyin",
+    "Viết bài 400 chữ"
+   ],
+   "answer": 0,
+   "explain": "排成句子 + 看图造句."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我把作业交给老师了。",
+    "我把作业交。",
+    "我交把作业给老师了。"
+   ],
+   "answer": 0,
+   "explain": "把 + O + V + 给 + người."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "比较",
+     "so sánh"
+    ],
+    [
+     "句型",
+     "mẫu câu"
+    ],
+    [
+     "复习",
+     "ôn tập"
+    ],
+    [
+     "交",
+     "nộp"
+    ]
+   ],
+   "explain": "比较 so sánh · 句型 mẫu câu · 复习 ôn tập · 交 nộp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu so sánh nào đúng?",
+   "options": [
+    "今天比昨天冷多了。",
+    "今天比昨天很冷。",
+    "今天冷比昨天多了。"
+   ],
+   "answer": 0,
+   "explain": "Không dùng 很 trong câu 比."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我的汉语",
+   "after": "有她说得流利。",
+   "options": [
+    "没",
+    "不",
+    "比"
+   ],
+   "answer": 0,
+   "vi": "Tiếng Trung của tôi không lưu loát bằng bạn ấy.",
+   "explain": "A 没有 B + tính từ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "作业",
+    "被我",
+    "交给",
+    "老师了"
+   ],
+   "vi": "Bài tập đã được tôi nộp cho cô.",
+   "explain": "O + 被 + S + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "复习",
+   "answer": "fùxí",
+   "vi": "ôn tập",
+   "explain": "复习 đọc là fùxí."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "造句",
+   "answer": "zàojù",
+   "vi": "đặt câu",
+   "explain": "造句 đọc là zàojù."
+  }
+ ]
+}

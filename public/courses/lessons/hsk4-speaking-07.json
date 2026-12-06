@@ -1,0 +1,325 @@
+{
+ "id": "hsk4-speaking-07",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 7,
+ "title": "Miêu tả một bức ảnh",
+ "desc": "Miêu tả tranh ảnh theo trình tự: tổng quan, người và việc, chi tiết, cảm nghĩ.",
+ "grammar": "看图说话",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "这张照片是你什么时候拍的？",
+   "pinyin": "Zhè zhāng zhàopiàn shì nǐ shénme shíhou pāi de?",
+   "vi": "Bức ảnh này cậu chụp khi nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "去年春节在我外婆家拍的。你看，照片上一共有十二个人。",
+   "pinyin": "Qùnián Chūnjié zài wǒ wàipó jiā pāi de. Nǐ kàn, zhàopiàn shang yígòng yǒu shí'èr ge rén.",
+   "vi": "Chụp ở nhà bà ngoại Tết năm ngoái. Cậu xem, trong ảnh có tất cả mười hai người."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "中间坐着的老人是你外婆吧？",
+   "pinyin": "Zhōngjiān zuò zhe de lǎorén shì nǐ wàipó ba?",
+   "vi": "Cụ ngồi ở giữa là bà ngoại cậu nhỉ?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对。她左边是我外公，右边是我妈妈。后面站着的是我舅舅一家。",
+   "pinyin": "Duì. Tā zuǒbian shì wǒ wàigōng, yòubian shì wǒ māma. Hòumiàn zhàn zhe de shì wǒ jiùjiu yì jiā.",
+   "vi": "Đúng. Bên trái là ông ngoại, bên phải là mẹ mình. Đứng phía sau là gia đình cậu mình."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "桌子上摆满了菜，看起来很丰盛。",
+   "pinyin": "Zhuōzi shang bǎi mǎn le cài, kàn qǐlái hěn fēngshèng.",
+   "vi": "Trên bàn bày đầy món, trông rất thịnh soạn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那是年夜饭，都是外婆亲手做的。",
+   "pinyin": "Nà shì niányèfàn, dōu shì wàipó qīnshǒu zuò de.",
+   "vi": "Đó là bữa cơm tất niên, đều do bà ngoại tự tay nấu."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "每个人都笑得那么开心。",
+   "pinyin": "Měi ge rén dōu xiào de nàme kāixīn.",
+   "vi": "Ai cũng cười vui thế."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "是啊，这是我最喜欢的一张照片，因为一家人很难聚在一起。",
+   "pinyin": "Shì a, zhè shì wǒ zuì xǐhuan de yì zhāng zhàopiàn, yīnwèi yì jiā rén hěn nán jù zài yìqǐ.",
+   "vi": "Ừ, đây là bức ảnh mình thích nhất, vì cả nhà rất khó tụ họp đủ."
+  }
+ ],
+ "lecture": [
+  "Trình tự tả ảnh: thời gian, địa điểm → tổng quan (一共有……) → vị trí người (中间, 左边, 右边, 后面) → chi tiết → cảm nghĩ.",
+  "Câu tồn tại: Nơi + V着 + người / vật: 中间坐着一位老人; 墙上挂着一幅画.",
+  "Nhận xét: 看起来……, V + 得 + 那么 + Adj.",
+  "Phần thi HSKK trung cấp có dạng \"看图说话\", cần nói khoảng 2 phút."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu tồn tại",
+   "formula": "Nơi chốn + V + 着 + người / vật",
+   "examples": [
+    {
+     "hanzi": "桌子上放着一束花。",
+     "pinyin": "Zhuōzi shang fàng zhe yí shù huā.",
+     "vi": "Trên bàn đặt một bó hoa."
+    },
+    {
+     "hanzi": "门口站着两个孩子。",
+     "pinyin": "Ménkǒu zhàn zhe liǎng ge háizi.",
+     "vi": "Ở cửa đứng hai đứa trẻ."
+    }
+   ]
+  },
+  {
+   "title": "Bày đầy",
+   "formula": "Nơi chốn + V满了 + N",
+   "examples": [
+    {
+     "hanzi": "书架上摆满了书。",
+     "pinyin": "Shūjià shang bǎi mǎn le shū.",
+     "vi": "Trên giá sách bày đầy sách."
+    },
+    {
+     "hanzi": "广场上站满了人。",
+     "pinyin": "Guǎngchǎng shang zhàn mǎn le rén.",
+     "vi": "Trên quảng trường đứng đầy người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "年夜饭 = bữa cơm tất niên đêm giao thừa; 舅舅 = cậu (em/anh trai mẹ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "照片",
+   "pinyin": "zhàopiàn",
+   "hanViet": "chiếu phiến",
+   "pos": "Danh từ",
+   "vi": "ảnh",
+   "example": {
+    "hanzi": "拍照片",
+    "pinyin": "pāi zhàopiàn",
+    "vi": "chụp ảnh"
+   }
+  },
+  {
+   "hanzi": "拍",
+   "pinyin": "pāi",
+   "hanViet": "phách",
+   "pos": "Động từ",
+   "vi": "chụp",
+   "example": {
+    "hanzi": "拍照",
+    "pinyin": "pāizhào",
+    "vi": "chụp ảnh"
+   }
+  },
+  {
+   "hanzi": "外婆",
+   "pinyin": "wàipó",
+   "hanViet": "ngoại bà",
+   "pos": "Danh từ",
+   "vi": "bà ngoại",
+   "example": {
+    "hanzi": "看外婆",
+    "pinyin": "kàn wàipó",
+    "vi": "thăm bà ngoại"
+   }
+  },
+  {
+   "hanzi": "中间",
+   "pinyin": "zhōngjiān",
+   "hanViet": "trung gian",
+   "pos": "Danh từ",
+   "vi": "ở giữa",
+   "example": {
+    "hanzi": "坐在中间",
+    "pinyin": "zuò zài zhōngjiān",
+    "vi": "ngồi ở giữa"
+   }
+  },
+  {
+   "hanzi": "摆",
+   "pinyin": "bǎi",
+   "hanViet": "bãi",
+   "pos": "Động từ",
+   "vi": "bày",
+   "example": {
+    "hanzi": "摆满",
+    "pinyin": "bǎi mǎn",
+    "vi": "bày đầy"
+   }
+  },
+  {
+   "hanzi": "丰盛",
+   "pinyin": "fēngshèng",
+   "hanViet": "phong thịnh",
+   "pos": "Tính từ",
+   "vi": "thịnh soạn",
+   "example": {
+    "hanzi": "丰盛的晚餐",
+    "pinyin": "fēngshèng de wǎncān",
+    "vi": "bữa tối thịnh soạn"
+   }
+  },
+  {
+   "hanzi": "亲手",
+   "pinyin": "qīnshǒu",
+   "hanViet": "thân thủ",
+   "pos": "Phó từ",
+   "vi": "tự tay",
+   "example": {
+    "hanzi": "亲手做",
+    "pinyin": "qīnshǒu zuò",
+    "vi": "tự tay làm"
+   }
+  },
+  {
+   "hanzi": "聚",
+   "pinyin": "jù",
+   "hanViet": "tụ",
+   "pos": "Động từ",
+   "vi": "tụ họp",
+   "example": {
+    "hanzi": "聚在一起",
+    "pinyin": "jù zài yìqǐ",
+    "vi": "tụ họp bên nhau"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trong ảnh có bao nhiêu người?",
+   "audio": "你看，照片上一共有十二个人。",
+   "options": [
+    "Mười hai người",
+    "Mười người",
+    "Hai mươi người"
+   ],
+   "answer": 0,
+   "explain": "一共有十二个人."
+  },
+  {
+   "type": "choice",
+   "prompt": "照片 nghĩa là gì?",
+   "options": [
+    "tụ họp",
+    "ở giữa",
+    "tự tay",
+    "ảnh"
+   ],
+   "answer": 3,
+   "explain": "照片 (zhàopiàn): ảnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn tả trên tường treo một bức tranh. Bạn nói gì?",
+   "options": [
+    "墙上挂着一幅画。",
+    "一幅画挂墙上着。",
+    "墙挂着上画。"
+   ],
+   "answer": 0,
+   "explain": "Nơi + V着 + vật."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai nấu bữa cơm tất niên?",
+   "options": [
+    "Bà ngoại",
+    "Mẹ Mỹ Linh",
+    "Cậu Mỹ Linh"
+   ],
+   "answer": 0,
+   "explain": "外婆亲手做的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "摆",
+     "bày"
+    ],
+    [
+     "外婆",
+     "bà ngoại"
+    ],
+    [
+     "亲手",
+     "tự tay"
+    ],
+    [
+     "照片",
+     "ảnh"
+    ]
+   ],
+   "explain": "摆 bày · 外婆 bà ngoại · 亲手 tự tay · 照片 ảnh."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "书架上",
+    "摆满了",
+    "书"
+   ],
+   "vi": "Trên giá sách bày đầy sách.",
+   "explain": "V满了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "亲手",
+   "answer": "qīnshǒu",
+   "vi": "tự tay",
+   "explain": "亲手 đọc là qīnshǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "去年春节在我外婆家拍的。你看，照片上一共有十二个人。",
+   "pinyin": "Qùnián Chūnjié zài wǒ wàipó jiā pāi de. Nǐ kàn, zhàopiàn shang yígòng yǒu shí'èr ge rén.",
+   "vi": "Chụp ở nhà bà ngoại Tết năm ngoái. Cậu xem, trong ảnh có tất cả mười hai người."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对。她左边是我外公，右边是我妈妈。后面站着的是我舅舅一家。",
+   "pinyin": "Duì. Tā zuǒbian shì wǒ wàigōng, yòubian shì wǒ māma. Hòumiàn zhàn zhe de shì wǒ jiùjiu yì jiā.",
+   "vi": "Đúng. Bên trái là ông ngoại, bên phải là mẹ mình. Đứng phía sau là gia đình cậu mình."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是啊，这是我最喜欢的一张照片，因为一家人很难聚在一起。",
+   "pinyin": "Shì a, zhè shì wǒ zuì xǐhuan de yì zhāng zhàopiàn, yīnwèi yì jiā rén hěn nán jù zài yìqǐ.",
+   "vi": "Ừ, đây là bức ảnh mình thích nhất, vì cả nhà rất khó tụ họp đủ."
+  }
+ ]
+}

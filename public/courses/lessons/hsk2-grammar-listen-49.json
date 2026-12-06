@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-grammar-listen-49",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 49,
+ "title": "Thứ nhất và tiền lẻ",
+ "desc": "Số thứ tự với 第 và cách nói tiền: 块 (元), 毛 (角), 分.",
+ "grammar": "第 · 块 · 毛 · 分",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Nhân viên bán hàng",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "你好，这是我第一次来这个超市。牛奶多少钱一盒？",
+   "pinyin": "Nǐ hǎo, zhè shì wǒ dì-yī cì lái zhège chāoshì. Niúnǎi duōshao qián yì hé?",
+   "vi": "Chào chị, đây là lần đầu tôi đến siêu thị này. Sữa bao nhiêu tiền một hộp?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "五块五一盒。",
+   "pinyin": "Wǔ kuài wǔ yì hé.",
+   "vi": "Năm tệ rưỡi một hộp."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "鸡蛋呢？",
+   "pinyin": "Jīdàn ne?",
+   "vi": "Còn trứng gà?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "鸡蛋八毛一个，十个七块五。",
+   "pinyin": "Jīdàn bā máo yí ge, shí ge qī kuài wǔ.",
+   "vi": "Trứng tám hào một quả, mười quả bảy tệ rưỡi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我要两盒牛奶、十个鸡蛋，一共多少钱？",
+   "pinyin": "Wǒ yào liǎng hé niúnǎi, shí ge jīdàn, yígòng duōshao qián?",
+   "vi": "Tôi lấy hai hộp sữa, mười quả trứng, tổng cộng bao nhiêu?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "一共十八块五毛。",
+   "pinyin": "Yígòng shíbā kuài wǔ máo.",
+   "vi": "Tổng cộng mười tám tệ năm hào."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "给你二十块。",
+   "pinyin": "Gěi nǐ èrshí kuài.",
+   "vi": "Gửi chị hai mươi tệ."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "找你一块五。欢迎你第二次再来！",
+   "pinyin": "Zhǎo nǐ yí kuài wǔ. Huānyíng nǐ dì-èr cì zài lái!",
+   "vi": "Thối lại chị một tệ rưỡi. Mong chị lại đến lần thứ hai!"
+  }
+ ],
+ "lecture": [
+  "第 + số + lượng từ: số thứ tự: 第一次, 第二个路口, 第三天.",
+  "Tiền tệ khẩu ngữ: 块 (= 元), 毛 (= 角), 分. 1 块 = 10 毛 = 100 分.",
+  "Đơn vị cuối có thể lược bỏ: 五块五 = 五块五毛.",
+  "两 dùng trước 块: 两块; nhưng số tiền nhiều chữ số dùng 二: 十二块."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Số thứ tự",
+   "formula": "第 + số + lượng từ (+ N)",
+   "examples": [
+    {
+     "hanzi": "他是第一个到的。",
+     "pinyin": "Tā shì dì-yī ge dào de.",
+     "vi": "Anh ấy là người đến đầu tiên."
+    },
+    {
+     "hanzi": "我住在第三层。",
+     "pinyin": "Wǒ zhù zài dì-sān céng.",
+     "vi": "Tôi ở tầng ba."
+    }
+   ]
+  },
+  {
+   "title": "Nói số tiền",
+   "formula": "… 块 … 毛 … 分",
+   "examples": [
+    {
+     "hanzi": "这个三块二。",
+     "pinyin": "Zhège sān kuài èr.",
+     "vi": "Cái này ba tệ hai hào."
+    },
+    {
+     "hanzi": "一共九十九块九毛九。",
+     "pinyin": "Yígòng jiǔshíjiǔ kuài jiǔ máo jiǔ.",
+     "vi": "Tổng cộng chín mươi chín tệ chín hào chín."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Văn viết, giá niêm yết: 元, 角. Khẩu ngữ: 块, 毛."
+ ],
+ "vocab": [
+  {
+   "hanzi": "第",
+   "pinyin": "dì",
+   "hanViet": "đệ",
+   "pos": "Tiền tố",
+   "vi": "thứ (số thứ tự)",
+   "example": {
+    "hanzi": "第一课",
+    "pinyin": "dì-yī kè",
+    "vi": "bài thứ nhất"
+   }
+  },
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "hanViet": "thứ",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "我去过两次。",
+    "pinyin": "Wǒ qù guo liǎng cì.",
+    "vi": "Tôi đã đi hai lần."
+   }
+  },
+  {
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "hanViet": "khối",
+   "pos": "Lượng từ",
+   "vi": "tệ (đồng)",
+   "example": {
+    "hanzi": "这个十块。",
+    "pinyin": "Zhège shí kuài.",
+    "vi": "Cái này mười tệ."
+   }
+  },
+  {
+   "hanzi": "毛",
+   "pinyin": "máo",
+   "hanViet": "mao",
+   "pos": "Lượng từ",
+   "vi": "hào (1/10 tệ)",
+   "example": {
+    "hanzi": "五毛钱",
+    "pinyin": "wǔ máo qián",
+    "vi": "năm hào"
+   }
+  },
+  {
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "hanViet": "phân",
+   "pos": "Lượng từ",
+   "vi": "xu (1/100 tệ)",
+   "example": {
+    "hanzi": "一分钱",
+    "pinyin": "yì fēn qián",
+    "vi": "một xu"
+   }
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "hanViet": "ngưu nãi",
+   "pos": "Danh từ",
+   "vi": "sữa bò",
+   "example": {
+    "hanzi": "我每天喝牛奶。",
+    "pinyin": "Wǒ měi tiān hē niúnǎi.",
+    "vi": "Tôi uống sữa mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "hanViet": "kê đản",
+   "pos": "Danh từ",
+   "vi": "trứng gà",
+   "example": {
+    "hanzi": "我想吃鸡蛋。",
+    "pinyin": "Wǒ xiǎng chī jīdàn.",
+    "vi": "Tôi muốn ăn trứng."
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共多少钱？",
+    "pinyin": "Yígòng duōshao qián?",
+    "vi": "Tổng cộng bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "thối (tiền); tìm",
+   "example": {
+    "hanzi": "找你五块。",
+    "pinyin": "Zhǎo nǐ wǔ kuài.",
+    "vi": "Thối bạn năm tệ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tổng cộng bao nhiêu tiền?",
+   "audio": "一共十八块五毛。",
+   "options": [
+    "18,5 tệ",
+    "15,8 tệ",
+    "20 tệ"
+   ],
+   "answer": 0,
+   "explain": "十八块五毛 = 18 tệ 5 hào."
+  },
+  {
+   "type": "choice",
+   "prompt": "次 nghĩa là gì?",
+   "options": [
+    "xu (1/100 tệ)",
+    "sữa bò",
+    "lần",
+    "tệ (đồng)"
+   ],
+   "answer": 2,
+   "explain": "次 (cì): lần."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这是我",
+   "after": "一次来中国。",
+   "options": [
+    "第",
+    "次",
+    "个"
+   ],
+   "answer": 0,
+   "vi": "Đây là lần đầu tôi đến Trung Quốc.",
+   "explain": "第 + số = số thứ tự."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "鸡蛋",
+    "八毛",
+    "一个"
+   ],
+   "vi": "Trứng tám hào một quả.",
+   "explain": "Giá + 一 + lượng từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一共",
+     "tổng cộng"
+    ],
+    [
+     "第",
+     "thứ (số thứ tự)"
+    ],
+    [
+     "次",
+     "lần"
+    ],
+    [
+     "找",
+     "thối (tiền)"
+    ]
+   ],
+   "explain": "一共 tổng cộng · 第 thứ (số thứ tự) · 次 lần · 找 thối (tiền)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "这本书二十块。",
+    "这本书二十个块。",
+    "这本书块二十。"
+   ],
+   "answer": 0,
+   "explain": "Số + 块, không chèn lượng từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一共",
+   "answer": "yígòng",
+   "vi": "tổng cộng",
+   "explain": "一共 đọc là yígòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，这是我第一次来这个超市。牛奶多少钱一盒？",
+   "pinyin": "Nǐ hǎo, zhè shì wǒ dì-yī cì lái zhège chāoshì. Niúnǎi duōshao qián yì hé?",
+   "vi": "Chào chị, đây là lần đầu tôi đến siêu thị này. Sữa bao nhiêu tiền một hộp?"
+  }
+ ]
+}

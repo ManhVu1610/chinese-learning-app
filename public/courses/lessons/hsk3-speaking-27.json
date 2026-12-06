@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-speaking-27",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 27,
+ "title": "Đổi trả hàng",
+ "desc": "Đổi hoặc trả hàng: nêu lý do, xuất trình hóa đơn, chọn đổi hay hoàn tiền.",
+ "grammar": "退换",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，我上个星期在这儿买的耳机，现在左边没有声音了。",
+   "pinyin": "Nǐ hǎo, wǒ shàng ge xīngqī zài zhèr mǎi de ěrjī, xiànzài zuǒbian méiyǒu shēngyīn le.",
+   "vi": "Chào bạn, tai nghe tôi mua ở đây tuần trước, giờ bên trái không có tiếng nữa."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "您带发票了吗？",
+   "pinyin": "Nín dài fāpiào le ma?",
+   "vi": "Anh có mang hóa đơn không ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "带了，在这儿。我能退吗？",
+   "pinyin": "Dài le, zài zhèr. Wǒ néng tuì ma?",
+   "vi": "Mang rồi, đây ạ. Tôi trả lại được không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "七天以内可以退，您买了八天了，只能换。",
+   "pinyin": "Qī tiān yǐnèi kěyǐ tuì, nín mǎi le bā tiān le, zhǐ néng huàn.",
+   "vi": "Trong vòng bảy ngày thì trả được, anh mua tám ngày rồi, chỉ có thể đổi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那好吧，给我换一个新的。",
+   "pinyin": "Nà hǎo ba, gěi wǒ huàn yí ge xīn de.",
+   "vi": "Thôi được, đổi cho tôi cái mới."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "这个型号现在没货了，您可以换一个贵一点儿的，补五十块钱差价。",
+   "pinyin": "Zhège xínghào xiànzài méi huò le, nín kěyǐ huàn yí ge guì yìdiǎnr de, bǔ wǔshí kuài qián chājià.",
+   "vi": "Mẫu này giờ hết hàng rồi, anh có thể đổi cái đắt hơn một chút, bù năm mươi tệ chênh lệch."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "行，质量好一点儿的更好。",
+   "pinyin": "Xíng, zhìliàng hǎo yìdiǎnr de gèng hǎo.",
+   "vi": "Được, chất lượng tốt hơn càng tốt."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "好的，请稍等，我去给您拿。",
+   "pinyin": "Hǎo de, qǐng shāo děng, wǒ qù gěi nín ná.",
+   "vi": "Vâng, xin đợi một chút, tôi đi lấy cho anh."
+  }
+ ],
+ "lecture": [
+  "Nêu vấn đề: 我在这儿买的……，现在……坏了/有问题.",
+  "Yêu cầu: 能退吗? (trả lại, hoàn tiền) / 能换吗? (đổi).",
+  "Điều kiện: ……天以内可以退, 要带发票.",
+  "Chênh lệch giá: 补差价 (bù tiền), 退差价 (trả lại tiền thừa)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trả và đổi",
+   "formula": "能 + 退/换 + 吗？",
+   "examples": [
+    {
+     "hanzi": "这件衣服太小了，能换大号的吗？",
+     "pinyin": "Zhè jiàn yīfu tài xiǎo le, néng huàn dà hào de ma?",
+     "vi": "Áo này nhỏ quá, đổi cỡ to được không?"
+    },
+    {
+     "hanzi": "我不想要了，能退钱吗？",
+     "pinyin": "Wǒ bù xiǎng yào le, néng tuì qián ma?",
+     "vi": "Tôi không muốn nữa, hoàn tiền được không?"
+    }
+   ]
+  },
+  {
+   "title": "Thời hạn",
+   "formula": "……天以内 + 可以 + V",
+   "examples": [
+    {
+     "hanzi": "三十天以内可以免费换。",
+     "pinyin": "Sānshí tiān yǐnèi kěyǐ miǎnfèi huàn.",
+     "vi": "Trong vòng ba mươi ngày được đổi miễn phí."
+    },
+    {
+     "hanzi": "一个月以内都可以退。",
+     "pinyin": "Yí ge yuè yǐnèi dōu kěyǐ tuì.",
+     "vi": "Trong vòng một tháng đều trả lại được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "退 = trả lại lấy tiền; 换 = đổi lấy món khác."
+ ],
+ "vocab": [
+  {
+   "hanzi": "耳机",
+   "pinyin": "ěrjī",
+   "hanViet": "nhĩ cơ",
+   "pos": "Danh từ",
+   "vi": "tai nghe",
+   "example": {
+    "hanzi": "戴耳机",
+    "pinyin": "dài ěrjī",
+    "vi": "đeo tai nghe"
+   }
+  },
+  {
+   "hanzi": "声音",
+   "pinyin": "shēngyīn",
+   "hanViet": "thanh âm",
+   "pos": "Danh từ",
+   "vi": "âm thanh",
+   "example": {
+    "hanzi": "没有声音",
+    "pinyin": "méiyǒu shēngyīn",
+    "vi": "không có tiếng"
+   }
+  },
+  {
+   "hanzi": "发票",
+   "pinyin": "fāpiào",
+   "hanViet": "phát phiếu",
+   "pos": "Danh từ",
+   "vi": "hóa đơn",
+   "example": {
+    "hanzi": "开发票",
+    "pinyin": "kāi fāpiào",
+    "vi": "xuất hóa đơn"
+   }
+  },
+  {
+   "hanzi": "退",
+   "pinyin": "tuì",
+   "hanViet": "thoái",
+   "pos": "Động từ",
+   "vi": "trả lại",
+   "example": {
+    "hanzi": "退货",
+    "pinyin": "tuì huò",
+    "vi": "trả hàng"
+   }
+  },
+  {
+   "hanzi": "以内",
+   "pinyin": "yǐnèi",
+   "hanViet": "dĩ nội",
+   "pos": "Danh từ",
+   "vi": "trong vòng",
+   "example": {
+    "hanzi": "七天以内",
+    "pinyin": "qī tiān yǐnèi",
+    "vi": "trong vòng bảy ngày"
+   }
+  },
+  {
+   "hanzi": "型号",
+   "pinyin": "xínghào",
+   "hanViet": "hình hiệu",
+   "pos": "Danh từ",
+   "vi": "mẫu, kiểu",
+   "example": {
+    "hanzi": "新型号",
+    "pinyin": "xīn xínghào",
+    "vi": "mẫu mới"
+   }
+  },
+  {
+   "hanzi": "差价",
+   "pinyin": "chājià",
+   "hanViet": "sai giá",
+   "pos": "Danh từ",
+   "vi": "tiền chênh lệch",
+   "example": {
+    "hanzi": "补差价",
+    "pinyin": "bǔ chājià",
+    "vi": "bù chênh lệch"
+   }
+  },
+  {
+   "hanzi": "质量",
+   "pinyin": "zhìliàng",
+   "hanViet": "chất lượng",
+   "pos": "Danh từ",
+   "vi": "chất lượng",
+   "example": {
+    "hanzi": "质量很好",
+    "pinyin": "zhìliàng hěn hǎo",
+    "vi": "chất lượng tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trong vòng mấy ngày thì được trả hàng?",
+   "audio": "七天以内可以退，您买了八天了，只能换。",
+   "options": [
+    "Bảy ngày",
+    "Tám ngày",
+    "Ba mươi ngày"
+   ],
+   "answer": 0,
+   "explain": "七天以内可以退."
+  },
+  {
+   "type": "choice",
+   "prompt": "声音 nghĩa là gì?",
+   "options": [
+    "âm thanh",
+    "trong vòng",
+    "mẫu",
+    "tiền chênh lệch"
+   ],
+   "answer": 0,
+   "explain": "声音 (shēngyīn): âm thanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Áo mua về bị chật, bạn muốn đổi cỡ to. Bạn nói gì?",
+   "options": [
+    "这件衣服太小了，能换大号的吗？",
+    "这件衣服太大了，我不要了。",
+    "我想买一件小号的。"
+   ],
+   "answer": 0,
+   "explain": "能换 + cỡ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đại Vệ phải bù bao nhiêu tiền?",
+   "options": [
+    "50 tệ",
+    "15 tệ",
+    "500 tệ"
+   ],
+   "answer": 0,
+   "explain": "补五十块钱差价."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "声音",
+     "âm thanh"
+    ],
+    [
+     "发票",
+     "hóa đơn"
+    ],
+    [
+     "质量",
+     "chất lượng"
+    ],
+    [
+     "型号",
+     "mẫu"
+    ]
+   ],
+   "explain": "声音 âm thanh · 发票 hóa đơn · 质量 chất lượng · 型号 mẫu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "不想",
+    "要",
+    "了",
+    "能",
+    "退钱",
+    "吗"
+   ],
+   "vi": "Tôi không muốn nữa, hoàn tiền được không?",
+   "explain": "能退钱吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "差价",
+   "answer": "chājià",
+   "vi": "tiền chênh lệch",
+   "explain": "差价 đọc là chājià."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我上个星期在这儿买的耳机，现在左边没有声音了。",
+   "pinyin": "Nǐ hǎo, wǒ shàng ge xīngqī zài zhèr mǎi de ěrjī, xiànzài zuǒbian méiyǒu shēngyīn le.",
+   "vi": "Chào bạn, tai nghe tôi mua ở đây tuần trước, giờ bên trái không có tiếng nữa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "七天以内可以退，您买了八天了，只能换。",
+   "pinyin": "Qī tiān yǐnèi kěyǐ tuì, nín mǎi le bā tiān le, zhǐ néng huàn.",
+   "vi": "Trong vòng bảy ngày thì trả được, anh mua tám ngày rồi, chỉ có thể đổi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这个型号现在没货了，您可以换一个贵一点儿的，补五十块钱差价。",
+   "pinyin": "Zhège xínghào xiànzài méi huò le, nín kěyǐ huàn yí ge guì yìdiǎnr de, bǔ wǔshí kuài qián chājià.",
+   "vi": "Mẫu này giờ hết hàng rồi, anh có thể đổi cái đắt hơn một chút, bù năm mươi tệ chênh lệch."
+  }
+ ]
+}

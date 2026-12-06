@@ -1,0 +1,328 @@
+{
+ "id": "hsk1-grammar-listen-45",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 45,
+ "title": "Nói chậm một chút",
+ "desc": "Nhờ người nói chậm hơn, so sánh nhẹ với 一点儿.",
+ "grammar": "一点儿",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你听懂了吗？",
+   "pinyin": "Dàwèi, nǐ tīng dǒng le ma?",
+   "vi": "David, em nghe hiểu chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，老师，我没听懂。请您说慢一点儿。",
+   "pinyin": "Duìbuqǐ, lǎoshī, wǒ méi tīng dǒng. Qǐng nín shuō màn yìdiǎnr.",
+   "vi": "Xin lỗi cô, em chưa hiểu. Cô nói chậm một chút ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好。今天我们学习数字。",
+   "pinyin": "Hǎo. Jīntiān wǒmen xuéxí shùzì.",
+   "vi": "Được. Hôm nay chúng ta học chữ số."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "声音可以大一点儿吗？",
+   "pinyin": "Shēngyīn kěyǐ dà yìdiǎnr ma?",
+   "vi": "Cô nói to hơn một chút được không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以。现在怎么样？",
+   "pinyin": "Kěyǐ. Xiànzài zěnmeyàng?",
+   "vi": "Được. Bây giờ thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好多了，谢谢老师。",
+   "pinyin": "Hǎo duō le, xièxie lǎoshī.",
+   "vi": "Đỡ hơn nhiều rồi, cảm ơn cô."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你会说一点儿汉语了，很好！",
+   "pinyin": "Nǐ huì shuō yìdiǎnr Hànyǔ le, hěn hǎo!",
+   "vi": "Em đã biết nói một chút tiếng Trung rồi, tốt lắm!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我还要多练习。",
+   "pinyin": "Wǒ hái yào duō liànxí.",
+   "vi": "Em còn phải luyện nhiều."
+  }
+ ],
+ "lecture": [
+  "一点儿 có hai cách dùng chính ở HSK 1.",
+  "Adj + 一点儿 = …hơn một chút, dùng khi đề nghị: 说慢一点儿 (nói chậm hơn chút).",
+  "一点儿 + N = một ít…: 一点儿汉语, 一点儿水.",
+  "听懂 = nghe hiểu; 没听懂 = chưa nghe hiểu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hơn một chút",
+   "formula": "V + Adj + 一点儿",
+   "examples": [
+    {
+     "hanzi": "请说慢一点儿。",
+     "pinyin": "Qǐng shuō màn yìdiǎnr.",
+     "vi": "Xin nói chậm hơn một chút."
+    },
+    {
+     "hanzi": "便宜一点儿吧。",
+     "pinyin": "Piányi yìdiǎnr ba.",
+     "vi": "Rẻ hơn chút đi."
+    }
+   ]
+  },
+  {
+   "title": "Một ít",
+   "formula": "一点儿 + N",
+   "examples": [
+    {
+     "hanzi": "我会说一点儿汉语。",
+     "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+     "vi": "Tôi biết nói một chút tiếng Trung."
+    },
+    {
+     "hanzi": "喝一点儿水吧。",
+     "pinyin": "Hē yìdiǎnr shuǐ ba.",
+     "vi": "Uống chút nước đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 一点儿慢; khi so sánh, 一点儿 đứng sau tính từ.",
+  "有点儿 + Adj (hơi…, chê) khác với Adj + 一点儿 (hơn chút, đề nghị)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "一点儿",
+   "pinyin": "yìdiǎnr",
+   "hanViet": "nhất điểm nhi",
+   "pos": "Lượng từ",
+   "vi": "một chút, một ít",
+   "example": {
+    "hanzi": "我要一点儿。",
+    "pinyin": "Wǒ yào yìdiǎnr.",
+    "vi": "Tôi cần một ít."
+   }
+  },
+  {
+   "hanzi": "慢",
+   "pinyin": "màn",
+   "hanViet": "mạn",
+   "pos": "Tính từ",
+   "vi": "chậm",
+   "example": {
+    "hanzi": "他走得很慢。",
+    "pinyin": "Tā zǒu de hěn màn.",
+    "vi": "Anh ấy đi rất chậm."
+   }
+  },
+  {
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "hanViet": "thuyết",
+   "pos": "Động từ",
+   "vi": "nói",
+   "example": {
+    "hanzi": "请再说一遍。",
+    "pinyin": "Qǐng zài shuō yí biàn.",
+    "vi": "Xin nói lại một lần."
+   }
+  },
+  {
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "hanViet": "thính",
+   "pos": "Động từ",
+   "vi": "nghe",
+   "example": {
+    "hanzi": "我喜欢听音乐。",
+    "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+    "vi": "Tôi thích nghe nhạc."
+   }
+  },
+  {
+   "hanzi": "懂",
+   "pinyin": "dǒng",
+   "hanViet": "đổng",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "你懂吗？",
+    "pinyin": "Nǐ dǒng ma?",
+    "vi": "Bạn hiểu không?"
+   }
+  },
+  {
+   "hanzi": "声音",
+   "pinyin": "shēngyīn",
+   "hanViet": "thanh âm",
+   "pos": "Danh từ",
+   "vi": "âm thanh, giọng",
+   "example": {
+    "hanzi": "你的声音很好听。",
+    "pinyin": "Nǐ de shēngyīn hěn hǎotīng.",
+    "vi": "Giọng bạn rất hay."
+   }
+  },
+  {
+   "hanzi": "数字",
+   "pinyin": "shùzì",
+   "hanViet": "số tự",
+   "pos": "Danh từ",
+   "vi": "chữ số",
+   "example": {
+    "hanzi": "这个数字是几？",
+    "pinyin": "Zhège shùzì shì jǐ?",
+    "vi": "Con số này là mấy?"
+   }
+  },
+  {
+   "hanzi": "练习",
+   "pinyin": "liànxí",
+   "hanViet": "luyện tập",
+   "pos": "Động từ",
+   "vi": "luyện tập",
+   "example": {
+    "hanzi": "我每天练习汉字。",
+    "pinyin": "Wǒ měi tiān liànxí Hànzì.",
+    "vi": "Tôi luyện chữ Hán mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "hanViet": "thủy",
+   "pos": "Danh từ",
+   "vi": "nước",
+   "example": {
+    "hanzi": "我想喝水。",
+    "pinyin": "Wǒ xiǎng hē shuǐ.",
+    "vi": "Tôi muốn uống nước."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David nhờ cô giáo làm gì?",
+   "audio": "请您说慢一点儿。",
+   "options": [
+    "Nói to hơn",
+    "Nói chậm hơn",
+    "Nói lại lần nữa"
+   ],
+   "answer": 1,
+   "explain": "说慢一点儿 = nói chậm hơn một chút."
+  },
+  {
+   "type": "choice",
+   "prompt": "懂 nghĩa là gì?",
+   "options": [
+    "chậm",
+    "một chút",
+    "chữ số",
+    "hiểu"
+   ],
+   "answer": 3,
+   "explain": "懂 (dǒng): hiểu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请说慢",
+   "after": "。",
+   "options": [
+    "一点儿",
+    "有点儿",
+    "一下"
+   ],
+   "answer": 0,
+   "vi": "Xin nói chậm hơn một chút.",
+   "explain": "Đề nghị: Adj + 一点儿."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "会说",
+    "一点儿",
+    "汉语"
+   ],
+   "vi": "Tôi biết nói một chút tiếng Trung.",
+   "explain": "一点儿 + danh từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "练习",
+     "luyện tập"
+    ],
+    [
+     "说",
+     "nói"
+    ],
+    [
+     "听",
+     "nghe"
+    ],
+    [
+     "声音",
+     "âm thanh"
+    ]
+   ],
+   "explain": "练习 luyện tập · 说 nói · 听 nghe · 声音 âm thanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "请说一点儿慢。",
+    "请说慢一点儿。",
+    "请一点儿说慢。"
+   ],
+   "answer": 1,
+   "explain": "一点儿 đứng sau tính từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "数字",
+   "answer": "shùzì",
+   "vi": "chữ số",
+   "explain": "数字 đọc là shùzì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，老师，我没听懂。请您说慢一点儿。",
+   "pinyin": "Duìbuqǐ, lǎoshī, wǒ méi tīng dǒng. Qǐng nín shuō màn yìdiǎnr.",
+   "vi": "Xin lỗi cô, em chưa hiểu. Cô nói chậm một chút ạ."
+  }
+ ]
+}

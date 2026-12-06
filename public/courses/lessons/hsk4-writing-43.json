@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-43",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 43,
+ "title": "Viết thư xin lỗi",
+ "desc": "Viết thư xin lỗi: nói rõ lỗi, giải thích nguyên nhân, đưa ra cách bù đắp và hứa hẹn.",
+ "grammar": "道歉",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "上周我借了朋友的相机，不小心摔坏了。我想给她写一封道歉信。",
+   "pinyin": "Shàng zhōu wǒ jiè le péngyou de xiàngjī, bù xiǎoxīn shuāi huài le. Wǒ xiǎng gěi tā xiě yì fēng dàoqiàn xìn.",
+   "vi": "Tuần trước em mượn máy ảnh của bạn, không cẩn thận làm rơi hỏng. Em muốn viết thư xin lỗi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "道歉信一般有四个部分：说明错误、解释原因、提出解决办法、表示以后会注意。",
+   "pinyin": "Dàoqiàn xìn yìbān yǒu sì ge bùfen: shuōmíng cuòwù, jiěshì yuányīn, tíchū jiějué bànfǎ, biǎoshì yǐhòu huì zhùyì.",
+   "vi": "Thư xin lỗi thường có 4 phần: nói rõ lỗi, giải thích nguyên nhân, đưa ra cách giải quyết, hứa sau này sẽ chú ý."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"真对不起，我不小心把你的相机摔坏了。\"",
+   "pinyin": "\"Zhēn duìbuqǐ, wǒ bù xiǎoxīn bǎ nǐ de xiàngjī shuāi huài le.\"",
+   "vi": "\"Thật xin lỗi, tôi không cẩn thận làm rơi hỏng máy ảnh của bạn.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，用\"把\"字句说明结果。原因不要太长，重点是怎么解决。",
+   "pinyin": "Hěn hǎo, yòng \"bǎ\" zì jù shuōmíng jiéguǒ. Yuányīn búyào tài cháng, zhòngdiǎn shì zěnme jiějué.",
+   "vi": "Rất tốt, dùng câu 把 nói rõ kết quả. Nguyên nhân đừng dài, trọng tâm là cách giải quyết."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"我已经把相机送去修理了，修理费由我来付。\"",
+   "pinyin": "\"Wǒ yǐjīng bǎ xiàngjī sòng qù xiūlǐ le, xiūlǐ fèi yóu wǒ lái fù.\"",
+   "vi": "\"Tôi đã mang máy ảnh đi sửa rồi, tiền sửa do tôi trả.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后再加一句：\"以后我一定会更加小心，请你原谅我。\"",
+   "pinyin": "Zuìhòu zài jiā yí jù: \"Yǐhòu wǒ yídìng huì gèngjiā xiǎoxīn, qǐng nǐ yuánliàng wǒ.\"",
+   "vi": "Cuối cùng thêm một câu: \"Sau này tôi nhất định sẽ cẩn thận hơn, mong bạn tha lỗi.\""
+  }
+ ],
+ "lecture": [
+  "Mở: 真对不起 / 非常抱歉 + lỗi (thường dùng câu 把).",
+  "Nguyên nhân: 因为……(ngắn gọn, không đổ lỗi).",
+  "Giải quyết: 我已经…… / 由我来……",
+  "Hứa: 以后我一定会……，请你原谅我。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhận lỗi",
+   "formula": "真对不起，我不小心把 + O + V + 坏了",
+   "examples": [
+    {
+     "hanzi": "真对不起，我不小心把你的相机摔坏了。",
+     "pinyin": "Zhēn duìbuqǐ, wǒ bù xiǎoxīn bǎ nǐ de xiàngjī shuāi huài le.",
+     "vi": "Thật xin lỗi, tôi không cẩn thận làm rơi hỏng máy ảnh của bạn."
+    }
+   ]
+  },
+  {
+   "title": "Nhận trách nhiệm",
+   "formula": "N + 由 + 我 + 来 + V",
+   "examples": [
+    {
+     "hanzi": "修理费由我来付。",
+     "pinyin": "Xiūlǐ fèi yóu wǒ lái fù.",
+     "vi": "Tiền sửa do tôi trả."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phân biệt: 道歉 (động từ: 向你道歉) — 抱歉 (tính từ: 很抱歉)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "道歉",
+   "pinyin": "dàoqiàn",
+   "hanViet": "đạo khiểm",
+   "pos": "Động từ",
+   "vi": "xin lỗi",
+   "example": {
+    "hanzi": "向你道歉",
+    "pinyin": "xiàng nǐ dàoqiàn",
+    "vi": "xin lỗi bạn"
+   }
+  },
+  {
+   "hanzi": "抱歉",
+   "pinyin": "bàoqiàn",
+   "hanViet": "bão khiểm",
+   "pos": "Tính từ",
+   "vi": "áy náy, xin lỗi",
+   "example": {
+    "hanzi": "非常抱歉",
+    "pinyin": "fēicháng bàoqiàn",
+    "vi": "vô cùng xin lỗi"
+   }
+  },
+  {
+   "hanzi": "摔坏",
+   "pinyin": "shuāi huài",
+   "hanViet": "suất hoại",
+   "pos": "Động từ",
+   "vi": "làm rơi hỏng",
+   "example": {
+    "hanzi": "摔坏了",
+    "pinyin": "shuāi huài le",
+    "vi": "rơi hỏng rồi"
+   }
+  },
+  {
+   "hanzi": "相机",
+   "pinyin": "xiàngjī",
+   "hanViet": "tướng cơ",
+   "pos": "Danh từ",
+   "vi": "máy ảnh",
+   "example": {
+    "hanzi": "借相机",
+    "pinyin": "jiè xiàngjī",
+    "vi": "mượn máy ảnh"
+   }
+  },
+  {
+   "hanzi": "修理",
+   "pinyin": "xiūlǐ",
+   "hanViet": "tu lý",
+   "pos": "Động từ",
+   "vi": "sửa chữa",
+   "example": {
+    "hanzi": "修理费",
+    "pinyin": "xiūlǐ fèi",
+    "vi": "tiền sửa"
+   }
+  },
+  {
+   "hanzi": "原谅",
+   "pinyin": "yuánliàng",
+   "hanViet": "nguyên lượng",
+   "pos": "Động từ",
+   "vi": "tha thứ",
+   "example": {
+    "hanzi": "请原谅我",
+    "pinyin": "qǐng yuánliàng wǒ",
+    "vi": "xin hãy tha thứ cho tôi"
+   }
+  },
+  {
+   "hanzi": "解决",
+   "pinyin": "jiějué",
+   "hanViet": "giải quyết",
+   "pos": "Động từ",
+   "vi": "giải quyết",
+   "example": {
+    "hanzi": "解决办法",
+    "pinyin": "jiějué bànfǎ",
+    "vi": "cách giải quyết"
+   }
+  },
+  {
+   "hanzi": "小心",
+   "pinyin": "xiǎoxīn",
+   "hanViet": "tiểu tâm",
+   "pos": "Tính từ",
+   "vi": "cẩn thận",
+   "example": {
+    "hanzi": "更加小心",
+    "pinyin": "gèngjiā xiǎoxīn",
+    "vi": "cẩn thận hơn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "抱歉 nghĩa là gì?",
+   "options": [
+    "cẩn thận",
+    "áy náy",
+    "làm rơi hỏng",
+    "tha thứ"
+   ],
+   "answer": 1,
+   "explain": "抱歉 (bàoqiàn): áy náy, xin lỗi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我向你道歉。",
+    "我道歉你。",
+    "我很道歉你。"
+   ],
+   "answer": 0,
+   "explain": "向 + người + 道歉."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我不小心把你的相机摔坏了。",
+    "我不小心把你的相机摔了坏。",
+    "我把不小心你的相机摔坏了。"
+   ],
+   "answer": 0,
+   "explain": "把 + O + V + 坏了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "摔坏",
+     "làm rơi hỏng"
+    ],
+    [
+     "抱歉",
+     "áy náy"
+    ],
+    [
+     "解决",
+     "giải quyết"
+    ],
+    [
+     "修理",
+     "sửa chữa"
+    ]
+   ],
+   "explain": "摔坏 làm rơi hỏng · 抱歉 áy náy · 解决 giải quyết · 修理 sửa chữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần nào KHÔNG cần trong thư xin lỗi?",
+   "options": [
+    "Đổ lỗi cho người khác",
+    "Nói rõ lỗi",
+    "Cách giải quyết"
+   ],
+   "answer": 0,
+   "explain": "Không đổ lỗi."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "修理费",
+   "after": "我来付。",
+   "options": [
+    "由",
+    "被",
+    "对"
+   ],
+   "answer": 0,
+   "vi": "Tiền sửa do tôi trả.",
+   "explain": "由 + người + 来 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "以后",
+    "我一定会",
+    "更加小心，",
+    "请你原谅我"
+   ],
+   "vi": "Sau này tôi nhất định sẽ cẩn thận hơn, mong bạn tha lỗi.",
+   "explain": "Lời hứa + mong tha thứ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "原谅",
+   "answer": "yuánliàng",
+   "vi": "tha thứ",
+   "explain": "原谅 đọc là yuánliàng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "抱歉",
+   "answer": "bàoqiàn",
+   "vi": "áy náy",
+   "explain": "抱歉 đọc là bàoqiàn."
+  }
+ ]
+}

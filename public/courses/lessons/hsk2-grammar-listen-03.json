@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-03",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 3,
+ "title": "Trời mưa rồi",
+ "desc": "Dùng 了 cuối câu để nói tình hình đã thay đổi.",
+ "grammar": "句末了 (thay đổi)",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "外面下雨了，你带伞了吗？",
+   "pinyin": "Wàimian xià yǔ le, nǐ dài sǎn le ma?",
+   "vi": "Bên ngoài mưa rồi, bạn mang ô chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "没带。天气冷了，我想回家了。",
+   "pinyin": "Méi dài. Tiānqì lěng le, wǒ xiǎng huí jiā le.",
+   "vi": "Không mang. Trời lạnh rồi, mình muốn về nhà rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你的感冒好了吗？",
+   "pinyin": "Nǐ de gǎnmào hǎo le ma?",
+   "vi": "Cảm của bạn khỏi chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好多了，谢谢。我现在不咳嗽了。",
+   "pinyin": "Hǎo duō le, xièxie. Wǒ xiànzài bù késou le.",
+   "vi": "Đỡ nhiều rồi, cảm ơn. Giờ mình hết ho rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那就好。你妹妹几岁了？",
+   "pinyin": "Nà jiù hǎo. Nǐ mèimei jǐ suì le?",
+   "vi": "Thế thì tốt. Em gái bạn mấy tuổi rồi?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "她十岁了，已经是大孩子了。",
+   "pinyin": "Tā shí suì le, yǐjīng shì dà háizi le.",
+   "vi": "Nó mười tuổi rồi, đã là đứa trẻ lớn rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我的伞给你吧，我坐车回去。",
+   "pinyin": "Wǒ de sǎn gěi nǐ ba, wǒ zuò chē huíqu.",
+   "vi": "Ô của mình cho bạn đấy, mình đi xe về."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太谢谢你了！",
+   "pinyin": "Tài xièxie nǐ le!",
+   "vi": "Cảm ơn bạn nhiều lắm!"
+  }
+ ],
+ "lecture": [
+  "了 cuối câu cho biết tình hình đã thay đổi so với trước: 下雨了 (trước đó chưa mưa).",
+  "Dùng với tính từ: 冷了 (lạnh rồi), 好了 (khỏi rồi).",
+  "不 … 了 = không … nữa: 我不咳嗽了 (trước ho, giờ hết ho).",
+  "Dùng với tuổi, thời gian: 十岁了, 八点了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thay đổi trạng thái",
+   "formula": "S + adj / V + 了",
+   "examples": [
+    {
+     "hanzi": "天冷了。",
+     "pinyin": "Tiān lěng le.",
+     "vi": "Trời lạnh rồi."
+    },
+    {
+     "hanzi": "我饿了。",
+     "pinyin": "Wǒ è le.",
+     "vi": "Tôi đói rồi."
+    }
+   ]
+  },
+  {
+   "title": "Không … nữa",
+   "formula": "S + 不 + V + 了",
+   "examples": [
+    {
+     "hanzi": "我不喝咖啡了。",
+     "pinyin": "Wǒ bù hē kāfēi le.",
+     "vi": "Tôi không uống cà phê nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "好多了 = đỡ nhiều rồi; adj + 多了 = … hơn nhiều."
+ ],
+ "vocab": [
+  {
+   "hanzi": "外面",
+   "pinyin": "wàimian",
+   "hanViet": "ngoại diện",
+   "pos": "Danh từ",
+   "vi": "bên ngoài",
+   "example": {
+    "hanzi": "外面很冷。",
+    "pinyin": "Wàimian hěn lěng.",
+    "vi": "Bên ngoài rất lạnh."
+   }
+  },
+  {
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "hanViet": "tản",
+   "pos": "Danh từ",
+   "vi": "cái ô",
+   "example": {
+    "hanzi": "我没带伞。",
+    "pinyin": "Wǒ méi dài sǎn.",
+    "vi": "Tôi không mang ô."
+   }
+  },
+  {
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "hanViet": "thiên khí",
+   "pos": "Danh từ",
+   "vi": "thời tiết",
+   "example": {
+    "hanzi": "今天天气不错。",
+    "pinyin": "Jīntiān tiānqì búcuò.",
+    "vi": "Hôm nay thời tiết khá đẹp."
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "hanViet": "lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh",
+   "example": {
+    "hanzi": "冬天很冷。",
+    "pinyin": "Dōngtiān hěn lěng.",
+    "vi": "Mùa đông rất lạnh."
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "我感冒了。",
+    "pinyin": "Wǒ gǎnmào le.",
+    "vi": "Tôi bị cảm rồi."
+   }
+  },
+  {
+   "hanzi": "咳嗽",
+   "pinyin": "késou",
+   "hanViet": "khái thấu",
+   "pos": "Động từ",
+   "vi": "ho",
+   "example": {
+    "hanzi": "他咳嗽得很厉害。",
+    "pinyin": "Tā késou de hěn lìhai.",
+    "vi": "Anh ấy ho rất nặng."
+   }
+  },
+  {
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "hanViet": "tuế",
+   "pos": "Lượng từ",
+   "vi": "tuổi",
+   "example": {
+    "hanzi": "你几岁了？",
+    "pinyin": "Nǐ jǐ suì le?",
+    "vi": "Cháu mấy tuổi rồi?"
+   }
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "hanViet": "dĩ kinh",
+   "pos": "Phó từ",
+   "vi": "đã",
+   "example": {
+    "hanzi": "他已经走了。",
+    "pinyin": "Tā yǐjīng zǒu le.",
+    "vi": "Anh ấy đã đi rồi."
+   }
+  },
+  {
+   "hanzi": "回去",
+   "pinyin": "huíqu",
+   "hanViet": "hồi khứ",
+   "pos": "Động từ",
+   "vi": "trở về",
+   "example": {
+    "hanzi": "我们回去吧。",
+    "pinyin": "Wǒmen huíqu ba.",
+    "vi": "Chúng ta về thôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bây giờ Tiểu Lan thế nào?",
+   "audio": "好多了，我现在不咳嗽了。",
+   "options": [
+    "Đỡ nhiều, hết ho rồi",
+    "Vẫn còn ho",
+    "Bị sốt cao"
+   ],
+   "answer": 0,
+   "explain": "不咳嗽了 = không ho nữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "已经 nghĩa là gì?",
+   "options": [
+    "đã",
+    "tuổi",
+    "thời tiết",
+    "ho"
+   ],
+   "answer": 0,
+   "explain": "已经 (yǐjīng): đã."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我不喝咖啡",
+   "after": "。",
+   "options": [
+    "了",
+    "吗",
+    "的"
+   ],
+   "answer": 0,
+   "vi": "Tôi không uống cà phê nữa.",
+   "explain": "不 … 了 = không … nữa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "妹妹",
+    "十岁",
+    "了"
+   ],
+   "vi": "Em gái tôi mười tuổi rồi.",
+   "explain": "Tuổi + 了: đã đến mức đó."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "伞",
+     "cái ô"
+    ],
+    [
+     "回去",
+     "trở về"
+    ],
+    [
+     "已经",
+     "đã"
+    ],
+    [
+     "岁",
+     "tuổi"
+    ]
+   ],
+   "explain": "伞 cái ô · 回去 trở về · 已经 đã · 岁 tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi đói rồi\" nói thế nào?",
+   "options": [
+    "我饿了。",
+    "我饿。",
+    "我了饿。"
+   ],
+   "answer": 0,
+   "explain": "Thay đổi trạng thái: adj + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "感冒",
+   "answer": "gǎnmào",
+   "vi": "bị cảm",
+   "explain": "感冒 đọc là gǎnmào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好多了，谢谢。我现在不咳嗽了。",
+   "pinyin": "Hǎo duō le, xièxie. Wǒ xiànzài bù késou le.",
+   "vi": "Đỡ nhiều rồi, cảm ơn. Giờ mình hết ho rồi."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-34",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 34,
+ "title": "Chữ dễ nhầm",
+ "desc": "Phân biệt các nhóm chữ trông giống nhau: 人入八, 大太天, 午牛, 买卖.",
+ "grammar": "形近字",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "老师，我常常把“人”和“入”写错。",
+   "pinyin": "Lǎoshī, wǒ chángcháng bǎ “rén” hé “rù” xiě cuò.",
+   "vi": "Thưa cô, em hay viết nhầm \"nhân\" và \"nhập\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“人”是撇长，“入”是捺长。“八”的两笔不连在一起。",
+   "pinyin": "“Rén” shì piě cháng, “rù” shì nà cháng. “Bā” de liǎng bǐ bù lián zài yìqǐ.",
+   "vi": "\"Nhân\" nét phẩy dài, \"nhập\" nét mác dài. Hai nét của \"bát\" không chạm nhau."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“大”、“太”、“天”也很像。",
+   "pinyin": "“Dà”, “tài”, “tiān” yě hěn xiàng.",
+   "vi": "\"Đại\", \"thái\", \"thiên\" cũng rất giống nhau."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“大”加一点是“太”，“大”上面加一横是“天”。",
+   "pinyin": "“Dà” jiā yì diǎn shì “tài”, “dà” shàngmian jiā yì héng shì “tiān”.",
+   "vi": "\"Đại\" thêm một chấm là \"thái\", thêm nét ngang ở trên là \"thiên\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“午”和“牛”呢？",
+   "pinyin": "“Wǔ” hé “niú” ne?",
+   "vi": "Còn \"ngọ\" và \"ngưu\"?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“牛”的竖出头，“午”不出头。中午吃牛肉吧！",
+   "pinyin": "“Niú” de shù chūtóu, “wǔ” bù chūtóu. Zhōngwǔ chī niúròu ba!",
+   "vi": "Nét sổ của \"ngưu\" nhô lên trên, \"ngọ\" thì không. Trưa nay ăn thịt bò nhé!"
+  }
+ ],
+ "lecture": [
+  "人 (người): phẩy dài; 入 (vào): mác dài; 八 (tám): hai nét tách rời.",
+  "大 (to) + chấm = 太 (quá); 大 + ngang trên = 天 (trời, ngày).",
+  "牛 (bò): nét sổ nhô lên trên; 午 (trưa): nét sổ không nhô lên.",
+  "买 (mua) và 卖 (bán): 卖 có thêm 十 ở trên. Mẹo: có thêm (十) thì đem bán."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thêm một nét",
+   "formula": "大 → 太 → 天",
+   "examples": [
+    {
+     "hanzi": "太好了",
+     "pinyin": "tài hǎo le",
+     "vi": "tuyệt quá"
+    },
+    {
+     "hanzi": "今天",
+     "pinyin": "jīntiān",
+     "vi": "hôm nay"
+    }
+   ]
+  },
+  {
+   "title": "Mua và bán",
+   "formula": "买 ↔ 卖",
+   "examples": [
+    {
+     "hanzi": "卖东西",
+     "pinyin": "mài dōngxi",
+     "vi": "bán đồ"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "千 (nghìn) có nét phẩy trên đầu; 干 (làm, khô) có nét ngang trên đầu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "入口",
+   "pinyin": "rùkǒu",
+   "hanViet": "nhập khẩu",
+   "pos": "Danh từ",
+   "vi": "lối vào",
+   "example": {
+    "hanzi": "在入口",
+    "pinyin": "zài rùkǒu",
+    "vi": "ở lối vào"
+   }
+  },
+  {
+   "hanzi": "太",
+   "pinyin": "tài",
+   "hanViet": "thái",
+   "pos": "Phó từ",
+   "vi": "quá",
+   "example": {
+    "hanzi": "太大了",
+    "pinyin": "tài dà le",
+    "vi": "to quá"
+   }
+  },
+  {
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "hanViet": "thiên",
+   "pos": "Danh từ",
+   "vi": "trời; ngày",
+   "example": {
+    "hanzi": "三天",
+    "pinyin": "sān tiān",
+    "vi": "ba ngày"
+   }
+  },
+  {
+   "hanzi": "中午",
+   "pinyin": "zhōngwǔ",
+   "hanViet": "trung ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi trưa",
+   "example": {
+    "hanzi": "中午吃饭",
+    "pinyin": "zhōngwǔ chīfàn",
+    "vi": "ăn trưa"
+   }
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "hanViet": "ngưu nãi",
+   "pos": "Danh từ",
+   "vi": "sữa bò",
+   "example": {
+    "hanzi": "喝牛奶",
+    "pinyin": "hē niúnǎi",
+    "vi": "uống sữa"
+   }
+  },
+  {
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "hanViet": "thiên",
+   "pos": "Số từ",
+   "vi": "nghìn",
+   "example": {
+    "hanzi": "一千",
+    "pinyin": "yì qiān",
+    "vi": "một nghìn"
+   }
+  },
+  {
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "hanViet": "mãi",
+   "pos": "Động từ",
+   "vi": "mua",
+   "example": {
+    "hanzi": "买书",
+    "pinyin": "mǎi shū",
+    "vi": "mua sách"
+   }
+  },
+  {
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "hanViet": "mại",
+   "pos": "Động từ",
+   "vi": "bán",
+   "example": {
+    "hanzi": "卖水果",
+    "pinyin": "mài shuǐguǒ",
+    "vi": "bán hoa quả"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "千 nghĩa là gì?",
+   "options": [
+    "nghìn",
+    "sữa bò",
+    "bán",
+    "mua"
+   ],
+   "answer": 0,
+   "explain": "千 (qiān): nghìn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"vào\"?",
+   "options": [
+    "入",
+    "人",
+    "八"
+   ],
+   "answer": 0,
+   "explain": "入 rù = vào, nét mác dài."
+  },
+  {
+   "type": "choice",
+   "prompt": "大 thêm một chấm thành chữ gì?",
+   "options": [
+    "太",
+    "天",
+    "犬"
+   ],
+   "answer": 0,
+   "explain": "大 + 丶 = 太 (quá)."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "太",
+     "quá"
+    ],
+    [
+     "卖",
+     "bán"
+    ],
+    [
+     "千",
+     "nghìn"
+    ],
+    [
+     "天",
+     "trời"
+    ]
+   ],
+   "explain": "太 quá · 卖 bán · 千 nghìn · 天 trời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có nét sổ nhô lên trên?",
+   "options": [
+    "牛",
+    "午",
+    "干"
+   ],
+   "answer": 0,
+   "explain": "牛 có nét sổ xuyên lên trên."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我去商店",
+   "after": "东西。",
+   "options": [
+    "买",
+    "卖",
+    "实"
+   ],
+   "answer": 0,
+   "vi": "Tôi đi cửa hàng mua đồ.",
+   "explain": "买 = mua; 卖 = bán."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "中午",
+    "一起",
+    "吃饭"
+   ],
+   "vi": "Trưa nay chúng ta cùng ăn cơm.",
+   "explain": "S + thời gian + 一起 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "入口",
+   "answer": "rùkǒu",
+   "vi": "lối vào",
+   "explain": "入口 đọc là rùkǒu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "中午",
+   "answer": "zhōngwǔ",
+   "vi": "buổi trưa",
+   "explain": "中午 đọc là zhōngwǔ."
+  }
+ ]
+}

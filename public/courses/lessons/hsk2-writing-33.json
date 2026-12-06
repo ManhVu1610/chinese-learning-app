@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-33",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 33,
+ "title": "Viết câu sắp xảy ra",
+ "desc": "Viết câu việc sắp xảy ra với 要……了, 快要……了, 就要……了.",
+ "grammar": "要……了",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，快要放假了，你有什么打算？",
+   "pinyin": "Dàwèi, kuài yào fàngjià le, nǐ yǒu shénme dǎsuàn?",
+   "vi": "David, sắp nghỉ rồi, em có dự định gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我下个星期就要回国了。",
+   "pinyin": "Wǒ xià ge xīngqī jiù yào huí guó le.",
+   "vi": "Tuần sau em sắp về nước rồi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“要……了”说快发生的事。有具体时间的时候用“就要……了”。",
+   "pinyin": "“Yào... le” shuō kuài fāshēng de shì. Yǒu jùtǐ shíjiān de shíhou yòng “jiù yào... le”.",
+   "vi": "\"要……了\" nói việc sắp xảy ra. Có thời gian cụ thể thì dùng \"就要……了\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那“快要……了”前面不能有时间，对吗？",
+   "pinyin": "Nà “kuài yào... le” qiánmian bù néng yǒu shíjiān, duì ma?",
+   "vi": "Vậy trước \"快要……了\" không được có thời gian, đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。不能说“明天快要走了”，要说“明天就要走了”。",
+   "pinyin": "Duì. Bù néng shuō “míngtiān kuài yào zǒu le”, yào shuō “míngtiān jiù yào zǒu le”.",
+   "vi": "Đúng. Không nói \"明天快要走了\", phải nói \"明天就要走了\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "火车快要开了，我们快走吧！",
+   "pinyin": "Huǒchē kuài yào kāi le, wǒmen kuài zǒu ba!",
+   "vi": "Tàu sắp chạy rồi, chúng ta đi nhanh thôi!"
+  }
+ ],
+ "lecture": [
+  "要……了 / 快要……了 / 快……了: sắp ….",
+  "Có thời gian cụ thể phía trước → dùng 就要……了 (明天就要考试了).",
+  "快要……了 không đi với từ chỉ thời gian cụ thể.",
+  "Câu hỏi: ……要……了吗？ Trả lời: 是的 / 还没有."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sắp",
+   "formula": "S + 快要 + V/Adj + 了",
+   "examples": [
+    {
+     "hanzi": "火车快要开了。",
+     "pinyin": "Huǒchē kuài yào kāi le.",
+     "vi": "Tàu sắp chạy rồi."
+    }
+   ]
+  },
+  {
+   "title": "Sắp (có thời gian)",
+   "formula": "thời gian + 就要 + V + 了",
+   "examples": [
+    {
+     "hanzi": "下个星期就要考试了。",
+     "pinyin": "Xià ge xīngqī jiù yào kǎoshì le.",
+     "vi": "Tuần sau sắp thi rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "快 vừa là \"nhanh\" (走得快) vừa là \"sắp\" (快……了): xem có 了 cuối câu không."
+ ],
+ "vocab": [
+  {
+   "hanzi": "放假",
+   "pinyin": "fàngjià",
+   "hanViet": "phóng giả",
+   "pos": "Động từ",
+   "vi": "nghỉ (lễ, hè)",
+   "example": {
+    "hanzi": "放假了",
+    "pinyin": "fàngjià le",
+    "vi": "được nghỉ rồi"
+   }
+  },
+  {
+   "hanzi": "打算",
+   "pinyin": "dǎsuàn",
+   "hanViet": "đả toán",
+   "pos": "Danh từ",
+   "vi": "dự định",
+   "example": {
+    "hanzi": "有什么打算",
+    "pinyin": "yǒu shénme dǎsuàn",
+    "vi": "có dự định gì"
+   }
+  },
+  {
+   "hanzi": "回国",
+   "pinyin": "huí guó",
+   "hanViet": "hồi quốc",
+   "pos": "Động từ",
+   "vi": "về nước",
+   "example": {
+    "hanzi": "回国了",
+    "pinyin": "huí guó le",
+    "vi": "về nước rồi"
+   }
+  },
+  {
+   "hanzi": "发生",
+   "pinyin": "fāshēng",
+   "hanViet": "phát sinh",
+   "pos": "Động từ",
+   "vi": "xảy ra",
+   "example": {
+    "hanzi": "发生什么事",
+    "pinyin": "fāshēng shénme shì",
+    "vi": "xảy ra chuyện gì"
+   }
+  },
+  {
+   "hanzi": "具体",
+   "pinyin": "jùtǐ",
+   "hanViet": "cụ thể",
+   "pos": "Tính từ",
+   "vi": "cụ thể",
+   "example": {
+    "hanzi": "具体时间",
+    "pinyin": "jùtǐ shíjiān",
+    "vi": "thời gian cụ thể"
+   }
+  },
+  {
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "hanViet": "hỏa xa",
+   "pos": "Danh từ",
+   "vi": "tàu hỏa",
+   "example": {
+    "hanzi": "坐火车",
+    "pinyin": "zuò huǒchē",
+    "vi": "đi tàu"
+   }
+  },
+  {
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "hanViet": "khai",
+   "pos": "Động từ",
+   "vi": "chạy (xe), mở",
+   "example": {
+    "hanzi": "车开了",
+    "pinyin": "chē kāi le",
+    "vi": "xe chạy rồi"
+   }
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Động từ",
+   "vi": "thi",
+   "example": {
+    "hanzi": "要考试了",
+    "pinyin": "yào kǎoshì le",
+    "vi": "sắp thi rồi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "开 nghĩa là gì?",
+   "options": [
+    "dự định",
+    "chạy (xe)",
+    "xảy ra",
+    "thi"
+   ],
+   "answer": 1,
+   "explain": "开 (kāi): chạy (xe), mở."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "明天就要走了。",
+    "明天快要走了。",
+    "明天快走了。"
+   ],
+   "answer": 0,
+   "explain": "Có thời gian → 就要……了."
+  },
+  {
+   "type": "choice",
+   "prompt": "快要……了 nghĩa là gì?",
+   "options": [
+    "Sắp …",
+    "Đã …",
+    "Đang …"
+   ],
+   "answer": 0,
+   "explain": "快要……了 = sắp."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "发生",
+     "xảy ra"
+    ],
+    [
+     "打算",
+     "dự định"
+    ],
+    [
+     "开",
+     "chạy (xe)"
+    ],
+    [
+     "回国",
+     "về nước"
+    ]
+   ],
+   "explain": "发生 xảy ra · 打算 dự định · 开 chạy (xe) · 回国 về nước."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"火车快要开了\" thiếu chữ nào thì sai?",
+   "options": [
+    "了",
+    "快",
+    "开"
+   ],
+   "answer": 0,
+   "explain": "Cấu trúc cần 了 cuối câu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "下个星期",
+   "after": "要考试了。",
+   "options": [
+    "就",
+    "快",
+    "还"
+   ],
+   "answer": 0,
+   "vi": "Tuần sau sắp thi rồi.",
+   "explain": "thời gian + 就要……了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "火车",
+    "快要",
+    "开",
+    "了"
+   ],
+   "vi": "Tàu sắp chạy rồi.",
+   "explain": "快要 + V + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "回国",
+   "answer": "huí guó",
+   "vi": "về nước",
+   "explain": "回国 đọc là huí guó."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "具体",
+   "answer": "jùtǐ",
+   "vi": "cụ thể",
+   "explain": "具体 đọc là jùtǐ."
+  }
+ ]
+}

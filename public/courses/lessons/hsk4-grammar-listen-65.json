@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-65",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 65,
+ "title": "Nghe: dự báo thời tiết",
+ "desc": "Luyện nghe bản tin thời tiết: nhiệt độ, mưa gió, cảnh báo và lời khuyên khi ra ngoài.",
+ "grammar": "天气预报",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "bb": {
+   "name": "播音员",
+   "hanViet": "Phát thanh viên",
+   "color": "sage"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "bb",
+   "hanzi": "各位听众，下面播送明天的天气预报。",
+   "pinyin": "Gèwèi tīngzhòng, xiàmiàn bōsòng míngtiān de tiānqì yùbào.",
+   "vi": "Thưa quý thính giả, sau đây là bản tin dự báo thời tiết ngày mai."
+  },
+  {
+   "speaker": "bb",
+   "hanzi": "明天北京晴转多云，最高气温十二度，最低气温零下三度。",
+   "pinyin": "Míngtiān Běijīng qíng zhuǎn duōyún, zuì gāo qìwēn shí'èr dù, zuì dī qìwēn língxià sān dù.",
+   "vi": "Ngày mai Bắc Kinh nắng chuyển nhiều mây, nhiệt độ cao nhất 12 độ, thấp nhất âm 3 độ."
+  },
+  {
+   "speaker": "bb",
+   "hanzi": "北风四到五级，早晚温差较大，请大家注意保暖。",
+   "pinyin": "Běi fēng sì dào wǔ jí, zǎo wǎn wēnchā jiào dà, qǐng dàjiā zhùyì bǎonuǎn.",
+   "vi": "Gió bắc cấp 4 đến 5, chênh lệch nhiệt độ sáng tối khá lớn, mọi người chú ý giữ ấm."
+  },
+  {
+   "speaker": "bb",
+   "hanzi": "上海明天有中到大雨，出门请带好雨具，开车注意安全。",
+   "pinyin": "Shànghǎi míngtiān yǒu zhōng dào dà yǔ, chūmén qǐng dài hǎo yǔjù, kāichē zhùyì ānquán.",
+   "vi": "Thượng Hải ngày mai có mưa vừa đến mưa to, ra ngoài nhớ mang đồ đi mưa, lái xe chú ý an toàn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "哎呀，我明天要去上海出差，得带伞了。",
+   "pinyin": "Āiyā, wǒ míngtiān yào qù Shànghǎi chūchāi, děi dài sǎn le.",
+   "vi": "Ôi, mai mình phải đi công tác Thượng Hải, phải mang ô rồi."
+  },
+  {
+   "speaker": "bb",
+   "hanzi": "广州明天多云，气温二十到二十六度，空气质量良好。",
+   "pinyin": "Guǎngzhōu míngtiān duōyún, qìwēn èrshí dào èrshíliù dù, kōngqì zhìliàng liánghǎo.",
+   "vi": "Quảng Châu ngày mai nhiều mây, nhiệt độ 20 đến 26 độ, chất lượng không khí tốt."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "广州那么暖和，真羡慕。",
+   "pinyin": "Guǎngzhōu nàme nuǎnhuo, zhēn xiànmù.",
+   "vi": "Quảng Châu ấm thế, ghen tị thật."
+  },
+  {
+   "speaker": "bb",
+   "hanzi": "以上是明天的天气预报，谢谢收听。",
+   "pinyin": "Yǐshàng shì míngtiān de tiānqì yùbào, xièxie shōutīng.",
+   "vi": "Trên đây là dự báo thời tiết ngày mai, cảm ơn quý vị đã lắng nghe."
+  }
+ ],
+ "lecture": [
+  "Từ thời tiết: 晴 (nắng), 多云 (nhiều mây), 阴 (âm u), 小雨 / 中雨 / 大雨, 雪, 雾 (sương mù).",
+  "晴转多云 = nắng chuyển nhiều mây; 零下 = âm (dưới 0 độ).",
+  "Gió: 北风四到五级 (gió bắc cấp 4–5); 温差 (chênh lệch nhiệt độ).",
+  "Lời khuyên: 注意保暖, 带好雨具, 注意安全; khi nghe chú ý thành phố và con số."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhiệt độ",
+   "formula": "最高 / 最低气温 + số + 度 · 零下 + số + 度",
+   "examples": [
+    {
+     "hanzi": "今天最高气温三十五度。",
+     "pinyin": "Jīntiān zuì gāo qìwēn sānshíwǔ dù.",
+     "vi": "Hôm nay nhiệt độ cao nhất 35 độ."
+    },
+    {
+     "hanzi": "哈尔滨冬天常常零下二十度。",
+     "pinyin": "Hā'ěrbīn dōngtiān chángcháng língxià èrshí dù.",
+     "vi": "Cáp Nhĩ Tân mùa đông thường âm 20 độ."
+    }
+   ]
+  },
+  {
+   "title": "Thời tiết chuyển",
+   "formula": "A 转 B",
+   "examples": [
+    {
+     "hanzi": "明天阴转小雨。",
+     "pinyin": "Míngtiān yīn zhuǎn xiǎo yǔ.",
+     "vi": "Ngày mai âm u chuyển mưa nhỏ."
+    },
+    {
+     "hanzi": "下午雨转晴。",
+     "pinyin": "Xiàwǔ yǔ zhuǎn qíng.",
+     "vi": "Buổi chiều mưa chuyển nắng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "听众 = thính giả; 雨具 = đồ đi mưa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "预报",
+   "pinyin": "yùbào",
+   "hanViet": "dự báo",
+   "pos": "Danh từ",
+   "vi": "dự báo",
+   "example": {
+    "hanzi": "天气预报",
+    "pinyin": "tiānqì yùbào",
+    "vi": "dự báo thời tiết"
+   }
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Tính từ",
+   "vi": "nắng",
+   "example": {
+    "hanzi": "晴天",
+    "pinyin": "qíngtiān",
+    "vi": "trời nắng"
+   }
+  },
+  {
+   "hanzi": "气温",
+   "pinyin": "qìwēn",
+   "hanViet": "khí ôn",
+   "pos": "Danh từ",
+   "vi": "nhiệt độ không khí",
+   "example": {
+    "hanzi": "气温很低",
+    "pinyin": "qìwēn hěn dī",
+    "vi": "nhiệt độ rất thấp"
+   }
+  },
+  {
+   "hanzi": "零下",
+   "pinyin": "língxià",
+   "hanViet": "linh hạ",
+   "pos": "Danh từ",
+   "vi": "âm (dưới 0 độ)",
+   "example": {
+    "hanzi": "零下五度",
+    "pinyin": "língxià wǔ dù",
+    "vi": "âm 5 độ"
+   }
+  },
+  {
+   "hanzi": "温差",
+   "pinyin": "wēnchā",
+   "hanViet": "ôn sai",
+   "pos": "Danh từ",
+   "vi": "chênh lệch nhiệt độ",
+   "example": {
+    "hanzi": "温差大",
+    "pinyin": "wēnchā dà",
+    "vi": "chênh lệch lớn"
+   }
+  },
+  {
+   "hanzi": "保暖",
+   "pinyin": "bǎonuǎn",
+   "hanViet": "bảo noãn",
+   "pos": "Động từ",
+   "vi": "giữ ấm",
+   "example": {
+    "hanzi": "注意保暖",
+    "pinyin": "zhùyì bǎonuǎn",
+    "vi": "chú ý giữ ấm"
+   }
+  },
+  {
+   "hanzi": "安全",
+   "pinyin": "ānquán",
+   "hanViet": "an toàn",
+   "pos": "Tính từ",
+   "vi": "an toàn",
+   "example": {
+    "hanzi": "注意安全",
+    "pinyin": "zhùyì ānquán",
+    "vi": "chú ý an toàn"
+   }
+  },
+  {
+   "hanzi": "暖和",
+   "pinyin": "nuǎnhuo",
+   "hanViet": "noãn hòa",
+   "pos": "Tính từ",
+   "vi": "ấm áp",
+   "example": {
+    "hanzi": "天气暖和",
+    "pinyin": "tiānqì nuǎnhuo",
+    "vi": "thời tiết ấm"
+   }
+  },
+  {
+   "hanzi": "羡慕",
+   "pinyin": "xiànmù",
+   "hanViet": "tiện mộ",
+   "pos": "Động từ",
+   "vi": "ngưỡng mộ, ghen tị",
+   "example": {
+    "hanzi": "真羡慕你",
+    "pinyin": "zhēn xiànmù nǐ",
+    "vi": "ghen tị với bạn thật"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhiệt độ thấp nhất ở Bắc Kinh ngày mai là bao nhiêu?",
+   "audio": "明天北京晴转多云，最高气温十二度，最低气温零下三度。",
+   "options": [
+    "Âm 3 độ",
+    "3 độ",
+    "12 độ"
+   ],
+   "answer": 0,
+   "explain": "零下三度."
+  },
+  {
+   "type": "choice",
+   "prompt": "温差 nghĩa là gì?",
+   "options": [
+    "chênh lệch nhiệt độ",
+    "dự báo",
+    "giữ ấm",
+    "ấm áp"
+   ],
+   "answer": 0,
+   "explain": "温差 (wēnchā): chênh lệch nhiệt độ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "明天阴",
+   "after": "小雨。",
+   "options": [
+    "转",
+    "变",
+    "成"
+   ],
+   "answer": 0,
+   "vi": "Ngày mai âm u chuyển mưa nhỏ.",
+   "explain": "A 转 B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "早晚温差较大",
+    "请大家",
+    "注意",
+    "保暖"
+   ],
+   "vi": "Chênh lệch nhiệt độ sáng tối lớn, mọi người chú ý giữ ấm.",
+   "explain": "注意 + 保暖."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "保暖",
+     "giữ ấm"
+    ],
+    [
+     "零下",
+     "âm (dưới 0 độ)"
+    ],
+    [
+     "暖和",
+     "ấm áp"
+    ],
+    [
+     "安全",
+     "an toàn"
+    ]
+   ],
+   "explain": "保暖 giữ ấm · 零下 âm (dưới 0 độ) · 暖和 ấm áp · 安全 an toàn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thành phố nào ngày mai có mưa to?",
+   "options": [
+    "Thượng Hải",
+    "Bắc Kinh",
+    "Quảng Châu"
+   ],
+   "answer": 0,
+   "explain": "上海明天有中到大雨."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "安全",
+   "answer": "ānquán",
+   "vi": "an toàn",
+   "explain": "安全 đọc là ānquán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "明天北京晴转多云，最高气温十二度，最低气温零下三度。",
+   "pinyin": "Míngtiān Běijīng qíng zhuǎn duōyún, zuì gāo qìwēn shí'èr dù, zuì dī qìwēn língxià sān dù.",
+   "vi": "Ngày mai Bắc Kinh nắng chuyển nhiều mây, nhiệt độ cao nhất 12 độ, thấp nhất âm 3 độ."
+  }
+ ]
+}

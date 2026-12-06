@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-18",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 18,
+ "title": "Bộ Hỏa 火 灬",
+ "desc": "Viết các chữ có bộ 火 và dạng bốn chấm 灬 về lửa, nấu nướng.",
+ "grammar": "火 灬",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“火”像一团火，两边的点是火花。",
+   "pinyin": "“Huǒ” xiàng yì tuán huǒ, liǎngbiān de diǎn shì huǒhuā.",
+   "vi": "\"Hỏa\" giống một ngọn lửa, hai chấm hai bên là tia lửa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“炒”和“烤”左边有“火”，做饭要用火。",
+   "pinyin": "“Chǎo” hé “kǎo” zuǒbian yǒu “huǒ”, zuòfàn yào yòng huǒ.",
+   "vi": "\"Xào\" và \"nướng\" bên trái có \"hỏa\", nấu ăn phải dùng lửa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“火”在下面常常写成四个点。",
+   "pinyin": "Duì. “Huǒ” zài xiàmian chángcháng xiě chéng sì ge diǎn.",
+   "vi": "Đúng. \"Hỏa\" ở dưới thường viết thành bốn chấm."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“热”下面就是四个点！",
+   "pinyin": "“Rè” xiàmian jiù shì sì ge diǎn!",
+   "vi": "Bên dưới chữ \"nhiệt\" chính là bốn chấm!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "还有“点”和“照片”的“照”。",
+   "pinyin": "Hái yǒu “diǎn” hé “zhàopiàn” de “zhào”.",
+   "vi": "Còn có \"điểm\" và \"chiếu\" trong ảnh chụp."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“熊猫”的“熊”也有，熊猫当然很可爱！",
+   "pinyin": "“Xióngmāo” de “xióng” yě yǒu, xióngmāo dāngrán hěn kě'ài!",
+   "vi": "\"Hùng\" trong gấu trúc cũng có, gấu trúc đương nhiên rất đáng yêu!"
+  }
+ ],
+ "lecture": [
+  "Bộ 火 (hỏa) = lửa, viết 4 nét: chấm, phẩy, phẩy, mác.",
+  "火 bên trái viết hẹp, nét mác cuối đổi thành chấm: 炒, 烤, 灯.",
+  "火 ở dưới chữ biến thành 灬 (bốn chấm): 点, 热, 照, 熊, 然.",
+  "Chữ có 火 hoặc 灬 thường liên quan đến lửa, nhiệt, nấu nướng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lửa bên trái",
+   "formula": "火 + phần phải",
+   "examples": [
+    {
+     "hanzi": "炒饭",
+     "pinyin": "chǎofàn",
+     "vi": "cơm rang"
+    },
+    {
+     "hanzi": "烤鸭",
+     "pinyin": "kǎoyā",
+     "vi": "vịt quay"
+    }
+   ]
+  },
+  {
+   "title": "Lửa ở dưới thành 灬",
+   "formula": "phần trên + 灬",
+   "examples": [
+    {
+     "hanzi": "热",
+     "pinyin": "rè",
+     "vi": "nóng"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Viết 灬 từ trái sang phải: chấm đầu hướng xuống trái, ba chấm sau hướng xuống phải."
+ ],
+ "vocab": [
+  {
+   "hanzi": "火",
+   "pinyin": "huǒ",
+   "hanViet": "hỏa",
+   "pos": "Danh từ",
+   "vi": "lửa",
+   "example": {
+    "hanzi": "大火",
+    "pinyin": "dà huǒ",
+    "vi": "lửa lớn"
+   }
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Lượng từ",
+   "vi": "giờ; chút",
+   "example": {
+    "hanzi": "八点",
+    "pinyin": "bā diǎn",
+    "vi": "tám giờ"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "天气很热",
+    "pinyin": "tiānqì hěn rè",
+    "vi": "trời rất nóng"
+   }
+  },
+  {
+   "hanzi": "照片",
+   "pinyin": "zhàopiàn",
+   "hanViet": "chiếu phiến",
+   "pos": "Danh từ",
+   "vi": "ảnh",
+   "example": {
+    "hanzi": "拍照片",
+    "pinyin": "pāi zhàopiàn",
+    "vi": "chụp ảnh"
+   }
+  },
+  {
+   "hanzi": "炒饭",
+   "pinyin": "chǎofàn",
+   "hanViet": "sao phạn",
+   "pos": "Danh từ",
+   "vi": "cơm rang",
+   "example": {
+    "hanzi": "一碗炒饭",
+    "pinyin": "yì wǎn chǎofàn",
+    "vi": "một bát cơm rang"
+   }
+  },
+  {
+   "hanzi": "烤鸭",
+   "pinyin": "kǎoyā",
+   "hanViet": "khảo áp",
+   "pos": "Danh từ",
+   "vi": "vịt quay",
+   "example": {
+    "hanzi": "北京烤鸭",
+    "pinyin": "Běijīng kǎoyā",
+    "vi": "vịt quay Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "đương nhiên",
+   "example": {
+    "hanzi": "当然可以",
+    "pinyin": "dāngrán kěyǐ",
+    "vi": "đương nhiên được"
+   }
+  },
+  {
+   "hanzi": "熊猫",
+   "pinyin": "xióngmāo",
+   "hanViet": "hùng miêu",
+   "pos": "Danh từ",
+   "vi": "gấu trúc",
+   "example": {
+    "hanzi": "看熊猫",
+    "pinyin": "kàn xióngmāo",
+    "vi": "xem gấu trúc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "当然 nghĩa là gì?",
+   "options": [
+    "lửa",
+    "đương nhiên",
+    "cơm rang",
+    "gấu trúc"
+   ],
+   "answer": 1,
+   "explain": "当然 (dāngrán): đương nhiên."
+  },
+  {
+   "type": "choice",
+   "prompt": "灬 là dạng của bộ nào?",
+   "options": [
+    "火",
+    "水",
+    "心"
+   ],
+   "answer": 0,
+   "explain": "火 đứng dưới chữ biến thành 灬."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 灬?",
+   "options": [
+    "热",
+    "汉",
+    "想"
+   ],
+   "answer": 0,
+   "explain": "热 có 灬 ở dưới."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "熊猫",
+     "gấu trúc"
+    ],
+    [
+     "照片",
+     "ảnh"
+    ],
+    [
+     "当然",
+     "đương nhiên"
+    ],
+    [
+     "热",
+     "nóng"
+    ]
+   ],
+   "explain": "熊猫 gấu trúc · 照片 ảnh · 当然 đương nhiên · 热 nóng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ bên trái chữ 炒 (xào) là gì?",
+   "options": [
+    "火",
+    "口",
+    "扌"
+   ],
+   "answer": 0,
+   "explain": "Xào nấu cần lửa: 炒 = 火 + 少."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "现在几",
+   "after": "？",
+   "options": [
+    "点",
+    "店",
+    "占"
+   ],
+   "answer": 0,
+   "vi": "Bây giờ mấy giờ?",
+   "explain": "几点 = mấy giờ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "天气",
+    "很",
+    "热"
+   ],
+   "vi": "Hôm nay trời rất nóng.",
+   "explain": "今天天气很热。"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "炒饭",
+   "answer": "chǎofàn",
+   "vi": "cơm rang",
+   "explain": "炒饭 đọc là chǎofàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "烤鸭",
+   "answer": "kǎoyā",
+   "vi": "vịt quay",
+   "explain": "烤鸭 đọc là kǎoyā."
+  }
+ ]
+}

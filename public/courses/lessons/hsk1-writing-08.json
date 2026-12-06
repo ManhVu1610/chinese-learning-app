@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-08",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 8,
+ "title": "Bộ Nhật 日",
+ "desc": "Viết các chữ có bộ 日 liên quan đến mặt trời, thời gian.",
+ "grammar": "日",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“日”是太阳。太阳和月亮在一起是什么字？",
+   "pinyin": "“Rì” shì tàiyáng. Tàiyáng hé yuèliang zài yìqǐ shì shénme zì?",
+   "vi": "\"Nhật\" là mặt trời. Mặt trời và mặt trăng ở cùng nhau là chữ gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是“明”，明天的“明”！",
+   "pinyin": "Shì “míng”, míngtiān de “míng”!",
+   "vi": "Là \"minh\", \"minh\" trong ngày mai!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，有太阳也有月亮，所以很亮。",
+   "pinyin": "Duì, yǒu tàiyáng yě yǒu yuèliang, suǒyǐ hěn liàng.",
+   "vi": "Đúng, có cả mặt trời và mặt trăng nên rất sáng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“时间”的“时”、“星期”的“星”也有“日”。",
+   "pinyin": "“Shíjiān” de “shí”, “xīngqī” de “xīng” yě yǒu “rì”.",
+   "vi": "\"Thời\" trong thời gian, \"tinh\" trong tuần cũng có bộ \"nhật\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。还有“是”和“早”。",
+   "pinyin": "Hěn hǎo. Hái yǒu “shì” hé “zǎo”.",
+   "vi": "Rất tốt. Còn có \"thị\" và \"tảo\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“早”是太阳刚出来，对吗？",
+   "pinyin": "“Zǎo” shì tàiyáng gāng chūlai, duì ma?",
+   "vi": "\"Tảo\" là mặt trời vừa mọc, đúng không ạ?"
+  }
+ ],
+ "lecture": [
+  "Bộ 日 (nhật) = mặt trời, ngày. Chữ có 日 thường liên quan đến ánh sáng, thời gian.",
+  "明 = 日 + 月 (sáng); 早 = 日 trên 十 (mặt trời vừa lên → sớm).",
+  "日 viết 4 nét: sổ, ngang gập, ngang giữa, ngang đáy.",
+  "日 khác 目 (mắt, 5 nét): 目 có hai nét ngang ở giữa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ghép nghĩa",
+   "formula": "日 + 月 = 明",
+   "examples": [
+    {
+     "hanzi": "明天",
+     "pinyin": "míngtiān",
+     "vi": "ngày mai"
+    }
+   ]
+  },
+  {
+   "title": "Bộ 日 ở trên",
+   "formula": "日 + phần dưới",
+   "examples": [
+    {
+     "hanzi": "早上",
+     "pinyin": "zǎoshang",
+     "vi": "buổi sáng"
+    },
+    {
+     "hanzi": "星期",
+     "pinyin": "xīngqī",
+     "vi": "tuần"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "日 còn dùng chỉ ngày trong văn viết: 十月一日 = ngày 1 tháng 10."
+ ],
+ "vocab": [
+  {
+   "hanzi": "日",
+   "pinyin": "rì",
+   "hanViet": "nhật",
+   "pos": "Danh từ",
+   "vi": "mặt trời; ngày",
+   "example": {
+    "hanzi": "生日",
+    "pinyin": "shēngrì",
+    "vi": "sinh nhật"
+   }
+  },
+  {
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "hanViet": "minh thiên",
+   "pos": "Danh từ",
+   "vi": "ngày mai",
+   "example": {
+    "hanzi": "明天见",
+    "pinyin": "míngtiān jiàn",
+    "vi": "mai gặp"
+   }
+  },
+  {
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "hanViet": "thời gian",
+   "pos": "Danh từ",
+   "vi": "thời gian",
+   "example": {
+    "hanzi": "没有时间",
+    "pinyin": "méiyǒu shíjiān",
+    "vi": "không có thời gian"
+   }
+  },
+  {
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "hanViet": "tinh kỳ",
+   "pos": "Danh từ",
+   "vi": "tuần; thứ",
+   "example": {
+    "hanzi": "星期一",
+    "pinyin": "xīngqīyī",
+    "vi": "thứ Hai"
+   }
+  },
+  {
+   "hanzi": "是",
+   "pinyin": "shì",
+   "hanViet": "thị",
+   "pos": "Động từ",
+   "vi": "là",
+   "example": {
+    "hanzi": "我是学生。",
+    "pinyin": "Wǒ shì xuésheng.",
+    "vi": "Tôi là học sinh."
+   }
+  },
+  {
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "hanViet": "tảo",
+   "pos": "Tính từ",
+   "vi": "sớm",
+   "example": {
+    "hanzi": "早上好",
+    "pinyin": "zǎoshang hǎo",
+    "vi": "chào buổi sáng"
+   }
+  },
+  {
+   "hanzi": "太阳",
+   "pinyin": "tàiyáng",
+   "hanViet": "thái dương",
+   "pos": "Danh từ",
+   "vi": "mặt trời",
+   "example": {
+    "hanzi": "太阳很大",
+    "pinyin": "tàiyáng hěn dà",
+    "vi": "nắng to"
+   }
+  },
+  {
+   "hanzi": "月亮",
+   "pinyin": "yuèliang",
+   "hanViet": "nguyệt lượng",
+   "pos": "Danh từ",
+   "vi": "mặt trăng",
+   "example": {
+    "hanzi": "看月亮",
+    "pinyin": "kàn yuèliang",
+    "vi": "ngắm trăng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "太阳 nghĩa là gì?",
+   "options": [
+    "mặt trăng",
+    "là",
+    "sớm",
+    "mặt trời"
+   ],
+   "answer": 3,
+   "explain": "太阳 (tàiyáng): mặt trời."
+  },
+  {
+   "type": "choice",
+   "prompt": "日 + 月 ghép lại thành chữ gì?",
+   "options": [
+    "明",
+    "朋",
+    "早"
+   ],
+   "answer": 0,
+   "explain": "日 + 月 = 明 (sáng)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 日?",
+   "options": [
+    "时",
+    "他",
+    "吃"
+   ],
+   "answer": 0,
+   "explain": "时 = 日 + 寸."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "早",
+     "sớm"
+    ],
+    [
+     "日",
+     "mặt trời"
+    ],
+    [
+     "星期",
+     "tuần"
+    ],
+    [
+     "时间",
+     "thời gian"
+    ]
+   ],
+   "explain": "早 sớm · 日 mặt trời · 星期 tuần · 时间 thời gian."
+  },
+  {
+   "type": "choice",
+   "prompt": "日 và 目 khác nhau thế nào?",
+   "options": [
+    "目 có thêm một nét ngang",
+    "日 có thêm một nét sổ",
+    "Giống nhau"
+   ],
+   "answer": 0,
+   "explain": "日 4 nét, 目 5 nét."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "",
+   "after": "天见！",
+   "options": [
+    "明",
+    "朋",
+    "用"
+   ],
+   "answer": 0,
+   "vi": "Mai gặp nhé!",
+   "explain": "明天 = ngày mai."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "是",
+    "星期",
+    "几"
+   ],
+   "vi": "Hôm nay thứ mấy?",
+   "explain": "今天是星期几？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "时间",
+   "answer": "shíjiān",
+   "vi": "thời gian",
+   "explain": "时间 đọc là shíjiān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "太阳",
+   "answer": "tàiyáng",
+   "vi": "mặt trời",
+   "explain": "太阳 đọc là tàiyáng."
+  }
+ ]
+}

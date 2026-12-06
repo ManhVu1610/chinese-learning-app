@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-grammar-listen-37",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 37,
+ "title": "Thử xem nào",
+ "desc": "Lặp động từ (VV, V一V, ABAB, AAB) để nói làm thử, làm một chút.",
+ "grammar": "V V · V一V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "小兰，这是我做的蛋糕，你尝尝。",
+   "pinyin": "Xiǎolán, zhè shì wǒ zuò de dàngāo, nǐ chángchang.",
+   "vi": "Tiểu Lan, đây là bánh mình làm, bạn nếm thử đi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "哇，看起来很好吃！我尝一尝……真甜！",
+   "pinyin": "Wa, kàn qǐlai hěn hǎochī! Wǒ cháng yi cháng... zhēn tián!",
+   "vi": "Oa, trông ngon quá! Để mình nếm thử… ngọt thật!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你喜欢就好。周末我们一起去逛逛街吧。",
+   "pinyin": "Nǐ xǐhuan jiù hǎo. Zhōumò wǒmen yìqǐ qù guàngguang jiē ba.",
+   "vi": "Bạn thích là được. Cuối tuần mình cùng đi dạo phố nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好啊！我想看看新开的书店。",
+   "pinyin": "Hǎo a! Wǒ xiǎng kànkan xīn kāi de shūdiàn.",
+   "vi": "Được! Mình muốn xem thử hiệu sách mới mở."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我的电脑有点儿问题，你能帮我看一下吗？",
+   "pinyin": "Wǒ de diànnǎo yǒudiǎnr wèntí, nǐ néng bāng wǒ kàn yíxià ma?",
+   "vi": "Máy tính mình có chút vấn đề, bạn xem giúp mình được không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我试试吧。你先休息休息，我来看。",
+   "pinyin": "Wǒ shìshi ba. Nǐ xiān xiūxi xiūxi, wǒ lái kàn.",
+   "vi": "Để mình thử xem. Bạn nghỉ một chút đi, để mình xem."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "太谢谢你了！我去洗洗水果。",
+   "pinyin": "Tài xièxie nǐ le! Wǒ qù xǐxi shuǐguǒ.",
+   "vi": "Cảm ơn bạn nhiều! Mình đi rửa ít hoa quả."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好了！电脑没问题了。",
+   "pinyin": "Hǎo le! Diànnǎo méi wèntí le.",
+   "vi": "Xong rồi! Máy tính hết lỗi rồi."
+  }
+ ],
+ "lecture": [
+  "Lặp động từ diễn tả làm thử, làm trong thời gian ngắn, giọng nhẹ nhàng: 尝尝, 看看.",
+  "Động từ một âm tiết: VV hoặc V一V: 尝尝 = 尝一尝.",
+  "Động từ hai âm tiết: ABAB, không chèn 一: 休息休息.",
+  "Động từ ly hợp (động + tân): AAB: 逛逛街, 聊聊天."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thử làm, làm một chút",
+   "formula": "V V / V 一 V",
+   "examples": [
+    {
+     "hanzi": "你看看这本书。",
+     "pinyin": "Nǐ kànkan zhè běn shū.",
+     "vi": "Bạn xem thử quyển sách này."
+    },
+    {
+     "hanzi": "我想一想。",
+     "pinyin": "Wǒ xiǎng yi xiǎng.",
+     "vi": "Để tôi nghĩ một chút."
+    }
+   ]
+  },
+  {
+   "title": "Động từ hai âm tiết",
+   "formula": "ABAB · AAB (ly hợp)",
+   "examples": [
+    {
+     "hanzi": "我们休息休息吧。",
+     "pinyin": "Wǒmen xiūxi xiūxi ba.",
+     "vi": "Chúng ta nghỉ ngơi một chút nhé."
+    },
+    {
+     "hanzi": "周末去逛逛街。",
+     "pinyin": "Zhōumò qù guàngguang jiē.",
+     "vi": "Cuối tuần đi dạo phố chút."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "V + 一下 có nghĩa gần giống: 看一下 ≈ 看看."
+ ],
+ "vocab": [
+  {
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "hanViet": "đản cao",
+   "pos": "Danh từ",
+   "vi": "bánh ngọt",
+   "example": {
+    "hanzi": "生日蛋糕",
+    "pinyin": "shēngrì dàngāo",
+    "vi": "bánh sinh nhật"
+   }
+  },
+  {
+   "hanzi": "尝",
+   "pinyin": "cháng",
+   "hanViet": "thường",
+   "pos": "Động từ",
+   "vi": "nếm",
+   "example": {
+    "hanzi": "你尝尝这个菜。",
+    "pinyin": "Nǐ chángchang zhège cài.",
+    "vi": "Bạn nếm thử món này."
+   }
+  },
+  {
+   "hanzi": "逛街",
+   "pinyin": "guàngjiē",
+   "hanViet": "cuống nhai",
+   "pos": "Động từ",
+   "vi": "dạo phố",
+   "example": {
+    "hanzi": "我喜欢逛街。",
+    "pinyin": "Wǒ xǐhuan guàngjiē.",
+    "vi": "Tôi thích dạo phố."
+   }
+  },
+  {
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "hanViet": "thư điếm",
+   "pos": "Danh từ",
+   "vi": "hiệu sách",
+   "example": {
+    "hanzi": "书店在哪儿？",
+    "pinyin": "Shūdiàn zài nǎr?",
+    "vi": "Hiệu sách ở đâu?"
+   }
+  },
+  {
+   "hanzi": "帮",
+   "pinyin": "bāng",
+   "hanViet": "bang",
+   "pos": "Động từ",
+   "vi": "giúp",
+   "example": {
+    "hanzi": "你能帮我吗？",
+    "pinyin": "Nǐ néng bāng wǒ ma?",
+    "vi": "Bạn giúp tôi được không?"
+   }
+  },
+  {
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "hanViet": "nhất hạ",
+   "pos": "Số lượng từ",
+   "vi": "một chút, một lát",
+   "example": {
+    "hanzi": "等一下。",
+    "pinyin": "Děng yíxià.",
+    "vi": "Đợi một chút."
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "我想休息一下。",
+    "pinyin": "Wǒ xiǎng xiūxi yíxià.",
+    "vi": "Tôi muốn nghỉ một chút."
+   }
+  },
+  {
+   "hanzi": "洗",
+   "pinyin": "xǐ",
+   "hanViet": "tẩy",
+   "pos": "Động từ",
+   "vi": "rửa",
+   "example": {
+    "hanzi": "洗洗手吧。",
+    "pinyin": "Xǐxi shǒu ba.",
+    "vi": "Rửa tay đi."
+   }
+  },
+  {
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "hanViet": "điện não",
+   "pos": "Danh từ",
+   "vi": "máy tính",
+   "example": {
+    "hanzi": "电脑有问题。",
+    "pinyin": "Diànnǎo yǒu wèntí.",
+    "vi": "Máy tính có vấn đề."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan muốn xem gì vào cuối tuần?",
+   "audio": "好啊！我想看看新开的书店。",
+   "options": [
+    "Hiệu sách mới mở",
+    "Phim mới",
+    "Siêu thị mới"
+   ],
+   "answer": 0,
+   "explain": "新开的书店 = hiệu sách mới mở."
+  },
+  {
+   "type": "choice",
+   "prompt": "书店 nghĩa là gì?",
+   "options": [
+    "hiệu sách",
+    "giúp",
+    "nếm",
+    "máy tính"
+   ],
+   "answer": 0,
+   "explain": "书店 (shūdiàn): hiệu sách."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我们休息",
+   "after": "吧。",
+   "options": [
+    "休息",
+    "一休息",
+    "一下休息"
+   ],
+   "answer": 0,
+   "vi": "Chúng ta nghỉ ngơi một chút nhé.",
+   "explain": "Động từ hai âm tiết lặp ABAB."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "尝",
+    "一",
+    "尝"
+   ],
+   "vi": "Bạn nếm thử đi.",
+   "explain": "V 一 V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "书店",
+     "hiệu sách"
+    ],
+    [
+     "蛋糕",
+     "bánh ngọt"
+    ],
+    [
+     "电脑",
+     "máy tính"
+    ],
+    [
+     "尝",
+     "nếm"
+    ]
+   ],
+   "explain": "书店 hiệu sách · 蛋糕 bánh ngọt · 电脑 máy tính · 尝 nếm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我们聊聊天吧。",
+    "我们聊天聊天吧。",
+    "我们聊一聊天天吧。"
+   ],
+   "answer": 0,
+   "explain": "Động từ ly hợp lặp kiểu AAB."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "休息",
+   "answer": "xiūxi",
+   "vi": "nghỉ ngơi",
+   "explain": "休息 đọc là xiūxi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的电脑有点儿问题，你能帮我看一下吗？",
+   "pinyin": "Wǒ de diànnǎo yǒudiǎnr wèntí, nǐ néng bāng wǒ kàn yíxià ma?",
+   "vi": "Máy tính mình có chút vấn đề, bạn xem giúp mình được không?"
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-03",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 3,
+ "title": "Bổ ngữ kết quả 到 · 见",
+ "desc": "Bổ ngữ kết quả 到 (đạt được, tới) và 见 (thấy, nghe thấy qua giác quan).",
+ "grammar": "V + 到 / 见",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你看见我的手机了吗？",
+   "pinyin": "Xiǎolán, nǐ kànjiàn wǒ de shǒujī le ma?",
+   "vi": "Tiểu Lan, cậu có thấy điện thoại của mình không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "没看见。你找了多长时间了？",
+   "pinyin": "Méi kànjiàn. Nǐ zhǎo le duō cháng shíjiān le?",
+   "vi": "Không thấy. Cậu tìm bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "半个小时了，还没找到。",
+   "pinyin": "Bàn ge xiǎoshí le, hái méi zhǎo dào.",
+   "vi": "Nửa tiếng rồi, vẫn chưa tìm thấy."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我给你打个电话吧……你听见了吗？",
+   "pinyin": "Wǒ gěi nǐ dǎ ge diànhuà ba... Nǐ tīngjiàn le ma?",
+   "vi": "Để mình gọi cho cậu nhé… Cậu nghe thấy không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "听见了！在沙发下面。找到了！",
+   "pinyin": "Tīngjiàn le! Zài shāfā xiàmian. Zhǎo dào le!",
+   "vi": "Nghe thấy rồi! Ở dưới sofa. Tìm thấy rồi!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太好了。对了，你收到老师的邮件了吗？",
+   "pinyin": "Tài hǎo le. Duì le, nǐ shōu dào lǎoshī de yóujiàn le ma?",
+   "vi": "Tốt quá. À, cậu nhận được email của thầy chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "收到了。老师说明天的课改到下午了。",
+   "pinyin": "Shōu dào le. Lǎoshī shuō míngtiān de kè gǎi dào xiàwǔ le.",
+   "vi": "Nhận rồi. Thầy nói tiết học ngày mai đổi sang buổi chiều."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那我们学到第几课了？",
+   "pinyin": "Nà wǒmen xué dào dì jǐ kè le?",
+   "vi": "Vậy chúng ta học đến bài thứ mấy rồi?"
+  }
+ ],
+ "lecture": [
+  "V见: cảm nhận được bằng giác quan (看见, 听见, 遇见).",
+  "V到: đạt được mục đích (找到, 买到, 收到) hoặc tới một điểm (学到第五课, 改到下午).",
+  "找 (tìm) ≠ 找到 (tìm thấy); 看 (nhìn) ≠ 看见 (nhìn thấy).",
+  "Phủ định: 没 + V到/V见."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thấy, nghe thấy",
+   "formula": "S + 看见/听见 + O",
+   "examples": [
+    {
+     "hanzi": "我看见他了。",
+     "pinyin": "Wǒ kànjiàn tā le.",
+     "vi": "Tôi nhìn thấy anh ấy rồi."
+    },
+    {
+     "hanzi": "你听见了吗？",
+     "pinyin": "Nǐ tīngjiàn le ma?",
+     "vi": "Bạn nghe thấy không?"
+    }
+   ]
+  },
+  {
+   "title": "Đạt được, tới",
+   "formula": "S + V到 + O / nơi / thời điểm",
+   "examples": [
+    {
+     "hanzi": "我找到手机了。",
+     "pinyin": "Wǒ zhǎo dào shǒujī le.",
+     "vi": "Tôi tìm thấy điện thoại rồi."
+    },
+    {
+     "hanzi": "我们学到第十课了。",
+     "pinyin": "Wǒmen xué dào dì shí kè le.",
+     "vi": "Chúng ta học đến bài mười rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "我找了，可是没找到: tìm rồi nhưng không thấy — hành động khác kết quả."
+ ],
+ "vocab": [
+  {
+   "hanzi": "看见",
+   "pinyin": "kànjiàn",
+   "hanViet": "khán kiến",
+   "pos": "Động từ",
+   "vi": "nhìn thấy",
+   "example": {
+    "hanzi": "我看见了。",
+    "pinyin": "Wǒ kànjiàn le.",
+    "vi": "Tôi thấy rồi."
+   }
+  },
+  {
+   "hanzi": "听见",
+   "pinyin": "tīngjiàn",
+   "hanViet": "thính kiến",
+   "pos": "Động từ",
+   "vi": "nghe thấy",
+   "example": {
+    "hanzi": "没听见",
+    "pinyin": "méi tīngjiàn",
+    "vi": "không nghe thấy"
+   }
+  },
+  {
+   "hanzi": "找到",
+   "pinyin": "zhǎo dào",
+   "hanViet": "trảo đáo",
+   "pos": "Động từ",
+   "vi": "tìm thấy",
+   "example": {
+    "hanzi": "找到了！",
+    "pinyin": "Zhǎo dào le!",
+    "vi": "Tìm thấy rồi!"
+   }
+  },
+  {
+   "hanzi": "收到",
+   "pinyin": "shōu dào",
+   "hanViet": "thu đáo",
+   "pos": "Động từ",
+   "vi": "nhận được",
+   "example": {
+    "hanzi": "收到礼物",
+    "pinyin": "shōu dào lǐwù",
+    "vi": "nhận được quà"
+   }
+  },
+  {
+   "hanzi": "沙发",
+   "pinyin": "shāfā",
+   "hanViet": "sa phát",
+   "pos": "Danh từ",
+   "vi": "ghế sofa",
+   "example": {
+    "hanzi": "坐在沙发上",
+    "pinyin": "zuò zài shāfā shang",
+    "vi": "ngồi trên sofa"
+   }
+  },
+  {
+   "hanzi": "邮件",
+   "pinyin": "yóujiàn",
+   "hanViet": "bưu kiện",
+   "pos": "Danh từ",
+   "vi": "email, thư",
+   "example": {
+    "hanzi": "发邮件",
+    "pinyin": "fā yóujiàn",
+    "vi": "gửi email"
+   }
+  },
+  {
+   "hanzi": "改",
+   "pinyin": "gǎi",
+   "hanViet": "cải",
+   "pos": "Động từ",
+   "vi": "đổi, sửa",
+   "example": {
+    "hanzi": "改时间",
+    "pinyin": "gǎi shíjiān",
+    "vi": "đổi thời gian"
+   }
+  },
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "hanViet": "khóa",
+   "pos": "Danh từ",
+   "vi": "bài học, tiết học",
+   "example": {
+    "hanzi": "第五课",
+    "pinyin": "dì wǔ kè",
+    "vi": "bài năm"
+   }
+  },
+  {
+   "hanzi": "对了",
+   "pinyin": "duì le",
+   "hanViet": "đối liễu",
+   "pos": "Cụm từ",
+   "vi": "à này (chuyển ý)",
+   "example": {
+    "hanzi": "对了，你明天来吗？",
+    "pinyin": "Duì le, nǐ míngtiān lái ma?",
+    "vi": "À, mai bạn đến không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Điện thoại ở đâu?",
+   "audio": "听见了！在沙发下面。找到了！",
+   "options": [
+    "Dưới sofa",
+    "Trên bàn",
+    "Trong cặp"
+   ],
+   "answer": 0,
+   "explain": "在沙发下面."
+  },
+  {
+   "type": "choice",
+   "prompt": "课 nghĩa là gì?",
+   "options": [
+    "bài học",
+    "đổi",
+    "tìm thấy",
+    "email"
+   ],
+   "answer": 0,
+   "explain": "课 (kè): bài học, tiết học."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我找了半个小时，还没找",
+   "after": "。",
+   "options": [
+    "到",
+    "见",
+    "完"
+   ],
+   "answer": 0,
+   "vi": "Tôi tìm nửa tiếng vẫn chưa thấy.",
+   "explain": "找到 = tìm thấy."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "收到",
+    "老师的",
+    "邮件",
+    "了",
+    "吗"
+   ],
+   "vi": "Bạn nhận được email của thầy chưa?",
+   "explain": "V到 + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "听见",
+     "nghe thấy"
+    ],
+    [
+     "对了",
+     "à này (chuyển ý)"
+    ],
+    [
+     "课",
+     "bài học"
+    ],
+    [
+     "改",
+     "đổi"
+    ]
+   ],
+   "explain": "听见 nghe thấy · 对了 à này (chuyển ý) · 课 bài học · 改 đổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào nghĩa là \"Tôi nghe thấy rồi\"?",
+   "options": [
+    "我听见了。",
+    "我听了。",
+    "我听过。"
+   ],
+   "answer": 0,
+   "explain": "听见 = nghe thấy."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "找到",
+   "answer": "zhǎo dào",
+   "vi": "tìm thấy",
+   "explain": "找到 đọc là zhǎo dào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "太好了。对了，你收到老师的邮件了吗？",
+   "pinyin": "Tài hǎo le. Duì le, nǐ shōu dào lǎoshī de yóujiàn le ma?",
+   "vi": "Tốt quá. À, cậu nhận được email của thầy chưa?"
+  }
+ ]
+}

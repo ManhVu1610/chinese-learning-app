@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-58",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 58,
+ "title": "Tạm biệt",
+ "desc": "Các cách chào tạm biệt và hẹn gặp lại.",
+ "grammar": "再见 / 明天见",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "王明，我得走了。",
+   "pinyin": "Wáng Míng, wǒ děi zǒu le.",
+   "vi": "Vương Minh, mình phải đi rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这么早？再坐一会儿吧。",
+   "pinyin": "Zhème zǎo? Zài zuò yíhuìr ba.",
+   "vi": "Sớm vậy? Ngồi thêm lát nữa đi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不了，明天早上有课。",
+   "pinyin": "Bù le, míngtiān zǎoshang yǒu kè.",
+   "vi": "Thôi, sáng mai mình có tiết học."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好吧。路上小心！",
+   "pinyin": "Hǎo ba. Lù shang xiǎoxīn!",
+   "vi": "Được rồi. Đi đường cẩn thận nhé!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢你的晚饭，很好吃。",
+   "pinyin": "Xièxie nǐ de wǎnfàn, hěn hǎochī.",
+   "vi": "Cảm ơn bữa tối của bạn, rất ngon."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不客气，欢迎再来！",
+   "pinyin": "Bú kèqi, huānyíng zài lái!",
+   "vi": "Không có gì, lần sau lại đến nhé!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "明天学校见！",
+   "pinyin": "Míngtiān xuéxiào jiàn!",
+   "vi": "Mai gặp ở trường nhé!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "明天见！",
+   "pinyin": "Míngtiān jiàn!",
+   "vi": "Mai gặp!"
+  }
+ ],
+ "lecture": [
+  "再见 = tạm biệt (hẹn gặp lại), dùng mọi lúc.",
+  "Thời gian/nơi chốn + 见 = hẹn gặp lúc/ở…: 明天见, 下午见, 学校见.",
+  "Muốn ra về: 我得走了 / 我先走了.",
+  "Người tiễn nói: 路上小心 (đi đường cẩn thận), 欢迎再来 (lần sau lại đến)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hẹn gặp lại",
+   "formula": "thời gian / nơi + 见",
+   "examples": [
+    {
+     "hanzi": "明天见！",
+     "pinyin": "Míngtiān jiàn!",
+     "vi": "Mai gặp nhé!"
+    },
+    {
+     "hanzi": "星期一见！",
+     "pinyin": "Xīngqīyī jiàn!",
+     "vi": "Thứ Hai gặp nhé!"
+    }
+   ]
+  },
+  {
+   "title": "Xin phép về",
+   "formula": "我 + 得 / 先 + 走了",
+   "examples": [
+    {
+     "hanzi": "我先走了。",
+     "pinyin": "Wǒ xiān zǒu le.",
+     "vi": "Tôi về trước nhé."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "得 ở đây đọc děi, nghĩa là \"phải\".",
+  "再见 dùng được cả lúc trang trọng; 拜拜 (báibái) thân mật hơn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "hanViet": "tái kiến",
+   "pos": "Cụm từ",
+   "vi": "tạm biệt",
+   "example": {
+    "hanzi": "老师再见！",
+    "pinyin": "Lǎoshī zàijiàn!",
+    "vi": "Chào thầy ạ!"
+   }
+  },
+  {
+   "hanzi": "得",
+   "pinyin": "děi",
+   "hanViet": "đắc",
+   "pos": "Động từ năng nguyện",
+   "vi": "phải",
+   "example": {
+    "hanzi": "我得去上班。",
+    "pinyin": "Wǒ děi qù shàng bān.",
+    "vi": "Tôi phải đi làm."
+   }
+  },
+  {
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "hanViet": "nhất hội nhi",
+   "pos": "Danh từ",
+   "vi": "một lát",
+   "example": {
+    "hanzi": "等一会儿。",
+    "pinyin": "Děng yíhuìr.",
+    "vi": "Đợi một lát."
+   }
+  },
+  {
+   "hanzi": "小心",
+   "pinyin": "xiǎoxīn",
+   "hanViet": "tiểu tâm",
+   "pos": "Động từ",
+   "vi": "cẩn thận",
+   "example": {
+    "hanzi": "小心！车来了。",
+    "pinyin": "Xiǎoxīn! Chē lái le.",
+    "vi": "Cẩn thận! Xe đến kìa."
+   }
+  },
+  {
+   "hanzi": "晚饭",
+   "pinyin": "wǎnfàn",
+   "hanViet": "vãn phạn",
+   "pos": "Danh từ",
+   "vi": "bữa tối",
+   "example": {
+    "hanzi": "我们吃晚饭吧。",
+    "pinyin": "Wǒmen chī wǎnfàn ba.",
+    "vi": "Chúng ta ăn tối nhé."
+   }
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "hanViet": "tiên",
+   "pos": "Phó từ",
+   "vi": "trước",
+   "example": {
+    "hanzi": "你先走吧。",
+    "pinyin": "Nǐ xiān zǒu ba.",
+    "vi": "Bạn đi trước đi."
+   }
+  },
+  {
+   "hanzi": "这么",
+   "pinyin": "zhème",
+   "hanViet": "giá ma",
+   "pos": "Đại từ",
+   "vi": "như vậy, thế này",
+   "example": {
+    "hanzi": "这么晚了！",
+    "pinyin": "Zhème wǎn le!",
+    "vi": "Muộn thế này rồi!"
+   }
+  },
+  {
+   "hanzi": "来",
+   "pinyin": "lái",
+   "hanViet": "lai",
+   "pos": "Động từ",
+   "vi": "đến",
+   "example": {
+    "hanzi": "你什么时候来？",
+    "pinyin": "Nǐ shénme shíhou lái?",
+    "vi": "Khi nào bạn đến?"
+   }
+  },
+  {
+   "hanzi": "欢迎",
+   "pinyin": "huānyíng",
+   "hanViet": "hoan nghênh",
+   "pos": "Động từ",
+   "vi": "chào mừng",
+   "example": {
+    "hanzi": "欢迎再来！",
+    "pinyin": "Huānyíng zài lái!",
+    "vi": "Lần sau lại đến nhé!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hai người hẹn gặp ở đâu?",
+   "audio": "明天学校见！",
+   "options": [
+    "Ở nhà",
+    "Ở trường",
+    "Ở nhà hàng"
+   ],
+   "answer": 1,
+   "explain": "学校见 = gặp ở trường."
+  },
+  {
+   "type": "choice",
+   "prompt": "一会儿 nghĩa là gì?",
+   "options": [
+    "chào mừng",
+    "một lát",
+    "như vậy",
+    "trước"
+   ],
+   "answer": 1,
+   "explain": "一会儿 (yíhuìr): một lát."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "明天",
+   "after": "！",
+   "options": [
+    "见",
+    "走",
+    "来"
+   ],
+   "answer": 0,
+   "vi": "Mai gặp nhé!",
+   "explain": "Thời gian + 见."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "先",
+    "走",
+    "了"
+   ],
+   "vi": "Tôi về trước nhé.",
+   "explain": "我 + 先 + 走了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "晚饭",
+     "bữa tối"
+    ],
+    [
+     "小心",
+     "cẩn thận"
+    ],
+    [
+     "先",
+     "trước"
+    ],
+    [
+     "这么",
+     "như vậy"
+    ]
+   ],
+   "explain": "晚饭 bữa tối · 小心 cẩn thận · 先 trước · 这么 như vậy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn tiễn khách về, nói gì cho tự nhiên?",
+   "options": [
+    "路上小心！",
+    "对不起！",
+    "没关系！"
+   ],
+   "answer": 0,
+   "explain": "路上小心 = đi đường cẩn thận."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "这么",
+   "answer": "zhème",
+   "vi": "như vậy",
+   "explain": "这么 đọc là zhème."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这么早？再坐一会儿吧。",
+   "pinyin": "Zhème zǎo? Zài zuò yíhuìr ba.",
+   "vi": "Sớm vậy? Ngồi thêm lát nữa đi."
+  }
+ ]
+}

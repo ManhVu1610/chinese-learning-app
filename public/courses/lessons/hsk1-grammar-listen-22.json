@@ -1,0 +1,324 @@
+{
+ "id": "hsk1-grammar-listen-22",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 22,
+ "title": "Gọi điện thoại",
+ "desc": "Gọi điện, hỏi ai có ở đó không và nhắn lại.",
+ "grammar": "喂 · 在吗",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "ma": {
+   "name": "李华妈妈",
+   "hanViet": "Mẹ Lý Hoa",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "喂，你好！",
+   "pinyin": "Wéi, nǐ hǎo!",
+   "vi": "Alô, xin chào!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "阿姨好！我是小兰。李华在吗？",
+   "pinyin": "Āyí hǎo! Wǒ shì Xiǎo Lán. Lǐ Huá zài ma?",
+   "vi": "Cháu chào cô! Cháu là Tiểu Lan. Lý Hoa có nhà không ạ?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "她不在家，她去商店了。",
+   "pinyin": "Tā bú zài jiā, tā qù shāngdiàn le.",
+   "vi": "Nó không có nhà, nó đi cửa hàng rồi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "她什么时候回来？",
+   "pinyin": "Tā shénme shíhou huílai?",
+   "vi": "Khi nào bạn ấy về ạ?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "大概六点。你有什么事？",
+   "pinyin": "Dàgài liù diǎn. Nǐ yǒu shénme shì?",
+   "vi": "Khoảng sáu giờ. Cháu có việc gì không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "请您告诉她，明天上午九点考试。",
+   "pinyin": "Qǐng nín gàosu tā, míngtiān shàngwǔ jiǔ diǎn kǎoshì.",
+   "vi": "Cô nói giúp cháu với bạn ấy là chín giờ sáng mai thi ạ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好的，我告诉她。",
+   "pinyin": "Hǎo de, wǒ gàosu tā.",
+   "vi": "Được, cô sẽ nói với nó."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢阿姨，再见！",
+   "pinyin": "Xièxie āyí, zàijiàn!",
+   "vi": "Cháu cảm ơn cô, chào cô ạ!"
+  }
+ ],
+ "lecture": [
+  "Nhấc máy nói 喂 (wéi): alô.",
+  "Tự giới thiệu khi gọi điện dùng 我是 + tên (không dùng 我叫).",
+  "Hỏi ai đó có ở đó không: Tên + 在吗？",
+  "Nhờ nhắn: 请你告诉他… (nói với anh ấy giúp tôi…)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi ai có ở đó",
+   "formula": "Tên + 在吗？ / 在不在？",
+   "examples": [
+    {
+     "hanzi": "李华在吗？",
+     "pinyin": "Lǐ Huá zài ma?",
+     "vi": "Lý Hoa có ở đó không?"
+    },
+    {
+     "hanzi": "王老师在不在？",
+     "pinyin": "Wáng lǎoshī zài bu zài?",
+     "vi": "Thầy Vương có ở đó không?"
+    }
+   ]
+  },
+  {
+   "title": "Nhờ nhắn",
+   "formula": "请 + 你/您 + 告诉 + người + nội dung",
+   "examples": [
+    {
+     "hanzi": "请您告诉她，明天考试。",
+     "pinyin": "Qǐng nín gàosu tā, míngtiān kǎoshì.",
+     "vi": "Nhờ cô nói với bạn ấy mai thi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Trên điện thoại nói 我是小兰 (tôi là Tiểu Lan), không nói 我叫小兰.",
+  "阿姨 (āyí) dùng gọi phụ nữ lớn tuổi hơn, như \"cô, dì\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "阿姨",
+   "pinyin": "āyí",
+   "hanViet": "a di",
+   "pos": "Danh từ",
+   "vi": "cô, dì",
+   "example": {
+    "hanzi": "阿姨好！",
+    "pinyin": "Āyí hǎo!",
+    "vi": "Cháu chào cô!"
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "我去商店买东西。",
+    "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi.",
+    "vi": "Tôi đến cửa hàng mua đồ."
+   }
+  },
+  {
+   "hanzi": "什么时候",
+   "pinyin": "shénme shíhou",
+   "hanViet": "thập ma thì hậu",
+   "pos": "Cụm từ",
+   "vi": "khi nào",
+   "example": {
+    "hanzi": "你什么时候来？",
+    "pinyin": "Nǐ shénme shíhou lái?",
+    "vi": "Khi nào bạn đến?"
+   }
+  },
+  {
+   "hanzi": "回来",
+   "pinyin": "huílai",
+   "hanViet": "hồi lai",
+   "pos": "Động từ",
+   "vi": "trở về",
+   "example": {
+    "hanzi": "他六点回来。",
+    "pinyin": "Tā liù diǎn huílai.",
+    "vi": "Sáu giờ anh ấy về."
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho biết",
+   "example": {
+    "hanzi": "请告诉我。",
+    "pinyin": "Qǐng gàosu wǒ.",
+    "vi": "Xin hãy nói cho tôi biết."
+   }
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Động từ",
+   "vi": "thi",
+   "example": {
+    "hanzi": "明天考试。",
+    "pinyin": "Míngtiān kǎoshì.",
+    "vi": "Mai thi."
+   }
+  },
+  {
+   "hanzi": "事",
+   "pinyin": "shì",
+   "hanViet": "sự",
+   "pos": "Danh từ",
+   "vi": "việc",
+   "example": {
+    "hanzi": "你有什么事？",
+    "pinyin": "Nǐ yǒu shénme shì?",
+    "vi": "Bạn có việc gì?"
+   }
+  },
+  {
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "hanViet": "thượng ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi sáng",
+   "example": {
+    "hanzi": "上午九点",
+    "pinyin": "shàngwǔ jiǔ diǎn",
+    "vi": "chín giờ sáng"
+   }
+  },
+  {
+   "hanzi": "大概",
+   "pinyin": "dàgài",
+   "hanViet": "đại khái",
+   "pos": "Phó từ",
+   "vi": "khoảng, chắc là",
+   "example": {
+    "hanzi": "大概六点。",
+    "pinyin": "Dàgài liù diǎn.",
+    "vi": "Khoảng sáu giờ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa đang ở đâu?",
+   "audio": "她不在家，她去商店了。",
+   "options": [
+    "Ở nhà",
+    "Đi cửa hàng",
+    "Ở trường"
+   ],
+   "answer": 1,
+   "explain": "她去商店了 = cô ấy đi cửa hàng rồi."
+  },
+  {
+   "type": "choice",
+   "prompt": "商店 nghĩa là gì?",
+   "options": [
+    "cửa hàng",
+    "việc",
+    "cô",
+    "trở về"
+   ],
+   "answer": 0,
+   "explain": "商店 (shāngdiàn): cửa hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "喂，李华",
+   "after": "吗？",
+   "options": [
+    "在",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Alô, Lý Hoa có ở đó không?",
+   "explain": "Hỏi ai có ở đó: tên + 在吗."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "告诉",
+    "她",
+    "明天",
+    "考试"
+   ],
+   "vi": "Nhờ nói với cô ấy mai thi.",
+   "explain": "请 + 告诉 + người + nội dung."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "考试",
+     "thi"
+    ],
+    [
+     "事",
+     "việc"
+    ],
+    [
+     "阿姨",
+     "cô"
+    ],
+    [
+     "商店",
+     "cửa hàng"
+    ]
+   ],
+   "explain": "考试 thi · 事 việc · 阿姨 cô · 商店 cửa hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Gọi điện, tự giới thiệu thế nào?",
+   "options": [
+    "我叫小兰。",
+    "我是小兰。",
+    "小兰是我。"
+   ],
+   "answer": 1,
+   "explain": "Trên điện thoại dùng 我是 + tên."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "大概",
+   "answer": "dàgài",
+   "vi": "khoảng",
+   "explain": "大概 đọc là dàgài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请您告诉她，明天上午九点考试。",
+   "pinyin": "Qǐng nín gàosu tā, míngtiān shàngwǔ jiǔ diǎn kǎoshì.",
+   "vi": "Cô nói giúp cháu với bạn ấy là chín giờ sáng mai thi ạ."
+  }
+ ]
+}

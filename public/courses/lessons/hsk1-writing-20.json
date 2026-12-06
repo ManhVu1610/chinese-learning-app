@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-20",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 20,
+ "title": "Bộ Kim 钅",
+ "desc": "Viết các chữ có bộ 钅 về kim loại, tiền bạc, đồ dùng.",
+ "grammar": "钅",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“钅”是“金”，和金属有关系。",
+   "pinyin": "“钅” shì “jīn”, hé jīnshǔ yǒu guānxi.",
+   "vi": "\"钅\" là \"kim\", liên quan đến kim loại."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“钱”有“钅”，以前的钱是金属做的。",
+   "pinyin": "“Qián” yǒu “钅”, yǐqián de qián shì jīnshǔ zuò de.",
+   "vi": "\"Tiền\" có 钅, ngày xưa tiền làm bằng kim loại."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“银行”的“银”也有“钅”。",
+   "pinyin": "Duì. “Yínháng” de “yín” yě yǒu “钅”.",
+   "vi": "Đúng. \"Ngân\" trong ngân hàng cũng có 钅."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我要去银行拿钱，还要买一支铅笔。",
+   "pinyin": "Wǒ yào qù yínháng ná qián, hái yào mǎi yì zhī qiānbǐ.",
+   "vi": "Em phải đi ngân hàng rút tiền, còn phải mua một cây bút chì."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“铅笔”的“铅”也有“钅”！你的钥匙呢？",
+   "pinyin": "“Qiānbǐ” de “qiān” yě yǒu “钅”! Nǐ de yàoshi ne?",
+   "vi": "\"Duyên\" trong bút chì cũng có 钅! Chìa khóa của em đâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "钥匙在这儿。“钥”也有“钅”，我写对了吗？",
+   "pinyin": "Yàoshi zài zhèr. “Yào” yě yǒu “钅”, wǒ xiě duì le ma?",
+   "vi": "Chìa khóa đây ạ. \"Thược\" cũng có 钅, em viết đúng chưa ạ?"
+  }
+ ],
+ "lecture": [
+  "Bộ 金 (kim) = vàng, kim loại, viết 8 nét. Khi đứng bên trái giản thành 钅 (5 nét).",
+  "钅 viết: phẩy, ngang, ngang, ngang (hất), sổ gập. Nét thứ tư là nét hất.",
+  "Chữ có 钅 thường liên quan đến kim loại, tiền, đồ dùng bằng kim loại: 钱, 银, 铅, 钥, 钟.",
+  "钟 = 钅 + 中: 中 gợi âm zhōng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kim loại bên trái",
+   "formula": "钅 + phần phải",
+   "examples": [
+    {
+     "hanzi": "钱",
+     "pinyin": "qián",
+     "vi": "tiền"
+    },
+    {
+     "hanzi": "银行",
+     "pinyin": "yínháng",
+     "vi": "ngân hàng"
+    }
+   ]
+  },
+  {
+   "title": "Gợi âm",
+   "formula": "钅 + 中 = 钟",
+   "examples": [
+    {
+     "hanzi": "分钟",
+     "pinyin": "fēnzhōng",
+     "vi": "phút"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "错 (sai) cũng có 钅: 你写错了 = em viết sai rồi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "hanViet": "tiền",
+   "pos": "Danh từ",
+   "vi": "tiền",
+   "example": {
+    "hanzi": "多少钱",
+    "pinyin": "duōshao qián",
+    "vi": "bao nhiêu tiền"
+   }
+  },
+  {
+   "hanzi": "铅笔",
+   "pinyin": "qiānbǐ",
+   "hanViet": "duyên bút",
+   "pos": "Danh từ",
+   "vi": "bút chì",
+   "example": {
+    "hanzi": "一支铅笔",
+    "pinyin": "yì zhī qiānbǐ",
+    "vi": "một cây bút chì"
+   }
+  },
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "去银行",
+    "pinyin": "qù yínháng",
+    "vi": "đi ngân hàng"
+   }
+  },
+  {
+   "hanzi": "分钟",
+   "pinyin": "fēnzhōng",
+   "hanViet": "phân chung",
+   "pos": "Danh từ",
+   "vi": "phút",
+   "example": {
+    "hanzi": "十分钟",
+    "pinyin": "shí fēnzhōng",
+    "vi": "mười phút"
+   }
+  },
+  {
+   "hanzi": "错",
+   "pinyin": "cuò",
+   "hanViet": "thác",
+   "pos": "Tính từ",
+   "vi": "sai",
+   "example": {
+    "hanzi": "写错了",
+    "pinyin": "xiě cuò le",
+    "vi": "viết sai rồi"
+   }
+  },
+  {
+   "hanzi": "钥匙",
+   "pinyin": "yàoshi",
+   "hanViet": "thược thi",
+   "pos": "Danh từ",
+   "vi": "chìa khóa",
+   "example": {
+    "hanzi": "我的钥匙",
+    "pinyin": "wǒ de yàoshi",
+    "vi": "chìa khóa của tôi"
+   }
+  },
+  {
+   "hanzi": "钢琴",
+   "pinyin": "gāngqín",
+   "hanViet": "cương cầm",
+   "pos": "Danh từ",
+   "vi": "đàn piano",
+   "example": {
+    "hanzi": "弹钢琴",
+    "pinyin": "tán gāngqín",
+    "vi": "chơi piano"
+   }
+  },
+  {
+   "hanzi": "金",
+   "pinyin": "jīn",
+   "hanViet": "kim",
+   "pos": "Danh từ",
+   "vi": "vàng, kim loại",
+   "example": {
+    "hanzi": "金色",
+    "pinyin": "jīnsè",
+    "vi": "màu vàng kim"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "银行 nghĩa là gì?",
+   "options": [
+    "chìa khóa",
+    "ngân hàng",
+    "sai",
+    "đàn piano"
+   ],
+   "answer": 1,
+   "explain": "银行 (yínháng): ngân hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "钅 là dạng của bộ nào?",
+   "options": [
+    "金",
+    "全",
+    "今"
+   ],
+   "answer": 0,
+   "explain": "钅 = 金 khi đứng bên trái."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 钅?",
+   "options": [
+    "钱",
+    "线",
+    "浅"
+   ],
+   "answer": 0,
+   "explain": "钱 có 钅; 线 có 纟; 浅 có 氵."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "钥匙",
+     "chìa khóa"
+    ],
+    [
+     "分钟",
+     "phút"
+    ],
+    [
+     "金",
+     "vàng"
+    ],
+    [
+     "错",
+     "sai"
+    ]
+   ],
+   "explain": "钥匙 chìa khóa · 分钟 phút · 金 vàng · 错 sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "钅 ghép với phần nào thành chữ 钟?",
+   "options": [
+    "中",
+    "申",
+    "口"
+   ],
+   "answer": 0,
+   "explain": "钟 = 钅 + 中."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这个多少",
+   "after": "？",
+   "options": [
+    "钱",
+    "线",
+    "前"
+   ],
+   "answer": 0,
+   "vi": "Cái này bao nhiêu tiền?",
+   "explain": "钱 = tiền."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "去",
+    "银行",
+    "拿钱"
+   ],
+   "vi": "Tôi đi ngân hàng rút tiền.",
+   "explain": "S + 去 + nơi + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "分钟",
+   "answer": "fēnzhōng",
+   "vi": "phút",
+   "explain": "分钟 đọc là fēnzhōng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "银行",
+   "answer": "yínháng",
+   "vi": "ngân hàng",
+   "explain": "银行 đọc là yínháng."
+  }
+ ]
+}

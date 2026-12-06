@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-19",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 19,
+ "title": "Đi taxi",
+ "desc": "Nói điểm đến, hỏi thời gian và trả tiền taxi.",
+ "grammar": "去 + nơi",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sj": {
+   "name": "司机",
+   "hanViet": "Tài xế",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sj",
+   "hanzi": "您好，去哪儿？",
+   "pinyin": "Nín hǎo, qù nǎr?",
+   "vi": "Chào anh, đi đâu ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "师傅，去北京饭店。",
+   "pinyin": "Shīfu, qù Běijīng Fàndiàn.",
+   "vi": "Bác tài, đến khách sạn Bắc Kinh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "要多长时间？",
+   "pinyin": "Yào duō cháng shíjiān?",
+   "vi": "Mất bao lâu ạ?"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "不远，二十分钟。",
+   "pinyin": "Bù yuǎn, èrshí fēnzhōng.",
+   "vi": "Không xa, hai mươi phút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "到了吗？",
+   "pinyin": "Dào le ma?",
+   "vi": "Đến chưa ạ?"
+  },
+  {
+   "speaker": "sj",
+   "hanzi": "到了，三十五块。",
+   "pinyin": "Dào le, sānshíwǔ kuài.",
+   "vi": "Đến rồi, ba mươi lăm tệ."
+  }
+ ],
+ "lecture": [
+  "Lên taxi nói ngắn: 去 + nơi: 去北京饭店。",
+  "Gọi tài xế lịch sự: 师傅 (shīfu).",
+  "Hỏi đến chưa: 到了吗？ Xuống xe: 就在这儿停吧 (dừng ở đây nhé)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói điểm đến",
+   "formula": "(师傅，) 去 + nơi",
+   "examples": [
+    {
+     "hanzi": "师傅，去机场。",
+     "pinyin": "Shīfu, qù jīchǎng.",
+     "vi": "Bác tài, ra sân bay."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi mất bao lâu",
+   "formula": "要多长时间？",
+   "examples": [
+    {
+     "hanzi": "去火车站要多长时间？",
+     "pinyin": "Qù huǒchēzhàn yào duō cháng shíjiān?",
+     "vi": "Đến ga tàu mất bao lâu?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không cần chủ ngữ và 我想 khi nói với tài xế; 去 + nơi là đủ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "去",
+   "pinyin": "qù",
+   "hanViet": "khứ",
+   "pos": "Động từ",
+   "vi": "đi",
+   "example": {
+    "hanzi": "我去学校。",
+    "pinyin": "Wǒ qù xuéxiào.",
+    "vi": "Tôi đến trường."
+   }
+  },
+  {
+   "hanzi": "师傅",
+   "pinyin": "shīfu",
+   "hanViet": "sư phó",
+   "pos": "Danh từ",
+   "vi": "bác (gọi tài xế, thợ)",
+   "example": {
+    "hanzi": "师傅，谢谢！",
+    "pinyin": "Shīfu, xièxie!",
+    "vi": "Cảm ơn bác!"
+   }
+  },
+  {
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "hanViet": "phạn điếm",
+   "pos": "Danh từ",
+   "vi": "khách sạn",
+   "example": {
+    "hanzi": "我住在饭店。",
+    "pinyin": "Wǒ zhù zài fàndiàn.",
+    "vi": "Tôi ở khách sạn."
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "pos": "Tính từ",
+   "vi": "xa",
+   "example": {
+    "hanzi": "很远吗？",
+    "pinyin": "Hěn yuǎn ma?",
+    "vi": "Có xa không?"
+   }
+  },
+  {
+   "hanzi": "分钟",
+   "pinyin": "fēnzhōng",
+   "hanViet": "phân chung",
+   "pos": "Danh từ",
+   "vi": "phút",
+   "example": {
+    "hanzi": "十分钟",
+    "pinyin": "shí fēnzhōng",
+    "vi": "mười phút"
+   }
+  },
+  {
+   "hanzi": "到",
+   "pinyin": "dào",
+   "hanViet": "đáo",
+   "pos": "Động từ",
+   "vi": "đến",
+   "example": {
+    "hanzi": "我到了。",
+    "pinyin": "Wǒ dào le.",
+    "vi": "Tôi đến rồi."
+   }
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "hanViet": "cơ trường",
+   "pos": "Danh từ",
+   "vi": "sân bay",
+   "example": {
+    "hanzi": "去机场。",
+    "pinyin": "Qù jīchǎng.",
+    "vi": "Ra sân bay."
+   }
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "hanViet": "hỏa xa trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu",
+   "example": {
+    "hanzi": "火车站在哪儿？",
+    "pinyin": "Huǒchēzhàn zài nǎr?",
+    "vi": "Ga tàu ở đâu?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: đến khách sạn mất bao lâu?",
+   "audio": "不远，二十分钟。",
+   "options": [
+    "10 phút",
+    "20 phút",
+    "30 phút"
+   ],
+   "answer": 1,
+   "explain": "二十分钟 = 20 phút."
+  },
+  {
+   "type": "choice",
+   "prompt": "到 nghĩa là gì?",
+   "options": [
+    "ga tàu",
+    "sân bay",
+    "đến",
+    "đi"
+   ],
+   "answer": 2,
+   "explain": "到 (dào): đến."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn lên taxi, muốn ra sân bay. Nói gì?",
+   "options": [
+    "师傅，去机场。",
+    "师傅，机场去。",
+    "师傅，在机场。"
+   ],
+   "answer": 0,
+   "explain": "去 + nơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn gọi tài xế taxi thế nào cho lịch sự?",
+   "options": [
+    "师傅",
+    "老师",
+    "服务员"
+   ],
+   "answer": 0,
+   "explain": "师傅 dùng gọi tài xế, thợ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "火车站",
+     "ga tàu"
+    ],
+    [
+     "远",
+     "xa"
+    ],
+    [
+     "到",
+     "đến"
+    ],
+    [
+     "分钟",
+     "phút"
+    ]
+   ],
+   "explain": "火车站 ga tàu · 远 xa · 到 đến · 分钟 phút."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "去",
+    "火车站",
+    "要",
+    "多长时间"
+   ],
+   "vi": "Đến ga tàu mất bao lâu?",
+   "explain": "去 + nơi + 要多长时间."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "机场",
+   "answer": "jīchǎng",
+   "vi": "sân bay",
+   "explain": "机场 đọc là jīchǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "师傅，去北京饭店。",
+   "pinyin": "Shīfu, qù Běijīng Fàndiàn.",
+   "vi": "Bác tài, đến khách sạn Bắc Kinh."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不远，二十分钟。",
+   "pinyin": "Bù yuǎn, èrshí fēnzhōng.",
+   "vi": "Không xa, hai mươi phút."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "到了，三十五块。",
+   "pinyin": "Dào le, sānshíwǔ kuài.",
+   "vi": "Đến rồi, ba mươi lăm tệ."
+  }
+ ]
+}

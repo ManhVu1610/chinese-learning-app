@@ -1,0 +1,331 @@
+{
+ "id": "hsk2-speaking-24",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 24,
+ "title": "Giới thiệu bạn bè",
+ "desc": "Giới thiệu hai người với nhau, nói quan hệ và vài thông tin.",
+ "grammar": "这是我的朋友",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "安娜，我来介绍一下，这是我的好朋友大卫。",
+   "pinyin": "Ānnà, wǒ lái jièshào yíxià, zhè shì wǒ de hǎo péngyou Dàwèi.",
+   "vi": "An Na, để mình giới thiệu, đây là bạn thân mình, Đại Vệ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，这是安娜，我们是同事。",
+   "pinyin": "Dàwèi, zhè shì Ānnà, wǒmen shì tóngshì.",
+   "vi": "Đại Vệ, đây là An Na, bọn mình là đồng nghiệp."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你好，安娜！认识你很高兴。",
+   "pinyin": "Nǐ hǎo, Ānnà! Rènshi nǐ hěn gāoxìng.",
+   "vi": "Chào An Na! Rất vui được quen bạn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我也很高兴。常常听王明说起你。",
+   "pinyin": "Wǒ yě hěn gāoxìng. Chángcháng tīng Wáng Míng shuō qǐ nǐ.",
+   "vi": "Mình cũng rất vui. Hay nghe Vương Minh nhắc đến bạn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "是吗？他说我什么了？",
+   "pinyin": "Shì ma? Tā shuō wǒ shénme le?",
+   "vi": "Vậy à? Cậu ấy nói gì về mình?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "他说你足球踢得特别好，汉语也说得很流利。",
+   "pinyin": "Tā shuō nǐ zúqiú tī de tèbié hǎo, Hànyǔ yě shuō de hěn liúlì.",
+   "vi": "Cậu ấy nói bạn đá bóng cực giỏi, tiếng Hán cũng nói rất lưu loát."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "哪里哪里。我们是大学同学，认识十年了。",
+   "pinyin": "Nǎlǐ nǎlǐ. Wǒmen shì dàxué tóngxué, rènshi shí nián le.",
+   "vi": "Đâu có. Bọn mình là bạn đại học, quen nhau mười năm rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "以后我们三个人常常一起玩儿吧！",
+   "pinyin": "Yǐhòu wǒmen sān ge rén chángcháng yìqǐ wánr ba!",
+   "vi": "Sau này ba đứa mình hay đi chơi cùng nhau nhé!"
+  }
+ ],
+ "lecture": [
+  "Giới thiệu: 我来介绍一下，这是…… (quan hệ + tên).",
+  "Quan hệ: 好朋友, 同学, 同事, 邻居, 男朋友 / 女朋友.",
+  "Đáp: 认识你很高兴 / 久仰 (trang trọng).",
+  "Khiêm tốn khi được khen: 哪里哪里 / 过奖了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giới thiệu người",
+   "formula": "这是 + 我的 + quan hệ + tên",
+   "examples": [
+    {
+     "hanzi": "这是我的同事小李。",
+     "pinyin": "Zhè shì wǒ de tóngshì Xiǎo Lǐ.",
+     "vi": "Đây là đồng nghiệp tôi, Tiểu Lý."
+    },
+    {
+     "hanzi": "这位是我们的老师。",
+     "pinyin": "Zhè wèi shì wǒmen de lǎoshī.",
+     "vi": "Vị này là thầy giáo chúng tôi."
+    }
+   ]
+  },
+  {
+   "title": "Nói đã quen bao lâu",
+   "formula": "认识 + thời gian + 了",
+   "examples": [
+    {
+     "hanzi": "我们认识五年了。",
+     "pinyin": "Wǒmen rènshi wǔ nián le.",
+     "vi": "Chúng tôi quen nhau năm năm rồi."
+    },
+    {
+     "hanzi": "我们是在大学认识的。",
+     "pinyin": "Wǒmen shì zài dàxué rènshi de.",
+     "vi": "Chúng tôi quen nhau ở đại học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "这位 lịch sự hơn 这个 khi giới thiệu người."
+ ],
+ "vocab": [
+  {
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "hanViet": "giới thiệu",
+   "pos": "Động từ",
+   "vi": "giới thiệu",
+   "example": {
+    "hanzi": "我来介绍一下。",
+    "pinyin": "Wǒ lái jièshào yíxià.",
+    "vi": "Để tôi giới thiệu."
+   }
+  },
+  {
+   "hanzi": "同事",
+   "pinyin": "tóngshì",
+   "hanViet": "đồng sự",
+   "pos": "Danh từ",
+   "vi": "đồng nghiệp",
+   "example": {
+    "hanzi": "他是我的同事。",
+    "pinyin": "Tā shì wǒ de tóngshì.",
+    "vi": "Anh ấy là đồng nghiệp tôi."
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "quen biết",
+   "example": {
+    "hanzi": "认识你很高兴。",
+    "pinyin": "Rènshi nǐ hěn gāoxìng.",
+    "vi": "Rất vui được quen bạn."
+   }
+  },
+  {
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "hanViet": "cao hứng",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "我很高兴。",
+    "pinyin": "Wǒ hěn gāoxìng.",
+    "vi": "Tôi rất vui."
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "hanViet": "lưu lợi",
+   "pos": "Tính từ",
+   "vi": "lưu loát",
+   "example": {
+    "hanzi": "他汉语说得很流利。",
+    "pinyin": "Tā Hànyǔ shuō de hěn liúlì.",
+    "vi": "Anh ấy nói tiếng Hán rất lưu loát."
+   }
+  },
+  {
+   "hanzi": "哪里哪里",
+   "pinyin": "nǎlǐ nǎlǐ",
+   "hanViet": "na lý na lý",
+   "pos": "Cụm từ",
+   "vi": "đâu có (khiêm tốn)",
+   "example": {
+    "hanzi": "哪里哪里，还差得远。",
+    "pinyin": "Nǎlǐ nǎlǐ, hái chà de yuǎn.",
+    "vi": "Đâu có, còn kém xa."
+   }
+  },
+  {
+   "hanzi": "大学",
+   "pinyin": "dàxué",
+   "hanViet": "đại học",
+   "pos": "Danh từ",
+   "vi": "đại học",
+   "example": {
+    "hanzi": "我在大学学习。",
+    "pinyin": "Wǒ zài dàxué xuéxí.",
+    "vi": "Tôi học ở đại học."
+   }
+  },
+  {
+   "hanzi": "邻居",
+   "pinyin": "línjū",
+   "hanViet": "lân cư",
+   "pos": "Danh từ",
+   "vi": "hàng xóm",
+   "example": {
+    "hanzi": "他是我的邻居。",
+    "pinyin": "Tā shì wǒ de línjū.",
+    "vi": "Anh ấy là hàng xóm tôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh và An Na có quan hệ gì?",
+   "audio": "大卫，这是安娜，我们是同事。",
+   "options": [
+    "Đồng nghiệp",
+    "Bạn học",
+    "Hàng xóm"
+   ],
+   "answer": 0,
+   "explain": "我们是同事 = chúng tôi là đồng nghiệp."
+  },
+  {
+   "type": "choice",
+   "prompt": "高兴 nghĩa là gì?",
+   "options": [
+    "đồng nghiệp",
+    "giới thiệu",
+    "vui",
+    "hàng xóm"
+   ],
+   "answer": 2,
+   "explain": "高兴 (gāoxìng): vui."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn giới thiệu Tiểu Lý là đồng nghiệp. Câu nào đúng?",
+   "options": [
+    "这是我的同事小李。",
+    "我的同事是这小李。",
+    "小李这是同事我的。"
+   ],
+   "answer": 0,
+   "explain": "这是 + 我的 + quan hệ + tên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn được khen tiếng Hán giỏi. Bạn đáp khiêm tốn thế nào?",
+   "options": [
+    "哪里哪里。",
+    "是的，我很好。",
+    "对，我最好。"
+   ],
+   "answer": 0,
+   "explain": "Khiêm tốn: 哪里哪里."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "流利",
+     "lưu loát"
+    ],
+    [
+     "同事",
+     "đồng nghiệp"
+    ],
+    [
+     "介绍",
+     "giới thiệu"
+    ],
+    [
+     "认识",
+     "quen biết"
+    ]
+   ],
+   "explain": "流利 lưu loát · 同事 đồng nghiệp · 介绍 giới thiệu · 认识 quen biết."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "认识",
+    "十年",
+    "了"
+   ],
+   "vi": "Chúng tôi quen nhau mười năm rồi.",
+   "explain": "认识 + thời gian + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "哪里哪里",
+   "answer": "nǎlǐ nǎlǐ",
+   "vi": "đâu có (khiêm tốn)",
+   "explain": "哪里哪里 đọc là nǎlǐ nǎlǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "安娜，我来介绍一下，这是我的好朋友大卫。",
+   "pinyin": "Ānnà, wǒ lái jièshào yíxià, zhè shì wǒ de hǎo péngyou Dàwèi.",
+   "vi": "An Na, để mình giới thiệu, đây là bạn thân mình, Đại Vệ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他说你足球踢得特别好，汉语也说得很流利。",
+   "pinyin": "Tā shuō nǐ zúqiú tī de tèbié hǎo, Hànyǔ yě shuō de hěn liúlì.",
+   "vi": "Cậu ấy nói bạn đá bóng cực giỏi, tiếng Hán cũng nói rất lưu loát."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哪里哪里。我们是大学同学，认识十年了。",
+   "pinyin": "Nǎlǐ nǎlǐ. Wǒmen shì dàxué tóngxué, rènshi shí nián le.",
+   "vi": "Đâu có. Bọn mình là bạn đại học, quen nhau mười năm rồi."
+  }
+ ]
+}

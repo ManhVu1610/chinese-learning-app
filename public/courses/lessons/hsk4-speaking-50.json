@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-50",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 50,
+ "title": "Nói liền mạch một phút",
+ "desc": "Luyện nói một đoạn khoảng một phút có mở bài, ý chính, ví dụ và kết luận.",
+ "grammar": "一分钟",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "考试的时候要求说一分钟，我常常说了二十秒就没话说了。",
+   "pinyin": "Kǎoshì de shíhou yāoqiú shuō yì fēnzhōng, wǒ chángcháng shuō le èrshí miǎo jiù méi huà shuō le.",
+   "vi": "Lúc thi yêu cầu nói một phút, mình thường nói được hai mươi giây là hết chuyện."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我以前也这样。后来老师教我一个办法：先说观点，再说原因，然后举例子，最后总结。",
+   "pinyin": "Wǒ yǐqián yě zhèyàng. Hòulái lǎoshī jiāo wǒ yí ge bànfǎ: xiān shuō guāndiǎn, zài shuō yuányīn, ránhòu jǔ lìzi, zuìhòu zǒngjié.",
+   "vi": "Trước mình cũng vậy. Sau đó thầy dạy mình một cách: trước nói quan điểm, rồi lý do, sau đó ví dụ, cuối cùng tổng kết."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "你能用这个办法说一个题目吗？比如\"你喜欢运动吗\"。",
+   "pinyin": "Nǐ néng yòng zhège bànfǎ shuō yí ge tímù ma? Bǐrú \"nǐ xǐhuan yùndòng ma\".",
+   "vi": "Cậu dùng cách này nói thử một đề được không? Ví dụ \"Bạn có thích thể thao không\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好。我非常喜欢运动。一方面，运动能让身体更健康；另一方面，运动还能减轻压力。",
+   "pinyin": "Hǎo. Wǒ fēicháng xǐhuan yùndòng. Yì fāngmiàn, yùndòng néng ràng shēntǐ gèng jiànkāng; lìng yì fāngmiàn, yùndòng hái néng jiǎnqīng yālì.",
+   "vi": "Được. Mình rất thích thể thao. Một mặt, thể thao giúp cơ thể khỏe hơn; mặt khác, nó còn giảm áp lực."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如上个月工作特别忙，我每天晚上去跑步半个小时，跑完心情就好多了。",
+   "pinyin": "Bǐrú shàng ge yuè gōngzuò tèbié máng, wǒ měi tiān wǎnshang qù pǎobù bàn ge xiǎoshí, pǎo wán xīnqíng jiù hǎo duō le.",
+   "vi": "Ví dụ tháng trước công việc rất bận, mỗi tối mình chạy bộ nửa tiếng, chạy xong tâm trạng tốt hơn nhiều."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "总之，运动已经成了我生活中不可缺少的一部分。",
+   "pinyin": "Zǒngzhī, yùndòng yǐjīng chéng le wǒ shēnghuó zhōng bù kě quēshǎo de yí bùfen.",
+   "vi": "Tóm lại, thể thao đã trở thành một phần không thể thiếu trong cuộc sống của mình."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "太棒了！结构很清楚，时间也差不多一分钟。",
+   "pinyin": "Tài bàng le! Jiégòu hěn qīngchu, shíjiān yě chàbuduō yì fēnzhōng.",
+   "vi": "Tuyệt quá! Bố cục rất rõ, thời gian cũng khoảng một phút."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "多练几次，你也能做到。关键是别怕停顿，想好了再说。",
+   "pinyin": "Duō liàn jǐ cì, nǐ yě néng zuò dào. Guānjiàn shì bié pà tíngdùn, xiǎng hǎo le zài shuō.",
+   "vi": "Luyện vài lần, cậu cũng làm được. Quan trọng là đừng sợ ngừng, nghĩ kỹ rồi nói."
+  }
+ ],
+ "lecture": [
+  "Bố cục 1 phút: 观点 → 原因 → 例子 → 总结.",
+  "Hai lý do: 一方面……，另一方面…….",
+  "Ví dụ: 比如……. Kết luận: 总之…….",
+  "Đừng sợ ngừng ngắn: 想好了再说."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Một mặt … mặt khác …",
+   "formula": "一方面……，另一方面……",
+   "examples": [
+    {
+     "hanzi": "一方面我想多赚钱，另一方面我也想有时间陪家人。",
+     "pinyin": "Yì fāngmiàn wǒ xiǎng duō zhuàn qián, lìng yì fāngmiàn wǒ yě xiǎng yǒu shíjiān péi jiārén.",
+     "vi": "Một mặt mình muốn kiếm nhiều tiền, mặt khác cũng muốn có thời gian ở bên gia đình."
+    },
+    {
+     "hanzi": "一方面天气不好，另一方面路也很远，所以我们没去。",
+     "pinyin": "Yì fāngmiàn tiānqì bù hǎo, lìng yì fāngmiàn lù yě hěn yuǎn, suǒyǐ wǒmen méi qù.",
+     "vi": "Một mặt thời tiết xấu, mặt khác đường cũng xa, nên chúng mình không đi."
+    }
+   ]
+  },
+  {
+   "title": "Tóm lại",
+   "formula": "总之，+ kết luận",
+   "examples": [
+    {
+     "hanzi": "总之，我觉得这个办法很好。",
+     "pinyin": "Zǒngzhī, wǒ juéde zhège bànfǎ hěn hǎo.",
+     "vi": "Tóm lại, mình thấy cách này rất tốt."
+    },
+    {
+     "hanzi": "总之，健康比什么都重要。",
+     "pinyin": "Zǒngzhī, jiànkāng bǐ shénme dōu zhòngyào.",
+     "vi": "Tóm lại, sức khỏe quan trọng hơn mọi thứ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Một phút ≈ 150–180 chữ Hán; 4 phần, mỗi phần 2–3 câu là đủ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "要求",
+   "pinyin": "yāoqiú",
+   "hanViet": "yêu cầu",
+   "pos": "Động từ",
+   "vi": "yêu cầu",
+   "example": {
+    "hanzi": "考试要求",
+    "pinyin": "kǎoshì yāoqiú",
+    "vi": "yêu cầu của bài thi"
+   }
+  },
+  {
+   "hanzi": "观点",
+   "pinyin": "guāndiǎn",
+   "hanViet": "quan điểm",
+   "pos": "Danh từ",
+   "vi": "quan điểm",
+   "example": {
+    "hanzi": "先说观点",
+    "pinyin": "xiān shuō guāndiǎn",
+    "vi": "nói quan điểm trước"
+   }
+  },
+  {
+   "hanzi": "举例子",
+   "pinyin": "jǔ lìzi",
+   "hanViet": "cử lệ tử",
+   "pos": "Cụm từ",
+   "vi": "nêu ví dụ",
+   "example": {
+    "hanzi": "举一个例子",
+    "pinyin": "jǔ yí ge lìzi",
+    "vi": "nêu một ví dụ"
+   }
+  },
+  {
+   "hanzi": "总结",
+   "pinyin": "zǒngjié",
+   "hanViet": "tổng kết",
+   "pos": "Động từ",
+   "vi": "tổng kết",
+   "example": {
+    "hanzi": "最后总结",
+    "pinyin": "zuìhòu zǒngjié",
+    "vi": "cuối cùng tổng kết"
+   }
+  },
+  {
+   "hanzi": "减轻",
+   "pinyin": "jiǎnqīng",
+   "hanViet": "giảm khinh",
+   "pos": "Động từ",
+   "vi": "giảm nhẹ",
+   "example": {
+    "hanzi": "减轻压力",
+    "pinyin": "jiǎnqīng yālì",
+    "vi": "giảm áp lực"
+   }
+  },
+  {
+   "hanzi": "总之",
+   "pinyin": "zǒngzhī",
+   "hanViet": "tổng chi",
+   "pos": "Liên từ",
+   "vi": "tóm lại",
+   "example": {
+    "hanzi": "总之很好",
+    "pinyin": "zǒngzhī hěn hǎo",
+    "vi": "tóm lại là tốt"
+   }
+  },
+  {
+   "hanzi": "结构",
+   "pinyin": "jiégòu",
+   "hanViet": "kết cấu",
+   "pos": "Danh từ",
+   "vi": "bố cục",
+   "example": {
+    "hanzi": "结构清楚",
+    "pinyin": "jiégòu qīngchu",
+    "vi": "bố cục rõ ràng"
+   }
+  },
+  {
+   "hanzi": "停顿",
+   "pinyin": "tíngdùn",
+   "hanViet": "đình đốn",
+   "pos": "Động từ",
+   "vi": "ngừng, ngắt",
+   "example": {
+    "hanzi": "别怕停顿",
+    "pinyin": "bié pà tíngdùn",
+    "vi": "đừng sợ ngừng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Theo Mỹ Linh, phần cuối của bài nói là gì?",
+   "audio": "先说观点，再说原因，然后举例子，最后总结。",
+   "options": [
+    "Tổng kết",
+    "Nêu ví dụ",
+    "Nói lý do"
+   ],
+   "answer": 0,
+   "explain": "最后总结."
+  },
+  {
+   "type": "choice",
+   "prompt": "要求 nghĩa là gì?",
+   "options": [
+    "yêu cầu",
+    "bố cục",
+    "nêu ví dụ",
+    "giảm nhẹ"
+   ],
+   "answer": 0,
+   "explain": "要求 (yāoqiú): yêu cầu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn nêu hai lý do. Bạn dùng cấu trúc nào?",
+   "options": [
+    "一方面……，另一方面……",
+    "一边……一边……",
+    "越……越……"
+   ],
+   "answer": 0,
+   "explain": "一方面……另一方面……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh chạy bộ bao lâu mỗi tối?",
+   "options": [
+    "Nửa tiếng",
+    "Một tiếng",
+    "Mười phút"
+   ],
+   "answer": 0,
+   "explain": "跑步半个小时."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "观点",
+     "quan điểm"
+    ],
+    [
+     "结构",
+     "bố cục"
+    ],
+    [
+     "总之",
+     "tóm lại"
+    ],
+    [
+     "要求",
+     "yêu cầu"
+    ]
+   ],
+   "explain": "观点 quan điểm · 结构 bố cục · 总之 tóm lại · 要求 yêu cầu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "总之，",
+    "健康",
+    "比什么",
+    "都重要"
+   ],
+   "vi": "Tóm lại, sức khỏe quan trọng hơn mọi thứ.",
+   "explain": "总之 + kết luận."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "举例子",
+   "answer": "jǔ lìzi",
+   "vi": "nêu ví dụ",
+   "explain": "举例子 đọc là jǔ lìzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我以前也这样。后来老师教我一个办法：先说观点，再说原因，然后举例子，最后总结。",
+   "pinyin": "Wǒ yǐqián yě zhèyàng. Hòulái lǎoshī jiāo wǒ yí ge bànfǎ: xiān shuō guāndiǎn, zài shuō yuányīn, ránhòu jǔ lìzi, zuìhòu zǒngjié.",
+   "vi": "Trước mình cũng vậy. Sau đó thầy dạy mình một cách: trước nói quan điểm, rồi lý do, sau đó ví dụ, cuối cùng tổng kết."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。我非常喜欢运动。一方面，运动能让身体更健康；另一方面，运动还能减轻压力。",
+   "pinyin": "Hǎo. Wǒ fēicháng xǐhuan yùndòng. Yì fāngmiàn, yùndòng néng ràng shēntǐ gèng jiànkāng; lìng yì fāngmiàn, yùndòng hái néng jiǎnqīng yālì.",
+   "vi": "Được. Mình rất thích thể thao. Một mặt, thể thao giúp cơ thể khỏe hơn; mặt khác, nó còn giảm áp lực."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "比如上个月工作特别忙，我每天晚上去跑步半个小时，跑完心情就好多了。",
+   "pinyin": "Bǐrú shàng ge yuè gōngzuò tèbié máng, wǒ měi tiān wǎnshang qù pǎobù bàn ge xiǎoshí, pǎo wán xīnqíng jiù hǎo duō le.",
+   "vi": "Ví dụ tháng trước công việc rất bận, mỗi tối mình chạy bộ nửa tiếng, chạy xong tâm trạng tốt hơn nhiều."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-01",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 1,
+ "title": "Chào hỏi tự nhiên",
+ "desc": "Chào bạn bè, thầy cô, người lớn tuổi cho đúng lúc.",
+ "grammar": "你好 / 您好",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "李老师，您好！",
+   "pinyin": "Lǐ lǎoshī, nín hǎo!",
+   "vi": "Em chào cô Lý ạ!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你好，小兰！早上好！",
+   "pinyin": "Nǐ hǎo, Xiǎo Lán! Zǎoshang hǎo!",
+   "vi": "Chào Tiểu Lan! Chào buổi sáng!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "老师，您身体好吗？",
+   "pinyin": "Lǎoshī, nín shēntǐ hǎo ma?",
+   "vi": "Cô có khỏe không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，谢谢。你呢？",
+   "pinyin": "Hěn hǎo, xièxie. Nǐ ne?",
+   "vi": "Cô khỏe, cảm ơn em. Còn em?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我也很好。老师再见！",
+   "pinyin": "Wǒ yě hěn hǎo. Lǎoshī zàijiàn!",
+   "vi": "Em cũng khỏe. Em chào cô ạ!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "再见！",
+   "pinyin": "Zàijiàn!",
+   "vi": "Tạm biệt!"
+  }
+ ],
+ "lecture": [
+  "你好 dùng với bạn bè, người ngang hàng; 您好 dùng với thầy cô, người lớn tuổi, khách hàng.",
+  "Chào theo buổi: 早上好 (sáng), 下午好 (chiều), 晚上好 (tối).",
+  "Khi luyện nói: 你 nǐ và 好 hǎo đều thanh 3, nên 你 đọc lên thành thanh 2: ní hǎo."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chào lịch sự",
+   "formula": "người + 您好",
+   "examples": [
+    {
+     "hanzi": "王老师，您好！",
+     "pinyin": "Wáng lǎoshī, nín hǎo!",
+     "vi": "Em chào thầy Vương ạ!"
+    }
+   ]
+  },
+  {
+   "title": "Chào theo buổi",
+   "formula": "早上 / 下午 / 晚上 + 好",
+   "examples": [
+    {
+     "hanzi": "晚上好！",
+     "pinyin": "Wǎnshang hǎo!",
+     "vi": "Chào buổi tối!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không dùng 您们; chào nhiều người lớn dùng 大家好 hoặc 你们好."
+ ],
+ "vocab": [
+  {
+   "hanzi": "你好",
+   "pinyin": "nǐ hǎo",
+   "hanViet": "nhĩ hảo",
+   "pos": "Cụm từ",
+   "vi": "xin chào",
+   "example": {
+    "hanzi": "你好，我是小兰。",
+    "pinyin": "Nǐ hǎo, wǒ shì Xiǎo Lán.",
+    "vi": "Xin chào, tôi là Tiểu Lan."
+   }
+  },
+  {
+   "hanzi": "您",
+   "pinyin": "nín",
+   "hanViet": "nâm",
+   "pos": "Đại từ",
+   "vi": "ông, bà, thầy, cô (kính trọng)",
+   "example": {
+    "hanzi": "您好！",
+    "pinyin": "Nín hǎo!",
+    "vi": "Xin chào (kính trọng)!"
+   }
+  },
+  {
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "hanViet": "lão sư",
+   "pos": "Danh từ",
+   "vi": "giáo viên",
+   "example": {
+    "hanzi": "李老师很好。",
+    "pinyin": "Lǐ lǎoshī hěn hǎo.",
+    "vi": "Cô Lý rất tốt."
+   }
+  },
+  {
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "hanViet": "tảo thượng",
+   "pos": "Danh từ",
+   "vi": "buổi sáng",
+   "example": {
+    "hanzi": "早上好！",
+    "pinyin": "Zǎoshang hǎo!",
+    "vi": "Chào buổi sáng!"
+   }
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "hanViet": "thân thể",
+   "pos": "Danh từ",
+   "vi": "sức khỏe, cơ thể",
+   "example": {
+    "hanzi": "你身体好吗？",
+    "pinyin": "Nǐ shēntǐ hǎo ma?",
+    "vi": "Bạn có khỏe không?"
+   }
+  },
+  {
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "hanViet": "tạ tạ",
+   "pos": "Động từ",
+   "vi": "cảm ơn",
+   "example": {
+    "hanzi": "谢谢你！",
+    "pinyin": "Xièxie nǐ!",
+    "vi": "Cảm ơn bạn!"
+   }
+  },
+  {
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "hanViet": "tái kiến",
+   "pos": "Cụm từ",
+   "vi": "tạm biệt",
+   "example": {
+    "hanzi": "明天再见！",
+    "pinyin": "Míngtiān zàijiàn!",
+    "vi": "Mai gặp lại!"
+   }
+  },
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "hanViet": "dã",
+   "pos": "Phó từ",
+   "vi": "cũng",
+   "example": {
+    "hanzi": "我也很好。",
+    "pinyin": "Wǒ yě hěn hǎo.",
+    "vi": "Tôi cũng khỏe."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan chào ai?",
+   "audio": "李老师，您好！",
+   "options": [
+    "Bạn học",
+    "Cô Lý",
+    "Mẹ"
+   ],
+   "answer": 1,
+   "explain": "李老师 = cô Lý; dùng 您 để tỏ lễ phép."
+  },
+  {
+   "type": "choice",
+   "prompt": "也 nghĩa là gì?",
+   "options": [
+    "giáo viên",
+    "buổi sáng",
+    "ông",
+    "cũng"
+   ],
+   "answer": 3,
+   "explain": "也 (yě): cũng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn gặp thầy hiệu trưởng buổi sáng. Bạn nói gì?",
+   "options": [
+    "你好！",
+    "您好！",
+    "你们好！"
+   ],
+   "answer": 1,
+   "explain": "Với người lớn tuổi, cấp trên dùng 您好."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: 8 giờ tối gặp hàng xóm. Câu nào hợp nhất?",
+   "options": [
+    "早上好！",
+    "下午好！",
+    "晚上好！"
+   ],
+   "answer": 2,
+   "explain": "Buổi tối chào 晚上好."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "谢谢",
+     "cảm ơn"
+    ],
+    [
+     "早上",
+     "buổi sáng"
+    ],
+    [
+     "也",
+     "cũng"
+    ],
+    [
+     "身体",
+     "sức khỏe"
+    ]
+   ],
+   "explain": "谢谢 cảm ơn · 早上 buổi sáng · 也 cũng · 身体 sức khỏe."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "您",
+    "身体",
+    "好",
+    "吗"
+   ],
+   "vi": "Ông có khỏe không ạ?",
+   "explain": "您 + 身体 + 好吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "早上",
+   "answer": "zǎoshang",
+   "vi": "buổi sáng",
+   "explain": "早上 đọc là zǎoshang."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，小兰！早上好！",
+   "pinyin": "Nǐ hǎo, Xiǎo Lán! Zǎoshang hǎo!",
+   "vi": "Chào Tiểu Lan! Chào buổi sáng!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师，您身体好吗？",
+   "pinyin": "Lǎoshī, nín shēntǐ hǎo ma?",
+   "vi": "Cô có khỏe không ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我也很好。老师再见！",
+   "pinyin": "Wǒ yě hěn hǎo. Lǎoshī zàijiàn!",
+   "vi": "Em cũng khỏe. Em chào cô ạ!"
+  }
+ ]
+}

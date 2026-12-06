@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-42",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 42,
+ "title": "Nhà cách trường bao xa",
+ "desc": "Dùng 离 để nói khoảng cách không gian và thời gian; phân biệt với 从.",
+ "grammar": "离",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，你家离学校远吗？",
+   "pinyin": "Wáng Míng, nǐ jiā lí xuéxiào yuǎn ma?",
+   "vi": "Vương Minh, nhà bạn cách trường có xa không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不远，离学校只有两公里。",
+   "pinyin": "Bù yuǎn, lí xuéxiào zhǐ yǒu liǎng gōnglǐ.",
+   "vi": "Không xa, cách trường chỉ hai cây số."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我住的地方离学校很远，每天要坐一个小时的车。",
+   "pinyin": "Wǒ zhù de dìfang lí xuéxiào hěn yuǎn, měi tiān yào zuò yí ge xiǎoshí de chē.",
+   "vi": "Chỗ mình ở cách trường rất xa, ngày nào cũng phải ngồi xe một tiếng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "太累了！我们学校附近有房子，离地铁站也近。",
+   "pinyin": "Tài lèi le! Wǒmen xuéxiào fùjìn yǒu fángzi, lí dìtiězhàn yě jìn.",
+   "vi": "Mệt quá! Gần trường mình có nhà cho thuê, cũng gần ga tàu điện."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "真的吗？离考试还有几天？我想考完再搬。",
+   "pinyin": "Zhēn de ma? Lí kǎoshì hái yǒu jǐ tiān? Wǒ xiǎng kǎo wán zài bān.",
+   "vi": "Thật à? Còn mấy ngày nữa thì thi? Mình muốn thi xong rồi mới chuyển."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "离考试还有十天。",
+   "pinyin": "Lí kǎoshì hái yǒu shí tiān.",
+   "vi": "Còn mười ngày nữa là thi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好，考完我们一起去看房子。",
+   "pinyin": "Hǎo, kǎo wán wǒmen yìqǐ qù kàn fángzi.",
+   "vi": "Được, thi xong mình cùng đi xem nhà."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没问题！",
+   "pinyin": "Méi wèntí!",
+   "vi": "Không thành vấn đề!"
+  }
+ ],
+ "lecture": [
+  "A 离 B + 远 / 近 / khoảng cách = A cách B: 我家离学校很近.",
+  "离 + mốc thời gian + 还有 + thời gian = còn … nữa là đến: 离考试还有十天.",
+  "离 nói khoảng cách giữa hai điểm; 从 nói điểm xuất phát.",
+  "Lỗi thường gặp: 我家从学校很近 ✗ → 我家离学校很近 ✓."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khoảng cách không gian",
+   "formula": "A + 离 + B + 远 / 近 / khoảng cách",
+   "examples": [
+    {
+     "hanzi": "我家离公司很近。",
+     "pinyin": "Wǒ jiā lí gōngsī hěn jìn.",
+     "vi": "Nhà tôi cách công ty rất gần."
+    },
+    {
+     "hanzi": "这儿离机场二十公里。",
+     "pinyin": "Zhèr lí jīchǎng èrshí gōnglǐ.",
+     "vi": "Chỗ này cách sân bay 20 km."
+    }
+   ]
+  },
+  {
+   "title": "Khoảng cách thời gian",
+   "formula": "离 + mốc thời gian + 还有 + thời gian",
+   "examples": [
+    {
+     "hanzi": "离春节还有一个月。",
+     "pinyin": "Lí Chūnjié hái yǒu yí ge yuè.",
+     "vi": "Còn một tháng nữa là đến Tết."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "考完再搬 = thi xong rồi mới chuyển (再 = rồi mới)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "离",
+   "pinyin": "lí",
+   "hanViet": "ly",
+   "pos": "Giới từ",
+   "vi": "cách",
+   "example": {
+    "hanzi": "学校离这儿很远。",
+    "pinyin": "Xuéxiào lí zhèr hěn yuǎn.",
+    "vi": "Trường cách đây rất xa."
+   }
+  },
+  {
+   "hanzi": "公里",
+   "pinyin": "gōnglǐ",
+   "hanViet": "công lý",
+   "pos": "Lượng từ",
+   "vi": "ki-lô-mét",
+   "example": {
+    "hanzi": "五公里",
+    "pinyin": "wǔ gōnglǐ",
+    "vi": "năm cây số"
+   }
+  },
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "hanViet": "địa phương",
+   "pos": "Danh từ",
+   "vi": "nơi, chỗ",
+   "example": {
+    "hanzi": "这个地方很漂亮。",
+    "pinyin": "Zhège dìfang hěn piàoliang.",
+    "vi": "Nơi này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "只有",
+   "pinyin": "zhǐ yǒu",
+   "hanViet": "chỉ hữu",
+   "pos": "Cụm từ",
+   "vi": "chỉ có",
+   "example": {
+    "hanzi": "我只有一个妹妹。",
+    "pinyin": "Wǒ zhǐ yǒu yí ge mèimei.",
+    "vi": "Tôi chỉ có một em gái."
+   }
+  },
+  {
+   "hanzi": "车",
+   "pinyin": "chē",
+   "hanViet": "xa",
+   "pos": "Danh từ",
+   "vi": "xe",
+   "example": {
+    "hanzi": "坐车去",
+    "pinyin": "zuò chē qù",
+    "vi": "đi bằng xe"
+   }
+  },
+  {
+   "hanzi": "搬",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Động từ",
+   "vi": "chuyển (nhà)",
+   "example": {
+    "hanzi": "我下个月搬家。",
+    "pinyin": "Wǒ xià ge yuè bān jiā.",
+    "vi": "Tháng sau tôi chuyển nhà."
+   }
+  },
+  {
+   "hanzi": "还有",
+   "pinyin": "hái yǒu",
+   "hanViet": "hoàn hữu",
+   "pos": "Cụm từ",
+   "vi": "vẫn còn",
+   "example": {
+    "hanzi": "还有五分钟。",
+    "pinyin": "Hái yǒu wǔ fēnzhōng.",
+    "vi": "Còn năm phút nữa."
+   }
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "hanViet": "cơ trường",
+   "pos": "Danh từ",
+   "vi": "sân bay",
+   "example": {
+    "hanzi": "去机场要多长时间？",
+    "pinyin": "Qù jīchǎng yào duō cháng shíjiān?",
+    "vi": "Ra sân bay mất bao lâu?"
+   }
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "hanViet": "cận",
+   "pos": "Tính từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "超市很近。",
+    "pinyin": "Chāoshì hěn jìn.",
+    "vi": "Siêu thị rất gần."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Còn bao nhiêu ngày nữa thì thi?",
+   "audio": "离考试还有十天。",
+   "options": [
+    "Mười ngày",
+    "Hai ngày",
+    "Một tháng"
+   ],
+   "answer": 0,
+   "explain": "还有十天 = còn mười ngày."
+  },
+  {
+   "type": "choice",
+   "prompt": "车 nghĩa là gì?",
+   "options": [
+    "gần",
+    "sân bay",
+    "vẫn còn",
+    "xe"
+   ],
+   "answer": 3,
+   "explain": "车 (chē): xe."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我家",
+   "after": "公司很近。",
+   "options": [
+    "离",
+    "从",
+    "到"
+   ],
+   "answer": 0,
+   "vi": "Nhà tôi cách công ty rất gần.",
+   "explain": "A 离 B + 近."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "离",
+    "春节",
+    "还有",
+    "一个月"
+   ],
+   "vi": "Còn một tháng nữa là đến Tết.",
+   "explain": "离 + mốc thời gian + 还有 + thời gian."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "还有",
+     "vẫn còn"
+    ],
+    [
+     "近",
+     "gần"
+    ],
+    [
+     "离",
+     "cách"
+    ],
+    [
+     "车",
+     "xe"
+    ]
+   ],
+   "explain": "还有 vẫn còn · 近 gần · 离 cách · 车 xe."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我家离学校很近。",
+    "我家从学校很近。",
+    "我家到学校离很近。"
+   ],
+   "answer": 0,
+   "explain": "Khoảng cách dùng 离."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "机场",
+   "answer": "jīchǎng",
+   "vi": "sân bay",
+   "explain": "机场 đọc là jīchǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我住的地方离学校很远，每天要坐一个小时的车。",
+   "pinyin": "Wǒ zhù de dìfang lí xuéxiào hěn yuǎn, měi tiān yào zuò yí ge xiǎoshí de chē.",
+   "vi": "Chỗ mình ở cách trường rất xa, ngày nào cũng phải ngồi xe một tiếng."
+  }
+ ]
+}

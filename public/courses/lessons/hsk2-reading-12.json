@@ -1,0 +1,308 @@
+{
+ "id": "hsk2-reading-12",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 12,
+ "title": "Đi chợ cuối tuần",
+ "desc": "Đọc đoạn kể đi chợ: giá cả, mặc cả, mua gì và tổng tiền.",
+ "grammar": "怎么卖",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "mom": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "星期天早上，我和女儿一起去家附近的菜市场买菜。",
+   "pinyin": "Xīngqītiān zǎoshang, wǒ hé nǚ'ér yìqǐ qù jiā fùjìn de càishìchǎng mǎi cài.",
+   "vi": "Sáng chủ nhật, tôi và con gái cùng đi chợ gần nhà mua đồ ăn."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "市场里人很多，东西又新鲜又便宜。",
+   "pinyin": "Shìchǎng li rén hěn duō, dōngxi yòu xīnxiān yòu piányi.",
+   "vi": "Trong chợ rất đông, đồ vừa tươi vừa rẻ."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "我们先买了两斤西红柿，四块钱一斤，一共八块。",
+   "pinyin": "Wǒmen xiān mǎi le liǎng jīn xīhóngshì, sì kuài qián yì jīn, yígòng bā kuài.",
+   "vi": "Chúng tôi mua hai cân cà chua trước, bốn tệ một cân, tổng tám tệ."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "然后去买鱼。老板说一条鱼三十五块，我说太贵了。",
+   "pinyin": "Ránhòu qù mǎi yú. Lǎobǎn shuō yì tiáo yú sānshíwǔ kuài, wǒ shuō tài guì le.",
+   "vi": "Sau đó đi mua cá. Chủ quầy nói một con cá 35 tệ, tôi nói đắt quá."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "最后老板三十块卖给了我，还送了一点儿葱。",
+   "pinyin": "Zuìhòu lǎobǎn sānshí kuài mài gěi le wǒ, hái sòng le yìdiǎnr cōng.",
+   "vi": "Cuối cùng chủ quầy bán cho tôi 30 tệ, còn tặng thêm ít hành."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "女儿想吃水果，我们又买了一个西瓜，十二块。",
+   "pinyin": "Nǚ'ér xiǎng chī shuǐguǒ, wǒmen yòu mǎi le yí ge xīguā, shí'èr kuài.",
+   "vi": "Con gái muốn ăn hoa quả, chúng tôi lại mua một quả dưa hấu, 12 tệ."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "今天一共花了五十块钱，比在超市便宜多了。",
+   "pinyin": "Jīntiān yígòng huā le wǔshí kuài qián, bǐ zài chāoshì piányi duō le.",
+   "vi": "Hôm nay tổng cộng tiêu năm mươi tệ, rẻ hơn ở siêu thị nhiều."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "中午我做了西红柿鱼汤，女儿说特别好喝。",
+   "pinyin": "Zhōngwǔ wǒ zuò le xīhóngshì yú tāng, nǚ'ér shuō tèbié hǎohē.",
+   "vi": "Buổi trưa tôi nấu canh cá cà chua, con gái nói ngon cực."
+  }
+ ],
+ "lecture": [
+  "Bài kể có nhiều con số: đọc kỹ giá đơn vị và số lượng để tính tổng.",
+  "Diễn biến mặc cả: 老板说…… → 我说太贵了 → 最后…….",
+  "又 + V + 了: lại làm thêm việc khác.",
+  "So sánh: 比……便宜多了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tính tiền",
+   "formula": "số lượng + 斤，giá + 一斤，一共 + tổng",
+   "examples": [
+    {
+     "hanzi": "三斤苹果，五块一斤，一共十五块。",
+     "pinyin": "Sān jīn píngguǒ, wǔ kuài yì jīn, yígòng shíwǔ kuài.",
+     "vi": "Ba cân táo, năm tệ một cân, tổng mười lăm tệ."
+    },
+    {
+     "hanzi": "两个西瓜一共二十块。",
+     "pinyin": "Liǎng ge xīguā yígòng èrshí kuài.",
+     "vi": "Hai quả dưa hấu tổng cộng hai mươi tệ."
+    }
+   ]
+  },
+  {
+   "title": "Bán cho / tặng",
+   "formula": "giá + 卖给 + người · 送 + người + vật",
+   "examples": [
+    {
+     "hanzi": "他二十块卖给了我。",
+     "pinyin": "Tā èrshí kuài mài gěi le wǒ.",
+     "vi": "Anh ấy bán cho tôi hai mươi tệ."
+    },
+    {
+     "hanzi": "老板送了我一个苹果。",
+     "pinyin": "Lǎobǎn sòng le wǒ yí ge píngguǒ.",
+     "vi": "Chủ quầy tặng tôi một quả táo."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "菜市场 là chợ truyền thống bán rau, thịt, cá; giá thường rẻ hơn siêu thị và có thể mặc cả."
+ ],
+ "vocab": [
+  {
+   "hanzi": "菜市场",
+   "pinyin": "càishìchǎng",
+   "hanViet": "thái thị trường",
+   "pos": "Danh từ",
+   "vi": "chợ (thực phẩm)",
+   "example": {
+    "hanzi": "去菜市场",
+    "pinyin": "qù càishìchǎng",
+    "vi": "đi chợ"
+   }
+  },
+  {
+   "hanzi": "买菜",
+   "pinyin": "mǎi cài",
+   "hanViet": "mãi thái",
+   "pos": "Động từ",
+   "vi": "mua đồ ăn",
+   "example": {
+    "hanzi": "妈妈去买菜了。",
+    "pinyin": "Māma qù mǎi cài le.",
+    "vi": "Mẹ đi mua đồ ăn rồi."
+   }
+  },
+  {
+   "hanzi": "新鲜",
+   "pinyin": "xīnxiān",
+   "hanViet": "tân tiên",
+   "pos": "Tính từ",
+   "vi": "tươi",
+   "example": {
+    "hanzi": "新鲜的鱼",
+    "pinyin": "xīnxiān de yú",
+    "vi": "cá tươi"
+   }
+  },
+  {
+   "hanzi": "条",
+   "pinyin": "tiáo",
+   "hanViet": "điều",
+   "pos": "Lượng từ",
+   "vi": "con (cá)",
+   "example": {
+    "hanzi": "一条鱼",
+    "pinyin": "yì tiáo yú",
+    "vi": "một con cá"
+   }
+  },
+  {
+   "hanzi": "葱",
+   "pinyin": "cōng",
+   "hanViet": "thông",
+   "pos": "Danh từ",
+   "vi": "hành lá",
+   "example": {
+    "hanzi": "放点儿葱",
+    "pinyin": "fàng diǎnr cōng",
+    "vi": "cho chút hành"
+   }
+  },
+  {
+   "hanzi": "西瓜",
+   "pinyin": "xīguā",
+   "hanViet": "tây qua",
+   "pos": "Danh từ",
+   "vi": "dưa hấu",
+   "example": {
+    "hanzi": "西瓜很甜。",
+    "pinyin": "Xīguā hěn tián.",
+    "vi": "Dưa hấu rất ngọt."
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Động từ",
+   "vi": "tiêu (tiền)",
+   "example": {
+    "hanzi": "花了很多钱",
+    "pinyin": "huā le hěn duō qián",
+    "vi": "tiêu nhiều tiền"
+   }
+  },
+  {
+   "hanzi": "好喝",
+   "pinyin": "hǎohē",
+   "hanViet": "hảo hát",
+   "pos": "Tính từ",
+   "vi": "ngon (đồ uống, canh)",
+   "example": {
+    "hanzi": "这个汤很好喝。",
+    "pinyin": "Zhège tāng hěn hǎohē.",
+    "vi": "Canh này rất ngon."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuối cùng con cá giá bao nhiêu?",
+   "audio": "最后老板三十块卖给了我，还送了一点儿葱。",
+   "options": [
+    "30 tệ",
+    "35 tệ",
+    "12 tệ"
+   ],
+   "answer": 0,
+   "explain": "三十块卖给了我."
+  },
+  {
+   "type": "choice",
+   "prompt": "买菜 nghĩa là gì?",
+   "options": [
+    "dưa hấu",
+    "tiêu (tiền)",
+    "mua đồ ăn",
+    "hành lá"
+   ],
+   "answer": 2,
+   "explain": "买菜 (mǎi cài): mua đồ ăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hai cân cà chua giá bao nhiêu?",
+   "options": [
+    "8 tệ",
+    "4 tệ",
+    "12 tệ"
+   ],
+   "answer": 0,
+   "explain": "四块钱一斤 × 2 = 8."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài, mua ở chợ so với siêu thị thế nào?",
+   "options": [
+    "Rẻ hơn nhiều",
+    "Đắt hơn",
+    "Giá như nhau"
+   ],
+   "answer": 0,
+   "explain": "比在超市便宜多了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "葱",
+     "hành lá"
+    ],
+    [
+     "菜市场",
+     "chợ (thực phẩm)"
+    ],
+    [
+     "新鲜",
+     "tươi"
+    ],
+    [
+     "条",
+     "con (cá)"
+    ]
+   ],
+   "explain": "葱 hành lá · 菜市场 chợ (thực phẩm) · 新鲜 tươi · 条 con (cá)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "老板",
+    "送了",
+    "我",
+    "一个",
+    "苹果"
+   ],
+   "vi": "Chủ quầy tặng tôi một quả táo.",
+   "explain": "送 + người + vật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "西瓜",
+   "answer": "xīguā",
+   "vi": "dưa hấu",
+   "explain": "西瓜 đọc là xīguā."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "星期天早上，我和女儿一起去家附近的菜市场买菜。",
+   "pinyin": "Xīngqītiān zǎoshang, wǒ hé nǚ'ér yìqǐ qù jiā fùjìn de càishìchǎng mǎi cài.",
+   "vi": "Sáng chủ nhật, tôi và con gái cùng đi chợ gần nhà mua đồ ăn."
+  }
+ ]
+}

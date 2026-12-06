@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-speaking-39",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 39,
+ "title": "Kể về chuyến du lịch",
+ "desc": "Kể về một chuyến đi: đi đâu, với ai, làm gì, ăn gì, ấn tượng nhất là gì.",
+ "grammar": "旅行",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "大卫，听说你国庆节去云南旅游了？",
+   "pinyin": "Dàwèi, tīngshuō nǐ Guóqìng Jié qù Yúnnán lǚyóu le?",
+   "vi": "Đại Vệ, nghe nói dịp Quốc khánh cậu đi du lịch Vân Nam à?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对，我跟两个同学一起去的，一共玩儿了七天。",
+   "pinyin": "Duì, wǒ gēn liǎng ge tóngxué yìqǐ qù de, yígòng wánr le qī tiān.",
+   "vi": "Đúng, mình đi cùng hai bạn cùng lớp, chơi tổng cộng bảy ngày."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "都去了哪些地方？",
+   "pinyin": "Dōu qù le nǎxiē dìfang?",
+   "vi": "Đi những nơi nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "先去了昆明，然后去了大理和丽江。",
+   "pinyin": "Xiān qù le Kūnmíng, ránhòu qù le Dàlǐ hé Lìjiāng.",
+   "vi": "Trước tiên đến Côn Minh, sau đó đến Đại Lý và Lệ Giang."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "你觉得哪儿最好玩儿？",
+   "pinyin": "Nǐ juéde nǎr zuì hǎowánr?",
+   "vi": "Cậu thấy chỗ nào vui nhất?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "丽江的古城最让我难忘，晚上的灯光特别美。",
+   "pinyin": "Lìjiāng de gǔchéng zuì ràng wǒ nánwàng, wǎnshang de dēngguāng tèbié měi.",
+   "vi": "Cổ trấn Lệ Giang khiến mình khó quên nhất, ánh đèn buổi tối rất đẹp."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "吃了什么好吃的？",
+   "pinyin": "Chī le shénme hǎochī de?",
+   "vi": "Ăn món gì ngon?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "过桥米线！又便宜又好吃，我一天吃了两次。",
+   "pinyin": "Guòqiáo mǐxiàn! Yòu piányi yòu hǎochī, wǒ yì tiān chī le liǎng cì.",
+   "vi": "Bún qua cầu! Vừa rẻ vừa ngon, mình một ngày ăn hai lần."
+  }
+ ],
+ "lecture": [
+  "Thông tin chung: 什么时候, 跟谁, 去了哪儿, 玩儿了几天.",
+  "Lộ trình: 先去了……, 然后……, 最后…….",
+  "Ấn tượng: ……最让我难忘 / 我最喜欢…….",
+  "Đồ ăn: 又……又…… (vừa … vừa …)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ấn tượng",
+   "formula": "……最让我 + 难忘/感动/吃惊",
+   "examples": [
+    {
+     "hanzi": "那儿的风景最让我难忘。",
+     "pinyin": "Nàr de fēngjǐng zuì ràng wǒ nánwàng.",
+     "vi": "Phong cảnh ở đó làm tôi khó quên nhất."
+    },
+    {
+     "hanzi": "当地人的热情让我很感动。",
+     "pinyin": "Dāngdì rén de rèqíng ràng wǒ hěn gǎndòng.",
+     "vi": "Sự nhiệt tình của người địa phương làm tôi rất cảm động."
+    }
+   ]
+  },
+  {
+   "title": "Vừa … vừa …",
+   "formula": "又 + Adj1 + 又 + Adj2",
+   "examples": [
+    {
+     "hanzi": "这儿的水果又甜又便宜。",
+     "pinyin": "Zhèr de shuǐguǒ yòu tián yòu piányi.",
+     "vi": "Hoa quả ở đây vừa ngọt vừa rẻ."
+    },
+    {
+     "hanzi": "那天又累又开心。",
+     "pinyin": "Nà tiān yòu lèi yòu kāixīn.",
+     "vi": "Hôm đó vừa mệt vừa vui."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "国庆节 (1/10) có kỳ nghỉ dài bảy ngày, người Trung Quốc rất hay đi du lịch."
+ ],
+ "vocab": [
+  {
+   "hanzi": "国庆节",
+   "pinyin": "Guóqìng Jié",
+   "hanViet": "quốc khánh tiết",
+   "pos": "Danh từ",
+   "vi": "Quốc khánh",
+   "example": {
+    "hanzi": "国庆节放假",
+    "pinyin": "Guóqìng Jié fàng jià",
+    "vi": "nghỉ Quốc khánh"
+   }
+  },
+  {
+   "hanzi": "地方",
+   "pinyin": "dìfang",
+   "hanViet": "địa phương",
+   "pos": "Danh từ",
+   "vi": "nơi",
+   "example": {
+    "hanzi": "好地方",
+    "pinyin": "hǎo dìfang",
+    "vi": "nơi tốt"
+   }
+  },
+  {
+   "hanzi": "好玩儿",
+   "pinyin": "hǎowánr",
+   "hanViet": "hảo ngoạn",
+   "pos": "Tính từ",
+   "vi": "vui, hay",
+   "example": {
+    "hanzi": "很好玩儿",
+    "pinyin": "hěn hǎowánr",
+    "vi": "rất vui"
+   }
+  },
+  {
+   "hanzi": "古城",
+   "pinyin": "gǔchéng",
+   "hanViet": "cổ thành",
+   "pos": "Danh từ",
+   "vi": "thành cổ",
+   "example": {
+    "hanzi": "丽江古城",
+    "pinyin": "Lìjiāng gǔchéng",
+    "vi": "cổ trấn Lệ Giang"
+   }
+  },
+  {
+   "hanzi": "难忘",
+   "pinyin": "nánwàng",
+   "hanViet": "nan vong",
+   "pos": "Tính từ",
+   "vi": "khó quên",
+   "example": {
+    "hanzi": "难忘的旅行",
+    "pinyin": "nánwàng de lǚxíng",
+    "vi": "chuyến đi khó quên"
+   }
+  },
+  {
+   "hanzi": "灯光",
+   "pinyin": "dēngguāng",
+   "hanViet": "đăng quang",
+   "pos": "Danh từ",
+   "vi": "ánh đèn",
+   "example": {
+    "hanzi": "灯光很美",
+    "pinyin": "dēngguāng hěn měi",
+    "vi": "ánh đèn đẹp"
+   }
+  },
+  {
+   "hanzi": "又……又",
+   "pinyin": "yòu……yòu",
+   "hanViet": "hựu…hựu",
+   "pos": "Cụm",
+   "vi": "vừa … vừa",
+   "example": {
+    "hanzi": "又好又快",
+    "pinyin": "yòu hǎo yòu kuài",
+    "vi": "vừa tốt vừa nhanh"
+   }
+  },
+  {
+   "hanzi": "感动",
+   "pinyin": "gǎndòng",
+   "hanViet": "cảm động",
+   "pos": "Động từ",
+   "vi": "cảm động",
+   "example": {
+    "hanzi": "很感动",
+    "pinyin": "hěn gǎndòng",
+    "vi": "rất cảm động"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đi du lịch mấy ngày?",
+   "audio": "对，我跟两个同学一起去的，一共玩儿了七天。",
+   "options": [
+    "Bảy ngày",
+    "Hai ngày",
+    "Ba ngày"
+   ],
+   "answer": 0,
+   "explain": "一共玩儿了七天."
+  },
+  {
+   "type": "choice",
+   "prompt": "又……又 nghĩa là gì?",
+   "options": [
+    "thành cổ",
+    "vui",
+    "vừa … vừa",
+    "ánh đèn"
+   ],
+   "answer": 2,
+   "explain": "又……又 (yòu……yòu): vừa … vừa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói hoa quả ở đó vừa ngọt vừa rẻ. Bạn nói gì?",
+   "options": [
+    "那儿的水果又甜又便宜。",
+    "那儿的水果甜又又便宜。",
+    "水果又那儿甜便宜。"
+   ],
+   "answer": 0,
+   "explain": "又 + Adj + 又 + Adj."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nơi nào khiến Đại Vệ khó quên nhất?",
+   "options": [
+    "Cổ trấn Lệ Giang",
+    "Côn Minh",
+    "Đại Lý"
+   ],
+   "answer": 0,
+   "explain": "丽江的古城最让我难忘."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "古城",
+     "thành cổ"
+    ],
+    [
+     "国庆节",
+     "Quốc khánh"
+    ],
+    [
+     "灯光",
+     "ánh đèn"
+    ],
+    [
+     "地方",
+     "nơi"
+    ]
+   ],
+   "explain": "古城 thành cổ · 国庆节 Quốc khánh · 灯光 ánh đèn · 地方 nơi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "那儿的",
+    "风景",
+    "最",
+    "让",
+    "我",
+    "难忘"
+   ],
+   "vi": "Phong cảnh ở đó làm tôi khó quên nhất.",
+   "explain": "最让我 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "又……又",
+   "answer": "yòu……yòu",
+   "vi": "vừa … vừa",
+   "explain": "又……又 đọc là yòu……yòu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，我跟两个同学一起去的，一共玩儿了七天。",
+   "pinyin": "Duì, wǒ gēn liǎng ge tóngxué yìqǐ qù de, yígòng wánr le qī tiān.",
+   "vi": "Đúng, mình đi cùng hai bạn cùng lớp, chơi tổng cộng bảy ngày."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "丽江的古城最让我难忘，晚上的灯光特别美。",
+   "pinyin": "Lìjiāng de gǔchéng zuì ràng wǒ nánwàng, wǎnshang de dēngguāng tèbié měi.",
+   "vi": "Cổ trấn Lệ Giang khiến mình khó quên nhất, ánh đèn buổi tối rất đẹp."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "过桥米线！又便宜又好吃，我一天吃了两次。",
+   "pinyin": "Guòqiáo mǐxiàn! Yòu piányi yòu hǎochī, wǒ yì tiān chī le liǎng cì.",
+   "vi": "Bún qua cầu! Vừa rẻ vừa ngon, mình một ngày ăn hai lần."
+  }
+ ]
+}

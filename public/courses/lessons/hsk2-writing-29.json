@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-29",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 29,
+ "title": "Viết câu 是……的",
+ "desc": "Viết câu nhấn mạnh thời gian, nơi chốn, cách thức của việc đã xảy ra.",
+ "grammar": "是……的",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你是什么时候来中国的？",
+   "pinyin": "Dàwèi, nǐ shì shénme shíhou lái Zhōngguó de?",
+   "vi": "David, em sang Trung Quốc khi nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我是去年九月来的。",
+   "pinyin": "Wǒ shì qùnián jiǔ yuè lái de.",
+   "vi": "Em sang vào tháng chín năm ngoái."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你是怎么来的？",
+   "pinyin": "Nǐ shì zěnme lái de?",
+   "vi": "Em sang bằng gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我是坐飞机来的，是一个人来的。",
+   "pinyin": "Wǒ shì zuò fēijī lái de, shì yí ge rén lái de.",
+   "vi": "Em đi máy bay, đi một mình."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“是……的”说过去的事，强调时间、地方、方式。",
+   "pinyin": "Hěn hǎo. “Shì... de” shuō guòqù de shì, qiángdiào shíjiān, dìfang, fāngshì.",
+   "vi": "Rất tốt. \"是……的\" nói việc đã qua, nhấn mạnh thời gian, nơi chốn, cách thức."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这本书是在北京买的，是我朋友送的。",
+   "pinyin": "Zhè běn shū shì zài Běijīng mǎi de, shì wǒ péngyou sòng de.",
+   "vi": "Quyển sách này mua ở Bắc Kinh, là bạn em tặng."
+  }
+ ],
+ "lecture": [
+  "是……的 dùng cho việc ĐÃ xảy ra; nhấn mạnh phần nằm giữa 是 và V.",
+  "Nhấn thời gian: 是去年来的 · nơi chốn: 是在北京买的 · cách thức: 是坐飞机来的 · người làm: 是朋友送的.",
+  "Câu khẳng định có thể bỏ 是: 我去年来的.",
+  "Phủ định: 不是……的 (我不是坐飞机来的)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhấn mạnh",
+   "formula": "S + 是 + (thời gian/nơi/cách) + V + 的",
+   "examples": [
+    {
+     "hanzi": "我是坐飞机来的。",
+     "pinyin": "Wǒ shì zuò fēijī lái de.",
+     "vi": "Tôi đi máy bay đến."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định",
+   "formula": "S + 不是 + … + V + 的",
+   "examples": [
+    {
+     "hanzi": "我不是一个人来的。",
+     "pinyin": "Wǒ bú shì yí ge rén lái de.",
+     "vi": "Tôi không đến một mình."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không dùng 了 trong câu 是……的: không viết 我是去年来了的."
+ ],
+ "vocab": [
+  {
+   "hanzi": "什么时候",
+   "pinyin": "shénme shíhou",
+   "hanViet": "thập ma thì hậu",
+   "pos": "Đại từ",
+   "vi": "khi nào",
+   "example": {
+    "hanzi": "什么时候来",
+    "pinyin": "shénme shíhou lái",
+    "vi": "khi nào đến"
+   }
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "hanViet": "khứ niên",
+   "pos": "Danh từ",
+   "vi": "năm ngoái",
+   "example": {
+    "hanzi": "去年九月",
+    "pinyin": "qùnián jiǔ yuè",
+    "vi": "tháng 9 năm ngoái"
+   }
+  },
+  {
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "hanViet": "phi cơ",
+   "pos": "Danh từ",
+   "vi": "máy bay",
+   "example": {
+    "hanzi": "坐飞机",
+    "pinyin": "zuò fēijī",
+    "vi": "đi máy bay"
+   }
+  },
+  {
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "hanViet": "chẩm ma",
+   "pos": "Đại từ",
+   "vi": "thế nào, bằng cách nào",
+   "example": {
+    "hanzi": "怎么去",
+    "pinyin": "zěnme qù",
+    "vi": "đi bằng gì"
+   }
+  },
+  {
+   "hanzi": "过去",
+   "pinyin": "guòqù",
+   "hanViet": "quá khứ",
+   "pos": "Danh từ",
+   "vi": "quá khứ",
+   "example": {
+    "hanzi": "过去的事",
+    "pinyin": "guòqù de shì",
+    "vi": "việc đã qua"
+   }
+  },
+  {
+   "hanzi": "强调",
+   "pinyin": "qiángdiào",
+   "hanViet": "cường điệu",
+   "pos": "Động từ",
+   "vi": "nhấn mạnh",
+   "example": {
+    "hanzi": "强调时间",
+    "pinyin": "qiángdiào shíjiān",
+    "vi": "nhấn mạnh thời gian"
+   }
+  },
+  {
+   "hanzi": "方式",
+   "pinyin": "fāngshì",
+   "hanViet": "phương thức",
+   "pos": "Danh từ",
+   "vi": "cách thức",
+   "example": {
+    "hanzi": "学习方式",
+    "pinyin": "xuéxí fāngshì",
+    "vi": "cách học"
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "tặng",
+   "example": {
+    "hanzi": "朋友送的",
+    "pinyin": "péngyou sòng de",
+    "vi": "bạn tặng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "过去 nghĩa là gì?",
+   "options": [
+    "cách thức",
+    "quá khứ",
+    "khi nào",
+    "máy bay"
+   ],
+   "answer": 1,
+   "explain": "过去 (guòqù): quá khứ."
+  },
+  {
+   "type": "choice",
+   "prompt": "是……的 dùng cho việc nào?",
+   "options": [
+    "Đã xảy ra",
+    "Sắp xảy ra",
+    "Đang xảy ra"
+   ],
+   "answer": 0,
+   "explain": "是……的 nói việc đã qua."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我是坐飞机来的。",
+    "我是坐飞机来了。",
+    "我是坐飞机来了的。"
+   ],
+   "answer": 0,
+   "explain": "Không dùng 了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "方式",
+     "cách thức"
+    ],
+    [
+     "去年",
+     "năm ngoái"
+    ],
+    [
+     "送",
+     "tặng"
+    ],
+    [
+     "什么时候",
+     "khi nào"
+    ]
+   ],
+   "explain": "方式 cách thức · 去年 năm ngoái · 送 tặng · 什么时候 khi nào."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"这本书是在北京买的\" nhấn mạnh gì?",
+   "options": [
+    "Nơi chốn",
+    "Thời gian",
+    "Người làm"
+   ],
+   "answer": 0,
+   "explain": "是在北京 = nơi chốn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我是去年来",
+   "after": "。",
+   "options": [
+    "的",
+    "了",
+    "过"
+   ],
+   "answer": 0,
+   "vi": "Tôi sang vào năm ngoái.",
+   "explain": "是……的."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这本书",
+    "是",
+    "朋友",
+    "送",
+    "的"
+   ],
+   "vi": "Quyển sách này là bạn tặng.",
+   "explain": "是 + người + V + 的."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "飞机",
+   "answer": "fēijī",
+   "vi": "máy bay",
+   "explain": "飞机 đọc là fēijī."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "去年",
+   "answer": "qùnián",
+   "vi": "năm ngoái",
+   "explain": "去年 đọc là qùnián."
+  }
+ ]
+}

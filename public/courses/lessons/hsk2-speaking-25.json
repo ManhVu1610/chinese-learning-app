@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-25",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 25,
+ "title": "Nói về gia đình",
+ "desc": "Giới thiệu các thành viên gia đình, nghề nghiệp, tuổi và nơi sống.",
+ "grammar": "我家有……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，你家有几口人？",
+   "pinyin": "Dàwèi, nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "Đại Vệ, nhà bạn có mấy người?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+   "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+   "vi": "Nhà mình có năm người: bố, mẹ, anh trai, em gái và mình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你爸爸妈妈做什么工作？",
+   "pinyin": "Nǐ bàba māma zuò shénme gōngzuò?",
+   "vi": "Bố mẹ bạn làm nghề gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我爸爸是医生，妈妈在银行工作。",
+   "pinyin": "Wǒ bàba shì yīshēng, māma zài yínháng gōngzuò.",
+   "vi": "Bố mình là bác sĩ, mẹ làm ở ngân hàng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你哥哥呢？",
+   "pinyin": "Nǐ gēge ne?",
+   "vi": "Còn anh bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "哥哥比我大三岁，已经结婚了，有一个儿子。",
+   "pinyin": "Gēge bǐ wǒ dà sān suì, yǐjīng jiéhūn le, yǒu yí ge érzi.",
+   "vi": "Anh mình hơn mình ba tuổi, đã kết hôn, có một con trai."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你妹妹还在上学吗？",
+   "pinyin": "Nǐ mèimei hái zài shàngxué ma?",
+   "vi": "Em gái bạn còn đi học không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对，她上高中。我们家人都住在伦敦，只有我一个人在中国。",
+   "pinyin": "Duì, tā shàng gāozhōng. Wǒmen jiārén dōu zhù zài Lúndūn, zhǐ yǒu wǒ yí ge rén zài Zhōngguó.",
+   "vi": "Ừ, em ấy học cấp ba. Cả nhà mình sống ở London, chỉ có mình mình ở Trung Quốc."
+  }
+ ],
+ "lecture": [
+  "Hỏi số người: 你家有几口人？ (口 là lượng từ cho người trong gia đình).",
+  "Liệt kê: ……、……和…….",
+  "Nghề nghiệp: 是 + nghề / 在 + nơi + 工作.",
+  "Tuổi so sánh: A 比 B 大 / 小 + số + 岁."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giới thiệu gia đình",
+   "formula": "我家有 + số + 口人：A、B 和 C",
+   "examples": [
+    {
+     "hanzi": "我家有三口人。",
+     "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+     "vi": "Nhà tôi có ba người."
+    },
+    {
+     "hanzi": "我家有爸爸、妈妈和我。",
+     "pinyin": "Wǒ jiā yǒu bàba, māma hé wǒ.",
+     "vi": "Nhà tôi có bố, mẹ và tôi."
+    }
+   ]
+  },
+  {
+   "title": "Nói nghề, nơi làm",
+   "formula": "người + 是 + nghề · 在 + nơi + 工作",
+   "examples": [
+    {
+     "hanzi": "我妈妈是老师。",
+     "pinyin": "Wǒ māma shì lǎoshī.",
+     "vi": "Mẹ tôi là giáo viên."
+    },
+    {
+     "hanzi": "我姐姐在医院工作。",
+     "pinyin": "Wǒ jiějie zài yīyuàn gōngzuò.",
+     "vi": "Chị tôi làm ở bệnh viện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Luyện nói: giới thiệu gia đình bạn trong 5–6 câu: số người, nghề, tuổi, sở thích."
+ ],
+ "vocab": [
+  {
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "hanViet": "khẩu",
+   "pos": "Lượng từ",
+   "vi": "người (trong nhà)",
+   "example": {
+    "hanzi": "我家有四口人。",
+    "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+    "vi": "Nhà tôi có bốn người."
+   }
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "hanViet": "ca ca",
+   "pos": "Danh từ",
+   "vi": "anh trai",
+   "example": {
+    "hanzi": "我哥哥很高。",
+    "pinyin": "Wǒ gēge hěn gāo.",
+    "vi": "Anh tôi rất cao."
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "hanViet": "muội muội",
+   "pos": "Danh từ",
+   "vi": "em gái",
+   "example": {
+    "hanzi": "我妹妹八岁。",
+    "pinyin": "Wǒ mèimei bā suì.",
+    "vi": "Em gái tôi tám tuổi."
+   }
+  },
+  {
+   "hanzi": "结婚",
+   "pinyin": "jiéhūn",
+   "hanViet": "kết hôn",
+   "pos": "Động từ",
+   "vi": "kết hôn",
+   "example": {
+    "hanzi": "他结婚了。",
+    "pinyin": "Tā jiéhūn le.",
+    "vi": "Anh ấy kết hôn rồi."
+   }
+  },
+  {
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "hanViet": "nhi tử",
+   "pos": "Danh từ",
+   "vi": "con trai",
+   "example": {
+    "hanzi": "她有一个儿子。",
+    "pinyin": "Tā yǒu yí ge érzi.",
+    "vi": "Cô ấy có một con trai."
+   }
+  },
+  {
+   "hanzi": "高中",
+   "pinyin": "gāozhōng",
+   "hanViet": "cao trung",
+   "pos": "Danh từ",
+   "vi": "cấp ba",
+   "example": {
+    "hanzi": "我在上高中。",
+    "pinyin": "Wǒ zài shàng gāozhōng.",
+    "vi": "Tôi đang học cấp ba."
+   }
+  },
+  {
+   "hanzi": "家人",
+   "pinyin": "jiārén",
+   "hanViet": "gia nhân",
+   "pos": "Danh từ",
+   "vi": "người nhà",
+   "example": {
+    "hanzi": "我很想家人。",
+    "pinyin": "Wǒ hěn xiǎng jiārén.",
+    "vi": "Tôi rất nhớ người nhà."
+   }
+  },
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "hanViet": "trú",
+   "pos": "Động từ",
+   "vi": "sống, ở",
+   "example": {
+    "hanzi": "你住在哪儿？",
+    "pinyin": "Nǐ zhù zài nǎr?",
+    "vi": "Bạn sống ở đâu?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bố của Đại Vệ làm nghề gì?",
+   "audio": "我爸爸是医生，妈妈在银行工作。",
+   "options": [
+    "Bác sĩ",
+    "Giáo viên",
+    "Nhân viên ngân hàng"
+   ],
+   "answer": 0,
+   "explain": "爸爸是医生 = bố là bác sĩ."
+  },
+  {
+   "type": "choice",
+   "prompt": "妹妹 nghĩa là gì?",
+   "options": [
+    "cấp ba",
+    "kết hôn",
+    "em gái",
+    "anh trai"
+   ],
+   "answer": 2,
+   "explain": "妹妹 (mèimei): em gái."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi nhà bạn mình có mấy người. Câu nào đúng?",
+   "options": [
+    "你家有几口人？",
+    "你家有几个口人？",
+    "你家几人有？"
+   ],
+   "answer": 0,
+   "explain": "几口人."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chị bạn làm ở bệnh viện. Bạn nói thế nào?",
+   "options": [
+    "我姐姐在医院工作。",
+    "我姐姐工作在医院。",
+    "我姐姐是医院。"
+   ],
+   "answer": 0,
+   "explain": "在 + nơi + 工作."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "结婚",
+     "kết hôn"
+    ],
+    [
+     "口",
+     "người (trong nhà)"
+    ],
+    [
+     "家人",
+     "người nhà"
+    ],
+    [
+     "住",
+     "sống"
+    ]
+   ],
+   "explain": "结婚 kết hôn · 口 người (trong nhà) · 家人 người nhà · 住 sống."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "哥哥",
+    "比",
+    "我",
+    "大",
+    "三岁"
+   ],
+   "vi": "Anh tôi hơn tôi ba tuổi.",
+   "explain": "A 比 B 大 + số tuổi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "儿子",
+   "answer": "érzi",
+   "vi": "con trai",
+   "explain": "儿子 đọc là érzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+   "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.",
+   "vi": "Nhà mình có năm người: bố, mẹ, anh trai, em gái và mình."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哥哥比我大三岁，已经结婚了，有一个儿子。",
+   "pinyin": "Gēge bǐ wǒ dà sān suì, yǐjīng jiéhūn le, yǒu yí ge érzi.",
+   "vi": "Anh mình hơn mình ba tuổi, đã kết hôn, có một con trai."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，她上高中。我们家人都住在伦敦，只有我一个人在中国。",
+   "pinyin": "Duì, tā shàng gāozhōng. Wǒmen jiārén dōu zhù zài Lúndūn, zhǐ yǒu wǒ yí ge rén zài Zhōngguó.",
+   "vi": "Ừ, em ấy học cấp ba. Cả nhà mình sống ở London, chỉ có mình mình ở Trung Quốc."
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "id": "hsk1-grammar-listen-57",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 57,
+ "title": "Được không",
+ "desc": "Hỏi bằng dạng V 不 V (chính phản).",
+ "grammar": "V 不 V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "小兰，你明天忙不忙？",
+   "pinyin": "Xiǎo Lán, nǐ míngtiān máng bu máng?",
+   "vi": "Tiểu Lan, mai bạn có bận không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不忙。有事吗？",
+   "pinyin": "Bù máng. Yǒu shì ma?",
+   "vi": "Không bận. Có việc gì à?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我想去买衣服，你去不去？",
+   "pinyin": "Wǒ xiǎng qù mǎi yīfu, nǐ qù bu qù?",
+   "vi": "Mình muốn đi mua quần áo, bạn có đi không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "去！我们坐不坐地铁？",
+   "pinyin": "Qù! Wǒmen zuò bu zuò dìtiě?",
+   "vi": "Đi! Mình có đi tàu điện ngầm không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "坐地铁吧，很方便。",
+   "pinyin": "Zuò dìtiě ba, hěn fāngbiàn.",
+   "vi": "Đi tàu điện ngầm đi, rất tiện."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你有没有大一点儿的包？我的太小了。",
+   "pinyin": "Nǐ yǒu méiyǒu dà yìdiǎnr de bāo? Wǒ de tài xiǎo le.",
+   "vi": "Bạn có túi to hơn chút không? Túi mình nhỏ quá."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "有，我明天带来。",
+   "pinyin": "Yǒu, wǒ míngtiān dài lai.",
+   "vi": "Có, mai mình mang đến."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太好了，明天十点见！",
+   "pinyin": "Tài hǎo le, míngtiān shí diǎn jiàn!",
+   "vi": "Tuyệt quá, mai gặp lúc mười giờ!"
+  }
+ ],
+ "lecture": [
+  "V 不 V là câu hỏi chính phản: ghép dạng khẳng định và phủ định: 去不去？ = có đi không?",
+  "Dùng được với tính từ: 忙不忙？ 好不好？",
+  "Với 有 dùng 有没有: 你有没有包？",
+  "Câu V 不 V đã là câu hỏi, không thêm 吗."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi chính phản (động từ)",
+   "formula": "S + V + 不 + V (+ O)？",
+   "examples": [
+    {
+     "hanzi": "你去不去？",
+     "pinyin": "Nǐ qù bu qù?",
+     "vi": "Bạn có đi không?"
+    },
+    {
+     "hanzi": "你喝不喝茶？",
+     "pinyin": "Nǐ hē bu hē chá?",
+     "vi": "Bạn có uống trà không?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi chính phản (tính từ)",
+   "formula": "S + Adj + 不 + Adj？",
+   "examples": [
+    {
+     "hanzi": "今天冷不冷？",
+     "pinyin": "Jīntiān lěng bu lěng?",
+     "vi": "Hôm nay có lạnh không?"
+    }
+   ]
+  },
+  {
+   "title": "Với 有",
+   "formula": "S + 有没有 + N？",
+   "examples": [
+    {
+     "hanzi": "你有没有时间？",
+     "pinyin": "Nǐ yǒu méiyǒu shíjiān?",
+     "vi": "Bạn có thời gian không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "不 ở giữa đọc nhẹ (bu), không mang thanh.",
+  "Không nói 你去不去吗？ hay 你很忙不忙？ (bỏ 很 trong câu hỏi chính phản)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "我今天很忙。",
+    "pinyin": "Wǒ jīntiān hěn máng.",
+    "vi": "Hôm nay tôi rất bận."
+   }
+  },
+  {
+   "hanzi": "事",
+   "pinyin": "shì",
+   "hanViet": "sự",
+   "pos": "Danh từ",
+   "vi": "việc",
+   "example": {
+    "hanzi": "我有事。",
+    "pinyin": "Wǒ yǒu shì.",
+    "vi": "Tôi có việc."
+   }
+  },
+  {
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "hanViet": "mãi",
+   "pos": "Động từ",
+   "vi": "mua",
+   "example": {
+    "hanzi": "我想买书。",
+    "pinyin": "Wǒ xiǎng mǎi shū.",
+    "vi": "Tôi muốn mua sách."
+   }
+  },
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "hanViet": "địa thiết",
+   "pos": "Danh từ",
+   "vi": "tàu điện ngầm",
+   "example": {
+    "hanzi": "地铁很快。",
+    "pinyin": "Dìtiě hěn kuài.",
+    "vi": "Tàu điện ngầm rất nhanh."
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "tiện, thuận tiện",
+   "example": {
+    "hanzi": "这儿很方便。",
+    "pinyin": "Zhèr hěn fāngbiàn.",
+    "vi": "Ở đây rất tiện."
+   }
+  },
+  {
+   "hanzi": "有没有",
+   "pinyin": "yǒu méiyǒu",
+   "hanViet": "hữu một hữu",
+   "pos": "Cụm từ",
+   "vi": "có… không",
+   "example": {
+    "hanzi": "你有没有笔？",
+    "pinyin": "Nǐ yǒu méiyǒu bǐ?",
+    "vi": "Bạn có bút không?"
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đái",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "别忘了带手机。",
+    "pinyin": "Bié wàng le dài shǒujī.",
+    "vi": "Đừng quên mang điện thoại."
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "hanViet": "lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh",
+   "example": {
+    "hanzi": "外面很冷。",
+    "pinyin": "Wàimiàn hěn lěng.",
+    "vi": "Bên ngoài rất lạnh."
+   }
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "hanViet": "kiến",
+   "pos": "Động từ",
+   "vi": "gặp",
+   "example": {
+    "hanzi": "明天见！",
+    "pinyin": "Míngtiān jiàn!",
+    "vi": "Mai gặp nhé!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: mai Tiểu Lan có bận không?",
+   "audio": "不忙。有事吗？",
+   "options": [
+    "Bận",
+    "Không bận",
+    "Không biết"
+   ],
+   "answer": 1,
+   "explain": "不忙 = không bận."
+  },
+  {
+   "type": "choice",
+   "prompt": "方便 nghĩa là gì?",
+   "options": [
+    "gặp",
+    "tiện",
+    "việc",
+    "tàu điện ngầm"
+   ],
+   "answer": 1,
+   "explain": "方便 (fāngbiàn): tiện, thuận tiện."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你有",
+   "after": "时间？",
+   "options": [
+    "没有",
+    "不有",
+    "不"
+   ],
+   "answer": 0,
+   "vi": "Bạn có thời gian không?",
+   "explain": "Với 有 dùng 有没有."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "喝",
+    "不",
+    "喝",
+    "茶"
+   ],
+   "vi": "Bạn có uống trà không?",
+   "explain": "V 不 V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "见",
+     "gặp"
+    ],
+    [
+     "事",
+     "việc"
+    ],
+    [
+     "地铁",
+     "tàu điện ngầm"
+    ],
+    [
+     "有没有",
+     "có… không"
+    ]
+   ],
+   "explain": "见 gặp · 事 việc · 地铁 tàu điện ngầm · 有没有 có… không."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "你去不去吗？",
+    "你去不去？",
+    "你很去不去？"
+   ],
+   "answer": 1,
+   "explain": "Câu V 不 V không thêm 吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "方便",
+   "answer": "fāngbiàn",
+   "vi": "tiện",
+   "explain": "方便 đọc là fāngbiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你有没有大一点儿的包？我的太小了。",
+   "pinyin": "Nǐ yǒu méiyǒu dà yìdiǎnr de bāo? Wǒ de tài xiǎo le.",
+   "vi": "Bạn có túi to hơn chút không? Túi mình nhỏ quá."
+  }
+ ]
+}

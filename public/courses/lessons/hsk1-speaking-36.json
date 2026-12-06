@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-36",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 36,
+ "title": "Ở siêu thị",
+ "desc": "Hỏi khu hàng ở đâu, nơi mua món đồ cần.",
+ "grammar": "在哪儿买",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Nhân viên",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "请问，牛奶在哪儿？",
+   "pinyin": "Qǐngwèn, niúnǎi zài nǎr?",
+   "vi": "Xin hỏi, sữa ở đâu?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "在那边，水果后面。",
+   "pinyin": "Zài nàbiān, shuǐguǒ hòumiàn.",
+   "vi": "Ở bên kia, sau quầy hoa quả."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这儿有面包吗？",
+   "pinyin": "Zhèr yǒu miànbāo ma?",
+   "vi": "Ở đây có bánh mì không?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "有，在一楼。",
+   "pinyin": "Yǒu, zài yī lóu.",
+   "vi": "Có, ở tầng một."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我想买一个杯子，在哪儿买？",
+   "pinyin": "Wǒ xiǎng mǎi yí ge bēizi, zài nǎr mǎi?",
+   "vi": "Tôi muốn mua một cái cốc, mua ở đâu?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "二楼。电梯在这边。",
+   "pinyin": "Èr lóu. Diàntī zài zhèbiān.",
+   "vi": "Tầng hai. Thang máy ở bên này."
+  }
+ ],
+ "lecture": [
+  "Hỏi chỗ bán: N + 在哪儿？ / 在哪儿买 + N？",
+  "Hỏi có hàng không: 这儿有 + N + 吗？",
+  "Vị trí: 那边 (bên kia), 这边 (bên này), 一楼 (tầng một)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi chỗ mua",
+   "formula": "在哪儿买 + N？",
+   "examples": [
+    {
+     "hanzi": "在哪儿买水？",
+     "pinyin": "Zài nǎr mǎi shuǐ?",
+     "vi": "Mua nước ở đâu?"
+    }
+   ]
+  },
+  {
+   "title": "Chỉ tầng",
+   "formula": "在 + số + 楼",
+   "examples": [
+    {
+     "hanzi": "在三楼。",
+     "pinyin": "Zài sān lóu.",
+     "vi": "Ở tầng ba."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "在哪儿 đứng trước động từ: 在哪儿买, không nói 买在哪儿."
+ ],
+ "vocab": [
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "hanViet": "ngưu nãi",
+   "pos": "Danh từ",
+   "vi": "sữa",
+   "example": {
+    "hanzi": "我喝牛奶。",
+    "pinyin": "Wǒ hē niúnǎi.",
+    "vi": "Tôi uống sữa."
+   }
+  },
+  {
+   "hanzi": "那边",
+   "pinyin": "nàbiān",
+   "hanViet": "na biên",
+   "pos": "Đại từ",
+   "vi": "bên kia",
+   "example": {
+    "hanzi": "在那边。",
+    "pinyin": "Zài nàbiān.",
+    "vi": "Ở bên kia."
+   }
+  },
+  {
+   "hanzi": "这边",
+   "pinyin": "zhèbiān",
+   "hanViet": "giá biên",
+   "pos": "Đại từ",
+   "vi": "bên này",
+   "example": {
+    "hanzi": "请到这边来。",
+    "pinyin": "Qǐng dào zhèbiān lái.",
+    "vi": "Mời qua bên này."
+   }
+  },
+  {
+   "hanzi": "面包",
+   "pinyin": "miànbāo",
+   "hanViet": "miến bao",
+   "pos": "Danh từ",
+   "vi": "bánh mì",
+   "example": {
+    "hanzi": "我要一个面包。",
+    "pinyin": "Wǒ yào yí ge miànbāo.",
+    "vi": "Tôi lấy một cái bánh mì."
+   }
+  },
+  {
+   "hanzi": "楼",
+   "pinyin": "lóu",
+   "hanViet": "lâu",
+   "pos": "Danh từ",
+   "vi": "tầng",
+   "example": {
+    "hanzi": "二楼",
+    "pinyin": "èr lóu",
+    "vi": "tầng hai"
+   }
+  },
+  {
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "hanViet": "mãi",
+   "pos": "Động từ",
+   "vi": "mua",
+   "example": {
+    "hanzi": "买东西",
+    "pinyin": "mǎi dōngxi",
+    "vi": "mua đồ"
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cốc",
+   "example": {
+    "hanzi": "一个杯子",
+    "pinyin": "yí ge bēizi",
+    "vi": "một cái cốc"
+   }
+  },
+  {
+   "hanzi": "电梯",
+   "pinyin": "diàntī",
+   "hanViet": "điện thê",
+   "pos": "Danh từ",
+   "vi": "thang máy",
+   "example": {
+    "hanzi": "坐电梯",
+    "pinyin": "zuò diàntī",
+    "vi": "đi thang máy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: sữa ở đâu?",
+   "audio": "在那边，水果后面。",
+   "options": [
+    "Trước quầy rau",
+    "Sau quầy hoa quả",
+    "Tầng hai"
+   ],
+   "answer": 1,
+   "explain": "水果后面 = sau quầy hoa quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "那边 nghĩa là gì?",
+   "options": [
+    "tầng",
+    "mua",
+    "bên kia",
+    "cốc"
+   ],
+   "answer": 2,
+   "explain": "那边 (nàbiān): bên kia."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn mua nước mà không biết chỗ. Hỏi gì?",
+   "options": [
+    "在哪儿买水？",
+    "买水在哪儿？",
+    "水买哪儿？"
+   ],
+   "answer": 0,
+   "explain": "在哪儿 + V + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ở tầng ba\" nói thế nào?",
+   "options": [
+    "在三楼。",
+    "在楼三。",
+    "三在楼。"
+   ],
+   "answer": 0,
+   "explain": "在 + số + 楼."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "电梯",
+     "thang máy"
+    ],
+    [
+     "牛奶",
+     "sữa"
+    ],
+    [
+     "那边",
+     "bên kia"
+    ],
+    [
+     "杯子",
+     "cốc"
+    ]
+   ],
+   "explain": "电梯 thang máy · 牛奶 sữa · 那边 bên kia · 杯子 cốc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这儿",
+    "有",
+    "面包",
+    "吗"
+   ],
+   "vi": "Ở đây có bánh mì không?",
+   "explain": "Nơi + 有 + N + 吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "面包",
+   "answer": "miànbāo",
+   "vi": "bánh mì",
+   "explain": "面包 đọc là miànbāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请问，牛奶在哪儿？",
+   "pinyin": "Qǐngwèn, niúnǎi zài nǎr?",
+   "vi": "Xin hỏi, sữa ở đâu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在那边，水果后面。",
+   "pinyin": "Zài nàbiān, shuǐguǒ hòumiàn.",
+   "vi": "Ở bên kia, sau quầy hoa quả."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想买一个杯子，在哪儿买？",
+   "pinyin": "Wǒ xiǎng mǎi yí ge bēizi, zài nǎr mǎi?",
+   "vi": "Tôi muốn mua một cái cốc, mua ở đâu?"
+  }
+ ]
+}

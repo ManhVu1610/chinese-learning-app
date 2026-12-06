@@ -1,0 +1,308 @@
+{
+ "id": "hsk2-reading-02",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 2,
+ "title": "Nhật ký một ngày",
+ "desc": "Đọc trang nhật ký kể lại một ngày theo trình tự thời gian.",
+ "grammar": "先……然后……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "十月八日，星期三，晴。",
+   "pinyin": "Shí yuè bā rì, xīngqīsān, qíng.",
+   "vi": "Ngày 8 tháng 10, thứ tư, trời nắng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "今天我六点就起床了，先去公园跑了半个小时步。",
+   "pinyin": "Jīntiān wǒ liù diǎn jiù qǐchuáng le, xiān qù gōngyuán pǎo le bàn ge xiǎoshí bù.",
+   "vi": "Hôm nay sáu giờ tôi đã dậy, đầu tiên ra công viên chạy bộ nửa tiếng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "然后回家洗澡、吃早饭，七点半坐地铁去公司。",
+   "pinyin": "Ránhòu huí jiā xǐzǎo, chī zǎofàn, qī diǎn bàn zuò dìtiě qù gōngsī.",
+   "vi": "Sau đó về nhà tắm, ăn sáng, bảy rưỡi đi tàu điện ngầm đến công ty."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "上午开了两个会，忙得没时间喝水。",
+   "pinyin": "Shàngwǔ kāi le liǎng ge huì, máng de méi shíjiān hē shuǐ.",
+   "vi": "Buổi sáng họp hai cuộc, bận đến mức không có thời gian uống nước."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "中午和同事在公司旁边的饭馆儿吃了饺子。",
+   "pinyin": "Zhōngwǔ hé tóngshì zài gōngsī pángbiān de fànguǎnr chī le jiǎozi.",
+   "vi": "Buổi trưa ăn sủi cảo với đồng nghiệp ở quán cạnh công ty."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "下午我写完了一个报告，六点就下班了。",
+   "pinyin": "Xiàwǔ wǒ xiě wán le yí ge bàogào, liù diǎn jiù xiàbān le.",
+   "vi": "Buổi chiều tôi viết xong một bản báo cáo, sáu giờ đã tan làm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "晚上给妈妈打了电话，她说下个月要来看我。",
+   "pinyin": "Wǎnshang gěi māma dǎ le diànhuà, tā shuō xià ge yuè yào lái kàn wǒ.",
+   "vi": "Buổi tối gọi điện cho mẹ, mẹ nói tháng sau sẽ đến thăm tôi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "今天虽然很累，但是很开心。",
+   "pinyin": "Jīntiān suīrán hěn lèi, dànshì hěn kāixīn.",
+   "vi": "Hôm nay tuy rất mệt nhưng rất vui."
+  }
+ ],
+ "lecture": [
+  "Nhật ký mở đầu bằng ngày tháng, thứ, thời tiết: 十月八日，星期三，晴.",
+  "Từ chỉ trình tự: 先, 然后, 中午, 下午, 晚上 giúp theo dõi mạch kể.",
+  "就 + V + 了: sớm hơn dự kiến (六点就起床了).",
+  "V + 得 + 没时间……: mức độ đến nỗi (忙得没时间喝水)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình tự trong ngày",
+   "formula": "先 V1，然后 V2 · 上午 / 中午 / 下午 / 晚上 + V",
+   "examples": [
+    {
+     "hanzi": "我先做作业，然后看电视。",
+     "pinyin": "Wǒ xiān zuò zuòyè, ránhòu kàn diànshì.",
+     "vi": "Tôi làm bài tập trước rồi xem ti vi."
+    },
+    {
+     "hanzi": "晚上我给朋友发了邮件。",
+     "pinyin": "Wǎnshang wǒ gěi péngyou fā le yóujiàn.",
+     "vi": "Buổi tối tôi gửi email cho bạn."
+    }
+   ]
+  },
+  {
+   "title": "Sớm (theo người nói)",
+   "formula": "thời gian + 就 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他七点就到了。",
+     "pinyin": "Tā qī diǎn jiù dào le.",
+     "vi": "Bảy giờ anh ấy đã đến rồi."
+    },
+    {
+     "hanzi": "我五点就下班了。",
+     "pinyin": "Wǒ wǔ diǎn jiù xiàbān le.",
+     "vi": "Năm giờ tôi đã tan làm rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo đọc nhật ký: đánh dấu giờ và hoạt động để trả lời câu hỏi \"khi nào làm gì\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "日记",
+   "pinyin": "rìjì",
+   "hanViet": "nhật ký",
+   "pos": "Danh từ",
+   "vi": "nhật ký",
+   "example": {
+    "hanzi": "我每天写日记。",
+    "pinyin": "Wǒ měi tiān xiě rìjì.",
+    "vi": "Tôi viết nhật ký mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "晴",
+   "pinyin": "qíng",
+   "hanViet": "tình",
+   "pos": "Tính từ",
+   "vi": "nắng, quang",
+   "example": {
+    "hanzi": "今天晴。",
+    "pinyin": "Jīntiān qíng.",
+    "vi": "Hôm nay trời nắng."
+   }
+  },
+  {
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "hanViet": "bào bộ",
+   "pos": "Động từ",
+   "vi": "chạy bộ",
+   "example": {
+    "hanzi": "去公园跑步",
+    "pinyin": "qù gōngyuán pǎobù",
+    "vi": "ra công viên chạy bộ"
+   }
+  },
+  {
+   "hanzi": "会",
+   "pinyin": "huì",
+   "hanViet": "hội",
+   "pos": "Danh từ",
+   "vi": "cuộc họp",
+   "example": {
+    "hanzi": "开会",
+    "pinyin": "kāi huì",
+    "vi": "họp"
+   }
+  },
+  {
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "hanViet": "giảo tử",
+   "pos": "Danh từ",
+   "vi": "sủi cảo",
+   "example": {
+    "hanzi": "吃饺子",
+    "pinyin": "chī jiǎozi",
+    "vi": "ăn sủi cảo"
+   }
+  },
+  {
+   "hanzi": "报告",
+   "pinyin": "bàogào",
+   "hanViet": "báo cáo",
+   "pos": "Danh từ",
+   "vi": "báo cáo",
+   "example": {
+    "hanzi": "写报告",
+    "pinyin": "xiě bàogào",
+    "vi": "viết báo cáo"
+   }
+  },
+  {
+   "hanzi": "下班",
+   "pinyin": "xiàbān",
+   "hanViet": "hạ ban",
+   "pos": "Động từ",
+   "vi": "tan làm",
+   "example": {
+    "hanzi": "六点下班",
+    "pinyin": "liù diǎn xiàbān",
+    "vi": "sáu giờ tan làm"
+   }
+  },
+  {
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "hanViet": "tuy nhiên",
+   "pos": "Liên từ",
+   "vi": "tuy",
+   "example": {
+    "hanzi": "虽然累，但是开心。",
+    "pinyin": "Suīrán lèi, dànshì kāixīn.",
+    "vi": "Tuy mệt nhưng vui."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Buổi trưa Vương Minh ăn gì?",
+   "audio": "中午和同事在公司旁边的饭馆儿吃了饺子。",
+   "options": [
+    "Sủi cảo",
+    "Mì",
+    "Cơm rang"
+   ],
+   "answer": 0,
+   "explain": "吃了饺子 = ăn sủi cảo."
+  },
+  {
+   "type": "choice",
+   "prompt": "跑步 nghĩa là gì?",
+   "options": [
+    "chạy bộ",
+    "tuy",
+    "báo cáo",
+    "tan làm"
+   ],
+   "answer": 0,
+   "explain": "跑步 (pǎobù): chạy bộ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo nhật ký, Vương Minh đến công ty bằng gì?",
+   "options": [
+    "Tàu điện ngầm",
+    "Xe buýt",
+    "Taxi"
+   ],
+   "answer": 0,
+   "explain": "坐地铁去公司."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mẹ của Vương Minh nói gì?",
+   "options": [
+    "Tháng sau đến thăm",
+    "Bị ốm",
+    "Muốn đi du lịch"
+   ],
+   "answer": 0,
+   "explain": "下个月要来看我."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "报告",
+     "báo cáo"
+    ],
+    [
+     "跑步",
+     "chạy bộ"
+    ],
+    [
+     "会",
+     "cuộc họp"
+    ],
+    [
+     "晴",
+     "nắng"
+    ]
+   ],
+   "explain": "报告 báo cáo · 跑步 chạy bộ · 会 cuộc họp · 晴 nắng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "虽然",
+    "很累",
+    "但是",
+    "很开心"
+   ],
+   "vi": "Hôm nay tuy rất mệt nhưng rất vui.",
+   "explain": "虽然……但是……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "日记",
+   "answer": "rìjì",
+   "vi": "nhật ký",
+   "explain": "日记 đọc là rìjì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天我六点就起床了，先去公园跑了半个小时步。",
+   "pinyin": "Jīntiān wǒ liù diǎn jiù qǐchuáng le, xiān qù gōngyuán pǎo le bàn ge xiǎoshí bù.",
+   "vi": "Hôm nay sáu giờ tôi đã dậy, đầu tiên ra công viên chạy bộ nửa tiếng."
+  }
+ ]
+}

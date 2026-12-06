@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-36",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 36,
+ "title": "Viết câu 虽然……但是……",
+ "desc": "Viết câu nhượng bộ với 虽然……但是…… (tuy … nhưng …) và vị trí của 虽然.",
+ "grammar": "虽然……但是",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "你觉得学汉语难不难？用“虽然……但是……”回答。",
+   "pinyin": "Nǐ juéde xué Hànyǔ nán bu nán? Yòng “suīrán… dànshì…” huídá.",
+   "vi": "Em thấy học tiếng Trung có khó không? Dùng \"虽然……但是……\" trả lời."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "虽然汉字很难写，但是我很喜欢学。",
+   "pinyin": "Suīrán Hànzì hěn nán xiě, dànshì wǒ hěn xǐhuan xué.",
+   "vi": "Tuy chữ Hán khó viết, nhưng em rất thích học."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好。“虽然”可以在主语前面，也可以在主语后面：汉字虽然很难……",
+   "pinyin": "Hěn hǎo. “Suīrán” kěyǐ zài zhǔyǔ qiánmiàn, yě kěyǐ zài zhǔyǔ hòumiàn: Hànzì suīrán hěn nán…",
+   "vi": "Rất tốt. \"虽然\" có thể đặt trước hoặc sau chủ ngữ: 汉字虽然很难……."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“但是”可以换成“可是”吗？",
+   "pinyin": "“Dànshì” kěyǐ huàn chéng “kěshì” ma?",
+   "vi": "\"但是\" đổi thành \"可是\" được không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "可以，也可以用“还是、却”：虽然下雨了，他还是去了。要注意，意思的重点在后半句。",
+   "pinyin": "Kěyǐ, yě kěyǐ yòng “háishi, què”: suīrán xià yǔ le, tā háishi qù le. Yào zhùyì, yìsi de zhòngdiǎn zài hòu bàn jù.",
+   "vi": "Được, cũng có thể dùng \"还是, 却\": tuy trời mưa, anh ấy vẫn đi. Chú ý, trọng tâm ý nghĩa ở nửa câu sau."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：虽然这家饭馆有点儿远，但是菜很好吃，所以我们常常来。",
+   "pinyin": "Suīrán zhè jiā fànguǎn yǒudiǎnr yuǎn, dànshì cài hěn hǎochī, suǒyǐ wǒmen chángcháng lái.",
+   "vi": "Em viết một câu: Tuy quán này hơi xa, nhưng đồ ăn rất ngon, nên chúng em hay đến."
+  }
+ ],
+ "lecture": [
+  "虽然 A，但是 hoặc 可是 B: tuy A nhưng B; ý chính ở B.",
+  "虽然 có thể đứng trước hoặc sau chủ ngữ; 但是 đứng đầu vế sau.",
+  "Có thể dùng 还是, 却 ở vế sau: 虽然很累，他还是去了.",
+  "Không dùng 虽然 với 所以 cho cùng một quan hệ (虽然…所以… là sai)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tuy … nhưng",
+   "formula": "虽然 + A，但是 + B",
+   "examples": [
+    {
+     "hanzi": "虽然很累，但是很开心。",
+     "pinyin": "Suīrán hěn lèi, dànshì hěn kāixīn.",
+     "vi": "Tuy mệt nhưng rất vui."
+    }
+   ]
+  },
+  {
+   "title": "Tuy … vẫn",
+   "formula": "虽然 + A，S + 还是 + V",
+   "examples": [
+    {
+     "hanzi": "虽然下雨了，他还是去跑步了。",
+     "pinyin": "Suīrán xià yǔ le, tā háishi qù pǎobù le.",
+     "vi": "Tuy trời mưa, anh ấy vẫn đi chạy bộ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tiếng Việt có thể bỏ \"nhưng\", tiếng Trung với 虽然 nên có 但是 hoặc 可是 ở vế sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "hanViet": "tuy nhiên",
+   "pos": "Liên từ",
+   "vi": "tuy",
+   "example": {
+    "hanzi": "虽然很难",
+    "pinyin": "suīrán hěn nán",
+    "vi": "tuy rất khó"
+   }
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "hanViet": "đãn thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "但是很好",
+    "pinyin": "dànshì hěn hǎo",
+    "vi": "nhưng rất tốt"
+   }
+  },
+  {
+   "hanzi": "可是",
+   "pinyin": "kěshì",
+   "hanViet": "khả thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "可是我不去",
+    "pinyin": "kěshì wǒ bú qù",
+    "vi": "nhưng tôi không đi"
+   }
+  },
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "hanViet": "hoàn thị",
+   "pos": "Phó từ",
+   "vi": "vẫn",
+   "example": {
+    "hanzi": "还是去了",
+    "pinyin": "háishi qù le",
+    "vi": "vẫn đi"
+   }
+  },
+  {
+   "hanzi": "难",
+   "pinyin": "nán",
+   "hanViet": "nan",
+   "pos": "Tính từ",
+   "vi": "khó",
+   "example": {
+    "hanzi": "很难写",
+    "pinyin": "hěn nán xiě",
+    "vi": "khó viết"
+   }
+  },
+  {
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "hanViet": "lụy",
+   "pos": "Tính từ",
+   "vi": "mệt",
+   "example": {
+    "hanzi": "很累",
+    "pinyin": "hěn lèi",
+    "vi": "rất mệt"
+   }
+  },
+  {
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "hanViet": "phạn quán",
+   "pos": "Danh từ",
+   "vi": "quán ăn",
+   "example": {
+    "hanzi": "一家饭馆",
+    "pinyin": "yì jiā fànguǎn",
+    "vi": "một quán ăn"
+   }
+  },
+  {
+   "hanzi": "重点",
+   "pinyin": "zhòngdiǎn",
+   "hanViet": "trọng điểm",
+   "pos": "Danh từ",
+   "vi": "trọng tâm",
+   "example": {
+    "hanzi": "意思的重点",
+    "pinyin": "yìsi de zhòngdiǎn",
+    "vi": "trọng tâm ý"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "但是 nghĩa là gì?",
+   "options": [
+    "mệt",
+    "quán ăn",
+    "khó",
+    "nhưng"
+   ],
+   "answer": 3,
+   "explain": "但是 (dànshì): nhưng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "虽然很累，但是很开心。",
+    "虽然很累，所以很开心。",
+    "但是很累，虽然很开心。"
+   ],
+   "answer": 0,
+   "explain": "虽然……但是……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong câu 虽然…但是…, ý chính ở đâu?",
+   "options": [
+    "Vế sau",
+    "Vế trước",
+    "Cả hai như nhau"
+   ],
+   "answer": 0,
+   "explain": "Trọng tâm ở vế sau."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "虽然",
+     "tuy"
+    ],
+    [
+     "但是",
+     "nhưng"
+    ],
+    [
+     "累",
+     "mệt"
+    ],
+    [
+     "重点",
+     "trọng tâm"
+    ]
+   ],
+   "explain": "虽然 tuy · 但是 nhưng · 累 mệt · 重点 trọng tâm."
+  },
+  {
+   "type": "choice",
+   "prompt": "虽然 có thể đặt ở đâu?",
+   "options": [
+    "Trước hoặc sau chủ ngữ",
+    "Chỉ cuối câu",
+    "Chỉ sau động từ"
+   ],
+   "answer": 0,
+   "explain": "虽然 trước hoặc sau chủ ngữ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "虽然下雨了，他",
+   "after": "是去跑步了。",
+   "options": [
+    "还",
+    "也",
+    "就"
+   ],
+   "answer": 0,
+   "vi": "Tuy trời mưa, anh ấy vẫn đi chạy bộ.",
+   "explain": "还是 = vẫn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "虽然汉字很难写",
+    "但是",
+    "我",
+    "很喜欢学"
+   ],
+   "vi": "Tuy chữ Hán khó viết, nhưng tôi rất thích học.",
+   "explain": "虽然……但是……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "还是",
+   "answer": "háishi",
+   "vi": "vẫn",
+   "explain": "还是 đọc là háishi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "重点",
+   "answer": "zhòngdiǎn",
+   "vi": "trọng tâm",
+   "explain": "重点 đọc là zhòngdiǎn."
+  }
+ ]
+}

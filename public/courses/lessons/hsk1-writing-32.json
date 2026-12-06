@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-32",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 32,
+ "title": "Cấu trúc trên – dưới",
+ "desc": "Viết cân đối các chữ ghép trên – dưới và trên – giữa – dưới.",
+ "grammar": "上下结构",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天学上下结构的字，比如“字”和“男”。",
+   "pinyin": "Jīntiān xué shàng xià jiégòu de zì, bǐrú “zì” hé “nán”.",
+   "vi": "Hôm nay học chữ có cấu trúc trên dưới, ví dụ \"tự\" và \"nam\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "先写上面，再写下面。",
+   "pinyin": "Xiān xiě shàngmian, zài xiě xiàmian.",
+   "vi": "Viết phần trên trước, rồi phần dưới."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“爸”上面是“父”，下面是“巴”。",
+   "pinyin": "Duì. “Bà” shàngmian shì “fù”, xiàmian shì “bā”.",
+   "vi": "Đúng. Trên chữ \"bá\" là \"phụ\", dưới là \"ba\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“意”有三个部分：“立”、“日”、“心”。",
+   "pinyin": "“Yì” yǒu sān ge bùfen: “lì”, “rì”, “xīn”.",
+   "vi": "\"Ý\" có ba phần: \"lập\", \"nhật\", \"tâm\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。上下结构的字要写得扁一点儿，不要太长。",
+   "pinyin": "Hěn hǎo. Shàng xià jiégòu de zì yào xiě de biǎn yìdiǎnr, búyào tài cháng.",
+   "vi": "Rất tốt. Chữ trên dưới phải viết dẹt lại một chút, đừng dài quá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "晚上的星星，“星”也是上下结构！",
+   "pinyin": "Wǎnshang de xīngxing, “xīng” yě shì shàng xià jiégòu!",
+   "vi": "Ngôi sao buổi tối, chữ \"tinh\" cũng là cấu trúc trên dưới!"
+  }
+ ],
+ "lecture": [
+  "Cấu trúc trên – dưới: viết phần trên trước, phần dưới sau (字, 男, 爸, 星, 是).",
+  "Mỗi phần viết dẹt lại để cả chữ vẫn vuông, không bị dài.",
+  "Cấu trúc trên – giữa – dưới: 意 = 立 + 日 + 心; 草 = 艹 + 日 + 十.",
+  "Phần dưới thường có nét ngang hoặc nét mác dài để đỡ cả chữ (是, 星, 意)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trên trước, dưới sau",
+   "formula": "父 + 巴 = 爸",
+   "examples": [
+    {
+     "hanzi": "爸爸",
+     "pinyin": "bàba",
+     "vi": "bố"
+    }
+   ]
+  },
+  {
+   "title": "Ba tầng",
+   "formula": "立 + 日 + 心 = 意",
+   "examples": [
+    {
+     "hanzi": "意思",
+     "pinyin": "yìsi",
+     "vi": "ý nghĩa"
+    },
+    {
+     "hanzi": "星星",
+     "pinyin": "xīngxing",
+     "vi": "ngôi sao"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi viết trong ô vuông, chia ô theo chiều ngang: phần trên chiếm khoảng một nửa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "上面",
+   "pinyin": "shàngmian",
+   "hanViet": "thượng diện",
+   "pos": "Danh từ",
+   "vi": "bên trên",
+   "example": {
+    "hanzi": "桌子上面",
+    "pinyin": "zhuōzi shàngmian",
+    "vi": "trên bàn"
+   }
+  },
+  {
+   "hanzi": "下面",
+   "pinyin": "xiàmian",
+   "hanViet": "hạ diện",
+   "pos": "Danh từ",
+   "vi": "bên dưới",
+   "example": {
+    "hanzi": "下面是心",
+    "pinyin": "xiàmian shì xīn",
+    "vi": "bên dưới là tâm"
+   }
+  },
+  {
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "hanViet": "bá bá",
+   "pos": "Danh từ",
+   "vi": "bố",
+   "example": {
+    "hanzi": "我爸爸",
+    "pinyin": "wǒ bàba",
+    "vi": "bố tôi"
+   }
+  },
+  {
+   "hanzi": "男孩",
+   "pinyin": "nánhái",
+   "hanViet": "nam hài",
+   "pos": "Danh từ",
+   "vi": "bé trai",
+   "example": {
+    "hanzi": "一个男孩",
+    "pinyin": "yí ge nánhái",
+    "vi": "một bé trai"
+   }
+  },
+  {
+   "hanzi": "星星",
+   "pinyin": "xīngxing",
+   "hanViet": "tinh tinh",
+   "pos": "Danh từ",
+   "vi": "ngôi sao",
+   "example": {
+    "hanzi": "看星星",
+    "pinyin": "kàn xīngxing",
+    "vi": "ngắm sao"
+   }
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yìsi",
+   "hanViet": "ý tư",
+   "pos": "Danh từ",
+   "vi": "ý nghĩa",
+   "example": {
+    "hanzi": "有意思",
+    "pinyin": "yǒu yìsi",
+    "vi": "thú vị"
+   }
+  },
+  {
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "hanViet": "tảo thượng",
+   "pos": "Danh từ",
+   "vi": "buổi sáng",
+   "example": {
+    "hanzi": "早上好",
+    "pinyin": "zǎoshang hǎo",
+    "vi": "chào buổi sáng"
+   }
+  },
+  {
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "hanViet": "tả",
+   "pos": "Động từ",
+   "vi": "viết",
+   "example": {
+    "hanzi": "写名字",
+    "pinyin": "xiě míngzi",
+    "vi": "viết tên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "下面 nghĩa là gì?",
+   "options": [
+    "ý nghĩa",
+    "bố",
+    "bên trên",
+    "bên dưới"
+   ],
+   "answer": 3,
+   "explain": "下面 (xiàmian): bên dưới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có cấu trúc trên – dưới?",
+   "options": [
+    "男",
+    "他",
+    "好"
+   ],
+   "answer": 0,
+   "explain": "男 = 田 trên, 力 dưới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 意 gồm những phần nào?",
+   "options": [
+    "立、日、心",
+    "立、目、心",
+    "文、日、心"
+   ],
+   "answer": 0,
+   "explain": "意 = 立 + 日 + 心."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "爸爸",
+     "bố"
+    ],
+    [
+     "写",
+     "viết"
+    ],
+    [
+     "上面",
+     "bên trên"
+    ],
+    [
+     "早上",
+     "buổi sáng"
+    ]
+   ],
+   "explain": "爸爸 bố · 写 viết · 上面 bên trên · 早上 buổi sáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ trên – dưới viết theo thứ tự nào?",
+   "options": [
+    "Trên trước, dưới sau",
+    "Dưới trước, trên sau",
+    "Giữa trước"
+   ],
+   "answer": 0,
+   "explain": "Quy tắc: trên trước dưới sau."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "爸是医生。",
+   "options": [
+    "爸",
+    "把",
+    "吧"
+   ],
+   "answer": 0,
+   "vi": "Bố tôi là bác sĩ.",
+   "explain": "爸爸 = bố."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "天上",
+    "有",
+    "很多",
+    "星星"
+   ],
+   "vi": "Trên trời có rất nhiều sao.",
+   "explain": "Nơi + 有 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下面",
+   "answer": "xiàmian",
+   "vi": "bên dưới",
+   "explain": "下面 đọc là xiàmian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "男孩",
+   "answer": "nánhái",
+   "vi": "bé trai",
+   "explain": "男孩 đọc là nánhái."
+  }
+ ]
+}

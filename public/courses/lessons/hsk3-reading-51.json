@@ -1,0 +1,308 @@
+{
+ "id": "hsk3-reading-51",
+ "course": "hsk3",
+ "module": "reading",
+ "number": 51,
+ "title": "Ôn: văn bản thực dụng",
+ "desc": "Ôn đọc các văn bản thực dụng: tin nhắn, thông báo, biển chỉ dẫn và quảng cáo ngắn.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài văn",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "【短信】妈妈：我今天加班，晚饭不回家吃了，你们先吃吧。小华",
+   "pinyin": "【Duǎnxìn】Māma: wǒ jīntiān jiābān, wǎnfàn bù huí jiā chī le, nǐmen xiān chī ba. Xiǎo Huá",
+   "vi": "【Tin nhắn】Mẹ ơi: hôm nay con tăng ca, tối không về ăn cơm, cả nhà ăn trước đi ạ. Tiểu Hoa"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "【通知】因为电梯检查，本周三上午八点到十二点，电梯停止使用。",
+   "pinyin": "【Tōngzhī】Yīnwèi diàntī jiǎnchá, běn zhōusān shàngwǔ bā diǎn dào shí'èr diǎn, diàntī tíngzhǐ shǐyòng.",
+   "vi": "【Thông báo】Do kiểm tra thang máy, từ 8 giờ đến 12 giờ sáng thứ tư tuần này, thang máy ngừng sử dụng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "给大家带来的不便，请原谅。物业管理处",
+   "pinyin": "Gěi dàjiā dài lái de búbiàn, qǐng yuánliàng. Wùyè guǎnlǐ chù",
+   "vi": "Mong mọi người thông cảm vì sự bất tiện. Ban quản lý tòa nhà"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "【提示】请勿吸烟。请保持安静。请把垃圾扔进垃圾桶。",
+   "pinyin": "【Tíshì】Qǐng wù xīyān. Qǐng bǎochí ānjìng. Qǐng bǎ lājī rēng jìn lājītǒng.",
+   "vi": "【Nhắc nhở】Xin đừng hút thuốc. Xin giữ yên lặng. Xin bỏ rác vào thùng rác."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "【广告】新开的水果店，所有水果买二送一，活动只有三天！",
+   "pinyin": "【Guǎnggào】Xīn kāi de shuǐguǒ diàn, suǒyǒu shuǐguǒ mǎi èr sòng yī, huódòng zhǐ yǒu sān tiān!",
+   "vi": "【Quảng cáo】Cửa hàng hoa quả mới mở, mọi loại mua hai tặng một, chỉ trong ba ngày!"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "【留言】小王：你借的那本书我放在你桌子上了，谢谢！小刘",
+   "pinyin": "【Liúyán】Xiǎo Wáng: nǐ jiè de nà běn shū wǒ fàng zài nǐ zhuōzi shang le, xièxie! Xiǎo Liú",
+   "vi": "【Lời nhắn】Tiểu Vương: cuốn sách cậu cho mượn mình để trên bàn cậu rồi, cảm ơn! Tiểu Lưu"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "读这类文字时，先看标题：短信、通知、广告还是留言？",
+   "pinyin": "Dú zhè lèi wénzì shí, xiān kàn biāotí: duǎnxìn, tōngzhī, guǎnggào háishi liúyán?",
+   "vi": "Khi đọc loại văn bản này, xem tiêu đề trước: tin nhắn, thông báo, quảng cáo hay lời nhắn?"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "再找“谁写给谁、什么时候、做什么”，问题一般都在这几点上。",
+   "pinyin": "Zài zhǎo “shéi xiě gěi shéi, shénme shíhou, zuò shénme”, wèntí yìbān dōu zài zhè jǐ diǎn shang.",
+   "vi": "Rồi tìm “ai viết cho ai, khi nào, làm gì”, câu hỏi thường xoay quanh mấy điểm này."
+  }
+ ],
+ "lecture": [
+  "请勿 + V = xin đừng (văn viết, hay gặp trên biển báo).",
+  "买二送一 = mua hai tặng một; 停止使用 = ngừng sử dụng.",
+  "Văn bản thực dụng ngắn: tên người viết thường ở cuối."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin đừng (văn viết)",
+   "formula": "请勿 + V",
+   "examples": [
+    {
+     "hanzi": "请勿拍照。",
+     "pinyin": "Qǐng wù pāizhào.",
+     "vi": "Xin đừng chụp ảnh."
+    },
+    {
+     "hanzi": "请勿大声说话。",
+     "pinyin": "Qǐng wù dà shēng shuōhuà.",
+     "vi": "Xin đừng nói to."
+    }
+   ]
+  },
+  {
+   "title": "Gây ra",
+   "formula": "给 + người + 带来 + N",
+   "examples": [
+    {
+     "hanzi": "给你带来麻烦了，真不好意思。",
+     "pinyin": "Gěi nǐ dài lái máfan le, zhēn bù hǎoyìsi.",
+     "vi": "Gây phiền phức cho bạn rồi, thật ngại quá."
+    },
+    {
+     "hanzi": "这次旅行给我们带来了很多快乐。",
+     "pinyin": "Zhè cì lǚxíng gěi wǒmen dài lái le hěn duō kuàilè.",
+     "vi": "Chuyến đi này mang lại cho chúng tôi nhiều niềm vui."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "物业 (vật nghiệp) = ban quản lý chung cư; thông báo của 物业 thường dán ở thang máy hoặc cửa ra vào."
+ ],
+ "vocab": [
+  {
+   "hanzi": "加班",
+   "pinyin": "jiābān",
+   "hanViet": "gia ban",
+   "pos": "Động từ",
+   "vi": "tăng ca",
+   "example": {
+    "hanzi": "今天加班",
+    "pinyin": "jīntiān jiābān",
+    "vi": "hôm nay tăng ca"
+   }
+  },
+  {
+   "hanzi": "电梯",
+   "pinyin": "diàntī",
+   "hanViet": "điện thê",
+   "pos": "Danh từ",
+   "vi": "thang máy",
+   "example": {
+    "hanzi": "坐电梯",
+    "pinyin": "zuò diàntī",
+    "vi": "đi thang máy"
+   }
+  },
+  {
+   "hanzi": "停止",
+   "pinyin": "tíngzhǐ",
+   "hanViet": "đình chỉ",
+   "pos": "Động từ",
+   "vi": "ngừng",
+   "example": {
+    "hanzi": "停止使用",
+    "pinyin": "tíngzhǐ shǐyòng",
+    "vi": "ngừng sử dụng"
+   }
+  },
+  {
+   "hanzi": "不便",
+   "pinyin": "búbiàn",
+   "hanViet": "bất tiện",
+   "pos": "Tính từ",
+   "vi": "bất tiện",
+   "example": {
+    "hanzi": "带来不便",
+    "pinyin": "dài lái búbiàn",
+    "vi": "gây bất tiện"
+   }
+  },
+  {
+   "hanzi": "吸烟",
+   "pinyin": "xīyān",
+   "hanViet": "hấp yên",
+   "pos": "Động từ",
+   "vi": "hút thuốc",
+   "example": {
+    "hanzi": "请勿吸烟",
+    "pinyin": "qǐng wù xīyān",
+    "vi": "xin đừng hút thuốc"
+   }
+  },
+  {
+   "hanzi": "垃圾",
+   "pinyin": "lājī",
+   "hanViet": "lạp ngập",
+   "pos": "Danh từ",
+   "vi": "rác",
+   "example": {
+    "hanzi": "扔垃圾",
+    "pinyin": "rēng lājī",
+    "vi": "vứt rác"
+   }
+  },
+  {
+   "hanzi": "广告",
+   "pinyin": "guǎnggào",
+   "hanViet": "quảng cáo",
+   "pos": "Danh từ",
+   "vi": "quảng cáo",
+   "example": {
+    "hanzi": "看广告",
+    "pinyin": "kàn guǎnggào",
+    "vi": "xem quảng cáo"
+   }
+  },
+  {
+   "hanzi": "留言",
+   "pinyin": "liúyán",
+   "hanViet": "lưu ngôn",
+   "pos": "Danh từ",
+   "vi": "lời nhắn",
+   "example": {
+    "hanzi": "写留言",
+    "pinyin": "xiě liúyán",
+    "vi": "viết lời nhắn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "电梯 nghĩa là gì?",
+   "options": [
+    "tăng ca",
+    "hút thuốc",
+    "thang máy",
+    "ngừng"
+   ],
+   "answer": 2,
+   "explain": "电梯 (diàntī): thang máy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thang máy ngừng hoạt động khi nào?",
+   "options": [
+    "Sáng thứ tư, 8 đến 12 giờ",
+    "Cả ngày thứ tư",
+    "Chiều thứ tư"
+   ],
+   "answer": 0,
+   "explain": "本周三上午八点到十二点，电梯停止使用."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tiểu Lưu để cuốn sách ở đâu?",
+   "options": [
+    "Trên bàn của Tiểu Vương",
+    "Ở thư viện",
+    "Trong cặp"
+   ],
+   "answer": 0,
+   "explain": "我放在你桌子上了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "广告",
+     "quảng cáo"
+    ],
+    [
+     "加班",
+     "tăng ca"
+    ],
+    [
+     "吸烟",
+     "hút thuốc"
+    ],
+    [
+     "垃圾",
+     "rác"
+    ]
+   ],
+   "explain": "广告 quảng cáo · 加班 tăng ca · 吸烟 hút thuốc · 垃圾 rác."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请",
+   "after": "拍照。",
+   "options": [
+    "勿",
+    "不要了",
+    "没"
+   ],
+   "answer": 0,
+   "vi": "Xin đừng chụp ảnh.",
+   "explain": "请勿 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这次旅行",
+    "给我们",
+    "带来了",
+    "很多快乐"
+   ],
+   "vi": "Chuyến đi này mang lại cho chúng tôi nhiều niềm vui.",
+   "explain": "给 + người + 带来 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "留言",
+   "answer": "liúyán",
+   "vi": "lời nhắn",
+   "explain": "留言 đọc là liúyán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "【通知】因为电梯检查，本周三上午八点到十二点，电梯停止使用。",
+   "pinyin": "【Tōngzhī】Yīnwèi diàntī jiǎnchá, běn zhōusān shàngwǔ bā diǎn dào shí'èr diǎn, diàntī tíngzhǐ shǐyòng.",
+   "vi": "【Thông báo】Do kiểm tra thang máy, từ 8 giờ đến 12 giờ sáng thứ tư tuần này, thang máy ngừng sử dụng."
+  }
+ ]
+}

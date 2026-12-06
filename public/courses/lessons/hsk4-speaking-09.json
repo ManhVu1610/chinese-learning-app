@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-09",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 9,
+ "title": "Kể chuyện theo trình tự",
+ "desc": "Kể việc theo các bước rõ ràng: hướng dẫn cách làm, kể quy trình, dùng từ chỉ trình tự.",
+ "grammar": "先……然后",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "你做的越南春卷太好吃了！能教我怎么做吗？",
+   "pinyin": "Nǐ zuò de Yuènán chūnjuǎn tài hǎochī le! Néng jiāo wǒ zěnme zuò ma?",
+   "vi": "Nem cuốn Việt Nam cậu làm ngon quá! Dạy mình cách làm được không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "很简单。首先，把虾煮熟，切成两半。",
+   "pinyin": "Hěn jiǎndān. Shǒuxiān, bǎ xiā zhǔ shú, qiē chéng liǎng bàn.",
+   "vi": "Đơn giản lắm. Trước hết, luộc chín tôm, bổ làm đôi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "然后，把米纸在温水里泡一下，放在盘子上。",
+   "pinyin": "Ránhòu, bǎ mǐzhǐ zài wēnshuǐ lǐ pào yíxià, fàng zài pánzi shang.",
+   "vi": "Sau đó, nhúng bánh tráng qua nước ấm, đặt lên đĩa."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "米纸要泡多长时间？",
+   "pinyin": "Mǐzhǐ yào pào duō cháng shíjiān?",
+   "vi": "Bánh tráng ngâm bao lâu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "几秒钟就够了，泡太久会破。接着，放上生菜、米粉和虾。",
+   "pinyin": "Jǐ miǎozhōng jiù gòu le, pào tài jiǔ huì pò. Jiēzhe, fàng shàng shēngcài, mǐfěn hé xiā.",
+   "vi": "Vài giây là đủ, ngâm lâu sẽ rách. Tiếp theo, cho rau sống, bún và tôm vào."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后，把它卷起来，蘸着酱吃。",
+   "pinyin": "Zuìhòu, bǎ tā juǎn qǐlái, zhàn zhe jiàng chī.",
+   "vi": "Cuối cùng, cuộn lại, chấm nước chấm ăn."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "听起来不难。酱是怎么做的？",
+   "pinyin": "Tīng qǐlái bù nán. Jiàng shì zěnme zuò de?",
+   "vi": "Nghe không khó. Nước chấm làm thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那个比较复杂，下次我做的时候你来看吧。",
+   "pinyin": "Nàge bǐjiào fùzá, xià cì wǒ zuò de shíhou nǐ lái kàn ba.",
+   "vi": "Cái đó hơi phức tạp, lần sau mình làm cậu đến xem nhé."
+  }
+ ],
+ "lecture": [
+  "Từ trình tự: 首先 → 然后 → 接着 → 最后 (hoặc 第一步, 第二步…).",
+  "Hướng dẫn hay dùng câu 把: 把虾煮熟, 把米纸泡一下, 把它卷起来.",
+  "Lưu ý, cảnh báo: ……就够了, V + 太久会…….",
+  "Bổ ngữ kết quả, xu hướng giúp mô tả rõ: 煮熟, 切成, 卷起来."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình tự các bước",
+   "formula": "首先……，然后……，接着……，最后……",
+   "examples": [
+    {
+     "hanzi": "首先打开电脑，然后登录网站，最后填写信息。",
+     "pinyin": "Shǒuxiān dǎkāi diànnǎo, ránhòu dēnglù wǎngzhàn, zuìhòu tiánxiě xìnxī.",
+     "vi": "Trước hết mở máy tính, sau đó đăng nhập trang web, cuối cùng điền thông tin."
+    },
+    {
+     "hanzi": "先洗手，接着准备材料，然后开始做饭。",
+     "pinyin": "Xiān xǐ shǒu, jiēzhe zhǔnbèi cáiliào, ránhòu kāishǐ zuò fàn.",
+     "vi": "Rửa tay trước, tiếp đó chuẩn bị nguyên liệu, rồi bắt đầu nấu."
+    }
+   ]
+  },
+  {
+   "title": "Hướng dẫn với 把",
+   "formula": "把 + O + V + kết quả",
+   "examples": [
+    {
+     "hanzi": "把土豆切成小块。",
+     "pinyin": "Bǎ tǔdòu qiē chéng xiǎo kuài.",
+     "vi": "Cắt khoai tây thành miếng nhỏ."
+    },
+    {
+     "hanzi": "把水烧开以后再放面条。",
+     "pinyin": "Bǎ shuǐ shāo kāi yǐhòu zài fàng miàntiáo.",
+     "vi": "Đun sôi nước rồi mới cho mì vào."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "春卷 = nem cuốn / chả giò; 米纸 = bánh tráng; 蘸 = chấm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "春卷",
+   "pinyin": "chūnjuǎn",
+   "hanViet": "xuân quyển",
+   "pos": "Danh từ",
+   "vi": "nem cuốn",
+   "example": {
+    "hanzi": "做春卷",
+    "pinyin": "zuò chūnjuǎn",
+    "vi": "làm nem cuốn"
+   }
+  },
+  {
+   "hanzi": "虾",
+   "pinyin": "xiā",
+   "hanViet": "hà",
+   "pos": "Danh từ",
+   "vi": "tôm",
+   "example": {
+    "hanzi": "煮虾",
+    "pinyin": "zhǔ xiā",
+    "vi": "luộc tôm"
+   }
+  },
+  {
+   "hanzi": "熟",
+   "pinyin": "shú",
+   "hanViet": "thục",
+   "pos": "Tính từ",
+   "vi": "chín",
+   "example": {
+    "hanzi": "煮熟",
+    "pinyin": "zhǔ shú",
+    "vi": "luộc chín"
+   }
+  },
+  {
+   "hanzi": "切",
+   "pinyin": "qiē",
+   "hanViet": "thiết",
+   "pos": "Động từ",
+   "vi": "cắt, thái",
+   "example": {
+    "hanzi": "切成两半",
+    "pinyin": "qiē chéng liǎng bàn",
+    "vi": "cắt làm đôi"
+   }
+  },
+  {
+   "hanzi": "泡",
+   "pinyin": "pào",
+   "hanViet": "phao",
+   "pos": "Động từ",
+   "vi": "ngâm",
+   "example": {
+    "hanzi": "泡一下",
+    "pinyin": "pào yíxià",
+    "vi": "ngâm qua"
+   }
+  },
+  {
+   "hanzi": "接着",
+   "pinyin": "jiēzhe",
+   "hanViet": "tiếp trước",
+   "pos": "Phó từ",
+   "vi": "tiếp theo",
+   "example": {
+    "hanzi": "接着说",
+    "pinyin": "jiēzhe shuō",
+    "vi": "nói tiếp"
+   }
+  },
+  {
+   "hanzi": "卷",
+   "pinyin": "juǎn",
+   "hanViet": "quyển",
+   "pos": "Động từ",
+   "vi": "cuộn",
+   "example": {
+    "hanzi": "卷起来",
+    "pinyin": "juǎn qǐlái",
+    "vi": "cuộn lại"
+   }
+  },
+  {
+   "hanzi": "复杂",
+   "pinyin": "fùzá",
+   "hanViet": "phức tạp",
+   "pos": "Tính từ",
+   "vi": "phức tạp",
+   "example": {
+    "hanzi": "比较复杂",
+    "pinyin": "bǐjiào fùzá",
+    "vi": "khá phức tạp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bánh tráng nên ngâm bao lâu?",
+   "audio": "几秒钟就够了，泡太久会破。",
+   "options": [
+    "Vài giây",
+    "Vài phút",
+    "Nửa tiếng"
+   ],
+   "answer": 0,
+   "explain": "几秒钟就够了."
+  },
+  {
+   "type": "choice",
+   "prompt": "接着 nghĩa là gì?",
+   "options": [
+    "chín",
+    "nem cuốn",
+    "tiếp theo",
+    "tôm"
+   ],
+   "answer": 2,
+   "explain": "接着 (jiēzhe): tiếp theo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn hướng dẫn bạn cắt khoai tây. Bạn nói gì?",
+   "options": [
+    "把土豆切成小块。",
+    "土豆把切小块成。",
+    "切土豆把小块。"
+   ],
+   "answer": 0,
+   "explain": "把 + O + V成."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước cuối cùng làm nem cuốn là gì?",
+   "options": [
+    "Cuộn lại rồi chấm nước chấm",
+    "Luộc tôm",
+    "Ngâm bánh tráng"
+   ],
+   "answer": 0,
+   "explain": "最后，把它卷起来."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "复杂",
+     "phức tạp"
+    ],
+    [
+     "切",
+     "cắt"
+    ],
+    [
+     "卷",
+     "cuộn"
+    ],
+    [
+     "熟",
+     "chín"
+    ]
+   ],
+   "explain": "复杂 phức tạp · 切 cắt · 卷 cuộn · 熟 chín."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "把水",
+    "烧开以后",
+    "再放",
+    "面条"
+   ],
+   "vi": "Đun sôi nước rồi mới cho mì vào.",
+   "explain": "把 + O + V + kết quả."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "接着",
+   "answer": "jiēzhe",
+   "vi": "tiếp theo",
+   "explain": "接着 đọc là jiēzhe."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你做的越南春卷太好吃了！能教我怎么做吗？",
+   "pinyin": "Nǐ zuò de Yuènán chūnjuǎn tài hǎochī le! Néng jiāo wǒ zěnme zuò ma?",
+   "vi": "Nem cuốn Việt Nam cậu làm ngon quá! Dạy mình cách làm được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "然后，把米纸在温水里泡一下，放在盘子上。",
+   "pinyin": "Ránhòu, bǎ mǐzhǐ zài wēnshuǐ lǐ pào yíxià, fàng zài pánzi shang.",
+   "vi": "Sau đó, nhúng bánh tráng qua nước ấm, đặt lên đĩa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "几秒钟就够了，泡太久会破。接着，放上生菜、米粉和虾。",
+   "pinyin": "Jǐ miǎozhōng jiù gòu le, pào tài jiǔ huì pò. Jiēzhe, fàng shàng shēngcài, mǐfěn hé xiā.",
+   "vi": "Vài giây là đủ, ngâm lâu sẽ rách. Tiếp theo, cho rau sống, bún và tôm vào."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-25",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 25,
+ "title": "Đổi tuyến xe",
+ "desc": "Hỏi và giải thích cách đi bằng tàu điện ngầm, xe buýt: lên ở đâu, đổi tuyến ở đâu, xuống bến nào.",
+ "grammar": "换车",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "李华，我想去动物园，坐地铁怎么走？",
+   "pinyin": "Lǐ Huá, wǒ xiǎng qù dòngwùyuán, zuò dìtiě zěnme zǒu?",
+   "vi": "Lý Hoa, mình muốn đến sở thú, đi tàu điện ngầm thế nào?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你先坐一号线，坐到西单站。",
+   "pinyin": "Nǐ xiān zuò yī hào xiàn, zuò dào Xīdān zhàn.",
+   "vi": "Cậu đi tuyến số một trước, đến ga Tây Đơn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "然后要换车吗？",
+   "pinyin": "Ránhòu yào huàn chē ma?",
+   "vi": "Rồi có phải đổi tàu không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "对，在西单换四号线，往北坐五站就到动物园站了。",
+   "pinyin": "Duì, zài Xīdān huàn sì hào xiàn, wǎng běi zuò wǔ zhàn jiù dào Dòngwùyuán zhàn le.",
+   "vi": "Đúng, ở Tây Đơn đổi sang tuyến số bốn, đi về phía bắc năm ga là đến ga Sở Thú."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "一共要多长时间？",
+   "pinyin": "Yígòng yào duō cháng shíjiān?",
+   "vi": "Tổng cộng mất bao lâu?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "四十分钟左右。从A口出去，过马路就是动物园大门。",
+   "pinyin": "Sìshí fēnzhōng zuǒyòu. Cóng A kǒu chūqu, guò mǎlù jiù shì dòngwùyuán dàmén.",
+   "vi": "Khoảng bốn mươi phút. Ra cửa A, qua đường là cổng sở thú."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "要是坐公交车呢？",
+   "pinyin": "Yàoshi zuò gōngjiāochē ne?",
+   "vi": "Nếu đi xe buýt thì sao?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "坐一零三路可以直达，不用换车，不过路上常常堵车。",
+   "pinyin": "Zuò yāo líng sān lù kěyǐ zhídá, búyòng huàn chē, búguò lù shang chángcháng dǔ chē.",
+   "vi": "Đi tuyến 103 đến thẳng, không cần đổi xe, nhưng trên đường hay tắc."
+  }
+ ],
+ "lecture": [
+  "Hỏi cách đi: 坐地铁/公交车怎么走? 要换车吗? 在哪儿下车?",
+  "Trả lời: 先坐……线, 坐到……站; 在……换……线; 坐……站就到了.",
+  "Cửa ra: 从……口出去; xe buýt: ……路, 直达 (đi thẳng).",
+  "Nhớ đọc số tuyến xe buýt từng chữ số: 103路 = yāo líng sān lù."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lên và đổi",
+   "formula": "先坐 + tuyến + 到 + ga，在 + ga + 换 + tuyến",
+   "examples": [
+    {
+     "hanzi": "先坐二号线，在东单换五号线。",
+     "pinyin": "Xiān zuò èr hào xiàn, zài Dōngdān huàn wǔ hào xiàn.",
+     "vi": "Đi tuyến hai trước, đến Đông Đơn đổi tuyến năm."
+    },
+    {
+     "hanzi": "坐三站就下车。",
+     "pinyin": "Zuò sān zhàn jiù xià chē.",
+     "vi": "Đi ba bến thì xuống."
+    }
+   ]
+  },
+  {
+   "title": "Đi thẳng",
+   "formula": "坐 + số + 路 + 可以直达",
+   "examples": [
+    {
+     "hanzi": "坐十路公交车可以直达。",
+     "pinyin": "Zuò shí lù gōngjiāochē kěyǐ zhídá.",
+     "vi": "Đi xe buýt tuyến 10 đến thẳng."
+    },
+    {
+     "hanzi": "这趟车到不到火车站？",
+     "pinyin": "Zhè tàng chē dào bu dào huǒchēzhàn?",
+     "vi": "Chuyến xe này có đến ga tàu không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "站 vừa là \"ga, bến\" vừa dùng đếm số bến: 坐五站."
+ ],
+ "vocab": [
+  {
+   "hanzi": "动物园",
+   "pinyin": "dòngwùyuán",
+   "hanViet": "động vật viên",
+   "pos": "Danh từ",
+   "vi": "sở thú",
+   "example": {
+    "hanzi": "去动物园",
+    "pinyin": "qù dòngwùyuán",
+    "vi": "đi sở thú"
+   }
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "hanViet": "trạm",
+   "pos": "Danh từ",
+   "vi": "ga, bến",
+   "example": {
+    "hanzi": "地铁站",
+    "pinyin": "dìtiě zhàn",
+    "vi": "ga tàu điện ngầm"
+   }
+  },
+  {
+   "hanzi": "换车",
+   "pinyin": "huàn chē",
+   "hanViet": "hoán xa",
+   "pos": "Động từ",
+   "vi": "đổi xe, đổi tuyến",
+   "example": {
+    "hanzi": "在这儿换车",
+    "pinyin": "zài zhèr huàn chē",
+    "vi": "đổi xe ở đây"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共多少",
+    "pinyin": "yígòng duōshao",
+    "vi": "tổng cộng bao nhiêu"
+   }
+  },
+  {
+   "hanzi": "出口",
+   "pinyin": "chūkǒu",
+   "hanViet": "xuất khẩu",
+   "pos": "Danh từ",
+   "vi": "cửa ra",
+   "example": {
+    "hanzi": "A出口",
+    "pinyin": "A chūkǒu",
+    "vi": "cửa ra A"
+   }
+  },
+  {
+   "hanzi": "马路",
+   "pinyin": "mǎlù",
+   "hanViet": "mã lộ",
+   "pos": "Danh từ",
+   "vi": "đường phố",
+   "example": {
+    "hanzi": "过马路",
+    "pinyin": "guò mǎlù",
+    "vi": "qua đường"
+   }
+  },
+  {
+   "hanzi": "路",
+   "pinyin": "lù",
+   "hanViet": "lộ",
+   "pos": "Danh từ",
+   "vi": "tuyến (xe buýt)",
+   "example": {
+    "hanzi": "一零三路",
+    "pinyin": "yāo líng sān lù",
+    "vi": "tuyến 103"
+   }
+  },
+  {
+   "hanzi": "直达",
+   "pinyin": "zhídá",
+   "hanViet": "trực đạt",
+   "pos": "Động từ",
+   "vi": "đi thẳng tới",
+   "example": {
+    "hanzi": "直达机场",
+    "pinyin": "zhídá jīchǎng",
+    "vi": "đi thẳng tới sân bay"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na đổi tàu ở ga nào?",
+   "audio": "对，在西单换四号线，往北坐五站就到动物园站了。",
+   "options": [
+    "Tây Đơn",
+    "Đông Đơn",
+    "Sở Thú"
+   ],
+   "answer": 0,
+   "explain": "在西单换四号线."
+  },
+  {
+   "type": "choice",
+   "prompt": "换车 nghĩa là gì?",
+   "options": [
+    "đường phố",
+    "tổng cộng",
+    "đổi xe",
+    "ga"
+   ],
+   "answer": 2,
+   "explain": "换车 (huàn chē): đổi xe, đổi tuyến."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi có cần đổi xe không. Bạn nói gì?",
+   "options": [
+    "要换车吗？",
+    "车换我吗？",
+    "你换车了吗？我不知道。"
+   ],
+   "answer": 0,
+   "explain": "要换车吗."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xe buýt 103 có nhược điểm gì?",
+   "options": [
+    "Hay tắc đường",
+    "Phải đổi xe",
+    "Không đến sở thú"
+   ],
+   "answer": 0,
+   "explain": "路上常常堵车."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一共",
+     "tổng cộng"
+    ],
+    [
+     "动物园",
+     "sở thú"
+    ],
+    [
+     "路",
+     "tuyến (xe buýt)"
+    ],
+    [
+     "直达",
+     "đi thẳng tới"
+    ]
+   ],
+   "explain": "一共 tổng cộng · 动物园 sở thú · 路 tuyến (xe buýt) · 直达 đi thẳng tới."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "坐",
+    "三站",
+    "就",
+    "下车"
+   ],
+   "vi": "Đi ba bến thì xuống.",
+   "explain": "坐 + số + 站."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "出口",
+   "answer": "chūkǒu",
+   "vi": "cửa ra",
+   "explain": "出口 đọc là chūkǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，在西单换四号线，往北坐五站就到动物园站了。",
+   "pinyin": "Duì, zài Xīdān huàn sì hào xiàn, wǎng běi zuò wǔ zhàn jiù dào Dòngwùyuán zhàn le.",
+   "vi": "Đúng, ở Tây Đơn đổi sang tuyến số bốn, đi về phía bắc năm ga là đến ga Sở Thú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "四十分钟左右。从A口出去，过马路就是动物园大门。",
+   "pinyin": "Sìshí fēnzhōng zuǒyòu. Cóng A kǒu chūqu, guò mǎlù jiù shì dòngwùyuán dàmén.",
+   "vi": "Khoảng bốn mươi phút. Ra cửa A, qua đường là cổng sở thú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "坐一零三路可以直达，不用换车，不过路上常常堵车。",
+   "pinyin": "Zuò yāo líng sān lù kěyǐ zhídá, búyòng huàn chē, búguò lù shang chángcháng dǔ chē.",
+   "vi": "Đi tuyến 103 đến thẳng, không cần đổi xe, nhưng trên đường hay tắc."
+  }
+ ]
+}

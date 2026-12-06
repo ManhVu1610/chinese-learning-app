@@ -1,0 +1,303 @@
+{
+ "id": "hsk2-writing-36",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 36,
+ "title": "Ôn: viết câu",
+ "desc": "Ôn các mẫu câu HSK 2: 了, 过, 着, 比, 是……的, 得, 因为, 虽然, 要……了, câu hỏi.",
+ "grammar": "ôn tập",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，今天我们复习写句子。我说意思，你写汉字。",
+   "pinyin": "Xiǎolán, jīntiān wǒmen fùxí xiě jùzi. Wǒ shuō yìsi, nǐ xiě Hànzì.",
+   "vi": "Tiểu Lan, hôm nay ôn viết câu. Cô nói ý, em viết chữ Hán."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好的，老师请说。",
+   "pinyin": "Hǎo de, lǎoshī qǐng shuō.",
+   "vi": "Vâng, cô nói đi ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第一句：把“去过北京”和“没吃过烤鸭”用“但是”连起来。",
+   "pinyin": "Dì yī jù: bǎ “qù guo Běijīng” hé “méi chī guo kǎoyā” yòng “dànshì” lián qǐlai.",
+   "vi": "Câu một: nối \"từng đến Bắc Kinh\" và \"chưa từng ăn vịt quay\" bằng \"但是\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我去过北京，但是没吃过烤鸭。",
+   "pinyin": "Wǒ qù guo Běijīng, dànshì méi chī guo kǎoyā.",
+   "vi": "Em từng đến Bắc Kinh nhưng chưa từng ăn vịt quay."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！第二句：用“比”写，他和我谁跑得快？他快。",
+   "pinyin": "Hěn hǎo! Dì èr jù: yòng “bǐ” xiě, tā hé wǒ shéi pǎo de kuài? Tā kuài.",
+   "vi": "Rất tốt! Câu hai: dùng \"比\" viết, anh ấy và tôi ai chạy nhanh hơn? Anh ấy nhanh hơn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他比我跑得快。也可以写：他跑得比我快。",
+   "pinyin": "Tā bǐ wǒ pǎo de kuài. Yě kěyǐ xiě: tā pǎo de bǐ wǒ kuài.",
+   "vi": "Anh ấy chạy nhanh hơn tôi. Cũng có thể viết: 他跑得比我快."
+  }
+ ],
+ "lecture": [
+  "Hoàn thành: V了 · Kinh nghiệm: V过 · Trạng thái: V着 · Mức độ: V得 + Adj.",
+  "So sánh: A 比 B + Adj · A 没有 B + Adj · A 跟 B 一样.",
+  "Nhấn mạnh việc đã qua: 是……的 · Sắp: 快要/就要……了.",
+  "Liên từ: 因为……所以 (nguyên nhân) · 虽然……但是 (tương phản)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh với 得",
+   "formula": "A + 比 + B + V得 + Adj / A + V得 + 比 + B + Adj",
+   "examples": [
+    {
+     "hanzi": "他跑得比我快。",
+     "pinyin": "Tā pǎo de bǐ wǒ kuài.",
+     "vi": "Anh ấy chạy nhanh hơn tôi."
+    }
+   ]
+  },
+  {
+   "title": "Kết hợp",
+   "formula": "V过 + 但是 + 没V过",
+   "examples": [
+    {
+     "hanzi": "我去过北京，但是没吃过烤鸭。",
+     "pinyin": "Wǒ qù guo Běijīng, dànshì méi chī guo kǎoyā.",
+     "vi": "Tôi từng đến Bắc Kinh nhưng chưa ăn vịt quay."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Kiểm tra câu: động từ đúng chỗ, trợ từ (了 过 着 得) đúng, dấu câu tiếng Trung."
+ ],
+ "vocab": [
+  {
+   "hanzi": "句子",
+   "pinyin": "jùzi",
+   "hanViet": "cú tử",
+   "pos": "Danh từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "一个句子",
+    "pinyin": "yí ge jùzi",
+    "vi": "một câu"
+   }
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yìsi",
+   "hanViet": "ý tứ",
+   "pos": "Danh từ",
+   "vi": "ý nghĩa",
+   "example": {
+    "hanzi": "这个意思",
+    "pinyin": "zhège yìsi",
+    "vi": "ý này"
+   }
+  },
+  {
+   "hanzi": "跑",
+   "pinyin": "pǎo",
+   "hanViet": "bào",
+   "pos": "Động từ",
+   "vi": "chạy",
+   "example": {
+    "hanzi": "跑得快",
+    "pinyin": "pǎo de kuài",
+    "vi": "chạy nhanh"
+   }
+  },
+  {
+   "hanzi": "去过",
+   "pinyin": "qù guo",
+   "hanViet": "khứ quá",
+   "pos": "Động từ",
+   "vi": "đã từng đi",
+   "example": {
+    "hanzi": "去过中国",
+    "pinyin": "qù guo Zhōngguó",
+    "vi": "từng đến Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "hanViet": "đãn thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "但是没去",
+    "pinyin": "dànshì méi qù",
+    "vi": "nhưng không đi"
+   }
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "hanViet": "khoái",
+   "pos": "Tính từ",
+   "vi": "nhanh",
+   "example": {
+    "hanzi": "很快",
+    "pinyin": "hěn kuài",
+    "vi": "rất nhanh"
+   }
+  },
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "hanViet": "dã",
+   "pos": "Phó từ",
+   "vi": "cũng",
+   "example": {
+    "hanzi": "也可以",
+    "pinyin": "yě kěyǐ",
+    "vi": "cũng được"
+   }
+  },
+  {
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "hanViet": "thỉnh",
+   "pos": "Động từ",
+   "vi": "mời, xin",
+   "example": {
+    "hanzi": "请说",
+    "pinyin": "qǐng shuō",
+    "vi": "xin mời nói"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "意思 nghĩa là gì?",
+   "options": [
+    "nhưng",
+    "nhanh",
+    "ý nghĩa",
+    "cũng"
+   ],
+   "answer": 2,
+   "explain": "意思 (yìsi): ý nghĩa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他跑得比我快。",
+    "他跑比我得快。",
+    "他比我跑快得。"
+   ],
+   "answer": 0,
+   "explain": "V得 + 比 + B + Adj."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cửa đang mở\" viết thế nào?",
+   "options": [
+    "门开着。",
+    "门开过。",
+    "门开得。"
+   ],
+   "answer": 0,
+   "explain": "V着 = trạng thái."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "请",
+     "mời"
+    ],
+    [
+     "句子",
+     "câu"
+    ],
+    [
+     "意思",
+     "ý nghĩa"
+    ],
+    [
+     "也",
+     "cũng"
+    ]
+   ],
+   "explain": "请 mời · 句子 câu · 意思 ý nghĩa · 也 cũng."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi sang Trung Quốc năm ngoái\" (nhấn thời gian)?",
+   "options": [
+    "我是去年来中国的。",
+    "我去年来中国过。",
+    "我去年来着中国。"
+   ],
+   "answer": 0,
+   "explain": "是……的."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "虽然很累，但是很高兴。",
+    "虽然很累，所以很高兴。",
+    "因为很累，但是很高兴。"
+   ],
+   "answer": 0,
+   "explain": "虽然……但是."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我去",
+   "after": "北京，但是没吃过烤鸭。",
+   "options": [
+    "过",
+    "着",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Tôi từng đến Bắc Kinh nhưng chưa ăn vịt quay.",
+   "explain": "V过."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "但是",
+   "answer": "dànshì",
+   "vi": "nhưng",
+   "explain": "但是 đọc là dànshì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "意思",
+   "answer": "yìsi",
+   "vi": "ý nghĩa",
+   "explain": "意思 đọc là yìsi."
+  }
+ ]
+}

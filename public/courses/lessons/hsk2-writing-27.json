@@ -1,0 +1,298 @@
+{
+ "id": "hsk2-writing-27",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 27,
+ "title": "Viết câu với 着",
+ "desc": "Viết câu tả trạng thái kéo dài với 着: 门开着, 他穿着….",
+ "grammar": "着",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天学“着”。看这张图，门怎么样？",
+   "pinyin": "Jīntiān xué “zhe”. Kàn zhè zhāng tú, mén zěnmeyàng?",
+   "vi": "Hôm nay học \"着\". Xem tranh này, cửa thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "门开着，窗户也开着。",
+   "pinyin": "Mén kāi zhe, chuānghu yě kāi zhe.",
+   "vi": "Cửa đang mở, cửa sổ cũng đang mở."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。那个人呢？",
+   "pinyin": "Hěn hǎo. Nàge rén ne?",
+   "vi": "Rất tốt. Người kia thì sao?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "他穿着红衣服，手里拿着一本书，在椅子上坐着。",
+   "pinyin": "Tā chuān zhe hóng yīfu, shǒu li ná zhe yì běn shū, zài yǐzi shang zuò zhe.",
+   "vi": "Anh ấy mặc áo đỏ, tay cầm một quyển sách, đang ngồi trên ghế."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "写得真好！“着”上面是“羊”的样子，下面是“目”。",
+   "pinyin": "Xiě de zhēn hǎo! “Zhe” shàngmian shì “yáng” de yàngzi, xiàmian shì “mù”.",
+   "vi": "Viết hay lắm! Phía trên \"着\" giống chữ 羊, dưới là 目."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“着”还有别的读音吗？",
+   "pinyin": "“Zhe” hái yǒu bié de dúyīn ma?",
+   "vi": "\"着\" còn cách đọc khác không ạ?"
+  }
+ ],
+ "lecture": [
+  "V + 着: trạng thái đang tiếp diễn (门开着, 灯亮着).",
+  "Tả người: 穿着 (đang mặc), 拿着 (đang cầm), 坐着 (đang ngồi).",
+  "Phủ định: 没 + V + 着 (门没开着).",
+  "着 = 羊 biến thể + 目; còn đọc zháo (着急 lo lắng), zhuó."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trạng thái",
+   "formula": "S + V + 着 (+ O)",
+   "examples": [
+    {
+     "hanzi": "门开着。",
+     "pinyin": "Mén kāi zhe.",
+     "vi": "Cửa đang mở."
+    }
+   ]
+  },
+  {
+   "title": "Vừa làm vừa",
+   "formula": "V1 + 着 + V2",
+   "examples": [
+    {
+     "hanzi": "他笑着说。",
+     "pinyin": "Tā xiào zhe shuō.",
+     "vi": "Anh ấy cười nói."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tả tranh, tả người trong bài viết hay dùng 着: 她戴着眼镜."
+ ],
+ "vocab": [
+  {
+   "hanzi": "着",
+   "pinyin": "zhe",
+   "hanViet": "trước",
+   "pos": "Trợ từ",
+   "vi": "đang (trạng thái)",
+   "example": {
+    "hanzi": "开着",
+    "pinyin": "kāi zhe",
+    "vi": "đang mở"
+   }
+  },
+  {
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "hanViet": "khai",
+   "pos": "Động từ",
+   "vi": "mở",
+   "example": {
+    "hanzi": "开门",
+    "pinyin": "kāi mén",
+    "vi": "mở cửa"
+   }
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "hanViet": "nã",
+   "pos": "Động từ",
+   "vi": "cầm",
+   "example": {
+    "hanzi": "拿着书",
+    "pinyin": "ná zhe shū",
+    "vi": "cầm sách"
+   }
+  },
+  {
+   "hanzi": "手",
+   "pinyin": "shǒu",
+   "hanViet": "thủ",
+   "pos": "Danh từ",
+   "vi": "tay",
+   "example": {
+    "hanzi": "手里",
+    "pinyin": "shǒu li",
+    "vi": "trong tay"
+   }
+  },
+  {
+   "hanzi": "图",
+   "pinyin": "tú",
+   "hanViet": "đồ",
+   "pos": "Danh từ",
+   "vi": "tranh, hình",
+   "example": {
+    "hanzi": "这张图",
+    "pinyin": "zhè zhāng tú",
+    "vi": "bức tranh này"
+   }
+  },
+  {
+   "hanzi": "着急",
+   "pinyin": "zháojí",
+   "hanViet": "trước cấp",
+   "pos": "Tính từ",
+   "vi": "sốt ruột",
+   "example": {
+    "hanzi": "别着急",
+    "pinyin": "bié zháojí",
+    "vi": "đừng sốt ruột"
+   }
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "hanViet": "tiếu",
+   "pos": "Động từ",
+   "vi": "cười",
+   "example": {
+    "hanzi": "笑着说",
+    "pinyin": "xiào zhe shuō",
+    "vi": "cười nói"
+   }
+  },
+  {
+   "hanzi": "羊",
+   "pinyin": "yáng",
+   "hanViet": "dương",
+   "pos": "Danh từ",
+   "vi": "con dê, cừu",
+   "example": {
+    "hanzi": "一只羊",
+    "pinyin": "yì zhī yáng",
+    "vi": "một con dê"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "开 nghĩa là gì?",
+   "options": [
+    "mở",
+    "tranh",
+    "sốt ruột",
+    "cười"
+   ],
+   "answer": 0,
+   "explain": "开 (kāi): mở."
+  },
+  {
+   "type": "choice",
+   "prompt": "着 trong \"门开着\" biểu thị gì?",
+   "options": [
+    "Trạng thái tiếp diễn",
+    "Đã từng",
+    "Hoàn thành"
+   ],
+   "answer": 0,
+   "explain": "V + 着 = trạng thái."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần dưới của 着 là gì?",
+   "options": [
+    "目",
+    "日",
+    "月"
+   ],
+   "answer": 0,
+   "explain": "着 = 羊 biến thể + 目."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "开",
+     "mở"
+    ],
+    [
+     "拿",
+     "cầm"
+    ],
+    [
+     "羊",
+     "con dê"
+    ],
+    [
+     "着急",
+     "sốt ruột"
+    ]
+   ],
+   "explain": "开 mở · 拿 cầm · 羊 con dê · 着急 sốt ruột."
+  },
+  {
+   "type": "choice",
+   "prompt": "着急 đọc thế nào?",
+   "options": [
+    "zháojí",
+    "zhejí",
+    "zhuójí"
+   ],
+   "answer": 0,
+   "explain": "着 đọc zháo trong 着急."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他穿",
+   "after": "红衣服。",
+   "options": [
+    "着",
+    "过",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy đang mặc áo đỏ.",
+   "explain": "穿着 = đang mặc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "手里",
+    "拿",
+    "着",
+    "一本",
+    "书"
+   ],
+   "vi": "Tay anh ấy cầm một quyển sách.",
+   "explain": "V + 着 + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "着急",
+   "answer": "zháojí",
+   "vi": "sốt ruột",
+   "explain": "着急 đọc là zháojí."
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-21",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 21,
+ "title": "Ngày đầu đi học",
+ "desc": "Đọc đoạn kể ngày đầu tiên ở trường mới.",
+ "grammar": "第一天",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "九月一号是我上大学的第一天。",
+   "pinyin": "Jiǔ yuè yī hào shì wǒ shàng dàxué de dì-yī tiān.",
+   "vi": "Ngày 1 tháng 9 là ngày đầu tiên tôi vào đại học."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那天我很早就起床了，有点儿紧张。",
+   "pinyin": "Nà tiān wǒ hěn zǎo jiù qǐ chuáng le, yǒudiǎnr jǐnzhāng.",
+   "vi": "Hôm đó tôi dậy rất sớm, hơi hồi hộp."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "学校很大，我找了半天才找到教室。",
+   "pinyin": "Xuéxiào hěn dà, wǒ zhǎo le bàntiān cái zhǎo dào jiàoshì.",
+   "vi": "Trường rất rộng, tôi tìm mãi mới thấy phòng học."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我认识了很多新同学。",
+   "pinyin": "Wǒ rènshi le hěn duō xīn tóngxué.",
+   "vi": "Tôi quen được nhiều bạn mới."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "坐在我旁边的同学叫大卫，他是美国人。",
+   "pinyin": "Zuò zài wǒ pángbiān de tóngxué jiào Dàwèi, tā shì Měiguó rén.",
+   "vi": "Bạn ngồi cạnh tôi tên David, cậu ấy là người Mỹ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那一天我过得很开心。",
+   "pinyin": "Nà yì tiān wǒ guò de hěn kāixīn.",
+   "vi": "Ngày hôm đó tôi rất vui."
+  }
+ ],
+ "lecture": [
+  "第 + số = thứ…: 第一天 (ngày đầu tiên), 第二次 (lần thứ hai).",
+  "才 = mới (muộn hơn mong đợi): 找了半天才找到.",
+  "Cụm dài bổ nghĩa cho danh từ bằng 的: 坐在我旁边的同学 (người bạn ngồi cạnh tôi)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thứ tự",
+   "formula": "第 + số + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "这是我第一次来中国。",
+     "pinyin": "Zhè shì wǒ dì-yī cì lái Zhōngguó.",
+     "vi": "Đây là lần đầu tiên tôi đến Trung Quốc."
+    }
+   ]
+  },
+  {
+   "title": "Cụm bổ nghĩa",
+   "formula": "V + O + 的 + N",
+   "examples": [
+    {
+     "hanzi": "穿红衣服的人是我姐姐。",
+     "pinyin": "Chuān hóng yīfu de rén shì wǒ jiějie.",
+     "vi": "Người mặc áo đỏ là chị tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "半天 = rất lâu (cách nói phóng đại), không phải đúng nửa ngày."
+ ],
+ "vocab": [
+  {
+   "hanzi": "第一",
+   "pinyin": "dì-yī",
+   "hanViet": "đệ nhất",
+   "pos": "Số từ",
+   "vi": "thứ nhất",
+   "example": {
+    "hanzi": "第一天",
+    "pinyin": "dì-yī tiān",
+    "vi": "ngày đầu tiên"
+   }
+  },
+  {
+   "hanzi": "大学",
+   "pinyin": "dàxué",
+   "hanViet": "đại học",
+   "pos": "Danh từ",
+   "vi": "đại học",
+   "example": {
+    "hanzi": "上大学",
+    "pinyin": "shàng dàxué",
+    "vi": "học đại học"
+   }
+  },
+  {
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "hanViet": "khẩn trương",
+   "pos": "Tính từ",
+   "vi": "hồi hộp, căng thẳng",
+   "example": {
+    "hanzi": "我很紧张。",
+    "pinyin": "Wǒ hěn jǐnzhāng.",
+    "vi": "Tôi rất hồi hộp."
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "tìm",
+   "example": {
+    "hanzi": "找教室",
+    "pinyin": "zhǎo jiàoshì",
+    "vi": "tìm phòng học"
+   }
+  },
+  {
+   "hanzi": "半天",
+   "pinyin": "bàntiān",
+   "hanViet": "bán thiên",
+   "pos": "Danh từ",
+   "vi": "mãi, rất lâu",
+   "example": {
+    "hanzi": "等了半天",
+    "pinyin": "děng le bàntiān",
+    "vi": "đợi mãi"
+   }
+  },
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "hanViet": "tài",
+   "pos": "Phó từ",
+   "vi": "mới",
+   "example": {
+    "hanzi": "才找到",
+    "pinyin": "cái zhǎo dào",
+    "vi": "mới tìm thấy"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "新同学",
+    "pinyin": "xīn tóngxué",
+    "vi": "bạn mới"
+   }
+  },
+  {
+   "hanzi": "开心",
+   "pinyin": "kāixīn",
+   "hanViet": "khai tâm",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "很开心",
+    "pinyin": "hěn kāixīn",
+    "vi": "rất vui"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: ngày đầu đi học là ngày nào?",
+   "audio": "九月一号是我上大学的第一天。",
+   "options": [
+    "1 tháng 9",
+    "9 tháng 1",
+    "1 tháng 10"
+   ],
+   "answer": 0,
+   "explain": "九月一号 = ngày 1 tháng 9."
+  },
+  {
+   "type": "choice",
+   "prompt": "开心 nghĩa là gì?",
+   "options": [
+    "vui",
+    "thứ nhất",
+    "mãi",
+    "tìm"
+   ],
+   "answer": 0,
+   "explain": "开心 (kāixīn): vui."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, buổi sáng hôm đó Vương Minh thấy thế nào?",
+   "options": [
+    "Hơi hồi hộp",
+    "Rất buồn",
+    "Rất mệt"
+   ],
+   "answer": 0,
+   "explain": "有点儿紧张."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai ngồi cạnh Vương Minh?",
+   "options": [
+    "Tiểu Lan",
+    "David",
+    "Lý Hoa"
+   ],
+   "answer": 1,
+   "explain": "坐在我旁边的同学叫大卫."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "紧张",
+     "hồi hộp"
+    ],
+    [
+     "半天",
+     "mãi"
+    ],
+    [
+     "开心",
+     "vui"
+    ],
+    [
+     "大学",
+     "đại học"
+    ]
+   ],
+   "explain": "紧张 hồi hộp · 半天 mãi · 开心 vui · 大学 đại học."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这是",
+    "我",
+    "第一次",
+    "来",
+    "中国"
+   ],
+   "vi": "Đây là lần đầu tiên tôi đến Trung Quốc.",
+   "explain": "第 + số + 次."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "紧张",
+   "answer": "jǐnzhāng",
+   "vi": "hồi hộp",
+   "explain": "紧张 đọc là jǐnzhāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "坐在我旁边的同学叫大卫，他是美国人。",
+   "pinyin": "Zuò zài wǒ pángbiān de tóngxué jiào Dàwèi, tā shì Měiguó rén.",
+   "vi": "Bạn ngồi cạnh tôi tên David, cậu ấy là người Mỹ."
+  }
+ ]
+}

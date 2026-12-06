@@ -1,0 +1,327 @@
+{
+ "id": "hsk1-grammar-listen-15",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 15,
+ "title": "Bạn đang ở đâu",
+ "desc": "Hỏi và nói ai/cái gì đang ở đâu.",
+ "grammar": "在 + nơi chốn",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "喂，大卫，你在哪儿？",
+   "pinyin": "Wéi, Dàwèi, nǐ zài nǎr?",
+   "vi": "Alô, David, bạn đang ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我在图书馆。你呢？",
+   "pinyin": "Wǒ zài túshūguǎn. Nǐ ne?",
+   "vi": "Mình đang ở thư viện. Còn bạn?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我在学校门口。李华在你那儿吗？",
+   "pinyin": "Wǒ zài xuéxiào ménkǒu. Lǐ Huá zài nǐ nàr ma?",
+   "vi": "Mình ở cổng trường. Lý Hoa có ở chỗ bạn không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不在，她在宿舍。",
+   "pinyin": "Bú zài, tā zài sùshè.",
+   "vi": "Không, cô ấy ở ký túc xá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "王老师在办公室吗？",
+   "pinyin": "Wáng lǎoshī zài bàngōngshì ma?",
+   "vi": "Thầy Vương có ở văn phòng không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "在，我刚才看见他了。",
+   "pinyin": "Zài, wǒ gāngcái kànjiàn tā le.",
+   "vi": "Có, mình vừa thấy thầy."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，我现在去办公室。",
+   "pinyin": "Hǎo, wǒ xiànzài qù bàngōngshì.",
+   "vi": "Được, giờ mình đến văn phòng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，一会儿见！",
+   "pinyin": "Hǎo, yíhuìr jiàn!",
+   "vi": "Ừ, lát gặp nhé!"
+  }
+ ],
+ "lecture": [
+  "在 (zài) + nơi chốn = ở đâu: 我在图书馆.",
+  "Hỏi ở đâu: 在哪儿？ (nǎr) hoặc 在哪里？",
+  "Phủ định: 不在: 她不在宿舍.",
+  "这儿 (ở đây), 那儿 (ở kia); 你那儿 = chỗ bạn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ở đâu",
+   "formula": "S + 在 + nơi chốn",
+   "examples": [
+    {
+     "hanzi": "我在图书馆。",
+     "pinyin": "Wǒ zài túshūguǎn.",
+     "vi": "Tôi ở thư viện."
+    },
+    {
+     "hanzi": "王老师在办公室。",
+     "pinyin": "Wáng lǎoshī zài bàngōngshì.",
+     "vi": "Thầy Vương ở văn phòng."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi ở đâu",
+   "formula": "S + 在哪儿？",
+   "examples": [
+    {
+     "hanzi": "你在哪儿？",
+     "pinyin": "Nǐ zài nǎr?",
+     "vi": "Bạn đang ở đâu?"
+    },
+    {
+     "hanzi": "我的书在哪儿？",
+     "pinyin": "Wǒ de shū zài nǎr?",
+     "vi": "Sách của tôi ở đâu?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu chỉ nơi chốn dùng 在, không dùng 是: 我在学校, không nói 我是学校.",
+  "Phủ định là 不在, không dùng 没在 trong câu chỉ vị trí."
+ ],
+ "vocab": [
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "hanViet": "tại",
+   "pos": "Động từ",
+   "vi": "ở, tại",
+   "example": {
+    "hanzi": "我在家。",
+    "pinyin": "Wǒ zài jiā.",
+    "vi": "Tôi ở nhà."
+   }
+  },
+  {
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "hanViet": "na nhi",
+   "pos": "Đại từ",
+   "vi": "đâu, chỗ nào",
+   "example": {
+    "hanzi": "你在哪儿？",
+    "pinyin": "Nǐ zài nǎr?",
+    "vi": "Bạn ở đâu?"
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "我去图书馆看书。",
+    "pinyin": "Wǒ qù túshūguǎn kàn shū.",
+    "vi": "Tôi đến thư viện đọc sách."
+   }
+  },
+  {
+   "hanzi": "宿舍",
+   "pinyin": "sùshè",
+   "hanViet": "túc xá",
+   "pos": "Danh từ",
+   "vi": "ký túc xá",
+   "example": {
+    "hanzi": "她在宿舍。",
+    "pinyin": "Tā zài sùshè.",
+    "vi": "Cô ấy ở ký túc xá."
+   }
+  },
+  {
+   "hanzi": "办公室",
+   "pinyin": "bàngōngshì",
+   "hanViet": "bạn công thất",
+   "pos": "Danh từ",
+   "vi": "văn phòng",
+   "example": {
+    "hanzi": "老师在办公室。",
+    "pinyin": "Lǎoshī zài bàngōngshì.",
+    "vi": "Thầy ở văn phòng."
+   }
+  },
+  {
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "hanViet": "uy",
+   "pos": "Thán từ",
+   "vi": "alô",
+   "example": {
+    "hanzi": "喂，你好！",
+    "pinyin": "Wéi, nǐ hǎo!",
+    "vi": "Alô, xin chào!"
+   }
+  },
+  {
+   "hanzi": "看见",
+   "pinyin": "kànjiàn",
+   "hanViet": "khán kiến",
+   "pos": "Động từ",
+   "vi": "nhìn thấy",
+   "example": {
+    "hanzi": "我看见他了。",
+    "pinyin": "Wǒ kànjiàn tā le.",
+    "vi": "Tôi thấy anh ấy rồi."
+   }
+  },
+  {
+   "hanzi": "那儿",
+   "pinyin": "nàr",
+   "hanViet": "na nhi",
+   "pos": "Đại từ",
+   "vi": "chỗ đó, ở đó",
+   "example": {
+    "hanzi": "书在那儿。",
+    "pinyin": "Shū zài nàr.",
+    "vi": "Sách ở đằng kia."
+   }
+  },
+  {
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "hanViet": "nhất hội nhi",
+   "pos": "Danh từ",
+   "vi": "một lát",
+   "example": {
+    "hanzi": "一会儿见！",
+    "pinyin": "Yíhuìr jiàn!",
+    "vi": "Lát gặp nhé!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn nơi David đang ở",
+   "audio": "我在图书馆。",
+   "options": [
+    "Thư viện",
+    "Ký túc xá",
+    "Văn phòng"
+   ],
+   "answer": 0,
+   "explain": "图书馆 (túshūguǎn) là thư viện."
+  },
+  {
+   "type": "choice",
+   "prompt": "宿舍 nghĩa là gì?",
+   "options": [
+    "ký túc xá",
+    "một lát",
+    "ở",
+    "chỗ đó"
+   ],
+   "answer": 0,
+   "explain": "宿舍 (sùshè): ký túc xá."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "她",
+   "after": "宿舍。",
+   "options": [
+    "在",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Cô ấy ở ký túc xá.",
+   "explain": "Chỉ nơi chốn dùng 在."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "在",
+    "哪儿"
+   ],
+   "vi": "Bạn ở đâu?",
+   "explain": "S + 在 + 哪儿."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "看见",
+     "nhìn thấy"
+    ],
+    [
+     "喂",
+     "alô"
+    ],
+    [
+     "那儿",
+     "chỗ đó"
+    ],
+    [
+     "在",
+     "ở"
+    ]
+   ],
+   "explain": "看见 nhìn thấy · 喂 alô · 那儿 chỗ đó · 在 ở."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Thầy không có ở văn phòng\" nói thế nào?",
+   "options": [
+    "老师没是办公室。",
+    "老师不在办公室。",
+    "老师不是办公室。"
+   ],
+   "answer": 1,
+   "explain": "Phủ định của 在 là 不在."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "宿舍",
+   "answer": "sùshè",
+   "vi": "ký túc xá",
+   "explain": "宿舍 đọc là sùshè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我在学校门口。李华在你那儿吗？",
+   "pinyin": "Wǒ zài xuéxiào ménkǒu. Lǐ Huá zài nǐ nàr ma?",
+   "vi": "Mình ở cổng trường. Lý Hoa có ở chỗ bạn không?"
+  }
+ ]
+}

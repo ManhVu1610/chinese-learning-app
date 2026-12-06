@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-22",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 22,
+ "title": "Nhận phòng khách sạn",
+ "desc": "Làm thủ tục nhận phòng, hỏi tiện ích, báo sự cố trong phòng và trả phòng.",
+ "grammar": "入住",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "qt": {
+   "name": "前台",
+   "hanViet": "Lễ tân",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，我在网上订了房间，现在办理入住。",
+   "pinyin": "Nǐ hǎo, wǒ zài wǎng shang dìng le fángjiān, xiànzài bànlǐ rùzhù.",
+   "vi": "Chào bạn, tôi đã đặt phòng trên mạng, giờ làm thủ tục nhận phòng."
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "请出示一下您的护照。……好的，您的房间是八零六，这是房卡。",
+   "pinyin": "Qǐng chūshì yíxià nín de hùzhào. …… Hǎo de, nín de fángjiān shì bā líng liù, zhè shì fángkǎ.",
+   "vi": "Xin anh xuất trình hộ chiếu. … Vâng, phòng anh là 806, đây là thẻ phòng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "早餐几点开始？在哪儿吃？",
+   "pinyin": "Zǎocān jǐ diǎn kāishǐ? Zài nǎr chī?",
+   "vi": "Bữa sáng mấy giờ bắt đầu? Ăn ở đâu?"
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "早上七点到十点，在二楼餐厅。",
+   "pinyin": "Zǎoshang qī diǎn dào shí diǎn, zài èr lóu cāntīng.",
+   "vi": "Từ bảy đến mười giờ sáng, ở nhà hàng tầng hai."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "房间里能上网吗？",
+   "pinyin": "Fángjiān li néng shàng wǎng ma?",
+   "vi": "Trong phòng có lên mạng được không?"
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "可以，无线网密码写在房卡背面。",
+   "pinyin": "Kěyǐ, wúxiàn wǎng mìmǎ xiě zài fángkǎ bèimiàn.",
+   "vi": "Được ạ, mật khẩu wifi ghi ở mặt sau thẻ phòng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "几点以前退房？",
+   "pinyin": "Jǐ diǎn yǐqián tuì fáng?",
+   "vi": "Trả phòng trước mấy giờ?"
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "中午十二点以前。有什么问题可以随时打前台电话。",
+   "pinyin": "Zhōngwǔ shí'èr diǎn yǐqián. Yǒu shénme wèntí kěyǐ suíshí dǎ qiántái diànhuà.",
+   "vi": "Trước mười hai giờ trưa. Có vấn đề gì có thể gọi lễ tân bất cứ lúc nào."
+  }
+ ],
+ "lecture": [
+  "Nhận phòng: 办理入住 / 我订了房间; lễ tân yêu cầu 出示护照/身份证.",
+  "Hỏi tiện ích: 早餐几点? 能上网吗? 有健身房吗?",
+  "Báo sự cố: 空调坏了 / 没有热水 / 房间太吵了，能换一间吗?",
+  "Trả phòng: 退房, 几点以前退房?"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi tiện ích",
+   "formula": "……能 + V + 吗？/ ……在哪儿？",
+   "examples": [
+    {
+     "hanzi": "房间里能洗衣服吗？",
+     "pinyin": "Fángjiān li néng xǐ yīfu ma?",
+     "vi": "Trong phòng có giặt đồ được không?"
+    },
+    {
+     "hanzi": "健身房在几楼？",
+     "pinyin": "Jiànshēnfáng zài jǐ lóu?",
+     "vi": "Phòng gym ở tầng mấy?"
+    }
+   ]
+  },
+  {
+   "title": "Báo sự cố",
+   "formula": "……坏了 / 没有……，能……吗？",
+   "examples": [
+    {
+     "hanzi": "我房间的空调坏了。",
+     "pinyin": "Wǒ fángjiān de kōngtiáo huài le.",
+     "vi": "Điều hòa phòng tôi hỏng rồi."
+    },
+    {
+     "hanzi": "没有热水，能派人来看看吗？",
+     "pinyin": "Méiyǒu rè shuǐ, néng pài rén lái kànkan ma?",
+     "vi": "Không có nước nóng, cử người đến xem được không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Số phòng đọc từng chữ số: 806 = bā líng liù."
+ ],
+ "vocab": [
+  {
+   "hanzi": "办理",
+   "pinyin": "bànlǐ",
+   "hanViet": "biện lý",
+   "pos": "Động từ",
+   "vi": "làm (thủ tục)",
+   "example": {
+    "hanzi": "办理手续",
+    "pinyin": "bànlǐ shǒuxù",
+    "vi": "làm thủ tục"
+   }
+  },
+  {
+   "hanzi": "入住",
+   "pinyin": "rùzhù",
+   "hanViet": "nhập trú",
+   "pos": "Động từ",
+   "vi": "nhận phòng",
+   "example": {
+    "hanzi": "办理入住",
+    "pinyin": "bànlǐ rùzhù",
+    "vi": "làm thủ tục nhận phòng"
+   }
+  },
+  {
+   "hanzi": "出示",
+   "pinyin": "chūshì",
+   "hanViet": "xuất thị",
+   "pos": "Động từ",
+   "vi": "xuất trình",
+   "example": {
+    "hanzi": "出示护照",
+    "pinyin": "chūshì hùzhào",
+    "vi": "xuất trình hộ chiếu"
+   }
+  },
+  {
+   "hanzi": "房卡",
+   "pinyin": "fángkǎ",
+   "hanViet": "phòng tạp",
+   "pos": "Danh từ",
+   "vi": "thẻ phòng",
+   "example": {
+    "hanzi": "拿房卡",
+    "pinyin": "ná fángkǎ",
+    "vi": "lấy thẻ phòng"
+   }
+  },
+  {
+   "hanzi": "餐厅",
+   "pinyin": "cāntīng",
+   "hanViet": "xan sảnh",
+   "pos": "Danh từ",
+   "vi": "nhà hàng, phòng ăn",
+   "example": {
+    "hanzi": "二楼餐厅",
+    "pinyin": "èr lóu cāntīng",
+    "vi": "nhà hàng tầng hai"
+   }
+  },
+  {
+   "hanzi": "上网",
+   "pinyin": "shàng wǎng",
+   "hanViet": "thượng võng",
+   "pos": "Động từ",
+   "vi": "lên mạng",
+   "example": {
+    "hanzi": "能上网",
+    "pinyin": "néng shàng wǎng",
+    "vi": "lên mạng được"
+   }
+  },
+  {
+   "hanzi": "退房",
+   "pinyin": "tuì fáng",
+   "hanViet": "thoái phòng",
+   "pos": "Động từ",
+   "vi": "trả phòng",
+   "example": {
+    "hanzi": "几点退房",
+    "pinyin": "jǐ diǎn tuì fáng",
+    "vi": "mấy giờ trả phòng"
+   }
+  },
+  {
+   "hanzi": "随时",
+   "pinyin": "suíshí",
+   "hanViet": "tùy thời",
+   "pos": "Phó từ",
+   "vi": "bất cứ lúc nào",
+   "example": {
+    "hanzi": "随时联系",
+    "pinyin": "suíshí liánxì",
+    "vi": "liên hệ bất cứ lúc nào"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Phòng của Đại Vệ số mấy?",
+   "audio": "好的，您的房间是八零六，这是房卡。",
+   "options": [
+    "806",
+    "608",
+    "860"
+   ],
+   "answer": 0,
+   "explain": "八零六."
+  },
+  {
+   "type": "choice",
+   "prompt": "入住 nghĩa là gì?",
+   "options": [
+    "nhận phòng",
+    "thẻ phòng",
+    "làm (thủ tục)",
+    "bất cứ lúc nào"
+   ],
+   "answer": 0,
+   "explain": "入住 (rùzhù): nhận phòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Điều hòa trong phòng hỏng. Bạn gọi lễ tân nói gì?",
+   "options": [
+    "你好，我房间的空调坏了，能派人来看看吗？",
+    "空调很好，谢谢。",
+    "我要退房，再见。"
+   ],
+   "answer": 0,
+   "explain": "Báo sự cố + đề nghị."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trả phòng trước mấy giờ?",
+   "options": [
+    "12 giờ trưa",
+    "10 giờ sáng",
+    "7 giờ sáng"
+   ],
+   "answer": 0,
+   "explain": "中午十二点以前."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "上网",
+     "lên mạng"
+    ],
+    [
+     "房卡",
+     "thẻ phòng"
+    ],
+    [
+     "办理",
+     "làm (thủ tục)"
+    ],
+    [
+     "入住",
+     "nhận phòng"
+    ]
+   ],
+   "explain": "上网 lên mạng · 房卡 thẻ phòng · 办理 làm (thủ tục) · 入住 nhận phòng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "健身房",
+    "在",
+    "几",
+    "楼"
+   ],
+   "vi": "Phòng gym ở tầng mấy?",
+   "explain": "Hỏi tiện ích."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "上网",
+   "answer": "shàng wǎng",
+   "vi": "lên mạng",
+   "explain": "上网 đọc là shàng wǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我在网上订了房间，现在办理入住。",
+   "pinyin": "Nǐ hǎo, wǒ zài wǎng shang dìng le fángjiān, xiànzài bànlǐ rùzhù.",
+   "vi": "Chào bạn, tôi đã đặt phòng trên mạng, giờ làm thủ tục nhận phòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请出示一下您的护照。……好的，您的房间是八零六，这是房卡。",
+   "pinyin": "Qǐng chūshì yíxià nín de hùzhào. …… Hǎo de, nín de fángjiān shì bā líng liù, zhè shì fángkǎ.",
+   "vi": "Xin anh xuất trình hộ chiếu. … Vâng, phòng anh là 806, đây là thẻ phòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "中午十二点以前。有什么问题可以随时打前台电话。",
+   "pinyin": "Zhōngwǔ shí'èr diǎn yǐqián. Yǒu shénme wèntí kěyǐ suíshí dǎ qiántái diànhuà.",
+   "vi": "Trước mười hai giờ trưa. Có vấn đề gì có thể gọi lễ tân bất cứ lúc nào."
+  }
+ ]
+}

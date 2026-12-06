@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-24",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 24,
+ "title": "Báo cáo tiến độ",
+ "desc": "Báo cáo tiến độ công việc: đã làm gì, còn gì, khó khăn và kế hoạch tiếp theo.",
+ "grammar": "进展",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jl": {
+   "name": "刘经理",
+   "hanViet": "Giám đốc Lưu",
+   "color": "sage"
+  },
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jl",
+   "hanzi": "小张，新产品的项目进展得怎么样了？",
+   "pinyin": "Xiǎo Zhāng, xīn chǎnpǐn de xiàngmù jìnzhǎn de zěnmeyàng le?",
+   "vi": "Tiểu Trương, dự án sản phẩm mới tiến triển thế nào rồi?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "总体来说比较顺利。设计部分已经全部完成，样品上周也做出来了。",
+   "pinyin": "Zǒngtǐ lái shuō bǐjiào shùnlì. Shèjì bùfen yǐjīng quánbù wánchéng, yàngpǐn shàng zhōu yě zuò chūlái le.",
+   "vi": "Nhìn chung khá thuận lợi. Phần thiết kế đã hoàn thành toàn bộ, hàng mẫu tuần trước cũng làm xong."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "很好。测试结果呢？",
+   "pinyin": "Hěn hǎo. Cèshì jiéguǒ ne?",
+   "vi": "Tốt. Kết quả thử nghiệm thì sao?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "目前完成了百分之七十的测试，发现了两个小问题，技术部正在解决。",
+   "pinyin": "Mùqián wánchéng le bǎi fēn zhī qīshí de cèshì, fāxiàn le liǎng ge xiǎo wèntí, jìshùbù zhèngzài jiějué.",
+   "vi": "Hiện đã xong 70% thử nghiệm, phát hiện hai lỗi nhỏ, bộ phận kỹ thuật đang xử lý."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "会影响上市时间吗？",
+   "pinyin": "Huì yǐngxiǎng shàngshì shíjiān ma?",
+   "vi": "Có ảnh hưởng thời gian ra mắt không?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "应该不会。不过包装供应商那边可能会晚一周，我们正在找另一家备用。",
+   "pinyin": "Yīnggāi bú huì. Búguò bāozhuāng gōngyìngshāng nàbian kěnéng huì wǎn yì zhōu, wǒmen zhèngzài zhǎo lìng yì jiā bèiyòng.",
+   "vi": "Chắc là không. Nhưng bên nhà cung cấp bao bì có thể chậm một tuần, chúng tôi đang tìm một nhà dự phòng."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "做得对。下一步打算怎么做？",
+   "pinyin": "Zuò de duì. Xià yí bù dǎsuàn zěnme zuò?",
+   "vi": "Làm đúng đấy. Bước tiếp theo định làm thế nào?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "这周内完成全部测试，下周开始准备宣传材料。月底以前我会交一份完整的报告。",
+   "pinyin": "Zhè zhōu nèi wánchéng quánbù cèshì, xià zhōu kāishǐ zhǔnbèi xuānchuán cáiliào. Yuèdǐ yǐqián wǒ huì jiāo yí fèn wánzhěng de bàogào.",
+   "vi": "Trong tuần này hoàn thành toàn bộ thử nghiệm, tuần sau bắt đầu chuẩn bị tài liệu quảng bá. Trước cuối tháng tôi sẽ nộp báo cáo đầy đủ."
+  }
+ ],
+ "lecture": [
+  "Khung báo cáo: tổng quan (总体来说……) → đã xong (已经……完成) → đang làm (目前……正在……) → khó khăn (不过……) → bước tiếp (下一步……).",
+  "Dùng số liệu: 百分之……, 两个问题, 晚一周.",
+  "Nêu khó khăn kèm giải pháp: ……可能会……，我们正在…….",
+  "Hứa thời hạn: ……以前我会……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhìn chung",
+   "formula": "总体来说，+ đánh giá",
+   "examples": [
+    {
+     "hanzi": "总体来说，这次活动很成功。",
+     "pinyin": "Zǒngtǐ lái shuō, zhè cì huódòng hěn chénggōng.",
+     "vi": "Nhìn chung, hoạt động lần này rất thành công."
+    },
+    {
+     "hanzi": "总体来说，学生的成绩提高了。",
+     "pinyin": "Zǒngtǐ lái shuō, xuésheng de chéngjì tígāo le.",
+     "vi": "Nhìn chung, thành tích học sinh đã nâng lên."
+    }
+   ]
+  },
+  {
+   "title": "Trong phạm vi thời gian",
+   "formula": "……内 + V",
+   "examples": [
+    {
+     "hanzi": "我们会在三天内回复您。",
+     "pinyin": "Wǒmen huì zài sān tiān nèi huífù nín.",
+     "vi": "Chúng tôi sẽ trả lời ông/bà trong vòng ba ngày."
+    },
+    {
+     "hanzi": "这周内必须完成。",
+     "pinyin": "Zhè zhōu nèi bìxū wánchéng.",
+     "vi": "Trong tuần này phải hoàn thành."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "样品 = hàng mẫu; 上市 = ra thị trường; 供应商 = nhà cung cấp."
+ ],
+ "vocab": [
+  {
+   "hanzi": "进展",
+   "pinyin": "jìnzhǎn",
+   "hanViet": "tiến triển",
+   "pos": "Động từ",
+   "vi": "tiến triển",
+   "example": {
+    "hanzi": "进展顺利",
+    "pinyin": "jìnzhǎn shùnlì",
+    "vi": "tiến triển thuận lợi"
+   }
+  },
+  {
+   "hanzi": "产品",
+   "pinyin": "chǎnpǐn",
+   "hanViet": "sản phẩm",
+   "pos": "Danh từ",
+   "vi": "sản phẩm",
+   "example": {
+    "hanzi": "新产品",
+    "pinyin": "xīn chǎnpǐn",
+    "vi": "sản phẩm mới"
+   }
+  },
+  {
+   "hanzi": "设计",
+   "pinyin": "shèjì",
+   "hanViet": "thiết kế",
+   "pos": "Danh từ",
+   "vi": "thiết kế",
+   "example": {
+    "hanzi": "设计部分",
+    "pinyin": "shèjì bùfen",
+    "vi": "phần thiết kế"
+   }
+  },
+  {
+   "hanzi": "测试",
+   "pinyin": "cèshì",
+   "hanViet": "trắc thí",
+   "pos": "Động từ",
+   "vi": "thử nghiệm",
+   "example": {
+    "hanzi": "产品测试",
+    "pinyin": "chǎnpǐn cèshì",
+    "vi": "thử nghiệm sản phẩm"
+   }
+  },
+  {
+   "hanzi": "目前",
+   "pinyin": "mùqián",
+   "hanViet": "mục tiền",
+   "pos": "Danh từ",
+   "vi": "hiện nay",
+   "example": {
+    "hanzi": "目前情况",
+    "pinyin": "mùqián qíngkuàng",
+    "vi": "tình hình hiện nay"
+   }
+  },
+  {
+   "hanzi": "包装",
+   "pinyin": "bāozhuāng",
+   "hanViet": "bao trang",
+   "pos": "Danh từ",
+   "vi": "bao bì",
+   "example": {
+    "hanzi": "产品包装",
+    "pinyin": "chǎnpǐn bāozhuāng",
+    "vi": "bao bì sản phẩm"
+   }
+  },
+  {
+   "hanzi": "宣传",
+   "pinyin": "xuānchuán",
+   "hanViet": "tuyên truyền",
+   "pos": "Động từ",
+   "vi": "quảng bá",
+   "example": {
+    "hanzi": "宣传材料",
+    "pinyin": "xuānchuán cáiliào",
+    "vi": "tài liệu quảng bá"
+   }
+  },
+  {
+   "hanzi": "完整",
+   "pinyin": "wánzhěng",
+   "hanViet": "hoàn chỉnh",
+   "pos": "Tính từ",
+   "vi": "đầy đủ",
+   "example": {
+    "hanzi": "完整的报告",
+    "pinyin": "wánzhěng de bàogào",
+    "vi": "báo cáo đầy đủ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đã hoàn thành bao nhiêu phần thử nghiệm?",
+   "audio": "目前完成了百分之七十的测试，发现了两个小问题。",
+   "options": [
+    "70%",
+    "100%",
+    "50%"
+   ],
+   "answer": 0,
+   "explain": "百分之七十."
+  },
+  {
+   "type": "choice",
+   "prompt": "测试 nghĩa là gì?",
+   "options": [
+    "sản phẩm",
+    "tiến triển",
+    "thử nghiệm",
+    "đầy đủ"
+   ],
+   "answer": 2,
+   "explain": "测试 (cèshì): thử nghiệm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn đánh giá chung là thành công. Bạn nói gì?",
+   "options": [
+    "总体来说，这次活动很成功。",
+    "活动总体成功来说。",
+    "成功总体来说活动。"
+   ],
+   "answer": 0,
+   "explain": "总体来说 + đánh giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khó khăn nào có thể làm chậm dự án?",
+   "options": [
+    "Nhà cung cấp bao bì chậm một tuần",
+    "Thiếu nhân viên",
+    "Thiết kế chưa xong"
+   ],
+   "answer": 0,
+   "explain": "包装供应商可能会晚一周."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "目前",
+     "hiện nay"
+    ],
+    [
+     "产品",
+     "sản phẩm"
+    ],
+    [
+     "进展",
+     "tiến triển"
+    ],
+    [
+     "设计",
+     "thiết kế"
+    ]
+   ],
+   "explain": "目前 hiện nay · 产品 sản phẩm · 进展 tiến triển · 设计 thiết kế."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们会",
+    "在三天内",
+    "回复",
+    "您"
+   ],
+   "vi": "Chúng tôi sẽ trả lời trong vòng ba ngày.",
+   "explain": "……内 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "包装",
+   "answer": "bāozhuāng",
+   "vi": "bao bì",
+   "explain": "包装 đọc là bāozhuāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "目前完成了百分之七十的测试，发现了两个小问题，技术部正在解决。",
+   "pinyin": "Mùqián wánchéng le bǎi fēn zhī qīshí de cèshì, fāxiàn le liǎng ge xiǎo wèntí, jìshùbù zhèngzài jiějué.",
+   "vi": "Hiện đã xong 70% thử nghiệm, phát hiện hai lỗi nhỏ, bộ phận kỹ thuật đang xử lý."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "应该不会。不过包装供应商那边可能会晚一周，我们正在找另一家备用。",
+   "pinyin": "Yīnggāi bú huì. Búguò bāozhuāng gōngyìngshāng nàbian kěnéng huì wǎn yì zhōu, wǒmen zhèngzài zhǎo lìng yì jiā bèiyòng.",
+   "vi": "Chắc là không. Nhưng bên nhà cung cấp bao bì có thể chậm một tuần, chúng tôi đang tìm một nhà dự phòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这周内完成全部测试，下周开始准备宣传材料。月底以前我会交一份完整的报告。",
+   "pinyin": "Zhè zhōu nèi wánchéng quánbù cèshì, xià zhōu kāishǐ zhǔnbèi xuānchuán cáiliào. Yuèdǐ yǐqián wǒ huì jiāo yí fèn wánzhěng de bàogào.",
+   "vi": "Trong tuần này hoàn thành toàn bộ thử nghiệm, tuần sau bắt đầu chuẩn bị tài liệu quảng bá. Trước cuối tháng tôi sẽ nộp báo cáo đầy đủ."
+  }
+ ]
+}

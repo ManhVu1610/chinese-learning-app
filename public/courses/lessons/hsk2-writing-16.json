@@ -1,0 +1,307 @@
+{
+ "id": "hsk2-writing-16",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 16,
+ "title": "Bộ Bối 贝",
+ "desc": "Bộ 贝 (vỏ sò, tiền xưa) liên quan đến tiền, của cải; luyện chữ 贵 买 卖 员.",
+ "grammar": "贝",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "很久以前，人们用贝壳当钱，所以“贝”和钱有关系。",
+   "pinyin": "Hěn jiǔ yǐqián, rénmen yòng bèiké dāng qián, suǒyǐ “bèi” hé qián yǒu guānxi.",
+   "vi": "Rất lâu trước kia người ta dùng vỏ sò làm tiền, nên 贝 liên quan đến tiền."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“贵”下面有“贝”，东西贵就要花很多钱！",
+   "pinyin": "“Guì” xiàmian yǒu “bèi”, dōngxi guì jiù yào huā hěn duō qián!",
+   "vi": "Dưới chữ \"贵\" có 贝, đồ đắt thì phải tiêu nhiều tiền!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“买、卖”下面也有“头”，可是里面是“贝”变的。",
+   "pinyin": "Duì. “Mǎi, mài” xiàmian yě yǒu “tóu”, kěshì lǐmiàn shì “bèi” biàn de.",
+   "vi": "Đúng. \"买, 卖\" phía dưới giống chữ 头, nhưng thật ra biến từ 贝."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“服务员”的“员”下面也是“贝”。",
+   "pinyin": "“Fúwùyuán” de “yuán” xiàmian yě shì “bèi”.",
+   "vi": "\"员\" trong \"服务员\" dưới cũng là 贝."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“贝”四笔：竖、横折、撇、点。",
+   "pinyin": "“Bèi” sì bǐ: shù, héng zhé, piě, diǎn.",
+   "vi": "贝 bốn nét: sổ, ngang gập, phẩy, chấm."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这件衣服太贵了，我不买了。",
+   "pinyin": "Zhè jiàn yīfu tài guì le, wǒ bù mǎi le.",
+   "vi": "Áo này đắt quá, em không mua nữa."
+  }
+ ],
+ "lecture": [
+  "贝 (bối) 4 nét: 丨 𠃍 丿 丶.",
+  "贵 (đắt) = 中一 + 贝 · 员 (nhân viên) = 口 + 贝 · 货 (hàng) = 化 + 贝.",
+  "买 (mua) và 卖 (bán): 卖 = 十 + 买. Mẹo: bán thì \"thêm\" (十) vào túi.",
+  "Chữ liên quan tiền bạc, buôn bán thường có 贝: 费 (phí), 账 (sổ sách)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 贝",
+   "formula": "贵 · 员 · 货 · 费",
+   "examples": [
+    {
+     "hanzi": "这件衣服太贵了。",
+     "pinyin": "Zhè jiàn yīfu tài guì le.",
+     "vi": "Áo này đắt quá."
+    }
+   ]
+  },
+  {
+   "title": "Thôi không làm nữa",
+   "formula": "不 + V + 了",
+   "examples": [
+    {
+     "hanzi": "我不买了。",
+     "pinyin": "Wǒ bù mǎi le.",
+     "vi": "Tôi không mua nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "买 mǎi (thanh 3) mua · 卖 mài (thanh 4) bán: viết và đọc đều dễ nhầm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了",
+    "pinyin": "tài guì le",
+    "vi": "đắt quá"
+   }
+  },
+  {
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "hanViet": "mãi",
+   "pos": "Động từ",
+   "vi": "mua",
+   "example": {
+    "hanzi": "买东西",
+    "pinyin": "mǎi dōngxi",
+    "vi": "mua đồ"
+   }
+  },
+  {
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "hanViet": "mại",
+   "pos": "Động từ",
+   "vi": "bán",
+   "example": {
+    "hanzi": "卖水果",
+    "pinyin": "mài shuǐguǒ",
+    "vi": "bán hoa quả"
+   }
+  },
+  {
+   "hanzi": "服务员",
+   "pinyin": "fúwùyuán",
+   "hanViet": "phục vụ viên",
+   "pos": "Danh từ",
+   "vi": "nhân viên phục vụ",
+   "example": {
+    "hanzi": "叫服务员",
+    "pinyin": "jiào fúwùyuán",
+    "vi": "gọi phục vụ"
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "很便宜",
+    "pinyin": "hěn piányi",
+    "vi": "rất rẻ"
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Động từ",
+   "vi": "tiêu (tiền)",
+   "example": {
+    "hanzi": "花钱",
+    "pinyin": "huā qián",
+    "vi": "tiêu tiền"
+   }
+  },
+  {
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "hanViet": "đông tây",
+   "pos": "Danh từ",
+   "vi": "đồ vật",
+   "example": {
+    "hanzi": "买东西",
+    "pinyin": "mǎi dōngxi",
+    "vi": "mua đồ"
+   }
+  },
+  {
+   "hanzi": "太",
+   "pinyin": "tài",
+   "hanViet": "thái",
+   "pos": "Phó từ",
+   "vi": "quá",
+   "example": {
+    "hanzi": "太好了",
+    "pinyin": "tài hǎo le",
+    "vi": "tuyệt quá"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "太 nghĩa là gì?",
+   "options": [
+    "tiêu (tiền)",
+    "quá",
+    "mua",
+    "bán"
+   ],
+   "answer": 1,
+   "explain": "太 (tài): quá."
+  },
+  {
+   "type": "choice",
+   "prompt": "贝 ngày xưa được dùng làm gì?",
+   "options": [
+    "Tiền",
+    "Thức ăn",
+    "Quần áo"
+   ],
+   "answer": 0,
+   "explain": "Vỏ sò dùng làm tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"bán\"?",
+   "options": [
+    "卖",
+    "买",
+    "贵"
+   ],
+   "answer": 0,
+   "explain": "卖 = 十 + 买 = bán."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "服务员",
+     "nhân viên phục vụ"
+    ],
+    [
+     "买",
+     "mua"
+    ],
+    [
+     "花",
+     "tiêu (tiền)"
+    ],
+    [
+     "卖",
+     "bán"
+    ]
+   ],
+   "explain": "服务员 nhân viên phục vụ · 买 mua · 花 tiêu (tiền) · 卖 bán."
+  },
+  {
+   "type": "choice",
+   "prompt": "员 gồm những phần nào?",
+   "options": [
+    "口 + 贝",
+    "口 + 见",
+    "日 + 贝"
+   ],
+   "answer": 0,
+   "explain": "员 = 口 + 贝."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这件衣服太",
+   "after": "了。",
+   "options": [
+    "贵",
+    "卖",
+    "员"
+   ],
+   "answer": 0,
+   "vi": "Áo này đắt quá.",
+   "explain": "太 + Adj + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "太",
+    "贵",
+    "了",
+    "我",
+    "不",
+    "买",
+    "了"
+   ],
+   "vi": "Đắt quá, tôi không mua nữa.",
+   "explain": "不 + V + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "东西",
+   "answer": "dōngxi",
+   "vi": "đồ vật",
+   "explain": "东西 đọc là dōngxi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "服务员",
+   "answer": "fúwùyuán",
+   "vi": "nhân viên phục vụ",
+   "explain": "服务员 đọc là fúwùyuán."
+  }
+ ]
+}

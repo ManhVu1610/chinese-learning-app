@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-04",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 4,
+ "title": "Thời tiết hôm nay",
+ "desc": "Đọc bản tin thời tiết ngắn của một ngày.",
+ "grammar": "天气……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "bd": {
+   "name": "播报员",
+   "hanViet": "Người dẫn bản tin",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "bd",
+   "hanzi": "大家早上好！",
+   "pinyin": "Dàjiā zǎoshang hǎo!",
+   "vi": "Chào buổi sáng mọi người!"
+  },
+  {
+   "speaker": "bd",
+   "hanzi": "今天是星期二，北京天气不错。",
+   "pinyin": "Jīntiān shì xīngqī'èr, Běijīng tiānqì búcuò.",
+   "vi": "Hôm nay thứ Ba, thời tiết Bắc Kinh khá đẹp."
+  },
+  {
+   "speaker": "bd",
+   "hanzi": "上午是晴天，不冷也不热。",
+   "pinyin": "Shàngwǔ shì qíngtiān, bù lěng yě bú rè.",
+   "vi": "Buổi sáng trời nắng, không lạnh cũng không nóng."
+  },
+  {
+   "speaker": "bd",
+   "hanzi": "下午有一点儿风。",
+   "pinyin": "Xiàwǔ yǒu yìdiǎnr fēng.",
+   "vi": "Buổi chiều có chút gió."
+  },
+  {
+   "speaker": "bd",
+   "hanzi": "晚上可能下雨，出门请带伞。",
+   "pinyin": "Wǎnshang kěnéng xià yǔ, chū mén qǐng dài sǎn.",
+   "vi": "Buổi tối có thể mưa, ra ngoài nhớ mang ô."
+  },
+  {
+   "speaker": "bd",
+   "hanzi": "明天会很冷，请多穿衣服。",
+   "pinyin": "Míngtiān huì hěn lěng, qǐng duō chuān yīfu.",
+   "vi": "Ngày mai sẽ rất lạnh, hãy mặc thêm áo."
+  }
+ ],
+ "lecture": [
+  "Bài khóa là bản tin thời tiết theo buổi: 上午, 下午, 晚上, 明天.",
+  "不 A 也不 B = không A cũng không B: 不冷也不热.",
+  "会 + Adj/V còn có nghĩa \"sẽ\" (dự đoán): 明天会很冷."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không… cũng không…",
+   "formula": "不 + A + 也不 + B",
+   "examples": [
+    {
+     "hanzi": "这个菜不辣也不甜。",
+     "pinyin": "Zhège cài bú là yě bù tián.",
+     "vi": "Món này không cay cũng không ngọt."
+    }
+   ]
+  },
+  {
+   "title": "Dự đoán",
+   "formula": "会 + V / Adj",
+   "examples": [
+    {
+     "hanzi": "明天会下雨。",
+     "pinyin": "Míngtiān huì xià yǔ.",
+     "vi": "Mai sẽ mưa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "多穿衣服 = mặc nhiều áo vào; 多 + V = làm nhiều hơn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "hanViet": "thiên khí",
+   "pos": "Danh từ",
+   "vi": "thời tiết",
+   "example": {
+    "hanzi": "天气很好。",
+    "pinyin": "Tiānqì hěn hǎo.",
+    "vi": "Thời tiết đẹp."
+   }
+  },
+  {
+   "hanzi": "星期二",
+   "pinyin": "xīngqī'èr",
+   "hanViet": "tinh kỳ nhị",
+   "pos": "Danh từ",
+   "vi": "thứ Ba",
+   "example": {
+    "hanzi": "今天星期二。",
+    "pinyin": "Jīntiān xīngqī'èr.",
+    "vi": "Hôm nay thứ Ba."
+   }
+  },
+  {
+   "hanzi": "晴天",
+   "pinyin": "qíngtiān",
+   "hanViet": "tình thiên",
+   "pos": "Danh từ",
+   "vi": "trời nắng",
+   "example": {
+    "hanzi": "是晴天",
+    "pinyin": "shì qíngtiān",
+    "vi": "trời nắng"
+   }
+  },
+  {
+   "hanzi": "风",
+   "pinyin": "fēng",
+   "hanViet": "phong",
+   "pos": "Danh từ",
+   "vi": "gió",
+   "example": {
+    "hanzi": "有风",
+    "pinyin": "yǒu fēng",
+    "vi": "có gió"
+   }
+  },
+  {
+   "hanzi": "下雨",
+   "pinyin": "xià yǔ",
+   "hanViet": "hạ vũ",
+   "pos": "Động từ",
+   "vi": "mưa",
+   "example": {
+    "hanzi": "下雨了。",
+    "pinyin": "Xià yǔ le.",
+    "vi": "Mưa rồi."
+   }
+  },
+  {
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "hanViet": "tản",
+   "pos": "Danh từ",
+   "vi": "ô",
+   "example": {
+    "hanzi": "带伞",
+    "pinyin": "dài sǎn",
+    "vi": "mang ô"
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "hanViet": "lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh",
+   "example": {
+    "hanzi": "很冷",
+    "pinyin": "hěn lěng",
+    "vi": "rất lạnh"
+   }
+  },
+  {
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "hanViet": "xuyên",
+   "pos": "Động từ",
+   "vi": "mặc",
+   "example": {
+    "hanzi": "穿衣服",
+    "pinyin": "chuān yīfu",
+    "vi": "mặc áo"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: buổi tối thời tiết thế nào?",
+   "audio": "晚上可能下雨，出门请带伞。",
+   "options": [
+    "Nắng",
+    "Có thể mưa",
+    "Có tuyết"
+   ],
+   "answer": 1,
+   "explain": "可能下雨 = có thể mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "冷 nghĩa là gì?",
+   "options": [
+    "gió",
+    "mưa",
+    "lạnh",
+    "trời nắng"
+   ],
+   "answer": 2,
+   "explain": "冷 (lěng): lạnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bản tin, buổi sáng thời tiết thế nào?",
+   "options": [
+    "Nắng, không lạnh không nóng",
+    "Mưa to",
+    "Rất lạnh"
+   ],
+   "answer": 0,
+   "explain": "上午是晴天，不冷也不热。"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày mai nên làm gì?",
+   "options": [
+    "Mặc thêm áo",
+    "Đi bơi",
+    "Mang kem chống nắng"
+   ],
+   "answer": 0,
+   "explain": "明天会很冷，请多穿衣服。"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "天气",
+     "thời tiết"
+    ],
+    [
+     "星期二",
+     "thứ Ba"
+    ],
+    [
+     "穿",
+     "mặc"
+    ],
+    [
+     "伞",
+     "ô"
+    ]
+   ],
+   "explain": "天气 thời tiết · 星期二 thứ Ba · 穿 mặc · 伞 ô."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "明天",
+    "会",
+    "很",
+    "冷"
+   ],
+   "vi": "Mai sẽ rất lạnh.",
+   "explain": "Thời gian + 会 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "天气",
+   "answer": "tiānqì",
+   "vi": "thời tiết",
+   "explain": "天气 đọc là tiānqì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天是星期二，北京天气不错。",
+   "pinyin": "Jīntiān shì xīngqī'èr, Běijīng tiānqì búcuò.",
+   "vi": "Hôm nay thứ Ba, thời tiết Bắc Kinh khá đẹp."
+  }
+ ]
+}

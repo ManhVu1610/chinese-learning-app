@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-60",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 60,
+ "title": "Nghe: bàn chuyện công việc",
+ "desc": "Luyện nghe hội thoại nơi công sở: phân công việc, hạn chót, báo cáo tiến độ.",
+ "grammar": "工作",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "jl": {
+   "name": "王经理",
+   "hanViet": "Giám đốc Vương",
+   "color": "sage"
+  },
+  "lz": {
+   "name": "李哲",
+   "hanViet": "Lý Triết",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jl",
+   "hanzi": "小李，上周交给你的市场调查做得怎么样了？",
+   "pinyin": "Xiǎo Lǐ, shàng zhōu jiāo gěi nǐ de shìchǎng diàochá zuò de zěnmeyàng le?",
+   "vi": "Tiểu Lý, khảo sát thị trường giao cho cậu tuần trước làm đến đâu rồi?"
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "已经完成了百分之八十，还差最后的数据分析。",
+   "pinyin": "Yǐjīng wánchéng le bǎi fēn zhī bāshí, hái chà zuìhòu de shùjù fēnxī.",
+   "vi": "Đã xong 80%, còn thiếu phần phân tích số liệu cuối cùng."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "客户要求周四以前交，来得及吗？",
+   "pinyin": "Kèhù yāoqiú zhōusì yǐqián jiāo, lái de jí ma?",
+   "vi": "Khách hàng yêu cầu nộp trước thứ năm, kịp không?"
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "有点儿紧张。能不能请小陈帮我整理一下表格？",
+   "pinyin": "Yǒudiǎnr jǐnzhāng. Néng bu néng qǐng Xiǎo Chén bāng wǒ zhěnglǐ yíxià biǎogé?",
+   "vi": "Hơi gấp. Có thể nhờ Tiểu Trần giúp tôi sắp xếp bảng biểu không?"
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "可以，我跟她说。另外，报告里要加上竞争对手的情况。",
+   "pinyin": "Kěyǐ, wǒ gēn tā shuō. Lìngwài, bàogào lǐ yào jiā shàng jìngzhēng duìshǒu de qíngkuàng.",
+   "vi": "Được, tôi nói với cô ấy. Ngoài ra, báo cáo phải thêm tình hình đối thủ cạnh tranh."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "好的，我明天上午先把初稿发给您看看。",
+   "pinyin": "Hǎo de, wǒ míngtiān shàngwǔ xiān bǎ chūgǎo fā gěi nín kànkan.",
+   "vi": "Vâng, sáng mai tôi gửi bản nháp để anh xem trước."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "行。有什么困难随时找我。",
+   "pinyin": "Xíng. Yǒu shénme kùnnan suíshí zhǎo wǒ.",
+   "vi": "Được. Có khó khăn gì cứ tìm tôi bất cứ lúc nào."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "谢谢经理，我一定按时完成。",
+   "pinyin": "Xièxie jīnglǐ, wǒ yídìng ànshí wánchéng.",
+   "vi": "Cảm ơn giám đốc, tôi nhất định hoàn thành đúng hạn."
+  }
+ ],
+ "lecture": [
+  "Hỏi tiến độ: ……做得怎么样了? 完成了多少? 来得及吗?",
+  "Trả lời tiến độ: 完成了百分之……, 还差……, 有点儿紧张.",
+  "Nhờ giúp, phân công: 能不能请……帮我……? 交给……负责.",
+  "Khi nghe chú ý: hạn chót (周四以前), tỷ lệ (百分之八十), việc phải làm thêm (另外…)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói tỷ lệ phần trăm",
+   "formula": "百分之 + số",
+   "examples": [
+    {
+     "hanzi": "我们的销售量提高了百分之二十。",
+     "pinyin": "Wǒmen de xiāoshòuliàng tígāo le bǎi fēn zhī èrshí.",
+     "vi": "Doanh số của chúng tôi tăng 20%."
+    },
+    {
+     "hanzi": "百分之九十的员工同意这个方案。",
+     "pinyin": "Bǎi fēn zhī jiǔshí de yuángōng tóngyì zhège fāng'àn.",
+     "vi": "90% nhân viên đồng ý phương án này."
+    }
+   ]
+  },
+  {
+   "title": "Hạn chót",
+   "formula": "在 / 于 + thời gian + 以前 + V",
+   "examples": [
+    {
+     "hanzi": "请在周五以前把报告交上来。",
+     "pinyin": "Qǐng zài zhōuwǔ yǐqián bǎ bàogào jiāo shànglái.",
+     "vi": "Xin nộp báo cáo trước thứ sáu."
+    },
+    {
+     "hanzi": "这个项目必须在年底以前完成。",
+     "pinyin": "Zhège xiàngmù bìxū zài niándǐ yǐqián wánchéng.",
+     "vi": "Dự án này phải hoàn thành trước cuối năm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "初稿 = bản nháp; 竞争对手 = đối thủ cạnh tranh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "市场",
+   "pinyin": "shìchǎng",
+   "hanViet": "thị trường",
+   "pos": "Danh từ",
+   "vi": "thị trường",
+   "example": {
+    "hanzi": "市场调查",
+    "pinyin": "shìchǎng diàochá",
+    "vi": "khảo sát thị trường"
+   }
+  },
+  {
+   "hanzi": "百分之",
+   "pinyin": "bǎi fēn zhī",
+   "hanViet": "bách phân chi",
+   "pos": "Số từ",
+   "vi": "phần trăm",
+   "example": {
+    "hanzi": "百分之八十",
+    "pinyin": "bǎi fēn zhī bāshí",
+    "vi": "80%"
+   }
+  },
+  {
+   "hanzi": "分析",
+   "pinyin": "fēnxī",
+   "hanViet": "phân tích",
+   "pos": "Động từ",
+   "vi": "phân tích",
+   "example": {
+    "hanzi": "数据分析",
+    "pinyin": "shùjù fēnxī",
+    "vi": "phân tích số liệu"
+   }
+  },
+  {
+   "hanzi": "竞争",
+   "pinyin": "jìngzhēng",
+   "hanViet": "cạnh tranh",
+   "pos": "Động từ",
+   "vi": "cạnh tranh",
+   "example": {
+    "hanzi": "竞争对手",
+    "pinyin": "jìngzhēng duìshǒu",
+    "vi": "đối thủ cạnh tranh"
+   }
+  },
+  {
+   "hanzi": "情况",
+   "pinyin": "qíngkuàng",
+   "hanViet": "tình huống",
+   "pos": "Danh từ",
+   "vi": "tình hình",
+   "example": {
+    "hanzi": "了解情况",
+    "pinyin": "liǎojiě qíngkuàng",
+    "vi": "nắm tình hình"
+   }
+  },
+  {
+   "hanzi": "困难",
+   "pinyin": "kùnnan",
+   "hanViet": "khốn nan",
+   "pos": "Danh từ",
+   "vi": "khó khăn",
+   "example": {
+    "hanzi": "遇到困难",
+    "pinyin": "yùdào kùnnan",
+    "vi": "gặp khó khăn"
+   }
+  },
+  {
+   "hanzi": "按时",
+   "pinyin": "ànshí",
+   "hanViet": "án thời",
+   "pos": "Phó từ",
+   "vi": "đúng giờ, đúng hạn",
+   "example": {
+    "hanzi": "按时完成",
+    "pinyin": "ànshí wánchéng",
+    "vi": "hoàn thành đúng hạn"
+   }
+  },
+  {
+   "hanzi": "必须",
+   "pinyin": "bìxū",
+   "hanViet": "tất tu",
+   "pos": "Phó từ",
+   "vi": "bắt buộc phải",
+   "example": {
+    "hanzi": "必须完成",
+    "pinyin": "bìxū wánchéng",
+    "vi": "phải hoàn thành"
+   }
+  },
+  {
+   "hanzi": "另外",
+   "pinyin": "lìngwài",
+   "hanViet": "lánh ngoại",
+   "pos": "Liên từ",
+   "vi": "ngoài ra",
+   "example": {
+    "hanzi": "另外一件事",
+    "pinyin": "lìngwài yí jiàn shì",
+    "vi": "một việc khác"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Báo cáo đã hoàn thành bao nhiêu?",
+   "audio": "已经完成了百分之八十，还差最后的数据分析。",
+   "options": [
+    "80%",
+    "50%",
+    "100%"
+   ],
+   "answer": 0,
+   "explain": "百分之八十."
+  },
+  {
+   "type": "choice",
+   "prompt": "另外 nghĩa là gì?",
+   "options": [
+    "phân tích",
+    "ngoài ra",
+    "cạnh tranh",
+    "tình hình"
+   ],
+   "answer": 1,
+   "explain": "另外 (lìngwài): ngoài ra."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请在周五",
+   "after": "把报告交上来。",
+   "options": [
+    "以前",
+    "以后",
+    "以上"
+   ],
+   "answer": 0,
+   "vi": "Xin nộp báo cáo trước thứ sáu.",
+   "explain": "在……以前 = trước …."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个项目",
+    "必须",
+    "在年底以前",
+    "完成"
+   ],
+   "vi": "Dự án này phải hoàn thành trước cuối năm.",
+   "explain": "在……以前 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "百分之",
+     "phần trăm"
+    ],
+    [
+     "市场",
+     "thị trường"
+    ],
+    [
+     "分析",
+     "phân tích"
+    ],
+    [
+     "情况",
+     "tình hình"
+    ]
+   ],
+   "explain": "百分之 phần trăm · 市场 thị trường · 分析 phân tích · 情况 tình hình."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giám đốc yêu cầu thêm gì vào báo cáo?",
+   "options": [
+    "Tình hình đối thủ cạnh tranh",
+    "Ảnh sản phẩm",
+    "Ý kiến nhân viên"
+   ],
+   "answer": 0,
+   "explain": "加上竞争对手的情况."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "市场",
+   "answer": "shìchǎng",
+   "vi": "thị trường",
+   "explain": "市场 đọc là shìchǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以，我跟她说。另外，报告里要加上竞争对手的情况。",
+   "pinyin": "Kěyǐ, wǒ gēn tā shuō. Lìngwài, bàogào lǐ yào jiā shàng jìngzhēng duìshǒu de qíngkuàng.",
+   "vi": "Được, tôi nói với cô ấy. Ngoài ra, báo cáo phải thêm tình hình đối thủ cạnh tranh."
+  }
+ ]
+}

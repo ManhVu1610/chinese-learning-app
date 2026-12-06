@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-01",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 1,
+ "title": "Ôn bút thuận và cấu trúc chữ HSK 3",
+ "desc": "Ôn quy tắc thứ tự nét và các kiểu cấu trúc chữ trước khi viết chữ HSK 3.",
+ "grammar": "笔顺",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "明娜，HSK三级要会写更多汉字，我们先复习笔顺和结构。",
+   "pinyin": "Míngnà, HSK sān jí yào huì xiě gèng duō Hànzì, wǒmen xiān fùxí bǐshùn hé jiégòu.",
+   "vi": "Minh Na, HSK 3 phải biết viết nhiều chữ hơn, chúng ta ôn thứ tự nét và cấu trúc trước."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "笔顺我记得：先横后竖，先撇后捺，从上到下，从左到右。",
+   "pinyin": "Bǐshùn wǒ jìde: xiān héng hòu shù, xiān piě hòu nà, cóng shàng dào xià, cóng zuǒ dào yòu.",
+   "vi": "Thứ tự nét em nhớ: ngang trước sổ sau, phẩy trước mác sau, trên xuống dưới, trái sang phải."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好。结构呢？“明”是什么结构？",
+   "pinyin": "Hěn hǎo. Jiégòu ne? “Míng” shì shénme jiégòu?",
+   "vi": "Rất tốt. Còn cấu trúc? Chữ \"明\" là cấu trúc gì?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "左右结构，左边“日”，右边“月”。“草”是上下结构。",
+   "pinyin": "Zuǒyòu jiégòu, zuǒbian “rì”, yòubian “yuè”. “Cǎo” shì shàngxià jiégòu.",
+   "vi": "Cấu trúc trái phải, trái là 日, phải là 月. \"草\" là cấu trúc trên dưới."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“国、问、这”是包围结构，写的时候要注意先后。",
+   "pinyin": "Duì. “Guó, wèn, zhè” shì bāowéi jiégòu, xiě de shíhou yào zhùyì xiānhòu.",
+   "vi": "Đúng. \"国, 问, 这\" là cấu trúc bao quanh, khi viết chú ý thứ tự trước sau."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我知道，“这”要先写里面，最后写“辶”。",
+   "pinyin": "Wǒ zhīdào, “zhè” yào xiān xiě lǐmiàn, zuìhòu xiě “辶”.",
+   "vi": "Em biết, \"这\" phải viết phần trong trước, cuối cùng mới viết 辶."
+  }
+ ],
+ "lecture": [
+  "Bốn cấu trúc chính: trái phải (明), trên dưới (草), bao quanh (国 问 这), độc thể (人 大).",
+  "Chữ có 辶 hoặc 廴: viết phần trong trước, viết 辶 sau cùng (这, 还, 进).",
+  "Chữ có 门: viết 门 trước rồi viết phần trong (问, 间).",
+  "Chữ trái phải: phần trái thường hẹp hơn để chữ cân đối."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bao quanh, viết 辶 sau cùng",
+   "formula": "这 · 还 · 进 · 远",
+   "examples": [
+    {
+     "hanzi": "这：文 → 辶",
+     "pinyin": "zhè",
+     "vi": "này"
+    }
+   ]
+  },
+  {
+   "title": "Trái phải, phần trái hẹp",
+   "formula": "明 · 好 · 跳 · 树",
+   "examples": [
+    {
+     "hanzi": "明：日 → 月",
+     "pinyin": "míng",
+     "vi": "sáng"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề viết HSK 3 có phần viết chữ theo pinyin, viết đúng thứ tự nét giúp chữ rõ ràng và ít sai."
+ ],
+ "vocab": [
+  {
+   "hanzi": "结构",
+   "pinyin": "jiégòu",
+   "hanViet": "kết cấu",
+   "pos": "Danh từ",
+   "vi": "cấu trúc",
+   "example": {
+    "hanzi": "汉字结构",
+    "pinyin": "Hànzì jiégòu",
+    "vi": "cấu trúc chữ Hán"
+   }
+  },
+  {
+   "hanzi": "笔顺",
+   "pinyin": "bǐshùn",
+   "hanViet": "bút thuận",
+   "pos": "Danh từ",
+   "vi": "thứ tự nét",
+   "example": {
+    "hanzi": "笔顺规则",
+    "pinyin": "bǐshùn guīzé",
+    "vi": "quy tắc thứ tự nét"
+   }
+  },
+  {
+   "hanzi": "左右",
+   "pinyin": "zuǒyòu",
+   "hanViet": "tả hữu",
+   "pos": "Danh từ",
+   "vi": "trái phải",
+   "example": {
+    "hanzi": "左右结构",
+    "pinyin": "zuǒyòu jiégòu",
+    "vi": "cấu trúc trái phải"
+   }
+  },
+  {
+   "hanzi": "上下",
+   "pinyin": "shàngxià",
+   "hanViet": "thượng hạ",
+   "pos": "Danh từ",
+   "vi": "trên dưới",
+   "example": {
+    "hanzi": "上下结构",
+    "pinyin": "shàngxià jiégòu",
+    "vi": "cấu trúc trên dưới"
+   }
+  },
+  {
+   "hanzi": "包围",
+   "pinyin": "bāowéi",
+   "hanViet": "bao vi",
+   "pos": "Động từ",
+   "vi": "bao quanh",
+   "example": {
+    "hanzi": "包围结构",
+    "pinyin": "bāowéi jiégòu",
+    "vi": "cấu trúc bao quanh"
+   }
+  },
+  {
+   "hanzi": "注意",
+   "pinyin": "zhùyì",
+   "hanViet": "chú ý",
+   "pos": "Động từ",
+   "vi": "chú ý",
+   "example": {
+    "hanzi": "注意笔顺",
+    "pinyin": "zhùyì bǐshùn",
+    "vi": "chú ý thứ tự nét"
+   }
+  },
+  {
+   "hanzi": "里面",
+   "pinyin": "lǐmiàn",
+   "hanViet": "lý diện",
+   "pos": "Danh từ",
+   "vi": "bên trong",
+   "example": {
+    "hanzi": "在里面",
+    "pinyin": "zài lǐmiàn",
+    "vi": "ở bên trong"
+   }
+  },
+  {
+   "hanzi": "草",
+   "pinyin": "cǎo",
+   "hanViet": "thảo",
+   "pos": "Danh từ",
+   "vi": "cỏ",
+   "example": {
+    "hanzi": "草地",
+    "pinyin": "cǎodì",
+    "vi": "bãi cỏ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "草 nghĩa là gì?",
+   "options": [
+    "trái phải",
+    "trên dưới",
+    "thứ tự nét",
+    "cỏ"
+   ],
+   "answer": 3,
+   "explain": "草 (cǎo): cỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 明 có cấu trúc gì?",
+   "options": [
+    "Trái phải",
+    "Trên dưới",
+    "Bao quanh"
+   ],
+   "answer": 0,
+   "explain": "日 + 月, trái phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi viết chữ 这, phần nào viết sau cùng?",
+   "options": [
+    "辶",
+    "文",
+    "Nét chấm"
+   ],
+   "answer": 0,
+   "explain": "Phần trong trước, 辶 sau."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "注意",
+     "chú ý"
+    ],
+    [
+     "上下",
+     "trên dưới"
+    ],
+    [
+     "草",
+     "cỏ"
+    ],
+    [
+     "包围",
+     "bao quanh"
+    ]
+   ],
+   "explain": "注意 chú ý · 上下 trên dưới · 草 cỏ · 包围 bao quanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có cấu trúc bao quanh?",
+   "options": [
+    "国",
+    "草",
+    "明"
+   ],
+   "answer": 0,
+   "explain": "国 bao quanh."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "写汉字要注意笔",
+   "after": "。",
+   "options": [
+    "顺",
+    "明",
+    "草"
+   ],
+   "answer": 0,
+   "vi": "Viết chữ Hán phải chú ý thứ tự nét.",
+   "explain": "笔顺 = thứ tự nét."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "写汉字",
+    "要",
+    "注意",
+    "笔顺"
+   ],
+   "vi": "Viết chữ Hán phải chú ý thứ tự nét.",
+   "explain": "要 + 注意 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "里面",
+   "answer": "lǐmiàn",
+   "vi": "bên trong",
+   "explain": "里面 đọc là lǐmiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "左右",
+   "answer": "zuǒyòu",
+   "vi": "trái phải",
+   "explain": "左右 đọc là zuǒyòu."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-06",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 6,
+ "title": "Chữ đồng âm: 做 作 座",
+ "desc": "Phân biệt 做 (làm việc cụ thể), 作 (văn viết, trừu tượng), 座 (chỗ ngồi, lượng từ) và 坐 (ngồi).",
+ "grammar": "做 作 座",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，\"做作业\"和\"工作\"为什么用不同的zuò？",
+   "pinyin": "Lǎoshī, \"zuò zuòyè\" hé \"gōngzuò\" wèishénme yòng bù tóng de zuò?",
+   "vi": "Cô ơi, sao \"做作业\" và \"工作\" lại dùng zuò khác nhau?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "一般来说，\"做\"用在具体的动作，后面常跟东西：做饭、做作业、做生意。",
+   "pinyin": "Yìbān lái shuō, \"zuò\" yòng zài jùtǐ de dòngzuò, hòumiàn cháng gēn dōngxi: zuò fàn, zuò zuòyè, zuò shēngyi.",
+   "vi": "Nói chung \"做\" dùng cho hành động cụ thể, sau thường là đồ vật: 做饭, 做作业, 做生意."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"作\"多在固定词语和书面语里：工作、作业、作家、作为。",
+   "pinyin": "\"Zuò\" duō zài gùdìng cíyǔ hé shūmiànyǔ li: gōngzuò, zuòyè, zuòjiā, zuòwéi.",
+   "vi": "\"作\" thường ở từ cố định và văn viết: 工作, 作业, 作家, 作为."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"坐\"和\"座\"呢？",
+   "pinyin": "Nà \"zuò\" hé \"zuò\" ne?",
+   "vi": "Thế còn \"坐\" và \"座\"?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"坐\"是动作：坐下、坐车。\"座\"有个\"广\"，表示地方或者量词：座位、一座山。",
+   "pinyin": "\"Zuò\" shì dòngzuò: zuò xià, zuò chē. \"Zuò\" yǒu ge \"guǎng\", biǎoshì dìfang huòzhě liàngcí: zuòwèi, yí zuò shān.",
+   "vi": "\"坐\" là động tác: 坐下, 坐车. \"座\" có \"广\", biểu thị nơi chốn hoặc lượng từ: 座位, 一座山."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我试试：\"请坐，这是你的座位。我在做作业。\"对吗？",
+   "pinyin": "Wǒ shìshi: \"Qǐng zuò, zhè shì nǐ de zuòwèi. Wǒ zài zuò zuòyè.\" Duì ma?",
+   "vi": "Em thử: \"Mời ngồi, đây là chỗ của bạn. Tôi đang làm bài tập.\" Đúng không ạ?"
+  }
+ ],
+ "lecture": [
+  "做 + vật cụ thể: 做饭, 做作业, 做生意, 做菜.",
+  "作 trong từ cố định: 工作, 作业, 作家, 作为, 合作.",
+  "坐 = ngồi (động từ): 坐下, 坐车, 坐飞机.",
+  "座 = chỗ / lượng từ cho núi, cầu, tòa nhà: 座位, 一座桥."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Làm (cụ thể)",
+   "formula": "做 + 饭 / 作业 / 生意",
+   "examples": [
+    {
+     "hanzi": "做：亻 → 故",
+     "pinyin": "zuò",
+     "vi": "làm"
+    }
+   ]
+  },
+  {
+   "title": "Chỗ ngồi, lượng từ",
+   "formula": "座 · 座位 · 一座山",
+   "examples": [
+    {
+     "hanzi": "座：广 → 坐",
+     "pinyin": "zuò",
+     "vi": "chỗ ngồi; lượng từ"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo: 座 = 坐 dưới mái nhà (广) → nơi để ngồi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "做作业",
+    "pinyin": "zuò zuòyè",
+    "vi": "làm bài tập"
+   }
+  },
+  {
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "hanViet": "công tác",
+   "pos": "Danh từ",
+   "vi": "công việc",
+   "example": {
+    "hanzi": "找工作",
+    "pinyin": "zhǎo gōngzuò",
+    "vi": "tìm việc"
+   }
+  },
+  {
+   "hanzi": "作家",
+   "pinyin": "zuòjiā",
+   "hanViet": "tác gia",
+   "pos": "Danh từ",
+   "vi": "nhà văn",
+   "example": {
+    "hanzi": "有名的作家",
+    "pinyin": "yǒumíng de zuòjiā",
+    "vi": "nhà văn nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "生意",
+   "pinyin": "shēngyi",
+   "hanViet": "sinh ý",
+   "pos": "Danh từ",
+   "vi": "việc buôn bán",
+   "example": {
+    "hanzi": "做生意",
+    "pinyin": "zuò shēngyi",
+    "vi": "làm ăn"
+   }
+  },
+  {
+   "hanzi": "座位",
+   "pinyin": "zuòwèi",
+   "hanViet": "tọa vị",
+   "pos": "Danh từ",
+   "vi": "chỗ ngồi",
+   "example": {
+    "hanzi": "我的座位",
+    "pinyin": "wǒ de zuòwèi",
+    "vi": "chỗ của tôi"
+   }
+  },
+  {
+   "hanzi": "合作",
+   "pinyin": "hézuò",
+   "hanViet": "hợp tác",
+   "pos": "Động từ",
+   "vi": "hợp tác",
+   "example": {
+    "hanzi": "合作愉快",
+    "pinyin": "hézuò yúkuài",
+    "vi": "hợp tác vui vẻ"
+   }
+  },
+  {
+   "hanzi": "具体",
+   "pinyin": "jùtǐ",
+   "hanViet": "cụ thể",
+   "pos": "Tính từ",
+   "vi": "cụ thể",
+   "example": {
+    "hanzi": "具体的动作",
+    "pinyin": "jùtǐ de dòngzuò",
+    "vi": "hành động cụ thể"
+   }
+  },
+  {
+   "hanzi": "固定",
+   "pinyin": "gùdìng",
+   "hanViet": "cố định",
+   "pos": "Tính từ",
+   "vi": "cố định",
+   "example": {
+    "hanzi": "固定词语",
+    "pinyin": "gùdìng cíyǔ",
+    "vi": "từ cố định"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "生意 nghĩa là gì?",
+   "options": [
+    "công việc",
+    "việc buôn bán",
+    "hợp tác",
+    "cố định"
+   ],
+   "answer": 1,
+   "explain": "生意 (shēngyi): việc buôn bán."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Làm ăn buôn bán\" viết thế nào?",
+   "options": [
+    "做生意",
+    "作生意",
+    "坐生意"
+   ],
+   "answer": 0,
+   "explain": "做 + vật cụ thể."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Một ngọn núi\" viết thế nào?",
+   "options": [
+    "一座山",
+    "一坐山",
+    "一做山"
+   ],
+   "answer": 0,
+   "explain": "座 là lượng từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "工作",
+     "công việc"
+    ],
+    [
+     "作家",
+     "nhà văn"
+    ],
+    [
+     "具体",
+     "cụ thể"
+    ],
+    [
+     "合作",
+     "hợp tác"
+    ]
+   ],
+   "explain": "工作 công việc · 作家 nhà văn · 具体 cụ thể · 合作 hợp tác."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Nhà văn\" viết thế nào?",
+   "options": [
+    "作家",
+    "做家",
+    "座家"
+   ],
+   "answer": 0,
+   "explain": "作家 là từ cố định."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请",
+   "after": "，这是你的座位。",
+   "options": [
+    "坐",
+    "座",
+    "做"
+   ],
+   "answer": 0,
+   "vi": "Mời ngồi, đây là chỗ của bạn.",
+   "explain": "坐 = ngồi (động từ)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "妈妈",
+    "在厨房",
+    "做",
+    "饭"
+   ],
+   "vi": "Mẹ đang nấu cơm trong bếp.",
+   "explain": "做饭."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "座位",
+   "answer": "zuòwèi",
+   "vi": "chỗ ngồi",
+   "explain": "座位 đọc là zuòwèi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "具体",
+   "answer": "jùtǐ",
+   "vi": "cụ thể",
+   "explain": "具体 đọc là jùtǐ."
+  }
+ ]
+}

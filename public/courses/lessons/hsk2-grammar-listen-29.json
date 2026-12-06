@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-29",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 29,
+ "title": "Cao bao nhiêu",
+ "desc": "Hỏi mức độ với 多 + tính từ: 多高, 多大, 多重, 多远, 多长.",
+ "grammar": "多 + adj",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，这件衬衫多少钱？",
+   "pinyin": "Nǐ hǎo, zhè jiàn chènshān duōshao qián?",
+   "vi": "Chào chị, chiếc áo sơ mi này bao nhiêu tiền?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "一百二十块。您穿多大的？",
+   "pinyin": "Yìbǎi èrshí kuài. Nín chuān duō dà de?",
+   "vi": "120 tệ. Anh mặc cỡ bao nhiêu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我不知道。我一米八五。",
+   "pinyin": "Wǒ bù zhīdào. Wǒ yì mǐ bā wǔ.",
+   "vi": "Tôi không biết. Tôi cao một mét tám lăm."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "这么高！您多重？",
+   "pinyin": "Zhème gāo! Nín duō zhòng?",
+   "vi": "Cao thế! Anh nặng bao nhiêu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "七十五公斤。",
+   "pinyin": "Qīshíwǔ gōngjīn.",
+   "vi": "Bảy mươi lăm cân."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "那您穿大号的吧。您来中国多长时间了？",
+   "pinyin": "Nà nín chuān dà hào de ba. Nín lái Zhōngguó duō cháng shíjiān le?",
+   "vi": "Vậy anh mặc cỡ lớn nhé. Anh đến Trung Quốc bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一年了。这儿离地铁站多远？",
+   "pinyin": "Yì nián le. Zhèr lí dìtiězhàn duō yuǎn?",
+   "vi": "Một năm rồi. Chỗ này cách ga tàu điện bao xa?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "不远，走路五分钟。",
+   "pinyin": "Bù yuǎn, zǒulù wǔ fēnzhōng.",
+   "vi": "Không xa, đi bộ năm phút."
+  }
+ ],
+ "lecture": [
+  "(有) 多 + tính từ？ hỏi mức độ: 多高 (cao bao nhiêu), 多重 (nặng bao nhiêu), 多远 (xa bao nhiêu), 多长 (dài bao nhiêu).",
+  "Thường dùng tính từ chỉ mức \"lớn\": hỏi 多高, không hỏi 多矮.",
+  "多大 hỏi cỡ hoặc tuổi người ngang hàng; hỏi trẻ em dùng 几岁.",
+  "Hỏi khoảng cách: A 离 B 多远？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi mức độ",
+   "formula": "S + (有) + 多 + adj？",
+   "examples": [
+    {
+     "hanzi": "你有多高？",
+     "pinyin": "Nǐ yǒu duō gāo?",
+     "vi": "Bạn cao bao nhiêu?"
+    },
+    {
+     "hanzi": "长江有多长？",
+     "pinyin": "Cháng Jiāng yǒu duō cháng?",
+     "vi": "Sông Trường Giang dài bao nhiêu?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi khoảng cách",
+   "formula": "A + 离 + B + 多远？",
+   "examples": [
+    {
+     "hanzi": "学校离你家多远？",
+     "pinyin": "Xuéxiào lí nǐ jiā duō yuǎn?",
+     "vi": "Trường cách nhà bạn bao xa?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Hỏi tuổi người lớn tuổi lịch sự: 您多大年纪了？"
+ ],
+ "vocab": [
+  {
+   "hanzi": "衬衫",
+   "pinyin": "chènshān",
+   "hanViet": "sấn sam",
+   "pos": "Danh từ",
+   "vi": "áo sơ mi",
+   "example": {
+    "hanzi": "这件衬衫很好看。",
+    "pinyin": "Zhè jiàn chènshān hěn hǎokàn.",
+    "vi": "Chiếc áo sơ mi này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "多少钱",
+   "pinyin": "duōshao qián",
+   "hanViet": "đa thiểu tiền",
+   "pos": "Cụm từ",
+   "vi": "bao nhiêu tiền",
+   "example": {
+    "hanzi": "这个多少钱？",
+    "pinyin": "Zhège duōshao qián?",
+    "vi": "Cái này bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "米",
+   "pinyin": "mǐ",
+   "hanViet": "mễ",
+   "pos": "Lượng từ",
+   "vi": "mét",
+   "example": {
+    "hanzi": "一米七",
+    "pinyin": "yì mǐ qī",
+    "vi": "một mét bảy"
+   }
+  },
+  {
+   "hanzi": "重",
+   "pinyin": "zhòng",
+   "hanViet": "trọng",
+   "pos": "Tính từ",
+   "vi": "nặng",
+   "example": {
+    "hanzi": "这个箱子很重。",
+    "pinyin": "Zhège xiāngzi hěn zhòng.",
+    "vi": "Cái vali này rất nặng."
+   }
+  },
+  {
+   "hanzi": "公斤",
+   "pinyin": "gōngjīn",
+   "hanViet": "công cân",
+   "pos": "Lượng từ",
+   "vi": "ki-lô-gam",
+   "example": {
+    "hanzi": "五公斤苹果",
+    "pinyin": "wǔ gōngjīn píngguǒ",
+    "vi": "năm cân táo"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "cỡ, số",
+   "example": {
+    "hanzi": "你穿多大号的？",
+    "pinyin": "Nǐ chuān duō dà hào de?",
+    "vi": "Bạn mặc cỡ nào?"
+   }
+  },
+  {
+   "hanzi": "地铁站",
+   "pinyin": "dìtiězhàn",
+   "hanViet": "địa thiết trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu điện ngầm",
+   "example": {
+    "hanzi": "地铁站在前面。",
+    "pinyin": "Dìtiězhàn zài qiánmian.",
+    "vi": "Ga tàu điện ở phía trước."
+   }
+  },
+  {
+   "hanzi": "多远",
+   "pinyin": "duō yuǎn",
+   "hanViet": "đa viễn",
+   "pos": "Cụm từ",
+   "vi": "bao xa",
+   "example": {
+    "hanzi": "有多远？",
+    "pinyin": "Yǒu duō yuǎn?",
+    "vi": "Xa bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "这么",
+   "pinyin": "zhème",
+   "hanViet": "giá ma",
+   "pos": "Đại từ",
+   "vi": "như thế này",
+   "example": {
+    "hanzi": "这么贵！",
+    "pinyin": "Zhème guì!",
+    "vi": "Đắt thế!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ nặng bao nhiêu?",
+   "audio": "七十五公斤。",
+   "options": [
+    "75 cân",
+    "85 cân",
+    "70 cân"
+   ],
+   "answer": 0,
+   "explain": "七十五公斤 = 75 kg."
+  },
+  {
+   "type": "choice",
+   "prompt": "公斤 nghĩa là gì?",
+   "options": [
+    "bao xa",
+    "ki-lô-gam",
+    "áo sơ mi",
+    "ga tàu điện ngầm"
+   ],
+   "answer": 1,
+   "explain": "公斤 (gōngjīn): ki-lô-gam."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "学校离你家",
+   "after": "远？",
+   "options": [
+    "多",
+    "几",
+    "什么"
+   ],
+   "answer": 0,
+   "vi": "Trường cách nhà bạn bao xa?",
+   "explain": "多 + adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "有",
+    "多",
+    "高"
+   ],
+   "vi": "Bạn cao bao nhiêu?",
+   "explain": "S + 有 + 多 + adj？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "地铁站",
+     "ga tàu điện ngầm"
+    ],
+    [
+     "重",
+     "nặng"
+    ],
+    [
+     "多少钱",
+     "bao nhiêu tiền"
+    ],
+    [
+     "衬衫",
+     "áo sơ mi"
+    ]
+   ],
+   "explain": "地铁站 ga tàu điện ngầm · 重 nặng · 多少钱 bao nhiêu tiền · 衬衫 áo sơ mi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hỏi tuổi một bé năm tuổi, câu nào hợp nhất?",
+   "options": [
+    "你几岁了？",
+    "你多大年纪了？",
+    "你多重了？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi trẻ em dùng 几岁."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "多少钱",
+   "answer": "duōshao qián",
+   "vi": "bao nhiêu tiền",
+   "explain": "多少钱 đọc là duōshao qián."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那您穿大号的吧。您来中国多长时间了？",
+   "pinyin": "Nà nín chuān dà hào de ba. Nín lái Zhōngguó duō cháng shíjiān le?",
+   "vi": "Vậy anh mặc cỡ lớn nhé. Anh đến Trung Quốc bao lâu rồi?"
+  }
+ ]
+}

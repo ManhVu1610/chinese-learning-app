@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-22",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 22,
+ "title": "Bộ Thực 饣",
+ "desc": "Viết các chữ có bộ 饣 về ăn uống.",
+ "grammar": "饣",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“饣”是“食”，和吃东西有关系。",
+   "pinyin": "“饣” shì “shí”, hé chī dōngxi yǒu guānxi.",
+   "vi": "\"饣\" là \"thực\", liên quan đến ăn uống."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“饭”、“饺子”都有“饣”。老师，我饿了。",
+   "pinyin": "“Fàn”, “jiǎozi” dōu yǒu “饣”. Lǎoshī, wǒ è le.",
+   "vi": "\"Cơm\", \"sủi cảo\" đều có 饣. Thưa cô, em đói rồi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“饿”也有“饣”！我们去饭店吃饭吧。",
+   "pinyin": "“È” yě yǒu “饣”! Wǒmen qù fàndiàn chīfàn ba.",
+   "vi": "\"Ngạ\" cũng có 饣! Chúng ta đi nhà hàng ăn cơm nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好！我想吃饺子，喝饮料。",
+   "pinyin": "Hǎo! Wǒ xiǎng chī jiǎozi, hē yǐnliào.",
+   "vi": "Vâng! Em muốn ăn sủi cảo, uống nước ngọt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "吃饱了吗？",
+   "pinyin": "Chī bǎo le ma?",
+   "vi": "Ăn no chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "吃饱了！“饱”也有“饣”，今天的课很好记！",
+   "pinyin": "Chī bǎo le! “Bǎo” yě yǒu “饣”, jīntiān de kè hěn hǎo jì!",
+   "vi": "No rồi ạ! \"Bão\" cũng có 饣, bài hôm nay dễ nhớ quá!"
+  }
+ ],
+ "lecture": [
+  "Bộ 食 (thực) = ăn, viết 9 nét. Khi đứng bên trái giản thành 饣 (3 nét): phẩy, ngang móc, sổ hất.",
+  "Chữ có 饣 liên quan đến ăn uống: 饭, 饿, 饱, 饺, 饮, 馒.",
+  "饿 = 饣 + 我 (gợi âm); 饱 = 饣 + 包 (gợi âm).",
+  "饿 (đói) và 饱 (no) là cặp trái nghĩa, đều có 饣."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ăn uống bên trái",
+   "formula": "饣 + phần phải",
+   "examples": [
+    {
+     "hanzi": "米饭",
+     "pinyin": "mǐfàn",
+     "vi": "cơm"
+    },
+    {
+     "hanzi": "饺子",
+     "pinyin": "jiǎozi",
+     "vi": "sủi cảo"
+    }
+   ]
+  },
+  {
+   "title": "Đói và no",
+   "formula": "饿了 ↔ 饱了",
+   "examples": [
+    {
+     "hanzi": "吃饱了",
+     "pinyin": "chī bǎo le",
+     "vi": "ăn no rồi"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Viết 饣 hẹp, chiếm khoảng một phần ba chữ; nét cuối hất lên để nối sang phần phải."
+ ],
+ "vocab": [
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "hanViet": "mễ phạn",
+   "pos": "Danh từ",
+   "vi": "cơm",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "hanViet": "phạn điếm",
+   "pos": "Danh từ",
+   "vi": "nhà hàng; khách sạn",
+   "example": {
+    "hanzi": "去饭店",
+    "pinyin": "qù fàndiàn",
+    "vi": "đi nhà hàng"
+   }
+  },
+  {
+   "hanzi": "吃饭",
+   "pinyin": "chīfàn",
+   "hanViet": "cật phạn",
+   "pos": "Động từ",
+   "vi": "ăn cơm",
+   "example": {
+    "hanzi": "一起吃饭",
+    "pinyin": "yìqǐ chīfàn",
+    "vi": "cùng ăn cơm"
+   }
+  },
+  {
+   "hanzi": "饿",
+   "pinyin": "è",
+   "hanViet": "ngạ",
+   "pos": "Tính từ",
+   "vi": "đói",
+   "example": {
+    "hanzi": "我饿了",
+    "pinyin": "wǒ è le",
+    "vi": "tôi đói rồi"
+   }
+  },
+  {
+   "hanzi": "饱",
+   "pinyin": "bǎo",
+   "hanViet": "bão",
+   "pos": "Tính từ",
+   "vi": "no",
+   "example": {
+    "hanzi": "吃饱了",
+    "pinyin": "chī bǎo le",
+    "vi": "ăn no rồi"
+   }
+  },
+  {
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "hanViet": "giảo tử",
+   "pos": "Danh từ",
+   "vi": "sủi cảo",
+   "example": {
+    "hanzi": "包饺子",
+    "pinyin": "bāo jiǎozi",
+    "vi": "gói sủi cảo"
+   }
+  },
+  {
+   "hanzi": "饮料",
+   "pinyin": "yǐnliào",
+   "hanViet": "ẩm liệu",
+   "pos": "Danh từ",
+   "vi": "đồ uống",
+   "example": {
+    "hanzi": "喝饮料",
+    "pinyin": "hē yǐnliào",
+    "vi": "uống nước ngọt"
+   }
+  },
+  {
+   "hanzi": "馒头",
+   "pinyin": "mántou",
+   "hanViet": "man đầu",
+   "pos": "Danh từ",
+   "vi": "bánh bao không nhân",
+   "example": {
+    "hanzi": "两个馒头",
+    "pinyin": "liǎng ge mántou",
+    "vi": "hai cái bánh bao"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "饭店 nghĩa là gì?",
+   "options": [
+    "nhà hàng",
+    "đói",
+    "cơm",
+    "bánh bao không nhân"
+   ],
+   "answer": 0,
+   "explain": "饭店 (fàndiàn): nhà hàng; khách sạn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 饣 liên quan đến gì?",
+   "options": [
+    "Ăn uống",
+    "Lời nói",
+    "Quần áo"
+   ],
+   "answer": 0,
+   "explain": "饣 = 食 (ăn)."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đói\" viết thế nào?",
+   "options": [
+    "饿",
+    "饱",
+    "饭"
+   ],
+   "answer": 0,
+   "explain": "饿 = đói; 饱 = no; 饭 = cơm."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "饺子",
+     "sủi cảo"
+    ],
+    [
+     "饿",
+     "đói"
+    ],
+    [
+     "米饭",
+     "cơm"
+    ],
+    [
+     "饭店",
+     "nhà hàng"
+    ]
+   ],
+   "explain": "饺子 sủi cảo · 饿 đói · 米饭 cơm · 饭店 nhà hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "饣 ghép với phần nào thành chữ 饱?",
+   "options": [
+    "包",
+    "抱",
+    "跑"
+   ],
+   "answer": 0,
+   "explain": "饱 = 饣 + 包."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我们去",
+   "after": "店吃饭吧。",
+   "options": [
+    "饭",
+    "板",
+    "反"
+   ],
+   "answer": 0,
+   "vi": "Chúng ta đi nhà hàng ăn nhé.",
+   "explain": "饭店 = nhà hàng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "吃",
+    "饺子"
+   ],
+   "vi": "Tôi muốn ăn sủi cảo.",
+   "explain": "S + 想 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "吃饭",
+   "answer": "chīfàn",
+   "vi": "ăn cơm",
+   "explain": "吃饭 đọc là chīfàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "饮料",
+   "answer": "yǐnliào",
+   "vi": "đồ uống",
+   "explain": "饮料 đọc là yǐnliào."
+  }
+ ]
+}

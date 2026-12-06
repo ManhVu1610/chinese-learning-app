@@ -1,0 +1,312 @@
+{
+ "id": "hsk1-grammar-listen-23",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 23,
+ "title": "Hẹn đi xem phim",
+ "desc": "Rủ bạn cùng làm gì và hẹn giờ, địa điểm.",
+ "grammar": "一起 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，星期六晚上你有时间吗？",
+   "pinyin": "Xiǎo Lán, xīngqīliù wǎnshang nǐ yǒu shíjiān ma?",
+   "vi": "Tiểu Lan, tối thứ bảy bạn có rảnh không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "有时间。什么事？",
+   "pinyin": "Yǒu shíjiān. Shénme shì?",
+   "vi": "Có. Việc gì thế?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们一起去看电影，好吗？",
+   "pinyin": "Wǒmen yìqǐ qù kàn diànyǐng, hǎo ma?",
+   "vi": "Chúng mình cùng đi xem phim nhé, được không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好啊！看什么电影？",
+   "pinyin": "Hǎo a! Kàn shénme diànyǐng?",
+   "vi": "Được đấy! Xem phim gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一个中国电影，很有意思。",
+   "pinyin": "Yí ge Zhōngguó diànyǐng, hěn yǒu yìsi.",
+   "vi": "Một bộ phim Trung Quốc, rất hay."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "几点？在哪儿见？",
+   "pinyin": "Jǐ diǎn? Zài nǎr jiàn?",
+   "vi": "Mấy giờ? Gặp ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "七点，在电影院门口见。",
+   "pinyin": "Qī diǎn, zài diànyǐngyuàn ménkǒu jiàn.",
+   "vi": "Bảy giờ, gặp ở cổng rạp chiếu phim."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，不见不散！",
+   "pinyin": "Hǎo, bú jiàn bú sàn!",
+   "vi": "Được, không gặp không về!"
+  }
+ ],
+ "lecture": [
+  "一起 (yìqǐ) + động từ = cùng làm gì: 我们一起去看电影.",
+  "Rủ ai: … ，好吗？ hoặc … 吧！",
+  "Hỏi rảnh không: 你有时间吗？",
+  "Hẹn chỗ gặp: 在 + nơi + 见: 在门口见."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng làm gì",
+   "formula": "S + 一起 + V",
+   "examples": [
+    {
+     "hanzi": "我们一起吃饭吧。",
+     "pinyin": "Wǒmen yìqǐ chīfàn ba.",
+     "vi": "Chúng ta cùng ăn cơm nhé."
+    },
+    {
+     "hanzi": "我和他一起学习。",
+     "pinyin": "Wǒ hé tā yìqǐ xuéxí.",
+     "vi": "Tôi học cùng anh ấy."
+    }
+   ]
+  },
+  {
+   "title": "Rủ, đề nghị",
+   "formula": "Câu đề nghị + ，好吗？",
+   "examples": [
+    {
+     "hanzi": "我们去看电影，好吗？",
+     "pinyin": "Wǒmen qù kàn diànyǐng, hǎo ma?",
+     "vi": "Mình đi xem phim nhé, được không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一起 đứng trước động từ, không đứng cuối câu: 我们一起去, không nói 我们去一起.",
+  "不见不散 là câu hẹn quen thuộc: \"không gặp không về\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "hanViet": "nhất khởi",
+   "pos": "Phó từ",
+   "vi": "cùng nhau",
+   "example": {
+    "hanzi": "我们一起去吧。",
+    "pinyin": "Wǒmen yìqǐ qù ba.",
+    "vi": "Chúng ta cùng đi nhé."
+   }
+  },
+  {
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "hanViet": "thời gian",
+   "pos": "Danh từ",
+   "vi": "thời gian",
+   "example": {
+    "hanzi": "你有时间吗？",
+    "pinyin": "Nǐ yǒu shíjiān ma?",
+    "vi": "Bạn có rảnh không?"
+   }
+  },
+  {
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "hanViet": "hữu ý tư",
+   "pos": "Tính từ",
+   "vi": "thú vị, hay",
+   "example": {
+    "hanzi": "这个电影很有意思。",
+    "pinyin": "Zhège diànyǐng hěn yǒu yìsi.",
+    "vi": "Phim này rất hay."
+   }
+  },
+  {
+   "hanzi": "电影院",
+   "pinyin": "diànyǐngyuàn",
+   "hanViet": "điện ảnh viện",
+   "pos": "Danh từ",
+   "vi": "rạp chiếu phim",
+   "example": {
+    "hanzi": "电影院在哪儿？",
+    "pinyin": "Diànyǐngyuàn zài nǎr?",
+    "vi": "Rạp chiếu phim ở đâu?"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cổng, cửa",
+   "example": {
+    "hanzi": "在门口见。",
+    "pinyin": "Zài ménkǒu jiàn.",
+    "vi": "Gặp ở cổng."
+   }
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "hanViet": "kiến",
+   "pos": "Động từ",
+   "vi": "gặp",
+   "example": {
+    "hanzi": "明天见！",
+    "pinyin": "Míngtiān jiàn!",
+    "vi": "Mai gặp!"
+   }
+  },
+  {
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "hanViet": "ba",
+   "pos": "Trợ từ",
+   "vi": "nhé, đi (đề nghị)",
+   "example": {
+    "hanzi": "我们走吧。",
+    "pinyin": "Wǒmen zǒu ba.",
+    "vi": "Chúng ta đi thôi."
+   }
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "hanViet": "vãn thượng",
+   "pos": "Danh từ",
+   "vi": "buổi tối",
+   "example": {
+    "hanzi": "晚上见！",
+    "pinyin": "Wǎnshang jiàn!",
+    "vi": "Tối gặp nhé!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn giờ hẹn",
+   "audio": "七点，在电影院门口见。",
+   "options": [
+    "6 giờ",
+    "7 giờ",
+    "8 giờ"
+   ],
+   "answer": 1,
+   "explain": "七点 = bảy giờ."
+  },
+  {
+   "type": "choice",
+   "prompt": "见 nghĩa là gì?",
+   "options": [
+    "nhé",
+    "rạp chiếu phim",
+    "cổng",
+    "gặp"
+   ],
+   "answer": 3,
+   "explain": "见 (jiàn): gặp."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我们",
+   "after": "去看电影吧。",
+   "options": [
+    "一起",
+    "也",
+    "都"
+   ],
+   "answer": 0,
+   "vi": "Chúng ta cùng đi xem phim nhé.",
+   "explain": "一起 + động từ = cùng làm gì."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "星期六",
+    "有",
+    "时间",
+    "吗"
+   ],
+   "vi": "Thứ bảy bạn có rảnh không?",
+   "explain": "Thời gian đứng sau chủ ngữ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "电影院",
+     "rạp chiếu phim"
+    ],
+    [
+     "有意思",
+     "thú vị"
+    ],
+    [
+     "晚上",
+     "buổi tối"
+    ],
+    [
+     "门口",
+     "cổng"
+    ]
+   ],
+   "explain": "电影院 rạp chiếu phim · 有意思 thú vị · 晚上 buổi tối · 门口 cổng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我们去一起吃饭。",
+    "我们一起去吃饭。",
+    "一起我们去吃饭。"
+   ],
+   "answer": 1,
+   "explain": "一起 đứng trước cụm động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "电影院",
+   "answer": "diànyǐngyuàn",
+   "vi": "rạp chiếu phim",
+   "explain": "电影院 đọc là diànyǐngyuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，星期六晚上你有时间吗？",
+   "pinyin": "Xiǎo Lán, xīngqīliù wǎnshang nǐ yǒu shíjiān ma?",
+   "vi": "Tiểu Lan, tối thứ bảy bạn có rảnh không?"
+  }
+ ]
+}

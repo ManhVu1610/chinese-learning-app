@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-03",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 3,
+ "title": "Bộ Nhân đứng 亻",
+ "desc": "Nhận biết bộ 亻 và viết các chữ chỉ người.",
+ "grammar": "亻",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "你们看，“你”、“他”、“们”左边都一样。",
+   "pinyin": "Nǐmen kàn, “nǐ”, “tā”, “men” zuǒbian dōu yíyàng.",
+   "vi": "Các em xem, bên trái chữ \"nǐ\", \"tā\", \"men\" đều giống nhau."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这是“人”字旁吧？",
+   "pinyin": "Zhè shì “rén” zì páng ba?",
+   "vi": "Đây là bộ \"nhân\" ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，叫“单人旁”，跟人有关系。",
+   "pinyin": "Duì, jiào “dān rén páng”, gēn rén yǒu guānxi.",
+   "vi": "Đúng, gọi là \"nhân đứng\", liên quan đến người."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "“休息”的“休”也有，人在树旁边休息！",
+   "pinyin": "“Xiūxi” de “xiū” yě yǒu, rén zài shù pángbiān xiūxi!",
+   "vi": "Chữ \"xiū\" trong \"nghỉ ngơi\" cũng có, người nghỉ cạnh cây!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！这样记汉字很容易。",
+   "pinyin": "Hěn hǎo! Zhèyàng jì Hànzì hěn róngyì.",
+   "vi": "Rất tốt! Nhớ chữ Hán kiểu này rất dễ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我回家多写几遍。",
+   "pinyin": "Wǒ huí jiā duō xiě jǐ biàn.",
+   "vi": "Em về nhà viết thêm vài lần."
+  }
+ ],
+ "lecture": [
+  "Bộ 亻 (nhân đứng) là dạng của 人 khi đứng bên trái chữ.",
+  "Chữ có 亻 thường liên quan đến người: 你, 他, 们, 住, 做.",
+  "休 = 亻 + 木 (người tựa cây) → nghỉ ngơi.",
+  "Viết 亻: phẩy trước, sổ sau; phần bên phải viết sau."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ trái – phải",
+   "formula": "Viết bộ bên trái trước, phần bên phải sau",
+   "examples": [
+    {
+     "hanzi": "你",
+     "pinyin": "nǐ",
+     "vi": "bạn"
+    },
+    {
+     "hanzi": "他",
+     "pinyin": "tā",
+     "vi": "anh ấy"
+    }
+   ]
+  },
+  {
+   "title": "Ghép nghĩa",
+   "formula": "亻 + 木 = 休 (người tựa cây)",
+   "examples": [
+    {
+     "hanzi": "休息",
+     "pinyin": "xiūxi",
+     "vi": "nghỉ ngơi"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "他 (anh ấy) có 亻; 她 (cô ấy) có 女; 它 (nó) có 宀."
+ ],
+ "vocab": [
+  {
+   "hanzi": "你",
+   "pinyin": "nǐ",
+   "hanViet": "nhĩ",
+   "pos": "Đại từ",
+   "vi": "bạn",
+   "example": {
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "vi": "xin chào"
+   }
+  },
+  {
+   "hanzi": "他",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "pos": "Đại từ",
+   "vi": "anh ấy",
+   "example": {
+    "hanzi": "他是谁？",
+    "pinyin": "Tā shì shéi?",
+    "vi": "Anh ấy là ai?"
+   }
+  },
+  {
+   "hanzi": "们",
+   "pinyin": "men",
+   "hanViet": "môn",
+   "pos": "Hậu tố",
+   "vi": "(số nhiều)",
+   "example": {
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "vi": "chúng tôi"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "休息一下",
+    "pinyin": "xiūxi yíxià",
+    "vi": "nghỉ một chút"
+   }
+  },
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "hanViet": "trú",
+   "pos": "Động từ",
+   "vi": "ở, sống",
+   "example": {
+    "hanzi": "住在北京",
+    "pinyin": "zhù zài Běijīng",
+    "vi": "sống ở Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "hanViet": "tố",
+   "pos": "Động từ",
+   "vi": "làm",
+   "example": {
+    "hanzi": "做饭",
+    "pinyin": "zuò fàn",
+    "vi": "nấu cơm"
+   }
+  },
+  {
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "hanViet": "thập ma",
+   "pos": "Đại từ",
+   "vi": "gì",
+   "example": {
+    "hanzi": "做什么",
+    "pinyin": "zuò shénme",
+    "vi": "làm gì"
+   }
+  },
+  {
+   "hanzi": "记",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "nhớ, ghi",
+   "example": {
+    "hanzi": "记汉字",
+    "pinyin": "jì Hànzì",
+    "vi": "nhớ chữ Hán"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "记 nghĩa là gì?",
+   "options": [
+    "nhớ",
+    "ở",
+    "gì",
+    "anh ấy"
+   ],
+   "answer": 0,
+   "explain": "记 (jì): nhớ, ghi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào KHÔNG có bộ 亻?",
+   "options": [
+    "你",
+    "他",
+    "她"
+   ],
+   "answer": 2,
+   "explain": "她 có bộ 女."
+  },
+  {
+   "type": "choice",
+   "prompt": "休 gồm những phần nào?",
+   "options": [
+    "亻 + 木",
+    "亻 + 本",
+    "人 + 大"
+   ],
+   "answer": 0,
+   "explain": "休 = 亻 + 木: người tựa cây nghỉ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "他",
+     "anh ấy"
+    ],
+    [
+     "住",
+     "ở"
+    ],
+    [
+     "你",
+     "bạn"
+    ],
+    [
+     "记",
+     "nhớ"
+    ]
+   ],
+   "explain": "他 anh ấy · 住 ở · 你 bạn · 记 nhớ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 亻 thường liên quan đến gì?",
+   "options": [
+    "Nước",
+    "Người",
+    "Cây"
+   ],
+   "answer": 1,
+   "explain": "亻 là dạng của 人."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "在北京。",
+   "options": [
+    "住",
+    "往",
+    "主"
+   ],
+   "answer": 0,
+   "vi": "Tôi sống ở Bắc Kinh.",
+   "explain": "住 = ở, sống (có bộ 亻)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "在",
+    "做",
+    "什么"
+   ],
+   "vi": "Bạn đang làm gì?",
+   "explain": "S + 在 + V + 什么？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "休息",
+   "answer": "xiūxi",
+   "vi": "nghỉ ngơi",
+   "explain": "休息 đọc là xiūxi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "什么",
+   "answer": "shénme",
+   "vi": "gì",
+   "explain": "什么 đọc là shénme."
+  }
+ ]
+}

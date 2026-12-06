@@ -1,0 +1,317 @@
+{
+ "id": "hsk1-grammar-listen-18",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 18,
+ "title": "Bạn học tiếng Trung à",
+ "desc": "Đặt câu hỏi có/không với 吗 và trả lời ngắn.",
+ "grammar": "……吗？",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "小兰，你学习汉语吗？",
+   "pinyin": "Xiǎo Lán, nǐ xuéxí Hànyǔ ma?",
+   "vi": "Tiểu Lan, bạn học tiếng Trung à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，我学习汉语。",
+   "pinyin": "Duì, wǒ xuéxí Hànyǔ.",
+   "vi": "Đúng, mình học tiếng Trung."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "汉语难吗？",
+   "pinyin": "Hànyǔ nán ma?",
+   "vi": "Tiếng Trung có khó không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "汉字很难，发音不太难。",
+   "pinyin": "Hànzì hěn nán, fāyīn bú tài nán.",
+   "vi": "Chữ Hán rất khó, phát âm không khó lắm."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你喜欢学汉语吗？",
+   "pinyin": "Nǐ xǐhuan xué Hànyǔ ma?",
+   "vi": "Bạn có thích học tiếng Trung không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "喜欢！你会说越南语吗？",
+   "pinyin": "Xǐhuan! Nǐ huì shuō Yuènányǔ ma?",
+   "vi": "Thích chứ! Bạn biết nói tiếng Việt không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "不会，我想学。",
+   "pinyin": "Bú huì, wǒ xiǎng xué.",
+   "vi": "Không biết, mình muốn học."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，我教你！",
+   "pinyin": "Hǎo, wǒ jiāo nǐ!",
+   "vi": "Được, mình dạy bạn!"
+  }
+ ],
+ "lecture": [
+  "Câu trần thuật + 吗 = câu hỏi có/không: 你学习汉语吗？",
+  "Trả lời ngắn bằng cách lặp lại động từ/tính từ: 喜欢 (thích), 不喜欢; 会 / 不会.",
+  "Cũng có thể trả lời 对 (đúng) / 不对, 是 / 不是.",
+  "不太 + tính từ = không… lắm: 不太难 = không khó lắm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu hỏi có/không",
+   "formula": "Câu trần thuật + 吗？",
+   "examples": [
+    {
+     "hanzi": "汉语难吗？",
+     "pinyin": "Hànyǔ nán ma?",
+     "vi": "Tiếng Trung có khó không?"
+    },
+    {
+     "hanzi": "你喜欢喝茶吗？",
+     "pinyin": "Nǐ xǐhuan hē chá ma?",
+     "vi": "Bạn có thích uống trà không?"
+    }
+   ]
+  },
+  {
+   "title": "Trả lời ngắn",
+   "formula": "(不) + V / Adj",
+   "examples": [
+    {
+     "hanzi": "喜欢。/ 不喜欢。",
+     "pinyin": "Xǐhuan. / Bù xǐhuan.",
+     "vi": "Thích. / Không thích."
+    },
+    {
+     "hanzi": "不太难。",
+     "pinyin": "Bú tài nán.",
+     "vi": "Không khó lắm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không trả lời 是 cho mọi câu hỏi; tiếng Trung hay lặp lại chính động từ trong câu hỏi.",
+  "吗 đứng cuối câu; không chèn vào giữa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "hanViet": "học tập",
+   "pos": "Động từ",
+   "vi": "học",
+   "example": {
+    "hanzi": "我学习汉语。",
+    "pinyin": "Wǒ xuéxí Hànyǔ.",
+    "vi": "Tôi học tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "难",
+   "pinyin": "nán",
+   "hanViet": "nan",
+   "pos": "Tính từ",
+   "vi": "khó",
+   "example": {
+    "hanzi": "汉字很难。",
+    "pinyin": "Hànzì hěn nán.",
+    "vi": "Chữ Hán rất khó."
+   }
+  },
+  {
+   "hanzi": "汉字",
+   "pinyin": "Hànzì",
+   "hanViet": "hán tự",
+   "pos": "Danh từ",
+   "vi": "chữ Hán",
+   "example": {
+    "hanzi": "我会写汉字。",
+    "pinyin": "Wǒ huì xiě Hànzì.",
+    "vi": "Tôi biết viết chữ Hán."
+   }
+  },
+  {
+   "hanzi": "发音",
+   "pinyin": "fāyīn",
+   "hanViet": "phát âm",
+   "pos": "Danh từ",
+   "vi": "phát âm",
+   "example": {
+    "hanzi": "你的发音很好。",
+    "pinyin": "Nǐ de fāyīn hěn hǎo.",
+    "vi": "Phát âm của bạn rất tốt."
+   }
+  },
+  {
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "hanViet": "hỉ hoan",
+   "pos": "Động từ",
+   "vi": "thích",
+   "example": {
+    "hanzi": "我喜欢汉语。",
+    "pinyin": "Wǒ xǐhuan Hànyǔ.",
+    "vi": "Tôi thích tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "hanViet": "thuyết",
+   "pos": "Động từ",
+   "vi": "nói",
+   "example": {
+    "hanzi": "你会说汉语吗？",
+    "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+    "vi": "Bạn biết nói tiếng Trung không?"
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "我教你。",
+    "pinyin": "Wǒ jiāo nǐ.",
+    "vi": "Tôi dạy bạn."
+   }
+  },
+  {
+   "hanzi": "对",
+   "pinyin": "duì",
+   "hanViet": "đối",
+   "pos": "Tính từ",
+   "vi": "đúng",
+   "example": {
+    "hanzi": "对，我是学生。",
+    "pinyin": "Duì, wǒ shì xuésheng.",
+    "vi": "Đúng, tôi là học sinh."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu trả lời phù hợp",
+   "audio": "你喜欢学汉语吗？",
+   "options": [
+    "喜欢！",
+    "是汉语。",
+    "我叫小兰。"
+   ],
+   "answer": 0,
+   "explain": "Trả lời câu hỏi có/không bằng chính động từ: 喜欢 / 不喜欢."
+  },
+  {
+   "type": "choice",
+   "prompt": "教 nghĩa là gì?",
+   "options": [
+    "học",
+    "dạy",
+    "thích",
+    "đúng"
+   ],
+   "answer": 1,
+   "explain": "教 (jiāo): dạy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "汉语难",
+   "after": "？",
+   "options": [
+    "吗",
+    "呢",
+    "什么"
+   ],
+   "answer": 0,
+   "vi": "Tiếng Trung có khó không?",
+   "explain": "Câu hỏi có/không thêm 吗 ở cuối."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "会",
+    "说",
+    "汉语",
+    "吗"
+   ],
+   "vi": "Bạn biết nói tiếng Trung không?",
+   "explain": "Câu trần thuật + 吗."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "对",
+     "đúng"
+    ],
+    [
+     "发音",
+     "phát âm"
+    ],
+    [
+     "教",
+     "dạy"
+    ],
+    [
+     "汉字",
+     "chữ Hán"
+    ]
+   ],
+   "explain": "对 đúng · 发音 phát âm · 教 dạy · 汉字 chữ Hán."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Không khó lắm\" là cụm nào?",
+   "options": [
+    "太不难",
+    "不太难",
+    "难不太"
+   ],
+   "answer": 1,
+   "explain": "不太 + tính từ = không… lắm."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "汉字",
+   "answer": "Hànzì",
+   "vi": "chữ Hán",
+   "explain": "汉字 đọc là Hànzì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "汉字很难，发音不太难。",
+   "pinyin": "Hànzì hěn nán, fāyīn bú tài nán.",
+   "vi": "Chữ Hán rất khó, phát âm không khó lắm."
+  }
+ ]
+}

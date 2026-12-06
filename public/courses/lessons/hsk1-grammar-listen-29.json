@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-29",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 29,
+ "title": "Làm xong chưa",
+ "desc": "Nói việc đã xảy ra, đã làm xong với 了.",
+ "grammar": "了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小兰，你吃饭了吗？",
+   "pinyin": "Xiǎo Lán, nǐ chīfàn le ma?",
+   "vi": "Tiểu Lan, con ăn cơm chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "吃了，我在学校吃了。",
+   "pinyin": "Chī le, wǒ zài xuéxiào chī le.",
+   "vi": "Ăn rồi ạ, con ăn ở trường rồi."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "作业做了吗？",
+   "pinyin": "Zuòyè zuò le ma?",
+   "vi": "Bài tập làm chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "还没做呢。",
+   "pinyin": "Hái méi zuò ne.",
+   "vi": "Con chưa làm ạ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "快去做吧。你买了牛奶吗？",
+   "pinyin": "Kuài qù zuò ba. Nǐ mǎi le niúnǎi ma?",
+   "vi": "Mau đi làm đi. Con mua sữa chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "买了，我买了两瓶。",
+   "pinyin": "Mǎi le, wǒ mǎi le liǎng píng.",
+   "vi": "Mua rồi ạ, con mua hai chai."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好孩子！",
+   "pinyin": "Hǎo háizi!",
+   "vi": "Con ngoan!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，我做完作业了！",
+   "pinyin": "Māma, wǒ zuò wán zuòyè le!",
+   "vi": "Mẹ ơi, con làm xong bài tập rồi!"
+  }
+ ],
+ "lecture": [
+  "了 (le) sau động từ hoặc cuối câu cho biết việc đã xảy ra/hoàn thành: 我吃了.",
+  "Hỏi đã làm chưa: V + 了吗？ hoặc V + 了没有？",
+  "Phủ định việc đã xảy ra: 没(有) + V, bỏ 了: 我没做 (không nói 我没做了).",
+  "Chưa làm: 还没 + V + 呢.",
+  "V + 完 = làm xong: 做完, 吃完."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã làm",
+   "formula": "S + V + 了 (+ O)",
+   "examples": [
+    {
+     "hanzi": "我吃了。",
+     "pinyin": "Wǒ chī le.",
+     "vi": "Tôi ăn rồi."
+    },
+    {
+     "hanzi": "我买了两瓶牛奶。",
+     "pinyin": "Wǒ mǎi le liǎng píng niúnǎi.",
+     "vi": "Tôi đã mua hai chai sữa."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi đã làm chưa",
+   "formula": "S + V + (O) + 了吗？",
+   "examples": [
+    {
+     "hanzi": "你吃饭了吗？",
+     "pinyin": "Nǐ chīfàn le ma?",
+     "vi": "Bạn ăn cơm chưa?"
+    }
+   ]
+  },
+  {
+   "title": "Chưa làm",
+   "formula": "S + 还没 + V + 呢",
+   "examples": [
+    {
+     "hanzi": "我还没做呢。",
+     "pinyin": "Wǒ hái méi zuò ne.",
+     "vi": "Tôi vẫn chưa làm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi hay gặp: 我没吃了 ✗ → 我没吃 ✓.",
+  "了 không phải \"thì quá khứ\"; nó chỉ việc đã hoàn thành hoặc thay đổi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "吃饭",
+   "pinyin": "chīfàn",
+   "hanViet": "cật phạn",
+   "pos": "Động từ",
+   "vi": "ăn cơm",
+   "example": {
+    "hanzi": "你吃饭了吗？",
+    "pinyin": "Nǐ chīfàn le ma?",
+    "vi": "Bạn ăn cơm chưa?"
+   }
+  },
+  {
+   "hanzi": "还没",
+   "pinyin": "hái méi",
+   "hanViet": "hoàn một",
+   "pos": "Phó từ",
+   "vi": "vẫn chưa",
+   "example": {
+    "hanzi": "我还没吃。",
+    "pinyin": "Wǒ hái méi chī.",
+    "vi": "Tôi vẫn chưa ăn."
+   }
+  },
+  {
+   "hanzi": "完",
+   "pinyin": "wán",
+   "hanViet": "hoàn",
+   "pos": "Động từ",
+   "vi": "xong, hết",
+   "example": {
+    "hanzi": "我做完了。",
+    "pinyin": "Wǒ zuò wán le.",
+    "vi": "Tôi làm xong rồi."
+   }
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "hanViet": "khoái",
+   "pos": "Tính từ",
+   "vi": "nhanh, mau",
+   "example": {
+    "hanzi": "快来！",
+    "pinyin": "Kuài lái!",
+    "vi": "Mau đến đây!"
+   }
+  },
+  {
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "hanViet": "hài tử",
+   "pos": "Danh từ",
+   "vi": "đứa trẻ, con",
+   "example": {
+    "hanzi": "他有两个孩子。",
+    "pinyin": "Tā yǒu liǎng ge háizi.",
+    "vi": "Anh ấy có hai con."
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập về nhà",
+   "example": {
+    "hanzi": "我做作业。",
+    "pinyin": "Wǒ zuò zuòyè.",
+    "vi": "Tôi làm bài tập."
+   }
+  },
+  {
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "hanViet": "ni",
+   "pos": "Trợ từ",
+   "vi": "đấy, nhỉ (tình trạng đang tiếp diễn)",
+   "example": {
+    "hanzi": "我还没做呢。",
+    "pinyin": "Wǒ hái méi zuò ne.",
+    "vi": "Tôi vẫn chưa làm đâu."
+   }
+  },
+  {
+   "hanzi": "瓶",
+   "pinyin": "píng",
+   "hanViet": "bình",
+   "pos": "Lượng từ",
+   "vi": "chai",
+   "example": {
+    "hanzi": "两瓶牛奶",
+    "pinyin": "liǎng píng niúnǎi",
+    "vi": "hai chai sữa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đã làm bài tập chưa?",
+   "audio": "还没做呢。",
+   "options": [
+    "Làm rồi",
+    "Chưa làm",
+    "Không cần làm"
+   ],
+   "answer": 1,
+   "explain": "还没做呢 = vẫn chưa làm."
+  },
+  {
+   "type": "choice",
+   "prompt": "孩子 nghĩa là gì?",
+   "options": [
+    "đấy",
+    "đứa trẻ",
+    "ăn cơm",
+    "xong"
+   ],
+   "answer": 1,
+   "explain": "孩子 (háizi): đứa trẻ, con."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你吃饭",
+   "after": "吗？",
+   "options": [
+    "了",
+    "的",
+    "在"
+   ],
+   "answer": 0,
+   "vi": "Bạn ăn cơm chưa?",
+   "explain": "Hỏi đã làm chưa: V + 了吗."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "买了",
+    "两瓶",
+    "牛奶"
+   ],
+   "vi": "Tôi đã mua hai chai sữa.",
+   "explain": "V + 了 + số lượng + tân ngữ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "呢",
+     "đấy"
+    ],
+    [
+     "还没",
+     "vẫn chưa"
+    ],
+    [
+     "瓶",
+     "chai"
+    ],
+    [
+     "吃饭",
+     "ăn cơm"
+    ]
+   ],
+   "explain": "呢 đấy · 还没 vẫn chưa · 瓶 chai · 吃饭 ăn cơm."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi chưa ăn\" là câu nào?",
+   "options": [
+    "我没吃了。",
+    "我没吃。",
+    "我不吃了。"
+   ],
+   "answer": 1,
+   "explain": "Phủ định việc đã xảy ra: 没 + V, bỏ 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "孩子",
+   "answer": "háizi",
+   "vi": "đứa trẻ",
+   "explain": "孩子 đọc là háizi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "快去做吧。你买了牛奶吗？",
+   "pinyin": "Kuài qù zuò ba. Nǐ mǎi le niúnǎi ma?",
+   "vi": "Mau đi làm đi. Con mua sữa chưa?"
+  }
+ ]
+}

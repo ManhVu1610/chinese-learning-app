@@ -1,0 +1,308 @@
+{
+ "id": "hsk2-reading-07",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 7,
+ "title": "Bảng giờ tàu",
+ "desc": "Đọc bảng giờ tàu và đoạn hướng dẫn: số chuyến, giờ đi, giờ đến, giá vé.",
+ "grammar": "几点出发",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "下个星期我要去上海看朋友，今天在网上查了火车时刻表。",
+   "pinyin": "Xià ge xīngqī wǒ yào qù Shànghǎi kàn péngyou, jīntiān zài wǎng shang chá le huǒchē shíkèbiǎo.",
+   "vi": "Tuần sau tôi đi Thượng Hải thăm bạn, hôm nay lên mạng tra bảng giờ tàu."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "G101次：早上六点半从北京南站出发，十一点零五分到上海虹桥站。",
+   "pinyin": "G yāo líng yāo cì: zǎoshang liù diǎn bàn cóng Běijīng Nán Zhàn chūfā, shíyī diǎn líng wǔ fēn dào Shànghǎi Hóngqiáo Zhàn.",
+   "vi": "Chuyến G101: 6 giờ 30 sáng xuất phát từ ga Bắc Kinh Nam, 11 giờ 05 đến ga Thượng Hải Hồng Kiều."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "G7次：上午九点出发，下午一点四十到，中间不停车，最快。",
+   "pinyin": "G qī cì: shàngwǔ jiǔ diǎn chūfā, xiàwǔ yì diǎn sìshí dào, zhōngjiān bù tíng chē, zuì kuài.",
+   "vi": "Chuyến G7: 9 giờ sáng xuất phát, 1 giờ 40 chiều đến, không dừng giữa đường, nhanh nhất."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "D311次：晚上七点半出发，第二天早上七点到，是卧铺车。",
+   "pinyin": "D sān yāo yāo cì: wǎnshang qī diǎn bàn chūfā, dì-èr tiān zǎoshang qī diǎn dào, shì wòpù chē.",
+   "vi": "Chuyến D311: 7 giờ 30 tối xuất phát, 7 giờ sáng hôm sau đến, là tàu giường nằm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "二等座票价五百五十三元，卧铺要六百多元。",
+   "pinyin": "Èr děng zuò piàojià wǔbǎi wǔshísān yuán, wòpù yào liùbǎi duō yuán.",
+   "vi": "Vé ghế hạng hai 553 tệ, giường nằm hơn 600 tệ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "六点半太早了，我起不来；坐晚上的车可以在车上睡觉，还能省一晚上的酒店钱。",
+   "pinyin": "Liù diǎn bàn tài zǎo le, wǒ qǐ bu lái; zuò wǎnshang de chē kěyǐ zài chē shang shuìjiào, hái néng shěng yì wǎnshang de jiǔdiàn qián.",
+   "vi": "Sáu rưỡi sớm quá, tôi không dậy nổi; đi tàu đêm có thể ngủ trên tàu, còn tiết kiệm được một đêm khách sạn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "可是我朋友说她早上要上班，没时间去接我。",
+   "pinyin": "Kěshì wǒ péngyou shuō tā zǎoshang yào shàngbān, méi shíjiān qù jiē wǒ.",
+   "vi": "Nhưng bạn tôi nói buổi sáng bạn ấy phải đi làm, không có thời gian ra đón."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "所以我最后决定坐G7次，下午到，她正好可以来接我。",
+   "pinyin": "Suǒyǐ wǒ zuìhòu juédìng zuò G qī cì, xiàwǔ dào, tā zhènghǎo kěyǐ lái jiē wǒ.",
+   "vi": "Vì vậy cuối cùng tôi quyết định đi chuyến G7, chiều đến, bạn ấy vừa hay có thể đến đón."
+  }
+ ],
+ "lecture": [
+  "Đọc bảng giờ: số chuyến (……次), giờ xuất phát (出发), giờ đến (到), ga đi (从……站), ga đến.",
+  "中间不停车 = chạy thẳng không dừng; 卧铺 = giường nằm.",
+  "起不来 = không dậy nổi (bổ ngữ khả năng).",
+  "Theo dõi lựa chọn và lý do cuối cùng: 所以我最后决定……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giờ đi và đến",
+   "formula": "从 + ga + 出发，+ giờ + 到 + ga",
+   "examples": [
+    {
+     "hanzi": "从北京出发，晚上到上海。",
+     "pinyin": "Cóng Běijīng chūfā, wǎnshang dào Shànghǎi.",
+     "vi": "Xuất phát từ Bắc Kinh, tối đến Thượng Hải."
+    },
+    {
+     "hanzi": "飞机八点起飞，十点到。",
+     "pinyin": "Fēijī bā diǎn qǐfēi, shí diǎn dào.",
+     "vi": "Máy bay cất cánh lúc tám giờ, mười giờ đến."
+    }
+   ]
+  },
+  {
+   "title": "Quyết định",
+   "formula": "最后决定 + V",
+   "examples": [
+    {
+     "hanzi": "我最后决定坐飞机。",
+     "pinyin": "Wǒ zuìhòu juédìng zuò fēijī.",
+     "vi": "Cuối cùng tôi quyết định đi máy bay."
+    },
+    {
+     "hanzi": "他决定明年去留学。",
+     "pinyin": "Tā juédìng míngnián qù liúxué.",
+     "vi": "Anh ấy quyết định sang năm đi du học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu hỏi thường hỏi chuyến nào nhanh nhất, rẻ nhất, hoặc vì sao người viết chọn chuyến đó."
+ ],
+ "vocab": [
+  {
+   "hanzi": "查",
+   "pinyin": "chá",
+   "hanViet": "tra",
+   "pos": "Động từ",
+   "vi": "tra, kiểm tra",
+   "example": {
+    "hanzi": "查时间",
+    "pinyin": "chá shíjiān",
+    "vi": "tra thời gian"
+   }
+  },
+  {
+   "hanzi": "时刻表",
+   "pinyin": "shíkèbiǎo",
+   "hanViet": "thời khắc biểu",
+   "pos": "Danh từ",
+   "vi": "bảng giờ (tàu, xe)",
+   "example": {
+    "hanzi": "火车时刻表",
+    "pinyin": "huǒchē shíkèbiǎo",
+    "vi": "bảng giờ tàu"
+   }
+  },
+  {
+   "hanzi": "出发",
+   "pinyin": "chūfā",
+   "hanViet": "xuất phát",
+   "pos": "Động từ",
+   "vi": "xuất phát",
+   "example": {
+    "hanzi": "几点出发？",
+    "pinyin": "Jǐ diǎn chūfā?",
+    "vi": "Mấy giờ xuất phát?"
+   }
+  },
+  {
+   "hanzi": "中间",
+   "pinyin": "zhōngjiān",
+   "hanViet": "trung gian",
+   "pos": "Danh từ",
+   "vi": "giữa",
+   "example": {
+    "hanzi": "中间不停",
+    "pinyin": "zhōngjiān bù tíng",
+    "vi": "không dừng giữa đường"
+   }
+  },
+  {
+   "hanzi": "卧铺",
+   "pinyin": "wòpù",
+   "hanViet": "ngọa phô",
+   "pos": "Danh từ",
+   "vi": "giường nằm (tàu)",
+   "example": {
+    "hanzi": "买卧铺票",
+    "pinyin": "mǎi wòpù piào",
+    "vi": "mua vé giường nằm"
+   }
+  },
+  {
+   "hanzi": "省",
+   "pinyin": "shěng",
+   "hanViet": "tỉnh",
+   "pos": "Động từ",
+   "vi": "tiết kiệm",
+   "example": {
+    "hanzi": "省钱",
+    "pinyin": "shěng qián",
+    "vi": "tiết kiệm tiền"
+   }
+  },
+  {
+   "hanzi": "酒店",
+   "pinyin": "jiǔdiàn",
+   "hanViet": "tửu điếm",
+   "pos": "Danh từ",
+   "vi": "khách sạn",
+   "example": {
+    "hanzi": "住酒店",
+    "pinyin": "zhù jiǔdiàn",
+    "vi": "ở khách sạn"
+   }
+  },
+  {
+   "hanzi": "决定",
+   "pinyin": "juédìng",
+   "hanViet": "quyết định",
+   "pos": "Động từ",
+   "vi": "quyết định",
+   "example": {
+    "hanzi": "我决定了。",
+    "pinyin": "Wǒ juédìng le.",
+    "vi": "Tôi quyết định rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chuyến G7 mấy giờ đến Thượng Hải?",
+   "audio": "G7次：上午九点出发，下午一点四十到，中间不停车，最快。",
+   "options": [
+    "1:40 chiều",
+    "11:05 sáng",
+    "7:00 sáng"
+   ],
+   "answer": 0,
+   "explain": "下午一点四十到."
+  },
+  {
+   "type": "choice",
+   "prompt": "查 nghĩa là gì?",
+   "options": [
+    "quyết định",
+    "giữa",
+    "khách sạn",
+    "tra"
+   ],
+   "answer": 3,
+   "explain": "查 (chá): tra, kiểm tra."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao An Na không chọn chuyến tàu đêm?",
+   "options": [
+    "Bạn không ra đón được buổi sáng",
+    "Vé quá đắt",
+    "Hết vé"
+   ],
+   "answer": 0,
+   "explain": "她早上要上班，没时间去接我."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao An Na không chọn chuyến G101?",
+   "options": [
+    "Xuất phát quá sớm",
+    "Chạy chậm nhất",
+    "Không có ghế"
+   ],
+   "answer": 0,
+   "explain": "六点半太早了，我起不来."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "卧铺",
+     "giường nằm (tàu)"
+    ],
+    [
+     "出发",
+     "xuất phát"
+    ],
+    [
+     "酒店",
+     "khách sạn"
+    ],
+    [
+     "查",
+     "tra"
+    ]
+   ],
+   "explain": "卧铺 giường nằm (tàu) · 出发 xuất phát · 酒店 khách sạn · 查 tra."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "最后",
+    "决定",
+    "坐",
+    "飞机"
+   ],
+   "vi": "Cuối cùng tôi quyết định đi máy bay.",
+   "explain": "最后决定 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "酒店",
+   "answer": "jiǔdiàn",
+   "vi": "khách sạn",
+   "explain": "酒店 đọc là jiǔdiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "六点半太早了，我起不来；坐晚上的车可以在车上睡觉，还能省一晚上的酒店钱。",
+   "pinyin": "Liù diǎn bàn tài zǎo le, wǒ qǐ bu lái; zuò wǎnshang de chē kěyǐ zài chē shang shuìjiào, hái néng shěng yì wǎnshang de jiǔdiàn qián.",
+   "vi": "Sáu rưỡi sớm quá, tôi không dậy nổi; đi tàu đêm có thể ngủ trên tàu, còn tiết kiệm được một đêm khách sạn."
+  }
+ ]
+}

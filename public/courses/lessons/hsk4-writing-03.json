@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-03",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 3,
+ "title": "Chữ dễ nhầm: 己 已",
+ "desc": "Phân biệt 己 (tự, mình) và 已 (đã), cùng với cách nhớ và cách viết.",
+ "grammar": "己 已",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，我总是把\"自己\"和\"已经\"写错。这两个字太像了！",
+   "pinyin": "Lǎoshī, wǒ zǒngshì bǎ \"zìjǐ\" hé \"yǐjīng\" xiě cuò. Zhè liǎng ge zì tài xiàng le!",
+   "vi": "Cô ơi, em hay viết sai \"自己\" và \"已经\". Hai chữ này giống nhau quá!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "是啊。\"己\"的最后一笔不出头，开口最大；\"已\"的竖弯钩往上走一半。",
+   "pinyin": "Shì a. \"Jǐ\" de zuìhòu yì bǐ bù chū tóu, kāikǒu zuì dà; \"yǐ\" de shù wān gōu wǎng shàng zǒu yíbàn.",
+   "vi": "Đúng vậy. \"己\" nét cuối không vượt lên, miệng mở rộng nhất; \"已\" nét sổ cong móc đi lên một nửa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "有没有容易记的办法？",
+   "pinyin": "Yǒu méiyǒu róngyì jì de bànfǎ?",
+   "vi": "Có cách nào dễ nhớ không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以记口诀：\"开口己，半封已\"。\"已经\"就是事情已经关上一半了。",
+   "pinyin": "Kěyǐ jì kǒujué: \"kāikǒu jǐ, bàn fēng yǐ\". \"Yǐjīng\" jiù shì shìqing yǐjīng guān shang yíbàn le.",
+   "vi": "Có thể nhớ câu: \"mở miệng là 己, đóng nửa là 已\". \"已经\" là việc đã đóng lại một nửa rồi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"自己\"\"知己\"用\"己\"，\"已经\"\"早已\"用\"已\"。",
+   "pinyin": "Nà \"zìjǐ\" \"zhījǐ\" yòng \"jǐ\", \"yǐjīng\" \"zǎoyǐ\" yòng \"yǐ\".",
+   "vi": "Vậy \"自己\", \"知己\" dùng \"己\"; \"已经\", \"早已\" dùng \"已\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。写完以后再读一遍：如果意思是\"过去完成\"，就是\"已\"。",
+   "pinyin": "Duì. Xiě wán yǐhòu zài dú yí biàn: rúguǒ yìsi shì \"guòqù wánchéng\", jiù shì \"yǐ\".",
+   "vi": "Đúng. Viết xong đọc lại: nếu nghĩa là \"đã hoàn thành\" thì là \"已\"."
+  }
+ ],
+ "lecture": [
+  "己 (jǐ): bản thân — 自己, 知己; nét cuối không vượt lên.",
+  "已 (yǐ): đã — 已经, 早已; nét cuối lên một nửa.",
+  "Mẹo: \"mở miệng là 己, đóng nửa là 已\".",
+  "Kiểm tra nghĩa: \"đã\" → 已; \"mình\" → 己."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bản thân",
+   "formula": "自己 · 知己 · 舍己为人",
+   "examples": [
+    {
+     "hanzi": "己：乛 → 一 → 乚",
+     "pinyin": "jǐ",
+     "vi": "mình, bản thân"
+    }
+   ]
+  },
+  {
+   "title": "Đã",
+   "formula": "已经 · 早已 · 已婚",
+   "examples": [
+    {
+     "hanzi": "已：乛 → 一 → 乚 (lên một nửa)",
+     "pinyin": "yǐ",
+     "vi": "đã"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chữ 巳 (sì, Tỵ) đóng kín hoàn toàn, ít gặp ở HSK 4."
+ ],
+ "vocab": [
+  {
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "hanViet": "tự kỷ",
+   "pos": "Đại từ",
+   "vi": "bản thân",
+   "example": {
+    "hanzi": "自己做",
+    "pinyin": "zìjǐ zuò",
+    "vi": "tự làm"
+   }
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "hanViet": "dĩ kinh",
+   "pos": "Phó từ",
+   "vi": "đã",
+   "example": {
+    "hanzi": "已经到了",
+    "pinyin": "yǐjīng dào le",
+    "vi": "đã đến rồi"
+   }
+  },
+  {
+   "hanzi": "知己",
+   "pinyin": "zhījǐ",
+   "hanViet": "tri kỷ",
+   "pos": "Danh từ",
+   "vi": "tri kỷ",
+   "example": {
+    "hanzi": "一个知己",
+    "pinyin": "yí ge zhījǐ",
+    "vi": "một người tri kỷ"
+   }
+  },
+  {
+   "hanzi": "早已",
+   "pinyin": "zǎoyǐ",
+   "hanViet": "tảo dĩ",
+   "pos": "Phó từ",
+   "vi": "từ lâu đã",
+   "example": {
+    "hanzi": "早已知道",
+    "pinyin": "zǎoyǐ zhīdào",
+    "vi": "đã biết từ lâu"
+   }
+  },
+  {
+   "hanzi": "口诀",
+   "pinyin": "kǒujué",
+   "hanViet": "khẩu quyết",
+   "pos": "Danh từ",
+   "vi": "câu vần để nhớ",
+   "example": {
+    "hanzi": "记口诀",
+    "pinyin": "jì kǒujué",
+    "vi": "nhớ câu vần"
+   }
+  },
+  {
+   "hanzi": "出头",
+   "pinyin": "chū tóu",
+   "hanViet": "xuất đầu",
+   "pos": "Động từ",
+   "vi": "vượt lên trên",
+   "example": {
+    "hanzi": "不出头",
+    "pinyin": "bù chū tóu",
+    "vi": "không vượt lên"
+   }
+  },
+  {
+   "hanzi": "完成",
+   "pinyin": "wánchéng",
+   "hanViet": "hoàn thành",
+   "pos": "Động từ",
+   "vi": "hoàn thành",
+   "example": {
+    "hanzi": "已经完成",
+    "pinyin": "yǐjīng wánchéng",
+    "vi": "đã hoàn thành"
+   }
+  },
+  {
+   "hanzi": "写错",
+   "pinyin": "xiě cuò",
+   "hanViet": "tả thác",
+   "pos": "Động từ",
+   "vi": "viết sai",
+   "example": {
+    "hanzi": "容易写错",
+    "pinyin": "róngyì xiě cuò",
+    "vi": "dễ viết sai"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "写错 nghĩa là gì?",
+   "options": [
+    "viết sai",
+    "câu vần để nhớ",
+    "hoàn thành",
+    "đã"
+   ],
+   "answer": 0,
+   "explain": "写错 (xiě cuò): viết sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tự làm\" viết thế nào?",
+   "options": [
+    "自己做",
+    "自已做",
+    "自巳做"
+   ],
+   "answer": 0,
+   "explain": "自己 dùng 己."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đã đến rồi\" viết thế nào?",
+   "options": [
+    "已经到了",
+    "己经到了",
+    "巳经到了"
+   ],
+   "answer": 0,
+   "explain": "已经 dùng 已."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "已经",
+     "đã"
+    ],
+    [
+     "口诀",
+     "câu vần để nhớ"
+    ],
+    [
+     "自己",
+     "bản thân"
+    ],
+    [
+     "写错",
+     "viết sai"
+    ]
+   ],
+   "explain": "已经 đã · 口诀 câu vần để nhớ · 自己 bản thân · 写错 viết sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mẹo nhớ 己 và 已 là gì?",
+   "options": [
+    "Mở miệng là 己, đóng nửa là 已",
+    "Có chấm là 己",
+    "Có móc là 已"
+   ],
+   "answer": 0,
+   "explain": "开口己，半封已."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这件事我早",
+   "after": "知道了。",
+   "options": [
+    "已",
+    "己",
+    "巳"
+   ],
+   "answer": 0,
+   "vi": "Việc này tôi đã biết từ lâu.",
+   "explain": "早已 = từ lâu đã."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你要",
+    "相信",
+    "你",
+    "自己"
+   ],
+   "vi": "Bạn phải tin vào chính mình.",
+   "explain": "自己."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "早已",
+   "answer": "zǎoyǐ",
+   "vi": "từ lâu đã",
+   "explain": "早已 đọc là zǎoyǐ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "自己",
+   "answer": "zìjǐ",
+   "vi": "bản thân",
+   "explain": "自己 đọc là zìjǐ."
+  }
+ ]
+}

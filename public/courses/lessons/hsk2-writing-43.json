@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-43",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 43,
+ "title": "Viết về một ngày nghỉ",
+ "desc": "Viết đoạn văn kể một ngày cuối tuần theo trình tự thời gian và cảm nghĩ.",
+ "grammar": "周末",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，上个周末你是怎么过的？写下来吧。",
+   "pinyin": "Dàwèi, shàng ge zhōumò nǐ shì zěnme guò de? Xiě xiàlai ba.",
+   "vi": "David, cuối tuần trước em đã trải qua thế nào? Viết ra nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "上个星期六，我起得很晚，十点才起床。",
+   "pinyin": "Shàng ge xīngqīliù, wǒ qǐ de hěn wǎn, shí diǎn cái qǐchuáng.",
+   "vi": "Thứ bảy tuần trước em dậy rất muộn, mười giờ mới dậy."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "吃完午饭以后，我和同学一起去爬山了。山上的风景特别漂亮。",
+   "pinyin": "Chī wán wǔfàn yǐhòu, wǒ hé tóngxué yìqǐ qù pá shān le. Shān shang de fēngjǐng tèbié piàoliang.",
+   "vi": "Ăn trưa xong, em cùng bạn đi leo núi. Phong cảnh trên núi đặc biệt đẹp."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，用了“才”和“V完以后”。晚上呢？",
+   "pinyin": "Hěn hǎo, yòng le “cái” hé “V wán yǐhòu”. Wǎnshang ne?",
+   "vi": "Rất tốt, đã dùng \"才\" và \"V完以后\". Còn buổi tối?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "晚上我们在山下的小饭馆吃了饭，九点才回家。",
+   "pinyin": "Wǎnshang wǒmen zài shān xià de xiǎo fànguǎn chī le fàn, jiǔ diǎn cái huí jiā.",
+   "vi": "Buổi tối chúng em ăn ở quán nhỏ dưới núi, chín giờ mới về nhà."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "虽然有点儿累，但是这个周末过得很有意思。",
+   "pinyin": "Suīrán yǒudiǎnr lèi, dànshì zhège zhōumò guò de hěn yǒu yìsi.",
+   "vi": "Tuy hơi mệt nhưng cuối tuần này rất thú vị."
+  }
+ ],
+ "lecture": [
+  "Kể theo thời gian: 上午 → 中午 → 下午 → 晚上; nối bằng ……以后, 然后.",
+  "才: muộn hơn dự kiến (十点才起床).",
+  "V完 + O + 以后: sau khi làm xong ….",
+  "Kết bằng cảm nghĩ, có thể dùng 虽然……但是."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xong rồi mới",
+   "formula": "V完 + O + 以后，……",
+   "examples": [
+    {
+     "hanzi": "吃完午饭以后，我去爬山了。",
+     "pinyin": "Chī wán wǔfàn yǐhòu, wǒ qù pá shān le.",
+     "vi": "Ăn trưa xong, tôi đi leo núi."
+    }
+   ]
+  },
+  {
+   "title": "Muộn",
+   "formula": "thời gian + 才 + V",
+   "examples": [
+    {
+     "hanzi": "我十点才起床。",
+     "pinyin": "Wǒ shí diǎn cái qǐchuáng.",
+     "vi": "Mười giờ tôi mới dậy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Việc đã qua dùng V了; cảm nghĩ dùng 过得 + Adj."
+ ],
+ "vocab": [
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "周末快乐",
+    "pinyin": "zhōumò kuàilè",
+    "vi": "cuối tuần vui vẻ"
+   }
+  },
+  {
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "hanViet": "vãn",
+   "pos": "Tính từ",
+   "vi": "muộn",
+   "example": {
+    "hanzi": "起得晚",
+    "pinyin": "qǐ de wǎn",
+    "vi": "dậy muộn"
+   }
+  },
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "hanViet": "tài",
+   "pos": "Phó từ",
+   "vi": "mới (muộn)",
+   "example": {
+    "hanzi": "十点才来",
+    "pinyin": "shí diǎn cái lái",
+    "vi": "mười giờ mới đến"
+   }
+  },
+  {
+   "hanzi": "午饭",
+   "pinyin": "wǔfàn",
+   "hanViet": "ngọ phạn",
+   "pos": "Danh từ",
+   "vi": "bữa trưa",
+   "example": {
+    "hanzi": "吃午饭",
+    "pinyin": "chī wǔfàn",
+    "vi": "ăn trưa"
+   }
+  },
+  {
+   "hanzi": "爬山",
+   "pinyin": "pá shān",
+   "hanViet": "ba sơn",
+   "pos": "Động từ",
+   "vi": "leo núi",
+   "example": {
+    "hanzi": "去爬山",
+    "pinyin": "qù pá shān",
+    "vi": "đi leo núi"
+   }
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēngjǐng",
+   "hanViet": "phong cảnh",
+   "pos": "Danh từ",
+   "vi": "phong cảnh",
+   "example": {
+    "hanzi": "风景很美",
+    "pinyin": "fēngjǐng hěn měi",
+    "vi": "phong cảnh rất đẹp"
+   }
+  },
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "hanViet": "phiêu lượng",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "很漂亮",
+    "pinyin": "hěn piàoliang",
+    "vi": "rất đẹp"
+   }
+  },
+  {
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "hanViet": "hữu điểm nhi",
+   "pos": "Phó từ",
+   "vi": "hơi",
+   "example": {
+    "hanzi": "有点儿累",
+    "pinyin": "yǒudiǎnr lèi",
+    "vi": "hơi mệt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "晚 nghĩa là gì?",
+   "options": [
+    "hơi",
+    "muộn",
+    "mới (muộn)",
+    "phong cảnh"
+   ],
+   "answer": 1,
+   "explain": "晚 (wǎn): muộn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mười giờ tôi mới dậy\" viết thế nào?",
+   "options": [
+    "我十点才起床。",
+    "我十点就起床。",
+    "我才十点起床了。"
+   ],
+   "answer": 0,
+   "explain": "thời gian + 才 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ăn trưa xong, tôi đi leo núi\" dùng mẫu nào?",
+   "options": [
+    "V完 + O + 以后",
+    "V过 + O",
+    "V着 + O"
+   ],
+   "answer": 0,
+   "explain": "V完以后."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "才",
+     "mới (muộn)"
+    ],
+    [
+     "晚",
+     "muộn"
+    ],
+    [
+     "漂亮",
+     "đẹp"
+    ],
+    [
+     "爬山",
+     "leo núi"
+    ]
+   ],
+   "explain": "才 mới (muộn) · 晚 muộn · 漂亮 đẹp · 爬山 leo núi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu kết nào hợp với bài kể cuối tuần?",
+   "options": [
+    "这个周末过得很有意思。",
+    "我家有四口人。",
+    "祝你身体健康！"
+   ],
+   "answer": 0,
+   "explain": "过得 + Adj."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "吃",
+   "after": "午饭以后，我去爬山了。",
+   "options": [
+    "完",
+    "过",
+    "着"
+   ],
+   "answer": 0,
+   "vi": "Ăn trưa xong, tôi đi leo núi.",
+   "explain": "V完 = làm xong."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "周末",
+    "过",
+    "得",
+    "很",
+    "有意思"
+   ],
+   "vi": "Cuối tuần này rất thú vị.",
+   "explain": "过得 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爬山",
+   "answer": "pá shān",
+   "vi": "leo núi",
+   "explain": "爬山 đọc là pá shān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "午饭",
+   "answer": "wǔfàn",
+   "vi": "bữa trưa",
+   "explain": "午饭 đọc là wǔfàn."
+  }
+ ]
+}

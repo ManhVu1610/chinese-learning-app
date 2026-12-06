@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-56",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 56,
+ "title": "Câu liên động",
+ "desc": "Câu liên động: một chủ ngữ với hai động từ nối tiếp, V2 thường là mục đích hoặc V1 là cách thức.",
+ "grammar": "V1 + O + V2",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  },
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "张丽，周末你打算做什么？",
+   "pinyin": "Zhāng Lì, zhōumò nǐ dǎsuan zuò shénme?",
+   "vi": "Trương Lệ, cuối tuần cậu định làm gì?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "我想去商店买一件新衣服。",
+   "pinyin": "Wǒ xiǎng qù shāngdiàn mǎi yí jiàn xīn yīfu.",
+   "vi": "Mình muốn đi cửa hàng mua một bộ quần áo mới."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你怎么去？坐地铁去吗？",
+   "pinyin": "Nǐ zěnme qù? Zuò dìtiě qù ma?",
+   "vi": "Cậu đi bằng gì? Đi tàu điện ngầm à?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "不，我骑自行车去，商店不太远。",
+   "pinyin": "Bù, wǒ qí zìxíngchē qù, shāngdiàn bú tài yuǎn.",
+   "vi": "Không, mình đạp xe đi, cửa hàng không xa lắm."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "买完衣服以后呢？",
+   "pinyin": "Mǎi wán yīfu yǐhòu ne?",
+   "vi": "Mua xong quần áo thì sao?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "我要去朋友家吃饭，她请我去她家做客。",
+   "pinyin": "Wǒ yào qù péngyou jiā chī fàn, tā qǐng wǒ qù tā jiā zuò kè.",
+   "vi": "Mình sẽ đến nhà bạn ăn cơm, bạn ấy mời mình đến chơi nhà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "真好！我只能在家看书准备考试。",
+   "pinyin": "Zhēn hǎo! Wǒ zhǐ néng zài jiā kàn shū zhǔnbèi kǎoshì.",
+   "vi": "Hay thật! Mình chỉ có thể ở nhà đọc sách ôn thi."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "加油！考完试我们一起去看电影。",
+   "pinyin": "Jiāyóu! Kǎo wán shì wǒmen yìqǐ qù kàn diànyǐng.",
+   "vi": "Cố lên! Thi xong bọn mình cùng đi xem phim."
+  }
+ ],
+ "lecture": [
+  "Câu liên động: S + V1 (+ O1) + V2 (+ O2), cùng một chủ ngữ.",
+  "V2 chỉ mục đích của V1: 去商店买衣服 (đến cửa hàng để mua đồ).",
+  "V1 chỉ cách thức của V2: 骑自行车去 (đi bằng xe đạp).",
+  "了 và 过 đặt sau V2; phủ định đặt 不/没 trước V1: 我不去商店买东西."
+ ],
+ "grammarPoints": [
+  {
+   "title": "V2 là mục đích",
+   "formula": "S + 去/来 + nơi + V2",
+   "examples": [
+    {
+     "hanzi": "我去图书馆借书。",
+     "pinyin": "Wǒ qù túshūguǎn jiè shū.",
+     "vi": "Tôi đến thư viện mượn sách."
+    },
+    {
+     "hanzi": "他来中国学习汉语。",
+     "pinyin": "Tā lái Zhōngguó xuéxí Hànyǔ.",
+     "vi": "Anh ấy đến Trung Quốc học tiếng Trung."
+    }
+   ]
+  },
+  {
+   "title": "V1 là cách thức",
+   "formula": "S + 坐/骑/用 + O + V2",
+   "examples": [
+    {
+     "hanzi": "我们坐飞机去北京。",
+     "pinyin": "Wǒmen zuò fēijī qù Běijīng.",
+     "vi": "Chúng tôi đi máy bay đến Bắc Kinh."
+    },
+    {
+     "hanzi": "他用筷子吃饭。",
+     "pinyin": "Tā yòng kuàizi chī fàn.",
+     "vi": "Anh ấy ăn cơm bằng đũa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không đảo thứ tự hai động từ: nói 去商店买, không nói 买去商店."
+ ],
+ "vocab": [
+  {
+   "hanzi": "打算",
+   "pinyin": "dǎsuan",
+   "hanViet": "đả toán",
+   "pos": "Động từ",
+   "vi": "dự định",
+   "example": {
+    "hanzi": "打算做什么",
+    "pinyin": "dǎsuan zuò shénme",
+    "vi": "định làm gì"
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "去商店",
+    "pinyin": "qù shāngdiàn",
+    "vi": "đi cửa hàng"
+   }
+  },
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "hanViet": "địa thiết",
+   "pos": "Danh từ",
+   "vi": "tàu điện ngầm",
+   "example": {
+    "hanzi": "坐地铁",
+    "pinyin": "zuò dìtiě",
+    "vi": "đi tàu điện ngầm"
+   }
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "hanViet": "tự hành xa",
+   "pos": "Danh từ",
+   "vi": "xe đạp",
+   "example": {
+    "hanzi": "骑自行车",
+    "pinyin": "qí zìxíngchē",
+    "vi": "đạp xe"
+   }
+  },
+  {
+   "hanzi": "做客",
+   "pinyin": "zuò kè",
+   "hanViet": "tố khách",
+   "pos": "Động từ",
+   "vi": "làm khách, đến chơi",
+   "example": {
+    "hanzi": "去朋友家做客",
+    "pinyin": "qù péngyou jiā zuò kè",
+    "vi": "đến chơi nhà bạn"
+   }
+  },
+  {
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "hanViet": "chuẩn bị",
+   "pos": "Động từ",
+   "vi": "chuẩn bị",
+   "example": {
+    "hanzi": "准备考试",
+    "pinyin": "zhǔnbèi kǎoshì",
+    "vi": "ôn thi"
+   }
+  },
+  {
+   "hanzi": "借",
+   "pinyin": "jiè",
+   "hanViet": "tá",
+   "pos": "Động từ",
+   "vi": "mượn",
+   "example": {
+    "hanzi": "借书",
+    "pinyin": "jiè shū",
+    "vi": "mượn sách"
+   }
+  },
+  {
+   "hanzi": "筷子",
+   "pinyin": "kuàizi",
+   "hanViet": "khoái tử",
+   "pos": "Danh từ",
+   "vi": "đũa",
+   "example": {
+    "hanzi": "用筷子",
+    "pinyin": "yòng kuàizi",
+    "vi": "dùng đũa"
+   }
+  },
+  {
+   "hanzi": "加油",
+   "pinyin": "jiāyóu",
+   "hanViet": "gia du",
+   "pos": "Động từ",
+   "vi": "cố lên",
+   "example": {
+    "hanzi": "加油！",
+    "pinyin": "jiāyóu!",
+    "vi": "cố lên!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trương Lệ đi cửa hàng bằng gì?",
+   "audio": "不，我骑自行车去，商店不太远。",
+   "options": [
+    "Xe đạp",
+    "Tàu điện ngầm",
+    "Taxi"
+   ],
+   "answer": 0,
+   "explain": "骑自行车去."
+  },
+  {
+   "type": "choice",
+   "prompt": "商店 nghĩa là gì?",
+   "options": [
+    "cố lên",
+    "dự định",
+    "mượn",
+    "cửa hàng"
+   ],
+   "answer": 3,
+   "explain": "商店 (shāngdiàn): cửa hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我去图书馆",
+   "after": "书。",
+   "options": [
+    "借",
+    "坐",
+    "骑"
+   ],
+   "answer": 0,
+   "vi": "Tôi đến thư viện mượn sách.",
+   "explain": "V2 là mục đích."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "坐",
+    "飞机",
+    "去",
+    "北京"
+   ],
+   "vi": "Chúng tôi đi máy bay đến Bắc Kinh.",
+   "explain": "V1 chỉ cách thức."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "筷子",
+     "đũa"
+    ],
+    [
+     "打算",
+     "dự định"
+    ],
+    [
+     "借",
+     "mượn"
+    ],
+    [
+     "加油",
+     "cố lên"
+    ]
+   ],
+   "explain": "筷子 đũa · 打算 dự định · 借 mượn · 加油 cố lên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他来中国学习汉语。",
+    "他学习汉语来中国。",
+    "他来学习中国汉语。"
+   ],
+   "answer": 0,
+   "explain": "Thứ tự: 来 + nơi + V2."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "加油",
+   "answer": "jiāyóu",
+   "vi": "cố lên",
+   "explain": "加油 đọc là jiāyóu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我要去朋友家吃饭，她请我去她家做客。",
+   "pinyin": "Wǒ yào qù péngyou jiā chī fàn, tā qǐng wǒ qù tā jiā zuò kè.",
+   "vi": "Mình sẽ đến nhà bạn ăn cơm, bạn ấy mời mình đến chơi nhà."
+  }
+ ]
+}

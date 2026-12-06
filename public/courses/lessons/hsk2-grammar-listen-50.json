@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-grammar-listen-50",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 50,
+ "title": "Trước khi và sau khi",
+ "desc": "Nói thời gian với 以前, 以后, 的时候 đứng sau mệnh đề.",
+ "grammar": "以前 · 以后 · 的时候",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "mom": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "小兰，吃饭以前要洗手。",
+   "pinyin": "Xiǎolán, chīfàn yǐqián yào xǐ shǒu.",
+   "vi": "Tiểu Lan, trước khi ăn phải rửa tay."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "知道了，妈妈。吃饭以后我可以看电视吗？",
+   "pinyin": "Zhīdào le, māma. Chīfàn yǐhòu wǒ kěyǐ kàn diànshì ma?",
+   "vi": "Con biết rồi mẹ. Ăn xong con xem ti vi được không?"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "先做作业。做作业的时候别玩儿手机。",
+   "pinyin": "Xiān zuò zuòyè. Zuò zuòyè de shíhou bié wánr shǒujī.",
+   "vi": "Làm bài tập trước đã. Lúc làm bài thì đừng chơi điện thoại."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好吧。妈妈，你小的时候也做很多作业吗？",
+   "pinyin": "Hǎo ba. Māma, nǐ xiǎo de shíhou yě zuò hěn duō zuòyè ma?",
+   "vi": "Vâng ạ. Mẹ ơi, hồi nhỏ mẹ cũng làm nhiều bài tập không?"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "当然。我上学的时候，每天八点以前就睡觉了。",
+   "pinyin": "Dāngrán. Wǒ shàngxué de shíhou, měi tiān bā diǎn yǐqián jiù shuìjiào le.",
+   "vi": "Tất nhiên. Hồi đi học, ngày nào mẹ cũng ngủ trước tám giờ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "八点？那么早！",
+   "pinyin": "Bā diǎn? Nàme zǎo!",
+   "vi": "Tám giờ ạ? Sớm thế!"
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "三年以前，你也八点睡觉。",
+   "pinyin": "Sān nián yǐqián, nǐ yě bā diǎn shuìjiào.",
+   "vi": "Ba năm trước con cũng ngủ lúc tám giờ đấy."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "现在我长大了嘛！",
+   "pinyin": "Xiànzài wǒ zhǎngdà le ma!",
+   "vi": "Bây giờ con lớn rồi mà!"
+  }
+ ],
+ "lecture": [
+  "Mệnh đề / thời điểm + 以前: trước khi, trước: 吃饭以前, 八点以前.",
+  "Mệnh đề / thời điểm + 以后: sau khi, sau: 吃饭以后, 下课以后.",
+  "Mệnh đề + 的时候: lúc, khi: 做作业的时候, 小的时候.",
+  "Khoảng thời gian + 以前 / 以后: ... trước / ... sau: 三年以前."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trước khi, sau khi",
+   "formula": "V(O) + 以前 / 以后, …",
+   "examples": [
+    {
+     "hanzi": "睡觉以前别喝咖啡。",
+     "pinyin": "Shuìjiào yǐqián bié hē kāfēi.",
+     "vi": "Trước khi ngủ đừng uống cà phê."
+    },
+    {
+     "hanzi": "下课以后我们去打球。",
+     "pinyin": "Xiàkè yǐhòu wǒmen qù dǎ qiú.",
+     "vi": "Tan học chúng ta đi chơi bóng."
+    }
+   ]
+  },
+  {
+   "title": "Khi, lúc",
+   "formula": "Mệnh đề + 的时候, …",
+   "examples": [
+    {
+     "hanzi": "我在中国的时候学了汉语。",
+     "pinyin": "Wǒ zài Zhōngguó de shíhou xué le Hànyǔ.",
+     "vi": "Lúc ở Trung Quốc tôi đã học tiếng Hán."
+    },
+    {
+     "hanzi": "开车的时候不能打电话。",
+     "pinyin": "Kāichē de shíhou bù néng dǎ diànhuà.",
+     "vi": "Khi lái xe không được gọi điện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khác tiếng Việt: \"trước khi ăn\" là 吃饭以前, cụm thời gian đứng sau động từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "以前",
+   "pinyin": "yǐqián",
+   "hanViet": "dĩ tiền",
+   "pos": "Danh từ",
+   "vi": "trước, trước đây",
+   "example": {
+    "hanzi": "以前我住在河内。",
+    "pinyin": "Yǐqián wǒ zhù zài Hénèi.",
+    "vi": "Trước đây tôi sống ở Hà Nội."
+   }
+  },
+  {
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "hanViet": "dĩ hậu",
+   "pos": "Danh từ",
+   "vi": "sau, sau này",
+   "example": {
+    "hanzi": "以后再说吧。",
+    "pinyin": "Yǐhòu zài shuō ba.",
+    "vi": "Sau này hãy nói."
+   }
+  },
+  {
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "hanViet": "thời hậu",
+   "pos": "Danh từ",
+   "vi": "lúc, khi",
+   "example": {
+    "hanzi": "你什么时候来？",
+    "pinyin": "Nǐ shénme shíhou lái?",
+    "vi": "Khi nào bạn đến?"
+   }
+  },
+  {
+   "hanzi": "洗手",
+   "pinyin": "xǐ shǒu",
+   "hanViet": "tẩy thủ",
+   "pos": "Động từ",
+   "vi": "rửa tay",
+   "example": {
+    "hanzi": "饭前洗手。",
+    "pinyin": "Fàn qián xǐ shǒu.",
+    "vi": "Rửa tay trước khi ăn."
+   }
+  },
+  {
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "hanViet": "điện thị",
+   "pos": "Danh từ",
+   "vi": "ti vi",
+   "example": {
+    "hanzi": "他在看电视。",
+    "pinyin": "Tā zài kàn diànshì.",
+    "vi": "Anh ấy đang xem ti vi."
+   }
+  },
+  {
+   "hanzi": "上学",
+   "pinyin": "shàngxué",
+   "hanViet": "thượng học",
+   "pos": "Động từ",
+   "vi": "đi học",
+   "example": {
+    "hanzi": "孩子七岁上学。",
+    "pinyin": "Háizi qī suì shàngxué.",
+    "vi": "Trẻ bảy tuổi đi học."
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "我十一点睡觉。",
+    "pinyin": "Wǒ shíyī diǎn shuìjiào.",
+    "vi": "Tôi ngủ lúc mười một giờ."
+   }
+  },
+  {
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "hanViet": "tảo",
+   "pos": "Tính từ",
+   "vi": "sớm",
+   "example": {
+    "hanzi": "你起得真早。",
+    "pinyin": "Nǐ qǐ de zhēn zǎo.",
+    "vi": "Bạn dậy sớm thật."
+   }
+  },
+  {
+   "hanzi": "长大",
+   "pinyin": "zhǎngdà",
+   "hanViet": "trưởng đại",
+   "pos": "Động từ",
+   "vi": "lớn lên",
+   "example": {
+    "hanzi": "我在北京长大。",
+    "pinyin": "Wǒ zài Běijīng zhǎngdà.",
+    "vi": "Tôi lớn lên ở Bắc Kinh."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hồi đi học, mẹ ngủ lúc nào?",
+   "audio": "我上学的时候，每天八点以前就睡觉了。",
+   "options": [
+    "Trước 8 giờ",
+    "Sau 10 giờ",
+    "Lúc 9 giờ"
+   ],
+   "answer": 0,
+   "explain": "八点以前 = trước tám giờ."
+  },
+  {
+   "type": "choice",
+   "prompt": "以前 nghĩa là gì?",
+   "options": [
+    "trước",
+    "ngủ",
+    "ti vi",
+    "lớn lên"
+   ],
+   "answer": 0,
+   "explain": "以前 (yǐqián): trước, trước đây."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "吃饭",
+   "after": "要洗手。",
+   "options": [
+    "以前",
+    "以后",
+    "时候"
+   ],
+   "answer": 0,
+   "vi": "Trước khi ăn phải rửa tay.",
+   "explain": "V + 以前 = trước khi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "开车",
+    "的时候",
+    "不能",
+    "打电话"
+   ],
+   "vi": "Khi lái xe không được gọi điện.",
+   "explain": "Mệnh đề + 的时候."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "以后",
+     "sau"
+    ],
+    [
+     "以前",
+     "trước"
+    ],
+    [
+     "洗手",
+     "rửa tay"
+    ],
+    [
+     "上学",
+     "đi học"
+    ]
+   ],
+   "explain": "以后 sau · 以前 trước · 洗手 rửa tay · 上学 đi học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "下课以后我们去打球。",
+    "以后下课我们去打球。",
+    "我们去打球下课以后。"
+   ],
+   "answer": 0,
+   "explain": "Cụm thời gian (V + 以后) đứng đầu câu hoặc sau chủ ngữ, trước động từ chính."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "洗手",
+   "answer": "xǐ shǒu",
+   "vi": "rửa tay",
+   "explain": "洗手 đọc là xǐ shǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "当然。我上学的时候，每天八点以前就睡觉了。",
+   "pinyin": "Dāngrán. Wǒ shàngxué de shíhou, měi tiān bā diǎn yǐqián jiù shuìjiào le.",
+   "vi": "Tất nhiên. Hồi đi học, ngày nào mẹ cũng ngủ trước tám giờ."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-39",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 39,
+ "title": "Nhìn tranh viết câu: đồ vật",
+ "desc": "Tả đồ vật trong tranh: hình dạng, màu sắc, công dụng, vị trí; dùng câu tồn hiện và câu bình luận.",
+ "grammar": "看图造句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张图是一个蛋糕，给的词是\"香\"。你会怎么写？",
+   "pinyin": "Zhè zhāng tú shì yí ge dàngāo, gěi de cí shì \"xiāng\". Nǐ huì zěnme xiě?",
+   "vi": "Tranh này là một chiếc bánh kem, từ cho sẵn là \"香\". Em sẽ viết thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"这个蛋糕闻起来特别香。\"",
+   "pinyin": "\"Zhège dàngāo wén qǐlai tèbié xiāng.\"",
+   "vi": "\"Chiếc bánh này ngửi rất thơm.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "不错，\"闻起来、看起来、听起来\"都很有用。如果给的词是\"摆\"，你可以写存现句。",
+   "pinyin": "Búcuò, \"wén qǐlai, kàn qǐlai, tīng qǐlai\" dōu hěn yǒuyòng. Rúguǒ gěi de cí shì \"bǎi\", nǐ kěyǐ xiě cúnxiàn jù.",
+   "vi": "Tốt, \"闻起来, 看起来, 听起来\" đều rất hữu ích. Nếu từ là \"摆\", có thể viết câu tồn hiện."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"桌子上摆着一个生日蛋糕。\"",
+   "pinyin": "\"Zhuōzi shang bǎizhe yí ge shēngrì dàngāo.\"",
+   "vi": "\"Trên bàn bày một chiếc bánh sinh nhật.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。如果是\"质量\"这样的名词，你可以写\"这双鞋的质量非常好\"。",
+   "pinyin": "Hěn hǎo. Rúguǒ shì \"zhìliàng\" zhèyàng de míngcí, nǐ kěyǐ xiě \"zhè shuāng xié de zhìliàng fēicháng hǎo\".",
+   "vi": "Rất tốt. Nếu là danh từ như \"质量\", có thể viết \"这双鞋的质量非常好\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "还要注意量词：一双鞋、一台电脑、一把椅子。",
+   "pinyin": "Hái yào zhùyì liàngcí: yì shuāng xié, yì tái diànnǎo, yì bǎ yǐzi.",
+   "vi": "Còn phải chú ý lượng từ: một đôi giày, một chiếc máy tính, một cái ghế."
+  }
+ ],
+ "lecture": [
+  "Cảm nhận: N + 看起来/闻起来/用起来 + Adj.",
+  "Tồn hiện: nơi chốn + V + 着 + số lượng + N.",
+  "Đánh giá: N + 的 + 质量/颜色/价格 + 很 + Adj.",
+  "Lượng từ hay dùng: 双, 台, 把, 件, 条, 张, 本."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cảm nhận khi dùng",
+   "formula": "N + V起来 + 很 + Adj",
+   "examples": [
+    {
+     "hanzi": "这个蛋糕闻起来特别香。",
+     "pinyin": "Zhège dàngāo wén qǐlai tèbié xiāng.",
+     "vi": "Chiếc bánh này ngửi rất thơm."
+    }
+   ]
+  },
+  {
+   "title": "Câu tồn hiện",
+   "formula": "Nơi chốn + V + 着 + 一 + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "桌子上摆着一个生日蛋糕。",
+     "pinyin": "Zhuōzi shang bǎizhe yí ge shēngrì dàngāo.",
+     "vi": "Trên bàn bày một chiếc bánh sinh nhật."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: \"在桌子上摆着一个蛋糕\" — trong câu tồn hiện, nơi chốn đứng đầu không cần 在."
+ ],
+ "vocab": [
+  {
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "hanViet": "đản cao",
+   "pos": "Danh từ",
+   "vi": "bánh kem",
+   "example": {
+    "hanzi": "生日蛋糕",
+    "pinyin": "shēngrì dàngāo",
+    "vi": "bánh sinh nhật"
+   }
+  },
+  {
+   "hanzi": "香",
+   "pinyin": "xiāng",
+   "hanViet": "hương",
+   "pos": "Tính từ",
+   "vi": "thơm",
+   "example": {
+    "hanzi": "闻起来很香",
+    "pinyin": "wén qǐlai hěn xiāng",
+    "vi": "ngửi rất thơm"
+   }
+  },
+  {
+   "hanzi": "闻",
+   "pinyin": "wén",
+   "hanViet": "văn",
+   "pos": "Động từ",
+   "vi": "ngửi",
+   "example": {
+    "hanzi": "闻一闻",
+    "pinyin": "wén yi wén",
+    "vi": "ngửi thử"
+   }
+  },
+  {
+   "hanzi": "摆",
+   "pinyin": "bǎi",
+   "hanViet": "bãi",
+   "pos": "Động từ",
+   "vi": "bày, đặt",
+   "example": {
+    "hanzi": "摆着鲜花",
+    "pinyin": "bǎizhe xiānhuā",
+    "vi": "bày hoa tươi"
+   }
+  },
+  {
+   "hanzi": "质量",
+   "pinyin": "zhìliàng",
+   "hanViet": "chất lượng",
+   "pos": "Danh từ",
+   "vi": "chất lượng",
+   "example": {
+    "hanzi": "质量很好",
+    "pinyin": "zhìliàng hěn hǎo",
+    "vi": "chất lượng rất tốt"
+   }
+  },
+  {
+   "hanzi": "量词",
+   "pinyin": "liàngcí",
+   "hanViet": "lượng từ",
+   "pos": "Danh từ",
+   "vi": "lượng từ",
+   "example": {
+    "hanzi": "用对量词",
+    "pinyin": "yòng duì liàngcí",
+    "vi": "dùng đúng lượng từ"
+   }
+  },
+  {
+   "hanzi": "台",
+   "pinyin": "tái",
+   "hanViet": "đài",
+   "pos": "Lượng từ",
+   "vi": "chiếc (máy)",
+   "example": {
+    "hanzi": "一台电脑",
+    "pinyin": "yì tái diànnǎo",
+    "vi": "một chiếc máy tính"
+   }
+  },
+  {
+   "hanzi": "价格",
+   "pinyin": "jiàgé",
+   "hanViet": "giá cách",
+   "pos": "Danh từ",
+   "vi": "giá cả",
+   "example": {
+    "hanzi": "价格不贵",
+    "pinyin": "jiàgé bú guì",
+    "vi": "giá không đắt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "台 nghĩa là gì?",
+   "options": [
+    "bày",
+    "ngửi",
+    "chiếc (máy)",
+    "lượng từ"
+   ],
+   "answer": 2,
+   "explain": "台 (tái): chiếc (máy)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "桌子上摆着一个生日蛋糕。",
+    "在桌子上摆着一个生日蛋糕在。",
+    "一个生日蛋糕摆着桌子上。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn + V着 + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng từ đúng: \"一___电脑\"",
+   "options": [
+    "台",
+    "双",
+    "条"
+   ],
+   "answer": 0,
+   "explain": "台 dùng cho máy móc."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "摆",
+     "bày"
+    ],
+    [
+     "蛋糕",
+     "bánh kem"
+    ],
+    [
+     "量词",
+     "lượng từ"
+    ],
+    [
+     "香",
+     "thơm"
+    ]
+   ],
+   "explain": "摆 bày · 蛋糕 bánh kem · 量词 lượng từ · 香 thơm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "这双鞋穿起来很舒服。",
+    "这双鞋起来穿很舒服。",
+    "这双鞋很舒服穿起来。"
+   ],
+   "answer": 0,
+   "explain": "V起来 + Adj."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这件衣服的",
+   "after": "很好，价格也不贵。",
+   "options": [
+    "质量",
+    "数量",
+    "重量"
+   ],
+   "answer": 0,
+   "vi": "Chất lượng chiếc áo này rất tốt, giá cũng không đắt.",
+   "explain": "质量: chất lượng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "墙上",
+    "挂着",
+    "一张",
+    "全家福"
+   ],
+   "vi": "Trên tường treo một tấm ảnh cả gia đình.",
+   "explain": "Câu tồn hiện."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "价格",
+   "answer": "jiàgé",
+   "vi": "giá cả",
+   "explain": "价格 đọc là jiàgé."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "质量",
+   "answer": "zhìliàng",
+   "vi": "chất lượng",
+   "explain": "质量 đọc là zhìliàng."
+  }
+ ]
+}

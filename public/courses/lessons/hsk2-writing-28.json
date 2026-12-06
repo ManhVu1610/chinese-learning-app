@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-28",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 28,
+ "title": "Viết câu so sánh",
+ "desc": "Viết câu so sánh với 比, 没有 và 一样.",
+ "grammar": "比",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你和你姐姐谁高？用“比”写一句。",
+   "pinyin": "Xiǎolán, nǐ hé nǐ jiějie shéi gāo? Yòng “bǐ” xiě yí jù.",
+   "vi": "Tiểu Lan, em và chị em ai cao hơn? Dùng \"比\" viết một câu."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "姐姐比我高。她比我高五厘米。",
+   "pinyin": "Jiějie bǐ wǒ gāo. Tā bǐ wǒ gāo wǔ límǐ.",
+   "vi": "Chị cao hơn em. Chị cao hơn em năm xăng-ti-mét."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“比”的句子里不能用“很”，不能说“比我很高”。",
+   "pinyin": "Hěn hǎo. “Bǐ” de jùzi li bù néng yòng “hěn”, bù néng shuō “bǐ wǒ hěn gāo”.",
+   "vi": "Rất tốt. Câu có \"比\" không dùng \"很\", không nói \"比我很高\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那我可以说“姐姐比我高多了”吗？",
+   "pinyin": "Nà wǒ kěyǐ shuō “jiějie bǐ wǒ gāo duō le” ma?",
+   "vi": "Vậy em nói \"chị cao hơn em nhiều\" được không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以。否定用“没有”：我没有姐姐高。一样的话用“跟……一样”。",
+   "pinyin": "Kěyǐ. Fǒudìng yòng “méiyǒu”: wǒ méiyǒu jiějie gāo. Yíyàng de huà yòng “gēn... yíyàng”.",
+   "vi": "Được. Phủ định dùng \"没有\": em không cao bằng chị. Bằng nhau thì dùng \"跟……一样\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我跟妹妹一样大，我们是双胞胎！",
+   "pinyin": "Wǒ gēn mèimei yíyàng dà, wǒmen shì shuāngbāotāi!",
+   "vi": "Em và em gái bằng tuổi nhau, chúng em là sinh đôi!"
+  }
+ ],
+ "lecture": [
+  "A 比 B + Adj (+ số lượng/多了/一点儿).",
+  "Không dùng 很, 非常 trong câu 比.",
+  "Phủ định: A 没有 B + Adj (không … bằng).",
+  "Bằng nhau: A 跟 B 一样 + Adj."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hơn",
+   "formula": "A + 比 + B + Adj + số lượng",
+   "examples": [
+    {
+     "hanzi": "他比我大三岁。",
+     "pinyin": "Tā bǐ wǒ dà sān suì.",
+     "vi": "Anh ấy lớn hơn tôi ba tuổi."
+    }
+   ]
+  },
+  {
+   "title": "Không bằng",
+   "formula": "A + 没有 + B + Adj",
+   "examples": [
+    {
+     "hanzi": "我没有他高。",
+     "pinyin": "Wǒ méiyǒu tā gāo.",
+     "vi": "Tôi không cao bằng anh ấy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "比 viết 4 nét: 一 ㇙ 丿 乚; hai nửa giống nhau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "比",
+   "pinyin": "bǐ",
+   "hanViet": "tỉ",
+   "pos": "Giới từ",
+   "vi": "so với, hơn",
+   "example": {
+    "hanzi": "比我高",
+    "pinyin": "bǐ wǒ gāo",
+    "vi": "cao hơn tôi"
+   }
+  },
+  {
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "hanViet": "cao",
+   "pos": "Tính từ",
+   "vi": "cao",
+   "example": {
+    "hanzi": "很高",
+    "pinyin": "hěn gāo",
+    "vi": "rất cao"
+   }
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "hanViet": "thư thư",
+   "pos": "Danh từ",
+   "vi": "chị gái",
+   "example": {
+    "hanzi": "我姐姐",
+    "pinyin": "wǒ jiějie",
+    "vi": "chị tôi"
+   }
+  },
+  {
+   "hanzi": "厘米",
+   "pinyin": "límǐ",
+   "hanViet": "li mễ",
+   "pos": "Lượng từ",
+   "vi": "xăng-ti-mét",
+   "example": {
+    "hanzi": "五厘米",
+    "pinyin": "wǔ límǐ",
+    "vi": "năm xăng-ti-mét"
+   }
+  },
+  {
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "hanViet": "nhất dạng",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "一样高",
+    "pinyin": "yíyàng gāo",
+    "vi": "cao bằng nhau"
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "hanViet": "muội muội",
+   "pos": "Danh từ",
+   "vi": "em gái",
+   "example": {
+    "hanzi": "我妹妹",
+    "pinyin": "wǒ mèimei",
+    "vi": "em gái tôi"
+   }
+  },
+  {
+   "hanzi": "大",
+   "pinyin": "dà",
+   "hanViet": "đại",
+   "pos": "Tính từ",
+   "vi": "lớn (tuổi)",
+   "example": {
+    "hanzi": "大三岁",
+    "pinyin": "dà sān suì",
+    "vi": "lớn hơn ba tuổi"
+   }
+  },
+  {
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "hanViet": "một hữu",
+   "pos": "Động từ",
+   "vi": "không bằng; không có",
+   "example": {
+    "hanzi": "没有他高",
+    "pinyin": "méiyǒu tā gāo",
+    "vi": "không cao bằng anh ấy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "高 nghĩa là gì?",
+   "options": [
+    "cao",
+    "so với",
+    "lớn (tuổi)",
+    "chị gái"
+   ],
+   "answer": 0,
+   "explain": "高 (gāo): cao."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "姐姐比我高。",
+    "姐姐比我很高。",
+    "姐姐比我非常高。"
+   ],
+   "answer": 0,
+   "explain": "Không dùng 很 trong câu 比."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phủ định của \"他比我高\" là gì?",
+   "options": [
+    "他没有我高。",
+    "他不比我很高。",
+    "他比我不高。"
+   ],
+   "answer": 0,
+   "explain": "A 没有 B + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "大",
+     "lớn (tuổi)"
+    ],
+    [
+     "姐姐",
+     "chị gái"
+    ],
+    [
+     "妹妹",
+     "em gái"
+    ],
+    [
+     "厘米",
+     "xăng-ti-mét"
+    ]
+   ],
+   "explain": "大 lớn (tuổi) · 姐姐 chị gái · 妹妹 em gái · 厘米 xăng-ti-mét."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi và em gái bằng tuổi\" viết thế nào?",
+   "options": [
+    "我跟妹妹一样大。",
+    "我比妹妹一样大。",
+    "我没有妹妹大。"
+   ],
+   "answer": 0,
+   "explain": "A 跟 B 一样 + Adj."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他",
+   "after": "我大三岁。",
+   "options": [
+    "比",
+    "跟",
+    "没"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy lớn hơn tôi ba tuổi.",
+   "explain": "A 比 B + Adj + số."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "没有",
+    "他",
+    "高"
+   ],
+   "vi": "Tôi không cao bằng anh ấy.",
+   "explain": "A 没有 B + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "没有",
+   "answer": "méiyǒu",
+   "vi": "không bằng",
+   "explain": "没有 đọc là méiyǒu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "姐姐",
+   "answer": "jiějie",
+   "vi": "chị gái",
+   "explain": "姐姐 đọc là jiějie."
+  }
+ ]
+}

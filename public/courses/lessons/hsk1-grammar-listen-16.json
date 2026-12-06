@@ -1,0 +1,316 @@
+{
+ "id": "hsk1-grammar-listen-16",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 16,
+ "title": "Phòng của tôi",
+ "desc": "Giới thiệu đồ vật trong phòng bằng \"đây/kia\".",
+ "grammar": "这 / 那",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "小兰，这是你的房间吗？",
+   "pinyin": "Xiǎo Lán, zhè shì nǐ de fángjiān ma?",
+   "vi": "Tiểu Lan, đây là phòng của bạn à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，请进！",
+   "pinyin": "Duì, qǐng jìn!",
+   "vi": "Đúng rồi, mời vào!"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "这是什么？",
+   "pinyin": "Zhè shì shénme?",
+   "vi": "Đây là cái gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这是我的电脑。",
+   "pinyin": "Zhè shì wǒ de diànnǎo.",
+   "vi": "Đây là máy tính của mình."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "那是什么？",
+   "pinyin": "Nà shì shénme?",
+   "vi": "Kia là cái gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那是我的猫，它叫米米。",
+   "pinyin": "Nà shì wǒ de māo, tā jiào Mǐmi.",
+   "vi": "Kia là con mèo của mình, nó tên là Mimi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "这些书都是你的吗？",
+   "pinyin": "Zhèxiē shū dōu shì nǐ de ma?",
+   "vi": "Mấy quyển sách này đều là của bạn à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不都是，那本是我姐姐的。",
+   "pinyin": "Bù dōu shì, nà běn shì wǒ jiějie de.",
+   "vi": "Không phải tất cả, quyển kia là của chị mình."
+  }
+ ],
+ "lecture": [
+  "这 (zhè) = này, đây (gần); 那 (nà) = kia, đó (xa).",
+  "Hỏi đồ vật: 这是什么？ 那是什么？",
+  "这 / 那 + lượng từ + danh từ: 这本书 (quyển sách này), 那个人 (người kia).",
+  "Số nhiều: 这些 (những… này), 那些 (những… kia)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đây là / Kia là",
+   "formula": "这 / 那 + 是 + N",
+   "examples": [
+    {
+     "hanzi": "这是我的电脑。",
+     "pinyin": "Zhè shì wǒ de diànnǎo.",
+     "vi": "Đây là máy tính của tôi."
+    },
+    {
+     "hanzi": "那是什么？",
+     "pinyin": "Nà shì shénme?",
+     "vi": "Kia là cái gì?"
+    }
+   ]
+  },
+  {
+   "title": "Cái này / cái kia",
+   "formula": "这 / 那 + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "这本书很好。",
+     "pinyin": "Zhè běn shū hěn hǎo.",
+     "vi": "Quyển sách này rất hay."
+    },
+    {
+     "hanzi": "那个人是谁？",
+     "pinyin": "Nàge rén shì shéi?",
+     "vi": "Người kia là ai?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 这书; có lượng từ ở giữa: 这本书, 这个房间.",
+  "那 (nà, kia) khác 哪 (nǎ, nào) ở thanh điệu và bộ 口."
+ ],
+ "vocab": [
+  {
+   "hanzi": "这",
+   "pinyin": "zhè",
+   "hanViet": "giá",
+   "pos": "Đại từ",
+   "vi": "này, đây",
+   "example": {
+    "hanzi": "这是我的书。",
+    "pinyin": "Zhè shì wǒ de shū.",
+    "vi": "Đây là sách của tôi."
+   }
+  },
+  {
+   "hanzi": "那",
+   "pinyin": "nà",
+   "hanViet": "na",
+   "pos": "Đại từ",
+   "vi": "kia, đó",
+   "example": {
+    "hanzi": "那是什么？",
+    "pinyin": "Nà shì shénme?",
+    "vi": "Kia là cái gì?"
+   }
+  },
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "hanViet": "phòng gian",
+   "pos": "Danh từ",
+   "vi": "phòng",
+   "example": {
+    "hanzi": "我的房间很小。",
+    "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+    "vi": "Phòng tôi rất nhỏ."
+   }
+  },
+  {
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "hanViet": "điện não",
+   "pos": "Danh từ",
+   "vi": "máy tính",
+   "example": {
+    "hanzi": "这是我的电脑。",
+    "pinyin": "Zhè shì wǒ de diànnǎo.",
+    "vi": "Đây là máy tính của tôi."
+   }
+  },
+  {
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "hanViet": "miêu",
+   "pos": "Danh từ",
+   "vi": "con mèo",
+   "example": {
+    "hanzi": "我有一只猫。",
+    "pinyin": "Wǒ yǒu yì zhī māo.",
+    "vi": "Tôi có một con mèo."
+   }
+  },
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "hanViet": "tiến",
+   "pos": "Động từ",
+   "vi": "vào",
+   "example": {
+    "hanzi": "请进！",
+    "pinyin": "Qǐng jìn!",
+    "vi": "Mời vào!"
+   }
+  },
+  {
+   "hanzi": "这些",
+   "pinyin": "zhèxiē",
+   "hanViet": "giá ta",
+   "pos": "Đại từ",
+   "vi": "những… này",
+   "example": {
+    "hanzi": "这些是我的书。",
+    "pinyin": "Zhèxiē shì wǒ de shū.",
+    "vi": "Những cái này là sách của tôi."
+   }
+  },
+  {
+   "hanzi": "它",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "pos": "Đại từ",
+   "vi": "nó (con vật, đồ vật)",
+   "example": {
+    "hanzi": "它叫米米。",
+    "pinyin": "Tā jiào Mǐmi.",
+    "vi": "Nó tên là Mimi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "那是什么？",
+   "options": [
+    "这是什么？",
+    "那是什么？",
+    "哪是什么？"
+   ],
+   "answer": 1,
+   "explain": "那 (nà) = kia; câu hỏi \"Kia là cái gì?\"."
+  },
+  {
+   "type": "choice",
+   "prompt": "它 nghĩa là gì?",
+   "options": [
+    "vào",
+    "nó (con vật",
+    "kia",
+    "phòng"
+   ],
+   "answer": 1,
+   "explain": "它 (tā): nó (con vật, đồ vật)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这",
+   "after": "书是我的。",
+   "options": [
+    "本",
+    "个",
+    "杯"
+   ],
+   "answer": 0,
+   "vi": "Quyển sách này là của tôi.",
+   "explain": "Sách dùng lượng từ 本: 这本书."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "那个",
+    "人",
+    "是",
+    "谁"
+   ],
+   "vi": "Người kia là ai?",
+   "explain": "那 + lượng từ + danh từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "电脑",
+     "máy tính"
+    ],
+    [
+     "那",
+     "kia"
+    ],
+    [
+     "进",
+     "vào"
+    ],
+    [
+     "房间",
+     "phòng"
+    ]
+   ],
+   "explain": "电脑 máy tính · 那 kia · 进 vào · 房间 phòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đây là máy tính của tôi\" là câu nào?",
+   "options": [
+    "那是我的电脑。",
+    "这是我的电脑。",
+    "这我的电脑。"
+   ],
+   "answer": 1,
+   "explain": "这 = đây; cần động từ 是."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "这些",
+   "answer": "zhèxiē",
+   "vi": "những… này",
+   "explain": "这些 đọc là zhèxiē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不都是，那本是我姐姐的。",
+   "pinyin": "Bù dōu shì, nà běn shì wǒ jiějie de.",
+   "vi": "Không phải tất cả, quyển kia là của chị mình."
+  }
+ ]
+}

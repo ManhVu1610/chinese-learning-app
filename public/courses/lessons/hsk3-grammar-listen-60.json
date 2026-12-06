@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-60",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 60,
+ "title": "Lượng từ HSK 3",
+ "desc": "Các lượng từ thường gặp ở HSK 3: 条, 张, 双, 辆, 位, 层, 段, 种, 次, 遍.",
+ "grammar": "量词",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "amber"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sh",
+   "hanzi": "您好，您想买点儿什么？",
+   "pinyin": "Nín hǎo, nín xiǎng mǎi diǎnr shénme?",
+   "vi": "Chào chị, chị muốn mua gì ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我想买一条裙子和一双鞋。",
+   "pinyin": "Wǒ xiǎng mǎi yì tiáo qúnzi hé yì shuāng xié.",
+   "vi": "Tôi muốn mua một chiếc váy và một đôi giày."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "裙子在二层，鞋在三层。",
+   "pinyin": "Qúnzi zài èr céng, xié zài sān céng.",
+   "vi": "Váy ở tầng hai, giày ở tầng ba."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这种裙子有别的颜色吗？",
+   "pinyin": "Zhè zhǒng qúnzi yǒu bié de yánsè ma?",
+   "vi": "Loại váy này có màu khác không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "有蓝色和白色的。您可以试一下。",
+   "pinyin": "Yǒu lánsè hé báisè de. Nín kěyǐ shì yíxià.",
+   "vi": "Có màu xanh và màu trắng. Chị có thể thử một chút."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好。我还要买两张生日卡，送给一位朋友。",
+   "pinyin": "Hǎo. Wǒ hái yào mǎi liǎng zhāng shēngrì kǎ, sòng gěi yí wèi péngyou.",
+   "vi": "Được. Tôi còn muốn mua hai tấm thiệp sinh nhật, tặng một người bạn."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "卡在一层。请您再说一遍，要几张？",
+   "pinyin": "Kǎ zài yī céng. Qǐng nín zài shuō yí biàn, yào jǐ zhāng?",
+   "vi": "Thiệp ở tầng một. Chị nói lại một lần nữa, cần mấy tấm ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "两张。谢谢！",
+   "pinyin": "Liǎng zhāng. Xièxie!",
+   "vi": "Hai tấm. Cảm ơn!"
+  }
+ ],
+ "lecture": [
+  "条: vật dài (裙子, 裤子, 河, 路, 鱼); 张: vật phẳng (纸, 桌子, 票, 卡); 双: đôi (鞋, 筷子).",
+  "辆: xe cộ; 位: người (lịch sự); 层: tầng; 种: loại.",
+  "段: đoạn (时间, 路, 话); 次 và 遍 là động lượng từ.",
+  "遍 nhấn làm trọn từ đầu đến cuối: 再说一遍 (nói lại một lượt)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Danh lượng",
+   "formula": "số + lượng từ + danh từ",
+   "examples": [
+    {
+     "hanzi": "一辆自行车",
+     "pinyin": "yí liàng zìxíngchē",
+     "vi": "một chiếc xe đạp"
+    },
+    {
+     "hanzi": "一段时间",
+     "pinyin": "yí duàn shíjiān",
+     "vi": "một khoảng thời gian"
+    }
+   ]
+  },
+  {
+   "title": "Động lượng",
+   "formula": "V + số + 次/遍",
+   "examples": [
+    {
+     "hanzi": "我去过两次。",
+     "pinyin": "Wǒ qù guo liǎng cì.",
+     "vi": "Tôi từng đi hai lần."
+    },
+    {
+     "hanzi": "请再读一遍。",
+     "pinyin": "Qǐng zài dú yí biàn.",
+     "vi": "Xin đọc lại một lượt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "位 không đi với 人 trong khẩu ngữ thân mật; dùng 一位老师, 几位客人."
+ ],
+ "vocab": [
+  {
+   "hanzi": "条",
+   "pinyin": "tiáo",
+   "hanViet": "điều",
+   "pos": "Lượng từ",
+   "vi": "chiếc, con (vật dài)",
+   "example": {
+    "hanzi": "一条裙子",
+    "pinyin": "yì tiáo qúnzi",
+    "vi": "một chiếc váy"
+   }
+  },
+  {
+   "hanzi": "双",
+   "pinyin": "shuāng",
+   "hanViet": "song",
+   "pos": "Lượng từ",
+   "vi": "đôi",
+   "example": {
+    "hanzi": "一双鞋",
+    "pinyin": "yì shuāng xié",
+    "vi": "một đôi giày"
+   }
+  },
+  {
+   "hanzi": "层",
+   "pinyin": "céng",
+   "hanViet": "tầng",
+   "pos": "Lượng từ",
+   "vi": "tầng",
+   "example": {
+    "hanzi": "二层",
+    "pinyin": "èr céng",
+    "vi": "tầng hai"
+   }
+  },
+  {
+   "hanzi": "种",
+   "pinyin": "zhǒng",
+   "hanViet": "chủng",
+   "pos": "Lượng từ",
+   "vi": "loại",
+   "example": {
+    "hanzi": "这种",
+    "pinyin": "zhè zhǒng",
+    "vi": "loại này"
+   }
+  },
+  {
+   "hanzi": "张",
+   "pinyin": "zhāng",
+   "hanViet": "trương",
+   "pos": "Lượng từ",
+   "vi": "tấm, tờ",
+   "example": {
+    "hanzi": "两张卡",
+    "pinyin": "liǎng zhāng kǎ",
+    "vi": "hai tấm thiệp"
+   }
+  },
+  {
+   "hanzi": "位",
+   "pinyin": "wèi",
+   "hanViet": "vị",
+   "pos": "Lượng từ",
+   "vi": "vị, người",
+   "example": {
+    "hanzi": "一位朋友",
+    "pinyin": "yí wèi péngyou",
+    "vi": "một người bạn"
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lượt, lần",
+   "example": {
+    "hanzi": "再说一遍",
+    "pinyin": "zài shuō yí biàn",
+    "vi": "nói lại một lần"
+   }
+  },
+  {
+   "hanzi": "辆",
+   "pinyin": "liàng",
+   "hanViet": "lượng",
+   "pos": "Lượng từ",
+   "vi": "chiếc (xe)",
+   "example": {
+    "hanzi": "一辆车",
+    "pinyin": "yí liàng chē",
+    "vi": "một chiếc xe"
+   }
+  },
+  {
+   "hanzi": "裙子",
+   "pinyin": "qúnzi",
+   "hanViet": "quần tử",
+   "pos": "Danh từ",
+   "vi": "váy",
+   "example": {
+    "hanzi": "红裙子",
+    "pinyin": "hóng qúnzi",
+    "vi": "váy đỏ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Giày ở tầng mấy?",
+   "audio": "裙子在二层，鞋在三层。",
+   "options": [
+    "Tầng ba",
+    "Tầng hai",
+    "Tầng một"
+   ],
+   "answer": 0,
+   "explain": "鞋在三层."
+  },
+  {
+   "type": "choice",
+   "prompt": "裙子 nghĩa là gì?",
+   "options": [
+    "tầng",
+    "váy",
+    "loại",
+    "tấm"
+   ],
+   "answer": 1,
+   "explain": "裙子 (qúnzi): váy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我想买一",
+   "after": "鞋。",
+   "options": [
+    "双",
+    "条",
+    "张"
+   ],
+   "answer": 0,
+   "vi": "Tôi muốn mua một đôi giày.",
+   "explain": "双 dùng cho vật đi theo đôi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "再",
+    "说",
+    "一",
+    "遍"
+   ],
+   "vi": "Xin nói lại một lần nữa.",
+   "explain": "V + 一遍."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "双",
+     "đôi"
+    ],
+    [
+     "条",
+     "chiếc"
+    ],
+    [
+     "层",
+     "tầng"
+    ],
+    [
+     "张",
+     "tấm"
+    ]
+   ],
+   "explain": "双 đôi · 条 chiếc · 层 tầng · 张 tấm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng từ nào đúng cho \"一___自行车\"?",
+   "options": [
+    "辆",
+    "条",
+    "张"
+   ],
+   "answer": 0,
+   "explain": "辆 dùng cho xe cộ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "裙子",
+   "answer": "qúnzi",
+   "vi": "váy",
+   "explain": "裙子 đọc là qúnzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。我还要买两张生日卡，送给一位朋友。",
+   "pinyin": "Hǎo. Wǒ hái yào mǎi liǎng zhāng shēngrì kǎ, sòng gěi yí wèi péngyou.",
+   "vi": "Được. Tôi còn muốn mua hai tấm thiệp sinh nhật, tặng một người bạn."
+  }
+ ]
+}

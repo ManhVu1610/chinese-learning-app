@@ -1,0 +1,328 @@
+{
+ "id": "hsk1-grammar-listen-09",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 9,
+ "title": "Hôm nay thứ mấy",
+ "desc": "Hỏi và nói các ngày trong tuần, lịch học.",
+ "grammar": "星期几",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "李华，今天星期几？",
+   "pinyin": "Lǐ Huá, jīntiān xīngqī jǐ?",
+   "vi": "Lý Hoa, hôm nay thứ mấy?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "今天星期三。",
+   "pinyin": "Jīntiān xīngqīsān.",
+   "vi": "Hôm nay thứ tư."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们星期几有汉语课？",
+   "pinyin": "Wǒmen xīngqī jǐ yǒu Hànyǔ kè?",
+   "vi": "Chúng mình học tiếng Trung vào thứ mấy?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "星期一和星期四。",
+   "pinyin": "Xīngqīyī hé xīngqīsì.",
+   "vi": "Thứ hai và thứ năm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那明天有汉语课！",
+   "pinyin": "Nà míngtiān yǒu Hànyǔ kè!",
+   "vi": "Vậy mai có tiết tiếng Trung rồi!"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "对。星期六你做什么？",
+   "pinyin": "Duì. Xīngqīliù nǐ zuò shénme?",
+   "vi": "Đúng. Thứ bảy bạn làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "星期六我不上课，我在家看书。",
+   "pinyin": "Xīngqīliù wǒ bú shàngkè, wǒ zài jiā kàn shū.",
+   "vi": "Thứ bảy mình không đi học, mình ở nhà đọc sách."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "星期天我们去看电影吧！",
+   "pinyin": "Xīngqītiān wǒmen qù kàn diànyǐng ba!",
+   "vi": "Chủ nhật chúng mình đi xem phim nhé!"
+  }
+ ],
+ "lecture": [
+  "Thứ trong tuần: 星期 + số: 星期一 (thứ hai) … 星期六 (thứ bảy).",
+  "Chủ nhật là 星期天 hoặc 星期日, không nói 星期七.",
+  "Chú ý: 星期一 là thứ HAI (lệch một số so với tiếng Việt).",
+  "Hỏi thứ: 今天星期几？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi thứ",
+   "formula": "… + 星期几？",
+   "examples": [
+    {
+     "hanzi": "今天星期几？",
+     "pinyin": "Jīntiān xīngqī jǐ?",
+     "vi": "Hôm nay thứ mấy?"
+    },
+    {
+     "hanzi": "你星期几有课？",
+     "pinyin": "Nǐ xīngqī jǐ yǒu kè?",
+     "vi": "Bạn có tiết học vào thứ mấy?"
+    }
+   ]
+  },
+  {
+   "title": "Thời gian đứng trước động từ",
+   "formula": "S + thời gian + V / thời gian + S + V",
+   "examples": [
+    {
+     "hanzi": "我星期六看书。",
+     "pinyin": "Wǒ xīngqīliù kàn shū.",
+     "vi": "Thứ bảy tôi đọc sách."
+    },
+    {
+     "hanzi": "星期天我们去看电影。",
+     "pinyin": "Xīngqītiān wǒmen qù kàn diànyǐng.",
+     "vi": "Chủ nhật chúng tôi đi xem phim."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我看书星期六; thời gian không đứng cuối câu như tiếng Việt.",
+  "星期一 = thứ hai, 星期二 = thứ ba… dễ nhầm với tiếng Việt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "hanViet": "tinh kỳ",
+   "pos": "Danh từ",
+   "vi": "tuần, thứ",
+   "example": {
+    "hanzi": "今天星期几？",
+    "pinyin": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay thứ mấy?"
+   }
+  },
+  {
+   "hanzi": "星期一",
+   "pinyin": "xīngqīyī",
+   "hanViet": "tinh kỳ nhất",
+   "pos": "Danh từ",
+   "vi": "thứ hai",
+   "example": {
+    "hanzi": "星期一我有课。",
+    "pinyin": "Xīngqīyī wǒ yǒu kè.",
+    "vi": "Thứ hai tôi có tiết học."
+   }
+  },
+  {
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "hanViet": "tinh kỳ thiên",
+   "pos": "Danh từ",
+   "vi": "chủ nhật",
+   "example": {
+    "hanzi": "星期天我在家。",
+    "pinyin": "Xīngqītiān wǒ zài jiā.",
+    "vi": "Chủ nhật tôi ở nhà."
+   }
+  },
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "hanViet": "khóa",
+   "pos": "Danh từ",
+   "vi": "tiết học, bài học",
+   "example": {
+    "hanzi": "我们有汉语课。",
+    "pinyin": "Wǒmen yǒu Hànyǔ kè.",
+    "vi": "Chúng tôi có tiết tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "hanViet": "thượng khóa",
+   "pos": "Động từ",
+   "vi": "lên lớp, đi học",
+   "example": {
+    "hanzi": "我们八点上课。",
+    "pinyin": "Wǒmen bā diǎn shàngkè.",
+    "vi": "Chúng tôi vào học lúc tám giờ."
+   }
+  },
+  {
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "hanViet": "tố",
+   "pos": "Động từ",
+   "vi": "làm",
+   "example": {
+    "hanzi": "你做什么？",
+    "pinyin": "Nǐ zuò shénme?",
+    "vi": "Bạn làm gì?"
+   }
+  },
+  {
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "hanViet": "khán",
+   "pos": "Động từ",
+   "vi": "xem, nhìn, đọc",
+   "example": {
+    "hanzi": "我看书。",
+    "pinyin": "Wǒ kàn shū.",
+    "vi": "Tôi đọc sách."
+   }
+  },
+  {
+   "hanzi": "书",
+   "pinyin": "shū",
+   "hanViet": "thư",
+   "pos": "Danh từ",
+   "vi": "sách",
+   "example": {
+    "hanzi": "这是我的书。",
+    "pinyin": "Zhè shì wǒ de shū.",
+    "vi": "Đây là sách của tôi."
+   }
+  },
+  {
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "hanViet": "điện ảnh",
+   "pos": "Danh từ",
+   "vi": "phim",
+   "example": {
+    "hanzi": "我喜欢看电影。",
+    "pinyin": "Wǒ xǐhuan kàn diànyǐng.",
+    "vi": "Tôi thích xem phim."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn thứ bạn nghe được",
+   "audio": "今天星期三。",
+   "options": [
+    "Thứ ba",
+    "Thứ tư",
+    "Thứ năm"
+   ],
+   "answer": 1,
+   "explain": "星期三 là thứ tư (星期一 là thứ hai)."
+  },
+  {
+   "type": "choice",
+   "prompt": "做 nghĩa là gì?",
+   "options": [
+    "xem",
+    "tuần",
+    "làm",
+    "thứ hai"
+   ],
+   "answer": 2,
+   "explain": "做 (zuò): làm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "今天星期",
+   "after": "？",
+   "options": [
+    "几",
+    "什么",
+    "哪"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay thứ mấy?",
+   "explain": "Hỏi thứ dùng 星期几."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "星期六",
+    "在家",
+    "看书"
+   ],
+   "vi": "Thứ bảy tôi ở nhà đọc sách.",
+   "explain": "Thời gian đứng trước động từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "书",
+     "sách"
+    ],
+    [
+     "看",
+     "xem"
+    ],
+    [
+     "课",
+     "tiết học"
+    ],
+    [
+     "星期天",
+     "chủ nhật"
+    ]
+   ],
+   "explain": "书 sách · 看 xem · 课 tiết học · 星期天 chủ nhật."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Chủ nhật\" là từ nào?",
+   "options": [
+    "星期七",
+    "星期天",
+    "星期一"
+   ],
+   "answer": 1,
+   "explain": "Chủ nhật là 星期天 hoặc 星期日."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "上课",
+   "answer": "shàngkè",
+   "vi": "lên lớp",
+   "explain": "上课 đọc là shàngkè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "星期六我不上课，我在家看书。",
+   "pinyin": "Xīngqīliù wǒ bú shàngkè, wǒ zài jiā kàn shū.",
+   "vi": "Thứ bảy mình không đi học, mình ở nhà đọc sách."
+  }
+ ]
+}

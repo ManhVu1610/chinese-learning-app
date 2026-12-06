@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-grammar-listen-67",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 67,
+ "title": "Nghe: thuê nhà",
+ "desc": "Luyện nghe hội thoại thuê nhà: diện tích, giá thuê, tiền cọc, tiện nghi và vị trí.",
+ "grammar": "租房",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "fd": {
+   "name": "房东",
+   "hanViet": "Chủ nhà",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "您好，我在网上看到您的房子要出租。",
+   "pinyin": "Nín hǎo, wǒ zài wǎng shang kàndào nín de fángzi yào chūzū.",
+   "vi": "Chào bác, cháu thấy trên mạng nhà bác đang cho thuê."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "对，两室一厅，在六层，有电梯。",
+   "pinyin": "Duì, liǎng shì yì tīng, zài liù céng, yǒu diàntī.",
+   "vi": "Đúng rồi, hai phòng ngủ một phòng khách, ở tầng sáu, có thang máy."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "房租一个月多少钱？",
+   "pinyin": "Fángzū yí ge yuè duōshao qián?",
+   "vi": "Tiền thuê một tháng bao nhiêu ạ?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "三千五，押一付三，就是先交一个月押金和三个月房租。",
+   "pinyin": "Sānqiān wǔ, yā yī fù sān, jiù shì xiān jiāo yí ge yuè yājīn hé sān ge yuè fángzū.",
+   "vi": "Ba nghìn rưỡi, cọc một trả ba, tức là nộp trước một tháng tiền cọc và ba tháng tiền thuê."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有点儿贵。水电费包括在里面吗？",
+   "pinyin": "Yǒudiǎnr guì. Shuǐdiàn fèi bāokuò zài lǐmiàn ma?",
+   "vi": "Hơi đắt ạ. Tiền điện nước có bao gồm trong đó không?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "不包括，不过家具、空调和洗衣机都有。",
+   "pinyin": "Bù bāokuò, búguò jiājù, kōngtiáo hé xǐyījī dōu yǒu.",
+   "vi": "Không bao gồm, nhưng đồ đạc, điều hòa và máy giặt đều có."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "离地铁站远吗？",
+   "pinyin": "Lí dìtiě zhàn yuǎn ma?",
+   "vi": "Có xa ga tàu điện ngầm không ạ?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "走路五分钟就到。你什么时候来看看？",
+   "pinyin": "Zǒu lù wǔ fēnzhōng jiù dào. Nǐ shénme shíhou lái kànkan?",
+   "vi": "Đi bộ năm phút là tới. Khi nào cháu đến xem?"
+  }
+ ],
+ "lecture": [
+  "Hỏi nhà: 几室几厅? 几层? 有没有电梯? 离……远吗?",
+  "Tiền: 房租 (tiền thuê), 押金 (tiền cọc), 水电费 (tiền điện nước).",
+  "押一付三: cọc một tháng, trả trước ba tháng — cách nói phổ biến khi thuê nhà.",
+  "Tiện nghi: 家具, 空调, 洗衣机, 冰箱, 网."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giá thuê",
+   "formula": "房租 + 一个月 + 多少钱？",
+   "examples": [
+    {
+     "hanzi": "这套房子一个月多少钱？",
+     "pinyin": "Zhè tào fángzi yí ge yuè duōshao qián?",
+     "vi": "Căn nhà này một tháng bao nhiêu tiền?"
+    },
+    {
+     "hanzi": "押金要交多少？",
+     "pinyin": "Yājīn yào jiāo duōshao?",
+     "vi": "Tiền cọc phải nộp bao nhiêu?"
+    }
+   ]
+  },
+  {
+   "title": "Bao gồm",
+   "formula": "A + 包括 + B / B + 包括在 + A + 里",
+   "examples": [
+    {
+     "hanzi": "房租包括水电费吗？",
+     "pinyin": "Fángzū bāokuò shuǐdiàn fèi ma?",
+     "vi": "Tiền thuê có bao gồm điện nước không?"
+    },
+    {
+     "hanzi": "早饭包括在房费里。",
+     "pinyin": "Zǎofàn bāokuò zài fángfèi li.",
+     "vi": "Bữa sáng đã bao gồm trong tiền phòng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "两室一厅 nói gọn số phòng ngủ (室) và phòng khách (厅)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "出租",
+   "pinyin": "chūzū",
+   "hanViet": "xuất tô",
+   "pos": "Động từ",
+   "vi": "cho thuê",
+   "example": {
+    "hanzi": "房子出租",
+    "pinyin": "fángzi chūzū",
+    "vi": "nhà cho thuê"
+   }
+  },
+  {
+   "hanzi": "房租",
+   "pinyin": "fángzū",
+   "hanViet": "phòng tô",
+   "pos": "Danh từ",
+   "vi": "tiền thuê nhà",
+   "example": {
+    "hanzi": "交房租",
+    "pinyin": "jiāo fángzū",
+    "vi": "nộp tiền nhà"
+   }
+  },
+  {
+   "hanzi": "押金",
+   "pinyin": "yājīn",
+   "hanViet": "áp kim",
+   "pos": "Danh từ",
+   "vi": "tiền cọc",
+   "example": {
+    "hanzi": "交押金",
+    "pinyin": "jiāo yājīn",
+    "vi": "nộp tiền cọc"
+   }
+  },
+  {
+   "hanzi": "电梯",
+   "pinyin": "diàntī",
+   "hanViet": "điện thê",
+   "pos": "Danh từ",
+   "vi": "thang máy",
+   "example": {
+    "hanzi": "坐电梯",
+    "pinyin": "zuò diàntī",
+    "vi": "đi thang máy"
+   }
+  },
+  {
+   "hanzi": "包括",
+   "pinyin": "bāokuò",
+   "hanViet": "bao quát",
+   "pos": "Động từ",
+   "vi": "bao gồm",
+   "example": {
+    "hanzi": "包括早饭",
+    "pinyin": "bāokuò zǎofàn",
+    "vi": "bao gồm bữa sáng"
+   }
+  },
+  {
+   "hanzi": "家具",
+   "pinyin": "jiājù",
+   "hanViet": "gia cụ",
+   "pos": "Danh từ",
+   "vi": "đồ nội thất",
+   "example": {
+    "hanzi": "新家具",
+    "pinyin": "xīn jiājù",
+    "vi": "đồ đạc mới"
+   }
+  },
+  {
+   "hanzi": "空调",
+   "pinyin": "kōngtiáo",
+   "hanViet": "không điều",
+   "pos": "Danh từ",
+   "vi": "điều hòa",
+   "example": {
+    "hanzi": "开空调",
+    "pinyin": "kāi kōngtiáo",
+    "vi": "bật điều hòa"
+   }
+  },
+  {
+   "hanzi": "洗衣机",
+   "pinyin": "xǐyījī",
+   "hanViet": "tẩy y cơ",
+   "pos": "Danh từ",
+   "vi": "máy giặt",
+   "example": {
+    "hanzi": "用洗衣机",
+    "pinyin": "yòng xǐyījī",
+    "vi": "dùng máy giặt"
+   }
+  },
+  {
+   "hanzi": "房东",
+   "pinyin": "fángdōng",
+   "hanViet": "phòng đông",
+   "pos": "Danh từ",
+   "vi": "chủ nhà",
+   "example": {
+    "hanzi": "问房东",
+    "pinyin": "wèn fángdōng",
+    "vi": "hỏi chủ nhà"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiền thuê một tháng là bao nhiêu?",
+   "audio": "三千五，押一付三，就是先交一个月押金和三个月房租。",
+   "options": [
+    "3500 tệ",
+    "3000 tệ",
+    "5300 tệ"
+   ],
+   "answer": 0,
+   "explain": "三千五."
+  },
+  {
+   "type": "choice",
+   "prompt": "房东 nghĩa là gì?",
+   "options": [
+    "máy giặt",
+    "bao gồm",
+    "cho thuê",
+    "chủ nhà"
+   ],
+   "answer": 3,
+   "explain": "房东 (fángdōng): chủ nhà."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "房租",
+   "after": "水电费吗？",
+   "options": [
+    "包括",
+    "出租",
+    "离"
+   ],
+   "answer": 0,
+   "vi": "Tiền thuê có bao gồm điện nước không?",
+   "explain": "包括: bao gồm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "走路",
+    "五分钟",
+    "就",
+    "到"
+   ],
+   "vi": "Đi bộ năm phút là tới.",
+   "explain": "就 nhấn mạnh nhanh, gần."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "押金",
+     "tiền cọc"
+    ],
+    [
+     "房租",
+     "tiền thuê nhà"
+    ],
+    [
+     "包括",
+     "bao gồm"
+    ],
+    [
+     "洗衣机",
+     "máy giặt"
+    ]
+   ],
+   "explain": "押金 tiền cọc · 房租 tiền thuê nhà · 包括 bao gồm · 洗衣机 máy giặt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà này có thứ gì?",
+   "options": [
+    "Điều hòa và máy giặt",
+    "Bao gồm tiền điện nước",
+    "Không có thang máy"
+   ],
+   "answer": 0,
+   "explain": "家具、空调和洗衣机都有."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "空调",
+   "answer": "kōngtiáo",
+   "vi": "điều hòa",
+   "explain": "空调 đọc là kōngtiáo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "三千五，押一付三，就是先交一个月押金和三个月房租。",
+   "pinyin": "Sānqiān wǔ, yā yī fù sān, jiù shì xiān jiāo yí ge yuè yājīn hé sān ge yuè fángzū.",
+   "vi": "Ba nghìn rưỡi, cọc một trả ba, tức là nộp trước một tháng tiền cọc và ba tháng tiền thuê."
+  }
+ ]
+}

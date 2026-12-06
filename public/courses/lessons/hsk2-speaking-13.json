@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-13",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 13,
+ "title": "Đổi hàng",
+ "desc": "Đổi, trả hàng: nói lý do, đưa hóa đơn, yêu cầu đổi hoặc hoàn tiền.",
+ "grammar": "换一下",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Nhân viên bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，我昨天在这儿买了这双鞋，想换一下。",
+   "pinyin": "Nǐ hǎo, wǒ zuótiān zài zhèr mǎi le zhè shuāng xié, xiǎng huàn yíxià.",
+   "vi": "Chào chị, hôm qua tôi mua đôi giày này ở đây, muốn đổi."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "有什么问题吗？",
+   "pinyin": "Yǒu shénme wèntí ma?",
+   "vi": "Có vấn đề gì không ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "回家穿了一下，有点儿小，脚很疼。",
+   "pinyin": "Huí jiā chuān le yíxià, yǒudiǎnr xiǎo, jiǎo hěn téng.",
+   "vi": "Về nhà đi thử, hơi chật, đau chân lắm."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "您带小票了吗？",
+   "pinyin": "Nín dài xiǎopiào le ma?",
+   "vi": "Anh có mang hóa đơn không ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "带了，给你。我想换大一号的。",
+   "pinyin": "Dài le, gěi nǐ. Wǒ xiǎng huàn dà yí hào de.",
+   "vi": "Có, đây. Tôi muốn đổi lớn hơn một cỡ."
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "不好意思，四十三号的卖完了。您可以换别的样子，或者退钱。",
+   "pinyin": "Bù hǎoyìsi, sìshísān hào de mài wán le. Nín kěyǐ huàn bié de yàngzi, huòzhě tuì qián.",
+   "vi": "Xin lỗi, cỡ 43 bán hết rồi. Anh có thể đổi kiểu khác, hoặc trả lại tiền."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那我看看别的。这双黑色的怎么样？",
+   "pinyin": "Nà wǒ kànkan bié de. Zhè shuāng hēisè de zěnmeyàng?",
+   "vi": "Vậy tôi xem kiểu khác. Đôi màu đen này thế nào?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "这双也很舒服，价钱一样。您试试吧。",
+   "pinyin": "Zhè shuāng yě hěn shūfu, jiàqián yíyàng. Nín shìshi ba.",
+   "vi": "Đôi này cũng rất êm, giá như nhau. Anh thử xem."
+  }
+ ],
+ "lecture": [
+  "Mở lời: 我(昨天)在这儿买了……，想换一下 / 想退.",
+  "Nói lý do: 有点儿小 / 坏了 / 颜色不喜欢 / 有问题.",
+  "Yêu cầu: 换大一号的 / 换别的颜色 / 退钱.",
+  "Người bán có thể hỏi: 带小票了吗？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đổi hàng",
+   "formula": "我想换 + Adj + 一号的 / 别的 + N",
+   "examples": [
+    {
+     "hanzi": "我想换小一号的。",
+     "pinyin": "Wǒ xiǎng huàn xiǎo yí hào de.",
+     "vi": "Tôi muốn đổi nhỏ hơn một cỡ."
+    },
+    {
+     "hanzi": "能换别的颜色吗？",
+     "pinyin": "Néng huàn bié de yánsè ma?",
+     "vi": "Có thể đổi màu khác không?"
+    }
+   ]
+  },
+  {
+   "title": "Trả hàng",
+   "formula": "我想退 (钱) · ……可以退吗？",
+   "examples": [
+    {
+     "hanzi": "这件衣服可以退吗？",
+     "pinyin": "Zhè jiàn yīfu kěyǐ tuì ma?",
+     "vi": "Bộ quần áo này trả lại được không?"
+    },
+    {
+     "hanzi": "我不想要了，想退钱。",
+     "pinyin": "Wǒ bù xiǎng yào le, xiǎng tuì qián.",
+     "vi": "Tôi không muốn lấy nữa, muốn trả lại tiền."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "或者 dùng trong câu kể (A hoặc B); 还是 dùng trong câu hỏi lựa chọn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "双",
+   "pinyin": "shuāng",
+   "hanViet": "song",
+   "pos": "Lượng từ",
+   "vi": "đôi",
+   "example": {
+    "hanzi": "一双鞋",
+    "pinyin": "yì shuāng xié",
+    "vi": "một đôi giày"
+   }
+  },
+  {
+   "hanzi": "鞋",
+   "pinyin": "xié",
+   "hanViet": "hài",
+   "pos": "Danh từ",
+   "vi": "giày",
+   "example": {
+    "hanzi": "这双鞋很舒服。",
+    "pinyin": "Zhè shuāng xié hěn shūfu.",
+    "vi": "Đôi giày này rất êm."
+   }
+  },
+  {
+   "hanzi": "换",
+   "pinyin": "huàn",
+   "hanViet": "hoán",
+   "pos": "Động từ",
+   "vi": "đổi",
+   "example": {
+    "hanzi": "我想换一个。",
+    "pinyin": "Wǒ xiǎng huàn yí ge.",
+    "vi": "Tôi muốn đổi cái khác."
+   }
+  },
+  {
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "hanViet": "đông",
+   "pos": "Tính từ",
+   "vi": "đau",
+   "example": {
+    "hanzi": "我头疼。",
+    "pinyin": "Wǒ tóu téng.",
+    "vi": "Tôi đau đầu."
+   }
+  },
+  {
+   "hanzi": "小票",
+   "pinyin": "xiǎopiào",
+   "hanViet": "tiểu phiếu",
+   "pos": "Danh từ",
+   "vi": "hóa đơn mua hàng",
+   "example": {
+    "hanzi": "请保留小票。",
+    "pinyin": "Qǐng bǎoliú xiǎopiào.",
+    "vi": "Xin giữ lại hóa đơn."
+   }
+  },
+  {
+   "hanzi": "退",
+   "pinyin": "tuì",
+   "hanViet": "thoái",
+   "pos": "Động từ",
+   "vi": "trả lại",
+   "example": {
+    "hanzi": "可以退钱吗？",
+    "pinyin": "Kěyǐ tuì qián ma?",
+    "vi": "Có thể hoàn tiền không?"
+   }
+  },
+  {
+   "hanzi": "或者",
+   "pinyin": "huòzhě",
+   "hanViet": "hoặc giả",
+   "pos": "Liên từ",
+   "vi": "hoặc",
+   "example": {
+    "hanzi": "喝茶或者咖啡都行。",
+    "pinyin": "Hē chá huòzhě kāfēi dōu xíng.",
+    "vi": "Uống trà hoặc cà phê đều được."
+   }
+  },
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu, thoải mái",
+   "example": {
+    "hanzi": "这个沙发很舒服。",
+    "pinyin": "Zhège shāfā hěn shūfu.",
+    "vi": "Cái sofa này rất thoải mái."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Đại Vệ muốn đổi giày?",
+   "audio": "回家穿了一下，有点儿小，脚很疼。",
+   "options": [
+    "Hơi chật",
+    "Hơi rộng",
+    "Bị hỏng"
+   ],
+   "answer": 0,
+   "explain": "有点儿小 = hơi chật."
+  },
+  {
+   "type": "choice",
+   "prompt": "小票 nghĩa là gì?",
+   "options": [
+    "hóa đơn mua hàng",
+    "đôi",
+    "dễ chịu",
+    "đau"
+   ],
+   "answer": 0,
+   "explain": "小票 (xiǎopiào): hóa đơn mua hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn đổi áo sang cỡ lớn hơn. Bạn nói gì?",
+   "options": [
+    "我想换大一号的。",
+    "我想换一号大的。",
+    "我想大换一号。"
+   ],
+   "answer": 0,
+   "explain": "换 + Adj + 一号的."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn trả lại hàng lấy tiền. Câu nào đúng?",
+   "options": [
+    "我想退钱。",
+    "我想钱退。",
+    "我退想钱。"
+   ],
+   "answer": 0,
+   "explain": "退钱 = trả lại lấy tiền."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "疼",
+     "đau"
+    ],
+    [
+     "舒服",
+     "dễ chịu"
+    ],
+    [
+     "鞋",
+     "giày"
+    ],
+    [
+     "或者",
+     "hoặc"
+    ]
+   ],
+   "explain": "疼 đau · 舒服 dễ chịu · 鞋 giày · 或者 hoặc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这件",
+    "衣服",
+    "可以",
+    "退",
+    "吗"
+   ],
+   "vi": "Bộ quần áo này trả lại được không?",
+   "explain": "可以 + V + 吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "或者",
+   "answer": "huòzhě",
+   "vi": "hoặc",
+   "explain": "或者 đọc là huòzhě."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我昨天在这儿买了这双鞋，想换一下。",
+   "pinyin": "Nǐ hǎo, wǒ zuótiān zài zhèr mǎi le zhè shuāng xié, xiǎng huàn yíxià.",
+   "vi": "Chào chị, hôm qua tôi mua đôi giày này ở đây, muốn đổi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不好意思，四十三号的卖完了。您可以换别的样子，或者退钱。",
+   "pinyin": "Bù hǎoyìsi, sìshísān hào de mài wán le. Nín kěyǐ huàn bié de yàngzi, huòzhě tuì qián.",
+   "vi": "Xin lỗi, cỡ 43 bán hết rồi. Anh có thể đổi kiểu khác, hoặc trả lại tiền."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这双也很舒服，价钱一样。您试试吧。",
+   "pinyin": "Zhè shuāng yě hěn shūfu, jiàqián yíyàng. Nín shìshi ba.",
+   "vi": "Đôi này cũng rất êm, giá như nhau. Anh thử xem."
+  }
+ ]
+}

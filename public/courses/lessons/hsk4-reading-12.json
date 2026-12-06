@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-12",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 12,
+ "title": "Biên bản cuộc họp",
+ "desc": "Đọc biên bản một cuộc họp nhóm: thời gian, người tham dự, nội dung thảo luận, quyết định và phân công.",
+ "grammar": "会议记录",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jl": {
+   "name": "会议记录",
+   "hanViet": "Biên bản",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jl",
+   "hanzi": "会议记录 时间：三月十日下午两点 地点：二号会议室",
+   "pinyin": "Huìyì jìlù Shíjiān: sān yuè shí rì xiàwǔ liǎng diǎn Dìdiǎn: èr hào huìyìshì",
+   "vi": "Biên bản họp. Thời gian: 2 giờ chiều 10/3. Địa điểm: phòng họp số 2."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "参加人员：市场部全体员工，共八人；主持人：刘经理。",
+   "pinyin": "Cānjiā rényuán: shìchǎngbù quántǐ yuángōng, gòng bā rén; zhǔchírén: Liú jīnglǐ.",
+   "vi": "Người tham dự: toàn bộ nhân viên phòng marketing, tổng cộng tám người; chủ trì: giám đốc Lưu."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "一、刘经理介绍了上季度的销售情况：总销售额比去年同期增长了百分之十五。",
+   "pinyin": "Yī, Liú jīnglǐ jièshào le shàng jìdù de xiāoshòu qíngkuàng: zǒng xiāoshòu'é bǐ qùnián tóngqī zēngzhǎng le bǎi fēn zhī shíwǔ.",
+   "vi": "Một, giám đốc Lưu giới thiệu tình hình bán hàng quý trước: tổng doanh số tăng 15% so với cùng kỳ năm ngoái."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "二、大家讨论了新产品的宣传方案。小王建议多利用短视频平台，大部分同事表示同意。",
+   "pinyin": "Èr, dàjiā tǎolùn le xīn chǎnpǐn de xuānchuán fāng'àn. Xiǎo Wáng jiànyì duō lìyòng duǎnshìpín píngtái, dà bùfen tóngshì biǎoshì tóngyì.",
+   "vi": "Hai, mọi người thảo luận phương án quảng bá sản phẩm mới. Tiểu Vương đề xuất tận dụng nhiều nền tảng video ngắn, phần lớn đồng nghiệp đồng ý."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "小李认为不应该完全放弃传统广告，因为很多老年顾客不常用手机。",
+   "pinyin": "Xiǎo Lǐ rènwéi bù yīnggāi wánquán fàngqì chuántǒng guǎnggào, yīnwèi hěn duō lǎonián gùkè bù cháng yòng shǒujī.",
+   "vi": "Tiểu Lý cho rằng không nên bỏ hẳn quảng cáo truyền thống, vì nhiều khách lớn tuổi ít dùng điện thoại."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "三、会议决定：以短视频宣传为主，传统广告为辅，预算比例为七比三。",
+   "pinyin": "Sān, huìyì juédìng: yǐ duǎnshìpín xuānchuán wéi zhǔ, chuántǒng guǎnggào wéi fǔ, yùsuàn bǐlì wéi qī bǐ sān.",
+   "vi": "Ba, cuộc họp quyết định: lấy quảng bá video ngắn làm chính, quảng cáo truyền thống làm phụ, tỷ lệ ngân sách bảy – ba."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "四、任务分工：小王负责短视频内容，小李负责联系报纸和电视台，三月底前提交计划。",
+   "pinyin": "Sì, rènwu fēngōng: Xiǎo Wáng fùzé duǎnshìpín nèiróng, Xiǎo Lǐ fùzé liánxì bàozhǐ hé diànshìtái, sān yuè dǐ qián tíjiāo jìhuà.",
+   "vi": "Bốn, phân công: Tiểu Vương phụ trách nội dung video ngắn, Tiểu Lý phụ trách liên hệ báo và đài truyền hình, nộp kế hoạch trước cuối tháng 3."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "下次会议时间：三月二十八日。记录人：陈静",
+   "pinyin": "Xià cì huìyì shíjiān: sān yuè èrshíbā rì. Jìlùrén: Chén Jìng",
+   "vi": "Họp lần sau: ngày 28/3. Người ghi: Trần Tĩnh."
+  }
+ ],
+ "lecture": [
+  "Biên bản: thời gian, địa điểm → người dự → nội dung → quyết định → phân công → lần họp sau.",
+  "Số liệu: 增长了百分之十五, 七比三.",
+  "以 A 为主，B 为辅: lấy A làm chính, B làm phụ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy … làm chính",
+   "formula": "以 + A + 为主（，B 为辅）",
+   "examples": [
+    {
+     "hanzi": "这家饭馆以川菜为主。",
+     "pinyin": "Zhè jiā fànguǎn yǐ Chuāncài wéi zhǔ.",
+     "vi": "Quán này chủ yếu là món Tứ Xuyên."
+    },
+    {
+     "hanzi": "我们的课以口语练习为主，语法为辅。",
+     "pinyin": "Wǒmen de kè yǐ kǒuyǔ liànxí wéi zhǔ, yǔfǎ wéi fǔ.",
+     "vi": "Lớp chúng tôi lấy luyện nói làm chính, ngữ pháp làm phụ."
+    }
+   ]
+  },
+  {
+   "title": "Tỷ lệ phần trăm",
+   "formula": "百分之 + số",
+   "examples": [
+    {
+     "hanzi": "今年的价格上涨了百分之五。",
+     "pinyin": "Jīnnián de jiàgé shàngzhǎng le bǎi fēn zhī wǔ.",
+     "vi": "Giá năm nay tăng 5%."
+    },
+    {
+     "hanzi": "百分之八十的学生通过了考试。",
+     "pinyin": "Bǎi fēn zhī bāshí de xuésheng tōngguò le kǎoshì.",
+     "vi": "80% học sinh đã thi đỗ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "主持人 = người chủ trì; 记录人 = người ghi biên bản; 同期 = cùng kỳ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "记录",
+   "pinyin": "jìlù",
+   "hanViet": "ký lục",
+   "pos": "Danh từ",
+   "vi": "biên bản, ghi chép",
+   "example": {
+    "hanzi": "会议记录",
+    "pinyin": "huìyì jìlù",
+    "vi": "biên bản họp"
+   }
+  },
+  {
+   "hanzi": "主持",
+   "pinyin": "zhǔchí",
+   "hanViet": "chủ trì",
+   "pos": "Động từ",
+   "vi": "chủ trì",
+   "example": {
+    "hanzi": "主持会议",
+    "pinyin": "zhǔchí huìyì",
+    "vi": "chủ trì cuộc họp"
+   }
+  },
+  {
+   "hanzi": "销售",
+   "pinyin": "xiāoshòu",
+   "hanViet": "tiêu thụ",
+   "pos": "Động từ",
+   "vi": "bán hàng",
+   "example": {
+    "hanzi": "销售情况",
+    "pinyin": "xiāoshòu qíngkuàng",
+    "vi": "tình hình bán hàng"
+   }
+  },
+  {
+   "hanzi": "增长",
+   "pinyin": "zēngzhǎng",
+   "hanViet": "tăng trưởng",
+   "pos": "Động từ",
+   "vi": "tăng",
+   "example": {
+    "hanzi": "增长了百分之十五",
+    "pinyin": "zēngzhǎng le bǎi fēn zhī shíwǔ",
+    "vi": "tăng 15%"
+   }
+  },
+  {
+   "hanzi": "宣传",
+   "pinyin": "xuānchuán",
+   "hanViet": "tuyên truyền",
+   "pos": "Động từ",
+   "vi": "quảng bá",
+   "example": {
+    "hanzi": "宣传方案",
+    "pinyin": "xuānchuán fāng'àn",
+    "vi": "phương án quảng bá"
+   }
+  },
+  {
+   "hanzi": "传统",
+   "pinyin": "chuántǒng",
+   "hanViet": "truyền thống",
+   "pos": "Tính từ",
+   "vi": "truyền thống",
+   "example": {
+    "hanzi": "传统广告",
+    "pinyin": "chuántǒng guǎnggào",
+    "vi": "quảng cáo truyền thống"
+   }
+  },
+  {
+   "hanzi": "预算",
+   "pinyin": "yùsuàn",
+   "hanViet": "dự toán",
+   "pos": "Danh từ",
+   "vi": "ngân sách",
+   "example": {
+    "hanzi": "预算比例",
+    "pinyin": "yùsuàn bǐlì",
+    "vi": "tỷ lệ ngân sách"
+   }
+  },
+  {
+   "hanzi": "提交",
+   "pinyin": "tíjiāo",
+   "hanViet": "đề giao",
+   "pos": "Động từ",
+   "vi": "nộp",
+   "example": {
+    "hanzi": "提交计划",
+    "pinyin": "tíjiāo jìhuà",
+    "vi": "nộp kế hoạch"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "主持 nghĩa là gì?",
+   "options": [
+    "truyền thống",
+    "ngân sách",
+    "chủ trì",
+    "quảng bá"
+   ],
+   "answer": 2,
+   "explain": "主持 (zhǔchí): chủ trì."
+  },
+  {
+   "type": "choice",
+   "prompt": "Doanh số quý trước tăng bao nhiêu so với cùng kỳ?",
+   "options": [
+    "15%",
+    "7%",
+    "30%"
+   ],
+   "answer": 0,
+   "explain": "增长了百分之十五."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Tiểu Lý muốn giữ quảng cáo truyền thống?",
+   "options": [
+    "Vì nhiều khách lớn tuổi ít dùng điện thoại",
+    "Vì rẻ hơn",
+    "Vì giám đốc thích"
+   ],
+   "answer": 0,
+   "explain": "很多老年顾客不常用手机."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "宣传",
+     "quảng bá"
+    ],
+    [
+     "记录",
+     "biên bản"
+    ],
+    [
+     "销售",
+     "bán hàng"
+    ],
+    [
+     "增长",
+     "tăng"
+    ]
+   ],
+   "explain": "宣传 quảng bá · 记录 biên bản · 销售 bán hàng · 增长 tăng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这家饭馆以川菜",
+   "after": "。",
+   "options": [
+    "为主",
+    "增长",
+    "提交"
+   ],
+   "answer": 0,
+   "vi": "Quán này chủ yếu là món Tứ Xuyên.",
+   "explain": "以……为主."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "百分之八十的",
+    "学生",
+    "通过了",
+    "考试"
+   ],
+   "vi": "80% học sinh đã thi đỗ.",
+   "explain": "百分之 + số."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "预算",
+   "answer": "yùsuàn",
+   "vi": "ngân sách",
+   "explain": "预算 đọc là yùsuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "二、大家讨论了新产品的宣传方案。小王建议多利用短视频平台，大部分同事表示同意。",
+   "pinyin": "Èr, dàjiā tǎolùn le xīn chǎnpǐn de xuānchuán fāng'àn. Xiǎo Wáng jiànyì duō lìyòng duǎnshìpín píngtái, dà bùfen tóngshì biǎoshì tóngyì.",
+   "vi": "Hai, mọi người thảo luận phương án quảng bá sản phẩm mới. Tiểu Vương đề xuất tận dụng nhiều nền tảng video ngắn, phần lớn đồng nghiệp đồng ý."
+  }
+ ]
+}

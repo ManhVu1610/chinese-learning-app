@@ -1,0 +1,329 @@
+{
+ "id": "hsk2-speaking-46",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 46,
+ "title": "Gửi đồ ở bưu điện",
+ "desc": "Gửi bưu kiện: nói nơi gửi, đồ bên trong, cách gửi, thời gian và giá.",
+ "grammar": "寄",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "yj": {
+   "name": "邮局职员",
+   "hanViet": "Nhân viên bưu điện",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好，我想往英国寄一个包裹。",
+   "pinyin": "Nǐ hǎo, wǒ xiǎng wǎng Yīngguó jì yí ge bāoguǒ.",
+   "vi": "Chào chị, tôi muốn gửi một bưu kiện sang Anh."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "里面是什么东西？",
+   "pinyin": "Lǐmiàn shì shénme dōngxi?",
+   "vi": "Bên trong là đồ gì ạ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "几本书和一些茶叶，是给我父母的礼物。",
+   "pinyin": "Jǐ běn shū hé yìxiē cháyè, shì gěi wǒ fùmǔ de lǐwù.",
+   "vi": "Mấy quyển sách và ít trà, là quà cho bố mẹ tôi."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "请放在这儿，我称一下……三公斤。您寄快的还是慢的？",
+   "pinyin": "Qǐng fàng zài zhèr, wǒ chēng yíxià... Sān gōngjīn. Nín jì kuài de háishi màn de?",
+   "vi": "Xin đặt ở đây, tôi cân thử… Ba cân. Anh gửi nhanh hay chậm?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "有什么不一样？",
+   "pinyin": "Yǒu shénme bù yíyàng?",
+   "vi": "Có gì khác nhau?"
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "快的一个星期到，四百块；慢的一个月左右，一百五十块。",
+   "pinyin": "Kuài de yí ge xīngqī dào, sìbǎi kuài; màn de yí ge yuè zuǒyòu, yìbǎi wǔshí kuài.",
+   "vi": "Nhanh thì một tuần tới, bốn trăm tệ; chậm thì khoảng một tháng, một trăm năm mươi tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不着急，寄慢的吧。",
+   "pinyin": "Bù zháojí, jì màn de ba.",
+   "vi": "Không vội, gửi chậm thôi."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "好。请在这儿写上收件人的地址和电话。",
+   "pinyin": "Hǎo. Qǐng zài zhèr xiě shang shōujiànrén de dìzhǐ hé diànhuà.",
+   "vi": "Được. Xin ghi địa chỉ và số điện thoại người nhận ở đây."
+  }
+ ],
+ "lecture": [
+  "Nói yêu cầu: 我想往 + nơi + 寄 + đồ / 我想寄……给…….",
+  "Khai đồ: 里面是…… ; người làm sẽ 称一下 (cân).",
+  "Chọn cách gửi: 寄快的还是慢的？ / 多长时间能到？ / 多少钱？",
+  "Điền thông tin: 收件人 (người nhận), 寄件人 (người gửi), 地址, 电话."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gửi đồ",
+   "formula": "往 + nơi + 寄 + N · 寄 + N + 给 + người",
+   "examples": [
+    {
+     "hanzi": "我想往越南寄一封信。",
+     "pinyin": "Wǒ xiǎng wǎng Yuènán jì yì fēng xìn.",
+     "vi": "Tôi muốn gửi một lá thư về Việt Nam."
+    },
+    {
+     "hanzi": "我要寄一个包裹给我妈妈。",
+     "pinyin": "Wǒ yào jì yí ge bāoguǒ gěi wǒ māma.",
+     "vi": "Tôi muốn gửi một bưu kiện cho mẹ."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi thời gian và giá",
+   "formula": "多长时间能到？ · 寄……要多少钱？",
+   "examples": [
+    {
+     "hanzi": "寄到上海要几天？",
+     "pinyin": "Jì dào Shànghǎi yào jǐ tiān?",
+     "vi": "Gửi đến Thượng Hải mất mấy ngày?"
+    },
+    {
+     "hanzi": "寄快递多少钱？",
+     "pinyin": "Jì kuàidì duōshao qián?",
+     "vi": "Gửi chuyển phát nhanh bao nhiêu tiền?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "的 thay danh từ đã nhắc: 快的 = 快的寄法 (cách gửi nhanh)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "gửi (thư, đồ)",
+   "example": {
+    "hanzi": "我去邮局寄信。",
+    "pinyin": "Wǒ qù yóujú jì xìn.",
+    "vi": "Tôi ra bưu điện gửi thư."
+   }
+  },
+  {
+   "hanzi": "包裹",
+   "pinyin": "bāoguǒ",
+   "hanViet": "bao khỏa",
+   "pos": "Danh từ",
+   "vi": "bưu kiện",
+   "example": {
+    "hanzi": "我收到了一个包裹。",
+    "pinyin": "Wǒ shōudào le yí ge bāoguǒ.",
+    "vi": "Tôi nhận được một bưu kiện."
+   }
+  },
+  {
+   "hanzi": "邮局",
+   "pinyin": "yóujú",
+   "hanViet": "bưu cục",
+   "pos": "Danh từ",
+   "vi": "bưu điện",
+   "example": {
+    "hanzi": "邮局几点开门？",
+    "pinyin": "Yóujú jǐ diǎn kāimén?",
+    "vi": "Bưu điện mấy giờ mở cửa?"
+   }
+  },
+  {
+   "hanzi": "茶叶",
+   "pinyin": "cháyè",
+   "hanViet": "trà diệp",
+   "pos": "Danh từ",
+   "vi": "lá trà",
+   "example": {
+    "hanzi": "这是中国茶叶。",
+    "pinyin": "Zhè shì Zhōngguó cháyè.",
+    "vi": "Đây là trà Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "称",
+   "pinyin": "chēng",
+   "hanViet": "xưng",
+   "pos": "Động từ",
+   "vi": "cân",
+   "example": {
+    "hanzi": "称一下多重。",
+    "pinyin": "Chēng yíxià duō zhòng.",
+    "vi": "Cân xem nặng bao nhiêu."
+   }
+  },
+  {
+   "hanzi": "公斤",
+   "pinyin": "gōngjīn",
+   "hanViet": "công cân",
+   "pos": "Lượng từ",
+   "vi": "ki-lô-gam",
+   "example": {
+    "hanzi": "三公斤",
+    "pinyin": "sān gōngjīn",
+    "vi": "ba ki-lô-gam"
+   }
+  },
+  {
+   "hanzi": "收件人",
+   "pinyin": "shōujiànrén",
+   "hanViet": "thu kiện nhân",
+   "pos": "Danh từ",
+   "vi": "người nhận",
+   "example": {
+    "hanzi": "写上收件人的名字。",
+    "pinyin": "Xiě shang shōujiànrén de míngzi.",
+    "vi": "Ghi tên người nhận."
+   }
+  },
+  {
+   "hanzi": "地址",
+   "pinyin": "dìzhǐ",
+   "hanViet": "địa chỉ",
+   "pos": "Danh từ",
+   "vi": "địa chỉ",
+   "example": {
+    "hanzi": "请写地址。",
+    "pinyin": "Qǐng xiě dìzhǐ.",
+    "vi": "Xin ghi địa chỉ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Gửi chậm mất bao lâu, giá bao nhiêu?",
+   "audio": "慢的一个月左右，一百五十块。",
+   "options": [
+    "Khoảng một tháng, 150 tệ",
+    "Một tuần, 400 tệ",
+    "Ba ngày, 50 tệ"
+   ],
+   "answer": 0,
+   "explain": "慢的一个月左右，一百五十块."
+  },
+  {
+   "type": "choice",
+   "prompt": "公斤 nghĩa là gì?",
+   "options": [
+    "gửi (thư",
+    "bưu kiện",
+    "ki-lô-gam",
+    "địa chỉ"
+   ],
+   "answer": 2,
+   "explain": "公斤 (gōngjīn): ki-lô-gam."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn gửi thư về Việt Nam. Câu nào đúng?",
+   "options": [
+    "我想往越南寄一封信。",
+    "我想寄往越南信一封。",
+    "我往信寄越南。"
+   ],
+   "answer": 0,
+   "explain": "往 + nơi + 寄 + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn hỏi gửi đến Thượng Hải mất mấy ngày. Câu nào đúng?",
+   "options": [
+    "寄到上海要几天？",
+    "寄上海到几天要？",
+    "几天寄到上海要？"
+   ],
+   "answer": 0,
+   "explain": "寄到 + nơi + 要 + thời gian."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "寄",
+     "gửi (thư"
+    ],
+    [
+     "称",
+     "cân"
+    ],
+    [
+     "地址",
+     "địa chỉ"
+    ],
+    [
+     "公斤",
+     "ki-lô-gam"
+    ]
+   ],
+   "explain": "寄 gửi (thư · 称 cân · 地址 địa chỉ · 公斤 ki-lô-gam."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "要",
+    "寄",
+    "一个",
+    "包裹",
+    "给",
+    "我妈妈"
+   ],
+   "vi": "Tôi muốn gửi một bưu kiện cho mẹ.",
+   "explain": "寄 + N + 给 + người."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "邮局",
+   "answer": "yóujú",
+   "vi": "bưu điện",
+   "explain": "邮局 đọc là yóujú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "几本书和一些茶叶，是给我父母的礼物。",
+   "pinyin": "Jǐ běn shū hé yìxiē cháyè, shì gěi wǒ fùmǔ de lǐwù.",
+   "vi": "Mấy quyển sách và ít trà, là quà cho bố mẹ tôi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请放在这儿，我称一下……三公斤。您寄快的还是慢的？",
+   "pinyin": "Qǐng fàng zài zhèr, wǒ chēng yíxià... Sān gōngjīn. Nín jì kuài de háishi màn de?",
+   "vi": "Xin đặt ở đây, tôi cân thử… Ba cân. Anh gửi nhanh hay chậm?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "快的一个星期到，四百块；慢的一个月左右，一百五十块。",
+   "pinyin": "Kuài de yí ge xīngqī dào, sìbǎi kuài; màn de yí ge yuè zuǒyòu, yìbǎi wǔshí kuài.",
+   "vi": "Nhanh thì một tuần tới, bốn trăm tệ; chậm thì khoảng một tháng, một trăm năm mươi tệ."
+  }
+ ]
+}

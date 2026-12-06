@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-17",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 17,
+ "title": "Bộ Vũ 雨",
+ "desc": "Viết các chữ có bộ 雨 về mưa, tuyết và thời tiết.",
+ "grammar": "雨",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“雨”像天上下来的水点。",
+   "pinyin": "“Yǔ” xiàng tiān shang xiàlai de shuǐdiǎn.",
+   "vi": "\"Vũ\" giống những giọt nước rơi từ trời xuống."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "里面的四个点就是雨点吗？",
+   "pinyin": "Lǐmiàn de sì ge diǎn jiù shì yǔdiǎn ma?",
+   "vi": "Bốn chấm bên trong là giọt mưa ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“雨”在上面的时候，写得又宽又扁。",
+   "pinyin": "Duì. “Yǔ” zài shàngmian de shíhou, xiě de yòu kuān yòu biǎn.",
+   "vi": "Đúng. Khi \"vũ\" ở trên, viết vừa rộng vừa dẹt."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“雪”上面是“雨”，冬天下雪。",
+   "pinyin": "“Xuě” shàngmian shì “yǔ”, dōngtiān xià xuě.",
+   "vi": "Trên chữ \"tuyết\" là \"vũ\", mùa đông có tuyết rơi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“零”也有“雨”，今天零度。",
+   "pinyin": "“Líng” yě yǒu “yǔ”, jīntiān líng dù.",
+   "vi": "\"Linh\" cũng có \"vũ\", hôm nay không độ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太冷了！明天下雨吗？我需要带伞吗？",
+   "pinyin": "Tài lěng le! Míngtiān xià yǔ ma? Wǒ xūyào dài sǎn ma?",
+   "vi": "Lạnh quá! Mai có mưa không ạ? Em có cần mang ô không?"
+  }
+ ],
+ "lecture": [
+  "Bộ 雨 (vũ) = mưa, viết 8 nét. Bốn chấm bên trong là những giọt mưa.",
+  "Khi đứng trên chữ khác, 雨 viết dẹt và rộng: 雪, 零, 雷, 需.",
+  "Chữ có 雨 thường liên quan đến thời tiết: mưa, tuyết, sấm.",
+  "雪 = 雨 + ⺕ (tuyết); 零 = 雨 + 令 (số không)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mưa ở trên",
+   "formula": "雨 + phần dưới",
+   "examples": [
+    {
+     "hanzi": "雪",
+     "pinyin": "xuě",
+     "vi": "tuyết"
+    },
+    {
+     "hanzi": "零",
+     "pinyin": "líng",
+     "vi": "số không"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi thời tiết",
+   "formula": "明天下雨吗？",
+   "examples": [
+    {
+     "hanzi": "下雨",
+     "pinyin": "xià yǔ",
+     "vi": "trời mưa"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mưa và tuyết đi với động từ 下: 下雨, 下雪."
+ ],
+ "vocab": [
+  {
+   "hanzi": "雨",
+   "pinyin": "yǔ",
+   "hanViet": "vũ",
+   "pos": "Danh từ",
+   "vi": "mưa",
+   "example": {
+    "hanzi": "大雨",
+    "pinyin": "dà yǔ",
+    "vi": "mưa to"
+   }
+  },
+  {
+   "hanzi": "下雨",
+   "pinyin": "xià yǔ",
+   "hanViet": "hạ vũ",
+   "pos": "Động từ",
+   "vi": "trời mưa",
+   "example": {
+    "hanzi": "在下雨",
+    "pinyin": "zài xià yǔ",
+    "vi": "đang mưa"
+   }
+  },
+  {
+   "hanzi": "雪",
+   "pinyin": "xuě",
+   "hanViet": "tuyết",
+   "pos": "Danh từ",
+   "vi": "tuyết",
+   "example": {
+    "hanzi": "下雪",
+    "pinyin": "xià xuě",
+    "vi": "tuyết rơi"
+   }
+  },
+  {
+   "hanzi": "零",
+   "pinyin": "líng",
+   "hanViet": "linh",
+   "pos": "Số từ",
+   "vi": "số không",
+   "example": {
+    "hanzi": "零度",
+    "pinyin": "líng dù",
+    "vi": "không độ"
+   }
+  },
+  {
+   "hanzi": "需要",
+   "pinyin": "xūyào",
+   "hanViet": "nhu yếu",
+   "pos": "Động từ",
+   "vi": "cần",
+   "example": {
+    "hanzi": "需要帮助",
+    "pinyin": "xūyào bāngzhù",
+    "vi": "cần giúp đỡ"
+   }
+  },
+  {
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "hanViet": "thiên khí",
+   "pos": "Danh từ",
+   "vi": "thời tiết",
+   "example": {
+    "hanzi": "天气很好",
+    "pinyin": "tiānqì hěn hǎo",
+    "vi": "thời tiết đẹp"
+   }
+  },
+  {
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "hanViet": "tản",
+   "pos": "Danh từ",
+   "vi": "cái ô",
+   "example": {
+    "hanzi": "带伞",
+    "pinyin": "dài sǎn",
+    "vi": "mang ô"
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "hanViet": "lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh",
+   "example": {
+    "hanzi": "很冷",
+    "pinyin": "hěn lěng",
+    "vi": "rất lạnh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "下雨 nghĩa là gì?",
+   "options": [
+    "số không",
+    "tuyết",
+    "trời mưa",
+    "cái ô"
+   ],
+   "answer": 2,
+   "explain": "下雨 (xià yǔ): trời mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bốn chấm trong chữ 雨 tượng trưng cho gì?",
+   "options": [
+    "Giọt mưa",
+    "Ngôi sao",
+    "Hạt cát"
+   ],
+   "answer": 0,
+   "explain": "雨 vẽ những giọt mưa rơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 雨 ở trên?",
+   "options": [
+    "雪",
+    "写",
+    "电"
+   ],
+   "answer": 0,
+   "explain": "雪 = 雨 + ⺕."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "零",
+     "số không"
+    ],
+    [
+     "需要",
+     "cần"
+    ],
+    [
+     "下雨",
+     "trời mưa"
+    ],
+    [
+     "雨",
+     "mưa"
+    ]
+   ],
+   "explain": "零 số không · 需要 cần · 下雨 trời mưa · 雨 mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "雨 + 令 ghép thành chữ gì?",
+   "options": [
+    "零",
+    "冷",
+    "领"
+   ],
+   "answer": 0,
+   "explain": "零 = số không."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "明天下",
+   "after": "吗？",
+   "options": [
+    "雨",
+    "两",
+    "面"
+   ],
+   "answer": 0,
+   "vi": "Ngày mai có mưa không?",
+   "explain": "下雨 = trời mưa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "的",
+    "天气",
+    "很冷"
+   ],
+   "vi": "Thời tiết hôm nay rất lạnh.",
+   "explain": "今天的天气很冷。"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "天气",
+   "answer": "tiānqì",
+   "vi": "thời tiết",
+   "explain": "天气 đọc là tiānqì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "需要",
+   "answer": "xūyào",
+   "vi": "cần",
+   "explain": "需要 đọc là xūyào."
+  }
+ ]
+}

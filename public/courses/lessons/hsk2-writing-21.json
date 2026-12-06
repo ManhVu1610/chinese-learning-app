@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-21",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 21,
+ "title": "Chữ hình thanh",
+ "desc": "Hiểu chữ hình thanh: một phần chỉ nghĩa, một phần gợi âm; đoán chữ mới.",
+ "grammar": "形声字",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你知道吗？大部分汉字是形声字。",
+   "pinyin": "Dàwèi, nǐ zhīdào ma? Dà bùfen Hànzì shì xíngshēngzì.",
+   "vi": "David, em biết không? Phần lớn chữ Hán là chữ hình thanh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "形声字是什么？",
+   "pinyin": "Xíngshēngzì shì shénme?",
+   "vi": "Chữ hình thanh là gì?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "一部分表示意思，叫形旁；一部分表示读音，叫声旁。",
+   "pinyin": "Yí bùfen biǎoshì yìsi, jiào xíngpáng; yí bùfen biǎoshì dúyīn, jiào shēngpáng.",
+   "vi": "Một phần chỉ nghĩa gọi là hình bàng; một phần chỉ âm đọc gọi là thanh bàng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "比如“妈”：“女”是意思，“马”是读音。",
+   "pinyin": "Bǐrú “mā”: “nǚ” shì yìsi, “mǎ” shì dúyīn.",
+   "vi": "Ví dụ \"妈\": 女 là nghĩa, 马 là âm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对！“请、清、晴、情”都有“青”，读音都差不多。",
+   "pinyin": "Duì! “Qǐng, qīng, qíng, qíng” dōu yǒu “qīng”, dúyīn dōu chàbuduō.",
+   "vi": "Đúng! \"请, 清, 晴, 情\" đều có 青, âm đọc đều gần giống."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好了，以后我看到新字，可以猜它的意思和读音了。",
+   "pinyin": "Tài hǎo le, yǐhòu wǒ kàn dào xīn zì, kěyǐ cāi tā de yìsi hé dúyīn le.",
+   "vi": "Tuyệt quá, sau này gặp chữ mới em có thể đoán nghĩa và âm đọc rồi."
+  }
+ ],
+ "lecture": [
+  "Chữ hình thanh = 形旁 (bộ chỉ nghĩa) + 声旁 (phần gợi âm). Hơn 80% chữ Hán thuộc loại này.",
+  "Họ 青 qīng: 请 (mời, 讠 lời nói) · 清 (trong, 氵 nước) · 晴 (nắng, 日) · 情 (tình, 忄 tâm).",
+  "Họ 马 mǎ: 妈 (女) · 吗 (口) · 骂 (口口) · 码 (石).",
+  "Họ 包 bāo: 饱 (饣) · 跑 (⻊) · 抱 (扌)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hình thanh",
+   "formula": "形旁 (nghĩa) + 声旁 (âm)",
+   "examples": [
+    {
+     "hanzi": "妈 = 女 + 马",
+     "pinyin": "mā",
+     "vi": "mẹ"
+    }
+   ]
+  },
+  {
+   "title": "Họ chữ 青",
+   "formula": "请 · 清 · 晴 · 情",
+   "examples": [
+    {
+     "hanzi": "今天是晴天。",
+     "pinyin": "Jīntiān shì qíngtiān.",
+     "vi": "Hôm nay trời nắng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phần gợi âm chỉ gần đúng: thanh điệu và phụ âm có thể khác (包 bāo → 跑 pǎo)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "形声字",
+   "pinyin": "xíngshēngzì",
+   "hanViet": "hình thanh tự",
+   "pos": "Danh từ",
+   "vi": "chữ hình thanh",
+   "example": {
+    "hanzi": "学习形声字",
+    "pinyin": "xuéxí xíngshēngzì",
+    "vi": "học chữ hình thanh"
+   }
+  },
+  {
+   "hanzi": "意思",
+   "pinyin": "yìsi",
+   "hanViet": "ý tứ",
+   "pos": "Danh từ",
+   "vi": "ý nghĩa",
+   "example": {
+    "hanzi": "什么意思",
+    "pinyin": "shénme yìsi",
+    "vi": "nghĩa là gì"
+   }
+  },
+  {
+   "hanzi": "读音",
+   "pinyin": "dúyīn",
+   "hanViet": "độc âm",
+   "pos": "Danh từ",
+   "vi": "cách đọc",
+   "example": {
+    "hanzi": "这个字的读音",
+    "pinyin": "zhège zì de dúyīn",
+    "vi": "cách đọc chữ này"
+   }
+  },
+  {
+   "hanzi": "晴天",
+   "pinyin": "qíngtiān",
+   "hanViet": "tình thiên",
+   "pos": "Danh từ",
+   "vi": "trời nắng",
+   "example": {
+    "hanzi": "今天晴天",
+    "pinyin": "jīntiān qíngtiān",
+    "vi": "hôm nay trời nắng"
+   }
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "hanViet": "thanh sở",
+   "pos": "Tính từ",
+   "vi": "rõ ràng",
+   "example": {
+    "hanzi": "听清楚",
+    "pinyin": "tīng qīngchu",
+    "vi": "nghe rõ"
+   }
+  },
+  {
+   "hanzi": "猜",
+   "pinyin": "cāi",
+   "hanViet": "sai",
+   "pos": "Động từ",
+   "vi": "đoán",
+   "example": {
+    "hanzi": "你猜",
+    "pinyin": "nǐ cāi",
+    "vi": "bạn đoán xem"
+   }
+  },
+  {
+   "hanzi": "差不多",
+   "pinyin": "chàbuduō",
+   "hanViet": "sai bất đa",
+   "pos": "Tính từ",
+   "vi": "gần giống",
+   "example": {
+    "hanzi": "差不多一样",
+    "pinyin": "chàbuduō yíyàng",
+    "vi": "gần như nhau"
+   }
+  },
+  {
+   "hanzi": "大部分",
+   "pinyin": "dà bùfen",
+   "hanViet": "đại bộ phận",
+   "pos": "Danh từ",
+   "vi": "phần lớn",
+   "example": {
+    "hanzi": "大部分人",
+    "pinyin": "dà bùfen rén",
+    "vi": "phần lớn mọi người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "大部分 nghĩa là gì?",
+   "options": [
+    "phần lớn",
+    "chữ hình thanh",
+    "rõ ràng",
+    "trời nắng"
+   ],
+   "answer": 0,
+   "explain": "大部分 (dà bùfen): phần lớn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong 妈, phần nào gợi âm?",
+   "options": [
+    "马",
+    "女",
+    "Cả hai"
+   ],
+   "answer": 0,
+   "explain": "马 mǎ gợi âm mā."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 青 và liên quan đến trời?",
+   "options": [
+    "晴",
+    "请",
+    "情"
+   ],
+   "answer": 0,
+   "explain": "晴 = 日 + 青."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "读音",
+     "cách đọc"
+    ],
+    [
+     "清楚",
+     "rõ ràng"
+    ],
+    [
+     "大部分",
+     "phần lớn"
+    ],
+    [
+     "意思",
+     "ý nghĩa"
+    ]
+   ],
+   "explain": "读音 cách đọc · 清楚 rõ ràng · 大部分 phần lớn · 意思 ý nghĩa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 包 và liên quan đến chân?",
+   "options": [
+    "跑",
+    "饱",
+    "抱"
+   ],
+   "answer": 0,
+   "explain": "跑 = ⻊ + 包."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "今天是",
+   "after": "天，我们去公园吧。",
+   "options": [
+    "晴",
+    "请",
+    "情"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay trời nắng, đi công viên nhé.",
+   "explain": "晴天 = trời nắng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "猜",
+    "这个",
+    "字",
+    "的",
+    "意思"
+   ],
+   "vi": "Bạn đoán nghĩa của chữ này xem.",
+   "explain": "猜 + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "读音",
+   "answer": "dúyīn",
+   "vi": "cách đọc",
+   "explain": "读音 đọc là dúyīn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "大部分",
+   "answer": "dà bùfen",
+   "vi": "phần lớn",
+   "explain": "大部分 đọc là dà bùfen."
+  }
+ ]
+}

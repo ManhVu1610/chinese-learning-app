@@ -1,14 +1,16 @@
 import clsx from 'clsx'
-import { BookOpen, ClipboardCheck, Home, Languages, Layers, LogIn, type LucideIcon } from 'lucide-react'
+import { BookOpen, ClipboardCheck, GraduationCap, Home, Languages, Layers, LogIn, type LucideIcon } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import ToolsMenu from './ToolsMenu'
 import UserMenu from './UserMenu'
 
-const links: { to: string; key: string; icon: LucideIcon }[] = [
+const links: { to: string; key: string; icon: LucideIcon; desktopOnly?: boolean }[] = [
   { to: '/', key: 'nav.home', icon: Home },
-  { to: '/vocabulary', key: 'nav.vocabulary', icon: BookOpen },
+  { to: '/courses', key: 'nav.courses', icon: GraduationCap },
+  // Trên điện thoại, Từ vựng nằm trong menu Công cụ để thanh dưới đáy giữ 5 mục.
+  { to: '/vocabulary', key: 'nav.vocabulary', icon: BookOpen, desktopOnly: true },
   { to: '/flashcard', key: 'nav.flashcard', icon: Layers },
   { to: '/test', key: 'nav.test', icon: ClipboardCheck },
 ]
@@ -18,7 +20,7 @@ export function MobileTabBar() {
   const { t } = useTranslation()
   return (
     <nav className="box fixed inset-x-3 bottom-3 z-50 grid h-16 grid-cols-5 gap-1 p-1.5 md:hidden">
-      {links.map(({ to, key, icon: Icon }) => (
+      {links.filter((l) => !l.desktopOnly).map(({ to, key, icon: Icon }) => (
         <NavLink
           key={to}
           to={to}

@@ -1,0 +1,178 @@
+{
+  "id": "hsk1-grammar-listen-01",
+  "course": "hsk1",
+  "module": "grammar-listen",
+  "number": 1,
+  "title": "Tự giới thiệu",
+  "desc": "Làm quen ở lớp học: nói tên, nghề nghiệp và quốc tịch của mình.",
+  "grammar": "是 / 不是",
+  "minutes": 12,
+  "xp": 15,
+  "speakers": {
+    "wang": { "name": "王明", "hanViet": "Vương Minh", "color": "sky" },
+    "lan": { "name": "小兰", "hanViet": "Tiểu Lan", "color": "coral" }
+  },
+  "dialogue": [
+    { "speaker": "wang", "hanzi": "你好！我叫王明。", "pinyin": "Nǐ hǎo! Wǒ jiào Wáng Míng.", "vi": "Xin chào! Tôi tên là Vương Minh." },
+    { "speaker": "lan", "hanzi": "你好！我叫小兰。", "pinyin": "Nǐ hǎo! Wǒ jiào Xiǎo Lán.", "vi": "Chào anh! Em tên là Tiểu Lan." },
+    { "speaker": "wang", "hanzi": "你是老师吗？", "pinyin": "Nǐ shì lǎoshī ma?", "vi": "Em là giáo viên à?" },
+    { "speaker": "lan", "hanzi": "我不是老师，我是学生。", "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng.", "vi": "Em không phải giáo viên, em là học sinh." },
+    { "speaker": "wang", "hanzi": "你是中国人吗？", "pinyin": "Nǐ shì Zhōngguó rén ma?", "vi": "Em là người Trung Quốc à?" },
+    { "speaker": "lan", "hanzi": "不是，我是越南人。你呢？", "pinyin": "Bú shì, wǒ shì Yuènán rén. Nǐ ne?", "vi": "Không ạ, em là người Việt Nam. Còn anh?" },
+    { "speaker": "wang", "hanzi": "我是中国人，我是汉语老师。", "pinyin": "Wǒ shì Zhōngguó rén, wǒ shì Hànyǔ lǎoshī.", "vi": "Tôi là người Trung Quốc, tôi là giáo viên tiếng Trung." },
+    { "speaker": "lan", "hanzi": "王老师好！认识您很高兴。", "pinyin": "Wáng lǎoshī hǎo! Rènshi nín hěn gāoxìng.", "vi": "Em chào thầy Vương! Rất vui được làm quen với thầy." },
+    { "speaker": "wang", "hanzi": "我也很高兴。她是谁？", "pinyin": "Wǒ yě hěn gāoxìng. Tā shì shéi?", "vi": "Tôi cũng rất vui. Cô ấy là ai vậy?" },
+    { "speaker": "lan", "hanzi": "她是我朋友，她也是学生。", "pinyin": "Tā shì wǒ péngyou, tā yě shì xuésheng.", "vi": "Cô ấy là bạn em, cô ấy cũng là học sinh." }
+  ],
+  "lecture": [
+    "是 (shì) nối chủ ngữ với danh từ, giống \"là\" trong tiếng Việt: 我是学生 = Tôi là học sinh.",
+    "Muốn phủ định, đặt 不 trước 是: 我不是老师. 不 đứng trước thanh 4 (是 shì) nên đọc thành bú.",
+    "Thêm 吗 vào cuối câu trần thuật là thành câu hỏi có/không: 你是老师吗？ Trả lời: 是 / 不是.",
+    "呢 sau đại từ dùng để hỏi lại \"còn bạn thì sao?\": 我是越南人，你呢？",
+    "也 (cũng) luôn đứng trước động từ: 她也是学生, không nói 也她是学生."
+  ],
+  "grammarPoints": [
+    {
+      "title": "Khẳng định",
+      "formula": "S + 是 + N",
+      "examples": [
+        { "hanzi": "我是学生。", "pinyin": "Wǒ shì xuésheng.", "vi": "Tôi là học sinh." },
+        { "hanzi": "他是汉语老师。", "pinyin": "Tā shì Hànyǔ lǎoshī.", "vi": "Anh ấy là giáo viên tiếng Trung." }
+      ]
+    },
+    {
+      "title": "Phủ định",
+      "formula": "S + 不是 + N",
+      "examples": [
+        { "hanzi": "我不是老师。", "pinyin": "Wǒ bú shì lǎoshī.", "vi": "Tôi không phải giáo viên." },
+        { "hanzi": "她不是中国人。", "pinyin": "Tā bú shì Zhōngguó rén.", "vi": "Cô ấy không phải người Trung Quốc." }
+      ]
+    },
+    {
+      "title": "Câu hỏi có / không",
+      "formula": "S + 是 + N + 吗？",
+      "examples": [
+        { "hanzi": "你是越南人吗？", "pinyin": "Nǐ shì Yuènán rén ma?", "vi": "Bạn là người Việt Nam à?" },
+        { "hanzi": "他是你朋友吗？", "pinyin": "Tā shì nǐ péngyou ma?", "vi": "Anh ấy là bạn của bạn à?" }
+      ]
+    },
+    {
+      "title": "Hỏi lại",
+      "formula": "……，你呢？",
+      "examples": [
+        { "hanzi": "我是学生，你呢？", "pinyin": "Wǒ shì xuésheng, nǐ ne?", "vi": "Tôi là học sinh, còn bạn?" }
+      ]
+    }
+  ],
+  "notes": [
+    "Không dùng 是 trước tính từ: nói 我很高兴, không nói 我是高兴.",
+    "Câu đã có 吗 thì không thêm 是不是 hay từ để hỏi khác: không nói 你是谁吗？",
+    "不 trước thanh 4 đọc bú (不是 bú shì), trước thanh khác vẫn đọc bù (不高 bù gāo)."
+  ],
+  "vocab": [
+    { "hanzi": "你好", "pinyin": "nǐ hǎo", "hanViet": "nễ hảo", "pos": "Cụm từ", "vi": "xin chào", "example": { "hanzi": "你好！我叫王明。", "pinyin": "Nǐ hǎo! Wǒ jiào Wáng Míng.", "vi": "Xin chào! Tôi tên là Vương Minh." } },
+    { "hanzi": "我", "pinyin": "wǒ", "hanViet": "ngã", "pos": "Đại từ", "vi": "tôi, mình", "example": { "hanzi": "我是学生。", "pinyin": "Wǒ shì xuésheng.", "vi": "Tôi là học sinh." } },
+    { "hanzi": "你", "pinyin": "nǐ", "hanViet": "nễ", "pos": "Đại từ", "vi": "bạn, anh, chị", "example": { "hanzi": "你是老师吗？", "pinyin": "Nǐ shì lǎoshī ma?", "vi": "Bạn là giáo viên à?" } },
+    { "hanzi": "叫", "pinyin": "jiào", "hanViet": "khiếu", "pos": "Động từ", "vi": "tên là, gọi là", "example": { "hanzi": "我叫小兰。", "pinyin": "Wǒ jiào Xiǎo Lán.", "vi": "Mình tên là Tiểu Lan." } },
+    { "hanzi": "是", "pinyin": "shì", "hanViet": "thị", "pos": "Động từ", "vi": "là", "example": { "hanzi": "他是中国人。", "pinyin": "Tā shì Zhōngguó rén.", "vi": "Anh ấy là người Trung Quốc." } },
+    { "hanzi": "不", "pinyin": "bù", "hanViet": "bất", "pos": "Phó từ", "vi": "không", "example": { "hanzi": "我不是老师。", "pinyin": "Wǒ bú shì lǎoshī.", "vi": "Tôi không phải giáo viên." } },
+    { "hanzi": "老师", "pinyin": "lǎoshī", "hanViet": "lão sư", "pos": "Danh từ", "vi": "giáo viên, thầy cô", "example": { "hanzi": "王老师好！", "pinyin": "Wáng lǎoshī hǎo!", "vi": "Em chào thầy Vương!" } },
+    { "hanzi": "学生", "pinyin": "xuésheng", "hanViet": "học sinh", "pos": "Danh từ", "vi": "học sinh, sinh viên", "example": { "hanzi": "她也是学生。", "pinyin": "Tā yě shì xuésheng.", "vi": "Cô ấy cũng là học sinh." } },
+    { "hanzi": "中国人", "pinyin": "Zhōngguó rén", "hanViet": "trung quốc nhân", "pos": "Danh từ", "vi": "người Trung Quốc", "example": { "hanzi": "你是中国人吗？", "pinyin": "Nǐ shì Zhōngguó rén ma?", "vi": "Bạn là người Trung Quốc à?" } },
+    { "hanzi": "越南", "pinyin": "Yuènán", "hanViet": "việt nam", "pos": "Danh từ riêng", "vi": "Việt Nam", "example": { "hanzi": "我是越南人。", "pinyin": "Wǒ shì Yuènán rén.", "vi": "Tôi là người Việt Nam." } },
+    { "hanzi": "吗", "pinyin": "ma", "hanViet": "ma", "pos": "Trợ từ", "vi": "à, không (cuối câu hỏi)", "example": { "hanzi": "你是学生吗？", "pinyin": "Nǐ shì xuésheng ma?", "vi": "Bạn là học sinh à?" } },
+    { "hanzi": "呢", "pinyin": "ne", "hanViet": "ni", "pos": "Trợ từ", "vi": "còn … thì sao", "example": { "hanzi": "我很好，你呢？", "pinyin": "Wǒ hěn hǎo, nǐ ne?", "vi": "Mình khỏe, còn bạn?" } },
+    { "hanzi": "也", "pinyin": "yě", "hanViet": "dã", "pos": "Phó từ", "vi": "cũng", "example": { "hanzi": "我也很高兴。", "pinyin": "Wǒ yě hěn gāoxìng.", "vi": "Tôi cũng rất vui." } },
+    { "hanzi": "认识", "pinyin": "rènshi", "hanViet": "nhận thức", "pos": "Động từ", "vi": "quen biết", "example": { "hanzi": "认识你很高兴。", "pinyin": "Rènshi nǐ hěn gāoxìng.", "vi": "Rất vui được quen bạn." } },
+    { "hanzi": "高兴", "pinyin": "gāoxìng", "hanViet": "cao hứng", "pos": "Tính từ", "vi": "vui, vui mừng", "example": { "hanzi": "我很高兴。", "pinyin": "Wǒ hěn gāoxìng.", "vi": "Tôi rất vui." } },
+    { "hanzi": "朋友", "pinyin": "péngyou", "hanViet": "bằng hữu", "pos": "Danh từ", "vi": "bạn bè", "example": { "hanzi": "她是我朋友。", "pinyin": "Tā shì wǒ péngyou.", "vi": "Cô ấy là bạn tôi." } },
+    { "hanzi": "谁", "pinyin": "shéi", "hanViet": "thùy", "pos": "Đại từ", "vi": "ai", "example": { "hanzi": "他是谁？", "pinyin": "Tā shì shéi?", "vi": "Anh ấy là ai?" } }
+  ],
+  "exercises": [
+    {
+      "type": "listen-choice",
+      "prompt": "Nghe và chọn câu bạn nghe được",
+      "audio": "我不是老师。",
+      "options": ["我是老师。", "我不是老师。", "你是老师吗？"],
+      "answer": 1,
+      "explain": "Câu nghe có 不 (bú) trước 是, nghĩa là \"Tôi không phải giáo viên\"."
+    },
+    {
+      "type": "choice",
+      "prompt": "学生 nghĩa là gì?",
+      "options": ["giáo viên", "học sinh", "bạn bè", "người Việt Nam"],
+      "answer": 1,
+      "explain": "学生 (xuésheng) là học sinh, sinh viên. Giáo viên là 老师."
+    },
+    {
+      "type": "fill",
+      "prompt": "Chọn từ đúng để điền vào chỗ trống",
+      "before": "我",
+      "after": "是中国人，我是越南人。",
+      "options": ["不", "也", "吗"],
+      "answer": 0,
+      "vi": "Tôi không phải người Trung Quốc, tôi là người Việt Nam.",
+      "explain": "Vế sau nói \"tôi là người Việt Nam\", nên vế trước cần phủ định: 不是."
+    },
+    {
+      "type": "order",
+      "prompt": "Sắp xếp thành câu đúng",
+      "tokens": ["她", "也", "是", "学生"],
+      "vi": "Cô ấy cũng là học sinh.",
+      "explain": "也 luôn đứng sau chủ ngữ và trước động từ 是: 她也是学生。"
+    },
+    {
+      "type": "listen-choice",
+      "prompt": "Nghe câu hỏi và chọn câu trả lời phù hợp",
+      "audio": "你是中国人吗？",
+      "options": ["我叫小兰。", "不是，我是越南人。", "她是我朋友。"],
+      "answer": 1,
+      "explain": "Câu hỏi \"Bạn là người Trung Quốc à?\" là câu hỏi có/không, nên trả lời 是 hoặc 不是."
+    },
+    {
+      "type": "match",
+      "prompt": "Ghép chữ Hán với nghĩa",
+      "pairs": [["老师", "giáo viên"], ["朋友", "bạn bè"], ["谁", "ai"], ["高兴", "vui"]],
+      "explain": "老师 giáo viên · 朋友 bạn bè · 谁 ai · 高兴 vui."
+    },
+    {
+      "type": "pinyin",
+      "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+      "hanzi": "认识",
+      "answer": "rènshi",
+      "vi": "quen biết",
+      "explain": "认识 đọc là rènshi, chữ 识 đọc thanh nhẹ."
+    },
+    {
+      "type": "choice",
+      "prompt": "Câu nào đúng ngữ pháp?",
+      "options": ["我是高兴。", "我很高兴。", "我高兴是。"],
+      "answer": 1,
+      "explain": "高兴 là tính từ nên không đi với 是. Dùng 很 + tính từ: 我很高兴。"
+    },
+    {
+      "type": "order",
+      "prompt": "Sắp xếp thành câu hỏi",
+      "tokens": ["你", "是", "老师", "吗"],
+      "vi": "Bạn là giáo viên à?",
+      "explain": "Câu hỏi có/không giữ nguyên trật tự câu trần thuật rồi thêm 吗 ở cuối."
+    },
+    {
+      "type": "fill",
+      "prompt": "Chọn từ đúng để hỏi lại",
+      "before": "我是学生，你",
+      "after": "？",
+      "options": ["吗", "呢", "谁"],
+      "answer": 1,
+      "vi": "Tôi là học sinh, còn bạn?",
+      "explain": "Hỏi lại \"còn bạn thì sao\" dùng 呢 sau đại từ: 你呢？"
+    },
+    {
+      "type": "shadow",
+      "prompt": "Nghe rồi nói lại câu này",
+      "hanzi": "认识您很高兴。",
+      "pinyin": "Rènshi nín hěn gāoxìng.",
+      "vi": "Rất vui được làm quen với thầy/cô."
+    }
+  ]
+}

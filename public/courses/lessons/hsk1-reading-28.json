@@ -1,0 +1,283 @@
+{
+ "id": "hsk1-reading-28",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 28,
+ "title": "Một buổi chiều mưa",
+ "desc": "Đọc đoạn kể chuyện ngày mưa quên ô.",
+ "grammar": "下雨",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "昨天下午，天突然下雨了。",
+   "pinyin": "Zuótiān xiàwǔ, tiān tūrán xià yǔ le.",
+   "vi": "Chiều qua, trời đột nhiên mưa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我没带伞，在图书馆门口等了很长时间。",
+   "pinyin": "Wǒ méi dài sǎn, zài túshūguǎn ménkǒu děng le hěn cháng shíjiān.",
+   "vi": "Mình không mang ô, đứng đợi ở cửa thư viện rất lâu."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "雨越来越大，我很着急。",
+   "pinyin": "Yǔ yuè lái yuè dà, wǒ hěn zháojí.",
+   "vi": "Mưa càng lúc càng to, mình rất sốt ruột."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这时候，同学大卫来了，他有一把大伞。",
+   "pinyin": "Zhè shíhou, tóngxué Dàwèi lái le, tā yǒu yì bǎ dà sǎn.",
+   "vi": "Lúc đó, bạn học David đến, cậu ấy có một chiếc ô to."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他送我回宿舍，我们都没有淋湿。",
+   "pinyin": "Tā sòng wǒ huí sùshè, wǒmen dōu méiyǒu línshī.",
+   "vi": "Cậu ấy đưa mình về ký túc xá, cả hai đều không bị ướt."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我对他说：“太谢谢你了！”",
+   "pinyin": "Wǒ duì tā shuō: “Tài xièxie nǐ le!”",
+   "vi": "Mình nói với cậu ấy: \"Cảm ơn bạn nhiều lắm!\""
+  }
+ ],
+ "lecture": [
+  "Bài khóa là câu chuyện có mở đầu – vấn đề – giải quyết – kết thúc.",
+  "突然 = đột nhiên; 这时候 = lúc đó.",
+  "越来越 + Adj = càng lúc càng…: 越来越大."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Càng lúc càng",
+   "formula": "越来越 + Adj",
+   "examples": [
+    {
+     "hanzi": "天气越来越冷。",
+     "pinyin": "Tiānqì yuè lái yuè lěng.",
+     "vi": "Thời tiết càng lúc càng lạnh."
+    }
+   ]
+  },
+  {
+   "title": "Không mang theo",
+   "formula": "S + 没 + 带 + N",
+   "examples": [
+    {
+     "hanzi": "我没带手机。",
+     "pinyin": "Wǒ méi dài shǒujī.",
+     "vi": "Tôi không mang điện thoại."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "把 là lượng từ cho vật có tay cầm: 一把伞, 一把椅子."
+ ],
+ "vocab": [
+  {
+   "hanzi": "突然",
+   "pinyin": "tūrán",
+   "hanViet": "đột nhiên",
+   "pos": "Phó từ",
+   "vi": "đột nhiên",
+   "example": {
+    "hanzi": "突然下雨了",
+    "pinyin": "tūrán xià yǔ le",
+    "vi": "đột nhiên mưa"
+   }
+  },
+  {
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "hanViet": "tản",
+   "pos": "Danh từ",
+   "vi": "ô",
+   "example": {
+    "hanzi": "一把伞",
+    "pinyin": "yì bǎ sǎn",
+    "vi": "một chiếc ô"
+   }
+  },
+  {
+   "hanzi": "越来越",
+   "pinyin": "yuè lái yuè",
+   "hanViet": "việt lai việt",
+   "pos": "Phó từ",
+   "vi": "càng ngày càng",
+   "example": {
+    "hanzi": "越来越好",
+    "pinyin": "yuè lái yuè hǎo",
+    "vi": "càng ngày càng tốt"
+   }
+  },
+  {
+   "hanzi": "着急",
+   "pinyin": "zháojí",
+   "hanViet": "trứ cấp",
+   "pos": "Tính từ",
+   "vi": "sốt ruột, lo",
+   "example": {
+    "hanzi": "别着急",
+    "pinyin": "bié zháojí",
+    "vi": "đừng lo"
+   }
+  },
+  {
+   "hanzi": "这时候",
+   "pinyin": "zhè shíhou",
+   "hanViet": "giá thời hậu",
+   "pos": "Cụm từ",
+   "vi": "lúc này, lúc đó",
+   "example": {
+    "hanzi": "这时候他来了",
+    "pinyin": "zhè shíhou tā lái le",
+    "vi": "lúc đó anh ấy đến"
+   }
+  },
+  {
+   "hanzi": "宿舍",
+   "pinyin": "sùshè",
+   "hanViet": "túc xá",
+   "pos": "Danh từ",
+   "vi": "ký túc xá",
+   "example": {
+    "hanzi": "回宿舍",
+    "pinyin": "huí sùshè",
+    "vi": "về ký túc xá"
+   }
+  },
+  {
+   "hanzi": "淋湿",
+   "pinyin": "línshī",
+   "hanViet": "lâm thấp",
+   "pos": "Động từ",
+   "vi": "bị ướt (mưa)",
+   "example": {
+    "hanzi": "我淋湿了。",
+    "pinyin": "Wǒ línshī le.",
+    "vi": "Tôi bị ướt rồi."
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "đưa (ai về)",
+   "example": {
+    "hanzi": "送我回家",
+    "pinyin": "sòng wǒ huí jiā",
+    "vi": "đưa tôi về nhà"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đợi ở đâu?",
+   "audio": "我没带伞，在图书馆门口等了很长时间。",
+   "options": [
+    "Cửa thư viện",
+    "Cửa lớp học",
+    "Ga tàu"
+   ],
+   "answer": 0,
+   "explain": "图书馆门口 = cửa thư viện."
+  },
+  {
+   "type": "choice",
+   "prompt": "伞 nghĩa là gì?",
+   "options": [
+    "ô",
+    "đột nhiên",
+    "bị ướt (mưa)",
+    "càng ngày càng"
+   ],
+   "answer": 0,
+   "explain": "伞 (sǎn): ô."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, vì sao Tiểu Lan phải đợi?",
+   "options": [
+    "Không mang ô",
+    "Đợi bạn ăn cơm",
+    "Thư viện đóng cửa"
+   ],
+   "answer": 0,
+   "explain": "我没带伞."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai giúp Tiểu Lan?",
+   "options": [
+    "Cô giáo",
+    "David",
+    "Mẹ"
+   ],
+   "answer": 1,
+   "explain": "同学大卫来了，他有一把大伞."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "淋湿",
+     "bị ướt (mưa)"
+    ],
+    [
+     "越来越",
+     "càng ngày càng"
+    ],
+    [
+     "宿舍",
+     "ký túc xá"
+    ],
+    [
+     "着急",
+     "sốt ruột"
+    ]
+   ],
+   "explain": "淋湿 bị ướt (mưa) · 越来越 càng ngày càng · 宿舍 ký túc xá · 着急 sốt ruột."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "天气",
+    "越来越",
+    "冷"
+   ],
+   "vi": "Thời tiết càng lúc càng lạnh.",
+   "explain": "越来越 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "宿舍",
+   "answer": "sùshè",
+   "vi": "ký túc xá",
+   "explain": "宿舍 đọc là sùshè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我没带伞，在图书馆门口等了很长时间。",
+   "pinyin": "Wǒ méi dài sǎn, zài túshūguǎn ménkǒu děng le hěn cháng shíjiān.",
+   "vi": "Mình không mang ô, đứng đợi ở cửa thư viện rất lâu."
+  }
+ ]
+}

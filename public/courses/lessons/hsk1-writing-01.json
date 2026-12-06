@@ -1,0 +1,298 @@
+{
+ "id": "hsk1-writing-01",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 1,
+ "title": "Nét cơ bản",
+ "desc": "Làm quen 5 nét cơ bản và viết các chữ đơn giản nhất.",
+ "grammar": "一 丨 丿 丶 乚",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们学写汉字。先写“一”。",
+   "pinyin": "Jīntiān wǒmen xué xiě Hànzì. Xiān xiě “yī”.",
+   "vi": "Hôm nay chúng ta học viết chữ Hán. Viết chữ \"một\" trước."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“一”很容易，只有一笔。",
+   "pinyin": "“Yī” hěn róngyì, zhǐ yǒu yì bǐ.",
+   "vi": "Chữ \"một\" dễ quá, chỉ có một nét."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“十”有两笔：先横，后竖。",
+   "pinyin": "Duì. “Shí” yǒu liǎng bǐ: xiān héng, hòu shù.",
+   "vi": "Đúng. Chữ \"mười\" có hai nét: ngang trước, sổ sau."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“人”怎么写？",
+   "pinyin": "“Rén” zěnme xiě?",
+   "vi": "Chữ \"người\" viết thế nào?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "先写撇，再写捺。",
+   "pinyin": "Xiān xiě piě, zài xiě nà.",
+   "vi": "Viết nét phẩy trước, rồi nét mác."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我明白了，谢谢老师！",
+   "pinyin": "Wǒ míngbai le, xièxie lǎoshī!",
+   "vi": "Em hiểu rồi, cảm ơn cô!"
+  }
+ ],
+ "lecture": [
+  "Chữ Hán được ghép từ các nét. Năm nét cơ bản: 横 ngang (一), 竖 sổ (丨), 撇 phẩy (丿), 点 chấm (丶), 折 gập (乚).",
+  "Quy tắc 1: ngang trước sổ sau: 十.",
+  "Quy tắc 2: phẩy trước mác sau: 人, 八.",
+  "Quy tắc 3: trên trước dưới sau, trái trước phải sau: 三, 八."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ngang trước, sổ sau",
+   "formula": "横 → 竖",
+   "examples": [
+    {
+     "hanzi": "十",
+     "pinyin": "shí",
+     "vi": "mười"
+    }
+   ]
+  },
+  {
+   "title": "Phẩy trước, mác sau",
+   "formula": "撇 → 捺",
+   "examples": [
+    {
+     "hanzi": "人",
+     "pinyin": "rén",
+     "vi": "người"
+    },
+    {
+     "hanzi": "八",
+     "pinyin": "bā",
+     "vi": "tám"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi luyện, đếm số nét thành tiếng: 十 = 2 nét, 大 = 3 nét."
+ ],
+ "vocab": [
+  {
+   "hanzi": "一",
+   "pinyin": "yī",
+   "hanViet": "nhất",
+   "pos": "Số từ",
+   "vi": "một",
+   "example": {
+    "hanzi": "一个人",
+    "pinyin": "yí ge rén",
+    "vi": "một người"
+   }
+  },
+  {
+   "hanzi": "十",
+   "pinyin": "shí",
+   "hanViet": "thập",
+   "pos": "Số từ",
+   "vi": "mười",
+   "example": {
+    "hanzi": "十个",
+    "pinyin": "shí ge",
+    "vi": "mười cái"
+   }
+  },
+  {
+   "hanzi": "人",
+   "pinyin": "rén",
+   "hanViet": "nhân",
+   "pos": "Danh từ",
+   "vi": "người",
+   "example": {
+    "hanzi": "中国人",
+    "pinyin": "Zhōngguó rén",
+    "vi": "người Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "八",
+   "pinyin": "bā",
+   "hanViet": "bát",
+   "pos": "Số từ",
+   "vi": "tám",
+   "example": {
+    "hanzi": "八点",
+    "pinyin": "bā diǎn",
+    "vi": "tám giờ"
+   }
+  },
+  {
+   "hanzi": "大",
+   "pinyin": "dà",
+   "hanViet": "đại",
+   "pos": "Tính từ",
+   "vi": "to, lớn",
+   "example": {
+    "hanzi": "很大",
+    "pinyin": "hěn dà",
+    "vi": "rất to"
+   }
+  },
+  {
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "hanViet": "tả",
+   "pos": "Động từ",
+   "vi": "viết",
+   "example": {
+    "hanzi": "写汉字",
+    "pinyin": "xiě Hànzì",
+    "vi": "viết chữ Hán"
+   }
+  },
+  {
+   "hanzi": "笔",
+   "pinyin": "bǐ",
+   "hanViet": "bút",
+   "pos": "Danh từ",
+   "vi": "nét; cây bút",
+   "example": {
+    "hanzi": "一笔",
+    "pinyin": "yì bǐ",
+    "vi": "một nét"
+   }
+  },
+  {
+   "hanzi": "容易",
+   "pinyin": "róngyì",
+   "hanViet": "dung dị",
+   "pos": "Tính từ",
+   "vi": "dễ",
+   "example": {
+    "hanzi": "很容易",
+    "pinyin": "hěn róngyì",
+    "vi": "rất dễ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "容易 nghĩa là gì?",
+   "options": [
+    "người",
+    "tám",
+    "mười",
+    "dễ"
+   ],
+   "answer": 3,
+   "explain": "容易 (róngyì): dễ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 十 viết nét nào trước?",
+   "options": [
+    "Nét ngang",
+    "Nét sổ",
+    "Viết cùng lúc"
+   ],
+   "answer": 0,
+   "explain": "Ngang trước, sổ sau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 人 có mấy nét?",
+   "options": [
+    "1 nét",
+    "2 nét",
+    "3 nét"
+   ],
+   "answer": 1,
+   "explain": "Phẩy và mác: 2 nét."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "写",
+     "viết"
+    ],
+    [
+     "八",
+     "tám"
+    ],
+    [
+     "容易",
+     "dễ"
+    ],
+    [
+     "大",
+     "to"
+    ]
+   ],
+   "explain": "写 viết · 八 tám · 容易 dễ · 大 to."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 大 (to) có mấy nét?",
+   "options": [
+    "2 nét",
+    "3 nét",
+    "4 nét"
+   ],
+   "answer": 1,
+   "explain": "Ngang, phẩy, mác: 3 nét."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"người\"?",
+   "options": [
+    "入",
+    "人",
+    "八"
+   ],
+   "answer": 1,
+   "explain": "人 rén = người; 入 rù = vào; 八 bā = tám."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "是",
+    "中国",
+    "人"
+   ],
+   "vi": "Anh ấy là người Trung Quốc.",
+   "explain": "S + 是 + nước + 人."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "容易",
+   "answer": "róngyì",
+   "vi": "dễ",
+   "explain": "容易 đọc là róngyì."
+  }
+ ]
+}

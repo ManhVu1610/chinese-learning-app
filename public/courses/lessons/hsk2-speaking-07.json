@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-07",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 7,
+ "title": "Hỏi đường",
+ "desc": "Hỏi đường đến một nơi, hỏi khoảng cách và cách đi.",
+ "grammar": "怎么走",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "sh": {
+   "name": "路人",
+   "hanViet": "Người qua đường",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "您好，请问附近有银行吗？",
+   "pinyin": "Nín hǎo, qǐngwèn fùjìn yǒu yínháng ma?",
+   "vi": "Chào bác, xin hỏi gần đây có ngân hàng không ạ?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "有，在中山路上。",
+   "pinyin": "Yǒu, zài Zhōngshān Lù shang.",
+   "vi": "Có, ở trên đường Trung Sơn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "去中山路怎么走？",
+   "pinyin": "Qù Zhōngshān Lù zěnme zǒu?",
+   "vi": "Đến đường Trung Sơn đi thế nào ạ?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "你从这儿一直往北走，看到红绿灯往东拐。",
+   "pinyin": "Nǐ cóng zhèr yìzhí wǎng běi zǒu, kàndào hónglǜdēng wǎng dōng guǎi.",
+   "vi": "Từ đây cháu cứ đi thẳng về phía bắc, thấy đèn giao thông thì rẽ về phía đông."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，我分不清东南西北。是往左还是往右？",
+   "pinyin": "Duìbuqǐ, wǒ fēn bu qīng dōng nán xī běi. Shì wǎng zuǒ háishi wǎng yòu?",
+   "vi": "Xin lỗi, cháu không phân biệt được hướng đông tây nam bắc. Là rẽ trái hay phải ạ?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "哈哈，往右拐。银行就在超市对面。",
+   "pinyin": "Hāhā, wǎng yòu guǎi. Yínháng jiù zài chāoshì duìmiàn.",
+   "vi": "Haha, rẽ phải. Ngân hàng ngay đối diện siêu thị."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "走路要多长时间？",
+   "pinyin": "Zǒulù yào duō cháng shíjiān?",
+   "vi": "Đi bộ mất bao lâu ạ?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "十分钟左右。",
+   "pinyin": "Shí fēnzhōng zuǒyòu.",
+   "vi": "Khoảng mười phút."
+  }
+ ],
+ "lecture": [
+  "Mở đầu lịch sự: 请问 / 打扰一下.",
+  "Hỏi có không: 附近有……吗？ Hỏi cách đi: 去……怎么走？",
+  "Hỏi khoảng cách: 远不远？ / 走路要多长时间？",
+  "Không hiểu thì hỏi lại: 是往左还是往右？ / 您能再说一遍吗？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi đường",
+   "formula": "请问，去 + nơi + 怎么走？",
+   "examples": [
+    {
+     "hanzi": "请问，去火车站怎么走？",
+     "pinyin": "Qǐngwèn, qù huǒchēzhàn zěnme zǒu?",
+     "vi": "Xin hỏi, đến ga tàu đi thế nào?"
+    },
+    {
+     "hanzi": "请问，洗手间在哪儿？",
+     "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+     "vi": "Xin hỏi, nhà vệ sinh ở đâu?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi có gần đây không",
+   "formula": "附近有 + nơi + 吗？",
+   "examples": [
+    {
+     "hanzi": "附近有超市吗？",
+     "pinyin": "Fùjìn yǒu chāoshì ma?",
+     "vi": "Gần đây có siêu thị không?"
+    },
+    {
+     "hanzi": "这儿离医院远吗？",
+     "pinyin": "Zhèr lí yīyuàn yuǎn ma?",
+     "vi": "Đây cách bệnh viện có xa không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Người miền Bắc Trung Quốc hay chỉ đường theo 东南西北; người miền Nam hay dùng 左右."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请问",
+   "pinyin": "qǐngwèn",
+   "hanViet": "thỉnh vấn",
+   "pos": "Cụm từ",
+   "vi": "xin hỏi",
+   "example": {
+    "hanzi": "请问，现在几点？",
+    "pinyin": "Qǐngwèn, xiànzài jǐ diǎn?",
+    "vi": "Xin hỏi, bây giờ mấy giờ?"
+   }
+  },
+  {
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "hanViet": "phụ cận",
+   "pos": "Danh từ",
+   "vi": "gần đây",
+   "example": {
+    "hanzi": "附近有饭馆吗？",
+    "pinyin": "Fùjìn yǒu fànguǎn ma?",
+    "vi": "Gần đây có quán ăn không?"
+   }
+  },
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "我去银行取钱。",
+    "pinyin": "Wǒ qù yínháng qǔ qián.",
+    "vi": "Tôi đi ngân hàng rút tiền."
+   }
+  },
+  {
+   "hanzi": "红绿灯",
+   "pinyin": "hónglǜdēng",
+   "hanViet": "hồng lục đăng",
+   "pos": "Danh từ",
+   "vi": "đèn giao thông",
+   "example": {
+    "hanzi": "在红绿灯往左拐。",
+    "pinyin": "Zài hónglǜdēng wǎng zuǒ guǎi.",
+    "vi": "Đến đèn giao thông rẽ trái."
+   }
+  },
+  {
+   "hanzi": "东",
+   "pinyin": "dōng",
+   "hanViet": "đông",
+   "pos": "Danh từ",
+   "vi": "phía đông",
+   "example": {
+    "hanzi": "往东走。",
+    "pinyin": "Wǎng dōng zǒu.",
+    "vi": "Đi về phía đông."
+   }
+  },
+  {
+   "hanzi": "北",
+   "pinyin": "běi",
+   "hanViet": "bắc",
+   "pos": "Danh từ",
+   "vi": "phía bắc",
+   "example": {
+    "hanzi": "学校在北边。",
+    "pinyin": "Xuéxiào zài běibian.",
+    "vi": "Trường ở phía bắc."
+   }
+  },
+  {
+   "hanzi": "对面",
+   "pinyin": "duìmiàn",
+   "hanViet": "đối diện",
+   "pos": "Danh từ",
+   "vi": "đối diện",
+   "example": {
+    "hanzi": "银行在对面。",
+    "pinyin": "Yínháng zài duìmiàn.",
+    "vi": "Ngân hàng ở đối diện."
+   }
+  },
+  {
+   "hanzi": "走路",
+   "pinyin": "zǒulù",
+   "hanViet": "tẩu lộ",
+   "pos": "Động từ",
+   "vi": "đi bộ",
+   "example": {
+    "hanzi": "我走路去学校。",
+    "pinyin": "Wǒ zǒulù qù xuéxiào.",
+    "vi": "Tôi đi bộ đến trường."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ngân hàng ở đâu?",
+   "audio": "往右拐。银行就在超市对面。",
+   "options": [
+    "Đối diện siêu thị",
+    "Cạnh trường",
+    "Sau bệnh viện"
+   ],
+   "answer": 0,
+   "explain": "在超市对面 = đối diện siêu thị."
+  },
+  {
+   "type": "choice",
+   "prompt": "请问 nghĩa là gì?",
+   "options": [
+    "đi bộ",
+    "đèn giao thông",
+    "đối diện",
+    "xin hỏi"
+   ],
+   "answer": 3,
+   "explain": "请问 (qǐngwèn): xin hỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi gần đây có hiệu thuốc không. Câu nào đúng?",
+   "options": [
+    "请问，附近有药店吗？",
+    "请问，药店附近有吗？",
+    "附近药店在吗？"
+   ],
+   "answer": 0,
+   "explain": "附近有 + nơi + 吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn không nghe rõ lời chỉ đường. Bạn nói gì?",
+   "options": [
+    "对不起，您能再说一遍吗？",
+    "你说什么了吗？",
+    "我不说。"
+   ],
+   "answer": 0,
+   "explain": "Lịch sự nhờ nói lại: 能再说一遍吗？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "东",
+     "phía đông"
+    ],
+    [
+     "银行",
+     "ngân hàng"
+    ],
+    [
+     "对面",
+     "đối diện"
+    ],
+    [
+     "请问",
+     "xin hỏi"
+    ]
+   ],
+   "explain": "东 phía đông · 银行 ngân hàng · 对面 đối diện · 请问 xin hỏi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请问",
+    "去",
+    "火车站",
+    "怎么",
+    "走"
+   ],
+   "vi": "Xin hỏi, đến ga tàu đi thế nào?",
+   "explain": "去 + nơi + 怎么走？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "对面",
+   "answer": "duìmiàn",
+   "vi": "đối diện",
+   "explain": "对面 đọc là duìmiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你从这儿一直往北走，看到红绿灯往东拐。",
+   "pinyin": "Nǐ cóng zhèr yìzhí wǎng běi zǒu, kàndào hónglǜdēng wǎng dōng guǎi.",
+   "vi": "Từ đây cháu cứ đi thẳng về phía bắc, thấy đèn giao thông thì rẽ về phía đông."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，我分不清东南西北。是往左还是往右？",
+   "pinyin": "Duìbuqǐ, wǒ fēn bu qīng dōng nán xī běi. Shì wǎng zuǒ háishi wǎng yòu?",
+   "vi": "Xin lỗi, cháu không phân biệt được hướng đông tây nam bắc. Là rẽ trái hay phải ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哈哈，往右拐。银行就在超市对面。",
+   "pinyin": "Hāhā, wǎng yòu guǎi. Yínháng jiù zài chāoshì duìmiàn.",
+   "vi": "Haha, rẽ phải. Ngân hàng ngay đối diện siêu thị."
+  }
+ ]
+}

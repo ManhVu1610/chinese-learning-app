@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-44",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 44,
+ "title": "Viết email xin nghỉ",
+ "desc": "Viết email ngắn xin nghỉ học hoặc nghỉ làm: lý do, thời gian, lời xin lỗi và cảm ơn.",
+ "grammar": "请假",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "如果你生病了，不能来上课，要怎么给老师写邮件？",
+   "pinyin": "Rúguǒ nǐ shēngbìng le, bù néng lái shàngkè, yào zěnme gěi lǎoshī xiě yóujiàn?",
+   "vi": "Nếu em bị ốm, không đến lớp được, viết email cho thầy thế nào?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "先写“王老师：您好！”，然后说明为什么请假。",
+   "pinyin": "Xiān xiě “Wáng lǎoshī: nín hǎo!”, ránhòu shuōmíng wèi shénme qǐngjià.",
+   "vi": "Trước tiên viết \"Thầy Vương: Chào thầy!\", sau đó nói rõ vì sao xin nghỉ."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。还要写清楚请几天假，从哪天到哪天。",
+   "pinyin": "Duì. Hái yào xiě qīngchu qǐng jǐ tiān jià, cóng nǎ tiān dào nǎ tiān.",
+   "vi": "Đúng. Còn phải viết rõ xin nghỉ mấy ngày, từ ngày nào đến ngày nào."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写：我昨天晚上发烧了，今天想请一天假。",
+   "pinyin": "Wǒ xiě: wǒ zuótiān wǎnshang fāshāo le, jīntiān xiǎng qǐng yì tiān jià.",
+   "vi": "Em viết: Tối qua em bị sốt, hôm nay em muốn xin nghỉ một ngày."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好。最后可以写“我会把作业补上”和“谢谢您！”，再写名字和日期。",
+   "pinyin": "Hěn hǎo. Zuìhòu kěyǐ xiě “wǒ huì bǎ zuòyè bǔ shang” hé “xièxie nín!”, zài xiě míngzi hé rìqī.",
+   "vi": "Rất tốt. Cuối cùng có thể viết \"em sẽ làm bù bài tập\" và \"cảm ơn thầy!\", rồi tên và ngày tháng."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "王老师：您好！我昨天晚上发烧了，今天不能去上课，想请一天假。我会把作业补上。谢谢您！学生明娜，五月八日。",
+   "pinyin": "Wáng lǎoshī: nín hǎo! Wǒ zuótiān wǎnshang fāshāo le, jīntiān bù néng qù shàngkè, xiǎng qǐng yì tiān jià. Wǒ huì bǎ zuòyè bǔ shang. Xièxie nín! Xuésheng Míngnà, wǔ yuè bā rì.",
+   "vi": "Thầy Vương: Chào thầy! Tối qua em bị sốt, hôm nay không thể đến lớp, em muốn xin nghỉ một ngày. Em sẽ làm bù bài tập. Cảm ơn thầy! Học sinh Minh Na, ngày 8 tháng 5."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc email xin nghỉ: lời chào → lý do → thời gian nghỉ → cam kết bù → cảm ơn → tên, ngày.",
+  "请 + số + 天 + 假: xin nghỉ mấy ngày (请一天假, 请两天假).",
+  "Dùng 您 với thầy cô, cấp trên để lịch sự.",
+  "从……到……: từ … đến … (从五月八日到五月九日)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin nghỉ",
+   "formula": "请 + số lượng + 假",
+   "examples": [
+    {
+     "hanzi": "我想请两天假。",
+     "pinyin": "Wǒ xiǎng qǐng liǎng tiān jià.",
+     "vi": "Tôi muốn xin nghỉ hai ngày."
+    }
+   ]
+  },
+  {
+   "title": "Từ … đến",
+   "formula": "从 + thời gian + 到 + thời gian",
+   "examples": [
+    {
+     "hanzi": "我从星期一到星期三不在家。",
+     "pinyin": "Wǒ cóng xīngqīyī dào xīngqīsān bú zài jiā.",
+     "vi": "Từ thứ hai đến thứ tư tôi không ở nhà."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Ngày tháng tiếng Trung viết từ lớn đến nhỏ: 2026年5月8日."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐngjià",
+   "hanViet": "thỉnh giả",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "请一天假",
+    "pinyin": "qǐng yì tiān jià",
+    "vi": "xin nghỉ một ngày"
+   }
+  },
+  {
+   "hanzi": "邮件",
+   "pinyin": "yóujiàn",
+   "hanViet": "bưu kiện",
+   "pos": "Danh từ",
+   "vi": "email, thư",
+   "example": {
+    "hanzi": "写邮件",
+    "pinyin": "xiě yóujiàn",
+    "vi": "viết email"
+   }
+  },
+  {
+   "hanzi": "说明",
+   "pinyin": "shuōmíng",
+   "hanViet": "thuyết minh",
+   "pos": "Động từ",
+   "vi": "nói rõ",
+   "example": {
+    "hanzi": "说明原因",
+    "pinyin": "shuōmíng yuányīn",
+    "vi": "nói rõ lý do"
+   }
+  },
+  {
+   "hanzi": "补",
+   "pinyin": "bǔ",
+   "hanViet": "bổ",
+   "pos": "Động từ",
+   "vi": "bù",
+   "example": {
+    "hanzi": "补作业",
+    "pinyin": "bǔ zuòyè",
+    "vi": "làm bù bài tập"
+   }
+  },
+  {
+   "hanzi": "日期",
+   "pinyin": "rìqī",
+   "hanViet": "nhật kỳ",
+   "pos": "Danh từ",
+   "vi": "ngày tháng",
+   "example": {
+    "hanzi": "写日期",
+    "pinyin": "xiě rìqī",
+    "vi": "ghi ngày"
+   }
+  },
+  {
+   "hanzi": "原因",
+   "pinyin": "yuányīn",
+   "hanViet": "nguyên nhân",
+   "pos": "Danh từ",
+   "vi": "lý do",
+   "example": {
+    "hanzi": "什么原因",
+    "pinyin": "shénme yuányīn",
+    "vi": "lý do gì"
+   }
+  },
+  {
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "hanViet": "thượng khóa",
+   "pos": "Động từ",
+   "vi": "lên lớp",
+   "example": {
+    "hanzi": "去上课",
+    "pinyin": "qù shàngkè",
+    "vi": "đi học"
+   }
+  },
+  {
+   "hanzi": "您",
+   "pinyin": "nín",
+   "hanViet": "nâm",
+   "pos": "Đại từ",
+   "vi": "ngài (kính trọng)",
+   "example": {
+    "hanzi": "您好",
+    "pinyin": "nín hǎo",
+    "vi": "chào ngài"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "上课 nghĩa là gì?",
+   "options": [
+    "bù",
+    "email",
+    "ngày tháng",
+    "lên lớp"
+   ],
+   "answer": 3,
+   "explain": "上课 (shàngkè): lên lớp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Email xin nghỉ gửi thầy nên dùng đại từ nào?",
+   "options": [
+    "您",
+    "你",
+    "他"
+   ],
+   "answer": 0,
+   "explain": "您 lịch sự."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Xin nghỉ hai ngày\" viết thế nào?",
+   "options": [
+    "请两天假",
+    "请假两天了",
+    "两天请假"
+   ],
+   "answer": 0,
+   "explain": "请 + số + 天 + 假."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "说明",
+     "nói rõ"
+    ],
+    [
+     "您",
+     "ngài (kính trọng)"
+    ],
+    [
+     "日期",
+     "ngày tháng"
+    ],
+    [
+     "补",
+     "bù"
+    ]
+   ],
+   "explain": "说明 nói rõ · 您 ngài (kính trọng) · 日期 ngày tháng · 补 bù."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày tháng tiếng Trung viết theo thứ tự nào?",
+   "options": [
+    "Năm, tháng, ngày",
+    "Ngày, tháng, năm",
+    "Tháng, ngày, năm"
+   ],
+   "answer": 0,
+   "explain": "Từ lớn đến nhỏ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我想请一天",
+   "after": "。",
+   "options": [
+    "假",
+    "家",
+    "价"
+   ],
+   "answer": 0,
+   "vi": "Tôi muốn xin nghỉ một ngày.",
+   "explain": "请假."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "会",
+    "把作业",
+    "补上"
+   ],
+   "vi": "Em sẽ làm bù bài tập.",
+   "explain": "把 + O + V + 上."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "请假",
+   "answer": "qǐngjià",
+   "vi": "xin nghỉ",
+   "explain": "请假 đọc là qǐngjià."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "上课",
+   "answer": "shàngkè",
+   "vi": "lên lớp",
+   "explain": "上课 đọc là shàngkè."
+  }
+ ]
+}

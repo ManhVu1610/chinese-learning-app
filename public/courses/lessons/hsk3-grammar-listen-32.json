@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-32",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 32,
+ "title": "Suốt, luôn luôn",
+ "desc": "Phó từ 一直: liên tục không đổi (thời gian) hoặc thẳng một hướng (không gian).",
+ "grammar": "一直",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "lu": {
+   "name": "路人",
+   "hanViet": "Người qua đường",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "请问，去火车站怎么走？",
+   "pinyin": "Qǐngwèn, qù huǒchēzhàn zěnme zǒu?",
+   "vi": "Xin hỏi, đi ga tàu đi thế nào?"
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "你一直往前走，到第二个路口往右拐。",
+   "pinyin": "Nǐ yìzhí wǎng qián zǒu, dào dì èr ge lùkǒu wǎng yòu guǎi.",
+   "vi": "Bạn cứ đi thẳng, đến ngã tư thứ hai rẽ phải."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "远吗？我一直走了二十分钟了，还没到。",
+   "pinyin": "Yuǎn ma? Wǒ yìzhí zǒu le èrshí fēnzhōng le, hái méi dào.",
+   "vi": "Có xa không? Tôi đi liên tục hai mươi phút rồi mà chưa đến."
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "不远了，再走五分钟就到了。你是外国人吧？",
+   "pinyin": "Bù yuǎn le, zài zǒu wǔ fēnzhōng jiù dào le. Nǐ shì wàiguó rén ba?",
+   "vi": "Không xa nữa, đi thêm năm phút là tới. Bạn là người nước ngoài à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "对，我是法国人，一直住在北京。",
+   "pinyin": "Duì, wǒ shì Fǎguó rén, yìzhí zhù zài Běijīng.",
+   "vi": "Đúng, tôi người Pháp, vẫn luôn sống ở Bắc Kinh."
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "你的汉语说得真好！",
+   "pinyin": "Nǐ de Hànyǔ shuō de zhēn hǎo!",
+   "vi": "Bạn nói tiếng Hán giỏi thật!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢！我一直很喜欢中国文化。",
+   "pinyin": "Xièxie! Wǒ yìzhí hěn xǐhuan Zhōngguó wénhuà.",
+   "vi": "Cảm ơn! Tôi luôn rất thích văn hóa Trung Quốc."
+  },
+  {
+   "speaker": "lu",
+   "hanzi": "祝你旅途愉快！",
+   "pinyin": "Zhù nǐ lǚtú yúkuài!",
+   "vi": "Chúc bạn đi đường vui vẻ!"
+  }
+ ],
+ "lecture": [
+  "一直 + V/Adj: liên tục, suốt, luôn luôn (一直住在北京, 一直很喜欢).",
+  "一直 + 往/向 + hướng + V: đi thẳng (一直往前走).",
+  "一直 + V + 了 + thời gian + 了: làm liên tục bao lâu.",
+  "Phủ định: 一直没/不 + V (一直没来 = mãi không đến)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liên tục",
+   "formula": "S + 一直 + V/Adj",
+   "examples": [
+    {
+     "hanzi": "雨一直下了两天。",
+     "pinyin": "Yǔ yìzhí xià le liǎng tiān.",
+     "vi": "Mưa suốt hai ngày."
+    },
+    {
+     "hanzi": "他一直没来。",
+     "pinyin": "Tā yìzhí méi lái.",
+     "vi": "Anh ấy mãi không đến."
+    }
+   ]
+  },
+  {
+   "title": "Đi thẳng",
+   "formula": "一直 + 往 + hướng + 走",
+   "examples": [
+    {
+     "hanzi": "一直往前走。",
+     "pinyin": "Yìzhí wǎng qián zǒu.",
+     "vi": "Cứ đi thẳng về phía trước."
+    },
+    {
+     "hanzi": "一直往东开。",
+     "pinyin": "Yìzhí wǎng dōng kāi.",
+     "vi": "Cứ lái về phía đông."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一直 khác 一定: 一直 = liên tục; 一定 = nhất định, chắc chắn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "hanViet": "nhất trực",
+   "pos": "Phó từ",
+   "vi": "liên tục, thẳng",
+   "example": {
+    "hanzi": "一直走",
+    "pinyin": "yìzhí zǒu",
+    "vi": "đi thẳng"
+   }
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "hanViet": "hỏa xa trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu",
+   "example": {
+    "hanzi": "去火车站",
+    "pinyin": "qù huǒchēzhàn",
+    "vi": "đi ga tàu"
+   }
+  },
+  {
+   "hanzi": "路口",
+   "pinyin": "lùkǒu",
+   "hanViet": "lộ khẩu",
+   "pos": "Danh từ",
+   "vi": "ngã tư",
+   "example": {
+    "hanzi": "十字路口",
+    "pinyin": "shízì lùkǒu",
+    "vi": "ngã tư"
+   }
+  },
+  {
+   "hanzi": "拐",
+   "pinyin": "guǎi",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "rẽ",
+   "example": {
+    "hanzi": "往左拐",
+    "pinyin": "wǎng zuǒ guǎi",
+    "vi": "rẽ trái"
+   }
+  },
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "hanViet": "vãng",
+   "pos": "Giới từ",
+   "vi": "về phía",
+   "example": {
+    "hanzi": "往前",
+    "pinyin": "wǎng qián",
+    "vi": "về phía trước"
+   }
+  },
+  {
+   "hanzi": "外国人",
+   "pinyin": "wàiguó rén",
+   "hanViet": "ngoại quốc nhân",
+   "pos": "Danh từ",
+   "vi": "người nước ngoài",
+   "example": {
+    "hanzi": "很多外国人",
+    "pinyin": "hěn duō wàiguó rén",
+    "vi": "nhiều người nước ngoài"
+   }
+  },
+  {
+   "hanzi": "文化",
+   "pinyin": "wénhuà",
+   "hanViet": "văn hóa",
+   "pos": "Danh từ",
+   "vi": "văn hóa",
+   "example": {
+    "hanzi": "中国文化",
+    "pinyin": "Zhōngguó wénhuà",
+    "vi": "văn hóa Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "旅途",
+   "pinyin": "lǚtú",
+   "hanViet": "lữ đồ",
+   "pos": "Danh từ",
+   "vi": "chuyến đi, đường đi",
+   "example": {
+    "hanzi": "旅途愉快",
+    "pinyin": "lǚtú yúkuài",
+    "vi": "đi đường vui vẻ"
+   }
+  },
+  {
+   "hanzi": "愉快",
+   "pinyin": "yúkuài",
+   "hanViet": "du khoái",
+   "pos": "Tính từ",
+   "vi": "vui vẻ",
+   "example": {
+    "hanzi": "很愉快",
+    "pinyin": "hěn yúkuài",
+    "vi": "rất vui vẻ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đến ngã tư thứ hai rẽ hướng nào?",
+   "audio": "你一直往前走，到第二个路口往右拐。",
+   "options": [
+    "Rẽ phải",
+    "Rẽ trái",
+    "Đi thẳng"
+   ],
+   "answer": 0,
+   "explain": "往右拐."
+  },
+  {
+   "type": "choice",
+   "prompt": "火车站 nghĩa là gì?",
+   "options": [
+    "người nước ngoài",
+    "liên tục",
+    "ga tàu",
+    "chuyến đi"
+   ],
+   "answer": 2,
+   "explain": "火车站 (huǒchēzhàn): ga tàu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "雨",
+   "after": "下了两天。",
+   "options": [
+    "一直",
+    "一定",
+    "一起"
+   ],
+   "answer": 0,
+   "vi": "Mưa suốt hai ngày.",
+   "explain": "一直 = liên tục."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "一直",
+    "往",
+    "前",
+    "走"
+   ],
+   "vi": "Bạn cứ đi thẳng về phía trước.",
+   "explain": "一直 + 往 + hướng + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "愉快",
+     "vui vẻ"
+    ],
+    [
+     "一直",
+     "liên tục"
+    ],
+    [
+     "火车站",
+     "ga tàu"
+    ],
+    [
+     "路口",
+     "ngã tư"
+    ]
+   ],
+   "explain": "愉快 vui vẻ · 一直 liên tục · 火车站 ga tàu · 路口 ngã tư."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"他一直没来\" nghĩa là gì?",
+   "options": [
+    "Anh ấy mãi không đến",
+    "Anh ấy nhất định đến",
+    "Anh ấy vừa đến"
+   ],
+   "answer": 0,
+   "explain": "一直没 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "火车站",
+   "answer": "huǒchēzhàn",
+   "vi": "ga tàu",
+   "explain": "火车站 đọc là huǒchēzhàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不远了，再走五分钟就到了。你是外国人吧？",
+   "pinyin": "Bù yuǎn le, zài zǒu wǔ fēnzhōng jiù dào le. Nǐ shì wàiguó rén ba?",
+   "vi": "Không xa nữa, đi thêm năm phút là tới. Bạn là người nước ngoài à?"
+  }
+ ]
+}

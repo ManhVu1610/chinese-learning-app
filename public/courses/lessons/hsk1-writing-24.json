@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-24",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 24,
+ "title": "Bộ Mục 目",
+ "desc": "Viết các chữ có bộ 目 về mắt, nhìn và phân biệt 目 với 日.",
+ "grammar": "目",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“目”是眼睛，以前画的是一只眼睛。",
+   "pinyin": "“Mù” shì yǎnjing, yǐqián huà de shì yì zhī yǎnjing.",
+   "vi": "\"Mục\" là mắt, ngày xưa vẽ một con mắt."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“看”是手在眼睛上面，在看远方！",
+   "pinyin": "“Kàn” shì shǒu zài yǎnjing shàngmian, zài kàn yuǎnfāng!",
+   "vi": "\"Khán\" là bàn tay đặt trên mắt, đang nhìn ra xa!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很对！“睡觉”的“睡”、“眼睛”的“眼”也有“目”。",
+   "pinyin": "Hěn duì! “Shuìjiào” de “shuì”, “yǎnjing” de “yǎn” yě yǒu “mù”.",
+   "vi": "Rất đúng! \"Thụy\" trong ngủ, \"nhãn\" trong mắt cũng có \"mục\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“目”和“日”很像，我常常写错。",
+   "pinyin": "“Mù” hé “rì” hěn xiàng, wǒ chángcháng xiě cuò.",
+   "vi": "\"Mục\" và \"nhật\" rất giống nhau, em hay viết sai."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“目”里面有两横，“日”只有一横。",
+   "pinyin": "“Mù” lǐmiàn yǒu liǎng héng, “rì” zhǐ yǒu yì héng.",
+   "vi": "Trong \"mục\" có hai nét ngang, \"nhật\" chỉ có một."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我看见了，谢谢老师！",
+   "pinyin": "Wǒ kànjiàn le, xièxie lǎoshī!",
+   "vi": "Em thấy rồi, cảm ơn cô!"
+  }
+ ],
+ "lecture": [
+  "Bộ 目 (mục) = mắt, viết 5 nét: sổ, ngang gập, ngang, ngang, ngang đáy.",
+  "看 = 手 (biến dạng ở trên) + 目: đưa tay che mắt để nhìn xa.",
+  "目 bên trái viết hẹp và cao: 眼, 睡, 睛.",
+  "目 (hai ngang bên trong) khác 日 (một ngang bên trong)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tay trên mắt",
+   "formula": "手 + 目 = 看",
+   "examples": [
+    {
+     "hanzi": "看书",
+     "pinyin": "kàn shū",
+     "vi": "đọc sách"
+    }
+   ]
+  },
+  {
+   "title": "Mắt bên trái",
+   "formula": "目 + phần phải",
+   "examples": [
+    {
+     "hanzi": "眼睛",
+     "pinyin": "yǎnjing",
+     "vi": "mắt"
+    },
+    {
+     "hanzi": "睡觉",
+     "pinyin": "shuìjiào",
+     "vi": "ngủ"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "看见 = nhìn thấy (có kết quả); 看 chỉ là hành động nhìn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "hanViet": "khán",
+   "pos": "Động từ",
+   "vi": "xem, nhìn, đọc",
+   "example": {
+    "hanzi": "看电视",
+    "pinyin": "kàn diànshì",
+    "vi": "xem tivi"
+   }
+  },
+  {
+   "hanzi": "眼睛",
+   "pinyin": "yǎnjing",
+   "hanViet": "nhãn tinh",
+   "pos": "Danh từ",
+   "vi": "mắt",
+   "example": {
+    "hanzi": "大眼睛",
+    "pinyin": "dà yǎnjing",
+    "vi": "mắt to"
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "去睡觉",
+    "pinyin": "qù shuìjiào",
+    "vi": "đi ngủ"
+   }
+  },
+  {
+   "hanzi": "看见",
+   "pinyin": "kànjiàn",
+   "hanViet": "khán kiến",
+   "pos": "Động từ",
+   "vi": "nhìn thấy",
+   "example": {
+    "hanzi": "看见他",
+    "pinyin": "kànjiàn tā",
+    "vi": "nhìn thấy anh ấy"
+   }
+  },
+  {
+   "hanzi": "眼镜",
+   "pinyin": "yǎnjìng",
+   "hanViet": "nhãn kính",
+   "pos": "Danh từ",
+   "vi": "kính mắt",
+   "example": {
+    "hanzi": "戴眼镜",
+    "pinyin": "dài yǎnjìng",
+    "vi": "đeo kính"
+   }
+  },
+  {
+   "hanzi": "题目",
+   "pinyin": "tímù",
+   "hanViet": "đề mục",
+   "pos": "Danh từ",
+   "vi": "đề bài",
+   "example": {
+    "hanzi": "看题目",
+    "pinyin": "kàn tímù",
+    "vi": "đọc đề bài"
+   }
+  },
+  {
+   "hanzi": "相信",
+   "pinyin": "xiāngxìn",
+   "hanViet": "tương tín",
+   "pos": "Động từ",
+   "vi": "tin tưởng",
+   "example": {
+    "hanzi": "相信你",
+    "pinyin": "xiāngxìn nǐ",
+    "vi": "tin bạn"
+   }
+  },
+  {
+   "hanzi": "真",
+   "pinyin": "zhēn",
+   "hanViet": "chân",
+   "pos": "Phó từ",
+   "vi": "thật",
+   "example": {
+    "hanzi": "真好",
+    "pinyin": "zhēn hǎo",
+    "vi": "thật tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "看见 nghĩa là gì?",
+   "options": [
+    "mắt",
+    "xem",
+    "nhìn thấy",
+    "thật"
+   ],
+   "answer": 2,
+   "explain": "看见 (kànjiàn): nhìn thấy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 看 gồm những phần nào?",
+   "options": [
+    "手 + 目",
+    "手 + 日",
+    "千 + 目"
+   ],
+   "answer": 0,
+   "explain": "看 = tay đặt trên mắt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bên trong chữ 目 có mấy nét ngang?",
+   "options": [
+    "1 nét",
+    "2 nét",
+    "3 nét"
+   ],
+   "answer": 1,
+   "explain": "目 có hai ngang bên trong; 日 chỉ có một."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "眼镜",
+     "kính mắt"
+    ],
+    [
+     "眼睛",
+     "mắt"
+    ],
+    [
+     "看",
+     "xem"
+    ],
+    [
+     "睡觉",
+     "ngủ"
+    ]
+   ],
+   "explain": "眼镜 kính mắt · 眼睛 mắt · 看 xem · 睡觉 ngủ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 目?",
+   "options": [
+    "睡",
+    "明",
+    "时"
+   ],
+   "answer": 0,
+   "explain": "睡 có 目; 明 và 时 có 日."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我在",
+   "after": "书。",
+   "options": [
+    "看",
+    "着",
+    "见"
+   ],
+   "answer": 0,
+   "vi": "Tôi đang đọc sách.",
+   "explain": "看书 = đọc sách."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "晚上",
+    "十一点",
+    "睡觉"
+   ],
+   "vi": "Tôi đi ngủ lúc 11 giờ tối.",
+   "explain": "S + thời gian + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "看见",
+   "answer": "kànjiàn",
+   "vi": "nhìn thấy",
+   "explain": "看见 đọc là kànjiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "相信",
+   "answer": "xiāngxìn",
+   "vi": "tin tưởng",
+   "explain": "相信 đọc là xiāngxìn."
+  }
+ ]
+}

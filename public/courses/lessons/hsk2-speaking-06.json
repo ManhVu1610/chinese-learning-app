@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-06",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 6,
+ "title": "Hẹn giờ gặp",
+ "desc": "Thống nhất thời gian, địa điểm và đổi lịch hẹn.",
+ "grammar": "几点见",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "安娜，我们明天一起去书店吧。你几点有空？",
+   "pinyin": "Ānnà, wǒmen míngtiān yìqǐ qù shūdiàn ba. Nǐ jǐ diǎn yǒu kòng?",
+   "vi": "An Na, mai mình cùng đi hiệu sách nhé. Mấy giờ bạn rảnh?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "上午我有课，下午两点以后有空。",
+   "pinyin": "Shàngwǔ wǒ yǒu kè, xiàwǔ liǎng diǎn yǐhòu yǒu kòng.",
+   "vi": "Buổi sáng mình có tiết, chiều sau hai giờ thì rảnh."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那我们两点半见，怎么样？",
+   "pinyin": "Nà wǒmen liǎng diǎn bàn jiàn, zěnmeyàng?",
+   "vi": "Vậy hai rưỡi gặp nhé, thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "可以。在哪儿见？",
+   "pinyin": "Kěyǐ. Zài nǎr jiàn?",
+   "vi": "Được. Gặp ở đâu?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "在地铁站出口见吧，离书店很近。",
+   "pinyin": "Zài dìtiězhàn chūkǒu jiàn ba, lí shūdiàn hěn jìn.",
+   "vi": "Gặp ở cửa ra ga tàu điện ngầm nhé, gần hiệu sách lắm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好。如果我晚到了，就给你发微信。",
+   "pinyin": "Hǎo. Rúguǒ wǒ wǎn dào le, jiù gěi nǐ fā Wēixìn.",
+   "vi": "Được. Nếu mình đến muộn thì nhắn WeChat cho bạn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没事儿，我等你。别忘了带学生证，可以打折。",
+   "pinyin": "Méi shìr, wǒ děng nǐ. Bié wàng le dài xuéshengzhèng, kěyǐ dǎzhé.",
+   "vi": "Không sao, mình đợi. Đừng quên mang thẻ sinh viên, được giảm giá đấy."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好的，明天下午两点半，地铁站出口，不见不散！",
+   "pinyin": "Hǎo de, míngtiān xiàwǔ liǎng diǎn bàn, dìtiězhàn chūkǒu, bú jiàn bú sàn!",
+   "vi": "Được, chiều mai hai rưỡi, cửa ra ga tàu, không gặp không về!"
+  }
+ ],
+ "lecture": [
+  "Hỏi thời gian rảnh: 你什么时候有空？ / 你几点有空？",
+  "Đề xuất: thời gian + 见，怎么样？ / 在 + nơi + 见吧.",
+  "Nhắc lại để xác nhận: thời gian + nơi chốn + 不见不散.",
+  "Báo trễ: 我可能晚到十分钟 / 路上堵车."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đề xuất giờ hẹn",
+   "formula": "(我们) + thời gian + 见，怎么样？",
+   "examples": [
+    {
+     "hanzi": "我们三点见，怎么样？",
+     "pinyin": "Wǒmen sān diǎn jiàn, zěnmeyàng?",
+     "vi": "Chúng ta ba giờ gặp, thế nào?"
+    },
+    {
+     "hanzi": "明天早上八点见吧。",
+     "pinyin": "Míngtiān zǎoshang bā diǎn jiàn ba.",
+     "vi": "Tám giờ sáng mai gặp nhé."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi rảnh, hỏi nơi gặp",
+   "formula": "什么时候有空？ · 在哪儿见？",
+   "examples": [
+    {
+     "hanzi": "你星期天有空吗？",
+     "pinyin": "Nǐ xīngqītiān yǒu kòng ma?",
+     "vi": "Chủ nhật bạn rảnh không?"
+    },
+    {
+     "hanzi": "我们在哪儿见面？",
+     "pinyin": "Wǒmen zài nǎr jiànmiàn?",
+     "vi": "Chúng ta gặp ở đâu?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "不见不散 = \"không gặp không về\", câu chốt hẹn rất thân mật."
+ ],
+ "vocab": [
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Động từ",
+   "vi": "rảnh",
+   "example": {
+    "hanzi": "你明天有空吗？",
+    "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+    "vi": "Mai bạn rảnh không?"
+   }
+  },
+  {
+   "hanzi": "课",
+   "pinyin": "kè",
+   "hanViet": "khóa",
+   "pos": "Danh từ",
+   "vi": "tiết học, bài học",
+   "example": {
+    "hanzi": "我上午有两节课。",
+    "pinyin": "Wǒ shàngwǔ yǒu liǎng jié kè.",
+    "vi": "Sáng tôi có hai tiết."
+   }
+  },
+  {
+   "hanzi": "出口",
+   "pinyin": "chūkǒu",
+   "hanViet": "xuất khẩu",
+   "pos": "Danh từ",
+   "vi": "lối ra",
+   "example": {
+    "hanzi": "在B出口等你。",
+    "pinyin": "Zài B chūkǒu děng nǐ.",
+    "vi": "Đợi bạn ở lối ra B."
+   }
+  },
+  {
+   "hanzi": "地铁站",
+   "pinyin": "dìtiězhàn",
+   "hanViet": "địa thiết trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu điện ngầm",
+   "example": {
+    "hanzi": "地铁站在哪儿？",
+    "pinyin": "Dìtiězhàn zài nǎr?",
+    "vi": "Ga tàu điện ngầm ở đâu?"
+   }
+  },
+  {
+   "hanzi": "微信",
+   "pinyin": "Wēixìn",
+   "hanViet": "Vi tín",
+   "pos": "Danh từ",
+   "vi": "WeChat",
+   "example": {
+    "hanzi": "加个微信吧。",
+    "pinyin": "Jiā ge Wēixìn ba.",
+    "vi": "Kết bạn WeChat nhé."
+   }
+  },
+  {
+   "hanzi": "学生证",
+   "pinyin": "xuéshengzhèng",
+   "hanViet": "học sinh chứng",
+   "pos": "Danh từ",
+   "vi": "thẻ sinh viên",
+   "example": {
+    "hanzi": "请出示学生证。",
+    "pinyin": "Qǐng chūshì xuéshengzhèng.",
+    "vi": "Xin xuất trình thẻ sinh viên."
+   }
+  },
+  {
+   "hanzi": "打折",
+   "pinyin": "dǎzhé",
+   "hanViet": "đả chiết",
+   "pos": "Động từ",
+   "vi": "giảm giá",
+   "example": {
+    "hanzi": "今天打八折。",
+    "pinyin": "Jīntiān dǎ bā zhé.",
+    "vi": "Hôm nay giảm 20%."
+   }
+  },
+  {
+   "hanzi": "见面",
+   "pinyin": "jiànmiàn",
+   "hanViet": "kiến diện",
+   "pos": "Động từ",
+   "vi": "gặp mặt",
+   "example": {
+    "hanzi": "我们明天见面吧。",
+    "pinyin": "Wǒmen míngtiān jiànmiàn ba.",
+    "vi": "Mai chúng ta gặp nhau nhé."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Họ hẹn gặp lúc mấy giờ?",
+   "audio": "那我们两点半见，怎么样？",
+   "options": [
+    "2:30",
+    "2:00",
+    "3:30"
+   ],
+   "answer": 0,
+   "explain": "两点半 = 2 giờ 30."
+  },
+  {
+   "type": "choice",
+   "prompt": "地铁站 nghĩa là gì?",
+   "options": [
+    "tiết học",
+    "ga tàu điện ngầm",
+    "thẻ sinh viên",
+    "gặp mặt"
+   ],
+   "answer": 1,
+   "explain": "地铁站 (dìtiězhàn): ga tàu điện ngầm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi bạn mình chủ nhật có rảnh không. Câu nào đúng?",
+   "options": [
+    "你星期天有空吗？",
+    "你星期天空有吗？",
+    "星期天你空吗有？"
+   ],
+   "answer": 0,
+   "explain": "有空 = rảnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn có thể đến muộn 10 phút. Bạn nhắn gì?",
+   "options": [
+    "不好意思，我可能晚到十分钟。",
+    "我十分钟晚到了吗。",
+    "你晚十分钟吧。"
+   ],
+   "answer": 0,
+   "explain": "Báo trễ lịch sự: 不好意思，我可能晚到……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "课",
+     "tiết học"
+    ],
+    [
+     "出口",
+     "lối ra"
+    ],
+    [
+     "打折",
+     "giảm giá"
+    ],
+    [
+     "学生证",
+     "thẻ sinh viên"
+    ]
+   ],
+   "explain": "课 tiết học · 出口 lối ra · 打折 giảm giá · 学生证 thẻ sinh viên."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "三点",
+    "见",
+    "怎么样"
+   ],
+   "vi": "Chúng ta ba giờ gặp, thế nào?",
+   "explain": "Thời gian + 见，怎么样？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "打折",
+   "answer": "dǎzhé",
+   "vi": "giảm giá",
+   "explain": "打折 đọc là dǎzhé."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "安娜，我们明天一起去书店吧。你几点有空？",
+   "pinyin": "Ānnà, wǒmen míngtiān yìqǐ qù shūdiàn ba. Nǐ jǐ diǎn yǒu kòng?",
+   "vi": "An Na, mai mình cùng đi hiệu sách nhé. Mấy giờ bạn rảnh?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "没事儿，我等你。别忘了带学生证，可以打折。",
+   "pinyin": "Méi shìr, wǒ děng nǐ. Bié wàng le dài xuéshengzhèng, kěyǐ dǎzhé.",
+   "vi": "Không sao, mình đợi. Đừng quên mang thẻ sinh viên, được giảm giá đấy."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的，明天下午两点半，地铁站出口，不见不散！",
+   "pinyin": "Hǎo de, míngtiān xiàwǔ liǎng diǎn bàn, dìtiězhàn chūkǒu, bú jiàn bú sàn!",
+   "vi": "Được, chiều mai hai rưỡi, cửa ra ga tàu, không gặp không về!"
+  }
+ ]
+}

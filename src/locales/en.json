@@ -1,12 +1,14 @@
 {
   "nav": {
     "home": "Home",
+    "courses": "Courses",
     "vocabulary": "Vocabulary",
     "flashcard": "Flashcard",
     "test": "Test",
     "tools": "Tools"
   },
   "tools": {
+    "courses": "Courses",
     "pinyin": "Pinyin chart",
     "radicals": "Radicals",
     "dictionary": "Dictionary",
@@ -385,6 +387,7 @@
     "continue": "Continue",
     "soon": "Soon",
     "stat": {
+      "course": "Courses",
       "due": "Cards due",
       "saved": "Saved words",
       "sets": "Notebook sets",
@@ -407,6 +410,7 @@
       "fun_hint": "Learn while playing with games and stories"
     },
     "desc": {
+      "courses": "HSK 1–9 learning path: 12-minute lessons with dialogue, grammar, vocabulary and practice.",
       "vocab": "11,470 HSK 3.0 words (levels 1–9) and 4,993 HSK 2.0 words with pinyin, meaning, examples and stroke order.",
       "flashcard": "Spaced-repetition review so words stick.",
       "grammar": "341 HSK grammar lessons with learned marks and practice.",

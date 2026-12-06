@@ -1,0 +1,296 @@
+{
+ "id": "hsk1-reading-39",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 39,
+ "title": "Ôn: thời gian",
+ "desc": "Đọc thời khóa biểu và trả lời câu hỏi về giờ, thứ, ngày.",
+ "grammar": "点 · 星期 · 号",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "同学们，下面是下个星期的安排。",
+   "pinyin": "Tóngxuémen, xiàmiàn shì xià ge xīngqī de ānpái.",
+   "vi": "Các em, dưới đây là lịch tuần sau."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "星期一上午八点，我们上汉语课。",
+   "pinyin": "Xīngqīyī shàngwǔ bā diǎn, wǒmen shàng Hànyǔ kè.",
+   "vi": "Tám giờ sáng thứ Hai, chúng ta học tiếng Trung."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "星期三下午两点，大家一起去博物馆。",
+   "pinyin": "Xīngqīsān xiàwǔ liǎng diǎn, dàjiā yìqǐ qù bówùguǎn.",
+   "vi": "Hai giờ chiều thứ Tư, cả lớp cùng đi bảo tàng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "星期五，也就是十二月十二号，有一个小考试。",
+   "pinyin": "Xīngqīwǔ, yě jiù shì shí'èr yuè shí'èr hào, yǒu yí ge xiǎo kǎoshì.",
+   "vi": "Thứ Sáu, tức là ngày 12 tháng 12, có một bài kiểm tra nhỏ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "考试从九点到十点，一共一个小时。",
+   "pinyin": "Kǎoshì cóng jiǔ diǎn dào shí diǎn, yígòng yí ge xiǎoshí.",
+   "vi": "Bài kiểm tra từ chín giờ đến mười giờ, tổng cộng một tiếng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "星期六和星期天休息。",
+   "pinyin": "Xīngqīliù hé xīngqītiān xiūxi.",
+   "vi": "Thứ Bảy và Chủ nhật được nghỉ."
+  }
+ ],
+ "lecture": [
+  "Bài ôn tập về thời gian: thứ, ngày, giờ, khoảng thời gian.",
+  "也就是 = tức là (giải thích lại).",
+  "从 A 到 B = từ A đến B."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ngày và thứ",
+   "formula": "số + 月 + số + 号 + (星期 + số)",
+   "examples": [
+    {
+     "hanzi": "十月一号星期三",
+     "pinyin": "shí yuè yī hào xīngqīsān",
+     "vi": "thứ Tư ngày 1 tháng 10"
+    }
+   ]
+  },
+  {
+   "title": "Từ… đến…",
+   "formula": "从 + A + 到 + B",
+   "examples": [
+    {
+     "hanzi": "从八点到十二点",
+     "pinyin": "cóng bā diǎn dào shí'èr diǎn",
+     "vi": "từ tám giờ đến mười hai giờ"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "安排 = lịch, sắp xếp; hay gặp trong thông báo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "安排",
+   "pinyin": "ānpái",
+   "hanViet": "an bài",
+   "pos": "Danh từ",
+   "vi": "lịch, sắp xếp",
+   "example": {
+    "hanzi": "下周的安排",
+    "pinyin": "xià zhōu de ānpái",
+    "vi": "lịch tuần sau"
+   }
+  },
+  {
+   "hanzi": "星期一",
+   "pinyin": "xīngqīyī",
+   "hanViet": "tinh kỳ nhất",
+   "pos": "Danh từ",
+   "vi": "thứ Hai",
+   "example": {
+    "hanzi": "星期一上午",
+    "pinyin": "xīngqīyī shàngwǔ",
+    "vi": "sáng thứ Hai"
+   }
+  },
+  {
+   "hanzi": "博物馆",
+   "pinyin": "bówùguǎn",
+   "hanViet": "bác vật quán",
+   "pos": "Danh từ",
+   "vi": "bảo tàng",
+   "example": {
+    "hanzi": "去博物馆",
+    "pinyin": "qù bówùguǎn",
+    "vi": "đi bảo tàng"
+   }
+  },
+  {
+   "hanzi": "星期五",
+   "pinyin": "xīngqīwǔ",
+   "hanViet": "tinh kỳ ngũ",
+   "pos": "Danh từ",
+   "vi": "thứ Sáu",
+   "example": {
+    "hanzi": "星期五见",
+    "pinyin": "xīngqīwǔ jiàn",
+    "vi": "thứ Sáu gặp"
+   }
+  },
+  {
+   "hanzi": "也就是",
+   "pinyin": "yě jiù shì",
+   "hanViet": "dã tựu thị",
+   "pos": "Cụm từ",
+   "vi": "tức là",
+   "example": {
+    "hanzi": "也就是明天",
+    "pinyin": "yě jiù shì míngtiān",
+    "vi": "tức là ngày mai"
+   }
+  },
+  {
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "hanViet": "tòng",
+   "pos": "Giới từ",
+   "vi": "từ",
+   "example": {
+    "hanzi": "从九点",
+    "pinyin": "cóng jiǔ diǎn",
+    "vi": "từ chín giờ"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共两天",
+    "pinyin": "yígòng liǎng tiān",
+    "vi": "tổng cộng hai ngày"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ",
+   "example": {
+    "hanzi": "周末休息",
+    "pinyin": "zhōumò xiūxi",
+    "vi": "cuối tuần nghỉ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: cả lớp đi bảo tàng vào lúc nào?",
+   "audio": "星期三下午两点，大家一起去博物馆。",
+   "options": [
+    "Sáng thứ Hai",
+    "Chiều thứ Tư",
+    "Thứ Sáu"
+   ],
+   "answer": 1,
+   "explain": "星期三下午两点."
+  },
+  {
+   "type": "choice",
+   "prompt": "一共 nghĩa là gì?",
+   "options": [
+    "thứ Sáu",
+    "bảo tàng",
+    "tổng cộng",
+    "từ"
+   ],
+   "answer": 2,
+   "explain": "一共 (yígòng): tổng cộng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo thông báo, bài kiểm tra vào ngày nào?",
+   "options": [
+    "Ngày 12 tháng 12",
+    "Ngày 2 tháng 12",
+    "Ngày 12 tháng 2"
+   ],
+   "answer": 0,
+   "explain": "十二月十二号."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài kiểm tra dài bao lâu?",
+   "options": [
+    "30 phút",
+    "1 tiếng",
+    "2 tiếng"
+   ],
+   "answer": 1,
+   "explain": "一共一个小时."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "星期五",
+     "thứ Sáu"
+    ],
+    [
+     "安排",
+     "lịch"
+    ],
+    [
+     "从",
+     "từ"
+    ],
+    [
+     "星期一",
+     "thứ Hai"
+    ]
+   ],
+   "explain": "星期五 thứ Sáu · 安排 lịch · 从 từ · 星期一 thứ Hai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày nào được nghỉ?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Bảy và Chủ nhật",
+    "Thứ Tư"
+   ],
+   "answer": 1,
+   "explain": "星期六和星期天休息."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "考试",
+    "从",
+    "九点",
+    "到",
+    "十点"
+   ],
+   "vi": "Bài kiểm tra từ chín giờ đến mười giờ.",
+   "explain": "从 + A + 到 + B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "星期五",
+   "answer": "xīngqīwǔ",
+   "vi": "thứ Sáu",
+   "explain": "星期五 đọc là xīngqīwǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "星期五，也就是十二月十二号，有一个小考试。",
+   "pinyin": "Xīngqīwǔ, yě jiù shì shí'èr yuè shí'èr hào, yǒu yí ge xiǎo kǎoshì.",
+   "vi": "Thứ Sáu, tức là ngày 12 tháng 12, có một bài kiểm tra nhỏ."
+  }
+ ]
+}

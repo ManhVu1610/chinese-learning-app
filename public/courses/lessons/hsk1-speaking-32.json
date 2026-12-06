@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-32",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 32,
+ "title": "Trong lớp học",
+ "desc": "Những câu cần nói trong lớp khi chưa hiểu, muốn hỏi.",
+ "grammar": "请再说一遍",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大家听懂了吗？",
+   "pinyin": "Dàjiā tīng dǒng le ma?",
+   "vi": "Mọi người nghe hiểu chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老师，请再说一遍。",
+   "pinyin": "Lǎoshī, qǐng zài shuō yí biàn.",
+   "vi": "Thưa cô, cô nói lại một lần nữa ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好。“谢谢”的“谢”怎么写？",
+   "pinyin": "Hǎo. “Xièxie” de “xiè” zěnme xiě?",
+   "vi": "Được. Chữ \"xiè\" trong \"xièxie\" viết thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老师，我有一个问题。",
+   "pinyin": "Lǎoshī, wǒ yǒu yí ge wèntí.",
+   "vi": "Thưa cô, em có một câu hỏi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "请说。",
+   "pinyin": "Qǐng shuō.",
+   "vi": "Em nói đi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“书”用汉语怎么说？哦，不对，“book”用汉语怎么说？",
+   "pinyin": "“Shū” yòng Hànyǔ zěnme shuō? Ò, bú duì, “book” yòng Hànyǔ zěnme shuō?",
+   "vi": "\"Shū\" tiếng Trung nói thế nào? À không, \"book\" tiếng Trung nói thế nào ạ?"
+  }
+ ],
+ "lecture": [
+  "Chưa nghe rõ: 请再说一遍。/ 请说慢一点儿。",
+  "Hỏi cách nói: ……用汉语怎么说？ Hỏi cách viết: ……怎么写？",
+  "Xin hỏi: 我有一个问题。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhờ nói lại",
+   "formula": "请再说一遍",
+   "examples": [
+    {
+     "hanzi": "对不起，请再说一遍。",
+     "pinyin": "Duìbuqǐ, qǐng zài shuō yí biàn.",
+     "vi": "Xin lỗi, xin nói lại một lần."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi cách nói",
+   "formula": "N + 用汉语怎么说？",
+   "examples": [
+    {
+     "hanzi": "“苹果”用越南语怎么说？",
+     "pinyin": "“Píngguǒ” yòng Yuènányǔ zěnme shuō?",
+     "vi": "\"Píngguǒ\" tiếng Việt nói thế nào?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "懂 = hiểu; 听懂 = nghe hiểu; 看懂 = đọc hiểu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "hanViet": "tái",
+   "pos": "Phó từ",
+   "vi": "lại, lần nữa",
+   "example": {
+    "hanzi": "再说一遍。",
+    "pinyin": "Zài shuō yí biàn.",
+    "vi": "Nói lại một lần."
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "一遍",
+    "pinyin": "yí biàn",
+    "vi": "một lần"
+   }
+  },
+  {
+   "hanzi": "听懂",
+   "pinyin": "tīng dǒng",
+   "hanViet": "thính đổng",
+   "pos": "Động từ",
+   "vi": "nghe hiểu",
+   "example": {
+    "hanzi": "我听懂了。",
+    "pinyin": "Wǒ tīng dǒng le.",
+    "vi": "Tôi nghe hiểu rồi."
+   }
+  },
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "hanViet": "đại gia",
+   "pos": "Đại từ",
+   "vi": "mọi người",
+   "example": {
+    "hanzi": "大家好！",
+    "pinyin": "Dàjiā hǎo!",
+    "vi": "Chào mọi người!"
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "hanViet": "vấn đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, vấn đề",
+   "example": {
+    "hanzi": "我有问题。",
+    "pinyin": "Wǒ yǒu wèntí.",
+    "vi": "Tôi có câu hỏi."
+   }
+  },
+  {
+   "hanzi": "怎么说",
+   "pinyin": "zěnme shuō",
+   "hanViet": "chẩm ma thuyết",
+   "pos": "Cụm từ",
+   "vi": "nói thế nào",
+   "example": {
+    "hanzi": "这个怎么说？",
+    "pinyin": "Zhège zěnme shuō?",
+    "vi": "Cái này nói thế nào?"
+   }
+  },
+  {
+   "hanzi": "怎么写",
+   "pinyin": "zěnme xiě",
+   "hanViet": "chẩm ma tả",
+   "pos": "Cụm từ",
+   "vi": "viết thế nào",
+   "example": {
+    "hanzi": "这个字怎么写？",
+    "pinyin": "Zhège zì zěnme xiě?",
+    "vi": "Chữ này viết thế nào?"
+   }
+  },
+  {
+   "hanzi": "用",
+   "pinyin": "yòng",
+   "hanViet": "dụng",
+   "pos": "Động từ",
+   "vi": "dùng (ngôn ngữ)",
+   "example": {
+    "hanzi": "用汉语说",
+    "pinyin": "yòng Hànyǔ shuō",
+    "vi": "nói bằng tiếng Trung"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David nhờ cô giáo làm gì?",
+   "audio": "老师，请再说一遍。",
+   "options": [
+    "Nói chậm",
+    "Nói lại một lần",
+    "Viết lên bảng"
+   ],
+   "answer": 1,
+   "explain": "再说一遍 = nói lại một lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "遍 nghĩa là gì?",
+   "options": [
+    "nói thế nào",
+    "nghe hiểu",
+    "lại",
+    "lần"
+   ],
+   "answer": 3,
+   "explain": "遍 (biàn): lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn biết \"quả táo\" tiếng Trung nói thế nào. Hỏi gì?",
+   "options": [
+    "“quả táo”用汉语怎么说？",
+    "“quả táo”是汉语吗？",
+    "“quả táo”汉语怎么写字？"
+   ],
+   "answer": 0,
+   "explain": "N + 用汉语怎么说？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cô giáo nói nhanh quá. Bạn nói gì?",
+   "options": [
+    "请说慢一点儿。",
+    "请说快一点儿。",
+    "请不说。"
+   ],
+   "answer": 0,
+   "explain": "说慢一点儿 = nói chậm hơn chút."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "听懂",
+     "nghe hiểu"
+    ],
+    [
+     "用",
+     "dùng (ngôn ngữ)"
+    ],
+    [
+     "再",
+     "lại"
+    ],
+    [
+     "怎么写",
+     "viết thế nào"
+    ]
+   ],
+   "explain": "听懂 nghe hiểu · 用 dùng (ngôn ngữ) · 再 lại · 怎么写 viết thế nào."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "再",
+    "说",
+    "一遍"
+   ],
+   "vi": "Xin nói lại một lần.",
+   "explain": "请 + 再 + V + 一遍."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "大家",
+   "answer": "dàjiā",
+   "vi": "mọi người",
+   "explain": "大家 đọc là dàjiā."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。“谢谢”的“谢”怎么写？",
+   "pinyin": "Hǎo. “Xièxie” de “xiè” zěnme xiě?",
+   "vi": "Được. Chữ \"xiè\" trong \"xièxie\" viết thế nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师，我有一个问题。",
+   "pinyin": "Lǎoshī, wǒ yǒu yí ge wèntí.",
+   "vi": "Thưa cô, em có một câu hỏi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“书”用汉语怎么说？哦，不对，“book”用汉语怎么说？",
+   "pinyin": "“Shū” yòng Hànyǔ zěnme shuō? Ò, bú duì, “book” yòng Hànyǔ zěnme shuō?",
+   "vi": "\"Shū\" tiếng Trung nói thế nào? À không, \"book\" tiếng Trung nói thế nào ạ?"
+  }
+ ]
+}

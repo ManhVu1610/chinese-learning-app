@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-28",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 28,
+ "title": "Xin nghỉ phép",
+ "desc": "Xin nghỉ phép với cấp trên: lý do, thời gian, bàn giao công việc và cách liên lạc.",
+ "grammar": "请假",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "jl": {
+   "name": "刘经理",
+   "hanViet": "Giám đốc Lưu",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "刘经理，您现在有空吗？我想跟您请几天假。",
+   "pinyin": "Liú jīnglǐ, nín xiànzài yǒu kòng ma? Wǒ xiǎng gēn nín qǐng jǐ tiān jià.",
+   "vi": "Giám đốc Lưu, anh có rảnh không? Tôi muốn xin anh nghỉ vài ngày."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "什么事？坐下说吧。",
+   "pinyin": "Shénme shì? Zuò xià shuō ba.",
+   "vi": "Việc gì? Ngồi xuống nói."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我父亲下周要做个手术，我想回老家照顾他。",
+   "pinyin": "Wǒ fùqin xià zhōu yào zuò ge shǒushù, wǒ xiǎng huí lǎojiā zhàogù tā.",
+   "vi": "Bố tôi tuần sau phải phẫu thuật, tôi muốn về quê chăm sóc ông."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "严重吗？需要请几天？",
+   "pinyin": "Yánzhòng ma? Xūyào qǐng jǐ tiān?",
+   "vi": "Có nghiêm trọng không? Cần nghỉ mấy ngày?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "医生说问题不大。我想请从下周一到周五，一共五天。",
+   "pinyin": "Yīshēng shuō wèntí bú dà. Wǒ xiǎng qǐng cóng xià zhōuyī dào zhōuwǔ, yígòng wǔ tiān.",
+   "vi": "Bác sĩ nói không vấn đề lớn. Tôi muốn nghỉ từ thứ hai đến thứ sáu tuần sau, tổng năm ngày."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "你手上的项目怎么办？",
+   "pinyin": "Nǐ shǒu shang de xiàngmù zěnme bàn?",
+   "vi": "Dự án trong tay anh thì sao?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我已经跟小王交接好了，重要的文件都发给她了。有急事的话，我的手机二十四小时开着。",
+   "pinyin": "Wǒ yǐjīng gēn Xiǎo Wáng jiāojiē hǎo le, zhòngyào de wénjiàn dōu fā gěi tā le. Yǒu jíshì de huà, wǒ de shǒujī èrshísì xiǎoshí kāi zhe.",
+   "vi": "Tôi đã bàn giao với Tiểu Vương, tài liệu quan trọng đều gửi cô ấy rồi. Có việc gấp, điện thoại tôi mở 24 giờ."
+  },
+  {
+   "speaker": "jl",
+   "hanzi": "安排得很周到。批准了，你在系统里填一下请假单。祝你父亲早日康复！",
+   "pinyin": "Ānpái de hěn zhōudào. Pīzhǔn le, nǐ zài xìtǒng lǐ tián yíxià qǐngjià dān. Zhù nǐ fùqin zǎorì kāngfù!",
+   "vi": "Sắp xếp rất chu đáo. Duyệt rồi, anh điền đơn xin nghỉ trên hệ thống nhé. Chúc bố anh sớm bình phục!"
+  }
+ ],
+ "lecture": [
+  "Mở lời: 您现在有空吗? 我想跟您请……天假.",
+  "Lý do rõ ràng, ngắn gọn; thời gian cụ thể: 从……到……，一共……天.",
+  "Bàn giao: 我已经跟……交接好了; liên lạc: 有急事的话…….",
+  "Cấp trên đồng ý: 批准了; chúc: 祝……早日康复."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từ … đến … tổng cộng",
+   "formula": "从 A 到 B，一共 + số lượng",
+   "examples": [
+    {
+     "hanzi": "我从一号到七号休假，一共一个星期。",
+     "pinyin": "Wǒ cóng yī hào dào qī hào xiūjià, yígòng yí ge xīngqī.",
+     "vi": "Tôi nghỉ từ mùng 1 đến mùng 7, tổng một tuần."
+    },
+    {
+     "hanzi": "从北京到上海，一共要五个小时。",
+     "pinyin": "Cóng Běijīng dào Shànghǎi, yígòng yào wǔ ge xiǎoshí.",
+     "vi": "Từ Bắc Kinh đến Thượng Hải, tổng cộng mất 5 tiếng."
+    }
+   ]
+  },
+  {
+   "title": "Chúc sớm",
+   "formula": "祝 + người + 早日 + V",
+   "examples": [
+    {
+     "hanzi": "祝你早日康复！",
+     "pinyin": "Zhù nǐ zǎorì kāngfù!",
+     "vi": "Chúc bạn sớm bình phục!"
+    },
+    {
+     "hanzi": "祝你们早日成功！",
+     "pinyin": "Zhù nǐmen zǎorì chénggōng!",
+     "vi": "Chúc các bạn sớm thành công!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "交接 = bàn giao; 批准 = phê duyệt; 康复 = bình phục."
+ ],
+ "vocab": [
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐngjià",
+   "hanViet": "thỉnh giá",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "请三天假",
+    "pinyin": "qǐng sān tiān jià",
+    "vi": "xin nghỉ 3 ngày"
+   }
+  },
+  {
+   "hanzi": "手术",
+   "pinyin": "shǒushù",
+   "hanViet": "thủ thuật",
+   "pos": "Danh từ",
+   "vi": "phẫu thuật",
+   "example": {
+    "hanzi": "做手术",
+    "pinyin": "zuò shǒushù",
+    "vi": "phẫu thuật"
+   }
+  },
+  {
+   "hanzi": "老家",
+   "pinyin": "lǎojiā",
+   "hanViet": "lão gia",
+   "pos": "Danh từ",
+   "vi": "quê nhà",
+   "example": {
+    "hanzi": "回老家",
+    "pinyin": "huí lǎojiā",
+    "vi": "về quê"
+   }
+  },
+  {
+   "hanzi": "交接",
+   "pinyin": "jiāojiē",
+   "hanViet": "giao tiếp",
+   "pos": "Động từ",
+   "vi": "bàn giao",
+   "example": {
+    "hanzi": "交接工作",
+    "pinyin": "jiāojiē gōngzuò",
+    "vi": "bàn giao công việc"
+   }
+  },
+  {
+   "hanzi": "文件",
+   "pinyin": "wénjiàn",
+   "hanViet": "văn kiện",
+   "pos": "Danh từ",
+   "vi": "tài liệu",
+   "example": {
+    "hanzi": "重要文件",
+    "pinyin": "zhòngyào wénjiàn",
+    "vi": "tài liệu quan trọng"
+   }
+  },
+  {
+   "hanzi": "周到",
+   "pinyin": "zhōudào",
+   "hanViet": "chu đáo",
+   "pos": "Tính từ",
+   "vi": "chu đáo",
+   "example": {
+    "hanzi": "安排周到",
+    "pinyin": "ānpái zhōudào",
+    "vi": "sắp xếp chu đáo"
+   }
+  },
+  {
+   "hanzi": "批准",
+   "pinyin": "pīzhǔn",
+   "hanViet": "phê chuẩn",
+   "pos": "Động từ",
+   "vi": "phê duyệt",
+   "example": {
+    "hanzi": "批准了",
+    "pinyin": "pīzhǔn le",
+    "vi": "duyệt rồi"
+   }
+  },
+  {
+   "hanzi": "康复",
+   "pinyin": "kāngfù",
+   "hanViet": "khang phục",
+   "pos": "Động từ",
+   "vi": "bình phục",
+   "example": {
+    "hanzi": "早日康复",
+    "pinyin": "zǎorì kāngfù",
+    "vi": "sớm bình phục"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trương Vĩ xin nghỉ tổng cộng mấy ngày?",
+   "audio": "我想请从下周一到周五，一共五天。",
+   "options": [
+    "Năm ngày",
+    "Ba ngày",
+    "Bảy ngày"
+   ],
+   "answer": 0,
+   "explain": "一共五天."
+  },
+  {
+   "type": "choice",
+   "prompt": "手术 nghĩa là gì?",
+   "options": [
+    "phẫu thuật",
+    "xin nghỉ",
+    "phê duyệt",
+    "quê nhà"
+   ],
+   "answer": 0,
+   "explain": "手术 (shǒushù): phẫu thuật."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Đồng nghiệp bị ốm. Bạn chúc gì?",
+   "options": [
+    "祝你早日康复！",
+    "祝你生日快乐！",
+    "祝你一路平安！"
+   ],
+   "answer": 0,
+   "explain": "早日康复 = sớm bình phục."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai sẽ nhận bàn giao công việc?",
+   "options": [
+    "Tiểu Vương",
+    "Giám đốc Lưu",
+    "Không ai"
+   ],
+   "answer": 0,
+   "explain": "跟小王交接好了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "批准",
+     "phê duyệt"
+    ],
+    [
+     "老家",
+     "quê nhà"
+    ],
+    [
+     "周到",
+     "chu đáo"
+    ],
+    [
+     "交接",
+     "bàn giao"
+    ]
+   ],
+   "explain": "批准 phê duyệt · 老家 quê nhà · 周到 chu đáo · 交接 bàn giao."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "从北京到上海",
+    "一共",
+    "要",
+    "五个小时"
+   ],
+   "vi": "Từ Bắc Kinh đến Thượng Hải tổng cộng mất 5 tiếng.",
+   "explain": "从 A 到 B，一共……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "手术",
+   "answer": "shǒushù",
+   "vi": "phẫu thuật",
+   "explain": "手术 đọc là shǒushù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "医生说问题不大。我想请从下周一到周五，一共五天。",
+   "pinyin": "Yīshēng shuō wèntí bú dà. Wǒ xiǎng qǐng cóng xià zhōuyī dào zhōuwǔ, yígòng wǔ tiān.",
+   "vi": "Bác sĩ nói không vấn đề lớn. Tôi muốn nghỉ từ thứ hai đến thứ sáu tuần sau, tổng năm ngày."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我已经跟小王交接好了，重要的文件都发给她了。有急事的话，我的手机二十四小时开着。",
+   "pinyin": "Wǒ yǐjīng gēn Xiǎo Wáng jiāojiē hǎo le, zhòngyào de wénjiàn dōu fā gěi tā le. Yǒu jíshì de huà, wǒ de shǒujī èrshísì xiǎoshí kāi zhe.",
+   "vi": "Tôi đã bàn giao với Tiểu Vương, tài liệu quan trọng đều gửi cô ấy rồi. Có việc gấp, điện thoại tôi mở 24 giờ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "安排得很周到。批准了，你在系统里填一下请假单。祝你父亲早日康复！",
+   "pinyin": "Ānpái de hěn zhōudào. Pīzhǔn le, nǐ zài xìtǒng lǐ tián yíxià qǐngjià dān. Zhù nǐ fùqin zǎorì kāngfù!",
+   "vi": "Sắp xếp rất chu đáo. Duyệt rồi, anh điền đơn xin nghỉ trên hệ thống nhé. Chúc bố anh sớm bình phục!"
+  }
+ ]
+}

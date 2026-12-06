@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-28",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 28,
+ "title": "Kể việc hôm qua",
+ "desc": "Kể ngắn việc đã làm hôm qua bằng 了.",
+ "grammar": "V + 了",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，昨天你做什么了？",
+   "pinyin": "Dàwèi, zuótiān nǐ zuò shénme le?",
+   "vi": "David, hôm qua bạn làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "上午我去商店买了一件衣服。",
+   "pinyin": "Shàngwǔ wǒ qù shāngdiàn mǎi le yí jiàn yīfu.",
+   "vi": "Buổi sáng mình đi cửa hàng mua một chiếc áo."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "下午呢？",
+   "pinyin": "Xiàwǔ ne?",
+   "vi": "Còn buổi chiều?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下午我看了一个电影。你呢？",
+   "pinyin": "Xiàwǔ wǒ kàn le yí ge diànyǐng. Nǐ ne?",
+   "vi": "Buổi chiều mình xem một bộ phim. Còn bạn?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我去医院看朋友了，她生病了。",
+   "pinyin": "Wǒ qù yīyuàn kàn péngyou le, tā shēngbìng le.",
+   "vi": "Mình vào viện thăm bạn, bạn ấy bị ốm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她现在好了吗？",
+   "pinyin": "Tā xiànzài hǎo le ma?",
+   "vi": "Bây giờ bạn ấy khỏe chưa?"
+  }
+ ],
+ "lecture": [
+  "Kể việc đã xảy ra: V + 了 + số lượng + O: 买了一件衣服.",
+  "Hoặc 了 cuối câu: 我去医院看朋友了.",
+  "Hỏi: 你昨天做什么了？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Việc đã làm có số lượng",
+   "formula": "S + V + 了 + số + lượng từ + O",
+   "examples": [
+    {
+     "hanzi": "我喝了一杯咖啡。",
+     "pinyin": "Wǒ hē le yì bēi kāfēi.",
+     "vi": "Tôi đã uống một cốc cà phê."
+    }
+   ]
+  },
+  {
+   "title": "了 cuối câu",
+   "formula": "S + V + O + 了",
+   "examples": [
+    {
+     "hanzi": "我吃饭了。",
+     "pinyin": "Wǒ chī fàn le.",
+     "vi": "Tôi ăn cơm rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi nói kể chuyện, đọc 了 nhẹ (le), không nhấn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "hanViet": "tạc thiên",
+   "pos": "Danh từ",
+   "vi": "hôm qua",
+   "example": {
+    "hanzi": "昨天我很累。",
+    "pinyin": "Zuótiān wǒ hěn lèi.",
+    "vi": "Hôm qua tôi rất mệt."
+   }
+  },
+  {
+   "hanzi": "了",
+   "pinyin": "le",
+   "hanViet": "liễu",
+   "pos": "Trợ từ",
+   "vi": "đã, rồi",
+   "example": {
+    "hanzi": "我买了。",
+    "pinyin": "Wǒ mǎi le.",
+    "vi": "Tôi mua rồi."
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "去商店",
+    "pinyin": "qù shāngdiàn",
+    "vi": "đi cửa hàng"
+   }
+  },
+  {
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "hanViet": "kiện",
+   "pos": "Lượng từ",
+   "vi": "chiếc (áo)",
+   "example": {
+    "hanzi": "一件衣服",
+    "pinyin": "yí jiàn yīfu",
+    "vi": "một chiếc áo"
+   }
+  },
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "hanViet": "y phục",
+   "pos": "Danh từ",
+   "vi": "quần áo",
+   "example": {
+    "hanzi": "新衣服",
+    "pinyin": "xīn yīfu",
+    "vi": "quần áo mới"
+   }
+  },
+  {
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "hanViet": "khán",
+   "pos": "Động từ",
+   "vi": "thăm; xem",
+   "example": {
+    "hanzi": "看朋友",
+    "pinyin": "kàn péngyou",
+    "vi": "thăm bạn"
+   }
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "hanViet": "sinh bệnh",
+   "pos": "Động từ",
+   "vi": "bị ốm",
+   "example": {
+    "hanzi": "他生病了。",
+    "pinyin": "Tā shēngbìng le.",
+    "vi": "Anh ấy bị ốm."
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "去医院",
+    "pinyin": "qù yīyuàn",
+    "vi": "đi bệnh viện"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: buổi chiều David làm gì?",
+   "audio": "下午我看了一个电影。",
+   "options": [
+    "Mua áo",
+    "Xem phim",
+    "Thăm bạn"
+   ],
+   "answer": 1,
+   "explain": "看了一个电影 = xem một bộ phim."
+  },
+  {
+   "type": "choice",
+   "prompt": "了 nghĩa là gì?",
+   "options": [
+    "đã",
+    "hôm qua",
+    "bị ốm",
+    "cửa hàng"
+   ],
+   "answer": 0,
+   "explain": "了 (le): đã, rồi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn kể \"Tôi đã mua một cuốn sách\". Nói thế nào?",
+   "options": [
+    "我买了一本书。",
+    "我了买一本书。",
+    "我买一本了书。"
+   ],
+   "answer": 0,
+   "explain": "V + 了 + số lượng + O."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn hỏi bạn hôm qua làm gì, nói gì?",
+   "options": [
+    "你昨天做什么了？",
+    "你昨天做什么吗？",
+    "你做昨天什么？"
+   ],
+   "answer": 0,
+   "explain": "你昨天做什么了？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "生病",
+     "bị ốm"
+    ],
+    [
+     "商店",
+     "cửa hàng"
+    ],
+    [
+     "看",
+     "thăm"
+    ],
+    [
+     "件",
+     "chiếc (áo)"
+    ]
+   ],
+   "explain": "生病 bị ốm · 商店 cửa hàng · 看 thăm · 件 chiếc (áo)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "喝了",
+    "一杯",
+    "咖啡"
+   ],
+   "vi": "Tôi đã uống một cốc cà phê.",
+   "explain": "S + V + 了 + số lượng + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医院",
+   "answer": "yīyuàn",
+   "vi": "bệnh viện",
+   "explain": "医院 đọc là yīyuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "上午我去商店买了一件衣服。",
+   "pinyin": "Shàngwǔ wǒ qù shāngdiàn mǎi le yí jiàn yīfu.",
+   "vi": "Buổi sáng mình đi cửa hàng mua một chiếc áo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下午我看了一个电影。你呢？",
+   "pinyin": "Xiàwǔ wǒ kàn le yí ge diànyǐng. Nǐ ne?",
+   "vi": "Buổi chiều mình xem một bộ phim. Còn bạn?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我去医院看朋友了，她生病了。",
+   "pinyin": "Wǒ qù yīyuàn kàn péngyou le, tā shēngbìng le.",
+   "vi": "Mình vào viện thăm bạn, bạn ấy bị ốm."
+  }
+ ]
+}

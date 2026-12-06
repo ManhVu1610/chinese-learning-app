@@ -1,0 +1,286 @@
+{
+ "id": "hsk1-reading-16",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 16,
+ "title": "Sở thích của em gái",
+ "desc": "Đọc đoạn kể sở thích của một em bé.",
+ "grammar": "喜欢 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "我妹妹叫王小雨，今年八岁。",
+   "pinyin": "Wǒ mèimei jiào Wáng Xiǎoyǔ, jīnnián bā suì.",
+   "vi": "Em gái tôi tên Vương Tiểu Vũ, năm nay tám tuổi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "她很喜欢画画儿，每天都画。",
+   "pinyin": "Tā hěn xǐhuan huà huàr, měi tiān dōu huà.",
+   "vi": "Em rất thích vẽ tranh, ngày nào cũng vẽ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "她也喜欢唱歌，唱得很好听。",
+   "pinyin": "Tā yě xǐhuan chàng gē, chàng de hěn hǎotīng.",
+   "vi": "Em cũng thích hát, hát rất hay."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "她不喜欢吃青菜，只喜欢吃肉和水果。",
+   "pinyin": "Tā bù xǐhuan chī qīngcài, zhǐ xǐhuan chī ròu hé shuǐguǒ.",
+   "vi": "Em không thích ăn rau, chỉ thích ăn thịt và hoa quả."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "周末她常常和小狗一起玩儿。",
+   "pinyin": "Zhōumò tā chángcháng hé xiǎo gǒu yìqǐ wánr.",
+   "vi": "Cuối tuần em thường chơi với chú chó con."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "大家都说她很可爱。",
+   "pinyin": "Dàjiā dōu shuō tā hěn kě'ài.",
+   "vi": "Mọi người đều nói em rất đáng yêu."
+  }
+ ],
+ "lecture": [
+  "Bài khóa nói về những thứ thích và không thích.",
+  "喜欢 + V: thích làm gì; 不喜欢 + V: không thích.",
+  "只 + V = chỉ: 只喜欢吃肉.",
+  "和 + ai + 一起 + V = làm gì cùng ai."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thích / không thích",
+   "formula": "S + (不) 喜欢 + V + O",
+   "examples": [
+    {
+     "hanzi": "他不喜欢喝咖啡。",
+     "pinyin": "Tā bù xǐhuan hē kāfēi.",
+     "vi": "Anh ấy không thích uống cà phê."
+    }
+   ]
+  },
+  {
+   "title": "Làm cùng ai",
+   "formula": "S + 和 + người + 一起 + V",
+   "examples": [
+    {
+     "hanzi": "我和妈妈一起做饭。",
+     "pinyin": "Wǒ hé māma yìqǐ zuò fàn.",
+     "vi": "Tôi nấu cơm cùng mẹ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "画画儿 = vẽ tranh (động từ 画 + danh từ 画儿)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "画画儿",
+   "pinyin": "huà huàr",
+   "hanViet": "họa họa nhi",
+   "pos": "Động từ",
+   "vi": "vẽ tranh",
+   "example": {
+    "hanzi": "我喜欢画画儿。",
+    "pinyin": "Wǒ xǐhuan huà huàr.",
+    "vi": "Tôi thích vẽ tranh."
+   }
+  },
+  {
+   "hanzi": "唱歌",
+   "pinyin": "chàng gē",
+   "hanViet": "xướng ca",
+   "pos": "Động từ",
+   "vi": "hát",
+   "example": {
+    "hanzi": "她在唱歌。",
+    "pinyin": "Tā zài chàng gē.",
+    "vi": "Cô ấy đang hát."
+   }
+  },
+  {
+   "hanzi": "好听",
+   "pinyin": "hǎotīng",
+   "hanViet": "hảo thính",
+   "pos": "Tính từ",
+   "vi": "hay (nghe)",
+   "example": {
+    "hanzi": "很好听",
+    "pinyin": "hěn hǎotīng",
+    "vi": "rất hay"
+   }
+  },
+  {
+   "hanzi": "青菜",
+   "pinyin": "qīngcài",
+   "hanViet": "thanh thái",
+   "pos": "Danh từ",
+   "vi": "rau xanh",
+   "example": {
+    "hanzi": "吃青菜",
+    "pinyin": "chī qīngcài",
+    "vi": "ăn rau"
+   }
+  },
+  {
+   "hanzi": "肉",
+   "pinyin": "ròu",
+   "hanViet": "nhục",
+   "pos": "Danh từ",
+   "vi": "thịt",
+   "example": {
+    "hanzi": "吃肉",
+    "pinyin": "chī ròu",
+    "vi": "ăn thịt"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "只有一个",
+    "pinyin": "zhǐ yǒu yí ge",
+    "vi": "chỉ có một"
+   }
+  },
+  {
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "hanViet": "cẩu",
+   "pos": "Danh từ",
+   "vi": "con chó",
+   "example": {
+    "hanzi": "小狗",
+    "pinyin": "xiǎo gǒu",
+    "vi": "chó con"
+   }
+  },
+  {
+   "hanzi": "可爱",
+   "pinyin": "kě'ài",
+   "hanViet": "khả ái",
+   "pos": "Tính từ",
+   "vi": "đáng yêu",
+   "example": {
+    "hanzi": "很可爱",
+    "pinyin": "hěn kě'ài",
+    "vi": "rất đáng yêu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: em gái Vương Minh bao nhiêu tuổi?",
+   "audio": "我妹妹叫王小雨，今年八岁。",
+   "options": [
+    "6 tuổi",
+    "8 tuổi",
+    "10 tuổi"
+   ],
+   "answer": 1,
+   "explain": "八岁 = tám tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "可爱 nghĩa là gì?",
+   "options": [
+    "chỉ",
+    "đáng yêu",
+    "hát",
+    "hay (nghe)"
+   ],
+   "answer": 1,
+   "explain": "可爱 (kě'ài): đáng yêu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, em gái KHÔNG thích ăn gì?",
+   "options": [
+    "Thịt",
+    "Rau xanh",
+    "Hoa quả"
+   ],
+   "answer": 1,
+   "explain": "不喜欢吃青菜."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối tuần em gái thường làm gì?",
+   "options": [
+    "Chơi với chó con",
+    "Đi học vẽ",
+    "Đi siêu thị"
+   ],
+   "answer": 0,
+   "explain": "和小狗一起玩儿."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "青菜",
+     "rau xanh"
+    ],
+    [
+     "唱歌",
+     "hát"
+    ],
+    [
+     "只",
+     "chỉ"
+    ],
+    [
+     "好听",
+     "hay (nghe)"
+    ]
+   ],
+   "explain": "青菜 rau xanh · 唱歌 hát · 只 chỉ · 好听 hay (nghe)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "和",
+    "妈妈",
+    "一起",
+    "做饭"
+   ],
+   "vi": "Tôi nấu cơm cùng mẹ.",
+   "explain": "S + 和 + người + 一起 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "画画儿",
+   "answer": "huà huàr",
+   "vi": "vẽ tranh",
+   "explain": "画画儿 đọc là huà huàr."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "她不喜欢吃青菜，只喜欢吃肉和水果。",
+   "pinyin": "Tā bù xǐhuan chī qīngcài, zhǐ xǐhuan chī ròu hé shuǐguǒ.",
+   "vi": "Em không thích ăn rau, chỉ thích ăn thịt và hoa quả."
+  }
+ ]
+}

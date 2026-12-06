@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-15",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 15,
+ "title": "Bổ ngữ thời lượng",
+ "desc": "Bổ ngữ thời lượng: V + (了) + khoảng thời gian; vị trí tân ngữ và 了 cuối câu.",
+ "grammar": "V + 了 + thời gian",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你学汉语学了多长时间了？",
+   "pinyin": "Dàwèi, nǐ xué Hànyǔ xué le duō cháng shíjiān le?",
+   "vi": "David, em học tiếng Hán được bao lâu rồi?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我学了两年了。在中国住了一年。",
+   "pinyin": "Wǒ xué le liǎng nián le. Zài Zhōngguó zhù le yì nián.",
+   "vi": "Em học được hai năm rồi. Ở Trung Quốc được một năm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你每天学习几个小时？",
+   "pinyin": "Nǐ měi tiān xuéxí jǐ ge xiǎoshí?",
+   "vi": "Mỗi ngày em học mấy tiếng?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "上课四个小时，回家以后再复习一个小时。",
+   "pinyin": "Shàngkè sì ge xiǎoshí, huí jiā yǐhòu zài fùxí yí ge xiǎoshí.",
+   "vi": "Lên lớp bốn tiếng, về nhà ôn thêm một tiếng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "昨天你睡了几个小时？看起来很累。",
+   "pinyin": "Zuótiān nǐ shuì le jǐ ge xiǎoshí? Kàn qǐlai hěn lèi.",
+   "vi": "Hôm qua em ngủ mấy tiếng? Trông em rất mệt."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "只睡了五个小时，我看了三个小时的电影。",
+   "pinyin": "Zhǐ shuì le wǔ ge xiǎoshí, wǒ kàn le sān ge xiǎoshí de diànyǐng.",
+   "vi": "Chỉ ngủ năm tiếng, em xem phim ba tiếng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "以后别看那么长时间了，早点儿睡觉。",
+   "pinyin": "Yǐhòu bié kàn nàme cháng shíjiān le, zǎo diǎnr shuìjiào.",
+   "vi": "Sau này đừng xem lâu thế nữa, ngủ sớm một chút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的，老师。",
+   "pinyin": "Hǎo de, lǎoshī.",
+   "vi": "Vâng, thưa thầy."
+  }
+ ],
+ "lecture": [
+  "V + 了 + thời gian: hành động kéo dài bao lâu (住了一年).",
+  "V + 了 + thời gian + 了: đến giờ đã … và vẫn tiếp tục (学了两年了).",
+  "Có tân ngữ: lặp động từ (学汉语学了两年) hoặc V + thời gian + 的 + O (看了三个小时的电影).",
+  "Hỏi: 多长时间？ / 多久？ / 几个小时？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kéo dài bao lâu",
+   "formula": "S + V + 了 + thời gian",
+   "examples": [
+    {
+     "hanzi": "我在北京住了一年。",
+     "pinyin": "Wǒ zài Běijīng zhù le yì nián.",
+     "vi": "Tôi sống ở Bắc Kinh một năm."
+    },
+    {
+     "hanzi": "他等了半个小时。",
+     "pinyin": "Tā děng le bàn ge xiǎoshí.",
+     "vi": "Anh ấy đợi nửa tiếng."
+    }
+   ]
+  },
+  {
+   "title": "Có tân ngữ",
+   "formula": "S + V + O + V + 了 + thời gian / S + V + 了 + thời gian + (的) + O",
+   "examples": [
+    {
+     "hanzi": "我学汉语学了两年了。",
+     "pinyin": "Wǒ xué Hànyǔ xué le liǎng nián le.",
+     "vi": "Tôi học tiếng Hán được hai năm rồi."
+    },
+    {
+     "hanzi": "我看了三个小时的电影。",
+     "pinyin": "Wǒ kàn le sān ge xiǎoshí de diànyǐng.",
+     "vi": "Tôi xem phim ba tiếng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tân ngữ là đại từ thì đặt trước thời gian: 我等了他半个小时."
+ ],
+ "vocab": [
+  {
+   "hanzi": "多长时间",
+   "pinyin": "duō cháng shíjiān",
+   "hanViet": "đa trường thời gian",
+   "pos": "Cụm từ",
+   "vi": "bao lâu",
+   "example": {
+    "hanzi": "学了多长时间",
+    "pinyin": "xué le duō cháng shíjiān",
+    "vi": "học bao lâu"
+   }
+  },
+  {
+   "hanzi": "年",
+   "pinyin": "nián",
+   "hanViet": "niên",
+   "pos": "Danh từ",
+   "vi": "năm",
+   "example": {
+    "hanzi": "两年",
+    "pinyin": "liǎng nián",
+    "vi": "hai năm"
+   }
+  },
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "hanViet": "trú",
+   "pos": "Động từ",
+   "vi": "sống, ở",
+   "example": {
+    "hanzi": "住在北京",
+    "pinyin": "zhù zài Běijīng",
+    "vi": "sống ở Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "hanViet": "tiểu thời",
+   "pos": "Danh từ",
+   "vi": "tiếng đồng hồ",
+   "example": {
+    "hanzi": "三个小时",
+    "pinyin": "sān ge xiǎoshí",
+    "vi": "ba tiếng"
+   }
+  },
+  {
+   "hanzi": "复习",
+   "pinyin": "fùxí",
+   "hanViet": "phục tập",
+   "pos": "Động từ",
+   "vi": "ôn tập",
+   "example": {
+    "hanzi": "复习课文",
+    "pinyin": "fùxí kèwén",
+    "vi": "ôn bài"
+   }
+  },
+  {
+   "hanzi": "睡",
+   "pinyin": "shuì",
+   "hanViet": "thụy",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "睡了八个小时",
+    "pinyin": "shuì le bā ge xiǎoshí",
+    "vi": "ngủ tám tiếng"
+   }
+  },
+  {
+   "hanzi": "看起来",
+   "pinyin": "kàn qǐlai",
+   "hanViet": "khán khởi lai",
+   "pos": "Cụm từ",
+   "vi": "trông có vẻ",
+   "example": {
+    "hanzi": "看起来很累",
+    "pinyin": "kàn qǐlai hěn lèi",
+    "vi": "trông rất mệt"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "只有一个",
+    "pinyin": "zhǐ yǒu yí ge",
+    "vi": "chỉ có một cái"
+   }
+  },
+  {
+   "hanzi": "早点儿",
+   "pinyin": "zǎo diǎnr",
+   "hanViet": "tảo điểm nhi",
+   "pos": "Cụm từ",
+   "vi": "sớm một chút",
+   "example": {
+    "hanzi": "早点儿来",
+    "pinyin": "zǎo diǎnr lái",
+    "vi": "đến sớm một chút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hôm qua David ngủ mấy tiếng?",
+   "audio": "只睡了五个小时，我看了三个小时的电影。",
+   "options": [
+    "Năm tiếng",
+    "Ba tiếng",
+    "Tám tiếng"
+   ],
+   "answer": 0,
+   "explain": "只睡了五个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "小时 nghĩa là gì?",
+   "options": [
+    "tiếng đồng hồ",
+    "sớm một chút",
+    "bao lâu",
+    "chỉ"
+   ],
+   "answer": 0,
+   "explain": "小时 (xiǎoshí): tiếng đồng hồ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我学汉语",
+   "after": "了两年了。",
+   "options": [
+    "学",
+    "说",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Tôi học tiếng Hán được hai năm rồi.",
+   "explain": "V + O + V + 了 + thời gian."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "看了",
+    "三个小时",
+    "的",
+    "电影"
+   ],
+   "vi": "Tôi xem phim ba tiếng.",
+   "explain": "V了 + thời gian + 的 + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "看起来",
+     "trông có vẻ"
+    ],
+    [
+     "睡",
+     "ngủ"
+    ],
+    [
+     "只",
+     "chỉ"
+    ],
+    [
+     "多长时间",
+     "bao lâu"
+    ]
+   ],
+   "explain": "看起来 trông có vẻ · 睡 ngủ · 只 chỉ · 多长时间 bao lâu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我等了他半个小时。",
+    "我等了半个小时他。",
+    "我半个小时等了他。"
+   ],
+   "answer": 0,
+   "explain": "Đại từ đặt trước thời gian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "复习",
+   "answer": "fùxí",
+   "vi": "ôn tập",
+   "explain": "复习 đọc là fùxí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "上课四个小时，回家以后再复习一个小时。",
+   "pinyin": "Shàngkè sì ge xiǎoshí, huí jiā yǐhòu zài fùxí yí ge xiǎoshí.",
+   "vi": "Lên lớp bốn tiếng, về nhà ôn thêm một tiếng."
+  }
+ ]
+}

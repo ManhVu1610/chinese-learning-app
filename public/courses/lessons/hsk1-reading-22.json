@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-22",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 22,
+ "title": "Hoa quả tôi thích",
+ "desc": "Đọc đoạn nói về các loại hoa quả và giá.",
+ "grammar": "斤 · 块",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "我很喜欢吃水果。",
+   "pinyin": "Wǒ hěn xǐhuan chī shuǐguǒ.",
+   "vi": "Mình rất thích ăn hoa quả."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "学校旁边有一个水果店，东西又新鲜又便宜。",
+   "pinyin": "Xuéxiào pángbiān yǒu yí ge shuǐguǒ diàn, dōngxi yòu xīnxiān yòu piányi.",
+   "vi": "Cạnh trường có một cửa hàng hoa quả, đồ vừa tươi vừa rẻ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "苹果五块一斤，香蕉四块一斤。",
+   "pinyin": "Píngguǒ wǔ kuài yì jīn, xiāngjiāo sì kuài yì jīn.",
+   "vi": "Táo năm tệ một cân, chuối bốn tệ một cân."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "夏天的时候，西瓜最便宜，两块一斤。",
+   "pinyin": "Xiàtiān de shíhou, xīguā zuì piányi, liǎng kuài yì jīn.",
+   "vi": "Mùa hè, dưa hấu rẻ nhất, hai tệ một cân."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我最喜欢的水果是芒果，因为它很甜。",
+   "pinyin": "Wǒ zuì xǐhuan de shuǐguǒ shì mángguǒ, yīnwèi tā hěn tián.",
+   "vi": "Hoa quả mình thích nhất là xoài, vì nó rất ngọt."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "可是在北京，芒果有点儿贵。",
+   "pinyin": "Kěshì zài Běijīng, mángguǒ yǒudiǎnr guì.",
+   "vi": "Nhưng ở Bắc Kinh, xoài hơi đắt."
+  }
+ ],
+ "lecture": [
+  "又 A 又 B = vừa A vừa B: 又新鲜又便宜.",
+  "最 + Adj = nhất: 最便宜, 最喜欢.",
+  "Giá theo cân: giá + 一斤 (五块一斤)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vừa… vừa…",
+   "formula": "又 + Adj + 又 + Adj",
+   "examples": [
+    {
+     "hanzi": "这个苹果又大又甜。",
+     "pinyin": "Zhège píngguǒ yòu dà yòu tián.",
+     "vi": "Quả táo này vừa to vừa ngọt."
+    }
+   ]
+  },
+  {
+   "title": "Nhất",
+   "formula": "最 + Adj / 最 + 喜欢",
+   "examples": [
+    {
+     "hanzi": "我最喜欢春天。",
+     "pinyin": "Wǒ zuì xǐhuan chūntiān.",
+     "vi": "Tôi thích mùa xuân nhất."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "因为 = vì; nêu lý do sau câu chính cũng được."
+ ],
+ "vocab": [
+  {
+   "hanzi": "水果店",
+   "pinyin": "shuǐguǒ diàn",
+   "hanViet": "thủy quả điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng hoa quả",
+   "example": {
+    "hanzi": "去水果店",
+    "pinyin": "qù shuǐguǒ diàn",
+    "vi": "đi cửa hàng hoa quả"
+   }
+  },
+  {
+   "hanzi": "又",
+   "pinyin": "yòu",
+   "hanViet": "hựu",
+   "pos": "Phó từ",
+   "vi": "vừa… vừa…",
+   "example": {
+    "hanzi": "又好又便宜",
+    "pinyin": "yòu hǎo yòu piányi",
+    "vi": "vừa tốt vừa rẻ"
+   }
+  },
+  {
+   "hanzi": "新鲜",
+   "pinyin": "xīnxiān",
+   "hanViet": "tân tiên",
+   "pos": "Tính từ",
+   "vi": "tươi",
+   "example": {
+    "hanzi": "很新鲜",
+    "pinyin": "hěn xīnxiān",
+    "vi": "rất tươi"
+   }
+  },
+  {
+   "hanzi": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "hanViet": "hương tiêu",
+   "pos": "Danh từ",
+   "vi": "chuối",
+   "example": {
+    "hanzi": "买香蕉",
+    "pinyin": "mǎi xiāngjiāo",
+    "vi": "mua chuối"
+   }
+  },
+  {
+   "hanzi": "夏天",
+   "pinyin": "xiàtiān",
+   "hanViet": "hạ thiên",
+   "pos": "Danh từ",
+   "vi": "mùa hè",
+   "example": {
+    "hanzi": "夏天很热。",
+    "pinyin": "Xiàtiān hěn rè.",
+    "vi": "Mùa hè rất nóng."
+   }
+  },
+  {
+   "hanzi": "最",
+   "pinyin": "zuì",
+   "hanViet": "tối",
+   "pos": "Phó từ",
+   "vi": "nhất",
+   "example": {
+    "hanzi": "最好",
+    "pinyin": "zuì hǎo",
+    "vi": "tốt nhất"
+   }
+  },
+  {
+   "hanzi": "芒果",
+   "pinyin": "mángguǒ",
+   "hanViet": "mang quả",
+   "pos": "Danh từ",
+   "vi": "xoài",
+   "example": {
+    "hanzi": "我喜欢芒果。",
+    "pinyin": "Wǒ xǐhuan mángguǒ.",
+    "vi": "Tôi thích xoài."
+   }
+  },
+  {
+   "hanzi": "甜",
+   "pinyin": "tián",
+   "hanViet": "điềm",
+   "pos": "Tính từ",
+   "vi": "ngọt",
+   "example": {
+    "hanzi": "很甜",
+    "pinyin": "hěn tián",
+    "vi": "rất ngọt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: chuối giá bao nhiêu một cân?",
+   "audio": "苹果五块一斤，香蕉四块一斤。",
+   "options": [
+    "2 tệ",
+    "4 tệ",
+    "5 tệ"
+   ],
+   "answer": 1,
+   "explain": "香蕉四块一斤."
+  },
+  {
+   "type": "choice",
+   "prompt": "又 nghĩa là gì?",
+   "options": [
+    "vừa… vừa…",
+    "chuối",
+    "cửa hàng hoa quả",
+    "ngọt"
+   ],
+   "answer": 0,
+   "explain": "又 (yòu): vừa… vừa…."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, Tiểu Lan thích hoa quả gì nhất?",
+   "options": [
+    "Táo",
+    "Dưa hấu",
+    "Xoài"
+   ],
+   "answer": 2,
+   "explain": "最喜欢的水果是芒果."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cửa hàng hoa quả cạnh trường thế nào?",
+   "options": [
+    "Vừa tươi vừa rẻ",
+    "Đắt nhưng tươi",
+    "Rẻ nhưng không tươi"
+   ],
+   "answer": 0,
+   "explain": "又新鲜又便宜."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "最",
+     "nhất"
+    ],
+    [
+     "香蕉",
+     "chuối"
+    ],
+    [
+     "水果店",
+     "cửa hàng hoa quả"
+    ],
+    [
+     "又",
+     "vừa… vừa…"
+    ]
+   ],
+   "explain": "最 nhất · 香蕉 chuối · 水果店 cửa hàng hoa quả · 又 vừa… vừa…."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个苹果",
+    "又",
+    "大",
+    "又",
+    "甜"
+   ],
+   "vi": "Quả táo này vừa to vừa ngọt.",
+   "explain": "又 + Adj + 又 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "香蕉",
+   "answer": "xiāngjiāo",
+   "vi": "chuối",
+   "explain": "香蕉 đọc là xiāngjiāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "学校旁边有一个水果店，东西又新鲜又便宜。",
+   "pinyin": "Xuéxiào pángbiān yǒu yí ge shuǐguǒ diàn, dōngxi yòu xīnxiān yòu piányi.",
+   "vi": "Cạnh trường có một cửa hàng hoa quả, đồ vừa tươi vừa rẻ."
+  }
+ ]
+}

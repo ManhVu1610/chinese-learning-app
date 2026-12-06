@@ -1,0 +1,321 @@
+{
+ "id": "hsk2-grammar-listen-27",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 27,
+ "title": "Thấy thế nào",
+ "desc": "Dùng 怎么样 để hỏi đánh giá và hỏi ý kiến về một đề nghị.",
+ "grammar": "怎么样",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "安娜，你的旅行怎么样？",
+   "pinyin": "Ānnà, nǐ de lǚxíng zěnmeyàng?",
+   "vi": "An Na, chuyến du lịch của em thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "非常好！杭州的风景很美。",
+   "pinyin": "Fēicháng hǎo! Hángzhōu de fēngjǐng hěn měi.",
+   "vi": "Rất tuyệt ạ! Phong cảnh Hàng Châu rất đẹp."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那儿的天气怎么样？",
+   "pinyin": "Nàr de tiānqì zěnmeyàng?",
+   "vi": "Thời tiết ở đó thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不冷不热，很舒服。",
+   "pinyin": "Bù lěng bú rè, hěn shūfu.",
+   "vi": "Không lạnh không nóng, rất dễ chịu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你住的宾馆怎么样？",
+   "pinyin": "Nǐ zhù de bīnguǎn zěnmeyàng?",
+   "vi": "Khách sạn em ở thế nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不太好，房间有点儿小。老师，我们班下个月去西安，怎么样？",
+   "pinyin": "Bú tài hǎo, fángjiān yǒudiǎnr xiǎo. Lǎoshī, wǒmen bān xià ge yuè qù Xī'ān, zěnmeyàng?",
+   "vi": "Không tốt lắm, phòng hơi nhỏ. Cô ơi, tháng sau lớp mình đi Tây An, cô thấy sao?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好主意！大家一起去吧。",
+   "pinyin": "Hǎo zhǔyi! Dàjiā yìqǐ qù ba.",
+   "vi": "Ý hay đấy! Cả lớp cùng đi nhé."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "太好了，我去问问大家。",
+   "pinyin": "Tài hǎo le, wǒ qù wènwen dàjiā.",
+   "vi": "Tuyệt quá, em đi hỏi mọi người."
+  }
+ ],
+ "lecture": [
+  "N + 怎么样？ hỏi đánh giá về người, vật, sự việc: 天气怎么样？",
+  "Đề nghị + ，怎么样？ hỏi ý kiến người nghe: 我们去西安，怎么样？",
+  "Trả lời bằng tính từ: 很好, 不太好, 非常美, 很舒服.",
+  "不 A 不 B = vừa phải, không A cũng không B: 不冷不热."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi đánh giá",
+   "formula": "N + 怎么样？",
+   "examples": [
+    {
+     "hanzi": "你的新工作怎么样？",
+     "pinyin": "Nǐ de xīn gōngzuò zěnmeyàng?",
+     "vi": "Công việc mới của bạn thế nào?"
+    },
+    {
+     "hanzi": "这本书怎么样？",
+     "pinyin": "Zhè běn shū zěnmeyàng?",
+     "vi": "Quyển sách này thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi ý kiến về đề nghị",
+   "formula": "đề nghị，怎么样？",
+   "examples": [
+    {
+     "hanzi": "我们明天去，怎么样？",
+     "pinyin": "Wǒmen míngtiān qù, zěnmeyàng?",
+     "vi": "Mai chúng ta đi, bạn thấy sao?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Trả lời đồng ý đề nghị: 好啊 / 好主意; từ chối nhẹ: 明天不行，后天怎么样？"
+ ],
+ "vocab": [
+  {
+   "hanzi": "旅行",
+   "pinyin": "lǚxíng",
+   "hanViet": "lữ hành",
+   "pos": "Động từ",
+   "vi": "du lịch",
+   "example": {
+    "hanzi": "我喜欢旅行。",
+    "pinyin": "Wǒ xǐhuan lǚxíng.",
+    "vi": "Tôi thích du lịch."
+   }
+  },
+  {
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "hanViet": "chẩm ma dạng",
+   "pos": "Đại từ",
+   "vi": "thế nào",
+   "example": {
+    "hanzi": "你觉得怎么样？",
+    "pinyin": "Nǐ juéde zěnmeyàng?",
+    "vi": "Bạn thấy thế nào?"
+   }
+  },
+  {
+   "hanzi": "非常",
+   "pinyin": "fēicháng",
+   "hanViet": "phi thường",
+   "pos": "Phó từ",
+   "vi": "rất, vô cùng",
+   "example": {
+    "hanzi": "非常感谢！",
+    "pinyin": "Fēicháng gǎnxiè!",
+    "vi": "Vô cùng cảm ơn!"
+   }
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēngjǐng",
+   "hanViet": "phong cảnh",
+   "pos": "Danh từ",
+   "vi": "phong cảnh",
+   "example": {
+    "hanzi": "这儿的风景很好。",
+    "pinyin": "Zhèr de fēngjǐng hěn hǎo.",
+    "vi": "Phong cảnh ở đây rất đẹp."
+   }
+  },
+  {
+   "hanzi": "美",
+   "pinyin": "měi",
+   "hanViet": "mỹ",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "西湖很美。",
+    "pinyin": "Xīhú hěn měi.",
+    "vi": "Tây Hồ rất đẹp."
+   }
+  },
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu",
+   "example": {
+    "hanzi": "这个椅子很舒服。",
+    "pinyin": "Zhège yǐzi hěn shūfu.",
+    "vi": "Cái ghế này rất êm."
+   }
+  },
+  {
+   "hanzi": "宾馆",
+   "pinyin": "bīnguǎn",
+   "hanViet": "tân quán",
+   "pos": "Danh từ",
+   "vi": "khách sạn",
+   "example": {
+    "hanzi": "我们住在宾馆。",
+    "pinyin": "Wǒmen zhù zài bīnguǎn.",
+    "vi": "Chúng tôi ở khách sạn."
+   }
+  },
+  {
+   "hanzi": "主意",
+   "pinyin": "zhǔyi",
+   "hanViet": "chủ ý",
+   "pos": "Danh từ",
+   "vi": "ý kiến, ý tưởng",
+   "example": {
+    "hanzi": "这是个好主意。",
+    "pinyin": "Zhè shì ge hǎo zhǔyi.",
+    "vi": "Đây là ý hay."
+   }
+  },
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "hanViet": "đại gia",
+   "pos": "Đại từ",
+   "vi": "mọi người",
+   "example": {
+    "hanzi": "大家好！",
+    "pinyin": "Dàjiā hǎo!",
+    "vi": "Chào mọi người!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thời tiết ở Hàng Châu thế nào?",
+   "audio": "不冷不热，很舒服。",
+   "options": [
+    "Không lạnh không nóng",
+    "Rất lạnh",
+    "Rất nóng"
+   ],
+   "answer": 0,
+   "explain": "不冷不热 = không lạnh không nóng."
+  },
+  {
+   "type": "choice",
+   "prompt": "怎么样 nghĩa là gì?",
+   "options": [
+    "thế nào",
+    "mọi người",
+    "dễ chịu",
+    "khách sạn"
+   ],
+   "answer": 0,
+   "explain": "怎么样 (zěnmeyàng): thế nào."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我们明天去，",
+   "after": "？",
+   "options": [
+    "怎么样",
+    "什么",
+    "为什么"
+   ],
+   "answer": 0,
+   "vi": "Mai chúng ta đi, bạn thấy sao?",
+   "explain": "Hỏi ý kiến về đề nghị: 怎么样."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你的",
+    "新工作",
+    "怎么样"
+   ],
+   "vi": "Công việc mới của bạn thế nào?",
+   "explain": "N + 怎么样？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "怎么样",
+     "thế nào"
+    ],
+    [
+     "舒服",
+     "dễ chịu"
+    ],
+    [
+     "大家",
+     "mọi người"
+    ],
+    [
+     "宾馆",
+     "khách sạn"
+    ]
+   ],
+   "explain": "怎么样 thế nào · 舒服 dễ chịu · 大家 mọi người · 宾馆 khách sạn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn rủ bạn đi xem phim, hỏi thế nào?",
+   "options": [
+    "我们去看电影，怎么样？",
+    "我们去看电影，为什么？",
+    "我们怎么样去看电影？"
+   ],
+   "answer": 0,
+   "explain": "Đề nghị + 怎么样？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "主意",
+   "answer": "zhǔyi",
+   "vi": "ý kiến",
+   "explain": "主意 đọc là zhǔyi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不太好，房间有点儿小。老师，我们班下个月去西安，怎么样？",
+   "pinyin": "Bú tài hǎo, fángjiān yǒudiǎnr xiǎo. Lǎoshī, wǒmen bān xià ge yuè qù Xī'ān, zěnmeyàng?",
+   "vi": "Không tốt lắm, phòng hơi nhỏ. Cô ơi, tháng sau lớp mình đi Tây An, cô thấy sao?"
+  }
+ ]
+}

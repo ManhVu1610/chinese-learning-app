@@ -1,0 +1,308 @@
+{
+ "id": "hsk4-reading-02",
+ "course": "hsk4",
+ "module": "reading",
+ "number": 2,
+ "title": "Email xin thực tập",
+ "desc": "Đọc một email xin thực tập: giới thiệu, lý do, năng lực, tài liệu đính kèm và lời kết lịch sự.",
+ "grammar": "实习申请",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "yj": {
+   "name": "邮件",
+   "hanViet": "Email",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yj",
+   "hanzi": "尊敬的李经理：您好！",
+   "pinyin": "Zūnjìng de Lǐ jīnglǐ: Nín hǎo!",
+   "vi": "Kính gửi giám đốc Lý: Xin chào!"
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "我叫阮美玲，是河内大学中文专业四年级的学生。我在贵公司网站上看到了翻译实习生的招聘信息。",
+   "pinyin": "Wǒ jiào Ruǎn Měilíng, shì Hénèi Dàxué Zhōngwén zhuānyè sì niánjí de xuésheng. Wǒ zài guì gōngsī wǎngzhàn shang kàndào le fānyì shíxíshēng de zhāopìn xìnxī.",
+   "vi": "Tôi là Nguyễn Mỹ Linh, sinh viên năm tư ngành tiếng Trung Đại học Hà Nội. Tôi thấy thông tin tuyển thực tập sinh phiên dịch trên website quý công ty."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "我对这个职位非常感兴趣，因为我一直希望将来能从事中越贸易方面的工作。",
+   "pinyin": "Wǒ duì zhège zhíwèi fēicháng gǎn xìngqù, yīnwèi wǒ yìzhí xīwàng jiānglái néng cóngshì Zhōng-Yuè màoyì fāngmiàn de gōngzuò.",
+   "vi": "Tôi rất quan tâm vị trí này, vì tôi luôn mong sau này làm công việc về thương mại Trung–Việt."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "我已经通过了HSK五级，去年还在一家旅行社做过三个月的兼职导游。",
+   "pinyin": "Wǒ yǐjīng tōngguò le HSK wǔ jí, qùnián hái zài yì jiā lǚxíngshè zuò guo sān ge yuè de jiānzhí dǎoyóu.",
+   "vi": "Tôi đã đỗ HSK 5, năm ngoái còn làm hướng dẫn viên bán thời gian ba tháng ở một công ty du lịch."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "这段经历让我积累了不少和中国客人交流的经验。",
+   "pinyin": "Zhè duàn jīnglì ràng wǒ jīlěi le bù shǎo hé Zhōngguó kèrén jiāoliú de jīngyàn.",
+   "vi": "Trải nghiệm này giúp tôi tích lũy không ít kinh nghiệm giao tiếp với khách Trung Quốc."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "我的简历和成绩单已经放在附件里，请您查收。",
+   "pinyin": "Wǒ de jiǎnlì hé chéngjìdān yǐjīng fàng zài fùjiàn li, qǐng nín cháshōu.",
+   "vi": "Sơ yếu lý lịch và bảng điểm của tôi đã đính kèm, xin ông kiểm tra."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "如果有机会参加面试，我随时都可以过去。",
+   "pinyin": "Rúguǒ yǒu jīhuì cānjiā miànshì, wǒ suíshí dōu kěyǐ guòqu.",
+   "vi": "Nếu có cơ hội tham gia phỏng vấn, tôi có thể đến bất cứ lúc nào."
+  },
+  {
+   "speaker": "yj",
+   "hanzi": "期待您的回复。祝工作顺利！阮美玲 三月五日",
+   "pinyin": "Qīdài nín de huífù. Zhù gōngzuò shùnlì! Ruǎn Měilíng sān yuè wǔ rì",
+   "vi": "Mong nhận được hồi âm của ông. Chúc công việc thuận lợi! Nguyễn Mỹ Linh, ngày 5 tháng 3"
+  }
+ ],
+ "lecture": [
+  "Mở đầu trang trọng: 尊敬的 + chức danh.",
+  "Nội dung: giới thiệu → biết tin ở đâu → lý do → năng lực → đính kèm → sẵn sàng phỏng vấn.",
+  "Kết: 期待您的回复。祝工作顺利！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Quan tâm đến",
+   "formula": "对 + N + 感兴趣",
+   "examples": [
+    {
+     "hanzi": "我对中国历史很感兴趣。",
+     "pinyin": "Wǒ duì Zhōngguó lìshǐ hěn gǎn xìngqù.",
+     "vi": "Tôi rất hứng thú với lịch sử Trung Quốc."
+    },
+    {
+     "hanzi": "他对这份工作不太感兴趣。",
+     "pinyin": "Tā duì zhè fèn gōngzuò bú tài gǎn xìngqù.",
+     "vi": "Anh ấy không mấy hứng thú với công việc này."
+    }
+   ]
+  },
+  {
+   "title": "Làm (nghề, lĩnh vực)",
+   "formula": "从事 + lĩnh vực + 工作",
+   "examples": [
+    {
+     "hanzi": "她毕业以后从事教育工作。",
+     "pinyin": "Tā bìyè yǐhòu cóngshì jiàoyù gōngzuò.",
+     "vi": "Sau khi tốt nghiệp cô ấy làm công việc giáo dục."
+    },
+    {
+     "hanzi": "我父亲从事医学研究三十年了。",
+     "pinyin": "Wǒ fùqin cóngshì yīxué yánjiū sānshí nián le.",
+     "vi": "Bố tôi làm nghiên cứu y học ba mươi năm rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "贵公司 = quý công ty (cách nói lịch sự); 查收 = kiểm tra và nhận (thư, tài liệu)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "尊敬",
+   "pinyin": "zūnjìng",
+   "hanViet": "tôn kính",
+   "pos": "Động từ",
+   "vi": "kính trọng",
+   "example": {
+    "hanzi": "尊敬的经理",
+    "pinyin": "zūnjìng de jīnglǐ",
+    "vi": "kính gửi giám đốc"
+   }
+  },
+  {
+   "hanzi": "实习生",
+   "pinyin": "shíxíshēng",
+   "hanViet": "thực tập sinh",
+   "pos": "Danh từ",
+   "vi": "thực tập sinh",
+   "example": {
+    "hanzi": "翻译实习生",
+    "pinyin": "fānyì shíxíshēng",
+    "vi": "thực tập sinh phiên dịch"
+   }
+  },
+  {
+   "hanzi": "职位",
+   "pinyin": "zhíwèi",
+   "hanViet": "chức vị",
+   "pos": "Danh từ",
+   "vi": "vị trí công việc",
+   "example": {
+    "hanzi": "申请职位",
+    "pinyin": "shēnqǐng zhíwèi",
+    "vi": "ứng tuyển vị trí"
+   }
+  },
+  {
+   "hanzi": "从事",
+   "pinyin": "cóngshì",
+   "hanViet": "tòng sự",
+   "pos": "Động từ",
+   "vi": "làm, theo (nghề)",
+   "example": {
+    "hanzi": "从事贸易",
+    "pinyin": "cóngshì màoyì",
+    "vi": "làm thương mại"
+   }
+  },
+  {
+   "hanzi": "兼职",
+   "pinyin": "jiānzhí",
+   "hanViet": "kiêm chức",
+   "pos": "Danh từ",
+   "vi": "việc bán thời gian",
+   "example": {
+    "hanzi": "做兼职",
+    "pinyin": "zuò jiānzhí",
+    "vi": "làm thêm"
+   }
+  },
+  {
+   "hanzi": "积累",
+   "pinyin": "jīlěi",
+   "hanViet": "tích lũy",
+   "pos": "Động từ",
+   "vi": "tích lũy",
+   "example": {
+    "hanzi": "积累经验",
+    "pinyin": "jīlěi jīngyàn",
+    "vi": "tích lũy kinh nghiệm"
+   }
+  },
+  {
+   "hanzi": "附件",
+   "pinyin": "fùjiàn",
+   "hanViet": "phụ kiện",
+   "pos": "Danh từ",
+   "vi": "tệp đính kèm",
+   "example": {
+    "hanzi": "放在附件里",
+    "pinyin": "fàng zài fùjiàn li",
+    "vi": "để trong tệp đính kèm"
+   }
+  },
+  {
+   "hanzi": "随时",
+   "pinyin": "suíshí",
+   "hanViet": "tùy thời",
+   "pos": "Phó từ",
+   "vi": "bất cứ lúc nào",
+   "example": {
+    "hanzi": "随时联系",
+    "pinyin": "suíshí liánxì",
+    "vi": "liên lạc bất cứ lúc nào"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "职位 nghĩa là gì?",
+   "options": [
+    "vị trí công việc",
+    "bất cứ lúc nào",
+    "tích lũy",
+    "tệp đính kèm"
+   ],
+   "answer": 0,
+   "explain": "职位 (zhíwèi): vị trí công việc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh ứng tuyển vị trí gì?",
+   "options": [
+    "Thực tập sinh phiên dịch",
+    "Hướng dẫn viên du lịch",
+    "Giáo viên tiếng Trung"
+   ],
+   "answer": 0,
+   "explain": "翻译实习生."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh từng làm thêm công việc gì?",
+   "options": [
+    "Hướng dẫn viên",
+    "Phiên dịch",
+    "Bán hàng"
+   ],
+   "answer": 0,
+   "explain": "兼职导游."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "积累",
+     "tích lũy"
+    ],
+    [
+     "职位",
+     "vị trí công việc"
+    ],
+    [
+     "从事",
+     "làm"
+    ],
+    [
+     "实习生",
+     "thực tập sinh"
+    ]
+   ],
+   "explain": "积累 tích lũy · 职位 vị trí công việc · 从事 làm · 实习生 thực tập sinh."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "她毕业以后",
+   "after": "教育工作。",
+   "options": [
+    "从事",
+    "积累",
+    "期待"
+   ],
+   "answer": 0,
+   "vi": "Sau khi tốt nghiệp cô ấy làm công việc giáo dục.",
+   "explain": "从事 + 工作."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "对中国历史",
+    "很",
+    "感兴趣"
+   ],
+   "vi": "Tôi rất hứng thú với lịch sử Trung Quốc.",
+   "explain": "对……感兴趣."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "尊敬",
+   "answer": "zūnjìng",
+   "vi": "kính trọng",
+   "explain": "尊敬 đọc là zūnjìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我叫阮美玲，是河内大学中文专业四年级的学生。我在贵公司网站上看到了翻译实习生的招聘信息。",
+   "pinyin": "Wǒ jiào Ruǎn Měilíng, shì Hénèi Dàxué Zhōngwén zhuānyè sì niánjí de xuésheng. Wǒ zài guì gōngsī wǎngzhàn shang kàndào le fānyì shíxíshēng de zhāopìn xìnxī.",
+   "vi": "Tôi là Nguyễn Mỹ Linh, sinh viên năm tư ngành tiếng Trung Đại học Hà Nội. Tôi thấy thông tin tuyển thực tập sinh phiên dịch trên website quý công ty."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-11",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 11,
+ "title": "Trật tự câu cơ bản",
+ "desc": "Viết câu đúng trật tự: chủ ngữ + trạng ngữ + động từ + bổ ngữ + tân ngữ; định ngữ đứng trước danh từ.",
+ "grammar": "语序",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "写作第一部分要把词语排成句子，最重要的是记住汉语的基本语序。",
+   "pinyin": "Xiězuò dì yī bùfen yào bǎ cíyǔ pái chéng jùzi, zuì zhòngyào de shì jì zhù Hànyǔ de jīběn yǔxù.",
+   "vi": "Phần viết thứ nhất phải xếp từ thành câu, quan trọng nhất là nhớ trật tự cơ bản của tiếng Trung."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "主语、谓语、宾语，对吧？比如\"我喝咖啡\"。",
+   "pinyin": "Zhǔyǔ, wèiyǔ, bīnyǔ, duì ba? Bǐrú \"wǒ hē kāfēi\".",
+   "vi": "Chủ ngữ, vị ngữ, tân ngữ đúng không ạ? Ví dụ \"我喝咖啡\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。但是还有定语和状语。定语在名词前面，状语在动词前面。",
+   "pinyin": "Duì. Dànshì hái yǒu dìngyǔ hé zhuàngyǔ. Dìngyǔ zài míngcí qiánmiàn, zhuàngyǔ zài dòngcí qiánmiàn.",
+   "vi": "Đúng. Nhưng còn định ngữ và trạng ngữ. Định ngữ đứng trước danh từ, trạng ngữ đứng trước động từ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"我每天早上在家喝一杯热咖啡\"：每天早上、在家是状语，一杯热是定语。",
+   "pinyin": "Nà \"wǒ měi tiān zǎoshang zài jiā hē yì bēi rè kāfēi\": měi tiān zǎoshang, zài jiā shì zhuàngyǔ, yì bēi rè shì dìngyǔ.",
+   "vi": "Vậy \"我每天早上在家喝一杯热咖啡\": 每天早上, 在家 là trạng ngữ; 一杯热 là định ngữ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确。越南语里定语常在名词后面，中文刚好相反，这是越南学生最容易错的地方。",
+   "pinyin": "Wánquán zhèngquè. Yuènányǔ li dìngyǔ cháng zài míngcí hòumiàn, Zhōngwén gānghǎo xiāngfǎn, zhè shì Yuènán xuésheng zuì róngyì cuò de dìfang.",
+   "vi": "Hoàn toàn đúng. Trong tiếng Việt định ngữ thường đứng sau danh từ, tiếng Trung thì ngược lại, đây là chỗ học sinh Việt Nam dễ sai nhất."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对，越南语说\"cà phê nóng\"，中文要说\"热咖啡\"。我会注意的。",
+   "pinyin": "Duì, Yuènányǔ shuō \"cà phê nóng\", Zhōngwén yào shuō \"rè kāfēi\". Wǒ huì zhùyì de.",
+   "vi": "Đúng ạ, tiếng Việt nói \"cà phê nóng\", tiếng Trung phải nói \"热咖啡\". Em sẽ chú ý."
+  }
+ ],
+ "lecture": [
+  "Khung câu: (定语) 主语 + 状语 + 谓语 + 补语 + (定语) 宾语.",
+  "Định ngữ đứng TRƯỚC danh từ (khác tiếng Việt): 热咖啡, 我的书.",
+  "Trạng ngữ (thời gian, nơi chốn, cách thức) đứng TRƯỚC động từ.",
+  "Mẹo xếp câu: tìm động từ chính trước, rồi đặt chủ ngữ và tân ngữ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu đầy đủ",
+   "formula": "S + thời gian + 在 + nơi + V + số lượng + 定语 + O",
+   "examples": [
+    {
+     "hanzi": "我每天早上在家喝一杯热咖啡。",
+     "pinyin": "Wǒ měi tiān zǎoshang zài jiā hē yì bēi rè kāfēi.",
+     "vi": "Sáng nào tôi cũng uống một cốc cà phê nóng ở nhà."
+    }
+   ]
+  },
+  {
+   "title": "Định ngữ trước danh từ",
+   "formula": "定语 + (的) + N",
+   "examples": [
+    {
+     "hanzi": "她买了一件很漂亮的红裙子。",
+     "pinyin": "Tā mǎi le yí jiàn hěn piàoliang de hóng qúnzi.",
+     "vi": "Cô ấy mua một chiếc váy đỏ rất đẹp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi xếp từ, động từ chính là \"xương sống\": tìm nó trước tiên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "语序",
+   "pinyin": "yǔxù",
+   "hanViet": "ngữ tự",
+   "pos": "Danh từ",
+   "vi": "trật tự từ",
+   "example": {
+    "hanzi": "汉语语序",
+    "pinyin": "Hànyǔ yǔxù",
+    "vi": "trật tự từ tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "主语",
+   "pinyin": "zhǔyǔ",
+   "hanViet": "chủ ngữ",
+   "pos": "Danh từ",
+   "vi": "chủ ngữ",
+   "example": {
+    "hanzi": "找主语",
+    "pinyin": "zhǎo zhǔyǔ",
+    "vi": "tìm chủ ngữ"
+   }
+  },
+  {
+   "hanzi": "谓语",
+   "pinyin": "wèiyǔ",
+   "hanViet": "vị ngữ",
+   "pos": "Danh từ",
+   "vi": "vị ngữ",
+   "example": {
+    "hanzi": "谓语动词",
+    "pinyin": "wèiyǔ dòngcí",
+    "vi": "động từ vị ngữ"
+   }
+  },
+  {
+   "hanzi": "宾语",
+   "pinyin": "bīnyǔ",
+   "hanViet": "tân ngữ",
+   "pos": "Danh từ",
+   "vi": "tân ngữ",
+   "example": {
+    "hanzi": "动词和宾语",
+    "pinyin": "dòngcí hé bīnyǔ",
+    "vi": "động từ và tân ngữ"
+   }
+  },
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "定语在前",
+    "pinyin": "dìngyǔ zài qián",
+    "vi": "định ngữ đứng trước"
+   }
+  },
+  {
+   "hanzi": "状语",
+   "pinyin": "zhuàngyǔ",
+   "hanViet": "trạng ngữ",
+   "pos": "Danh từ",
+   "vi": "trạng ngữ",
+   "example": {
+    "hanzi": "时间状语",
+    "pinyin": "shíjiān zhuàngyǔ",
+    "vi": "trạng ngữ thời gian"
+   }
+  },
+  {
+   "hanzi": "相反",
+   "pinyin": "xiāngfǎn",
+   "hanViet": "tương phản",
+   "pos": "Tính từ",
+   "vi": "ngược lại",
+   "example": {
+    "hanzi": "刚好相反",
+    "pinyin": "gānghǎo xiāngfǎn",
+    "vi": "vừa hay ngược lại"
+   }
+  },
+  {
+   "hanzi": "基本",
+   "pinyin": "jīběn",
+   "hanViet": "cơ bản",
+   "pos": "Tính từ",
+   "vi": "cơ bản",
+   "example": {
+    "hanzi": "基本语序",
+    "pinyin": "jīběn yǔxù",
+    "vi": "trật tự cơ bản"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "相反 nghĩa là gì?",
+   "options": [
+    "trật tự từ",
+    "chủ ngữ",
+    "ngược lại",
+    "tân ngữ"
+   ],
+   "answer": 2,
+   "explain": "相反 (xiāngfǎn): ngược lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng trật tự?",
+   "options": [
+    "我在家喝咖啡。",
+    "我喝咖啡在家。",
+    "在家我咖啡喝。"
+   ],
+   "answer": 0,
+   "explain": "Trạng ngữ nơi chốn trước động từ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cà phê nóng\" tiếng Trung là gì?",
+   "options": [
+    "热咖啡",
+    "咖啡热",
+    "咖啡的热"
+   ],
+   "answer": 0,
+   "explain": "Định ngữ trước danh từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "基本",
+     "cơ bản"
+    ],
+    [
+     "定语",
+     "định ngữ"
+    ],
+    [
+     "主语",
+     "chủ ngữ"
+    ],
+    [
+     "宾语",
+     "tân ngữ"
+    ]
+   ],
+   "explain": "基本 cơ bản · 定语 định ngữ · 主语 chủ ngữ · 宾语 tân ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi xếp từ thành câu, nên tìm gì trước?",
+   "options": [
+    "Động từ chính",
+    "Dấu câu",
+    "Từ dài nhất"
+   ],
+   "answer": 0,
+   "explain": "Động từ là xương sống câu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "她买了一件很漂亮",
+   "after": "红裙子。",
+   "options": [
+    "的",
+    "得",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Cô ấy mua một chiếc váy đỏ rất đẹp.",
+   "explain": "定语 + 的 + N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "每天早上",
+    "在家",
+    "喝一杯热咖啡"
+   ],
+   "vi": "Sáng nào tôi cũng uống một cốc cà phê nóng ở nhà.",
+   "explain": "S + 状语 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "宾语",
+   "answer": "bīnyǔ",
+   "vi": "tân ngữ",
+   "explain": "宾语 đọc là bīnyǔ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "语序",
+   "answer": "yǔxù",
+   "vi": "trật tự từ",
+   "explain": "语序 đọc là yǔxù."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-21",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 21,
+ "title": "Bộ Y 衤",
+ "desc": "Viết các chữ có bộ 衤 về quần áo và phân biệt với 礻.",
+ "grammar": "衤",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“衣”是衣服。在左边时写成“衤”，比“礻”多一个点。",
+   "pinyin": "“Yī” shì yīfu. Zài zuǒbian shí xiě chéng “衤”, bǐ “礻” duō yí ge diǎn.",
+   "vi": "\"Y\" là quần áo. Khi ở bên trái viết thành 衤, nhiều hơn 礻 một chấm."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“裤子”、“裙子”、“衬衫”都有“衤”。",
+   "pinyin": "“Kùzi”, “qúnzi”, “chènshān” dōu yǒu “衤”.",
+   "vi": "\"Quần\", \"váy\", \"áo sơ mi\" đều có 衤."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，都是穿的东西。“袜子”呢？",
+   "pinyin": "Duì, dōu shì chuān de dōngxi. “Wàzi” ne?",
+   "vi": "Đúng, đều là đồ để mặc. Còn \"tất\" thì sao?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "也有“衤”。我今天穿了新裙子。",
+   "pinyin": "Yě yǒu “衤”. Wǒ jīntiān chuān le xīn qúnzi.",
+   "vi": "Cũng có 衤. Hôm nay em mặc váy mới."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很漂亮！你在哪儿买的？",
+   "pinyin": "Hěn piàoliang! Nǐ zài nǎr mǎi de?",
+   "vi": "Rất đẹp! Em mua ở đâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "在商店买的，两百块。",
+   "pinyin": "Zài shāngdiàn mǎi de, liǎng bǎi kuài.",
+   "vi": "Mua ở cửa hàng ạ, hai trăm tệ."
+  }
+ ],
+ "lecture": [
+  "Bộ 衣 (y) = áo, viết 6 nét. Khi đứng bên trái biến thành 衤 (5 nét).",
+  "衤 viết: chấm, ngang phẩy, sổ, phẩy, chấm. Hai chấm cuối là điểm khác với 礻.",
+  "礻 (4 nét, bộ Thị) liên quan đến thần linh, lễ nghi: 礼物 quà, 视 xem.",
+  "初 = 衤 + 刀: cắt vải là bước đầu tiên khi may áo → ban đầu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Áo bên trái",
+   "formula": "衤 + phần phải",
+   "examples": [
+    {
+     "hanzi": "裤子",
+     "pinyin": "kùzi",
+     "vi": "quần"
+    },
+    {
+     "hanzi": "衬衫",
+     "pinyin": "chènshān",
+     "vi": "áo sơ mi"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi nơi mua",
+   "formula": "在哪儿买的？",
+   "examples": [
+    {
+     "hanzi": "在商店买的",
+     "pinyin": "zài shāngdiàn mǎi de",
+     "vi": "mua ở cửa hàng"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo nhớ: 衤 có thêm một chấm như cái cúc áo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "hanViet": "y phục",
+   "pos": "Danh từ",
+   "vi": "quần áo",
+   "example": {
+    "hanzi": "新衣服",
+    "pinyin": "xīn yīfu",
+    "vi": "quần áo mới"
+   }
+  },
+  {
+   "hanzi": "裤子",
+   "pinyin": "kùzi",
+   "hanViet": "khố tử",
+   "pos": "Danh từ",
+   "vi": "quần",
+   "example": {
+    "hanzi": "一条裤子",
+    "pinyin": "yì tiáo kùzi",
+    "vi": "một chiếc quần"
+   }
+  },
+  {
+   "hanzi": "衬衫",
+   "pinyin": "chènshān",
+   "hanViet": "sấn sam",
+   "pos": "Danh từ",
+   "vi": "áo sơ mi",
+   "example": {
+    "hanzi": "白衬衫",
+    "pinyin": "bái chènshān",
+    "vi": "áo sơ mi trắng"
+   }
+  },
+  {
+   "hanzi": "裙子",
+   "pinyin": "qúnzi",
+   "hanViet": "quần tử",
+   "pos": "Danh từ",
+   "vi": "váy",
+   "example": {
+    "hanzi": "新裙子",
+    "pinyin": "xīn qúnzi",
+    "vi": "váy mới"
+   }
+  },
+  {
+   "hanzi": "袜子",
+   "pinyin": "wàzi",
+   "hanViet": "miệt tử",
+   "pos": "Danh từ",
+   "vi": "tất",
+   "example": {
+    "hanzi": "一双袜子",
+    "pinyin": "yì shuāng wàzi",
+    "vi": "một đôi tất"
+   }
+  },
+  {
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "hanViet": "xuyên",
+   "pos": "Động từ",
+   "vi": "mặc, đi (giày)",
+   "example": {
+    "hanzi": "穿衣服",
+    "pinyin": "chuān yīfu",
+    "vi": "mặc quần áo"
+   }
+  },
+  {
+   "hanzi": "初",
+   "pinyin": "chū",
+   "hanViet": "sơ",
+   "pos": "Danh từ",
+   "vi": "đầu, ban đầu",
+   "example": {
+    "hanzi": "月初",
+    "pinyin": "yuèchū",
+    "vi": "đầu tháng"
+   }
+  },
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "hanViet": "phiêu lượng",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "很漂亮",
+    "pinyin": "hěn piàoliang",
+    "vi": "rất đẹp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "漂亮 nghĩa là gì?",
+   "options": [
+    "đẹp",
+    "quần áo",
+    "tất",
+    "váy"
+   ],
+   "answer": 0,
+   "explain": "漂亮 (piàoliang): đẹp."
+  },
+  {
+   "type": "choice",
+   "prompt": "衤 khác 礻 thế nào?",
+   "options": [
+    "衤 nhiều hơn một chấm",
+    "衤 ít hơn một chấm",
+    "Giống nhau"
+   ],
+   "answer": 0,
+   "explain": "衤 có 5 nét, 礻 có 4 nét."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 衤?",
+   "options": [
+    "裤",
+    "礼",
+    "视"
+   ],
+   "answer": 0,
+   "explain": "裤 có 衤; 礼 và 视 có 礻."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "衬衫",
+     "áo sơ mi"
+    ],
+    [
+     "袜子",
+     "tất"
+    ],
+    [
+     "漂亮",
+     "đẹp"
+    ],
+    [
+     "裤子",
+     "quần"
+    ]
+   ],
+   "explain": "衬衫 áo sơ mi · 袜子 tất · 漂亮 đẹp · 裤子 quần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 衤 thường liên quan đến gì?",
+   "options": [
+    "Quần áo",
+    "Thần linh",
+    "Kim loại"
+   ],
+   "answer": 0,
+   "explain": "衤 = 衣 (áo)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "你的衬",
+   "after": "很漂亮。",
+   "options": [
+    "衫",
+    "杉",
+    "三"
+   ],
+   "answer": 0,
+   "vi": "Áo sơ mi của bạn rất đẹp.",
+   "explain": "衬衫 = áo sơ mi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "穿了",
+    "新",
+    "裙子"
+   ],
+   "vi": "Tôi đã mặc váy mới.",
+   "explain": "S + 穿了 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "衬衫",
+   "answer": "chènshān",
+   "vi": "áo sơ mi",
+   "explain": "衬衫 đọc là chènshān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "漂亮",
+   "answer": "piàoliang",
+   "vi": "đẹp",
+   "explain": "漂亮 đọc là piàoliang."
+  }
+ ]
+}

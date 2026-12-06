@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-01",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 1,
+ "title": "Ôn tập: giao tiếp HSK 3",
+ "desc": "Ôn lại các mẫu giao tiếp HSK 3: hỏi thăm, mời, nhờ, khuyên, đồng ý và từ chối, chuẩn bị cho nói HSK 4.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "美玲，好久不见！最近怎么样？",
+   "pinyin": "Měilíng, hǎo jiǔ bú jiàn! Zuìjìn zěnmeyàng?",
+   "vi": "Mỹ Linh, lâu quá không gặp! Dạo này thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "挺好的，就是工作有点儿忙。你呢？",
+   "pinyin": "Tǐng hǎo de, jiùshì gōngzuò yǒudiǎnr máng. Nǐ ne?",
+   "vi": "Khá tốt, chỉ là công việc hơi bận. Còn cậu?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我也差不多。这个周末有空吗？我想请你吃饭。",
+   "pinyin": "Wǒ yě chàbuduō. Zhège zhōumò yǒu kòng ma? Wǒ xiǎng qǐng nǐ chī fàn.",
+   "vi": "Mình cũng thế. Cuối tuần này rảnh không? Mình muốn mời cậu ăn cơm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "周六恐怕不行，我要加班。周日可以吗？",
+   "pinyin": "Zhōuliù kǒngpà bù xíng, wǒ yào jiābān. Zhōurì kěyǐ ma?",
+   "vi": "Thứ bảy e là không được, mình phải tăng ca. Chủ nhật được không?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "当然可以。对了，你能帮我看看我的简历吗？",
+   "pinyin": "Dāngrán kěyǐ. Duì le, nǐ néng bāng wǒ kànkan wǒ de jiǎnlì ma?",
+   "vi": "Tất nhiên được. À, cậu xem giúp mình sơ yếu lý lịch được không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "没问题。不过你最好先把它翻译成中文。",
+   "pinyin": "Méi wèntí. Búguò nǐ zuìhǎo xiān bǎ tā fānyì chéng Zhōngwén.",
+   "vi": "Không vấn đề. Nhưng tốt nhất cậu dịch nó sang tiếng Trung trước."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "我同意，这样中国公司更容易看懂。",
+   "pinyin": "Wǒ tóngyì, zhèyàng Zhōngguó gōngsī gèng róngyì kàndǒng.",
+   "vi": "Mình đồng ý, như vậy công ty Trung Quốc dễ đọc hiểu hơn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那就周日见，到时候你带过来吧。",
+   "pinyin": "Nà jiù zhōurì jiàn, dào shíhou nǐ dài guòlái ba.",
+   "vi": "Vậy hẹn chủ nhật, đến lúc đó cậu mang qua nhé."
+  }
+ ],
+ "lecture": [
+  "Hỏi thăm: 最近怎么样? 好久不见! → 挺好的, 就是…… (khá tốt, chỉ là …).",
+  "Mời và từ chối khéo: 我想请你…… → 恐怕不行, ……可以吗? (đề xuất thời gian khác).",
+  "Nhờ và khuyên: 你能帮我……吗? → 没问题, 不过你最好…….",
+  "Lên HSK 4, câu trả lời nên có lý do và chi tiết, không chỉ \"好\" hoặc \"不行\"."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trả lời có lý do",
+   "formula": "恐怕不行，因为 / 我要……",
+   "examples": [
+    {
+     "hanzi": "明天恐怕不行，我要去医院看奶奶。",
+     "pinyin": "Míngtiān kǒngpà bù xíng, wǒ yào qù yīyuàn kàn nǎinai.",
+     "vi": "Mai e là không được, tôi phải đi viện thăm bà."
+    },
+    {
+     "hanzi": "下午恐怕来不及，晚上可以吗？",
+     "pinyin": "Xiàwǔ kǒngpà lái bu jí, wǎnshang kěyǐ ma?",
+     "vi": "Chiều e là không kịp, tối được không?"
+    }
+   ]
+  },
+  {
+   "title": "Đồng ý kèm lời khuyên",
+   "formula": "没问题，不过你最好……",
+   "examples": [
+    {
+     "hanzi": "没问题，不过你最好早点儿来。",
+     "pinyin": "Méi wèntí, búguò nǐ zuìhǎo zǎo diǎnr lái.",
+     "vi": "Không vấn đề, nhưng tốt nhất bạn đến sớm chút."
+    },
+    {
+     "hanzi": "可以啊，不过你最好先问问老师。",
+     "pinyin": "Kěyǐ a, búguò nǐ zuìhǎo xiān wènwen lǎoshī.",
+     "vi": "Được chứ, nhưng tốt nhất bạn hỏi thầy trước."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "挺……的 = khá …; 简历 = sơ yếu lý lịch, CV."
+ ],
+ "vocab": [
+  {
+   "hanzi": "挺",
+   "pinyin": "tǐng",
+   "hanViet": "đĩnh",
+   "pos": "Phó từ",
+   "vi": "khá, rất",
+   "example": {
+    "hanzi": "挺好的",
+    "pinyin": "tǐng hǎo de",
+    "vi": "khá tốt"
+   }
+  },
+  {
+   "hanzi": "差不多",
+   "pinyin": "chàbuduō",
+   "hanViet": "sai bất đa",
+   "pos": "Tính từ",
+   "vi": "gần như, tương tự",
+   "example": {
+    "hanzi": "我也差不多",
+    "pinyin": "wǒ yě chàbuduō",
+    "vi": "tôi cũng vậy"
+   }
+  },
+  {
+   "hanzi": "恐怕",
+   "pinyin": "kǒngpà",
+   "hanViet": "khủng phạ",
+   "pos": "Phó từ",
+   "vi": "e rằng",
+   "example": {
+    "hanzi": "恐怕不行",
+    "pinyin": "kǒngpà bù xíng",
+    "vi": "e là không được"
+   }
+  },
+  {
+   "hanzi": "加班",
+   "pinyin": "jiābān",
+   "hanViet": "gia ban",
+   "pos": "Động từ",
+   "vi": "tăng ca",
+   "example": {
+    "hanzi": "周末加班",
+    "pinyin": "zhōumò jiābān",
+    "vi": "tăng ca cuối tuần"
+   }
+  },
+  {
+   "hanzi": "简历",
+   "pinyin": "jiǎnlì",
+   "hanViet": "giản lịch",
+   "pos": "Danh từ",
+   "vi": "sơ yếu lý lịch",
+   "example": {
+    "hanzi": "写简历",
+    "pinyin": "xiě jiǎnlì",
+    "vi": "viết CV"
+   }
+  },
+  {
+   "hanzi": "翻译",
+   "pinyin": "fānyì",
+   "hanViet": "phiên dịch",
+   "pos": "Động từ",
+   "vi": "dịch",
+   "example": {
+    "hanzi": "翻译成中文",
+    "pinyin": "fānyì chéng Zhōngwén",
+    "vi": "dịch sang tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "同意",
+   "pinyin": "tóngyì",
+   "hanViet": "đồng ý",
+   "pos": "Động từ",
+   "vi": "đồng ý",
+   "example": {
+    "hanzi": "我同意",
+    "pinyin": "wǒ tóngyì",
+    "vi": "tôi đồng ý"
+   }
+  },
+  {
+   "hanzi": "容易",
+   "pinyin": "róngyì",
+   "hanViet": "dung dị",
+   "pos": "Tính từ",
+   "vi": "dễ",
+   "example": {
+    "hanzi": "很容易",
+    "pinyin": "hěn róngyì",
+    "vi": "rất dễ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Mỹ Linh không đi được thứ bảy?",
+   "audio": "周六恐怕不行，我要加班。周日可以吗？",
+   "options": [
+    "Phải tăng ca",
+    "Phải về quê",
+    "Bị ốm"
+   ],
+   "answer": 0,
+   "explain": "我要加班."
+  },
+  {
+   "type": "choice",
+   "prompt": "容易 nghĩa là gì?",
+   "options": [
+    "e rằng",
+    "tăng ca",
+    "gần như",
+    "dễ"
+   ],
+   "answer": 3,
+   "explain": "容易 (róngyì): dễ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn bè mời đi ăn nhưng bạn bận, bạn nói gì cho khéo?",
+   "options": [
+    "今天恐怕不行，明天可以吗？",
+    "不去，我很忙。",
+    "你为什么请我？"
+   ],
+   "answer": 0,
+   "explain": "Từ chối + đề xuất thời gian khác."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh khuyên Trương Vĩ làm gì với CV?",
+   "options": [
+    "Dịch sang tiếng Trung",
+    "Viết ngắn hơn",
+    "Gửi qua email"
+   ],
+   "answer": 0,
+   "explain": "最好先把它翻译成中文."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "翻译",
+     "dịch"
+    ],
+    [
+     "加班",
+     "tăng ca"
+    ],
+    [
+     "容易",
+     "dễ"
+    ],
+    [
+     "简历",
+     "sơ yếu lý lịch"
+    ]
+   ],
+   "explain": "翻译 dịch · 加班 tăng ca · 容易 dễ · 简历 sơ yếu lý lịch."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "没问题",
+    "不过",
+    "你最好",
+    "早点儿来"
+   ],
+   "vi": "Không vấn đề, nhưng tốt nhất bạn đến sớm chút.",
+   "explain": "没问题，不过你最好……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "容易",
+   "answer": "róngyì",
+   "vi": "dễ",
+   "explain": "容易 đọc là róngyì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我也差不多。这个周末有空吗？我想请你吃饭。",
+   "pinyin": "Wǒ yě chàbuduō. Zhège zhōumò yǒu kòng ma? Wǒ xiǎng qǐng nǐ chī fàn.",
+   "vi": "Mình cũng thế. Cuối tuần này rảnh không? Mình muốn mời cậu ăn cơm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "周六恐怕不行，我要加班。周日可以吗？",
+   "pinyin": "Zhōuliù kǒngpà bù xíng, wǒ yào jiābān. Zhōurì kěyǐ ma?",
+   "vi": "Thứ bảy e là không được, mình phải tăng ca. Chủ nhật được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "当然可以。对了，你能帮我看看我的简历吗？",
+   "pinyin": "Dāngrán kěyǐ. Duì le, nǐ néng bāng wǒ kànkan wǒ de jiǎnlì ma?",
+   "vi": "Tất nhiên được. À, cậu xem giúp mình sơ yếu lý lịch được không?"
+  }
+ ]
+}

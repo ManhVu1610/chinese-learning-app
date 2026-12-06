@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-22",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 22,
+ "title": "Viết câu tồn hiện",
+ "desc": "Viết câu tồn hiện mô tả nơi chốn: Nơi + V + 着 + vật; Nơi + 来/走/搬 + 了 + người.",
+ "grammar": "存现句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "看图写句子的时候，常常要说\"哪儿有什么\"。这时候可以用存现句。",
+   "pinyin": "Kàn tú xiě jùzi de shíhou, chángcháng yào shuō \"nǎr yǒu shénme\". Zhè shíhou kěyǐ yòng cúnxiànjù.",
+   "vi": "Khi nhìn tranh viết câu, thường phải nói \"ở đâu có gì\". Lúc này có thể dùng câu tồn hiện."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "就是地方放在最前面，对吗？比如\"桌子上放着一本书\"。",
+   "pinyin": "Jiù shì dìfang fàng zài zuì qiánmiàn, duì ma? Bǐrú \"zhuōzi shang fàng zhe yì běn shū\".",
+   "vi": "Tức là nơi chốn đặt đầu câu, đúng không ạ? Ví dụ \"桌子上放着一本书\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。\"墙上挂着一张地图\"\"门口站着两个人\"，动词后面加\"着\"表示状态。",
+   "pinyin": "Duì. \"Qiáng shang guà zhe yì zhāng dìtú\" \"ménkǒu zhàn zhe liǎng ge rén\", dòngcí hòumiàn jiā \"zhe\" biǎoshì zhuàngtài.",
+   "vi": "Đúng. \"墙上挂着一张地图\", \"门口站着两个人\", sau động từ thêm \"着\" biểu thị trạng thái."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那表示出现或者消失呢？",
+   "pinyin": "Nà biǎoshì chūxiàn huòzhě xiāoshī ne?",
+   "vi": "Thế diễn tả xuất hiện hoặc biến mất thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "用\"了\"：我们班来了一个新同学；楼上搬走了一家人。",
+   "pinyin": "Yòng \"le\": Wǒmen bān lái le yí ge xīn tóngxué; lóu shang bān zǒu le yì jiā rén.",
+   "vi": "Dùng \"了\": Lớp chúng tôi có một bạn mới đến; trên lầu có một gia đình chuyển đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "注意：后面的人或东西一般是不确定的，所以常用\"一个、一张、两个\"。",
+   "pinyin": "Zhùyì: hòumiàn de rén huò dōngxi yìbān shì bú quèdìng de, suǒyǐ cháng yòng \"yí ge, yì zhāng, liǎng ge\".",
+   "vi": "Lưu ý: người hoặc vật phía sau thường không xác định, nên hay dùng \"一个, 一张, 两个\"."
+  }
+ ],
+ "lecture": [
+  "Tồn tại: Nơi + V + 着 + số lượng + N: 墙上挂着一张地图.",
+  "Xuất hiện/biến mất: Nơi + V + 了 + số lượng + N: 来了一个新同学.",
+  "Nơi chốn ở đầu câu, không cần 在.",
+  "Danh từ phía sau thường không xác định (一个, 一张)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tồn tại",
+   "formula": "Nơi + V + 着 + 一 + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "墙上挂着一张中国地图。",
+     "pinyin": "Qiáng shang guà zhe yì zhāng Zhōngguó dìtú.",
+     "vi": "Trên tường treo một tấm bản đồ Trung Quốc."
+    }
+   ]
+  },
+  {
+   "title": "Xuất hiện",
+   "formula": "Nơi + 来 / 出现 + 了 + số lượng + N",
+   "examples": [
+    {
+     "hanzi": "我们班来了一个新同学。",
+     "pinyin": "Wǒmen bān lái le yí ge xīn tóngxué.",
+     "vi": "Lớp chúng tôi có một bạn mới đến."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: \"在桌子上放着一本书\" — trong câu tồn hiện bỏ 在 ở đầu thì tự nhiên hơn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "存现句",
+   "pinyin": "cúnxiànjù",
+   "hanViet": "tồn hiện cú",
+   "pos": "Danh từ",
+   "vi": "câu tồn hiện",
+   "example": {
+    "hanzi": "写存现句",
+    "pinyin": "xiě cúnxiànjù",
+    "vi": "viết câu tồn hiện"
+   }
+  },
+  {
+   "hanzi": "挂",
+   "pinyin": "guà",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "treo",
+   "example": {
+    "hanzi": "挂着地图",
+    "pinyin": "guà zhe dìtú",
+    "vi": "treo bản đồ"
+   }
+  },
+  {
+   "hanzi": "墙",
+   "pinyin": "qiáng",
+   "hanViet": "tường",
+   "pos": "Danh từ",
+   "vi": "tường",
+   "example": {
+    "hanzi": "墙上",
+    "pinyin": "qiáng shang",
+    "vi": "trên tường"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cửa ra vào",
+   "example": {
+    "hanzi": "门口站着",
+    "pinyin": "ménkǒu zhàn zhe",
+    "vi": "ở cửa đứng"
+   }
+  },
+  {
+   "hanzi": "状态",
+   "pinyin": "zhuàngtài",
+   "hanViet": "trạng thái",
+   "pos": "Danh từ",
+   "vi": "trạng thái",
+   "example": {
+    "hanzi": "表示状态",
+    "pinyin": "biǎoshì zhuàngtài",
+    "vi": "biểu thị trạng thái"
+   }
+  },
+  {
+   "hanzi": "出现",
+   "pinyin": "chūxiàn",
+   "hanViet": "xuất hiện",
+   "pos": "Động từ",
+   "vi": "xuất hiện",
+   "example": {
+    "hanzi": "出现问题",
+    "pinyin": "chūxiàn wèntí",
+    "vi": "xuất hiện vấn đề"
+   }
+  },
+  {
+   "hanzi": "消失",
+   "pinyin": "xiāoshī",
+   "hanViet": "tiêu thất",
+   "pos": "Động từ",
+   "vi": "biến mất",
+   "example": {
+    "hanzi": "突然消失",
+    "pinyin": "tūrán xiāoshī",
+    "vi": "đột nhiên biến mất"
+   }
+  },
+  {
+   "hanzi": "搬走",
+   "pinyin": "bān zǒu",
+   "hanViet": "ban tẩu",
+   "pos": "Động từ",
+   "vi": "chuyển đi",
+   "example": {
+    "hanzi": "搬走了",
+    "pinyin": "bān zǒu le",
+    "vi": "chuyển đi rồi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "挂 nghĩa là gì?",
+   "options": [
+    "treo",
+    "cửa ra vào",
+    "câu tồn hiện",
+    "chuyển đi"
+   ],
+   "answer": 0,
+   "explain": "挂 (guà): treo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "墙上挂着一张地图。",
+    "一张地图挂着墙上。",
+    "墙上一张地图挂着。"
+   ],
+   "answer": 0,
+   "explain": "Nơi + V + 着 + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我们班来了一个新同学。",
+    "一个新同学来了我们班。",
+    "我们班一个新同学来。"
+   ],
+   "answer": 0,
+   "explain": "Nơi + V + 了 + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "出现",
+     "xuất hiện"
+    ],
+    [
+     "门口",
+     "cửa ra vào"
+    ],
+    [
+     "存现句",
+     "câu tồn hiện"
+    ],
+    [
+     "挂",
+     "treo"
+    ]
+   ],
+   "explain": "出现 xuất hiện · 门口 cửa ra vào · 存现句 câu tồn hiện · 挂 treo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu tồn hiện dùng để làm gì?",
+   "options": [
+    "Mô tả ở đâu có gì",
+    "Nói về quá khứ",
+    "Hỏi lý do"
+   ],
+   "answer": 0,
+   "explain": "\"哪儿有什么\"."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "桌子上放",
+   "after": "一本词典。",
+   "options": [
+    "着",
+    "了",
+    "过"
+   ],
+   "answer": 0,
+   "vi": "Trên bàn có đặt một cuốn từ điển.",
+   "explain": "V + 着 (trạng thái)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "门口",
+    "站着",
+    "两个",
+    "人"
+   ],
+   "vi": "Ở cửa có hai người đứng.",
+   "explain": "Nơi + V + 着 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "状态",
+   "answer": "zhuàngtài",
+   "vi": "trạng thái",
+   "explain": "状态 đọc là zhuàngtài."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "消失",
+   "answer": "xiāoshī",
+   "vi": "biến mất",
+   "explain": "消失 đọc là xiāoshī."
+  }
+ ]
+}

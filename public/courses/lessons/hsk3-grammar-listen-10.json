@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-10",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 10,
+ "title": "Câu bị động 被",
+ "desc": "Câu bị động 被: chủ ngữ chịu tác động, thường mang sắc thái không như ý.",
+ "grammar": "被 + người + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，你怎么了？看起来不太高兴。",
+   "pinyin": "Dàwèi, nǐ zěnme le? Kàn qǐlai bú tài gāoxìng.",
+   "vi": "David, cậu sao vậy? Trông không vui lắm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我的自行车被偷了。",
+   "pinyin": "Wǒ de zìxíngchē bèi tōu le.",
+   "vi": "Xe đạp của mình bị trộm rồi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "真的吗？在哪儿被偷的？",
+   "pinyin": "Zhēn de ma? Zài nǎr bèi tōu de?",
+   "vi": "Thật à? Bị trộm ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "在超市门口。而且我的蛋糕也被雨淋湿了。",
+   "pinyin": "Zài chāoshì ménkǒu. Érqiě wǒ de dàngāo yě bèi yǔ lín shī le.",
+   "vi": "Ở cửa siêu thị. Hơn nữa bánh của mình cũng bị mưa làm ướt."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "今天运气真不好。你告诉警察了吗？",
+   "pinyin": "Jīntiān yùnqi zhēn bù hǎo. Nǐ gàosu jǐngchá le ma?",
+   "vi": "Hôm nay xui thật. Cậu báo cảnh sát chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "告诉了。我的事也被老师知道了，他让我先回家休息。",
+   "pinyin": "Gàosu le. Wǒ de shì yě bèi lǎoshī zhīdao le, tā ràng wǒ xiān huí jiā xiūxi.",
+   "vi": "Báo rồi. Chuyện của mình thầy cũng biết rồi, thầy bảo mình về nhà nghỉ trước."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "别难过，我的自行车可以借给你。",
+   "pinyin": "Bié nánguò, wǒ de zìxíngchē kěyǐ jiè gěi nǐ.",
+   "vi": "Đừng buồn, xe đạp của mình có thể cho cậu mượn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢你，你真好！",
+   "pinyin": "Xièxie nǐ, nǐ zhēn hǎo!",
+   "vi": "Cảm ơn cậu, cậu tốt thật!"
+  }
+ ],
+ "lecture": [
+  "Câu 被: S (người/vật chịu tác động) + 被 + (người làm) + V + thành phần khác.",
+  "Người làm có thể lược bỏ: 自行车被偷了.",
+  "Thường dùng cho việc không như ý (被偷, 被打, 被雨淋湿).",
+  "Phủ định: 没(有) + 被……; động từ phải có 了, bổ ngữ…."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bị động",
+   "formula": "S + 被 + (người) + V + 了",
+   "examples": [
+    {
+     "hanzi": "我的钱包被偷了。",
+     "pinyin": "Wǒ de qiánbāo bèi tōu le.",
+     "vi": "Ví của tôi bị trộm rồi."
+    },
+    {
+     "hanzi": "衣服被雨淋湿了。",
+     "pinyin": "Yīfu bèi yǔ lín shī le.",
+     "vi": "Quần áo bị mưa làm ướt."
+    }
+   ]
+  },
+  {
+   "title": "So sánh 把 và 被",
+   "formula": "A 把 B + V ↔ B 被 A + V",
+   "examples": [
+    {
+     "hanzi": "弟弟把杯子打破了。",
+     "pinyin": "Dìdi bǎ bēizi dǎ pò le.",
+     "vi": "Em trai làm vỡ cốc."
+    },
+    {
+     "hanzi": "杯子被弟弟打破了。",
+     "pinyin": "Bēizi bèi dìdi dǎ pò le.",
+     "vi": "Cốc bị em trai làm vỡ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khẩu ngữ còn dùng 叫, 让 thay 被, nhưng khi đó phải có người làm: 杯子叫弟弟打破了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "被",
+   "pinyin": "bèi",
+   "hanViet": "bị",
+   "pos": "Giới từ",
+   "vi": "bị",
+   "example": {
+    "hanzi": "被偷了",
+    "pinyin": "bèi tōu le",
+    "vi": "bị trộm"
+   }
+  },
+  {
+   "hanzi": "偷",
+   "pinyin": "tōu",
+   "hanViet": "thâu",
+   "pos": "Động từ",
+   "vi": "ăn trộm",
+   "example": {
+    "hanzi": "小偷",
+    "pinyin": "xiǎotōu",
+    "vi": "kẻ trộm"
+   }
+  },
+  {
+   "hanzi": "而且",
+   "pinyin": "érqiě",
+   "hanViet": "nhi thả",
+   "pos": "Liên từ",
+   "vi": "hơn nữa",
+   "example": {
+    "hanzi": "而且很便宜",
+    "pinyin": "érqiě hěn piányi",
+    "vi": "hơn nữa rất rẻ"
+   }
+  },
+  {
+   "hanzi": "蛋糕",
+   "pinyin": "dàngāo",
+   "hanViet": "đản cao",
+   "pos": "Danh từ",
+   "vi": "bánh ngọt",
+   "example": {
+    "hanzi": "生日蛋糕",
+    "pinyin": "shēngrì dàngāo",
+    "vi": "bánh sinh nhật"
+   }
+  },
+  {
+   "hanzi": "湿",
+   "pinyin": "shī",
+   "hanViet": "thấp",
+   "pos": "Tính từ",
+   "vi": "ướt",
+   "example": {
+    "hanzi": "衣服湿了",
+    "pinyin": "yīfu shī le",
+    "vi": "quần áo ướt rồi"
+   }
+  },
+  {
+   "hanzi": "运气",
+   "pinyin": "yùnqi",
+   "hanViet": "vận khí",
+   "pos": "Danh từ",
+   "vi": "vận may",
+   "example": {
+    "hanzi": "运气不好",
+    "pinyin": "yùnqi bù hǎo",
+    "vi": "xui xẻo"
+   }
+  },
+  {
+   "hanzi": "警察",
+   "pinyin": "jǐngchá",
+   "hanViet": "cảnh sát",
+   "pos": "Danh từ",
+   "vi": "cảnh sát",
+   "example": {
+    "hanzi": "告诉警察",
+    "pinyin": "gàosu jǐngchá",
+    "vi": "báo cảnh sát"
+   }
+  },
+  {
+   "hanzi": "难过",
+   "pinyin": "nánguò",
+   "hanViet": "nan quá",
+   "pos": "Tính từ",
+   "vi": "buồn",
+   "example": {
+    "hanzi": "别难过",
+    "pinyin": "bié nánguò",
+    "vi": "đừng buồn"
+   }
+  },
+  {
+   "hanzi": "借",
+   "pinyin": "jiè",
+   "hanViet": "tá",
+   "pos": "Động từ",
+   "vi": "mượn, cho mượn",
+   "example": {
+    "hanzi": "借给你",
+    "pinyin": "jiè gěi nǐ",
+    "vi": "cho bạn mượn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chuyện gì xảy ra với David?",
+   "audio": "我的自行车被偷了。",
+   "options": [
+    "Xe đạp bị trộm",
+    "Điện thoại bị mất",
+    "Bị ốm"
+   ],
+   "answer": 0,
+   "explain": "自行车被偷了."
+  },
+  {
+   "type": "choice",
+   "prompt": "难过 nghĩa là gì?",
+   "options": [
+    "bánh ngọt",
+    "buồn",
+    "ăn trộm",
+    "mượn"
+   ],
+   "answer": 1,
+   "explain": "难过 (nánguò): buồn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我的蛋糕",
+   "after": "雨淋湿了。",
+   "options": [
+    "被",
+    "把",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Bánh của tôi bị mưa làm ướt.",
+   "explain": "S + 被 + tác nhân + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "杯子",
+    "被",
+    "弟弟",
+    "打破",
+    "了"
+   ],
+   "vi": "Cốc bị em trai làm vỡ.",
+   "explain": "B 被 A + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "湿",
+     "ướt"
+    ],
+    [
+     "运气",
+     "vận may"
+    ],
+    [
+     "被",
+     "bị"
+    ],
+    [
+     "蛋糕",
+     "bánh ngọt"
+    ]
+   ],
+   "explain": "湿 ướt · 运气 vận may · 被 bị · 蛋糕 bánh ngọt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu bị động của \"弟弟把杯子打破了\" là gì?",
+   "options": [
+    "杯子被弟弟打破了。",
+    "弟弟被杯子打破了。",
+    "杯子把弟弟打破了。"
+   ],
+   "answer": 0,
+   "explain": "B 被 A + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "而且",
+   "answer": "érqiě",
+   "vi": "hơn nữa",
+   "explain": "而且 đọc là érqiě."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "告诉了。我的事也被老师知道了，他让我先回家休息。",
+   "pinyin": "Gàosu le. Wǒ de shì yě bèi lǎoshī zhīdao le, tā ràng wǒ xiān huí jiā xiūxi.",
+   "vi": "Báo rồi. Chuyện của mình thầy cũng biết rồi, thầy bảo mình về nhà nghỉ trước."
+  }
+ ]
+}

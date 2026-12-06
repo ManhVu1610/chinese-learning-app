@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-20",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 20,
+ "title": "Phàn nàn về món ăn",
+ "desc": "Phàn nàn lịch sự khi món ăn có vấn đề và đề nghị cách giải quyết.",
+ "grammar": "不太满意",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "服务员，我们点的菜怎么还没上？已经等了四十分钟了。",
+   "pinyin": "Fúwùyuán, wǒmen diǎn de cài zěnme hái méi shàng? Yǐjīng děng le sìshí fēnzhōng le.",
+   "vi": "Phục vụ ơi, món chúng tôi gọi sao vẫn chưa lên? Đã đợi bốn mươi phút rồi."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "真对不起，今天客人太多了，我马上去厨房问问。",
+   "pinyin": "Zhēn duìbuqǐ, jīntiān kèrén tài duō le, wǒ mǎshàng qù chúfáng wènwen.",
+   "vi": "Thật xin lỗi, hôm nay đông khách quá, tôi đi hỏi bếp ngay."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "还有，这个汤是凉的，而且太咸了。",
+   "pinyin": "Hái yǒu, zhège tāng shì liáng de, érqiě tài xián le.",
+   "vi": "Còn nữa, bát canh này nguội, mà còn mặn quá."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "不好意思，我给您换一碗热的。",
+   "pinyin": "Bù hǎoyìsi, wǒ gěi nín huàn yì wǎn rè de.",
+   "vi": "Xin lỗi anh, tôi đổi cho anh một bát nóng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，麻烦你快一点儿，我们一会儿还有事。",
+   "pinyin": "Hǎo, máfan nǐ kuài yìdiǎnr, wǒmen yíhuìr hái yǒu shì.",
+   "vi": "Được, phiền nhanh một chút, lát nữa chúng tôi còn có việc."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "菜来了！为了表示歉意，这个汤我们给您免费。",
+   "pinyin": "Cài lái le! Wèile biǎoshì qiànyì, zhège tāng wǒmen gěi nín miǎnfèi.",
+   "vi": "Món đến rồi! Để bày tỏ lời xin lỗi, bát canh này chúng tôi miễn phí cho anh."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "谢谢，你们的服务态度还不错。",
+   "pinyin": "Xièxie, nǐmen de fúwù tàidu hái búcuò.",
+   "vi": "Cảm ơn, thái độ phục vụ của các bạn cũng khá tốt."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "欢迎下次再来！",
+   "pinyin": "Huānyíng xià cì zài lái!",
+   "vi": "Hoan nghênh lần sau lại đến!"
+  }
+ ],
+ "lecture": [
+  "Nêu vấn đề: ……怎么还没……? / ……是凉的 / 太咸/太油了.",
+  "Giọng lịch sự: gọi 服务员, dùng 麻烦你, không quát mắng.",
+  "Đề nghị: 给我换一个 / 快一点儿 / 能不能……?",
+  "Khen khi được giải quyết tốt: 服务态度不错."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phàn nàn",
+   "formula": "……怎么还没 + V？ · 太 + Adj + 了",
+   "examples": [
+    {
+     "hanzi": "我的咖啡怎么还没来？",
+     "pinyin": "Wǒ de kāfēi zěnme hái méi lái?",
+     "vi": "Cà phê của tôi sao còn chưa mang ra?"
+    },
+    {
+     "hanzi": "这个菜太油了。",
+     "pinyin": "Zhège cài tài yóu le.",
+     "vi": "Món này nhiều dầu quá."
+    }
+   ]
+  },
+  {
+   "title": "Đề nghị đổi",
+   "formula": "能不能给我换 + N？",
+   "examples": [
+    {
+     "hanzi": "能不能给我换一双筷子？",
+     "pinyin": "Néng bu néng gěi wǒ huàn yì shuāng kuàizi?",
+     "vi": "Đổi cho tôi đôi đũa khác được không?"
+    },
+    {
+     "hanzi": "麻烦你帮我热一下。",
+     "pinyin": "Máfan nǐ bāng wǒ rè yíxià.",
+     "vi": "Phiền bạn hâm nóng giúp tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "上菜 = mang món lên; 菜还没上 = món chưa lên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Động từ",
+   "vi": "gọi (món)",
+   "example": {
+    "hanzi": "点菜",
+    "pinyin": "diǎn cài",
+    "vi": "gọi món"
+   }
+  },
+  {
+   "hanzi": "厨房",
+   "pinyin": "chúfáng",
+   "hanViet": "trù phòng",
+   "pos": "Danh từ",
+   "vi": "nhà bếp",
+   "example": {
+    "hanzi": "在厨房",
+    "pinyin": "zài chúfáng",
+    "vi": "ở bếp"
+   }
+  },
+  {
+   "hanzi": "汤",
+   "pinyin": "tāng",
+   "hanViet": "thang",
+   "pos": "Danh từ",
+   "vi": "canh, súp",
+   "example": {
+    "hanzi": "喝汤",
+    "pinyin": "hē tāng",
+    "vi": "uống canh"
+   }
+  },
+  {
+   "hanzi": "凉",
+   "pinyin": "liáng",
+   "hanViet": "lương",
+   "pos": "Tính từ",
+   "vi": "nguội, mát",
+   "example": {
+    "hanzi": "汤凉了",
+    "pinyin": "tāng liáng le",
+    "vi": "canh nguội rồi"
+   }
+  },
+  {
+   "hanzi": "咸",
+   "pinyin": "xián",
+   "hanViet": "hàm",
+   "pos": "Tính từ",
+   "vi": "mặn",
+   "example": {
+    "hanzi": "太咸了",
+    "pinyin": "tài xián le",
+    "vi": "mặn quá"
+   }
+  },
+  {
+   "hanzi": "免费",
+   "pinyin": "miǎnfèi",
+   "hanViet": "miễn phí",
+   "pos": "Động từ",
+   "vi": "miễn phí",
+   "example": {
+    "hanzi": "免费送",
+    "pinyin": "miǎnfèi sòng",
+    "vi": "tặng miễn phí"
+   }
+  },
+  {
+   "hanzi": "服务",
+   "pinyin": "fúwù",
+   "hanViet": "phục vụ",
+   "pos": "Danh từ",
+   "vi": "sự phục vụ",
+   "example": {
+    "hanzi": "服务很好",
+    "pinyin": "fúwù hěn hǎo",
+    "vi": "phục vụ tốt"
+   }
+  },
+  {
+   "hanzi": "态度",
+   "pinyin": "tàidu",
+   "hanViet": "thái độ",
+   "pos": "Danh từ",
+   "vi": "thái độ",
+   "example": {
+    "hanzi": "态度很好",
+    "pinyin": "tàidu hěn hǎo",
+    "vi": "thái độ tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh đã đợi bao lâu?",
+   "audio": "服务员，我们点的菜怎么还没上？已经等了四十分钟了。",
+   "options": [
+    "40 phút",
+    "14 phút",
+    "4 phút"
+   ],
+   "answer": 0,
+   "explain": "等了四十分钟."
+  },
+  {
+   "type": "choice",
+   "prompt": "汤 nghĩa là gì?",
+   "options": [
+    "miễn phí",
+    "canh",
+    "mặn",
+    "sự phục vụ"
+   ],
+   "answer": 1,
+   "explain": "汤 (tāng): canh, súp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Món canh bị nguội. Bạn nói gì?",
+   "options": [
+    "服务员，这个汤是凉的，能不能给我换一碗？",
+    "这个汤很好喝。",
+    "我不要汤了，再见！"
+   ],
+   "answer": 0,
+   "explain": "Nêu vấn đề + đề nghị đổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà hàng xin lỗi bằng cách nào?",
+   "options": [
+    "Miễn phí bát canh",
+    "Giảm nửa giá",
+    "Tặng đồ uống"
+   ],
+   "answer": 0,
+   "explain": "这个汤我们给您免费."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "免费",
+     "miễn phí"
+    ],
+    [
+     "凉",
+     "nguội"
+    ],
+    [
+     "态度",
+     "thái độ"
+    ],
+    [
+     "咸",
+     "mặn"
+    ]
+   ],
+   "explain": "免费 miễn phí · 凉 nguội · 态度 thái độ · 咸 mặn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个",
+    "菜",
+    "太",
+    "油",
+    "了"
+   ],
+   "vi": "Món này nhiều dầu quá.",
+   "explain": "太 + Adj + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "服务",
+   "answer": "fúwù",
+   "vi": "sự phục vụ",
+   "explain": "服务 đọc là fúwù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "服务员，我们点的菜怎么还没上？已经等了四十分钟了。",
+   "pinyin": "Fúwùyuán, wǒmen diǎn de cài zěnme hái méi shàng? Yǐjīng děng le sìshí fēnzhōng le.",
+   "vi": "Phục vụ ơi, món chúng tôi gọi sao vẫn chưa lên? Đã đợi bốn mươi phút rồi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "真对不起，今天客人太多了，我马上去厨房问问。",
+   "pinyin": "Zhēn duìbuqǐ, jīntiān kèrén tài duō le, wǒ mǎshàng qù chúfáng wènwen.",
+   "vi": "Thật xin lỗi, hôm nay đông khách quá, tôi đi hỏi bếp ngay."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "菜来了！为了表示歉意，这个汤我们给您免费。",
+   "pinyin": "Cài lái le! Wèile biǎoshì qiànyì, zhège tāng wǒmen gěi nín miǎnfèi.",
+   "vi": "Món đến rồi! Để bày tỏ lời xin lỗi, bát canh này chúng tôi miễn phí cho anh."
+  }
+ ]
+}

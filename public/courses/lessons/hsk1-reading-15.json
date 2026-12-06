@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-15",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 15,
+ "title": "Phòng của tôi",
+ "desc": "Đọc đoạn tả căn phòng và vị trí đồ đạc.",
+ "grammar": "上 · 下 · 里",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "这是我的房间，不大，可是很舒服。",
+   "pinyin": "Zhè shì wǒ de fángjiān, bú dà, kěshì hěn shūfu.",
+   "vi": "Đây là phòng của mình, không rộng nhưng rất dễ chịu."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "房间里有一张床、一张桌子和一个衣柜。",
+   "pinyin": "Fángjiān lǐ yǒu yì zhāng chuáng, yì zhāng zhuōzi hé yí ge yīguì.",
+   "vi": "Trong phòng có một cái giường, một cái bàn và một tủ quần áo."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "桌子上有电脑、书和一杯茶。",
+   "pinyin": "Zhuōzi shang yǒu diànnǎo, shū hé yì bēi chá.",
+   "vi": "Trên bàn có máy tính, sách và một cốc trà."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "床下面有一个大箱子。",
+   "pinyin": "Chuáng xiàmiàn yǒu yí ge dà xiāngzi.",
+   "vi": "Dưới giường có một cái vali lớn."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "衣柜里都是我的衣服。",
+   "pinyin": "Yīguì lǐ dōu shì wǒ de yīfu.",
+   "vi": "Trong tủ toàn là quần áo của mình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "窗户旁边有一些花，很漂亮。",
+   "pinyin": "Chuānghu pángbiān yǒu yìxiē huā, hěn piàoliang.",
+   "vi": "Cạnh cửa sổ có ít hoa, rất đẹp."
+  }
+ ],
+ "lecture": [
+  "Bài khóa dùng nhiều từ chỉ vị trí sau danh từ: 桌子上, 床下面, 衣柜里, 窗户旁边.",
+  "Mẫu chung: Nơi + 上/下面/里/旁边 + 有 + vật.",
+  "都是 = toàn là."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vị trí + có",
+   "formula": "N + 上 / 下面 / 里 / 旁边 + 有 + vật",
+   "examples": [
+    {
+     "hanzi": "桌子下面有一只猫。",
+     "pinyin": "Zhuōzi xiàmiàn yǒu yì zhī māo.",
+     "vi": "Dưới bàn có một con mèo."
+    }
+   ]
+  },
+  {
+   "title": "Toàn là",
+   "formula": "Nơi + 都是 + N",
+   "examples": [
+    {
+     "hanzi": "书包里都是书。",
+     "pinyin": "Shūbāo lǐ dōu shì shū.",
+     "vi": "Trong cặp toàn là sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "张 dùng cho vật phẳng (giường, bàn, giấy); 个 dùng chung."
+ ],
+ "vocab": [
+  {
+   "hanzi": "张",
+   "pinyin": "zhāng",
+   "hanViet": "trương",
+   "pos": "Lượng từ",
+   "vi": "cái (vật phẳng)",
+   "example": {
+    "hanzi": "一张床",
+    "pinyin": "yì zhāng chuáng",
+    "vi": "một cái giường"
+   }
+  },
+  {
+   "hanzi": "床",
+   "pinyin": "chuáng",
+   "hanViet": "sàng",
+   "pos": "Danh từ",
+   "vi": "giường",
+   "example": {
+    "hanzi": "床上",
+    "pinyin": "chuáng shang",
+    "vi": "trên giường"
+   }
+  },
+  {
+   "hanzi": "衣柜",
+   "pinyin": "yīguì",
+   "hanViet": "y quỹ",
+   "pos": "Danh từ",
+   "vi": "tủ quần áo",
+   "example": {
+    "hanzi": "衣柜里",
+    "pinyin": "yīguì lǐ",
+    "vi": "trong tủ"
+   }
+  },
+  {
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "hanViet": "điện não",
+   "pos": "Danh từ",
+   "vi": "máy tính",
+   "example": {
+    "hanzi": "用电脑",
+    "pinyin": "yòng diànnǎo",
+    "vi": "dùng máy tính"
+   }
+  },
+  {
+   "hanzi": "箱子",
+   "pinyin": "xiāngzi",
+   "hanViet": "tương tử",
+   "pos": "Danh từ",
+   "vi": "vali, thùng",
+   "example": {
+    "hanzi": "大箱子",
+    "pinyin": "dà xiāngzi",
+    "vi": "vali lớn"
+   }
+  },
+  {
+   "hanzi": "下面",
+   "pinyin": "xiàmiàn",
+   "hanViet": "hạ diện",
+   "pos": "Danh từ",
+   "vi": "phía dưới",
+   "example": {
+    "hanzi": "床下面",
+    "pinyin": "chuáng xiàmiàn",
+    "vi": "dưới giường"
+   }
+  },
+  {
+   "hanzi": "窗户",
+   "pinyin": "chuānghu",
+   "hanViet": "song hộ",
+   "pos": "Danh từ",
+   "vi": "cửa sổ",
+   "example": {
+    "hanzi": "开窗户",
+    "pinyin": "kāi chuānghu",
+    "vi": "mở cửa sổ"
+   }
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "hanViet": "bàng biên",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "窗户旁边",
+    "pinyin": "chuānghu pángbiān",
+    "vi": "cạnh cửa sổ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: dưới giường có gì?",
+   "audio": "床下面有一个大箱子。",
+   "options": [
+    "Một con mèo",
+    "Một cái vali lớn",
+    "Đôi giày"
+   ],
+   "answer": 1,
+   "explain": "大箱子 = vali lớn."
+  },
+  {
+   "type": "choice",
+   "prompt": "电脑 nghĩa là gì?",
+   "options": [
+    "máy tính",
+    "bên cạnh",
+    "cửa sổ",
+    "cái (vật phẳng)"
+   ],
+   "answer": 0,
+   "explain": "电脑 (diànnǎo): máy tính."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, trên bàn KHÔNG có gì?",
+   "options": [
+    "Máy tính",
+    "Cốc trà",
+    "Điện thoại"
+   ],
+   "answer": 2,
+   "explain": "桌子上有电脑、书和一杯茶 — không có điện thoại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hoa đặt ở đâu?",
+   "options": [
+    "Trên bàn",
+    "Cạnh cửa sổ",
+    "Trong tủ"
+   ],
+   "answer": 1,
+   "explain": "窗户旁边有一些花."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "窗户",
+     "cửa sổ"
+    ],
+    [
+     "衣柜",
+     "tủ quần áo"
+    ],
+    [
+     "下面",
+     "phía dưới"
+    ],
+    [
+     "张",
+     "cái (vật phẳng)"
+    ]
+   ],
+   "explain": "窗户 cửa sổ · 衣柜 tủ quần áo · 下面 phía dưới · 张 cái (vật phẳng)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "桌子",
+    "下面",
+    "有",
+    "一只猫"
+   ],
+   "vi": "Dưới bàn có một con mèo.",
+   "explain": "N + 下面 + 有 + vật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "箱子",
+   "answer": "xiāngzi",
+   "vi": "vali",
+   "explain": "箱子 đọc là xiāngzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "房间里有一张床、一张桌子和一个衣柜。",
+   "pinyin": "Fángjiān lǐ yǒu yì zhāng chuáng, yì zhāng zhuōzi hé yí ge yīguì.",
+   "vi": "Trong phòng có một cái giường, một cái bàn và một tủ quần áo."
+  }
+ ]
+}

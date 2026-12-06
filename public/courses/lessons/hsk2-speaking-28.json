@@ -1,0 +1,325 @@
+{
+ "id": "hsk2-speaking-28",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 28,
+ "title": "Thuê nhà",
+ "desc": "Hỏi thuê nhà: giá, vị trí, tiện nghi, tiền điện nước và hợp đồng.",
+ "grammar": "一个月多少钱",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "fd": {
+   "name": "房东",
+   "hanViet": "Chủ nhà",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "您好，我在网上看到您的房子要出租。",
+   "pinyin": "Nín hǎo, wǒ zài wǎng shang kàndào nín de fángzi yào chūzū.",
+   "vi": "Chào bác, cháu thấy trên mạng nhà bác cho thuê."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "对，两室一厅，离地铁站走路五分钟。",
+   "pinyin": "Duì, liǎng shì yì tīng, lí dìtiězhàn zǒulù wǔ fēnzhōng.",
+   "vi": "Đúng, hai phòng ngủ một phòng khách, cách ga tàu điện năm phút đi bộ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "一个月多少钱？",
+   "pinyin": "Yí ge yuè duōshao qián?",
+   "vi": "Một tháng bao nhiêu tiền ạ?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "三千五，水电费另外付。",
+   "pinyin": "Sānqiān wǔ, shuǐdiàn fèi lìngwài fù.",
+   "vi": "Ba nghìn rưỡi, tiền điện nước trả riêng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "有点儿贵。三千二可以吗？我想租一年。",
+   "pinyin": "Yǒudiǎnr guì. Sānqiān èr kěyǐ ma? Wǒ xiǎng zū yì nián.",
+   "vi": "Hơi đắt ạ. Ba nghìn hai được không? Cháu muốn thuê một năm."
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "租一年的话，三千三吧。家具和洗衣机都有。",
+   "pinyin": "Zū yì nián de huà, sānqiān sān ba. Jiājù hé xǐyījī dōu yǒu.",
+   "vi": "Thuê một năm thì ba nghìn ba nhé. Có đủ đồ nội thất và máy giặt."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "好的。我什么时候可以去看房子？",
+   "pinyin": "Hǎo de. Wǒ shénme shíhou kěyǐ qù kàn fángzi?",
+   "vi": "Vâng. Khi nào cháu có thể đến xem nhà ạ?"
+  },
+  {
+   "speaker": "fd",
+   "hanzi": "明天下午都可以。看好了我们就签合同。",
+   "pinyin": "Míngtiān xiàwǔ dōu kěyǐ. Kàn hǎo le wǒmen jiù qiān hétong.",
+   "vi": "Chiều mai lúc nào cũng được. Xem xong ưng thì chúng ta ký hợp đồng."
+  }
+ ],
+ "lecture": [
+  "Mở lời: 我在网上看到……要出租.",
+  "Hỏi thông tin: 几室几厅？ / 离……远吗？ / 一个月多少钱？ / 有家具吗？",
+  "Phí: 水电费另外付 / 包水电.",
+  "Điều kiện: ……的话，…… (nếu … thì …)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giá thuê",
+   "formula": "(房租) 一个月多少钱？ · 包不包水电？",
+   "examples": [
+    {
+     "hanzi": "房租一个月多少钱？",
+     "pinyin": "Fángzū yí ge yuè duōshao qián?",
+     "vi": "Tiền thuê một tháng bao nhiêu?"
+    },
+    {
+     "hanzi": "包水电吗？",
+     "pinyin": "Bāo shuǐdiàn ma?",
+     "vi": "Có bao điện nước không?"
+    }
+   ]
+  },
+  {
+   "title": "Điều kiện",
+   "formula": "A 的话，B",
+   "examples": [
+    {
+     "hanzi": "你忙的话，我们改天去。",
+     "pinyin": "Nǐ máng de huà, wǒmen gǎitiān qù.",
+     "vi": "Nếu bạn bận thì hôm khác đi."
+    },
+    {
+     "hanzi": "租两年的话，可以便宜一点儿。",
+     "pinyin": "Zū liǎng nián de huà, kěyǐ piányi yìdiǎnr.",
+     "vi": "Nếu thuê hai năm thì có thể rẻ hơn chút."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "两室一厅 = hai phòng ngủ một phòng khách, cách nói thông dụng khi thuê nhà."
+ ],
+ "vocab": [
+  {
+   "hanzi": "出租",
+   "pinyin": "chūzū",
+   "hanViet": "xuất tô",
+   "pos": "Động từ",
+   "vi": "cho thuê",
+   "example": {
+    "hanzi": "房子出租。",
+    "pinyin": "Fángzi chūzū.",
+    "vi": "Nhà cho thuê."
+   }
+  },
+  {
+   "hanzi": "租",
+   "pinyin": "zū",
+   "hanViet": "tô",
+   "pos": "Động từ",
+   "vi": "thuê",
+   "example": {
+    "hanzi": "我想租房子。",
+    "pinyin": "Wǒ xiǎng zū fángzi.",
+    "vi": "Tôi muốn thuê nhà."
+   }
+  },
+  {
+   "hanzi": "房东",
+   "pinyin": "fángdōng",
+   "hanViet": "phòng đông",
+   "pos": "Danh từ",
+   "vi": "chủ nhà",
+   "example": {
+    "hanzi": "房东人很好。",
+    "pinyin": "Fángdōng rén hěn hǎo.",
+    "vi": "Chủ nhà rất tốt."
+   }
+  },
+  {
+   "hanzi": "水电费",
+   "pinyin": "shuǐdiàn fèi",
+   "hanViet": "thủy điện phí",
+   "pos": "Danh từ",
+   "vi": "tiền điện nước",
+   "example": {
+    "hanzi": "水电费多少钱？",
+    "pinyin": "Shuǐdiàn fèi duōshao qián?",
+    "vi": "Tiền điện nước bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "另外",
+   "pinyin": "lìngwài",
+   "hanViet": "lánh ngoại",
+   "pos": "Phó từ",
+   "vi": "riêng, ngoài ra",
+   "example": {
+    "hanzi": "另外付钱。",
+    "pinyin": "Lìngwài fù qián.",
+    "vi": "Trả tiền riêng."
+   }
+  },
+  {
+   "hanzi": "家具",
+   "pinyin": "jiājù",
+   "hanViet": "gia cụ",
+   "pos": "Danh từ",
+   "vi": "đồ nội thất",
+   "example": {
+    "hanzi": "家具都是新的。",
+    "pinyin": "Jiājù dōu shì xīn de.",
+    "vi": "Đồ nội thất đều mới."
+   }
+  },
+  {
+   "hanzi": "洗衣机",
+   "pinyin": "xǐyījī",
+   "hanViet": "tẩy y cơ",
+   "pos": "Danh từ",
+   "vi": "máy giặt",
+   "example": {
+    "hanzi": "洗衣机坏了。",
+    "pinyin": "Xǐyījī huài le.",
+    "vi": "Máy giặt hỏng rồi."
+   }
+  },
+  {
+   "hanzi": "合同",
+   "pinyin": "hétong",
+   "hanViet": "hợp đồng",
+   "pos": "Danh từ",
+   "vi": "hợp đồng",
+   "example": {
+    "hanzi": "我们签合同吧。",
+    "pinyin": "Wǒmen qiān hétong ba.",
+    "vi": "Chúng ta ký hợp đồng nhé."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuối cùng giá thuê một tháng là bao nhiêu?",
+   "audio": "租一年的话，三千三吧。",
+   "options": [
+    "3.300 tệ",
+    "3.500 tệ",
+    "3.200 tệ"
+   ],
+   "answer": 0,
+   "explain": "三千三 = 3.300."
+  },
+  {
+   "type": "choice",
+   "prompt": "租 nghĩa là gì?",
+   "options": [
+    "thuê",
+    "cho thuê",
+    "máy giặt",
+    "chủ nhà"
+   ],
+   "answer": 0,
+   "explain": "租 (zū): thuê."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi tiền thuê có bao điện nước không. Câu nào đúng?",
+   "options": [
+    "包水电吗？",
+    "水电包了没？",
+    "你水电吗？"
+   ],
+   "answer": 0,
+   "explain": "包水电吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Nếu bạn bận thì hôm khác đi.\" Câu nào đúng?",
+   "options": [
+    "你忙的话，我们改天去。",
+    "的话你忙，我们改天去。",
+    "你忙，的话改天去。"
+   ],
+   "answer": 0,
+   "explain": "A 的话，B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "洗衣机",
+     "máy giặt"
+    ],
+    [
+     "房东",
+     "chủ nhà"
+    ],
+    [
+     "家具",
+     "đồ nội thất"
+    ],
+    [
+     "水电费",
+     "tiền điện nước"
+    ]
+   ],
+   "explain": "洗衣机 máy giặt · 房东 chủ nhà · 家具 đồ nội thất · 水电费 tiền điện nước."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "房租",
+    "一个月",
+    "多少钱"
+   ],
+   "vi": "Tiền thuê một tháng bao nhiêu?",
+   "explain": "Hỏi giá thuê."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "家具",
+   "answer": "jiājù",
+   "vi": "đồ nội thất",
+   "explain": "家具 đọc là jiājù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有点儿贵。三千二可以吗？我想租一年。",
+   "pinyin": "Yǒudiǎnr guì. Sānqiān èr kěyǐ ma? Wǒ xiǎng zū yì nián.",
+   "vi": "Hơi đắt ạ. Ba nghìn hai được không? Cháu muốn thuê một năm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "租一年的话，三千三吧。家具和洗衣机都有。",
+   "pinyin": "Zū yì nián de huà, sānqiān sān ba. Jiājù hé xǐyījī dōu yǒu.",
+   "vi": "Thuê một năm thì ba nghìn ba nhé. Có đủ đồ nội thất và máy giặt."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "明天下午都可以。看好了我们就签合同。",
+   "pinyin": "Míngtiān xiàwǔ dōu kěyǐ. Kàn hǎo le wǒmen jiù qiān hétong.",
+   "vi": "Chiều mai lúc nào cũng được. Xem xong ưng thì chúng ta ký hợp đồng."
+  }
+ ]
+}

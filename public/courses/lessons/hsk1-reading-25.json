@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-25",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 25,
+ "title": "Trà và cà phê",
+ "desc": "Đọc đoạn so sánh thói quen uống trà và cà phê.",
+ "grammar": "还是",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "中国人喜欢喝茶还是喝咖啡？",
+   "pinyin": "Zhōngguó rén xǐhuan hē chá háishi hē kāfēi?",
+   "vi": "Người Trung Quốc thích uống trà hay cà phê?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "以前，很多人每天都喝茶。",
+   "pinyin": "Yǐqián, hěn duō rén měi tiān dōu hē chá.",
+   "vi": "Trước đây, nhiều người ngày nào cũng uống trà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "现在，年轻人也很喜欢喝咖啡。",
+   "pinyin": "Xiànzài, niánqīng rén yě hěn xǐhuan hē kāfēi.",
+   "vi": "Bây giờ, người trẻ cũng rất thích uống cà phê."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我爷爷只喝茶，他说茶对身体好。",
+   "pinyin": "Wǒ yéye zhǐ hē chá, tā shuō chá duì shēntǐ hǎo.",
+   "vi": "Ông tôi chỉ uống trà, ông nói trà tốt cho sức khỏe."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我早上喝咖啡，下午喝茶。",
+   "pinyin": "Wǒ zǎoshang hē kāfēi, xiàwǔ hē chá.",
+   "vi": "Tôi sáng uống cà phê, chiều uống trà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你呢？你喜欢喝什么？",
+   "pinyin": "Nǐ ne? Nǐ xǐhuan hē shénme?",
+   "vi": "Còn bạn? Bạn thích uống gì?"
+  }
+ ],
+ "lecture": [
+  "Bài khóa mở đầu bằng câu hỏi lựa chọn A 还是 B？ rồi trả lời theo từng nhóm người.",
+  "以前 = trước đây; 现在 = bây giờ: so sánh quá khứ và hiện tại.",
+  "A 对 B 好 = A tốt cho B: 茶对身体好."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi lựa chọn",
+   "formula": "V + A + 还是 + V + B？",
+   "examples": [
+    {
+     "hanzi": "你坐地铁还是坐出租车？",
+     "pinyin": "Nǐ zuò dìtiě háishi zuò chūzūchē?",
+     "vi": "Bạn đi tàu điện ngầm hay taxi?"
+    }
+   ]
+  },
+  {
+   "title": "Tốt cho",
+   "formula": "A + 对 + B + 好",
+   "examples": [
+    {
+     "hanzi": "运动对身体好。",
+     "pinyin": "Yùndòng duì shēntǐ hǎo.",
+     "vi": "Vận động tốt cho sức khỏe."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "年轻人 = người trẻ, giới trẻ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "hanViet": "hoàn thị",
+   "pos": "Liên từ",
+   "vi": "hay là",
+   "example": {
+    "hanzi": "茶还是咖啡",
+    "pinyin": "chá háishi kāfēi",
+    "vi": "trà hay cà phê"
+   }
+  },
+  {
+   "hanzi": "以前",
+   "pinyin": "yǐqián",
+   "hanViet": "dĩ tiền",
+   "pos": "Danh từ",
+   "vi": "trước đây",
+   "example": {
+    "hanzi": "以前我不喝咖啡。",
+    "pinyin": "Yǐqián wǒ bù hē kāfēi.",
+    "vi": "Trước đây tôi không uống cà phê."
+   }
+  },
+  {
+   "hanzi": "年轻",
+   "pinyin": "niánqīng",
+   "hanViet": "niên khinh",
+   "pos": "Tính từ",
+   "vi": "trẻ",
+   "example": {
+    "hanzi": "年轻人",
+    "pinyin": "niánqīng rén",
+    "vi": "người trẻ"
+   }
+  },
+  {
+   "hanzi": "爷爷",
+   "pinyin": "yéye",
+   "hanViet": "gia gia",
+   "pos": "Danh từ",
+   "vi": "ông nội",
+   "example": {
+    "hanzi": "我爷爷",
+    "pinyin": "wǒ yéye",
+    "vi": "ông tôi"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "只喝茶",
+    "pinyin": "zhǐ hē chá",
+    "vi": "chỉ uống trà"
+   }
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "hanViet": "thân thể",
+   "pos": "Danh từ",
+   "vi": "sức khỏe",
+   "example": {
+    "hanzi": "对身体好",
+    "pinyin": "duì shēntǐ hǎo",
+    "vi": "tốt cho sức khỏe"
+   }
+  },
+  {
+   "hanzi": "对",
+   "pinyin": "duì",
+   "hanViet": "đối",
+   "pos": "Giới từ",
+   "vi": "đối với",
+   "example": {
+    "hanzi": "对我很好",
+    "pinyin": "duì wǒ hěn hǎo",
+    "vi": "tốt với tôi"
+   }
+  },
+  {
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "hanViet": "già phi",
+   "pos": "Danh từ",
+   "vi": "cà phê",
+   "example": {
+    "hanzi": "一杯咖啡",
+    "pinyin": "yì bēi kāfēi",
+    "vi": "một cốc cà phê"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: ông của Lý Hoa uống gì?",
+   "audio": "我爷爷只喝茶，他说茶对身体好。",
+   "options": [
+    "Chỉ uống trà",
+    "Chỉ uống cà phê",
+    "Cả hai"
+   ],
+   "answer": 0,
+   "explain": "只喝茶 = chỉ uống trà."
+  },
+  {
+   "type": "choice",
+   "prompt": "年轻 nghĩa là gì?",
+   "options": [
+    "sức khỏe",
+    "ông nội",
+    "trẻ",
+    "trước đây"
+   ],
+   "answer": 2,
+   "explain": "年轻 (niánqīng): trẻ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, buổi chiều Lý Hoa uống gì?",
+   "options": [
+    "Cà phê",
+    "Trà",
+    "Sữa"
+   ],
+   "answer": 1,
+   "explain": "下午喝茶."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bây giờ người trẻ Trung Quốc thế nào?",
+   "options": [
+    "Cũng rất thích cà phê",
+    "Không uống trà nữa",
+    "Chỉ uống nước"
+   ],
+   "answer": 0,
+   "explain": "年轻人也很喜欢喝咖啡."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "爷爷",
+     "ông nội"
+    ],
+    [
+     "还是",
+     "hay là"
+    ],
+    [
+     "对",
+     "đối với"
+    ],
+    [
+     "咖啡",
+     "cà phê"
+    ]
+   ],
+   "explain": "爷爷 ông nội · 还是 hay là · 对 đối với · 咖啡 cà phê."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "运动",
+    "对",
+    "身体",
+    "好"
+   ],
+   "vi": "Vận động tốt cho sức khỏe.",
+   "explain": "A + 对 + B + 好."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爷爷",
+   "answer": "yéye",
+   "vi": "ông nội",
+   "explain": "爷爷 đọc là yéye."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我爷爷只喝茶，他说茶对身体好。",
+   "pinyin": "Wǒ yéye zhǐ hē chá, tā shuō chá duì shēntǐ hǎo.",
+   "vi": "Ông tôi chỉ uống trà, ông nói trà tốt cho sức khỏe."
+  }
+ ]
+}

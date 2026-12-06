@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-04",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 4,
+ "title": "Bổ ngữ kết quả 懂 · 清楚",
+ "desc": "Bổ ngữ kết quả 懂 (hiểu) và 清楚 (rõ ràng) với 听, 看, 说, 写.",
+ "grammar": "V + 懂 / 清楚",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，这段录音你听懂了吗？",
+   "pinyin": "Dàwèi, zhè duàn lùyīn nǐ tīng dǒng le ma?",
+   "vi": "David, đoạn ghi âm này em nghe hiểu chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "听懂了一半，有的地方没听清楚。",
+   "pinyin": "Tīng dǒng le yíbàn, yǒu de dìfang méi tīng qīngchu.",
+   "vi": "Em hiểu được một nửa, có chỗ nghe không rõ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "哪儿没听清楚？",
+   "pinyin": "Nǎr méi tīng qīngchu?",
+   "vi": "Chỗ nào nghe không rõ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "最后那句话说得太快了。",
+   "pinyin": "Zuìhòu nà jù huà shuō de tài kuài le.",
+   "vi": "Câu cuối nói nhanh quá."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "我再放一遍，这次你看着课本听。",
+   "pinyin": "Wǒ zài fàng yí biàn, zhè cì nǐ kàn zhe kèběn tīng.",
+   "vi": "Thầy phát lại một lần, lần này em vừa nhìn sách vừa nghe."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这次听清楚了。可是这个字我看不懂。",
+   "pinyin": "Zhè cì tīng qīngchu le. Kěshì zhège zì wǒ kàn bu dǒng.",
+   "vi": "Lần này nghe rõ rồi. Nhưng chữ này em đọc không hiểu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "这是“懂”，“听懂”的“懂”。你写清楚一点儿。",
+   "pinyin": "Zhè shì “dǒng”, “tīng dǒng” de “dǒng”. Nǐ xiě qīngchu yìdiǎnr.",
+   "vi": "Đây là \"懂\" trong \"听懂\". Em viết rõ ràng hơn một chút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "明白了，谢谢老师！",
+   "pinyin": "Míngbai le, xièxie lǎoshī!",
+   "vi": "Em hiểu rồi, cảm ơn thầy!"
+  }
+ ],
+ "lecture": [
+  "V懂: hiểu được (听懂, 看懂, 读懂).",
+  "V清楚: rõ ràng (听清楚, 看清楚, 说清楚, 写清楚).",
+  "懂 là về hiểu nghĩa; 清楚 là về nghe/nhìn rõ — có thể nghe rõ mà không hiểu.",
+  "Phủ định: 没听懂 (lần này không hiểu); khả năng: 听不懂 (không thể hiểu)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hiểu",
+   "formula": "S + 听/看 + 懂 + (了) + O",
+   "examples": [
+    {
+     "hanzi": "我听懂了。",
+     "pinyin": "Wǒ tīng dǒng le.",
+     "vi": "Tôi nghe hiểu rồi."
+    },
+    {
+     "hanzi": "这本书我看不懂。",
+     "pinyin": "Zhè běn shū wǒ kàn bu dǒng.",
+     "vi": "Quyển sách này tôi đọc không hiểu."
+    }
+   ]
+  },
+  {
+   "title": "Rõ ràng",
+   "formula": "S + V + 清楚",
+   "examples": [
+    {
+     "hanzi": "请你说清楚一点儿。",
+     "pinyin": "Qǐng nǐ shuō qīngchu yìdiǎnr.",
+     "vi": "Xin bạn nói rõ hơn một chút."
+    },
+    {
+     "hanzi": "我没看清楚。",
+     "pinyin": "Wǒ méi kàn qīngchu.",
+     "vi": "Tôi không nhìn rõ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "明白 gần nghĩa 懂, thường dùng cho hiểu ý, hiểu chuyện: 我明白你的意思."
+ ],
+ "vocab": [
+  {
+   "hanzi": "懂",
+   "pinyin": "dǒng",
+   "hanViet": "đổng",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "听懂",
+    "pinyin": "tīng dǒng",
+    "vi": "nghe hiểu"
+   }
+  },
+  {
+   "hanzi": "清楚",
+   "pinyin": "qīngchu",
+   "hanViet": "thanh sở",
+   "pos": "Tính từ",
+   "vi": "rõ ràng",
+   "example": {
+    "hanzi": "看清楚",
+    "pinyin": "kàn qīngchu",
+    "vi": "nhìn rõ"
+   }
+  },
+  {
+   "hanzi": "录音",
+   "pinyin": "lùyīn",
+   "hanViet": "lục âm",
+   "pos": "Danh từ",
+   "vi": "ghi âm",
+   "example": {
+    "hanzi": "听录音",
+    "pinyin": "tīng lùyīn",
+    "vi": "nghe ghi âm"
+   }
+  },
+  {
+   "hanzi": "一半",
+   "pinyin": "yíbàn",
+   "hanViet": "nhất bán",
+   "pos": "Số từ",
+   "vi": "một nửa",
+   "example": {
+    "hanzi": "一半的人",
+    "pinyin": "yíbàn de rén",
+    "vi": "một nửa số người"
+   }
+  },
+  {
+   "hanzi": "有的",
+   "pinyin": "yǒu de",
+   "hanViet": "hữu đích",
+   "pos": "Đại từ",
+   "vi": "có cái, có người",
+   "example": {
+    "hanzi": "有的人",
+    "pinyin": "yǒu de rén",
+    "vi": "có người"
+   }
+  },
+  {
+   "hanzi": "句",
+   "pinyin": "jù",
+   "hanViet": "cú",
+   "pos": "Lượng từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "一句话",
+    "pinyin": "yí jù huà",
+    "vi": "một câu nói"
+   }
+  },
+  {
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "hanViet": "phóng",
+   "pos": "Động từ",
+   "vi": "phát (băng, nhạc)",
+   "example": {
+    "hanzi": "放音乐",
+    "pinyin": "fàng yīnyuè",
+    "vi": "bật nhạc"
+   }
+  },
+  {
+   "hanzi": "课本",
+   "pinyin": "kèběn",
+   "hanViet": "khóa bản",
+   "pos": "Danh từ",
+   "vi": "sách giáo khoa",
+   "example": {
+    "hanzi": "打开课本",
+    "pinyin": "dǎkāi kèběn",
+    "vi": "mở sách"
+   }
+  },
+  {
+   "hanzi": "明白",
+   "pinyin": "míngbai",
+   "hanViet": "minh bạch",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "我明白了。",
+    "pinyin": "Wǒ míngbai le.",
+    "vi": "Tôi hiểu rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David nghe hiểu được bao nhiêu?",
+   "audio": "听懂了一半，有的地方没听清楚。",
+   "options": [
+    "Một nửa",
+    "Tất cả",
+    "Không hiểu gì"
+   ],
+   "answer": 0,
+   "explain": "听懂了一半."
+  },
+  {
+   "type": "choice",
+   "prompt": "放 nghĩa là gì?",
+   "options": [
+    "hiểu",
+    "câu",
+    "phát (băng",
+    "ghi âm"
+   ],
+   "answer": 2,
+   "explain": "放 (fàng): phát (băng, nhạc)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请你说",
+   "after": "一点儿。",
+   "options": [
+    "清楚",
+    "懂",
+    "完"
+   ],
+   "answer": 0,
+   "vi": "Xin bạn nói rõ hơn một chút.",
+   "explain": "说清楚."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这本书",
+    "我",
+    "看",
+    "不",
+    "懂"
+   ],
+   "vi": "Quyển sách này tôi đọc không hiểu.",
+   "explain": "V不懂."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "懂",
+     "hiểu"
+    ],
+    [
+     "录音",
+     "ghi âm"
+    ],
+    [
+     "放",
+     "phát (băng"
+    ],
+    [
+     "清楚",
+     "rõ ràng"
+    ]
+   ],
+   "explain": "懂 hiểu · 录音 ghi âm · 放 phát (băng · 清楚 rõ ràng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao David nghe không rõ câu cuối?",
+   "options": [
+    "Nói quá nhanh",
+    "Nói quá nhỏ",
+    "Nói tiếng Anh"
+   ],
+   "answer": 0,
+   "explain": "说得太快了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一半",
+   "answer": "yíbàn",
+   "vi": "một nửa",
+   "explain": "一半 đọc là yíbàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这是“懂”，“听懂”的“懂”。你写清楚一点儿。",
+   "pinyin": "Zhè shì “dǒng”, “tīng dǒng” de “dǒng”. Nǐ xiě qīngchu yìdiǎnr.",
+   "vi": "Đây là \"懂\" trong \"听懂\". Em viết rõ ràng hơn một chút."
+  }
+ ]
+}

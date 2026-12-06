@@ -1,0 +1,342 @@
+{
+ "id": "hsk2-grammar-listen-62",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 62,
+ "title": "Ôn: bổ ngữ",
+ "desc": "Ôn bổ ngữ trình độ (得), kết quả (完, 好, 懂), xu hướng (来, 去) và khả năng (得 / 不).",
+ "grammar": "ôn tập",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Thầy Lý",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "安娜，今天的课你听懂了吗？",
+   "pinyin": "Ānnà, jīntiān de kè nǐ tīng dǒng le ma?",
+   "vi": "An Na, bài hôm nay em nghe hiểu chưa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "大部分听懂了，可是老师说得有点儿快。",
+   "pinyin": "Dà bùfen tīng dǒng le, kěshì lǎoshī shuō de yǒudiǎnr kuài.",
+   "vi": "Phần lớn em hiểu rồi, nhưng thầy nói hơi nhanh."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好，下次我说得慢一点儿。作业做完了吗？",
+   "pinyin": "Hǎo, xià cì wǒ shuō de màn yìdiǎnr. Zuòyè zuò wán le ma?",
+   "vi": "Được, lần sau thầy nói chậm hơn. Bài tập làm xong chưa?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "还没做完。题太多了，今天晚上做得完吗？",
+   "pinyin": "Hái méi zuò wán. Tí tài duō le, jīntiān wǎnshang zuò de wán ma?",
+   "vi": "Chưa làm xong ạ. Bài nhiều quá, tối nay làm kịp không nhỉ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "做得完，别着急。你把书拿出来，我们看第五题。",
+   "pinyin": "Zuò de wán, bié zháojí. Nǐ bǎ shū ná chūlai, wǒmen kàn dì-wǔ tí.",
+   "vi": "Làm kịp, đừng vội. Em lấy sách ra, chúng ta xem câu năm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这个字我看不清楚。",
+   "pinyin": "Zhège zì wǒ kàn bu qīngchu.",
+   "vi": "Chữ này em nhìn không rõ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你坐过来一点儿。现在看得见吗？",
+   "pinyin": "Nǐ zuò guòlai yìdiǎnr. Xiànzài kàn de jiàn ma?",
+   "vi": "Em ngồi lại gần chút. Giờ nhìn thấy không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "看得见了，谢谢老师！",
+   "pinyin": "Kàn de jiàn le, xièxie lǎoshī!",
+   "vi": "Nhìn thấy rồi ạ, cảm ơn thầy!"
+  }
+ ],
+ "lecture": [
+  "Bổ ngữ trình độ: V + 得 + Adj: 说得快, 说得慢一点儿.",
+  "Bổ ngữ kết quả: V + 完 / 好 / 懂 / 见: 做完, 听懂. Phủ định: 没 + V + bổ ngữ.",
+  "Bổ ngữ xu hướng: V + 来 / 去 / 出来 / 过来: 拿出来, 坐过来.",
+  "Bổ ngữ khả năng: V + 得 / 不 + bổ ngữ: 做得完, 看不清楚."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trình độ và kết quả",
+   "formula": "V + 得 + Adj · V + 完 / 懂 / 好",
+   "examples": [
+    {
+     "hanzi": "他跑得很快。",
+     "pinyin": "Tā pǎo de hěn kuài.",
+     "vi": "Anh ấy chạy rất nhanh."
+    },
+    {
+     "hanzi": "我写好了。",
+     "pinyin": "Wǒ xiě hǎo le.",
+     "vi": "Tôi viết xong rồi."
+    }
+   ]
+  },
+  {
+   "title": "Khả năng",
+   "formula": "V + 得 / 不 + bổ ngữ",
+   "examples": [
+    {
+     "hanzi": "这么多菜，我吃不完。",
+     "pinyin": "Zhème duō cài, wǒ chī bu wán.",
+     "vi": "Nhiều món thế này, tôi ăn không hết."
+    },
+    {
+     "hanzi": "你听得懂上海话吗？",
+     "pinyin": "Nǐ tīng de dǒng Shànghǎihuà ma?",
+     "vi": "Bạn nghe hiểu tiếng Thượng Hải không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Bổ ngữ trình độ có tân ngữ thì lặp động từ: 他说汉语说得很好."
+ ],
+ "vocab": [
+  {
+   "hanzi": "懂",
+   "pinyin": "dǒng",
+   "hanViet": "đổng",
+   "pos": "Động từ",
+   "vi": "hiểu",
+   "example": {
+    "hanzi": "我听懂了。",
+    "pinyin": "Wǒ tīng dǒng le.",
+    "vi": "Tôi nghe hiểu rồi."
+   }
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "hanViet": "khoái",
+   "pos": "Tính từ",
+   "vi": "nhanh",
+   "example": {
+    "hanzi": "他走得很快。",
+    "pinyin": "Tā zǒu de hěn kuài.",
+    "vi": "Anh ấy đi rất nhanh."
+   }
+  },
+  {
+   "hanzi": "慢",
+   "pinyin": "màn",
+   "hanViet": "mạn",
+   "pos": "Tính từ",
+   "vi": "chậm",
+   "example": {
+    "hanzi": "请说慢一点儿。",
+    "pinyin": "Qǐng shuō màn yìdiǎnr.",
+    "vi": "Xin nói chậm một chút."
+   }
+  },
+  {
+   "hanzi": "题",
+   "pinyin": "tí",
+   "hanViet": "đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, đề bài",
+   "example": {
+    "hanzi": "这道题很难。",
+    "pinyin": "Zhè dào tí hěn nán.",
+    "vi": "Câu này rất khó."
+   }
+  },
+  {
+   "hanzi": "着急",
+   "pinyin": "zháojí",
+   "hanViet": "trứ cấp",
+   "pos": "Tính từ",
+   "vi": "sốt ruột, vội",
+   "example": {
+    "hanzi": "别着急，慢慢来。",
+    "pinyin": "Bié zháojí, mànman lái.",
+    "vi": "Đừng vội, từ từ."
+   }
+  },
+  {
+   "hanzi": "出来",
+   "pinyin": "chūlai",
+   "hanViet": "xuất lai",
+   "pos": "Động từ",
+   "vi": "ra (hướng về người nói)",
+   "example": {
+    "hanzi": "你出来一下。",
+    "pinyin": "Nǐ chūlai yíxià.",
+    "vi": "Bạn ra đây một chút."
+   }
+  },
+  {
+   "hanzi": "过来",
+   "pinyin": "guòlai",
+   "hanViet": "quá lai",
+   "pos": "Động từ",
+   "vi": "qua đây",
+   "example": {
+    "hanzi": "快过来！",
+    "pinyin": "Kuài guòlai!",
+    "vi": "Mau qua đây!"
+   }
+  },
+  {
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "hanViet": "kiến",
+   "pos": "Động từ",
+   "vi": "thấy",
+   "example": {
+    "hanzi": "我看见他了。",
+    "pinyin": "Wǒ kàn jiàn tā le.",
+    "vi": "Tôi nhìn thấy anh ấy rồi."
+   }
+  },
+  {
+   "hanzi": "部分",
+   "pinyin": "bùfen",
+   "hanViet": "bộ phận",
+   "pos": "Danh từ",
+   "vi": "phần",
+   "example": {
+    "hanzi": "大部分人",
+    "pinyin": "dà bùfen rén",
+    "vi": "phần lớn mọi người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na thấy thầy nói thế nào?",
+   "audio": "大部分听懂了，可是老师说得有点儿快。",
+   "options": [
+    "Hơi nhanh",
+    "Hơi chậm",
+    "Rất rõ"
+   ],
+   "answer": 0,
+   "explain": "说得有点儿快 = nói hơi nhanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "过来 nghĩa là gì?",
+   "options": [
+    "ra (hướng về người nói)",
+    "hiểu",
+    "câu hỏi",
+    "qua đây"
+   ],
+   "answer": 3,
+   "explain": "过来 (guòlai): qua đây."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这么多菜，我吃",
+   "after": "完。",
+   "options": [
+    "不",
+    "没",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Nhiều món thế này, tôi ăn không hết.",
+   "explain": "Khả năng phủ định: V + 不 + bổ ngữ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他跑",
+   "after": "很快。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy chạy rất nhanh.",
+   "explain": "Bổ ngữ trình độ: V + 得."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "过来",
+     "qua đây"
+    ],
+    [
+     "快",
+     "nhanh"
+    ],
+    [
+     "慢",
+     "chậm"
+    ],
+    [
+     "部分",
+     "phần"
+    ]
+   ],
+   "explain": "过来 qua đây · 快 nhanh · 慢 chậm · 部分 phần."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "把",
+    "书",
+    "拿",
+    "出来"
+   ],
+   "vi": "Em lấy sách ra.",
+   "explain": "把 + O + V + bổ ngữ xu hướng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他说汉语说得很好。",
+    "他说汉语得很好。",
+    "他说得汉语很好。"
+   ],
+   "answer": 0,
+   "explain": "Có tân ngữ thì lặp động từ trước 得."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "出来",
+   "answer": "chūlai",
+   "vi": "ra (hướng về người nói)",
+   "explain": "出来 đọc là chūlai."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "做得完，别着急。你把书拿出来，我们看第五题。",
+   "pinyin": "Zuò de wán, bié zháojí. Nǐ bǎ shū ná chūlai, wǒmen kàn dì-wǔ tí.",
+   "vi": "Làm kịp, đừng vội. Em lấy sách ra, chúng ta xem câu năm."
+  }
+ ]
+}

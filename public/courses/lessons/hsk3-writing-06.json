@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-06",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 6,
+ "title": "Bộ Băng 冫",
+ "desc": "Bộ 冫 (hai chấm thủy) liên quan đến băng, lạnh; luyện chữ 冰 冷 决 净.",
+ "grammar": "冫",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "明娜，“冫”和“氵”有什么不同？",
+   "pinyin": "Míngnà, “冫” hé “氵” yǒu shénme bù tóng?",
+   "vi": "Minh Na, 冫 và 氵 khác nhau thế nào?"
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“氵”有三点，是水；“冫”只有两点，是冰。",
+   "pinyin": "“氵” yǒu sān diǎn, shì shuǐ; “冫” zhǐ yǒu liǎng diǎn, shì bīng.",
+   "vi": "氵 có ba chấm, là nước; 冫 chỉ có hai chấm, là băng."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "很好！所以“冰、冷”都是两点水。“决定”的“决”也是。",
+   "pinyin": "Hěn hǎo! Suǒyǐ “bīng, lěng” dōu shì liǎng diǎn shuǐ. “Juédìng” de “jué” yě shì.",
+   "vi": "Rất tốt! Nên \"冰, 冷\" đều là hai chấm thủy. Chữ \"决\" trong \"quyết định\" cũng vậy."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“干净”的“净”呢？我常常写成三点水。",
+   "pinyin": "“Gānjìng” de “jìng” ne? Wǒ chángcháng xiě chéng sān diǎn shuǐ.",
+   "vi": "Còn \"净\" trong \"sạch sẽ\"? Em hay viết thành ba chấm thủy."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“净”是两点水，这是常见的错字，要特别注意。",
+   "pinyin": "“Jìng” shì liǎng diǎn shuǐ, zhè shì chángjiàn de cuòzì, yào tèbié zhùyì.",
+   "vi": "\"净\" là hai chấm thủy, đây là lỗi sai phổ biến, cần đặc biệt chú ý."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：天气很冷，我决定喝热水，不喝冰水。",
+   "pinyin": "Tiānqì hěn lěng, wǒ juédìng hē rè shuǐ, bù hē bīng shuǐ.",
+   "vi": "Em viết một câu: Trời rất lạnh, em quyết định uống nước nóng, không uống nước đá."
+  }
+ ],
+ "lecture": [
+  "冫 (băng) = 2 nét: chấm, hất. 氵 (thủy) = 3 nét.",
+  "冰 (băng) = 冫 + 水 · 冷 (lãnh) = 冫 + 令 · 决 (quyết) = 冫 + 夬 · 净 (tịnh) = 冫 + 争.",
+  "Lỗi hay gặp: viết 净, 决 thành ba chấm thủy.",
+  "决定 + V: quyết định làm gì."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 冫",
+   "formula": "冰 · 冷 · 决 · 净",
+   "examples": [
+    {
+     "hanzi": "冬天很冷。",
+     "pinyin": "Dōngtiān hěn lěng.",
+     "vi": "Mùa đông rất lạnh."
+    }
+   ]
+  },
+  {
+   "title": "Quyết định",
+   "formula": "决定 + V",
+   "examples": [
+    {
+     "hanzi": "我决定学汉语。",
+     "pinyin": "Wǒ juédìng xué Hànyǔ.",
+     "vi": "Tôi quyết định học tiếng Trung."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "冰箱 = tủ lạnh (hộp băng); 冰淇淋 = kem."
+ ],
+ "vocab": [
+  {
+   "hanzi": "冰",
+   "pinyin": "bīng",
+   "hanViet": "băng",
+   "pos": "Danh từ",
+   "vi": "băng, nước đá",
+   "example": {
+    "hanzi": "冰水",
+    "pinyin": "bīng shuǐ",
+    "vi": "nước đá"
+   }
+  },
+  {
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "hanViet": "lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh",
+   "example": {
+    "hanzi": "很冷",
+    "pinyin": "hěn lěng",
+    "vi": "rất lạnh"
+   }
+  },
+  {
+   "hanzi": "决定",
+   "pinyin": "juédìng",
+   "hanViet": "quyết định",
+   "pos": "Động từ",
+   "vi": "quyết định",
+   "example": {
+    "hanzi": "决定去",
+    "pinyin": "juédìng qù",
+    "vi": "quyết định đi"
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch sẽ",
+   "example": {
+    "hanzi": "很干净",
+    "pinyin": "hěn gānjìng",
+    "vi": "rất sạch"
+   }
+  },
+  {
+   "hanzi": "冰箱",
+   "pinyin": "bīngxiāng",
+   "hanViet": "băng tương",
+   "pos": "Danh từ",
+   "vi": "tủ lạnh",
+   "example": {
+    "hanzi": "放冰箱里",
+    "pinyin": "fàng bīngxiāng li",
+    "vi": "để vào tủ lạnh"
+   }
+  },
+  {
+   "hanzi": "冬天",
+   "pinyin": "dōngtiān",
+   "hanViet": "đông thiên",
+   "pos": "Danh từ",
+   "vi": "mùa đông",
+   "example": {
+    "hanzi": "冬天很冷",
+    "pinyin": "dōngtiān hěn lěng",
+    "vi": "mùa đông lạnh"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "热水",
+    "pinyin": "rè shuǐ",
+    "vi": "nước nóng"
+   }
+  },
+  {
+   "hanzi": "解决",
+   "pinyin": "jiějué",
+   "hanViet": "giải quyết",
+   "pos": "Động từ",
+   "vi": "giải quyết",
+   "example": {
+    "hanzi": "解决问题",
+    "pinyin": "jiějué wèntí",
+    "vi": "giải quyết vấn đề"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "干净 nghĩa là gì?",
+   "options": [
+    "lạnh",
+    "sạch sẽ",
+    "mùa đông",
+    "giải quyết"
+   ],
+   "answer": 1,
+   "explain": "干净 (gānjìng): sạch sẽ."
+  },
+  {
+   "type": "choice",
+   "prompt": "冫 có mấy nét?",
+   "options": [
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Chấm + hất."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 净 dùng bộ nào?",
+   "options": [
+    "冫",
+    "氵",
+    "讠"
+   ],
+   "answer": 0,
+   "explain": "净 = 冫 + 争."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "冷",
+     "lạnh"
+    ],
+    [
+     "决定",
+     "quyết định"
+    ],
+    [
+     "热",
+     "nóng"
+    ],
+    [
+     "冬天",
+     "mùa đông"
+    ]
+   ],
+   "explain": "冷 lạnh · 决定 quyết định · 热 nóng · 冬天 mùa đông."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 冫?",
+   "options": [
+    "冷",
+    "没",
+    "海"
+   ],
+   "answer": 0,
+   "explain": "冷 = 冫 + 令."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "定学汉语。",
+   "options": [
+    "决",
+    "冷",
+    "净"
+   ],
+   "answer": 0,
+   "vi": "Tôi quyết định học tiếng Trung.",
+   "explain": "决定 = quyết định."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "决定",
+    "喝",
+    "热水"
+   ],
+   "vi": "Tôi quyết định uống nước nóng.",
+   "explain": "决定 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "冰箱",
+   "answer": "bīngxiāng",
+   "vi": "tủ lạnh",
+   "explain": "冰箱 đọc là bīngxiāng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "解决",
+   "answer": "jiějué",
+   "vi": "giải quyết",
+   "explain": "解决 đọc là jiějué."
+  }
+ ]
+}

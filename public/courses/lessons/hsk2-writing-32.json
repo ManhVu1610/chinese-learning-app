@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-32",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 32,
+ "title": "Viết câu tương phản",
+ "desc": "Viết câu tuy … nhưng … với 虽然……但是 và 可是.",
+ "grammar": "虽然……但是",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，学汉语难不难？用“虽然……但是”写。",
+   "pinyin": "Xiǎolán, xué Hànyǔ nán bu nán? Yòng “suīrán... dànshì” xiě.",
+   "vi": "Tiểu Lan, học tiếng Hán có khó không? Dùng \"虽然……但是\" viết."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "虽然汉语很难，但是很有意思。",
+   "pinyin": "Suīrán Hànyǔ hěn nán, dànshì hěn yǒu yìsi.",
+   "vi": "Tuy tiếng Hán khó nhưng rất thú vị."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。两个部分的意思要相反。",
+   "pinyin": "Hěn hǎo. Liǎng ge bùfen de yìsi yào xiāngfǎn.",
+   "vi": "Rất tốt. Ý của hai vế phải ngược nhau."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那我也可以说：这家饭馆虽然很小，但是菜很好吃。",
+   "pinyin": "Nà wǒ yě kěyǐ shuō: zhè jiā fànguǎn suīrán hěn xiǎo, dànshì cài hěn hǎochī.",
+   "vi": "Vậy em cũng có thể nói: quán này tuy nhỏ nhưng món ăn rất ngon."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“但是”也可以换成“可是”。“虽”的上面是“口”，下面是“虫”。",
+   "pinyin": "Duì. “Dànshì” yě kěyǐ huàn chéng “kěshì”. “Suī” de shàngmian shì “kǒu”, xiàmian shì “chóng”.",
+   "vi": "Đúng. \"但是\" có thể thay bằng \"可是\". Trên chữ \"虽\" là 口, dưới là 虫."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "虽然今天很累，可是我学会了很多字。",
+   "pinyin": "Suīrán jīntiān hěn lèi, kěshì wǒ xuéhuì le hěn duō zì.",
+   "vi": "Tuy hôm nay mệt nhưng em học được rất nhiều chữ."
+  }
+ ],
+ "lecture": [
+  "虽然 + A, 但是/可是 + B: A và B trái ý nhau.",
+  "虽然 đứng đầu câu hoặc sau chủ ngữ: 这家饭馆虽然很小…….",
+  "Ý chính của câu nằm ở vế 但是.",
+  "虽 = 口 + 虫 · 但 = 亻 + 旦."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tuy … nhưng …",
+   "formula": "虽然 + A，但是 + B",
+   "examples": [
+    {
+     "hanzi": "虽然很累，但是很高兴。",
+     "pinyin": "Suīrán hěn lèi, dànshì hěn gāoxìng.",
+     "vi": "Tuy mệt nhưng rất vui."
+    }
+   ]
+  },
+  {
+   "title": "Thay thế",
+   "formula": "虽然 + A，可是 + B",
+   "examples": [
+    {
+     "hanzi": "虽然下雨，可是他还是来了。",
+     "pinyin": "Suīrán xià yǔ, kěshì tā háishi lái le.",
+     "vi": "Tuy mưa nhưng anh ấy vẫn đến."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không dùng 虽然 với 所以: hai cặp liên từ khác nghĩa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "hanViet": "tuy nhiên",
+   "pos": "Liên từ",
+   "vi": "tuy",
+   "example": {
+    "hanzi": "虽然很难",
+    "pinyin": "suīrán hěn nán",
+    "vi": "tuy rất khó"
+   }
+  },
+  {
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "hanViet": "đãn thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "但是很好",
+    "pinyin": "dànshì hěn hǎo",
+    "vi": "nhưng rất tốt"
+   }
+  },
+  {
+   "hanzi": "可是",
+   "pinyin": "kěshì",
+   "hanViet": "khả thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "可是我不去",
+    "pinyin": "kěshì wǒ bú qù",
+    "vi": "nhưng tôi không đi"
+   }
+  },
+  {
+   "hanzi": "难",
+   "pinyin": "nán",
+   "hanViet": "nan",
+   "pos": "Tính từ",
+   "vi": "khó",
+   "example": {
+    "hanzi": "很难",
+    "pinyin": "hěn nán",
+    "vi": "rất khó"
+   }
+  },
+  {
+   "hanzi": "相反",
+   "pinyin": "xiāngfǎn",
+   "hanViet": "tương phản",
+   "pos": "Tính từ",
+   "vi": "ngược lại",
+   "example": {
+    "hanzi": "意思相反",
+    "pinyin": "yìsi xiāngfǎn",
+    "vi": "nghĩa ngược nhau"
+   }
+  },
+  {
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "hanViet": "hảo cật",
+   "pos": "Tính từ",
+   "vi": "ngon",
+   "example": {
+    "hanzi": "很好吃",
+    "pinyin": "hěn hǎochī",
+    "vi": "rất ngon"
+   }
+  },
+  {
+   "hanzi": "学会",
+   "pinyin": "xuéhuì",
+   "hanViet": "học hội",
+   "pos": "Động từ",
+   "vi": "học được",
+   "example": {
+    "hanzi": "学会游泳",
+    "pinyin": "xuéhuì yóuyǒng",
+    "vi": "học được bơi"
+   }
+  },
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "hanViet": "hoàn thị",
+   "pos": "Phó từ",
+   "vi": "vẫn",
+   "example": {
+    "hanzi": "还是来了",
+    "pinyin": "háishi lái le",
+    "vi": "vẫn đến"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "但是 nghĩa là gì?",
+   "options": [
+    "học được",
+    "khó",
+    "tuy",
+    "nhưng"
+   ],
+   "answer": 3,
+   "explain": "但是 (dànshì): nhưng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "虽然很难，但是很有意思。",
+    "虽然很难，所以很有意思。",
+    "因为很难，但是很有意思。"
+   ],
+   "answer": 0,
+   "explain": "虽然……但是."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ý chính của câu 虽然……但是 nằm ở đâu?",
+   "options": [
+    "Vế 但是",
+    "Vế 虽然",
+    "Cả hai như nhau"
+   ],
+   "answer": 0,
+   "explain": "Ý chính sau 但是."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可是",
+     "nhưng"
+    ],
+    [
+     "还是",
+     "vẫn"
+    ],
+    [
+     "虽然",
+     "tuy"
+    ],
+    [
+     "学会",
+     "học được"
+    ]
+   ],
+   "explain": "可是 nhưng · 还是 vẫn · 虽然 tuy · 学会 học được."
+  },
+  {
+   "type": "choice",
+   "prompt": "虽 gồm những phần nào?",
+   "options": [
+    "口 + 虫",
+    "日 + 虫",
+    "口 + 中"
+   ],
+   "answer": 0,
+   "explain": "虽 = 口 + 虫."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这家饭馆很小，",
+   "after": "菜很好吃。",
+   "options": [
+    "可是",
+    "所以",
+    "因为"
+   ],
+   "answer": 0,
+   "vi": "Quán nhỏ nhưng món ăn ngon.",
+   "explain": "可是 = nhưng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "虽然",
+    "很",
+    "累",
+    "但是",
+    "很",
+    "高兴"
+   ],
+   "vi": "Tuy mệt nhưng rất vui.",
+   "explain": "虽然 A，但是 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "但是",
+   "answer": "dànshì",
+   "vi": "nhưng",
+   "explain": "但是 đọc là dànshì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "相反",
+   "answer": "xiāngfǎn",
+   "vi": "ngược lại",
+   "explain": "相反 đọc là xiāngfǎn."
+  }
+ ]
+}

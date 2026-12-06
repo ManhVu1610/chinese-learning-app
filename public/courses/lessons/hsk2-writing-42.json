@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-42",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 42,
+ "title": "Viết về sở thích",
+ "desc": "Viết đoạn văn về sở thích: là gì, bắt đầu khi nào, làm thế nào, vì sao thích.",
+ "grammar": "爱好",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "小兰，你的爱好是什么？写一段话。",
+   "pinyin": "Xiǎolán, nǐ de àihào shì shénme? Xiě yí duàn huà.",
+   "vi": "Tiểu Lan, sở thích của em là gì? Viết một đoạn nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我的爱好是游泳。我是十岁的时候开始学游泳的。",
+   "pinyin": "Wǒ de àihào shì yóuyǒng. Wǒ shì shí suì de shíhou kāishǐ xué yóuyǒng de.",
+   "vi": "Sở thích của em là bơi. Em bắt đầu học bơi từ năm mười tuổi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好。多长时间游一次？",
+   "pinyin": "Hǎo. Duō cháng shíjiān yóu yí cì?",
+   "vi": "Tốt. Bao lâu bơi một lần?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我每个星期游三次，每次游一个小时。",
+   "pinyin": "Wǒ měi ge xīngqī yóu sān cì, měi cì yóu yí ge xiǎoshí.",
+   "vi": "Mỗi tuần em bơi ba lần, mỗi lần một tiếng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "为什么喜欢游泳？",
+   "pinyin": "Wèishénme xǐhuan yóuyǒng?",
+   "vi": "Vì sao em thích bơi?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "因为游泳对身体很好，而且游完以后心情很好，所以我很喜欢。",
+   "pinyin": "Yīnwèi yóuyǒng duì shēntǐ hěn hǎo, érqiě yóu wán yǐhòu xīnqíng hěn hǎo, suǒyǐ wǒ hěn xǐhuan.",
+   "vi": "Vì bơi tốt cho sức khỏe, hơn nữa bơi xong tâm trạng rất tốt, nên em rất thích."
+  }
+ ],
+ "lecture": [
+  "Bố cục: sở thích là gì → bắt đầu khi nào (是……的) → tần suất (每……次) → lý do (因为……所以).",
+  "Tần suất: 每 + thời gian + V + số + 次.",
+  "对 + N + 很好: tốt cho ….",
+  "而且: hơn nữa (thêm ý)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tần suất",
+   "formula": "每 + thời gian + V + số + 次",
+   "examples": [
+    {
+     "hanzi": "我每个星期游三次。",
+     "pinyin": "Wǒ měi ge xīngqī yóu sān cì.",
+     "vi": "Mỗi tuần tôi bơi ba lần."
+    }
+   ]
+  },
+  {
+   "title": "Tốt cho",
+   "formula": "A + 对 + B + 很好",
+   "examples": [
+    {
+     "hanzi": "游泳对身体很好。",
+     "pinyin": "Yóuyǒng duì shēntǐ hěn hǎo.",
+     "vi": "Bơi tốt cho sức khỏe."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Viết về sở thích nên có ít nhất một lý do cụ thể."
+ ],
+ "vocab": [
+  {
+   "hanzi": "爱好",
+   "pinyin": "àihào",
+   "hanViet": "ái hảo",
+   "pos": "Danh từ",
+   "vi": "sở thích",
+   "example": {
+    "hanzi": "我的爱好",
+    "pinyin": "wǒ de àihào",
+    "vi": "sở thích của tôi"
+   }
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "hanViet": "du vịnh",
+   "pos": "Động từ",
+   "vi": "bơi",
+   "example": {
+    "hanzi": "去游泳",
+    "pinyin": "qù yóuyǒng",
+    "vi": "đi bơi"
+   }
+  },
+  {
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "hanViet": "khai thủy",
+   "pos": "Động từ",
+   "vi": "bắt đầu",
+   "example": {
+    "hanzi": "开始学",
+    "pinyin": "kāishǐ xué",
+    "vi": "bắt đầu học"
+   }
+  },
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "hanViet": "thứ",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "三次",
+    "pinyin": "sān cì",
+    "vi": "ba lần"
+   }
+  },
+  {
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "hanViet": "thân thể",
+   "pos": "Danh từ",
+   "vi": "cơ thể, sức khỏe",
+   "example": {
+    "hanzi": "身体好",
+    "pinyin": "shēntǐ hǎo",
+    "vi": "sức khỏe tốt"
+   }
+  },
+  {
+   "hanzi": "而且",
+   "pinyin": "érqiě",
+   "hanViet": "nhi thả",
+   "pos": "Liên từ",
+   "vi": "hơn nữa",
+   "example": {
+    "hanzi": "而且很便宜",
+    "pinyin": "érqiě hěn piányi",
+    "vi": "hơn nữa rất rẻ"
+   }
+  },
+  {
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "hanViet": "tâm tình",
+   "pos": "Danh từ",
+   "vi": "tâm trạng",
+   "example": {
+    "hanzi": "心情很好",
+    "pinyin": "xīnqíng hěn hǎo",
+    "vi": "tâm trạng tốt"
+   }
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "hanViet": "tiểu thời",
+   "pos": "Danh từ",
+   "vi": "giờ, tiếng",
+   "example": {
+    "hanzi": "一个小时",
+    "pinyin": "yí ge xiǎoshí",
+    "vi": "một tiếng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "身体 nghĩa là gì?",
+   "options": [
+    "cơ thể",
+    "giờ",
+    "tâm trạng",
+    "lần"
+   ],
+   "answer": 0,
+   "explain": "身体 (shēntǐ): cơ thể, sức khỏe."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mỗi tuần tôi bơi ba lần\" viết thế nào?",
+   "options": [
+    "我每个星期游三次。",
+    "我游三次每个星期。",
+    "我每个星期三次游。"
+   ],
+   "answer": 0,
+   "explain": "每 + thời gian + V + số + 次."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bơi tốt cho sức khỏe\" viết thế nào?",
+   "options": [
+    "游泳对身体很好。",
+    "游泳给身体很好。",
+    "游泳身体对很好。"
+   ],
+   "answer": 0,
+   "explain": "A 对 B 很好."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "游泳",
+     "bơi"
+    ],
+    [
+     "心情",
+     "tâm trạng"
+    ],
+    [
+     "身体",
+     "cơ thể"
+    ],
+    [
+     "次",
+     "lần"
+    ]
+   ],
+   "explain": "游泳 bơi · 心情 tâm trạng · 身体 cơ thể · 次 lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ nào nghĩa là \"hơn nữa\"?",
+   "options": [
+    "而且",
+    "但是",
+    "所以"
+   ],
+   "answer": 0,
+   "explain": "而且 = hơn nữa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我的爱",
+   "after": "是游泳。",
+   "options": [
+    "好",
+    "次",
+    "开"
+   ],
+   "answer": 0,
+   "vi": "Sở thích của tôi là bơi.",
+   "explain": "爱好 = sở thích."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "游泳",
+    "对",
+    "身体",
+    "很",
+    "好"
+   ],
+   "vi": "Bơi tốt cho sức khỏe.",
+   "explain": "A 对 B 很好."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "而且",
+   "answer": "érqiě",
+   "vi": "hơn nữa",
+   "explain": "而且 đọc là érqiě."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "小时",
+   "answer": "xiǎoshí",
+   "vi": "giờ",
+   "explain": "小时 đọc là xiǎoshí."
+  }
+ ]
+}

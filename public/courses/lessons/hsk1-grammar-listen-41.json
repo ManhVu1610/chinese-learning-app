@@ -1,0 +1,342 @@
+{
+ "id": "hsk1-grammar-listen-41",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 41,
+ "title": "Bữa sáng",
+ "desc": "Hỏi đã ăn, đã uống chưa bằng V + 了吗.",
+ "grammar": "吃 / 喝 + 了吗",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "王明，你吃早饭了吗？",
+   "pinyin": "Wáng Míng, nǐ chī zǎofàn le ma?",
+   "vi": "Vương Minh, con ăn sáng chưa?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "还没吃呢。",
+   "pinyin": "Hái méi chī ne.",
+   "vi": "Con chưa ăn ạ."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "桌子上有包子和鸡蛋，快吃吧。",
+   "pinyin": "Zhuōzi shang yǒu bāozi hé jīdàn, kuài chī ba.",
+   "vi": "Trên bàn có bánh bao và trứng, ăn nhanh đi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好。妈妈，您吃了吗？",
+   "pinyin": "Hǎo. Māma, nín chī le ma?",
+   "vi": "Vâng. Mẹ ăn chưa ạ?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "我吃了。你喝牛奶了吗？",
+   "pinyin": "Wǒ chī le. Nǐ hē niúnǎi le ma?",
+   "vi": "Mẹ ăn rồi. Con uống sữa chưa?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "喝了。现在几点了？",
+   "pinyin": "Hē le. Xiànzài jǐ diǎn le?",
+   "vi": "Uống rồi ạ. Bây giờ mấy giờ rồi?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "七点半了，快一点儿！",
+   "pinyin": "Qī diǎn bàn le, kuài yìdiǎnr!",
+   "vi": "Bảy rưỡi rồi, nhanh lên!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "知道了，我走了！",
+   "pinyin": "Zhīdào le, wǒ zǒu le!",
+   "vi": "Con biết rồi, con đi đây!"
+  }
+ ],
+ "lecture": [
+  "V + 了吗？ = đã… chưa? Hỏi một việc đã xảy ra hay chưa: 你吃了吗？",
+  "Trả lời có: V + 了 (吃了). Trả lời chưa: 还没 + V + 呢 (还没吃呢).",
+  "你吃了吗？ cũng là câu chào thân mật giữa người quen ở Trung Quốc.",
+  "快 + V + 吧 = làm nhanh đi."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi đã làm chưa",
+   "formula": "S + V + O + 了吗？",
+   "examples": [
+    {
+     "hanzi": "你吃早饭了吗？",
+     "pinyin": "Nǐ chī zǎofàn le ma?",
+     "vi": "Bạn ăn sáng chưa?"
+    }
+   ]
+  },
+  {
+   "title": "Trả lời đã làm",
+   "formula": "S + V + 了",
+   "examples": [
+    {
+     "hanzi": "我喝了。",
+     "pinyin": "Wǒ hē le.",
+     "vi": "Tôi uống rồi."
+    }
+   ]
+  },
+  {
+   "title": "Trả lời chưa làm",
+   "formula": "还没 + V + 呢",
+   "examples": [
+    {
+     "hanzi": "我还没吃呢。",
+     "pinyin": "Wǒ hái méi chī ne.",
+     "vi": "Tôi vẫn chưa ăn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "\"Chưa\" dùng 没/还没, không dùng 不: không nói 我不吃了 khi muốn nói \"tôi chưa ăn\".",
+  "早饭 bữa sáng, 午饭 bữa trưa, 晚饭 bữa tối."
+ ],
+ "vocab": [
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "hanViet": "tảo phạn",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "我七点吃早饭。",
+    "pinyin": "Wǒ qī diǎn chī zǎofàn.",
+    "vi": "Tôi ăn sáng lúc bảy giờ."
+   }
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "hanViet": "hoàn",
+   "pos": "Phó từ",
+   "vi": "vẫn, còn",
+   "example": {
+    "hanzi": "他还在睡觉。",
+    "pinyin": "Tā hái zài shuìjiào.",
+    "vi": "Anh ấy vẫn đang ngủ."
+   }
+  },
+  {
+   "hanzi": "包子",
+   "pinyin": "bāozi",
+   "hanViet": "bao tử",
+   "pos": "Danh từ",
+   "vi": "bánh bao",
+   "example": {
+    "hanzi": "我想吃包子。",
+    "pinyin": "Wǒ xiǎng chī bāozi.",
+    "vi": "Tôi muốn ăn bánh bao."
+   }
+  },
+  {
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "hanViet": "kê đản",
+   "pos": "Danh từ",
+   "vi": "trứng gà",
+   "example": {
+    "hanzi": "一个鸡蛋",
+    "pinyin": "yí ge jīdàn",
+    "vi": "một quả trứng"
+   }
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "hanViet": "ngưu nãi",
+   "pos": "Danh từ",
+   "vi": "sữa bò",
+   "example": {
+    "hanzi": "我每天喝牛奶。",
+    "pinyin": "Wǒ měi tiān hē niúnǎi.",
+    "vi": "Ngày nào tôi cũng uống sữa."
+   }
+  },
+  {
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "hanViet": "khoái",
+   "pos": "Tính từ",
+   "vi": "nhanh",
+   "example": {
+    "hanzi": "快来！",
+    "pinyin": "Kuài lái!",
+    "vi": "Đến nhanh lên!"
+   }
+  },
+  {
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "hanViet": "hiện tại",
+   "pos": "Danh từ",
+   "vi": "bây giờ",
+   "example": {
+    "hanzi": "现在三点。",
+    "pinyin": "Xiànzài sān diǎn.",
+    "vi": "Bây giờ là ba giờ."
+   }
+  },
+  {
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "hanViet": "bán",
+   "pos": "Số từ",
+   "vi": "rưỡi, một nửa",
+   "example": {
+    "hanzi": "八点半",
+    "pinyin": "bā diǎn bàn",
+    "vi": "tám giờ rưỡi"
+   }
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "hanViet": "tri đạo",
+   "pos": "Động từ",
+   "vi": "biết",
+   "example": {
+    "hanzi": "我知道了。",
+    "pinyin": "Wǒ zhīdào le.",
+    "vi": "Tôi biết rồi."
+   }
+  },
+  {
+   "hanzi": "您",
+   "pinyin": "nín",
+   "hanViet": "nâm",
+   "pos": "Đại từ",
+   "vi": "ông, bà (kính trọng)",
+   "example": {
+    "hanzi": "您好！",
+    "pinyin": "Nín hǎo!",
+    "vi": "Xin chào (kính trọng)!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh ăn sáng chưa?",
+   "audio": "还没吃呢。",
+   "options": [
+    "Ăn rồi",
+    "Chưa ăn",
+    "Không muốn ăn"
+   ],
+   "answer": 1,
+   "explain": "还没吃呢 = vẫn chưa ăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "知道 nghĩa là gì?",
+   "options": [
+    "nhanh",
+    "sữa bò",
+    "biết",
+    "bữa sáng"
+   ],
+   "answer": 2,
+   "explain": "知道 (zhīdào): biết."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你喝牛奶",
+   "after": "？",
+   "options": [
+    "了吗",
+    "吗了",
+    "呢了"
+   ],
+   "answer": 0,
+   "vi": "Bạn uống sữa chưa?",
+   "explain": "Hỏi đã làm chưa: V + O + 了吗."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "还",
+    "没",
+    "吃",
+    "呢"
+   ],
+   "vi": "Tôi vẫn chưa ăn.",
+   "explain": "还没 + V + 呢."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "鸡蛋",
+     "trứng gà"
+    ],
+    [
+     "包子",
+     "bánh bao"
+    ],
+    [
+     "牛奶",
+     "sữa bò"
+    ],
+    [
+     "还",
+     "vẫn"
+    ]
+   ],
+   "explain": "鸡蛋 trứng gà · 包子 bánh bao · 牛奶 sữa bò · 还 vẫn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn nói \"Tôi chưa ăn\", chọn câu nào?",
+   "options": [
+    "我不吃。",
+    "我还没吃呢。",
+    "我吃了吗。"
+   ],
+   "answer": 1,
+   "explain": "Chưa làm dùng 还没 + V (+ 呢)."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "牛奶",
+   "answer": "niúnǎi",
+   "vi": "sữa bò",
+   "explain": "牛奶 đọc là niúnǎi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "桌子上有包子和鸡蛋，快吃吧。",
+   "pinyin": "Zhuōzi shang yǒu bāozi hé jīdàn, kuài chī ba.",
+   "vi": "Trên bàn có bánh bao và trứng, ăn nhanh đi."
+  }
+ ]
+}

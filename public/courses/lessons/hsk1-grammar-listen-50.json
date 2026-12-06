@@ -1,0 +1,336 @@
+{
+ "id": "hsk1-grammar-listen-50",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 50,
+ "title": "Đi ngân hàng",
+ "desc": "Nói đi đâu để làm gì bằng 去 + nơi + V.",
+ "grammar": "去 + nơi + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "李华，你去哪儿？",
+   "pinyin": "Lǐ Huá, nǐ qù nǎr?",
+   "vi": "Lý Hoa, bạn đi đâu thế?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我去银行换钱。",
+   "pinyin": "Wǒ qù yínháng huàn qián.",
+   "vi": "Mình đi ngân hàng đổi tiền."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "换什么钱？",
+   "pinyin": "Huàn shénme qián?",
+   "vi": "Đổi tiền gì?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "换人民币。下个月我去中国旅游。",
+   "pinyin": "Huàn rénmínbì. Xià ge yuè wǒ qù Zhōngguó lǚyóu.",
+   "vi": "Đổi nhân dân tệ. Tháng sau mình đi Trung Quốc du lịch."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "太好了！我也要去邮局寄东西。",
+   "pinyin": "Tài hǎo le! Wǒ yě yào qù yóujú jì dōngxi.",
+   "vi": "Tuyệt quá! Mình cũng phải đi bưu điện gửi đồ."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "邮局在银行旁边，我们一起去吧。",
+   "pinyin": "Yóujú zài yínháng pángbiān, wǒmen yìqǐ qù ba.",
+   "vi": "Bưu điện ở cạnh ngân hàng, mình đi cùng nhé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好啊。你等我一下，我去拿包。",
+   "pinyin": "Hǎo a. Nǐ děng wǒ yíxià, wǒ qù ná bāo.",
+   "vi": "Được. Bạn đợi mình chút, mình đi lấy túi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "快点儿！",
+   "pinyin": "Kuài diǎnr!",
+   "vi": "Nhanh lên!"
+  }
+ ],
+ "lecture": [
+  "去 + nơi + V = đi đến đâu để làm gì: 我去银行换钱。",
+  "Hai động từ nối tiếp nhau theo thứ tự việc xảy ra: đi trước, làm sau.",
+  "Không cần từ \"để\" như tiếng Việt.",
+  "Cũng dùng 来 + nơi + V: 来中国学习 (đến Trung Quốc học)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đi đâu làm gì",
+   "formula": "S + 去 + nơi + V + O",
+   "examples": [
+    {
+     "hanzi": "我去银行换钱。",
+     "pinyin": "Wǒ qù yínháng huàn qián.",
+     "vi": "Tôi đi ngân hàng đổi tiền."
+    },
+    {
+     "hanzi": "他去商店买东西。",
+     "pinyin": "Tā qù shāngdiàn mǎi dōngxi.",
+     "vi": "Anh ấy đi cửa hàng mua đồ."
+    }
+   ]
+  },
+  {
+   "title": "Đến đâu làm gì",
+   "formula": "S + 来 + nơi + V + O",
+   "examples": [
+    {
+     "hanzi": "我来中国学习汉语。",
+     "pinyin": "Wǒ lái Zhōngguó xuéxí Hànyǔ.",
+     "vi": "Tôi đến Trung Quốc học tiếng Trung."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không đổi thứ tự thành 我换钱去银行; nơi đến đứng ngay sau 去.",
+  "Hỏi: 你去哪儿？ / 你去银行做什么？"
+ ],
+ "vocab": [
+  {
+   "hanzi": "银行",
+   "pinyin": "yínháng",
+   "hanViet": "ngân hàng",
+   "pos": "Danh từ",
+   "vi": "ngân hàng",
+   "example": {
+    "hanzi": "银行几点开门？",
+    "pinyin": "Yínháng jǐ diǎn kāi mén?",
+    "vi": "Ngân hàng mấy giờ mở cửa?"
+   }
+  },
+  {
+   "hanzi": "换",
+   "pinyin": "huàn",
+   "hanViet": "hoán",
+   "pos": "Động từ",
+   "vi": "đổi",
+   "example": {
+    "hanzi": "我想换钱。",
+    "pinyin": "Wǒ xiǎng huàn qián.",
+    "vi": "Tôi muốn đổi tiền."
+   }
+  },
+  {
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "hanViet": "tiền",
+   "pos": "Danh từ",
+   "vi": "tiền",
+   "example": {
+    "hanzi": "我没有钱。",
+    "pinyin": "Wǒ méiyǒu qián.",
+    "vi": "Tôi không có tiền."
+   }
+  },
+  {
+   "hanzi": "人民币",
+   "pinyin": "rénmínbì",
+   "hanViet": "nhân dân tệ",
+   "pos": "Danh từ",
+   "vi": "nhân dân tệ",
+   "example": {
+    "hanzi": "一百块人民币",
+    "pinyin": "yìbǎi kuài rénmínbì",
+    "vi": "một trăm nhân dân tệ"
+   }
+  },
+  {
+   "hanzi": "旅游",
+   "pinyin": "lǚyóu",
+   "hanViet": "lữ du",
+   "pos": "Động từ",
+   "vi": "du lịch",
+   "example": {
+    "hanzi": "我喜欢旅游。",
+    "pinyin": "Wǒ xǐhuan lǚyóu.",
+    "vi": "Tôi thích du lịch."
+   }
+  },
+  {
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "hanViet": "Trung Quốc",
+   "pos": "Danh từ riêng",
+   "vi": "Trung Quốc",
+   "example": {
+    "hanzi": "我想去中国。",
+    "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+    "vi": "Tôi muốn đi Trung Quốc."
+   }
+  },
+  {
+   "hanzi": "邮局",
+   "pinyin": "yóujú",
+   "hanViet": "bưu cục",
+   "pos": "Danh từ",
+   "vi": "bưu điện",
+   "example": {
+    "hanzi": "邮局在哪儿？",
+    "pinyin": "Yóujú zài nǎr?",
+    "vi": "Bưu điện ở đâu?"
+   }
+  },
+  {
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "gửi (qua bưu điện)",
+   "example": {
+    "hanzi": "我寄一封信。",
+    "pinyin": "Wǒ jì yì fēng xìn.",
+    "vi": "Tôi gửi một lá thư."
+   }
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "hanViet": "nã",
+   "pos": "Động từ",
+   "vi": "cầm, lấy",
+   "example": {
+    "hanzi": "你拿一下。",
+    "pinyin": "Nǐ ná yíxià.",
+    "vi": "Bạn cầm giúp một chút."
+   }
+  },
+  {
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "hanViet": "bao",
+   "pos": "Danh từ",
+   "vi": "túi, cặp",
+   "example": {
+    "hanzi": "这是谁的包？",
+    "pinyin": "Zhè shì shéi de bāo?",
+    "vi": "Đây là túi của ai?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa đi ngân hàng làm gì?",
+   "audio": "我去银行换钱。",
+   "options": [
+    "Gửi đồ",
+    "Đổi tiền",
+    "Mua đồ"
+   ],
+   "answer": 1,
+   "explain": "换钱 = đổi tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "银行 nghĩa là gì?",
+   "options": [
+    "ngân hàng",
+    "gửi (qua bưu điện)",
+    "nhân dân tệ",
+    "du lịch"
+   ],
+   "answer": 0,
+   "explain": "银行 (yínháng): ngân hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "邮局寄东西。",
+   "options": [
+    "去",
+    "在",
+    "是"
+   ],
+   "answer": 0,
+   "vi": "Tôi đi bưu điện gửi đồ.",
+   "explain": "去 + nơi + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "去",
+    "商店",
+    "买",
+    "东西"
+   ],
+   "vi": "Anh ấy đi cửa hàng mua đồ.",
+   "explain": "S + 去 + nơi + V + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "换",
+     "đổi"
+    ],
+    [
+     "银行",
+     "ngân hàng"
+    ],
+    [
+     "寄",
+     "gửi (qua bưu điện)"
+    ],
+    [
+     "中国",
+     "Trung Quốc"
+    ]
+   ],
+   "explain": "换 đổi · 银行 ngân hàng · 寄 gửi (qua bưu điện) · 中国 Trung Quốc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我换钱去银行。",
+    "我去银行换钱。",
+    "我银行去换钱。"
+   ],
+   "answer": 1,
+   "explain": "Đi đến nơi trước, làm việc sau."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "人民币",
+   "answer": "rénmínbì",
+   "vi": "nhân dân tệ",
+   "explain": "人民币 đọc là rénmínbì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "换人民币。下个月我去中国旅游。",
+   "pinyin": "Huàn rénmínbì. Xià ge yuè wǒ qù Zhōngguó lǚyóu.",
+   "vi": "Đổi nhân dân tệ. Tháng sau mình đi Trung Quốc du lịch."
+  }
+ ]
+}

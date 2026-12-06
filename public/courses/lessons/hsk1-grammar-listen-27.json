@@ -1,0 +1,324 @@
+{
+ "id": "hsk1-grammar-listen-27",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 27,
+ "title": "Bạn biết làm gì",
+ "desc": "Nói về kỹ năng: biết bơi, biết nấu ăn, biết nói tiếng Trung.",
+ "grammar": "会 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你会游泳吗？",
+   "pinyin": "Xiǎo Lán, nǐ huì yóuyǒng ma?",
+   "vi": "Tiểu Lan, em biết bơi không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "会，我游得不错。",
+   "pinyin": "Huì, wǒ yóu de búcuò.",
+   "vi": "Em biết ạ, em bơi khá tốt."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你会做中国菜吗？",
+   "pinyin": "Nǐ huì zuò Zhōngguó cài ma?",
+   "vi": "Em biết nấu món Trung Quốc không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不会，我只会做越南菜。",
+   "pinyin": "Bú huì, wǒ zhǐ huì zuò Yuènán cài.",
+   "vi": "Em không biết, em chỉ biết nấu món Việt."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "越南菜很好吃！你会做春卷吗？",
+   "pinyin": "Yuènán cài hěn hǎochī! Nǐ huì zuò chūnjuǎn ma?",
+   "vi": "Món Việt rất ngon! Em biết làm nem không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "会！下次我做给您吃。",
+   "pinyin": "Huì! Xià cì wǒ zuò gěi nín chī.",
+   "vi": "Biết ạ! Lần sau em làm thầy ăn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "太好了！我会写一点儿越南字。",
+   "pinyin": "Tài hǎo le! Wǒ huì xiě yìdiǎnr Yuènán zì.",
+   "vi": "Tuyệt quá! Thầy biết viết một chút chữ Việt đấy."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "老师真厉害！",
+   "pinyin": "Lǎoshī zhēn lìhai!",
+   "vi": "Thầy giỏi thật!"
+  }
+ ],
+ "lecture": [
+  "会 (huì) + động từ = biết làm gì (kỹ năng học được): 我会游泳.",
+  "Phủ định: 不会 + V: 我不会做中国菜.",
+  "Trả lời ngắn: 会 / 不会.",
+  "只 (zhǐ) = chỉ: 我只会做越南菜."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Biết làm gì",
+   "formula": "S + 会 + V + O",
+   "examples": [
+    {
+     "hanzi": "我会说汉语。",
+     "pinyin": "Wǒ huì shuō Hànyǔ.",
+     "vi": "Tôi biết nói tiếng Trung."
+    },
+    {
+     "hanzi": "她会游泳。",
+     "pinyin": "Tā huì yóuyǒng.",
+     "vi": "Cô ấy biết bơi."
+    }
+   ]
+  },
+  {
+   "title": "Không biết",
+   "formula": "S + 不会 + V + O",
+   "examples": [
+    {
+     "hanzi": "我不会开车。",
+     "pinyin": "Wǒ bú huì kāichē.",
+     "vi": "Tôi không biết lái xe."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "会 chỉ kỹ năng học được; \"có thể/được phép\" dùng 能, 可以 (bài 28).",
+  "只 đứng trước động từ/会: 我只会做越南菜."
+ ],
+ "vocab": [
+  {
+   "hanzi": "会",
+   "pinyin": "huì",
+   "hanViet": "hội",
+   "pos": "Động từ năng nguyện",
+   "vi": "biết (làm gì)",
+   "example": {
+    "hanzi": "我会游泳。",
+    "pinyin": "Wǒ huì yóuyǒng.",
+    "vi": "Tôi biết bơi."
+   }
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "hanViet": "du vịnh",
+   "pos": "Động từ",
+   "vi": "bơi",
+   "example": {
+    "hanzi": "我喜欢游泳。",
+    "pinyin": "Wǒ xǐhuan yóuyǒng.",
+    "vi": "Tôi thích bơi."
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu cơm",
+   "example": {
+    "hanzi": "妈妈做饭。",
+    "pinyin": "Māma zuò fàn.",
+    "vi": "Mẹ nấu cơm."
+   }
+  },
+  {
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "hanViet": "hảo cật",
+   "pos": "Tính từ",
+   "vi": "ngon",
+   "example": {
+    "hanzi": "这个菜很好吃。",
+    "pinyin": "Zhège cài hěn hǎochī.",
+    "vi": "Món này rất ngon."
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "hanViet": "chỉ",
+   "pos": "Phó từ",
+   "vi": "chỉ",
+   "example": {
+    "hanzi": "我只有一个弟弟。",
+    "pinyin": "Wǒ zhǐ yǒu yí ge dìdi.",
+    "vi": "Tôi chỉ có một em trai."
+   }
+  },
+  {
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "hanViet": "tả",
+   "pos": "Động từ",
+   "vi": "viết",
+   "example": {
+    "hanzi": "我会写汉字。",
+    "pinyin": "Wǒ huì xiě Hànzì.",
+    "vi": "Tôi biết viết chữ Hán."
+   }
+  },
+  {
+   "hanzi": "字",
+   "pinyin": "zì",
+   "hanViet": "tự",
+   "pos": "Danh từ",
+   "vi": "chữ",
+   "example": {
+    "hanzi": "这个字怎么读？",
+    "pinyin": "Zhège zì zěnme dú?",
+    "vi": "Chữ này đọc thế nào?"
+   }
+  },
+  {
+   "hanzi": "一点儿",
+   "pinyin": "yìdiǎnr",
+   "hanViet": "nhất điểm nhi",
+   "pos": "Số lượng từ",
+   "vi": "một chút",
+   "example": {
+    "hanzi": "我会说一点儿汉语。",
+    "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+    "vi": "Tôi biết nói một chút tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "下次",
+   "pinyin": "xià cì",
+   "hanViet": "hạ thứ",
+   "pos": "Danh từ",
+   "vi": "lần sau",
+   "example": {
+    "hanzi": "下次见！",
+    "pinyin": "Xià cì jiàn!",
+    "vi": "Lần sau gặp!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "我不会做中国菜。",
+   "options": [
+    "我会做中国菜。",
+    "我不会做中国菜。",
+    "我不想做中国菜。"
+   ],
+   "answer": 1,
+   "explain": "不会 = không biết (làm)."
+  },
+  {
+   "type": "choice",
+   "prompt": "游泳 nghĩa là gì?",
+   "options": [
+    "bơi",
+    "lần sau",
+    "viết",
+    "chữ"
+   ],
+   "answer": 0,
+   "explain": "游泳 (yóuyǒng): bơi."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "说一点儿汉语。",
+   "options": [
+    "会",
+    "是",
+    "在"
+   ],
+   "answer": 0,
+   "vi": "Tôi biết nói một chút tiếng Trung.",
+   "explain": "Kỹ năng dùng 会 + động từ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "只",
+    "会",
+    "做",
+    "越南菜"
+   ],
+   "vi": "Tôi chỉ biết nấu món Việt.",
+   "explain": "只 đứng trước 会."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "游泳",
+     "bơi"
+    ],
+    [
+     "写",
+     "viết"
+    ],
+    [
+     "下次",
+     "lần sau"
+    ],
+    [
+     "字",
+     "chữ"
+    ]
+   ],
+   "explain": "游泳 bơi · 写 viết · 下次 lần sau · 字 chữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi không biết bơi\" là câu nào?",
+   "options": [
+    "我没会游泳。",
+    "我不会游泳。",
+    "我会不游泳。"
+   ],
+   "answer": 1,
+   "explain": "Phủ định của 会 là 不会."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一点儿",
+   "answer": "yìdiǎnr",
+   "vi": "một chút",
+   "explain": "一点儿 đọc là yìdiǎnr."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "越南菜很好吃！你会做春卷吗？",
+   "pinyin": "Yuènán cài hěn hǎochī! Nǐ huì zuò chūnjuǎn ma?",
+   "vi": "Món Việt rất ngon! Em biết làm nem không?"
+  }
+ ]
+}

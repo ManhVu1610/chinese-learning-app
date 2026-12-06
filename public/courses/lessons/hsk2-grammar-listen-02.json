@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-02",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 2,
+ "title": "Đã làm xong rồi",
+ "desc": "Dùng V + 了 để nói việc đã hoàn thành và 没 + V để phủ định.",
+ "grammar": "V + 了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "mom": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "mom",
+   "hanzi": "小兰，你吃了早饭吗？",
+   "pinyin": "Xiǎolán, nǐ chī le zǎofàn ma?",
+   "vi": "Tiểu Lan, con ăn sáng chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "吃了。我吃了两个包子，喝了一杯牛奶。",
+   "pinyin": "Chī le. Wǒ chī le liǎng ge bāozi, hē le yì bēi niúnǎi.",
+   "vi": "Ăn rồi ạ. Con ăn hai cái bánh bao, uống một cốc sữa."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "作业写了没有？",
+   "pinyin": "Zuòyè xiě le méiyǒu?",
+   "vi": "Bài tập làm chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "写了，昨天晚上就写了。",
+   "pinyin": "Xiě le, zuótiān wǎnshang jiù xiě le.",
+   "vi": "Làm rồi ạ, tối qua đã làm xong."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "你买了新本子吗？",
+   "pinyin": "Nǐ mǎi le xīn běnzi ma?",
+   "vi": "Con mua vở mới chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "还没买。下午我去买。",
+   "pinyin": "Hái méi mǎi. Xiàwǔ wǒ qù mǎi.",
+   "vi": "Chưa mua ạ. Chiều con đi mua."
+  },
+  {
+   "speaker": "mom",
+   "hanzi": "好。别忘了带手机。",
+   "pinyin": "Hǎo. Bié wàng le dài shǒujī.",
+   "vi": "Được. Đừng quên mang điện thoại."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "知道了，妈妈再见！",
+   "pinyin": "Zhīdào le, māma zàijiàn!",
+   "vi": "Con biết rồi, con chào mẹ!"
+  }
+ ],
+ "lecture": [
+  "V + 了 cho biết động tác đã hoàn thành: 吃了, 写了, 买了.",
+  "Khi tân ngữ có số lượng, đặt 了 ngay sau động từ: 吃了两个包子.",
+  "Phủ định dùng 没(有) + V và bỏ 了: 还没买 (vẫn chưa mua).",
+  "Câu hỏi: V了吗？ hoặc V了没有？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã hoàn thành",
+   "formula": "S + V + 了 + số lượng + O",
+   "examples": [
+    {
+     "hanzi": "我买了三本书。",
+     "pinyin": "Wǒ mǎi le sān běn shū.",
+     "vi": "Tôi đã mua ba quyển sách."
+    },
+    {
+     "hanzi": "他喝了一杯咖啡。",
+     "pinyin": "Tā hē le yì bēi kāfēi.",
+     "vi": "Anh ấy đã uống một cốc cà phê."
+    }
+   ]
+  },
+  {
+   "title": "Chưa làm",
+   "formula": "S + 没(有) + V + O",
+   "examples": [
+    {
+     "hanzi": "我还没吃饭。",
+     "pinyin": "Wǒ hái méi chī fàn.",
+     "vi": "Tôi vẫn chưa ăn cơm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 我没吃了 ✗ → 我没吃 ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "hanViet": "tảo phạn",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "你吃早饭了吗？",
+    "pinyin": "Nǐ chī zǎofàn le ma?",
+    "vi": "Bạn ăn sáng chưa?"
+   }
+  },
+  {
+   "hanzi": "包子",
+   "pinyin": "bāozi",
+   "hanViet": "bao tử",
+   "pos": "Danh từ",
+   "vi": "bánh bao",
+   "example": {
+    "hanzi": "我要两个包子。",
+    "pinyin": "Wǒ yào liǎng ge bāozi.",
+    "vi": "Tôi lấy hai cái bánh bao."
+   }
+  },
+  {
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "hanViet": "ngưu nãi",
+   "pos": "Danh từ",
+   "vi": "sữa bò",
+   "example": {
+    "hanzi": "我每天喝牛奶。",
+    "pinyin": "Wǒ měi tiān hē niúnǎi.",
+    "vi": "Ngày nào tôi cũng uống sữa."
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "今天的作业很多。",
+    "pinyin": "Jīntiān de zuòyè hěn duō.",
+    "vi": "Bài tập hôm nay nhiều."
+   }
+  },
+  {
+   "hanzi": "本子",
+   "pinyin": "běnzi",
+   "hanViet": "bản tử",
+   "pos": "Danh từ",
+   "vi": "quyển vở",
+   "example": {
+    "hanzi": "这是我的本子。",
+    "pinyin": "Zhè shì wǒ de běnzi.",
+    "vi": "Đây là vở của tôi."
+   }
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "hanViet": "hoàn",
+   "pos": "Phó từ",
+   "vi": "vẫn, còn",
+   "example": {
+    "hanzi": "他还没来。",
+    "pinyin": "Tā hái méi lái.",
+    "vi": "Anh ấy vẫn chưa đến."
+   }
+  },
+  {
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "hanViet": "vong",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "我忘了他的名字。",
+    "pinyin": "Wǒ wàng le tā de míngzi.",
+    "vi": "Tôi quên tên anh ấy rồi."
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đới",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "你带伞了吗？",
+    "pinyin": "Nǐ dài sǎn le ma?",
+    "vi": "Bạn mang ô chưa?"
+   }
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "hanViet": "tri đạo",
+   "pos": "Động từ",
+   "vi": "biết",
+   "example": {
+    "hanzi": "我知道了。",
+    "pinyin": "Wǒ zhīdào le.",
+    "vi": "Tôi biết rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan ăn sáng món gì?",
+   "audio": "我吃了两个包子，喝了一杯牛奶。",
+   "options": [
+    "Bánh bao và sữa",
+    "Mì và trà",
+    "Cơm và canh"
+   ],
+   "answer": 0,
+   "explain": "包子 = bánh bao; 牛奶 = sữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "牛奶 nghĩa là gì?",
+   "options": [
+    "quyển vở",
+    "sữa bò",
+    "bánh bao",
+    "bữa sáng"
+   ],
+   "answer": 1,
+   "explain": "牛奶 (niúnǎi): sữa bò."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我还没",
+   "after": "饭。",
+   "options": [
+    "吃",
+    "吃了",
+    "了吃"
+   ],
+   "answer": 0,
+   "vi": "Tôi vẫn chưa ăn cơm.",
+   "explain": "没 + V, không dùng 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "买了",
+    "三本",
+    "书"
+   ],
+   "vi": "Tôi đã mua ba quyển sách.",
+   "explain": "S + V了 + số lượng + O."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "作业",
+     "bài tập"
+    ],
+    [
+     "忘",
+     "quên"
+    ],
+    [
+     "本子",
+     "quyển vở"
+    ],
+    [
+     "早饭",
+     "bữa sáng"
+    ]
+   ],
+   "explain": "作业 bài tập · 忘 quên · 本子 quyển vở · 早饭 bữa sáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我没吃早饭。",
+    "我没吃早饭了。",
+    "我不吃了早饭。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định hoàn thành: 没 + V, bỏ 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "包子",
+   "answer": "bāozi",
+   "vi": "bánh bao",
+   "explain": "包子 đọc là bāozi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "吃了。我吃了两个包子，喝了一杯牛奶。",
+   "pinyin": "Chī le. Wǒ chī le liǎng ge bāozi, hē le yì bēi niúnǎi.",
+   "vi": "Ăn rồi ạ. Con ăn hai cái bánh bao, uống một cốc sữa."
+  }
+ ]
+}

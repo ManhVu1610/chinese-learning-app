@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-23",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 23,
+ "title": "Chữ dễ nhầm: 买 卖",
+ "desc": "Phân biệt 买 (mua) và 卖 (bán): 卖 có thêm 十 ở trên; luyện câu mua bán.",
+ "grammar": "买 卖",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“买”和“卖”读音差不多，买是mǎi，卖是mài。",
+   "pinyin": "“Mǎi” hé “mài” dúyīn chàbuduō, mǎi shì mǎi, mài shì mài.",
+   "vi": "\"买\" và \"卖\" âm gần giống, mua là mǎi (thanh 3), bán là mài (thanh 4)."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "写的时候也很像，我老是写混。",
+   "pinyin": "Xiě de shíhou yě hěn xiàng, wǒ lǎoshì xiě hùn.",
+   "vi": "Khi viết cũng rất giống, em toàn viết lẫn."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "记住：“卖”上面多一个“十”。你有东西多出来，才能卖给别人。",
+   "pinyin": "Jì zhù: “mài” shàngmiàn duō yí ge “shí”. Nǐ yǒu dōngxi duō chūlái, cái néng mài gěi biérén.",
+   "vi": "Nhớ nhé: \"卖\" phía trên thêm chữ 十. Có đồ dư ra thì mới bán cho người khác được."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "好办法！“读”和“续”里也有“卖”吗？",
+   "pinyin": "Hǎo bànfǎ! “Dú” hé “xù” li yě yǒu “mài” ma?",
+   "vi": "Cách hay! Trong \"读\" và \"续\" cũng có 卖 ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对，“读书”的“读”、“继续”的“续”右边都是“卖”，不是“买”。",
+   "pinyin": "Duì, “dú shū” de “dú”, “jìxù” de “xù” yòubian dōu shì “mài”, bú shì “mǎi”.",
+   "vi": "Đúng, \"读\" trong đọc sách, \"续\" trong tiếp tục, bên phải đều là 卖, không phải 买."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：这家店卖的书很便宜，我买了三本，回家继续读。",
+   "pinyin": "Zhè jiā diàn mài de shū hěn piányi, wǒ mǎi le sān běn, huí jiā jìxù dú.",
+   "vi": "Em viết một câu: Sách cửa hàng này bán rất rẻ, em mua ba cuốn, về nhà đọc tiếp."
+  }
+ ],
+ "lecture": [
+  "买 (mãi, mua) mǎi · 卖 (mại, bán) mài = 十 + 买.",
+  "Mẹo: có thêm (十) mới bán được.",
+  "读 (đọc) = 讠 + 卖 · 续 (tục) = 纟 + 卖. Cả hai dùng 卖, không dùng 买.",
+  "Mua cho ai: 给 + người + 买; bán cho ai: 卖给 + người."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bán cho ai",
+   "formula": "卖给 + người",
+   "examples": [
+    {
+     "hanzi": "他把车卖给了朋友。",
+     "pinyin": "Tā bǎ chē mài gěi le péngyou.",
+     "vi": "Anh ấy bán xe cho bạn."
+    }
+   ]
+  },
+  {
+   "title": "Mua cho ai",
+   "formula": "给 + người + 买 + N",
+   "examples": [
+    {
+     "hanzi": "妈妈给我买了一件衣服。",
+     "pinyin": "Māma gěi wǒ mǎi le yí jiàn yīfu.",
+     "vi": "Mẹ mua cho tôi một cái áo."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phân biệt thanh điệu: 买 thanh 3 (mǎi), 卖 thanh 4 (mài)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "hanViet": "mãi",
+   "pos": "Động từ",
+   "vi": "mua",
+   "example": {
+    "hanzi": "买东西",
+    "pinyin": "mǎi dōngxi",
+    "vi": "mua đồ"
+   }
+  },
+  {
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "hanViet": "mại",
+   "pos": "Động từ",
+   "vi": "bán",
+   "example": {
+    "hanzi": "卖水果",
+    "pinyin": "mài shuǐguǒ",
+    "vi": "bán hoa quả"
+   }
+  },
+  {
+   "hanzi": "读书",
+   "pinyin": "dú shū",
+   "hanViet": "độc thư",
+   "pos": "Động từ",
+   "vi": "đọc sách",
+   "example": {
+    "hanzi": "喜欢读书",
+    "pinyin": "xǐhuan dú shū",
+    "vi": "thích đọc sách"
+   }
+  },
+  {
+   "hanzi": "继续",
+   "pinyin": "jìxù",
+   "hanViet": "kế tục",
+   "pos": "Động từ",
+   "vi": "tiếp tục",
+   "example": {
+    "hanzi": "继续学习",
+    "pinyin": "jìxù xuéxí",
+    "vi": "tiếp tục học"
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "很便宜",
+    "pinyin": "hěn piányi",
+    "vi": "rất rẻ"
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "一家商店",
+    "pinyin": "yì jiā shāngdiàn",
+    "vi": "một cửa hàng"
+   }
+  },
+  {
+   "hanzi": "别人",
+   "pinyin": "biérén",
+   "hanViet": "biệt nhân",
+   "pos": "Đại từ",
+   "vi": "người khác",
+   "example": {
+    "hanzi": "告诉别人",
+    "pinyin": "gàosu biérén",
+    "vi": "nói với người khác"
+   }
+  },
+  {
+   "hanzi": "混",
+   "pinyin": "hùn",
+   "hanViet": "hỗn",
+   "pos": "Động từ",
+   "vi": "lẫn lộn",
+   "example": {
+    "hanzi": "写混了",
+    "pinyin": "xiě hùn le",
+    "vi": "viết lẫn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "商店 nghĩa là gì?",
+   "options": [
+    "người khác",
+    "tiếp tục",
+    "rẻ",
+    "cửa hàng"
+   ],
+   "answer": 3,
+   "explain": "商店 (shāngdiàn): cửa hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 卖 khác 买 thế nào?",
+   "options": [
+    "Thêm 十 ở trên",
+    "Thêm 口 ở dưới",
+    "Không khác"
+   ],
+   "answer": 0,
+   "explain": "卖 = 十 + 买."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bên phải chữ 读 là gì?",
+   "options": [
+    "卖",
+    "买",
+    "实"
+   ],
+   "answer": 0,
+   "explain": "读 = 讠 + 卖."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "继续",
+     "tiếp tục"
+    ],
+    [
+     "读书",
+     "đọc sách"
+    ],
+    [
+     "混",
+     "lẫn lộn"
+    ],
+    [
+     "便宜",
+     "rẻ"
+    ]
+   ],
+   "explain": "继续 tiếp tục · 读书 đọc sách · 混 lẫn lộn · 便宜 rẻ."
+  },
+  {
+   "type": "choice",
+   "prompt": "卖 đọc thanh mấy?",
+   "options": [
+    "Thanh 4",
+    "Thanh 3",
+    "Thanh 1"
+   ],
+   "answer": 0,
+   "explain": "卖 mài."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这家店",
+   "after": "的水果很新鲜。",
+   "options": [
+    "卖",
+    "买",
+    "读"
+   ],
+   "answer": 0,
+   "vi": "Hoa quả cửa hàng này bán rất tươi.",
+   "explain": "卖 = bán."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "妈妈",
+    "给我",
+    "买了",
+    "一件衣服"
+   ],
+   "vi": "Mẹ mua cho tôi một cái áo.",
+   "explain": "给 + người + 买."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "商店",
+   "answer": "shāngdiàn",
+   "vi": "cửa hàng",
+   "explain": "商店 đọc là shāngdiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "继续",
+   "answer": "jìxù",
+   "vi": "tiếp tục",
+   "explain": "继续 đọc là jìxù."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-07",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 7,
+ "title": "Chữ đồng âm: 带 戴 代",
+ "desc": "Phân biệt 带 (mang theo), 戴 (đeo, đội) và 代 (thay, thời đại).",
+ "grammar": "带 戴 代",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，\"出门记得dài伞\"和\"dài帽子\"，用的是同一个字吗？",
+   "pinyin": "Měilíng, \"chū mén jìde dài sǎn\" hé \"dài màozi\", yòng de shì tóng yí ge zì ma?",
+   "vi": "Mỹ Linh, \"ra ngoài nhớ mang ô\" và \"đội mũ\", có dùng cùng một chữ không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不是。带伞是\"带\"，意思是拿在身上；戴帽子是\"戴\"，意思是放在头上或身上。",
+   "pinyin": "Bú shì. Dài sǎn shì \"dài\", yìsi shì ná zài shēn shang; dài màozi shì \"dài\", yìsi shì fàng zài tóu shang huò shēn shang.",
+   "vi": "Không ạ. Mang ô là \"带\", nghĩa là mang theo người; đội mũ là \"戴\", nghĩa là đặt lên đầu hoặc người."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。戴眼镜、戴手表、戴口罩，都用\"戴\"。",
+   "pinyin": "Duì. Dài yǎnjìng, dài shǒubiǎo, dài kǒuzhào, dōu yòng \"dài\".",
+   "vi": "Đúng. Đeo kính, đeo đồng hồ, đeo khẩu trang đều dùng \"戴\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"代\"呢？",
+   "pinyin": "Nà \"dài\" ne?",
+   "vi": "Còn \"代\" thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"代\"有单人旁，和人有关，意思是代替或者时代：代表、现代、年代。",
+   "pinyin": "\"Dài\" yǒu dānrénpáng, hé rén yǒuguān, yìsi shì dàitì huòzhě shídài: dàibiǎo, xiàndài, niándài.",
+   "vi": "\"代\" có bộ nhân đứng, liên quan đến người, nghĩa là thay thế hoặc thời đại: 代表, 现代, 年代."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我造个句：\"我代表全班，给戴眼镜的王老师带了一束花。\"",
+   "pinyin": "Wǒ zào ge jù: \"Wǒ dàibiǎo quán bān, gěi dài yǎnjìng de Wáng lǎoshī dài le yí shù huā.\"",
+   "vi": "Em đặt câu: \"Em thay mặt cả lớp, mang một bó hoa tặng thầy Vương đeo kính.\""
+  }
+ ],
+ "lecture": [
+  "带 = mang theo: 带伞, 带孩子, 带路; cũng là \"dây, vùng\" (皮带, 地带).",
+  "戴 = đeo, đội lên người: 戴帽子, 戴眼镜, 戴手表, 戴口罩.",
+  "代 = thay, thời đại: 代替, 代表, 现代, 年代.",
+  "Mẹo: 戴 nhiều nét (17 nét), có 異 ở giữa và 戈 bên phải — đồ đeo lên người thường cầu kỳ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đeo, đội",
+   "formula": "戴 + 帽子 / 眼镜 / 手表",
+   "examples": [
+    {
+     "hanzi": "戴：十 → 異 → 戈",
+     "pinyin": "dài",
+     "vi": "đeo, đội"
+    }
+   ]
+  },
+  {
+   "title": "Thay mặt",
+   "formula": "代表 · 代替 · 现代",
+   "examples": [
+    {
+     "hanzi": "代：亻 → 弋",
+     "pinyin": "dài",
+     "vi": "thay, đời"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "带 dùng cho mang theo đồ vật hoặc dẫn người: 带朋友来."
+ ],
+ "vocab": [
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đới",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "带伞",
+    "pinyin": "dài sǎn",
+    "vi": "mang ô"
+   }
+  },
+  {
+   "hanzi": "戴",
+   "pinyin": "dài",
+   "hanViet": "đái",
+   "pos": "Động từ",
+   "vi": "đeo, đội",
+   "example": {
+    "hanzi": "戴眼镜",
+    "pinyin": "dài yǎnjìng",
+    "vi": "đeo kính"
+   }
+  },
+  {
+   "hanzi": "口罩",
+   "pinyin": "kǒuzhào",
+   "hanViet": "khẩu tráo",
+   "pos": "Danh từ",
+   "vi": "khẩu trang",
+   "example": {
+    "hanzi": "戴口罩",
+    "pinyin": "dài kǒuzhào",
+    "vi": "đeo khẩu trang"
+   }
+  },
+  {
+   "hanzi": "代表",
+   "pinyin": "dàibiǎo",
+   "hanViet": "đại biểu",
+   "pos": "Động từ",
+   "vi": "thay mặt, đại diện",
+   "example": {
+    "hanzi": "代表全班",
+    "pinyin": "dàibiǎo quán bān",
+    "vi": "thay mặt cả lớp"
+   }
+  },
+  {
+   "hanzi": "现代",
+   "pinyin": "xiàndài",
+   "hanViet": "hiện đại",
+   "pos": "Tính từ",
+   "vi": "hiện đại",
+   "example": {
+    "hanzi": "现代生活",
+    "pinyin": "xiàndài shēnghuó",
+    "vi": "cuộc sống hiện đại"
+   }
+  },
+  {
+   "hanzi": "年代",
+   "pinyin": "niándài",
+   "hanViet": "niên đại",
+   "pos": "Danh từ",
+   "vi": "thập niên",
+   "example": {
+    "hanzi": "九十年代",
+    "pinyin": "jiǔshí niándài",
+    "vi": "thập niên 90"
+   }
+  },
+  {
+   "hanzi": "代替",
+   "pinyin": "dàitì",
+   "hanViet": "đại thế",
+   "pos": "Động từ",
+   "vi": "thay thế",
+   "example": {
+    "hanzi": "代替他",
+    "pinyin": "dàitì tā",
+    "vi": "thay anh ấy"
+   }
+  },
+  {
+   "hanzi": "手表",
+   "pinyin": "shǒubiǎo",
+   "hanViet": "thủ biểu",
+   "pos": "Danh từ",
+   "vi": "đồng hồ đeo tay",
+   "example": {
+    "hanzi": "戴手表",
+    "pinyin": "dài shǒubiǎo",
+    "vi": "đeo đồng hồ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "带 nghĩa là gì?",
+   "options": [
+    "đồng hồ đeo tay",
+    "thay mặt",
+    "thay thế",
+    "mang theo"
+   ],
+   "answer": 3,
+   "explain": "带 (dài): mang theo."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Đeo kính\" viết thế nào?",
+   "options": [
+    "戴眼镜",
+    "带眼镜",
+    "代眼镜"
+   ],
+   "answer": 0,
+   "explain": "戴 = đeo lên người."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ra ngoài nhớ mang ô\" viết thế nào?",
+   "options": [
+    "出门记得带伞。",
+    "出门记得戴伞。",
+    "出门记得代伞。"
+   ],
+   "answer": 0,
+   "explain": "带 = mang theo."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "现代",
+     "hiện đại"
+    ],
+    [
+     "口罩",
+     "khẩu trang"
+    ],
+    [
+     "代替",
+     "thay thế"
+    ],
+    [
+     "带",
+     "mang theo"
+    ]
+   ],
+   "explain": "现代 hiện đại · 口罩 khẩu trang · 代替 thay thế · 带 mang theo."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cuộc sống hiện đại\" viết thế nào?",
+   "options": [
+    "现代生活",
+    "现带生活",
+    "现戴生活"
+   ],
+   "answer": 0,
+   "explain": "代 = thời đại."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "外面很冷，你",
+   "after": "上帽子吧。",
+   "options": [
+    "戴",
+    "带",
+    "代"
+   ],
+   "answer": 0,
+   "vi": "Bên ngoài lạnh, cậu đội mũ vào đi.",
+   "explain": "戴帽子."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "代表全班",
+    "感谢",
+    "老师"
+   ],
+   "vi": "Tôi thay mặt cả lớp cảm ơn cô giáo.",
+   "explain": "代表."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "代替",
+   "answer": "dàitì",
+   "vi": "thay thế",
+   "explain": "代替 đọc là dàitì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "年代",
+   "answer": "niándài",
+   "vi": "thập niên",
+   "explain": "年代 đọc là niándài."
+  }
+ ]
+}

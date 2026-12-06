@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-41",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 41,
+ "title": "Nhờ giúp đỡ",
+ "desc": "Nhờ người khác giúp lịch sự, nhận lời giúp và cảm ơn.",
+ "grammar": "能帮我……吗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lj": {
+   "name": "邻居",
+   "hanViet": "Hàng xóm",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "阿姨，打扰一下，您能帮我一个忙吗？",
+   "pinyin": "Āyí, dǎrǎo yíxià, nín néng bāng wǒ yí ge máng ma?",
+   "vi": "Cô ơi, làm phiền chút, cô có thể giúp cháu một việc không?"
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "什么事？你说吧。",
+   "pinyin": "Shénme shì? Nǐ shuō ba.",
+   "vi": "Chuyện gì? Cháu nói đi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我明天要出差三天，能不能请您帮我给花浇浇水？",
+   "pinyin": "Wǒ míngtiān yào chūchāi sān tiān, néng bu néng qǐng nín bāng wǒ gěi huā jiāojiao shuǐ?",
+   "vi": "Mai cháu đi công tác ba ngày, có thể nhờ cô tưới hoa giúp cháu không?"
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "没问题，小事一件。钥匙放在哪儿？",
+   "pinyin": "Méi wèntí, xiǎo shì yí jiàn. Yàoshi fàng zài nǎr?",
+   "vi": "Không vấn đề gì, chuyện nhỏ. Chìa khóa để ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我一会儿把钥匙给您送过来。",
+   "pinyin": "Wǒ yíhuìr bǎ yàoshi gěi nín sòng guòlai.",
+   "vi": "Lát nữa cháu mang chìa khóa sang cho cô."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "好。还有别的事吗？",
+   "pinyin": "Hǎo. Hái yǒu bié de shì ma?",
+   "vi": "Được. Còn việc gì khác không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "如果有快递，麻烦您帮我收一下。",
+   "pinyin": "Rúguǒ yǒu kuàidì, máfan nín bāng wǒ shōu yíxià.",
+   "vi": "Nếu có bưu kiện, phiền cô nhận giúp cháu."
+  },
+  {
+   "speaker": "lj",
+   "hanzi": "放心吧，都交给我。",
+   "pinyin": "Fàngxīn ba, dōu jiāo gěi wǒ.",
+   "vi": "Yên tâm, cứ giao cho cô."
+  }
+ ],
+ "lecture": [
+  "Mở lời: 打扰一下 / 能帮我一个忙吗？",
+  "Nhờ cụ thể: 能不能请你帮我 + V？ / 麻烦你帮我 + V + 一下.",
+  "Người giúp nhận lời: 没问题 / 小事一件 / 交给我吧.",
+  "Từ chối: 不好意思，我现在有点儿忙."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhờ giúp lịch sự",
+   "formula": "能不能 / 能 + 请你帮我 + V + 吗？",
+   "examples": [
+    {
+     "hanzi": "你能帮我拿一下吗？",
+     "pinyin": "Nǐ néng bāng wǒ ná yíxià ma?",
+     "vi": "Bạn cầm giúp tôi một chút được không?"
+    },
+    {
+     "hanzi": "能不能帮我拍张照片？",
+     "pinyin": "Néng bu néng bāng wǒ pāi zhāng zhàopiàn?",
+     "vi": "Có thể chụp giúp tôi tấm ảnh không?"
+    }
+   ]
+  },
+  {
+   "title": "Nhờ rất lịch sự",
+   "formula": "麻烦你 + (帮我) + V + 一下",
+   "examples": [
+    {
+     "hanzi": "麻烦你开一下门。",
+     "pinyin": "Máfan nǐ kāi yíxià mén.",
+     "vi": "Phiền bạn mở cửa giúp."
+    },
+    {
+     "hanzi": "麻烦您再说一遍。",
+     "pinyin": "Máfan nín zài shuō yí biàn.",
+     "vi": "Phiền ông nói lại một lần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "帮忙 là động từ ly hợp: 帮我一个忙 (giúp tôi một việc), không nói 帮忙我."
+ ],
+ "vocab": [
+  {
+   "hanzi": "帮忙",
+   "pinyin": "bāngmáng",
+   "hanViet": "bang mang",
+   "pos": "Động từ",
+   "vi": "giúp đỡ",
+   "example": {
+    "hanzi": "谢谢你帮忙。",
+    "pinyin": "Xièxie nǐ bāngmáng.",
+    "vi": "Cảm ơn bạn đã giúp."
+   }
+  },
+  {
+   "hanzi": "浇水",
+   "pinyin": "jiāo shuǐ",
+   "hanViet": "kiêu thủy",
+   "pos": "Động từ",
+   "vi": "tưới nước",
+   "example": {
+    "hanzi": "给花浇水。",
+    "pinyin": "Gěi huā jiāo shuǐ.",
+    "vi": "Tưới nước cho hoa."
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Danh từ",
+   "vi": "hoa",
+   "example": {
+    "hanzi": "这些花很漂亮。",
+    "pinyin": "Zhèxiē huā hěn piàoliang.",
+    "vi": "Những bông hoa này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "钥匙",
+   "pinyin": "yàoshi",
+   "hanViet": "thược thi",
+   "pos": "Danh từ",
+   "vi": "chìa khóa",
+   "example": {
+    "hanzi": "我的钥匙呢？",
+    "pinyin": "Wǒ de yàoshi ne?",
+    "vi": "Chìa khóa của tôi đâu?"
+   }
+  },
+  {
+   "hanzi": "快递",
+   "pinyin": "kuàidì",
+   "hanViet": "khoái đệ",
+   "pos": "Danh từ",
+   "vi": "chuyển phát nhanh",
+   "example": {
+    "hanzi": "我的快递到了。",
+    "pinyin": "Wǒ de kuàidì dào le.",
+    "vi": "Bưu kiện của tôi đến rồi."
+   }
+  },
+  {
+   "hanzi": "收",
+   "pinyin": "shōu",
+   "hanViet": "thu",
+   "pos": "Động từ",
+   "vi": "nhận",
+   "example": {
+    "hanzi": "请帮我收一下。",
+    "pinyin": "Qǐng bāng wǒ shōu yíxià.",
+    "vi": "Nhận giúp tôi một chút."
+   }
+  },
+  {
+   "hanzi": "交给",
+   "pinyin": "jiāo gěi",
+   "hanViet": "giao cấp",
+   "pos": "Động từ",
+   "vi": "giao cho",
+   "example": {
+    "hanzi": "交给我吧。",
+    "pinyin": "Jiāo gěi wǒ ba.",
+    "vi": "Giao cho tôi đi."
+   }
+  },
+  {
+   "hanzi": "打扰",
+   "pinyin": "dǎrǎo",
+   "hanViet": "đả nhiễu",
+   "pos": "Động từ",
+   "vi": "làm phiền",
+   "example": {
+    "hanzi": "对不起，打扰了。",
+    "pinyin": "Duìbuqǐ, dǎrǎo le.",
+    "vi": "Xin lỗi, làm phiền rồi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ nhờ hàng xóm làm gì?",
+   "audio": "能不能请您帮我给花浇浇水？",
+   "options": [
+    "Tưới hoa",
+    "Trông mèo",
+    "Dọn nhà"
+   ],
+   "answer": 0,
+   "explain": "给花浇水 = tưới hoa."
+  },
+  {
+   "type": "choice",
+   "prompt": "收 nghĩa là gì?",
+   "options": [
+    "nhận",
+    "giao cho",
+    "hoa",
+    "chuyển phát nhanh"
+   ],
+   "answer": 0,
+   "explain": "收 (shōu): nhận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nhờ người lạ chụp ảnh giúp. Câu nào lịch sự?",
+   "options": [
+    "不好意思，能帮我拍张照片吗？",
+    "你给我拍照片！",
+    "拍照片你能吗？"
+   ],
+   "answer": 0,
+   "explain": "能帮我 + V + 吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng ngữ pháp?",
+   "options": [
+    "你能帮我一个忙吗？",
+    "你能帮忙我吗？",
+    "你能忙帮我吗？"
+   ],
+   "answer": 0,
+   "explain": "Động từ ly hợp: 帮 + người + 一个忙."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "收",
+     "nhận"
+    ],
+    [
+     "交给",
+     "giao cho"
+    ],
+    [
+     "浇水",
+     "tưới nước"
+    ],
+    [
+     "打扰",
+     "làm phiền"
+    ]
+   ],
+   "explain": "收 nhận · 交给 giao cho · 浇水 tưới nước · 打扰 làm phiền."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "麻烦",
+    "你",
+    "开",
+    "一下",
+    "门"
+   ],
+   "vi": "Phiền bạn mở cửa giúp.",
+   "explain": "麻烦你 + V + 一下."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "交给",
+   "answer": "jiāo gěi",
+   "vi": "giao cho",
+   "explain": "交给 đọc là jiāo gěi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "阿姨，打扰一下，您能帮我一个忙吗？",
+   "pinyin": "Āyí, dǎrǎo yíxià, nín néng bāng wǒ yí ge máng ma?",
+   "vi": "Cô ơi, làm phiền chút, cô có thể giúp cháu một việc không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我明天要出差三天，能不能请您帮我给花浇浇水？",
+   "pinyin": "Wǒ míngtiān yào chūchāi sān tiān, néng bu néng qǐng nín bāng wǒ gěi huā jiāojiao shuǐ?",
+   "vi": "Mai cháu đi công tác ba ngày, có thể nhờ cô tưới hoa giúp cháu không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "没问题，小事一件。钥匙放在哪儿？",
+   "pinyin": "Méi wèntí, xiǎo shì yí jiàn. Yàoshi fàng zài nǎr?",
+   "vi": "Không vấn đề gì, chuyện nhỏ. Chìa khóa để ở đâu?"
+  }
+ ]
+}

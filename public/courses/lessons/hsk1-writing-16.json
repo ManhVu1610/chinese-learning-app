@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-16",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 16,
+ "title": "Bộ Xa 车",
+ "desc": "Viết các chữ có bộ 车 và tên các phương tiện.",
+ "grammar": "车",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“车”以前画的是一辆车，现在只有四笔。",
+   "pinyin": "“Chē” yǐqián huà de shì yí liàng chē, xiànzài zhǐ yǒu sì bǐ.",
+   "vi": "Ngày xưa \"xa\" vẽ một chiếc xe, bây giờ chỉ có bốn nét."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "最后一笔是竖，对吗？",
+   "pinyin": "Zuìhòu yì bǐ shì shù, duì ma?",
+   "vi": "Nét cuối là nét sổ, đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“车”在左边的时候，最后一笔是提。",
+   "pinyin": "Duì. “Chē” zài zuǒbian de shíhou, zuìhòu yì bǐ shì tí.",
+   "vi": "Đúng. Khi \"xa\" ở bên trái, nét cuối là nét hất."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "比如“辆”，一辆车。",
+   "pinyin": "Bǐrú “liàng”, yí liàng chē.",
+   "vi": "Ví dụ \"lượng\", một chiếc xe."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你怎么来学校？",
+   "pinyin": "Nǐ zěnme lái xuéxiào?",
+   "vi": "Em đến trường bằng gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我坐出租车来，我爸爸开车去公司。",
+   "pinyin": "Wǒ zuò chūzūchē lái, wǒ bàba kāichē qù gōngsī.",
+   "vi": "Em đi taxi đến, bố em lái xe đến công ty."
+  }
+ ],
+ "lecture": [
+  "Bộ 车 (xa) = xe. Viết 4 nét: ngang, phẩy gập, ngang, sổ.",
+  "Khi 车 đứng bên trái (辆, 输), nét ngang cuối đổi thành nét hất và chữ viết hẹp lại.",
+  "Tên phương tiện thường là phần chỉ loại + 车: 汽车, 火车, 出租车, 自行车.",
+  "辆 là lượng từ cho xe: 一辆车, 两辆自行车."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Loại xe",
+   "formula": "... + 车",
+   "examples": [
+    {
+     "hanzi": "火车",
+     "pinyin": "huǒchē",
+     "vi": "tàu hỏa"
+    },
+    {
+     "hanzi": "出租车",
+     "pinyin": "chūzūchē",
+     "vi": "taxi"
+    }
+   ]
+  },
+  {
+   "title": "Lượng từ cho xe",
+   "formula": "数 + 辆 + 车",
+   "examples": [
+    {
+     "hanzi": "一辆车",
+     "pinyin": "yí liàng chē",
+     "vi": "một chiếc xe"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đi xe nói 坐车 (ngồi xe) hoặc 开车 (lái xe); xe đạp nói 骑自行车."
+ ],
+ "vocab": [
+  {
+   "hanzi": "车",
+   "pinyin": "chē",
+   "hanViet": "xa",
+   "pos": "Danh từ",
+   "vi": "xe",
+   "example": {
+    "hanzi": "坐车",
+    "pinyin": "zuò chē",
+    "vi": "đi xe"
+   }
+  },
+  {
+   "hanzi": "汽车",
+   "pinyin": "qìchē",
+   "hanViet": "khí xa",
+   "pos": "Danh từ",
+   "vi": "ô tô",
+   "example": {
+    "hanzi": "一辆汽车",
+    "pinyin": "yí liàng qìchē",
+    "vi": "một chiếc ô tô"
+   }
+  },
+  {
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "hanViet": "xuất tô xa",
+   "pos": "Danh từ",
+   "vi": "taxi",
+   "example": {
+    "hanzi": "坐出租车",
+    "pinyin": "zuò chūzūchē",
+    "vi": "đi taxi"
+   }
+  },
+  {
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "hanViet": "hỏa xa",
+   "pos": "Danh từ",
+   "vi": "tàu hỏa",
+   "example": {
+    "hanzi": "坐火车",
+    "pinyin": "zuò huǒchē",
+    "vi": "đi tàu hỏa"
+   }
+  },
+  {
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "hanViet": "tự hành xa",
+   "pos": "Danh từ",
+   "vi": "xe đạp",
+   "example": {
+    "hanzi": "骑自行车",
+    "pinyin": "qí zìxíngchē",
+    "vi": "đi xe đạp"
+   }
+  },
+  {
+   "hanzi": "辆",
+   "pinyin": "liàng",
+   "hanViet": "lượng",
+   "pos": "Lượng từ",
+   "vi": "chiếc (xe)",
+   "example": {
+    "hanzi": "两辆车",
+    "pinyin": "liǎng liàng chē",
+    "vi": "hai chiếc xe"
+   }
+  },
+  {
+   "hanzi": "开车",
+   "pinyin": "kāichē",
+   "hanViet": "khai xa",
+   "pos": "Động từ",
+   "vi": "lái xe",
+   "example": {
+    "hanzi": "会开车",
+    "pinyin": "huì kāichē",
+    "vi": "biết lái xe"
+   }
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "hanViet": "hỏa xa trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu hỏa",
+   "example": {
+    "hanzi": "去火车站",
+    "pinyin": "qù huǒchēzhàn",
+    "vi": "đi ga tàu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "火车站 nghĩa là gì?",
+   "options": [
+    "chiếc (xe)",
+    "ga tàu hỏa",
+    "ô tô",
+    "taxi"
+   ],
+   "answer": 1,
+   "explain": "火车站 (huǒchēzhàn): ga tàu hỏa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 车 viết mấy nét?",
+   "options": [
+    "3 nét",
+    "4 nét",
+    "5 nét"
+   ],
+   "answer": 1,
+   "explain": "Ngang, phẩy gập, ngang, sổ: 4 nét."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi 车 đứng bên trái, nét cuối đổi thành nét gì?",
+   "options": [
+    "Nét hất",
+    "Nét phẩy",
+    "Nét chấm"
+   ],
+   "answer": 0,
+   "explain": "Như trong 辆: ngang cuối thành nét hất."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "火车",
+     "tàu hỏa"
+    ],
+    [
+     "汽车",
+     "ô tô"
+    ],
+    [
+     "辆",
+     "chiếc (xe)"
+    ],
+    [
+     "出租车",
+     "taxi"
+    ]
+   ],
+   "explain": "火车 tàu hỏa · 汽车 ô tô · 辆 chiếc (xe) · 出租车 taxi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Taxi\" viết thế nào?",
+   "options": [
+    "出租车",
+    "火车",
+    "汽车"
+   ],
+   "answer": 0,
+   "explain": "出租车 = taxi; 火车 = tàu hỏa; 汽车 = ô tô."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我坐",
+   "after": "车去北京。",
+   "options": [
+    "火",
+    "伙",
+    "大"
+   ],
+   "answer": 0,
+   "vi": "Tôi đi tàu hỏa đến Bắc Kinh.",
+   "explain": "火车 = tàu hỏa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "每天",
+    "开车",
+    "上班"
+   ],
+   "vi": "Anh ấy lái xe đi làm mỗi ngày.",
+   "explain": "S + thời gian + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "火车站",
+   "answer": "huǒchēzhàn",
+   "vi": "ga tàu hỏa",
+   "explain": "火车站 đọc là huǒchēzhàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "汽车",
+   "answer": "qìchē",
+   "vi": "ô tô",
+   "explain": "汽车 đọc là qìchē."
+  }
+ ]
+}

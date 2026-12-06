@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-20",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 20,
+ "title": "Viết câu 是……的",
+ "desc": "Viết câu 是……的 để nhấn mạnh thời gian, nơi chốn, cách thức, người làm của việc đã xảy ra.",
+ "grammar": "是……的",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，你是什么时候来中国的？",
+   "pinyin": "Měilíng, nǐ shì shénme shíhou lái Zhōngguó de?",
+   "vi": "Mỹ Linh, em đến Trung Quốc khi nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我是去年九月来的。我是坐飞机从河内来的。",
+   "pinyin": "Wǒ shì qùnián jiǔ yuè lái de. Wǒ shì zuò fēijī cóng Hénèi lái de.",
+   "vi": "Em đến vào tháng 9 năm ngoái. Em đi máy bay từ Hà Nội sang."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。\"是……的\"用来强调已经发生的事情的时间、地点、方式或者人。",
+   "pinyin": "Hěn hǎo. \"Shì……de\" yòng lái qiángdiào yǐjīng fāshēng de shìqing de shíjiān, dìdiǎn, fāngshì huòzhě rén.",
+   "vi": "Rất tốt. \"是……的\" dùng để nhấn mạnh thời gian, nơi chốn, cách thức hoặc người của việc đã xảy ra."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果有宾语，宾语可以放在\"的\"后面吗？",
+   "pinyin": "Rúguǒ yǒu bīnyǔ, bīnyǔ kěyǐ fàng zài \"de\" hòumiàn ma?",
+   "vi": "Nếu có tân ngữ, tân ngữ có đặt sau \"的\" được không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以：\"我是在北京学的汉语\"。否定是\"不是……的\"：\"这本书不是我买的，是朋友送的。\"",
+   "pinyin": "Kěyǐ: \"Wǒ shì zài Běijīng xué de Hànyǔ\". Fǒudìng shì \"bú shì……de\": \"Zhè běn shū bú shì wǒ mǎi de, shì péngyou sòng de.\"",
+   "vi": "Được: \"我是在北京学的汉语\". Phủ định là \"不是……的\": \"Cuốn sách này không phải tôi mua, là bạn tặng.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。\"是……的\"的句子里一般不用\"了\"，因为事情已经完成了。",
+   "pinyin": "Míngbai le. \"Shì……de\" de jùzi li yìbān búyòng \"le\", yīnwèi shìqing yǐjīng wánchéng le.",
+   "vi": "Em hiểu rồi. Câu \"是……的\" thường không dùng \"了\", vì việc đã hoàn thành rồi."
+  }
+ ],
+ "lecture": [
+  "是 + (thời gian / nơi chốn / cách thức / người) + V + 的: nhấn mạnh chi tiết việc đã xảy ra.",
+  "Tân ngữ có thể sau 的: 我是在北京学的汉语.",
+  "Phủ định: 不是……的.",
+  "Không dùng 了 trong câu 是……的."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhấn mạnh cách thức",
+   "formula": "S + 是 + cách thức + V + 的",
+   "examples": [
+    {
+     "hanzi": "我是坐飞机从河内来的。",
+     "pinyin": "Wǒ shì zuò fēijī cóng Hénèi lái de.",
+     "vi": "Tôi đi máy bay từ Hà Nội sang."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định",
+   "formula": "O + 不是 + người + V + 的，是……",
+   "examples": [
+    {
+     "hanzi": "这本书不是我买的，是朋友送的。",
+     "pinyin": "Zhè běn shū bú shì wǒ mǎi de, shì péngyou sòng de.",
+     "vi": "Cuốn sách này không phải tôi mua, là bạn tặng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khẩu ngữ có thể lược 是 trong câu khẳng định: 我去年来的."
+ ],
+ "vocab": [
+  {
+   "hanzi": "强调",
+   "pinyin": "qiángdiào",
+   "hanViet": "cường điệu",
+   "pos": "Động từ",
+   "vi": "nhấn mạnh",
+   "example": {
+    "hanzi": "强调时间",
+    "pinyin": "qiángdiào shíjiān",
+    "vi": "nhấn mạnh thời gian"
+   }
+  },
+  {
+   "hanzi": "发生",
+   "pinyin": "fāshēng",
+   "hanViet": "phát sinh",
+   "pos": "Động từ",
+   "vi": "xảy ra",
+   "example": {
+    "hanzi": "已经发生",
+    "pinyin": "yǐjīng fāshēng",
+    "vi": "đã xảy ra"
+   }
+  },
+  {
+   "hanzi": "方式",
+   "pinyin": "fāngshì",
+   "hanViet": "phương thức",
+   "pos": "Danh từ",
+   "vi": "cách thức",
+   "example": {
+    "hanzi": "交通方式",
+    "pinyin": "jiāotōng fāngshì",
+    "vi": "phương tiện đi lại"
+   }
+  },
+  {
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "hanViet": "phi cơ",
+   "pos": "Danh từ",
+   "vi": "máy bay",
+   "example": {
+    "hanzi": "坐飞机",
+    "pinyin": "zuò fēijī",
+    "vi": "đi máy bay"
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "tặng",
+   "example": {
+    "hanzi": "朋友送的",
+    "pinyin": "péngyou sòng de",
+    "vi": "bạn tặng"
+   }
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "hanViet": "khứ niên",
+   "pos": "Danh từ",
+   "vi": "năm ngoái",
+   "example": {
+    "hanzi": "去年九月",
+    "pinyin": "qùnián jiǔ yuè",
+    "vi": "tháng 9 năm ngoái"
+   }
+  },
+  {
+   "hanzi": "完成",
+   "pinyin": "wánchéng",
+   "hanViet": "hoàn thành",
+   "pos": "Động từ",
+   "vi": "hoàn thành",
+   "example": {
+    "hanzi": "已经完成",
+    "pinyin": "yǐjīng wánchéng",
+    "vi": "đã hoàn thành"
+   }
+  },
+  {
+   "hanzi": "宾语",
+   "pinyin": "bīnyǔ",
+   "hanViet": "tân ngữ",
+   "pos": "Danh từ",
+   "vi": "tân ngữ",
+   "example": {
+    "hanzi": "宾语的位置",
+    "pinyin": "bīnyǔ de wèizhì",
+    "vi": "vị trí tân ngữ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "方式 nghĩa là gì?",
+   "options": [
+    "năm ngoái",
+    "cách thức",
+    "tặng",
+    "hoàn thành"
+   ],
+   "answer": 1,
+   "explain": "方式 (fāngshì): cách thức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我是去年九月来的。",
+    "我是去年九月来了。",
+    "我去年九月是来的。"
+   ],
+   "answer": 0,
+   "explain": "是 + thời gian + V + 的."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我是在北京学的汉语。",
+    "我是学的汉语在北京。",
+    "我在北京是学汉语了的。"
+   ],
+   "answer": 0,
+   "explain": "Tân ngữ có thể sau 的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "去年",
+     "năm ngoái"
+    ],
+    [
+     "飞机",
+     "máy bay"
+    ],
+    [
+     "宾语",
+     "tân ngữ"
+    ],
+    [
+     "送",
+     "tặng"
+    ]
+   ],
+   "explain": "去年 năm ngoái · 飞机 máy bay · 宾语 tân ngữ · 送 tặng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phủ định câu \"是……的\" thế nào?",
+   "options": [
+    "不是……的",
+    "没是……的",
+    "是不……的"
+   ],
+   "answer": 0,
+   "explain": "不是……的."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这本书不是我买的，",
+   "after": "朋友送的。",
+   "options": [
+    "是",
+    "有",
+    "在"
+   ],
+   "answer": 0,
+   "vi": "Cuốn sách này không phải tôi mua, là bạn tặng.",
+   "explain": "是……的."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "是坐飞机",
+    "从河内",
+    "来的"
+   ],
+   "vi": "Tôi đi máy bay từ Hà Nội sang.",
+   "explain": "是 + cách thức + 的."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "方式",
+   "answer": "fāngshì",
+   "vi": "cách thức",
+   "explain": "方式 đọc là fāngshì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "发生",
+   "answer": "fāshēng",
+   "vi": "xảy ra",
+   "explain": "发生 đọc là fāshēng."
+  }
+ ]
+}

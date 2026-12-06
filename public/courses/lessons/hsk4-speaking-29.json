@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-29",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 29,
+ "title": "Nói về lương và phúc lợi",
+ "desc": "Hỏi và so sánh lương, thưởng, bảo hiểm, ngày nghỉ; cân nhắc khi chọn việc.",
+ "grammar": "工资",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "你收到两个工作机会了？准备选哪个？",
+   "pinyin": "Nǐ shōudào liǎng ge gōngzuò jīhuì le? Zhǔnbèi xuǎn nǎge?",
+   "vi": "Cậu nhận được hai lời mời làm việc à? Định chọn cái nào?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "还在考虑。A公司工资高，每个月一万二，但是经常要加班。",
+   "pinyin": "Hái zài kǎolǜ. A gōngsī gōngzī gāo, měi ge yuè yíwàn èr, dànshì jīngcháng yào jiābān.",
+   "vi": "Còn đang cân nhắc. Công ty A lương cao, mỗi tháng 12.000, nhưng thường phải tăng ca."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "B公司呢？",
+   "pinyin": "B gōngsī ne?",
+   "vi": "Còn công ty B?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "B公司工资少两千，不过福利很好：五险一金都有，每年十五天带薪年假，年底还有奖金。",
+   "pinyin": "B gōngsī gōngzī shǎo liǎngqiān, búguò fúlì hěn hǎo: wǔ xiǎn yì jīn dōu yǒu, měi nián shíwǔ tiān dàixīn niánjià, niándǐ hái yǒu jiǎngjīn.",
+   "vi": "Công ty B lương ít hơn 2.000, nhưng phúc lợi rất tốt: đủ bảo hiểm và quỹ nhà ở, mỗi năm 15 ngày phép có lương, cuối năm còn có thưởng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样算下来，两家差不了多少。",
+   "pinyin": "Zhèyàng suàn xiàlái, liǎng jiā chà bu liǎo duōshao.",
+   "vi": "Tính ra như vậy, hai bên không chênh nhau bao nhiêu."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "对。而且B公司离家近，晚上还有时间陪家人。",
+   "pinyin": "Duì. Érqiě B gōngsī lí jiā jìn, wǎnshang hái yǒu shíjiān péi jiārén.",
+   "vi": "Đúng. Hơn nữa công ty B gần nhà, buổi tối còn có thời gian ở với gia đình."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我觉得工资不是唯一的标准，工作和生活的平衡也很重要。",
+   "pinyin": "Wǒ juéde gōngzī bú shì wéiyī de biāozhǔn, gōngzuò hé shēnghuó de pínghéng yě hěn zhòngyào.",
+   "vi": "Mình nghĩ lương không phải tiêu chuẩn duy nhất, cân bằng công việc và cuộc sống cũng rất quan trọng."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "你说得对，我决定选B公司。",
+   "pinyin": "Nǐ shuō de duì, wǒ juédìng xuǎn B gōngsī.",
+   "vi": "Cậu nói đúng, mình quyết định chọn công ty B."
+  }
+ ],
+ "lecture": [
+  "Từ lương thưởng: 工资 / 月薪 (lương), 奖金 (thưởng), 福利 (phúc lợi), 年假 (phép năm), 带薪 (có lương).",
+  "五险一金 = 5 loại bảo hiểm + quỹ nhà ở (phúc lợi chuẩn ở Trung Quốc).",
+  "So sánh: A……，但是……; B……少……，不过……; 算下来差不了多少.",
+  "Nêu tiêu chí: ……不是唯一的标准，……也很重要."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tính ra",
+   "formula": "这样算下来，+ kết luận",
+   "examples": [
+    {
+     "hanzi": "这样算下来，坐高铁比坐飞机便宜。",
+     "pinyin": "Zhèyàng suàn xiàlái, zuò gāotiě bǐ zuò fēijī piányi.",
+     "vi": "Tính ra như vậy, đi tàu cao tốc rẻ hơn máy bay."
+    },
+    {
+     "hanzi": "一年算下来，能省一万块。",
+     "pinyin": "Yì nián suàn xiàlái, néng shěng yíwàn kuài.",
+     "vi": "Tính cả năm, tiết kiệm được 10.000 tệ."
+    }
+   ]
+  },
+  {
+   "title": "Không phải duy nhất",
+   "formula": "A 不是唯一的 + N",
+   "examples": [
+    {
+     "hanzi": "成绩不是唯一的标准。",
+     "pinyin": "Chéngjì bú shì wéiyī de biāozhǔn.",
+     "vi": "Thành tích không phải tiêu chuẩn duy nhất."
+    },
+    {
+     "hanzi": "钱不是唯一的目标。",
+     "pinyin": "Qián bú shì wéiyī de mùbiāo.",
+     "vi": "Tiền không phải mục tiêu duy nhất."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "五险一金 = bảo hiểm xã hội + quỹ nhà ở; 带薪年假 = phép năm có lương."
+ ],
+ "vocab": [
+  {
+   "hanzi": "福利",
+   "pinyin": "fúlì",
+   "hanViet": "phúc lợi",
+   "pos": "Danh từ",
+   "vi": "phúc lợi",
+   "example": {
+    "hanzi": "福利很好",
+    "pinyin": "fúlì hěn hǎo",
+    "vi": "phúc lợi tốt"
+   }
+  },
+  {
+   "hanzi": "奖金",
+   "pinyin": "jiǎngjīn",
+   "hanViet": "tưởng kim",
+   "pos": "Danh từ",
+   "vi": "tiền thưởng",
+   "example": {
+    "hanzi": "年底奖金",
+    "pinyin": "niándǐ jiǎngjīn",
+    "vi": "thưởng cuối năm"
+   }
+  },
+  {
+   "hanzi": "年假",
+   "pinyin": "niánjià",
+   "hanViet": "niên giá",
+   "pos": "Danh từ",
+   "vi": "phép năm",
+   "example": {
+    "hanzi": "带薪年假",
+    "pinyin": "dàixīn niánjià",
+    "vi": "phép năm có lương"
+   }
+  },
+  {
+   "hanzi": "算",
+   "pinyin": "suàn",
+   "hanViet": "toán",
+   "pos": "Động từ",
+   "vi": "tính",
+   "example": {
+    "hanzi": "算下来",
+    "pinyin": "suàn xiàlái",
+    "vi": "tính ra"
+   }
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "hanViet": "bồi",
+   "pos": "Động từ",
+   "vi": "ở bên, đi cùng",
+   "example": {
+    "hanzi": "陪家人",
+    "pinyin": "péi jiārén",
+    "vi": "ở bên gia đình"
+   }
+  },
+  {
+   "hanzi": "唯一",
+   "pinyin": "wéiyī",
+   "hanViet": "duy nhất",
+   "pos": "Tính từ",
+   "vi": "duy nhất",
+   "example": {
+    "hanzi": "唯一的办法",
+    "pinyin": "wéiyī de bànfǎ",
+    "vi": "cách duy nhất"
+   }
+  },
+  {
+   "hanzi": "标准",
+   "pinyin": "biāozhǔn",
+   "hanViet": "tiêu chuẩn",
+   "pos": "Danh từ",
+   "vi": "tiêu chuẩn",
+   "example": {
+    "hanzi": "选择标准",
+    "pinyin": "xuǎnzé biāozhǔn",
+    "vi": "tiêu chuẩn chọn lựa"
+   }
+  },
+  {
+   "hanzi": "平衡",
+   "pinyin": "pínghéng",
+   "hanViet": "bình hành",
+   "pos": "Danh từ",
+   "vi": "cân bằng",
+   "example": {
+    "hanzi": "工作和生活的平衡",
+    "pinyin": "gōngzuò hé shēnghuó de pínghéng",
+    "vi": "cân bằng công việc và cuộc sống"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lương tháng ở công ty A là bao nhiêu?",
+   "audio": "A公司工资高，每个月一万二，但是经常要加班。",
+   "options": [
+    "12.000",
+    "10.000",
+    "2.000"
+   ],
+   "answer": 0,
+   "explain": "一万二."
+  },
+  {
+   "type": "choice",
+   "prompt": "陪 nghĩa là gì?",
+   "options": [
+    "tiêu chuẩn",
+    "ở bên",
+    "phúc lợi",
+    "phép năm"
+   ],
+   "answer": 1,
+   "explain": "陪 (péi): ở bên, đi cùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói tiền không phải mục tiêu duy nhất. Bạn nói gì?",
+   "options": [
+    "钱不是唯一的目标。",
+    "钱唯一不是目标。",
+    "目标是钱唯一。"
+   ],
+   "answer": 0,
+   "explain": "不是唯一的 + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Trương Vĩ chọn công ty B?",
+   "options": [
+    "Phúc lợi tốt và gần nhà",
+    "Lương cao nhất",
+    "Có nhiều tăng ca"
+   ],
+   "answer": 0,
+   "explain": "福利好，离家近."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "标准",
+     "tiêu chuẩn"
+    ],
+    [
+     "奖金",
+     "tiền thưởng"
+    ],
+    [
+     "平衡",
+     "cân bằng"
+    ],
+    [
+     "福利",
+     "phúc lợi"
+    ]
+   ],
+   "explain": "标准 tiêu chuẩn · 奖金 tiền thưởng · 平衡 cân bằng · 福利 phúc lợi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这样算下来",
+    "坐高铁",
+    "比坐飞机",
+    "便宜"
+   ],
+   "vi": "Tính ra như vậy, đi tàu cao tốc rẻ hơn máy bay.",
+   "explain": "算下来 + kết luận."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "年假",
+   "answer": "niánjià",
+   "vi": "phép năm",
+   "explain": "年假 đọc là niánjià."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "还在考虑。A公司工资高，每个月一万二，但是经常要加班。",
+   "pinyin": "Hái zài kǎolǜ. A gōngsī gōngzī gāo, měi ge yuè yíwàn èr, dànshì jīngcháng yào jiābān.",
+   "vi": "Còn đang cân nhắc. Công ty A lương cao, mỗi tháng 12.000, nhưng thường phải tăng ca."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "B公司工资少两千，不过福利很好：五险一金都有，每年十五天带薪年假，年底还有奖金。",
+   "pinyin": "B gōngsī gōngzī shǎo liǎngqiān, búguò fúlì hěn hǎo: wǔ xiǎn yì jīn dōu yǒu, měi nián shíwǔ tiān dàixīn niánjià, niándǐ hái yǒu jiǎngjīn.",
+   "vi": "Công ty B lương ít hơn 2.000, nhưng phúc lợi rất tốt: đủ bảo hiểm và quỹ nhà ở, mỗi năm 15 ngày phép có lương, cuối năm còn có thưởng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我觉得工资不是唯一的标准，工作和生活的平衡也很重要。",
+   "pinyin": "Wǒ juéde gōngzī bú shì wéiyī de biāozhǔn, gōngzuò hé shēnghuó de pínghéng yě hěn zhòngyào.",
+   "vi": "Mình nghĩ lương không phải tiêu chuẩn duy nhất, cân bằng công việc và cuộc sống cũng rất quan trọng."
+  }
+ ]
+}

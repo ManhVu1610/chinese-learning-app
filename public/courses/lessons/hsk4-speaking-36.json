@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-36",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 36,
+ "title": "Nói về du lịch",
+ "desc": "Bàn về du lịch: kiểu du lịch yêu thích, so sánh tự túc và theo tour, kinh nghiệm và lời khuyên.",
+ "grammar": "旅游",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "国庆节你打算去哪儿玩？",
+   "pinyin": "Guóqìng Jié nǐ dǎsuàn qù nǎr wán?",
+   "vi": "Quốc khánh cậu định đi đâu chơi?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想去云南自由行，已经做好攻略了。",
+   "pinyin": "Wǒ xiǎng qù Yúnnán zìyóu xíng, yǐjīng zuò hǎo gōnglüè le.",
+   "vi": "Mình muốn đi Vân Nam tự túc, đã lên kế hoạch kỹ rồi."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "为什么不跟团？跟团比较省心。",
+   "pinyin": "Wèi shénme bù gēn tuán? Gēn tuán bǐjiào shěngxīn.",
+   "vi": "Sao không theo tour? Theo tour đỡ lo hơn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "跟团虽然方便，但是时间安排得太紧，而且常常被带去购物。自由行更自由，可以慢慢体验当地的生活。",
+   "pinyin": "Gēn tuán suīrán fāngbiàn, dànshì shíjiān ānpái de tài jǐn, érqiě chángcháng bèi dài qù gòuwù. Zìyóu xíng gèng zìyóu, kěyǐ mànmàn tǐyàn dāngdì de shēnghuó.",
+   "vi": "Theo tour tuy tiện, nhưng lịch quá dày, hơn nữa hay bị dẫn đi mua sắm. Tự túc thoải mái hơn, có thể từ từ trải nghiệm cuộc sống địa phương."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "有道理。不过国庆节人特别多，你要早点儿订酒店。",
+   "pinyin": "Yǒu dàolǐ. Búguò Guóqìng Jié rén tèbié duō, nǐ yào zǎo diǎnr dìng jiǔdiàn.",
+   "vi": "Có lý. Nhưng dịp Quốc khánh người rất đông, cậu phải đặt khách sạn sớm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "已经订好了。你去过云南吗？有什么建议？",
+   "pinyin": "Yǐjīng dìng hǎo le. Nǐ qù guo Yúnnán ma? Yǒu shénme jiànyì?",
+   "vi": "Đặt rồi. Cậu đi Vân Nam chưa? Có lời khuyên gì không?"
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "去过。那里早晚温差大，一定要带件外套。还有，香格里拉海拔高，别走得太快。",
+   "pinyin": "Qù guo. Nàlǐ zǎo wǎn wēnchā dà, yídìng yào dài jiàn wàitào. Hái yǒu, Xiānggélǐlā hǎibá gāo, bié zǒu de tài kuài.",
+   "vi": "Đi rồi. Ở đó sáng tối chênh nhiệt độ lớn, nhất định mang áo khoác. Còn nữa, Shangri-La độ cao lớn, đừng đi quá nhanh."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "谢谢提醒，我记下来了！",
+   "pinyin": "Xièxie tíxǐng, wǒ jì xiàlái le!",
+   "vi": "Cảm ơn đã nhắc, mình ghi lại rồi!"
+  }
+ ],
+ "lecture": [
+  "Từ du lịch: 自由行 (tự túc), 跟团 (theo tour), 攻略 (kế hoạch, cẩm nang), 体验 (trải nghiệm), 当地 (địa phương).",
+  "So sánh hai kiểu: A 虽然……，但是……，而且……; B 更…….",
+  "Cho lời khuyên: 一定要……, 还有……, 别…….",
+  "Đáp lại lời khuyên: 谢谢提醒, 我记下来了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bị dẫn đi",
+   "formula": "S + 被 + (người) + 带去 + V",
+   "examples": [
+    {
+     "hanzi": "我们常常被导游带去购物。",
+     "pinyin": "Wǒmen chángcháng bèi dǎoyóu dài qù gòuwù.",
+     "vi": "Chúng tôi thường bị hướng dẫn viên dẫn đi mua sắm."
+    },
+    {
+     "hanzi": "孩子被妈妈带去看医生了。",
+     "pinyin": "Háizi bèi māma dài qù kàn yīshēng le.",
+     "vi": "Đứa trẻ được mẹ đưa đi khám."
+    }
+   ]
+  },
+  {
+   "title": "Lời khuyên nhiều ý",
+   "formula": "一定要……。还有，别……",
+   "examples": [
+    {
+     "hanzi": "一定要带护照。还有，别忘了换钱。",
+     "pinyin": "Yídìng yào dài hùzhào. Hái yǒu, bié wàng le huàn qián.",
+     "vi": "Nhất định mang hộ chiếu. Còn nữa, đừng quên đổi tiền."
+    },
+    {
+     "hanzi": "一定要多喝水。还有，别在太阳下待太久。",
+     "pinyin": "Yídìng yào duō hē shuǐ. Hái yǒu, bié zài tàiyáng xià dāi tài jiǔ.",
+     "vi": "Nhất định uống nhiều nước. Còn nữa, đừng ở dưới nắng quá lâu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "国庆节 = Quốc khánh (1/10, Trung Quốc); 攻略 = cẩm nang du lịch; 海拔 = độ cao so với mực nước biển."
+ ],
+ "vocab": [
+  {
+   "hanzi": "自由行",
+   "pinyin": "zìyóu xíng",
+   "hanViet": "tự do hành",
+   "pos": "Danh từ",
+   "vi": "du lịch tự túc",
+   "example": {
+    "hanzi": "去自由行",
+    "pinyin": "qù zìyóu xíng",
+    "vi": "đi tự túc"
+   }
+  },
+  {
+   "hanzi": "攻略",
+   "pinyin": "gōnglüè",
+   "hanViet": "công lược",
+   "pos": "Danh từ",
+   "vi": "cẩm nang, kế hoạch",
+   "example": {
+    "hanzi": "旅游攻略",
+    "pinyin": "lǚyóu gōnglüè",
+    "vi": "cẩm nang du lịch"
+   }
+  },
+  {
+   "hanzi": "跟团",
+   "pinyin": "gēn tuán",
+   "hanViet": "cân đoàn",
+   "pos": "Động từ",
+   "vi": "theo tour",
+   "example": {
+    "hanzi": "跟团旅游",
+    "pinyin": "gēn tuán lǚyóu",
+    "vi": "du lịch theo tour"
+   }
+  },
+  {
+   "hanzi": "省心",
+   "pinyin": "shěngxīn",
+   "hanViet": "tỉnh tâm",
+   "pos": "Tính từ",
+   "vi": "đỡ lo",
+   "example": {
+    "hanzi": "很省心",
+    "pinyin": "hěn shěngxīn",
+    "vi": "rất đỡ lo"
+   }
+  },
+  {
+   "hanzi": "体验",
+   "pinyin": "tǐyàn",
+   "hanViet": "thể nghiệm",
+   "pos": "Động từ",
+   "vi": "trải nghiệm",
+   "example": {
+    "hanzi": "体验生活",
+    "pinyin": "tǐyàn shēnghuó",
+    "vi": "trải nghiệm cuộc sống"
+   }
+  },
+  {
+   "hanzi": "当地",
+   "pinyin": "dāngdì",
+   "hanViet": "đương địa",
+   "pos": "Danh từ",
+   "vi": "địa phương",
+   "example": {
+    "hanzi": "当地人",
+    "pinyin": "dāngdì rén",
+    "vi": "người địa phương"
+   }
+  },
+  {
+   "hanzi": "外套",
+   "pinyin": "wàitào",
+   "hanViet": "ngoại sáo",
+   "pos": "Danh từ",
+   "vi": "áo khoác",
+   "example": {
+    "hanzi": "带外套",
+    "pinyin": "dài wàitào",
+    "vi": "mang áo khoác"
+   }
+  },
+  {
+   "hanzi": "海拔",
+   "pinyin": "hǎibá",
+   "hanViet": "hải bạt",
+   "pos": "Danh từ",
+   "vi": "độ cao",
+   "example": {
+    "hanzi": "海拔很高",
+    "pinyin": "hǎibá hěn gāo",
+    "vi": "độ cao lớn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh định đi du lịch kiểu gì?",
+   "audio": "我想去云南自由行，已经做好攻略了。",
+   "options": [
+    "Tự túc",
+    "Theo tour",
+    "Công tác"
+   ],
+   "answer": 0,
+   "explain": "自由行."
+  },
+  {
+   "type": "choice",
+   "prompt": "攻略 nghĩa là gì?",
+   "options": [
+    "trải nghiệm",
+    "địa phương",
+    "cẩm nang",
+    "áo khoác"
+   ],
+   "answer": 2,
+   "explain": "攻略 (gōnglüè): cẩm nang, kế hoạch."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn được nhắc mang áo khoác. Bạn đáp thế nào?",
+   "options": [
+    "谢谢提醒，我记下来了！",
+    "不用你说。",
+    "我知道，别说了。"
+   ],
+   "answer": 0,
+   "explain": "Đáp lại lời khuyên lịch sự."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Mỹ Linh không thích theo tour?",
+   "options": [
+    "Lịch dày và hay bị dẫn đi mua sắm",
+    "Quá đắt",
+    "Không có tour đến Vân Nam"
+   ],
+   "answer": 0,
+   "explain": "时间太紧，被带去购物."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "海拔",
+     "độ cao"
+    ],
+    [
+     "自由行",
+     "du lịch tự túc"
+    ],
+    [
+     "攻略",
+     "cẩm nang"
+    ],
+    [
+     "外套",
+     "áo khoác"
+    ]
+   ],
+   "explain": "海拔 độ cao · 自由行 du lịch tự túc · 攻略 cẩm nang · 外套 áo khoác."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "常常",
+    "被导游",
+    "带去购物"
+   ],
+   "vi": "Chúng tôi thường bị hướng dẫn viên dẫn đi mua sắm.",
+   "explain": "被 + người + 带去 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "外套",
+   "answer": "wàitào",
+   "vi": "áo khoác",
+   "explain": "外套 đọc là wàitào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "跟团虽然方便，但是时间安排得太紧，而且常常被带去购物。自由行更自由，可以慢慢体验当地的生活。",
+   "pinyin": "Gēn tuán suīrán fāngbiàn, dànshì shíjiān ānpái de tài jǐn, érqiě chángcháng bèi dài qù gòuwù. Zìyóu xíng gèng zìyóu, kěyǐ mànmàn tǐyàn dāngdì de shēnghuó.",
+   "vi": "Theo tour tuy tiện, nhưng lịch quá dày, hơn nữa hay bị dẫn đi mua sắm. Tự túc thoải mái hơn, có thể từ từ trải nghiệm cuộc sống địa phương."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有道理。不过国庆节人特别多，你要早点儿订酒店。",
+   "pinyin": "Yǒu dàolǐ. Búguò Guóqìng Jié rén tèbié duō, nǐ yào zǎo diǎnr dìng jiǔdiàn.",
+   "vi": "Có lý. Nhưng dịp Quốc khánh người rất đông, cậu phải đặt khách sạn sớm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "去过。那里早晚温差大，一定要带件外套。还有，香格里拉海拔高，别走得太快。",
+   "pinyin": "Qù guo. Nàlǐ zǎo wǎn wēnchā dà, yídìng yào dài jiàn wàitào. Hái yǒu, Xiānggélǐlā hǎibá gāo, bié zǒu de tài kuài.",
+   "vi": "Đi rồi. Ở đó sáng tối chênh nhiệt độ lớn, nhất định mang áo khoác. Còn nữa, Shangri-La độ cao lớn, đừng đi quá nhanh."
+  }
+ ]
+}

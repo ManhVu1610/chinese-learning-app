@@ -1,0 +1,315 @@
+{
+ "id": "hsk1-grammar-listen-07",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 7,
+ "title": "Hỏi tuổi",
+ "desc": "Hỏi tuổi trẻ nhỏ, bạn bè và người lớn cho đúng phép.",
+ "grammar": "多大 / 几岁",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "李华，这是你妹妹吗？",
+   "pinyin": "Lǐ Huá, zhè shì nǐ mèimei ma?",
+   "vi": "Lý Hoa, đây là em gái em à?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "是，她叫小月。",
+   "pinyin": "Shì, tā jiào Xiǎo Yuè.",
+   "vi": "Vâng, em ấy tên là Tiểu Nguyệt."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "小月，你几岁了？",
+   "pinyin": "Xiǎo Yuè, nǐ jǐ suì le?",
+   "vi": "Tiểu Nguyệt, cháu mấy tuổi rồi?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "她六岁了。",
+   "pinyin": "Tā liù suì le.",
+   "vi": "Em ấy sáu tuổi rồi ạ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你今年多大？",
+   "pinyin": "Nǐ jīnnián duō dà?",
+   "vi": "Năm nay em bao nhiêu tuổi?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我今年二十岁。老师，您多大年纪？",
+   "pinyin": "Wǒ jīnnián èrshí suì. Lǎoshī, nín duō dà niánjì?",
+   "vi": "Năm nay em hai mươi tuổi. Thầy bao nhiêu tuổi ạ?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我三十五岁。",
+   "pinyin": "Wǒ sānshíwǔ suì.",
+   "vi": "Thầy ba mươi lăm tuổi."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我爸爸也三十五岁！",
+   "pinyin": "Wǒ bàba yě sānshíwǔ suì!",
+   "vi": "Bố em cũng ba mươi lăm tuổi!"
+  }
+ ],
+ "lecture": [
+  "Hỏi tuổi trẻ nhỏ (dưới 10 tuổi): 你几岁了？",
+  "Hỏi tuổi bạn bè, người cùng lứa: 你多大？ hoặc 你今年多大？",
+  "Hỏi tuổi người lớn tuổi cho lịch sự: 您多大年纪？",
+  "Nói tuổi có thể bỏ 是: 我二十岁 (không cần 我是二十岁)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi tuổi",
+   "formula": "S + 几岁 / 多大 / 多大年纪？",
+   "examples": [
+    {
+     "hanzi": "你几岁了？",
+     "pinyin": "Nǐ jǐ suì le?",
+     "vi": "Cháu mấy tuổi rồi?"
+    },
+    {
+     "hanzi": "你今年多大？",
+     "pinyin": "Nǐ jīnnián duō dà?",
+     "vi": "Năm nay bạn bao nhiêu tuổi?"
+    }
+   ]
+  },
+  {
+   "title": "Nói tuổi",
+   "formula": "S + số + 岁",
+   "examples": [
+    {
+     "hanzi": "我二十岁。",
+     "pinyin": "Wǒ èrshí suì.",
+     "vi": "Tôi hai mươi tuổi."
+    },
+    {
+     "hanzi": "他妹妹六岁。",
+     "pinyin": "Tā mèimei liù suì.",
+     "vi": "Em gái anh ấy sáu tuổi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không hỏi người lớn tuổi bằng 你几岁？, nghe như hỏi trẻ con.",
+  "二十 (20), 三十五 (35): hàng chục + 十 + hàng đơn vị."
+ ],
+ "vocab": [
+  {
+   "hanzi": "多大",
+   "pinyin": "duō dà",
+   "hanViet": "đa đại",
+   "pos": "Cụm từ",
+   "vi": "bao nhiêu tuổi",
+   "example": {
+    "hanzi": "你多大？",
+    "pinyin": "Nǐ duō dà?",
+    "vi": "Bạn bao nhiêu tuổi?"
+   }
+  },
+  {
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "hanViet": "kim niên",
+   "pos": "Danh từ",
+   "vi": "năm nay",
+   "example": {
+    "hanzi": "我今年二十岁。",
+    "pinyin": "Wǒ jīnnián èrshí suì.",
+    "vi": "Năm nay tôi hai mươi tuổi."
+   }
+  },
+  {
+   "hanzi": "年纪",
+   "pinyin": "niánjì",
+   "hanViet": "niên kỷ",
+   "pos": "Danh từ",
+   "vi": "tuổi tác (người lớn)",
+   "example": {
+    "hanzi": "您多大年纪？",
+    "pinyin": "Nín duō dà niánjì?",
+    "vi": "Ông/bà bao nhiêu tuổi?"
+   }
+  },
+  {
+   "hanzi": "了",
+   "pinyin": "le",
+   "hanViet": "liễu",
+   "pos": "Trợ từ",
+   "vi": "rồi",
+   "example": {
+    "hanzi": "我六岁了。",
+    "pinyin": "Wǒ liù suì le.",
+    "vi": "Cháu sáu tuổi rồi."
+   }
+  },
+  {
+   "hanzi": "六",
+   "pinyin": "liù",
+   "hanViet": "lục",
+   "pos": "Số từ",
+   "vi": "sáu",
+   "example": {
+    "hanzi": "六个人",
+    "pinyin": "liù ge rén",
+    "vi": "sáu người"
+   }
+  },
+  {
+   "hanzi": "十",
+   "pinyin": "shí",
+   "hanViet": "thập",
+   "pos": "Số từ",
+   "vi": "mười",
+   "example": {
+    "hanzi": "十岁",
+    "pinyin": "shí suì",
+    "vi": "mười tuổi"
+   }
+  },
+  {
+   "hanzi": "二十",
+   "pinyin": "èrshí",
+   "hanViet": "nhị thập",
+   "pos": "Số từ",
+   "vi": "hai mươi",
+   "example": {
+    "hanzi": "她二十岁。",
+    "pinyin": "Tā èrshí suì.",
+    "vi": "Cô ấy hai mươi tuổi."
+   }
+  },
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "hanViet": "dã",
+   "pos": "Phó từ",
+   "vi": "cũng",
+   "example": {
+    "hanzi": "我也二十岁。",
+    "pinyin": "Wǒ yě èrshí suì.",
+    "vi": "Tôi cũng hai mươi tuổi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn số tuổi bạn nghe được",
+   "audio": "我今年二十岁。",
+   "options": [
+    "12 tuổi",
+    "20 tuổi",
+    "22 tuổi"
+   ],
+   "answer": 1,
+   "explain": "二十 là hai mươi (2 × 10)."
+  },
+  {
+   "type": "choice",
+   "prompt": "多大 nghĩa là gì?",
+   "options": [
+    "cũng",
+    "rồi",
+    "hai mươi",
+    "bao nhiêu tuổi"
+   ],
+   "answer": 3,
+   "explain": "多大 (duō dà): bao nhiêu tuổi."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để hỏi tuổi bé gái 5 tuổi",
+   "before": "你",
+   "after": "岁了？",
+   "options": [
+    "几",
+    "多",
+    "什么"
+   ],
+   "answer": 0,
+   "vi": "Cháu mấy tuổi rồi?",
+   "explain": "Hỏi tuổi trẻ nhỏ dùng 几岁."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "您",
+    "多大",
+    "年纪"
+   ],
+   "vi": "Ông/bà bao nhiêu tuổi?",
+   "explain": "Hỏi tuổi người lớn lịch sự: 您多大年纪？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "六",
+     "sáu"
+    ],
+    [
+     "年纪",
+     "tuổi tác (người lớn)"
+    ],
+    [
+     "二十",
+     "hai mươi"
+    ],
+    [
+     "多大",
+     "bao nhiêu tuổi"
+    ]
+   ],
+   "explain": "六 sáu · 年纪 tuổi tác (người lớn) · 二十 hai mươi · 多大 bao nhiêu tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào nói tuổi đúng?",
+   "options": [
+    "我是二十。",
+    "我二十岁。",
+    "我岁二十。"
+   ],
+   "answer": 1,
+   "explain": "Nói tuổi: chủ ngữ + số + 岁."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "二十",
+   "answer": "èrshí",
+   "vi": "hai mươi",
+   "explain": "二十 đọc là èrshí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我今年二十岁。老师，您多大年纪？",
+   "pinyin": "Wǒ jīnnián èrshí suì. Lǎoshī, nín duō dà niánjì?",
+   "vi": "Năm nay em hai mươi tuổi. Thầy bao nhiêu tuổi ạ?"
+  }
+ ]
+}

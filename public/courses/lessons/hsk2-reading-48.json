@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-reading-48",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 48,
+ "title": "Ôn: tìm thông tin chi tiết",
+ "desc": "Ôn kỹ năng tìm số liệu, giờ giấc, giá cả, địa điểm trong bài đọc thực tế.",
+ "grammar": "ôn tập",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "xx": {
+   "name": "信息",
+   "hanViet": "Thông tin",
+   "color": "teal"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "xx",
+   "hanzi": "阳光游泳馆：每天早上六点到晚上九点开门，星期一休息。",
+   "pinyin": "Yángguāng yóuyǒngguǎn: měitiān zǎoshang liù diǎn dào wǎnshang jiǔ diǎn kāimén, xīngqīyī xiūxi.",
+   "vi": "Bể bơi Ánh Dương: mở cửa từ sáu giờ sáng đến chín giờ tối, nghỉ thứ hai."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "票价：大人三十块，学生和老人二十块，一米二以下的孩子免费。",
+   "pinyin": "Piàojià: dàrén sānshí kuài, xuésheng hé lǎorén èrshí kuài, yì mǐ èr yǐxià de háizi miǎnfèi.",
+   "vi": "Giá vé: người lớn ba mươi tệ, học sinh và người già hai mươi tệ, trẻ dưới 1m2 miễn phí."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "地址：和平路十八号，在第一医院的对面。",
+   "pinyin": "Dìzhǐ: Hépíng lù shíbā hào, zài Dì yī yīyuàn de duìmiàn.",
+   "vi": "Địa chỉ: số 18 đường Hòa Bình, đối diện Bệnh viện số 1."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "坐十五路公共汽车到医院站下车，走两分钟就到。",
+   "pinyin": "Zuò shíwǔ lù gōnggòng qìchē dào Yīyuàn zhàn xià chē, zǒu liǎng fēnzhōng jiù dào.",
+   "vi": "Đi xe buýt số 15 xuống ở trạm Bệnh viện, đi bộ hai phút là tới."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "游泳课：周六、周日上午十点，一次五十块，老师很有经验。",
+   "pinyin": "Yóuyǒng kè: zhōuliù, zhōurì shàngwǔ shí diǎn, yí cì wǔshí kuài, lǎoshī hěn yǒu jīngyàn.",
+   "vi": "Lớp bơi: mười giờ sáng thứ bảy, chủ nhật, năm mươi tệ một buổi, thầy giáo nhiều kinh nghiệm."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "办卡：一个月三百块，一年两千块，可以随时来游。",
+   "pinyin": "Bàn kǎ: yí ge yuè sānbǎi kuài, yì nián liǎngqiān kuài, kěyǐ suíshí lái yóu.",
+   "vi": "Làm thẻ: ba trăm tệ một tháng, hai nghìn tệ một năm, đến bơi lúc nào cũng được."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "注意：进游泳馆以前请先洗澡，不能带吃的东西。",
+   "pinyin": "Zhùyì: jìn yóuyǒngguǎn yǐqián qǐng xiān xǐzǎo, bù néng dài chī de dōngxi.",
+   "vi": "Lưu ý: trước khi vào bể bơi xin tắm trước, không được mang đồ ăn."
+  },
+  {
+   "speaker": "xx",
+   "hanzi": "电话：6655 1234。欢迎您来游泳！",
+   "pinyin": "Diànhuà: liù liù wǔ wǔ yāo èr sān sì. Huānyíng nín lái yóuyǒng!",
+   "vi": "Điện thoại: 6655 1234. Chào mừng bạn đến bơi!"
+  }
+ ],
+ "lecture": [
+  "Tìm thông tin chi tiết: đọc câu hỏi trước, gạch chân từ khóa (几点, 多少钱, 在哪儿), rồi tìm trong bài.",
+  "Số điện thoại: 1 đọc là yāo.",
+  "以下 dưới, 以上 trên (một mốc).",
+  "对面 đối diện, 旁边 bên cạnh, 附近 gần."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giá cả",
+   "formula": "N + 多少钱 · 一 + đơn vị + số tiền",
+   "examples": [
+    {
+     "hanzi": "一张票二十块。",
+     "pinyin": "Yì zhāng piào èrshí kuài.",
+     "vi": "Một vé hai mươi tệ."
+    },
+    {
+     "hanzi": "一次课多少钱？",
+     "pinyin": "Yí cì kè duōshao qián?",
+     "vi": "Một buổi học bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "title": "Mốc giới hạn",
+   "formula": "số + 以下/以上",
+   "examples": [
+    {
+     "hanzi": "六岁以下的孩子不要票。",
+     "pinyin": "Liù suì yǐxià de háizi bú yào piào.",
+     "vi": "Trẻ dưới sáu tuổi không cần vé."
+    },
+    {
+     "hanzi": "一百块以上可以送货。",
+     "pinyin": "Yì bǎi kuài yǐshàng kěyǐ sòng huò.",
+     "vi": "Trên một trăm tệ được giao hàng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Bẫy thường gặp: đề hỏi giá cho học sinh nhưng bài liệt kê nhiều mức, phải đọc đúng dòng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "游泳馆",
+   "pinyin": "yóuyǒngguǎn",
+   "hanViet": "du vịnh quán",
+   "pos": "Danh từ",
+   "vi": "nhà bơi, bể bơi",
+   "example": {
+    "hanzi": "去游泳馆",
+    "pinyin": "qù yóuyǒngguǎn",
+    "vi": "đến bể bơi"
+   }
+  },
+  {
+   "hanzi": "票价",
+   "pinyin": "piàojià",
+   "hanViet": "phiếu giá",
+   "pos": "Danh từ",
+   "vi": "giá vé",
+   "example": {
+    "hanzi": "票价多少？",
+    "pinyin": "Piàojià duōshao?",
+    "vi": "Giá vé bao nhiêu?"
+   }
+  },
+  {
+   "hanzi": "以下",
+   "pinyin": "yǐxià",
+   "hanViet": "dĩ hạ",
+   "pos": "Danh từ",
+   "vi": "dưới (mức)",
+   "example": {
+    "hanzi": "十岁以下",
+    "pinyin": "shí suì yǐxià",
+    "vi": "dưới mười tuổi"
+   }
+  },
+  {
+   "hanzi": "对面",
+   "pinyin": "duìmiàn",
+   "hanViet": "đối diện",
+   "pos": "Danh từ",
+   "vi": "đối diện",
+   "example": {
+    "hanzi": "在银行对面",
+    "pinyin": "zài yínháng duìmiàn",
+    "vi": "đối diện ngân hàng"
+   }
+  },
+  {
+   "hanzi": "经验",
+   "pinyin": "jīngyàn",
+   "hanViet": "kinh nghiệm",
+   "pos": "Danh từ",
+   "vi": "kinh nghiệm",
+   "example": {
+    "hanzi": "很有经验",
+    "pinyin": "hěn yǒu jīngyàn",
+    "vi": "rất có kinh nghiệm"
+   }
+  },
+  {
+   "hanzi": "随时",
+   "pinyin": "suíshí",
+   "hanViet": "tùy thời",
+   "pos": "Phó từ",
+   "vi": "bất cứ lúc nào",
+   "example": {
+    "hanzi": "随时来",
+    "pinyin": "suíshí lái",
+    "vi": "đến bất cứ lúc nào"
+   }
+  },
+  {
+   "hanzi": "注意",
+   "pinyin": "zhùyì",
+   "hanViet": "chú ý",
+   "pos": "Động từ",
+   "vi": "chú ý",
+   "example": {
+    "hanzi": "注意安全",
+    "pinyin": "zhùyì ānquán",
+    "vi": "chú ý an toàn"
+   }
+  },
+  {
+   "hanzi": "洗澡",
+   "pinyin": "xǐzǎo",
+   "hanViet": "tẩy táo",
+   "pos": "Động từ",
+   "vi": "tắm",
+   "example": {
+    "hanzi": "先洗澡",
+    "pinyin": "xiān xǐzǎo",
+    "vi": "tắm trước"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vé học sinh bao nhiêu tiền?",
+   "audio": "票价：大人三十块，学生和老人二十块，一米二以下的孩子免费。",
+   "options": [
+    "Hai mươi tệ",
+    "Ba mươi tệ",
+    "Miễn phí"
+   ],
+   "answer": 0,
+   "explain": "学生和老人二十块."
+  },
+  {
+   "type": "choice",
+   "prompt": "以下 nghĩa là gì?",
+   "options": [
+    "kinh nghiệm",
+    "chú ý",
+    "tắm",
+    "dưới (mức)"
+   ],
+   "answer": 3,
+   "explain": "以下 (yǐxià): dưới (mức)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bể bơi nghỉ ngày nào?",
+   "options": [
+    "Thứ hai",
+    "Chủ nhật",
+    "Thứ bảy"
+   ],
+   "answer": 0,
+   "explain": "星期一休息."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bể bơi ở đâu?",
+   "options": [
+    "Đối diện Bệnh viện số 1",
+    "Cạnh trường học",
+    "Trong siêu thị"
+   ],
+   "answer": 0,
+   "explain": "在第一医院的对面."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "以下",
+     "dưới (mức)"
+    ],
+    [
+     "票价",
+     "giá vé"
+    ],
+    [
+     "注意",
+     "chú ý"
+    ],
+    [
+     "经验",
+     "kinh nghiệm"
+    ]
+   ],
+   "explain": "以下 dưới (mức) · 票价 giá vé · 注意 chú ý · 经验 kinh nghiệm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Làm thẻ một năm bao nhiêu tiền?",
+   "options": [
+    "Hai nghìn tệ",
+    "Ba trăm tệ",
+    "Năm mươi tệ"
+   ],
+   "answer": 0,
+   "explain": "一年两千块."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "对面",
+   "answer": "duìmiàn",
+   "vi": "đối diện",
+   "explain": "对面 đọc là duìmiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "票价：大人三十块，学生和老人二十块，一米二以下的孩子免费。",
+   "pinyin": "Piàojià: dàrén sānshí kuài, xuésheng hé lǎorén èrshí kuài, yì mǐ èr yǐxià de háizi miǎnfèi.",
+   "vi": "Giá vé: người lớn ba mươi tệ, học sinh và người già hai mươi tệ, trẻ dưới 1m2 miễn phí."
+  }
+ ]
+}

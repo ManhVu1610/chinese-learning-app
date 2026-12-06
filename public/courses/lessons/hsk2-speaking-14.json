@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-14",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 14,
+ "title": "Gọi món ở nhà hàng",
+ "desc": "Gọi món, hỏi món đặc biệt, nói khẩu vị và yêu cầu thêm.",
+ "grammar": "来一个……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "fw",
+   "hanzi": "您好，几位？",
+   "pinyin": "Nín hǎo, jǐ wèi?",
+   "vi": "Chào chị, mấy người ạ?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "两位。有菜单吗？",
+   "pinyin": "Liǎng wèi. Yǒu càidān ma?",
+   "vi": "Hai người. Có thực đơn không?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "这是菜单。我们的烤鸭很有名。",
+   "pinyin": "Zhè shì càidān. Wǒmen de kǎoyā hěn yǒumíng.",
+   "vi": "Đây là thực đơn. Vịt quay của chúng tôi rất nổi tiếng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那来半只烤鸭，再来一个西红柿炒鸡蛋。",
+   "pinyin": "Nà lái bàn zhī kǎoyā, zài lái yí ge xīhóngshì chǎo jīdàn.",
+   "vi": "Vậy cho nửa con vịt quay, thêm một đĩa trứng xào cà chua."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好的。要米饭吗？",
+   "pinyin": "Hǎo de. Yào mǐfàn ma?",
+   "vi": "Vâng. Có lấy cơm không ạ?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "要两碗米饭。菜别太辣，我朋友不能吃辣的。",
+   "pinyin": "Yào liǎng wǎn mǐfàn. Cài bié tài là, wǒ péngyou bù néng chī là de.",
+   "vi": "Lấy hai bát cơm. Đồ ăn đừng cay quá, bạn tôi không ăn cay được."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "没问题。喝点儿什么？",
+   "pinyin": "Méi wèntí. Hē diǎnr shénme?",
+   "vi": "Không vấn đề gì. Uống gì ạ?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "来一壶绿茶吧。谢谢！",
+   "pinyin": "Lái yì hú lǜchá ba. Xièxie!",
+   "vi": "Cho một ấm trà xanh nhé. Cảm ơn!"
+  }
+ ],
+ "lecture": [
+  "Người phục vụ hỏi: 几位？ Đáp: 两位 / 三位.",
+  "Gọi món: 来 + số + lượng từ + món / 我要……; thêm: 再来…….",
+  "Hỏi gợi ý: 你们这儿有什么好吃的？ / 什么菜有名？",
+  "Khẩu vị: 别太辣 / 少放点儿盐 / 不要放葱."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gọi món",
+   "formula": "来 + số lượng + món · 再来……",
+   "examples": [
+    {
+     "hanzi": "来一碗牛肉面。",
+     "pinyin": "Lái yì wǎn niúròu miàn.",
+     "vi": "Cho một bát mì bò."
+    },
+    {
+     "hanzi": "再来两瓶啤酒。",
+     "pinyin": "Zài lái liǎng píng píjiǔ.",
+     "vi": "Thêm hai chai bia."
+    }
+   ]
+  },
+  {
+   "title": "Yêu cầu khẩu vị",
+   "formula": "别太 + Adj · 少放 / 不要放 + gia vị",
+   "examples": [
+    {
+     "hanzi": "别太咸。",
+     "pinyin": "Bié tài xián.",
+     "vi": "Đừng mặn quá."
+    },
+    {
+     "hanzi": "不要放辣椒。",
+     "pinyin": "Búyào fàng làjiāo.",
+     "vi": "Đừng cho ớt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "来 trong nhà hàng nghĩa là \"cho tôi\", rất khẩu ngữ và tự nhiên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "位",
+   "pinyin": "wèi",
+   "hanViet": "vị",
+   "pos": "Lượng từ",
+   "vi": "vị, người (kính trọng)",
+   "example": {
+    "hanzi": "几位？",
+    "pinyin": "Jǐ wèi?",
+    "vi": "Mấy vị?"
+   }
+  },
+  {
+   "hanzi": "菜单",
+   "pinyin": "càidān",
+   "hanViet": "thái đơn",
+   "pos": "Danh từ",
+   "vi": "thực đơn",
+   "example": {
+    "hanzi": "请给我菜单。",
+    "pinyin": "Qǐng gěi wǒ càidān.",
+    "vi": "Cho tôi thực đơn."
+   }
+  },
+  {
+   "hanzi": "烤鸭",
+   "pinyin": "kǎoyā",
+   "hanViet": "khảo áp",
+   "pos": "Danh từ",
+   "vi": "vịt quay",
+   "example": {
+    "hanzi": "北京烤鸭很好吃。",
+    "pinyin": "Běijīng kǎoyā hěn hǎochī.",
+    "vi": "Vịt quay Bắc Kinh rất ngon."
+   }
+  },
+  {
+   "hanzi": "西红柿",
+   "pinyin": "xīhóngshì",
+   "hanViet": "tây hồng thị",
+   "pos": "Danh từ",
+   "vi": "cà chua",
+   "example": {
+    "hanzi": "我喜欢西红柿。",
+    "pinyin": "Wǒ xǐhuan xīhóngshì.",
+    "vi": "Tôi thích cà chua."
+   }
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "hanViet": "mễ phạn",
+   "pos": "Danh từ",
+   "vi": "cơm",
+   "example": {
+    "hanzi": "来一碗米饭。",
+    "pinyin": "Lái yì wǎn mǐfàn.",
+    "vi": "Cho một bát cơm."
+   }
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "hanViet": "oản",
+   "pos": "Lượng từ",
+   "vi": "bát",
+   "example": {
+    "hanzi": "两碗面",
+    "pinyin": "liǎng wǎn miàn",
+    "vi": "hai bát mì"
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "这个菜很辣。",
+    "pinyin": "Zhège cài hěn là.",
+    "vi": "Món này rất cay."
+   }
+  },
+  {
+   "hanzi": "绿茶",
+   "pinyin": "lǜchá",
+   "hanViet": "lục trà",
+   "pos": "Danh từ",
+   "vi": "trà xanh",
+   "example": {
+    "hanzi": "我喝绿茶。",
+    "pinyin": "Wǒ hē lǜchá.",
+    "vi": "Tôi uống trà xanh."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan gọi đồ uống gì?",
+   "audio": "来一壶绿茶吧。谢谢！",
+   "options": [
+    "Trà xanh",
+    "Bia",
+    "Nước cam"
+   ],
+   "answer": 0,
+   "explain": "一壶绿茶 = một ấm trà xanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "绿茶 nghĩa là gì?",
+   "options": [
+    "trà xanh",
+    "vịt quay",
+    "thực đơn",
+    "cơm"
+   ],
+   "answer": 0,
+   "explain": "绿茶 (lǜchá): trà xanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn gọi một bát mì bò. Bạn nói gì?",
+   "options": [
+    "来一碗牛肉面。",
+    "一碗来牛肉面。",
+    "牛肉面来碗一。"
+   ],
+   "answer": 0,
+   "explain": "来 + số + lượng từ + món."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn không ăn được cay. Bạn dặn phục vụ thế nào?",
+   "options": [
+    "别放辣椒，我不能吃辣的。",
+    "辣椒多放点儿。",
+    "我很辣。"
+   ],
+   "answer": 0,
+   "explain": "Dặn: 别放 / 不要放 + gia vị."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "烤鸭",
+     "vịt quay"
+    ],
+    [
+     "菜单",
+     "thực đơn"
+    ],
+    [
+     "碗",
+     "bát"
+    ],
+    [
+     "位",
+     "vị"
+    ]
+   ],
+   "explain": "烤鸭 vịt quay · 菜单 thực đơn · 碗 bát · 位 vị."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "再",
+    "来",
+    "两瓶",
+    "啤酒"
+   ],
+   "vi": "Thêm hai chai bia.",
+   "explain": "再来 + số lượng + món."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "烤鸭",
+   "answer": "kǎoyā",
+   "vi": "vịt quay",
+   "explain": "烤鸭 đọc là kǎoyā."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这是菜单。我们的烤鸭很有名。",
+   "pinyin": "Zhè shì càidān. Wǒmen de kǎoyā hěn yǒumíng.",
+   "vi": "Đây là thực đơn. Vịt quay của chúng tôi rất nổi tiếng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那来半只烤鸭，再来一个西红柿炒鸡蛋。",
+   "pinyin": "Nà lái bàn zhī kǎoyā, zài lái yí ge xīhóngshì chǎo jīdàn.",
+   "vi": "Vậy cho nửa con vịt quay, thêm một đĩa trứng xào cà chua."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "要两碗米饭。菜别太辣，我朋友不能吃辣的。",
+   "pinyin": "Yào liǎng wǎn mǐfàn. Cài bié tài là, wǒ péngyou bù néng chī là de.",
+   "vi": "Lấy hai bát cơm. Đồ ăn đừng cay quá, bạn tôi không ăn cay được."
+  }
+ ]
+}

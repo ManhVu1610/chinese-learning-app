@@ -1,0 +1,306 @@
+{
+ "id": "hsk1-reading-44",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 44,
+ "title": "Ôn: đọc hiểu kiểu đề HSK 1",
+ "desc": "Luyện đọc câu ngắn và chọn đáp án như đề thi HSK 1.",
+ "grammar": "đề thi",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "第一题：他在医院工作，他是医生。",
+   "pinyin": "Dì-yī tí: Tā zài yīyuàn gōngzuò, tā shì yīshēng.",
+   "vi": "Câu 1: Anh ấy làm ở bệnh viện, anh ấy là bác sĩ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第二题：今天很热，我想喝一杯冰水。",
+   "pinyin": "Dì-èr tí: Jīntiān hěn rè, wǒ xiǎng hē yì bēi bīng shuǐ.",
+   "vi": "Câu 2: Hôm nay rất nóng, tôi muốn uống một cốc nước đá."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三题：商店九点开门，现在八点半，我们等一下吧。",
+   "pinyin": "Dì-sān tí: Shāngdiàn jiǔ diǎn kāi mén, xiànzài bā diǎn bàn, wǒmen děng yíxià ba.",
+   "vi": "Câu 3: Cửa hàng chín giờ mở cửa, bây giờ tám rưỡi, chúng ta đợi một chút nhé."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第四题：我的猫喜欢在椅子下面睡觉。",
+   "pinyin": "Dì-sì tí: Wǒ de māo xǐhuan zài yǐzi xiàmiàn shuìjiào.",
+   "vi": "Câu 4: Con mèo của tôi thích ngủ dưới ghế."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第五题：明天是我妈妈的生日，我要给她买花。",
+   "pinyin": "Dì-wǔ tí: Míngtiān shì wǒ māma de shēngrì, wǒ yào gěi tā mǎi huā.",
+   "vi": "Câu 5: Mai là sinh nhật mẹ tôi, tôi sẽ mua hoa cho mẹ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "做题的时候，先看问题，再找答案。",
+   "pinyin": "Zuò tí de shíhou, xiān kàn wèntí, zài zhǎo dá'àn.",
+   "vi": "Khi làm bài, hãy đọc câu hỏi trước, rồi tìm đáp án."
+  }
+ ],
+ "lecture": [
+  "Đề đọc HSK 1 gồm câu ngắn, hỏi về người, nơi, giờ, vật.",
+  "Mẹo: 先看问题，再找答案 (đọc câu hỏi trước, tìm đáp án sau).",
+  "Gạch chân từ khóa: nơi chốn (医院), giờ (九点), vị trí (下面)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trước… rồi…",
+   "formula": "先 + V1，再 + V2",
+   "examples": [
+    {
+     "hanzi": "先吃饭，再看电视。",
+     "pinyin": "Xiān chī fàn, zài kàn diànshì.",
+     "vi": "Ăn cơm trước, rồi xem ti vi."
+    }
+   ]
+  },
+  {
+   "title": "Thứ tự câu",
+   "formula": "第 + số + 题",
+   "examples": [
+    {
+     "hanzi": "第十题",
+     "pinyin": "dì-shí tí",
+     "vi": "câu số 10"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề HSK 1: 20 câu nghe + 20 câu đọc, khoảng 40 phút."
+ ],
+ "vocab": [
+  {
+   "hanzi": "题",
+   "pinyin": "tí",
+   "hanViet": "đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi (bài thi)",
+   "example": {
+    "hanzi": "第一题",
+    "pinyin": "dì-yī tí",
+    "vi": "câu 1"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "很热",
+    "pinyin": "hěn rè",
+    "vi": "rất nóng"
+   }
+  },
+  {
+   "hanzi": "冰水",
+   "pinyin": "bīng shuǐ",
+   "hanViet": "băng thủy",
+   "pos": "Danh từ",
+   "vi": "nước đá",
+   "example": {
+    "hanzi": "一杯冰水",
+    "pinyin": "yì bēi bīng shuǐ",
+    "vi": "một cốc nước đá"
+   }
+  },
+  {
+   "hanzi": "开门",
+   "pinyin": "kāi mén",
+   "hanViet": "khai môn",
+   "pos": "Động từ",
+   "vi": "mở cửa",
+   "example": {
+    "hanzi": "九点开门",
+    "pinyin": "jiǔ diǎn kāi mén",
+    "vi": "chín giờ mở cửa"
+   }
+  },
+  {
+   "hanzi": "下面",
+   "pinyin": "xiàmiàn",
+   "hanViet": "hạ diện",
+   "pos": "Danh từ",
+   "vi": "phía dưới",
+   "example": {
+    "hanzi": "椅子下面",
+    "pinyin": "yǐzi xiàmiàn",
+    "vi": "dưới ghế"
+   }
+  },
+  {
+   "hanzi": "花",
+   "pinyin": "huā",
+   "hanViet": "hoa",
+   "pos": "Danh từ",
+   "vi": "hoa",
+   "example": {
+    "hanzi": "买花",
+    "pinyin": "mǎi huā",
+    "vi": "mua hoa"
+   }
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "hanViet": "tiên",
+   "pos": "Phó từ",
+   "vi": "trước",
+   "example": {
+    "hanzi": "先看问题",
+    "pinyin": "xiān kàn wèntí",
+    "vi": "đọc câu hỏi trước"
+   }
+  },
+  {
+   "hanzi": "答案",
+   "pinyin": "dá'àn",
+   "hanViet": "đáp án",
+   "pos": "Danh từ",
+   "vi": "đáp án",
+   "example": {
+    "hanzi": "找答案",
+    "pinyin": "zhǎo dá'àn",
+    "vi": "tìm đáp án"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: anh ấy làm nghề gì?",
+   "audio": "他在医院工作，他是医生。",
+   "options": [
+    "Giáo viên",
+    "Bác sĩ",
+    "Tài xế"
+   ],
+   "answer": 1,
+   "explain": "在医院工作……是医生."
+  },
+  {
+   "type": "choice",
+   "prompt": "先 nghĩa là gì?",
+   "options": [
+    "mở cửa",
+    "nóng",
+    "phía dưới",
+    "trước"
+   ],
+   "answer": 3,
+   "explain": "先 (xiān): trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu 3: còn bao lâu nữa cửa hàng mở cửa?",
+   "options": [
+    "30 phút",
+    "1 tiếng",
+    "9 tiếng"
+   ],
+   "answer": 0,
+   "explain": "九点开门，现在八点半 → 30 phút."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu 4: con mèo thích ngủ ở đâu?",
+   "options": [
+    "Trên ghế",
+    "Dưới ghế",
+    "Trên giường"
+   ],
+   "answer": 1,
+   "explain": "椅子下面 = dưới ghế."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "冰水",
+     "nước đá"
+    ],
+    [
+     "答案",
+     "đáp án"
+    ],
+    [
+     "下面",
+     "phía dưới"
+    ],
+    [
+     "开门",
+     "mở cửa"
+    ]
+   ],
+   "explain": "冰水 nước đá · 答案 đáp án · 下面 phía dưới · 开门 mở cửa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu 5: ngày mai người viết sẽ mua gì?",
+   "options": [
+    "Bánh gato",
+    "Hoa",
+    "Quần áo"
+   ],
+   "answer": 1,
+   "explain": "我要给她买花."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu 2: vì sao người viết muốn uống nước đá?",
+   "options": [
+    "Vì hôm nay rất nóng",
+    "Vì bị ốm",
+    "Vì khát sau khi chạy"
+   ],
+   "answer": 0,
+   "explain": "今天很热."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "先",
+    "看问题",
+    "再",
+    "找答案"
+   ],
+   "vi": "Đọc câu hỏi trước, rồi tìm đáp án.",
+   "explain": "先 + V1，再 + V2."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "冰水",
+   "answer": "bīng shuǐ",
+   "vi": "nước đá",
+   "explain": "冰水 đọc là bīng shuǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "第三题：商店九点开门，现在八点半，我们等一下吧。",
+   "pinyin": "Dì-sān tí: Shāngdiàn jiǔ diǎn kāi mén, xiànzài bā diǎn bàn, wǒmen děng yíxià ba.",
+   "vi": "Câu 3: Cửa hàng chín giờ mở cửa, bây giờ tám rưỡi, chúng ta đợi một chút nhé."
+  }
+ ]
+}

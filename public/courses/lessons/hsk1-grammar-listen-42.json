@@ -1,0 +1,334 @@
+{
+ "id": "hsk1-grammar-listen-42",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 42,
+ "title": "Nhà bạn ở đâu",
+ "desc": "Hỏi và nói nơi ở bằng 住在.",
+ "grammar": "住在",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，你住在哪儿？",
+   "pinyin": "Xiǎo Lán, nǐ zhù zài nǎr?",
+   "vi": "Tiểu Lan, bạn sống ở đâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我住在学校旁边，你呢？",
+   "pinyin": "Wǒ zhù zài xuéxiào pángbiān, nǐ ne?",
+   "vi": "Mình sống cạnh trường, còn bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我住在朋友家，离学校有点儿远。",
+   "pinyin": "Wǒ zhù zài péngyou jiā, lí xuéxiào yǒudiǎnr yuǎn.",
+   "vi": "Mình ở nhà bạn, cách trường hơi xa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你住几楼？",
+   "pinyin": "Nǐ zhù jǐ lóu?",
+   "vi": "Bạn ở tầng mấy?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我住在八楼。",
+   "pinyin": "Wǒ zhù zài bā lóu.",
+   "vi": "Mình ở tầng tám."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你家的电话号码是多少？",
+   "pinyin": "Nǐ jiā de diànhuà hàomǎ shì duōshao?",
+   "vi": "Số điện thoại nhà bạn là bao nhiêu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我没有家里的电话，有手机。",
+   "pinyin": "Wǒ méiyǒu jiā lǐ de diànhuà, yǒu shǒujī.",
+   "vi": "Mình không có điện thoại bàn, có di động."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，周末我去你家玩儿！",
+   "pinyin": "Hǎo, zhōumò wǒ qù nǐ jiā wánr!",
+   "vi": "Được, cuối tuần mình đến nhà bạn chơi!"
+  }
+ ],
+ "lecture": [
+  "住在 + nơi chốn = sống ở…: 我住在北京。",
+  "Hỏi nơi ở: 你住在哪儿？",
+  "旁边 = bên cạnh; 远 = xa, 近 = gần; 离 + nơi + 远/近 = cách… xa/gần.",
+  "Số tầng: 几楼？ → 八楼 (tầng tám)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói nơi ở",
+   "formula": "S + 住在 + nơi",
+   "examples": [
+    {
+     "hanzi": "我住在河内。",
+     "pinyin": "Wǒ zhù zài Hénèi.",
+     "vi": "Tôi sống ở Hà Nội."
+    },
+    {
+     "hanzi": "他住在学校旁边。",
+     "pinyin": "Tā zhù zài xuéxiào pángbiān.",
+     "vi": "Anh ấy sống cạnh trường."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi nơi ở",
+   "formula": "S + 住在 + 哪儿？",
+   "examples": [
+    {
+     "hanzi": "你住在哪儿？",
+     "pinyin": "Nǐ zhù zài nǎr?",
+     "vi": "Bạn sống ở đâu?"
+    }
+   ]
+  },
+  {
+   "title": "Khoảng cách",
+   "formula": "A + 离 + B + 远 / 近",
+   "examples": [
+    {
+     "hanzi": "我家离学校很近。",
+     "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+     "vi": "Nhà tôi cách trường rất gần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我住哪儿在 hay 在住; 在 đi liền sau 住.",
+  "Nói chuyện thân mật có thể bỏ 在: 我住八楼."
+ ],
+ "vocab": [
+  {
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "hanViet": "trú",
+   "pos": "Động từ",
+   "vi": "sống, ở",
+   "example": {
+    "hanzi": "我住在这儿。",
+    "pinyin": "Wǒ zhù zài zhèr.",
+    "vi": "Tôi sống ở đây."
+   }
+  },
+  {
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "hanViet": "ná nhi",
+   "pos": "Đại từ",
+   "vi": "ở đâu",
+   "example": {
+    "hanzi": "你去哪儿？",
+    "pinyin": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?"
+   }
+  },
+  {
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "hanViet": "bàng biên",
+   "pos": "Danh từ",
+   "vi": "bên cạnh",
+   "example": {
+    "hanzi": "商店在银行旁边。",
+    "pinyin": "Shāngdiàn zài yínháng pángbiān.",
+    "vi": "Cửa hàng ở cạnh ngân hàng."
+   }
+  },
+  {
+   "hanzi": "离",
+   "pinyin": "lí",
+   "hanViet": "ly",
+   "pos": "Giới từ",
+   "vi": "cách",
+   "example": {
+    "hanzi": "这儿离机场很远。",
+    "pinyin": "Zhèr lí jīchǎng hěn yuǎn.",
+    "vi": "Ở đây cách sân bay rất xa."
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "pos": "Tính từ",
+   "vi": "xa",
+   "example": {
+    "hanzi": "不太远。",
+    "pinyin": "Bú tài yuǎn.",
+    "vi": "Không xa lắm."
+   }
+  },
+  {
+   "hanzi": "楼",
+   "pinyin": "lóu",
+   "hanViet": "lâu",
+   "pos": "Danh từ",
+   "vi": "tầng; tòa nhà",
+   "example": {
+    "hanzi": "我在三楼。",
+    "pinyin": "Wǒ zài sān lóu.",
+    "vi": "Tôi ở tầng ba."
+   }
+  },
+  {
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "hanViet": "điện thoại",
+   "pos": "Danh từ",
+   "vi": "điện thoại",
+   "example": {
+    "hanzi": "我给你打电话。",
+    "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+    "vi": "Tôi gọi điện cho bạn."
+   }
+  },
+  {
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "hanViet": "thủ cơ",
+   "pos": "Danh từ",
+   "vi": "điện thoại di động",
+   "example": {
+    "hanzi": "我的手机是新的。",
+    "pinyin": "Wǒ de shǒujī shì xīn de.",
+    "vi": "Điện thoại của tôi là đồ mới."
+   }
+  },
+  {
+   "hanzi": "玩儿",
+   "pinyin": "wánr",
+   "hanViet": "ngoạn nhi",
+   "pos": "Động từ",
+   "vi": "chơi",
+   "example": {
+    "hanzi": "来我家玩儿吧。",
+    "pinyin": "Lái wǒ jiā wánr ba.",
+    "vi": "Đến nhà tôi chơi nhé."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David ở tầng mấy?",
+   "audio": "我住在八楼。",
+   "options": [
+    "Tầng 4",
+    "Tầng 8",
+    "Tầng 10"
+   ],
+   "answer": 1,
+   "explain": "八楼 = tầng tám."
+  },
+  {
+   "type": "choice",
+   "prompt": "远 nghĩa là gì?",
+   "options": [
+    "chơi",
+    "điện thoại di động",
+    "điện thoại",
+    "xa"
+   ],
+   "answer": 3,
+   "explain": "远 (yuǎn): xa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我住",
+   "after": "学校旁边。",
+   "options": [
+    "在",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Tôi sống cạnh trường.",
+   "explain": "住在 + nơi chốn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我家",
+    "离",
+    "学校",
+    "很近"
+   ],
+   "vi": "Nhà tôi cách trường rất gần.",
+   "explain": "A + 离 + B + 近."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "电话",
+     "điện thoại"
+    ],
+    [
+     "玩儿",
+     "chơi"
+    ],
+    [
+     "住",
+     "sống"
+    ],
+    [
+     "远",
+     "xa"
+    ]
+   ],
+   "explain": "电话 điện thoại · 玩儿 chơi · 住 sống · 远 xa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu hỏi nào đúng?",
+   "options": [
+    "你住在哪儿？",
+    "你在住哪儿？",
+    "哪儿你住在？"
+   ],
+   "answer": 0,
+   "explain": "S + 住在 + 哪儿？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "玩儿",
+   "answer": "wánr",
+   "vi": "chơi",
+   "explain": "玩儿 đọc là wánr."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我住在朋友家，离学校有点儿远。",
+   "pinyin": "Wǒ zhù zài péngyou jiā, lí xuéxiào yǒudiǎnr yuǎn.",
+   "vi": "Mình ở nhà bạn, cách trường hơi xa."
+  }
+ ]
+}

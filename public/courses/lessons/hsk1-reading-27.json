@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-27",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 27,
+ "title": "Bạn cùng phòng",
+ "desc": "Đọc đoạn tả bạn cùng phòng ký túc xá.",
+ "grammar": "也 / 都",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "我的同屋叫山本，他是日本人。",
+   "pinyin": "Wǒ de tóngwū jiào Shānběn, tā shì Rìběn rén.",
+   "vi": "Bạn cùng phòng tôi tên Yamamoto, cậu ấy là người Nhật."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们都是留学生，都在学习汉语。",
+   "pinyin": "Wǒmen dōu shì liúxuéshēng, dōu zài xuéxí Hànyǔ.",
+   "vi": "Chúng tôi đều là du học sinh, đều đang học tiếng Trung."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "他喜欢打篮球，我也喜欢。",
+   "pinyin": "Tā xǐhuan dǎ lánqiú, wǒ yě xǐhuan.",
+   "vi": "Cậu ấy thích chơi bóng rổ, tôi cũng thích."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "可是他早上六点起床，我八点才起。",
+   "pinyin": "Kěshì tā zǎoshang liù diǎn qǐ chuáng, wǒ bā diǎn cái qǐ.",
+   "vi": "Nhưng cậu ấy dậy lúc sáu giờ, tôi tám giờ mới dậy."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "他做饭做得很好，我常常吃他做的菜。",
+   "pinyin": "Tā zuò fàn zuò de hěn hǎo, wǒ chángcháng chī tā zuò de cài.",
+   "vi": "Cậu ấy nấu ăn rất giỏi, tôi thường ăn món cậu ấy nấu."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们是很好的朋友。",
+   "pinyin": "Wǒmen shì hěn hǎo de péngyou.",
+   "vi": "Chúng tôi là bạn rất thân."
+  }
+ ],
+ "lecture": [
+  "Bài khóa nêu điểm giống (也, 都) và điểm khác (可是) của hai người.",
+  "都 đứng sau chủ ngữ số nhiều: 我们都是留学生.",
+  "他做的菜 = món cậu ấy nấu (V + 的 + N)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giống nhau",
+   "formula": "A……，B 也……",
+   "examples": [
+    {
+     "hanzi": "他是学生，我也是学生。",
+     "pinyin": "Tā shì xuésheng, wǒ yě shì xuésheng.",
+     "vi": "Anh ấy là học sinh, tôi cũng là học sinh."
+    }
+   ]
+  },
+  {
+   "title": "Cả hai đều",
+   "formula": "S (số nhiều) + 都 + V",
+   "examples": [
+    {
+     "hanzi": "我们都喜欢唱歌。",
+     "pinyin": "Wǒmen dōu xǐhuan chàng gē.",
+     "vi": "Chúng tôi đều thích hát."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "同屋 = bạn cùng phòng (dùng nhiều trong ký túc xá)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "同屋",
+   "pinyin": "tóngwū",
+   "hanViet": "đồng ốc",
+   "pos": "Danh từ",
+   "vi": "bạn cùng phòng",
+   "example": {
+    "hanzi": "我的同屋",
+    "pinyin": "wǒ de tóngwū",
+    "vi": "bạn cùng phòng tôi"
+   }
+  },
+  {
+   "hanzi": "日本",
+   "pinyin": "Rìběn",
+   "hanViet": "Nhật Bản",
+   "pos": "Danh từ riêng",
+   "vi": "Nhật Bản",
+   "example": {
+    "hanzi": "日本人",
+    "pinyin": "Rìběn rén",
+    "vi": "người Nhật"
+   }
+  },
+  {
+   "hanzi": "留学生",
+   "pinyin": "liúxuéshēng",
+   "hanViet": "lưu học sinh",
+   "pos": "Danh từ",
+   "vi": "du học sinh",
+   "example": {
+    "hanzi": "我是留学生。",
+    "pinyin": "Wǒ shì liúxuéshēng.",
+    "vi": "Tôi là du học sinh."
+   }
+  },
+  {
+   "hanzi": "打篮球",
+   "pinyin": "dǎ lánqiú",
+   "hanViet": "đả lam cầu",
+   "pos": "Động từ",
+   "vi": "chơi bóng rổ",
+   "example": {
+    "hanzi": "去打篮球",
+    "pinyin": "qù dǎ lánqiú",
+    "vi": "đi chơi bóng rổ"
+   }
+  },
+  {
+   "hanzi": "也",
+   "pinyin": "yě",
+   "hanViet": "dã",
+   "pos": "Phó từ",
+   "vi": "cũng",
+   "example": {
+    "hanzi": "我也喜欢",
+    "pinyin": "wǒ yě xǐhuan",
+    "vi": "tôi cũng thích"
+   }
+  },
+  {
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "hanViet": "đô",
+   "pos": "Phó từ",
+   "vi": "đều",
+   "example": {
+    "hanzi": "都是学生",
+    "pinyin": "dōu shì xuésheng",
+    "vi": "đều là học sinh"
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu ăn",
+   "example": {
+    "hanzi": "他会做饭。",
+    "pinyin": "Tā huì zuò fàn.",
+    "vi": "Anh ấy biết nấu ăn."
+   }
+  },
+  {
+   "hanzi": "常常",
+   "pinyin": "chángcháng",
+   "hanViet": "thường thường",
+   "pos": "Phó từ",
+   "vi": "thường",
+   "example": {
+    "hanzi": "常常来",
+    "pinyin": "chángcháng lái",
+    "vi": "thường đến"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bạn cùng phòng của David thích chơi gì?",
+   "audio": "他喜欢打篮球，我也喜欢。",
+   "options": [
+    "Bóng đá",
+    "Bóng rổ",
+    "Cầu lông"
+   ],
+   "answer": 1,
+   "explain": "打篮球 = chơi bóng rổ."
+  },
+  {
+   "type": "choice",
+   "prompt": "日本 nghĩa là gì?",
+   "options": [
+    "Nhật Bản",
+    "cũng",
+    "đều",
+    "nấu ăn"
+   ],
+   "answer": 0,
+   "explain": "日本 (Rìběn): Nhật Bản."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, ai dậy sớm hơn?",
+   "options": [
+    "David",
+    "Yamamoto",
+    "Bằng nhau"
+   ],
+   "answer": 1,
+   "explain": "他六点起床，我八点才起."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào ĐÚNG?",
+   "options": [
+    "Yamamoto nấu ăn giỏi.",
+    "David là người Nhật.",
+    "Hai người không thân."
+   ],
+   "answer": 0,
+   "explain": "他做饭做得很好."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "日本",
+     "Nhật Bản"
+    ],
+    [
+     "留学生",
+     "du học sinh"
+    ],
+    [
+     "常常",
+     "thường"
+    ],
+    [
+     "都",
+     "đều"
+    ]
+   ],
+   "explain": "日本 Nhật Bản · 留学生 du học sinh · 常常 thường · 都 đều."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "都",
+    "喜欢",
+    "唱歌"
+   ],
+   "vi": "Chúng tôi đều thích hát.",
+   "explain": "S + 都 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "常常",
+   "answer": "chángcháng",
+   "vi": "thường",
+   "explain": "常常 đọc là chángcháng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他做饭做得很好，我常常吃他做的菜。",
+   "pinyin": "Tā zuò fàn zuò de hěn hǎo, wǒ chángcháng chī tā zuò de cài.",
+   "vi": "Cậu ấy nấu ăn rất giỏi, tôi thường ăn món cậu ấy nấu."
+  }
+ ]
+}

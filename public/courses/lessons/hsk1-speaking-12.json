@@ -1,0 +1,302 @@
+{
+ "id": "hsk1-speaking-12",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 12,
+ "title": "Ngày sinh nhật",
+ "desc": "Hỏi và nói ngày tháng, chúc mừng sinh nhật.",
+ "grammar": "几月几号",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王明，你的生日是几月几号？",
+   "pinyin": "Wáng Míng, nǐ de shēngrì shì jǐ yuè jǐ hào?",
+   "vi": "Vương Minh, sinh nhật bạn ngày mấy tháng mấy?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "十月八号。你呢？",
+   "pinyin": "Shí yuè bā hào. Nǐ ne?",
+   "vi": "Ngày 8 tháng 10. Còn bạn?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我的生日是十二月五号。",
+   "pinyin": "Wǒ de shēngrì shì shí'èr yuè wǔ hào.",
+   "vi": "Sinh nhật mình ngày 5 tháng 12."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "十二月五号？那是今天啊！",
+   "pinyin": "Shí'èr yuè wǔ hào? Nà shì jīntiān a!",
+   "vi": "Ngày 5 tháng 12? Là hôm nay mà!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对呀！",
+   "pinyin": "Duì ya!",
+   "vi": "Đúng thế!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "祝你生日快乐！",
+   "pinyin": "Zhù nǐ shēngrì kuàilè!",
+   "vi": "Chúc bạn sinh nhật vui vẻ!"
+  }
+ ],
+ "lecture": [
+  "Ngày tháng đi từ lớn đến nhỏ: năm → tháng → ngày: 二零二六年十二月五号.",
+  "Tháng: số + 月; ngày: số + 号 (văn nói) hoặc 日 (văn viết).",
+  "Chúc sinh nhật: 祝你生日快乐！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi ngày tháng",
+   "formula": "……是几月几号？",
+   "examples": [
+    {
+     "hanzi": "今天几月几号？",
+     "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+     "vi": "Hôm nay ngày mấy tháng mấy?"
+    }
+   ]
+  },
+  {
+   "title": "Nói ngày",
+   "formula": "số + 月 + số + 号",
+   "examples": [
+    {
+     "hanzi": "我的生日是三月十号。",
+     "pinyin": "Wǒ de shēngrì shì sān yuè shí hào.",
+     "vi": "Sinh nhật tôi ngày 10 tháng 3."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thứ tự ngược tiếng Việt: tiếng Việt \"ngày 5 tháng 12\", tiếng Trung 十二月五号."
+ ],
+ "vocab": [
+  {
+   "hanzi": "生日",
+   "pinyin": "shēngrì",
+   "hanViet": "sinh nhật",
+   "pos": "Danh từ",
+   "vi": "sinh nhật",
+   "example": {
+    "hanzi": "今天是我的生日。",
+    "pinyin": "Jīntiān shì wǒ de shēngrì.",
+    "vi": "Hôm nay là sinh nhật tôi."
+   }
+  },
+  {
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "hanViet": "nguyệt",
+   "pos": "Danh từ",
+   "vi": "tháng",
+   "example": {
+    "hanzi": "一月",
+    "pinyin": "yī yuè",
+    "vi": "tháng một"
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "ngày (trong tháng)",
+   "example": {
+    "hanzi": "五号",
+    "pinyin": "wǔ hào",
+    "vi": "ngày mùng 5"
+   }
+  },
+  {
+   "hanzi": "祝",
+   "pinyin": "zhù",
+   "hanViet": "chúc",
+   "pos": "Động từ",
+   "vi": "chúc",
+   "example": {
+    "hanzi": "祝你好运！",
+    "pinyin": "Zhù nǐ hǎo yùn!",
+    "vi": "Chúc bạn may mắn!"
+   }
+  },
+  {
+   "hanzi": "快乐",
+   "pinyin": "kuàilè",
+   "hanViet": "khoái lạc",
+   "pos": "Tính từ",
+   "vi": "vui vẻ",
+   "example": {
+    "hanzi": "新年快乐！",
+    "pinyin": "Xīnnián kuàilè!",
+    "vi": "Chúc mừng năm mới!"
+   }
+  },
+  {
+   "hanzi": "十二",
+   "pinyin": "shí'èr",
+   "hanViet": "thập nhị",
+   "pos": "Số từ",
+   "vi": "mười hai",
+   "example": {
+    "hanzi": "十二月",
+    "pinyin": "shí'èr yuè",
+    "vi": "tháng mười hai"
+   }
+  },
+  {
+   "hanzi": "呀",
+   "pinyin": "ya",
+   "hanViet": "nha",
+   "pos": "Trợ từ",
+   "vi": "à, nhé (cảm thán)",
+   "example": {
+    "hanzi": "对呀！",
+    "pinyin": "Duì ya!",
+    "vi": "Đúng thế!"
+   }
+  },
+  {
+   "hanzi": "那",
+   "pinyin": "nà",
+   "hanViet": "na",
+   "pos": "Đại từ",
+   "vi": "đó, kia",
+   "example": {
+    "hanzi": "那是我的书。",
+    "pinyin": "Nà shì wǒ de shū.",
+    "vi": "Kia là sách của tôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: sinh nhật Vương Minh là ngày nào?",
+   "audio": "十月八号。",
+   "options": [
+    "Ngày 10 tháng 8",
+    "Ngày 8 tháng 10",
+    "Ngày 18 tháng 10"
+   ],
+   "answer": 1,
+   "explain": "十月八号 = ngày 8 tháng 10."
+  },
+  {
+   "type": "choice",
+   "prompt": "月 nghĩa là gì?",
+   "options": [
+    "mười hai",
+    "à",
+    "tháng",
+    "vui vẻ"
+   ],
+   "answer": 2,
+   "explain": "月 (yuè): tháng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Hôm nay là sinh nhật bạn của bạn. Bạn nói gì?",
+   "options": [
+    "祝你生日快乐！",
+    "生日你好！",
+    "谢谢生日！"
+   ],
+   "answer": 0,
+   "explain": "祝你生日快乐 = chúc sinh nhật vui vẻ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ngày 3 tháng 5\" nói thế nào?",
+   "options": [
+    "三号五月",
+    "五月三号",
+    "三月五号"
+   ],
+   "answer": 1,
+   "explain": "Tháng trước, ngày sau: 五月三号."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "快乐",
+     "vui vẻ"
+    ],
+    [
+     "生日",
+     "sinh nhật"
+    ],
+    [
+     "号",
+     "ngày (trong tháng)"
+    ],
+    [
+     "祝",
+     "chúc"
+    ]
+   ],
+   "explain": "快乐 vui vẻ · 生日 sinh nhật · 号 ngày (trong tháng) · 祝 chúc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "几月",
+    "几号"
+   ],
+   "vi": "Hôm nay ngày mấy tháng mấy?",
+   "explain": "今天 + 几月几号."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "快乐",
+   "answer": "kuàilè",
+   "vi": "vui vẻ",
+   "explain": "快乐 đọc là kuàilè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "王明，你的生日是几月几号？",
+   "pinyin": "Wáng Míng, nǐ de shēngrì shì jǐ yuè jǐ hào?",
+   "vi": "Vương Minh, sinh nhật bạn ngày mấy tháng mấy?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的生日是十二月五号。",
+   "pinyin": "Wǒ de shēngrì shì shí'èr yuè wǔ hào.",
+   "vi": "Sinh nhật mình ngày 5 tháng 12."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "十二月五号？那是今天啊！",
+   "pinyin": "Shí'èr yuè wǔ hào? Nà shì jīntiān a!",
+   "vi": "Ngày 5 tháng 12? Là hôm nay mà!"
+  }
+ ]
+}

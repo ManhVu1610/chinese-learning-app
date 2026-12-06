@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-17",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 17,
+ "title": "Viết câu bổ ngữ trình độ",
+ "desc": "Viết câu với bổ ngữ trình độ: V + 得 + mức độ, câu có tân ngữ, và dạng 极了, 多了, 得很.",
+ "grammar": "程度补语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "程度补语说明动作做得怎么样，结构是\"动词 + 得 + 形容词\"。",
+   "pinyin": "Chéngdù bǔyǔ shuōmíng dòngzuò zuò de zěnmeyàng, jiégòu shì \"dòngcí + de + xíngróngcí\".",
+   "vi": "Bổ ngữ trình độ nói hành động làm thế nào, cấu trúc là \"động từ + 得 + tính từ\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如\"她跑得很快\"。那有宾语的时候怎么办？",
+   "pinyin": "Bǐrú \"tā pǎo de hěn kuài\". Nà yǒu bīnyǔ de shíhou zěnme bàn?",
+   "vi": "Ví dụ \"她跑得很快\". Thế khi có tân ngữ thì làm sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "要重复动词，或者把宾语放在前面：\"她说汉语说得很流利\"或者\"她汉语说得很流利\"。",
+   "pinyin": "Yào chóngfù dòngcí, huòzhě bǎ bīnyǔ fàng zài qiánmiàn: \"Tā shuō Hànyǔ shuō de hěn liúlì\" huòzhě \"Tā Hànyǔ shuō de hěn liúlì\".",
+   "vi": "Phải lặp lại động từ, hoặc đặt tân ngữ lên trước: \"她说汉语说得很流利\" hoặc \"她汉语说得很流利\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不能说\"她说得汉语很流利\"，对吧？",
+   "pinyin": "Bù néng shuō \"tā shuō de Hànyǔ hěn liúlì\", duì ba?",
+   "vi": "Không thể nói \"她说得汉语很流利\", đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。另外，形容词后面也可以加\"极了、多了、得很\"：这儿的风景美极了。",
+   "pinyin": "Duì. Lìngwài, xíngróngcí hòumiàn yě kěyǐ jiā \"jí le, duō le, de hěn\": Zhèr de fēngjǐng měi jí le.",
+   "vi": "Đúng. Ngoài ra, sau tính từ cũng có thể thêm \"极了, 多了, 得很\": Phong cảnh ở đây đẹp tuyệt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我试试：\"吃了药以后，我感觉好多了。\"",
+   "pinyin": "Wǒ shìshi: \"Chī le yào yǐhòu, wǒ gǎnjué hǎo duō le.\"",
+   "vi": "Em thử: \"Uống thuốc xong, em thấy đỡ hơn nhiều rồi.\""
+  }
+ ],
+ "lecture": [
+  "V + 得 + (很/非常/不) + tính từ: 跑得很快, 写得不好.",
+  "Có tân ngữ: (V) + O + V + 得 + tính từ: 说汉语说得很流利.",
+  "Tính từ + 极了 / 多了 / 得很 / 得不得了.",
+  "Phủ định đặt sau 得: 跑得不快 (không phải 不跑得快)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bổ ngữ trình độ có tân ngữ",
+   "formula": "S + (V) + O + V + 得 + tính từ",
+   "examples": [
+    {
+     "hanzi": "她汉语说得很流利。",
+     "pinyin": "Tā Hànyǔ shuō de hěn liúlì.",
+     "vi": "Cô ấy nói tiếng Trung rất lưu loát."
+    }
+   ]
+  },
+  {
+   "title": "Mức độ cao",
+   "formula": "tính từ + 极了 / 多了",
+   "examples": [
+    {
+     "hanzi": "这儿的风景美极了。",
+     "pinyin": "Zhèr de fēngjǐng měi jí le.",
+     "vi": "Phong cảnh ở đây đẹp tuyệt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "得 (de) dùng sau động từ/tính từ; 的 trước danh từ; 地 trước động từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "程度",
+   "pinyin": "chéngdù",
+   "hanViet": "trình độ",
+   "pos": "Danh từ",
+   "vi": "mức độ",
+   "example": {
+    "hanzi": "程度补语",
+    "pinyin": "chéngdù bǔyǔ",
+    "vi": "bổ ngữ trình độ"
+   }
+  },
+  {
+   "hanzi": "补语",
+   "pinyin": "bǔyǔ",
+   "hanViet": "bổ ngữ",
+   "pos": "Danh từ",
+   "vi": "bổ ngữ",
+   "example": {
+    "hanzi": "结果补语",
+    "pinyin": "jiéguǒ bǔyǔ",
+    "vi": "bổ ngữ kết quả"
+   }
+  },
+  {
+   "hanzi": "动作",
+   "pinyin": "dòngzuò",
+   "hanViet": "động tác",
+   "pos": "Danh từ",
+   "vi": "hành động",
+   "example": {
+    "hanzi": "动作很快",
+    "pinyin": "dòngzuò hěn kuài",
+    "vi": "động tác nhanh"
+   }
+  },
+  {
+   "hanzi": "风景",
+   "pinyin": "fēngjǐng",
+   "hanViet": "phong cảnh",
+   "pos": "Danh từ",
+   "vi": "phong cảnh",
+   "example": {
+    "hanzi": "风景很美",
+    "pinyin": "fēngjǐng hěn měi",
+    "vi": "phong cảnh đẹp"
+   }
+  },
+  {
+   "hanzi": "极了",
+   "pinyin": "jí le",
+   "hanViet": "cực liễu",
+   "pos": "Phó từ",
+   "vi": "cực kỳ",
+   "example": {
+    "hanzi": "好极了",
+    "pinyin": "hǎo jí le",
+    "vi": "tuyệt vời"
+   }
+  },
+  {
+   "hanzi": "感觉",
+   "pinyin": "gǎnjué",
+   "hanViet": "cảm giác",
+   "pos": "Động từ",
+   "vi": "cảm thấy",
+   "example": {
+    "hanzi": "感觉好多了",
+    "pinyin": "gǎnjué hǎo duō le",
+    "vi": "thấy đỡ nhiều"
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "吃药",
+    "pinyin": "chī yào",
+    "vi": "uống thuốc"
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "hanViet": "lưu lợi",
+   "pos": "Tính từ",
+   "vi": "lưu loát",
+   "example": {
+    "hanzi": "说得很流利",
+    "pinyin": "shuō de hěn liúlì",
+    "vi": "nói rất lưu loát"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "补语 nghĩa là gì?",
+   "options": [
+    "phong cảnh",
+    "hành động",
+    "bổ ngữ",
+    "thuốc"
+   ],
+   "answer": 2,
+   "explain": "补语 (bǔyǔ): bổ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "她说汉语说得很流利。",
+    "她说得汉语很流利。",
+    "她说汉语得很流利。"
+   ],
+   "answer": 0,
+   "explain": "Lặp lại động từ khi có tân ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu phủ định nào đúng?",
+   "options": [
+    "他跑得不快。",
+    "他不跑得快。",
+    "他跑不得快。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định sau 得."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "风景",
+     "phong cảnh"
+    ],
+    [
+     "极了",
+     "cực kỳ"
+    ],
+    [
+     "补语",
+     "bổ ngữ"
+    ],
+    [
+     "程度",
+     "mức độ"
+    ]
+   ],
+   "explain": "风景 phong cảnh · 极了 cực kỳ · 补语 bổ ngữ · 程度 mức độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Phong cảnh đẹp tuyệt\" viết thế nào?",
+   "options": [
+    "风景美极了。",
+    "风景极了美。",
+    "风景很美极了。"
+   ],
+   "answer": 0,
+   "explain": "Tính từ + 极了."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他字写",
+   "after": "非常漂亮。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy viết chữ rất đẹp.",
+   "explain": "V + 得 + tính từ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "吃了药以后，",
+    "我",
+    "感觉",
+    "好多了"
+   ],
+   "vi": "Uống thuốc xong, tôi thấy đỡ hơn nhiều.",
+   "explain": "tính từ + 多了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "流利",
+   "answer": "liúlì",
+   "vi": "lưu loát",
+   "explain": "流利 đọc là liúlì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "极了",
+   "answer": "jí le",
+   "vi": "cực kỳ",
+   "explain": "极了 đọc là jí le."
+  }
+ ]
+}

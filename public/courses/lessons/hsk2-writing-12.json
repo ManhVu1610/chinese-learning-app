@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-12",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 12,
+ "title": "Bộ Túc ⻊",
+ "desc": "Bộ ⻊ (chân) liên quan đến chân, chạy nhảy; luyện chữ 跑 跳 路 跟.",
+ "grammar": "⻊",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“⻊”是“足”在左边的样子，“足”就是脚。",
+   "pinyin": "“⻊” shì “zú” zài zuǒbian de yàngzi, “zú” jiù shì jiǎo.",
+   "vi": "⻊ là dạng của 足 khi đứng trái, 足 chính là chân."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "跑步、跳舞都要用脚，所以“跑、跳”有“⻊”。",
+   "pinyin": "Pǎobù, tiàowǔ dōu yào yòng jiǎo, suǒyǐ “pǎo, tiào” yǒu “⻊”.",
+   "vi": "Chạy bộ, nhảy múa đều dùng chân, nên \"跑, 跳\" có ⻊."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“路”也有，走路要用脚。“跟”也是。",
+   "pinyin": "“Lù” yě yǒu, zǒulù yào yòng jiǎo. “Gēn” yě shì.",
+   "vi": "\"路\" cũng có, đi đường phải dùng chân. \"跟\" cũng vậy."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“⻊”下边最后一笔是什么？",
+   "pinyin": "“⻊” xiàbian zuìhòu yì bǐ shì shénme?",
+   "vi": "Nét cuối bên dưới của ⻊ là gì?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "是提。“⻊”七笔：上边是“口”，下边是竖、横、竖、提。",
+   "pinyin": "Shì tí. “⻊” qī bǐ: shàngbian shì “kǒu”, xiàbian shì shù, héng, shù, tí.",
+   "vi": "Là nét hất. ⻊ bảy nét: trên là 口, dưới là sổ, ngang, sổ, hất."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我每天跟妈妈一起去公园跑步。",
+   "pinyin": "Wǒ měitiān gēn māma yìqǐ qù gōngyuán pǎobù.",
+   "vi": "Mỗi ngày em cùng mẹ đi công viên chạy bộ."
+  }
+ ],
+ "lecture": [
+  "⻊ (túc) 7 nét: 口 (3) + 丨 一 丨 ㇀.",
+  "跑 (chạy) = ⻊ + 包 · 跳 (nhảy) = ⻊ + 兆 · 路 (đường) = ⻊ + 各 · 跟 (theo, với) = ⻊ + 艮.",
+  "足 đứng riêng: 足球 (bóng đá).",
+  "Phần dưới của ⻊ hẹp, nét hất cuối không chạm sang phần phải."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có ⻊",
+   "formula": "跑 · 跳 · 路 · 跟",
+   "examples": [
+    {
+     "hanzi": "他跑得很快。",
+     "pinyin": "Tā pǎo de hěn kuài.",
+     "vi": "Anh ấy chạy rất nhanh."
+    }
+   ]
+  },
+  {
+   "title": "Làm cùng ai",
+   "formula": "跟 + người + 一起 + V",
+   "examples": [
+    {
+     "hanzi": "我跟妈妈一起去。",
+     "pinyin": "Wǒ gēn māma yìqǐ qù.",
+     "vi": "Tôi đi cùng mẹ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "跑 (pǎo) và 饱 (bǎo) đều có 包: phần phải gợi âm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "跑步",
+   "pinyin": "pǎobù",
+   "hanViet": "bào bộ",
+   "pos": "Động từ",
+   "vi": "chạy bộ",
+   "example": {
+    "hanzi": "去跑步",
+    "pinyin": "qù pǎobù",
+    "vi": "đi chạy bộ"
+   }
+  },
+  {
+   "hanzi": "跳",
+   "pinyin": "tiào",
+   "hanViet": "khiêu",
+   "pos": "Động từ",
+   "vi": "nhảy",
+   "example": {
+    "hanzi": "跳高",
+    "pinyin": "tiàogāo",
+    "vi": "nhảy cao"
+   }
+  },
+  {
+   "hanzi": "跳舞",
+   "pinyin": "tiàowǔ",
+   "hanViet": "khiêu vũ",
+   "pos": "Động từ",
+   "vi": "nhảy múa",
+   "example": {
+    "hanzi": "会跳舞",
+    "pinyin": "huì tiàowǔ",
+    "vi": "biết nhảy"
+   }
+  },
+  {
+   "hanzi": "路",
+   "pinyin": "lù",
+   "hanViet": "lộ",
+   "pos": "Danh từ",
+   "vi": "con đường",
+   "example": {
+    "hanzi": "马路",
+    "pinyin": "mǎlù",
+    "vi": "đường cái"
+   }
+  },
+  {
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "hanViet": "cân",
+   "pos": "Giới từ",
+   "vi": "với, cùng",
+   "example": {
+    "hanzi": "跟我来",
+    "pinyin": "gēn wǒ lái",
+    "vi": "đi theo tôi"
+   }
+  },
+  {
+   "hanzi": "脚",
+   "pinyin": "jiǎo",
+   "hanViet": "cước",
+   "pos": "Danh từ",
+   "vi": "bàn chân",
+   "example": {
+    "hanzi": "脚疼",
+    "pinyin": "jiǎo téng",
+    "vi": "đau chân"
+   }
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "hanViet": "túc cầu",
+   "pos": "Danh từ",
+   "vi": "bóng đá",
+   "example": {
+    "hanzi": "踢足球",
+    "pinyin": "tī zúqiú",
+    "vi": "đá bóng"
+   }
+  },
+  {
+   "hanzi": "公园",
+   "pinyin": "gōngyuán",
+   "hanViet": "công viên",
+   "pos": "Danh từ",
+   "vi": "công viên",
+   "example": {
+    "hanzi": "去公园",
+    "pinyin": "qù gōngyuán",
+    "vi": "đi công viên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "跳 nghĩa là gì?",
+   "options": [
+    "bàn chân",
+    "bóng đá",
+    "nhảy",
+    "với"
+   ],
+   "answer": 2,
+   "explain": "跳 (tiào): nhảy."
+  },
+  {
+   "type": "choice",
+   "prompt": "⻊ là dạng của chữ nào?",
+   "options": [
+    "足",
+    "走",
+    "口"
+   ],
+   "answer": 0,
+   "explain": "⻊ = 足 khi đứng trái."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"nhảy\"?",
+   "options": [
+    "跳",
+    "跑",
+    "路"
+   ],
+   "answer": 0,
+   "explain": "跳 = nhảy."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "跟",
+     "với"
+    ],
+    [
+     "跑步",
+     "chạy bộ"
+    ],
+    [
+     "跳舞",
+     "nhảy múa"
+    ],
+    [
+     "路",
+     "con đường"
+    ]
+   ],
+   "explain": "跟 với · 跑步 chạy bộ · 跳舞 nhảy múa · 路 con đường."
+  },
+  {
+   "type": "choice",
+   "prompt": "路 gồm những phần nào?",
+   "options": [
+    "⻊ + 各",
+    "⻊ + 包",
+    "足 + 口"
+   ],
+   "answer": 0,
+   "explain": "路 = ⻊ + 各."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我",
+   "after": "妈妈一起去公园。",
+   "options": [
+    "跟",
+    "跑",
+    "路"
+   ],
+   "answer": 0,
+   "vi": "Tôi cùng mẹ đi công viên.",
+   "explain": "跟 + người + 一起."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "跑",
+    "得",
+    "很",
+    "快"
+   ],
+   "vi": "Anh ấy chạy rất nhanh.",
+   "explain": "V + 得 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "公园",
+   "answer": "gōngyuán",
+   "vi": "công viên",
+   "explain": "公园 đọc là gōngyuán."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "跳舞",
+   "answer": "tiàowǔ",
+   "vi": "nhảy múa",
+   "explain": "跳舞 đọc là tiàowǔ."
+  }
+ ]
+}

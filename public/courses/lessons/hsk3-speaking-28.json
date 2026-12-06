@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-28",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 28,
+ "title": "Ở ngân hàng",
+ "desc": "Thực hành ở quầy ngân hàng: mở tài khoản, đổi ngoại tệ, chuyển tiền và hỏi phí.",
+ "grammar": "办卡",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sage"
+  },
+  "zy": {
+   "name": "职员",
+   "hanViet": "Nhân viên",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zy",
+   "hanzi": "您好，请问您办什么业务？",
+   "pinyin": "Nín hǎo, qǐngwèn nín bàn shénme yèwù?",
+   "vi": "Chào anh, anh muốn làm giao dịch gì ạ?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我想给我在越南的妹妹汇一笔钱。",
+   "pinyin": "Wǒ xiǎng gěi wǒ zài Yuènán de mèimei huì yì bǐ qián.",
+   "vi": "Tôi muốn chuyển một khoản tiền cho em gái ở Việt Nam."
+  },
+  {
+   "speaker": "zy",
+   "hanzi": "好的。您要汇多少？",
+   "pinyin": "Hǎo de. Nín yào huì duōshao?",
+   "vi": "Vâng. Anh muốn chuyển bao nhiêu?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "五千块人民币。手续费是多少？",
+   "pinyin": "Wǔqiān kuài Rénmínbì. Shǒuxùfèi shì duōshao?",
+   "vi": "Năm nghìn nhân dân tệ. Phí thủ tục là bao nhiêu?"
+  },
+  {
+   "speaker": "zy",
+   "hanzi": "手续费是百分之一，就是五十块。大概三个工作日能到。",
+   "pinyin": "Shǒuxùfèi shì bǎi fēn zhī yī, jiù shì wǔshí kuài. Dàgài sān ge gōngzuòrì néng dào.",
+   "vi": "Phí thủ tục là một phần trăm, tức năm mươi tệ. Khoảng ba ngày làm việc là đến."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "可以。需要填什么吗？",
+   "pinyin": "Kěyǐ. Xūyào tián shénme ma?",
+   "vi": "Được. Cần điền gì không?"
+  },
+  {
+   "speaker": "zy",
+   "hanzi": "请填一下这张汇款单，写清楚对方的姓名、银行和账号。",
+   "pinyin": "Qǐng tián yíxià zhè zhāng huìkuǎn dān, xiě qīngchu duìfāng de xìngmíng, yínháng hé zhànghào.",
+   "vi": "Xin anh điền phiếu chuyển tiền này, ghi rõ họ tên, ngân hàng và số tài khoản của người nhận."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "好，我马上填。",
+   "pinyin": "Hǎo, wǒ mǎshàng tián.",
+   "vi": "Được, tôi điền ngay."
+  }
+ ],
+ "lecture": [
+  "Giao dịch: 开户 (mở tài khoản), 存钱, 取钱, 换钱, 汇钱 (chuyển tiền).",
+  "Hỏi phí và thời gian: 手续费是多少? 几天能到?",
+  "Giấy tờ: 填……单, 写清楚, 签字.",
+  "Lượng từ 笔 dùng cho khoản tiền: 一笔钱."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chuyển tiền",
+   "formula": "给 + người + 汇 + số tiền",
+   "examples": [
+    {
+     "hanzi": "我想给父母汇两千块钱。",
+     "pinyin": "Wǒ xiǎng gěi fùmǔ huì liǎngqiān kuài qián.",
+     "vi": "Tôi muốn chuyển cho bố mẹ hai nghìn tệ."
+    },
+    {
+     "hanzi": "汇到国外要几天？",
+     "pinyin": "Huì dào guówài yào jǐ tiān?",
+     "vi": "Chuyển ra nước ngoài mất mấy ngày?"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi phí",
+   "formula": "手续费是多少？/ 要不要手续费？",
+   "examples": [
+    {
+     "hanzi": "取钱要不要手续费？",
+     "pinyin": "Qǔ qián yào bu yào shǒuxùfèi?",
+     "vi": "Rút tiền có mất phí không?"
+    },
+    {
+     "hanzi": "开户需要带什么？",
+     "pinyin": "Kāi hù xūyào dài shénme?",
+     "vi": "Mở tài khoản cần mang gì?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "工作日 = ngày làm việc (không tính cuối tuần, ngày lễ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "汇",
+   "pinyin": "huì",
+   "hanViet": "hối",
+   "pos": "Động từ",
+   "vi": "chuyển (tiền)",
+   "example": {
+    "hanzi": "汇钱",
+    "pinyin": "huì qián",
+    "vi": "chuyển tiền"
+   }
+  },
+  {
+   "hanzi": "笔",
+   "pinyin": "bǐ",
+   "hanViet": "bút",
+   "pos": "Lượng từ",
+   "vi": "khoản (tiền)",
+   "example": {
+    "hanzi": "一笔钱",
+    "pinyin": "yì bǐ qián",
+    "vi": "một khoản tiền"
+   }
+  },
+  {
+   "hanzi": "人民币",
+   "pinyin": "Rénmínbì",
+   "hanViet": "nhân dân tệ",
+   "pos": "Danh từ",
+   "vi": "nhân dân tệ",
+   "example": {
+    "hanzi": "五千人民币",
+    "pinyin": "wǔqiān Rénmínbì",
+    "vi": "năm nghìn tệ"
+   }
+  },
+  {
+   "hanzi": "手续费",
+   "pinyin": "shǒuxùfèi",
+   "hanViet": "thủ tục phí",
+   "pos": "Danh từ",
+   "vi": "phí thủ tục",
+   "example": {
+    "hanzi": "收手续费",
+    "pinyin": "shōu shǒuxùfèi",
+    "vi": "thu phí"
+   }
+  },
+  {
+   "hanzi": "工作日",
+   "pinyin": "gōngzuòrì",
+   "hanViet": "công tác nhật",
+   "pos": "Danh từ",
+   "vi": "ngày làm việc",
+   "example": {
+    "hanzi": "三个工作日",
+    "pinyin": "sān ge gōngzuòrì",
+    "vi": "ba ngày làm việc"
+   }
+  },
+  {
+   "hanzi": "汇款单",
+   "pinyin": "huìkuǎn dān",
+   "hanViet": "hối khoản đơn",
+   "pos": "Danh từ",
+   "vi": "phiếu chuyển tiền",
+   "example": {
+    "hanzi": "填汇款单",
+    "pinyin": "tián huìkuǎn dān",
+    "vi": "điền phiếu chuyển tiền"
+   }
+  },
+  {
+   "hanzi": "对方",
+   "pinyin": "duìfāng",
+   "hanViet": "đối phương",
+   "pos": "Danh từ",
+   "vi": "phía bên kia",
+   "example": {
+    "hanzi": "对方的名字",
+    "pinyin": "duìfāng de míngzi",
+    "vi": "tên người nhận"
+   }
+  },
+  {
+   "hanzi": "账号",
+   "pinyin": "zhànghào",
+   "hanViet": "trướng hiệu",
+   "pos": "Danh từ",
+   "vi": "số tài khoản",
+   "example": {
+    "hanzi": "银行账号",
+    "pinyin": "yínháng zhànghào",
+    "vi": "số tài khoản ngân hàng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Phí chuyển tiền là bao nhiêu?",
+   "audio": "手续费是百分之一，就是五十块。大概三个工作日能到。",
+   "options": [
+    "50 tệ",
+    "100 tệ",
+    "5 tệ"
+   ],
+   "answer": 0,
+   "explain": "就是五十块."
+  },
+  {
+   "type": "choice",
+   "prompt": "笔 nghĩa là gì?",
+   "options": [
+    "khoản (tiền)",
+    "chuyển (tiền)",
+    "phía bên kia",
+    "nhân dân tệ"
+   ],
+   "answer": 0,
+   "explain": "笔 (bǐ): khoản (tiền)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi rút tiền có mất phí không. Bạn nói gì?",
+   "options": [
+    "取钱要不要手续费？",
+    "手续费取钱吗？",
+    "我要手续费。"
+   ],
+   "answer": 0,
+   "explain": "要不要手续费."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lý Hoa chuyển tiền cho ai?",
+   "options": [
+    "Em gái ở Việt Nam",
+    "Bố mẹ",
+    "Bạn ở Bắc Kinh"
+   ],
+   "answer": 0,
+   "explain": "给……妹妹汇一笔钱."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "对方",
+     "phía bên kia"
+    ],
+    [
+     "人民币",
+     "nhân dân tệ"
+    ],
+    [
+     "汇款单",
+     "phiếu chuyển tiền"
+    ],
+    [
+     "手续费",
+     "phí thủ tục"
+    ]
+   ],
+   "explain": "对方 phía bên kia · 人民币 nhân dân tệ · 汇款单 phiếu chuyển tiền · 手续费 phí thủ tục."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "开户",
+    "需要",
+    "带",
+    "什么"
+   ],
+   "vi": "Mở tài khoản cần mang gì?",
+   "explain": "Hỏi giấy tờ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "对方",
+   "answer": "duìfāng",
+   "vi": "phía bên kia",
+   "explain": "对方 đọc là duìfāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想给我在越南的妹妹汇一笔钱。",
+   "pinyin": "Wǒ xiǎng gěi wǒ zài Yuènán de mèimei huì yì bǐ qián.",
+   "vi": "Tôi muốn chuyển một khoản tiền cho em gái ở Việt Nam."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "手续费是百分之一，就是五十块。大概三个工作日能到。",
+   "pinyin": "Shǒuxùfèi shì bǎi fēn zhī yī, jiù shì wǔshí kuài. Dàgài sān ge gōngzuòrì néng dào.",
+   "vi": "Phí thủ tục là một phần trăm, tức năm mươi tệ. Khoảng ba ngày làm việc là đến."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请填一下这张汇款单，写清楚对方的姓名、银行和账号。",
+   "pinyin": "Qǐng tián yíxià zhè zhāng huìkuǎn dān, xiě qīngchu duìfāng de xìngmíng, yínháng hé zhànghào.",
+   "vi": "Xin anh điền phiếu chuyển tiền này, ghi rõ họ tên, ngân hàng và số tài khoản của người nhận."
+  }
+ ]
+}

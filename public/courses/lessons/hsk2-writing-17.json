@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-17",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 17,
+ "title": "Bộ Vũ 雨",
+ "desc": "Bộ 雨 (mưa) đứng trên đầu, liên quan đến thời tiết; luyện chữ 雪 雷 零 需.",
+ "grammar": "雨",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“雨”像天上下雨的样子，里面四个点就是雨点。",
+   "pinyin": "“Yǔ” xiàng tiān shang xià yǔ de yàngzi, lǐmiàn sì ge diǎn jiù shì yǔdiǎn.",
+   "vi": "\"雨\" giống cảnh trời mưa, bốn chấm bên trong là hạt mưa."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "在上边的时候，“雨”变扁了，比如“雪”。",
+   "pinyin": "Zài shàngbian de shíhou, “yǔ” biàn biǎn le, bǐrú “xuě”.",
+   "vi": "Khi ở trên, 雨 bị dẹt lại, ví dụ \"雪\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“雪、雷、零”都和天气有关系。",
+   "pinyin": "Duì. “Xuě, léi, líng” dōu hé tiānqì yǒu guānxi.",
+   "vi": "Đúng. \"雪, 雷, 零\" đều liên quan đến thời tiết."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“零”为什么有“雨”？",
+   "pinyin": "“Líng” wèishénme yǒu “yǔ”?",
+   "vi": "Vì sao \"零\" có 雨?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“零”本来是小雨点落下来的意思，后来变成数字0。",
+   "pinyin": "“Líng” běnlái shì xiǎo yǔdiǎn luò xiàlai de yìsi, hòulái biàn chéng shùzì líng.",
+   "vi": "\"零\" vốn nghĩa là hạt mưa nhỏ rơi xuống, sau thành số 0."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天零下五度，下雪了！",
+   "pinyin": "Jīntiān língxià wǔ dù, xià xuě le!",
+   "vi": "Hôm nay âm năm độ, tuyết rơi rồi!"
+  }
+ ],
+ "lecture": [
+  "雨 (vũ) 8 nét: 一 丨 𠃍 丨 丶 丶 丶 丶.",
+  "Trên đầu chữ (⻗): dẹt, nét ngang đầu dài, 4 chấm nhỏ.",
+  "雪 (tuyết) = ⻗ + ⺕ · 雷 (sấm) = ⻗ + 田 · 零 (số không) = ⻗ + 令 · 需 (cần) = ⻗ + 而.",
+  "Thời tiết: 下雨 (mưa), 下雪 (tuyết rơi), 打雷 (sấm)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 雨",
+   "formula": "雪 · 雷 · 零",
+   "examples": [
+    {
+     "hanzi": "下雪了。",
+     "pinyin": "Xià xuě le.",
+     "vi": "Tuyết rơi rồi."
+    }
+   ]
+  },
+  {
+   "title": "Nhiệt độ",
+   "formula": "零下 + số + 度",
+   "examples": [
+    {
+     "hanzi": "今天零下五度。",
+     "pinyin": "Jīntiān língxià wǔ dù.",
+     "vi": "Hôm nay âm năm độ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "零 dùng trong số: 一百零五 (105), 两点零五分 (2 giờ 05)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "雨",
+   "pinyin": "yǔ",
+   "hanViet": "vũ",
+   "pos": "Danh từ",
+   "vi": "mưa",
+   "example": {
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "vi": "trời mưa"
+   }
+  },
+  {
+   "hanzi": "雪",
+   "pinyin": "xuě",
+   "hanViet": "tuyết",
+   "pos": "Danh từ",
+   "vi": "tuyết",
+   "example": {
+    "hanzi": "下雪",
+    "pinyin": "xià xuě",
+    "vi": "tuyết rơi"
+   }
+  },
+  {
+   "hanzi": "雷",
+   "pinyin": "léi",
+   "hanViet": "lôi",
+   "pos": "Danh từ",
+   "vi": "sấm",
+   "example": {
+    "hanzi": "打雷",
+    "pinyin": "dǎ léi",
+    "vi": "có sấm"
+   }
+  },
+  {
+   "hanzi": "零",
+   "pinyin": "líng",
+   "hanViet": "linh",
+   "pos": "Số từ",
+   "vi": "số không",
+   "example": {
+    "hanzi": "零下",
+    "pinyin": "língxià",
+    "vi": "dưới không độ"
+   }
+  },
+  {
+   "hanzi": "度",
+   "pinyin": "dù",
+   "hanViet": "độ",
+   "pos": "Lượng từ",
+   "vi": "độ",
+   "example": {
+    "hanzi": "三十度",
+    "pinyin": "sānshí dù",
+    "vi": "ba mươi độ"
+   }
+  },
+  {
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "hanViet": "thiên khí",
+   "pos": "Danh từ",
+   "vi": "thời tiết",
+   "example": {
+    "hanzi": "天气很好",
+    "pinyin": "tiānqì hěn hǎo",
+    "vi": "thời tiết đẹp"
+   }
+  },
+  {
+   "hanzi": "需要",
+   "pinyin": "xūyào",
+   "hanViet": "nhu yếu",
+   "pos": "Động từ",
+   "vi": "cần",
+   "example": {
+    "hanzi": "需要帮忙",
+    "pinyin": "xūyào bāngmáng",
+    "vi": "cần giúp"
+   }
+  },
+  {
+   "hanzi": "后来",
+   "pinyin": "hòulái",
+   "hanViet": "hậu lai",
+   "pos": "Danh từ",
+   "vi": "sau đó, về sau",
+   "example": {
+    "hanzi": "后来呢？",
+    "pinyin": "Hòulái ne?",
+    "vi": "Sau đó thì sao?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "雪 nghĩa là gì?",
+   "options": [
+    "số không",
+    "sấm",
+    "tuyết",
+    "cần"
+   ],
+   "answer": 2,
+   "explain": "雪 (xuě): tuyết."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bốn chấm trong 雨 tượng trưng cho gì?",
+   "options": [
+    "Hạt mưa",
+    "Ngôi sao",
+    "Hạt gạo"
+   ],
+   "answer": 0,
+   "explain": "雨点 = hạt mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"tuyết\"?",
+   "options": [
+    "雪",
+    "雷",
+    "零"
+   ],
+   "answer": 0,
+   "explain": "雪 = tuyết."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "零",
+     "số không"
+    ],
+    [
+     "度",
+     "độ"
+    ],
+    [
+     "雪",
+     "tuyết"
+    ],
+    [
+     "雨",
+     "mưa"
+    ]
+   ],
+   "explain": "零 số không · 度 độ · 雪 tuyết · 雨 mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "雷 gồm những phần nào?",
+   "options": [
+    "⻗ + 田",
+    "⻗ + 日",
+    "雨 + 口"
+   ],
+   "answer": 0,
+   "explain": "雷 = ⻗ + 田."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "今天",
+   "after": "下五度。",
+   "options": [
+    "零",
+    "雪",
+    "雨"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay âm năm độ.",
+   "explain": "零下 = âm (dưới 0)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "零下",
+    "五",
+    "度"
+   ],
+   "vi": "Hôm nay âm năm độ.",
+   "explain": "零下 + số + 度."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "后来",
+   "answer": "hòulái",
+   "vi": "sau đó",
+   "explain": "后来 đọc là hòulái."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "需要",
+   "answer": "xūyào",
+   "vi": "cần",
+   "explain": "需要 đọc là xūyào."
+  }
+ ]
+}

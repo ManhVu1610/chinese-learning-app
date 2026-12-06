@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-03",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 3,
+ "title": "Nói về công việc",
+ "desc": "Nói về công việc: làm ở đâu, làm gì, giờ làm, cảm nhận và áp lực.",
+ "grammar": "工作",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "zh": {
+   "name": "张丽",
+   "hanViet": "Trương Lệ",
+   "color": "amber"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "王明，你现在在哪儿工作？",
+   "pinyin": "Wáng Míng, nǐ xiànzài zài nǎr gōngzuò?",
+   "vi": "Vương Minh, bây giờ cậu làm ở đâu?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我在一家电脑公司工作，主要负责做网站。",
+   "pinyin": "Wǒ zài yì jiā diànnǎo gōngsī gōngzuò, zhǔyào fùzé zuò wǎngzhàn.",
+   "vi": "Mình làm ở một công ty máy tính, chủ yếu phụ trách làm website."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "每天几点上班？",
+   "pinyin": "Měi tiān jǐ diǎn shàngbān?",
+   "vi": "Mỗi ngày mấy giờ đi làm?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "九点上班，六点下班，不过有时候要加班到很晚。",
+   "pinyin": "Jiǔ diǎn shàngbān, liù diǎn xiàbān, búguò yǒu shíhou yào jiābān dào hěn wǎn.",
+   "vi": "Chín giờ vào làm, sáu giờ tan, nhưng đôi khi phải tăng ca đến rất muộn."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "你喜欢这个工作吗？",
+   "pinyin": "Nǐ xǐhuan zhège gōngzuò ma?",
+   "vi": "Cậu có thích công việc này không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "挺喜欢的。同事都很好，工资也不错，就是压力有点儿大。",
+   "pinyin": "Tǐng xǐhuan de. Tóngshì dōu hěn hǎo, gōngzī yě búcuò, jiùshì yālì yǒudiǎnr dà.",
+   "vi": "Khá thích. Đồng nghiệp đều tốt, lương cũng ổn, chỉ là áp lực hơi lớn."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "压力大的时候你做什么？",
+   "pinyin": "Yālì dà de shíhou nǐ zuò shénme?",
+   "vi": "Lúc áp lực lớn cậu làm gì?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我会去游泳，游完泳心情就好多了。",
+   "pinyin": "Wǒ huì qù yóuyǒng, yóu wán yǒng xīnqíng jiù hǎo duō le.",
+   "vi": "Mình sẽ đi bơi, bơi xong tâm trạng tốt hơn nhiều."
+  }
+ ],
+ "lecture": [
+  "Nơi làm: 在一家……公司工作; công việc chính: 主要负责…….",
+  "Giờ làm: ……点上班, ……点下班, 加班.",
+  "Đánh giá: 挺……的, 不错, 就是……有点儿…… (chỉ có điều …).",
+  "就是 ở đây nêu một điểm chưa tốt sau khi khen."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đánh giá công việc",
+   "formula": "挺 + Adj + 的 · 就是 + nhược điểm",
+   "examples": [
+    {
+     "hanzi": "这个工作挺有意思的。",
+     "pinyin": "Zhège gōngzuò tǐng yǒu yìsi de.",
+     "vi": "Công việc này khá thú vị."
+    },
+    {
+     "hanzi": "工资不错，就是太忙了。",
+     "pinyin": "Gōngzī búcuò, jiùshì tài máng le.",
+     "vi": "Lương ổn, chỉ là bận quá."
+    }
+   ]
+  },
+  {
+   "title": "Giờ làm",
+   "formula": "……点上班，……点下班",
+   "examples": [
+    {
+     "hanzi": "我八点半上班。",
+     "pinyin": "Wǒ bā diǎn bàn shàngbān.",
+     "vi": "Tôi đi làm lúc tám rưỡi."
+    },
+    {
+     "hanzi": "他经常加班到十点。",
+     "pinyin": "Tā jīngcháng jiābān dào shí diǎn.",
+     "vi": "Anh ấy thường tăng ca đến mười giờ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "挺……的 thân mật, nhẹ hơn 很; dùng nhiều khi nói chuyện."
+ ],
+ "vocab": [
+  {
+   "hanzi": "上班",
+   "pinyin": "shàngbān",
+   "hanViet": "thượng ban",
+   "pos": "Động từ",
+   "vi": "đi làm",
+   "example": {
+    "hanzi": "九点上班",
+    "pinyin": "jiǔ diǎn shàngbān",
+    "vi": "chín giờ đi làm"
+   }
+  },
+  {
+   "hanzi": "下班",
+   "pinyin": "xiàbān",
+   "hanViet": "hạ ban",
+   "pos": "Động từ",
+   "vi": "tan làm",
+   "example": {
+    "hanzi": "下班以后",
+    "pinyin": "xiàbān yǐhòu",
+    "vi": "sau khi tan làm"
+   }
+  },
+  {
+   "hanzi": "网站",
+   "pinyin": "wǎngzhàn",
+   "hanViet": "võng trạm",
+   "pos": "Danh từ",
+   "vi": "trang web",
+   "example": {
+    "hanzi": "做网站",
+    "pinyin": "zuò wǎngzhàn",
+    "vi": "làm website"
+   }
+  },
+  {
+   "hanzi": "同事",
+   "pinyin": "tóngshì",
+   "hanViet": "đồng sự",
+   "pos": "Danh từ",
+   "vi": "đồng nghiệp",
+   "example": {
+    "hanzi": "我的同事",
+    "pinyin": "wǒ de tóngshì",
+    "vi": "đồng nghiệp của tôi"
+   }
+  },
+  {
+   "hanzi": "工资",
+   "pinyin": "gōngzī",
+   "hanViet": "công tư",
+   "pos": "Danh từ",
+   "vi": "tiền lương",
+   "example": {
+    "hanzi": "工资很高",
+    "pinyin": "gōngzī hěn gāo",
+    "vi": "lương cao"
+   }
+  },
+  {
+   "hanzi": "压力",
+   "pinyin": "yālì",
+   "hanViet": "áp lực",
+   "pos": "Danh từ",
+   "vi": "áp lực",
+   "example": {
+    "hanzi": "压力很大",
+    "pinyin": "yālì hěn dà",
+    "vi": "áp lực lớn"
+   }
+  },
+  {
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "hanViet": "tâm tình",
+   "pos": "Danh từ",
+   "vi": "tâm trạng",
+   "example": {
+    "hanzi": "心情不好",
+    "pinyin": "xīnqíng bù hǎo",
+    "vi": "tâm trạng không tốt"
+   }
+  },
+  {
+   "hanzi": "挺",
+   "pinyin": "tǐng",
+   "hanViet": "đĩnh",
+   "pos": "Phó từ",
+   "vi": "khá, rất",
+   "example": {
+    "hanzi": "挺好的",
+    "pinyin": "tǐng hǎo de",
+    "vi": "khá tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh mấy giờ tan làm?",
+   "audio": "九点上班，六点下班，不过有时候要加班到很晚。",
+   "options": [
+    "Sáu giờ",
+    "Chín giờ",
+    "Mười giờ"
+   ],
+   "answer": 0,
+   "explain": "六点下班."
+  },
+  {
+   "type": "choice",
+   "prompt": "挺 nghĩa là gì?",
+   "options": [
+    "khá",
+    "tiền lương",
+    "tâm trạng",
+    "tan làm"
+   ],
+   "answer": 0,
+   "explain": "挺 (tǐng): khá, rất."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn khen công việc nhưng nói nó hơi bận. Bạn nói gì?",
+   "options": [
+    "工作挺好的，就是有点儿忙。",
+    "工作很忙，所以很好。",
+    "工作不忙，也不好。"
+   ],
+   "answer": 0,
+   "explain": "Khen + 就是 + nhược điểm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lúc áp lực, Vương Minh làm gì?",
+   "options": [
+    "Đi bơi",
+    "Đi ngủ",
+    "Đi ăn"
+   ],
+   "answer": 0,
+   "explain": "我会去游泳."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "下班",
+     "tan làm"
+    ],
+    [
+     "工资",
+     "tiền lương"
+    ],
+    [
+     "上班",
+     "đi làm"
+    ],
+    [
+     "挺",
+     "khá"
+    ]
+   ],
+   "explain": "下班 tan làm · 工资 tiền lương · 上班 đi làm · 挺 khá."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "主要",
+    "负责",
+    "做",
+    "网站"
+   ],
+   "vi": "Tôi chủ yếu phụ trách làm website.",
+   "explain": "主要负责 + việc."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "压力",
+   "answer": "yālì",
+   "vi": "áp lực",
+   "explain": "压力 đọc là yālì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我在一家电脑公司工作，主要负责做网站。",
+   "pinyin": "Wǒ zài yì jiā diànnǎo gōngsī gōngzuò, zhǔyào fùzé zuò wǎngzhàn.",
+   "vi": "Mình làm ở một công ty máy tính, chủ yếu phụ trách làm website."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "九点上班，六点下班，不过有时候要加班到很晚。",
+   "pinyin": "Jiǔ diǎn shàngbān, liù diǎn xiàbān, búguò yǒu shíhou yào jiābān dào hěn wǎn.",
+   "vi": "Chín giờ vào làm, sáu giờ tan, nhưng đôi khi phải tăng ca đến rất muộn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "挺喜欢的。同事都很好，工资也不错，就是压力有点儿大。",
+   "pinyin": "Tǐng xǐhuan de. Tóngshì dōu hěn hǎo, gōngzī yě búcuò, jiùshì yālì yǒudiǎnr dà.",
+   "vi": "Khá thích. Đồng nghiệp đều tốt, lương cũng ổn, chỉ là áp lực hơi lớn."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-04",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 4,
+ "title": "Bộ Nữ 女",
+ "desc": "Viết các chữ có bộ 女 về người thân, phụ nữ.",
+ "grammar": "女",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天学“女”字旁。“妈妈”的“妈”怎么写？",
+   "pinyin": "Jīntiān xué “nǚ” zì páng. “Māma” de “mā” zěnme xiě?",
+   "vi": "Hôm nay học bộ \"nữ\". Chữ \"mā\" trong \"mẹ\" viết thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "左边是“女”，右边是“马”。",
+   "pinyin": "Zuǒbian shì “nǚ”, yòubian shì “mǎ”.",
+   "vi": "Bên trái là \"nữ\", bên phải là \"mã\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，“马”告诉我们怎么读。",
+   "pinyin": "Duì, “mǎ” gàosu wǒmen zěnme dú.",
+   "vi": "Đúng, \"mã\" cho chúng ta biết cách đọc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“姐姐”、“妹妹”也有“女”。",
+   "pinyin": "“Jiějie”, “mèimei” yě yǒu “nǚ”.",
+   "vi": "\"Chị gái\", \"em gái\" cũng có bộ \"nữ\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "还有“好”：一个女孩和一个孩子。",
+   "pinyin": "Hái yǒu “hǎo”: yí ge nǚhái hé yí ge háizi.",
+   "vi": "Còn chữ \"hảo\": một cô gái và một đứa trẻ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈和孩子在一起，所以很好！",
+   "pinyin": "Māma hé háizi zài yìqǐ, suǒyǐ hěn hǎo!",
+   "vi": "Mẹ và con ở bên nhau nên rất tốt!"
+  }
+ ],
+ "lecture": [
+  "Bộ 女 (nữ) liên quan đến phụ nữ: 妈, 姐, 妹, 她, 奶.",
+  "Nhiều chữ = bộ chỉ nghĩa + phần chỉ âm: 妈 = 女 (nghĩa) + 马 (âm mǎ → mā).",
+  "好 = 女 + 子 (mẹ và con) → tốt.",
+  "Khi 女 đứng bên trái, nét ngang cuối viết thành nét hất lên."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bộ nghĩa + phần âm",
+   "formula": "女 + 马 = 妈 (mā)",
+   "examples": [
+    {
+     "hanzi": "妈妈",
+     "pinyin": "māma",
+     "vi": "mẹ"
+    }
+   ]
+  },
+  {
+   "title": "Ghép nghĩa",
+   "formula": "女 + 子 = 好",
+   "examples": [
+    {
+     "hanzi": "你好",
+     "pinyin": "nǐ hǎo",
+     "vi": "xin chào"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "马 mǎ (ngựa), 妈 mā (mẹ), 吗 ma (trợ từ hỏi): cùng phần 马, khác bộ, khác nghĩa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "女",
+   "pinyin": "nǚ",
+   "hanViet": "nữ",
+   "pos": "Danh từ",
+   "vi": "nữ",
+   "example": {
+    "hanzi": "女孩",
+    "pinyin": "nǚhái",
+    "vi": "cô gái"
+   }
+  },
+  {
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "hanViet": "ma ma",
+   "pos": "Danh từ",
+   "vi": "mẹ",
+   "example": {
+    "hanzi": "我妈妈",
+    "pinyin": "wǒ māma",
+    "vi": "mẹ tôi"
+   }
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "hanViet": "thư thư",
+   "pos": "Danh từ",
+   "vi": "chị gái",
+   "example": {
+    "hanzi": "我姐姐",
+    "pinyin": "wǒ jiějie",
+    "vi": "chị tôi"
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "hanViet": "muội muội",
+   "pos": "Danh từ",
+   "vi": "em gái",
+   "example": {
+    "hanzi": "我妹妹",
+    "pinyin": "wǒ mèimei",
+    "vi": "em gái tôi"
+   }
+  },
+  {
+   "hanzi": "她",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "pos": "Đại từ",
+   "vi": "cô ấy",
+   "example": {
+    "hanzi": "她是谁？",
+    "pinyin": "Tā shì shéi?",
+    "vi": "Cô ấy là ai?"
+   }
+  },
+  {
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "hanViet": "hảo",
+   "pos": "Tính từ",
+   "vi": "tốt",
+   "example": {
+    "hanzi": "很好",
+    "pinyin": "hěn hǎo",
+    "vi": "rất tốt"
+   }
+  },
+  {
+   "hanzi": "奶奶",
+   "pinyin": "nǎinai",
+   "hanViet": "nãi nãi",
+   "pos": "Danh từ",
+   "vi": "bà nội",
+   "example": {
+    "hanzi": "奶奶好",
+    "pinyin": "nǎinai hǎo",
+    "vi": "cháu chào bà"
+   }
+  },
+  {
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "hanViet": "hài tử",
+   "pos": "Danh từ",
+   "vi": "đứa trẻ",
+   "example": {
+    "hanzi": "两个孩子",
+    "pinyin": "liǎng ge háizi",
+    "vi": "hai đứa trẻ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "奶奶 nghĩa là gì?",
+   "options": [
+    "em gái",
+    "cô ấy",
+    "bà nội",
+    "chị gái"
+   ],
+   "answer": 2,
+   "explain": "奶奶 (nǎinai): bà nội."
+  },
+  {
+   "type": "choice",
+   "prompt": "妈 gồm những phần nào?",
+   "options": [
+    "女 + 马",
+    "女 + 子",
+    "口 + 马"
+   ],
+   "answer": 0,
+   "explain": "妈 = 女 (nghĩa) + 马 (âm)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"cô ấy\"?",
+   "options": [
+    "他",
+    "她",
+    "它"
+   ],
+   "answer": 1,
+   "explain": "她 có bộ 女."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "女",
+     "nữ"
+    ],
+    [
+     "妈妈",
+     "mẹ"
+    ],
+    [
+     "孩子",
+     "đứa trẻ"
+    ],
+    [
+     "好",
+     "tốt"
+    ]
+   ],
+   "explain": "女 nữ · 妈妈 mẹ · 孩子 đứa trẻ · 好 tốt."
+  },
+  {
+   "type": "choice",
+   "prompt": "好 gồm những phần nào?",
+   "options": [
+    "女 + 子",
+    "女 + 马",
+    "子 + 子"
+   ],
+   "answer": 0,
+   "explain": "好 = 女 + 子."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我有一个",
+   "after": "妹。",
+   "options": [
+    "妹",
+    "味",
+    "末"
+   ],
+   "answer": 0,
+   "vi": "Tôi có một em gái.",
+   "explain": "妹 có bộ 女."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "是",
+    "我",
+    "姐姐"
+   ],
+   "vi": "Cô ấy là chị gái tôi.",
+   "explain": "S + 是 + 我 + người thân."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "妈妈",
+   "answer": "māma",
+   "vi": "mẹ",
+   "explain": "妈妈 đọc là māma."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "妹妹",
+   "answer": "mèimei",
+   "vi": "em gái",
+   "explain": "妹妹 đọc là mèimei."
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "id": "hsk1-reading-42",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 42,
+ "title": "Ôn: thời tiết và đi lại",
+ "desc": "Đọc dự báo thời tiết kết hợp kế hoạch đi lại.",
+ "grammar": "天气 · 去",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "下个星期我要去上海看朋友。",
+   "pinyin": "Xià ge xīngqī wǒ yào qù Shànghǎi kàn péngyou.",
+   "vi": "Tuần sau tôi sẽ đi Thượng Hải thăm bạn."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我想坐火车去，要五个小时。",
+   "pinyin": "Wǒ xiǎng zuò huǒchē qù, yào wǔ ge xiǎoshí.",
+   "vi": "Tôi muốn đi tàu hỏa, mất năm tiếng."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "坐飞机只要两个小时，可是太贵了。",
+   "pinyin": "Zuò fēijī zhǐ yào liǎng ge xiǎoshí, kěshì tài guì le.",
+   "vi": "Đi máy bay chỉ mất hai tiếng, nhưng đắt quá."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "天气预报说，上海下个星期常常下雨。",
+   "pinyin": "Tiānqì yùbào shuō, Shànghǎi xià ge xīngqī chángcháng xià yǔ.",
+   "vi": "Dự báo thời tiết nói tuần sau Thượng Hải thường mưa."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "那儿不太冷，大概十五度。",
+   "pinyin": "Nàr bú tài lěng, dàgài shíwǔ dù.",
+   "vi": "Ở đó không lạnh lắm, khoảng mười lăm độ."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "所以我要带一把伞和一件外套。",
+   "pinyin": "Suǒyǐ wǒ yào dài yì bǎ sǎn hé yí jiàn wàitào.",
+   "vi": "Vì vậy tôi phải mang một chiếc ô và một chiếc áo khoác."
+  }
+ ],
+ "lecture": [
+  "Bài ôn: phương tiện (坐 + xe + 去), thời gian đi, thời tiết, đồ cần mang.",
+  "所以 = vì vậy, cho nên; đưa ra kết luận.",
+  "大概 = khoảng, có lẽ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh phương tiện",
+   "formula": "坐 A 要……，坐 B 只要……",
+   "examples": [
+    {
+     "hanzi": "坐地铁要半个小时，坐出租车只要十分钟。",
+     "pinyin": "Zuò dìtiě yào bàn ge xiǎoshí, zuò chūzūchē zhǐ yào shí fēnzhōng.",
+     "vi": "Đi tàu điện mất nửa tiếng, đi taxi chỉ mười phút."
+    }
+   ]
+  },
+  {
+   "title": "Kết luận",
+   "formula": "……，所以……",
+   "examples": [
+    {
+     "hanzi": "今天下雨，所以我不去了。",
+     "pinyin": "Jīntiān xià yǔ, suǒyǐ wǒ bú qù le.",
+     "vi": "Hôm nay mưa nên tôi không đi nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "天气预报 = dự báo thời tiết."
+ ],
+ "vocab": [
+  {
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "hanViet": "hỏa xa",
+   "pos": "Danh từ",
+   "vi": "tàu hỏa",
+   "example": {
+    "hanzi": "坐火车",
+    "pinyin": "zuò huǒchē",
+    "vi": "đi tàu hỏa"
+   }
+  },
+  {
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "hanViet": "phi cơ",
+   "pos": "Danh từ",
+   "vi": "máy bay",
+   "example": {
+    "hanzi": "坐飞机",
+    "pinyin": "zuò fēijī",
+    "vi": "đi máy bay"
+   }
+  },
+  {
+   "hanzi": "天气预报",
+   "pinyin": "tiānqì yùbào",
+   "hanViet": "thiên khí dự báo",
+   "pos": "Danh từ",
+   "vi": "dự báo thời tiết",
+   "example": {
+    "hanzi": "看天气预报",
+    "pinyin": "kàn tiānqì yùbào",
+    "vi": "xem dự báo thời tiết"
+   }
+  },
+  {
+   "hanzi": "大概",
+   "pinyin": "dàgài",
+   "hanViet": "đại khái",
+   "pos": "Phó từ",
+   "vi": "khoảng, có lẽ",
+   "example": {
+    "hanzi": "大概十度",
+    "pinyin": "dàgài shí dù",
+    "vi": "khoảng mười độ"
+   }
+  },
+  {
+   "hanzi": "度",
+   "pinyin": "dù",
+   "hanViet": "độ",
+   "pos": "Lượng từ",
+   "vi": "độ",
+   "example": {
+    "hanzi": "十五度",
+    "pinyin": "shíwǔ dù",
+    "vi": "mười lăm độ"
+   }
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "hanViet": "sở dĩ",
+   "pos": "Liên từ",
+   "vi": "vì vậy",
+   "example": {
+    "hanzi": "所以我来了",
+    "pinyin": "suǒyǐ wǒ lái le",
+    "vi": "vì vậy tôi đến"
+   }
+  },
+  {
+   "hanzi": "把",
+   "pinyin": "bǎ",
+   "hanViet": "bả",
+   "pos": "Lượng từ",
+   "vi": "chiếc (có cán)",
+   "example": {
+    "hanzi": "一把伞",
+    "pinyin": "yì bǎ sǎn",
+    "vi": "một chiếc ô"
+   }
+  },
+  {
+   "hanzi": "外套",
+   "pinyin": "wàitào",
+   "hanViet": "ngoại sáo",
+   "pos": "Danh từ",
+   "vi": "áo khoác",
+   "example": {
+    "hanzi": "一件外套",
+    "pinyin": "yí jiàn wàitào",
+    "vi": "một chiếc áo khoác"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: đi tàu hỏa đến Thượng Hải mất bao lâu?",
+   "audio": "我想坐火车去，要五个小时。",
+   "options": [
+    "2 tiếng",
+    "5 tiếng",
+    "15 tiếng"
+   ],
+   "answer": 1,
+   "explain": "五个小时 = năm tiếng."
+  },
+  {
+   "type": "choice",
+   "prompt": "度 nghĩa là gì?",
+   "options": [
+    "độ",
+    "áo khoác",
+    "chiếc (có cán)",
+    "khoảng"
+   ],
+   "answer": 0,
+   "explain": "度 (dù): độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, vì sao Lý Hoa không đi máy bay?",
+   "options": [
+    "Quá đắt",
+    "Quá chậm",
+    "Sợ máy bay"
+   ],
+   "answer": 0,
+   "explain": "坐飞机……太贵了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tuần sau thời tiết Thượng Hải thế nào?",
+   "options": [
+    "Nắng nóng",
+    "Thường mưa, khoảng 15 độ",
+    "Có tuyết"
+   ],
+   "answer": 1,
+   "explain": "常常下雨……大概十五度."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "飞机",
+     "máy bay"
+    ],
+    [
+     "把",
+     "chiếc (có cán)"
+    ],
+    [
+     "度",
+     "độ"
+    ],
+    [
+     "大概",
+     "khoảng"
+    ]
+   ],
+   "explain": "飞机 máy bay · 把 chiếc (có cán) · 度 độ · 大概 khoảng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lý Hoa sẽ mang gì?",
+   "options": [
+    "Ô và áo khoác",
+    "Kem chống nắng",
+    "Đồ bơi"
+   ],
+   "answer": 0,
+   "explain": "带一把伞和一件外套."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "下雨",
+    "所以",
+    "我",
+    "不去了"
+   ],
+   "vi": "Hôm nay mưa nên tôi không đi nữa.",
+   "explain": "……，所以……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "所以",
+   "answer": "suǒyǐ",
+   "vi": "vì vậy",
+   "explain": "所以 đọc là suǒyǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "天气预报说，上海下个星期常常下雨。",
+   "pinyin": "Tiānqì yùbào shuō, Shànghǎi xià ge xīngqī chángcháng xià yǔ.",
+   "vi": "Dự báo thời tiết nói tuần sau Thượng Hải thường mưa."
+  }
+ ]
+}

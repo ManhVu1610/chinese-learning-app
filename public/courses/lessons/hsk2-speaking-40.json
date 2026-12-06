@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-40",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 40,
+ "title": "Xin lỗi và giải thích",
+ "desc": "Xin lỗi chân thành, giải thích lý do và đề nghị sửa sai.",
+ "grammar": "对不起，因为……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王明，你怎么才来？我等了你半个小时了！",
+   "pinyin": "Wáng Míng, nǐ zěnme cái lái? Wǒ děng le nǐ bàn ge xiǎoshí le!",
+   "vi": "Vương Minh, sao giờ bạn mới đến? Mình đợi bạn nửa tiếng rồi!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "真对不起！路上堵车堵得特别厉害。",
+   "pinyin": "Zhēn duìbuqǐ! Lù shang dǔchē dǔ de tèbié lìhai.",
+   "vi": "Thật xin lỗi! Trên đường tắc khủng khiếp."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那你为什么不给我打个电话？",
+   "pinyin": "Nà nǐ wèishénme bù gěi wǒ dǎ ge diànhuà?",
+   "vi": "Vậy sao bạn không gọi điện cho mình?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我的手机忘在家里了。都是我不好。",
+   "pinyin": "Wǒ de shǒujī wàng zài jiā li le. Dōu shì wǒ bù hǎo.",
+   "vi": "Mình để quên điện thoại ở nhà. Đều tại mình cả."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "电影已经开始了，我们进不去了。",
+   "pinyin": "Diànyǐng yǐjīng kāishǐ le, wǒmen jìn bu qù le.",
+   "vi": "Phim bắt đầu rồi, chúng ta không vào được nữa."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "真不好意思。我请你吃晚饭吧，下一场电影我来买票。",
+   "pinyin": "Zhēn bù hǎoyìsi. Wǒ qǐng nǐ chī wǎnfàn ba, xià yì chǎng diànyǐng wǒ lái mǎi piào.",
+   "vi": "Ngại quá. Mình mời bạn ăn tối nhé, suất phim sau mình mua vé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好吧，原谅你了。下次别这样了。",
+   "pinyin": "Hǎo ba, yuánliàng nǐ le. Xià cì bié zhèyàng le.",
+   "vi": "Thôi được, tha cho bạn. Lần sau đừng như vậy nữa."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "放心，下次我一定提前出门！",
+   "pinyin": "Fàngxīn, xià cì wǒ yídìng tíqián chūmén!",
+   "vi": "Yên tâm, lần sau mình nhất định ra khỏi nhà sớm!"
+  }
+ ],
+ "lecture": [
+  "Xin lỗi: 对不起 / 真对不起 / 不好意思 / 都是我不好.",
+  "Giải thích: 因为…… / ……了 (nêu sự việc).",
+  "Đền bù, đề nghị: 我请你…… / 我来……; hứa: 下次我一定…….",
+  "Người được xin lỗi đáp: 没关系 / 原谅你了 / 下次别这样了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin lỗi kèm lý do",
+   "formula": "对不起，(因为) + lý do",
+   "examples": [
+    {
+     "hanzi": "对不起，我来晚了，因为下雨。",
+     "pinyin": "Duìbuqǐ, wǒ lái wǎn le, yīnwèi xià yǔ.",
+     "vi": "Xin lỗi, tôi đến muộn vì trời mưa."
+    },
+    {
+     "hanzi": "不好意思，我忘了。",
+     "pinyin": "Bù hǎoyìsi, wǒ wàng le.",
+     "vi": "Ngại quá, tôi quên mất."
+    }
+   ]
+  },
+  {
+   "title": "Hứa lần sau",
+   "formula": "下次我一定 + V · 下次别 + V + 了",
+   "examples": [
+    {
+     "hanzi": "下次我一定注意。",
+     "pinyin": "Xià cì wǒ yídìng zhùyì.",
+     "vi": "Lần sau tôi nhất định chú ý."
+    },
+    {
+     "hanzi": "下次别迟到了。",
+     "pinyin": "Xià cì bié chídào le.",
+     "vi": "Lần sau đừng đến muộn nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "才 + V: \"mới\" (muộn hơn mong đợi): 你怎么才来？ = sao giờ mới đến?"
+ ],
+ "vocab": [
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "hanViet": "tài",
+   "pos": "Phó từ",
+   "vi": "mới (muộn)",
+   "example": {
+    "hanzi": "他十点才起床。",
+    "pinyin": "Tā shí diǎn cái qǐchuáng.",
+    "vi": "Mười giờ anh ấy mới dậy."
+   }
+  },
+  {
+   "hanzi": "厉害",
+   "pinyin": "lìhai",
+   "hanViet": "lệ hại",
+   "pos": "Tính từ",
+   "vi": "ghê gớm, dữ dội",
+   "example": {
+    "hanzi": "堵车很厉害。",
+    "pinyin": "Dǔchē hěn lìhai.",
+    "vi": "Tắc đường dữ dội."
+   }
+  },
+  {
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "hanViet": "vong",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "我忘了带钥匙。",
+    "pinyin": "Wǒ wàng le dài yàoshi.",
+    "vi": "Tôi quên mang chìa khóa."
+   }
+  },
+  {
+   "hanzi": "场",
+   "pinyin": "chǎng",
+   "hanViet": "trường",
+   "pos": "Lượng từ",
+   "vi": "suất, trận",
+   "example": {
+    "hanzi": "一场电影",
+    "pinyin": "yì chǎng diànyǐng",
+    "vi": "một suất phim"
+   }
+  },
+  {
+   "hanzi": "原谅",
+   "pinyin": "yuánliàng",
+   "hanViet": "nguyên lượng",
+   "pos": "Động từ",
+   "vi": "tha thứ",
+   "example": {
+    "hanzi": "请原谅我。",
+    "pinyin": "Qǐng yuánliàng wǒ.",
+    "vi": "Xin hãy tha thứ cho tôi."
+   }
+  },
+  {
+   "hanzi": "这样",
+   "pinyin": "zhèyàng",
+   "hanViet": "giá dạng",
+   "pos": "Đại từ",
+   "vi": "như vậy",
+   "example": {
+    "hanzi": "别这样。",
+    "pinyin": "Bié zhèyàng.",
+    "vi": "Đừng như vậy."
+   }
+  },
+  {
+   "hanzi": "放心",
+   "pinyin": "fàngxīn",
+   "hanViet": "phóng tâm",
+   "pos": "Động từ",
+   "vi": "yên tâm",
+   "example": {
+    "hanzi": "放心吧。",
+    "pinyin": "Fàngxīn ba.",
+    "vi": "Yên tâm đi."
+   }
+  },
+  {
+   "hanzi": "出门",
+   "pinyin": "chūmén",
+   "hanViet": "xuất môn",
+   "pos": "Động từ",
+   "vi": "ra khỏi nhà",
+   "example": {
+    "hanzi": "我八点出门。",
+    "pinyin": "Wǒ bā diǎn chūmén.",
+    "vi": "Tôi ra khỏi nhà lúc tám giờ."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Vương Minh không gọi điện?",
+   "audio": "我的手机忘在家里了。都是我不好。",
+   "options": [
+    "Quên điện thoại ở nhà",
+    "Điện thoại hết pin",
+    "Không có số"
+   ],
+   "answer": 0,
+   "explain": "手机忘在家里了."
+  },
+  {
+   "type": "choice",
+   "prompt": "厉害 nghĩa là gì?",
+   "options": [
+    "tha thứ",
+    "ra khỏi nhà",
+    "ghê gớm",
+    "mới (muộn)"
+   ],
+   "answer": 2,
+   "explain": "厉害 (lìhai): ghê gớm, dữ dội."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn quên làm việc bạn nhờ. Bạn xin lỗi thế nào?",
+   "options": [
+    "不好意思，我忘了。",
+    "没关系，我忘了。",
+    "你忘了吧。"
+   ],
+   "answer": 0,
+   "explain": "不好意思 + lý do."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn tha lỗi cho bạn mình. Bạn nói gì?",
+   "options": [
+    "好吧，原谅你了。下次别这样了。",
+    "对不起！",
+    "谢谢你原谅我。"
+   ],
+   "answer": 0,
+   "explain": "原谅你了 + 下次别……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "这样",
+     "như vậy"
+    ],
+    [
+     "出门",
+     "ra khỏi nhà"
+    ],
+    [
+     "放心",
+     "yên tâm"
+    ],
+    [
+     "场",
+     "suất"
+    ]
+   ],
+   "explain": "这样 như vậy · 出门 ra khỏi nhà · 放心 yên tâm · 场 suất."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "下次",
+    "我",
+    "一定",
+    "注意"
+   ],
+   "vi": "Lần sau tôi nhất định chú ý.",
+   "explain": "下次我一定 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "原谅",
+   "answer": "yuánliàng",
+   "vi": "tha thứ",
+   "explain": "原谅 đọc là yuánliàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "王明，你怎么才来？我等了你半个小时了！",
+   "pinyin": "Wáng Míng, nǐ zěnme cái lái? Wǒ děng le nǐ bàn ge xiǎoshí le!",
+   "vi": "Vương Minh, sao giờ bạn mới đến? Mình đợi bạn nửa tiếng rồi!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "真对不起！路上堵车堵得特别厉害。",
+   "pinyin": "Zhēn duìbuqǐ! Lù shang dǔchē dǔ de tèbié lìhai.",
+   "vi": "Thật xin lỗi! Trên đường tắc khủng khiếp."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "真不好意思。我请你吃晚饭吧，下一场电影我来买票。",
+   "pinyin": "Zhēn bù hǎoyìsi. Wǒ qǐng nǐ chī wǎnfàn ba, xià yì chǎng diànyǐng wǒ lái mǎi piào.",
+   "vi": "Ngại quá. Mình mời bạn ăn tối nhé, suất phim sau mình mua vé."
+  }
+ ]
+}

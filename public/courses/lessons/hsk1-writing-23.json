@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-23",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 23,
+ "title": "Bộ Sước 辶",
+ "desc": "Viết các chữ có bộ 辶 về đi lại, xa gần và quy tắc viết sau cùng.",
+ "grammar": "辶",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“辶”叫“走之”，和走路有关系。",
+   "pinyin": "“辶” jiào “zǒuzhī”, hé zǒulù yǒu guānxi.",
+   "vi": "\"辶\" gọi là \"tẩu chi\", liên quan đến đi lại."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“进”、“远”、“近”都有“辶”。",
+   "pinyin": "“Jìn”, “yuǎn”, “jìn” dōu yǒu “辶”.",
+   "vi": "\"Tiến\", \"viễn\", \"cận\" đều có 辶."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。写字的时候，“辶”要最后写。",
+   "pinyin": "Duì. Xiě zì de shíhou, “辶” yào zuìhòu xiě.",
+   "vi": "Đúng. Khi viết chữ, 辶 phải viết cuối cùng."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“这”也是先写“文”，再写“辶”吗？",
+   "pinyin": "“Zhè” yě shì xiān xiě “wén”, zài xiě “辶” ma?",
+   "vi": "\"Giá\" cũng viết \"văn\" trước, rồi viết 辶 ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "是的。你家离学校远吗？",
+   "pinyin": "Shì de. Nǐ jiā lí xuéxiào yuǎn ma?",
+   "vi": "Đúng vậy. Nhà em cách trường có xa không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不远，很近。我每天走路来，也是运动。",
+   "pinyin": "Bù yuǎn, hěn jìn. Wǒ měi tiān zǒulù lái, yě shì yùndòng.",
+   "vi": "Không xa, rất gần. Ngày nào em cũng đi bộ đến, cũng là tập thể dục."
+  }
+ ],
+ "lecture": [
+  "Bộ 辶 (sước, \"tẩu chi\") = bước đi, viết 3 nét: chấm, ngang gập phẩy, mác.",
+  "辶 bao bên trái và bên dưới. Quy tắc: viết phần bên trong trước, 辶 viết sau cùng.",
+  "Chữ có 辶 liên quan đến đi lại, khoảng cách: 进 vào, 过 qua, 送 tiễn, 远 xa, 近 gần.",
+  "这 = 文 + 辶; 还 = 不 + 辶."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phần trong trước, 辶 sau",
+   "formula": "phần trong → 辶",
+   "examples": [
+    {
+     "hanzi": "这",
+     "pinyin": "zhè",
+     "vi": "này, đây"
+    },
+    {
+     "hanzi": "进",
+     "pinyin": "jìn",
+     "vi": "vào"
+    }
+   ]
+  },
+  {
+   "title": "Xa và gần",
+   "formula": "离 + nơi + 远 / 近",
+   "examples": [
+    {
+     "hanzi": "很近",
+     "pinyin": "hěn jìn",
+     "vi": "rất gần"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nét mác cuối của 辶 kéo dài sang phải để đỡ cả phần bên trong."
+ ],
+ "vocab": [
+  {
+   "hanzi": "这",
+   "pinyin": "zhè",
+   "hanViet": "giá",
+   "pos": "Đại từ",
+   "vi": "này, đây",
+   "example": {
+    "hanzi": "这是我的书",
+    "pinyin": "zhè shì wǒ de shū",
+    "vi": "đây là sách của tôi"
+   }
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "hanViet": "hoàn",
+   "pos": "Phó từ",
+   "vi": "còn, vẫn",
+   "example": {
+    "hanzi": "还有",
+    "pinyin": "hái yǒu",
+    "vi": "còn có"
+   }
+  },
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "hanViet": "tiến",
+   "pos": "Động từ",
+   "vi": "vào",
+   "example": {
+    "hanzi": "请进",
+    "pinyin": "qǐng jìn",
+    "vi": "mời vào"
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "pos": "Tính từ",
+   "vi": "xa",
+   "example": {
+    "hanzi": "不远",
+    "pinyin": "bù yuǎn",
+    "vi": "không xa"
+   }
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "hanViet": "cận",
+   "pos": "Tính từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "很近",
+    "pinyin": "hěn jìn",
+    "vi": "rất gần"
+   }
+  },
+  {
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "hanViet": "tri đạo",
+   "pos": "Động từ",
+   "vi": "biết",
+   "example": {
+    "hanzi": "我知道",
+    "pinyin": "wǒ zhīdào",
+    "vi": "tôi biết"
+   }
+  },
+  {
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "hanViet": "tống",
+   "pos": "Động từ",
+   "vi": "tặng; tiễn",
+   "example": {
+    "hanzi": "送你",
+    "pinyin": "sòng nǐ",
+    "vi": "tặng bạn"
+   }
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "hanViet": "vận động",
+   "pos": "Động từ",
+   "vi": "tập thể dục",
+   "example": {
+    "hanzi": "喜欢运动",
+    "pinyin": "xǐhuan yùndòng",
+    "vi": "thích thể thao"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "知道 nghĩa là gì?",
+   "options": [
+    "tặng",
+    "xa",
+    "gần",
+    "biết"
+   ],
+   "answer": 3,
+   "explain": "知道 (zhīdào): biết."
+  },
+  {
+   "type": "choice",
+   "prompt": "辶 viết trước hay sau phần bên trong?",
+   "options": [
+    "Sau cùng",
+    "Trước tiên",
+    "Tùy chữ"
+   ],
+   "answer": 0,
+   "explain": "Phần trong trước, 辶 viết sau cùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ 辶 liên quan đến gì?",
+   "options": [
+    "Đi lại",
+    "Ăn uống",
+    "Nước"
+   ],
+   "answer": 0,
+   "explain": "辶 = bước đi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "远",
+     "xa"
+    ],
+    [
+     "进",
+     "vào"
+    ],
+    [
+     "运动",
+     "tập thể dục"
+    ],
+    [
+     "近",
+     "gần"
+    ]
+   ],
+   "explain": "远 xa · 进 vào · 运动 tập thể dục · 近 gần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ trái nghĩa với 远 là gì?",
+   "options": [
+    "近",
+    "进",
+    "还"
+   ],
+   "answer": 0,
+   "explain": "远 xa ↔ 近 gần."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "",
+   "after": "是我的老师。",
+   "options": [
+    "这",
+    "文",
+    "还"
+   ],
+   "answer": 0,
+   "vi": "Đây là cô giáo của tôi.",
+   "explain": "这 = này, đây."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我家",
+    "离",
+    "学校",
+    "很近"
+   ],
+   "vi": "Nhà tôi cách trường rất gần.",
+   "explain": "A + 离 + B + 很近."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "运动",
+   "answer": "yùndòng",
+   "vi": "tập thể dục",
+   "explain": "运动 đọc là yùndòng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "知道",
+   "answer": "zhīdào",
+   "vi": "biết",
+   "explain": "知道 đọc là zhīdào."
+  }
+ ]
+}

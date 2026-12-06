@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-07",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 7,
+ "title": "Bộ Mịch 纟",
+ "desc": "Bộ 纟 liên quan đến tơ, sợi, dây; luyện chữ 红 给 绿 经.",
+ "grammar": "纟",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“纟”是丝的意思。古时候衣服的颜色都是染在丝上的。",
+   "pinyin": "“纟” shì sī de yìsi. Gǔ shíhou yīfu de yánsè dōu shì rǎn zài sī shang de.",
+   "vi": "纟 nghĩa là tơ. Thời xưa màu áo đều nhuộm trên tơ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "所以“红”和“绿”有“纟”！",
+   "pinyin": "Suǒyǐ “hóng” hé “lǜ” yǒu “纟”!",
+   "vi": "Vì thế \"红\" và \"绿\" có 纟!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“给”、“经”也有“纟”。",
+   "pinyin": "Duì. “Gěi”, “jīng” yě yǒu “纟”.",
+   "vi": "Đúng. \"给\", \"经\" cũng có 纟."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“纟”有几笔？",
+   "pinyin": "“纟” yǒu jǐ bǐ?",
+   "vi": "纟 có mấy nét?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "三笔：撇折、撇折、提。最后一笔向右上。",
+   "pinyin": "Sān bǐ: piě zhé, piě zhé, tí. Zuìhòu yì bǐ xiàng yòu shàng.",
+   "vi": "Ba nét: phẩy gập, phẩy gập, hất. Nét cuối hất lên phải."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我给妈妈买了一件红衣服。",
+   "pinyin": "Wǒ gěi māma mǎi le yí jiàn hóng yīfu.",
+   "vi": "Em mua cho mẹ một chiếc áo đỏ."
+  }
+ ],
+ "lecture": [
+  "纟 (mịch, tơ) 3 nét: ㇜ ㇜ ㇀.",
+  "红 (đỏ) = 纟 + 工 · 绿 (xanh lá) = 纟 + 录 · 给 (cho) = 纟 + 合 · 经 (kinh) = 纟 + 圣 rút gọn.",
+  "Chữ về màu sắc, dây, quần áo thường có 纟: 线 (sợi chỉ), 绳 (dây).",
+  "纟 bên trái chiếm khoảng 1/3 chiều rộng chữ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 纟",
+   "formula": "红 · 绿 · 给 · 经",
+   "examples": [
+    {
+     "hanzi": "我给你一本书。",
+     "pinyin": "Wǒ gěi nǐ yì běn shū.",
+     "vi": "Tôi cho bạn một quyển sách."
+    }
+   ]
+  },
+  {
+   "title": "Làm cho ai",
+   "formula": "给 + người + V",
+   "examples": [
+    {
+     "hanzi": "我给妈妈买了衣服。",
+     "pinyin": "Wǒ gěi māma mǎi le yīfu.",
+     "vi": "Tôi mua áo cho mẹ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "已经 (đã) có 经: 我已经吃饭了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "红",
+   "pinyin": "hóng",
+   "hanViet": "hồng",
+   "pos": "Tính từ",
+   "vi": "màu đỏ",
+   "example": {
+    "hanzi": "红色",
+    "pinyin": "hóngsè",
+    "vi": "màu đỏ"
+   }
+  },
+  {
+   "hanzi": "绿",
+   "pinyin": "lǜ",
+   "hanViet": "lục",
+   "pos": "Tính từ",
+   "vi": "màu xanh lá",
+   "example": {
+    "hanzi": "绿茶",
+    "pinyin": "lǜchá",
+    "vi": "trà xanh"
+   }
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Động từ",
+   "vi": "cho, đưa",
+   "example": {
+    "hanzi": "给你",
+    "pinyin": "gěi nǐ",
+    "vi": "cho bạn"
+   }
+  },
+  {
+   "hanzi": "已经",
+   "pinyin": "yǐjīng",
+   "hanViet": "dĩ kinh",
+   "pos": "Phó từ",
+   "vi": "đã",
+   "example": {
+    "hanzi": "已经到了",
+    "pinyin": "yǐjīng dào le",
+    "vi": "đã đến rồi"
+   }
+  },
+  {
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "hanViet": "nhan sắc",
+   "pos": "Danh từ",
+   "vi": "màu sắc",
+   "example": {
+    "hanzi": "什么颜色",
+    "pinyin": "shénme yánsè",
+    "vi": "màu gì"
+   }
+  },
+  {
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "hanViet": "y phục",
+   "pos": "Danh từ",
+   "vi": "quần áo",
+   "example": {
+    "hanzi": "一件衣服",
+    "pinyin": "yí jiàn yīfu",
+    "vi": "một chiếc áo"
+   }
+  },
+  {
+   "hanzi": "线",
+   "pinyin": "xiàn",
+   "hanViet": "tuyến",
+   "pos": "Danh từ",
+   "vi": "sợi, đường",
+   "example": {
+    "hanzi": "一号线",
+    "pinyin": "yī hào xiàn",
+    "vi": "tuyến số 1"
+   }
+  },
+  {
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "hanViet": "kiện",
+   "pos": "Lượng từ",
+   "vi": "chiếc (áo), việc",
+   "example": {
+    "hanzi": "一件事",
+    "pinyin": "yí jiàn shì",
+    "vi": "một việc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "红 nghĩa là gì?",
+   "options": [
+    "chiếc (áo)",
+    "đã",
+    "sợi",
+    "màu đỏ"
+   ],
+   "answer": 3,
+   "explain": "红 (hóng): màu đỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "纟 liên quan đến nghĩa gì?",
+   "options": [
+    "Tơ, sợi",
+    "Nước",
+    "Lửa"
+   ],
+   "answer": 0,
+   "explain": "纟 = tơ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"cho\"?",
+   "options": [
+    "给",
+    "红",
+    "经"
+   ],
+   "answer": 0,
+   "explain": "给 = cho."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "颜色",
+     "màu sắc"
+    ],
+    [
+     "给",
+     "cho"
+    ],
+    [
+     "线",
+     "sợi"
+    ],
+    [
+     "红",
+     "màu đỏ"
+    ]
+   ],
+   "explain": "颜色 màu sắc · 给 cho · 线 sợi · 红 màu đỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "红 gồm những phần nào?",
+   "options": [
+    "纟 + 工",
+    "纟 + 土",
+    "饣 + 工"
+   ],
+   "answer": 0,
+   "explain": "红 = 纟 + 工."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我已",
+   "after": "吃饭了。",
+   "options": [
+    "经",
+    "给",
+    "红"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã ăn cơm rồi.",
+   "explain": "已经 = đã."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "给",
+    "妈妈",
+    "买了",
+    "衣服"
+   ],
+   "vi": "Tôi mua áo cho mẹ.",
+   "explain": "给 + người + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "衣服",
+   "answer": "yīfu",
+   "vi": "quần áo",
+   "explain": "衣服 đọc là yīfu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "颜色",
+   "answer": "yánsè",
+   "vi": "màu sắc",
+   "explain": "颜色 đọc là yánsè."
+  }
+ ]
+}

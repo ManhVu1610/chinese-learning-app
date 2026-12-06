@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-40",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 40,
+ "title": "Bạn thấy thế nào",
+ "desc": "Hỏi và nói cảm nhận, ý kiến bằng 觉得.",
+ "grammar": "觉得",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "李华，你觉得这个饭馆怎么样？",
+   "pinyin": "Lǐ Huá, nǐ juéde zhège fànguǎn zěnmeyàng?",
+   "vi": "Lý Hoa, bạn thấy nhà hàng này thế nào?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我觉得很好，菜很好吃。",
+   "pinyin": "Wǒ juéde hěn hǎo, cài hěn hǎochī.",
+   "vi": "Mình thấy rất tốt, đồ ăn rất ngon."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你觉得贵吗？",
+   "pinyin": "Nǐ juéde guì ma?",
+   "vi": "Bạn thấy có đắt không?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "不贵，我觉得很便宜。",
+   "pinyin": "Bú guì, wǒ juéde hěn piányi.",
+   "vi": "Không đắt, mình thấy rất rẻ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "这个汤有点儿辣。",
+   "pinyin": "Zhège tāng yǒudiǎnr là.",
+   "vi": "Món canh này hơi cay."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我觉得不辣，很好喝。",
+   "pinyin": "Wǒ juéde bú là, hěn hǎohē.",
+   "vi": "Mình thấy không cay, rất ngon."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "下次我们还来这儿吧。",
+   "pinyin": "Xià cì wǒmen hái lái zhèr ba.",
+   "vi": "Lần sau chúng mình lại đến đây nhé."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "好主意！",
+   "pinyin": "Hǎo zhǔyi!",
+   "vi": "Ý hay đấy!"
+  }
+ ],
+ "lecture": [
+  "觉得 = cảm thấy, thấy rằng; dùng để nói cảm nhận hoặc ý kiến cá nhân.",
+  "Hỏi ý kiến: 你觉得……怎么样？ (bạn thấy… thế nào?).",
+  "Sau 觉得 là một nhận xét: 我觉得很好 / 我觉得不贵.",
+  "有点儿 + Adj = hơi… (thường ý không hài lòng): 有点儿辣."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi ý kiến",
+   "formula": "你觉得 + N + 怎么样？",
+   "examples": [
+    {
+     "hanzi": "你觉得这本书怎么样？",
+     "pinyin": "Nǐ juéde zhè běn shū zěnmeyàng?",
+     "vi": "Bạn thấy cuốn sách này thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Nói cảm nhận",
+   "formula": "S + 觉得 + nhận xét",
+   "examples": [
+    {
+     "hanzi": "我觉得汉语很有意思。",
+     "pinyin": "Wǒ juéde Hànyǔ hěn yǒu yìsi.",
+     "vi": "Tôi thấy tiếng Trung rất thú vị."
+    },
+    {
+     "hanzi": "他觉得有点儿冷。",
+     "pinyin": "Tā juéde yǒudiǎnr lěng.",
+     "vi": "Anh ấy thấy hơi lạnh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Phủ định thường đặt sau 觉得: 我觉得不贵 tự nhiên hơn 我不觉得贵.",
+  "好吃 dùng cho đồ ăn, 好喝 dùng cho đồ uống, canh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "觉得",
+   "pinyin": "juéde",
+   "hanViet": "giác đắc",
+   "pos": "Động từ",
+   "vi": "cảm thấy, thấy rằng",
+   "example": {
+    "hanzi": "我觉得很累。",
+    "pinyin": "Wǒ juéde hěn lèi.",
+    "vi": "Tôi thấy rất mệt."
+   }
+  },
+  {
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "hanViet": "chẩm ma dạng",
+   "pos": "Đại từ",
+   "vi": "thế nào",
+   "example": {
+    "hanzi": "今天天气怎么样？",
+    "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+    "vi": "Hôm nay thời tiết thế nào?"
+   }
+  },
+  {
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "hanViet": "phạn quán",
+   "pos": "Danh từ",
+   "vi": "nhà hàng, quán ăn",
+   "example": {
+    "hanzi": "这个饭馆很有名。",
+    "pinyin": "Zhège fànguǎn hěn yǒumíng.",
+    "vi": "Quán ăn này rất nổi tiếng."
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "món ăn; rau",
+   "example": {
+    "hanzi": "中国菜很好吃。",
+    "pinyin": "Zhōngguó cài hěn hǎochī.",
+    "vi": "Món Trung Quốc rất ngon."
+   }
+  },
+  {
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "hanViet": "hảo cật",
+   "pos": "Tính từ",
+   "vi": "ngon (đồ ăn)",
+   "example": {
+    "hanzi": "这个很好吃。",
+    "pinyin": "Zhège hěn hǎochī.",
+    "vi": "Cái này rất ngon."
+   }
+  },
+  {
+   "hanzi": "汤",
+   "pinyin": "tāng",
+   "hanViet": "thang",
+   "pos": "Danh từ",
+   "vi": "canh, súp",
+   "example": {
+    "hanzi": "我想喝汤。",
+    "pinyin": "Wǒ xiǎng hē tāng.",
+    "vi": "Tôi muốn uống canh."
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "这个菜太辣了。",
+    "pinyin": "Zhège cài tài là le.",
+    "vi": "Món này cay quá."
+   }
+  },
+  {
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "hanViet": "hữu điểm nhi",
+   "pos": "Phó từ",
+   "vi": "hơi, có chút",
+   "example": {
+    "hanzi": "今天有点儿冷。",
+    "pinyin": "Jīntiān yǒudiǎnr lěng.",
+    "vi": "Hôm nay hơi lạnh."
+   }
+  },
+  {
+   "hanzi": "好喝",
+   "pinyin": "hǎohē",
+   "hanViet": "hảo hát",
+   "pos": "Tính từ",
+   "vi": "ngon (đồ uống)",
+   "example": {
+    "hanzi": "这个茶很好喝。",
+    "pinyin": "Zhège chá hěn hǎohē.",
+    "vi": "Trà này rất ngon."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lý Hoa thấy giá thế nào?",
+   "audio": "不贵，我觉得很便宜。",
+   "options": [
+    "Rất đắt",
+    "Rất rẻ",
+    "Hơi đắt"
+   ],
+   "answer": 1,
+   "explain": "很便宜 = rất rẻ."
+  },
+  {
+   "type": "choice",
+   "prompt": "怎么样 nghĩa là gì?",
+   "options": [
+    "nhà hàng",
+    "ngon (đồ ăn)",
+    "cảm thấy",
+    "thế nào"
+   ],
+   "answer": 3,
+   "explain": "怎么样 (zěnmeyàng): thế nào."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "这个饭馆怎么样？",
+   "options": [
+    "觉得",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Bạn thấy nhà hàng này thế nào?",
+   "explain": "Hỏi ý kiến: 你觉得……怎么样？"
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "觉得",
+    "汉语",
+    "很有意思"
+   ],
+   "vi": "Tôi thấy tiếng Trung rất thú vị.",
+   "explain": "S + 觉得 + nhận xét."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "辣",
+     "cay"
+    ],
+    [
+     "有点儿",
+     "hơi"
+    ],
+    [
+     "好吃",
+     "ngon (đồ ăn)"
+    ],
+    [
+     "菜",
+     "món ăn"
+    ]
+   ],
+   "explain": "辣 cay · 有点儿 hơi · 好吃 ngon (đồ ăn) · 菜 món ăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Món canh ngon, nói thế nào?",
+   "options": [
+    "这个汤很好吃。",
+    "这个汤很好喝。",
+    "这个汤很好看。"
+   ],
+   "answer": 1,
+   "explain": "Canh, đồ uống dùng 好喝."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "觉得",
+   "answer": "juéde",
+   "vi": "cảm thấy",
+   "explain": "觉得 đọc là juéde."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "李华，你觉得这个饭馆怎么样？",
+   "pinyin": "Lǐ Huá, nǐ juéde zhège fànguǎn zěnmeyàng?",
+   "vi": "Lý Hoa, bạn thấy nhà hàng này thế nào?"
+  }
+ ]
+}

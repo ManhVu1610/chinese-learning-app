@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-51",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 51,
+ "title": "An ủi và động viên",
+ "desc": "An ủi người đang buồn, thất bại; động viên và đề nghị giúp đỡ.",
+ "grammar": "别难过",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，你怎么了？看起来不太开心。",
+   "pinyin": "Wáng Míng, nǐ zěnme le? Kàn qǐlai bú tài kāixīn.",
+   "vi": "Vương Minh, cậu sao vậy? Trông không vui lắm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "面试又失败了，这已经是第三次了。",
+   "pinyin": "Miànshì yòu shībài le, zhè yǐjīng shì dì sān cì le.",
+   "vi": "Phỏng vấn lại trượt rồi, đây đã là lần thứ ba."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "别难过，找工作本来就不容易。",
+   "pinyin": "Bié nánguò, zhǎo gōngzuò běnlái jiù bù róngyì.",
+   "vi": "Đừng buồn, tìm việc vốn dĩ đã không dễ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我觉得自己什么都做不好。",
+   "pinyin": "Wǒ juéde zìjǐ shénme dōu zuò bu hǎo.",
+   "vi": "Mình thấy bản thân chẳng làm được gì tốt cả."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "怎么会呢？你电脑技术那么好，大家都知道。",
+   "pinyin": "Zěnme huì ne? Nǐ diànnǎo jìshù nàme hǎo, dàjiā dōu zhīdào.",
+   "vi": "Sao lại thế được? Kỹ thuật máy tính của cậu giỏi thế, ai cũng biết."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "可能是我面试的时候太紧张了。",
+   "pinyin": "Kěnéng shì wǒ miànshì de shíhou tài jǐnzhāng le.",
+   "vi": "Có lẽ lúc phỏng vấn mình hồi hộp quá."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那我陪你练习练习，下次一定没问题。",
+   "pinyin": "Nà wǒ péi nǐ liànxí liànxí, xià cì yídìng méi wèntí.",
+   "vi": "Vậy mình luyện cùng cậu, lần sau chắc chắn không vấn đề gì."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "谢谢你，有你这样的朋友真好。",
+   "pinyin": "Xièxie nǐ, yǒu nǐ zhèyàng de péngyou zhēn hǎo.",
+   "vi": "Cảm ơn cậu, có người bạn như cậu thật tốt."
+  }
+ ],
+ "lecture": [
+  "Hỏi thăm: 你怎么了? / 看起来不太开心 / 发生什么事了?",
+  "An ủi: 别难过 / 别着急 / 没关系，……本来就不容易.",
+  "Phản bác suy nghĩ tiêu cực: 怎么会呢? + điểm mạnh của người đó.",
+  "Đề nghị giúp: 我陪你…… / 有什么需要尽管说 / 下次一定行."
+ ],
+ "grammarPoints": [
+  {
+   "title": "An ủi",
+   "formula": "别 + 难过/担心/着急，+ lý do",
+   "examples": [
+    {
+     "hanzi": "别着急，慢慢来。",
+     "pinyin": "Bié zháojí, mànman lái.",
+     "vi": "Đừng vội, từ từ thôi."
+    },
+    {
+     "hanzi": "别担心，一切都会好起来的。",
+     "pinyin": "Bié dānxīn, yíqiè dōu huì hǎo qǐlai de.",
+     "vi": "Đừng lo, mọi thứ sẽ ổn thôi."
+    }
+   ]
+  },
+  {
+   "title": "Động viên",
+   "formula": "你一定 + 能/会 + V · 加油",
+   "examples": [
+    {
+     "hanzi": "你一定能做到的，加油！",
+     "pinyin": "Nǐ yídìng néng zuò dào de, jiāyóu!",
+     "vi": "Bạn nhất định làm được, cố lên!"
+    },
+    {
+     "hanzi": "有什么需要尽管说。",
+     "pinyin": "Yǒu shénme xūyào jǐnguǎn shuō.",
+     "vi": "Cần gì cứ nói."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "看起来 = trông có vẻ; 本来 = vốn dĩ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "看起来",
+   "pinyin": "kàn qǐlai",
+   "hanViet": "khán khởi lai",
+   "pos": "Động từ",
+   "vi": "trông có vẻ",
+   "example": {
+    "hanzi": "看起来很累",
+    "pinyin": "kàn qǐlai hěn lèi",
+    "vi": "trông có vẻ mệt"
+   }
+  },
+  {
+   "hanzi": "失败",
+   "pinyin": "shībài",
+   "hanViet": "thất bại",
+   "pos": "Động từ",
+   "vi": "thất bại",
+   "example": {
+    "hanzi": "又失败了",
+    "pinyin": "yòu shībài le",
+    "vi": "lại thất bại"
+   }
+  },
+  {
+   "hanzi": "本来",
+   "pinyin": "běnlái",
+   "hanViet": "bản lai",
+   "pos": "Phó từ",
+   "vi": "vốn dĩ",
+   "example": {
+    "hanzi": "本来就难",
+    "pinyin": "běnlái jiù nán",
+    "vi": "vốn đã khó"
+   }
+  },
+  {
+   "hanzi": "技术",
+   "pinyin": "jìshù",
+   "hanViet": "kỹ thuật",
+   "pos": "Danh từ",
+   "vi": "kỹ thuật",
+   "example": {
+    "hanzi": "技术很好",
+    "pinyin": "jìshù hěn hǎo",
+    "vi": "kỹ thuật giỏi"
+   }
+  },
+  {
+   "hanzi": "陪",
+   "pinyin": "péi",
+   "hanViet": "bồi",
+   "pos": "Động từ",
+   "vi": "ở bên, cùng",
+   "example": {
+    "hanzi": "陪你练习",
+    "pinyin": "péi nǐ liànxí",
+    "vi": "luyện cùng bạn"
+   }
+  },
+  {
+   "hanzi": "一切",
+   "pinyin": "yíqiè",
+   "hanViet": "nhất thiết",
+   "pos": "Đại từ",
+   "vi": "mọi thứ",
+   "example": {
+    "hanzi": "一切都好",
+    "pinyin": "yíqiè dōu hǎo",
+    "vi": "mọi thứ đều ổn"
+   }
+  },
+  {
+   "hanzi": "尽管",
+   "pinyin": "jǐnguǎn",
+   "hanViet": "tận quản",
+   "pos": "Phó từ",
+   "vi": "cứ việc",
+   "example": {
+    "hanzi": "尽管说",
+    "pinyin": "jǐnguǎn shuō",
+    "vi": "cứ nói"
+   }
+  },
+  {
+   "hanzi": "难过",
+   "pinyin": "nánguò",
+   "hanViet": "nan quá",
+   "pos": "Tính từ",
+   "vi": "buồn",
+   "example": {
+    "hanzi": "别难过",
+    "pinyin": "bié nánguò",
+    "vi": "đừng buồn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Minh trượt phỏng vấn lần thứ mấy?",
+   "audio": "面试又失败了，这已经是第三次了。",
+   "options": [
+    "Lần thứ ba",
+    "Lần thứ hai",
+    "Lần đầu"
+   ],
+   "answer": 0,
+   "explain": "第三次."
+  },
+  {
+   "type": "choice",
+   "prompt": "失败 nghĩa là gì?",
+   "options": [
+    "trông có vẻ",
+    "ở bên",
+    "thất bại",
+    "vốn dĩ"
+   ],
+   "answer": 2,
+   "explain": "失败 (shībài): thất bại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn mình lo lắng trước kỳ thi. Bạn nói gì?",
+   "options": [
+    "别担心，你一定能考好的，加油！",
+    "你一定考不好。",
+    "别考了。"
+   ],
+   "answer": 0,
+   "explain": "An ủi + động viên."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na đề nghị giúp gì?",
+   "options": [
+    "Luyện phỏng vấn cùng",
+    "Tìm việc giúp",
+    "Viết CV giúp"
+   ],
+   "answer": 0,
+   "explain": "我陪你练习练习."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "尽管",
+     "cứ việc"
+    ],
+    [
+     "看起来",
+     "trông có vẻ"
+    ],
+    [
+     "陪",
+     "ở bên"
+    ],
+    [
+     "一切",
+     "mọi thứ"
+    ]
+   ],
+   "explain": "尽管 cứ việc · 看起来 trông có vẻ · 陪 ở bên · 一切 mọi thứ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "别",
+    "着急",
+    "慢慢",
+    "来"
+   ],
+   "vi": "Đừng vội, từ từ thôi.",
+   "explain": "别 + cảm xúc."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "技术",
+   "answer": "jìshù",
+   "vi": "kỹ thuật",
+   "explain": "技术 đọc là jìshù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "王明，你怎么了？看起来不太开心。",
+   "pinyin": "Wáng Míng, nǐ zěnme le? Kàn qǐlai bú tài kāixīn.",
+   "vi": "Vương Minh, cậu sao vậy? Trông không vui lắm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "怎么会呢？你电脑技术那么好，大家都知道。",
+   "pinyin": "Zěnme huì ne? Nǐ diànnǎo jìshù nàme hǎo, dàjiā dōu zhīdào.",
+   "vi": "Sao lại thế được? Kỹ thuật máy tính của cậu giỏi thế, ai cũng biết."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那我陪你练习练习，下次一定没问题。",
+   "pinyin": "Nà wǒ péi nǐ liànxí liànxí, xià cì yídìng méi wèntí.",
+   "vi": "Vậy mình luyện cùng cậu, lần sau chắc chắn không vấn đề gì."
+  }
+ ]
+}

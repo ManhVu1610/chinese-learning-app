@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-grammar-listen-63",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 63,
+ "title": "Ôn: so sánh",
+ "desc": "Ôn các kiểu so sánh: 比, 没有, 跟……一样, 更, 最.",
+ "grammar": "ôn tập",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，你和你哥哥谁高？",
+   "pinyin": "Wáng Míng, nǐ hé nǐ gēge shéi gāo?",
+   "vi": "Vương Minh, bạn và anh bạn ai cao hơn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "哥哥比我高五厘米，可是我没有他胖。",
+   "pinyin": "Gēge bǐ wǒ gāo wǔ límǐ, kěshì wǒ méiyǒu tā pàng.",
+   "vi": "Anh mình cao hơn mình năm phân, nhưng mình không mập bằng anh ấy."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你们俩的爱好一样吗？",
+   "pinyin": "Nǐmen liǎ de àihào yíyàng ma?",
+   "vi": "Sở thích của hai anh em giống nhau không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我跟他一样喜欢踢足球，不过他踢得比我好得多。",
+   "pinyin": "Wǒ gēn tā yíyàng xǐhuan tī zúqiú, búguò tā tī de bǐ wǒ hǎo de duō.",
+   "vi": "Mình giống anh ấy đều thích đá bóng, nhưng anh ấy đá giỏi hơn mình nhiều."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你家里谁最喜欢运动？",
+   "pinyin": "Nǐ jiā li shéi zuì xǐhuan yùndòng?",
+   "vi": "Nhà bạn ai thích vận động nhất?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "爸爸最喜欢。他每天跑步，比我们更早起床。",
+   "pinyin": "Bàba zuì xǐhuan. Tā měi tiān pǎobù, bǐ wǒmen gèng zǎo qǐchuáng.",
+   "vi": "Bố mình thích nhất. Ngày nào bố cũng chạy bộ, dậy còn sớm hơn bọn mình."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你爸爸身体一定很好。",
+   "pinyin": "Nǐ bàba shēntǐ yídìng hěn hǎo.",
+   "vi": "Bố bạn chắc khỏe lắm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "是啊，他比我们都健康！",
+   "pinyin": "Shì a, tā bǐ wǒmen dōu jiànkāng!",
+   "vi": "Đúng vậy, bố còn khỏe hơn cả bọn mình!"
+  }
+ ],
+ "lecture": [
+  "A 比 B + Adj (+ chênh lệch): 哥哥比我高五厘米; 好得多, 高一点儿.",
+  "A 没有 B (那么 / 这么) + Adj: A không bằng B: 我没有他胖.",
+  "A 跟 B 一样 (+ Adj / V): A giống B: 我跟他一样喜欢.",
+  "更 + Adj: hơn nữa; 最 + Adj: nhất. Trong câu 比 không dùng 很, 非常: 比我很高 ✗."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh hơn, kém",
+   "formula": "A 比 B + Adj (+ chênh lệch) · A 没有 B + Adj",
+   "examples": [
+    {
+     "hanzi": "今天比昨天冷一点儿。",
+     "pinyin": "Jīntiān bǐ zuótiān lěng yìdiǎnr.",
+     "vi": "Hôm nay lạnh hơn hôm qua một chút."
+    },
+    {
+     "hanzi": "我的房间没有你的大。",
+     "pinyin": "Wǒ de fángjiān méiyǒu nǐ de dà.",
+     "vi": "Phòng tôi không to bằng phòng bạn."
+    }
+   ]
+  },
+  {
+   "title": "Ngang bằng và cao nhất",
+   "formula": "A 跟 B 一样 + Adj · 最 + Adj",
+   "examples": [
+    {
+     "hanzi": "我跟你一样大。",
+     "pinyin": "Wǒ gēn nǐ yíyàng dà.",
+     "vi": "Tôi bằng tuổi bạn."
+    },
+    {
+     "hanzi": "这是最好吃的菜。",
+     "pinyin": "Zhè shì zuì hǎochī de cài.",
+     "vi": "Đây là món ngon nhất."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mức chênh lệch đứng sau tính từ: 高五厘米, không đặt trước: 五厘米高 ✗ (trong câu 比)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "比",
+   "pinyin": "bǐ",
+   "hanViet": "tỷ",
+   "pos": "Giới từ",
+   "vi": "so với, hơn",
+   "example": {
+    "hanzi": "他比我大。",
+    "pinyin": "Tā bǐ wǒ dà.",
+    "vi": "Anh ấy lớn hơn tôi."
+   }
+  },
+  {
+   "hanzi": "厘米",
+   "pinyin": "límǐ",
+   "hanViet": "li mễ",
+   "pos": "Lượng từ",
+   "vi": "xentimét",
+   "example": {
+    "hanzi": "一百七十厘米",
+    "pinyin": "yìbǎi qīshí límǐ",
+    "vi": "170 cm"
+   }
+  },
+  {
+   "hanzi": "胖",
+   "pinyin": "pàng",
+   "hanViet": "bàng",
+   "pos": "Tính từ",
+   "vi": "mập, béo",
+   "example": {
+    "hanzi": "我有点儿胖。",
+    "pinyin": "Wǒ yǒudiǎnr pàng.",
+    "vi": "Tôi hơi mập."
+   }
+  },
+  {
+   "hanzi": "爱好",
+   "pinyin": "àihào",
+   "hanViet": "ái hảo",
+   "pos": "Danh từ",
+   "vi": "sở thích",
+   "example": {
+    "hanzi": "你的爱好是什么？",
+    "pinyin": "Nǐ de àihào shì shénme?",
+    "vi": "Sở thích của bạn là gì?"
+   }
+  },
+  {
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "hanViet": "cân",
+   "pos": "Giới từ",
+   "vi": "với, cùng",
+   "example": {
+    "hanzi": "我跟他一样。",
+    "pinyin": "Wǒ gēn tā yíyàng.",
+    "vi": "Tôi giống anh ấy."
+   }
+  },
+  {
+   "hanzi": "足球",
+   "pinyin": "zúqiú",
+   "hanViet": "túc cầu",
+   "pos": "Danh từ",
+   "vi": "bóng đá",
+   "example": {
+    "hanzi": "我喜欢足球。",
+    "pinyin": "Wǒ xǐhuan zúqiú.",
+    "vi": "Tôi thích bóng đá."
+   }
+  },
+  {
+   "hanzi": "更",
+   "pinyin": "gèng",
+   "hanViet": "cánh",
+   "pos": "Phó từ",
+   "vi": "càng, hơn nữa",
+   "example": {
+    "hanzi": "明天会更好。",
+    "pinyin": "Míngtiān huì gèng hǎo.",
+    "vi": "Ngày mai sẽ tốt hơn."
+   }
+  },
+  {
+   "hanzi": "最",
+   "pinyin": "zuì",
+   "hanViet": "tối",
+   "pos": "Phó từ",
+   "vi": "nhất",
+   "example": {
+    "hanzi": "我最喜欢春天。",
+    "pinyin": "Wǒ zuì xǐhuan chūntiān.",
+    "vi": "Tôi thích mùa xuân nhất."
+   }
+  },
+  {
+   "hanzi": "健康",
+   "pinyin": "jiànkāng",
+   "hanViet": "kiện khang",
+   "pos": "Tính từ",
+   "vi": "khỏe mạnh",
+   "example": {
+    "hanzi": "祝你健康！",
+    "pinyin": "Zhù nǐ jiànkāng!",
+    "vi": "Chúc bạn khỏe mạnh!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Anh của Vương Minh cao hơn bao nhiêu?",
+   "audio": "哥哥比我高五厘米",
+   "options": [
+    "5 cm",
+    "10 cm",
+    "Bằng nhau"
+   ],
+   "answer": 0,
+   "explain": "高五厘米 = cao hơn 5 cm."
+  },
+  {
+   "type": "choice",
+   "prompt": "跟 nghĩa là gì?",
+   "options": [
+    "mập",
+    "với",
+    "xentimét",
+    "càng"
+   ],
+   "answer": 1,
+   "explain": "跟 (gēn): với, cùng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "今天",
+   "after": "昨天冷一点儿。",
+   "options": [
+    "比",
+    "跟",
+    "没"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay lạnh hơn hôm qua một chút.",
+   "explain": "A 比 B + Adj + chênh lệch."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我的",
+    "房间",
+    "没有",
+    "你的",
+    "大"
+   ],
+   "vi": "Phòng tôi không to bằng phòng bạn.",
+   "explain": "A 没有 B + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "健康",
+     "khỏe mạnh"
+    ],
+    [
+     "比",
+     "so với"
+    ],
+    [
+     "厘米",
+     "xentimét"
+    ],
+    [
+     "足球",
+     "bóng đá"
+    ]
+   ],
+   "explain": "健康 khỏe mạnh · 比 so với · 厘米 xentimét · 足球 bóng đá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "哥哥比我高一点儿。",
+    "哥哥比我很高。",
+    "哥哥比我一点儿高。"
+   ],
+   "answer": 0,
+   "explain": "Câu 比 không dùng 很; chênh lệch đứng sau tính từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "健康",
+   "answer": "jiànkāng",
+   "vi": "khỏe mạnh",
+   "explain": "健康 đọc là jiànkāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我跟他一样喜欢踢足球，不过他踢得比我好得多。",
+   "pinyin": "Wǒ gēn tā yíyàng xǐhuan tī zúqiú, búguò tā tī de bǐ wǒ hǎo de duō.",
+   "vi": "Mình giống anh ấy đều thích đá bóng, nhưng anh ấy đá giỏi hơn mình nhiều."
+  }
+ ]
+}

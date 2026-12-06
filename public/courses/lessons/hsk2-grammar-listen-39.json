@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-39",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 39,
+ "title": "Đi mua đồ",
+ "desc": "Câu liên động: 去 / 来 + nơi + động từ (mục đích) và 坐 / 用 + phương tiện + động từ.",
+ "grammar": "去 + nơi + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "王明，你去哪儿？",
+   "pinyin": "Wáng Míng, nǐ qù nǎr?",
+   "vi": "Vương Minh, bạn đi đâu đấy?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我去超市买东西。你呢？",
+   "pinyin": "Wǒ qù chāoshì mǎi dōngxi. Nǐ ne?",
+   "vi": "Mình đi siêu thị mua đồ. Còn bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我去图书馆借书。下午你有空吗？",
+   "pinyin": "Wǒ qù túshūguǎn jiè shū. Xiàwǔ nǐ yǒu kòng ma?",
+   "vi": "Mình đi thư viện mượn sách. Chiều bạn rảnh không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "有空。你想做什么？",
+   "pinyin": "Yǒu kòng. Nǐ xiǎng zuò shénme?",
+   "vi": "Rảnh. Bạn muốn làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我想坐地铁去火车站买票。",
+   "pinyin": "Wǒ xiǎng zuò dìtiě qù huǒchēzhàn mǎi piào.",
+   "vi": "Mình muốn đi tàu điện ngầm ra ga tàu mua vé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "现在可以用手机买票，不用去车站。",
+   "pinyin": "Xiànzài kěyǐ yòng shǒujī mǎi piào, búyòng qù chēzhàn.",
+   "vi": "Bây giờ có thể dùng điện thoại mua vé, không cần ra ga."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "真的？那你教我用手机买吧。",
+   "pinyin": "Zhēn de? Nà nǐ jiāo wǒ yòng shǒujī mǎi ba.",
+   "vi": "Thật à? Vậy bạn dạy mình mua bằng điện thoại nhé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，晚上你来我家吃饭，我教你。",
+   "pinyin": "Hǎo, wǎnshang nǐ lái wǒ jiā chī fàn, wǒ jiāo nǐ.",
+   "vi": "Được, tối bạn đến nhà mình ăn cơm, mình dạy cho."
+  }
+ ],
+ "lecture": [
+  "Câu liên động: một chủ ngữ có hai (hoặc nhiều) động từ, xếp theo thứ tự xảy ra.",
+  "去 / 来 + nơi chốn + V: động từ sau là mục đích: 去超市买东西.",
+  "坐 / 骑 / 用 + phương tiện + V: động từ trước là cách thức: 坐地铁去火车站, 用手机买票.",
+  "了 thường đặt sau động từ cuối: 他去商店买了一本书."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mục đích",
+   "formula": "S + 去 / 来 + nơi + V + O",
+   "examples": [
+    {
+     "hanzi": "我去银行取钱。",
+     "pinyin": "Wǒ qù yínháng qǔ qián.",
+     "vi": "Tôi đi ngân hàng rút tiền."
+    },
+    {
+     "hanzi": "他来中国学习汉语。",
+     "pinyin": "Tā lái Zhōngguó xuéxí Hànyǔ.",
+     "vi": "Anh ấy đến Trung Quốc học tiếng Hán."
+    }
+   ]
+  },
+  {
+   "title": "Cách thức",
+   "formula": "S + 坐 / 用 + phương tiện + V",
+   "examples": [
+    {
+     "hanzi": "我坐飞机去上海。",
+     "pinyin": "Wǒ zuò fēijī qù Shànghǎi.",
+     "vi": "Tôi đi máy bay đến Thượng Hải."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "有空 = rảnh, có thời gian (khẩu ngữ)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "超市里东西很多。",
+    "pinyin": "Chāoshì lǐ dōngxi hěn duō.",
+    "vi": "Trong siêu thị nhiều đồ lắm."
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "我在图书馆看书。",
+    "pinyin": "Wǒ zài túshūguǎn kàn shū.",
+    "vi": "Tôi đọc sách ở thư viện."
+   }
+  },
+  {
+   "hanzi": "借",
+   "pinyin": "jiè",
+   "hanViet": "tá",
+   "pos": "Động từ",
+   "vi": "mượn",
+   "example": {
+    "hanzi": "我想借一本书。",
+    "pinyin": "Wǒ xiǎng jiè yì běn shū.",
+    "vi": "Tôi muốn mượn một quyển sách."
+   }
+  },
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Động từ",
+   "vi": "rảnh",
+   "example": {
+    "hanzi": "你明天有空吗？",
+    "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+    "vi": "Mai bạn rảnh không?"
+   }
+  },
+  {
+   "hanzi": "火车站",
+   "pinyin": "huǒchēzhàn",
+   "hanViet": "hỏa xa trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu hỏa",
+   "example": {
+    "hanzi": "我去火车站接人。",
+    "pinyin": "Wǒ qù huǒchēzhàn jiē rén.",
+    "vi": "Tôi ra ga đón người."
+   }
+  },
+  {
+   "hanzi": "票",
+   "pinyin": "piào",
+   "hanViet": "phiếu",
+   "pos": "Danh từ",
+   "vi": "vé",
+   "example": {
+    "hanzi": "两张电影票",
+    "pinyin": "liǎng zhāng diànyǐng piào",
+    "vi": "hai vé xem phim"
+   }
+  },
+  {
+   "hanzi": "用",
+   "pinyin": "yòng",
+   "hanViet": "dụng",
+   "pos": "Động từ",
+   "vi": "dùng",
+   "example": {
+    "hanzi": "用筷子吃饭",
+    "pinyin": "yòng kuàizi chī fàn",
+    "vi": "ăn bằng đũa"
+   }
+  },
+  {
+   "hanzi": "车站",
+   "pinyin": "chēzhàn",
+   "hanViet": "xa trạm",
+   "pos": "Danh từ",
+   "vi": "bến xe, ga",
+   "example": {
+    "hanzi": "车站离这儿不远。",
+    "pinyin": "Chēzhàn lí zhèr bù yuǎn.",
+    "vi": "Bến xe cách đây không xa."
+   }
+  },
+  {
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "hanViet": "giáo",
+   "pos": "Động từ",
+   "vi": "dạy",
+   "example": {
+    "hanzi": "你能教我吗？",
+    "pinyin": "Nǐ néng jiāo wǒ ma?",
+    "vi": "Bạn dạy tôi được không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đi thư viện làm gì?",
+   "audio": "我去图书馆借书。",
+   "options": [
+    "Mượn sách",
+    "Học bài",
+    "Gặp bạn"
+   ],
+   "answer": 0,
+   "explain": "借书 = mượn sách."
+  },
+  {
+   "type": "choice",
+   "prompt": "用 nghĩa là gì?",
+   "options": [
+    "rảnh",
+    "ga tàu hỏa",
+    "dùng",
+    "vé"
+   ],
+   "answer": 2,
+   "explain": "用 (yòng): dùng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "银行取钱。",
+   "options": [
+    "去",
+    "在",
+    "从"
+   ],
+   "answer": 0,
+   "vi": "Tôi đi ngân hàng rút tiền.",
+   "explain": "去 + nơi + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "坐飞机",
+    "去",
+    "上海"
+   ],
+   "vi": "Tôi đi máy bay đến Thượng Hải.",
+   "explain": "S + 坐 + phương tiện + 去 + nơi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "有空",
+     "rảnh"
+    ],
+    [
+     "图书馆",
+     "thư viện"
+    ],
+    [
+     "票",
+     "vé"
+    ],
+    [
+     "车站",
+     "bến xe"
+    ]
+   ],
+   "explain": "有空 rảnh · 图书馆 thư viện · 票 vé · 车站 bến xe."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他去商店买了一本书。",
+    "他去了商店买一本书了。",
+    "他买了去商店一本书。"
+   ],
+   "answer": 0,
+   "explain": "了 đặt sau động từ cuối."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "车站",
+   "answer": "chēzhàn",
+   "vi": "bến xe",
+   "explain": "车站 đọc là chēzhàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "现在可以用手机买票，不用去车站。",
+   "pinyin": "Xiànzài kěyǐ yòng shǒujī mǎi piào, búyòng qù chēzhàn.",
+   "vi": "Bây giờ có thể dùng điện thoại mua vé, không cần ra ga."
+  }
+ ]
+}

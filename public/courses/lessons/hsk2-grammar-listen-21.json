@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-21",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 21,
+ "title": "Nếu mai rảnh thì đi",
+ "desc": "Nói điều kiện giả định với 如果……就…… và ……的话.",
+ "grammar": "如果……就……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，明天如果天气好，我们就去爬山吧。",
+   "pinyin": "Dàwèi, míngtiān rúguǒ tiānqì hǎo, wǒmen jiù qù páshān ba.",
+   "vi": "Đại Vệ, mai nếu trời đẹp thì mình đi leo núi nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好啊！如果下雨呢？",
+   "pinyin": "Hǎo a! Rúguǒ xià yǔ ne?",
+   "vi": "Được! Nếu mưa thì sao?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "如果下雨，我们就在家看电影。",
+   "pinyin": "Rúguǒ xià yǔ, wǒmen jiù zài jiā kàn diànyǐng.",
+   "vi": "Nếu mưa thì mình ở nhà xem phim."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "几点出发？",
+   "pinyin": "Jǐ diǎn chūfā?",
+   "vi": "Mấy giờ xuất phát?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "早上七点。如果你起晚了，就给我打电话。",
+   "pinyin": "Zǎoshang qī diǎn. Rúguǒ nǐ qǐ wǎn le, jiù gěi wǒ dǎ diànhuà.",
+   "vi": "Bảy giờ sáng. Nếu bạn dậy muộn thì gọi cho mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "放心吧。要带什么东西？",
+   "pinyin": "Fàngxīn ba. Yào dài shénme dōngxi?",
+   "vi": "Yên tâm đi. Cần mang gì?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "带点儿水和面包。累的话，我们就休息一下。",
+   "pinyin": "Dài diǎnr shuǐ hé miànbāo. Lèi dehuà, wǒmen jiù xiūxi yíxià.",
+   "vi": "Mang ít nước và bánh mì. Mệt thì mình nghỉ một chút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，明天见！",
+   "pinyin": "Hǎo, míngtiān jiàn!",
+   "vi": "Được, mai gặp!"
+  }
+ ],
+ "lecture": [
+  "如果 + điều kiện，(S) 就 + kết quả = nếu … thì …",
+  "就 đứng sau chủ ngữ của vế sau: 我们就去, không nói 就我们去.",
+  "Khẩu ngữ hay dùng …的话: 累的话，就休息; có thể dùng cả 如果…的话.",
+  "Vế điều kiện luôn đứng trước vế kết quả."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giả định",
+   "formula": "如果 + điều kiện，S + 就 + kết quả",
+   "examples": [
+    {
+     "hanzi": "如果你有时间，就来我家吧。",
+     "pinyin": "Rúguǒ nǐ yǒu shíjiān, jiù lái wǒ jiā ba.",
+     "vi": "Nếu bạn rảnh thì đến nhà tôi nhé."
+    },
+    {
+     "hanzi": "如果明天下雨，我们就不去了。",
+     "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+     "vi": "Nếu mai mưa thì chúng ta không đi nữa."
+    }
+   ]
+  },
+  {
+   "title": "Cách nói khẩu ngữ",
+   "formula": "(如果) … 的话，就 …",
+   "examples": [
+    {
+     "hanzi": "你累的话，就休息吧。",
+     "pinyin": "Nǐ lèi dehuà, jiù xiūxi ba.",
+     "vi": "Nếu bạn mệt thì nghỉ đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "放心吧 = yên tâm đi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "如果",
+   "pinyin": "rúguǒ",
+   "hanViet": "như quả",
+   "pos": "Liên từ",
+   "vi": "nếu",
+   "example": {
+    "hanzi": "如果你不去，我也不去。",
+    "pinyin": "Rúguǒ nǐ bú qù, wǒ yě bú qù.",
+    "vi": "Nếu bạn không đi thì tôi cũng không đi."
+   }
+  },
+  {
+   "hanzi": "爬山",
+   "pinyin": "páshān",
+   "hanViet": "ba sơn",
+   "pos": "Động từ",
+   "vi": "leo núi",
+   "example": {
+    "hanzi": "周末我们去爬山。",
+    "pinyin": "Zhōumò wǒmen qù páshān.",
+    "vi": "Cuối tuần chúng tôi đi leo núi."
+   }
+  },
+  {
+   "hanzi": "出发",
+   "pinyin": "chūfā",
+   "hanViet": "xuất phát",
+   "pos": "Động từ",
+   "vi": "xuất phát",
+   "example": {
+    "hanzi": "我们八点出发。",
+    "pinyin": "Wǒmen bā diǎn chūfā.",
+    "vi": "Chúng ta xuất phát lúc tám giờ."
+   }
+  },
+  {
+   "hanzi": "放心",
+   "pinyin": "fàngxīn",
+   "hanViet": "phóng tâm",
+   "pos": "Động từ",
+   "vi": "yên tâm",
+   "example": {
+    "hanzi": "请放心。",
+    "pinyin": "Qǐng fàngxīn.",
+    "vi": "Xin cứ yên tâm."
+   }
+  },
+  {
+   "hanzi": "面包",
+   "pinyin": "miànbāo",
+   "hanViet": "diện bao",
+   "pos": "Danh từ",
+   "vi": "bánh mì",
+   "example": {
+    "hanzi": "我早上吃面包。",
+    "pinyin": "Wǒ zǎoshang chī miànbāo.",
+    "vi": "Buổi sáng tôi ăn bánh mì."
+   }
+  },
+  {
+   "hanzi": "的话",
+   "pinyin": "dehuà",
+   "hanViet": "đích thoại",
+   "pos": "Trợ từ",
+   "vi": "nếu … thì",
+   "example": {
+    "hanzi": "有时间的话，来玩儿吧。",
+    "pinyin": "Yǒu shíjiān dehuà, lái wánr ba.",
+    "vi": "Nếu rảnh thì đến chơi nhé."
+   }
+  },
+  {
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "hanViet": "đả điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi điện",
+   "example": {
+    "hanzi": "晚上给我打电话。",
+    "pinyin": "Wǎnshang gěi wǒ dǎ diànhuà.",
+    "vi": "Tối gọi cho tôi nhé."
+   }
+  },
+  {
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "hanViet": "tảo thượng",
+   "pos": "Danh từ",
+   "vi": "buổi sáng",
+   "example": {
+    "hanzi": "早上好！",
+    "pinyin": "Zǎoshang hǎo!",
+    "vi": "Chào buổi sáng!"
+   }
+  },
+  {
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "hanViet": "đông tây",
+   "pos": "Danh từ",
+   "vi": "đồ đạc",
+   "example": {
+    "hanzi": "你带东西了吗？",
+    "pinyin": "Nǐ dài dōngxi le ma?",
+    "vi": "Bạn mang đồ chưa?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nếu mai trời mưa, họ sẽ làm gì?",
+   "audio": "如果下雨，我们就在家看电影。",
+   "options": [
+    "Ở nhà xem phim",
+    "Đi leo núi",
+    "Đi mua sắm"
+   ],
+   "answer": 0,
+   "explain": "在家看电影 = ở nhà xem phim."
+  },
+  {
+   "type": "choice",
+   "prompt": "早上 nghĩa là gì?",
+   "options": [
+    "xuất phát",
+    "buổi sáng",
+    "yên tâm",
+    "leo núi"
+   ],
+   "answer": 1,
+   "explain": "早上 (zǎoshang): buổi sáng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "如果你有时间，",
+   "after": "来我家吧。",
+   "options": [
+    "就",
+    "才",
+    "都"
+   ],
+   "answer": 0,
+   "vi": "Nếu bạn rảnh thì đến nhà tôi nhé.",
+   "explain": "如果 … 就 …"
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "如果",
+    "明天下雨",
+    "我们",
+    "就不去了"
+   ],
+   "vi": "Nếu mai mưa thì chúng ta không đi nữa.",
+   "explain": "如果 + điều kiện，S + 就 + kết quả."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "的话",
+     "nếu … thì"
+    ],
+    [
+     "放心",
+     "yên tâm"
+    ],
+    [
+     "面包",
+     "bánh mì"
+    ],
+    [
+     "东西",
+     "đồ đạc"
+    ]
+   ],
+   "explain": "的话 nếu … thì · 放心 yên tâm · 面包 bánh mì · 东西 đồ đạc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "如果你累，我们就休息。",
+    "如果你累，就我们休息。",
+    "你累如果，我们就休息。"
+   ],
+   "answer": 0,
+   "explain": "就 đứng sau chủ ngữ vế sau."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "的话",
+   "answer": "dehuà",
+   "vi": "nếu … thì",
+   "explain": "的话 đọc là dehuà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "带点儿水和面包。累的话，我们就休息一下。",
+   "pinyin": "Dài diǎnr shuǐ hé miànbāo. Lèi dehuà, wǒmen jiù xiūxi yíxià.",
+   "vi": "Mang ít nước và bánh mì. Mệt thì mình nghỉ một chút."
+  }
+ ]
+}

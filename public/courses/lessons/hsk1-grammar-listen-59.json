@@ -1,0 +1,402 @@
+{
+ "id": "hsk1-grammar-listen-59",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 59,
+ "title": "Ôn tập: giới thiệu bản thân",
+ "desc": "Ôn 是, 叫, 有 qua một bài tự giới thiệu đầy đủ.",
+ "grammar": "是 · 叫 · 有",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大家好！我叫阮兰，你们可以叫我小兰。",
+   "pinyin": "Dàjiā hǎo! Wǒ jiào Ruǎn Lán, nǐmen kěyǐ jiào wǒ Xiǎo Lán.",
+   "vi": "Chào mọi người! Mình tên Nguyễn Lan, các bạn có thể gọi mình là Tiểu Lan."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我是越南人，今年二十岁。",
+   "pinyin": "Wǒ shì Yuènán rén, jīnnián èrshí suì.",
+   "vi": "Mình là người Việt Nam, năm nay hai mươi tuổi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我是大学生，在北京学习汉语。",
+   "pinyin": "Wǒ shì dàxuéshēng, zài Běijīng xuéxí Hànyǔ.",
+   "vi": "Mình là sinh viên, đang học tiếng Trung ở Bắc Kinh."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我家有四口人：爸爸、妈妈、哥哥和我。",
+   "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, gēge hé wǒ.",
+   "vi": "Nhà mình có bốn người: bố, mẹ, anh trai và mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你爸爸做什么工作？",
+   "pinyin": "Nǐ bàba zuò shénme gōngzuò?",
+   "vi": "Bố bạn làm nghề gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他是医生。我妈妈是老师。",
+   "pinyin": "Tā shì yīshēng. Wǒ māma shì lǎoshī.",
+   "vi": "Bố mình là bác sĩ. Mẹ mình là giáo viên."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你有没有中国朋友？",
+   "pinyin": "Nǐ yǒu méiyǒu Zhōngguó péngyou?",
+   "vi": "Bạn có bạn người Trung Quốc không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "有，我有很多中国朋友。认识你们很高兴！",
+   "pinyin": "Yǒu, wǒ yǒu hěn duō Zhōngguó péngyou. Rènshi nǐmen hěn gāoxìng!",
+   "vi": "Có, mình có nhiều bạn Trung Quốc. Rất vui được làm quen với các bạn!"
+  }
+ ],
+ "lecture": [
+  "Bài ôn tập này gom ba động từ quan trọng nhất HSK 1: 是, 叫, 有.",
+  "是 nối hai danh từ: 我是越南人。 Phủ định: 不是.",
+  "叫 nói tên: 我叫阮兰。 Hỏi tên: 你叫什么名字？",
+  "有 nói sở hữu, số lượng: 我家有四口人。 Phủ định: 没有.",
+  "Một bài tự giới thiệu đủ ý: tên → quốc tịch, tuổi → công việc → gia đình → câu kết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Là",
+   "formula": "S + 是 / 不是 + N",
+   "examples": [
+    {
+     "hanzi": "我是大学生。",
+     "pinyin": "Wǒ shì dàxuéshēng.",
+     "vi": "Tôi là sinh viên."
+    },
+    {
+     "hanzi": "他不是中国人。",
+     "pinyin": "Tā bú shì Zhōngguó rén.",
+     "vi": "Anh ấy không phải người Trung Quốc."
+    }
+   ]
+  },
+  {
+   "title": "Tên là",
+   "formula": "S + 叫 + tên",
+   "examples": [
+    {
+     "hanzi": "我叫阮兰。",
+     "pinyin": "Wǒ jiào Ruǎn Lán.",
+     "vi": "Tôi tên Nguyễn Lan."
+    }
+   ]
+  },
+  {
+   "title": "Có",
+   "formula": "S + 有 / 没有 + N",
+   "examples": [
+    {
+     "hanzi": "我有一个哥哥。",
+     "pinyin": "Wǒ yǒu yí ge gēge.",
+     "vi": "Tôi có một anh trai."
+    },
+    {
+     "hanzi": "我没有妹妹。",
+     "pinyin": "Wǒ méiyǒu mèimei.",
+     "vi": "Tôi không có em gái."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nói tuổi không cần 是: 我二十岁.",
+  "有 phủ định bằng 没有, không bao giờ dùng 不有.",
+  "认识你很高兴 = rất vui được làm quen."
+ ],
+ "vocab": [
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "hanViet": "đại gia",
+   "pos": "Đại từ",
+   "vi": "mọi người",
+   "example": {
+    "hanzi": "大家好！",
+    "pinyin": "Dàjiā hǎo!",
+    "vi": "Chào mọi người!"
+   }
+  },
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "tên là, gọi",
+   "example": {
+    "hanzi": "你叫什么名字？",
+    "pinyin": "Nǐ jiào shénme míngzi?",
+    "vi": "Bạn tên là gì?"
+   }
+  },
+  {
+   "hanzi": "越南",
+   "pinyin": "Yuènán",
+   "hanViet": "Việt Nam",
+   "pos": "Danh từ riêng",
+   "vi": "Việt Nam",
+   "example": {
+    "hanzi": "我是越南人。",
+    "pinyin": "Wǒ shì Yuènán rén.",
+    "vi": "Tôi là người Việt Nam."
+   }
+  },
+  {
+   "hanzi": "大学生",
+   "pinyin": "dàxuéshēng",
+   "hanViet": "đại học sinh",
+   "pos": "Danh từ",
+   "vi": "sinh viên",
+   "example": {
+    "hanzi": "我哥哥是大学生。",
+    "pinyin": "Wǒ gēge shì dàxuéshēng.",
+    "vi": "Anh tôi là sinh viên."
+   }
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "hanViet": "ca ca",
+   "pos": "Danh từ",
+   "vi": "anh trai",
+   "example": {
+    "hanzi": "我哥哥很高。",
+    "pinyin": "Wǒ gēge hěn gāo.",
+    "vi": "Anh tôi rất cao."
+   }
+  },
+  {
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "hanViet": "ba ba",
+   "pos": "Danh từ",
+   "vi": "bố",
+   "example": {
+    "hanzi": "我爸爸是医生。",
+    "pinyin": "Wǒ bàba shì yīshēng.",
+    "vi": "Bố tôi là bác sĩ."
+   }
+  },
+  {
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "hanViet": "công tác",
+   "pos": "Danh từ",
+   "vi": "công việc",
+   "example": {
+    "hanzi": "你做什么工作？",
+    "pinyin": "Nǐ zuò shénme gōngzuò?",
+    "vi": "Bạn làm nghề gì?"
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "quen, biết",
+   "example": {
+    "hanzi": "我认识他。",
+    "pinyin": "Wǒ rènshi tā.",
+    "vi": "Tôi quen anh ấy."
+   }
+  },
+  {
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "hanViet": "cao hứng",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "我很高兴。",
+    "pinyin": "Wǒ hěn gāoxìng.",
+    "vi": "Tôi rất vui."
+   }
+  },
+  {
+   "hanzi": "很多",
+   "pinyin": "hěn duō",
+   "hanViet": "ngận đa",
+   "pos": "Cụm từ",
+   "vi": "rất nhiều",
+   "example": {
+    "hanzi": "他有很多书。",
+    "pinyin": "Tā yǒu hěn duō shū.",
+    "vi": "Anh ấy có rất nhiều sách."
+   }
+  },
+  {
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "hanViet": "danh tự",
+   "pos": "Danh từ",
+   "vi": "tên",
+   "example": {
+    "hanzi": "你的名字很好听。",
+    "pinyin": "Nǐ de míngzi hěn hǎotīng.",
+    "vi": "Tên bạn rất hay."
+   }
+  },
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "hanViet": "khả dĩ",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể",
+   "example": {
+    "hanzi": "你可以叫我小王。",
+    "pinyin": "Nǐ kěyǐ jiào wǒ Xiǎo Wáng.",
+    "vi": "Bạn có thể gọi tôi là Tiểu Vương."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: nhà Tiểu Lan có mấy người?",
+   "audio": "我家有四口人：爸爸、妈妈、哥哥和我。",
+   "options": [
+    "3 người",
+    "4 người",
+    "5 người"
+   ],
+   "answer": 1,
+   "explain": "四口人 = bốn người."
+  },
+  {
+   "type": "choice",
+   "prompt": "可以 nghĩa là gì?",
+   "options": [
+    "anh trai",
+    "có thể",
+    "mọi người",
+    "công việc"
+   ],
+   "answer": 1,
+   "explain": "可以 (kěyǐ): có thể."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bố Tiểu Lan làm nghề gì?",
+   "audio": "他是医生。我妈妈是老师。",
+   "options": [
+    "Giáo viên",
+    "Bác sĩ",
+    "Sinh viên"
+   ],
+   "answer": 1,
+   "explain": "医生 = bác sĩ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "一个哥哥。",
+   "options": [
+    "有",
+    "是",
+    "叫"
+   ],
+   "answer": 0,
+   "vi": "Tôi có một anh trai.",
+   "explain": "Sở hữu dùng 有."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "越南",
+     "Việt Nam"
+    ],
+    [
+     "很多",
+     "rất nhiều"
+    ],
+    [
+     "名字",
+     "tên"
+    ],
+    [
+     "认识",
+     "quen"
+    ]
+   ],
+   "explain": "越南 Việt Nam · 很多 rất nhiều · 名字 tên · 认识 quen."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "妹妹。",
+   "options": [
+    "没有",
+    "不有",
+    "不是"
+   ],
+   "answer": 0,
+   "vi": "Tôi không có em gái.",
+   "explain": "有 phủ định bằng 没有."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "是",
+    "越南人"
+   ],
+   "vi": "Tôi là người Việt Nam.",
+   "explain": "S + 是 + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hỏi tên người khác thế nào?",
+   "options": [
+    "你叫什么名字？",
+    "你是什么名字？",
+    "你有什么名字？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi tên dùng 叫."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "哥哥",
+   "answer": "gēge",
+   "vi": "anh trai",
+   "explain": "哥哥 đọc là gēge."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有，我有很多中国朋友。认识你们很高兴！",
+   "pinyin": "Yǒu, wǒ yǒu hěn duō Zhōngguó péngyou. Rènshi nǐmen hěn gāoxìng!",
+   "vi": "Có, mình có nhiều bạn Trung Quốc. Rất vui được làm quen với các bạn!"
+  }
+ ]
+}

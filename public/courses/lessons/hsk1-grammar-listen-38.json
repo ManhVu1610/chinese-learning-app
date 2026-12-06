@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-38",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 38,
+ "title": "Đi học thế nào",
+ "desc": "Hỏi và nói cách đi lại bằng 怎么 + V.",
+ "grammar": "怎么 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你每天怎么来学校？",
+   "pinyin": "Xiǎo Lán, nǐ měi tiān zěnme lái xuéxiào?",
+   "vi": "Tiểu Lan, hằng ngày bạn đến trường bằng gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我坐公共汽车来。你呢？",
+   "pinyin": "Wǒ zuò gōnggòng qìchē lái. Nǐ ne?",
+   "vi": "Mình đi xe buýt. Còn bạn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我家很近，我走路来。",
+   "pinyin": "Wǒ jiā hěn jìn, wǒ zǒu lù lái.",
+   "vi": "Nhà mình gần, mình đi bộ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "走路要多长时间？",
+   "pinyin": "Zǒu lù yào duō cháng shíjiān?",
+   "vi": "Đi bộ mất bao lâu?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "十分钟。你坐车要多长时间？",
+   "pinyin": "Shí fēnzhōng. Nǐ zuò chē yào duō cháng shíjiān?",
+   "vi": "Mười phút. Bạn đi xe mất bao lâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "半个小时。",
+   "pinyin": "Bàn ge xiǎoshí.",
+   "vi": "Nửa tiếng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这个汉字怎么读？",
+   "pinyin": "Zhège Hànzì zěnme dú?",
+   "vi": "Chữ Hán này đọc thế nào?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "读“车”，chē。",
+   "pinyin": "Dú “chē”, chē.",
+   "vi": "Đọc là “xe”, chē."
+  }
+ ],
+ "lecture": [
+  "怎么 + V hỏi cách làm: 怎么来? (đến bằng cách nào?), 怎么读? (đọc thế nào?).",
+  "Trả lời phương tiện: 坐 + xe (ngồi xe): 坐公共汽车, 坐出租车; 走路 = đi bộ.",
+  "Phương tiện đứng trước động từ chính: 我坐公共汽车来。",
+  "怎么 cũng dùng hỏi cách viết, cách nói: 怎么写？ 怎么说？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi cách làm",
+   "formula": "S + 怎么 + V？",
+   "examples": [
+    {
+     "hanzi": "你怎么去医院？",
+     "pinyin": "Nǐ zěnme qù yīyuàn?",
+     "vi": "Bạn đến bệnh viện bằng gì?"
+    },
+    {
+     "hanzi": "这个字怎么写？",
+     "pinyin": "Zhège zì zěnme xiě?",
+     "vi": "Chữ này viết thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Nói phương tiện",
+   "formula": "S + 坐 + xe + 来 / 去",
+   "examples": [
+    {
+     "hanzi": "我坐出租车去。",
+     "pinyin": "Wǒ zuò chūzūchē qù.",
+     "vi": "Tôi đi taxi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我来学校坐公共汽车; phương tiện đặt trước động từ 来/去.",
+  "怎么 + V hỏi cách làm; 怎么样 hỏi ý kiến (thế nào)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "hanViet": "chẩm ma",
+   "pos": "Đại từ",
+   "vi": "thế nào, bằng cách nào",
+   "example": {
+    "hanzi": "你怎么来的？",
+    "pinyin": "Nǐ zěnme lái de?",
+    "vi": "Bạn đến bằng gì?"
+   }
+  },
+  {
+   "hanzi": "每天",
+   "pinyin": "měi tiān",
+   "hanViet": "mỗi thiên",
+   "pos": "Danh từ",
+   "vi": "mỗi ngày",
+   "example": {
+    "hanzi": "我每天学习汉语。",
+    "pinyin": "Wǒ měi tiān xuéxí Hànyǔ.",
+    "vi": "Ngày nào tôi cũng học tiếng Trung."
+   }
+  },
+  {
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "pos": "Động từ",
+   "vi": "ngồi; đi (xe)",
+   "example": {
+    "hanzi": "我坐飞机去。",
+    "pinyin": "Wǒ zuò fēijī qù.",
+    "vi": "Tôi đi máy bay."
+   }
+  },
+  {
+   "hanzi": "公共汽车",
+   "pinyin": "gōnggòng qìchē",
+   "hanViet": "công cộng khí xa",
+   "pos": "Danh từ",
+   "vi": "xe buýt",
+   "example": {
+    "hanzi": "我坐公共汽车上班。",
+    "pinyin": "Wǒ zuò gōnggòng qìchē shàng bān.",
+    "vi": "Tôi đi xe buýt đi làm."
+   }
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "hanViet": "cận",
+   "pos": "Tính từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "学校很近。",
+    "pinyin": "Xuéxiào hěn jìn.",
+    "vi": "Trường rất gần."
+   }
+  },
+  {
+   "hanzi": "走路",
+   "pinyin": "zǒu lù",
+   "hanViet": "tẩu lộ",
+   "pos": "Động từ",
+   "vi": "đi bộ",
+   "example": {
+    "hanzi": "我走路去商店。",
+    "pinyin": "Wǒ zǒu lù qù shāngdiàn.",
+    "vi": "Tôi đi bộ đến cửa hàng."
+   }
+  },
+  {
+   "hanzi": "分钟",
+   "pinyin": "fēnzhōng",
+   "hanViet": "phân chung",
+   "pos": "Danh từ",
+   "vi": "phút",
+   "example": {
+    "hanzi": "五分钟",
+    "pinyin": "wǔ fēnzhōng",
+    "vi": "năm phút"
+   }
+  },
+  {
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "hanViet": "xuất tô xa",
+   "pos": "Danh từ",
+   "vi": "taxi",
+   "example": {
+    "hanzi": "我们坐出租车吧。",
+    "pinyin": "Wǒmen zuò chūzūchē ba.",
+    "vi": "Chúng ta đi taxi nhé."
+   }
+  },
+  {
+   "hanzi": "读",
+   "pinyin": "dú",
+   "hanViet": "độc",
+   "pos": "Động từ",
+   "vi": "đọc",
+   "example": {
+    "hanzi": "请读一下。",
+    "pinyin": "Qǐng dú yíxià.",
+    "vi": "Mời đọc một chút."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đến trường bằng gì?",
+   "audio": "我坐公共汽车来。",
+   "options": [
+    "Đi bộ",
+    "Xe buýt",
+    "Taxi"
+   ],
+   "answer": 1,
+   "explain": "公共汽车 = xe buýt."
+  },
+  {
+   "type": "choice",
+   "prompt": "分钟 nghĩa là gì?",
+   "options": [
+    "taxi",
+    "đọc",
+    "đi bộ",
+    "phút"
+   ],
+   "answer": 3,
+   "explain": "分钟 (fēnzhōng): phút."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这个字",
+   "after": "写？",
+   "options": [
+    "怎么",
+    "什么",
+    "哪儿"
+   ],
+   "answer": 0,
+   "vi": "Chữ này viết thế nào?",
+   "explain": "Hỏi cách làm dùng 怎么 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "坐",
+    "出租车",
+    "去"
+   ],
+   "vi": "Tôi đi taxi.",
+   "explain": "Phương tiện trước động từ 去."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "走路",
+     "đi bộ"
+    ],
+    [
+     "坐",
+     "ngồi"
+    ],
+    [
+     "近",
+     "gần"
+    ],
+    [
+     "每天",
+     "mỗi ngày"
+    ]
+   ],
+   "explain": "走路 đi bộ · 坐 ngồi · 近 gần · 每天 mỗi ngày."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我来学校坐车。",
+    "我坐车来学校。",
+    "坐车我学校来。"
+   ],
+   "answer": 1,
+   "explain": "S + 坐 + xe + 来 + nơi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "分钟",
+   "answer": "fēnzhōng",
+   "vi": "phút",
+   "explain": "分钟 đọc là fēnzhōng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "十分钟。你坐车要多长时间？",
+   "pinyin": "Shí fēnzhōng. Nǐ zuò chē yào duō cháng shíjiān?",
+   "vi": "Mười phút. Bạn đi xe mất bao lâu?"
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-66",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 66,
+ "title": "Nghe: chuyển nhà",
+ "desc": "Luyện nghe nói chuyện chuyển nhà: tìm nhà, thuê nhà, đóng gói, gọi công ty chuyển nhà.",
+ "grammar": "搬家",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lz": {
+   "name": "李哲",
+   "hanViet": "Lý Triết",
+   "color": "sky"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "听说你要搬家了？新房子在哪儿？",
+   "pinyin": "Tīngshuō nǐ yào bānjiā le? Xīn fángzi zài nǎr?",
+   "vi": "Nghe nói cậu sắp chuyển nhà? Nhà mới ở đâu?"
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "在公司附近，走路十分钟就到。以前每天坐地铁要一个多小时。",
+   "pinyin": "Zài gōngsī fùjìn, zǒulù shí fēnzhōng jiù dào. Yǐqián měi tiān zuò dìtiě yào yí ge duō xiǎoshí.",
+   "vi": "Gần công ty, đi bộ mười phút là tới. Trước đây ngày nào đi tàu điện cũng mất hơn một tiếng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "房租贵不贵？",
+   "pinyin": "Fángzū guì bu guì?",
+   "vi": "Tiền thuê có đắt không?"
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "每个月三千五，比现在贵五百，不过省了交通费和时间。",
+   "pinyin": "Měi ge yuè sānqiān wǔ, bǐ xiànzài guì wǔbǎi, búguò shěng le jiāotōng fèi hé shíjiān.",
+   "vi": "Mỗi tháng 3.500, đắt hơn bây giờ 500, nhưng tiết kiệm được tiền đi lại và thời gian."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "什么时候搬？需要帮忙吗？",
+   "pinyin": "Shénme shíhou bān? Xūyào bāngmáng ma?",
+   "vi": "Khi nào chuyển? Cần giúp không?"
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "这个周六。我已经找了搬家公司，不过东西还没收拾好。",
+   "pinyin": "Zhège zhōuliù. Wǒ yǐjīng zhǎo le bānjiā gōngsī, búguò dōngxi hái méi shōushi hǎo.",
+   "vi": "Thứ bảy này. Mình đã gọi công ty chuyển nhà rồi, nhưng đồ đạc chưa thu dọn xong."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那我周五晚上过来帮你打包吧。",
+   "pinyin": "Nà wǒ zhōuwǔ wǎnshang guòlái bāng nǐ dǎbāo ba.",
+   "vi": "Vậy tối thứ sáu mình qua giúp cậu đóng gói nhé."
+  },
+  {
+   "speaker": "lz",
+   "hanzi": "太好了！搬完家我请你吃饭。",
+   "pinyin": "Tài hǎo le! Bān wán jiā wǒ qǐng nǐ chī fàn.",
+   "vi": "Tốt quá! Chuyển xong mình mời cậu ăn cơm."
+  }
+ ],
+ "lecture": [
+  "Từ chuyển nhà: 搬家, 房租 (tiền thuê), 房东 (chủ nhà), 合同 (hợp đồng), 押金 (tiền cọc).",
+  "Chuẩn bị: 收拾 (thu dọn), 打包 (đóng gói), 搬家公司 (công ty chuyển nhà), 箱子 (thùng).",
+  "So sánh giá: 比……贵 / 便宜 + số tiền.",
+  "Khi nghe chú ý: vị trí nhà mới, số tiền, ngày chuyển, ai giúp việc gì."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh hơn kém số lượng",
+   "formula": "A + 比 + B + Adj + số lượng",
+   "examples": [
+    {
+     "hanzi": "新房子比旧房子大二十平米。",
+     "pinyin": "Xīn fángzi bǐ jiù fángzi dà èrshí píngmǐ.",
+     "vi": "Nhà mới rộng hơn nhà cũ 20 mét vuông."
+    },
+    {
+     "hanzi": "这个月的电费比上个月多一百块。",
+     "pinyin": "Zhège yuè de diànfèi bǐ shàng ge yuè duō yìbǎi kuài.",
+     "vi": "Tiền điện tháng này nhiều hơn tháng trước 100 tệ."
+    }
+   ]
+  },
+  {
+   "title": "Tiết kiệm được",
+   "formula": "省了 + N (钱 / 时间)",
+   "examples": [
+    {
+     "hanzi": "坐高铁省了很多时间。",
+     "pinyin": "Zuò gāotiě shěng le hěn duō shíjiān.",
+     "vi": "Đi tàu cao tốc tiết kiệm nhiều thời gian."
+    },
+    {
+     "hanzi": "自己做饭能省不少钱。",
+     "pinyin": "Zìjǐ zuò fàn néng shěng bù shǎo qián.",
+     "vi": "Tự nấu ăn có thể tiết kiệm khá nhiều tiền."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "平米 = mét vuông; 打包 = đóng gói."
+ ],
+ "vocab": [
+  {
+   "hanzi": "搬家",
+   "pinyin": "bānjiā",
+   "hanViet": "ban gia",
+   "pos": "Động từ",
+   "vi": "chuyển nhà",
+   "example": {
+    "hanzi": "周六搬家",
+    "pinyin": "zhōuliù bānjiā",
+    "vi": "chuyển nhà thứ bảy"
+   }
+  },
+  {
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "hanViet": "phụ cận",
+   "pos": "Danh từ",
+   "vi": "gần đây",
+   "example": {
+    "hanzi": "公司附近",
+    "pinyin": "gōngsī fùjìn",
+    "vi": "gần công ty"
+   }
+  },
+  {
+   "hanzi": "房租",
+   "pinyin": "fángzū",
+   "hanViet": "phòng tô",
+   "pos": "Danh từ",
+   "vi": "tiền thuê nhà",
+   "example": {
+    "hanzi": "交房租",
+    "pinyin": "jiāo fángzū",
+    "vi": "trả tiền thuê"
+   }
+  },
+  {
+   "hanzi": "交通费",
+   "pinyin": "jiāotōng fèi",
+   "hanViet": "giao thông phí",
+   "pos": "Danh từ",
+   "vi": "tiền đi lại",
+   "example": {
+    "hanzi": "省交通费",
+    "pinyin": "shěng jiāotōng fèi",
+    "vi": "tiết kiệm tiền đi lại"
+   }
+  },
+  {
+   "hanzi": "收拾",
+   "pinyin": "shōushi",
+   "hanViet": "thu thập",
+   "pos": "Động từ",
+   "vi": "thu dọn",
+   "example": {
+    "hanzi": "收拾房间",
+    "pinyin": "shōushi fángjiān",
+    "vi": "dọn phòng"
+   }
+  },
+  {
+   "hanzi": "打包",
+   "pinyin": "dǎbāo",
+   "hanViet": "đả bao",
+   "pos": "Động từ",
+   "vi": "đóng gói",
+   "example": {
+    "hanzi": "打包行李",
+    "pinyin": "dǎbāo xíngli",
+    "vi": "đóng gói hành lý"
+   }
+  },
+  {
+   "hanzi": "房东",
+   "pinyin": "fángdōng",
+   "hanViet": "phòng đông",
+   "pos": "Danh từ",
+   "vi": "chủ nhà",
+   "example": {
+    "hanzi": "房东很好",
+    "pinyin": "fángdōng hěn hǎo",
+    "vi": "chủ nhà rất tốt"
+   }
+  },
+  {
+   "hanzi": "合同",
+   "pinyin": "hétong",
+   "hanViet": "hợp đồng",
+   "pos": "Danh từ",
+   "vi": "hợp đồng",
+   "example": {
+    "hanzi": "签合同",
+    "pinyin": "qiān hétong",
+    "vi": "ký hợp đồng"
+   }
+  },
+  {
+   "hanzi": "押金",
+   "pinyin": "yājīn",
+   "hanViet": "áp kim",
+   "pos": "Danh từ",
+   "vi": "tiền cọc",
+   "example": {
+    "hanzi": "交押金",
+    "pinyin": "jiāo yājīn",
+    "vi": "đặt cọc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiền thuê nhà mới mỗi tháng bao nhiêu?",
+   "audio": "每个月三千五，比现在贵五百，不过省了交通费和时间。",
+   "options": [
+    "3.500 tệ",
+    "3.000 tệ",
+    "500 tệ"
+   ],
+   "answer": 0,
+   "explain": "三千五."
+  },
+  {
+   "type": "choice",
+   "prompt": "交通费 nghĩa là gì?",
+   "options": [
+    "thu dọn",
+    "tiền thuê nhà",
+    "tiền đi lại",
+    "tiền cọc"
+   ],
+   "answer": 2,
+   "explain": "交通费 (jiāotōng fèi): tiền đi lại."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "新房子",
+   "after": "旧房子大二十平米。",
+   "options": [
+    "比",
+    "跟",
+    "对"
+   ],
+   "answer": 0,
+   "vi": "Nhà mới rộng hơn nhà cũ 20 mét vuông.",
+   "explain": "A 比 B + Adj + số lượng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "自己做饭",
+    "能",
+    "省",
+    "不少钱"
+   ],
+   "vi": "Tự nấu ăn có thể tiết kiệm khá nhiều tiền.",
+   "explain": "省 + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "合同",
+     "hợp đồng"
+    ],
+    [
+     "房租",
+     "tiền thuê nhà"
+    ],
+    [
+     "收拾",
+     "thu dọn"
+    ],
+    [
+     "房东",
+     "chủ nhà"
+    ]
+   ],
+   "explain": "合同 hợp đồng · 房租 tiền thuê nhà · 收拾 thu dọn · 房东 chủ nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na sẽ giúp Lý Triết việc gì?",
+   "options": [
+    "Đóng gói đồ tối thứ sáu",
+    "Lái xe chở đồ",
+    "Tìm nhà mới"
+   ],
+   "answer": 0,
+   "explain": "周五晚上过来帮你打包."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "交通费",
+   "answer": "jiāotōng fèi",
+   "vi": "tiền đi lại",
+   "explain": "交通费 đọc là jiāotōng fèi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在公司附近，走路十分钟就到。以前每天坐地铁要一个多小时。",
+   "pinyin": "Zài gōngsī fùjìn, zǒulù shí fēnzhōng jiù dào. Yǐqián měi tiān zuò dìtiě yào yí ge duō xiǎoshí.",
+   "vi": "Gần công ty, đi bộ mười phút là tới. Trước đây ngày nào đi tàu điện cũng mất hơn một tiếng."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-03",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 3,
+ "title": "Bộ Hiệt 页",
+ "desc": "Bộ 页 liên quan đến đầu, mặt; luyện chữ 题 颜 须 顾.",
+ "grammar": "页",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“页”本来的意思是人的头，现在常常说“第几页”。",
+   "pinyin": "“Yè” běnlái de yìsi shì rén de tóu, xiànzài chángcháng shuō “dì jǐ yè”.",
+   "vi": "\"页\" vốn nghĩa là đầu người, giờ hay nói \"trang thứ mấy\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“题”的右边是“页”，因为题目在文章的最上面吗？",
+   "pinyin": "“Tí” de yòubian shì “yè”, yīnwèi tímù zài wénzhāng de zuì shàngmiàn ma?",
+   "vi": "Bên phải chữ \"题\" là 页, vì đề mục ở trên cùng bài văn ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "说得对！“颜色”的“颜”也有“页”，以前指脸的颜色。",
+   "pinyin": "Shuō de duì! “Yánsè” de “yán” yě yǒu “yè”, yǐqián zhǐ liǎn de yánsè.",
+   "vi": "Nói đúng! Chữ \"颜\" trong \"颜色\" cũng có 页, ngày xưa chỉ sắc mặt."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“页”怎么写？",
+   "pinyin": "“Yè” zěnme xiě?",
+   "vi": "Chữ 页 viết thế nào ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "六笔：横、撇、竖、横折、撇、点。下面的撇和点要分开。",
+   "pinyin": "Liù bǐ: héng, piě, shù, héngzhé, piě, diǎn. Xiàmiàn de piě hé diǎn yào fēnkāi.",
+   "vi": "Sáu nét: ngang, phẩy, sổ, ngang gập, phẩy, chấm. Phẩy và chấm phía dưới phải tách ra."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：这道题必须看第十页。",
+   "pinyin": "Wǒ xiě yí jù: zhè dào tí bìxū kàn dì shí yè.",
+   "vi": "Em viết một câu: Câu này phải xem trang 10."
+  }
+ ],
+ "lecture": [
+  "页 (hiệt) = đầu; 6 nét. Thường đứng bên phải chữ.",
+  "题 (đề) = 是 + 页 · 颜 (nhan) = 彦 + 页 · 须 (tu) = 彡 + 页 · 顾 (cố) = 厄 + 页.",
+  "题: viết 是 trước nhưng nét mác cuối của 是 kéo dài đỡ cả 页.",
+  "必须 = bắt buộc phải; 照顾 = chăm sóc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 页",
+   "formula": "题 · 颜 · 须 · 顾",
+   "examples": [
+    {
+     "hanzi": "这道题很难。",
+     "pinyin": "Zhè dào tí hěn nán.",
+     "vi": "Câu hỏi này rất khó."
+    }
+   ]
+  },
+  {
+   "title": "Bắt buộc phải",
+   "formula": "必须 + V",
+   "examples": [
+    {
+     "hanzi": "你必须早点儿睡觉。",
+     "pinyin": "Nǐ bìxū zǎo diǎnr shuìjiào.",
+     "vi": "Bạn bắt buộc phải ngủ sớm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "道 là lượng từ cho câu hỏi, bài tập: 一道题."
+ ],
+ "vocab": [
+  {
+   "hanzi": "页",
+   "pinyin": "yè",
+   "hanViet": "hiệt",
+   "pos": "Lượng từ",
+   "vi": "trang",
+   "example": {
+    "hanzi": "第十页",
+    "pinyin": "dì shí yè",
+    "vi": "trang 10"
+   }
+  },
+  {
+   "hanzi": "题",
+   "pinyin": "tí",
+   "hanViet": "đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, đề",
+   "example": {
+    "hanzi": "一道题",
+    "pinyin": "yí dào tí",
+    "vi": "một câu hỏi"
+   }
+  },
+  {
+   "hanzi": "颜色",
+   "pinyin": "yánsè",
+   "hanViet": "nhan sắc",
+   "pos": "Danh từ",
+   "vi": "màu sắc",
+   "example": {
+    "hanzi": "什么颜色",
+    "pinyin": "shénme yánsè",
+    "vi": "màu gì"
+   }
+  },
+  {
+   "hanzi": "必须",
+   "pinyin": "bìxū",
+   "hanViet": "tất tu",
+   "pos": "Phó từ",
+   "vi": "bắt buộc phải",
+   "example": {
+    "hanzi": "必须去",
+    "pinyin": "bìxū qù",
+    "vi": "phải đi"
+   }
+  },
+  {
+   "hanzi": "照顾",
+   "pinyin": "zhàogù",
+   "hanViet": "chiếu cố",
+   "pos": "Động từ",
+   "vi": "chăm sóc",
+   "example": {
+    "hanzi": "照顾孩子",
+    "pinyin": "zhàogù háizi",
+    "vi": "chăm con"
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "hanViet": "vấn đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, vấn đề",
+   "example": {
+    "hanzi": "有问题",
+    "pinyin": "yǒu wèntí",
+    "vi": "có vấn đề"
+   }
+  },
+  {
+   "hanzi": "头发",
+   "pinyin": "tóufa",
+   "hanViet": "đầu phát",
+   "pos": "Danh từ",
+   "vi": "tóc",
+   "example": {
+    "hanzi": "长头发",
+    "pinyin": "cháng tóufa",
+    "vi": "tóc dài"
+   }
+  },
+  {
+   "hanzi": "脸",
+   "pinyin": "liǎn",
+   "hanViet": "kiểm",
+   "pos": "Danh từ",
+   "vi": "mặt",
+   "example": {
+    "hanzi": "洗脸",
+    "pinyin": "xǐ liǎn",
+    "vi": "rửa mặt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "脸 nghĩa là gì?",
+   "options": [
+    "mặt",
+    "chăm sóc",
+    "tóc",
+    "câu hỏi"
+   ],
+   "answer": 0,
+   "explain": "脸 (liǎn): mặt."
+  },
+  {
+   "type": "choice",
+   "prompt": "页 vốn có nghĩa là gì?",
+   "options": [
+    "Đầu người",
+    "Tờ giấy",
+    "Cái cây"
+   ],
+   "answer": 0,
+   "explain": "页 vốn chỉ đầu người."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 页?",
+   "options": [
+    "题",
+    "是",
+    "道"
+   ],
+   "answer": 0,
+   "explain": "题 = 是 + 页."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "题",
+     "câu hỏi"
+    ],
+    [
+     "照顾",
+     "chăm sóc"
+    ],
+    [
+     "页",
+     "trang"
+    ],
+    [
+     "脸",
+     "mặt"
+    ]
+   ],
+   "explain": "题 câu hỏi · 照顾 chăm sóc · 页 trang · 脸 mặt."
+  },
+  {
+   "type": "choice",
+   "prompt": "页 có mấy nét?",
+   "options": [
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "横 撇 竖 横折 撇 点."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "你必",
+   "after": "早点儿睡觉。",
+   "options": [
+    "须",
+    "题",
+    "颜"
+   ],
+   "answer": 0,
+   "vi": "Bạn bắt buộc phải ngủ sớm.",
+   "explain": "必须 = bắt buộc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这道题",
+    "必须",
+    "看",
+    "第十页"
+   ],
+   "vi": "Câu này phải xem trang 10.",
+   "explain": "必须 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "必须",
+   "answer": "bìxū",
+   "vi": "bắt buộc phải",
+   "explain": "必须 đọc là bìxū."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "颜色",
+   "answer": "yánsè",
+   "vi": "màu sắc",
+   "explain": "颜色 đọc là yánsè."
+  }
+ ]
+}

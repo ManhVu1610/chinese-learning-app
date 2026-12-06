@@ -1,0 +1,338 @@
+{
+ "id": "hsk2-speaking-03",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 3,
+ "title": "Kể thói quen hằng ngày",
+ "desc": "Kể một ngày của mình theo thứ tự thời gian với 先, 然后, 最后.",
+ "grammar": "每天……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，你每天几点起床？",
+   "pinyin": "Dàwèi, nǐ měi tiān jǐ diǎn qǐchuáng?",
+   "vi": "Đại Vệ, mỗi ngày bạn mấy giờ dậy?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我六点半起床，先跑步，然后洗澡、吃早饭。",
+   "pinyin": "Wǒ liù diǎn bàn qǐchuáng, xiān pǎobù, ránhòu xǐzǎo, chī zǎofàn.",
+   "vi": "Mình dậy lúc sáu rưỡi, chạy bộ trước, rồi tắm, ăn sáng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这么早！你几点去学校？",
+   "pinyin": "Zhème zǎo! Nǐ jǐ diǎn qù xuéxiào?",
+   "vi": "Sớm thế! Mấy giờ bạn đến trường?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "七点四十出门，坐地铁去，八点上课。",
+   "pinyin": "Qī diǎn sìshí chūmén, zuò dìtiě qù, bā diǎn shàngkè.",
+   "vi": "Bảy giờ bốn mươi ra khỏi nhà, đi tàu điện ngầm, tám giờ vào học."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "下午呢？",
+   "pinyin": "Xiàwǔ ne?",
+   "vi": "Còn buổi chiều?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下午一般在图书馆学习，五点回家做饭。",
+   "pinyin": "Xiàwǔ yìbān zài túshūguǎn xuéxí, wǔ diǎn huí jiā zuòfàn.",
+   "vi": "Buổi chiều thường học ở thư viện, năm giờ về nhà nấu cơm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "晚上你做什么？",
+   "pinyin": "Wǎnshang nǐ zuò shénme?",
+   "vi": "Buổi tối bạn làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "晚上看一会儿书，最后十一点睡觉。",
+   "pinyin": "Wǎnshang kàn yíhuìr shū, zuìhòu shíyī diǎn shuìjiào.",
+   "vi": "Buổi tối đọc sách một lúc, cuối cùng mười một giờ đi ngủ."
+  }
+ ],
+ "lecture": [
+  "Kể thói quen: 每天 / 一般 / 常常 + thời gian + V.",
+  "Nối các việc: 先……，然后……，最后…….",
+  "Thời gian đứng trước động từ: 六点半起床, không nói 起床六点半.",
+  "Khoảng thời gian ngắn: V + 一会儿: 看一会儿书."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thứ tự việc làm",
+   "formula": "先 V1，然后 V2，最后 V3",
+   "examples": [
+    {
+     "hanzi": "我先洗手，然后吃饭。",
+     "pinyin": "Wǒ xiān xǐ shǒu, ránhòu chīfàn.",
+     "vi": "Tôi rửa tay trước, rồi ăn cơm."
+    },
+    {
+     "hanzi": "最后我们去看电影。",
+     "pinyin": "Zuìhòu wǒmen qù kàn diànyǐng.",
+     "vi": "Cuối cùng chúng tôi đi xem phim."
+    }
+   ]
+  },
+  {
+   "title": "Thói quen",
+   "formula": "S + 每天 / 一般 + thời gian + V",
+   "examples": [
+    {
+     "hanzi": "我一般十点睡觉。",
+     "pinyin": "Wǒ yìbān shí diǎn shuìjiào.",
+     "vi": "Tôi thường ngủ lúc mười giờ."
+    },
+    {
+     "hanzi": "他每天坐公共汽车上班。",
+     "pinyin": "Tā měi tiān zuò gōnggòng qìchē shàngbān.",
+     "vi": "Mỗi ngày anh ấy đi xe buýt đi làm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Luyện nói: kể một ngày của bạn trong 6 câu, dùng đủ 先, 然后, 最后."
+ ],
+ "vocab": [
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "我七点起床。",
+    "pinyin": "Wǒ qī diǎn qǐchuáng.",
+    "vi": "Tôi dậy lúc bảy giờ."
+   }
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "hanViet": "tiên",
+   "pos": "Phó từ",
+   "vi": "trước",
+   "example": {
+    "hanzi": "你先走吧。",
+    "pinyin": "Nǐ xiān zǒu ba.",
+    "vi": "Bạn đi trước đi."
+   }
+  },
+  {
+   "hanzi": "然后",
+   "pinyin": "ránhòu",
+   "hanViet": "nhiên hậu",
+   "pos": "Liên từ",
+   "vi": "sau đó",
+   "example": {
+    "hanzi": "然后去哪儿？",
+    "pinyin": "Ránhòu qù nǎr?",
+    "vi": "Sau đó đi đâu?"
+   }
+  },
+  {
+   "hanzi": "最后",
+   "pinyin": "zuìhòu",
+   "hanViet": "tối hậu",
+   "pos": "Danh từ",
+   "vi": "cuối cùng",
+   "example": {
+    "hanzi": "最后一天",
+    "pinyin": "zuìhòu yì tiān",
+    "vi": "ngày cuối cùng"
+   }
+  },
+  {
+   "hanzi": "洗澡",
+   "pinyin": "xǐzǎo",
+   "hanViet": "tẩy táo",
+   "pos": "Động từ",
+   "vi": "tắm",
+   "example": {
+    "hanzi": "我晚上洗澡。",
+    "pinyin": "Wǒ wǎnshang xǐzǎo.",
+    "vi": "Tôi tắm buổi tối."
+   }
+  },
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "hanViet": "tảo phạn",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "你吃早饭了吗？",
+    "pinyin": "Nǐ chī zǎofàn le ma?",
+    "vi": "Bạn ăn sáng chưa?"
+   }
+  },
+  {
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "hanViet": "địa thiết",
+   "pos": "Danh từ",
+   "vi": "tàu điện ngầm",
+   "example": {
+    "hanzi": "坐地铁很方便。",
+    "pinyin": "Zuò dìtiě hěn fāngbiàn.",
+    "vi": "Đi tàu điện ngầm rất tiện."
+   }
+  },
+  {
+   "hanzi": "一般",
+   "pinyin": "yìbān",
+   "hanViet": "nhất ban",
+   "pos": "Phó từ",
+   "vi": "thường, thông thường",
+   "example": {
+    "hanzi": "我一般在家吃饭。",
+    "pinyin": "Wǒ yìbān zài jiā chīfàn.",
+    "vi": "Tôi thường ăn ở nhà."
+   }
+  },
+  {
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "hanViet": "nhất hội nhi",
+   "pos": "Danh từ",
+   "vi": "một lát",
+   "example": {
+    "hanzi": "等一会儿。",
+    "pinyin": "Děng yíhuìr.",
+    "vi": "Đợi một lát."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đến trường bằng gì?",
+   "audio": "七点四十出门，坐地铁去，八点上课。",
+   "options": [
+    "Tàu điện ngầm",
+    "Xe buýt",
+    "Xe đạp"
+   ],
+   "answer": 0,
+   "explain": "坐地铁去 = đi tàu điện ngầm."
+  },
+  {
+   "type": "choice",
+   "prompt": "一般 nghĩa là gì?",
+   "options": [
+    "thường",
+    "tàu điện ngầm",
+    "sau đó",
+    "bữa sáng"
+   ],
+   "answer": 0,
+   "explain": "一般 (yìbān): thường, thông thường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn kể: \"Tôi ăn sáng trước, sau đó đi làm\". Câu nào đúng?",
+   "options": [
+    "我先吃早饭，然后去上班。",
+    "我然后吃早饭，先去上班。",
+    "我吃早饭先，上班然后。"
+   ],
+   "answer": 0,
+   "explain": "先 V1，然后 V2."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng trật tự?",
+   "options": [
+    "我六点半起床。",
+    "我起床六点半。",
+    "六点半我起床了吗。"
+   ],
+   "answer": 0,
+   "explain": "Thời gian đứng trước động từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "先",
+     "trước"
+    ],
+    [
+     "一会儿",
+     "một lát"
+    ],
+    [
+     "一般",
+     "thường"
+    ],
+    [
+     "地铁",
+     "tàu điện ngầm"
+    ]
+   ],
+   "explain": "先 trước · 一会儿 một lát · 一般 thường · 地铁 tàu điện ngầm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "一般",
+    "十点",
+    "睡觉"
+   ],
+   "vi": "Tôi thường ngủ lúc mười giờ.",
+   "explain": "S + 一般 + thời gian + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "早饭",
+   "answer": "zǎofàn",
+   "vi": "bữa sáng",
+   "explain": "早饭 đọc là zǎofàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我六点半起床，先跑步，然后洗澡、吃早饭。",
+   "pinyin": "Wǒ liù diǎn bàn qǐchuáng, xiān pǎobù, ránhòu xǐzǎo, chī zǎofàn.",
+   "vi": "Mình dậy lúc sáu rưỡi, chạy bộ trước, rồi tắm, ăn sáng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "七点四十出门，坐地铁去，八点上课。",
+   "pinyin": "Qī diǎn sìshí chūmén, zuò dìtiě qù, bā diǎn shàngkè.",
+   "vi": "Bảy giờ bốn mươi ra khỏi nhà, đi tàu điện ngầm, tám giờ vào học."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下午一般在图书馆学习，五点回家做饭。",
+   "pinyin": "Xiàwǔ yìbān zài túshūguǎn xuéxí, wǔ diǎn huí jiā zuòfàn.",
+   "vi": "Buổi chiều thường học ở thư viện, năm giờ về nhà nấu cơm."
+  }
+ ]
+}

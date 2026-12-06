@@ -1,0 +1,302 @@
+{
+ "id": "hsk1-speaking-40",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 40,
+ "title": "Chào tạm biệt",
+ "desc": "Các câu chào khi ra về, hẹn gặp lại.",
+ "grammar": "再见 / 明天见",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "老师，下课了，我先走了。",
+   "pinyin": "Lǎoshī, xià kè le, wǒ xiān zǒu le.",
+   "vi": "Thưa cô, tan học rồi, em về trước ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好，路上小心。",
+   "pinyin": "Hǎo, lù shang xiǎoxīn.",
+   "vi": "Ừ, đi đường cẩn thận nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "老师，星期一见！",
+   "pinyin": "Lǎoshī, xīngqīyī jiàn!",
+   "vi": "Thứ Hai gặp lại cô ạ!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "星期一见！周末好好休息。",
+   "pinyin": "Xīngqīyī jiàn! Zhōumò hǎohāo xiūxi.",
+   "vi": "Thứ Hai gặp! Cuối tuần nghỉ ngơi tốt nhé."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢老师，再见！",
+   "pinyin": "Xièxie lǎoshī, zàijiàn!",
+   "vi": "Cảm ơn cô, em chào cô!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "再见！",
+   "pinyin": "Zàijiàn!",
+   "vi": "Tạm biệt!"
+  }
+ ],
+ "lecture": [
+  "Xin phép ra về: 我先走了 (tôi về trước).",
+  "Hẹn gặp: thời gian + 见: 明天见, 星期一见.",
+  "Dặn dò: 路上小心, 好好休息."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hẹn gặp",
+   "formula": "thời gian + 见",
+   "examples": [
+    {
+     "hanzi": "下午见！",
+     "pinyin": "Xiàwǔ jiàn!",
+     "vi": "Chiều gặp nhé!"
+    }
+   ]
+  },
+  {
+   "title": "Xin phép về trước",
+   "formula": "我 + 先走了",
+   "examples": [
+    {
+     "hanzi": "不好意思，我先走了。",
+     "pinyin": "Bù hǎoyìsi, wǒ xiān zǒu le.",
+     "vi": "Ngại quá, tôi về trước nhé."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Với thầy cô, thêm 老师 trước 再见: 老师再见."
+ ],
+ "vocab": [
+  {
+   "hanzi": "下课",
+   "pinyin": "xià kè",
+   "hanViet": "hạ khóa",
+   "pos": "Động từ",
+   "vi": "tan học",
+   "example": {
+    "hanzi": "下课了！",
+    "pinyin": "Xià kè le!",
+    "vi": "Tan học rồi!"
+   }
+  },
+  {
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "hanViet": "tiên",
+   "pos": "Phó từ",
+   "vi": "trước",
+   "example": {
+    "hanzi": "我先走。",
+    "pinyin": "Wǒ xiān zǒu.",
+    "vi": "Tôi đi trước."
+   }
+  },
+  {
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "hanViet": "tẩu",
+   "pos": "Động từ",
+   "vi": "đi, về",
+   "example": {
+    "hanzi": "我走了。",
+    "pinyin": "Wǒ zǒu le.",
+    "vi": "Tôi về đây."
+   }
+  },
+  {
+   "hanzi": "小心",
+   "pinyin": "xiǎoxīn",
+   "hanViet": "tiểu tâm",
+   "pos": "Động từ",
+   "vi": "cẩn thận",
+   "example": {
+    "hanzi": "路上小心！",
+    "pinyin": "Lù shang xiǎoxīn!",
+    "vi": "Đi đường cẩn thận!"
+   }
+  },
+  {
+   "hanzi": "星期一",
+   "pinyin": "xīngqīyī",
+   "hanViet": "tinh kỳ nhất",
+   "pos": "Danh từ",
+   "vi": "thứ Hai",
+   "example": {
+    "hanzi": "星期一见！",
+    "pinyin": "Xīngqīyī jiàn!",
+    "vi": "Thứ Hai gặp!"
+   }
+  },
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "周末快乐！",
+    "pinyin": "Zhōumò kuàilè!",
+    "vi": "Cuối tuần vui vẻ!"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "好好休息。",
+    "pinyin": "Hǎohāo xiūxi.",
+    "vi": "Nghỉ ngơi tốt nhé."
+   }
+  },
+  {
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "hanViet": "tái kiến",
+   "pos": "Cụm từ",
+   "vi": "tạm biệt",
+   "example": {
+    "hanzi": "再见！",
+    "pinyin": "Zàijiàn!",
+    "vi": "Tạm biệt!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: cô giáo dặn gì?",
+   "audio": "好，路上小心。",
+   "options": [
+    "Đi đường cẩn thận",
+    "Làm bài tập",
+    "Đến sớm"
+   ],
+   "answer": 0,
+   "explain": "路上小心 = đi đường cẩn thận."
+  },
+  {
+   "type": "choice",
+   "prompt": "先 nghĩa là gì?",
+   "options": [
+    "thứ Hai",
+    "tạm biệt",
+    "trước",
+    "tan học"
+   ],
+   "answer": 2,
+   "explain": "先 (xiān): trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Họp xong, bạn cần về trước. Nói gì?",
+   "options": [
+    "不好意思，我先走了。",
+    "不好意思，你先走了。",
+    "我走先了。"
+   ],
+   "answer": 0,
+   "explain": "我先走了 = tôi về trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hẹn gặp chiều nay, nói thế nào?",
+   "options": [
+    "下午见！",
+    "见下午！",
+    "下午再！"
+   ],
+   "answer": 0,
+   "explain": "Thời gian + 见."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "周末",
+     "cuối tuần"
+    ],
+    [
+     "再见",
+     "tạm biệt"
+    ],
+    [
+     "休息",
+     "nghỉ ngơi"
+    ],
+    [
+     "小心",
+     "cẩn thận"
+    ]
+   ],
+   "explain": "周末 cuối tuần · 再见 tạm biệt · 休息 nghỉ ngơi · 小心 cẩn thận."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "老师",
+    "星期一",
+    "见"
+   ],
+   "vi": "Thứ Hai gặp lại cô ạ.",
+   "explain": "老师 + thời gian + 见."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "小心",
+   "answer": "xiǎoxīn",
+   "vi": "cẩn thận",
+   "explain": "小心 đọc là xiǎoxīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师，下课了，我先走了。",
+   "pinyin": "Lǎoshī, xià kè le, wǒ xiān zǒu le.",
+   "vi": "Thưa cô, tan học rồi, em về trước ạ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师，星期一见！",
+   "pinyin": "Lǎoshī, xīngqīyī jiàn!",
+   "vi": "Thứ Hai gặp lại cô ạ!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "星期一见！周末好好休息。",
+   "pinyin": "Xīngqīyī jiàn! Zhōumò hǎohāo xiūxi.",
+   "vi": "Thứ Hai gặp! Cuối tuần nghỉ ngơi tốt nhé."
+  }
+ ]
+}

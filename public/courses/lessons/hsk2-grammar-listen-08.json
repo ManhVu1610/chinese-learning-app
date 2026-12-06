@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-08",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 8,
+ "title": "Đến sớm và đến muộn",
+ "desc": "Dùng 就 để nhấn sớm, nhanh và 才 để nhấn muộn, chậm.",
+ "grammar": "就 · 才",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，八点上课，你怎么八点半才来？",
+   "pinyin": "Dàwèi, bā diǎn shàngkè, nǐ zěnme bā diǎn bàn cái lái?",
+   "vi": "Đại Vệ, tám giờ vào học, sao tám rưỡi em mới đến?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，老师。我七点才起床，公共汽车又很慢。",
+   "pinyin": "Duìbuqǐ, lǎoshī. Wǒ qī diǎn cái qǐchuáng, gōnggòng qìchē yòu hěn màn.",
+   "vi": "Em xin lỗi cô. Bảy giờ em mới dậy, xe buýt lại chậm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你看，小兰七点半就到了。",
+   "pinyin": "Nǐ kàn, Xiǎolán qī diǎn bàn jiù dào le.",
+   "vi": "Em xem, Tiểu Lan bảy rưỡi đã đến rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她家很近，走路十分钟就到。",
+   "pinyin": "Tā jiā hěn jìn, zǒulù shí fēnzhōng jiù dào.",
+   "vi": "Nhà bạn ấy rất gần, đi bộ mười phút là tới."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你家远，那就应该早点儿出门。",
+   "pinyin": "Nǐ jiā yuǎn, nà jiù yīnggāi zǎo diǎnr chūmén.",
+   "vi": "Nhà em xa thì nên ra khỏi nhà sớm một chút."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的。昨天的作业我写了三个小时才写完。",
+   "pinyin": "Hǎo de. Zuótiān de zuòyè wǒ xiě le sān ge xiǎoshí cái xiě wán.",
+   "vi": "Vâng ạ. Bài tập hôm qua em làm ba tiếng mới xong."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "小兰一个小时就写完了，你要多练习。",
+   "pinyin": "Xiǎolán yí ge xiǎoshí jiù xiě wán le, nǐ yào duō liànxí.",
+   "vi": "Tiểu Lan một tiếng đã làm xong, em phải luyện nhiều hơn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "知道了，明天我一定早来！",
+   "pinyin": "Zhīdào le, míngtiān wǒ yídìng zǎo lái!",
+   "vi": "Em biết rồi, mai em nhất định đến sớm!"
+  }
+ ],
+ "lecture": [
+  "就 nhấn mạnh sớm, nhanh, dễ (theo cảm nhận của người nói): 七点半就到了.",
+  "才 nhấn mạnh muộn, chậm, khó: 八点半才来, 三个小时才写完.",
+  "Câu có 就 thường kết thúc bằng 了; câu có 才 không dùng 了.",
+  "Cấu trúc: thời gian / lượng + 就 / 才 + động từ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sớm, nhanh",
+   "formula": "thời gian / lượng + 就 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他六点就起床了。",
+     "pinyin": "Tā liù diǎn jiù qǐchuáng le.",
+     "vi": "Sáu giờ anh ấy đã dậy rồi."
+    },
+    {
+     "hanzi": "十分钟就到了。",
+     "pinyin": "Shí fēnzhōng jiù dào le.",
+     "vi": "Mười phút là đến rồi."
+    }
+   ]
+  },
+  {
+   "title": "Muộn, chậm",
+   "formula": "thời gian / lượng + 才 + V",
+   "examples": [
+    {
+     "hanzi": "他十点才起床。",
+     "pinyin": "Tā shí diǎn cái qǐchuáng.",
+     "vi": "Mười giờ anh ấy mới dậy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 他十点才起床了 ✗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "hanViet": "thượng khóa",
+   "pos": "Động từ",
+   "vi": "vào học",
+   "example": {
+    "hanzi": "我们八点上课。",
+    "pinyin": "Wǒmen bā diǎn shàngkè.",
+    "vi": "Chúng tôi vào học lúc tám giờ."
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "你几点起床？",
+    "pinyin": "Nǐ jǐ diǎn qǐchuáng?",
+    "vi": "Bạn mấy giờ dậy?"
+   }
+  },
+  {
+   "hanzi": "公共汽车",
+   "pinyin": "gōnggòng qìchē",
+   "hanViet": "công cộng khí xa",
+   "pos": "Danh từ",
+   "vi": "xe buýt",
+   "example": {
+    "hanzi": "我坐公共汽车上班。",
+    "pinyin": "Wǒ zuò gōnggòng qìchē shàngbān.",
+    "vi": "Tôi đi xe buýt đi làm."
+   }
+  },
+  {
+   "hanzi": "慢",
+   "pinyin": "màn",
+   "hanViet": "mạn",
+   "pos": "Tính từ",
+   "vi": "chậm",
+   "example": {
+    "hanzi": "他走得很慢。",
+    "pinyin": "Tā zǒu de hěn màn.",
+    "vi": "Anh ấy đi rất chậm."
+   }
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "hanViet": "cận",
+   "pos": "Tính từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "学校离我家很近。",
+    "pinyin": "Xuéxiào lí wǒ jiā hěn jìn.",
+    "vi": "Trường cách nhà tôi rất gần."
+   }
+  },
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ năng nguyện",
+   "vi": "nên",
+   "example": {
+    "hanzi": "你应该多休息。",
+    "pinyin": "Nǐ yīnggāi duō xiūxi.",
+    "vi": "Bạn nên nghỉ ngơi nhiều."
+   }
+  },
+  {
+   "hanzi": "出门",
+   "pinyin": "chūmén",
+   "hanViet": "xuất môn",
+   "pos": "Động từ",
+   "vi": "ra ngoài",
+   "example": {
+    "hanzi": "我七点出门。",
+    "pinyin": "Wǒ qī diǎn chūmén.",
+    "vi": "Tôi ra khỏi nhà lúc bảy giờ."
+   }
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "hanViet": "tiểu thời",
+   "pos": "Danh từ",
+   "vi": "tiếng đồng hồ",
+   "example": {
+    "hanzi": "我睡了八个小时。",
+    "pinyin": "Wǒ shuì le bā ge xiǎoshí.",
+    "vi": "Tôi ngủ tám tiếng."
+   }
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "hanViet": "nhất định",
+   "pos": "Phó từ",
+   "vi": "nhất định",
+   "example": {
+    "hanzi": "我一定来。",
+    "pinyin": "Wǒ yídìng lái.",
+    "vi": "Tôi nhất định đến."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đến lớp lúc mấy giờ?",
+   "audio": "你看，小兰七点半就到了。",
+   "options": [
+    "7:30",
+    "8:00",
+    "8:30"
+   ],
+   "answer": 0,
+   "explain": "七点半 = 7 giờ 30."
+  },
+  {
+   "type": "choice",
+   "prompt": "出门 nghĩa là gì?",
+   "options": [
+    "ra ngoài",
+    "chậm",
+    "vào học",
+    "tiếng đồng hồ"
+   ],
+   "answer": 0,
+   "explain": "出门 (chūmén): ra ngoài."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他十点",
+   "after": "起床。",
+   "options": [
+    "才",
+    "就",
+    "都"
+   ],
+   "answer": 0,
+   "vi": "Mười giờ anh ấy mới dậy.",
+   "explain": "Nhấn mạnh muộn: 才."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "走路",
+    "十分钟",
+    "就",
+    "到了"
+   ],
+   "vi": "Đi bộ mười phút là đến.",
+   "explain": "Lượng thời gian + 就 + V + 了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "上课",
+     "vào học"
+    ],
+    [
+     "起床",
+     "thức dậy"
+    ],
+    [
+     "慢",
+     "chậm"
+    ],
+    [
+     "公共汽车",
+     "xe buýt"
+    ]
+   ],
+   "explain": "上课 vào học · 起床 thức dậy · 慢 chậm · 公共汽车 xe buýt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他八点才来。",
+    "他八点才来了。",
+    "他才八点来了。"
+   ],
+   "answer": 0,
+   "explain": "才 không đi với 了 cuối câu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "出门",
+   "answer": "chūmén",
+   "vi": "ra ngoài",
+   "explain": "出门 đọc là chūmén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，老师。我七点才起床，公共汽车又很慢。",
+   "pinyin": "Duìbuqǐ, lǎoshī. Wǒ qī diǎn cái qǐchuáng, gōnggòng qìchē yòu hěn màn.",
+   "vi": "Em xin lỗi cô. Bảy giờ em mới dậy, xe buýt lại chậm."
+  }
+ ]
+}

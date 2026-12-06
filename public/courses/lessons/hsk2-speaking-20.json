@@ -1,0 +1,329 @@
+{
+ "id": "hsk2-speaking-20",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 20,
+ "title": "Mua thuốc",
+ "desc": "Mua thuốc ở hiệu thuốc, hỏi cách uống và lưu ý.",
+ "grammar": "一天三次",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "ys": {
+   "name": "药店店员",
+   "hanViet": "Dược sĩ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "你好，我有点儿感冒，有什么药吗？",
+   "pinyin": "Nǐ hǎo, wǒ yǒudiǎnr gǎnmào, yǒu shénme yào ma?",
+   "vi": "Chào chị, tôi hơi bị cảm, có thuốc gì không?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "发烧吗？",
+   "pinyin": "Fāshāo ma?",
+   "vi": "Có sốt không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不发烧，就是流鼻涕，嗓子有点儿疼。",
+   "pinyin": "Bù fāshāo, jiùshì liú bítì, sǎngzi yǒudiǎnr téng.",
+   "vi": "Không sốt, chỉ là chảy nước mũi, họng hơi đau."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "那你吃这种药吧，效果很好。",
+   "pinyin": "Nà nǐ chī zhè zhǒng yào ba, xiàoguǒ hěn hǎo.",
+   "vi": "Vậy chị uống loại thuốc này, hiệu quả lắm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这个药怎么吃？",
+   "pinyin": "Zhège yào zěnme chī?",
+   "vi": "Thuốc này uống thế nào?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "一天三次，一次两片，饭后吃。",
+   "pinyin": "Yì tiān sān cì, yí cì liǎng piàn, fàn hòu chī.",
+   "vi": "Một ngày ba lần, mỗi lần hai viên, uống sau ăn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "吃了这个药能开车吗？",
+   "pinyin": "Chī le zhège yào néng kāichē ma?",
+   "vi": "Uống thuốc này có lái xe được không?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "最好别开车，会有点儿想睡觉。也别喝酒。",
+   "pinyin": "Zuìhǎo bié kāichē, huì yǒudiǎnr xiǎng shuìjiào. Yě bié hē jiǔ.",
+   "vi": "Tốt nhất đừng lái xe, sẽ hơi buồn ngủ. Cũng đừng uống rượu."
+  }
+ ],
+ "lecture": [
+  "Mua thuốc: 我有点儿……，有什么药吗？ / 我要买……药.",
+  "Hỏi cách dùng: 这个药怎么吃？ / 一天吃几次？",
+  "Liều dùng: 一天 + số + 次，一次 + số + 片 / 粒; 饭前 / 饭后.",
+  "Lưu ý: 最好别 + V / 不能 + V."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liều dùng",
+   "formula": "一天 + số + 次，一次 + số + 片",
+   "examples": [
+    {
+     "hanzi": "一天两次，一次一片。",
+     "pinyin": "Yì tiān liǎng cì, yí cì yí piàn.",
+     "vi": "Một ngày hai lần, mỗi lần một viên."
+    },
+    {
+     "hanzi": "饭前吃还是饭后吃？",
+     "pinyin": "Fàn qián chī háishi fàn hòu chī?",
+     "vi": "Uống trước hay sau ăn?"
+    }
+   ]
+  },
+  {
+   "title": "Khuyên nên tránh",
+   "formula": "最好 (别) + V",
+   "examples": [
+    {
+     "hanzi": "你最好多休息。",
+     "pinyin": "Nǐ zuìhǎo duō xiūxi.",
+     "vi": "Tốt nhất bạn nghỉ nhiều vào."
+    },
+    {
+     "hanzi": "最好别喝咖啡。",
+     "pinyin": "Zuìhǎo bié hē kāfēi.",
+     "vi": "Tốt nhất đừng uống cà phê."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tiếng Trung nói 吃药 (ăn thuốc) cho thuốc viên, không nói 喝药 trừ thuốc nước."
+ ],
+ "vocab": [
+  {
+   "hanzi": "药店",
+   "pinyin": "yàodiàn",
+   "hanViet": "dược điếm",
+   "pos": "Danh từ",
+   "vi": "hiệu thuốc",
+   "example": {
+    "hanzi": "附近有药店吗？",
+    "pinyin": "Fùjìn yǒu yàodiàn ma?",
+    "vi": "Gần đây có hiệu thuốc không?"
+   }
+  },
+  {
+   "hanzi": "流鼻涕",
+   "pinyin": "liú bítì",
+   "hanViet": "lưu tị thế",
+   "pos": "Động từ",
+   "vi": "chảy nước mũi",
+   "example": {
+    "hanzi": "我一直流鼻涕。",
+    "pinyin": "Wǒ yìzhí liú bítì.",
+    "vi": "Tôi chảy nước mũi mãi."
+   }
+  },
+  {
+   "hanzi": "效果",
+   "pinyin": "xiàoguǒ",
+   "hanViet": "hiệu quả",
+   "pos": "Danh từ",
+   "vi": "hiệu quả",
+   "example": {
+    "hanzi": "效果很好。",
+    "pinyin": "Xiàoguǒ hěn hǎo.",
+    "vi": "Hiệu quả rất tốt."
+   }
+  },
+  {
+   "hanzi": "片",
+   "pinyin": "piàn",
+   "hanViet": "phiến",
+   "pos": "Lượng từ",
+   "vi": "viên (thuốc)",
+   "example": {
+    "hanzi": "一次吃两片。",
+    "pinyin": "Yí cì chī liǎng piàn.",
+    "vi": "Mỗi lần uống hai viên."
+   }
+  },
+  {
+   "hanzi": "饭后",
+   "pinyin": "fàn hòu",
+   "hanViet": "phạn hậu",
+   "pos": "Danh từ",
+   "vi": "sau bữa ăn",
+   "example": {
+    "hanzi": "饭后吃药。",
+    "pinyin": "Fàn hòu chī yào.",
+    "vi": "Uống thuốc sau ăn."
+   }
+  },
+  {
+   "hanzi": "最好",
+   "pinyin": "zuìhǎo",
+   "hanViet": "tối hảo",
+   "pos": "Phó từ",
+   "vi": "tốt nhất là",
+   "example": {
+    "hanzi": "你最好早点儿睡。",
+    "pinyin": "Nǐ zuìhǎo zǎo diǎnr shuì.",
+    "vi": "Tốt nhất bạn ngủ sớm."
+   }
+  },
+  {
+   "hanzi": "酒",
+   "pinyin": "jiǔ",
+   "hanViet": "tửu",
+   "pos": "Danh từ",
+   "vi": "rượu",
+   "example": {
+    "hanzi": "他不喝酒。",
+    "pinyin": "Tā bù hē jiǔ.",
+    "vi": "Anh ấy không uống rượu."
+   }
+  },
+  {
+   "hanzi": "种",
+   "pinyin": "zhǒng",
+   "hanViet": "chủng",
+   "pos": "Lượng từ",
+   "vi": "loại",
+   "example": {
+    "hanzi": "这种药很好。",
+    "pinyin": "Zhè zhǒng yào hěn hǎo.",
+    "vi": "Loại thuốc này rất tốt."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thuốc uống thế nào?",
+   "audio": "一天三次，一次两片，饭后吃。",
+   "options": [
+    "3 lần",
+    "ngày, mỗi lần 2 viên",
+    "2 lần",
+    "ngày, mỗi lần 3 viên",
+    "1 lần",
+    "ngày"
+   ],
+   "answer": 0,
+   "explain": "一天三次，一次两片."
+  },
+  {
+   "type": "choice",
+   "prompt": "效果 nghĩa là gì?",
+   "options": [
+    "tốt nhất là",
+    "hiệu quả",
+    "sau bữa ăn",
+    "rượu"
+   ],
+   "answer": 1,
+   "explain": "效果 (xiàoguǒ): hiệu quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi thuốc uống thế nào. Câu nào đúng?",
+   "options": [
+    "这个药怎么吃？",
+    "这个药吃什么？",
+    "怎么药这个吃？"
+   ],
+   "answer": 0,
+   "explain": "……怎么吃？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Dược sĩ khuyên bạn đừng uống rượu. Câu nào là lời khuyên đó?",
+   "options": [
+    "最好别喝酒。",
+    "最好喝酒。",
+    "酒最好喝。"
+   ],
+   "answer": 0,
+   "explain": "最好别 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "最好",
+     "tốt nhất là"
+    ],
+    [
+     "片",
+     "viên (thuốc)"
+    ],
+    [
+     "种",
+     "loại"
+    ],
+    [
+     "饭后",
+     "sau bữa ăn"
+    ]
+   ],
+   "explain": "最好 tốt nhất là · 片 viên (thuốc) · 种 loại · 饭后 sau bữa ăn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一天",
+    "两次",
+    "一次",
+    "一片"
+   ],
+   "vi": "Một ngày hai lần, mỗi lần một viên.",
+   "explain": "Liều dùng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "效果",
+   "answer": "xiàoguǒ",
+   "vi": "hiệu quả",
+   "explain": "效果 đọc là xiàoguǒ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我有点儿感冒，有什么药吗？",
+   "pinyin": "Nǐ hǎo, wǒ yǒudiǎnr gǎnmào, yǒu shénme yào ma?",
+   "vi": "Chào chị, tôi hơi bị cảm, có thuốc gì không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不发烧，就是流鼻涕，嗓子有点儿疼。",
+   "pinyin": "Bù fāshāo, jiùshì liú bítì, sǎngzi yǒudiǎnr téng.",
+   "vi": "Không sốt, chỉ là chảy nước mũi, họng hơi đau."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最好别开车，会有点儿想睡觉。也别喝酒。",
+   "pinyin": "Zuìhǎo bié kāichē, huì yǒudiǎnr xiǎng shuìjiào. Yě bié hē jiǔ.",
+   "vi": "Tốt nhất đừng lái xe, sẽ hơi buồn ngủ. Cũng đừng uống rượu."
+  }
+ ]
+}

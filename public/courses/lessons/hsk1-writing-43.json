@@ -1,0 +1,304 @@
+{
+ "id": "hsk1-writing-43",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 43,
+ "title": "Ôn tổng hợp HSK 1",
+ "desc": "Tổng ôn thứ tự nét, bộ thủ, chữ dễ nhầm và viết câu trước kỳ thi HSK 1.",
+ "grammar": "đề thi",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "下个月就考HSK一级了，写汉字准备好了吗？",
+   "pinyin": "Xià ge yuè jiù kǎo HSK yī jí le, xiě Hànzì zhǔnbèi hǎo le ma?",
+   "vi": "Tháng sau là thi HSK 1 rồi, viết chữ Hán chuẩn bị xong chưa?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "准备好了。我每天写二十个字。",
+   "pinyin": "Zhǔnbèi hǎo le. Wǒ měi tiān xiě èrshí ge zì.",
+   "vi": "Chuẩn bị xong rồi ạ. Mỗi ngày em viết 20 chữ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。考试的时候要看清楚拼音和汉字。",
+   "pinyin": "Hěn hǎo. Kǎoshì de shíhou yào kàn qīngchu pīnyīn hé Hànzì.",
+   "vi": "Rất tốt. Khi thi phải nhìn rõ phiên âm và chữ Hán."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“人”和“入”、“日”和“目”我都不会写错了！",
+   "pinyin": "“Rén” hé “rù”, “rì” hé “mù” wǒ dōu bú huì xiě cuò le!",
+   "vi": "\"人\" và \"入\", \"日\" và \"目\" em sẽ không viết sai nữa!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "太好了！不认识的字，可以看部首猜意思。",
+   "pinyin": "Tài hǎo le! Bú rènshi de zì, kěyǐ kàn bùshǒu cāi yìsi.",
+   "vi": "Tuyệt quá! Chữ nào chưa biết thì nhìn bộ thủ đoán nghĩa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢老师！我一定会考得很好。",
+   "pinyin": "Xièxie lǎoshī! Wǒ yídìng huì kǎo de hěn hǎo.",
+   "vi": "Cảm ơn cô! Em nhất định sẽ thi tốt."
+  }
+ ],
+ "lecture": [
+  "Thứ tự nét: ngang trước sổ, phẩy trước mác, trên trước dưới, trái trước phải, ngoài trước trong, đóng đáy sau cùng; 辶 viết cuối.",
+  "Bộ thủ giúp đoán nghĩa: 氵 nước, 口 miệng, 扌 tay, 饣 ăn, 钅 kim loại, 讠 lời nói, 艹 cây cỏ.",
+  "Nhóm chữ dễ nhầm: 人 入 八, 大 太 天, 日 目, 土 士, 午 牛, 买 卖, 贝 见.",
+  "Viết câu: S + thời gian + 在 + nơi + V + O; 吗 cuối câu hỏi; 不 và 没 khi phủ định."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Quy tắc thứ tự nét",
+   "formula": "ngang → sổ · phẩy → mác · trên → dưới · trái → phải · ngoài → trong → đóng đáy",
+   "examples": [
+    {
+     "hanzi": "国",
+     "pinyin": "guó",
+     "vi": "nước (nét đáy viết cuối)"
+    }
+   ]
+  },
+  {
+   "title": "Đoán nghĩa qua bộ",
+   "formula": "氵 nước · 口 miệng · 扌 tay · 饣 ăn",
+   "examples": [
+    {
+     "hanzi": "河",
+     "pinyin": "hé",
+     "vi": "con sông"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo ôn: mỗi ngày viết 10–20 chữ, vừa viết vừa đọc to pinyin."
+ ],
+ "vocab": [
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Danh từ",
+   "vi": "kỳ thi",
+   "example": {
+    "hanzi": "考试很难",
+    "pinyin": "kǎoshì hěn nán",
+    "vi": "kỳ thi rất khó"
+   }
+  },
+  {
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "hanViet": "chuẩn bị",
+   "pos": "Động từ",
+   "vi": "chuẩn bị",
+   "example": {
+    "hanzi": "准备好了",
+    "pinyin": "zhǔnbèi hǎo le",
+    "vi": "chuẩn bị xong rồi"
+   }
+  },
+  {
+   "hanzi": "拼音",
+   "pinyin": "pīnyīn",
+   "hanViet": "bính âm",
+   "pos": "Danh từ",
+   "vi": "phiên âm",
+   "example": {
+    "hanzi": "写拼音",
+    "pinyin": "xiě pīnyīn",
+    "vi": "viết phiên âm"
+   }
+  },
+  {
+   "hanzi": "部首",
+   "pinyin": "bùshǒu",
+   "hanViet": "bộ thủ",
+   "pos": "Danh từ",
+   "vi": "bộ thủ",
+   "example": {
+    "hanzi": "看部首",
+    "pinyin": "kàn bùshǒu",
+    "vi": "xem bộ thủ"
+   }
+  },
+  {
+   "hanzi": "猜",
+   "pinyin": "cāi",
+   "hanViet": "sai",
+   "pos": "Động từ",
+   "vi": "đoán",
+   "example": {
+    "hanzi": "猜意思",
+    "pinyin": "cāi yìsi",
+    "vi": "đoán nghĩa"
+   }
+  },
+  {
+   "hanzi": "每天",
+   "pinyin": "měi tiān",
+   "hanViet": "mỗi thiên",
+   "pos": "Danh từ",
+   "vi": "mỗi ngày",
+   "example": {
+    "hanzi": "每天学习",
+    "pinyin": "měi tiān xuéxí",
+    "vi": "học mỗi ngày"
+   }
+  },
+  {
+   "hanzi": "河",
+   "pinyin": "hé",
+   "hanViet": "hà",
+   "pos": "Danh từ",
+   "vi": "con sông",
+   "example": {
+    "hanzi": "一条河",
+    "pinyin": "yì tiáo hé",
+    "vi": "một con sông"
+   }
+  },
+  {
+   "hanzi": "一级",
+   "pinyin": "yī jí",
+   "hanViet": "nhất cấp",
+   "pos": "Danh từ",
+   "vi": "cấp 1",
+   "example": {
+    "hanzi": "HSK一级",
+    "pinyin": "HSK yī jí",
+    "vi": "HSK cấp 1"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "准备 nghĩa là gì?",
+   "options": [
+    "cấp 1",
+    "chuẩn bị",
+    "phiên âm",
+    "mỗi ngày"
+   ],
+   "answer": 1,
+   "explain": "准备 (zhǔnbèi): chuẩn bị."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 国 nét nào viết sau cùng?",
+   "options": [
+    "Nét ngang đáy",
+    "Nét sổ trái",
+    "Nét chấm trong 玉"
+   ],
+   "answer": 0,
+   "explain": "Ngoài – trong – đóng đáy."
+  },
+  {
+   "type": "choice",
+   "prompt": "河 có bộ 氵, nghĩa của nó liên quan đến gì?",
+   "options": [
+    "Nước",
+    "Lửa",
+    "Cây"
+   ],
+   "answer": 0,
+   "explain": "河 = con sông."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "拼音",
+     "phiên âm"
+    ],
+    [
+     "准备",
+     "chuẩn bị"
+    ],
+    [
+     "河",
+     "con sông"
+    ],
+    [
+     "猜",
+     "đoán"
+    ]
+   ],
+   "explain": "拼音 phiên âm · 准备 chuẩn bị · 河 con sông · 猜 đoán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Với chữ 进, phần nào viết sau cùng?",
+   "options": [
+    "辶",
+    "井",
+    "Viết cùng lúc"
+   ],
+   "answer": 0,
+   "explain": "辶 luôn viết sau cùng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我每天写二十个",
+   "after": "字。",
+   "options": [
+    "汉",
+    "汗",
+    "又"
+   ],
+   "answer": 0,
+   "vi": "Mỗi ngày tôi viết 20 chữ Hán.",
+   "explain": "汉字 = chữ Hán."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "一定",
+    "会",
+    "考得很好"
+   ],
+   "vi": "Tôi nhất định sẽ thi tốt.",
+   "explain": "S + 一定 + 会 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "拼音",
+   "answer": "pīnyīn",
+   "vi": "phiên âm",
+   "explain": "拼音 đọc là pīnyīn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "准备",
+   "answer": "zhǔnbèi",
+   "vi": "chuẩn bị",
+   "explain": "准备 đọc là zhǔnbèi."
+  }
+ ]
+}

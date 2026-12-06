@@ -1,0 +1,303 @@
+{
+ "id": "hsk2-writing-47",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 47,
+ "title": "Ôn: viết đoạn văn",
+ "desc": "Ôn kỹ năng viết đoạn văn 60–80 chữ: bố cục, từ nối, kiểm tra lỗi.",
+ "grammar": "ôn tập",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，写一段话要注意什么？",
+   "pinyin": "Dàwèi, xiě yí duàn huà yào zhùyì shénme?",
+   "vi": "David, viết một đoạn văn cần chú ý gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "开头空两格，有开头、中间和结尾。",
+   "pinyin": "Kāitóu kòng liǎng gé, yǒu kāitóu, zhōngjiān hé jiéwěi.",
+   "vi": "Đầu đoạn lùi hai ô, có mở đầu, thân bài và kết bài."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。句子和句子之间怎么连？",
+   "pinyin": "Duì. Jùzi hé jùzi zhījiān zěnme lián?",
+   "vi": "Đúng. Giữa các câu nối thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "用“先、然后、最后”，“因为、所以”，“虽然、但是”这些词。",
+   "pinyin": "Yòng “xiān, ránhòu, zuìhòu”, “yīnwèi, suǒyǐ”, “suīrán, dànshì” zhèxiē cí.",
+   "vi": "Dùng các từ \"先, 然后, 最后\", \"因为, 所以\", \"虽然, 但是\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "写完以后呢？",
+   "pinyin": "Xiě wán yǐhòu ne?",
+   "vi": "Viết xong thì sao?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "再看一遍，检查错字、标点和“了、过、的、得”。",
+   "pinyin": "Zài kàn yí biàn, jiǎnchá cuò zì, biāodiǎn hé “le, guo, de, de”.",
+   "vi": "Đọc lại một lượt, kiểm tra chữ sai, dấu câu và \"了, 过, 的, 得\"."
+  }
+ ],
+ "lecture": [
+  "Bố cục 3 phần: 开头 (mở: giới thiệu chủ đề) · 中间 (thân: 3–4 câu chi tiết) · 结尾 (kết: cảm nghĩ, mong muốn).",
+  "Từ nối: trình tự 先/然后/最后 · nguyên nhân 因为/所以 · tương phản 虽然/但是 · thêm ý 而且/还.",
+  "Kiểm tra: chữ sai, dấu câu tiếng Trung, trợ từ 了 过 着 的 地 得.",
+  "Độ dài HSK 2–3: khoảng 60–80 chữ, 5–7 câu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mở bài",
+   "formula": "我想介绍一下…… / 我的……是……",
+   "examples": [
+    {
+     "hanzi": "我想介绍一下我的好朋友。",
+     "pinyin": "Wǒ xiǎng jièshào yíxià wǒ de hǎo péngyou.",
+     "vi": "Tôi muốn giới thiệu bạn thân của tôi."
+    }
+   ]
+  },
+  {
+   "title": "Kết bài",
+   "formula": "我很喜欢…… / 我希望……",
+   "examples": [
+    {
+     "hanzi": "我希望我们永远是好朋友。",
+     "pinyin": "Wǒ xīwàng wǒmen yǒngyuǎn shì hǎo péngyou.",
+     "vi": "Tôi hy vọng chúng ta mãi là bạn tốt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mỗi câu một ý; tránh câu quá dài với nhiều 的."
+ ],
+ "vocab": [
+  {
+   "hanzi": "开头",
+   "pinyin": "kāitóu",
+   "hanViet": "khai đầu",
+   "pos": "Danh từ",
+   "vi": "phần mở đầu",
+   "example": {
+    "hanzi": "文章开头",
+    "pinyin": "wénzhāng kāitóu",
+    "vi": "mở đầu bài viết"
+   }
+  },
+  {
+   "hanzi": "结尾",
+   "pinyin": "jiéwěi",
+   "hanViet": "kết vĩ",
+   "pos": "Danh từ",
+   "vi": "phần kết",
+   "example": {
+    "hanzi": "写结尾",
+    "pinyin": "xiě jiéwěi",
+    "vi": "viết phần kết"
+   }
+  },
+  {
+   "hanzi": "检查",
+   "pinyin": "jiǎnchá",
+   "hanViet": "kiểm tra",
+   "pos": "Động từ",
+   "vi": "kiểm tra",
+   "example": {
+    "hanzi": "检查作业",
+    "pinyin": "jiǎnchá zuòyè",
+    "vi": "kiểm tra bài tập"
+   }
+  },
+  {
+   "hanzi": "注意",
+   "pinyin": "zhùyì",
+   "hanViet": "chú ý",
+   "pos": "Động từ",
+   "vi": "chú ý",
+   "example": {
+    "hanzi": "注意标点",
+    "pinyin": "zhùyì biāodiǎn",
+    "vi": "chú ý dấu câu"
+   }
+  },
+  {
+   "hanzi": "之间",
+   "pinyin": "zhījiān",
+   "hanViet": "chi gian",
+   "pos": "Danh từ",
+   "vi": "giữa",
+   "example": {
+    "hanzi": "朋友之间",
+    "pinyin": "péngyou zhījiān",
+    "vi": "giữa bạn bè"
+   }
+  },
+  {
+   "hanzi": "永远",
+   "pinyin": "yǒngyuǎn",
+   "hanViet": "vĩnh viễn",
+   "pos": "Phó từ",
+   "vi": "mãi mãi",
+   "example": {
+    "hanzi": "永远记得",
+    "pinyin": "yǒngyuǎn jìde",
+    "vi": "mãi nhớ"
+   }
+  },
+  {
+   "hanzi": "连",
+   "pinyin": "lián",
+   "hanViet": "liên",
+   "pos": "Động từ",
+   "vi": "nối",
+   "example": {
+    "hanzi": "连起来",
+    "pinyin": "lián qǐlai",
+    "vi": "nối lại"
+   }
+  },
+  {
+   "hanzi": "这些",
+   "pinyin": "zhèxiē",
+   "hanViet": "giá ta",
+   "pos": "Đại từ",
+   "vi": "những … này",
+   "example": {
+    "hanzi": "这些词",
+    "pinyin": "zhèxiē cí",
+    "vi": "những từ này"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "这些 nghĩa là gì?",
+   "options": [
+    "những … này",
+    "nối",
+    "kiểm tra",
+    "giữa"
+   ],
+   "answer": 0,
+   "explain": "这些 (zhèxiē): những … này."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đầu đoạn văn tiếng Trung làm gì?",
+   "options": [
+    "Lùi hai ô",
+    "Viết hoa",
+    "Lùi một ô"
+   ],
+   "answer": 0,
+   "explain": "开头空两格."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ nối nào dùng để nói trình tự?",
+   "options": [
+    "先、然后、最后",
+    "因为、所以",
+    "虽然、但是"
+   ],
+   "answer": 0,
+   "explain": "Trình tự: 先 → 然后 → 最后."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "这些",
+     "những … này"
+    ],
+    [
+     "开头",
+     "phần mở đầu"
+    ],
+    [
+     "结尾",
+     "phần kết"
+    ],
+    [
+     "注意",
+     "chú ý"
+    ]
+   ],
+   "explain": "这些 những … này · 开头 phần mở đầu · 结尾 phần kết · 注意 chú ý."
+  },
+  {
+   "type": "choice",
+   "prompt": "Viết xong cần kiểm tra gì?",
+   "options": [
+    "Chữ sai, dấu câu, trợ từ",
+    "Chỉ số chữ",
+    "Chỉ tiêu đề"
+   ],
+   "answer": 0,
+   "explain": "检查错字、标点、了过的得."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần kết thường viết gì?",
+   "options": [
+    "Cảm nghĩ, mong muốn",
+    "Tên người viết",
+    "Thời tiết"
+   ],
+   "answer": 0,
+   "explain": "结尾 = cảm nghĩ, mong muốn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我想介",
+   "after": "一下我的好朋友。",
+   "options": [
+    "绍",
+    "结",
+    "检"
+   ],
+   "answer": 0,
+   "vi": "Tôi muốn giới thiệu bạn thân của tôi.",
+   "explain": "介绍 = giới thiệu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "永远",
+   "answer": "yǒngyuǎn",
+   "vi": "mãi mãi",
+   "explain": "永远 đọc là yǒngyuǎn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "之间",
+   "answer": "zhījiān",
+   "vi": "giữa",
+   "explain": "之间 đọc là zhījiān."
+  }
+ ]
+}

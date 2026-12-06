@@ -1,0 +1,294 @@
+{
+ "id": "hsk1-reading-40",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 40,
+ "title": "Ôn: mua bán",
+ "desc": "Đọc bảng giá và đoạn mua hàng, tính tiền.",
+ "grammar": "多少钱",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "学校里的小商店东西很便宜。",
+   "pinyin": "Xuéxiào lǐ de xiǎo shāngdiàn dōngxi hěn piányi.",
+   "vi": "Cửa hàng nhỏ trong trường đồ rất rẻ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一瓶水两块，一个面包五块，一杯咖啡十二块。",
+   "pinyin": "Yì píng shuǐ liǎng kuài, yí ge miànbāo wǔ kuài, yì bēi kāfēi shí'èr kuài.",
+   "vi": "Một chai nước hai tệ, một cái bánh mì năm tệ, một cốc cà phê mười hai tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天早上，我买了两瓶水和一个面包。",
+   "pinyin": "Jīntiān zǎoshang, wǒ mǎi le liǎng píng shuǐ hé yí ge miànbāo.",
+   "vi": "Sáng nay tôi mua hai chai nước và một cái bánh mì."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "一共九块，我给了老板十块。",
+   "pinyin": "Yígòng jiǔ kuài, wǒ gěi le lǎobǎn shí kuài.",
+   "vi": "Tổng cộng chín tệ, tôi đưa ông chủ mười tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老板找了我一块钱。",
+   "pinyin": "Lǎobǎn zhǎo le wǒ yí kuài qián.",
+   "vi": "Ông chủ trả lại tôi một tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "咖啡有点儿贵，我没买。",
+   "pinyin": "Kāfēi yǒudiǎnr guì, wǒ méi mǎi.",
+   "vi": "Cà phê hơi đắt, tôi không mua."
+  }
+ ],
+ "lecture": [
+  "Bài ôn tập mua bán: đọc giá, tính tổng, tiền thừa.",
+  "Kiểm tra phép tính: 2 chai × 2 tệ + 5 tệ = 9 tệ; đưa 10, thối 1.",
+  "Lượng từ: 瓶 (chai), 个 (cái), 杯 (cốc)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giá từng món",
+   "formula": "số + lượng từ + N + giá",
+   "examples": [
+    {
+     "hanzi": "一瓶可乐三块。",
+     "pinyin": "Yì píng kělè sān kuài.",
+     "vi": "Một chai cô-ca ba tệ."
+    }
+   ]
+  },
+  {
+   "title": "Trả lại tiền thừa",
+   "formula": "S + 找 + người + số tiền",
+   "examples": [
+    {
+     "hanzi": "他找了我五块。",
+     "pinyin": "Tā zhǎo le wǒ wǔ kuài.",
+     "vi": "Anh ấy trả lại tôi năm tệ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "找钱 = trả lại tiền thừa; 找 còn nghĩa là \"tìm\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "很便宜",
+    "pinyin": "hěn piányi",
+    "vi": "rất rẻ"
+   }
+  },
+  {
+   "hanzi": "瓶",
+   "pinyin": "píng",
+   "hanViet": "bình",
+   "pos": "Lượng từ",
+   "vi": "chai",
+   "example": {
+    "hanzi": "一瓶水",
+    "pinyin": "yì píng shuǐ",
+    "vi": "một chai nước"
+   }
+  },
+  {
+   "hanzi": "面包",
+   "pinyin": "miànbāo",
+   "hanViet": "miến bao",
+   "pos": "Danh từ",
+   "vi": "bánh mì",
+   "example": {
+    "hanzi": "一个面包",
+    "pinyin": "yí ge miànbāo",
+    "vi": "một cái bánh mì"
+   }
+  },
+  {
+   "hanzi": "杯",
+   "pinyin": "bēi",
+   "hanViet": "bôi",
+   "pos": "Lượng từ",
+   "vi": "cốc",
+   "example": {
+    "hanzi": "一杯咖啡",
+    "pinyin": "yì bēi kāfēi",
+    "vi": "một cốc cà phê"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共九块",
+    "pinyin": "yígòng jiǔ kuài",
+    "vi": "tổng cộng chín tệ"
+   }
+  },
+  {
+   "hanzi": "老板",
+   "pinyin": "lǎobǎn",
+   "hanViet": "lão bản",
+   "pos": "Danh từ",
+   "vi": "ông chủ",
+   "example": {
+    "hanzi": "商店老板",
+    "pinyin": "shāngdiàn lǎobǎn",
+    "vi": "chủ cửa hàng"
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "trả lại (tiền thừa)",
+   "example": {
+    "hanzi": "找钱",
+    "pinyin": "zhǎo qián",
+    "vi": "thối tiền"
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "有点儿贵",
+    "pinyin": "yǒudiǎnr guì",
+    "vi": "hơi đắt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: một cái bánh mì giá bao nhiêu?",
+   "audio": "一瓶水两块，一个面包五块，一杯咖啡十二块。",
+   "options": [
+    "2 tệ",
+    "5 tệ",
+    "12 tệ"
+   ],
+   "answer": 1,
+   "explain": "一个面包五块."
+  },
+  {
+   "type": "choice",
+   "prompt": "瓶 nghĩa là gì?",
+   "options": [
+    "tổng cộng",
+    "đắt",
+    "chai",
+    "rẻ"
+   ],
+   "answer": 2,
+   "explain": "瓶 (píng): chai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, David tiêu hết bao nhiêu tiền?",
+   "options": [
+    "9 tệ",
+    "10 tệ",
+    "14 tệ"
+   ],
+   "answer": 0,
+   "explain": "一共九块."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ông chủ trả lại David bao nhiêu?",
+   "options": [
+    "1 tệ",
+    "2 tệ",
+    "5 tệ"
+   ],
+   "answer": 0,
+   "explain": "找了我一块钱."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "老板",
+     "ông chủ"
+    ],
+    [
+     "贵",
+     "đắt"
+    ],
+    [
+     "找",
+     "trả lại (tiền thừa)"
+    ],
+    [
+     "杯",
+     "cốc"
+    ]
+   ],
+   "explain": "老板 ông chủ · 贵 đắt · 找 trả lại (tiền thừa) · 杯 cốc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao David không mua cà phê?",
+   "options": [
+    "Hết hàng",
+    "Hơi đắt",
+    "Không thích"
+   ],
+   "answer": 1,
+   "explain": "咖啡有点儿贵."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一瓶",
+    "可乐",
+    "三块"
+   ],
+   "vi": "Một chai cô-ca ba tệ.",
+   "explain": "Số lượng + N + giá."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "面包",
+   "answer": "miànbāo",
+   "vi": "bánh mì",
+   "explain": "面包 đọc là miànbāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一瓶水两块，一个面包五块，一杯咖啡十二块。",
+   "pinyin": "Yì píng shuǐ liǎng kuài, yí ge miànbāo wǔ kuài, yì bēi kāfēi shí'èr kuài.",
+   "vi": "Một chai nước hai tệ, một cái bánh mì năm tệ, một cốc cà phê mười hai tệ."
+  }
+ ]
+}

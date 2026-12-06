@@ -1,0 +1,307 @@
+{
+ "id": "hsk2-writing-45",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 45,
+ "title": "Viết về kế hoạch",
+ "desc": "Viết đoạn văn về kế hoạch kỳ nghỉ: đi đâu, với ai, làm gì, chuẩn bị gì.",
+ "grammar": "打算",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，寒假快要到了，写写你的打算吧。",
+   "pinyin": "Dàwèi, hánjià kuài yào dào le, xiěxie nǐ de dǎsuàn ba.",
+   "vi": "David, kỳ nghỉ đông sắp đến rồi, viết về dự định của em nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这个寒假，我打算和两个朋友一起去哈尔滨旅游。",
+   "pinyin": "Zhège hánjià, wǒ dǎsuàn hé liǎng ge péngyou yìqǐ qù Hā'ěrbīn lǚyóu.",
+   "vi": "Kỳ nghỉ đông này, em định cùng hai người bạn đi du lịch Cáp Nhĩ Tân."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们准备坐火车去，大概在那儿玩儿五天。",
+   "pinyin": "Wǒmen zhǔnbèi zuò huǒchē qù, dàgài zài nàr wánr wǔ tiān.",
+   "vi": "Chúng em dự định đi tàu, chơi ở đó khoảng năm ngày."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你们想在那儿做什么？",
+   "pinyin": "Nǐmen xiǎng zài nàr zuò shénme?",
+   "vi": "Các em muốn làm gì ở đó?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们想看冰灯，还想学滑雪。听说那儿非常冷，所以我要买一件厚衣服。",
+   "pinyin": "Wǒmen xiǎng kàn bīngdēng, hái xiǎng xué huáxuě. Tīngshuō nàr fēicháng lěng, suǒyǐ wǒ yào mǎi yí jiàn hòu yīfu.",
+   "vi": "Chúng em muốn xem đèn băng, còn muốn học trượt tuyết. Nghe nói ở đó rất lạnh nên em sẽ mua một chiếc áo dày."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我希望这次旅行会很有意思。",
+   "pinyin": "Wǒ xīwàng zhè cì lǚxíng huì hěn yǒu yìsi.",
+   "vi": "Em hy vọng chuyến đi lần này sẽ rất thú vị."
+  }
+ ],
+ "lecture": [
+  "Bố cục: thời gian + 打算 + đi đâu, với ai → phương tiện, bao lâu → làm gì → chuẩn bị gì → mong muốn.",
+  "Động từ kế hoạch: 打算, 准备, 想, 要.",
+  "听说……: nghe nói (thông tin chưa chắc).",
+  "Kết: 我希望…… (tôi hy vọng)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dự định",
+   "formula": "S + 打算/准备 + V",
+   "examples": [
+    {
+     "hanzi": "我打算去哈尔滨旅游。",
+     "pinyin": "Wǒ dǎsuàn qù Hā'ěrbīn lǚyóu.",
+     "vi": "Tôi định đi du lịch Cáp Nhĩ Tân."
+    }
+   ]
+  },
+  {
+   "title": "Hy vọng",
+   "formula": "我希望 + câu",
+   "examples": [
+    {
+     "hanzi": "我希望明天不下雨。",
+     "pinyin": "Wǒ xīwàng míngtiān bú xià yǔ.",
+     "vi": "Tôi hy vọng mai không mưa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Kế hoạch là việc chưa xảy ra: không dùng V了, V过."
+ ],
+ "vocab": [
+  {
+   "hanzi": "寒假",
+   "pinyin": "hánjià",
+   "hanViet": "hàn giả",
+   "pos": "Danh từ",
+   "vi": "nghỉ đông",
+   "example": {
+    "hanzi": "放寒假",
+    "pinyin": "fàng hánjià",
+    "vi": "nghỉ đông"
+   }
+  },
+  {
+   "hanzi": "打算",
+   "pinyin": "dǎsuàn",
+   "hanViet": "đả toán",
+   "pos": "Động từ",
+   "vi": "định",
+   "example": {
+    "hanzi": "打算去",
+    "pinyin": "dǎsuàn qù",
+    "vi": "định đi"
+   }
+  },
+  {
+   "hanzi": "旅游",
+   "pinyin": "lǚyóu",
+   "hanViet": "lữ du",
+   "pos": "Động từ",
+   "vi": "du lịch",
+   "example": {
+    "hanzi": "去旅游",
+    "pinyin": "qù lǚyóu",
+    "vi": "đi du lịch"
+   }
+  },
+  {
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "hanViet": "chuẩn bị",
+   "pos": "Động từ",
+   "vi": "chuẩn bị, dự định",
+   "example": {
+    "hanzi": "准备出发",
+    "pinyin": "zhǔnbèi chūfā",
+    "vi": "chuẩn bị xuất phát"
+   }
+  },
+  {
+   "hanzi": "大概",
+   "pinyin": "dàgài",
+   "hanViet": "đại khái",
+   "pos": "Phó từ",
+   "vi": "khoảng",
+   "example": {
+    "hanzi": "大概五天",
+    "pinyin": "dàgài wǔ tiān",
+    "vi": "khoảng năm ngày"
+   }
+  },
+  {
+   "hanzi": "滑雪",
+   "pinyin": "huáxuě",
+   "hanViet": "hoạt tuyết",
+   "pos": "Động từ",
+   "vi": "trượt tuyết",
+   "example": {
+    "hanzi": "学滑雪",
+    "pinyin": "xué huáxuě",
+    "vi": "học trượt tuyết"
+   }
+  },
+  {
+   "hanzi": "厚",
+   "pinyin": "hòu",
+   "hanViet": "hậu",
+   "pos": "Tính từ",
+   "vi": "dày",
+   "example": {
+    "hanzi": "厚衣服",
+    "pinyin": "hòu yīfu",
+    "vi": "áo dày"
+   }
+  },
+  {
+   "hanzi": "希望",
+   "pinyin": "xīwàng",
+   "hanViet": "hy vọng",
+   "pos": "Động từ",
+   "vi": "hy vọng",
+   "example": {
+    "hanzi": "我希望……",
+    "pinyin": "wǒ xīwàng...",
+    "vi": "tôi hy vọng …"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "大概 nghĩa là gì?",
+   "options": [
+    "nghỉ đông",
+    "hy vọng",
+    "dày",
+    "khoảng"
+   ],
+   "answer": 3,
+   "explain": "大概 (dàgài): khoảng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào nói về kế hoạch?",
+   "options": [
+    "我打算去旅游。",
+    "我去过旅游。",
+    "我旅游了。"
+   ],
+   "answer": 0,
+   "explain": "打算 + V = dự định."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Nghe nói ở đó rất lạnh\" viết thế nào?",
+   "options": [
+    "听说那儿非常冷。",
+    "说听那儿非常冷。",
+    "那儿听说冷非常。"
+   ],
+   "answer": 0,
+   "explain": "听说 + câu."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "希望",
+     "hy vọng"
+    ],
+    [
+     "打算",
+     "định"
+    ],
+    [
+     "准备",
+     "chuẩn bị"
+    ],
+    [
+     "寒假",
+     "nghỉ đông"
+    ]
+   ],
+   "explain": "希望 hy vọng · 打算 định · 准备 chuẩn bị · 寒假 nghỉ đông."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu kết nào phù hợp?",
+   "options": [
+    "我希望这次旅行会很有意思。",
+    "我昨天去旅行了。",
+    "我去过哈尔滨。"
+   ],
+   "answer": 0,
+   "explain": "希望 + mong muốn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这个寒假，我",
+   "after": "算去旅游。",
+   "options": [
+    "打",
+    "准",
+    "希"
+   ],
+   "answer": 0,
+   "vi": "Kỳ nghỉ đông này tôi định đi du lịch.",
+   "explain": "打算 = định."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "打算",
+    "和",
+    "朋友",
+    "一起",
+    "去",
+    "旅游"
+   ],
+   "vi": "Tôi định cùng bạn đi du lịch.",
+   "explain": "打算 + 和 + người + 一起 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "旅游",
+   "answer": "lǚyóu",
+   "vi": "du lịch",
+   "explain": "旅游 đọc là lǚyóu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "大概",
+   "answer": "dàgài",
+   "vi": "khoảng",
+   "explain": "大概 đọc là dàgài."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-15",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 15,
+ "title": "Bộ Môn 门",
+ "desc": "Viết các chữ có bộ 门 và đoán nghĩa từ phần bên trong.",
+ "grammar": "门",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“门”像一个门，三笔就写好了。",
+   "pinyin": "“Mén” xiàng yí ge mén, sān bǐ jiù xiě hǎo le.",
+   "vi": "\"Môn\" giống một cánh cửa, ba nét là viết xong."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“们”是人在门旁边。",
+   "pinyin": "“Men” shì rén zài mén pángbiān.",
+   "vi": "Chữ \"们\" là người đứng cạnh cửa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“问”呢？",
+   "pinyin": "Duì. “Wèn” ne?",
+   "vi": "Đúng. Còn \"vấn\" thì sao?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "门里有一个“口”，有人在门口问问题。",
+   "pinyin": "Mén lǐ yǒu yí ge “kǒu”, yǒu rén zài ménkǒu wèn wèntí.",
+   "vi": "Trong cửa có chữ \"khẩu\", có người ở cửa hỏi chuyện."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“时间”的“间”，门里是“日”。",
+   "pinyin": "“Shíjiān” de “jiān”, mén lǐ shì “rì”.",
+   "vi": "\"Gian\" trong thời gian, trong cửa là \"nhật\"."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太阳从门里照进来，很好记！",
+   "pinyin": "Tàiyáng cóng mén lǐ zhào jìnlai, hěn hǎo jì!",
+   "vi": "Mặt trời chiếu qua cửa vào, rất dễ nhớ!"
+  }
+ ],
+ "lecture": [
+  "Bộ 门 (môn) = cửa. Viết 3 nét: chấm, sổ, ngang gập móc.",
+  "门 bao ba phía, viết 门 trước rồi mới viết phần bên trong: 问, 间, 闻.",
+  "们 = 亻 + 门: 门 ở đây gợi âm mén → men.",
+  "问 = 门 + 口 (hỏi); 间 = 门 + 日 (khoảng giữa); 闻 = 门 + 耳 (nghe)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cửa bao ngoài",
+   "formula": "门 + phần trong",
+   "examples": [
+    {
+     "hanzi": "问",
+     "pinyin": "wèn",
+     "vi": "hỏi"
+    },
+    {
+     "hanzi": "房间",
+     "pinyin": "fángjiān",
+     "vi": "căn phòng"
+    }
+   ]
+  },
+  {
+   "title": "Ghép âm",
+   "formula": "亻 + 门 = 们",
+   "examples": [
+    {
+     "hanzi": "我们",
+     "pinyin": "wǒmen",
+     "vi": "chúng tôi"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thứ tự viết: bao ngoài trước, phần trong sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "门",
+   "pinyin": "mén",
+   "hanViet": "môn",
+   "pos": "Danh từ",
+   "vi": "cửa",
+   "example": {
+    "hanzi": "开门",
+    "pinyin": "kāi mén",
+    "vi": "mở cửa"
+   }
+  },
+  {
+   "hanzi": "我们",
+   "pinyin": "wǒmen",
+   "hanViet": "ngã môn",
+   "pos": "Đại từ",
+   "vi": "chúng tôi",
+   "example": {
+    "hanzi": "我们是朋友",
+    "pinyin": "wǒmen shì péngyou",
+    "vi": "chúng tôi là bạn"
+   }
+  },
+  {
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "hanViet": "vấn",
+   "pos": "Động từ",
+   "vi": "hỏi",
+   "example": {
+    "hanzi": "问老师",
+    "pinyin": "wèn lǎoshī",
+    "vi": "hỏi cô giáo"
+   }
+  },
+  {
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "hanViet": "vấn đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, vấn đề",
+   "example": {
+    "hanzi": "有问题",
+    "pinyin": "yǒu wèntí",
+    "vi": "có câu hỏi"
+   }
+  },
+  {
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "hanViet": "phòng gian",
+   "pos": "Danh từ",
+   "vi": "căn phòng",
+   "example": {
+    "hanzi": "我的房间",
+    "pinyin": "wǒ de fángjiān",
+    "vi": "phòng của tôi"
+   }
+  },
+  {
+   "hanzi": "新闻",
+   "pinyin": "xīnwén",
+   "hanViet": "tân văn",
+   "pos": "Danh từ",
+   "vi": "tin tức",
+   "example": {
+    "hanzi": "看新闻",
+    "pinyin": "kàn xīnwén",
+    "vi": "xem tin tức"
+   }
+  },
+  {
+   "hanzi": "关门",
+   "pinyin": "guān mén",
+   "hanViet": "quan môn",
+   "pos": "Động từ",
+   "vi": "đóng cửa",
+   "example": {
+    "hanzi": "请关门",
+    "pinyin": "qǐng guān mén",
+    "vi": "mời đóng cửa"
+   }
+  },
+  {
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "hanViet": "môn khẩu",
+   "pos": "Danh từ",
+   "vi": "cổng, cửa ra vào",
+   "example": {
+    "hanzi": "在门口",
+    "pinyin": "zài ménkǒu",
+    "vi": "ở cổng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "问题 nghĩa là gì?",
+   "options": [
+    "câu hỏi",
+    "cổng",
+    "đóng cửa",
+    "cửa"
+   ],
+   "answer": 0,
+   "explain": "问题 (wèntí): câu hỏi, vấn đề."
+  },
+  {
+   "type": "choice",
+   "prompt": "门 viết mấy nét?",
+   "options": [
+    "3 nét",
+    "4 nét",
+    "5 nét"
+   ],
+   "answer": 0,
+   "explain": "Chấm, sổ, ngang gập móc: 3 nét."
+  },
+  {
+   "type": "choice",
+   "prompt": "门 + 口 ghép thành chữ gì?",
+   "options": [
+    "问",
+    "间",
+    "们"
+   ],
+   "answer": 0,
+   "explain": "问 = 门 + 口: hỏi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "关门",
+     "đóng cửa"
+    ],
+    [
+     "问",
+     "hỏi"
+    ],
+    [
+     "新闻",
+     "tin tức"
+    ],
+    [
+     "门",
+     "cửa"
+    ]
+   ],
+   "explain": "关门 đóng cửa · 问 hỏi · 新闻 tin tức · 门 cửa."
+  },
+  {
+   "type": "choice",
+   "prompt": "门 + 日 ghép thành chữ gì?",
+   "options": [
+    "间",
+    "问",
+    "闻"
+   ],
+   "answer": 0,
+   "explain": "间 = 门 + 日."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我想",
+   "after": "你一个问题。",
+   "options": [
+    "问",
+    "间",
+    "们"
+   ],
+   "answer": 0,
+   "vi": "Tôi muốn hỏi bạn một câu.",
+   "explain": "问 = hỏi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "的",
+    "房间",
+    "很大"
+   ],
+   "vi": "Phòng của tôi rất rộng.",
+   "explain": "我的房间很大。"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "房间",
+   "answer": "fángjiān",
+   "vi": "căn phòng",
+   "explain": "房间 đọc là fángjiān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "我们",
+   "answer": "wǒmen",
+   "vi": "chúng tôi",
+   "explain": "我们 đọc là wǒmen."
+  }
+ ]
+}

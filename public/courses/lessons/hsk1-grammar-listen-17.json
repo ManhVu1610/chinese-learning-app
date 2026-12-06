@@ -1,0 +1,316 @@
+{
+ "id": "hsk1-grammar-listen-17",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 17,
+ "title": "Đồ của ai",
+ "desc": "Hỏi đồ vật là của ai và nói quan hệ sở hữu.",
+ "grammar": "的",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "这是谁的手机？",
+   "pinyin": "Zhè shì shéi de shǒujī?",
+   "vi": "Đây là điện thoại của ai?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "是我的。谢谢老师！",
+   "pinyin": "Shì wǒ de. Xièxie lǎoshī!",
+   "vi": "Của em ạ. Em cảm ơn thầy!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那个杯子也是你的吗？",
+   "pinyin": "Nàge bēizi yě shì nǐ de ma?",
+   "vi": "Cái cốc kia cũng là của em à?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不是我的，是小兰的。",
+   "pinyin": "Bú shì wǒ de, shì Xiǎo Lán de.",
+   "vi": "Không phải của em, là của Tiểu Lan."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这是你们的作业吗？",
+   "pinyin": "Zhè shì nǐmen de zuòyè ma?",
+   "vi": "Đây là bài tập của các em à?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对，这是我们班的作业。",
+   "pinyin": "Duì, zhè shì wǒmen bān de zuòyè.",
+   "vi": "Vâng, đây là bài tập của lớp chúng em."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，我看看。",
+   "pinyin": "Hǎo, wǒ kànkan.",
+   "vi": "Được, để thầy xem."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老师，我妈妈是您的朋友！",
+   "pinyin": "Lǎoshī, wǒ māma shì nín de péngyou!",
+   "vi": "Thầy ơi, mẹ em là bạn của thầy đấy!"
+  }
+ ],
+ "lecture": [
+  "的 (de) nối người sở hữu với đồ vật: 我的手机 = điện thoại của tôi.",
+  "Hỏi của ai: 谁的 + N: 这是谁的手机？",
+  "Khi đã rõ đồ vật, bỏ danh từ: 是我的 (là của tôi).",
+  "Với người thân, bạn bè, lớp, có thể bỏ 的: 我妈妈, 我朋友, 我们班."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sở hữu",
+   "formula": "Người + 的 + N",
+   "examples": [
+    {
+     "hanzi": "我的手机",
+     "pinyin": "wǒ de shǒujī",
+     "vi": "điện thoại của tôi"
+    },
+    {
+     "hanzi": "小兰的杯子",
+     "pinyin": "Xiǎo Lán de bēizi",
+     "vi": "cái cốc của Tiểu Lan"
+    }
+   ]
+  },
+  {
+   "title": "Hỏi của ai",
+   "formula": "这 / 那 + 是 + 谁的 + N？",
+   "examples": [
+    {
+     "hanzi": "这是谁的书？",
+     "pinyin": "Zhè shì shéi de shū?",
+     "vi": "Đây là sách của ai?"
+    },
+    {
+     "hanzi": "那是谁的杯子？",
+     "pinyin": "Nà shì shéi de bēizi?",
+     "vi": "Kia là cốc của ai?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Trật tự ngược tiếng Việt: người sở hữu đứng trước: 我的书 (sách của tôi), không nói 书的我.",
+  "Nói 我的妈妈 không sai, nhưng 我妈妈 tự nhiên hơn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "谁的",
+   "pinyin": "shéi de",
+   "hanViet": "thùy đích",
+   "pos": "Cụm từ",
+   "vi": "của ai",
+   "example": {
+    "hanzi": "这是谁的？",
+    "pinyin": "Zhè shì shéi de?",
+    "vi": "Đây là của ai?"
+   }
+  },
+  {
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "hanViet": "thủ cơ",
+   "pos": "Danh từ",
+   "vi": "điện thoại di động",
+   "example": {
+    "hanzi": "我的手机很新。",
+    "pinyin": "Wǒ de shǒujī hěn xīn.",
+    "vi": "Điện thoại của tôi rất mới."
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cái cốc",
+   "example": {
+    "hanzi": "这个杯子是我的。",
+    "pinyin": "Zhège bēizi shì wǒ de.",
+    "vi": "Cái cốc này là của tôi."
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập về nhà",
+   "example": {
+    "hanzi": "我做作业。",
+    "pinyin": "Wǒ zuò zuòyè.",
+    "vi": "Tôi làm bài tập."
+   }
+  },
+  {
+   "hanzi": "班",
+   "pinyin": "bān",
+   "hanViet": "ban",
+   "pos": "Danh từ",
+   "vi": "lớp",
+   "example": {
+    "hanzi": "我们班有二十个学生。",
+    "pinyin": "Wǒmen bān yǒu èrshí ge xuésheng.",
+    "vi": "Lớp chúng tôi có hai mươi học sinh."
+   }
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "hanViet": "bằng hữu",
+   "pos": "Danh từ",
+   "vi": "bạn bè",
+   "example": {
+    "hanzi": "他是我朋友。",
+    "pinyin": "Tā shì wǒ péngyou.",
+    "vi": "Anh ấy là bạn tôi."
+   }
+  },
+  {
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "hanViet": "tân",
+   "pos": "Tính từ",
+   "vi": "mới",
+   "example": {
+    "hanzi": "这是新书。",
+    "pinyin": "Zhè shì xīn shū.",
+    "vi": "Đây là sách mới."
+   }
+  },
+  {
+   "hanzi": "看看",
+   "pinyin": "kànkan",
+   "hanViet": "khán khán",
+   "pos": "Động từ",
+   "vi": "xem thử, xem qua",
+   "example": {
+    "hanzi": "我看看。",
+    "pinyin": "Wǒ kànkan.",
+    "vi": "Để tôi xem thử."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "这是谁的手机？",
+   "options": [
+    "这是谁的书？",
+    "这是谁的手机？",
+    "这是你的手机吗？"
+   ],
+   "answer": 1,
+   "explain": "Câu nghe hỏi \"Đây là điện thoại của ai?\"."
+  },
+  {
+   "type": "choice",
+   "prompt": "手机 nghĩa là gì?",
+   "options": [
+    "bài tập về nhà",
+    "cái cốc",
+    "điện thoại di động",
+    "mới"
+   ],
+   "answer": 2,
+   "explain": "手机 (shǒujī): điện thoại di động."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "那是小兰",
+   "after": "杯子。",
+   "options": [
+    "的",
+    "是",
+    "吗"
+   ],
+   "answer": 0,
+   "vi": "Kia là cốc của Tiểu Lan.",
+   "explain": "Người sở hữu + 的 + đồ vật."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这",
+    "是",
+    "谁的",
+    "书"
+   ],
+   "vi": "Đây là sách của ai?",
+   "explain": "这 + 是 + 谁的 + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "作业",
+     "bài tập về nhà"
+    ],
+    [
+     "班",
+     "lớp"
+    ],
+    [
+     "手机",
+     "điện thoại di động"
+    ],
+    [
+     "谁的",
+     "của ai"
+    ]
+   ],
+   "explain": "作业 bài tập về nhà · 班 lớp · 手机 điện thoại di động · 谁的 của ai."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Sách của tôi\" là cụm nào?",
+   "options": [
+    "书的我",
+    "我的书",
+    "我书的"
+   ],
+   "answer": 1,
+   "explain": "Người sở hữu đứng trước 的, đồ vật đứng sau."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "朋友",
+   "answer": "péngyou",
+   "vi": "bạn bè",
+   "explain": "朋友 đọc là péngyou."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师，我妈妈是您的朋友！",
+   "pinyin": "Lǎoshī, wǒ māma shì nín de péngyou!",
+   "vi": "Thầy ơi, mẹ em là bạn của thầy đấy!"
+  }
+ ]
+}

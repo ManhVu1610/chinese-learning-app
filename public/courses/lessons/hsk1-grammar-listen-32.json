@@ -1,0 +1,335 @@
+{
+ "id": "hsk1-grammar-listen-32",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 32,
+ "title": "Hôm qua làm gì",
+ "desc": "Kể lại việc đã làm hôm qua với 了.",
+ "grammar": "昨天……了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "大卫，昨天你去哪儿了？",
+   "pinyin": "Dàwèi, zuótiān nǐ qù nǎr le?",
+   "vi": "David, hôm qua bạn đi đâu thế?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我去朋友家了。",
+   "pinyin": "Wǒ qù péngyou jiā le.",
+   "vi": "Mình đến nhà bạn."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你们做什么了？",
+   "pinyin": "Nǐmen zuò shénme le?",
+   "vi": "Các bạn làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们一起做饭了，还看了一个电影。",
+   "pinyin": "Wǒmen yìqǐ zuò fàn le, hái kàn le yí ge diànyǐng.",
+   "vi": "Bọn mình cùng nấu cơm, còn xem một bộ phim."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "电影好看吗？",
+   "pinyin": "Diànyǐng hǎokàn ma?",
+   "vi": "Phim có hay không?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "很好看。你昨天做什么了？",
+   "pinyin": "Hěn hǎokàn. Nǐ zuótiān zuò shénme le?",
+   "vi": "Hay lắm. Hôm qua bạn làm gì?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我没出去，在家睡觉了。",
+   "pinyin": "Wǒ méi chūqu, zài jiā shuìjiào le.",
+   "vi": "Mình không ra ngoài, ở nhà ngủ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "哈哈，你太累了！",
+   "pinyin": "Hāha, nǐ tài lèi le!",
+   "vi": "Haha, bạn mệt quá rồi!"
+  }
+ ],
+ "lecture": [
+  "Muốn kể việc đã xảy ra, thêm 了 sau động từ hoặc cuối câu: 我去朋友家了。",
+  "昨天 (hôm qua) cho biết thời gian; 了 cho biết việc đã xong.",
+  "Câu hỏi: 你昨天做什么了？ / 你去哪儿了？",
+  "Phủ định việc đã qua dùng 没 + V, bỏ 了: 我没出去。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kể việc đã làm",
+   "formula": "S + 昨天 + V + O + 了",
+   "examples": [
+    {
+     "hanzi": "我昨天去朋友家了。",
+     "pinyin": "Wǒ zuótiān qù péngyou jiā le.",
+     "vi": "Hôm qua tôi đến nhà bạn."
+    },
+    {
+     "hanzi": "他昨天买书了。",
+     "pinyin": "Tā zuótiān mǎi shū le.",
+     "vi": "Hôm qua anh ấy mua sách."
+    }
+   ]
+  },
+  {
+   "title": "V + 了 + số lượng + danh từ",
+   "formula": "S + V + 了 + 一个 + N",
+   "examples": [
+    {
+     "hanzi": "我看了一个电影。",
+     "pinyin": "Wǒ kàn le yí ge diànyǐng.",
+     "vi": "Tôi đã xem một bộ phim."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định việc đã qua",
+   "formula": "S + 没 + V",
+   "examples": [
+    {
+     "hanzi": "我昨天没去学校。",
+     "pinyin": "Wǒ zuótiān méi qù xuéxiào.",
+     "vi": "Hôm qua tôi không đi học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Sau 没 không dùng 了: nói 我没去, không nói 我没去了.",
+  "太……了 = quá…: 太累了 mệt quá."
+ ],
+ "vocab": [
+  {
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "hanViet": "tạc thiên",
+   "pos": "Danh từ",
+   "vi": "hôm qua",
+   "example": {
+    "hanzi": "昨天很冷。",
+    "pinyin": "Zuótiān hěn lěng.",
+    "vi": "Hôm qua rất lạnh."
+   }
+  },
+  {
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "hanViet": "bằng hữu",
+   "pos": "Danh từ",
+   "vi": "bạn bè",
+   "example": {
+    "hanzi": "他是我的朋友。",
+    "pinyin": "Tā shì wǒ de péngyou.",
+    "vi": "Anh ấy là bạn tôi."
+   }
+  },
+  {
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "hanViet": "nhất khởi",
+   "pos": "Phó từ",
+   "vi": "cùng nhau",
+   "example": {
+    "hanzi": "我们一起去吧。",
+    "pinyin": "Wǒmen yìqǐ qù ba.",
+    "vi": "Chúng ta cùng đi nhé."
+   }
+  },
+  {
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "hanViet": "tố phạn",
+   "pos": "Động từ",
+   "vi": "nấu cơm",
+   "example": {
+    "hanzi": "妈妈在做饭。",
+    "pinyin": "Māma zài zuò fàn.",
+    "vi": "Mẹ đang nấu cơm."
+   }
+  },
+  {
+   "hanzi": "好看",
+   "pinyin": "hǎokàn",
+   "hanViet": "hảo khán",
+   "pos": "Tính từ",
+   "vi": "đẹp, hay (để xem)",
+   "example": {
+    "hanzi": "这本书很好看。",
+    "pinyin": "Zhè běn shū hěn hǎokàn.",
+    "vi": "Cuốn sách này rất hay."
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "我十一点睡觉。",
+    "pinyin": "Wǒ shíyī diǎn shuìjiào.",
+    "vi": "Tôi ngủ lúc mười một giờ."
+   }
+  },
+  {
+   "hanzi": "出去",
+   "pinyin": "chūqu",
+   "hanViet": "xuất khứ",
+   "pos": "Động từ",
+   "vi": "ra ngoài",
+   "example": {
+    "hanzi": "今天我不出去。",
+    "pinyin": "Jīntiān wǒ bù chūqu.",
+    "vi": "Hôm nay tôi không ra ngoài."
+   }
+  },
+  {
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "hanViet": "lụy",
+   "pos": "Tính từ",
+   "vi": "mệt",
+   "example": {
+    "hanzi": "我很累。",
+    "pinyin": "Wǒ hěn lèi.",
+    "vi": "Tôi rất mệt."
+   }
+  },
+  {
+   "hanzi": "没",
+   "pinyin": "méi",
+   "hanViet": "một",
+   "pos": "Phó từ",
+   "vi": "không, chưa (việc đã qua)",
+   "example": {
+    "hanzi": "他没来。",
+    "pinyin": "Tā méi lái.",
+    "vi": "Anh ấy đã không đến."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: hôm qua Lý Hoa làm gì?",
+   "audio": "我没出去，在家睡觉了。",
+   "options": [
+    "Đến nhà bạn",
+    "Xem phim",
+    "Ở nhà ngủ"
+   ],
+   "answer": 2,
+   "explain": "没出去 = không ra ngoài; 在家睡觉了 = ở nhà ngủ."
+  },
+  {
+   "type": "choice",
+   "prompt": "朋友 nghĩa là gì?",
+   "options": [
+    "ngủ",
+    "hôm qua",
+    "bạn bè",
+    "mệt"
+   ],
+   "answer": 2,
+   "explain": "朋友 (péngyou): bạn bè."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我昨天",
+   "after": "去学校。",
+   "options": [
+    "没",
+    "不",
+    "了"
+   ],
+   "answer": 0,
+   "vi": "Hôm qua tôi không đi học.",
+   "explain": "Việc đã qua phủ định bằng 没."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "昨天",
+    "买",
+    "书",
+    "了"
+   ],
+   "vi": "Hôm qua tôi đã mua sách.",
+   "explain": "S + thời gian + V + O + 了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "没",
+     "không"
+    ],
+    [
+     "昨天",
+     "hôm qua"
+    ],
+    [
+     "朋友",
+     "bạn bè"
+    ],
+    [
+     "一起",
+     "cùng nhau"
+    ]
+   ],
+   "explain": "没 không · 昨天 hôm qua · 朋友 bạn bè · 一起 cùng nhau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我没去了。",
+    "我没去。",
+    "我不去了昨天。"
+   ],
+   "answer": 1,
+   "explain": "Sau 没 không thêm 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "朋友",
+   "answer": "péngyou",
+   "vi": "bạn bè",
+   "explain": "朋友 đọc là péngyou."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们一起做饭了，还看了一个电影。",
+   "pinyin": "Wǒmen yìqǐ zuò fàn le, hái kàn le yí ge diànyǐng.",
+   "vi": "Bọn mình cùng nấu cơm, còn xem một bộ phim."
+  }
+ ]
+}

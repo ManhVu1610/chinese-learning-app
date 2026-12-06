@@ -1,0 +1,332 @@
+{
+ "id": "hsk2-speaking-16",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 16,
+ "title": "Tính tiền",
+ "desc": "Gọi tính tiền, kiểm tra hóa đơn, chia tiền và chọn cách thanh toán.",
+ "grammar": "买单",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "服务员，买单！",
+   "pinyin": "Fúwùyuán, mǎidān!",
+   "vi": "Phục vụ ơi, tính tiền!"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好的，一共二百三十六块。",
+   "pinyin": "Hǎo de, yígòng èrbǎi sānshíliù kuài.",
+   "vi": "Vâng, tổng cộng hai trăm ba mươi sáu tệ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我看一下……这个啤酒我们没点。",
+   "pinyin": "Wǒ kàn yíxià… zhège píjiǔ wǒmen méi diǎn.",
+   "vi": "Để tôi xem… bia này chúng tôi không gọi."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "对不起，我马上改。一共二百一十六块。",
+   "pinyin": "Duìbuqǐ, wǒ mǎshàng gǎi. Yígòng èrbǎi yīshíliù kuài.",
+   "vi": "Xin lỗi, tôi sửa ngay. Tổng cộng hai trăm mười sáu tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "今天我请客吧！",
+   "pinyin": "Jīntiān wǒ qǐngkè ba!",
+   "vi": "Hôm nay để mình mời nhé!"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不行，上次是你请的。我们AA吧。",
+   "pinyin": "Bùxíng, shàng cì shì nǐ qǐng de. Wǒmen AA ba.",
+   "vi": "Không được, lần trước bạn mời rồi. Mình chia đôi nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好吧。可以刷卡吗？",
+   "pinyin": "Hǎo ba. Kěyǐ shuākǎ ma?",
+   "vi": "Thôi được. Có quẹt thẻ được không?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "可以刷卡，也可以扫码。",
+   "pinyin": "Kěyǐ shuākǎ, yě kěyǐ sǎomǎ.",
+   "vi": "Quẹt thẻ được, quét mã cũng được."
+  }
+ ],
+ "lecture": [
+  "Gọi tính tiền: 服务员，买单！ / 结账.",
+  "Kiểm tra: 我看一下 / 这个我们没点 / 好像算错了.",
+  "Ai trả: 我请客 / 今天我来 / 我们AA吧 (chia đều).",
+  "Cách trả: 刷卡 (quẹt thẻ), 扫码 (quét mã), 付现金 (tiền mặt)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mời, chia tiền",
+   "formula": "今天我请客 · 我们 AA 吧",
+   "examples": [
+    {
+     "hanzi": "这次我请你。",
+     "pinyin": "Zhè cì wǒ qǐng nǐ.",
+     "vi": "Lần này tôi mời bạn."
+    },
+    {
+     "hanzi": "下次你请吧。",
+     "pinyin": "Xià cì nǐ qǐng ba.",
+     "vi": "Lần sau bạn mời nhé."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi cách trả",
+   "formula": "可以 + 刷卡 / 扫码 + 吗？",
+   "examples": [
+    {
+     "hanzi": "可以用微信付吗？",
+     "pinyin": "Kěyǐ yòng Wēixìn fù ma?",
+     "vi": "Trả bằng WeChat được không?"
+    },
+    {
+     "hanzi": "我付现金。",
+     "pinyin": "Wǒ fù xiànjīn.",
+     "vi": "Tôi trả tiền mặt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "AA (AA制) = mỗi người tự trả phần mình, rất phổ biến với giới trẻ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "买单",
+   "pinyin": "mǎidān",
+   "hanViet": "mãi đơn",
+   "pos": "Động từ",
+   "vi": "tính tiền",
+   "example": {
+    "hanzi": "服务员，买单！",
+    "pinyin": "Fúwùyuán, mǎidān!",
+    "vi": "Phục vụ, tính tiền!"
+   }
+  },
+  {
+   "hanzi": "啤酒",
+   "pinyin": "píjiǔ",
+   "hanViet": "bì tửu",
+   "pos": "Danh từ",
+   "vi": "bia",
+   "example": {
+    "hanzi": "来一瓶啤酒。",
+    "pinyin": "Lái yì píng píjiǔ.",
+    "vi": "Cho một chai bia."
+   }
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Động từ",
+   "vi": "gọi (món)",
+   "example": {
+    "hanzi": "你点菜吧。",
+    "pinyin": "Nǐ diǎn cài ba.",
+    "vi": "Bạn gọi món đi."
+   }
+  },
+  {
+   "hanzi": "请客",
+   "pinyin": "qǐngkè",
+   "hanViet": "thỉnh khách",
+   "pos": "Động từ",
+   "vi": "mời, đãi",
+   "example": {
+    "hanzi": "今天我请客。",
+    "pinyin": "Jīntiān wǒ qǐngkè.",
+    "vi": "Hôm nay tôi mời."
+   }
+  },
+  {
+   "hanzi": "刷卡",
+   "pinyin": "shuākǎ",
+   "hanViet": "xoát tạp",
+   "pos": "Động từ",
+   "vi": "quẹt thẻ",
+   "example": {
+    "hanzi": "这儿能刷卡吗？",
+    "pinyin": "Zhèr néng shuākǎ ma?",
+    "vi": "Ở đây quẹt thẻ được không?"
+   }
+  },
+  {
+   "hanzi": "扫码",
+   "pinyin": "sǎomǎ",
+   "hanViet": "tảo mã",
+   "pos": "Động từ",
+   "vi": "quét mã",
+   "example": {
+    "hanzi": "请扫码付款。",
+    "pinyin": "Qǐng sǎomǎ fùkuǎn.",
+    "vi": "Xin quét mã thanh toán."
+   }
+  },
+  {
+   "hanzi": "现金",
+   "pinyin": "xiànjīn",
+   "hanViet": "hiện kim",
+   "pos": "Danh từ",
+   "vi": "tiền mặt",
+   "example": {
+    "hanzi": "我没带现金。",
+    "pinyin": "Wǒ méi dài xiànjīn.",
+    "vi": "Tôi không mang tiền mặt."
+   }
+  },
+  {
+   "hanzi": "上次",
+   "pinyin": "shàng cì",
+   "hanViet": "thượng thứ",
+   "pos": "Danh từ",
+   "vi": "lần trước",
+   "example": {
+    "hanzi": "上次是你请的。",
+    "pinyin": "Shàng cì shì nǐ qǐng de.",
+    "vi": "Lần trước là bạn mời."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hóa đơn bị sai ở đâu?",
+   "audio": "我看一下……这个啤酒我们没点。",
+   "options": [
+    "Tính thêm bia",
+    "Thiếu món cá",
+    "Tính sai cơm"
+   ],
+   "answer": 0,
+   "explain": "这个啤酒我们没点 = bia này không gọi."
+  },
+  {
+   "type": "choice",
+   "prompt": "上次 nghĩa là gì?",
+   "options": [
+    "quét mã",
+    "lần trước",
+    "bia",
+    "gọi (món)"
+   ],
+   "answer": 1,
+   "explain": "上次 (shàng cì): lần trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ăn xong, bạn muốn gọi tính tiền. Bạn nói gì?",
+   "options": [
+    "服务员，买单！",
+    "服务员，点菜！",
+    "服务员，再见！"
+   ],
+   "answer": 0,
+   "explain": "买单 = tính tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn chia đều tiền với bạn. Bạn nói gì?",
+   "options": [
+    "我们AA吧。",
+    "我请客吧。",
+    "你买单吧。"
+   ],
+   "answer": 0,
+   "explain": "AA = mỗi người trả phần mình."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "请客",
+     "mời"
+    ],
+    [
+     "啤酒",
+     "bia"
+    ],
+    [
+     "扫码",
+     "quét mã"
+    ],
+    [
+     "点",
+     "gọi (món)"
+    ]
+   ],
+   "explain": "请客 mời · 啤酒 bia · 扫码 quét mã · 点 gọi (món)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "可以",
+    "用",
+    "微信",
+    "付",
+    "吗"
+   ],
+   "vi": "Trả bằng WeChat được không?",
+   "explain": "可以 + 用 + phương thức + 付 + 吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "现金",
+   "answer": "xiànjīn",
+   "vi": "tiền mặt",
+   "explain": "现金 đọc là xiànjīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我看一下……这个啤酒我们没点。",
+   "pinyin": "Wǒ kàn yíxià… zhège píjiǔ wǒmen méi diǎn.",
+   "vi": "Để tôi xem… bia này chúng tôi không gọi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对不起，我马上改。一共二百一十六块。",
+   "pinyin": "Duìbuqǐ, wǒ mǎshàng gǎi. Yígòng èrbǎi yīshíliù kuài.",
+   "vi": "Xin lỗi, tôi sửa ngay. Tổng cộng hai trăm mười sáu tệ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不行，上次是你请的。我们AA吧。",
+   "pinyin": "Bùxíng, shàng cì shì nǐ qǐng de. Wǒmen AA ba.",
+   "vi": "Không được, lần trước bạn mời rồi. Mình chia đôi nhé."
+  }
+ ]
+}

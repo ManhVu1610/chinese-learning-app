@@ -1,0 +1,327 @@
+{
+ "id": "hsk2-speaking-12",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 12,
+ "title": "Thử quần áo",
+ "desc": "Hỏi cỡ, màu, xin thử đồ và nhận xét vừa hay không vừa.",
+ "grammar": "试一下",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "sh": {
+   "name": "售货员",
+   "hanViet": "Nhân viên bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sh",
+   "hanzi": "欢迎光临！您想买什么？",
+   "pinyin": "Huānyíng guānglín! Nín xiǎng mǎi shénme?",
+   "vi": "Chào mừng quý khách! Chị muốn mua gì ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我想买一条裙子。这条有别的颜色吗？",
+   "pinyin": "Wǒ xiǎng mǎi yì tiáo qúnzi. Zhè tiáo yǒu bié de yánsè ma?",
+   "vi": "Tôi muốn mua một chiếc váy. Chiếc này có màu khác không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "有红的、蓝的和黑的。您穿多大号的？",
+   "pinyin": "Yǒu hóng de, lán de hé hēi de. Nín chuān duō dà hào de?",
+   "vi": "Có đỏ, xanh và đen. Chị mặc cỡ bao nhiêu?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "中号。我能试一下蓝的吗？",
+   "pinyin": "Zhōng hào. Wǒ néng shì yíxià lán de ma?",
+   "vi": "Cỡ vừa. Tôi thử chiếc màu xanh được không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "当然可以，试衣间在那边。",
+   "pinyin": "Dāngrán kěyǐ, shìyījiān zài nàbiān.",
+   "vi": "Tất nhiên được, phòng thử ở bên kia."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "有点儿长，有短一点儿的吗？",
+   "pinyin": "Yǒudiǎnr cháng, yǒu duǎn yìdiǎnr de ma?",
+   "vi": "Hơi dài, có chiếc ngắn hơn chút không?"
+  },
+  {
+   "speaker": "sh",
+   "hanzi": "您试试这条，这条短一些。",
+   "pinyin": "Nín shìshi zhè tiáo, zhè tiáo duǎn yìxiē.",
+   "vi": "Chị thử chiếc này xem, chiếc này ngắn hơn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "这条正合适，颜色也好看。就要这条了。",
+   "pinyin": "Zhè tiáo zhèng héshì, yánsè yě hǎokàn. Jiù yào zhè tiáo le.",
+   "vi": "Chiếc này vừa đúng, màu cũng đẹp. Lấy chiếc này."
+  }
+ ],
+ "lecture": [
+  "Hỏi màu: 有别的颜色吗？ Hỏi cỡ: 穿多大号的？ (大号 / 中号 / 小号).",
+  "Xin thử: 我能试一下吗？ / 试衣间在哪儿？",
+  "Nhận xét: 有点儿 + Adj (không vừa ý): 有点儿长, 有点儿大; 正合适 (vừa đúng).",
+  "Chốt: 就要这个了 / 我再看看 (chưa mua)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không vừa ý",
+   "formula": "有点儿 + Adj，有 + Adj + 一点儿的吗？",
+   "examples": [
+    {
+     "hanzi": "有点儿大，有小一点儿的吗？",
+     "pinyin": "Yǒudiǎnr dà, yǒu xiǎo yìdiǎnr de ma?",
+     "vi": "Hơi rộng, có cái nhỏ hơn không?"
+    },
+    {
+     "hanzi": "有点儿贵，我再看看。",
+     "pinyin": "Yǒudiǎnr guì, wǒ zài kànkan.",
+     "vi": "Hơi đắt, tôi xem thêm đã."
+    }
+   ]
+  },
+  {
+   "title": "Quyết định mua",
+   "formula": "(这件) 正合适，就要这件了",
+   "examples": [
+    {
+     "hanzi": "这双鞋正合适。",
+     "pinyin": "Zhè shuāng xié zhèng héshì.",
+     "vi": "Đôi giày này vừa khít."
+    },
+    {
+     "hanzi": "就要这件了。",
+     "pinyin": "Jiù yào zhè jiàn le.",
+     "vi": "Lấy cái này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "有点儿 + Adj thường mang ý không hài lòng; 一点儿 đứng sau tính từ để so sánh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "裙子",
+   "pinyin": "qúnzi",
+   "hanViet": "quần tử",
+   "pos": "Danh từ",
+   "vi": "váy",
+   "example": {
+    "hanzi": "这条裙子很漂亮。",
+    "pinyin": "Zhè tiáo qúnzi hěn piàoliang.",
+    "vi": "Chiếc váy này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "条",
+   "pinyin": "tiáo",
+   "hanViet": "điều",
+   "pos": "Lượng từ",
+   "vi": "chiếc (váy, quần)",
+   "example": {
+    "hanzi": "一条裤子",
+    "pinyin": "yì tiáo kùzi",
+    "vi": "một cái quần"
+   }
+  },
+  {
+   "hanzi": "蓝",
+   "pinyin": "lán",
+   "hanViet": "lam",
+   "pos": "Tính từ",
+   "vi": "xanh lam",
+   "example": {
+    "hanzi": "我喜欢蓝色。",
+    "pinyin": "Wǒ xǐhuan lánsè.",
+    "vi": "Tôi thích màu xanh lam."
+   }
+  },
+  {
+   "hanzi": "号",
+   "pinyin": "hào",
+   "hanViet": "hiệu",
+   "pos": "Danh từ",
+   "vi": "cỡ, số",
+   "example": {
+    "hanzi": "你穿几号的鞋？",
+    "pinyin": "Nǐ chuān jǐ hào de xié?",
+    "vi": "Bạn đi giày số mấy?"
+   }
+  },
+  {
+   "hanzi": "试衣间",
+   "pinyin": "shìyījiān",
+   "hanViet": "thí y gian",
+   "pos": "Danh từ",
+   "vi": "phòng thử đồ",
+   "example": {
+    "hanzi": "试衣间在哪儿？",
+    "pinyin": "Shìyījiān zài nǎr?",
+    "vi": "Phòng thử đồ ở đâu?"
+   }
+  },
+  {
+   "hanzi": "长",
+   "pinyin": "cháng",
+   "hanViet": "trường",
+   "pos": "Tính từ",
+   "vi": "dài",
+   "example": {
+    "hanzi": "这条路很长。",
+    "pinyin": "Zhè tiáo lù hěn cháng.",
+    "vi": "Con đường này rất dài."
+   }
+  },
+  {
+   "hanzi": "合适",
+   "pinyin": "héshì",
+   "hanViet": "hợp thích",
+   "pos": "Tính từ",
+   "vi": "vừa, phù hợp",
+   "example": {
+    "hanzi": "大小很合适。",
+    "pinyin": "Dàxiǎo hěn héshì.",
+    "vi": "Cỡ rất vừa."
+   }
+  },
+  {
+   "hanzi": "好看",
+   "pinyin": "hǎokàn",
+   "hanViet": "hảo khán",
+   "pos": "Tính từ",
+   "vi": "đẹp, dễ nhìn",
+   "example": {
+    "hanzi": "这件衣服很好看。",
+    "pinyin": "Zhè jiàn yīfu hěn hǎokàn.",
+    "vi": "Bộ đồ này rất đẹp."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chiếc váy đầu tiên có vấn đề gì?",
+   "audio": "有点儿长，有短一点儿的吗？",
+   "options": [
+    "Hơi dài",
+    "Hơi ngắn",
+    "Hơi đắt"
+   ],
+   "answer": 0,
+   "explain": "有点儿长 = hơi dài."
+  },
+  {
+   "type": "choice",
+   "prompt": "条 nghĩa là gì?",
+   "options": [
+    "dài",
+    "vừa",
+    "chiếc (váy",
+    "phòng thử đồ"
+   ],
+   "answer": 2,
+   "explain": "条 (tiáo): chiếc (váy, quần)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Áo hơi rộng. Bạn hỏi nhân viên thế nào?",
+   "options": [
+    "有点儿大，有小一点儿的吗？",
+    "一点儿大，有有点儿小的吗？",
+    "太小了，有大的吗？"
+   ],
+   "answer": 0,
+   "explain": "有点儿 + Adj; Adj + 一点儿 + 的."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn chưa muốn mua, muốn xem thêm. Bạn nói gì?",
+   "options": [
+    "我再看看。",
+    "我就要这个了。",
+    "你看看我。"
+   ],
+   "answer": 0,
+   "explain": "我再看看 = tôi xem thêm đã."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "试衣间",
+     "phòng thử đồ"
+    ],
+    [
+     "裙子",
+     "váy"
+    ],
+    [
+     "蓝",
+     "xanh lam"
+    ],
+    [
+     "号",
+     "cỡ"
+    ]
+   ],
+   "explain": "试衣间 phòng thử đồ · 裙子 váy · 蓝 xanh lam · 号 cỡ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "能",
+    "试",
+    "一下",
+    "吗"
+   ],
+   "vi": "Tôi thử một chút được không?",
+   "explain": "能 + V + 一下 + 吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "好看",
+   "answer": "hǎokàn",
+   "vi": "đẹp",
+   "explain": "好看 đọc là hǎokàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想买一条裙子。这条有别的颜色吗？",
+   "pinyin": "Wǒ xiǎng mǎi yì tiáo qúnzi. Zhè tiáo yǒu bié de yánsè ma?",
+   "vi": "Tôi muốn mua một chiếc váy. Chiếc này có màu khác không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有红的、蓝的和黑的。您穿多大号的？",
+   "pinyin": "Yǒu hóng de, lán de hé hēi de. Nín chuān duō dà hào de?",
+   "vi": "Có đỏ, xanh và đen. Chị mặc cỡ bao nhiêu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这条正合适，颜色也好看。就要这条了。",
+   "pinyin": "Zhè tiáo zhèng héshì, yánsè yě hǎokàn. Jiù yào zhè tiáo le.",
+   "vi": "Chiếc này vừa đúng, màu cũng đẹp. Lấy chiếc này."
+  }
+ ]
+}

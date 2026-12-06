@@ -1,0 +1,307 @@
+{
+ "id": "hsk1-speaking-17",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 17,
+ "title": "Hỏi giá tiền",
+ "desc": "Hỏi giá, nghe giá và nói số tiền khi mua đồ.",
+ "grammar": "多少钱",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "sy": {
+   "name": "售货员",
+   "hanViet": "Người bán hàng",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "你好，这个杯子多少钱？",
+   "pinyin": "Nǐ hǎo, zhège bēizi duōshao qián?",
+   "vi": "Chào chị, cái cốc này bao nhiêu tiền?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "二十五块。",
+   "pinyin": "Èrshíwǔ kuài.",
+   "vi": "Hai mươi lăm tệ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那个呢？",
+   "pinyin": "Nàge ne?",
+   "vi": "Còn cái kia?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "那个十八块五。",
+   "pinyin": "Nàge shíbā kuài wǔ.",
+   "vi": "Cái kia mười tám tệ rưỡi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我要那个。一共多少钱？",
+   "pinyin": "Wǒ yào nàge. Yígòng duōshao qián?",
+   "vi": "Tôi lấy cái kia. Tổng cộng bao nhiêu?"
+  },
+  {
+   "speaker": "sy",
+   "hanzi": "十八块五。您给二十，我找您一块五。",
+   "pinyin": "Shíbā kuài wǔ. Nín gěi èrshí, wǒ zhǎo nín yí kuài wǔ.",
+   "vi": "Mười tám tệ rưỡi. Chị đưa hai mươi, tôi trả lại một tệ rưỡi."
+  }
+ ],
+ "lecture": [
+  "Hỏi giá: 这个多少钱？ / 那个呢？",
+  "Đơn vị tiền văn nói: 块 (tệ), 毛 (hào = 0,1 tệ). 十八块五 = 18,5 tệ.",
+  "一共 = tổng cộng; 找 + người + tiền = trả lại tiền thừa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi giá",
+   "formula": "这 / 那 + 个 + 多少钱？",
+   "examples": [
+    {
+     "hanzi": "这本书多少钱？",
+     "pinyin": "Zhè běn shū duōshao qián?",
+     "vi": "Cuốn sách này bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "title": "Nói giá",
+   "formula": "số + 块 (+ số hào)",
+   "examples": [
+    {
+     "hanzi": "三十块",
+     "pinyin": "sānshí kuài",
+     "vi": "ba mươi tệ"
+    },
+    {
+     "hanzi": "十块五",
+     "pinyin": "shí kuài wǔ",
+     "vi": "mười tệ rưỡi"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "块 là cách nói thường ngày; trên giá niêm yết thường viết 元 (yuán)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "多少钱",
+   "pinyin": "duōshao qián",
+   "hanViet": "đa thiểu tiền",
+   "pos": "Cụm từ",
+   "vi": "bao nhiêu tiền",
+   "example": {
+    "hanzi": "这个多少钱？",
+    "pinyin": "Zhège duōshao qián?",
+    "vi": "Cái này bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "hanViet": "khối",
+   "pos": "Lượng từ",
+   "vi": "tệ",
+   "example": {
+    "hanzi": "五块",
+    "pinyin": "wǔ kuài",
+    "vi": "năm tệ"
+   }
+  },
+  {
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "hanViet": "bôi tử",
+   "pos": "Danh từ",
+   "vi": "cái cốc",
+   "example": {
+    "hanzi": "我买一个杯子。",
+    "pinyin": "Wǒ mǎi yí ge bēizi.",
+    "vi": "Tôi mua một cái cốc."
+   }
+  },
+  {
+   "hanzi": "那个",
+   "pinyin": "nàge",
+   "hanViet": "na cá",
+   "pos": "Đại từ",
+   "vi": "cái kia",
+   "example": {
+    "hanzi": "我要那个。",
+    "pinyin": "Wǒ yào nàge.",
+    "vi": "Tôi lấy cái kia."
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共三个人。",
+    "pinyin": "Yígòng sān ge rén.",
+    "vi": "Tổng cộng ba người."
+   }
+  },
+  {
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "hanViet": "cấp",
+   "pos": "Động từ",
+   "vi": "đưa",
+   "example": {
+    "hanzi": "给你钱。",
+    "pinyin": "Gěi nǐ qián.",
+    "vi": "Đưa bạn tiền."
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "trả lại (tiền thừa); tìm",
+   "example": {
+    "hanzi": "找你五块。",
+    "pinyin": "Zhǎo nǐ wǔ kuài.",
+    "vi": "Trả lại bạn năm tệ."
+   }
+  },
+  {
+   "hanzi": "二十五",
+   "pinyin": "èrshíwǔ",
+   "hanViet": "nhị thập ngũ",
+   "pos": "Số từ",
+   "vi": "hai mươi lăm",
+   "example": {
+    "hanzi": "二十五岁",
+    "pinyin": "èrshíwǔ suì",
+    "vi": "hai mươi lăm tuổi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: cái cốc thứ nhất giá bao nhiêu?",
+   "audio": "二十五块。",
+   "options": [
+    "15 tệ",
+    "25 tệ",
+    "52 tệ"
+   ],
+   "answer": 1,
+   "explain": "二十五 = 25."
+  },
+  {
+   "type": "choice",
+   "prompt": "块 nghĩa là gì?",
+   "options": [
+    "cái kia",
+    "cái cốc",
+    "tệ",
+    "trả lại (tiền thừa)"
+   ],
+   "answer": 2,
+   "explain": "块 (kuài): tệ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn chỉ vào cái áo trong tủ kính và muốn biết giá. Nói gì?",
+   "options": [
+    "那件衣服多少钱？",
+    "那件衣服几钱？",
+    "那件衣服是钱吗？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi giá dùng 多少钱."
+  },
+  {
+   "type": "choice",
+   "prompt": "十八块五 là bao nhiêu?",
+   "options": [
+    "18,5 tệ",
+    "85 tệ",
+    "18,05 tệ"
+   ],
+   "answer": 0,
+   "explain": "块 tệ + 五 (hào) = 18,5 tệ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "那个",
+     "cái kia"
+    ],
+    [
+     "一共",
+     "tổng cộng"
+    ],
+    [
+     "块",
+     "tệ"
+    ],
+    [
+     "多少钱",
+     "bao nhiêu tiền"
+    ]
+   ],
+   "explain": "那个 cái kia · 一共 tổng cộng · 块 tệ · 多少钱 bao nhiêu tiền."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这本书",
+    "多少",
+    "钱"
+   ],
+   "vi": "Cuốn sách này bao nhiêu tiền?",
+   "explain": "N + 多少钱？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "二十五",
+   "answer": "èrshíwǔ",
+   "vi": "hai mươi lăm",
+   "explain": "二十五 đọc là èrshíwǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，这个杯子多少钱？",
+   "pinyin": "Nǐ hǎo, zhège bēizi duōshao qián?",
+   "vi": "Chào chị, cái cốc này bao nhiêu tiền?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我要那个。一共多少钱？",
+   "pinyin": "Wǒ yào nàge. Yígòng duōshao qián?",
+   "vi": "Tôi lấy cái kia. Tổng cộng bao nhiêu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "十八块五。您给二十，我找您一块五。",
+   "pinyin": "Shíbā kuài wǔ. Nín gěi èrshí, wǒ zhǎo nín yí kuài wǔ.",
+   "vi": "Mười tám tệ rưỡi. Chị đưa hai mươi, tôi trả lại một tệ rưỡi."
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "id": "hsk1-grammar-listen-60",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 60,
+ "title": "Ôn tập: một ngày của tôi",
+ "desc": "Ôn 点, 在, 了 qua lời kể một ngày.",
+ "grammar": "点 · 在 · 了",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，你每天几点起床？",
+   "pinyin": "Dàwèi, nǐ měi tiān jǐ diǎn qǐ chuáng?",
+   "vi": "David, hằng ngày bạn dậy lúc mấy giờ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我早上六点半起床，七点吃早饭。",
+   "pinyin": "Wǒ zǎoshang liù diǎn bàn qǐ chuáng, qī diǎn chī zǎofàn.",
+   "vi": "Mình dậy lúc sáu rưỡi sáng, bảy giờ ăn sáng."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "上午你在哪儿？",
+   "pinyin": "Shàngwǔ nǐ zài nǎr?",
+   "vi": "Buổi sáng bạn ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "上午我在学校上课，中午在食堂吃饭。",
+   "pinyin": "Shàngwǔ wǒ zài xuéxiào shàng kè, zhōngwǔ zài shítáng chī fàn.",
+   "vi": "Sáng mình học ở trường, trưa ăn ở căng tin."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "下午呢？",
+   "pinyin": "Xiàwǔ ne?",
+   "vi": "Còn buổi chiều?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "下午我在图书馆看书。今天我看了两本书。",
+   "pinyin": "Xiàwǔ wǒ zài túshūguǎn kàn shū. Jīntiān wǒ kàn le liǎng běn shū.",
+   "vi": "Chiều mình đọc sách ở thư viện. Hôm nay mình đọc hai cuốn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "现在你在做什么？",
+   "pinyin": "Xiànzài nǐ zài zuò shénme?",
+   "vi": "Bây giờ bạn đang làm gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我在做作业。做完了我就睡觉。",
+   "pinyin": "Wǒ zài zuò zuòyè. Zuò wán le wǒ jiù shuìjiào.",
+   "vi": "Mình đang làm bài tập. Làm xong mình đi ngủ luôn."
+  }
+ ],
+ "lecture": [
+  "Bài ôn tập này gom ba điểm hay dùng khi kể chuyện trong ngày: 点, 在, 了.",
+  "点: nói giờ làm việc gì, đặt trước động từ: 六点半起床.",
+  "在 + nơi + V: làm gì ở đâu: 在学校上课.",
+  "在 + V: đang làm gì: 我在做作业.",
+  "了: việc đã xong: 我看了两本书."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giờ làm việc",
+   "formula": "S + giờ + V",
+   "examples": [
+    {
+     "hanzi": "我七点吃早饭。",
+     "pinyin": "Wǒ qī diǎn chī zǎofàn.",
+     "vi": "Tôi ăn sáng lúc bảy giờ."
+    }
+   ]
+  },
+  {
+   "title": "Làm gì ở đâu",
+   "formula": "S + 在 + nơi + V",
+   "examples": [
+    {
+     "hanzi": "我在图书馆看书。",
+     "pinyin": "Wǒ zài túshūguǎn kàn shū.",
+     "vi": "Tôi đọc sách ở thư viện."
+    }
+   ]
+  },
+  {
+   "title": "Đang làm gì",
+   "formula": "S + 在 + V",
+   "examples": [
+    {
+     "hanzi": "他在睡觉。",
+     "pinyin": "Tā zài shuìjiào.",
+     "vi": "Anh ấy đang ngủ."
+    }
+   ]
+  },
+  {
+   "title": "Việc đã xong",
+   "formula": "S + V + 了 (+ số lượng + O)",
+   "examples": [
+    {
+     "hanzi": "我看了两本书。",
+     "pinyin": "Wǒ kàn le liǎng běn shū.",
+     "vi": "Tôi đã đọc hai cuốn sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Thứ tự hay gặp: S + thời gian + 在 + nơi + V + O.",
+  "在 + nơi đứng trước động từ: nói 在学校上课, không nói 上课在学校."
+ ],
+ "vocab": [
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐ chuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "你几点起床？",
+    "pinyin": "Nǐ jǐ diǎn qǐ chuáng?",
+    "vi": "Bạn dậy lúc mấy giờ?"
+   }
+  },
+  {
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "hanViet": "tảo phạn",
+   "pos": "Danh từ",
+   "vi": "bữa sáng",
+   "example": {
+    "hanzi": "早饭吃什么？",
+    "pinyin": "Zǎofàn chī shénme?",
+    "vi": "Bữa sáng ăn gì?"
+   }
+  },
+  {
+   "hanzi": "上课",
+   "pinyin": "shàng kè",
+   "hanViet": "thượng khóa",
+   "pos": "Động từ",
+   "vi": "lên lớp, vào học",
+   "example": {
+    "hanzi": "我们八点上课。",
+    "pinyin": "Wǒmen bā diǎn shàng kè.",
+    "vi": "Chúng tôi vào học lúc tám giờ."
+   }
+  },
+  {
+   "hanzi": "食堂",
+   "pinyin": "shítáng",
+   "hanViet": "thực đường",
+   "pos": "Danh từ",
+   "vi": "nhà ăn, căng tin",
+   "example": {
+    "hanzi": "食堂的饭很便宜。",
+    "pinyin": "Shítáng de fàn hěn piányi.",
+    "vi": "Cơm ở căng tin rất rẻ."
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "我在图书馆。",
+    "pinyin": "Wǒ zài túshūguǎn.",
+    "vi": "Tôi ở thư viện."
+   }
+  },
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "hanViet": "tại",
+   "pos": "Giới từ",
+   "vi": "ở; đang",
+   "example": {
+    "hanzi": "他在家。",
+    "pinyin": "Tā zài jiā.",
+    "vi": "Anh ấy ở nhà."
+   }
+  },
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "我做完作业了。",
+    "pinyin": "Wǒ zuò wán zuòyè le.",
+    "vi": "Tôi làm xong bài tập rồi."
+   }
+  },
+  {
+   "hanzi": "完",
+   "pinyin": "wán",
+   "hanViet": "hoàn",
+   "pos": "Động từ",
+   "vi": "xong, hết",
+   "example": {
+    "hanzi": "吃完了。",
+    "pinyin": "Chī wán le.",
+    "vi": "Ăn xong rồi."
+   }
+  },
+  {
+   "hanzi": "就",
+   "pinyin": "jiù",
+   "hanViet": "tựu",
+   "pos": "Phó từ",
+   "vi": "liền, ngay",
+   "example": {
+    "hanzi": "我马上就来。",
+    "pinyin": "Wǒ mǎshàng jiù lái.",
+    "vi": "Tôi đến ngay."
+   }
+  },
+  {
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "hanViet": "thụy giác",
+   "pos": "Động từ",
+   "vi": "ngủ",
+   "example": {
+    "hanzi": "我要睡觉了。",
+    "pinyin": "Wǒ yào shuìjiào le.",
+    "vi": "Tôi sắp đi ngủ."
+   }
+  },
+  {
+   "hanzi": "中午",
+   "pinyin": "zhōngwǔ",
+   "hanViet": "trung ngọ",
+   "pos": "Danh từ",
+   "vi": "buổi trưa",
+   "example": {
+    "hanzi": "中午我休息。",
+    "pinyin": "Zhōngwǔ wǒ xiūxi.",
+    "vi": "Trưa tôi nghỉ."
+   }
+  },
+  {
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "hanViet": "lưỡng",
+   "pos": "Số từ",
+   "vi": "hai",
+   "example": {
+    "hanzi": "两本书",
+    "pinyin": "liǎng běn shū",
+    "vi": "hai cuốn sách"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David dậy lúc mấy giờ?",
+   "audio": "我早上六点半起床，七点吃早饭。",
+   "options": [
+    "6 giờ",
+    "6 giờ rưỡi",
+    "7 giờ"
+   ],
+   "answer": 1,
+   "explain": "六点半 = sáu giờ rưỡi."
+  },
+  {
+   "type": "choice",
+   "prompt": "就 nghĩa là gì?",
+   "options": [
+    "ở",
+    "liền",
+    "xong",
+    "thư viện"
+   ],
+   "answer": 1,
+   "explain": "就 (jiù): liền, ngay."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bây giờ David đang làm gì?",
+   "audio": "我在做作业。",
+   "options": [
+    "Đang ngủ",
+    "Đang làm bài tập",
+    "Đang đọc sách"
+   ],
+   "answer": 1,
+   "explain": "在做作业 = đang làm bài tập."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "图书馆看书。",
+   "options": [
+    "在",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "vi": "Tôi đọc sách ở thư viện.",
+   "explain": "在 + nơi + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "早饭",
+     "bữa sáng"
+    ],
+    [
+     "睡觉",
+     "ngủ"
+    ],
+    [
+     "起床",
+     "thức dậy"
+    ],
+    [
+     "在",
+     "ở"
+    ]
+   ],
+   "explain": "早饭 bữa sáng · 睡觉 ngủ · 起床 thức dậy · 在 ở."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我看",
+   "after": "两本书。",
+   "options": [
+    "了",
+    "在",
+    "吧"
+   ],
+   "answer": 0,
+   "vi": "Tôi đã đọc hai cuốn sách.",
+   "explain": "V + 了 + số lượng + O."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "七点",
+    "在",
+    "食堂",
+    "吃饭"
+   ],
+   "vi": "Bảy giờ tôi ăn cơm ở căng tin.",
+   "explain": "S + thời gian + 在 + nơi + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我上课在学校。",
+    "我在学校上课。",
+    "在学校我上课了在。"
+   ],
+   "answer": 1,
+   "explain": "在 + nơi đứng trước động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "早饭",
+   "answer": "zǎofàn",
+   "vi": "bữa sáng",
+   "explain": "早饭 đọc là zǎofàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "下午我在图书馆看书。今天我看了两本书。",
+   "pinyin": "Xiàwǔ wǒ zài túshūguǎn kàn shū. Jīntiān wǒ kàn le liǎng běn shū.",
+   "vi": "Chiều mình đọc sách ở thư viện. Hôm nay mình đọc hai cuốn."
+  }
+ ]
+}

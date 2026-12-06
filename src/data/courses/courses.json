@@ -1,0 +1,4764 @@
+{
+  "stages": [
+    {
+      "id": "foundation",
+      "name": "Nền tảng",
+      "levels": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "communication",
+      "name": "Giao tiếp",
+      "levels": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "Nâng cao",
+      "levels": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "academic",
+      "name": "Học thuật",
+      "levels": [
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "grammar-listen",
+      "name": "Ngữ pháp & Nghe",
+      "short": "Nghe"
+    },
+    {
+      "id": "speaking",
+      "name": "Luyện nói",
+      "short": "Nói"
+    },
+    {
+      "id": "reading",
+      "name": "Luyện đọc",
+      "short": "Đọc"
+    },
+    {
+      "id": "writing",
+      "name": "Luyện viết",
+      "short": "Viết"
+    }
+  ],
+  "courses": [
+    {
+      "id": "hsk1",
+      "level": 1,
+      "stage": "foundation",
+      "title": "HSK 1",
+      "desc": "Chào hỏi, giới thiệu bản thân, số đếm, giờ giấc và mua bán đơn giản.",
+      "lessons": 191,
+      "words": 506,
+      "hours": 36,
+      "modules": {
+        "grammar-listen": 60,
+        "speaking": 44,
+        "reading": 44,
+        "writing": 43
+      }
+    },
+    {
+      "id": "hsk2",
+      "level": 2,
+      "stage": "foundation",
+      "title": "HSK 2",
+      "desc": "Nói về thói quen, sở thích, thời tiết và kế hoạch hằng ngày.",
+      "lessons": 216,
+      "words": 755,
+      "hours": 40,
+      "modules": {
+        "grammar-listen": 68,
+        "speaking": 50,
+        "reading": 50,
+        "writing": 48
+      }
+    },
+    {
+      "id": "hsk3",
+      "level": 3,
+      "stage": "communication",
+      "title": "HSK 3",
+      "desc": "Giao tiếp ở trường, nơi làm việc, khi đi du lịch và khám bệnh.",
+      "lessons": 246,
+      "words": 964,
+      "hours": 45,
+      "modules": {
+        "grammar-listen": 76,
+        "speaking": 57,
+        "reading": 57,
+        "writing": 56
+      }
+    },
+    {
+      "id": "hsk4",
+      "level": 4,
+      "stage": "communication",
+      "title": "HSK 4",
+      "desc": "Bày tỏ ý kiến, kể lại sự việc và trao đổi về nhiều chủ đề quen thuộc.",
+      "lessons": 248,
+      "words": 980,
+      "hours": 45,
+      "modules": {
+        "grammar-listen": 77,
+        "speaking": 57,
+        "reading": 57,
+        "writing": 57
+      }
+    },
+    {
+      "id": "hsk5",
+      "level": 5,
+      "stage": "advanced",
+      "title": "HSK 5",
+      "desc": "Đọc báo, nghe tin tức ngắn và thảo luận về xã hội, văn hoá.",
+      "lessons": 246,
+      "words": 1109,
+      "hours": 46,
+      "modules": {
+        "grammar-listen": 76,
+        "speaking": 57,
+        "reading": 57,
+        "writing": 56
+      }
+    },
+    {
+      "id": "hsk6",
+      "level": 6,
+      "stage": "advanced",
+      "title": "HSK 6",
+      "desc": "Hiểu bài viết dài, trình bày lập luận rõ ràng, mạch lạc.",
+      "lessons": 428,
+      "words": 1550,
+      "hours": 78,
+      "modules": {
+        "grammar-listen": 132,
+        "speaking": 99,
+        "reading": 99,
+        "writing": 98
+      }
+    },
+    {
+      "id": "hsk7",
+      "level": 7,
+      "stage": "academic",
+      "title": "HSK 7",
+      "desc": "Ngôn ngữ học thuật, chuyên ngành và văn bản trang trọng.",
+      "lessons": 254,
+      "words": 1869,
+      "hours": 47,
+      "modules": {
+        "grammar-listen": 78,
+        "speaking": 59,
+        "reading": 59,
+        "writing": 58
+      }
+    },
+    {
+      "id": "hsk8",
+      "level": 8,
+      "stage": "academic",
+      "title": "HSK 8",
+      "desc": "Thành ngữ, văn viết và thảo luận chuyên sâu.",
+      "lessons": 249,
+      "words": 1869,
+      "hours": 46,
+      "modules": {
+        "grammar-listen": 77,
+        "speaking": 58,
+        "reading": 57,
+        "writing": 57
+      }
+    },
+    {
+      "id": "hsk9",
+      "level": 9,
+      "stage": "academic",
+      "title": "HSK 9",
+      "desc": "Dùng tiếng Trung gần như người bản xứ trong học tập và công việc.",
+      "lessons": 248,
+      "words": 1868,
+      "hours": 45,
+      "modules": {
+        "grammar-listen": 77,
+        "speaking": 57,
+        "reading": 57,
+        "writing": 57
+      }
+    }
+  ],
+  "paths": {
+    "hsk1/grammar-listen": [
+      [
+        "Tự giới thiệu",
+        "是 / 不是",
+        28
+      ],
+      [
+        "Hỏi tên",
+        "叫 / 什么",
+        24
+      ],
+      [
+        "Hỏi quốc tịch",
+        "哪国人",
+        25
+      ],
+      [
+        "Chào hỏi và cảm ơn",
+        "你好 / 谢谢",
+        22
+      ],
+      [
+        "Gia đình tôi",
+        "有 / 没有",
+        27
+      ],
+      [
+        "Nhà bạn có mấy người",
+        "几口人",
+        26
+      ],
+      [
+        "Hỏi tuổi",
+        "多大 / 几岁",
+        25
+      ],
+      [
+        "Ngày sinh nhật",
+        "月 · 日 / 号",
+        28
+      ],
+      [
+        "Hôm nay thứ mấy",
+        "星期几",
+        24
+      ],
+      [
+        "Mấy giờ rồi",
+        "点 / 分",
+        27
+      ],
+      [
+        "Gọi món ăn",
+        "个 / 本 / 杯",
+        30
+      ],
+      [
+        "Mua trái cây",
+        "多少钱",
+        29
+      ],
+      [
+        "Đi siêu thị",
+        "想 + V",
+        26
+      ],
+      [
+        "Hỏi đường đến trường",
+        "从……到……",
+        32
+      ],
+      [
+        "Bạn đang ở đâu",
+        "在 + nơi chốn",
+        25
+      ],
+      [
+        "Phòng của tôi",
+        "这 / 那",
+        24
+      ],
+      [
+        "Đồ của ai",
+        "的",
+        23
+      ],
+      [
+        "Bạn học tiếng Trung à",
+        "……吗？",
+        22
+      ],
+      [
+        "Dạo này bận không",
+        "很 + tính từ",
+        25
+      ],
+      [
+        "Thời tiết hôm nay",
+        "怎么样",
+        27
+      ],
+      [
+        "Đi bằng gì",
+        "坐 / 开",
+        26
+      ],
+      [
+        "Gọi điện thoại",
+        "喂 · 在吗",
+        28
+      ],
+      [
+        "Hẹn đi xem phim",
+        "一起 + V",
+        29
+      ],
+      [
+        "Ở nhà hàng",
+        "要 / 来",
+        30
+      ],
+      [
+        "Đi khám bệnh",
+        "哪儿不舒服",
+        31
+      ],
+      [
+        "Sở thích của tôi",
+        "喜欢 + V",
+        26
+      ],
+      [
+        "Bạn biết làm gì",
+        "会 + V",
+        25
+      ],
+      [
+        "Giúp tôi được không",
+        "能 / 可以",
+        27
+      ],
+      [
+        "Làm xong chưa",
+        "了",
+        28
+      ],
+      [
+        "Đang làm gì đấy",
+        "在 + V",
+        26
+      ],
+      [
+        "Kế hoạch cuối tuần",
+        "明天 + V",
+        27
+      ],
+      [
+        "Hôm qua làm gì",
+        "昨天……了",
+        28
+      ],
+      [
+        "Mua quần áo",
+        "太……了",
+        29
+      ],
+      [
+        "Ai đến vậy",
+        "谁",
+        23
+      ],
+      [
+        "Có bao nhiêu người",
+        "多少",
+        24
+      ],
+      [
+        "Ở trường học",
+        "和",
+        25
+      ],
+      [
+        "Đồng nghiệp mới",
+        "也 / 都",
+        26
+      ],
+      [
+        "Đi học thế nào",
+        "怎么 + V",
+        27
+      ],
+      [
+        "Sao bạn đến muộn",
+        "为什么",
+        28
+      ],
+      [
+        "Bạn thấy thế nào",
+        "觉得",
+        25
+      ],
+      [
+        "Bữa sáng",
+        "吃 / 喝 + 了吗",
+        26
+      ],
+      [
+        "Nhà bạn ở đâu",
+        "住在",
+        24
+      ],
+      [
+        "Phía trước, phía sau",
+        "前面 / 后面",
+        27
+      ],
+      [
+        "Chờ một chút",
+        "V + 一下",
+        23
+      ],
+      [
+        "Nói chậm một chút",
+        "一点儿",
+        24
+      ],
+      [
+        "Mời khách",
+        "请 + V",
+        25
+      ],
+      [
+        "Xin lỗi",
+        "对不起 / 没关系",
+        22
+      ],
+      [
+        "Ngày nghỉ",
+        "没 + V",
+        26
+      ],
+      [
+        "Hỏi số điện thoại",
+        "đọc số",
+        27
+      ],
+      [
+        "Đi ngân hàng",
+        "去 + nơi + V",
+        28
+      ],
+      [
+        "Cửa hàng mở lúc mấy giờ",
+        "几点",
+        25
+      ],
+      [
+        "Trên bàn có gì",
+        "上 / 下 / 里",
+        27
+      ],
+      [
+        "Mất bao lâu",
+        "多长时间",
+        26
+      ],
+      [
+        "Học mấy năm rồi",
+        "年",
+        25
+      ],
+      [
+        "Cùng đi ăn nhé",
+        "吧",
+        24
+      ],
+      [
+        "Chọn cái nào",
+        "还是",
+        26
+      ],
+      [
+        "Được không",
+        "V 不 V",
+        27
+      ],
+      [
+        "Tạm biệt",
+        "再见 / 明天见",
+        22
+      ],
+      [
+        "Ôn tập: giới thiệu bản thân",
+        "是 · 叫 · 有",
+        32
+      ],
+      [
+        "Ôn tập: một ngày của tôi",
+        "点 · 在 · 了",
+        32
+      ]
+    ],
+    "hsk1/speaking": [
+      [
+        "Chào hỏi tự nhiên",
+        "你好 / 您好",
+        26
+      ],
+      [
+        "Nói tên của bạn",
+        "我叫……",
+        26
+      ],
+      [
+        "Bạn từ đâu đến",
+        "我是……人",
+        26
+      ],
+      [
+        "Nói tuổi",
+        "……岁",
+        26
+      ],
+      [
+        "Giới thiệu gia đình",
+        "这是我……",
+        26
+      ],
+      [
+        "Nói nghề nghiệp",
+        "我是……",
+        26
+      ],
+      [
+        "Cảm ơn và đáp lại",
+        "谢谢 / 不客气",
+        26
+      ],
+      [
+        "Xin lỗi đúng lúc",
+        "对不起",
+        26
+      ],
+      [
+        "Số đếm 1–10",
+        "一 到 十",
+        26
+      ],
+      [
+        "Số điện thoại của tôi",
+        "号码",
+        26
+      ],
+      [
+        "Hôm nay thứ mấy",
+        "星期几",
+        26
+      ],
+      [
+        "Ngày sinh nhật",
+        "几月几号",
+        26
+      ],
+      [
+        "Bây giờ mấy giờ",
+        "几点",
+        26
+      ],
+      [
+        "Thời gian biểu một ngày",
+        "点 + V",
+        26
+      ],
+      [
+        "Thời tiết hôm nay",
+        "天气怎么样",
+        26
+      ],
+      [
+        "Gọi món ở quán",
+        "我要……",
+        26
+      ],
+      [
+        "Hỏi giá tiền",
+        "多少钱",
+        26
+      ],
+      [
+        "Mặc cả nhẹ nhàng",
+        "便宜一点儿",
+        26
+      ],
+      [
+        "Đi taxi",
+        "去 + nơi",
+        26
+      ],
+      [
+        "Hỏi đường",
+        "在哪儿",
+        26
+      ],
+      [
+        "Gọi điện thoại",
+        "喂，请问……",
+        26
+      ],
+      [
+        "Hẹn gặp bạn",
+        "……见",
+        26
+      ],
+      [
+        "Mời bạn đến nhà",
+        "请 + V",
+        26
+      ],
+      [
+        "Nói sở thích",
+        "喜欢 + V",
+        26
+      ],
+      [
+        "Kỹ năng của bạn",
+        "会 + V",
+        26
+      ],
+      [
+        "Xin phép làm gì",
+        "可以……吗",
+        26
+      ],
+      [
+        "Nói muốn làm gì",
+        "想 + V",
+        26
+      ],
+      [
+        "Kể việc hôm qua",
+        "V + 了",
+        26
+      ],
+      [
+        "Đang làm gì đấy",
+        "在 + V",
+        26
+      ],
+      [
+        "Đi khám bác sĩ",
+        "哪儿不舒服",
+        26
+      ],
+      [
+        "Ở khách sạn",
+        "有……吗",
+        26
+      ],
+      [
+        "Trong lớp học",
+        "请再说一遍",
+        26
+      ],
+      [
+        "Tả người bạn",
+        "很 + Adj",
+        26
+      ],
+      [
+        "Tả căn phòng",
+        "有 / 在",
+        26
+      ],
+      [
+        "Mua hoa quả",
+        "几斤",
+        26
+      ],
+      [
+        "Ở siêu thị",
+        "在哪儿买",
+        26
+      ],
+      [
+        "Rủ đi chơi",
+        "……吧",
+        26
+      ],
+      [
+        "Nhận xét món ăn",
+        "太……了",
+        26
+      ],
+      [
+        "Hỏi ý kiến",
+        "觉得……怎么样",
+        26
+      ],
+      [
+        "Chào tạm biệt",
+        "再见 / 明天见",
+        26
+      ],
+      [
+        "Ôn: giới thiệu bản thân",
+        "是 · 叫 · 岁",
+        27
+      ],
+      [
+        "Ôn: mua bán",
+        "多少钱 · 要",
+        26
+      ],
+      [
+        "Ôn: thời gian",
+        "几点 · 星期",
+        26
+      ],
+      [
+        "Ôn: nói về một ngày",
+        "点 · 在 · 了",
+        27
+      ]
+    ],
+    "hsk1/reading": [
+      [
+        "Tôi là Tiểu Lan",
+        "我叫…… · 我是……",
+        24
+      ],
+      [
+        "Gia đình tôi",
+        "我家有……",
+        24
+      ],
+      [
+        "Bạn của tôi",
+        "他是……人",
+        24
+      ],
+      [
+        "Thời tiết hôm nay",
+        "天气……",
+        24
+      ],
+      [
+        "Một ngày của tôi",
+        "点 + V",
+        24
+      ],
+      [
+        "Ở nhà hàng",
+        "我们点了……",
+        24
+      ],
+      [
+        "Gọi điện cho mẹ",
+        "给……打电话",
+        24
+      ],
+      [
+        "Chú mèo nhỏ",
+        "它……",
+        24
+      ],
+      [
+        "Đi siêu thị",
+        "买了……",
+        24
+      ],
+      [
+        "Trường của tôi",
+        "有 / 在",
+        24
+      ],
+      [
+        "Lớp học tiếng Trung",
+        "老师 · 同学",
+        24
+      ],
+      [
+        "Cuối tuần",
+        "星期六 · 星期天",
+        24
+      ],
+      [
+        "Sinh nhật bạn",
+        "几月几号",
+        24
+      ],
+      [
+        "Đi bệnh viện",
+        "不舒服",
+        24
+      ],
+      [
+        "Phòng của tôi",
+        "上 · 下 · 里",
+        24
+      ],
+      [
+        "Sở thích của em gái",
+        "喜欢 + V",
+        24
+      ],
+      [
+        "Mua quần áo",
+        "太……了",
+        24
+      ],
+      [
+        "Đi taxi",
+        "去 + nơi",
+        24
+      ],
+      [
+        "Hỏi đường",
+        "在……旁边",
+        24
+      ],
+      [
+        "Thư gửi bạn",
+        "你好吗",
+        24
+      ],
+      [
+        "Ngày đầu đi học",
+        "第一天",
+        24
+      ],
+      [
+        "Hoa quả tôi thích",
+        "斤 · 块",
+        24
+      ],
+      [
+        "Bố tôi",
+        "工作",
+        24
+      ],
+      [
+        "Mùa đông ở Bắc Kinh",
+        "很冷",
+        24
+      ],
+      [
+        "Trà và cà phê",
+        "还是",
+        24
+      ],
+      [
+        "Kế hoạch ngày mai",
+        "明天 + V",
+        24
+      ],
+      [
+        "Bạn cùng phòng",
+        "也 / 都",
+        24
+      ],
+      [
+        "Một buổi chiều mưa",
+        "下雨",
+        24
+      ],
+      [
+        "Bức ảnh gia đình",
+        "这是……",
+        24
+      ],
+      [
+        "Học chữ Hán",
+        "怎么写",
+        24
+      ],
+      [
+        "Đi xem phim",
+        "几点 · 电影",
+        24
+      ],
+      [
+        "Nhà hàng gần trường",
+        "饭馆",
+        24
+      ],
+      [
+        "Chiếc điện thoại mới",
+        "手机",
+        24
+      ],
+      [
+        "Hẹn gặp ở thư viện",
+        "……见",
+        24
+      ],
+      [
+        "Ngày nghỉ của mẹ",
+        "没 + V",
+        24
+      ],
+      [
+        "Con chó của bạn tôi",
+        "只 · 狗",
+        24
+      ],
+      [
+        "Bữa tối cuối tuần",
+        "一起 + V",
+        24
+      ],
+      [
+        "Ôn: gia đình và bạn bè",
+        "是 · 有",
+        25
+      ],
+      [
+        "Ôn: thời gian",
+        "点 · 星期 · 号",
+        25
+      ],
+      [
+        "Ôn: mua bán",
+        "多少钱",
+        25
+      ],
+      [
+        "Ôn: một tuần của tôi",
+        "了 · 在",
+        25
+      ],
+      [
+        "Ôn: thời tiết và đi lại",
+        "天气 · 去",
+        25
+      ],
+      [
+        "Ôn: bài đọc tổng hợp HSK 1",
+        "tổng hợp",
+        25
+      ],
+      [
+        "Ôn: đọc hiểu kiểu đề HSK 1",
+        "đề thi",
+        26
+      ]
+    ],
+    "hsk1/writing": [
+      [
+        "Nét cơ bản",
+        "一 丨 丿 丶 乚",
+        24
+      ],
+      [
+        "Viết số đếm",
+        "一 到 十",
+        24
+      ],
+      [
+        "Bộ Nhân đứng 亻",
+        "亻",
+        25
+      ],
+      [
+        "Bộ Nữ 女",
+        "女",
+        25
+      ],
+      [
+        "Bộ Khẩu 口",
+        "口",
+        25
+      ],
+      [
+        "Bộ Thủy 氵",
+        "氵",
+        25
+      ],
+      [
+        "Bộ Mộc 木",
+        "木",
+        25
+      ],
+      [
+        "Bộ Nhật 日",
+        "日",
+        25
+      ],
+      [
+        "Bộ Nguyệt 月",
+        "月",
+        25
+      ],
+      [
+        "Bộ Tử 子",
+        "子",
+        25
+      ],
+      [
+        "Bộ Tâm 心 忄",
+        "心 忄",
+        25
+      ],
+      [
+        "Bộ Thủ 扌",
+        "扌",
+        25
+      ],
+      [
+        "Bộ Ngôn 讠",
+        "讠",
+        25
+      ],
+      [
+        "Bộ Miên 宀",
+        "宀",
+        25
+      ],
+      [
+        "Bộ Môn 门",
+        "门",
+        25
+      ],
+      [
+        "Bộ Xa 车",
+        "车",
+        25
+      ],
+      [
+        "Bộ Vũ 雨",
+        "雨",
+        25
+      ],
+      [
+        "Bộ Hỏa 火 灬",
+        "火 灬",
+        25
+      ],
+      [
+        "Bộ Thổ 土",
+        "土",
+        25
+      ],
+      [
+        "Bộ Kim 钅",
+        "钅",
+        25
+      ],
+      [
+        "Bộ Y 衤",
+        "衤",
+        25
+      ],
+      [
+        "Bộ Thực 饣",
+        "饣",
+        25
+      ],
+      [
+        "Bộ Sước 辶",
+        "辶",
+        25
+      ],
+      [
+        "Bộ Mục 目",
+        "目",
+        25
+      ],
+      [
+        "Bộ Đao 刂",
+        "刂",
+        25
+      ],
+      [
+        "Bộ Lực 力",
+        "力",
+        25
+      ],
+      [
+        "Bộ Thảo 艹",
+        "艹",
+        26
+      ],
+      [
+        "Bộ Trúc ⺮",
+        "⺮",
+        25
+      ],
+      [
+        "Bộ Bối 贝",
+        "贝",
+        25
+      ],
+      [
+        "Bộ Mịch 纟",
+        "纟",
+        25
+      ],
+      [
+        "Cấu trúc trái – phải",
+        "左右结构",
+        25
+      ],
+      [
+        "Cấu trúc trên – dưới",
+        "上下结构",
+        25
+      ],
+      [
+        "Cấu trúc bao quanh",
+        "包围结构",
+        25
+      ],
+      [
+        "Chữ dễ nhầm",
+        "形近字",
+        25
+      ],
+      [
+        "Viết ngày tháng",
+        "年 月 日",
+        25
+      ],
+      [
+        "Viết giờ và số điện thoại",
+        "点 · 号码",
+        25
+      ],
+      [
+        "Viết tên và tự giới thiệu",
+        "我叫……",
+        25
+      ],
+      [
+        "Viết tin nhắn ngắn",
+        "短信",
+        25
+      ],
+      [
+        "Viết thiệp chúc mừng",
+        "祝你……",
+        25
+      ],
+      [
+        "Ôn: bộ thủ phần 1",
+        "bộ thủ",
+        25
+      ],
+      [
+        "Ôn: bộ thủ phần 2",
+        "bộ thủ",
+        25
+      ],
+      [
+        "Ôn: viết câu",
+        "câu",
+        25
+      ],
+      [
+        "Ôn tổng hợp HSK 1",
+        "đề thi",
+        25
+      ]
+    ],
+    "hsk2/grammar-listen": [
+      [
+        "Ôn tập: chào hỏi và giới thiệu",
+        "复习",
+        27
+      ],
+      [
+        "Đã làm xong rồi",
+        "V + 了",
+        27
+      ],
+      [
+        "Trời mưa rồi",
+        "句末了 (thay đổi)",
+        27
+      ],
+      [
+        "Bạn đã từng đến chưa",
+        "V + 过",
+        27
+      ],
+      [
+        "Cửa đang mở",
+        "V + 着",
+        27
+      ],
+      [
+        "Tôi đang ăn cơm",
+        "正在……呢",
+        27
+      ],
+      [
+        "Sắp đến Tết rồi",
+        "要……了 · 快……了",
+        27
+      ],
+      [
+        "Đến sớm và đến muộn",
+        "就 · 才",
+        27
+      ],
+      [
+        "Nói tiếng Trung rất giỏi",
+        "V + 得 + adj",
+        27
+      ],
+      [
+        "Làm bài xong chưa",
+        "完 · 好 · 到 · 见",
+        27
+      ],
+      [
+        "Mang lên đây, đem về đi",
+        "V + 来 / 去",
+        27
+      ],
+      [
+        "Học tiếng Trung hai năm",
+        "V + 了 + thời lượng",
+        27
+      ],
+      [
+        "Xem ba lần",
+        "次 · 遍",
+        27
+      ],
+      [
+        "Anh cao hơn em",
+        "A 比 B + adj",
+        27
+      ],
+      [
+        "Hôm nay không lạnh bằng hôm qua",
+        "A 没有 B + adj",
+        27
+      ],
+      [
+        "Hai bạn cao bằng nhau",
+        "跟……一样",
+        27
+      ],
+      [
+        "Cái này đẹp nhất",
+        "最 · 更",
+        27
+      ],
+      [
+        "Bạn đến bằng gì",
+        "是……的",
+        27
+      ],
+      [
+        "Vì trời mưa nên ở nhà",
+        "因为……所以……",
+        27
+      ],
+      [
+        "Tuy mệt nhưng vui",
+        "虽然……但是……",
+        27
+      ],
+      [
+        "Nếu mai rảnh thì đi",
+        "如果……就……",
+        27
+      ],
+      [
+        "Vừa ăn vừa xem tivi",
+        "一边……一边……",
+        27
+      ],
+      [
+        "Trước tiên, sau đó",
+        "先……然后……",
+        27
+      ],
+      [
+        "Không những rẻ mà còn ngon",
+        "不但……而且……",
+        27
+      ],
+      [
+        "Trà hay cà phê",
+        "还是 · 或者",
+        27
+      ],
+      [
+        "Đi hay không đi",
+        "V不V？",
+        27
+      ],
+      [
+        "Thấy thế nào",
+        "怎么样",
+        27
+      ],
+      [
+        "Tại sao không đến",
+        "为什么 · 怎么",
+        27
+      ],
+      [
+        "Cao bao nhiêu",
+        "多 + adj",
+        27
+      ],
+      [
+        "Biết, có thể, được phép",
+        "会 · 能 · 可以",
+        28
+      ],
+      [
+        "Nên và phải",
+        "应该 · 得",
+        27
+      ],
+      [
+        "Muốn và cần",
+        "想 · 要",
+        27
+      ],
+      [
+        "Cũng, đều, còn",
+        "也 · 都 · 还",
+        27
+      ],
+      [
+        "Lại nữa",
+        "再 · 又",
+        27
+      ],
+      [
+        "Đã đến rồi",
+        "已经……了",
+        27
+      ],
+      [
+        "Hơi đắt một chút",
+        "一点儿 · 有一点儿",
+        27
+      ],
+      [
+        "Thử xem nào",
+        "V V · V一V",
+        27
+      ],
+      [
+        "Vui vui vẻ vẻ",
+        "AABB",
+        27
+      ],
+      [
+        "Đi mua đồ",
+        "去 + nơi + V",
+        27
+      ],
+      [
+        "Mẹ bảo tôi đi ngủ",
+        "让 · 叫 · 请",
+        27
+      ],
+      [
+        "Từ nhà đến trường",
+        "从……到……",
+        27
+      ],
+      [
+        "Nhà cách trường bao xa",
+        "离",
+        27
+      ],
+      [
+        "Hút thuốc có hại cho sức khỏe",
+        "对",
+        27
+      ],
+      [
+        "Gọi điện cho bạn",
+        "给 · 为",
+        27
+      ],
+      [
+        "Rẽ trái đi thẳng",
+        "往 · 向",
+        27
+      ],
+      [
+        "Trên bàn có quyển sách",
+        "有 · 是 · 在",
+        27
+      ],
+      [
+        "的, 得 và 地",
+        "的 · 得 · 地",
+        28
+      ],
+      [
+        "Đợi một chút",
+        "V + 一下",
+        27
+      ],
+      [
+        "Thứ nhất và tiền lẻ",
+        "第 · 块 · 毛 · 分",
+        27
+      ],
+      [
+        "Trước khi và sau khi",
+        "以前 · 以后 · 的时候",
+        27
+      ],
+      [
+        "Đẹp quá đi",
+        "太……了 · 真",
+        27
+      ],
+      [
+        "Đừng nói nữa",
+        "别……了 · 不要",
+        27
+      ],
+      [
+        "Đặt sách lên bàn",
+        "把",
+        27
+      ],
+      [
+        "Bị mưa ướt rồi",
+        "被",
+        27
+      ],
+      [
+        "Chỉ có một mình",
+        "只 · 就",
+        27
+      ],
+      [
+        "Ngày nào cũng đi",
+        "每……都",
+        27
+      ],
+      [
+        "Ai cũng biết",
+        "什么都 · 谁都",
+        27
+      ],
+      [
+        "Vừa về là ngủ",
+        "一……就……",
+        27
+      ],
+      [
+        "Ngày càng đẹp",
+        "越来越",
+        27
+      ],
+      [
+        "Ngoài tiếng Anh ra",
+        "除了……以外",
+        27
+      ],
+      [
+        "Ôn: 了, 过, 着",
+        "ôn tập",
+        28
+      ],
+      [
+        "Ôn: bổ ngữ",
+        "ôn tập",
+        28
+      ],
+      [
+        "Ôn: so sánh",
+        "ôn tập",
+        27
+      ],
+      [
+        "Ôn: câu phức",
+        "ôn tập",
+        28
+      ],
+      [
+        "Ôn: giới từ",
+        "ôn tập",
+        28
+      ],
+      [
+        "Nghe hội thoại dài",
+        "nghe hiểu",
+        33
+      ],
+      [
+        "Ôn: đề nghe HSK 2",
+        "đề thi",
+        29
+      ],
+      [
+        "Ôn tổng hợp HSK 2",
+        "đề thi",
+        30
+      ]
+    ],
+    "hsk2/speaking": [
+      [
+        "Hỏi thăm sức khỏe",
+        "身体怎么样",
+        28
+      ],
+      [
+        "Nói về sở thích",
+        "我喜欢……",
+        28
+      ],
+      [
+        "Kể thói quen hằng ngày",
+        "每天……",
+        29
+      ],
+      [
+        "Rủ bạn đi chơi",
+        "……怎么样？",
+        28
+      ],
+      [
+        "Nhận lời và từ chối",
+        "好啊 / 不好意思",
+        28
+      ],
+      [
+        "Hẹn giờ gặp",
+        "几点见",
+        28
+      ],
+      [
+        "Hỏi đường",
+        "怎么走",
+        28
+      ],
+      [
+        "Chỉ đường cho người khác",
+        "往……拐",
+        28
+      ],
+      [
+        "Đi taxi",
+        "师傅，去……",
+        28
+      ],
+      [
+        "Mua vé tàu",
+        "一张票",
+        28
+      ],
+      [
+        "Hỏi giá và mặc cả",
+        "便宜一点儿",
+        28
+      ],
+      [
+        "Thử quần áo",
+        "试一下",
+        28
+      ],
+      [
+        "Đổi hàng",
+        "换一下",
+        28
+      ],
+      [
+        "Gọi món ở nhà hàng",
+        "来一个……",
+        28
+      ],
+      [
+        "Khen món ăn",
+        "真好吃",
+        28
+      ],
+      [
+        "Tính tiền",
+        "买单",
+        28
+      ],
+      [
+        "Nói về thời tiết",
+        "天气怎么样",
+        28
+      ],
+      [
+        "Dự báo thời tiết",
+        "会下雨",
+        28
+      ],
+      [
+        "Đi khám bệnh",
+        "哪儿不舒服",
+        28
+      ],
+      [
+        "Mua thuốc",
+        "一天三次",
+        28
+      ],
+      [
+        "Gọi điện thoại",
+        "喂，请问……",
+        28
+      ],
+      [
+        "Để lại lời nhắn",
+        "请他回电话",
+        28
+      ],
+      [
+        "Xin phép nghỉ",
+        "请假",
+        28
+      ],
+      [
+        "Giới thiệu bạn bè",
+        "这是我的朋友",
+        28
+      ],
+      [
+        "Nói về gia đình",
+        "我家有……",
+        28
+      ],
+      [
+        "Tả ngoại hình",
+        "高高的 · 长头发",
+        28
+      ],
+      [
+        "Tả phòng ở",
+        "……有……",
+        28
+      ],
+      [
+        "Thuê nhà",
+        "一个月多少钱",
+        28
+      ],
+      [
+        "Nói về công việc",
+        "我在……工作",
+        28
+      ],
+      [
+        "Phỏng vấn đơn giản",
+        "你会……吗",
+        28
+      ],
+      [
+        "Kế hoạch cuối tuần",
+        "打算",
+        28
+      ],
+      [
+        "Kể chuyện hôm qua",
+        "……了",
+        28
+      ],
+      [
+        "Kể chuyến du lịch",
+        "去过",
+        28
+      ],
+      [
+        "So sánh hai thứ",
+        "比",
+        28
+      ],
+      [
+        "Nói lý do",
+        "因为……所以",
+        28
+      ],
+      [
+        "Đưa ra lời khuyên",
+        "应该 · 最好",
+        28
+      ],
+      [
+        "Chúc mừng",
+        "祝你……",
+        28
+      ],
+      [
+        "Mời khách đến nhà",
+        "请进 · 请坐",
+        28
+      ],
+      [
+        "Tặng quà",
+        "一点儿小礼物",
+        28
+      ],
+      [
+        "Xin lỗi và giải thích",
+        "对不起，因为……",
+        28
+      ],
+      [
+        "Nhờ giúp đỡ",
+        "能帮我……吗",
+        28
+      ],
+      [
+        "Khen ngợi người khác",
+        "你真……",
+        28
+      ],
+      [
+        "Bày tỏ cảm xúc",
+        "高兴 · 难过",
+        28
+      ],
+      [
+        "Đồng ý và phản đối",
+        "我同意 · 我不这么想",
+        28
+      ],
+      [
+        "Ở ngân hàng",
+        "换钱",
+        28
+      ],
+      [
+        "Gửi đồ ở bưu điện",
+        "寄",
+        28
+      ],
+      [
+        "Ôn: giao tiếp hằng ngày",
+        "ôn tập",
+        28
+      ],
+      [
+        "Ôn: mua sắm và ăn uống",
+        "ôn tập",
+        28
+      ],
+      [
+        "Ôn: kể và miêu tả",
+        "ôn tập",
+        28
+      ],
+      [
+        "Ôn tổng hợp nói HSK 2",
+        "đề thi",
+        28
+      ]
+    ],
+    "hsk2/reading": [
+      [
+        "Thư giới thiệu bản thân",
+        "我叫…… · 今年……",
+        26
+      ],
+      [
+        "Nhật ký một ngày",
+        "先……然后……",
+        26
+      ],
+      [
+        "Thông báo của trường",
+        "通知",
+        26
+      ],
+      [
+        "Tin nhắn hẹn gặp",
+        "……见",
+        26
+      ],
+      [
+        "Thực đơn nhà hàng",
+        "菜单",
+        26
+      ],
+      [
+        "Quảng cáo cho thuê nhà",
+        "出租",
+        26
+      ],
+      [
+        "Bảng giờ tàu",
+        "几点出发",
+        26
+      ],
+      [
+        "Bản tin thời tiết",
+        "会……",
+        26
+      ],
+      [
+        "Thiệp sinh nhật",
+        "祝你……",
+        26
+      ],
+      [
+        "Hướng dẫn dùng thuốc",
+        "一天……次",
+        26
+      ],
+      [
+        "Bạn cùng phòng mới",
+        "是……的",
+        26
+      ],
+      [
+        "Đi chợ cuối tuần",
+        "怎么卖",
+        26
+      ],
+      [
+        "Thư cảm ơn",
+        "谢谢你……",
+        26
+      ],
+      [
+        "Lớp học tiếng Trung",
+        "越来越",
+        26
+      ],
+      [
+        "Chuyến đi Bắc Kinh",
+        "去过",
+        26
+      ],
+      [
+        "Một ngày ở công ty",
+        "上班",
+        26
+      ],
+      [
+        "Sở thích của bố",
+        "喜欢",
+        26
+      ],
+      [
+        "Con mèo nhà hàng xóm",
+        "被",
+        26
+      ],
+      [
+        "Mua máy tính mới",
+        "比",
+        26
+      ],
+      [
+        "Mùa xuân ở quê",
+        "春天",
+        26
+      ],
+      [
+        "Ngày đầu đi làm",
+        "第一天",
+        26
+      ],
+      [
+        "Thư của mẹ",
+        "别忘了",
+        26
+      ],
+      [
+        "Hiệu sách gần nhà",
+        "旁边",
+        26
+      ],
+      [
+        "Học bơi",
+        "会 · 能",
+        26
+      ],
+      [
+        "Sân bay và chuyến bay",
+        "晚点",
+        26
+      ],
+      [
+        "Thông báo tìm đồ",
+        "丢了",
+        26
+      ],
+      [
+        "Lời mời dự tiệc",
+        "欢迎参加",
+        26
+      ],
+      [
+        "Đi khám răng",
+        "疼",
+        26
+      ],
+      [
+        "Chạy bộ buổi sáng",
+        "每天都",
+        26
+      ],
+      [
+        "Cách nấu một món ăn",
+        "先……再……",
+        26
+      ],
+      [
+        "Câu chuyện chiếc ô",
+        "借",
+        26
+      ],
+      [
+        "Kỳ nghỉ hè",
+        "打算",
+        26
+      ],
+      [
+        "Người bạn qua mạng",
+        "认识",
+        26
+      ],
+      [
+        "Siêu thị giảm giá",
+        "打折",
+        26
+      ],
+      [
+        "Sinh nhật bà",
+        "岁",
+        26
+      ],
+      [
+        "Đi tàu điện ngầm",
+        "换车",
+        26
+      ],
+      [
+        "Một trận bóng đá",
+        "赢 · 输",
+        26
+      ],
+      [
+        "Đặt phòng khách sạn",
+        "预订",
+        26
+      ],
+      [
+        "Thời gian biểu của em",
+        "一……就",
+        26
+      ],
+      [
+        "Vì sao tôi học tiếng Trung",
+        "因为……所以",
+        26
+      ],
+      [
+        "Mua quà cho bạn",
+        "送",
+        26
+      ],
+      [
+        "Chuyển nhà",
+        "搬家",
+        26
+      ],
+      [
+        "Một ngày mưa",
+        "虽然……但是",
+        26
+      ],
+      [
+        "Đơn xin nghỉ",
+        "请假",
+        26
+      ],
+      [
+        "Thành phố của tôi",
+        "除了……还",
+        26
+      ],
+      [
+        "Ôn: tin nhắn và thông báo",
+        "ôn tập",
+        26
+      ],
+      [
+        "Ôn: đoạn kể chuyện",
+        "ôn tập",
+        26
+      ],
+      [
+        "Ôn: tìm thông tin chi tiết",
+        "ôn tập",
+        26
+      ],
+      [
+        "Ôn: đọc hiểu đề HSK 2",
+        "đề thi",
+        26
+      ],
+      [
+        "Ôn tổng hợp đọc HSK 2",
+        "đề thi",
+        26
+      ]
+    ],
+    "hsk2/writing": [
+      [
+        "Ôn nét và quy tắc bút thuận",
+        "笔顺",
+        25
+      ],
+      [
+        "Bộ Đao 刂",
+        "刂",
+        25
+      ],
+      [
+        "Bộ Lực 力",
+        "力",
+        25
+      ],
+      [
+        "Bộ Thổ 土",
+        "土",
+        25
+      ],
+      [
+        "Bộ Hỏa 火 灬",
+        "火 灬",
+        25
+      ],
+      [
+        "Bộ Thực 饣",
+        "饣",
+        25
+      ],
+      [
+        "Bộ Mịch 纟",
+        "纟",
+        25
+      ],
+      [
+        "Bộ Kim 钅",
+        "钅",
+        24
+      ],
+      [
+        "Bộ Trúc ⺮",
+        "⺮",
+        25
+      ],
+      [
+        "Bộ Thảo 艹",
+        "艹",
+        25
+      ],
+      [
+        "Bộ Xước 辶",
+        "辶",
+        25
+      ],
+      [
+        "Bộ Túc ⻊",
+        "⻊",
+        25
+      ],
+      [
+        "Bộ Mục 目",
+        "目",
+        25
+      ],
+      [
+        "Bộ Y 衤",
+        "衤",
+        25
+      ],
+      [
+        "Bộ Thị 礻",
+        "礻",
+        25
+      ],
+      [
+        "Bộ Bối 贝",
+        "贝",
+        25
+      ],
+      [
+        "Bộ Vũ 雨",
+        "雨",
+        25
+      ],
+      [
+        "Bộ Nghiễm 广",
+        "广",
+        25
+      ],
+      [
+        "Bộ Hộ 户",
+        "户",
+        25
+      ],
+      [
+        "Bộ Ấp 阝",
+        "阝",
+        25
+      ],
+      [
+        "Chữ hình thanh",
+        "形声字",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 己 已",
+        "己 · 已",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 人 入 八",
+        "人 · 入 · 八",
+        25
+      ],
+      [
+        "Ôn: bộ thủ HSK 2",
+        "ôn tập",
+        25
+      ],
+      [
+        "Viết câu với 了",
+        "了",
+        25
+      ],
+      [
+        "Viết câu với 过",
+        "过",
+        25
+      ],
+      [
+        "Viết câu với 着",
+        "着",
+        24
+      ],
+      [
+        "Viết câu so sánh",
+        "比",
+        25
+      ],
+      [
+        "Viết câu 是……的",
+        "是……的",
+        25
+      ],
+      [
+        "Viết câu với 得",
+        "V + 得 + Adj",
+        25
+      ],
+      [
+        "Viết câu nguyên nhân",
+        "因为……所以",
+        25
+      ],
+      [
+        "Viết câu tương phản",
+        "虽然……但是",
+        25
+      ],
+      [
+        "Viết câu sắp xảy ra",
+        "要……了",
+        25
+      ],
+      [
+        "Viết câu hỏi",
+        "吗 · 呢 · 吧",
+        25
+      ],
+      [
+        "Dấu câu tiếng Trung",
+        "标点",
+        25
+      ],
+      [
+        "Ôn: viết câu",
+        "ôn tập",
+        25
+      ],
+      [
+        "Viết tin nhắn hẹn gặp",
+        "短信",
+        25
+      ],
+      [
+        "Viết thông báo ngắn",
+        "通知",
+        25
+      ],
+      [
+        "Viết nhật ký",
+        "日记",
+        25
+      ],
+      [
+        "Viết thư cho bạn",
+        "信",
+        25
+      ],
+      [
+        "Viết về gia đình",
+        "我的家",
+        25
+      ],
+      [
+        "Viết về sở thích",
+        "爱好",
+        25
+      ],
+      [
+        "Viết về một ngày nghỉ",
+        "周末",
+        25
+      ],
+      [
+        "Viết về thời tiết",
+        "天气",
+        25
+      ],
+      [
+        "Viết về kế hoạch",
+        "打算",
+        25
+      ],
+      [
+        "Ôn: chữ và từ HSK 2",
+        "ôn tập",
+        25
+      ],
+      [
+        "Ôn: viết đoạn văn",
+        "ôn tập",
+        25
+      ],
+      [
+        "Đề viết HSK 2 tổng hợp",
+        "đề thi",
+        25
+      ]
+    ],
+    "hsk3/grammar-listen": [
+      [
+        "Ôn tập: ngữ pháp HSK 2",
+        "复习",
+        27
+      ],
+      [
+        "Bổ ngữ kết quả 完 · 好",
+        "V + 完 / 好",
+        27
+      ],
+      [
+        "Bổ ngữ kết quả 到 · 见",
+        "V + 到 / 见",
+        27
+      ],
+      [
+        "Bổ ngữ kết quả 懂 · 清楚",
+        "V + 懂 / 清楚",
+        27
+      ],
+      [
+        "Bổ ngữ xu hướng đơn",
+        "V + 来 / 去",
+        27
+      ],
+      [
+        "Bổ ngữ xu hướng kép",
+        "V + 上来 / 下去",
+        27
+      ],
+      [
+        "Bổ ngữ khả năng",
+        "V + 得 / 不 + 补语",
+        27
+      ],
+      [
+        "Câu chữ 把 (1)",
+        "把 + O + V + 了",
+        27
+      ],
+      [
+        "Câu chữ 把 (2)",
+        "把 + O + V + 在 / 到 / 给",
+        27
+      ],
+      [
+        "Câu bị động 被",
+        "被 + người + V",
+        27
+      ],
+      [
+        "Câu tồn hiện",
+        "nơi + V着 + N",
+        27
+      ],
+      [
+        "So sánh 比 nâng cao",
+        "比……更 / 还",
+        27
+      ],
+      [
+        "So sánh 跟……一样",
+        "跟……一样",
+        27
+      ],
+      [
+        "So sánh 没有……那么",
+        "没有……那么",
+        27
+      ],
+      [
+        "Bổ ngữ thời lượng",
+        "V + 了 + thời gian",
+        27
+      ],
+      [
+        "Bổ ngữ động lượng",
+        "V + 了 + số + 次 / 遍",
+        27
+      ],
+      [
+        "Động từ lặp lại",
+        "V一V · VV",
+        27
+      ],
+      [
+        "Tính từ lặp lại",
+        "AA · AABB",
+        27
+      ],
+      [
+        "Ngày càng",
+        "越来越",
+        27
+      ],
+      [
+        "Càng … càng …",
+        "越……越……",
+        27
+      ],
+      [
+        "Vừa … vừa … (đồng thời)",
+        "一边……一边……",
+        27
+      ],
+      [
+        "Vừa … lại …",
+        "又……又……",
+        27
+      ],
+      [
+        "Trước … rồi …",
+        "先……再……",
+        27
+      ],
+      [
+        "Hễ … là …",
+        "一……就……",
+        27
+      ],
+      [
+        "Chỉ cần … là …",
+        "只要……就……",
+        27
+      ],
+      [
+        "Chỉ có … mới …",
+        "只有……才……",
+        27
+      ],
+      [
+        "Nếu … thì …",
+        "如果……就……",
+        27
+      ],
+      [
+        "Không những … mà còn …",
+        "不但……而且……",
+        27
+      ],
+      [
+        "Ngoài … ra",
+        "除了……以外",
+        27
+      ],
+      [
+        "Tuy … nhưng … (mở rộng)",
+        "虽然……但是……",
+        27
+      ],
+      [
+        "Ôn tập: liên từ",
+        "复习",
+        27
+      ],
+      [
+        "Suốt, luôn luôn",
+        "一直",
+        27
+      ],
+      [
+        "Cuối cùng cũng",
+        "终于",
+        27
+      ],
+      [
+        "Mới và đã",
+        "才 · 就",
+        27
+      ],
+      [
+        "Lại (đã và sẽ)",
+        "又 · 再",
+        27
+      ],
+      [
+        "Hay là, hoặc là",
+        "还是 · 或者",
+        27
+      ],
+      [
+        "Chỉ",
+        "只",
+        27
+      ],
+      [
+        "Hầu như",
+        "几乎",
+        27
+      ],
+      [
+        "Đặc biệt là",
+        "特别 · 尤其",
+        27
+      ],
+      [
+        "Nhất định, chắc chắn",
+        "一定 · 肯定",
+        27
+      ],
+      [
+        "Bắt buộc phải",
+        "必须",
+        27
+      ],
+      [
+        "Nên và phải",
+        "应该 · 得",
+        27
+      ],
+      [
+        "Dám",
+        "敢",
+        27
+      ],
+      [
+        "Bằng lòng, sẵn lòng",
+        "愿意",
+        27
+      ],
+      [
+        "Ôn tập: phó từ và động từ năng nguyện",
+        "复习",
+        27
+      ],
+      [
+        "Về (chủ đề)",
+        "关于",
+        27
+      ],
+      [
+        "Căn cứ theo",
+        "根据",
+        27
+      ],
+      [
+        "Để, vì mục đích",
+        "为了",
+        27
+      ],
+      [
+        "Hướng về",
+        "向",
+        27
+      ],
+      [
+        "Cách và từ",
+        "离 · 从",
+        27
+      ],
+      [
+        "Câu hỏi phản vấn",
+        "难道",
+        27
+      ],
+      [
+        "Sao lại thế",
+        "怎么",
+        27
+      ],
+      [
+        "Câu cảm thán",
+        "多（么）",
+        27
+      ],
+      [
+        "Nhấn mạnh việc đã xảy ra",
+        "是……的",
+        27
+      ],
+      [
+        "Bảo ai làm gì",
+        "让 · 叫",
+        27
+      ],
+      [
+        "Câu liên động",
+        "V1 + O + V2",
+        27
+      ],
+      [
+        "Đang làm gì",
+        "正在……呢",
+        27
+      ],
+      [
+        "Trạng thái kéo dài",
+        "V着",
+        27
+      ],
+      [
+        "Phân biệt 过 và 了",
+        "过 · 了",
+        27
+      ],
+      [
+        "Lượng từ HSK 3",
+        "量词",
+        27
+      ],
+      [
+        "Số ước lượng",
+        "左右 · 多",
+        27
+      ],
+      [
+        "Phân số và phần trăm",
+        "分之",
+        27
+      ],
+      [
+        "Khi, lúc",
+        "……的时候",
+        27
+      ],
+      [
+        "Nghe: ở bệnh viện",
+        "看病",
+        27
+      ],
+      [
+        "Nghe: ở ngân hàng",
+        "银行",
+        27
+      ],
+      [
+        "Nghe: đặt vé du lịch",
+        "订票",
+        27
+      ],
+      [
+        "Nghe: thuê nhà",
+        "租房",
+        27
+      ],
+      [
+        "Nghe: phỏng vấn xin việc",
+        "面试",
+        27
+      ],
+      [
+        "Nghe: mặc cả khi mua sắm",
+        "便宜点儿",
+        27
+      ],
+      [
+        "Nghe: thông báo ở nhà ga",
+        "广播",
+        27
+      ],
+      [
+        "Ôn tập: bổ ngữ",
+        "复习",
+        27
+      ],
+      [
+        "Ôn tập: câu 把 và 被",
+        "复习",
+        27
+      ],
+      [
+        "Ôn tập: so sánh",
+        "复习",
+        27
+      ],
+      [
+        "Ôn tập: câu phức",
+        "复习",
+        27
+      ],
+      [
+        "Đề nghe HSK 3 (1)",
+        "đề thi",
+        27
+      ],
+      [
+        "Đề nghe HSK 3 (2)",
+        "đề thi",
+        27
+      ]
+    ],
+    "hsk3/speaking": [
+      [
+        "Giới thiệu bản thân chi tiết",
+        "自我介绍",
+        28
+      ],
+      [
+        "Nói về gia đình",
+        "我家",
+        28
+      ],
+      [
+        "Nói về công việc",
+        "工作",
+        28
+      ],
+      [
+        "Nói về trường học",
+        "学校",
+        28
+      ],
+      [
+        "Miêu tả ngoại hình",
+        "长得……",
+        28
+      ],
+      [
+        "Miêu tả tính cách",
+        "性格",
+        28
+      ],
+      [
+        "Nói về thời tiết và mùa",
+        "季节",
+        28
+      ],
+      [
+        "Lập kế hoạch cuối tuần",
+        "打算",
+        28
+      ],
+      [
+        "Mời và nhận lời mời",
+        "请你……",
+        28
+      ],
+      [
+        "Từ chối khéo",
+        "恐怕……",
+        28
+      ],
+      [
+        "Xin lỗi và giải thích",
+        "对不起，因为……",
+        28
+      ],
+      [
+        "Cảm ơn và đáp lời",
+        "多亏你",
+        28
+      ],
+      [
+        "Nhờ giúp đỡ",
+        "能帮我……吗",
+        28
+      ],
+      [
+        "Đưa ra lời khuyên",
+        "你最好……",
+        28
+      ],
+      [
+        "Bày tỏ đồng ý",
+        "我同意",
+        28
+      ],
+      [
+        "Bày tỏ ý kiến khác",
+        "我不这么看",
+        28
+      ],
+      [
+        "Nói về sức khỏe",
+        "身体",
+        28
+      ],
+      [
+        "Đi khám bệnh",
+        "看病",
+        28
+      ],
+      [
+        "Gọi món ở nhà hàng",
+        "点菜",
+        28
+      ],
+      [
+        "Phàn nàn về món ăn",
+        "不太满意",
+        28
+      ],
+      [
+        "Đặt phòng khách sạn",
+        "订房间",
+        28
+      ],
+      [
+        "Nhận phòng khách sạn",
+        "入住",
+        28
+      ],
+      [
+        "Ở sân bay",
+        "登机",
+        28
+      ],
+      [
+        "Hỏi đường và chỉ đường",
+        "怎么走",
+        28
+      ],
+      [
+        "Đổi tuyến xe",
+        "换车",
+        28
+      ],
+      [
+        "Mua sắm và mặc cả",
+        "便宜点儿",
+        28
+      ],
+      [
+        "Đổi trả hàng",
+        "退换",
+        28
+      ],
+      [
+        "Ở ngân hàng",
+        "办卡",
+        28
+      ],
+      [
+        "Gửi đồ chuyển phát",
+        "寄快递",
+        28
+      ],
+      [
+        "Thuê nhà",
+        "租房",
+        28
+      ],
+      [
+        "Báo đồ hỏng",
+        "坏了",
+        28
+      ],
+      [
+        "Gọi điện thoại",
+        "喂",
+        28
+      ],
+      [
+        "Nhờ chuyển lời",
+        "转告",
+        28
+      ],
+      [
+        "Hẹn gặp và đổi lịch",
+        "改时间",
+        28
+      ],
+      [
+        "Phỏng vấn xin việc",
+        "面试",
+        28
+      ],
+      [
+        "Họp ở văn phòng",
+        "开会",
+        28
+      ],
+      [
+        "Hỏi tiến độ công việc",
+        "做完了吗",
+        28
+      ],
+      [
+        "Kể chuyện đã qua",
+        "那天……",
+        28
+      ],
+      [
+        "Kể về chuyến du lịch",
+        "旅行",
+        28
+      ],
+      [
+        "Nói về thể thao",
+        "运动",
+        28
+      ],
+      [
+        "Nói về phim và âm nhạc",
+        "电影 · 音乐",
+        28
+      ],
+      [
+        "Nói về việc học tiếng Trung",
+        "学汉语",
+        28
+      ],
+      [
+        "So sánh hai lựa chọn",
+        "比",
+        28
+      ],
+      [
+        "Nói về kế hoạch tương lai",
+        "将来",
+        28
+      ],
+      [
+        "Chúc mừng dịp lễ",
+        "祝你……",
+        28
+      ],
+      [
+        "Nói về Tết Trung Quốc",
+        "春节",
+        28
+      ],
+      [
+        "Dự tiệc sinh nhật",
+        "生日",
+        28
+      ],
+      [
+        "Đến chơi nhà bạn",
+        "做客",
+        28
+      ],
+      [
+        "Nói về mạng và điện thoại",
+        "上网",
+        28
+      ],
+      [
+        "Bày tỏ cảm xúc",
+        "高兴 · 难过",
+        28
+      ],
+      [
+        "An ủi và động viên",
+        "别难过",
+        28
+      ],
+      [
+        "Ôn tập: giao tiếp hằng ngày",
+        "复习",
+        28
+      ],
+      [
+        "Ôn tập: dịch vụ và đi lại",
+        "复习",
+        28
+      ],
+      [
+        "Ôn tập: công việc và học tập",
+        "复习",
+        28
+      ],
+      [
+        "Luyện thuật lại câu",
+        "复述",
+        28
+      ],
+      [
+        "Đề nói HSK 3 (1)",
+        "đề thi",
+        28
+      ],
+      [
+        "Đề nói HSK 3 (2)",
+        "đề thi",
+        28
+      ]
+    ],
+    "hsk3/reading": [
+      [
+        "Email gửi thầy giáo",
+        "老师您好",
+        26
+      ],
+      [
+        "Nhật ký du học",
+        "日记",
+        26
+      ],
+      [
+        "Thông báo nghỉ lễ",
+        "放假通知",
+        26
+      ],
+      [
+        "Quảng cáo tuyển dụng",
+        "招聘",
+        26
+      ],
+      [
+        "Đánh giá quán ăn",
+        "好评",
+        26
+      ],
+      [
+        "Hướng dẫn dùng máy giặt",
+        "说明书",
+        26
+      ],
+      [
+        "Bản tin thời tiết trong tuần",
+        "天气预报",
+        26
+      ],
+      [
+        "Lịch trình du lịch",
+        "行程",
+        26
+      ],
+      [
+        "Thư cảm ơn",
+        "感谢信",
+        26
+      ],
+      [
+        "Tin nhắn nhóm lớp",
+        "群消息",
+        26
+      ],
+      [
+        "Nội quy thư viện",
+        "规定",
+        26
+      ],
+      [
+        "Chiếc ô bỏ quên",
+        "故事",
+        26
+      ],
+      [
+        "Bài viết về sở thích",
+        "爱好",
+        26
+      ],
+      [
+        "Giới thiệu thành phố",
+        "城市",
+        26
+      ],
+      [
+        "Thói quen ăn sáng",
+        "早饭",
+        26
+      ],
+      [
+        "Học tiếng Trung qua phim",
+        "看电影学汉语",
+        26
+      ],
+      [
+        "Ngày đầu đi làm",
+        "第一天",
+        26
+      ],
+      [
+        "Người hàng xóm",
+        "邻居",
+        26
+      ],
+      [
+        "Mua sắm online",
+        "网购",
+        26
+      ],
+      [
+        "Giấc ngủ và sức khỏe",
+        "睡眠",
+        26
+      ],
+      [
+        "Đi xe đạp trong thành phố",
+        "骑车",
+        26
+      ],
+      [
+        "Tết Trung thu",
+        "中秋节",
+        26
+      ],
+      [
+        "Thư mời dự tiệc",
+        "邀请",
+        26
+      ],
+      [
+        "Lần đầu nấu ăn",
+        "做饭",
+        26
+      ],
+      [
+        "Môi trường quanh ta",
+        "环境",
+        26
+      ],
+      [
+        "Bảo vệ động vật",
+        "动物",
+        26
+      ],
+      [
+        "Tập thể dục buổi sáng",
+        "晨练",
+        26
+      ],
+      [
+        "Công viên cuối tuần",
+        "公园",
+        26
+      ],
+      [
+        "Lỡ chuyến tàu",
+        "火车",
+        26
+      ],
+      [
+        "Kinh nghiệm phỏng vấn",
+        "面试",
+        26
+      ],
+      [
+        "Cuộc sống ký túc xá",
+        "宿舍",
+        26
+      ],
+      [
+        "Gia đình hiện đại",
+        "家庭",
+        26
+      ],
+      [
+        "Trà Trung Quốc",
+        "茶",
+        26
+      ],
+      [
+        "Chiếc ví bị mất",
+        "钱包",
+        26
+      ],
+      [
+        "Đọc biển báo",
+        "标志",
+        26
+      ],
+      [
+        "Đọc thời gian biểu",
+        "时间表",
+        26
+      ],
+      [
+        "Đọc hóa đơn",
+        "账单",
+        26
+      ],
+      [
+        "Đọc bảng điểm",
+        "成绩",
+        26
+      ],
+      [
+        "Ngụ ngôn: Ôm cây đợi thỏ",
+        "守株待兔",
+        26
+      ],
+      [
+        "Ngụ ngôn: Vẽ rắn thêm chân",
+        "画蛇添足",
+        26
+      ],
+      [
+        "Ông cụ và cây táo",
+        "苹果树",
+        26
+      ],
+      [
+        "Thư gửi bản thân tương lai",
+        "给未来的信",
+        26
+      ],
+      [
+        "Bài phỏng vấn một đầu bếp",
+        "采访",
+        26
+      ],
+      [
+        "Kỳ nghỉ hè đáng nhớ",
+        "暑假",
+        26
+      ],
+      [
+        "Thư xin lỗi",
+        "道歉信",
+        26
+      ],
+      [
+        "Đọc hiểu: tìm ý chính",
+        "主要意思",
+        26
+      ],
+      [
+        "Đọc hiểu: đoán nghĩa từ",
+        "猜词义",
+        26
+      ],
+      [
+        "Đọc hiểu: liên từ và mạch văn",
+        "关联词",
+        26
+      ],
+      [
+        "Đọc hiểu: tìm chi tiết",
+        "细节",
+        26
+      ],
+      [
+        "Đọc hiểu: suy luận",
+        "推断",
+        26
+      ],
+      [
+        "Ôn: văn bản thực dụng",
+        "复习",
+        26
+      ],
+      [
+        "Ôn: câu chuyện ngắn",
+        "复习",
+        26
+      ],
+      [
+        "Ôn: văn miêu tả",
+        "复习",
+        26
+      ],
+      [
+        "Ôn: chọn từ điền chỗ trống",
+        "复习",
+        26
+      ],
+      [
+        "Ôn: sắp xếp câu",
+        "复习",
+        26
+      ],
+      [
+        "Đề đọc HSK 3 (1)",
+        "đề thi",
+        26
+      ],
+      [
+        "Đề đọc HSK 3 (2)",
+        "đề thi",
+        26
+      ]
+    ],
+    "hsk3/writing": [
+      [
+        "Ôn bút thuận và cấu trúc chữ HSK 3",
+        "笔顺",
+        25
+      ],
+      [
+        "Bộ Nạch 疒",
+        "疒",
+        25
+      ],
+      [
+        "Bộ Hiệt 页",
+        "页",
+        25
+      ],
+      [
+        "Bộ Tẩu 走",
+        "走",
+        25
+      ],
+      [
+        "Bộ Mã 马",
+        "马",
+        25
+      ],
+      [
+        "Bộ Băng 冫",
+        "冫",
+        25
+      ],
+      [
+        "Bộ Khuyển 犭",
+        "犭",
+        25
+      ],
+      [
+        "Bộ Phộc 攵",
+        "攵",
+        25
+      ],
+      [
+        "Bộ Xích 彳",
+        "彳",
+        25
+      ],
+      [
+        "Bộ Ngọc 王",
+        "王",
+        25
+      ],
+      [
+        "Bộ Thạch 石",
+        "石",
+        25
+      ],
+      [
+        "Bộ Điểu 鸟",
+        "鸟",
+        25
+      ],
+      [
+        "Bộ Mễ 米",
+        "米",
+        25
+      ],
+      [
+        "Bộ Mãnh 皿",
+        "皿",
+        25
+      ],
+      [
+        "Bộ Thi 尸",
+        "尸",
+        25
+      ],
+      [
+        "Bộ Phương 方",
+        "方",
+        25
+      ],
+      [
+        "Bộ Nhĩ 耳",
+        "耳",
+        25
+      ],
+      [
+        "Bộ Cân 斤",
+        "斤",
+        25
+      ],
+      [
+        "Bộ Đại 大",
+        "大",
+        25
+      ],
+      [
+        "Bộ Tiểu 小 ⺌",
+        "小 ⺌",
+        25
+      ],
+      [
+        "Chữ hình thanh HSK 3",
+        "形声字",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 未 末",
+        "未 末",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 买 卖",
+        "买 卖",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 大 太 犬",
+        "大 太 犬",
+        25
+      ],
+      [
+        "Chữ đồng âm: 在 再",
+        "在 再",
+        25
+      ],
+      [
+        "Chữ đồng âm: 的 地 得",
+        "的 地 得",
+        25
+      ],
+      [
+        "Ôn: chữ và bộ thủ HSK 3",
+        "复习",
+        25
+      ],
+      [
+        "Viết câu chữ 把",
+        "把",
+        25
+      ],
+      [
+        "Viết câu bị động 被",
+        "被",
+        25
+      ],
+      [
+        "Viết câu so sánh 比 và 没有",
+        "比",
+        25
+      ],
+      [
+        "Viết câu bổ ngữ kết quả",
+        "结果补语",
+        25
+      ],
+      [
+        "Viết câu bổ ngữ xu hướng",
+        "趋向补语",
+        25
+      ],
+      [
+        "Viết câu bổ ngữ khả năng",
+        "可能补语",
+        25
+      ],
+      [
+        "Viết câu với 越来越",
+        "越来越",
+        25
+      ],
+      [
+        "Viết câu 一……就……",
+        "一……就",
+        25
+      ],
+      [
+        "Viết câu 虽然……但是……",
+        "虽然……但是",
+        25
+      ],
+      [
+        "Viết câu 如果……就……",
+        "如果……就",
+        25
+      ],
+      [
+        "Viết câu 不但……而且……",
+        "不但……而且",
+        25
+      ],
+      [
+        "Viết câu 除了……以外",
+        "除了",
+        25
+      ],
+      [
+        "Viết câu 连……都",
+        "连……都",
+        25
+      ],
+      [
+        "Viết câu với 着 và 过",
+        "着 过",
+        25
+      ],
+      [
+        "Đề HSK 3: hoàn thành câu",
+        "完成句子",
+        25
+      ],
+      [
+        "Ôn: viết câu HSK 3",
+        "复习",
+        25
+      ],
+      [
+        "Viết email xin nghỉ",
+        "请假",
+        25
+      ],
+      [
+        "Viết lời mời",
+        "邀请",
+        25
+      ],
+      [
+        "Viết đơn đăng ký ngắn",
+        "报名",
+        25
+      ],
+      [
+        "Viết bài giới thiệu thành phố",
+        "城市",
+        25
+      ],
+      [
+        "Viết bài kể một chuyến đi",
+        "旅行",
+        25
+      ],
+      [
+        "Viết bài về người bạn thân",
+        "朋友",
+        25
+      ],
+      [
+        "Viết bài về thói quen hằng ngày",
+        "习惯",
+        25
+      ],
+      [
+        "Viết bài nêu ý kiến",
+        "看法",
+        25
+      ],
+      [
+        "Viết thư cảm ơn",
+        "感谢",
+        25
+      ],
+      [
+        "Viết bài tả đồ vật",
+        "东西",
+        25
+      ],
+      [
+        "Đề HSK 3: viết chữ theo pinyin",
+        "写汉字",
+        25
+      ],
+      [
+        "Ôn: viết đoạn văn HSK 3",
+        "复习",
+        25
+      ],
+      [
+        "Đề viết HSK 3 tổng hợp",
+        "đề thi",
+        25
+      ]
+    ],
+    "hsk4/grammar-listen": [
+      [
+        "Ôn tập: ngữ pháp HSK 3",
+        "复习",
+        27
+      ],
+      [
+        "Rốt cuộc",
+        "到底",
+        27
+      ],
+      [
+        "Hóa ra và vốn dĩ",
+        "原来 · 本来",
+        27
+      ],
+      [
+        "Quả thực, thật sự",
+        "确实 · 实在",
+        27
+      ],
+      [
+        "Thậm chí",
+        "甚至",
+        27
+      ],
+      [
+        "Dần dần",
+        "逐渐 · 渐渐",
+        27
+      ],
+      [
+        "Vừa khéo, đúng lúc",
+        "正好 · 恰好",
+        27
+      ],
+      [
+        "Suýt nữa",
+        "差点儿",
+        27
+      ],
+      [
+        "Tiện thể",
+        "顺便",
+        27
+      ],
+      [
+        "Nhất định đừng",
+        "千万",
+        27
+      ],
+      [
+        "Ngược lại còn",
+        "反而",
+        27
+      ],
+      [
+        "Dù sao thì",
+        "反正",
+        27
+      ],
+      [
+        "Cố ý và không cẩn thận",
+        "故意 · 不小心",
+        27
+      ],
+      [
+        "E rằng, có lẽ",
+        "恐怕 · 大概",
+        27
+      ],
+      [
+        "Từ trước đến nay",
+        "从来 · 一向",
+        27
+      ],
+      [
+        "Vẫn, vẫn còn",
+        "仍然 · 还是",
+        27
+      ],
+      [
+        "Ôn tập: phó từ HSK 4",
+        "复习",
+        27
+      ],
+      [
+        "Bất kể … đều …",
+        "不管……都",
+        27
+      ],
+      [
+        "Cho dù … cũng …",
+        "即使……也",
+        27
+      ],
+      [
+        "Vì vậy, thế là",
+        "因此 · 于是",
+        27
+      ],
+      [
+        "Sở dĩ … là vì …",
+        "之所以……是因为",
+        27
+      ],
+      [
+        "Hoặc là … hoặc là …",
+        "要么……要么",
+        27
+      ],
+      [
+        "Thà … cũng không …",
+        "宁可……也不",
+        27
+      ],
+      [
+        "Không phải … mà là …",
+        "不是……而是",
+        27
+      ],
+      [
+        "Một mặt … mặt khác …",
+        "一方面……另一方面",
+        27
+      ],
+      [
+        "Huống hồ",
+        "何况 · 况且",
+        27
+      ],
+      [
+        "Ngay cả … cũng …",
+        "连……都 / 也",
+        27
+      ],
+      [
+        "Trừ phi … mới …",
+        "除非……才",
+        27
+      ],
+      [
+        "Vừa mới … thì đã …",
+        "刚……就",
+        27
+      ],
+      [
+        "Một khi … thì …",
+        "一旦……就",
+        27
+      ],
+      [
+        "Mặc dù … vẫn …",
+        "尽管……还是",
+        27
+      ],
+      [
+        "Nếu không thì",
+        "否则 · 不然",
+        27
+      ],
+      [
+        "Để mà, nhằm",
+        "以便 · 好让",
+        27
+      ],
+      [
+        "Như vậy thì",
+        "这样一来",
+        27
+      ],
+      [
+        "Hơn nữa",
+        "并且 · 而且",
+        27
+      ],
+      [
+        "Ôn tập: câu phức HSK 4",
+        "复习",
+        27
+      ],
+      [
+        "Đối với",
+        "对于",
+        27
+      ],
+      [
+        "Thông qua",
+        "通过",
+        27
+      ],
+      [
+        "Theo (quy định)",
+        "按照",
+        27
+      ],
+      [
+        "Nhân lúc",
+        "趁",
+        27
+      ],
+      [
+        "Dựa vào",
+        "凭 · 靠",
+        27
+      ],
+      [
+        "Mãi đến",
+        "直到",
+        27
+      ],
+      [
+        "Cùng với sự thay đổi",
+        "随着",
+        27
+      ],
+      [
+        "Thay cho",
+        "替 · 代替",
+        27
+      ],
+      [
+        "Xét về",
+        "从……来看",
+        27
+      ],
+      [
+        "Bổ ngữ 起来 mở rộng",
+        "V + 起来",
+        27
+      ],
+      [
+        "Bổ ngữ 下来 · 下去 mở rộng",
+        "V + 下来 / 下去",
+        27
+      ],
+      [
+        "Bổ ngữ 出来 · 过来 mở rộng",
+        "V + 出来 / 过来",
+        27
+      ],
+      [
+        "Bổ ngữ khả năng 了",
+        "V得了 · V不了",
+        27
+      ],
+      [
+        "Câu chữ 把 nâng cao",
+        "把 + O + V + 成",
+        27
+      ],
+      [
+        "Bị động với 叫 · 让 · 给",
+        "叫 · 让 · 给",
+        27
+      ],
+      [
+        "Khiến cho",
+        "使 · 令",
+        27
+      ],
+      [
+        "Phản vấn 不是……吗",
+        "不是……吗",
+        27
+      ],
+      [
+        "Đại từ nghi vấn phiếm chỉ",
+        "谁都 · 什么都",
+        27
+      ],
+      [
+        "Phủ định kép",
+        "不得不",
+        27
+      ],
+      [
+        "Hình như",
+        "似乎 · 好像",
+        27
+      ],
+      [
+        "Trình tự lập luận",
+        "首先 · 其次",
+        27
+      ],
+      [
+        "Không ngờ lại",
+        "竟然 · 居然",
+        27
+      ],
+      [
+        "Ôn tập: cấu trúc câu",
+        "复习",
+        27
+      ],
+      [
+        "Nghe: bàn chuyện công việc",
+        "工作",
+        27
+      ],
+      [
+        "Nghe: kế hoạch du học",
+        "留学",
+        27
+      ],
+      [
+        "Nghe: mua sắm online",
+        "网购",
+        27
+      ],
+      [
+        "Nghe: bảo vệ môi trường",
+        "环保",
+        27
+      ],
+      [
+        "Nghe: sức khỏe và thể thao",
+        "健康",
+        27
+      ],
+      [
+        "Nghe: dự báo thời tiết",
+        "天气预报",
+        27
+      ],
+      [
+        "Nghe: chuyển nhà",
+        "搬家",
+        27
+      ],
+      [
+        "Nghe: họp lớp cũ",
+        "聚会",
+        27
+      ],
+      [
+        "Nghe: phàn nàn và xin lỗi",
+        "抱怨",
+        27
+      ],
+      [
+        "Nghe: phỏng vấn trên đài",
+        "采访",
+        27
+      ],
+      [
+        "Nghe: quảng cáo",
+        "广告",
+        27
+      ],
+      [
+        "Nghe: đoạn độc thoại ngắn",
+        "短文",
+        27
+      ],
+      [
+        "Ôn tập: phó từ và liên từ",
+        "复习",
+        27
+      ],
+      [
+        "Ôn tập: giới từ",
+        "复习",
+        27
+      ],
+      [
+        "Ôn tập: bổ ngữ",
+        "复习",
+        27
+      ],
+      [
+        "Ôn tập: nghe hiểu",
+        "复习",
+        27
+      ],
+      [
+        "Đề nghe HSK 4 (1)",
+        "đề thi",
+        27
+      ],
+      [
+        "Đề nghe HSK 4 (2)",
+        "đề thi",
+        27
+      ]
+    ],
+    "hsk4/speaking": [
+      [
+        "Ôn tập: giao tiếp HSK 3",
+        "复习",
+        28
+      ],
+      [
+        "Giới thiệu bản thân khi phỏng vấn",
+        "自我介绍",
+        28
+      ],
+      [
+        "Nói về ước mơ nghề nghiệp",
+        "理想",
+        28
+      ],
+      [
+        "Nói về thói quen sinh hoạt",
+        "习惯",
+        28
+      ],
+      [
+        "Nói về người ảnh hưởng đến mình",
+        "影响",
+        28
+      ],
+      [
+        "Miêu tả quê hương",
+        "家乡",
+        28
+      ],
+      [
+        "Miêu tả một bức ảnh",
+        "看图说话",
+        28
+      ],
+      [
+        "Kể một trải nghiệm khó quên",
+        "难忘",
+        28
+      ],
+      [
+        "Kể chuyện theo trình tự",
+        "先……然后",
+        28
+      ],
+      [
+        "Bày tỏ quan điểm cá nhân",
+        "我认为",
+        28
+      ],
+      [
+        "Phản bác lịch sự",
+        "话虽这么说",
+        28
+      ],
+      [
+        "Nêu ưu điểm và nhược điểm",
+        "优点 · 缺点",
+        28
+      ],
+      [
+        "Thuyết phục người khác",
+        "你不妨……",
+        28
+      ],
+      [
+        "Đưa ra đề xuất",
+        "建议",
+        28
+      ],
+      [
+        "Thương lượng",
+        "商量",
+        28
+      ],
+      [
+        "Từ chối lời đề nghị",
+        "恐怕不行",
+        28
+      ],
+      [
+        "Khiếu nại dịch vụ",
+        "投诉",
+        28
+      ],
+      [
+        "Xin lỗi chân thành",
+        "实在抱歉",
+        28
+      ],
+      [
+        "Cảm ơn trang trọng",
+        "非常感谢",
+        28
+      ],
+      [
+        "Chúc mừng và khen ngợi",
+        "祝贺",
+        28
+      ],
+      [
+        "An ủi người gặp chuyện buồn",
+        "想开点儿",
+        28
+      ],
+      [
+        "Ôn tập: bày tỏ ý kiến",
+        "复习",
+        28
+      ],
+      [
+        "Thảo luận phân công nhóm",
+        "分工",
+        28
+      ],
+      [
+        "Báo cáo tiến độ",
+        "进展",
+        28
+      ],
+      [
+        "Thuyết trình ngắn",
+        "演讲",
+        28
+      ],
+      [
+        "Gọi điện công việc",
+        "打电话",
+        28
+      ],
+      [
+        "Trả lời phỏng vấn xin việc",
+        "面试",
+        28
+      ],
+      [
+        "Xin nghỉ phép",
+        "请假",
+        28
+      ],
+      [
+        "Nói về lương và phúc lợi",
+        "工资",
+        28
+      ],
+      [
+        "Ôn tập: giao tiếp công sở",
+        "复习",
+        28
+      ],
+      [
+        "Nói về giáo dục",
+        "教育",
+        28
+      ],
+      [
+        "Nói về công nghệ",
+        "科技",
+        28
+      ],
+      [
+        "Nói về mạng xã hội",
+        "社交网络",
+        28
+      ],
+      [
+        "Nói về môi trường",
+        "环境",
+        28
+      ],
+      [
+        "Nói về sức khỏe",
+        "健康",
+        28
+      ],
+      [
+        "Nói về du lịch",
+        "旅游",
+        28
+      ],
+      [
+        "Nói về văn hóa ẩm thực",
+        "饮食",
+        28
+      ],
+      [
+        "Nói về lễ tết truyền thống",
+        "节日",
+        28
+      ],
+      [
+        "Nói về tình bạn",
+        "友谊",
+        28
+      ],
+      [
+        "Nói về tình yêu và hôn nhân",
+        "婚姻",
+        28
+      ],
+      [
+        "Nói về khoảng cách thế hệ",
+        "代沟",
+        28
+      ],
+      [
+        "Thành phố hay nông thôn",
+        "城市 · 农村",
+        28
+      ],
+      [
+        "Nói về giải trí",
+        "娱乐",
+        28
+      ],
+      [
+        "Nói về tiêu dùng",
+        "消费",
+        28
+      ],
+      [
+        "Ôn tập: chủ đề xã hội",
+        "复习",
+        28
+      ],
+      [
+        "Kể lại câu chuyện đã nghe",
+        "复述",
+        28
+      ],
+      [
+        "Tóm tắt một bài báo",
+        "总结",
+        28
+      ],
+      [
+        "Trả lời câu hỏi mở",
+        "你怎么看",
+        28
+      ],
+      [
+        "Nói theo tranh tình huống",
+        "看图",
+        28
+      ],
+      [
+        "Nói liền mạch một phút",
+        "一分钟",
+        28
+      ],
+      [
+        "Dùng thành ngữ thông dụng",
+        "成语",
+        28
+      ],
+      [
+        "Dùng từ nối trong bài nói",
+        "连接词",
+        28
+      ],
+      [
+        "Ôn tập: kể và tả",
+        "复习",
+        28
+      ],
+      [
+        "Luyện thuật lại câu dài",
+        "复述",
+        28
+      ],
+      [
+        "Ôn tập tổng hợp",
+        "复习",
+        28
+      ],
+      [
+        "Đề nói HSKK trung cấp (1)",
+        "đề thi",
+        28
+      ],
+      [
+        "Đề nói HSKK trung cấp (2)",
+        "đề thi",
+        28
+      ]
+    ],
+    "hsk4/reading": [
+      [
+        "Ôn tập: đọc hiểu HSK 3",
+        "复习",
+        26
+      ],
+      [
+        "Email xin thực tập",
+        "实习申请",
+        26
+      ],
+      [
+        "Thông báo tuyển tình nguyện viên",
+        "志愿者",
+        26
+      ],
+      [
+        "Hợp đồng thuê nhà",
+        "租房合同",
+        26
+      ],
+      [
+        "Hướng dẫn đăng ký khóa học online",
+        "网课报名",
+        26
+      ],
+      [
+        "Tin tức: tàu cao tốc",
+        "高铁",
+        26
+      ],
+      [
+        "Bài blog du lịch Vân Nam",
+        "游记",
+        26
+      ],
+      [
+        "Thư của mẹ",
+        "家书",
+        26
+      ],
+      [
+        "Quảng cáo sản phẩm",
+        "广告",
+        26
+      ],
+      [
+        "Đánh giá khách sạn",
+        "酒店评价",
+        26
+      ],
+      [
+        "Quy định nơi làm việc",
+        "公司规定",
+        26
+      ],
+      [
+        "Biên bản cuộc họp",
+        "会议记录",
+        26
+      ],
+      [
+        "Thư khiếu nại",
+        "投诉信",
+        26
+      ],
+      [
+        "Thư giới thiệu",
+        "推荐信",
+        26
+      ],
+      [
+        "Ôn: văn bản thực dụng",
+        "复习",
+        26
+      ],
+      [
+        "Câu chuyện: chiếc đồng hồ cũ",
+        "旧手表",
+        26
+      ],
+      [
+        "Câu chuyện: người bán hoa",
+        "卖花的人",
+        26
+      ],
+      [
+        "Câu chuyện: lá thư không gửi",
+        "没寄出的信",
+        26
+      ],
+      [
+        "Câu chuyện: chuyến xe cuối",
+        "末班车",
+        26
+      ],
+      [
+        "Ngụ ngôn: Khắc thuyền tìm kiếm",
+        "刻舟求剑",
+        26
+      ],
+      [
+        "Ngụ ngôn: Ếch ngồi đáy giếng",
+        "井底之蛙",
+        26
+      ],
+      [
+        "Ngụ ngôn: Rút mạ cho lúa mau lớn",
+        "拔苗助长",
+        26
+      ],
+      [
+        "Ôn: truyện và ngụ ngôn",
+        "复习",
+        26
+      ],
+      [
+        "Khoa học: vì sao cần ngủ đủ",
+        "睡眠科学",
+        26
+      ],
+      [
+        "Khoa học: thói quen hình thành thế nào",
+        "习惯",
+        26
+      ],
+      [
+        "Khoa học: tác hại của đường",
+        "糖",
+        26
+      ],
+      [
+        "Khoa học: cây xanh trong thành phố",
+        "绿化",
+        26
+      ],
+      [
+        "Xã hội: làm việc từ xa",
+        "远程办公",
+        26
+      ],
+      [
+        "Xã hội: kinh tế chia sẻ",
+        "共享经济",
+        26
+      ],
+      [
+        "Xã hội: người già sống một mình",
+        "独居老人",
+        26
+      ],
+      [
+        "Xã hội: áp lực của người trẻ",
+        "年轻人的压力",
+        26
+      ],
+      [
+        "Văn hóa: Tết Thanh minh",
+        "清明节",
+        26
+      ],
+      [
+        "Văn hóa: văn hóa trà và cà phê",
+        "茶与咖啡",
+        26
+      ],
+      [
+        "Văn hóa: chữ Hán thú vị",
+        "汉字",
+        26
+      ],
+      [
+        "Văn hóa: lễ nghi trên bàn ăn",
+        "餐桌礼仪",
+        26
+      ],
+      [
+        "Ôn: khoa học, xã hội, văn hóa",
+        "复习",
+        26
+      ],
+      [
+        "Nhân vật: người thầy làng",
+        "乡村教师",
+        26
+      ],
+      [
+        "Nhân vật: cô gái khởi nghiệp",
+        "创业",
+        26
+      ],
+      [
+        "Nhân vật: vận động viên khuyết tật",
+        "运动员",
+        26
+      ],
+      [
+        "Tản văn: mùa thu quê nhà",
+        "秋天",
+        26
+      ],
+      [
+        "Tản văn: con đường đến trường",
+        "上学路",
+        26
+      ],
+      [
+        "Nghị luận: đọc sách giấy hay sách điện tử",
+        "纸书和电子书",
+        26
+      ],
+      [
+        "Nghị luận: có nên học thêm",
+        "课外班",
+        26
+      ],
+      [
+        "Nghị luận: thành công là gì",
+        "成功",
+        26
+      ],
+      [
+        "Ôn: nhân vật, tản văn, nghị luận",
+        "复习",
+        26
+      ],
+      [
+        "Kỹ năng: tìm câu chủ đề",
+        "主题句",
+        26
+      ],
+      [
+        "Kỹ năng: đoán nghĩa từ mới",
+        "猜词义",
+        26
+      ],
+      [
+        "Kỹ năng: hiểu đại từ thay thế",
+        "指代",
+        26
+      ],
+      [
+        "Kỹ năng: liên từ và quan hệ câu",
+        "关联词",
+        26
+      ],
+      [
+        "Kỹ năng: suy luận thái độ tác giả",
+        "作者态度",
+        26
+      ],
+      [
+        "Kỹ năng: đọc lướt tìm thông tin",
+        "跳读",
+        26
+      ],
+      [
+        "Ôn: chọn từ điền chỗ trống",
+        "复习",
+        26
+      ],
+      [
+        "Ôn: sắp xếp đoạn văn",
+        "复习",
+        26
+      ],
+      [
+        "Ôn: đọc hiểu đoạn văn",
+        "复习",
+        26
+      ],
+      [
+        "Ôn tập tổng hợp",
+        "复习",
+        26
+      ],
+      [
+        "Đề đọc HSK 4 (1)",
+        "đề thi",
+        26
+      ],
+      [
+        "Đề đọc HSK 4 (2)",
+        "đề thi",
+        26
+      ]
+    ],
+    "hsk4/writing": [
+      [
+        "Ôn tập: viết câu HSK 3",
+        "复习",
+        25
+      ],
+      [
+        "Chữ hình thanh HSK 4",
+        "形声字",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 己 已",
+        "己 已",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 准 谁 难",
+        "准 谁 难",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 历 厉 励",
+        "历 厉 励",
+        25
+      ],
+      [
+        "Chữ đồng âm: 做 作 座",
+        "做 作 座",
+        25
+      ],
+      [
+        "Chữ đồng âm: 带 戴 代",
+        "带 戴 代",
+        25
+      ],
+      [
+        "Chữ dễ nhầm: 往 住 注",
+        "往 住 注",
+        25
+      ],
+      [
+        "Từ ghép hay viết sai",
+        "错别字",
+        25
+      ],
+      [
+        "Ôn: chữ HSK 4",
+        "复习",
+        25
+      ],
+      [
+        "Trật tự câu cơ bản",
+        "语序",
+        25
+      ],
+      [
+        "Vị trí trạng ngữ",
+        "状语",
+        25
+      ],
+      [
+        "Định ngữ nhiều tầng",
+        "定语",
+        25
+      ],
+      [
+        "Viết câu 把 nâng cao",
+        "把",
+        25
+      ],
+      [
+        "Viết câu 被 nâng cao",
+        "被",
+        25
+      ],
+      [
+        "Viết câu so sánh nâng cao",
+        "比较",
+        25
+      ],
+      [
+        "Viết câu bổ ngữ trình độ",
+        "程度补语",
+        25
+      ],
+      [
+        "Viết câu bổ ngữ xu hướng mở rộng",
+        "趋向补语",
+        25
+      ],
+      [
+        "Viết câu bổ ngữ khả năng",
+        "可能补语",
+        25
+      ],
+      [
+        "Viết câu 是……的",
+        "是……的",
+        25
+      ],
+      [
+        "Viết câu 让 使 叫",
+        "使令",
+        25
+      ],
+      [
+        "Viết câu tồn hiện",
+        "存现句",
+        25
+      ],
+      [
+        "Viết câu hỏi tu từ",
+        "反问",
+        25
+      ],
+      [
+        "Ôn: trật tự từ",
+        "复习",
+        25
+      ],
+      [
+        "Viết câu 不仅……而且",
+        "不仅",
+        25
+      ],
+      [
+        "Viết câu 即使……也",
+        "即使",
+        25
+      ],
+      [
+        "Viết câu 无论……都",
+        "无论",
+        25
+      ],
+      [
+        "Viết câu 既然……就",
+        "既然",
+        25
+      ],
+      [
+        "Viết câu 与其……不如",
+        "与其",
+        25
+      ],
+      [
+        "Viết câu điều kiện 只有 只要",
+        "条件",
+        25
+      ],
+      [
+        "Viết câu nhân quả 由于 因此",
+        "因果",
+        25
+      ],
+      [
+        "Viết câu chuyển ý 尽管 却",
+        "转折",
+        25
+      ],
+      [
+        "Ôn: câu phức",
+        "复习",
+        25
+      ],
+      [
+        "Đề HSK 4: sắp xếp thành câu (1)",
+        "完成句子",
+        25
+      ],
+      [
+        "Đề HSK 4: sắp xếp thành câu (2)",
+        "完成句子",
+        25
+      ],
+      [
+        "Nhìn tranh viết câu: con người",
+        "看图造句",
+        25
+      ],
+      [
+        "Nhìn tranh viết câu: hoạt động",
+        "看图造句",
+        25
+      ],
+      [
+        "Nhìn tranh viết câu: cảm xúc",
+        "看图造句",
+        25
+      ],
+      [
+        "Nhìn tranh viết câu: đồ vật",
+        "看图造句",
+        25
+      ],
+      [
+        "Nhìn tranh viết câu: tình huống",
+        "看图造句",
+        25
+      ],
+      [
+        "Ôn: viết câu theo tranh",
+        "复习",
+        25
+      ],
+      [
+        "Viết email công việc",
+        "邮件",
+        25
+      ],
+      [
+        "Viết thư xin lỗi",
+        "道歉",
+        25
+      ],
+      [
+        "Viết thông báo",
+        "通知",
+        25
+      ],
+      [
+        "Viết đánh giá sản phẩm",
+        "评价",
+        25
+      ],
+      [
+        "Viết nhật ký",
+        "日记",
+        25
+      ],
+      [
+        "Viết bài kể một trải nghiệm",
+        "经历",
+        25
+      ],
+      [
+        "Viết bài tả người",
+        "人物",
+        25
+      ],
+      [
+        "Viết bài tả cảnh",
+        "景物",
+        25
+      ],
+      [
+        "Viết bài so sánh hai lựa chọn",
+        "比较",
+        25
+      ],
+      [
+        "Viết bài nêu ý kiến",
+        "看法",
+        25
+      ],
+      [
+        "Viết bài tóm tắt",
+        "总结",
+        25
+      ],
+      [
+        "Ôn: viết đoạn văn",
+        "复习",
+        25
+      ],
+      [
+        "Lỗi sai thường gặp khi viết",
+        "病句",
+        25
+      ],
+      [
+        "Ôn tập tổng hợp",
+        "复习",
+        25
+      ],
+      [
+        "Đề viết HSK 4 (1)",
+        "đề thi",
+        25
+      ],
+      [
+        "Đề viết HSK 4 (2)",
+        "đề thi",
+        25
+      ]
+    ]
+  },
+  "extras": {
+    "hsk1": [
+      [
+        "Màu sắc",
+        12
+      ],
+      [
+        "Trái cây",
+        14
+      ],
+      [
+        "Con vật",
+        15
+      ],
+      [
+        "Đồ dùng học tập",
+        13
+      ]
+    ]
+  }
+}

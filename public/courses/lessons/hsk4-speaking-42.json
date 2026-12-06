@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-42",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 42,
+ "title": "Thành phố hay nông thôn",
+ "desc": "So sánh sống ở thành phố và nông thôn: cơ hội, chi phí, môi trường, nhịp sống; nêu lựa chọn của mình.",
+ "grammar": "城市 · 农村",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "如果让你选，你更愿意住在大城市还是农村？",
+   "pinyin": "Rúguǒ ràng nǐ xuǎn, nǐ gèng yuànyì zhù zài dà chéngshì háishi nóngcūn?",
+   "vi": "Nếu cho cậu chọn, cậu thích sống ở thành phố lớn hay nông thôn hơn?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "现在我更愿意住在大城市，因为工作机会多，生活也方便。",
+   "pinyin": "Xiànzài wǒ gèng yuànyì zhù zài dà chéngshì, yīnwèi gōngzuò jīhuì duō, shēnghuó yě fāngbiàn.",
+   "vi": "Bây giờ mình thích sống ở thành phố lớn hơn, vì nhiều cơ hội việc làm, cuộc sống cũng tiện."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "可是大城市房价太高，交通也堵，压力很大。",
+   "pinyin": "Kěshì dà chéngshì fángjià tài gāo, jiāotōng yě dǔ, yālì hěn dà.",
+   "vi": "Nhưng thành phố lớn giá nhà quá cao, giao thông cũng tắc, áp lực rất lớn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这倒是。农村空气好，生活节奏慢，人与人之间的关系也更亲近。",
+   "pinyin": "Zhè dàoshì. Nóngcūn kōngqì hǎo, shēnghuó jiézòu màn, rén yǔ rén zhījiān de guānxi yě gèng qīnjìn.",
+   "vi": "Cái đó đúng. Nông thôn không khí tốt, nhịp sống chậm, quan hệ giữa người với người cũng gần gũi hơn."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "不过农村的医疗和教育条件还比不上城市。",
+   "pinyin": "Búguò nóngcūn de yīliáo hé jiàoyù tiáojiàn hái bǐ bu shàng chéngshì.",
+   "vi": "Nhưng điều kiện y tế và giáo dục ở nông thôn vẫn không bằng thành phố."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以我的计划是：年轻的时候在城市奋斗，等老了再回农村养老。",
+   "pinyin": "Suǒyǐ wǒ de jìhuà shì: niánqīng de shíhou zài chéngshì fèndòu, děng lǎo le zài huí nóngcūn yǎnglǎo.",
+   "vi": "Nên kế hoạch của mình là: lúc trẻ phấn đấu ở thành phố, đợi già rồi về nông thôn dưỡng già."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "哈哈，这个计划不错，两边的好处都占了。",
+   "pinyin": "Hāha, zhège jìhuà búcuò, liǎng biān de hǎochu dōu zhàn le.",
+   "vi": "Haha, kế hoạch hay đấy, chiếm được lợi cả hai bên."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "现在网络这么发达，说不定以后在农村也能远程工作呢。",
+   "pinyin": "Xiànzài wǎngluò zhème fādá, shuō bu dìng yǐhòu zài nóngcūn yě néng yuǎnchéng gōngzuò ne.",
+   "vi": "Bây giờ mạng phát triển thế này, biết đâu sau này ở nông thôn cũng làm việc từ xa được."
+  }
+ ],
+ "lecture": [
+  "Câu hỏi lựa chọn: 如果让你选，你更愿意 A 还是 B?",
+  "So sánh từng mặt: 工作机会, 房价, 交通, 空气, 生活节奏, 医疗, 教育.",
+  "Không bằng: A 比不上 B; thừa nhận: 这倒是.",
+  "Kết luận kết hợp: ……的时候……，等……再……; 说不定……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không bằng",
+   "formula": "A + 比不上 + B",
+   "examples": [
+    {
+     "hanzi": "我的汉语比不上他。",
+     "pinyin": "Wǒ de Hànyǔ bǐ bu shàng tā.",
+     "vi": "Tiếng Trung của tôi không bằng anh ấy."
+    },
+    {
+     "hanzi": "网上的照片比不上真实的风景。",
+     "pinyin": "Wǎngshàng de zhàopiàn bǐ bu shàng zhēnshí de fēngjǐng.",
+     "vi": "Ảnh trên mạng không bằng phong cảnh thật."
+    }
+   ]
+  },
+  {
+   "title": "Đợi … rồi mới",
+   "formula": "等 + điều kiện + 再 + V",
+   "examples": [
+    {
+     "hanzi": "等毕业了再找工作。",
+     "pinyin": "Děng bìyè le zài zhǎo gōngzuò.",
+     "vi": "Đợi tốt nghiệp rồi mới tìm việc."
+    },
+    {
+     "hanzi": "等你有空了，我们再聊。",
+     "pinyin": "Děng nǐ yǒu kòng le, wǒmen zài liáo.",
+     "vi": "Đợi bạn rảnh, chúng ta nói tiếp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "节奏 = nhịp độ; 奋斗 = phấn đấu; 养老 = dưỡng già; 远程 = từ xa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "农村",
+   "pinyin": "nóngcūn",
+   "hanViet": "nông thôn",
+   "pos": "Danh từ",
+   "vi": "nông thôn",
+   "example": {
+    "hanzi": "住在农村",
+    "pinyin": "zhù zài nóngcūn",
+    "vi": "sống ở nông thôn"
+   }
+  },
+  {
+   "hanzi": "房价",
+   "pinyin": "fángjià",
+   "hanViet": "phòng giá",
+   "pos": "Danh từ",
+   "vi": "giá nhà",
+   "example": {
+    "hanzi": "房价太高",
+    "pinyin": "fángjià tài gāo",
+    "vi": "giá nhà quá cao"
+   }
+  },
+  {
+   "hanzi": "节奏",
+   "pinyin": "jiézòu",
+   "hanViet": "tiết tấu",
+   "pos": "Danh từ",
+   "vi": "nhịp độ",
+   "example": {
+    "hanzi": "生活节奏",
+    "pinyin": "shēnghuó jiézòu",
+    "vi": "nhịp sống"
+   }
+  },
+  {
+   "hanzi": "亲近",
+   "pinyin": "qīnjìn",
+   "hanViet": "thân cận",
+   "pos": "Tính từ",
+   "vi": "gần gũi",
+   "example": {
+    "hanzi": "关系亲近",
+    "pinyin": "guānxi qīnjìn",
+    "vi": "quan hệ gần gũi"
+   }
+  },
+  {
+   "hanzi": "医疗",
+   "pinyin": "yīliáo",
+   "hanViet": "y liệu",
+   "pos": "Danh từ",
+   "vi": "y tế",
+   "example": {
+    "hanzi": "医疗条件",
+    "pinyin": "yīliáo tiáojiàn",
+    "vi": "điều kiện y tế"
+   }
+  },
+  {
+   "hanzi": "奋斗",
+   "pinyin": "fèndòu",
+   "hanViet": "phấn đấu",
+   "pos": "Động từ",
+   "vi": "phấn đấu",
+   "example": {
+    "hanzi": "努力奋斗",
+    "pinyin": "nǔlì fèndòu",
+    "vi": "nỗ lực phấn đấu"
+   }
+  },
+  {
+   "hanzi": "发达",
+   "pinyin": "fādá",
+   "hanViet": "phát đạt",
+   "pos": "Tính từ",
+   "vi": "phát triển",
+   "example": {
+    "hanzi": "网络发达",
+    "pinyin": "wǎngluò fādá",
+    "vi": "mạng phát triển"
+   }
+  },
+  {
+   "hanzi": "说不定",
+   "pinyin": "shuō bu dìng",
+   "hanViet": "thuyết bất định",
+   "pos": "Phó từ",
+   "vi": "biết đâu",
+   "example": {
+    "hanzi": "说不定他会来",
+    "pinyin": "shuō bu dìng tā huì lái",
+    "vi": "biết đâu anh ấy đến"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Mỹ Linh thích sống ở thành phố lớn?",
+   "audio": "因为工作机会多，生活也方便。",
+   "options": [
+    "Nhiều cơ hội việc làm, tiện lợi",
+    "Không khí tốt",
+    "Giá nhà rẻ"
+   ],
+   "answer": 0,
+   "explain": "工作机会多，生活方便."
+  },
+  {
+   "type": "choice",
+   "prompt": "医疗 nghĩa là gì?",
+   "options": [
+    "y tế",
+    "biết đâu",
+    "phát triển",
+    "gần gũi"
+   ],
+   "answer": 0,
+   "explain": "医疗 (yīliáo): y tế."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói tiếng Trung của mình không bằng anh ấy. Bạn nói gì?",
+   "options": [
+    "我的汉语比不上他。",
+    "他比不上我汉语的。",
+    "汉语我比上不他。"
+   ],
+   "answer": 0,
+   "explain": "A 比不上 B."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kế hoạch của Mỹ Linh là gì?",
+   "options": [
+    "Trẻ ở thành phố, già về nông thôn",
+    "Luôn ở nông thôn",
+    "Ra nước ngoài sống"
+   ],
+   "answer": 0,
+   "explain": "年轻在城市，老了回农村."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "房价",
+     "giá nhà"
+    ],
+    [
+     "发达",
+     "phát triển"
+    ],
+    [
+     "医疗",
+     "y tế"
+    ],
+    [
+     "亲近",
+     "gần gũi"
+    ]
+   ],
+   "explain": "房价 giá nhà · 发达 phát triển · 医疗 y tế · 亲近 gần gũi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "等毕业了",
+    "再",
+    "找",
+    "工作"
+   ],
+   "vi": "Đợi tốt nghiệp rồi mới tìm việc.",
+   "explain": "等……再……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "亲近",
+   "answer": "qīnjìn",
+   "vi": "gần gũi",
+   "explain": "亲近 đọc là qīnjìn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "现在我更愿意住在大城市，因为工作机会多，生活也方便。",
+   "pinyin": "Xiànzài wǒ gèng yuànyì zhù zài dà chéngshì, yīnwèi gōngzuò jīhuì duō, shēnghuó yě fāngbiàn.",
+   "vi": "Bây giờ mình thích sống ở thành phố lớn hơn, vì nhiều cơ hội việc làm, cuộc sống cũng tiện."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这倒是。农村空气好，生活节奏慢，人与人之间的关系也更亲近。",
+   "pinyin": "Zhè dàoshì. Nóngcūn kōngqì hǎo, shēnghuó jiézòu màn, rén yǔ rén zhījiān de guānxi yě gèng qīnjìn.",
+   "vi": "Cái đó đúng. Nông thôn không khí tốt, nhịp sống chậm, quan hệ giữa người với người cũng gần gũi hơn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "所以我的计划是：年轻的时候在城市奋斗，等老了再回农村养老。",
+   "pinyin": "Suǒyǐ wǒ de jìhuà shì: niánqīng de shíhou zài chéngshì fèndòu, děng lǎo le zài huí nóngcūn yǎnglǎo.",
+   "vi": "Nên kế hoạch của mình là: lúc trẻ phấn đấu ở thành phố, đợi già rồi về nông thôn dưỡng già."
+  }
+ ]
+}

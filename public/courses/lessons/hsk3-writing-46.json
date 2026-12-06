@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-46",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 46,
+ "title": "Viết đơn đăng ký ngắn",
+ "desc": "Điền và viết đơn đăng ký ngắn: họ tên, quốc tịch, số điện thoại, lý do đăng ký.",
+ "grammar": "报名",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "学校要办一个书法班，你想参加吗？要填报名表。",
+   "pinyin": "Xuéxiào yào bàn yí ge shūfǎ bān, nǐ xiǎng cānjiā ma? Yào tián bàomíngbiǎo.",
+   "vi": "Trường sắp mở lớp thư pháp, em muốn tham gia không? Phải điền đơn đăng ký."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "想！报名表上要写什么？",
+   "pinyin": "Xiǎng! Bàomíngbiǎo shang yào xiě shénme?",
+   "vi": "Muốn ạ! Trên đơn phải viết gì ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "姓名、国籍、年龄、手机号码、电子邮箱，还要写为什么想参加。",
+   "pinyin": "Xìngmíng, guójí, niánlíng, shǒujī hàomǎ, diànzǐ yóuxiāng, hái yào xiě wèi shénme xiǎng cānjiā.",
+   "vi": "Họ tên, quốc tịch, tuổi, số điện thoại, email, còn phải viết vì sao muốn tham gia."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“国籍”我写“越南”，对吗？",
+   "pinyin": "“Guójí” wǒ xiě “Yuènán”, duì ma?",
+   "vi": "\"Quốc tịch\" em viết \"越南\", đúng không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。原因写一两句就行，比如“我对中国文化很感兴趣”。",
+   "pinyin": "Duì. Yuányīn xiě yì liǎng jù jiù xíng, bǐrú “wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù”.",
+   "vi": "Đúng. Lý do viết một hai câu là được, ví dụ \"em rất thích văn hóa Trung Quốc\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "报名原因：我对中国书法很感兴趣，想练好汉字，所以想参加这个班。每周三下午我都有时间。",
+   "pinyin": "Bàomíng yuányīn: wǒ duì Zhōngguó shūfǎ hěn gǎn xìngqù, xiǎng liàn hǎo Hànzì, suǒyǐ xiǎng cānjiā zhège bān. Měi zhōusān xiàwǔ wǒ dōu yǒu shíjiān.",
+   "vi": "Lý do đăng ký: Em rất thích thư pháp Trung Quốc, muốn luyện chữ Hán đẹp, nên muốn tham gia lớp này. Chiều thứ tư hằng tuần em đều rảnh."
+  }
+ ],
+ "lecture": [
+  "Mục thường gặp: 姓名 (họ tên) · 性别 (giới tính) · 国籍 (quốc tịch) · 年龄 (tuổi) · 电话 (điện thoại) · 邮箱 (email).",
+  "Lý do: 对 + N + 感兴趣 · 想 + V · 所以 + 想参加.",
+  "Thời gian rảnh: 每周 + thứ + 时间 + 都有时间.",
+  "Viết ngắn gọn, mỗi ý một câu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lý do đăng ký",
+   "formula": "我对 + N + 很感兴趣，所以想 + V",
+   "examples": [
+    {
+     "hanzi": "我对音乐很感兴趣，所以想参加这个班。",
+     "pinyin": "Wǒ duì yīnyuè hěn gǎn xìngqù, suǒyǐ xiǎng cānjiā zhège bān.",
+     "vi": "Tôi rất thích âm nhạc nên muốn tham gia lớp này."
+    }
+   ]
+  },
+  {
+   "title": "Thời gian rảnh",
+   "formula": "每 + 周 hoặc 天 + 时间 + 都 + V",
+   "examples": [
+    {
+     "hanzi": "我每天晚上都有时间。",
+     "pinyin": "Wǒ měi tiān wǎnshang dōu yǒu shíjiān.",
+     "vi": "Tối nào tôi cũng rảnh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Họ tên người Việt viết theo âm Hán Việt khi có thể: Nguyễn = 阮, Trần = 陈, Lê = 黎."
+ ],
+ "vocab": [
+  {
+   "hanzi": "报名",
+   "pinyin": "bàomíng",
+   "hanViet": "báo danh",
+   "pos": "Động từ",
+   "vi": "đăng ký",
+   "example": {
+    "hanzi": "报名参加",
+    "pinyin": "bàomíng cānjiā",
+    "vi": "đăng ký tham gia"
+   }
+  },
+  {
+   "hanzi": "报名表",
+   "pinyin": "bàomíngbiǎo",
+   "hanViet": "báo danh biểu",
+   "pos": "Danh từ",
+   "vi": "đơn đăng ký",
+   "example": {
+    "hanzi": "填报名表",
+    "pinyin": "tián bàomíngbiǎo",
+    "vi": "điền đơn"
+   }
+  },
+  {
+   "hanzi": "填",
+   "pinyin": "tián",
+   "hanViet": "điền",
+   "pos": "Động từ",
+   "vi": "điền",
+   "example": {
+    "hanzi": "填表",
+    "pinyin": "tián biǎo",
+    "vi": "điền bảng"
+   }
+  },
+  {
+   "hanzi": "姓名",
+   "pinyin": "xìngmíng",
+   "hanViet": "tính danh",
+   "pos": "Danh từ",
+   "vi": "họ tên",
+   "example": {
+    "hanzi": "写姓名",
+    "pinyin": "xiě xìngmíng",
+    "vi": "viết họ tên"
+   }
+  },
+  {
+   "hanzi": "国籍",
+   "pinyin": "guójí",
+   "hanViet": "quốc tịch",
+   "pos": "Danh từ",
+   "vi": "quốc tịch",
+   "example": {
+    "hanzi": "越南国籍",
+    "pinyin": "Yuènán guójí",
+    "vi": "quốc tịch Việt Nam"
+   }
+  },
+  {
+   "hanzi": "年龄",
+   "pinyin": "niánlíng",
+   "hanViet": "niên linh",
+   "pos": "Danh từ",
+   "vi": "tuổi",
+   "example": {
+    "hanzi": "年龄大小",
+    "pinyin": "niánlíng dàxiǎo",
+    "vi": "tuổi tác"
+   }
+  },
+  {
+   "hanzi": "书法",
+   "pinyin": "shūfǎ",
+   "hanViet": "thư pháp",
+   "pos": "Danh từ",
+   "vi": "thư pháp",
+   "example": {
+    "hanzi": "学书法",
+    "pinyin": "xué shūfǎ",
+    "vi": "học thư pháp"
+   }
+  },
+  {
+   "hanzi": "文化",
+   "pinyin": "wénhuà",
+   "hanViet": "văn hóa",
+   "pos": "Danh từ",
+   "vi": "văn hóa",
+   "example": {
+    "hanzi": "中国文化",
+    "pinyin": "Zhōngguó wénhuà",
+    "vi": "văn hóa Trung Quốc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "年龄 nghĩa là gì?",
+   "options": [
+    "đăng ký",
+    "đơn đăng ký",
+    "tuổi",
+    "văn hóa"
+   ],
+   "answer": 2,
+   "explain": "年龄 (niánlíng): tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "国籍 nghĩa là gì?",
+   "options": [
+    "Quốc tịch",
+    "Họ tên",
+    "Tuổi"
+   ],
+   "answer": 0,
+   "explain": "国籍 = quốc tịch."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Điền đơn\" dùng động từ nào?",
+   "options": [
+    "填",
+    "写完",
+    "做"
+   ],
+   "answer": 0,
+   "explain": "填表."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "报名",
+     "đăng ký"
+    ],
+    [
+     "国籍",
+     "quốc tịch"
+    ],
+    [
+     "文化",
+     "văn hóa"
+    ],
+    [
+     "年龄",
+     "tuổi"
+    ]
+   ],
+   "explain": "报名 đăng ký · 国籍 quốc tịch · 文化 văn hóa · 年龄 tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Họ Trần viết bằng chữ Hán là gì?",
+   "options": [
+    "陈",
+    "阮",
+    "黎"
+   ],
+   "answer": 0,
+   "explain": "Trần = 陈."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我对音乐很感",
+   "after": "趣。",
+   "options": [
+    "兴",
+    "心",
+    "新"
+   ],
+   "answer": 0,
+   "vi": "Tôi rất thích âm nhạc.",
+   "explain": "感兴趣."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "每天晚上",
+    "都",
+    "有时间"
+   ],
+   "vi": "Tối nào tôi cũng rảnh.",
+   "explain": "每…都…."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "报名表",
+   "answer": "bàomíngbiǎo",
+   "vi": "đơn đăng ký",
+   "explain": "报名表 đọc là bàomíngbiǎo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "文化",
+   "answer": "wénhuà",
+   "vi": "văn hóa",
+   "explain": "文化 đọc là wénhuà."
+  }
+ ]
+}

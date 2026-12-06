@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-21",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 21,
+ "title": "Gọi điện thoại",
+ "desc": "Bắt đầu, hỏi người và kết thúc cuộc gọi.",
+ "grammar": "喂，请问……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ (của Tiểu Lan)",
+   "color": "apricot"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "喂，你好！请问小兰在家吗？",
+   "pinyin": "Wéi, nǐ hǎo! Qǐngwèn Xiǎo Lán zài jiā ma?",
+   "vi": "Alô, chào cô! Cho cháu hỏi Tiểu Lan có nhà không ạ?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "她不在，去图书馆了。你是谁？",
+   "pinyin": "Tā bú zài, qù túshūguǎn le. Nǐ shì shéi?",
+   "vi": "Nó không có nhà, đi thư viện rồi. Cháu là ai?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我是她的同学王明。",
+   "pinyin": "Wǒ shì tā de tóngxué Wáng Míng.",
+   "vi": "Cháu là Vương Minh, bạn học của bạn ấy."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好，她回来我告诉她。",
+   "pinyin": "Hǎo, tā huílai wǒ gàosu tā.",
+   "vi": "Được, nó về cô sẽ bảo nó."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "请她给我回个电话。谢谢阿姨！",
+   "pinyin": "Qǐng tā gěi wǒ huí ge diànhuà. Xièxie āyí!",
+   "vi": "Nhờ cô bảo bạn ấy gọi lại cho cháu. Cảm ơn cô ạ!"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "不客气，再见！",
+   "pinyin": "Bú kèqi, zàijiàn!",
+   "vi": "Không có gì, tạm biệt!"
+  }
+ ],
+ "lecture": [
+  "Mở đầu cuộc gọi: 喂 (wéi), nghĩa là alô.",
+  "Hỏi người: 请问 + người + 在吗？ / 在家吗？",
+  "Tự giới thiệu: 我是……; nhờ gọi lại: 请他给我回个电话。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi ai đó có ở đó không",
+   "formula": "请问 + người + 在吗？",
+   "examples": [
+    {
+     "hanzi": "请问，王老师在吗？",
+     "pinyin": "Qǐngwèn, Wáng lǎoshī zài ma?",
+     "vi": "Xin hỏi, thầy Vương có đó không?"
+    }
+   ]
+  },
+  {
+   "title": "Nhờ gọi lại",
+   "formula": "请 + người + 给我回个电话",
+   "examples": [
+    {
+     "hanzi": "请他给我回个电话。",
+     "pinyin": "Qǐng tā gěi wǒ huí ge diànhuà.",
+     "vi": "Nhờ anh ấy gọi lại cho tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "喂 khi nghe điện thoại đọc wéi (thanh 2), nhẹ nhàng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "hanViet": "uy",
+   "pos": "Thán từ",
+   "vi": "alô",
+   "example": {
+    "hanzi": "喂，你好！",
+    "pinyin": "Wéi, nǐ hǎo!",
+    "vi": "Alô, xin chào!"
+   }
+  },
+  {
+   "hanzi": "在",
+   "pinyin": "zài",
+   "hanViet": "tại",
+   "pos": "Động từ",
+   "vi": "có ở, có mặt",
+   "example": {
+    "hanzi": "他在吗？",
+    "pinyin": "Tā zài ma?",
+    "vi": "Anh ấy có đó không?"
+   }
+  },
+  {
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "hanViet": "gia",
+   "pos": "Danh từ",
+   "vi": "nhà",
+   "example": {
+    "hanzi": "我在家。",
+    "pinyin": "Wǒ zài jiā.",
+    "vi": "Tôi ở nhà."
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "我去图书馆。",
+    "pinyin": "Wǒ qù túshūguǎn.",
+    "vi": "Tôi đi thư viện."
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho biết",
+   "example": {
+    "hanzi": "我告诉你。",
+    "pinyin": "Wǒ gàosu nǐ.",
+    "vi": "Tôi nói cho bạn biết."
+   }
+  },
+  {
+   "hanzi": "回",
+   "pinyin": "huí",
+   "hanViet": "hồi",
+   "pos": "Động từ",
+   "vi": "về; đáp lại",
+   "example": {
+    "hanzi": "回电话",
+    "pinyin": "huí diànhuà",
+    "vi": "gọi lại"
+   }
+  },
+  {
+   "hanzi": "阿姨",
+   "pinyin": "āyí",
+   "hanViet": "a di",
+   "pos": "Danh từ",
+   "vi": "cô, dì (gọi phụ nữ lớn tuổi)",
+   "example": {
+    "hanzi": "阿姨好！",
+    "pinyin": "Āyí hǎo!",
+    "vi": "Cháu chào cô!"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "他是我同学。",
+    "pinyin": "Tā shì wǒ tóngxué.",
+    "vi": "Cậu ấy là bạn học tôi."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đi đâu?",
+   "audio": "她不在，去图书馆了。",
+   "options": [
+    "Đi thư viện",
+    "Đi siêu thị",
+    "Đi học"
+   ],
+   "answer": 0,
+   "explain": "图书馆 = thư viện."
+  },
+  {
+   "type": "choice",
+   "prompt": "同学 nghĩa là gì?",
+   "options": [
+    "bạn học",
+    "alô",
+    "nói cho biết",
+    "thư viện"
+   ],
+   "answer": 0,
+   "explain": "同学 (tóngxué): bạn học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn gọi đến văn phòng tìm thầy Vương. Câu mở đầu nào hợp?",
+   "options": [
+    "喂，请问王老师在吗？",
+    "喂，王老师是谁？",
+    "喂，你在哪儿？"
+   ],
+   "answer": 0,
+   "explain": "喂 + 请问 + người + 在吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn muốn nhờ người nghe máy bảo bạn mình gọi lại. Nói gì?",
+   "options": [
+    "请她给我回个电话。",
+    "请她给我打你。",
+    "请她回家电话。"
+   ],
+   "answer": 0,
+   "explain": "请 + người + 给我回个电话."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "家",
+     "nhà"
+    ],
+    [
+     "告诉",
+     "nói cho biết"
+    ],
+    [
+     "同学",
+     "bạn học"
+    ],
+    [
+     "在",
+     "có ở"
+    ]
+   ],
+   "explain": "家 nhà · 告诉 nói cho biết · 同学 bạn học · 在 có ở."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请问",
+    "小兰",
+    "在家",
+    "吗"
+   ],
+   "vi": "Xin hỏi Tiểu Lan có nhà không?",
+   "explain": "请问 + người + 在家吗？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "阿姨",
+   "answer": "āyí",
+   "vi": "cô",
+   "explain": "阿姨 đọc là āyí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "喂，你好！请问小兰在家吗？",
+   "pinyin": "Wéi, nǐ hǎo! Qǐngwèn Xiǎo Lán zài jiā ma?",
+   "vi": "Alô, chào cô! Cho cháu hỏi Tiểu Lan có nhà không ạ?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "她不在，去图书馆了。你是谁？",
+   "pinyin": "Tā bú zài, qù túshūguǎn le. Nǐ shì shéi?",
+   "vi": "Nó không có nhà, đi thư viện rồi. Cháu là ai?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请她给我回个电话。谢谢阿姨！",
+   "pinyin": "Qǐng tā gěi wǒ huí ge diànhuà. Xièxie āyí!",
+   "vi": "Nhờ cô bảo bạn ấy gọi lại cho cháu. Cảm ơn cô ạ!"
+  }
+ ]
+}

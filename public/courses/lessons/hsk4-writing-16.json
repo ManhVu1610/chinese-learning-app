@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-16",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 16,
+ "title": "Viết câu so sánh nâng cao",
+ "desc": "Viết câu so sánh: 比 + 更/还, 比 + số lượng, 跟……一样, 没有……那么, 不如.",
+ "grammar": "比较",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "三级我们学了\"A比B + 形容词\"。四级要会更多比较方式。",
+   "pinyin": "Sān jí wǒmen xué le \"A bǐ B + xíngróngcí\". Sì jí yào huì gèng duō bǐjiào fāngshì.",
+   "vi": "HSK 3 ta học \"A 比 B + tính từ\". HSK 4 cần biết thêm nhiều cách so sánh."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如\"比\"后面可以加\"更\"或者\"还\"：今天比昨天更冷。",
+   "pinyin": "Bǐrú \"bǐ\" hòumiàn kěyǐ jiā \"gèng\" huòzhě \"hái\": Jīntiān bǐ zuótiān gèng lěng.",
+   "vi": "Ví dụ sau \"比\" có thể thêm \"更\" hoặc \"还\": Hôm nay còn lạnh hơn hôm qua."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，但是不能用\"很、非常\"。还可以说具体差多少：哥哥比我大三岁。",
+   "pinyin": "Duì, dànshì bù néng yòng \"hěn, fēicháng\". Hái kěyǐ shuō jùtǐ chà duōshao: Gēge bǐ wǒ dà sān suì.",
+   "vi": "Đúng, nhưng không dùng \"很, 非常\". Còn có thể nói cụ thể chênh bao nhiêu: Anh trai lớn hơn tôi ba tuổi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"一样\"的句子是\"A跟B一样 + 形容词\"：我的手机跟你的一样贵。",
+   "pinyin": "\"Yíyàng\" de jùzi shì \"A gēn B yíyàng + xíngróngcí\": Wǒ de shǒujī gēn nǐ de yíyàng guì.",
+   "vi": "Câu với \"一样\" là \"A 跟 B 一样 + tính từ\": Điện thoại của tôi đắt như của bạn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。否定可以用\"没有……那么\"或者\"不如\"：坐公交车没有坐地铁那么快。",
+   "pinyin": "Hěn hǎo. Fǒudìng kěyǐ yòng \"méiyǒu…… nàme\" huòzhě \"bùrú\": Zuò gōngjiāochē méiyǒu zuò dìtiě nàme kuài.",
+   "vi": "Rất tốt. Phủ định có thể dùng \"没有……那么\" hoặc \"不如\": Đi xe buýt không nhanh bằng đi tàu điện."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"不如\"更书面一点儿：我的口语不如她。",
+   "pinyin": "\"Bùrú\" gèng shūmiàn yìdiǎnr: Wǒ de kǒuyǔ bùrú tā.",
+   "vi": "\"不如\" trang trọng hơn chút: Khẩu ngữ của tôi không bằng cô ấy."
+  }
+ ],
+ "lecture": [
+  "A 比 B + 更/还 + tính từ (không dùng 很, 非常).",
+  "A 比 B + tính từ + số lượng: 大三岁, 高十厘米, 贵一点儿.",
+  "A 跟 B 一样 + tính từ; A 跟 B 不一样.",
+  "Phủ định: A 没有 B (那么) + tính từ; A 不如 B (+ tính từ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chênh lệch cụ thể",
+   "formula": "A + 比 + B + tính từ + số lượng",
+   "examples": [
+    {
+     "hanzi": "哥哥比我大三岁。",
+     "pinyin": "Gēge bǐ wǒ dà sān suì.",
+     "vi": "Anh trai lớn hơn tôi ba tuổi."
+    }
+   ]
+  },
+  {
+   "title": "Không bằng",
+   "formula": "A + 没有 + B + 那么 + tính từ",
+   "examples": [
+    {
+     "hanzi": "坐公交车没有坐地铁那么快。",
+     "pinyin": "Zuò gōngjiāochē méiyǒu zuò dìtiě nàme kuài.",
+     "vi": "Đi xe buýt không nhanh bằng đi tàu điện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: \"今天比昨天很冷\" ✗ → \"今天比昨天冷多了 / 更冷\" ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "方式",
+   "pinyin": "fāngshì",
+   "hanViet": "phương thức",
+   "pos": "Danh từ",
+   "vi": "cách thức",
+   "example": {
+    "hanzi": "比较方式",
+    "pinyin": "bǐjiào fāngshì",
+    "vi": "cách so sánh"
+   }
+  },
+  {
+   "hanzi": "更",
+   "pinyin": "gèng",
+   "hanViet": "cánh",
+   "pos": "Phó từ",
+   "vi": "càng, hơn",
+   "example": {
+    "hanzi": "更冷",
+    "pinyin": "gèng lěng",
+    "vi": "lạnh hơn"
+   }
+  },
+  {
+   "hanzi": "具体",
+   "pinyin": "jùtǐ",
+   "hanViet": "cụ thể",
+   "pos": "Tính từ",
+   "vi": "cụ thể",
+   "example": {
+    "hanzi": "具体数字",
+    "pinyin": "jùtǐ shùzì",
+    "vi": "con số cụ thể"
+   }
+  },
+  {
+   "hanzi": "差",
+   "pinyin": "chà",
+   "hanViet": "sai",
+   "pos": "Động từ",
+   "vi": "chênh lệch",
+   "example": {
+    "hanzi": "差多少",
+    "pinyin": "chà duōshao",
+    "vi": "chênh bao nhiêu"
+   }
+  },
+  {
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "hanViet": "nhất dạng",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "跟你一样",
+    "pinyin": "gēn nǐ yíyàng",
+    "vi": "giống bạn"
+   }
+  },
+  {
+   "hanzi": "不如",
+   "pinyin": "bùrú",
+   "hanViet": "bất như",
+   "pos": "Động từ",
+   "vi": "không bằng",
+   "example": {
+    "hanzi": "不如她",
+    "pinyin": "bùrú tā",
+    "vi": "không bằng cô ấy"
+   }
+  },
+  {
+   "hanzi": "书面",
+   "pinyin": "shūmiàn",
+   "hanViet": "thư diện",
+   "pos": "Tính từ",
+   "vi": "văn viết",
+   "example": {
+    "hanzi": "书面一点儿",
+    "pinyin": "shūmiàn yìdiǎnr",
+    "vi": "trang trọng hơn"
+   }
+  },
+  {
+   "hanzi": "公交车",
+   "pinyin": "gōngjiāochē",
+   "hanViet": "công giao xa",
+   "pos": "Danh từ",
+   "vi": "xe buýt",
+   "example": {
+    "hanzi": "坐公交车",
+    "pinyin": "zuò gōngjiāochē",
+    "vi": "đi xe buýt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "公交车 nghĩa là gì?",
+   "options": [
+    "không bằng",
+    "xe buýt",
+    "càng",
+    "cụ thể"
+   ],
+   "answer": 1,
+   "explain": "公交车 (gōngjiāochē): xe buýt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "今天比昨天更冷。",
+    "今天比昨天很冷。",
+    "今天比昨天非常冷。"
+   ],
+   "answer": 0,
+   "explain": "比 + 更 + tính từ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Anh trai lớn hơn tôi ba tuổi\" viết thế nào?",
+   "options": [
+    "哥哥比我大三岁。",
+    "哥哥比我三岁大。",
+    "哥哥三岁比我大。"
+   ],
+   "answer": 0,
+   "explain": "Tính từ + số lượng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "差",
+     "chênh lệch"
+    ],
+    [
+     "更",
+     "càng"
+    ],
+    [
+     "不如",
+     "không bằng"
+    ],
+    [
+     "具体",
+     "cụ thể"
+    ]
+   ],
+   "explain": "差 chênh lệch · 更 càng · 不如 không bằng · 具体 cụ thể."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我的手机跟你的一样贵。",
+    "我的手机一样贵跟你的。",
+    "我的手机跟你的贵一样。"
+   ],
+   "answer": 0,
+   "explain": "跟……一样 + tính từ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我的口语",
+   "after": "她，我要多练习。",
+   "options": [
+    "不如",
+    "比",
+    "一样"
+   ],
+   "answer": 0,
+   "vi": "Khẩu ngữ của tôi không bằng cô ấy, tôi phải luyện nhiều.",
+   "explain": "A 不如 B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "坐公交车",
+    "没有",
+    "坐地铁",
+    "那么快"
+   ],
+   "vi": "Đi xe buýt không nhanh bằng đi tàu điện.",
+   "explain": "A 没有 B 那么 + tính từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "公交车",
+   "answer": "gōngjiāochē",
+   "vi": "xe buýt",
+   "explain": "公交车 đọc là gōngjiāochē."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "方式",
+   "answer": "fāngshì",
+   "vi": "cách thức",
+   "explain": "方式 đọc là fāngshì."
+  }
+ ]
+}

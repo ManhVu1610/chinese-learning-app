@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-23",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 23,
+ "title": "Ở sân bay",
+ "desc": "Làm thủ tục ở sân bay: check-in, gửi hành lý, chọn ghế, qua an ninh và hỏi cửa lên máy bay.",
+ "grammar": "登机",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "gz": {
+   "name": "工作人员",
+   "hanViet": "Nhân viên",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "你好，我坐CA九八一航班去纽约，在这儿办登机手续吗？",
+   "pinyin": "Nǐ hǎo, wǒ zuò CA jiǔ bā yāo hángbān qù Niǔyuē, zài zhèr bàn dēngjī shǒuxù ma?",
+   "vi": "Chào bạn, tôi đi chuyến CA981 đến New York, làm thủ tục ở đây phải không?"
+  },
+  {
+   "speaker": "gz",
+   "hanzi": "对。请给我您的护照。有行李要托运吗？",
+   "pinyin": "Duì. Qǐng gěi wǒ nín de hùzhào. Yǒu xíngli yào tuōyùn ma?",
+   "vi": "Đúng ạ. Xin chị đưa hộ chiếu. Có hành lý ký gửi không ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "有一个箱子。我想要一个靠窗的座位。",
+   "pinyin": "Yǒu yí ge xiāngzi. Wǒ xiǎng yào yí ge kào chuāng de zuòwèi.",
+   "vi": "Có một vali. Tôi muốn một ghế cạnh cửa sổ."
+  },
+  {
+   "speaker": "gz",
+   "hanzi": "好的。您的箱子二十五公斤，超重了两公斤。",
+   "pinyin": "Hǎo de. Nín de xiāngzi èrshíwǔ gōngjīn, chāozhòng le liǎng gōngjīn.",
+   "vi": "Vâng. Vali của chị hai mươi lăm cân, quá cân hai cân."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那我把几本书拿出来放在手提包里吧。",
+   "pinyin": "Nà wǒ bǎ jǐ běn shū ná chūlai fàng zài shǒutíbāo li ba.",
+   "vi": "Vậy tôi lấy mấy quyển sách ra để vào túi xách tay."
+  },
+  {
+   "speaker": "gz",
+   "hanzi": "可以。这是您的登机牌，二十八号登机口，十二点半开始登机。",
+   "pinyin": "Kěyǐ. Zhè shì nín de dēngjīpái, èrshíbā hào dēngjīkǒu, shí'èr diǎn bàn kāishǐ dēngjī.",
+   "vi": "Được ạ. Đây là thẻ lên máy bay của chị, cửa số 28, mười hai rưỡi bắt đầu lên máy bay."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "安检在哪儿？",
+   "pinyin": "Ānjiǎn zài nǎr?",
+   "vi": "Kiểm tra an ninh ở đâu?"
+  },
+  {
+   "speaker": "gz",
+   "hanzi": "往前走，然后右拐。祝您旅途愉快！",
+   "pinyin": "Wǎng qián zǒu, ránhòu yòu guǎi. Zhù nín lǚtú yúkuài!",
+   "vi": "Đi thẳng, rồi rẽ phải. Chúc chị thượng lộ bình an!"
+  }
+ ],
+ "lecture": [
+  "Thủ tục: 办登机手续 → 托运行李 → 拿登机牌 → 安检 → 登机口.",
+  "Yêu cầu ghế: 靠窗的座位 / 靠过道的座位.",
+  "Hành lý: 托运 (ký gửi), 手提 (xách tay), 超重 (quá cân).",
+  "Nghe kỹ số cửa và giờ lên máy bay."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi thủ tục",
+   "formula": "在哪儿 + 办 + thủ tục？",
+   "examples": [
+    {
+     "hanzi": "在哪儿办登机手续？",
+     "pinyin": "Zài nǎr bàn dēngjī shǒuxù?",
+     "vi": "Làm thủ tục lên máy bay ở đâu?"
+    },
+    {
+     "hanzi": "几点开始登机？",
+     "pinyin": "Jǐ diǎn kāishǐ dēngjī?",
+     "vi": "Mấy giờ bắt đầu lên máy bay?"
+    }
+   ]
+  },
+  {
+   "title": "Chọn ghế",
+   "formula": "我想要一个 + 靠窗/靠过道 + 的座位",
+   "examples": [
+    {
+     "hanzi": "我想要一个靠过道的座位。",
+     "pinyin": "Wǒ xiǎng yào yí ge kào guòdào de zuòwèi.",
+     "vi": "Tôi muốn một ghế cạnh lối đi."
+    },
+    {
+     "hanzi": "我们两个人能坐在一起吗？",
+     "pinyin": "Wǒmen liǎng ge rén néng zuò zài yìqǐ ma?",
+     "vi": "Hai chúng tôi ngồi cạnh nhau được không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "公斤 = kilogram; 斤 = nửa kilogram, hay dùng ở chợ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "航班",
+   "pinyin": "hángbān",
+   "hanViet": "hàng ban",
+   "pos": "Danh từ",
+   "vi": "chuyến bay",
+   "example": {
+    "hanzi": "航班号",
+    "pinyin": "hángbān hào",
+    "vi": "số hiệu chuyến bay"
+   }
+  },
+  {
+   "hanzi": "登机",
+   "pinyin": "dēngjī",
+   "hanViet": "đăng cơ",
+   "pos": "Động từ",
+   "vi": "lên máy bay",
+   "example": {
+    "hanzi": "开始登机",
+    "pinyin": "kāishǐ dēngjī",
+    "vi": "bắt đầu lên máy bay"
+   }
+  },
+  {
+   "hanzi": "手续",
+   "pinyin": "shǒuxù",
+   "hanViet": "thủ tục",
+   "pos": "Danh từ",
+   "vi": "thủ tục",
+   "example": {
+    "hanzi": "办手续",
+    "pinyin": "bàn shǒuxù",
+    "vi": "làm thủ tục"
+   }
+  },
+  {
+   "hanzi": "托运",
+   "pinyin": "tuōyùn",
+   "hanViet": "thác vận",
+   "pos": "Động từ",
+   "vi": "ký gửi",
+   "example": {
+    "hanzi": "托运行李",
+    "pinyin": "tuōyùn xíngli",
+    "vi": "ký gửi hành lý"
+   }
+  },
+  {
+   "hanzi": "箱子",
+   "pinyin": "xiāngzi",
+   "hanViet": "tương tử",
+   "pos": "Danh từ",
+   "vi": "vali, hòm",
+   "example": {
+    "hanzi": "大箱子",
+    "pinyin": "dà xiāngzi",
+    "vi": "vali to"
+   }
+  },
+  {
+   "hanzi": "超重",
+   "pinyin": "chāozhòng",
+   "hanViet": "siêu trọng",
+   "pos": "Động từ",
+   "vi": "quá cân",
+   "example": {
+    "hanzi": "行李超重",
+    "pinyin": "xíngli chāozhòng",
+    "vi": "hành lý quá cân"
+   }
+  },
+  {
+   "hanzi": "登机牌",
+   "pinyin": "dēngjīpái",
+   "hanViet": "đăng cơ bài",
+   "pos": "Danh từ",
+   "vi": "thẻ lên máy bay",
+   "example": {
+    "hanzi": "拿登机牌",
+    "pinyin": "ná dēngjīpái",
+    "vi": "lấy thẻ lên máy bay"
+   }
+  },
+  {
+   "hanzi": "安检",
+   "pinyin": "ānjiǎn",
+   "hanViet": "an kiểm",
+   "pos": "Danh từ",
+   "vi": "kiểm tra an ninh",
+   "example": {
+    "hanzi": "过安检",
+    "pinyin": "guò ānjiǎn",
+    "vi": "qua an ninh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cửa lên máy bay số mấy?",
+   "audio": "这是您的登机牌，二十八号登机口，十二点半开始登机。",
+   "options": [
+    "28",
+    "18",
+    "82"
+   ],
+   "answer": 0,
+   "explain": "二十八号登机口."
+  },
+  {
+   "type": "choice",
+   "prompt": "超重 nghĩa là gì?",
+   "options": [
+    "thẻ lên máy bay",
+    "ký gửi",
+    "vali",
+    "quá cân"
+   ],
+   "answer": 3,
+   "explain": "超重 (chāozhòng): quá cân."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn ghế cạnh lối đi. Bạn nói gì?",
+   "options": [
+    "我想要一个靠过道的座位。",
+    "我想要一个靠窗的座位。",
+    "我不要座位。"
+   ],
+   "answer": 0,
+   "explain": "靠过道: cạnh lối đi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vali của An Na quá bao nhiêu cân?",
+   "options": [
+    "2 kg",
+    "5 kg",
+    "25 kg"
+   ],
+   "answer": 0,
+   "explain": "超重了两公斤."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "托运",
+     "ký gửi"
+    ],
+    [
+     "手续",
+     "thủ tục"
+    ],
+    [
+     "安检",
+     "kiểm tra an ninh"
+    ],
+    [
+     "箱子",
+     "vali"
+    ]
+   ],
+   "explain": "托运 ký gửi · 手续 thủ tục · 安检 kiểm tra an ninh · 箱子 vali."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "在",
+    "哪儿",
+    "办",
+    "登机",
+    "手续"
+   ],
+   "vi": "Làm thủ tục lên máy bay ở đâu?",
+   "explain": "Hỏi thủ tục."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "安检",
+   "answer": "ānjiǎn",
+   "vi": "kiểm tra an ninh",
+   "explain": "安检 đọc là ānjiǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我坐CA九八一航班去纽约，在这儿办登机手续吗？",
+   "pinyin": "Nǐ hǎo, wǒ zuò CA jiǔ bā yāo hángbān qù Niǔyuē, zài zhèr bàn dēngjī shǒuxù ma?",
+   "vi": "Chào bạn, tôi đi chuyến CA981 đến New York, làm thủ tục ở đây phải không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的。您的箱子二十五公斤，超重了两公斤。",
+   "pinyin": "Hǎo de. Nín de xiāngzi èrshíwǔ gōngjīn, chāozhòng le liǎng gōngjīn.",
+   "vi": "Vâng. Vali của chị hai mươi lăm cân, quá cân hai cân."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以。这是您的登机牌，二十八号登机口，十二点半开始登机。",
+   "pinyin": "Kěyǐ. Zhè shì nín de dēngjīpái, èrshíbā hào dēngjīkǒu, shí'èr diǎn bàn kāishǐ dēngjī.",
+   "vi": "Được ạ. Đây là thẻ lên máy bay của chị, cửa số 28, mười hai rưỡi bắt đầu lên máy bay."
+  }
+ ]
+}

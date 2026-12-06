@@ -1,0 +1,308 @@
+{
+ "id": "hsk2-reading-06",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 6,
+ "title": "Quảng cáo cho thuê nhà",
+ "desc": "Đọc tin cho thuê nhà: vị trí, diện tích, tiện nghi, giá và cách liên hệ.",
+ "grammar": "出租",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "gg": {
+   "name": "广告",
+   "hanViet": "Quảng cáo",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "gg",
+   "hanzi": "好房出租",
+   "pinyin": "Hǎo fáng chūzū",
+   "vi": "Cho thuê nhà đẹp"
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "房子在阳光小区五号楼八层，离地铁站只有五分钟，附近有超市、银行和医院。",
+   "pinyin": "Fángzi zài Yángguāng xiǎoqū wǔ hào lóu bā céng, lí dìtiězhàn zhǐ yǒu wǔ fēnzhōng, fùjìn yǒu chāoshì, yínháng hé yīyuàn.",
+   "vi": "Nhà ở tòa số 5 tầng 8 khu Dương Quang, cách ga tàu điện ngầm chỉ năm phút, gần đó có siêu thị, ngân hàng và bệnh viện."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "两室一厅，六十平方米，有一个厨房、一个洗手间和一个大阳台。",
+   "pinyin": "Liǎng shì yì tīng, liùshí píngfāngmǐ, yǒu yí ge chúfáng, yí ge xǐshǒujiān hé yí ge dà yángtái.",
+   "vi": "Hai phòng ngủ một phòng khách, 60 mét vuông, có một bếp, một nhà vệ sinh và một ban công lớn."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "房间又干净又亮，家具、电视、冰箱、洗衣机都有，空调是新的。",
+   "pinyin": "Fángjiān yòu gānjìng yòu liàng, jiājù, diànshì, bīngxiāng, xǐyījī dōu yǒu, kōngtiáo shì xīn de.",
+   "vi": "Phòng vừa sạch vừa sáng, có đủ nội thất, ti vi, tủ lạnh, máy giặt, điều hòa mới."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "每月三千元，水电费另外付。最少租半年。",
+   "pinyin": "Měi yuè sānqiān yuán, shuǐdiàn fèi lìngwài fù. Zuì shǎo zū bàn nián.",
+   "vi": "Mỗi tháng 3.000 tệ, tiền điện nước trả riêng. Thuê tối thiểu nửa năm."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "适合学生或者刚工作的年轻人。",
+   "pinyin": "Shìhé xuésheng huòzhě gāng gōngzuò de niánqīngrén.",
+   "vi": "Phù hợp với sinh viên hoặc người trẻ mới đi làm."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "不能养狗，不能在房间里抽烟。",
+   "pinyin": "Bù néng yǎng gǒu, bù néng zài fángjiān li chōuyān.",
+   "vi": "Không được nuôi chó, không được hút thuốc trong phòng."
+  },
+  {
+   "speaker": "gg",
+   "hanzi": "有兴趣的请给张先生打电话：一三六一二三四八八九九。",
+   "pinyin": "Yǒu xìngqù de qǐng gěi Zhāng xiānsheng dǎ diànhuà: yāo sān liù yāo èr sān sì bā bā jiǔ jiǔ.",
+   "vi": "Ai quan tâm xin gọi cho anh Trương: 136-1234-8899."
+  }
+ ],
+ "lecture": [
+  "Tin cho thuê: vị trí → diện tích, phòng → tiện nghi → giá, điều kiện → quy định → liên hệ.",
+  "离 + nơi + 只有 + thời gian: chỉ cách … (nhấn mạnh gần).",
+  "平方米 = mét vuông; 两室一厅 = 2 phòng ngủ 1 phòng khách.",
+  "最少 + V + thời gian: tối thiểu; 不能 + V: quy định cấm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khoảng cách",
+   "formula": "A 离 B + (只有) + thời gian / khoảng cách",
+   "examples": [
+    {
+     "hanzi": "学校离我家只有十分钟。",
+     "pinyin": "Xuéxiào lí wǒ jiā zhǐ yǒu shí fēnzhōng.",
+     "vi": "Trường cách nhà tôi chỉ mười phút."
+    },
+    {
+     "hanzi": "这儿离机场很远。",
+     "pinyin": "Zhèr lí jīchǎng hěn yuǎn.",
+     "vi": "Đây cách sân bay rất xa."
+    }
+   ]
+  },
+  {
+   "title": "Phù hợp với ai",
+   "formula": "适合 + đối tượng",
+   "examples": [
+    {
+     "hanzi": "这本书适合初学者。",
+     "pinyin": "Zhè běn shū shìhé chūxuézhě.",
+     "vi": "Quyển sách này phù hợp với người mới học."
+    },
+    {
+     "hanzi": "这个房子适合一家人住。",
+     "pinyin": "Zhège fángzi shìhé yì jiā rén zhù.",
+     "vi": "Căn nhà này hợp cho một gia đình ở."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi đọc quảng cáo, chú ý các điều kiện phủ định (不能, 不包) vì đề thi hay hỏi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "小区",
+   "pinyin": "xiǎoqū",
+   "hanViet": "tiểu khu",
+   "pos": "Danh từ",
+   "vi": "khu dân cư",
+   "example": {
+    "hanzi": "我住在这个小区。",
+    "pinyin": "Wǒ zhù zài zhège xiǎoqū.",
+    "vi": "Tôi sống ở khu này."
+   }
+  },
+  {
+   "hanzi": "层",
+   "pinyin": "céng",
+   "hanViet": "tằng",
+   "pos": "Lượng từ",
+   "vi": "tầng",
+   "example": {
+    "hanzi": "八层",
+    "pinyin": "bā céng",
+    "vi": "tầng tám"
+   }
+  },
+  {
+   "hanzi": "平方米",
+   "pinyin": "píngfāngmǐ",
+   "hanViet": "bình phương mễ",
+   "pos": "Lượng từ",
+   "vi": "mét vuông",
+   "example": {
+    "hanzi": "六十平方米",
+    "pinyin": "liùshí píngfāngmǐ",
+    "vi": "60 mét vuông"
+   }
+  },
+  {
+   "hanzi": "厨房",
+   "pinyin": "chúfáng",
+   "hanViet": "trù phòng",
+   "pos": "Danh từ",
+   "vi": "nhà bếp",
+   "example": {
+    "hanzi": "厨房很大。",
+    "pinyin": "Chúfáng hěn dà.",
+    "vi": "Bếp rất rộng."
+   }
+  },
+  {
+   "hanzi": "洗手间",
+   "pinyin": "xǐshǒujiān",
+   "hanViet": "tẩy thủ gian",
+   "pos": "Danh từ",
+   "vi": "nhà vệ sinh",
+   "example": {
+    "hanzi": "洗手间在哪儿？",
+    "pinyin": "Xǐshǒujiān zài nǎr?",
+    "vi": "Nhà vệ sinh ở đâu?"
+   }
+  },
+  {
+   "hanzi": "冰箱",
+   "pinyin": "bīngxiāng",
+   "hanViet": "băng tương",
+   "pos": "Danh từ",
+   "vi": "tủ lạnh",
+   "example": {
+    "hanzi": "冰箱里有水。",
+    "pinyin": "Bīngxiāng li yǒu shuǐ.",
+    "vi": "Tủ lạnh có nước."
+   }
+  },
+  {
+   "hanzi": "年轻人",
+   "pinyin": "niánqīngrén",
+   "hanViet": "niên khinh nhân",
+   "pos": "Danh từ",
+   "vi": "người trẻ",
+   "example": {
+    "hanzi": "年轻人喜欢这儿。",
+    "pinyin": "Niánqīngrén xǐhuan zhèr.",
+    "vi": "Người trẻ thích nơi này."
+   }
+  },
+  {
+   "hanzi": "养",
+   "pinyin": "yǎng",
+   "hanViet": "dưỡng",
+   "pos": "Động từ",
+   "vi": "nuôi",
+   "example": {
+    "hanzi": "我养了一只猫。",
+    "pinyin": "Wǒ yǎng le yì zhī māo.",
+    "vi": "Tôi nuôi một con mèo."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhà cách ga tàu điện bao xa?",
+   "audio": "离地铁站只有五分钟",
+   "options": [
+    "5 phút",
+    "15 phút",
+    "30 phút"
+   ],
+   "answer": 0,
+   "explain": "只有五分钟."
+  },
+  {
+   "type": "choice",
+   "prompt": "厨房 nghĩa là gì?",
+   "options": [
+    "tầng",
+    "nhà bếp",
+    "tủ lạnh",
+    "nuôi"
+   ],
+   "answer": 1,
+   "explain": "厨房 (chúfáng): nhà bếp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều nào KHÔNG được phép khi thuê nhà này?",
+   "options": [
+    "Nuôi chó",
+    "Dùng máy giặt",
+    "Phơi đồ ở ban công"
+   ],
+   "answer": 0,
+   "explain": "不能养狗."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thuê nửa năm thì tiền nhà (chưa tính điện nước) là bao nhiêu?",
+   "options": [
+    "18.000 tệ",
+    "3.000 tệ",
+    "36.000 tệ"
+   ],
+   "answer": 0,
+   "explain": "3000 × 6 = 18000."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "层",
+     "tầng"
+    ],
+    [
+     "平方米",
+     "mét vuông"
+    ],
+    [
+     "年轻人",
+     "người trẻ"
+    ],
+    [
+     "冰箱",
+     "tủ lạnh"
+    ]
+   ],
+   "explain": "层 tầng · 平方米 mét vuông · 年轻人 người trẻ · 冰箱 tủ lạnh."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "学校",
+    "离",
+    "我家",
+    "只有",
+    "十分钟"
+   ],
+   "vi": "Trường cách nhà tôi chỉ mười phút.",
+   "explain": "A 离 B + 只有 + thời gian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "年轻人",
+   "answer": "niánqīngrén",
+   "vi": "người trẻ",
+   "explain": "年轻人 đọc là niánqīngrén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "房子在阳光小区五号楼八层，离地铁站只有五分钟，附近有超市、银行和医院。",
+   "pinyin": "Fángzi zài Yángguāng xiǎoqū wǔ hào lóu bā céng, lí dìtiězhàn zhǐ yǒu wǔ fēnzhōng, fùjìn yǒu chāoshì, yínháng hé yīyuàn.",
+   "vi": "Nhà ở tòa số 5 tầng 8 khu Dương Quang, cách ga tàu điện ngầm chỉ năm phút, gần đó có siêu thị, ngân hàng và bệnh viện."
+  }
+ ]
+}

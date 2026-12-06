@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-42",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 42,
+ "title": "Nên và phải",
+ "desc": "应该 (nên — lời khuyên, lẽ thường) và 得 děi (phải — khẩu ngữ, cần thiết).",
+ "grammar": "应该 · 得",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你脸色不太好，应该去看看医生。",
+   "pinyin": "Xiǎolán, nǐ liǎnsè bú tài hǎo, yīnggāi qù kànkan yīshēng.",
+   "vi": "Tiểu Lan, sắc mặt cậu không tốt lắm, nên đi khám bác sĩ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我有点儿发烧，可是下午我得上课。",
+   "pinyin": "Wǒ yǒudiǎnr fāshāo, kěshì xiàwǔ wǒ děi shàngkè.",
+   "vi": "Mình hơi sốt, nhưng chiều nay mình phải đi học."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你应该先请假，身体最重要。",
+   "pinyin": "Nǐ yīnggāi xiān qǐngjià, shēntǐ zuì zhòngyào.",
+   "vi": "Cậu nên xin nghỉ trước, sức khỏe là quan trọng nhất."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你说得对。我得给老师打个电话。",
+   "pinyin": "Nǐ shuō de duì. Wǒ děi gěi lǎoshī dǎ ge diànhuà.",
+   "vi": "Cậu nói đúng. Mình phải gọi điện cho thầy."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你还应该多喝水，多休息。",
+   "pinyin": "Nǐ hái yīnggāi duō hē shuǐ, duō xiūxi.",
+   "vi": "Cậu còn nên uống nhiều nước, nghỉ ngơi nhiều."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好。我是不是应该吃点儿药？",
+   "pinyin": "Hǎo. Wǒ shì bu shì yīnggāi chī diǎnr yào?",
+   "vi": "Được. Mình có nên uống chút thuốc không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你得先问医生，不应该自己乱吃药。",
+   "pinyin": "Nǐ děi xiān wèn yīshēng, bù yīnggāi zìjǐ luàn chī yào.",
+   "vi": "Cậu phải hỏi bác sĩ trước, không nên tự ý uống thuốc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "明白了，我现在就去医院。",
+   "pinyin": "Míngbai le, wǒ xiànzài jiù qù yīyuàn.",
+   "vi": "Hiểu rồi, mình đến bệnh viện ngay."
+  }
+ ],
+ "lecture": [
+  "应该 + V: nên (lời khuyên, lẽ phải) — phủ định 不应该.",
+  "得 (děi) + V: phải (khẩu ngữ, do tình huống bắt buộc) — phủ định dùng 不用, không nói 不得.",
+  "得 đọc děi khi là động từ năng nguyện; đọc de khi là trợ từ bổ ngữ.",
+  "Mức độ: 必须 (bắt buộc) > 得 (phải) > 应该 (nên)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lời khuyên",
+   "formula": "S + 应该 + V / 不应该 + V",
+   "examples": [
+    {
+     "hanzi": "你应该多运动。",
+     "pinyin": "Nǐ yīnggāi duō yùndòng.",
+     "vi": "Bạn nên vận động nhiều."
+    },
+    {
+     "hanzi": "你不应该自己乱吃药。",
+     "pinyin": "Nǐ bù yīnggāi zìjǐ luàn chī yào.",
+     "vi": "Bạn không nên tự ý uống thuốc."
+    }
+   ]
+  },
+  {
+   "title": "Phải (khẩu ngữ)",
+   "formula": "S + 得 (děi) + V",
+   "examples": [
+    {
+     "hanzi": "我得走了。",
+     "pinyin": "Wǒ děi zǒu le.",
+     "vi": "Tôi phải đi rồi."
+    },
+    {
+     "hanzi": "明天我得早起。",
+     "pinyin": "Míngtiān wǒ děi zǎo qǐ.",
+     "vi": "Mai tôi phải dậy sớm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "我得走了 là câu chào ra về rất phổ biến."
+ ],
+ "vocab": [
+  {
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "hanViet": "ưng cai",
+   "pos": "Động từ năng nguyện",
+   "vi": "nên",
+   "example": {
+    "hanzi": "应该去",
+    "pinyin": "yīnggāi qù",
+    "vi": "nên đi"
+   }
+  },
+  {
+   "hanzi": "得",
+   "pinyin": "děi",
+   "hanViet": "đắc",
+   "pos": "Động từ năng nguyện",
+   "vi": "phải",
+   "example": {
+    "hanzi": "我得走了",
+    "pinyin": "wǒ děi zǒu le",
+    "vi": "tôi phải đi rồi"
+   }
+  },
+  {
+   "hanzi": "脸色",
+   "pinyin": "liǎnsè",
+   "hanViet": "kiểm sắc",
+   "pos": "Danh từ",
+   "vi": "sắc mặt",
+   "example": {
+    "hanzi": "脸色不好",
+    "pinyin": "liǎnsè bù hǎo",
+    "vi": "sắc mặt không tốt"
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "有点儿发烧",
+    "pinyin": "yǒudiǎnr fāshāo",
+    "vi": "hơi sốt"
+   }
+  },
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐngjià",
+   "hanViet": "thỉnh giả",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "请一天假",
+    "pinyin": "qǐng yì tiān jià",
+    "vi": "xin nghỉ một ngày"
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "吃药",
+    "pinyin": "chī yào",
+    "vi": "uống thuốc"
+   }
+  },
+  {
+   "hanzi": "乱",
+   "pinyin": "luàn",
+   "hanViet": "loạn",
+   "pos": "Phó từ",
+   "vi": "bừa, tùy tiện",
+   "example": {
+    "hanzi": "乱说",
+    "pinyin": "luàn shuō",
+    "vi": "nói bừa"
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "去医院",
+    "pinyin": "qù yīyuàn",
+    "vi": "đến bệnh viện"
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "看医生",
+    "pinyin": "kàn yīshēng",
+    "vi": "khám bác sĩ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan bị làm sao?",
+   "audio": "我有点儿发烧，可是下午我得上课。",
+   "options": [
+    "Hơi sốt",
+    "Đau bụng",
+    "Đau chân"
+   ],
+   "answer": 0,
+   "explain": "有点儿发烧."
+  },
+  {
+   "type": "choice",
+   "prompt": "请假 nghĩa là gì?",
+   "options": [
+    "bác sĩ",
+    "bệnh viện",
+    "bừa",
+    "xin nghỉ"
+   ],
+   "answer": 3,
+   "explain": "请假 (qǐngjià): xin nghỉ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "多喝水，多休息。",
+   "options": [
+    "应该",
+    "得",
+    "敢"
+   ],
+   "answer": 0,
+   "vi": "Bạn nên uống nhiều nước, nghỉ ngơi nhiều.",
+   "explain": "应该 = lời khuyên."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "得",
+    "给",
+    "老师",
+    "打",
+    "电话"
+   ],
+   "vi": "Tôi phải gọi điện cho thầy.",
+   "explain": "得 (děi) + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "乱",
+     "bừa"
+    ],
+    [
+     "医生",
+     "bác sĩ"
+    ],
+    [
+     "应该",
+     "nên"
+    ],
+    [
+     "请假",
+     "xin nghỉ"
+    ]
+   ],
+   "explain": "乱 bừa · 医生 bác sĩ · 应该 nên · 请假 xin nghỉ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phủ định của \"我得去\" là gì?",
+   "options": [
+    "我不用去。",
+    "我不得去。",
+    "我得不去。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định của 得 (děi) là 不用."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医院",
+   "answer": "yīyuàn",
+   "vi": "bệnh viện",
+   "explain": "医院 đọc là yīyuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你脸色不太好，应该去看看医生。",
+   "pinyin": "Xiǎolán, nǐ liǎnsè bú tài hǎo, yīnggāi qù kànkan yīshēng.",
+   "vi": "Tiểu Lan, sắc mặt cậu không tốt lắm, nên đi khám bác sĩ."
+  }
+ ]
+}

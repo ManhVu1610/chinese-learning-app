@@ -1,0 +1,303 @@
+{
+ "id": "hsk3-writing-22",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 22,
+ "title": "Chữ dễ nhầm: 未 末",
+ "desc": "Phân biệt 未 (chưa) và 末 (cuối): nét ngang dài ngắn khác nhau; luyện 周末, 未来.",
+ "grammar": "未 末",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“未”和“末”只差一点点，很多人会写错。",
+   "pinyin": "“Wèi” hé “mò” zhǐ chà yìdiǎndiǎn, hěn duō rén huì xiě cuò.",
+   "vi": "\"未\" và \"末\" chỉ khác chút xíu, nhiều người viết sai."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我也常常分不清楚。哪一横长？",
+   "pinyin": "Wǒ yě chángcháng fēn bu qīngchu. Nǎ yì héng cháng?",
+   "vi": "Em cũng hay không phân biệt được. Nét ngang nào dài ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "“末”是上面的横长，下面的短，意思是最后，比如“周末”。",
+   "pinyin": "“Mò” shì shàngmiàn de héng cháng, xiàmiàn de duǎn, yìsi shì zuìhòu, bǐrú “zhōumò”.",
+   "vi": "\"末\" là ngang trên dài, ngang dưới ngắn, nghĩa là cuối cùng, ví dụ \"cuối tuần\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "那“未”就是上面短、下面长，意思是“还没有”。",
+   "pinyin": "Nà “wèi” jiù shì shàngmiàn duǎn, xiàmiàn cháng, yìsi shì “hái méiyǒu”.",
+   "vi": "Vậy \"未\" là trên ngắn dưới dài, nghĩa là \"chưa\"."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。可以这样记：树的最上面是“末”，所以上面长；“未来”还没长大，所以上面短。",
+   "pinyin": "Duì. Kěyǐ zhèyàng jì: shù de zuì shàngmiàn shì “mò”, suǒyǐ shàngmiàn cháng; “wèilái” hái méi zhǎng dà, suǒyǐ shàngmiàn duǎn.",
+   "vi": "Đúng. Có thể nhớ: ngọn cây là \"末\" nên trên dài; \"tương lai\" chưa lớn nên trên ngắn."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：这个周末我想想未来的计划。",
+   "pinyin": "Zhège zhōumò wǒ xiǎngxiang wèilái de jìhuà.",
+   "vi": "Em viết một câu: Cuối tuần này em nghĩ về kế hoạch tương lai."
+  }
+ ],
+ "lecture": [
+  "末 (mạt) = cuối: ngang trên DÀI, ngang dưới ngắn (周末, 末班车).",
+  "未 (vị) = chưa: ngang trên ngắn, ngang dưới DÀI (未来, 还未).",
+  "Mẹo: 末 chỉ ngọn cây (木 thêm ngang dài trên đầu).",
+  "味 (vị, mùi vị) và 妹 (muội, em gái) đều dùng 未."
+ ],
+ "grammarPoints": [
+  {
+   "title": "末 = cuối",
+   "formula": "周末 · 末班车 · 月末",
+   "examples": [
+    {
+     "hanzi": "我们周末去爬山。",
+     "pinyin": "Wǒmen zhōumò qù pá shān.",
+     "vi": "Cuối tuần chúng tôi đi leo núi."
+    }
+   ]
+  },
+  {
+   "title": "未 = chưa",
+   "formula": "未来 · 味道 · 妹妹",
+   "examples": [
+    {
+     "hanzi": "这个菜味道很好。",
+     "pinyin": "Zhège cài wèidao hěn hǎo.",
+     "vi": "Món này vị rất ngon."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "末班车 = chuyến xe cuối cùng trong ngày."
+ ],
+ "vocab": [
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "这个周末",
+    "pinyin": "zhège zhōumò",
+    "vi": "cuối tuần này"
+   }
+  },
+  {
+   "hanzi": "未来",
+   "pinyin": "wèilái",
+   "hanViet": "vị lai",
+   "pos": "Danh từ",
+   "vi": "tương lai",
+   "example": {
+    "hanzi": "未来的计划",
+    "pinyin": "wèilái de jìhuà",
+    "vi": "kế hoạch tương lai"
+   }
+  },
+  {
+   "hanzi": "味道",
+   "pinyin": "wèidao",
+   "hanViet": "vị đạo",
+   "pos": "Danh từ",
+   "vi": "mùi vị",
+   "example": {
+    "hanzi": "味道很好",
+    "pinyin": "wèidao hěn hǎo",
+    "vi": "vị ngon"
+   }
+  },
+  {
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "hanViet": "muội muội",
+   "pos": "Danh từ",
+   "vi": "em gái",
+   "example": {
+    "hanzi": "我妹妹",
+    "pinyin": "wǒ mèimei",
+    "vi": "em gái tôi"
+   }
+  },
+  {
+   "hanzi": "计划",
+   "pinyin": "jìhuà",
+   "hanViet": "kế hoạch",
+   "pos": "Danh từ",
+   "vi": "kế hoạch",
+   "example": {
+    "hanzi": "做计划",
+    "pinyin": "zuò jìhuà",
+    "vi": "lập kế hoạch"
+   }
+  },
+  {
+   "hanzi": "爬山",
+   "pinyin": "pá shān",
+   "hanViet": "ba sơn",
+   "pos": "Động từ",
+   "vi": "leo núi",
+   "example": {
+    "hanzi": "去爬山",
+    "pinyin": "qù pá shān",
+    "vi": "đi leo núi"
+   }
+  },
+  {
+   "hanzi": "最后",
+   "pinyin": "zuìhòu",
+   "hanViet": "tối hậu",
+   "pos": "Danh từ",
+   "vi": "cuối cùng",
+   "example": {
+    "hanzi": "最后一天",
+    "pinyin": "zuìhòu yì tiān",
+    "vi": "ngày cuối"
+   }
+  },
+  {
+   "hanzi": "分清楚",
+   "pinyin": "fēn qīngchu",
+   "hanViet": "phân thanh sở",
+   "pos": "Động từ",
+   "vi": "phân biệt rõ",
+   "example": {
+    "hanzi": "分不清楚",
+    "pinyin": "fēn bu qīngchu",
+    "vi": "không phân biệt được"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "未来 nghĩa là gì?",
+   "options": [
+    "tương lai",
+    "em gái",
+    "cuối tuần",
+    "phân biệt rõ"
+   ],
+   "answer": 0,
+   "explain": "未来 (wèilái): tương lai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có nét ngang trên dài hơn?",
+   "options": [
+    "末",
+    "未",
+    "Bằng nhau"
+   ],
+   "answer": 0,
+   "explain": "末 ngang trên dài."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cuối tuần\" viết thế nào?",
+   "options": [
+    "周末",
+    "周未",
+    "周米"
+   ],
+   "answer": 0,
+   "explain": "末 = cuối."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "爬山",
+     "leo núi"
+    ],
+    [
+     "妹妹",
+     "em gái"
+    ],
+    [
+     "周末",
+     "cuối tuần"
+    ],
+    [
+     "未来",
+     "tương lai"
+    ]
+   ],
+   "explain": "爬山 leo núi · 妹妹 em gái · 周末 cuối tuần · 未来 tương lai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 味 dùng thành phần nào?",
+   "options": [
+    "未",
+    "末",
+    "木"
+   ],
+   "answer": 0,
+   "explain": "味 = 口 + 未."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我们周",
+   "after": "去爬山。",
+   "options": [
+    "末",
+    "未",
+    "米"
+   ],
+   "answer": 0,
+   "vi": "Cuối tuần chúng tôi đi leo núi.",
+   "explain": "周末."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个菜",
+    "味道",
+    "很好"
+   ],
+   "vi": "Món này vị rất ngon.",
+   "explain": "味道 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爬山",
+   "answer": "pá shān",
+   "vi": "leo núi",
+   "explain": "爬山 đọc là pá shān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "计划",
+   "answer": "jìhuà",
+   "vi": "kế hoạch",
+   "explain": "计划 đọc là jìhuà."
+  }
+ ]
+}

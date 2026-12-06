@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-speaking-30",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 30,
+ "title": "Đi khám bác sĩ",
+ "desc": "Nói triệu chứng đơn giản với bác sĩ.",
+ "grammar": "哪儿不舒服",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ys": {
+   "name": "医生",
+   "hanViet": "Bác sĩ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ys",
+   "hanzi": "你好，哪儿不舒服？",
+   "pinyin": "Nǐ hǎo, nǎr bù shūfu?",
+   "vi": "Chào cháu, cháu khó chịu ở đâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "医生，我肚子疼。",
+   "pinyin": "Yīshēng, wǒ dùzi téng.",
+   "vi": "Bác sĩ ơi, cháu đau bụng."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "疼了多长时间了？",
+   "pinyin": "Téng le duō cháng shíjiān le?",
+   "vi": "Đau bao lâu rồi?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "两天了。昨天还发烧了。",
+   "pinyin": "Liǎng tiān le. Zuótiān hái fāshāo le.",
+   "vi": "Hai ngày rồi. Hôm qua còn bị sốt."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "吃了什么东西？",
+   "pinyin": "Chī le shénme dōngxi?",
+   "vi": "Đã ăn những gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "吃了很多冰淇淋。",
+   "pinyin": "Chī le hěn duō bīngqílín.",
+   "vi": "Ăn rất nhiều kem ạ."
+  }
+ ],
+ "lecture": [
+  "Bác sĩ hỏi: 哪儿不舒服？",
+  "Nói đau: bộ phận + 疼: 头疼, 肚子疼, 牙疼.",
+  "Nói thời gian: 两天了 (hai ngày rồi)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói chỗ đau",
+   "formula": "我 + bộ phận + 疼",
+   "examples": [
+    {
+     "hanzi": "我头疼。",
+     "pinyin": "Wǒ tóu téng.",
+     "vi": "Tôi đau đầu."
+    },
+    {
+     "hanzi": "我牙疼。",
+     "pinyin": "Wǒ yá téng.",
+     "vi": "Tôi đau răng."
+    }
+   ]
+  },
+  {
+   "title": "Kể triệu chứng",
+   "formula": "我 + 发烧 / 咳嗽 + 了",
+   "examples": [
+    {
+     "hanzi": "我发烧了。",
+     "pinyin": "Wǒ fāshāo le.",
+     "vi": "Tôi bị sốt rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我疼肚子; bộ phận cơ thể đứng trước 疼."
+ ],
+ "vocab": [
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu",
+   "example": {
+    "hanzi": "我不舒服。",
+    "pinyin": "Wǒ bù shūfu.",
+    "vi": "Tôi không khỏe."
+   }
+  },
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "看医生",
+    "pinyin": "kàn yīshēng",
+    "vi": "đi khám bác sĩ"
+   }
+  },
+  {
+   "hanzi": "肚子",
+   "pinyin": "dùzi",
+   "hanViet": "đỗ tử",
+   "pos": "Danh từ",
+   "vi": "bụng",
+   "example": {
+    "hanzi": "肚子疼",
+    "pinyin": "dùzi téng",
+    "vi": "đau bụng"
+   }
+  },
+  {
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "hanViet": "đông",
+   "pos": "Tính từ",
+   "vi": "đau",
+   "example": {
+    "hanzi": "头疼",
+    "pinyin": "tóu téng",
+    "vi": "đau đầu"
+   }
+  },
+  {
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "hanViet": "thiên",
+   "pos": "Danh từ",
+   "vi": "ngày",
+   "example": {
+    "hanzi": "三天",
+    "pinyin": "sān tiān",
+    "vi": "ba ngày"
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "他发烧了。",
+    "pinyin": "Tā fāshāo le.",
+    "vi": "Anh ấy bị sốt."
+   }
+  },
+  {
+   "hanzi": "牙",
+   "pinyin": "yá",
+   "hanViet": "nha",
+   "pos": "Danh từ",
+   "vi": "răng",
+   "example": {
+    "hanzi": "我牙疼。",
+    "pinyin": "Wǒ yá téng.",
+    "vi": "Tôi đau răng."
+   }
+  },
+  {
+   "hanzi": "冰淇淋",
+   "pinyin": "bīngqílín",
+   "hanViet": "băng kỳ lâm",
+   "pos": "Danh từ",
+   "vi": "kem",
+   "example": {
+    "hanzi": "我喜欢冰淇淋。",
+    "pinyin": "Wǒ xǐhuan bīngqílín.",
+    "vi": "Tôi thích kem."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đau ở đâu?",
+   "audio": "医生，我肚子疼。",
+   "options": [
+    "Đầu",
+    "Bụng",
+    "Răng"
+   ],
+   "answer": 1,
+   "explain": "肚子 = bụng."
+  },
+  {
+   "type": "choice",
+   "prompt": "牙 nghĩa là gì?",
+   "options": [
+    "kem",
+    "ngày",
+    "sốt",
+    "răng"
+   ],
+   "answer": 3,
+   "explain": "牙 (yá): răng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn đau răng và đi khám. Nói với bác sĩ thế nào?",
+   "options": [
+    "我牙疼。",
+    "我疼牙。",
+    "牙我疼。"
+   ],
+   "answer": 0,
+   "explain": "Bộ phận + 疼."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bác sĩ hỏi đau bao lâu rồi. Bạn đáp \"ba ngày rồi\" thế nào?",
+   "options": [
+    "三天了。",
+    "三号了。",
+    "三点了。"
+   ],
+   "answer": 0,
+   "explain": "三天 = ba ngày."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "肚子",
+     "bụng"
+    ],
+    [
+     "冰淇淋",
+     "kem"
+    ],
+    [
+     "天",
+     "ngày"
+    ],
+    [
+     "牙",
+     "răng"
+    ]
+   ],
+   "explain": "肚子 bụng · 冰淇淋 kem · 天 ngày · 牙 răng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "哪儿",
+    "不",
+    "舒服"
+   ],
+   "vi": "Bạn khó chịu ở đâu?",
+   "explain": "S + 哪儿 + 不舒服？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "医生",
+   "answer": "yīshēng",
+   "vi": "bác sĩ",
+   "explain": "医生 đọc là yīshēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，哪儿不舒服？",
+   "pinyin": "Nǐ hǎo, nǎr bù shūfu?",
+   "vi": "Chào cháu, cháu khó chịu ở đâu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "医生，我肚子疼。",
+   "pinyin": "Yīshēng, wǒ dùzi téng.",
+   "vi": "Bác sĩ ơi, cháu đau bụng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "两天了。昨天还发烧了。",
+   "pinyin": "Liǎng tiān le. Zuótiān hái fāshāo le.",
+   "vi": "Hai ngày rồi. Hôm qua còn bị sốt."
+  }
+ ]
+}

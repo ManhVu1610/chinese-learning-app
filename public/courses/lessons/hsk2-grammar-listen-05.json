@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-05",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 5,
+ "title": "Cửa đang mở",
+ "desc": "Dùng V + 着 để tả trạng thái kéo dài và cách thức làm việc.",
+ "grammar": "V + 着",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，教室的门开着，窗户也开着，你不冷吗？",
+   "pinyin": "Xiǎolán, jiàoshì de mén kāi zhe, chuānghu yě kāi zhe, nǐ bù lěng ma?",
+   "vi": "Tiểu Lan, cửa lớp mở, cửa sổ cũng mở, bạn không lạnh à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "有点儿冷。你看，老师在门口站着呢。",
+   "pinyin": "Yǒudiǎnr lěng. Nǐ kàn, lǎoshī zài ménkǒu zhàn zhe ne.",
+   "vi": "Hơi lạnh. Bạn nhìn kìa, cô giáo đang đứng ở cửa."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她手里拿着什么？",
+   "pinyin": "Tā shǒu lǐ ná zhe shénme?",
+   "vi": "Tay cô ấy đang cầm gì vậy?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "拿着我们的考试卷子。",
+   "pinyin": "Ná zhe wǒmen de kǎoshì juànzi.",
+   "vi": "Đang cầm bài thi của bọn mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "黑板上写着“明天考试”！",
+   "pinyin": "Hēibǎn shang xiě zhe “míngtiān kǎoshì”!",
+   "vi": "Trên bảng có viết \"Mai thi\"!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "别担心，我们笑着去考试吧。",
+   "pinyin": "Bié dānxīn, wǒmen xiào zhe qù kǎoshì ba.",
+   "vi": "Đừng lo, mình cứ vui vẻ mà đi thi nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，我坐着复习一会儿。",
+   "pinyin": "Hǎo, wǒ zuò zhe fùxí yíhuìr.",
+   "vi": "Ừ, mình ngồi ôn một lúc."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我也是。",
+   "pinyin": "Wǒ yě shì.",
+   "vi": "Mình cũng vậy."
+  }
+ ],
+ "lecture": [
+  "V + 着 tả trạng thái đang kéo dài: 门开着 (cửa đang mở), 老师站着.",
+  "Câu tồn tại: nơi chốn + V着 + vật: 黑板上写着字 (trên bảng có viết chữ).",
+  "V1 + 着 + V2: làm V2 theo cách V1: 笑着说, 坐着复习.",
+  "Phủ định: 没 + V + 着: 门没开着."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trạng thái kéo dài",
+   "formula": "S + V + 着",
+   "examples": [
+    {
+     "hanzi": "灯开着。",
+     "pinyin": "Dēng kāi zhe.",
+     "vi": "Đèn đang bật."
+    },
+    {
+     "hanzi": "他穿着一件红衣服。",
+     "pinyin": "Tā chuān zhe yí jiàn hóng yīfu.",
+     "vi": "Anh ấy mặc một chiếc áo đỏ."
+    }
+   ]
+  },
+  {
+   "title": "Cách thức",
+   "formula": "V1 + 着 + V2",
+   "examples": [
+    {
+     "hanzi": "她笑着说：“你好！”",
+     "pinyin": "Tā xiào zhe shuō: “Nǐ hǎo!”",
+     "vi": "Cô ấy cười nói: \"Chào bạn!\""
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẫu tồn tại hay gặp trong đề nghe: 桌子上放着一本书 (trên bàn có đặt một quyển sách)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "窗户",
+   "pinyin": "chuānghu",
+   "hanViet": "song hộ",
+   "pos": "Danh từ",
+   "vi": "cửa sổ",
+   "example": {
+    "hanzi": "请开一下窗户。",
+    "pinyin": "Qǐng kāi yíxià chuānghu.",
+    "vi": "Mở cửa sổ giúp với."
+   }
+  },
+  {
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "hanViet": "khai",
+   "pos": "Động từ",
+   "vi": "mở; bật",
+   "example": {
+    "hanzi": "门开着。",
+    "pinyin": "Mén kāi zhe.",
+    "vi": "Cửa đang mở."
+   }
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "hanViet": "trạm",
+   "pos": "Động từ",
+   "vi": "đứng",
+   "example": {
+    "hanzi": "他在门口站着。",
+    "pinyin": "Tā zài ménkǒu zhàn zhe.",
+    "vi": "Anh ấy đứng ở cửa."
+   }
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "hanViet": "nã",
+   "pos": "Động từ",
+   "vi": "cầm",
+   "example": {
+    "hanzi": "你手里拿着什么？",
+    "pinyin": "Nǐ shǒu lǐ ná zhe shénme?",
+    "vi": "Tay bạn cầm gì vậy?"
+   }
+  },
+  {
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "hanViet": "khảo thí",
+   "pos": "Động từ",
+   "vi": "thi",
+   "example": {
+    "hanzi": "明天考试。",
+    "pinyin": "Míngtiān kǎoshì.",
+    "vi": "Mai thi."
+   }
+  },
+  {
+   "hanzi": "黑板",
+   "pinyin": "hēibǎn",
+   "hanViet": "hắc bản",
+   "pos": "Danh từ",
+   "vi": "bảng đen",
+   "example": {
+    "hanzi": "黑板上写着字。",
+    "pinyin": "Hēibǎn shang xiě zhe zì.",
+    "vi": "Trên bảng có viết chữ."
+   }
+  },
+  {
+   "hanzi": "担心",
+   "pinyin": "dānxīn",
+   "hanViet": "đảm tâm",
+   "pos": "Động từ",
+   "vi": "lo lắng",
+   "example": {
+    "hanzi": "别担心。",
+    "pinyin": "Bié dānxīn.",
+    "vi": "Đừng lo."
+   }
+  },
+  {
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "hanViet": "tiếu",
+   "pos": "Động từ",
+   "vi": "cười",
+   "example": {
+    "hanzi": "她笑着说话。",
+    "pinyin": "Tā xiào zhe shuōhuà.",
+    "vi": "Cô ấy vừa cười vừa nói."
+   }
+  },
+  {
+   "hanzi": "复习",
+   "pinyin": "fùxí",
+   "hanViet": "phục tập",
+   "pos": "Động từ",
+   "vi": "ôn tập",
+   "example": {
+    "hanzi": "我在复习汉语。",
+    "pinyin": "Wǒ zài fùxí Hànyǔ.",
+    "vi": "Tôi đang ôn tiếng Hán."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trên bảng viết gì?",
+   "audio": "黑板上写着“明天考试”！",
+   "options": [
+    "Mai thi",
+    "Mai nghỉ",
+    "Mai đi chơi"
+   ],
+   "answer": 0,
+   "explain": "明天考试 = mai thi."
+  },
+  {
+   "type": "choice",
+   "prompt": "考试 nghĩa là gì?",
+   "options": [
+    "thi",
+    "ôn tập",
+    "cầm",
+    "đứng"
+   ],
+   "answer": 0,
+   "explain": "考试 (kǎoshì): thi."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "她笑",
+   "after": "说：“你好！”",
+   "options": [
+    "着",
+    "了",
+    "过"
+   ],
+   "answer": 0,
+   "vi": "Cô ấy cười nói: \"Chào bạn!\"",
+   "explain": "V1着 + V2: cách thức."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "桌子上",
+    "放着",
+    "一本",
+    "书"
+   ],
+   "vi": "Trên bàn có đặt một quyển sách.",
+   "explain": "Nơi chốn + V着 + số lượng + vật."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "拿",
+     "cầm"
+    ],
+    [
+     "担心",
+     "lo lắng"
+    ],
+    [
+     "复习",
+     "ôn tập"
+    ],
+    [
+     "窗户",
+     "cửa sổ"
+    ]
+   ],
+   "explain": "拿 cầm · 担心 lo lắng · 复习 ôn tập · 窗户 cửa sổ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Cửa đang mở\" nói thế nào?",
+   "options": [
+    "门开着。",
+    "门开过。",
+    "门着开。"
+   ],
+   "answer": 0,
+   "explain": "Trạng thái kéo dài: V + 着."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "黑板",
+   "answer": "hēibǎn",
+   "vi": "bảng đen",
+   "explain": "黑板 đọc là hēibǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，教室的门开着，窗户也开着，你不冷吗？",
+   "pinyin": "Xiǎolán, jiàoshì de mén kāi zhe, chuānghu yě kāi zhe, nǐ bù lěng ma?",
+   "vi": "Tiểu Lan, cửa lớp mở, cửa sổ cũng mở, bạn không lạnh à?"
+  }
+ ]
+}

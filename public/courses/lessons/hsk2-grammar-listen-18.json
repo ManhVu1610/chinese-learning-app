@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-18",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 18,
+ "title": "Bạn đến bằng gì",
+ "desc": "Dùng 是……的 để hỏi và nhấn mạnh thời gian, cách thức, nơi chốn của việc đã xảy ra.",
+ "grammar": "是……的",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "安娜，你是什么时候来中国的？",
+   "pinyin": "Ānnà, nǐ shì shénme shíhou lái Zhōngguó de?",
+   "vi": "An Na, em đến Trung Quốc khi nào?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我是去年九月来的。",
+   "pinyin": "Wǒ shì qùnián jiǔyuè lái de.",
+   "vi": "Em đến vào tháng chín năm ngoái ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你是怎么来的？坐飞机来的吗？",
+   "pinyin": "Nǐ shì zěnme lái de? Zuò fēijī lái de ma?",
+   "vi": "Em đến bằng gì? Đi máy bay à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不是，我是坐火车来的，坐了六天。",
+   "pinyin": "Bú shì, wǒ shì zuò huǒchē lái de, zuò le liù tiān.",
+   "vi": "Không ạ, em đi tàu hỏa, ngồi sáu ngày."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "六天！你是一个人来的吗？",
+   "pinyin": "Liù tiān! Nǐ shì yí ge rén lái de ma?",
+   "vi": "Sáu ngày! Em đi một mình à?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不是，我是跟我姐姐一起来的。",
+   "pinyin": "Bú shì, wǒ shì gēn wǒ jiějie yìqǐ lái de.",
+   "vi": "Không ạ, em đi cùng chị gái."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你的汉语是在哪儿学的？",
+   "pinyin": "Nǐ de Hànyǔ shì zài nǎr xué de?",
+   "vi": "Tiếng Hán của em học ở đâu?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "是在莫斯科的大学学的。",
+   "pinyin": "Shì zài Mòsīkē de dàxué xué de.",
+   "vi": "Em học ở trường đại học ở Mát-xcơ-va ạ."
+  }
+ ],
+ "lecture": [
+  "是…的 nhấn mạnh chi tiết của một việc đã xảy ra: thời gian, nơi chốn, cách thức, người đi cùng.",
+  "Vị trí: 是 đứng trước phần cần nhấn mạnh, 的 đứng cuối câu (hoặc trước tân ngữ).",
+  "Phủ định: 不是…的: 我不是坐飞机来的.",
+  "Trong câu khẳng định có thể lược 是: 我坐火车来的. Không dùng cho việc chưa xảy ra."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhấn mạnh chi tiết",
+   "formula": "S + 是 + thời gian / nơi / cách thức + V + 的",
+   "examples": [
+    {
+     "hanzi": "我是昨天到的。",
+     "pinyin": "Wǒ shì zuótiān dào de.",
+     "vi": "Tôi đến hôm qua."
+    },
+    {
+     "hanzi": "他是坐地铁来的。",
+     "pinyin": "Tā shì zuò dìtiě lái de.",
+     "vi": "Anh ấy đến bằng tàu điện ngầm."
+    }
+   ]
+  },
+  {
+   "title": "Phủ định",
+   "formula": "S + 不是 + … + V + 的",
+   "examples": [
+    {
+     "hanzi": "我不是一个人来的。",
+     "pinyin": "Wǒ bú shì yí ge rén lái de.",
+     "vi": "Tôi không đến một mình."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 我是明天去的 ✗ (việc chưa xảy ra)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "什么时候",
+   "pinyin": "shénme shíhou",
+   "hanViet": "thập ma thời hậu",
+   "pos": "Đại từ",
+   "vi": "khi nào",
+   "example": {
+    "hanzi": "你什么时候回家？",
+    "pinyin": "Nǐ shénme shíhou huí jiā?",
+    "vi": "Khi nào bạn về nhà?"
+   }
+  },
+  {
+   "hanzi": "九月",
+   "pinyin": "jiǔyuè",
+   "hanViet": "cửu nguyệt",
+   "pos": "Danh từ",
+   "vi": "tháng chín",
+   "example": {
+    "hanzi": "九月开学。",
+    "pinyin": "Jiǔyuè kāixué.",
+    "vi": "Tháng chín khai giảng."
+   }
+  },
+  {
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "hanViet": "chẩm ma",
+   "pos": "Đại từ",
+   "vi": "thế nào, bằng cách nào",
+   "example": {
+    "hanzi": "你怎么去？",
+    "pinyin": "Nǐ zěnme qù?",
+    "vi": "Bạn đi bằng gì?"
+   }
+  },
+  {
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "hanViet": "hỏa xa",
+   "pos": "Danh từ",
+   "vi": "tàu hỏa",
+   "example": {
+    "hanzi": "火车站在哪儿？",
+    "pinyin": "Huǒchēzhàn zài nǎr?",
+    "vi": "Ga tàu ở đâu?"
+   }
+  },
+  {
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "hanViet": "thiên",
+   "pos": "Danh từ",
+   "vi": "ngày",
+   "example": {
+    "hanzi": "我在上海住了三天。",
+    "pinyin": "Wǒ zài Shànghǎi zhù le sān tiān.",
+    "vi": "Tôi ở Thượng Hải ba ngày."
+   }
+  },
+  {
+   "hanzi": "一个人",
+   "pinyin": "yí ge rén",
+   "hanViet": "nhất cá nhân",
+   "pos": "Cụm từ",
+   "vi": "một mình",
+   "example": {
+    "hanzi": "我一个人去。",
+    "pinyin": "Wǒ yí ge rén qù.",
+    "vi": "Tôi đi một mình."
+   }
+  },
+  {
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "hanViet": "thư thư",
+   "pos": "Danh từ",
+   "vi": "chị gái",
+   "example": {
+    "hanzi": "我姐姐是老师。",
+    "pinyin": "Wǒ jiějie shì lǎoshī.",
+    "vi": "Chị tôi là giáo viên."
+   }
+  },
+  {
+   "hanzi": "大学",
+   "pinyin": "dàxué",
+   "hanViet": "đại học",
+   "pos": "Danh từ",
+   "vi": "trường đại học",
+   "example": {
+    "hanzi": "他在大学学习。",
+    "pinyin": "Tā zài dàxué xuéxí.",
+    "vi": "Anh ấy học đại học."
+   }
+  },
+  {
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "hanViet": "nhất khởi",
+   "pos": "Phó từ",
+   "vi": "cùng nhau",
+   "example": {
+    "hanzi": "我们一起去吧。",
+    "pinyin": "Wǒmen yìqǐ qù ba.",
+    "vi": "Chúng ta cùng đi nhé."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na đến Trung Quốc bằng gì?",
+   "audio": "不是，我是坐火车来的，坐了六天。",
+   "options": [
+    "Tàu hỏa",
+    "Máy bay",
+    "Ô tô"
+   ],
+   "answer": 0,
+   "explain": "坐火车来的 = đến bằng tàu hỏa."
+  },
+  {
+   "type": "choice",
+   "prompt": "一起 nghĩa là gì?",
+   "options": [
+    "cùng nhau",
+    "ngày",
+    "khi nào",
+    "chị gái"
+   ],
+   "answer": 0,
+   "explain": "一起 (yìqǐ): cùng nhau."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他是坐地铁来",
+   "after": "。",
+   "options": [
+    "的",
+    "了",
+    "过"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy đến bằng tàu điện ngầm.",
+   "explain": "是 … 的."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "是",
+    "昨天",
+    "到的"
+   ],
+   "vi": "Tôi đến hôm qua.",
+   "explain": "S + 是 + thời gian + V + 的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "姐姐",
+     "chị gái"
+    ],
+    [
+     "大学",
+     "trường đại học"
+    ],
+    [
+     "火车",
+     "tàu hỏa"
+    ],
+    [
+     "一起",
+     "cùng nhau"
+    ]
+   ],
+   "explain": "姐姐 chị gái · 大学 trường đại học · 火车 tàu hỏa · 一起 cùng nhau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào SAI?",
+   "options": [
+    "我是明天去的。",
+    "我是昨天来的。",
+    "他是坐飞机来的。"
+   ],
+   "answer": 0,
+   "explain": "是…的 chỉ dùng cho việc đã xảy ra."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "火车",
+   "answer": "huǒchē",
+   "vi": "tàu hỏa",
+   "explain": "火车 đọc là huǒchē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不是，我是坐火车来的，坐了六天。",
+   "pinyin": "Bú shì, wǒ shì zuò huǒchē lái de, zuò le liù tiān.",
+   "vi": "Không ạ, em đi tàu hỏa, ngồi sáu ngày."
+  }
+ ]
+}

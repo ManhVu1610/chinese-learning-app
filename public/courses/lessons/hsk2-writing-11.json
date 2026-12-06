@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-11",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 11,
+ "title": "Bộ Xước 辶",
+ "desc": "Bộ 辶 liên quan đến đi lại; luyện chữ 这 还 远 进.",
+ "grammar": "辶",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“辶”和走路有关系，它在左下边，像一条路。",
+   "pinyin": "“辶” hé zǒulù yǒu guānxi, tā zài zuǒ xiàbian, xiàng yì tiáo lù.",
+   "vi": "辶 liên quan đến đi lại, nằm ở góc dưới trái, giống một con đường."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "“远、近、进、还”都有“辶”。",
+   "pinyin": "“Yuǎn, jìn, jìn, hái” dōu yǒu “辶”.",
+   "vi": "\"远, 近, 进, 还\" đều có 辶."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。写的时候，先写里面的部分，最后写“辶”。",
+   "pinyin": "Hěn hǎo. Xiě de shíhou, xiān xiě lǐmiàn de bùfen, zuìhòu xiě “辶”.",
+   "vi": "Rất tốt. Khi viết, viết phần bên trong trước, cuối cùng mới viết 辶."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "所以“这”先写“文”，再写“辶”？",
+   "pinyin": "Suǒyǐ “zhè” xiān xiě “wén”, zài xiě “辶”?",
+   "vi": "Vậy \"这\" viết 文 trước, rồi mới 辶?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“辶”三笔：点、横折折撇、平捺。",
+   "pinyin": "Duì. “辶” sān bǐ: diǎn, héng zhé zhé piě, píng nà.",
+   "vi": "Đúng. 辶 ba nét: chấm, ngang gập gập phẩy, mác bằng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我家离学校不远，请进来坐坐。",
+   "pinyin": "Wǒ jiā lí xuéxiào bù yuǎn, qǐng jìnlai zuòzuo.",
+   "vi": "Nhà em cách trường không xa, mời vào ngồi chơi."
+  }
+ ],
+ "lecture": [
+  "辶 (xước) 3 nét: 丶 → ㇋ → ㇏ (mác bằng, kéo dài dưới cả chữ).",
+  "Quy tắc: phần trong viết trước, 辶 viết sau cùng (这, 还, 远, 进, 道).",
+  "远 (xa) = 元 + 辶 · 近 (gần) = 斤 + 辶 · 进 (vào) = 井 + 辶 · 还 (còn, trả) = 不 + 辶.",
+  "Nét mác bằng phải dài, đỡ lấy phần bên trong."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 辶",
+   "formula": "这 · 还 · 远 · 进 · 近",
+   "examples": [
+    {
+     "hanzi": "我家离学校很近。",
+     "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+     "vi": "Nhà tôi gần trường."
+    }
+   ]
+  },
+  {
+   "title": "Khoảng cách",
+   "formula": "A + 离 + B + 远/近",
+   "examples": [
+    {
+     "hanzi": "机场离这儿很远。",
+     "pinyin": "Jīchǎng lí zhèr hěn yuǎn.",
+     "vi": "Sân bay cách đây rất xa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "还 có hai âm: hái (còn) và huán (trả lại): 还书 huán shū."
+ ],
+ "vocab": [
+  {
+   "hanzi": "这",
+   "pinyin": "zhè",
+   "hanViet": "giá",
+   "pos": "Đại từ",
+   "vi": "này",
+   "example": {
+    "hanzi": "这个",
+    "pinyin": "zhège",
+    "vi": "cái này"
+   }
+  },
+  {
+   "hanzi": "还",
+   "pinyin": "hái",
+   "hanViet": "hoàn",
+   "pos": "Phó từ",
+   "vi": "còn, vẫn",
+   "example": {
+    "hanzi": "还没来",
+    "pinyin": "hái méi lái",
+    "vi": "vẫn chưa đến"
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "pos": "Tính từ",
+   "vi": "xa",
+   "example": {
+    "hanzi": "很远",
+    "pinyin": "hěn yuǎn",
+    "vi": "rất xa"
+   }
+  },
+  {
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "hanViet": "cận",
+   "pos": "Tính từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "很近",
+    "pinyin": "hěn jìn",
+    "vi": "rất gần"
+   }
+  },
+  {
+   "hanzi": "进",
+   "pinyin": "jìn",
+   "hanViet": "tiến",
+   "pos": "Động từ",
+   "vi": "vào",
+   "example": {
+    "hanzi": "请进",
+    "pinyin": "qǐng jìn",
+    "vi": "mời vào"
+   }
+  },
+  {
+   "hanzi": "离",
+   "pinyin": "lí",
+   "hanViet": "ly",
+   "pos": "Giới từ",
+   "vi": "cách",
+   "example": {
+    "hanzi": "离这儿",
+    "pinyin": "lí zhèr",
+    "vi": "cách đây"
+   }
+  },
+  {
+   "hanzi": "路",
+   "pinyin": "lù",
+   "hanViet": "lộ",
+   "pos": "Danh từ",
+   "vi": "đường",
+   "example": {
+    "hanzi": "走路",
+    "pinyin": "zǒulù",
+    "vi": "đi bộ"
+   }
+  },
+  {
+   "hanzi": "道",
+   "pinyin": "dào",
+   "hanViet": "đạo",
+   "pos": "Danh từ",
+   "vi": "đường",
+   "example": {
+    "hanzi": "知道",
+    "pinyin": "zhīdao",
+    "vi": "biết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "路 nghĩa là gì?",
+   "options": [
+    "này",
+    "còn",
+    "đường",
+    "gần"
+   ],
+   "answer": 2,
+   "explain": "路 (lù): đường."
+  },
+  {
+   "type": "choice",
+   "prompt": "辶 liên quan đến nghĩa gì?",
+   "options": [
+    "Đi lại",
+    "Ăn uống",
+    "Lời nói"
+   ],
+   "answer": 0,
+   "explain": "辶 = đi lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi viết 这, viết phần nào trước?",
+   "options": [
+    "文",
+    "辶",
+    "Cùng lúc"
+   ],
+   "answer": 0,
+   "explain": "Phần trong trước, 辶 sau cùng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "道",
+     "đường"
+    ],
+    [
+     "进",
+     "vào"
+    ],
+    [
+     "还",
+     "còn"
+    ],
+    [
+     "近",
+     "gần"
+    ]
+   ],
+   "explain": "道 đường · 进 vào · 还 còn · 近 gần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào nghĩa là \"gần\"?",
+   "options": [
+    "近",
+    "远",
+    "进"
+   ],
+   "answer": 0,
+   "explain": "近 = gần."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我家离学校不",
+   "after": "。",
+   "options": [
+    "远",
+    "进",
+    "这"
+   ],
+   "answer": 0,
+   "vi": "Nhà tôi cách trường không xa.",
+   "explain": "离 + 远/近."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "机场",
+    "离",
+    "这儿",
+    "很",
+    "远"
+   ],
+   "vi": "Sân bay cách đây rất xa.",
+   "explain": "A 离 B + 远."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "近",
+   "answer": "jìn",
+   "vi": "gần",
+   "explain": "近 đọc là jìn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "这",
+   "answer": "zhè",
+   "vi": "này",
+   "explain": "这 đọc là zhè."
+  }
+ ]
+}

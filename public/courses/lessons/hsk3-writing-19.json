@@ -1,0 +1,303 @@
+{
+ "id": "hsk3-writing-19",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 19,
+ "title": "Bộ Đại 大",
+ "desc": "Bộ 大 liên quan đến người lớn, to lớn; luyện chữ 奇 奖 套 夹.",
+ "grammar": "大",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“大”像一个人张开手和脚站着，所以意思是大。",
+   "pinyin": "“Dà” xiàng yí ge rén zhāng kāi shǒu hé jiǎo zhàn zhe, suǒyǐ yìsi shì dà.",
+   "vi": "\"大\" giống một người dang tay chân đứng, nên nghĩa là to."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“奇怪”的“奇”上面是“大”，下面是“可”。",
+   "pinyin": "“Qíguài” de “qí” shàngmiàn shì “dà”, xiàmiàn shì “kě”.",
+   "vi": "Chữ \"奇\" trong \"kỳ lạ\" trên là 大, dưới là 可."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“大”在上面时，捺要变短，变成点。",
+   "pinyin": "Duì. “Dà” zài shàngmiàn shí, nà yào biàn duǎn, biàn chéng diǎn.",
+   "vi": "Đúng. Khi 大 ở phía trên, nét mác phải ngắn lại thành chấm."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“奖”和“套”的下面是“大”，捺可以写长吗？",
+   "pinyin": "“Jiǎng” hé “tào” de xiàmiàn shì “dà”, nà kěyǐ xiě cháng ma?",
+   "vi": "\"奖\" và \"套\" phía dưới là 大, nét mác có viết dài được không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "可以。“大”在下面时，撇和捺要写得开，把上面托住。",
+   "pinyin": "Kěyǐ. “Dà” zài xiàmiàn shí, piě hé nà yào xiě de kāi, bǎ shàngmiàn tuō zhù.",
+   "vi": "Được. Khi 大 ở dưới, phẩy và mác phải viết rộng ra để đỡ phần trên."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：真奇怪，我得了奖，可是没有人告诉我。",
+   "pinyin": "Zhēn qíguài, wǒ dé le jiǎng, kěshì méiyǒu rén gàosu wǒ.",
+   "vi": "Em viết một câu: Thật lạ, em được giải thưởng mà không ai báo cho em."
+  }
+ ],
+ "lecture": [
+  "大 (đại) = to; 3 nét: 一 → 丿 → ㇏.",
+  "大 ở trên (奇 夸): nét mác thu ngắn thành chấm. 大 ở dưới (奖 套 夹): phẩy, mác dang rộng.",
+  "奇 (kỳ) = 大 + 可 · 奖 (thưởng) = 将 bỏ 寸 + 大 · 套 (sáo) = 大 + 長 biến thể · 夹 (giáp).",
+  "得奖 = được giải; 一套衣服 = một bộ quần áo."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 大",
+   "formula": "奇 · 奖 · 套 · 夹",
+   "examples": [
+    {
+     "hanzi": "这件事很奇怪。",
+     "pinyin": "Zhè jiàn shì hěn qíguài.",
+     "vi": "Chuyện này rất lạ."
+    }
+   ]
+  },
+  {
+   "title": "Được (giải)",
+   "formula": "得 + 奖",
+   "examples": [
+    {
+     "hanzi": "她得了第一名。",
+     "pinyin": "Tā dé le dì yī míng.",
+     "vi": "Cô ấy được giải nhất."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "得 đọc dé khi nghĩa là \"được\" (得奖, 得到), đọc de khi làm trợ từ (跑得快)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "奇怪",
+   "pinyin": "qíguài",
+   "hanViet": "kỳ quái",
+   "pos": "Tính từ",
+   "vi": "kỳ lạ",
+   "example": {
+    "hanzi": "很奇怪",
+    "pinyin": "hěn qíguài",
+    "vi": "rất lạ"
+   }
+  },
+  {
+   "hanzi": "奖",
+   "pinyin": "jiǎng",
+   "hanViet": "thưởng",
+   "pos": "Danh từ",
+   "vi": "giải thưởng",
+   "example": {
+    "hanzi": "得奖",
+    "pinyin": "dé jiǎng",
+    "vi": "được giải"
+   }
+  },
+  {
+   "hanzi": "套",
+   "pinyin": "tào",
+   "hanViet": "sáo",
+   "pos": "Lượng từ",
+   "vi": "bộ",
+   "example": {
+    "hanzi": "一套衣服",
+    "pinyin": "yí tào yīfu",
+    "vi": "một bộ quần áo"
+   }
+  },
+  {
+   "hanzi": "夹",
+   "pinyin": "jiā",
+   "hanViet": "giáp",
+   "pos": "Động từ",
+   "vi": "kẹp, gắp",
+   "example": {
+    "hanzi": "夹菜",
+    "pinyin": "jiā cài",
+    "vi": "gắp thức ăn"
+   }
+  },
+  {
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "hanViet": "cáo tố",
+   "pos": "Động từ",
+   "vi": "nói cho biết",
+   "example": {
+    "hanzi": "告诉我",
+    "pinyin": "gàosu wǒ",
+    "vi": "nói cho tôi"
+   }
+  },
+  {
+   "hanzi": "得到",
+   "pinyin": "dédào",
+   "hanViet": "đắc đáo",
+   "pos": "Động từ",
+   "vi": "có được",
+   "example": {
+    "hanzi": "得到帮助",
+    "pinyin": "dédào bāngzhù",
+    "vi": "được giúp đỡ"
+   }
+  },
+  {
+   "hanzi": "第一",
+   "pinyin": "dì yī",
+   "hanViet": "đệ nhất",
+   "pos": "Số từ",
+   "vi": "thứ nhất",
+   "example": {
+    "hanzi": "第一名",
+    "pinyin": "dì yī míng",
+    "vi": "hạng nhất"
+   }
+  },
+  {
+   "hanzi": "张开",
+   "pinyin": "zhāng kāi",
+   "hanViet": "trương khai",
+   "pos": "Động từ",
+   "vi": "mở ra, dang ra",
+   "example": {
+    "hanzi": "张开手",
+    "pinyin": "zhāng kāi shǒu",
+    "vi": "dang tay"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "得到 nghĩa là gì?",
+   "options": [
+    "mở ra",
+    "thứ nhất",
+    "có được",
+    "kỳ lạ"
+   ],
+   "answer": 2,
+   "explain": "得到 (dédào): có được."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi 大 ở phía trên, nét mác viết thế nào?",
+   "options": [
+    "Ngắn lại thành chấm",
+    "Dài hơn",
+    "Không đổi"
+   ],
+   "answer": 0,
+   "explain": "大 trên: mác thành chấm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 奇 phía dưới là gì?",
+   "options": [
+    "可",
+    "大",
+    "口"
+   ],
+   "answer": 0,
+   "explain": "奇 = 大 + 可."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "张开",
+     "mở ra"
+    ],
+    [
+     "夹",
+     "kẹp"
+    ],
+    [
+     "得到",
+     "có được"
+    ],
+    [
+     "告诉",
+     "nói cho biết"
+    ]
+   ],
+   "explain": "张开 mở ra · 夹 kẹp · 得到 có được · 告诉 nói cho biết."
+  },
+  {
+   "type": "choice",
+   "prompt": "得奖 đọc thế nào?",
+   "options": [
+    "dé jiǎng",
+    "de jiǎng",
+    "děi jiǎng"
+   ],
+   "answer": 0,
+   "explain": "得 = dé khi nghĩa là được."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这件事很",
+   "after": "怪。",
+   "options": [
+    "奇",
+    "奖",
+    "套"
+   ],
+   "answer": 0,
+   "vi": "Chuyện này rất lạ.",
+   "explain": "奇怪 = kỳ lạ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "得了",
+    "第一名"
+   ],
+   "vi": "Cô ấy được giải nhất.",
+   "explain": "得 + 奖 hoặc 名."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "第一",
+   "answer": "dì yī",
+   "vi": "thứ nhất",
+   "explain": "第一 đọc là dì yī."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "告诉",
+   "answer": "gàosu",
+   "vi": "nói cho biết",
+   "explain": "告诉 đọc là gàosu."
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "id": "hsk1-grammar-listen-28",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 28,
+ "title": "Giúp tôi được không",
+ "desc": "Xin phép, nhờ giúp, nói có thể hay không thể.",
+ "grammar": "能 / 可以",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "王老师，我可以进来吗？",
+   "pinyin": "Wáng lǎoshī, wǒ kěyǐ jìnlai ma?",
+   "vi": "Thầy Vương, em vào được không ạ?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "可以，请进。",
+   "pinyin": "Kěyǐ, qǐng jìn.",
+   "vi": "Được, mời vào."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "老师，您能帮我看看这个句子吗？",
+   "pinyin": "Lǎoshī, nín néng bāng wǒ kànkan zhège jùzi ma?",
+   "vi": "Thầy có thể xem giúp em câu này không ạ?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "当然可以。这儿写错了。",
+   "pinyin": "Dāngrán kěyǐ. Zhèr xiě cuò le.",
+   "vi": "Tất nhiên rồi. Chỗ này viết sai rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢！明天我不能来上课，可以吗？",
+   "pinyin": "Xièxie! Míngtiān wǒ bù néng lái shàngkè, kěyǐ ma?",
+   "vi": "Cảm ơn thầy! Mai em không đến lớp được, có được không ạ?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "为什么不能来？",
+   "pinyin": "Wèishénme bù néng lái?",
+   "vi": "Sao không đến được?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我要去医院看朋友。",
+   "pinyin": "Wǒ yào qù yīyuàn kàn péngyou.",
+   "vi": "Em phải đi bệnh viện thăm bạn."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好，没问题。",
+   "pinyin": "Hǎo, méi wèntí.",
+   "vi": "Được, không vấn đề gì."
+  }
+ ],
+ "lecture": [
+  "可以 (kěyǐ) = được phép, có thể: 我可以进来吗？ (xin phép).",
+  "能 (néng) = có thể (có khả năng/điều kiện): 我明天不能来.",
+  "Nhờ giúp: 你能帮我…吗？",
+  "Đồng ý: 可以 / 当然可以 / 没问题."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin phép",
+   "formula": "S + 可以 + V + 吗？",
+   "examples": [
+    {
+     "hanzi": "我可以进来吗？",
+     "pinyin": "Wǒ kěyǐ jìnlai ma?",
+     "vi": "Tôi vào được không?"
+    },
+    {
+     "hanzi": "这儿可以坐吗？",
+     "pinyin": "Zhèr kěyǐ zuò ma?",
+     "vi": "Chỗ này ngồi được không?"
+    }
+   ]
+  },
+  {
+   "title": "Nhờ giúp",
+   "formula": "你 / 您 + 能 + 帮我 + V + 吗？",
+   "examples": [
+    {
+     "hanzi": "你能帮我一下吗？",
+     "pinyin": "Nǐ néng bāng wǒ yíxià ma?",
+     "vi": "Bạn giúp tôi một chút được không?"
+    }
+   ]
+  },
+  {
+   "title": "Không thể",
+   "formula": "S + 不能 + V",
+   "examples": [
+    {
+     "hanzi": "我明天不能来。",
+     "pinyin": "Wǒ míngtiān bù néng lái.",
+     "vi": "Mai tôi không đến được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Xin phép thường dùng 可以; phủ định \"không được làm\" hay dùng 不能: 这儿不能抽烟.",
+  "Không nói 我会来 khi muốn nói \"có thể đến\"; 会 là \"biết\" hoặc \"sẽ\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "hanViet": "khả dĩ",
+   "pos": "Động từ năng nguyện",
+   "vi": "được, có thể",
+   "example": {
+    "hanzi": "我可以问你吗？",
+    "pinyin": "Wǒ kěyǐ wèn nǐ ma?",
+    "vi": "Tôi hỏi bạn được không?"
+   }
+  },
+  {
+   "hanzi": "能",
+   "pinyin": "néng",
+   "hanViet": "năng",
+   "pos": "Động từ năng nguyện",
+   "vi": "có thể",
+   "example": {
+    "hanzi": "你能来吗？",
+    "pinyin": "Nǐ néng lái ma?",
+    "vi": "Bạn đến được không?"
+   }
+  },
+  {
+   "hanzi": "帮",
+   "pinyin": "bāng",
+   "hanViet": "bang",
+   "pos": "Động từ",
+   "vi": "giúp",
+   "example": {
+    "hanzi": "我帮你。",
+    "pinyin": "Wǒ bāng nǐ.",
+    "vi": "Tôi giúp bạn."
+   }
+  },
+  {
+   "hanzi": "句子",
+   "pinyin": "jùzi",
+   "hanViet": "câu tử",
+   "pos": "Danh từ",
+   "vi": "câu",
+   "example": {
+    "hanzi": "这个句子很难。",
+    "pinyin": "Zhège jùzi hěn nán.",
+    "vi": "Câu này rất khó."
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "tất nhiên",
+   "example": {
+    "hanzi": "当然可以！",
+    "pinyin": "Dāngrán kěyǐ!",
+    "vi": "Tất nhiên là được!"
+   }
+  },
+  {
+   "hanzi": "错",
+   "pinyin": "cuò",
+   "hanViet": "thác",
+   "pos": "Tính từ",
+   "vi": "sai",
+   "example": {
+    "hanzi": "你写错了。",
+    "pinyin": "Nǐ xiě cuò le.",
+    "vi": "Bạn viết sai rồi."
+   }
+  },
+  {
+   "hanzi": "为什么",
+   "pinyin": "wèishénme",
+   "hanViet": "vị thập ma",
+   "pos": "Đại từ",
+   "vi": "tại sao",
+   "example": {
+    "hanzi": "你为什么不来？",
+    "pinyin": "Nǐ wèishénme bù lái?",
+    "vi": "Sao bạn không đến?"
+   }
+  },
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "医院在哪儿？",
+    "pinyin": "Yīyuàn zài nǎr?",
+    "vi": "Bệnh viện ở đâu?"
+   }
+  },
+  {
+   "hanzi": "没问题",
+   "pinyin": "méi wèntí",
+   "hanViet": "một vấn đề",
+   "pos": "Cụm từ",
+   "vi": "không vấn đề gì",
+   "example": {
+    "hanzi": "没问题！",
+    "pinyin": "Méi wèntí!",
+    "vi": "Không vấn đề gì!"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn câu bạn nghe được",
+   "audio": "我可以进来吗？",
+   "options": [
+    "我可以进来吗？",
+    "我能来吗？",
+    "我会来吗？"
+   ],
+   "answer": 0,
+   "explain": "Câu xin phép vào: 我可以进来吗？"
+  },
+  {
+   "type": "choice",
+   "prompt": "能 nghĩa là gì?",
+   "options": [
+    "được",
+    "câu",
+    "có thể",
+    "giúp"
+   ],
+   "answer": 2,
+   "explain": "能 (néng): có thể."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "明天我不",
+   "after": "来上课。",
+   "options": [
+    "能",
+    "会",
+    "是"
+   ],
+   "answer": 0,
+   "vi": "Mai tôi không đến lớp được.",
+   "explain": "Không thể (vì điều kiện) dùng 不能."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "能",
+    "帮",
+    "我",
+    "吗"
+   ],
+   "vi": "Bạn giúp tôi được không?",
+   "explain": "你 + 能 + 帮我 + 吗."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "错",
+     "sai"
+    ],
+    [
+     "为什么",
+     "tại sao"
+    ],
+    [
+     "可以",
+     "được"
+    ],
+    [
+     "句子",
+     "câu"
+    ]
+   ],
+   "explain": "错 sai · 为什么 tại sao · 可以 được · 句子 câu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đáp lại lời nhờ giúp thế nào?",
+   "options": [
+    "当然可以！",
+    "当然会！",
+    "当然是！"
+   ],
+   "answer": 0,
+   "explain": "Đồng ý: 当然可以 (tất nhiên được)."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "句子",
+   "answer": "jùzi",
+   "vi": "câu",
+   "explain": "句子 đọc là jùzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "谢谢！明天我不能来上课，可以吗？",
+   "pinyin": "Xièxie! Míngtiān wǒ bù néng lái shàngkè, kěyǐ ma?",
+   "vi": "Cảm ơn thầy! Mai em không đến lớp được, có được không ạ?"
+  }
+ ]
+}

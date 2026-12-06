@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-02",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 2,
+ "title": "Nói tên của bạn",
+ "desc": "Hỏi tên, nói tên và họ của mình.",
+ "grammar": "我叫……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "你好！你叫什么名字？",
+   "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+   "vi": "Chào bạn! Bạn tên là gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我叫阮兰。你呢？",
+   "pinyin": "Wǒ jiào Ruǎn Lán. Nǐ ne?",
+   "vi": "Mình tên Nguyễn Lan. Còn bạn?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我叫大卫。你姓阮吗？",
+   "pinyin": "Wǒ jiào Dàwèi. Nǐ xìng Ruǎn ma?",
+   "vi": "Mình tên David. Bạn họ Nguyễn à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，我姓阮。越南人很多姓阮。",
+   "pinyin": "Duì, wǒ xìng Ruǎn. Yuènán rén hěn duō xìng Ruǎn.",
+   "vi": "Đúng, mình họ Nguyễn. Người Việt Nam nhiều người họ Nguyễn lắm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "你的名字很好听。",
+   "pinyin": "Nǐ de míngzi hěn hǎotīng.",
+   "vi": "Tên bạn hay quá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "谢谢！认识你很高兴。",
+   "pinyin": "Xièxie! Rènshi nǐ hěn gāoxìng.",
+   "vi": "Cảm ơn! Rất vui được làm quen với bạn."
+  }
+ ],
+ "lecture": [
+  "Hỏi tên: 你叫什么名字？ Trả lời: 我叫 + họ tên.",
+  "Hỏi họ (lịch sự hơn với người lớn): 您贵姓？ Trả lời: 我姓 + họ.",
+  "Họ Việt có Hán tự: Nguyễn 阮 Ruǎn, Trần 陈 Chén, Lê 黎 Lí, Phạm 范 Fàn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói tên",
+   "formula": "我叫 + họ tên",
+   "examples": [
+    {
+     "hanzi": "我叫陈明。",
+     "pinyin": "Wǒ jiào Chén Míng.",
+     "vi": "Tôi tên Trần Minh."
+    }
+   ]
+  },
+  {
+   "title": "Nói họ",
+   "formula": "我姓 + họ",
+   "examples": [
+    {
+     "hanzi": "我姓王。",
+     "pinyin": "Wǒ xìng Wáng.",
+     "vi": "Tôi họ Vương."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "姓 chỉ đi với họ; 叫 đi với tên đầy đủ hoặc tên gọi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "hanViet": "khiếu",
+   "pos": "Động từ",
+   "vi": "tên là, gọi",
+   "example": {
+    "hanzi": "我叫小兰。",
+    "pinyin": "Wǒ jiào Xiǎo Lán.",
+    "vi": "Tôi tên Tiểu Lan."
+   }
+  },
+  {
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "hanViet": "danh tự",
+   "pos": "Danh từ",
+   "vi": "tên",
+   "example": {
+    "hanzi": "你叫什么名字？",
+    "pinyin": "Nǐ jiào shénme míngzi?",
+    "vi": "Bạn tên gì?"
+   }
+  },
+  {
+   "hanzi": "姓",
+   "pinyin": "xìng",
+   "hanViet": "tính",
+   "pos": "Động từ",
+   "vi": "họ là",
+   "example": {
+    "hanzi": "您贵姓？",
+    "pinyin": "Nín guì xìng?",
+    "vi": "Ông họ gì ạ?"
+   }
+  },
+  {
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "hanViet": "thập ma",
+   "pos": "Đại từ",
+   "vi": "gì, cái gì",
+   "example": {
+    "hanzi": "这是什么？",
+    "pinyin": "Zhè shì shénme?",
+    "vi": "Đây là gì?"
+   }
+  },
+  {
+   "hanzi": "好听",
+   "pinyin": "hǎotīng",
+   "hanViet": "hảo thính",
+   "pos": "Tính từ",
+   "vi": "hay (nghe)",
+   "example": {
+    "hanzi": "这首歌很好听。",
+    "pinyin": "Zhè shǒu gē hěn hǎotīng.",
+    "vi": "Bài hát này rất hay."
+   }
+  },
+  {
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "hanViet": "nhận thức",
+   "pos": "Động từ",
+   "vi": "quen biết",
+   "example": {
+    "hanzi": "我认识他。",
+    "pinyin": "Wǒ rènshi tā.",
+    "vi": "Tôi quen anh ấy."
+   }
+  },
+  {
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "hanViet": "cao hứng",
+   "pos": "Tính từ",
+   "vi": "vui",
+   "example": {
+    "hanzi": "认识你很高兴。",
+    "pinyin": "Rènshi nǐ hěn gāoxìng.",
+    "vi": "Rất vui được làm quen."
+   }
+  },
+  {
+   "hanzi": "对",
+   "pinyin": "duì",
+   "hanViet": "đối",
+   "pos": "Tính từ",
+   "vi": "đúng",
+   "example": {
+    "hanzi": "你说得对。",
+    "pinyin": "Nǐ shuō de duì.",
+    "vi": "Bạn nói đúng."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: bạn nữ họ gì?",
+   "audio": "对，我姓阮。",
+   "options": [
+    "Trần",
+    "Nguyễn",
+    "Lê"
+   ],
+   "answer": 1,
+   "explain": "阮 Ruǎn = họ Nguyễn."
+  },
+  {
+   "type": "choice",
+   "prompt": "姓 nghĩa là gì?",
+   "options": [
+    "họ là",
+    "đúng",
+    "quen biết",
+    "vui"
+   ],
+   "answer": 0,
+   "explain": "姓 (xìng): họ là."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn hỏi họ của một ông khách lớn tuổi. Nói thế nào?",
+   "options": [
+    "你叫什么？",
+    "您贵姓？",
+    "你姓什么名字？"
+   ],
+   "answer": 1,
+   "explain": "您贵姓 là cách hỏi họ lịch sự."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Kết thúc lần làm quen đầu tiên, bạn nói gì?",
+   "options": [
+    "认识你很高兴。",
+    "对不起。",
+    "不客气。"
+   ],
+   "answer": 0,
+   "explain": "认识你很高兴 = rất vui được làm quen."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "认识",
+     "quen biết"
+    ],
+    [
+     "姓",
+     "họ là"
+    ],
+    [
+     "什么",
+     "gì"
+    ],
+    [
+     "名字",
+     "tên"
+    ]
+   ],
+   "explain": "认识 quen biết · 姓 họ là · 什么 gì · 名字 tên."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "叫",
+    "什么",
+    "名字"
+   ],
+   "vi": "Bạn tên là gì?",
+   "explain": "你叫什么名字？"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "名字",
+   "answer": "míngzi",
+   "vi": "tên",
+   "explain": "名字 đọc là míngzi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好！你叫什么名字？",
+   "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+   "vi": "Chào bạn! Bạn tên là gì?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我叫大卫。你姓阮吗？",
+   "pinyin": "Wǒ jiào Dàwèi. Nǐ xìng Ruǎn ma?",
+   "vi": "Mình tên David. Bạn họ Nguyễn à?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，我姓阮。越南人很多姓阮。",
+   "pinyin": "Duì, wǒ xìng Ruǎn. Yuènán rén hěn duō xìng Ruǎn.",
+   "vi": "Đúng, mình họ Nguyễn. Người Việt Nam nhiều người họ Nguyễn lắm."
+  }
+ ]
+}

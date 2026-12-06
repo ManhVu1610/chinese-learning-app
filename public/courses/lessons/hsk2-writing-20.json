@@ -1,0 +1,305 @@
+{
+ "id": "hsk2-writing-20",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 20,
+ "title": "Bộ Ấp 阝",
+ "desc": "Bộ 阝 bên trái (đồi) và bên phải (ấp, vùng); luyện chữ 院 阴 那 都.",
+ "grammar": "阝",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“阝”很特别，在左边和在右边的意思不一样。",
+   "pinyin": "“阝” hěn tèbié, zài zuǒbian hé zài yòubian de yìsi bù yíyàng.",
+   "vi": "阝 rất đặc biệt, ở trái và ở phải nghĩa khác nhau."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "在左边是什么意思？",
+   "pinyin": "Zài zuǒbian shì shénme yìsi?",
+   "vi": "Ở bên trái nghĩa là gì?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "左边的“阝”是山坡，比如“阴天”的“阴”，“医院”的“院”。",
+   "pinyin": "Zuǒbian de “阝” shì shānpō, bǐrú “yīntiān” de “yīn”, “yīyuàn” de “yuàn”.",
+   "vi": "阝 bên trái là sườn đồi, ví dụ \"阴\" trong \"阴天\", \"院\" trong \"医院\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "右边呢？“那、都”的“阝”在右边。",
+   "pinyin": "Yòubian ne? “Nà, dōu” de “阝” zài yòubian.",
+   "vi": "Còn bên phải? 阝 trong \"那, 都\" ở bên phải."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "右边的“阝”是城市、地方的意思。写法一样：横撇弯钩，竖。",
+   "pinyin": "Yòubian de “阝” shì chéngshì, dìfang de yìsi. Xiěfǎ yíyàng: héng piě wān gōu, shù.",
+   "vi": "阝 bên phải nghĩa là thành, vùng đất. Cách viết như nhau: ngang phẩy cong móc, sổ."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "今天是阴天，我们都去医院看那位老师吧。",
+   "pinyin": "Jīntiān shì yīntiān, wǒmen dōu qù yīyuàn kàn nà wèi lǎoshī ba.",
+   "vi": "Hôm nay trời âm u, chúng ta cùng đến bệnh viện thăm thầy ấy nhé."
+  }
+ ],
+ "lecture": [
+  "阝 2 nét: ㇌ (ngang phẩy cong móc) → 丨.",
+  "阝 trái (phụ, đồi): 院 (viện), 阴 (âm u), 阳 (mặt trời, dương).",
+  "阝 phải (ấp, vùng): 那 (kia), 都 (đều, thủ đô), 部 (bộ phận).",
+  "阝 trái hẹp và sổ ngắn; 阝 phải cao, sổ kéo dài."
+ ],
+ "grammarPoints": [
+  {
+   "title": "阝 trái",
+   "formula": "院 · 阴 · 阳",
+   "examples": [
+    {
+     "hanzi": "我去医院。",
+     "pinyin": "Wǒ qù yīyuàn.",
+     "vi": "Tôi đi bệnh viện."
+    }
+   ]
+  },
+  {
+   "title": "阝 phải",
+   "formula": "那 · 都 · 部",
+   "examples": [
+    {
+     "hanzi": "我们都是学生。",
+     "pinyin": "Wǒmen dōu shì xuésheng.",
+     "vi": "Chúng tôi đều là học sinh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "都 có hai âm: dōu (đều) và dū (thủ đô: 首都)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "hanViet": "y viện",
+   "pos": "Danh từ",
+   "vi": "bệnh viện",
+   "example": {
+    "hanzi": "去医院",
+    "pinyin": "qù yīyuàn",
+    "vi": "đi bệnh viện"
+   }
+  },
+  {
+   "hanzi": "阴天",
+   "pinyin": "yīntiān",
+   "hanViet": "âm thiên",
+   "pos": "Danh từ",
+   "vi": "trời âm u",
+   "example": {
+    "hanzi": "今天阴天",
+    "pinyin": "jīntiān yīntiān",
+    "vi": "hôm nay âm u"
+   }
+  },
+  {
+   "hanzi": "太阳",
+   "pinyin": "tàiyáng",
+   "hanViet": "thái dương",
+   "pos": "Danh từ",
+   "vi": "mặt trời",
+   "example": {
+    "hanzi": "太阳出来了",
+    "pinyin": "tàiyáng chūlai le",
+    "vi": "mặt trời lên rồi"
+   }
+  },
+  {
+   "hanzi": "那",
+   "pinyin": "nà",
+   "hanViet": "na",
+   "pos": "Đại từ",
+   "vi": "kia, đó",
+   "example": {
+    "hanzi": "那个人",
+    "pinyin": "nà ge rén",
+    "vi": "người đó"
+   }
+  },
+  {
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "hanViet": "đô",
+   "pos": "Phó từ",
+   "vi": "đều",
+   "example": {
+    "hanzi": "都来了",
+    "pinyin": "dōu lái le",
+    "vi": "đều đến rồi"
+   }
+  },
+  {
+   "hanzi": "首都",
+   "pinyin": "shǒudū",
+   "hanViet": "thủ đô",
+   "pos": "Danh từ",
+   "vi": "thủ đô",
+   "example": {
+    "hanzi": "中国的首都",
+    "pinyin": "Zhōngguó de shǒudū",
+    "vi": "thủ đô Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "位",
+   "pinyin": "wèi",
+   "hanViet": "vị",
+   "pos": "Lượng từ",
+   "vi": "vị (người, lịch sự)",
+   "example": {
+    "hanzi": "这位老师",
+    "pinyin": "zhè wèi lǎoshī",
+    "vi": "vị thầy này"
+   }
+  },
+  {
+   "hanzi": "特别",
+   "pinyin": "tèbié",
+   "hanViet": "đặc biệt",
+   "pos": "Tính từ",
+   "vi": "đặc biệt",
+   "example": {
+    "hanzi": "很特别",
+    "pinyin": "hěn tèbié",
+    "vi": "rất đặc biệt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "太阳 nghĩa là gì?",
+   "options": [
+    "thủ đô",
+    "mặt trời",
+    "đều",
+    "vị (người"
+   ],
+   "answer": 1,
+   "explain": "太阳 (tàiyáng): mặt trời."
+  },
+  {
+   "type": "choice",
+   "prompt": "阝 bên trái mang nghĩa gì?",
+   "options": [
+    "Sườn đồi",
+    "Thành, vùng",
+    "Lời nói"
+   ],
+   "answer": 0,
+   "explain": "阝 trái = đồi (phụ)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có 阝 bên phải?",
+   "options": [
+    "都",
+    "院",
+    "阴"
+   ],
+   "answer": 0,
+   "explain": "都: 阝 ở phải."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "首都",
+     "thủ đô"
+    ],
+    [
+     "那",
+     "kia"
+    ],
+    [
+     "特别",
+     "đặc biệt"
+    ],
+    [
+     "都",
+     "đều"
+    ]
+   ],
+   "explain": "首都 thủ đô · 那 kia · 特别 đặc biệt · 都 đều."
+  },
+  {
+   "type": "choice",
+   "prompt": "阝 có mấy nét?",
+   "options": [
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "㇌ + 丨."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我们",
+   "after": "是学生。",
+   "options": [
+    "都",
+    "那",
+    "院"
+   ],
+   "answer": 0,
+   "vi": "Chúng tôi đều là học sinh.",
+   "explain": "都 = đều."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "去",
+    "医院",
+    "看",
+    "老师"
+   ],
+   "vi": "Tôi đến bệnh viện thăm thầy.",
+   "explain": "去 + nơi + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "太阳",
+   "answer": "tàiyáng",
+   "vi": "mặt trời",
+   "explain": "太阳 đọc là tàiyáng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "阴天",
+   "answer": "yīntiān",
+   "vi": "trời âm u",
+   "explain": "阴天 đọc là yīntiān."
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "id": "hsk2-grammar-listen-60",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 60,
+ "title": "Ngoài tiếng Anh ra",
+ "desc": "除了……以外 với 都 (loại trừ) hoặc 还 / 也 (bổ sung).",
+ "grammar": "除了……以外",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Thầy Lý",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "安娜，你会说几种语言？",
+   "pinyin": "Ānnà, nǐ huì shuō jǐ zhǒng yǔyán?",
+   "vi": "An Na, em biết nói mấy thứ tiếng?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "除了英语以外，我还会说法语和一点儿汉语。",
+   "pinyin": "Chúle Yīngyǔ yǐwài, wǒ hái huì shuō Fǎyǔ hé yìdiǎnr Hànyǔ.",
+   "vi": "Ngoài tiếng Anh ra, em còn biết nói tiếng Pháp và một chút tiếng Hán."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "真厉害！你们班的同学呢？",
+   "pinyin": "Zhēn lìhai! Nǐmen bān de tóngxué ne?",
+   "vi": "Giỏi thật! Còn các bạn lớp em?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "除了大卫以外，大家都是第一次学汉语。",
+   "pinyin": "Chúle Dàwèi yǐwài, dàjiā dōu shì dì-yī cì xué Hànyǔ.",
+   "vi": "Trừ Đại Vệ ra, mọi người đều lần đầu học tiếng Hán."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你平时除了学习，还做什么？",
+   "pinyin": "Nǐ píngshí chúle xuéxí, hái zuò shénme?",
+   "vi": "Ngoài học ra, bình thường em còn làm gì?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "除了打球以外，我也喜欢画画儿。",
+   "pinyin": "Chúle dǎ qiú yǐwài, wǒ yě xǐhuan huà huàr.",
+   "vi": "Ngoài chơi bóng ra, em cũng thích vẽ tranh."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那你一定很忙吧？",
+   "pinyin": "Nà nǐ yídìng hěn máng ba?",
+   "vi": "Vậy chắc em bận lắm nhỉ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "除了星期天以外，我每天都很忙。",
+   "pinyin": "Chúle xīngqītiān yǐwài, wǒ měi tiān dōu hěn máng.",
+   "vi": "Trừ chủ nhật ra, ngày nào em cũng bận."
+  }
+ ],
+ "lecture": [
+  "除了 A 以外，(S) 还 / 也 + V: ngoài A ra, còn … (bổ sung, A cũng tính).",
+  "除了 A 以外，(S) 都 + V: trừ A ra, … đều … (loại trừ, A không tính).",
+  "以外 có thể lược bỏ: 除了学习，还做什么？",
+  "还 / 也 / 都 đứng sau chủ ngữ của vế sau, trước động từ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bổ sung: ngoài … ra còn",
+   "formula": "除了 A (以外)，S + 还 / 也 + V",
+   "examples": [
+    {
+     "hanzi": "除了汉语以外，我还学日语。",
+     "pinyin": "Chúle Hànyǔ yǐwài, wǒ hái xué Rìyǔ.",
+     "vi": "Ngoài tiếng Hán ra, tôi còn học tiếng Nhật."
+    },
+    {
+     "hanzi": "除了苹果，他也喜欢香蕉。",
+     "pinyin": "Chúle píngguǒ, tā yě xǐhuan xiāngjiāo.",
+     "vi": "Ngoài táo ra, anh ấy cũng thích chuối."
+    }
+   ]
+  },
+  {
+   "title": "Loại trừ: trừ … ra đều",
+   "formula": "除了 A (以外)，S + 都 + V",
+   "examples": [
+    {
+     "hanzi": "除了小王以外，大家都来了。",
+     "pinyin": "Chúle Xiǎo Wáng yǐwài, dàjiā dōu lái le.",
+     "vi": "Trừ Tiểu Vương ra, mọi người đều đến rồi."
+    },
+    {
+     "hanzi": "除了鱼，我什么都吃。",
+     "pinyin": "Chúle yú, wǒ shénme dōu chī.",
+     "vi": "Trừ cá ra, tôi cái gì cũng ăn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nhìn phó từ vế sau để hiểu nghĩa: 还 / 也 = cộng thêm; 都 = loại ra."
+ ],
+ "vocab": [
+  {
+   "hanzi": "除了",
+   "pinyin": "chúle",
+   "hanViet": "trừ liễu",
+   "pos": "Giới từ",
+   "vi": "ngoài, trừ",
+   "example": {
+    "hanzi": "除了他，都来了。",
+    "pinyin": "Chúle tā, dōu lái le.",
+    "vi": "Trừ anh ấy, đều đến rồi."
+   }
+  },
+  {
+   "hanzi": "以外",
+   "pinyin": "yǐwài",
+   "hanViet": "dĩ ngoại",
+   "pos": "Danh từ",
+   "vi": "ngoài ra",
+   "example": {
+    "hanzi": "除了这个以外",
+    "pinyin": "chúle zhège yǐwài",
+    "vi": "ngoài cái này ra"
+   }
+  },
+  {
+   "hanzi": "语言",
+   "pinyin": "yǔyán",
+   "hanViet": "ngữ ngôn",
+   "pos": "Danh từ",
+   "vi": "ngôn ngữ",
+   "example": {
+    "hanzi": "他会三种语言。",
+    "pinyin": "Tā huì sān zhǒng yǔyán.",
+    "vi": "Anh ấy biết ba thứ tiếng."
+   }
+  },
+  {
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "hanViet": "Anh ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng Anh",
+   "example": {
+    "hanzi": "我会说英语。",
+    "pinyin": "Wǒ huì shuō Yīngyǔ.",
+    "vi": "Tôi biết nói tiếng Anh."
+   }
+  },
+  {
+   "hanzi": "厉害",
+   "pinyin": "lìhai",
+   "hanViet": "lệ hại",
+   "pos": "Tính từ",
+   "vi": "giỏi, ghê gớm",
+   "example": {
+    "hanzi": "你真厉害！",
+    "pinyin": "Nǐ zhēn lìhai!",
+    "vi": "Bạn giỏi thật!"
+   }
+  },
+  {
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "hanViet": "đại gia",
+   "pos": "Đại từ",
+   "vi": "mọi người",
+   "example": {
+    "hanzi": "大家好！",
+    "pinyin": "Dàjiā hǎo!",
+    "vi": "Chào mọi người!"
+   }
+  },
+  {
+   "hanzi": "平时",
+   "pinyin": "píngshí",
+   "hanViet": "bình thời",
+   "pos": "Danh từ",
+   "vi": "ngày thường",
+   "example": {
+    "hanzi": "平时我很早起床。",
+    "pinyin": "Píngshí wǒ hěn zǎo qǐchuáng.",
+    "vi": "Ngày thường tôi dậy sớm."
+   }
+  },
+  {
+   "hanzi": "画画儿",
+   "pinyin": "huà huàr",
+   "hanViet": "họa họa",
+   "pos": "Động từ",
+   "vi": "vẽ tranh",
+   "example": {
+    "hanzi": "她喜欢画画儿。",
+    "pinyin": "Tā xǐhuan huà huàr.",
+    "vi": "Cô ấy thích vẽ tranh."
+   }
+  },
+  {
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "hanViet": "nhất định",
+   "pos": "Phó từ",
+   "vi": "nhất định, chắc chắn",
+   "example": {
+    "hanzi": "你一定要来。",
+    "pinyin": "Nǐ yídìng yào lái.",
+    "vi": "Bạn nhất định phải đến."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ngoài tiếng Anh, An Na còn biết tiếng gì?",
+   "audio": "除了英语以外，我还会说法语和一点儿汉语。",
+   "options": [
+    "Tiếng Pháp và chút tiếng Hán",
+    "Tiếng Nhật",
+    "Tiếng Đức"
+   ],
+   "answer": 0,
+   "explain": "还会说法语和一点儿汉语."
+  },
+  {
+   "type": "choice",
+   "prompt": "一定 nghĩa là gì?",
+   "options": [
+    "ngôn ngữ",
+    "nhất định",
+    "tiếng Anh",
+    "giỏi"
+   ],
+   "answer": 1,
+   "explain": "一定 (yídìng): nhất định, chắc chắn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "除了小王以外，大家",
+   "after": "来了。",
+   "options": [
+    "都",
+    "还",
+    "也"
+   ],
+   "answer": 0,
+   "vi": "Trừ Tiểu Vương ra, mọi người đều đến rồi.",
+   "explain": "Loại trừ dùng 都."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "除了",
+    "汉语",
+    "以外",
+    "我",
+    "还",
+    "学",
+    "日语"
+   ],
+   "vi": "Ngoài tiếng Hán ra, tôi còn học tiếng Nhật.",
+   "explain": "除了 A 以外，S 还 V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "以外",
+     "ngoài ra"
+    ],
+    [
+     "除了",
+     "ngoài"
+    ],
+    [
+     "语言",
+     "ngôn ngữ"
+    ],
+    [
+     "厉害",
+     "giỏi"
+    ]
+   ],
+   "explain": "以外 ngoài ra · 除了 ngoài · 语言 ngôn ngữ · 厉害 giỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào nghĩa là \"Trừ cá ra, tôi ăn mọi thứ\"?",
+   "options": [
+    "除了鱼，我什么都吃。",
+    "除了鱼，我还吃什么。",
+    "除了鱼，我也吃鱼。"
+   ],
+   "answer": 0,
+   "explain": "Loại trừ: 除了 A，… 都 …."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "除了",
+   "answer": "chúle",
+   "vi": "ngoài",
+   "explain": "除了 đọc là chúle."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "除了英语以外，我还会说法语和一点儿汉语。",
+   "pinyin": "Chúle Yīngyǔ yǐwài, wǒ hái huì shuō Fǎyǔ hé yìdiǎnr Hànyǔ.",
+   "vi": "Ngoài tiếng Anh ra, em còn biết nói tiếng Pháp và một chút tiếng Hán."
+  }
+ ]
+}

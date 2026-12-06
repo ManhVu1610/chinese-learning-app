@@ -1,0 +1,346 @@
+{
+ "id": "hsk1-grammar-listen-25",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 25,
+ "title": "Đi khám bệnh",
+ "desc": "Nói chỗ đau, triệu chứng và nghe lời dặn của bác sĩ.",
+ "grammar": "哪儿不舒服",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ys": {
+   "name": "医生",
+   "hanViet": "Bác sĩ",
+   "color": "sage"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ys",
+   "hanzi": "你好，你哪儿不舒服？",
+   "pinyin": "Nǐ hǎo, nǐ nǎr bù shūfu?",
+   "vi": "Chào anh, anh thấy khó chịu ở đâu?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "医生，我头疼，还有点儿发烧。",
+   "pinyin": "Yīshēng, wǒ tóu téng, hái yǒudiǎnr fāshāo.",
+   "vi": "Bác sĩ ơi, tôi đau đầu, còn hơi sốt."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "什么时候开始的？",
+   "pinyin": "Shénme shíhou kāishǐ de?",
+   "vi": "Bắt đầu từ khi nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "昨天晚上。",
+   "pinyin": "Zuótiān wǎnshang.",
+   "vi": "Tối hôm qua."
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "我看看……你感冒了。",
+   "pinyin": "Wǒ kànkan... nǐ gǎnmào le.",
+   "vi": "Để tôi xem… anh bị cảm rồi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "要吃药吗？",
+   "pinyin": "Yào chī yào ma?",
+   "vi": "Có phải uống thuốc không?"
+  },
+  {
+   "speaker": "ys",
+   "hanzi": "要。一天三次，多喝水，多休息。",
+   "pinyin": "Yào. Yì tiān sān cì, duō hē shuǐ, duō xiūxi.",
+   "vi": "Có. Một ngày ba lần, uống nhiều nước, nghỉ ngơi nhiều."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好的，谢谢医生！",
+   "pinyin": "Hǎo de, xièxie yīshēng!",
+   "vi": "Vâng, cảm ơn bác sĩ!"
+  }
+ ],
+ "lecture": [
+  "Bác sĩ hỏi: 你哪儿不舒服？ (bạn khó chịu ở đâu?).",
+  "Nói đau: bộ phận + 疼: 头疼 (đau đầu), 肚子疼 (đau bụng).",
+  "感冒了 = bị cảm rồi; 发烧 = sốt.",
+  "Lời dặn: 多 + V = làm nhiều…: 多喝水, 多休息."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi chỗ khó chịu",
+   "formula": "S + 哪儿 + 不舒服？",
+   "examples": [
+    {
+     "hanzi": "你哪儿不舒服？",
+     "pinyin": "Nǐ nǎr bù shūfu?",
+     "vi": "Bạn khó chịu ở đâu?"
+    }
+   ]
+  },
+  {
+   "title": "Nói chỗ đau",
+   "formula": "S + bộ phận + 疼",
+   "examples": [
+    {
+     "hanzi": "我头疼。",
+     "pinyin": "Wǒ tóu téng.",
+     "vi": "Tôi đau đầu."
+    },
+    {
+     "hanzi": "他肚子疼。",
+     "pinyin": "Tā dùzi téng.",
+     "vi": "Anh ấy đau bụng."
+    }
+   ]
+  },
+  {
+   "title": "Số lần",
+   "formula": "số + 次",
+   "examples": [
+    {
+     "hanzi": "一天三次。",
+     "pinyin": "Yì tiān sān cì.",
+     "vi": "Một ngày ba lần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我疼头; bộ phận đứng trước 疼.",
+  "药 (yào, thuốc) và 要 (yào, cần) đọc giống nhau; 吃药 là uống thuốc (dạng viên)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "hanViet": "y sinh",
+   "pos": "Danh từ",
+   "vi": "bác sĩ",
+   "example": {
+    "hanzi": "我要去看医生。",
+    "pinyin": "Wǒ yào qù kàn yīshēng.",
+    "vi": "Tôi phải đi khám bác sĩ."
+   }
+  },
+  {
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "hanViet": "thư phục",
+   "pos": "Tính từ",
+   "vi": "dễ chịu, khỏe",
+   "example": {
+    "hanzi": "我不舒服。",
+    "pinyin": "Wǒ bù shūfu.",
+    "vi": "Tôi thấy không khỏe."
+   }
+  },
+  {
+   "hanzi": "头",
+   "pinyin": "tóu",
+   "hanViet": "đầu",
+   "pos": "Danh từ",
+   "vi": "đầu",
+   "example": {
+    "hanzi": "我头疼。",
+    "pinyin": "Wǒ tóu téng.",
+    "vi": "Tôi đau đầu."
+   }
+  },
+  {
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "hanViet": "đông",
+   "pos": "Tính từ",
+   "vi": "đau",
+   "example": {
+    "hanzi": "肚子疼。",
+    "pinyin": "Dùzi téng.",
+    "vi": "Đau bụng."
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "他发烧了。",
+    "pinyin": "Tā fāshāo le.",
+    "vi": "Anh ấy bị sốt rồi."
+   }
+  },
+  {
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "hanViet": "cảm mạo",
+   "pos": "Động từ",
+   "vi": "bị cảm",
+   "example": {
+    "hanzi": "我感冒了。",
+    "pinyin": "Wǒ gǎnmào le.",
+    "vi": "Tôi bị cảm rồi."
+   }
+  },
+  {
+   "hanzi": "药",
+   "pinyin": "yào",
+   "hanViet": "dược",
+   "pos": "Danh từ",
+   "vi": "thuốc",
+   "example": {
+    "hanzi": "吃药",
+    "pinyin": "chī yào",
+    "vi": "uống thuốc"
+   }
+  },
+  {
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "hanViet": "hưu tức",
+   "pos": "Động từ",
+   "vi": "nghỉ ngơi",
+   "example": {
+    "hanzi": "你多休息。",
+    "pinyin": "Nǐ duō xiūxi.",
+    "vi": "Bạn nghỉ ngơi nhiều vào."
+   }
+  },
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "hanViet": "thứ",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "一天三次",
+    "pinyin": "yì tiān sān cì",
+    "vi": "một ngày ba lần"
+   }
+  },
+  {
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "hanViet": "tạc thiên",
+   "pos": "Danh từ",
+   "vi": "hôm qua",
+   "example": {
+    "hanzi": "昨天我很忙。",
+    "pinyin": "Zuótiān wǒ hěn máng.",
+    "vi": "Hôm qua tôi rất bận."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn triệu chứng của David",
+   "audio": "我头疼，还有点儿发烧。",
+   "options": [
+    "Đau bụng",
+    "Đau đầu, hơi sốt",
+    "Ho"
+   ],
+   "answer": 1,
+   "explain": "头疼 = đau đầu; 发烧 = sốt."
+  },
+  {
+   "type": "choice",
+   "prompt": "头 nghĩa là gì?",
+   "options": [
+    "bị cảm",
+    "đau",
+    "đầu",
+    "nghỉ ngơi"
+   ],
+   "answer": 2,
+   "explain": "头 (tóu): đầu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你",
+   "after": "不舒服？",
+   "options": [
+    "哪儿",
+    "什么",
+    "谁"
+   ],
+   "answer": 0,
+   "vi": "Bạn khó chịu ở đâu?",
+   "explain": "Hỏi chỗ khó chịu dùng 哪儿."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一天",
+    "吃",
+    "三次",
+    "药"
+   ],
+   "vi": "Một ngày uống thuốc ba lần.",
+   "explain": "Thời đoạn đứng trước động từ; số lần thường đứng sau động từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "疼",
+     "đau"
+    ],
+    [
+     "舒服",
+     "dễ chịu"
+    ],
+    [
+     "次",
+     "lần"
+    ],
+    [
+     "昨天",
+     "hôm qua"
+    ]
+   ],
+   "explain": "疼 đau · 舒服 dễ chịu · 次 lần · 昨天 hôm qua."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi đau đầu\" là câu nào?",
+   "options": [
+    "我疼头。",
+    "我头疼。",
+    "头我疼。"
+   ],
+   "answer": 1,
+   "explain": "Bộ phận cơ thể + 疼."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "发烧",
+   "answer": "fāshāo",
+   "vi": "sốt",
+   "explain": "发烧 đọc là fāshāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "要。一天三次，多喝水，多休息。",
+   "pinyin": "Yào. Yì tiān sān cì, duō hē shuǐ, duō xiūxi.",
+   "vi": "Có. Một ngày ba lần, uống nhiều nước, nghỉ ngơi nhiều."
+  }
+ ]
+}

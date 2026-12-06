@@ -1,0 +1,327 @@
+{
+ "id": "hsk3-speaking-48",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 48,
+ "title": "Đến chơi nhà bạn",
+ "desc": "Làm khách: chào chủ nhà, tặng quà, khen nhà, dùng bữa và chào ra về lịch sự.",
+ "grammar": "做客",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  },
+  "am": {
+   "name": "李阿姨",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "am",
+   "hanzi": "大卫来了！快请进，不用换鞋。",
+   "pinyin": "Dàwèi lái le! Kuài qǐng jìn, búyòng huàn xié.",
+   "vi": "Đại Vệ đến rồi! Mau vào đi, không cần thay giày."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "阿姨好！这是我带来的一点儿水果。",
+   "pinyin": "Āyí hǎo! Zhè shì wǒ dài lái de yìdiǎnr shuǐguǒ.",
+   "vi": "Chào cô! Đây là chút hoa quả cháu mang đến."
+  },
+  {
+   "speaker": "am",
+   "hanzi": "来就来吧，还带什么东西！快坐，喝点儿茶。",
+   "pinyin": "Lái jiù lái ba, hái dài shénme dōngxi! Kuài zuò, hē diǎnr chá.",
+   "vi": "Đến chơi là được rồi, còn mang quà làm gì! Mau ngồi, uống chút trà."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "您家布置得真漂亮，阳台上的花也很好看。",
+   "pinyin": "Nín jiā bùzhì de zhēn piàoliang, yángtái shang de huā yě hěn hǎokàn.",
+   "vi": "Nhà cô bày trí đẹp quá, hoa ngoài ban công cũng rất đẹp."
+  },
+  {
+   "speaker": "am",
+   "hanzi": "饭做好了，来，尝尝我做的红烧肉。",
+   "pinyin": "Fàn zuò hǎo le, lái, chángchang wǒ zuò de hóngshāoròu.",
+   "vi": "Cơm nấu xong rồi, nào, nếm thử thịt kho tàu cô làm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好吃了！阿姨的手艺真好。",
+   "pinyin": "Tài hǎochī le! Āyí de shǒuyì zhēn hǎo.",
+   "vi": "Ngon quá! Tay nghề của cô giỏi thật."
+  },
+  {
+   "speaker": "am",
+   "hanzi": "喜欢就多吃点儿，别客气。",
+   "pinyin": "Xǐhuan jiù duō chī diǎnr, bié kèqi.",
+   "vi": "Thích thì ăn nhiều vào, đừng khách sáo."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "时间不早了，我该走了。谢谢阿姨的招待！",
+   "pinyin": "Shíjiān bù zǎo le, wǒ gāi zǒu le. Xièxie āyí de zhāodài!",
+   "vi": "Cũng muộn rồi, cháu phải về đây. Cảm ơn cô đã tiếp đãi!"
+  }
+ ],
+ "lecture": [
+  "Đến nơi: chào + tặng quà nhỏ (水果, 花, 点心).",
+  "Chủ nhà thường nói 来就来吧，还带什么东西 — đây là câu khách sáo.",
+  "Khen: 您家……真漂亮 / 手艺真好 / 菜做得真好吃.",
+  "Ra về: 时间不早了，我该走了 / 谢谢您的招待 / 请留步."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khen chủ nhà",
+   "formula": "N + V得 + 真 + Adj",
+   "examples": [
+    {
+     "hanzi": "您的菜做得真好吃。",
+     "pinyin": "Nín de cài zuò de zhēn hǎochī.",
+     "vi": "Món cô nấu ngon thật."
+    },
+    {
+     "hanzi": "房间收拾得真干净。",
+     "pinyin": "Fángjiān shōushi de zhēn gānjìng.",
+     "vi": "Phòng dọn sạch sẽ thật."
+    }
+   ]
+  },
+  {
+   "title": "Chào ra về",
+   "formula": "时间不早了，我该 + V + 了",
+   "examples": [
+    {
+     "hanzi": "时间不早了，我该回去了。",
+     "pinyin": "Shíjiān bù zǎo le, wǒ gāi huíqu le.",
+     "vi": "Muộn rồi, tôi phải về thôi."
+    },
+    {
+     "hanzi": "不用送了，请留步。",
+     "pinyin": "Búyòng sòng le, qǐng liú bù.",
+     "vi": "Không cần tiễn đâu, xin dừng bước."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "请留步 = xin chủ nhà đừng tiễn ra nữa, câu lịch sự khi ra về."
+ ],
+ "vocab": [
+  {
+   "hanzi": "做客",
+   "pinyin": "zuò kè",
+   "hanViet": "tố khách",
+   "pos": "Động từ",
+   "vi": "làm khách",
+   "example": {
+    "hanzi": "去朋友家做客",
+    "pinyin": "qù péngyou jiā zuò kè",
+    "vi": "đến chơi nhà bạn"
+   }
+  },
+  {
+   "hanzi": "换鞋",
+   "pinyin": "huàn xié",
+   "hanViet": "hoán hài",
+   "pos": "Động từ",
+   "vi": "thay giày",
+   "example": {
+    "hanzi": "不用换鞋",
+    "pinyin": "búyòng huàn xié",
+    "vi": "không cần thay giày"
+   }
+  },
+  {
+   "hanzi": "布置",
+   "pinyin": "bùzhì",
+   "hanViet": "bố trí",
+   "pos": "Động từ",
+   "vi": "bày trí",
+   "example": {
+    "hanzi": "布置房间",
+    "pinyin": "bùzhì fángjiān",
+    "vi": "bày trí phòng"
+   }
+  },
+  {
+   "hanzi": "尝",
+   "pinyin": "cháng",
+   "hanViet": "thường",
+   "pos": "Động từ",
+   "vi": "nếm",
+   "example": {
+    "hanzi": "尝尝",
+    "pinyin": "chángchang",
+    "vi": "nếm thử"
+   }
+  },
+  {
+   "hanzi": "红烧肉",
+   "pinyin": "hóngshāoròu",
+   "hanViet": "hồng thiêu nhục",
+   "pos": "Danh từ",
+   "vi": "thịt kho tàu",
+   "example": {
+    "hanzi": "做红烧肉",
+    "pinyin": "zuò hóngshāoròu",
+    "vi": "làm thịt kho"
+   }
+  },
+  {
+   "hanzi": "手艺",
+   "pinyin": "shǒuyì",
+   "hanViet": "thủ nghệ",
+   "pos": "Danh từ",
+   "vi": "tay nghề",
+   "example": {
+    "hanzi": "手艺很好",
+    "pinyin": "shǒuyì hěn hǎo",
+    "vi": "tay nghề giỏi"
+   }
+  },
+  {
+   "hanzi": "该",
+   "pinyin": "gāi",
+   "hanViet": "cai",
+   "pos": "Động từ",
+   "vi": "nên, phải",
+   "example": {
+    "hanzi": "该走了",
+    "pinyin": "gāi zǒu le",
+    "vi": "phải đi rồi"
+   }
+  },
+  {
+   "hanzi": "招待",
+   "pinyin": "zhāodài",
+   "hanViet": "chiêu đãi",
+   "pos": "Danh từ",
+   "vi": "sự tiếp đãi",
+   "example": {
+    "hanzi": "谢谢招待",
+    "pinyin": "xièxie zhāodài",
+    "vi": "cảm ơn đã tiếp đãi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ mang gì đến?",
+   "audio": "阿姨好！这是我带来的一点儿水果。",
+   "options": [
+    "Hoa quả",
+    "Hoa",
+    "Bánh"
+   ],
+   "answer": 0,
+   "explain": "一点儿水果."
+  },
+  {
+   "type": "choice",
+   "prompt": "布置 nghĩa là gì?",
+   "options": [
+    "thịt kho tàu",
+    "nên",
+    "sự tiếp đãi",
+    "bày trí"
+   ],
+   "answer": 3,
+   "explain": "布置 (bùzhì): bày trí."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ăn xong bạn muốn khen món ăn. Bạn nói gì?",
+   "options": [
+    "您的菜做得真好吃！",
+    "您的菜做得不太好。",
+    "我不喜欢吃。"
+   ],
+   "answer": 0,
+   "explain": "V得 + 真 + Adj."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi ra về, Đại Vệ nói gì?",
+   "options": [
+    "谢谢阿姨的招待！",
+    "欢迎光临！",
+    "快请进！"
+   ],
+   "answer": 0,
+   "explain": "Cảm ơn tiếp đãi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "布置",
+     "bày trí"
+    ],
+    [
+     "换鞋",
+     "thay giày"
+    ],
+    [
+     "该",
+     "nên"
+    ],
+    [
+     "红烧肉",
+     "thịt kho tàu"
+    ]
+   ],
+   "explain": "布置 bày trí · 换鞋 thay giày · 该 nên · 红烧肉 thịt kho tàu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "时间",
+    "不早了",
+    "我",
+    "该",
+    "走了"
+   ],
+   "vi": "Muộn rồi, tôi phải đi thôi.",
+   "explain": "该 + V + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "换鞋",
+   "answer": "huàn xié",
+   "vi": "thay giày",
+   "explain": "换鞋 đọc là huàn xié."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "来就来吧，还带什么东西！快坐，喝点儿茶。",
+   "pinyin": "Lái jiù lái ba, hái dài shénme dōngxi! Kuài zuò, hē diǎnr chá.",
+   "vi": "Đến chơi là được rồi, còn mang quà làm gì! Mau ngồi, uống chút trà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "您家布置得真漂亮，阳台上的花也很好看。",
+   "pinyin": "Nín jiā bùzhì de zhēn piàoliang, yángtái shang de huā yě hěn hǎokàn.",
+   "vi": "Nhà cô bày trí đẹp quá, hoa ngoài ban công cũng rất đẹp."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "时间不早了，我该走了。谢谢阿姨的招待！",
+   "pinyin": "Shíjiān bù zǎo le, wǒ gāi zǒu le. Xièxie āyí de zhāodài!",
+   "vi": "Cũng muộn rồi, cháu phải về đây. Cảm ơn cô đã tiếp đãi!"
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-02",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 2,
+ "title": "Bổ ngữ kết quả 完 · 好",
+ "desc": "Bổ ngữ kết quả 完 (xong hết) và 好 (xong, hoàn thiện tốt) sau động từ.",
+ "grammar": "V + 完 / 好",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "rose"
+  },
+  "xm": {
+   "name": "小明",
+   "hanViet": "Tiểu Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小明，作业写完了吗？",
+   "pinyin": "Xiǎomíng, zuòyè xiě wán le ma?",
+   "vi": "Tiểu Minh, bài tập làm xong chưa?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "还没写完，还有两道数学题。",
+   "pinyin": "Hái méi xiě wán, hái yǒu liǎng dào shùxué tí.",
+   "vi": "Chưa xong ạ, còn hai bài toán."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "快点儿写，写完了我们吃饭。饭已经做好了。",
+   "pinyin": "Kuài diǎnr xiě, xiě wán le wǒmen chī fàn. Fàn yǐjīng zuò hǎo le.",
+   "vi": "Nhanh lên con, làm xong thì ăn cơm. Cơm nấu xong rồi."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "妈妈，你买好明天的火车票了吗？",
+   "pinyin": "Māma, nǐ mǎi hǎo míngtiān de huǒchēpiào le ma?",
+   "vi": "Mẹ ơi, mẹ đã mua được vé tàu ngày mai chưa?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "买好了。你的行李准备好了没有？",
+   "pinyin": "Mǎi hǎo le. Nǐ de xíngli zhǔnbèi hǎo le méiyǒu?",
+   "vi": "Mua xong rồi. Hành lý của con chuẩn bị xong chưa?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "衣服放好了，可是书还没收拾完。",
+   "pinyin": "Yīfu fàng hǎo le, kěshì shū hái méi shōushi wán.",
+   "vi": "Quần áo xếp xong rồi, nhưng sách chưa dọn xong."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "吃完饭再收拾吧。",
+   "pinyin": "Chī wán fàn zài shōushi ba.",
+   "vi": "Ăn cơm xong rồi dọn nhé."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "好的，我写完了！我们吃饭吧。",
+   "pinyin": "Hǎo de, wǒ xiě wán le! Wǒmen chī fàn ba.",
+   "vi": "Vâng, con làm xong rồi! Mình ăn cơm thôi."
+  }
+ ],
+ "lecture": [
+  "Bổ ngữ kết quả: V + 完/好 cho biết kết quả của hành động.",
+  "V完: làm hết, xong toàn bộ (写完, 吃完).",
+  "V好: làm xong và đạt yêu cầu, sẵn sàng (做好, 准备好, 买好).",
+  "Phủ định: 没(有) + V完/V好; hỏi: V完了吗 / V好了没有."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Làm xong",
+   "formula": "S + V + 完/好 + (O) + 了",
+   "examples": [
+    {
+     "hanzi": "我看完这本书了。",
+     "pinyin": "Wǒ kàn wán zhè běn shū le.",
+     "vi": "Tôi đọc xong quyển sách này rồi."
+    },
+    {
+     "hanzi": "饭做好了。",
+     "pinyin": "Fàn zuò hǎo le.",
+     "vi": "Cơm nấu xong rồi."
+    }
+   ]
+  },
+  {
+   "title": "Chưa xong",
+   "formula": "S + 还没(有) + V + 完/好",
+   "examples": [
+    {
+     "hanzi": "我还没写完。",
+     "pinyin": "Wǒ hái méi xiě wán.",
+     "vi": "Tôi vẫn chưa viết xong."
+    },
+    {
+     "hanzi": "行李还没准备好。",
+     "pinyin": "Xíngli hái méi zhǔnbèi hǎo.",
+     "vi": "Hành lý chưa chuẩn bị xong."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "完 nhấn mạnh \"hết\", 好 nhấn mạnh \"ổn thỏa\": 吃完饭 (ăn hết), 坐好 (ngồi ngay ngắn)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "hanViet": "tác nghiệp",
+   "pos": "Danh từ",
+   "vi": "bài tập",
+   "example": {
+    "hanzi": "作业写完了。",
+    "pinyin": "Zuòyè xiě wán le.",
+    "vi": "Bài tập làm xong rồi."
+   }
+  },
+  {
+   "hanzi": "完",
+   "pinyin": "wán",
+   "hanViet": "hoàn",
+   "pos": "Động từ",
+   "vi": "xong, hết",
+   "example": {
+    "hanzi": "吃完了",
+    "pinyin": "chī wán le",
+    "vi": "ăn hết rồi"
+   }
+  },
+  {
+   "hanzi": "道",
+   "pinyin": "dào",
+   "hanViet": "đạo",
+   "pos": "Lượng từ",
+   "vi": "(câu hỏi, bài)",
+   "example": {
+    "hanzi": "一道题",
+    "pinyin": "yí dào tí",
+    "vi": "một câu hỏi"
+   }
+  },
+  {
+   "hanzi": "数学",
+   "pinyin": "shùxué",
+   "hanViet": "số học",
+   "pos": "Danh từ",
+   "vi": "toán học",
+   "example": {
+    "hanzi": "数学很难。",
+    "pinyin": "Shùxué hěn nán.",
+    "vi": "Toán rất khó."
+   }
+  },
+  {
+   "hanzi": "题",
+   "pinyin": "tí",
+   "hanViet": "đề",
+   "pos": "Danh từ",
+   "vi": "câu hỏi, đề bài",
+   "example": {
+    "hanzi": "这道题很难。",
+    "pinyin": "Zhè dào tí hěn nán.",
+    "vi": "Câu này rất khó."
+   }
+  },
+  {
+   "hanzi": "行李",
+   "pinyin": "xíngli",
+   "hanViet": "hành lý",
+   "pos": "Danh từ",
+   "vi": "hành lý",
+   "example": {
+    "hanzi": "行李很重。",
+    "pinyin": "Xíngli hěn zhòng.",
+    "vi": "Hành lý rất nặng."
+   }
+  },
+  {
+   "hanzi": "放",
+   "pinyin": "fàng",
+   "hanViet": "phóng",
+   "pos": "Động từ",
+   "vi": "đặt, để",
+   "example": {
+    "hanzi": "放在桌子上",
+    "pinyin": "fàng zài zhuōzi shang",
+    "vi": "đặt lên bàn"
+   }
+  },
+  {
+   "hanzi": "收拾",
+   "pinyin": "shōushi",
+   "hanViet": "thu thập",
+   "pos": "Động từ",
+   "vi": "thu dọn",
+   "example": {
+    "hanzi": "收拾房间",
+    "pinyin": "shōushi fángjiān",
+    "vi": "dọn phòng"
+   }
+  },
+  {
+   "hanzi": "火车票",
+   "pinyin": "huǒchēpiào",
+   "hanViet": "hỏa xa phiếu",
+   "pos": "Danh từ",
+   "vi": "vé tàu",
+   "example": {
+    "hanzi": "买火车票",
+    "pinyin": "mǎi huǒchēpiào",
+    "vi": "mua vé tàu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Minh còn mấy bài toán chưa làm?",
+   "audio": "还没写完，还有两道数学题。",
+   "options": [
+    "Hai bài",
+    "Ba bài",
+    "Một bài"
+   ],
+   "answer": 0,
+   "explain": "还有两道数学题."
+  },
+  {
+   "type": "choice",
+   "prompt": "道 nghĩa là gì?",
+   "options": [
+    "câu hỏi",
+    "(câu hỏi",
+    "xong",
+    "bài tập"
+   ],
+   "answer": 1,
+   "explain": "道 (dào): (câu hỏi, bài)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "饭已经做",
+   "after": "了。",
+   "options": [
+    "好",
+    "完",
+    "见"
+   ],
+   "answer": 0,
+   "vi": "Cơm đã nấu xong rồi.",
+   "explain": "做好 = nấu xong, sẵn sàng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "还",
+    "没",
+    "写",
+    "完"
+   ],
+   "vi": "Tôi vẫn chưa viết xong.",
+   "explain": "还没 + V完."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "数学",
+     "toán học"
+    ],
+    [
+     "放",
+     "đặt"
+    ],
+    [
+     "题",
+     "câu hỏi"
+    ],
+    [
+     "作业",
+     "bài tập"
+    ]
+   ],
+   "explain": "数学 toán học · 放 đặt · 题 câu hỏi · 作业 bài tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我看完这本书了。",
+    "我看这本书完了。",
+    "我完看这本书了。"
+   ],
+   "answer": 0,
+   "explain": "V + 完 + O + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "数学",
+   "answer": "shùxué",
+   "vi": "toán học",
+   "explain": "数学 đọc là shùxué."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "快点儿写，写完了我们吃饭。饭已经做好了。",
+   "pinyin": "Kuài diǎnr xiě, xiě wán le wǒmen chī fàn. Fàn yǐjīng zuò hǎo le.",
+   "vi": "Nhanh lên con, làm xong thì ăn cơm. Cơm nấu xong rồi."
+  }
+ ]
+}

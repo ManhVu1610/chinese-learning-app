@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-05",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 5,
+ "title": "Giới thiệu gia đình",
+ "desc": "Chỉ ảnh và giới thiệu các thành viên trong nhà.",
+ "grammar": "这是我……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "小兰，这是你家人的照片吗？",
+   "pinyin": "Xiǎo Lán, zhè shì nǐ jiārén de zhàopiàn ma?",
+   "vi": "Tiểu Lan, đây là ảnh gia đình bạn à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "是。这是我爸爸，这是我妈妈。",
+   "pinyin": "Shì. Zhè shì wǒ bàba, zhè shì wǒ māma.",
+   "vi": "Ừ. Đây là bố mình, đây là mẹ mình."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "这个男孩是谁？",
+   "pinyin": "Zhège nánhái shì shéi?",
+   "vi": "Cậu bé này là ai?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "他是我弟弟，今年十二岁。",
+   "pinyin": "Tā shì wǒ dìdi, jīnnián shí'èr suì.",
+   "vi": "Đó là em trai mình, năm nay mười hai tuổi."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "那是你的狗吗？",
+   "pinyin": "Nà shì nǐ de gǒu ma?",
+   "vi": "Kia là con chó của bạn à?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，它叫小白，也是我们家的人！",
+   "pinyin": "Duì, tā jiào Xiǎo Bái, yě shì wǒmen jiā de rén!",
+   "vi": "Đúng, nó tên Tiểu Bạch, cũng là người nhà mình!"
+  }
+ ],
+ "lecture": [
+  "Chỉ vào người/vật gần: 这是…; xa hơn: 那是…",
+  "Với người thân, thường bỏ 的: 我爸爸, 我妈妈 (không cần 我的爸爸).",
+  "Hỏi người trong ảnh là ai: 这个人是谁？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giới thiệu người",
+   "formula": "这 / 那 + 是 + 我 + người thân",
+   "examples": [
+    {
+     "hanzi": "这是我哥哥。",
+     "pinyin": "Zhè shì wǒ gēge.",
+     "vi": "Đây là anh trai tôi."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi là ai",
+   "formula": "这个 + N + 是谁？",
+   "examples": [
+    {
+     "hanzi": "这个女孩是谁？",
+     "pinyin": "Zhège nǚhái shì shéi?",
+     "vi": "Cô bé này là ai?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "它 (tā) dùng cho con vật, đọc giống 他 và 她."
+ ],
+ "vocab": [
+  {
+   "hanzi": "照片",
+   "pinyin": "zhàopiàn",
+   "hanViet": "chiếu phiến",
+   "pos": "Danh từ",
+   "vi": "bức ảnh",
+   "example": {
+    "hanzi": "这张照片很好看。",
+    "pinyin": "Zhè zhāng zhàopiàn hěn hǎokàn.",
+    "vi": "Bức ảnh này rất đẹp."
+   }
+  },
+  {
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "hanViet": "ba ba",
+   "pos": "Danh từ",
+   "vi": "bố",
+   "example": {
+    "hanzi": "我爸爸是老师。",
+    "pinyin": "Wǒ bàba shì lǎoshī.",
+    "vi": "Bố tôi là giáo viên."
+   }
+  },
+  {
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "hanViet": "ma ma",
+   "pos": "Danh từ",
+   "vi": "mẹ",
+   "example": {
+    "hanzi": "妈妈在做饭。",
+    "pinyin": "Māma zài zuò fàn.",
+    "vi": "Mẹ đang nấu cơm."
+   }
+  },
+  {
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "hanViet": "đệ đệ",
+   "pos": "Danh từ",
+   "vi": "em trai",
+   "example": {
+    "hanzi": "我有一个弟弟。",
+    "pinyin": "Wǒ yǒu yí ge dìdi.",
+    "vi": "Tôi có một em trai."
+   }
+  },
+  {
+   "hanzi": "男孩",
+   "pinyin": "nánhái",
+   "hanViet": "nam hài",
+   "pos": "Danh từ",
+   "vi": "cậu bé",
+   "example": {
+    "hanzi": "那个男孩很高。",
+    "pinyin": "Nàge nánhái hěn gāo.",
+    "vi": "Cậu bé kia rất cao."
+   }
+  },
+  {
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "hanViet": "cẩu",
+   "pos": "Danh từ",
+   "vi": "con chó",
+   "example": {
+    "hanzi": "我喜欢狗。",
+    "pinyin": "Wǒ xǐhuan gǒu.",
+    "vi": "Tôi thích chó."
+   }
+  },
+  {
+   "hanzi": "它",
+   "pinyin": "tā",
+   "hanViet": "tha",
+   "pos": "Đại từ",
+   "vi": "nó (con vật, đồ vật)",
+   "example": {
+    "hanzi": "它很可爱。",
+    "pinyin": "Tā hěn kě'ài.",
+    "vi": "Nó rất dễ thương."
+   }
+  },
+  {
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "hanViet": "thùy",
+   "pos": "Đại từ",
+   "vi": "ai",
+   "example": {
+    "hanzi": "他是谁？",
+    "pinyin": "Tā shì shéi?",
+    "vi": "Anh ấy là ai?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: cậu bé trong ảnh là ai?",
+   "audio": "他是我弟弟，今年十二岁。",
+   "options": [
+    "Anh trai",
+    "Em trai",
+    "Bố"
+   ],
+   "answer": 1,
+   "explain": "弟弟 = em trai."
+  },
+  {
+   "type": "choice",
+   "prompt": "男孩 nghĩa là gì?",
+   "options": [
+    "cậu bé",
+    "mẹ",
+    "em trai",
+    "bố"
+   ],
+   "answer": 0,
+   "explain": "男孩 (nánhái): cậu bé."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn chỉ ảnh mẹ mình cho bạn xem. Nói gì?",
+   "options": [
+    "这是我妈妈。",
+    "那是谁妈妈？",
+    "我是妈妈。"
+   ],
+   "answer": 0,
+   "explain": "这是 + 我 + người thân."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn hỏi \"Cô bé này là ai?\", nói thế nào?",
+   "options": [
+    "这个女孩是谁？",
+    "谁是这个女孩吗？",
+    "这个女孩是什么？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi người dùng 谁, không thêm 吗."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "弟弟",
+     "em trai"
+    ],
+    [
+     "狗",
+     "con chó"
+    ],
+    [
+     "谁",
+     "ai"
+    ],
+    [
+     "它",
+     "nó (con vật"
+    ]
+   ],
+   "explain": "弟弟 em trai · 狗 con chó · 谁 ai · 它 nó (con vật."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这",
+    "是",
+    "我",
+    "哥哥"
+   ],
+   "vi": "Đây là anh trai tôi.",
+   "explain": "这 + 是 + 我 + người thân."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "男孩",
+   "answer": "nánhái",
+   "vi": "cậu bé",
+   "explain": "男孩 đọc là nánhái."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，这是你家人的照片吗？",
+   "pinyin": "Xiǎo Lán, zhè shì nǐ jiārén de zhàopiàn ma?",
+   "vi": "Tiểu Lan, đây là ảnh gia đình bạn à?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是。这是我爸爸，这是我妈妈。",
+   "pinyin": "Shì. Zhè shì wǒ bàba, zhè shì wǒ māma.",
+   "vi": "Ừ. Đây là bố mình, đây là mẹ mình."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，它叫小白，也是我们家的人！",
+   "pinyin": "Duì, tā jiào Xiǎo Bái, yě shì wǒmen jiā de rén!",
+   "vi": "Đúng, nó tên Tiểu Bạch, cũng là người nhà mình!"
+  }
+ ]
+}

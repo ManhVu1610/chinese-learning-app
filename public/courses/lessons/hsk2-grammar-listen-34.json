@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-34",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 34,
+ "title": "Lại nữa",
+ "desc": "Phân biệt 再 (sẽ lặp lại) và 又 (đã lặp lại); nói \"đừng … nữa\".",
+ "grammar": "再 · 又",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，你又迟到了！",
+   "pinyin": "Dàwèi, nǐ yòu chídào le!",
+   "vi": "Đại Vệ, bạn lại đến muộn rồi!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "对不起，我的闹钟又坏了。",
+   "pinyin": "Duìbuqǐ, wǒ de nàozhōng yòu huài le.",
+   "vi": "Xin lỗi, đồng hồ báo thức của mình lại hỏng rồi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "昨天坏了，今天又坏了？你应该再买一个。",
+   "pinyin": "Zuótiān huài le, jīntiān yòu huài le? Nǐ yīnggāi zài mǎi yí ge.",
+   "vi": "Hôm qua hỏng, hôm nay lại hỏng? Bạn nên mua cái khác."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，下午我再去商店看看。",
+   "pinyin": "Hǎo, xiàwǔ wǒ zài qù shāngdiàn kànkan.",
+   "vi": "Được, chiều mình sẽ đi cửa hàng xem."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "老师刚才说，明天再考一次。",
+   "pinyin": "Lǎoshī gāngcái shuō, míngtiān zài kǎo yí cì.",
+   "vi": "Cô vừa nói mai thi lại một lần nữa."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "又考试？上个星期刚考过。",
+   "pinyin": "Yòu kǎoshì? Shàng ge xīngqī gāng kǎo guo.",
+   "vi": "Lại thi à? Tuần trước vừa thi xong."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "是啊。我们晚上一起复习吧，你别再迟到了！",
+   "pinyin": "Shì a. Wǒmen wǎnshang yìqǐ fùxí ba, nǐ bié zài chídào le!",
+   "vi": "Ừ. Tối mình cùng ôn nhé, bạn đừng đến muộn nữa đấy!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "放心，不会再迟到了。",
+   "pinyin": "Fàngxīn, bú huì zài chídào le.",
+   "vi": "Yên tâm, sẽ không đến muộn nữa."
+  }
+ ],
+ "lecture": [
+  "再 = lại, nữa: việc sẽ lặp lại hoặc tiếp tục trong tương lai: 明天再考一次.",
+  "又 = lại: việc đã lặp lại, thường có 了 cuối câu: 你又迟到了.",
+  "别再…了 = đừng … nữa; 不会再… = sẽ không … nữa.",
+  "再 còn nghĩa là \"rồi mới\": 吃完饭再走 (ăn xong rồi hẵng đi)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lặp lại trong tương lai",
+   "formula": "S + 再 + V",
+   "examples": [
+    {
+     "hanzi": "请再说一遍。",
+     "pinyin": "Qǐng zài shuō yí biàn.",
+     "vi": "Xin nói lại lần nữa."
+    },
+    {
+     "hanzi": "我们明天再去吧。",
+     "pinyin": "Wǒmen míngtiān zài qù ba.",
+     "vi": "Mai chúng ta lại đi nhé."
+    }
+   ]
+  },
+  {
+   "title": "Lặp lại đã xảy ra",
+   "formula": "S + 又 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他又迟到了。",
+     "pinyin": "Tā yòu chídào le.",
+     "vi": "Anh ấy lại đến muộn rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "再见 = hẹn gặp lại (sẽ gặp lại trong tương lai nên dùng 再)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "又",
+   "pinyin": "yòu",
+   "hanViet": "hựu",
+   "pos": "Phó từ",
+   "vi": "lại (đã xảy ra)",
+   "example": {
+    "hanzi": "他又来了。",
+    "pinyin": "Tā yòu lái le.",
+    "vi": "Anh ấy lại đến rồi."
+   }
+  },
+  {
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "hanViet": "trì đáo",
+   "pos": "Động từ",
+   "vi": "đến muộn",
+   "example": {
+    "hanzi": "别迟到！",
+    "pinyin": "Bié chídào!",
+    "vi": "Đừng đến muộn!"
+   }
+  },
+  {
+   "hanzi": "闹钟",
+   "pinyin": "nàozhōng",
+   "hanViet": "náo chung",
+   "pos": "Danh từ",
+   "vi": "đồng hồ báo thức",
+   "example": {
+    "hanzi": "闹钟响了。",
+    "pinyin": "Nàozhōng xiǎng le.",
+    "vi": "Đồng hồ báo thức reo rồi."
+   }
+  },
+  {
+   "hanzi": "坏",
+   "pinyin": "huài",
+   "hanViet": "hoại",
+   "pos": "Tính từ",
+   "vi": "hỏng",
+   "example": {
+    "hanzi": "手机坏了。",
+    "pinyin": "Shǒujī huài le.",
+    "vi": "Điện thoại hỏng rồi."
+   }
+  },
+  {
+   "hanzi": "再",
+   "pinyin": "zài",
+   "hanViet": "tái",
+   "pos": "Phó từ",
+   "vi": "lại, nữa (sẽ)",
+   "example": {
+    "hanzi": "再来一次！",
+    "pinyin": "Zài lái yí cì!",
+    "vi": "Làm lại lần nữa!"
+   }
+  },
+  {
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "hanViet": "thương điếm",
+   "pos": "Danh từ",
+   "vi": "cửa hàng",
+   "example": {
+    "hanzi": "商店里人很多。",
+    "pinyin": "Shāngdiàn lǐ rén hěn duō.",
+    "vi": "Trong cửa hàng đông người."
+   }
+  },
+  {
+   "hanzi": "刚才",
+   "pinyin": "gāngcái",
+   "hanViet": "cương tài",
+   "pos": "Danh từ",
+   "vi": "vừa nãy",
+   "example": {
+    "hanzi": "刚才谁来了？",
+    "pinyin": "Gāngcái shéi lái le?",
+    "vi": "Vừa nãy ai đến vậy?"
+   }
+  },
+  {
+   "hanzi": "考",
+   "pinyin": "kǎo",
+   "hanViet": "khảo",
+   "pos": "Động từ",
+   "vi": "thi",
+   "example": {
+    "hanzi": "明天考汉语。",
+    "pinyin": "Míngtiān kǎo Hànyǔ.",
+    "vi": "Mai thi tiếng Hán."
+   }
+  },
+  {
+   "hanzi": "别",
+   "pinyin": "bié",
+   "hanViet": "biệt",
+   "pos": "Phó từ",
+   "vi": "đừng",
+   "example": {
+    "hanzi": "别担心。",
+    "pinyin": "Bié dānxīn.",
+    "vi": "Đừng lo."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cô giáo nói gì về ngày mai?",
+   "audio": "老师刚才说，明天再考一次。",
+   "options": [
+    "Thi lại một lần nữa",
+    "Nghỉ học",
+    "Đi tham quan"
+   ],
+   "answer": 0,
+   "explain": "再考一次 = thi lại một lần nữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "商店 nghĩa là gì?",
+   "options": [
+    "thi",
+    "đồng hồ báo thức",
+    "cửa hàng",
+    "lại"
+   ],
+   "answer": 2,
+   "explain": "商店 (shāngdiàn): cửa hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他",
+   "after": "迟到了。",
+   "options": [
+    "又",
+    "再",
+    "还"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy lại đến muộn rồi.",
+   "explain": "Việc đã lặp lại: 又."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "明天",
+    "再",
+    "去吧"
+   ],
+   "vi": "Mai chúng ta lại đi nhé.",
+   "explain": "S + thời gian + 再 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "再",
+     "lại"
+    ],
+    [
+     "刚才",
+     "vừa nãy"
+    ],
+    [
+     "别",
+     "đừng"
+    ],
+    [
+     "坏",
+     "hỏng"
+    ]
+   ],
+   "explain": "再 lại · 刚才 vừa nãy · 别 đừng · 坏 hỏng."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Xin nói lại lần nữa\" nói thế nào?",
+   "options": [
+    "请再说一遍。",
+    "请又说一遍。",
+    "请说再一遍。"
+   ],
+   "answer": 0,
+   "explain": "Việc sẽ lặp lại: 再."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "商店",
+   "answer": "shāngdiàn",
+   "vi": "cửa hàng",
+   "explain": "商店 đọc là shāngdiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是啊。我们晚上一起复习吧，你别再迟到了！",
+   "pinyin": "Shì a. Wǒmen wǎnshang yìqǐ fùxí ba, nǐ bié zài chídào le!",
+   "vi": "Ừ. Tối mình cùng ôn nhé, bạn đừng đến muộn nữa đấy!"
+  }
+ ]
+}

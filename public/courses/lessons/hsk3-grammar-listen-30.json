@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-30",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 30,
+ "title": "Tuy … nhưng … (mở rộng)",
+ "desc": "虽然……但是/可是/却: nhượng bộ; 却 đứng sau chủ ngữ vế sau.",
+ "grammar": "虽然……但是……",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "安娜，你住的地方离学校远吗？",
+   "pinyin": "Ānnà, nǐ zhù de dìfang lí xuéxiào yuǎn ma?",
+   "vi": "An Na, chỗ cậu ở có xa trường không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "虽然有点儿远，但是交通很方便。",
+   "pinyin": "Suīrán yǒudiǎnr yuǎn, dànshì jiāotōng hěn fāngbiàn.",
+   "vi": "Tuy hơi xa nhưng giao thông rất thuận tiện."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "房租贵不贵？",
+   "pinyin": "Fángzū guì bu guì?",
+   "vi": "Tiền thuê có đắt không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "房子虽然不大，房租却不便宜。",
+   "pinyin": "Fángzi suīrán bú dà, fángzū què bù piányi.",
+   "vi": "Nhà tuy không to nhưng tiền thuê lại không rẻ."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那你为什么还住那儿？",
+   "pinyin": "Nà nǐ wèishénme hái zhù nàr?",
+   "vi": "Vậy sao cậu vẫn ở đó?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "虽然房租贵一点儿，可是房东人很好，邻居也很友好。",
+   "pinyin": "Suīrán fángzū guì yìdiǎnr, kěshì fángdōng rén hěn hǎo, línjū yě hěn yǒuhǎo.",
+   "vi": "Tuy tiền thuê đắt hơn chút, nhưng chủ nhà rất tốt, hàng xóm cũng thân thiện."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "这很重要。我的房子虽然便宜，邻居却很吵。",
+   "pinyin": "Zhè hěn zhòngyào. Wǒ de fángzi suīrán piányi, línjū què hěn chǎo.",
+   "vi": "Điều đó quan trọng. Nhà mình tuy rẻ nhưng hàng xóm lại ồn."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那你搬到我们这儿来吧！",
+   "pinyin": "Nà nǐ bān dào wǒmen zhèr lai ba!",
+   "vi": "Vậy cậu chuyển đến chỗ mình đi!"
+  }
+ ],
+ "lecture": [
+  "虽然 A，但是/可是 B: tuy A nhưng B.",
+  "却 (què): \"lại\", là phó từ, đứng sau chủ ngữ vế sau: 房租却不便宜.",
+  "虽然 đứng đầu câu hoặc sau chủ ngữ (房子虽然不大).",
+  "Có thể dùng 虽然……但是……却 nhưng không dùng 却 trước chủ ngữ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhượng bộ",
+   "formula": "虽然 + A，但是/可是 + B",
+   "examples": [
+    {
+     "hanzi": "虽然有点儿远，但是交通很方便。",
+     "pinyin": "Suīrán yǒudiǎnr yuǎn, dànshì jiāotōng hěn fāngbiàn.",
+     "vi": "Tuy hơi xa nhưng giao thông tiện."
+    },
+    {
+     "hanzi": "虽然下雨，可是他还是来了。",
+     "pinyin": "Suīrán xià yǔ, kěshì tā háishi lái le.",
+     "vi": "Tuy mưa nhưng anh ấy vẫn đến."
+    }
+   ]
+  },
+  {
+   "title": "Dùng 却",
+   "formula": "S + 虽然 + A，S2 + 却 + B",
+   "examples": [
+    {
+     "hanzi": "房子虽然不大，房租却很贵。",
+     "pinyin": "Fángzi suīrán bú dà, fángzū què hěn guì.",
+     "vi": "Nhà tuy không to nhưng tiền thuê lại đắt."
+    },
+    {
+     "hanzi": "他虽然年轻，却很有经验。",
+     "pinyin": "Tā suīrán niánqīng, què hěn yǒu jīngyàn.",
+     "vi": "Anh ấy tuy trẻ nhưng lại nhiều kinh nghiệm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "却 không đứng đầu câu: không nói 却房租很贵."
+ ],
+ "vocab": [
+  {
+   "hanzi": "却",
+   "pinyin": "què",
+   "hanViet": "khước",
+   "pos": "Phó từ",
+   "vi": "lại (trái ý)",
+   "example": {
+    "hanzi": "却很贵",
+    "pinyin": "què hěn guì",
+    "vi": "lại rất đắt"
+   }
+  },
+  {
+   "hanzi": "交通",
+   "pinyin": "jiāotōng",
+   "hanViet": "giao thông",
+   "pos": "Danh từ",
+   "vi": "giao thông",
+   "example": {
+    "hanzi": "交通方便",
+    "pinyin": "jiāotōng fāngbiàn",
+    "vi": "giao thông tiện"
+   }
+  },
+  {
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "hanViet": "phương tiện",
+   "pos": "Tính từ",
+   "vi": "thuận tiện",
+   "example": {
+    "hanzi": "很方便",
+    "pinyin": "hěn fāngbiàn",
+    "vi": "rất tiện"
+   }
+  },
+  {
+   "hanzi": "房租",
+   "pinyin": "fángzū",
+   "hanViet": "phòng tô",
+   "pos": "Danh từ",
+   "vi": "tiền thuê nhà",
+   "example": {
+    "hanzi": "交房租",
+    "pinyin": "jiāo fángzū",
+    "vi": "trả tiền thuê"
+   }
+  },
+  {
+   "hanzi": "房东",
+   "pinyin": "fángdōng",
+   "hanViet": "phòng đông",
+   "pos": "Danh từ",
+   "vi": "chủ nhà",
+   "example": {
+    "hanzi": "房东很好",
+    "pinyin": "fángdōng hěn hǎo",
+    "vi": "chủ nhà rất tốt"
+   }
+  },
+  {
+   "hanzi": "邻居",
+   "pinyin": "línjū",
+   "hanViet": "lân cư",
+   "pos": "Danh từ",
+   "vi": "hàng xóm",
+   "example": {
+    "hanzi": "我的邻居",
+    "pinyin": "wǒ de línjū",
+    "vi": "hàng xóm tôi"
+   }
+  },
+  {
+   "hanzi": "友好",
+   "pinyin": "yǒuhǎo",
+   "hanViet": "hữu hảo",
+   "pos": "Tính từ",
+   "vi": "thân thiện",
+   "example": {
+    "hanzi": "很友好",
+    "pinyin": "hěn yǒuhǎo",
+    "vi": "rất thân thiện"
+   }
+  },
+  {
+   "hanzi": "吵",
+   "pinyin": "chǎo",
+   "hanViet": "sảo",
+   "pos": "Tính từ",
+   "vi": "ồn ào",
+   "example": {
+    "hanzi": "太吵了",
+    "pinyin": "tài chǎo le",
+    "vi": "ồn quá"
+   }
+  },
+  {
+   "hanzi": "经验",
+   "pinyin": "jīngyàn",
+   "hanViet": "kinh nghiệm",
+   "pos": "Danh từ",
+   "vi": "kinh nghiệm",
+   "example": {
+    "hanzi": "有经验",
+    "pinyin": "yǒu jīngyàn",
+    "vi": "có kinh nghiệm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhà An Na có điểm gì tốt?",
+   "audio": "虽然有点儿远，但是交通很方便。",
+   "options": [
+    "Giao thông tiện",
+    "Rất gần trường",
+    "Rất rẻ"
+   ],
+   "answer": 0,
+   "explain": "交通很方便."
+  },
+  {
+   "type": "choice",
+   "prompt": "友好 nghĩa là gì?",
+   "options": [
+    "thuận tiện",
+    "thân thiện",
+    "chủ nhà",
+    "kinh nghiệm"
+   ],
+   "answer": 1,
+   "explain": "友好 (yǒuhǎo): thân thiện."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "房子虽然不大，房租",
+   "after": "很贵。",
+   "options": [
+    "却",
+    "但是",
+    "所以"
+   ],
+   "answer": 0,
+   "vi": "Nhà tuy không to nhưng tiền thuê lại đắt.",
+   "explain": "却 đứng sau chủ ngữ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "虽然",
+    "年轻",
+    "却",
+    "很",
+    "有经验"
+   ],
+   "vi": "Anh ấy tuy trẻ nhưng lại nhiều kinh nghiệm.",
+   "explain": "S 虽然 A，却 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "房东",
+     "chủ nhà"
+    ],
+    [
+     "邻居",
+     "hàng xóm"
+    ],
+    [
+     "交通",
+     "giao thông"
+    ],
+    [
+     "吵",
+     "ồn ào"
+    ]
+   ],
+   "explain": "房东 chủ nhà · 邻居 hàng xóm · 交通 giao thông · 吵 ồn ào."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào sai?",
+   "options": [
+    "虽然房子不大，却房租很贵。",
+    "虽然房子不大，房租却很贵。",
+    "房子虽然不大，但是房租很贵。"
+   ],
+   "answer": 0,
+   "explain": "却 không đứng trước chủ ngữ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "邻居",
+   "answer": "línjū",
+   "vi": "hàng xóm",
+   "explain": "邻居 đọc là línjū."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "虽然房租贵一点儿，可是房东人很好，邻居也很友好。",
+   "pinyin": "Suīrán fángzū guì yìdiǎnr, kěshì fángdōng rén hěn hǎo, línjū yě hěn yǒuhǎo.",
+   "vi": "Tuy tiền thuê đắt hơn chút, nhưng chủ nhà rất tốt, hàng xóm cũng thân thiện."
+  }
+ ]
+}

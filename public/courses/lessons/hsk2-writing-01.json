@@ -1,0 +1,304 @@
+{
+ "id": "hsk2-writing-01",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 1,
+ "title": "Ôn nét và quy tắc bút thuận",
+ "desc": "Ôn 8 nét cơ bản và 7 quy tắc thứ tự nét trước khi viết chữ HSK 2.",
+ "grammar": "笔顺",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，HSK二级的汉字更多了，我们先复习笔顺。",
+   "pinyin": "Dàwèi, HSK èr jí de Hànzì gèng duō le, wǒmen xiān fùxí bǐshùn.",
+   "vi": "David, chữ Hán HSK 2 nhiều hơn, chúng ta ôn thứ tự nét trước."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我记得：先横后竖，先撇后捺。",
+   "pinyin": "Wǒ jìde: xiān héng hòu shù, xiān piě hòu nà.",
+   "vi": "Em nhớ: ngang trước sổ sau, phẩy trước mác sau."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“十”先写横，“八”先写撇。还有呢？",
+   "pinyin": "Duì. “Shí” xiān xiě héng, “bā” xiān xiě piě. Hái yǒu ne?",
+   "vi": "Đúng. \"十\" viết ngang trước, \"八\" viết phẩy trước. Còn gì nữa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "从上到下，从左到右，先外后内。",
+   "pinyin": "Cóng shàng dào xià, cóng zuǒ dào yòu, xiān wài hòu nèi.",
+   "vi": "Trên xuống dưới, trái sang phải, ngoài trước trong sau."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "“国”字呢？",
+   "pinyin": "“Guó” zì ne?",
+   "vi": "Còn chữ \"国\"?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "先外后内再封口：先写外边，再写“玉”，最后关门。",
+   "pinyin": "Xiān wài hòu nèi zài fēngkǒu: xiān xiě wàibian, zài xiě “yù”, zuìhòu guān mén.",
+   "vi": "Ngoài trước trong sau rồi đóng lại: viết khung ngoài, rồi viết \"玉\", cuối cùng đóng cửa."
+  }
+ ],
+ "lecture": [
+  "7 quy tắc: 先横后竖 · 先撇后捺 · 从上到下 · 从左到右 · 先外后内 · 先外后内再封口 · 先中间后两边.",
+  "先中间后两边: 小, 水 viết nét giữa trước rồi hai bên.",
+  "Nét móc (钩) và nét gập (折) đi liền một lần, không nhấc bút.",
+  "Viết đúng thứ tự giúp chữ cân đối và viết nhanh hơn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ngoài trước trong sau, đóng sau cùng",
+   "formula": "国 · 回 · 四",
+   "examples": [
+    {
+     "hanzi": "国：丨 → 𠃍 → 玉 → 一",
+     "pinyin": "guó",
+     "vi": "nước"
+    }
+   ]
+  },
+  {
+   "title": "Giữa trước hai bên sau",
+   "formula": "小 · 水 · 办",
+   "examples": [
+    {
+     "hanzi": "小：亅 → 丿 → 丶",
+     "pinyin": "xiǎo",
+     "vi": "nhỏ"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi tra chữ mới, hãy xem hoạt hình thứ tự nét ở trò chơi Luyện viết chữ Hán."
+ ],
+ "vocab": [
+  {
+   "hanzi": "笔顺",
+   "pinyin": "bǐshùn",
+   "hanViet": "bút thuận",
+   "pos": "Danh từ",
+   "vi": "thứ tự nét",
+   "example": {
+    "hanzi": "注意笔顺",
+    "pinyin": "zhùyì bǐshùn",
+    "vi": "chú ý thứ tự nét"
+   }
+  },
+  {
+   "hanzi": "复习",
+   "pinyin": "fùxí",
+   "hanViet": "phục tập",
+   "pos": "Động từ",
+   "vi": "ôn tập",
+   "example": {
+    "hanzi": "复习汉字",
+    "pinyin": "fùxí Hànzì",
+    "vi": "ôn chữ Hán"
+   }
+  },
+  {
+   "hanzi": "记得",
+   "pinyin": "jìde",
+   "hanViet": "ký đắc",
+   "pos": "Động từ",
+   "vi": "nhớ",
+   "example": {
+    "hanzi": "我记得他。",
+    "pinyin": "Wǒ jìde tā.",
+    "vi": "Tôi nhớ anh ấy."
+   }
+  },
+  {
+   "hanzi": "国",
+   "pinyin": "guó",
+   "hanViet": "quốc",
+   "pos": "Danh từ",
+   "vi": "nước, quốc gia",
+   "example": {
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "vi": "Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "回",
+   "pinyin": "huí",
+   "hanViet": "hồi",
+   "pos": "Động từ",
+   "vi": "về",
+   "example": {
+    "hanzi": "回家",
+    "pinyin": "huí jiā",
+    "vi": "về nhà"
+   }
+  },
+  {
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "hanViet": "thủy",
+   "pos": "Danh từ",
+   "vi": "nước",
+   "example": {
+    "hanzi": "喝水",
+    "pinyin": "hē shuǐ",
+    "vi": "uống nước"
+   }
+  },
+  {
+   "hanzi": "外边",
+   "pinyin": "wàibian",
+   "hanViet": "ngoại biên",
+   "pos": "Danh từ",
+   "vi": "bên ngoài",
+   "example": {
+    "hanzi": "在外边",
+    "pinyin": "zài wàibian",
+    "vi": "ở bên ngoài"
+   }
+  },
+  {
+   "hanzi": "最后",
+   "pinyin": "zuìhòu",
+   "hanViet": "tối hậu",
+   "pos": "Danh từ",
+   "vi": "cuối cùng",
+   "example": {
+    "hanzi": "最后一个",
+    "pinyin": "zuìhòu yí ge",
+    "vi": "cái cuối cùng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "最后 nghĩa là gì?",
+   "options": [
+    "nhớ",
+    "nước",
+    "ôn tập",
+    "cuối cùng"
+   ],
+   "answer": 3,
+   "explain": "最后 (zuìhòu): cuối cùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 十 viết nét nào trước?",
+   "options": [
+    "Nét ngang",
+    "Nét sổ",
+    "Cùng lúc"
+   ],
+   "answer": 0,
+   "explain": "先横后竖."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 国 viết nét nào cuối cùng?",
+   "options": [
+    "Nét ngang đóng đáy",
+    "Nét chấm",
+    "Nét sổ trái"
+   ],
+   "answer": 0,
+   "explain": "先外后内再封口."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "水",
+     "nước"
+    ],
+    [
+     "最后",
+     "cuối cùng"
+    ],
+    [
+     "回",
+     "về"
+    ],
+    [
+     "复习",
+     "ôn tập"
+    ]
+   ],
+   "explain": "水 nước · 最后 cuối cùng · 回 về · 复习 ôn tập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 小 viết theo quy tắc nào?",
+   "options": [
+    "Giữa trước hai bên sau",
+    "Trái sang phải",
+    "Ngoài trước trong sau"
+   ],
+   "answer": 0,
+   "explain": "先中间后两边."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我们先",
+   "after": "习笔顺。",
+   "options": [
+    "复",
+    "得",
+    "外"
+   ],
+   "answer": 0,
+   "vi": "Chúng ta ôn thứ tự nét trước.",
+   "explain": "复习 = ôn tập."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "先",
+    "复习",
+    "笔顺"
+   ],
+   "vi": "Chúng ta ôn thứ tự nét trước.",
+   "explain": "先 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "记得",
+   "answer": "jìde",
+   "vi": "nhớ",
+   "explain": "记得 đọc là jìde."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "笔顺",
+   "answer": "bǐshùn",
+   "vi": "thứ tự nét",
+   "explain": "笔顺 đọc là bǐshùn."
+  }
+ ]
+}

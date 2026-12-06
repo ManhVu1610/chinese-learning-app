@@ -1,0 +1,307 @@
+{
+ "id": "hsk2-reading-05",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 5,
+ "title": "Thực đơn nhà hàng",
+ "desc": "Đọc thực đơn: tên món, giá, món đặc biệt, ưu đãi và tính tổng tiền.",
+ "grammar": "菜单",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "cd": {
+   "name": "菜单",
+   "hanViet": "Thực đơn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cd",
+   "hanzi": "\"老北京\"饭馆菜单",
+   "pinyin": "\"Lǎo Běijīng\" fànguǎn càidān",
+   "vi": "Thực đơn quán \"Lão Bắc Kinh\""
+  },
+  {
+   "speaker": "cd",
+   "hanzi": "热菜：北京烤鸭（半只）八十八元；宫保鸡丁三十二元；西红柿炒鸡蛋十八元。",
+   "pinyin": "Rè cài: Běijīng kǎoyā (bàn zhī) bāshíbā yuán; gōngbǎo jīdīng sānshí'èr yuán; xīhóngshì chǎo jīdàn shíbā yuán.",
+   "vi": "Món nóng: vịt quay Bắc Kinh (nửa con) 88 tệ; gà xào Cung Bảo 32 tệ; trứng xào cà chua 18 tệ."
+  },
+  {
+   "speaker": "cd",
+   "hanzi": "汤：酸辣汤十五元；鸡蛋汤十二元。",
+   "pinyin": "Tāng: suānlà tāng shíwǔ yuán; jīdàn tāng shí'èr yuán.",
+   "vi": "Canh: canh chua cay 15 tệ; canh trứng 12 tệ."
+  },
+  {
+   "speaker": "cd",
+   "hanzi": "主食：米饭三元一碗；饺子（十个）二十元；牛肉面二十五元。",
+   "pinyin": "Zhǔshí: mǐfàn sān yuán yì wǎn; jiǎozi (shí ge) èrshí yuán; niúròu miàn èrshíwǔ yuán.",
+   "vi": "Món chính: cơm 3 tệ một bát; sủi cảo (10 cái) 20 tệ; mì bò 25 tệ."
+  },
+  {
+   "speaker": "cd",
+   "hanzi": "饮料：绿茶十元一壶；可乐五元一瓶；啤酒八元一瓶。",
+   "pinyin": "Yǐnliào: lǜchá shí yuán yì hú; kělè wǔ yuán yì píng; píjiǔ bā yuán yì píng.",
+   "vi": "Đồ uống: trà xanh 10 tệ một ấm; cola 5 tệ một chai; bia 8 tệ một chai."
+  },
+  {
+   "speaker": "cd",
+   "hanzi": "本店特色：北京烤鸭，每天只做五十只，请早点儿来。",
+   "pinyin": "Běn diàn tèsè: Běijīng kǎoyā, měi tiān zhǐ zuò wǔshí zhī, qǐng zǎo diǎnr lái.",
+   "vi": "Đặc sản của quán: vịt quay Bắc Kinh, mỗi ngày chỉ làm 50 con, mời đến sớm."
+  },
+  {
+   "speaker": "cd",
+   "hanzi": "星期一到星期五中午，所有饺子打八折。",
+   "pinyin": "Xīngqīyī dào xīngqīwǔ zhōngwǔ, suǒyǒu jiǎozi dǎ bā zhé.",
+   "vi": "Trưa thứ hai đến thứ sáu, tất cả sủi cảo giảm 20%."
+  },
+  {
+   "speaker": "cd",
+   "hanzi": "营业时间：上午十一点到晚上十点。",
+   "pinyin": "Yíngyè shíjiān: shàngwǔ shíyī diǎn dào wǎnshang shí diǎn.",
+   "vi": "Giờ mở cửa: 11 giờ sáng đến 10 giờ tối."
+  }
+ ],
+ "lecture": [
+  "Thực đơn chia nhóm: 热菜 (món nóng), 汤, 主食 (món chính: cơm, mì), 饮料.",
+  "Giá viết 元 (= 块); 一碗, 一壶, 一瓶 là đơn vị tính.",
+  "打八折 = trả 80% giá (giảm 20%).",
+  "本店 = quán này (văn viết); 特色 = đặc sản, nét riêng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đọc giá",
+   "formula": "món + 价格 + 元 + (一 + lượng từ)",
+   "examples": [
+    {
+     "hanzi": "米饭三元一碗。",
+     "pinyin": "Mǐfàn sān yuán yì wǎn.",
+     "vi": "Cơm ba tệ một bát."
+    },
+    {
+     "hanzi": "啤酒八元一瓶。",
+     "pinyin": "Píjiǔ bā yuán yì píng.",
+     "vi": "Bia tám tệ một chai."
+    }
+   ]
+  },
+  {
+   "title": "Giảm giá",
+   "formula": "打 + số + 折 (trả số/10 giá)",
+   "examples": [
+    {
+     "hanzi": "打九折就是便宜百分之十。",
+     "pinyin": "Dǎ jiǔ zhé jiù shì piányi bǎi fēn zhī shí.",
+     "vi": "Giảm \"9 chiết\" tức là rẻ hơn 10%."
+    },
+    {
+     "hanzi": "二十元的饺子打八折是十六元。",
+     "pinyin": "Èrshí yuán de jiǎozi dǎ bā zhé shì shíliù yuán.",
+     "vi": "Sủi cảo 20 tệ giảm còn 80% là 16 tệ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Cẩn thận: 打八折 không phải giảm 80%, mà là còn 80%."
+ ],
+ "vocab": [
+  {
+   "hanzi": "菜单",
+   "pinyin": "càidān",
+   "hanViet": "thái đơn",
+   "pos": "Danh từ",
+   "vi": "thực đơn",
+   "example": {
+    "hanzi": "看菜单",
+    "pinyin": "kàn càidān",
+    "vi": "xem thực đơn"
+   }
+  },
+  {
+   "hanzi": "元",
+   "pinyin": "yuán",
+   "hanViet": "nguyên",
+   "pos": "Lượng từ",
+   "vi": "tệ (văn viết)",
+   "example": {
+    "hanzi": "十元",
+    "pinyin": "shí yuán",
+    "vi": "mười tệ"
+   }
+  },
+  {
+   "hanzi": "只",
+   "pinyin": "zhī",
+   "hanViet": "chích",
+   "pos": "Lượng từ",
+   "vi": "con (vịt, gà)",
+   "example": {
+    "hanzi": "半只烤鸭",
+    "pinyin": "bàn zhī kǎoyā",
+    "vi": "nửa con vịt quay"
+   }
+  },
+  {
+   "hanzi": "主食",
+   "pinyin": "zhǔshí",
+   "hanViet": "chủ thực",
+   "pos": "Danh từ",
+   "vi": "món chính (cơm, mì)",
+   "example": {
+    "hanzi": "主食吃什么？",
+    "pinyin": "Zhǔshí chī shénme?",
+    "vi": "Món chính ăn gì?"
+   }
+  },
+  {
+   "hanzi": "壶",
+   "pinyin": "hú",
+   "hanViet": "hồ",
+   "pos": "Lượng từ",
+   "vi": "ấm",
+   "example": {
+    "hanzi": "一壶茶",
+    "pinyin": "yì hú chá",
+    "vi": "một ấm trà"
+   }
+  },
+  {
+   "hanzi": "瓶",
+   "pinyin": "píng",
+   "hanViet": "bình",
+   "pos": "Lượng từ",
+   "vi": "chai",
+   "example": {
+    "hanzi": "两瓶可乐",
+    "pinyin": "liǎng píng kělè",
+    "vi": "hai chai cola"
+   }
+  },
+  {
+   "hanzi": "特色",
+   "pinyin": "tèsè",
+   "hanViet": "đặc sắc",
+   "pos": "Danh từ",
+   "vi": "đặc sản, nét riêng",
+   "example": {
+    "hanzi": "本店特色",
+    "pinyin": "běn diàn tèsè",
+    "vi": "đặc sản của quán"
+   }
+  },
+  {
+   "hanzi": "营业",
+   "pinyin": "yíngyè",
+   "hanViet": "doanh nghiệp",
+   "pos": "Động từ",
+   "vi": "kinh doanh, mở cửa",
+   "example": {
+    "hanzi": "营业时间",
+    "pinyin": "yíngyè shíjiān",
+    "vi": "giờ mở cửa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vịt quay mỗi ngày làm bao nhiêu con?",
+   "audio": "本店特色：北京烤鸭，每天只做五十只，请早点儿来。",
+   "options": [
+    "50 con",
+    "15 con",
+    "100 con"
+   ],
+   "answer": 0,
+   "explain": "每天只做五十只."
+  },
+  {
+   "type": "choice",
+   "prompt": "壶 nghĩa là gì?",
+   "options": [
+    "ấm",
+    "con (vịt",
+    "món chính (cơm",
+    "tệ (văn viết)"
+   ],
+   "answer": 0,
+   "explain": "壶 (hú): ấm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn gọi gà Cung Bảo, hai bát cơm và một chai bia. Hết bao nhiêu?",
+   "options": [
+    "46 tệ",
+    "43 tệ",
+    "40 tệ"
+   ],
+   "answer": 0,
+   "explain": "32 + 3×2 + 8 = 46."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trưa thứ ba ăn sủi cảo (10 cái) giá bao nhiêu?",
+   "options": [
+    "16 tệ",
+    "20 tệ",
+    "8 tệ"
+   ],
+   "answer": 0,
+   "explain": "20 × 0.8 = 16."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主食",
+     "món chính (cơm"
+    ],
+    [
+     "瓶",
+     "chai"
+    ],
+    [
+     "营业",
+     "kinh doanh"
+    ],
+    [
+     "特色",
+     "đặc sản"
+    ]
+   ],
+   "explain": "主食 món chính (cơm · 瓶 chai · 营业 kinh doanh · 特色 đặc sản."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "所有",
+    "饺子",
+    "打",
+    "八折"
+   ],
+   "vi": "Tất cả sủi cảo giảm 20%.",
+   "explain": "打 + số + 折."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "特色",
+   "answer": "tèsè",
+   "vi": "đặc sản",
+   "explain": "特色 đọc là tèsè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "热菜：北京烤鸭（半只）八十八元；宫保鸡丁三十二元；西红柿炒鸡蛋十八元。",
+   "pinyin": "Rè cài: Běijīng kǎoyā (bàn zhī) bāshíbā yuán; gōngbǎo jīdīng sānshí'èr yuán; xīhóngshì chǎo jīdàn shíbā yuán.",
+   "vi": "Món nóng: vịt quay Bắc Kinh (nửa con) 88 tệ; gà xào Cung Bảo 32 tệ; trứng xào cà chua 18 tệ."
+  }
+ ]
+}

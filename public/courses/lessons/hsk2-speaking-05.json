@@ -1,0 +1,330 @@
+{
+ "id": "hsk2-speaking-05",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 5,
+ "title": "Nhận lời và từ chối",
+ "desc": "Nhận lời vui vẻ và từ chối lịch sự kèm lý do.",
+ "grammar": "好啊 / 不好意思",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "大卫，今天晚上我过生日，你来我家吃饭吧！",
+   "pinyin": "Dàwèi, jīntiān wǎnshang wǒ guò shēngrì, nǐ lái wǒ jiā chīfàn ba!",
+   "vi": "Đại Vệ, tối nay mình tổ chức sinh nhật, bạn đến nhà mình ăn cơm nhé!"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "生日快乐！我很想去，可是不好意思，今天晚上我要加班。",
+   "pinyin": "Shēngrì kuàilè! Wǒ hěn xiǎng qù, kěshì bù hǎoyìsi, jīntiān wǎnshang wǒ yào jiābān.",
+   "vi": "Chúc mừng sinh nhật! Mình rất muốn đến, nhưng ngại quá, tối nay mình phải tăng ca."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "真可惜！几点下班？",
+   "pinyin": "Zhēn kěxī! Jǐ diǎn xiàbān?",
+   "vi": "Tiếc thật! Mấy giờ bạn tan làm?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "大概九点。太晚了吧？",
+   "pinyin": "Dàgài jiǔ diǎn. Tài wǎn le ba?",
+   "vi": "Khoảng chín giờ. Muộn quá nhỉ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "不晚，我们会玩儿到十一点。你下班就过来吧。",
+   "pinyin": "Bù wǎn, wǒmen huì wánr dào shíyī diǎn. Nǐ xiàbān jiù guòlai ba.",
+   "vi": "Không muộn, bọn mình sẽ chơi đến mười một giờ. Bạn tan làm thì qua nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好啊！那我一定去。要带什么吗？",
+   "pinyin": "Hǎo a! Nà wǒ yídìng qù. Yào dài shénme ma?",
+   "vi": "Được! Vậy mình nhất định đến. Có cần mang gì không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "什么都不用带，人来就好。",
+   "pinyin": "Shénme dōu búyòng dài, rén lái jiù hǎo.",
+   "vi": "Không cần mang gì, người đến là được."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好，晚上见！",
+   "pinyin": "Hǎo, wǎnshang jiàn!",
+   "vi": "Được, tối gặp nhé!"
+  }
+ ],
+ "lecture": [
+  "Nhận lời: 好啊！ / 没问题！ / 太好了！ / 我一定去.",
+  "Từ chối lịch sự: 不好意思 / 真对不起 + 我很想……，可是 + lý do.",
+  "Đề nghị thời gian khác: 下次吧 / 改天吧 / 明天行不行？",
+  "Người mời đáp lại khi bị từ chối: 真可惜 / 没关系，下次吧."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từ chối có lý do",
+   "formula": "不好意思，我很想 V，可是 + lý do",
+   "examples": [
+    {
+     "hanzi": "不好意思，我明天有考试。",
+     "pinyin": "Bù hǎoyìsi, wǒ míngtiān yǒu kǎoshì.",
+     "vi": "Ngại quá, mai tôi có bài thi."
+    },
+    {
+     "hanzi": "我很想去，可是我得回家。",
+     "pinyin": "Wǒ hěn xiǎng qù, kěshì wǒ děi huí jiā.",
+     "vi": "Tôi rất muốn đi, nhưng tôi phải về nhà."
+    }
+   ]
+  },
+  {
+   "title": "Nhận lời",
+   "formula": "好啊 / 没问题 + 我一定 V",
+   "examples": [
+    {
+     "hanzi": "好啊，我一定来。",
+     "pinyin": "Hǎo a, wǒ yídìng lái.",
+     "vi": "Được, tôi nhất định đến."
+    },
+    {
+     "hanzi": "没问题，几点？",
+     "pinyin": "Méi wèntí, jǐ diǎn?",
+     "vi": "Không vấn đề gì, mấy giờ?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Người Trung Quốc ít khi nói thẳng 不去; thường nêu lý do và hẹn lần sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "不好意思",
+   "pinyin": "bù hǎoyìsi",
+   "hanViet": "bất hảo ý tứ",
+   "pos": "Cụm từ",
+   "vi": "ngại quá, xin lỗi",
+   "example": {
+    "hanzi": "不好意思，我来晚了。",
+    "pinyin": "Bù hǎoyìsi, wǒ lái wǎn le.",
+    "vi": "Ngại quá, tôi đến muộn."
+   }
+  },
+  {
+   "hanzi": "过生日",
+   "pinyin": "guò shēngrì",
+   "hanViet": "quá sinh nhật",
+   "pos": "Động từ",
+   "vi": "tổ chức sinh nhật",
+   "example": {
+    "hanzi": "明天我过生日。",
+    "pinyin": "Míngtiān wǒ guò shēngrì.",
+    "vi": "Mai tôi tổ chức sinh nhật."
+   }
+  },
+  {
+   "hanzi": "加班",
+   "pinyin": "jiābān",
+   "hanViet": "gia ban",
+   "pos": "Động từ",
+   "vi": "tăng ca",
+   "example": {
+    "hanzi": "今天要加班。",
+    "pinyin": "Jīntiān yào jiābān.",
+    "vi": "Hôm nay phải tăng ca."
+   }
+  },
+  {
+   "hanzi": "可惜",
+   "pinyin": "kěxī",
+   "hanViet": "khả tích",
+   "pos": "Tính từ",
+   "vi": "tiếc",
+   "example": {
+    "hanzi": "太可惜了！",
+    "pinyin": "Tài kěxī le!",
+    "vi": "Tiếc quá!"
+   }
+  },
+  {
+   "hanzi": "下班",
+   "pinyin": "xiàbān",
+   "hanViet": "hạ ban",
+   "pos": "Động từ",
+   "vi": "tan làm",
+   "example": {
+    "hanzi": "你几点下班？",
+    "pinyin": "Nǐ jǐ diǎn xiàbān?",
+    "vi": "Mấy giờ bạn tan làm?"
+   }
+  },
+  {
+   "hanzi": "大概",
+   "pinyin": "dàgài",
+   "hanViet": "đại khái",
+   "pos": "Phó từ",
+   "vi": "khoảng, chắc là",
+   "example": {
+    "hanzi": "大概十分钟。",
+    "pinyin": "Dàgài shí fēnzhōng.",
+    "vi": "Khoảng mười phút."
+   }
+  },
+  {
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "hanViet": "vãn",
+   "pos": "Tính từ",
+   "vi": "muộn",
+   "example": {
+    "hanzi": "太晚了。",
+    "pinyin": "Tài wǎn le.",
+    "vi": "Muộn quá rồi."
+   }
+  },
+  {
+   "hanzi": "改天",
+   "pinyin": "gǎitiān",
+   "hanViet": "cải thiên",
+   "pos": "Phó từ",
+   "vi": "hôm khác",
+   "example": {
+    "hanzi": "我们改天再聊。",
+    "pinyin": "Wǒmen gǎitiān zài liáo.",
+    "vi": "Hôm khác chúng ta nói tiếp."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Đại Vệ chưa nhận lời ngay?",
+   "audio": "可是不好意思，今天晚上我要加班。",
+   "options": [
+    "Phải tăng ca",
+    "Bị ốm",
+    "Đi du lịch"
+   ],
+   "answer": 0,
+   "explain": "要加班 = phải tăng ca."
+  },
+  {
+   "type": "choice",
+   "prompt": "下班 nghĩa là gì?",
+   "options": [
+    "tan làm",
+    "tăng ca",
+    "tiếc",
+    "tổ chức sinh nhật"
+   ],
+   "answer": 0,
+   "explain": "下班 (xiàbān): tan làm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn được rủ đi xem phim nhưng mai có bài thi. Bạn nói gì?",
+   "options": [
+    "不好意思，我明天有考试，下次吧。",
+    "我不去。",
+    "你去吧，我不喜欢你。"
+   ],
+   "answer": 0,
+   "explain": "Từ chối lịch sự: 不好意思 + lý do + 下次吧."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn của bạn từ chối lời mời. Bạn đáp lại thế nào?",
+   "options": [
+    "没关系，下次吧！",
+    "你为什么不来？",
+    "太好了！"
+   ],
+   "answer": 0,
+   "explain": "Đáp lịch sự: 没关系，下次吧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可惜",
+     "tiếc"
+    ],
+    [
+     "大概",
+     "khoảng"
+    ],
+    [
+     "改天",
+     "hôm khác"
+    ],
+    [
+     "晚",
+     "muộn"
+    ]
+   ],
+   "explain": "可惜 tiếc · 大概 khoảng · 改天 hôm khác · 晚 muộn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "很",
+    "想",
+    "去",
+    "可是",
+    "我",
+    "要",
+    "加班"
+   ],
+   "vi": "Tôi rất muốn đi nhưng tôi phải tăng ca.",
+   "explain": "我很想 V，可是 + lý do."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下班",
+   "answer": "xiàbān",
+   "vi": "tan làm",
+   "explain": "下班 đọc là xiàbān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大卫，今天晚上我过生日，你来我家吃饭吧！",
+   "pinyin": "Dàwèi, jīntiān wǎnshang wǒ guò shēngrì, nǐ lái wǒ jiā chīfàn ba!",
+   "vi": "Đại Vệ, tối nay mình tổ chức sinh nhật, bạn đến nhà mình ăn cơm nhé!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "生日快乐！我很想去，可是不好意思，今天晚上我要加班。",
+   "pinyin": "Shēngrì kuàilè! Wǒ hěn xiǎng qù, kěshì bù hǎoyìsi, jīntiān wǎnshang wǒ yào jiābān.",
+   "vi": "Chúc mừng sinh nhật! Mình rất muốn đến, nhưng ngại quá, tối nay mình phải tăng ca."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不晚，我们会玩儿到十一点。你下班就过来吧。",
+   "pinyin": "Bù wǎn, wǒmen huì wánr dào shíyī diǎn. Nǐ xiàbān jiù guòlai ba.",
+   "vi": "Không muộn, bọn mình sẽ chơi đến mười một giờ. Bạn tan làm thì qua nhé."
+  }
+ ]
+}

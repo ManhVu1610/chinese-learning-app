@@ -1,0 +1,306 @@
+{
+ "id": "hsk2-writing-31",
+ "course": "hsk2",
+ "module": "writing",
+ "number": 31,
+ "title": "Viết câu nguyên nhân",
+ "desc": "Viết câu nguyên nhân – kết quả với 因为……所以 và trả lời 为什么.",
+ "grammar": "因为……所以",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "大卫，你昨天为什么没来上课？",
+   "pinyin": "Dàwèi, nǐ zuótiān wèishénme méi lái shàngkè?",
+   "vi": "David, hôm qua sao em không đến lớp?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "因为我生病了，所以没来上课。",
+   "pinyin": "Yīnwèi wǒ shēngbìng le, suǒyǐ méi lái shàngkè.",
+   "vi": "Vì em bị ốm nên không đến lớp."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "现在好了吗？",
+   "pinyin": "Xiànzài hǎo le ma?",
+   "vi": "Bây giờ khỏe chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好多了。因为昨天吃了药，睡了很长时间。",
+   "pinyin": "Hǎo duō le. Yīnwèi zuótiān chī le yào, shuì le hěn cháng shíjiān.",
+   "vi": "Đỡ nhiều rồi ạ. Vì hôm qua uống thuốc, ngủ rất lâu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。“因为”和“所以”可以一起用，也可以只用一个。",
+   "pinyin": "Hěn hǎo. “Yīnwèi” hé “suǒyǐ” kěyǐ yìqǐ yòng, yě kěyǐ zhǐ yòng yí ge.",
+   "vi": "Rất tốt. \"因为\" và \"所以\" có thể dùng cùng nhau, cũng có thể chỉ dùng một."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我知道了：因为下雨，所以我带了伞。",
+   "pinyin": "Wǒ zhīdao le: yīnwèi xià yǔ, suǒyǐ wǒ dài le sǎn.",
+   "vi": "Em biết rồi: Vì trời mưa nên em mang ô."
+  }
+ ],
+ "lecture": [
+  "因为 + nguyên nhân, 所以 + kết quả.",
+  "Có thể dùng riêng: 因为下雨，我没去 / 下雨了，所以我没去.",
+  "Trả lời 为什么: bắt đầu bằng 因为…….",
+  "因 (nhân) = 囗 + 大 · 为 (vì) 4 nét: 丶 ㇇ 丿 丶."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nguyên nhân – kết quả",
+   "formula": "因为 + A，所以 + B",
+   "examples": [
+    {
+     "hanzi": "因为下雨，所以我带了伞。",
+     "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ dài le sǎn.",
+     "vi": "Vì mưa nên tôi mang ô."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi lý do",
+   "formula": "为什么 + V？ → 因为……",
+   "examples": [
+    {
+     "hanzi": "你为什么学汉语？",
+     "pinyin": "Nǐ wèishénme xué Hànyǔ?",
+     "vi": "Sao bạn học tiếng Hán?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không viết 所以因为; thứ tự luôn là nguyên nhân trước, kết quả sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "为什么",
+   "pinyin": "wèishénme",
+   "hanViet": "vị thập ma",
+   "pos": "Đại từ",
+   "vi": "tại sao",
+   "example": {
+    "hanzi": "为什么不来",
+    "pinyin": "wèishénme bù lái",
+    "vi": "sao không đến"
+   }
+  },
+  {
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "hanViet": "nhân vị",
+   "pos": "Liên từ",
+   "vi": "bởi vì",
+   "example": {
+    "hanzi": "因为忙",
+    "pinyin": "yīnwèi máng",
+    "vi": "vì bận"
+   }
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "hanViet": "sở dĩ",
+   "pos": "Liên từ",
+   "vi": "cho nên",
+   "example": {
+    "hanzi": "所以没去",
+    "pinyin": "suǒyǐ méi qù",
+    "vi": "nên không đi"
+   }
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "hanViet": "sinh bệnh",
+   "pos": "Động từ",
+   "vi": "bị ốm",
+   "example": {
+    "hanzi": "我生病了。",
+    "pinyin": "Wǒ shēngbìng le.",
+    "vi": "Tôi bị ốm."
+   }
+  },
+  {
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "hanViet": "thượng khóa",
+   "pos": "Động từ",
+   "vi": "lên lớp",
+   "example": {
+    "hanzi": "八点上课",
+    "pinyin": "bā diǎn shàngkè",
+    "vi": "tám giờ vào lớp"
+   }
+  },
+  {
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "hanViet": "tản",
+   "pos": "Danh từ",
+   "vi": "cái ô",
+   "example": {
+    "hanzi": "带伞",
+    "pinyin": "dài sǎn",
+    "vi": "mang ô"
+   }
+  },
+  {
+   "hanzi": "带",
+   "pinyin": "dài",
+   "hanViet": "đới",
+   "pos": "Động từ",
+   "vi": "mang theo",
+   "example": {
+    "hanzi": "带书",
+    "pinyin": "dài shū",
+    "vi": "mang sách"
+   }
+  },
+  {
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "hanViet": "thời gian",
+   "pos": "Danh từ",
+   "vi": "thời gian",
+   "example": {
+    "hanzi": "很长时间",
+    "pinyin": "hěn cháng shíjiān",
+    "vi": "rất lâu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "带 nghĩa là gì?",
+   "options": [
+    "mang theo",
+    "tại sao",
+    "bởi vì",
+    "cho nên"
+   ],
+   "answer": 0,
+   "explain": "带 (dài): mang theo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "因为下雨，所以我没去。",
+    "所以下雨，因为我没去。",
+    "因为下雨，但是我没去。"
+   ],
+   "answer": 0,
+   "explain": "因为 + nguyên nhân, 所以 + kết quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trả lời \"你为什么没来？\" nên bắt đầu bằng gì?",
+   "options": [
+    "因为",
+    "所以",
+    "但是"
+   ],
+   "answer": 0,
+   "explain": "为什么 → 因为."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "上课",
+     "lên lớp"
+    ],
+    [
+     "带",
+     "mang theo"
+    ],
+    [
+     "因为",
+     "bởi vì"
+    ],
+    [
+     "伞",
+     "cái ô"
+    ]
+   ],
+   "explain": "上课 lên lớp · 带 mang theo · 因为 bởi vì · 伞 cái ô."
+  },
+  {
+   "type": "choice",
+   "prompt": "因 có bộ gì?",
+   "options": [
+    "囗",
+    "口",
+    "大"
+   ],
+   "answer": 0,
+   "explain": "因 = 囗 + 大."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "因为生病了，",
+   "after": "我没来上课。",
+   "options": [
+    "所以",
+    "但是",
+    "还是"
+   ],
+   "answer": 0,
+   "vi": "Vì ốm nên tôi không đến lớp.",
+   "explain": "因为……所以……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "因为",
+    "下雨",
+    "所以",
+    "我",
+    "带了",
+    "伞"
+   ],
+   "vi": "Vì trời mưa nên tôi mang ô.",
+   "explain": "因为 A，所以 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "因为",
+   "answer": "yīnwèi",
+   "vi": "bởi vì",
+   "explain": "因为 đọc là yīnwèi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "上课",
+   "answer": "shàngkè",
+   "vi": "lên lớp",
+   "explain": "上课 đọc là shàngkè."
+  }
+ ]
+}

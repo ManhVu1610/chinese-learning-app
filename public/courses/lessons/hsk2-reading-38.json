@@ -1,0 +1,308 @@
+{
+ "id": "hsk2-reading-38",
+ "course": "hsk2",
+ "module": "reading",
+ "number": 38,
+ "title": "Đặt phòng khách sạn",
+ "desc": "Đọc thư xác nhận đặt phòng: ngày ở, loại phòng, giá, lưu ý.",
+ "grammar": "预订",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jd": {
+   "name": "酒店",
+   "hanViet": "Khách sạn",
+   "color": "indigo"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jd",
+   "hanzi": "王先生，您好！谢谢您预订我们的酒店。",
+   "pinyin": "Wáng xiānsheng, nín hǎo! Xièxie nín yùdìng wǒmen de jiǔdiàn.",
+   "vi": "Chào ông Vương! Cảm ơn ông đã đặt phòng khách sạn chúng tôi."
+  },
+  {
+   "speaker": "jd",
+   "hanzi": "您预订的是一个大床房，住三个晚上。",
+   "pinyin": "Nín yùdìng de shì yí ge dàchuángfáng, zhù sān ge wǎnshang.",
+   "vi": "Ông đã đặt một phòng giường đôi, ở ba đêm."
+  },
+  {
+   "speaker": "jd",
+   "hanzi": "入住时间是十月一日下午两点以后，十月四日中午十二点以前离开。",
+   "pinyin": "Rùzhù shíjiān shì shí yuè yī rì xiàwǔ liǎng diǎn yǐhòu, shí yuè sì rì zhōngwǔ shí'èr diǎn yǐqián líkāi.",
+   "vi": "Nhận phòng sau hai giờ chiều ngày 1 tháng 10, trả phòng trước mười hai giờ trưa ngày 4 tháng 10."
+  },
+  {
+   "speaker": "jd",
+   "hanzi": "房间每晚四百五十块，一共一千三百五十块，包括早饭。",
+   "pinyin": "Fángjiān měi wǎn sìbǎi wǔshí kuài, yígòng yìqiān sānbǎi wǔshí kuài, bāokuò zǎofàn.",
+   "vi": "Phòng bốn trăm năm mươi tệ mỗi đêm, tổng cộng một nghìn ba trăm năm mươi tệ, đã gồm bữa sáng."
+  },
+  {
+   "speaker": "jd",
+   "hanzi": "早饭在一楼餐厅，时间是早上七点到十点。",
+   "pinyin": "Zǎofàn zài yī lóu cāntīng, shíjiān shì zǎoshang qī diǎn dào shí diǎn.",
+   "vi": "Bữa sáng ở nhà hàng tầng một, từ bảy đến mười giờ sáng."
+  },
+  {
+   "speaker": "jd",
+   "hanzi": "房间里可以免费上网，密码在桌子上。",
+   "pinyin": "Fángjiān li kěyǐ miǎnfèi shàngwǎng, mìmǎ zài zhuōzi shang.",
+   "vi": "Trong phòng có mạng miễn phí, mật khẩu để trên bàn."
+  },
+  {
+   "speaker": "jd",
+   "hanzi": "如果您要改时间，请提前一天打电话告诉我们。",
+   "pinyin": "Rúguǒ nín yào gǎi shíjiān, qǐng tíqián yì tiān dǎ diànhuà gàosu wǒmen.",
+   "vi": "Nếu ông muốn đổi thời gian, xin gọi điện báo trước một ngày."
+  },
+  {
+   "speaker": "jd",
+   "hanzi": "我们的电话是 8866 2233。欢迎您的到来！",
+   "pinyin": "Wǒmen de diànhuà shì bā bā liù liù èr èr sān sān. Huānyíng nín de dàolái!",
+   "vi": "Điện thoại của chúng tôi là 8866 2233. Hân hạnh đón tiếp ông!"
+  }
+ ],
+ "lecture": [
+  "Thư xác nhận đặt phòng có: loại phòng, số đêm, giờ nhận/trả phòng, giá, dịch vụ đi kèm.",
+  "以前 trước … / 以后 sau … (mốc thời gian).",
+  "包括: bao gồm.",
+  "提前 + thời gian: trước bao lâu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đặt trước",
+   "formula": "预订 + phòng/vé/bàn",
+   "examples": [
+    {
+     "hanzi": "我想预订两张火车票。",
+     "pinyin": "Wǒ xiǎng yùdìng liǎng zhāng huǒchēpiào.",
+     "vi": "Tôi muốn đặt hai vé tàu."
+    },
+    {
+     "hanzi": "你预订房间了吗？",
+     "pinyin": "Nǐ yùdìng fángjiān le ma?",
+     "vi": "Bạn đặt phòng chưa?"
+    }
+   ]
+  },
+  {
+   "title": "Làm trước",
+   "formula": "提前 + thời gian + V",
+   "examples": [
+    {
+     "hanzi": "请提前十分钟到。",
+     "pinyin": "Qǐng tíqián shí fēnzhōng dào.",
+     "vi": "Xin đến trước mười phút."
+    },
+    {
+     "hanzi": "他提前两天买了票。",
+     "pinyin": "Tā tíqián liǎng tiān mǎi le piào.",
+     "vi": "Anh ấy mua vé trước hai ngày."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu hỏi hay hỏi tổng tiền: giá mỗi đêm × số đêm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "预订",
+   "pinyin": "yùdìng",
+   "hanViet": "dự đính",
+   "pos": "Động từ",
+   "vi": "đặt trước",
+   "example": {
+    "hanzi": "预订酒店",
+    "pinyin": "yùdìng jiǔdiàn",
+    "vi": "đặt khách sạn"
+   }
+  },
+  {
+   "hanzi": "酒店",
+   "pinyin": "jiǔdiàn",
+   "hanViet": "tửu điếm",
+   "pos": "Danh từ",
+   "vi": "khách sạn",
+   "example": {
+    "hanzi": "五星酒店",
+    "pinyin": "wǔ xīng jiǔdiàn",
+    "vi": "khách sạn năm sao"
+   }
+  },
+  {
+   "hanzi": "入住",
+   "pinyin": "rùzhù",
+   "hanViet": "nhập trú",
+   "pos": "Động từ",
+   "vi": "nhận phòng",
+   "example": {
+    "hanzi": "入住时间",
+    "pinyin": "rùzhù shíjiān",
+    "vi": "giờ nhận phòng"
+   }
+  },
+  {
+   "hanzi": "离开",
+   "pinyin": "líkāi",
+   "hanViet": "ly khai",
+   "pos": "Động từ",
+   "vi": "rời đi",
+   "example": {
+    "hanzi": "他离开北京了。",
+    "pinyin": "Tā líkāi Běijīng le.",
+    "vi": "Anh ấy đã rời Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "包括",
+   "pinyin": "bāokuò",
+   "hanViet": "bao quát",
+   "pos": "Động từ",
+   "vi": "bao gồm",
+   "example": {
+    "hanzi": "包括早饭",
+    "pinyin": "bāokuò zǎofàn",
+    "vi": "bao gồm bữa sáng"
+   }
+  },
+  {
+   "hanzi": "免费",
+   "pinyin": "miǎnfèi",
+   "hanViet": "miễn phí",
+   "pos": "Tính từ",
+   "vi": "miễn phí",
+   "example": {
+    "hanzi": "免费上网",
+    "pinyin": "miǎnfèi shàngwǎng",
+    "vi": "lên mạng miễn phí"
+   }
+  },
+  {
+   "hanzi": "密码",
+   "pinyin": "mìmǎ",
+   "hanViet": "mật mã",
+   "pos": "Danh từ",
+   "vi": "mật khẩu",
+   "example": {
+    "hanzi": "你的密码是什么？",
+    "pinyin": "Nǐ de mìmǎ shì shénme?",
+    "vi": "Mật khẩu của bạn là gì?"
+   }
+  },
+  {
+   "hanzi": "提前",
+   "pinyin": "tíqián",
+   "hanViet": "đề tiền",
+   "pos": "Động từ",
+   "vi": "trước (thời hạn)",
+   "example": {
+    "hanzi": "提前到",
+    "pinyin": "tíqián dào",
+    "vi": "đến sớm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ông Vương ở mấy đêm?",
+   "audio": "您预订的是一个大床房，住三个晚上。",
+   "options": [
+    "Ba đêm",
+    "Hai đêm",
+    "Bốn đêm"
+   ],
+   "answer": 0,
+   "explain": "住三个晚上."
+  },
+  {
+   "type": "choice",
+   "prompt": "密码 nghĩa là gì?",
+   "options": [
+    "trước (thời hạn)",
+    "rời đi",
+    "mật khẩu",
+    "miễn phí"
+   ],
+   "answer": 2,
+   "explain": "密码 (mìmǎ): mật khẩu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bữa sáng ăn ở đâu?",
+   "options": [
+    "Nhà hàng tầng một",
+    "Trong phòng",
+    "Tầng hai"
+   ],
+   "answer": 0,
+   "explain": "早饭在一楼餐厅."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn đổi lịch thì phải làm gì?",
+   "options": [
+    "Gọi điện trước một ngày",
+    "Gửi thư",
+    "Đến khách sạn"
+   ],
+   "answer": 0,
+   "explain": "请提前一天打电话告诉我们."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "免费",
+     "miễn phí"
+    ],
+    [
+     "酒店",
+     "khách sạn"
+    ],
+    [
+     "包括",
+     "bao gồm"
+    ],
+    [
+     "密码",
+     "mật khẩu"
+    ]
+   ],
+   "explain": "免费 miễn phí · 酒店 khách sạn · 包括 bao gồm · 密码 mật khẩu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "预订",
+    "两张",
+    "火车票"
+   ],
+   "vi": "Tôi muốn đặt hai vé tàu.",
+   "explain": "预订 + vật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "预订",
+   "answer": "yùdìng",
+   "vi": "đặt trước",
+   "explain": "预订 đọc là yùdìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "入住时间是十月一日下午两点以后，十月四日中午十二点以前离开。",
+   "pinyin": "Rùzhù shíjiān shì shí yuè yī rì xiàwǔ liǎng diǎn yǐhòu, shí yuè sì rì zhōngwǔ shí'èr diǎn yǐqián líkāi.",
+   "vi": "Nhận phòng sau hai giờ chiều ngày 1 tháng 10, trả phòng trước mười hai giờ trưa ngày 4 tháng 10."
+  }
+ ]
+}

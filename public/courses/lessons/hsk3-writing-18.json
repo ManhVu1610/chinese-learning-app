@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-18",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 18,
+ "title": "Bộ Cân 斤",
+ "desc": "Bộ 斤 liên quan đến rìu, chặt và cũng chỉ âm; luyện chữ 新 近 所 断.",
+ "grammar": "斤",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“斤”本来是一种斧子，现在常用作重量单位，一斤是五百克。",
+   "pinyin": "“Jīn” běnlái shì yì zhǒng fǔzi, xiànzài cháng yòng zuò zhòngliàng dānwèi, yì jīn shì wǔbǎi kè.",
+   "vi": "\"斤\" vốn là một loại rìu, nay hay dùng làm đơn vị cân nặng, một cân là 500 gam."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“新”的右边是“斤”，是用斧子砍新的木头吗？",
+   "pinyin": "“Xīn” de yòubian shì “jīn”, shì yòng fǔzi kǎn xīn de mùtou ma?",
+   "vi": "Bên phải \"新\" là 斤, là dùng rìu chặt gỗ mới ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对，这样记很好。“近”是“斤”加“辶”，先写“斤”，最后写“辶”。",
+   "pinyin": "Duì, zhèyàng jì hěn hǎo. “Jìn” shì “jīn” jiā “辶”, xiān xiě “jīn”, zuìhòu xiě “辶”.",
+   "vi": "Đúng, nhớ như vậy rất tốt. \"近\" là 斤 cộng 辶, viết 斤 trước, 辶 sau cùng."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“所以”的“所”右边也是“斤”。",
+   "pinyin": "“Suǒyǐ” de “suǒ” yòubian yě shì “jīn”.",
+   "vi": "Bên phải chữ \"所\" trong \"所以\" cũng là 斤."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "是的。“断”也是，意思是用斧子切开，比如“不断”“判断”。",
+   "pinyin": "Shì de. “Duàn” yě shì, yìsi shì yòng fǔzi qiē kāi, bǐrú “búduàn” “pànduàn”.",
+   "vi": "Đúng vậy. \"断\" cũng thế, nghĩa là dùng rìu chặt đứt, ví dụ \"không ngừng\", \"phán đoán\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：最近我买了一个新手机，所以每天都不断地拍照。",
+   "pinyin": "Zuìjìn wǒ mǎi le yí ge xīn shǒujī, suǒyǐ měi tiān dōu búduàn de pāizhào.",
+   "vi": "Em viết một câu: Gần đây em mua điện thoại mới, nên ngày nào cũng chụp ảnh không ngừng."
+  }
+ ],
+ "lecture": [
+  "斤 (cân) = rìu; 4 nét: 丿 → 丿 → 一 → 丨.",
+  "新 (tân) = 亲 + 斤 · 近 (cận) = 斤 + 辶 · 所 (sở) = 户 + 斤 · 断 (đoạn) = 米 trong khung + 斤.",
+  "一斤 = 500 gam (đơn vị dân gian Trung Quốc); 一公斤 = 1 kg.",
+  "最近 = gần đây; 所以 = vì vậy; 不断 = không ngừng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chữ có 斤",
+   "formula": "新 · 近 · 所 · 断",
+   "examples": [
+    {
+     "hanzi": "这是我的新衣服。",
+     "pinyin": "Zhè shì wǒ de xīn yīfu.",
+     "vi": "Đây là quần áo mới của tôi."
+    }
+   ]
+  },
+  {
+   "title": "Gần đây",
+   "formula": "最近 + S + V",
+   "examples": [
+    {
+     "hanzi": "最近我很忙。",
+     "pinyin": "Zuìjìn wǒ hěn máng.",
+     "vi": "Gần đây tôi rất bận."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chú ý: 所 bên trái là 户 (hộ) viết biến dạng, không phải 戶 đầy đủ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "斤",
+   "pinyin": "jīn",
+   "hanViet": "cân",
+   "pos": "Lượng từ",
+   "vi": "cân (500 g)",
+   "example": {
+    "hanzi": "一斤苹果",
+    "pinyin": "yì jīn píngguǒ",
+    "vi": "một cân táo"
+   }
+  },
+  {
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "hanViet": "tân",
+   "pos": "Tính từ",
+   "vi": "mới",
+   "example": {
+    "hanzi": "新手机",
+    "pinyin": "xīn shǒujī",
+    "vi": "điện thoại mới"
+   }
+  },
+  {
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "hanViet": "tối cận",
+   "pos": "Danh từ",
+   "vi": "gần đây",
+   "example": {
+    "hanzi": "最近很忙",
+    "pinyin": "zuìjìn hěn máng",
+    "vi": "gần đây rất bận"
+   }
+  },
+  {
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "hanViet": "sở dĩ",
+   "pos": "Liên từ",
+   "vi": "vì vậy",
+   "example": {
+    "hanzi": "所以我来了",
+    "pinyin": "suǒyǐ wǒ lái le",
+    "vi": "vì vậy tôi đến"
+   }
+  },
+  {
+   "hanzi": "不断",
+   "pinyin": "búduàn",
+   "hanViet": "bất đoạn",
+   "pos": "Phó từ",
+   "vi": "không ngừng",
+   "example": {
+    "hanzi": "不断努力",
+    "pinyin": "búduàn nǔlì",
+    "vi": "không ngừng cố gắng"
+   }
+  },
+  {
+   "hanzi": "判断",
+   "pinyin": "pànduàn",
+   "hanViet": "phán đoán",
+   "pos": "Động từ",
+   "vi": "phán đoán",
+   "example": {
+    "hanzi": "判断对错",
+    "pinyin": "pànduàn duìcuò",
+    "vi": "phán đoán đúng sai"
+   }
+  },
+  {
+   "hanzi": "公斤",
+   "pinyin": "gōngjīn",
+   "hanViet": "công cân",
+   "pos": "Lượng từ",
+   "vi": "ki-lô-gam",
+   "example": {
+    "hanzi": "五公斤",
+    "pinyin": "wǔ gōngjīn",
+    "vi": "5 kg"
+   }
+  },
+  {
+   "hanzi": "拍照",
+   "pinyin": "pāizhào",
+   "hanViet": "phách chiếu",
+   "pos": "Động từ",
+   "vi": "chụp ảnh",
+   "example": {
+    "hanzi": "拍照片",
+    "pinyin": "pāi zhàopiàn",
+    "vi": "chụp ảnh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "公斤 nghĩa là gì?",
+   "options": [
+    "cân (500 g)",
+    "ki-lô-gam",
+    "không ngừng",
+    "chụp ảnh"
+   ],
+   "answer": 1,
+   "explain": "公斤 (gōngjīn): ki-lô-gam."
+  },
+  {
+   "type": "choice",
+   "prompt": "一斤 bằng bao nhiêu gam?",
+   "options": [
+    "500 gam",
+    "1000 gam",
+    "100 gam"
+   ],
+   "answer": 0,
+   "explain": "一斤 = 500 g."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi viết 近, phần nào viết sau cùng?",
+   "options": [
+    "辶",
+    "斤",
+    "Cùng lúc"
+   ],
+   "answer": 0,
+   "explain": "辶 viết sau cùng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "拍照",
+     "chụp ảnh"
+    ],
+    [
+     "所以",
+     "vì vậy"
+    ],
+    [
+     "公斤",
+     "ki-lô-gam"
+    ],
+    [
+     "最近",
+     "gần đây"
+    ]
+   ],
+   "explain": "拍照 chụp ảnh · 所以 vì vậy · 公斤 ki-lô-gam · 最近 gần đây."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bên trái chữ 所 là gì?",
+   "options": [
+    "户",
+    "米",
+    "亲"
+   ],
+   "answer": 0,
+   "explain": "所 = 户 + 斤."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "最",
+   "after": "我很忙。",
+   "options": [
+    "近",
+    "新",
+    "断"
+   ],
+   "answer": 0,
+   "vi": "Gần đây tôi rất bận.",
+   "explain": "最近 = gần đây."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这是",
+    "我的",
+    "新",
+    "衣服"
+   ],
+   "vi": "Đây là quần áo mới của tôi.",
+   "explain": "新 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "所以",
+   "answer": "suǒyǐ",
+   "vi": "vì vậy",
+   "explain": "所以 đọc là suǒyǐ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不断",
+   "answer": "búduàn",
+   "vi": "không ngừng",
+   "explain": "不断 đọc là búduàn."
+  }
+ ]
+}

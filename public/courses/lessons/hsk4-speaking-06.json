@@ -1,0 +1,326 @@
+{
+ "id": "hsk4-speaking-06",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 6,
+ "title": "Miêu tả quê hương",
+ "desc": "Miêu tả quê hương: vị trí, khí hậu, cảnh đẹp, món ăn, con người và sự thay đổi.",
+ "grammar": "家乡",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zw": {
+   "name": "张伟",
+   "hanViet": "Trương Vĩ",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zw",
+   "hanzi": "美玲，给我介绍一下你的家乡吧。",
+   "pinyin": "Měilíng, gěi wǒ jièshào yíxià nǐ de jiāxiāng ba.",
+   "vi": "Mỹ Linh, giới thiệu cho mình về quê cậu đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我的家乡在越南中部的会安，是一座有名的古城。",
+   "pinyin": "Wǒ de jiāxiāng zài Yuènán zhōngbù de Huì'ān, shì yí zuò yǒumíng de gǔchéng.",
+   "vi": "Quê mình ở Hội An miền Trung Việt Nam, là một phố cổ nổi tiếng."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "那儿的气候怎么样？",
+   "pinyin": "Nàr de qìhòu zěnmeyàng?",
+   "vi": "Khí hậu ở đó thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一年四季都比较暖和，不过秋天雨水很多，有时候还会发大水。",
+   "pinyin": "Yì nián sìjì dōu bǐjiào nuǎnhuo, búguò qiūtiān yǔshuǐ hěn duō, yǒu shíhou hái huì fā dàshuǐ.",
+   "vi": "Quanh năm khá ấm, nhưng mùa thu mưa nhiều, có khi còn lụt."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "有什么好玩儿的地方？",
+   "pinyin": "Yǒu shénme hǎowánr de dìfang?",
+   "vi": "Có chỗ nào vui chơi không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最有名的是老街和日本桥。晚上到处都挂着灯笼，特别漂亮。",
+   "pinyin": "Zuì yǒumíng de shì lǎo jiē hé Rìběn qiáo. Wǎnshang dàochù dōu guà zhe dēnglong, tèbié piàoliang.",
+   "vi": "Nổi tiếng nhất là phố cổ và Chùa Cầu. Buổi tối khắp nơi treo đèn lồng, rất đẹp."
+  },
+  {
+   "speaker": "zw",
+   "hanzi": "听起来很美！有什么特色菜？",
+   "pinyin": "Tīng qǐlái hěn měi! Yǒu shénme tèsè cài?",
+   "vi": "Nghe đẹp quá! Có món đặc sản gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一定要尝尝高楼面。欢迎你有机会去我家乡玩儿！",
+   "pinyin": "Yídìng yào chángchang Gāolóu miàn. Huānyíng nǐ yǒu jīhuì qù wǒ jiāxiāng wánr!",
+   "vi": "Nhất định phải nếm thử cao lầu. Chào đón cậu có dịp đến quê mình chơi!"
+  }
+ ],
+ "lecture": [
+  "Trình tự: vị trí (在……) → đặc điểm chung (是一座……) → khí hậu → cảnh đẹp → món ăn → lời mời.",
+  "Miêu tả cảnh: 到处都……, V + 着 (挂着灯笼), 特别 + Adj.",
+  "Nói khí hậu: 一年四季……, 比较 + Adj, 不过……",
+  "Câu kết: 欢迎你有机会来……玩儿!"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vị trí và đặc điểm",
+   "formula": "我的家乡在 + vị trí，是一座 + Adj + 的 + 城市",
+   "examples": [
+    {
+     "hanzi": "我的家乡在中国南方，是一座美丽的海边城市。",
+     "pinyin": "Wǒ de jiāxiāng zài Zhōngguó nánfāng, shì yí zuò měilì de hǎibiān chéngshì.",
+     "vi": "Quê tôi ở miền Nam Trung Quốc, là một thành phố biển xinh đẹp."
+    },
+    {
+     "hanzi": "河内是一座历史悠久的城市。",
+     "pinyin": "Hénèi shì yí zuò lìshǐ yōujiǔ de chéngshì.",
+     "vi": "Hà Nội là một thành phố lịch sử lâu đời."
+    }
+   ]
+  },
+  {
+   "title": "Khắp nơi",
+   "formula": "到处都 + V / 是 + N",
+   "examples": [
+    {
+     "hanzi": "春天公园里到处都是花。",
+     "pinyin": "Chūntiān gōngyuán lǐ dàochù dōu shì huā.",
+     "vi": "Mùa xuân trong công viên khắp nơi là hoa."
+    },
+    {
+     "hanzi": "节日的时候，街上到处都挂着国旗。",
+     "pinyin": "Jiérì de shíhou, jiē shang dàochù dōu guà zhe guóqí.",
+     "vi": "Ngày lễ, trên phố khắp nơi treo cờ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "会安 = Hội An; 日本桥 = Chùa Cầu (cầu Nhật Bản); 高楼面 = cao lầu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "家乡",
+   "pinyin": "jiāxiāng",
+   "hanViet": "gia hương",
+   "pos": "Danh từ",
+   "vi": "quê hương",
+   "example": {
+    "hanzi": "我的家乡",
+    "pinyin": "wǒ de jiāxiāng",
+    "vi": "quê tôi"
+   }
+  },
+  {
+   "hanzi": "古城",
+   "pinyin": "gǔchéng",
+   "hanViet": "cổ thành",
+   "pos": "Danh từ",
+   "vi": "phố cổ, thành cổ",
+   "example": {
+    "hanzi": "有名的古城",
+    "pinyin": "yǒumíng de gǔchéng",
+    "vi": "phố cổ nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "气候",
+   "pinyin": "qìhòu",
+   "hanViet": "khí hậu",
+   "pos": "Danh từ",
+   "vi": "khí hậu",
+   "example": {
+    "hanzi": "气候温暖",
+    "pinyin": "qìhòu wēnnuǎn",
+    "vi": "khí hậu ấm áp"
+   }
+  },
+  {
+   "hanzi": "四季",
+   "pinyin": "sìjì",
+   "hanViet": "tứ quý",
+   "pos": "Danh từ",
+   "vi": "bốn mùa",
+   "example": {
+    "hanzi": "一年四季",
+    "pinyin": "yì nián sìjì",
+    "vi": "quanh năm"
+   }
+  },
+  {
+   "hanzi": "到处",
+   "pinyin": "dàochù",
+   "hanViet": "đáo xứ",
+   "pos": "Phó từ",
+   "vi": "khắp nơi",
+   "example": {
+    "hanzi": "到处都是",
+    "pinyin": "dàochù dōu shì",
+    "vi": "khắp nơi đều là"
+   }
+  },
+  {
+   "hanzi": "挂",
+   "pinyin": "guà",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "treo",
+   "example": {
+    "hanzi": "挂灯笼",
+    "pinyin": "guà dēnglong",
+    "vi": "treo đèn lồng"
+   }
+  },
+  {
+   "hanzi": "灯笼",
+   "pinyin": "dēnglong",
+   "hanViet": "đăng lung",
+   "pos": "Danh từ",
+   "vi": "đèn lồng",
+   "example": {
+    "hanzi": "红灯笼",
+    "pinyin": "hóng dēnglong",
+    "vi": "đèn lồng đỏ"
+   }
+  },
+  {
+   "hanzi": "特色",
+   "pinyin": "tèsè",
+   "hanViet": "đặc sắc",
+   "pos": "Danh từ",
+   "vi": "đặc sắc, đặc trưng",
+   "example": {
+    "hanzi": "特色菜",
+    "pinyin": "tèsè cài",
+    "vi": "món đặc sản"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Quê Mỹ Linh ở đâu?",
+   "audio": "我的家乡在越南中部的会安，是一座有名的古城。",
+   "options": [
+    "Hội An",
+    "Hà Nội",
+    "Sài Gòn"
+   ],
+   "answer": 0,
+   "explain": "会安."
+  },
+  {
+   "type": "choice",
+   "prompt": "四季 nghĩa là gì?",
+   "options": [
+    "phố cổ",
+    "bốn mùa",
+    "treo",
+    "đặc sắc"
+   ],
+   "answer": 1,
+   "explain": "四季 (sìjì): bốn mùa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn mời bạn đến quê mình. Bạn nói gì?",
+   "options": [
+    "欢迎你有机会来我家乡玩儿！",
+    "你来我家乡玩儿了吗？",
+    "我家乡欢迎不来。"
+   ],
+   "answer": 0,
+   "explain": "Câu mời kết bài."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khí hậu Hội An mùa thu thế nào?",
+   "options": [
+    "Mưa nhiều, có khi lụt",
+    "Rất lạnh, có tuyết",
+    "Khô và nóng"
+   ],
+   "answer": 0,
+   "explain": "秋天雨水很多."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "古城",
+     "phố cổ"
+    ],
+    [
+     "气候",
+     "khí hậu"
+    ],
+    [
+     "灯笼",
+     "đèn lồng"
+    ],
+    [
+     "挂",
+     "treo"
+    ]
+   ],
+   "explain": "古城 phố cổ · 气候 khí hậu · 灯笼 đèn lồng · 挂 treo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "春天",
+    "公园里",
+    "到处都是",
+    "花"
+   ],
+   "vi": "Mùa xuân trong công viên khắp nơi là hoa.",
+   "explain": "到处都是 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "灯笼",
+   "answer": "dēnglong",
+   "vi": "đèn lồng",
+   "explain": "灯笼 đọc là dēnglong."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我的家乡在越南中部的会安，是一座有名的古城。",
+   "pinyin": "Wǒ de jiāxiāng zài Yuènán zhōngbù de Huì'ān, shì yí zuò yǒumíng de gǔchéng.",
+   "vi": "Quê mình ở Hội An miền Trung Việt Nam, là một phố cổ nổi tiếng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一年四季都比较暖和，不过秋天雨水很多，有时候还会发大水。",
+   "pinyin": "Yì nián sìjì dōu bǐjiào nuǎnhuo, búguò qiūtiān yǔshuǐ hěn duō, yǒu shíhou hái huì fā dàshuǐ.",
+   "vi": "Quanh năm khá ấm, nhưng mùa thu mưa nhiều, có khi còn lụt."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最有名的是老街和日本桥。晚上到处都挂着灯笼，特别漂亮。",
+   "pinyin": "Zuì yǒumíng de shì lǎo jiē hé Rìběn qiáo. Wǎnshang dàochù dōu guà zhe dēnglong, tèbié piàoliang.",
+   "vi": "Nổi tiếng nhất là phố cổ và Chùa Cầu. Buổi tối khắp nơi treo đèn lồng, rất đẹp."
+  }
+ ]
+}

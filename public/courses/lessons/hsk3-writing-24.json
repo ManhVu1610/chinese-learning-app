@@ -1,0 +1,303 @@
+{
+ "id": "hsk3-writing-24",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 24,
+ "title": "Chữ dễ nhầm: 大 太 犬",
+ "desc": "Phân biệt 大 (to), 太 (quá), 犬 (chó) theo vị trí dấu chấm; luyện câu với 太……了.",
+ "grammar": "大 太 犬",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“大、太、犬”三个字都从“大”来，区别在那一点。",
+   "pinyin": "“Dà, tài, quǎn” sān ge zì dōu cóng “dà” lái, qūbié zài nà yì diǎn.",
+   "vi": "Ba chữ \"大, 太, 犬\" đều từ 大 mà ra, khác nhau ở dấu chấm."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“太”的点在下面，“犬”的点在右上面。",
+   "pinyin": "“Tài” de diǎn zài xiàmiàn, “quǎn” de diǎn zài yòu shàngmiàn.",
+   "vi": "Chấm của \"太\" ở dưới, chấm của \"犬\" ở góc trên bên phải."
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。“太”是比大还大，所以加一点；“犬”的点像狗的耳朵。",
+   "pinyin": "Duì. “Tài” shì bǐ dà hái dà, suǒyǐ jiā yì diǎn; “quǎn” de diǎn xiàng gǒu de ěrduo.",
+   "vi": "Đúng. \"太\" là to hơn cả to nên thêm một chấm; chấm của \"犬\" giống tai chó."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "“太”常常用在“太……了”里面，对吗？",
+   "pinyin": "“Tài” chángcháng yòng zài “tài… le” lǐmiàn, duì ma?",
+   "vi": "\"太\" hay dùng trong \"太……了\", đúng không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对，“太好了”“太贵了”。“太阳”“太太”也用这个“太”。",
+   "pinyin": "Duì, “tài hǎo le” “tài guì le”. “Tàiyáng” “tàitai” yě yòng zhège “tài”.",
+   "vi": "Đúng, \"太好了\", \"太贵了\". \"太阳\", \"太太\" cũng dùng chữ 太 này."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：那只大狗太可爱了，可是“犬”字我很少用。",
+   "pinyin": "Nà zhī dà gǒu tài kě'ài le, kěshì “quǎn” zì wǒ hěn shǎo yòng.",
+   "vi": "Em viết một câu: Con chó to đó dễ thương quá, nhưng chữ \"犬\" em ít dùng."
+  }
+ ],
+ "lecture": [
+  "大 (to) 3 nét · 太 (quá) = 大 + chấm dưới · 犬 (chó) = 大 + chấm trên phải.",
+  "太 + Adj + 了: quá … (khen hoặc chê): 太好了, 太贵了.",
+  "太阳 = mặt trời; 太太 = bà, vợ.",
+  "犬 ít dùng một mình, thường gặp trong từ trang trọng hoặc làm bộ (哭, 器 có 犬)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Quá …",
+   "formula": "太 + Adj + 了",
+   "examples": [
+    {
+     "hanzi": "这件衣服太贵了。",
+     "pinyin": "Zhè jiàn yīfu tài guì le.",
+     "vi": "Cái áo này đắt quá."
+    }
+   ]
+  },
+  {
+   "title": "Không … lắm",
+   "formula": "不太 + Adj",
+   "examples": [
+    {
+     "hanzi": "今天不太冷。",
+     "pinyin": "Jīntiān bú tài lěng.",
+     "vi": "Hôm nay không lạnh lắm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "太 là chữ hay gặp trong bài viết HSK 3: 太……了 dùng cảm thán, 不太 dùng phủ định nhẹ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "大",
+   "pinyin": "dà",
+   "hanViet": "đại",
+   "pos": "Tính từ",
+   "vi": "to",
+   "example": {
+    "hanzi": "很大",
+    "pinyin": "hěn dà",
+    "vi": "rất to"
+   }
+  },
+  {
+   "hanzi": "太",
+   "pinyin": "tài",
+   "hanViet": "thái",
+   "pos": "Phó từ",
+   "vi": "quá",
+   "example": {
+    "hanzi": "太好了",
+    "pinyin": "tài hǎo le",
+    "vi": "tốt quá"
+   }
+  },
+  {
+   "hanzi": "犬",
+   "pinyin": "quǎn",
+   "hanViet": "khuyển",
+   "pos": "Danh từ",
+   "vi": "chó",
+   "example": {
+    "hanzi": "警犬",
+    "pinyin": "jǐngquǎn",
+    "vi": "chó nghiệp vụ"
+   }
+  },
+  {
+   "hanzi": "太阳",
+   "pinyin": "tàiyáng",
+   "hanViet": "thái dương",
+   "pos": "Danh từ",
+   "vi": "mặt trời",
+   "example": {
+    "hanzi": "太阳出来了",
+    "pinyin": "tàiyáng chūlái le",
+    "vi": "mặt trời lên rồi"
+   }
+  },
+  {
+   "hanzi": "太太",
+   "pinyin": "tàitai",
+   "hanViet": "thái thái",
+   "pos": "Danh từ",
+   "vi": "bà, vợ",
+   "example": {
+    "hanzi": "王太太",
+    "pinyin": "Wáng tàitai",
+    "vi": "bà Vương"
+   }
+  },
+  {
+   "hanzi": "可爱",
+   "pinyin": "kě'ài",
+   "hanViet": "khả ái",
+   "pos": "Tính từ",
+   "vi": "dễ thương",
+   "example": {
+    "hanzi": "很可爱",
+    "pinyin": "hěn kě'ài",
+    "vi": "rất dễ thương"
+   }
+  },
+  {
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "hanViet": "quý",
+   "pos": "Tính từ",
+   "vi": "đắt",
+   "example": {
+    "hanzi": "太贵了",
+    "pinyin": "tài guì le",
+    "vi": "đắt quá"
+   }
+  },
+  {
+   "hanzi": "区别",
+   "pinyin": "qūbié",
+   "hanViet": "khu biệt",
+   "pos": "Danh từ",
+   "vi": "sự khác nhau",
+   "example": {
+    "hanzi": "有区别",
+    "pinyin": "yǒu qūbié",
+    "vi": "có khác biệt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "太阳 nghĩa là gì?",
+   "options": [
+    "quá",
+    "to",
+    "mặt trời",
+    "sự khác nhau"
+   ],
+   "answer": 2,
+   "explain": "太阳 (tàiyáng): mặt trời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 太 có dấu chấm ở đâu?",
+   "options": [
+    "Phía dưới",
+    "Trên bên phải",
+    "Không có"
+   ],
+   "answer": 0,
+   "explain": "太 chấm dưới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 犬 nghĩa là gì?",
+   "options": [
+    "Chó",
+    "Quá",
+    "To"
+   ],
+   "answer": 0,
+   "explain": "犬 = chó."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "太太",
+     "bà"
+    ],
+    [
+     "太",
+     "quá"
+    ],
+    [
+     "大",
+     "to"
+    ],
+    [
+     "犬",
+     "chó"
+    ]
+   ],
+   "explain": "太太 bà · 太 quá · 大 to · 犬 chó."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mặt trời\" viết thế nào?",
+   "options": [
+    "太阳",
+    "大阳",
+    "犬阳"
+   ],
+   "answer": 0,
+   "explain": "太阳."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "这件衣服",
+   "after": "贵了。",
+   "options": [
+    "太",
+    "大",
+    "犬"
+   ],
+   "answer": 0,
+   "vi": "Cái áo này đắt quá.",
+   "explain": "太 + Adj + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今天",
+    "不太",
+    "冷"
+   ],
+   "vi": "Hôm nay không lạnh lắm.",
+   "explain": "不太 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "可爱",
+   "answer": "kě'ài",
+   "vi": "dễ thương",
+   "explain": "可爱 đọc là kě'ài."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "太太",
+   "answer": "tàitai",
+   "vi": "bà",
+   "explain": "太太 đọc là tàitai."
+  }
+ ]
+}

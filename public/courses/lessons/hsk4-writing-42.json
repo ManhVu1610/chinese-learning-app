@@ -1,0 +1,304 @@
+{
+ "id": "hsk4-writing-42",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 42,
+ "title": "Viết email công việc",
+ "desc": "Viết email công việc ngắn: lời chào, mục đích, nội dung chính, đề nghị, lời kết.",
+ "grammar": "邮件",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "刘老师，我要给公司的经理写一封邮件，请假两天。怎么开头呢？",
+   "pinyin": "Liú lǎoshī, wǒ yào gěi gōngsī de jīnglǐ xiě yì fēng yóujiàn, qǐngjià liǎng tiān. Zěnme kāitóu ne?",
+   "vi": "Cô Lưu, em phải viết email cho giám đốc xin nghỉ hai ngày. Mở đầu thế nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "开头写称呼，比如\"王经理：您好！\"然后第一句就说明写信的目的。",
+   "pinyin": "Kāitóu xiě chēnghu, bǐrú \"Wáng jīnglǐ: nín hǎo!\" Ránhòu dì yī jù jiù shuōmíng xiě xìn de mùdì.",
+   "vi": "Mở đầu viết lời xưng hô, như \"王经理：您好！\" Rồi câu đầu nói rõ mục đích."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"我想请两天假，因为我母亲生病住院了，需要我照顾。\"",
+   "pinyin": "\"Wǒ xiǎng qǐng liǎng tiān jià, yīnwèi wǒ mǔqīn shēngbìng zhùyuàn le, xūyào wǒ zhàogù.\"",
+   "vi": "\"Tôi muốn xin nghỉ hai ngày, vì mẹ tôi ốm nằm viện, cần tôi chăm sóc.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很清楚。接着说工作怎么安排：\"我手上的工作已经交给小李了。\"",
+   "pinyin": "Hěn qīngchu. Jiēzhe shuō gōngzuò zěnme ānpái: \"Wǒ shǒu shang de gōngzuò yǐjīng jiāo gěi Xiǎo Lǐ le.\"",
+   "vi": "Rất rõ. Tiếp theo nói công việc sắp xếp thế nào: \"Việc đang làm tôi đã giao cho Tiểu Lý.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后写\"希望您能批准。谢谢！\"再写名字和日期。",
+   "pinyin": "Zuìhòu xiě \"xīwàng nín néng pīzhǔn. Xièxie!\" Zài xiě míngzi hé rìqī.",
+   "vi": "Cuối cùng viết \"Mong anh phê duyệt. Cảm ơn!\" Rồi viết tên và ngày."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。工作邮件要礼貌、简短、清楚，多用\"您\"。",
+   "pinyin": "Duì. Gōngzuò yóujiàn yào lǐmào, jiǎnduǎn, qīngchu, duō yòng \"nín\".",
+   "vi": "Đúng. Email công việc phải lịch sự, ngắn gọn, rõ ràng, dùng nhiều \"您\"."
+  }
+ ],
+ "lecture": [
+  "Xưng hô: 王经理：您好！",
+  "Mục đích: 我写这封邮件是想……/ 我想……",
+  "Nội dung + sắp xếp: 我已经……; 如果有问题，请……",
+  "Kết: 希望您能……谢谢！ + tên + ngày."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói mục đích email",
+   "formula": "我写这封邮件是想 + V",
+   "examples": [
+    {
+     "hanzi": "我写这封邮件是想跟您请两天假。",
+     "pinyin": "Wǒ xiě zhè fēng yóujiàn shì xiǎng gēn nín qǐng liǎng tiān jià.",
+     "vi": "Tôi viết email này là muốn xin anh nghỉ hai ngày."
+    }
+   ]
+  },
+  {
+   "title": "Lời đề nghị lịch sự",
+   "formula": "希望您能 + V / 麻烦您 + V",
+   "examples": [
+    {
+     "hanzi": "希望您能批准，谢谢！",
+     "pinyin": "Xīwàng nín néng pīzhǔn, xièxie!",
+     "vi": "Mong anh phê duyệt, cảm ơn!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lưu ý: 请假 là động từ li hợp — thời gian có thể chen vào giữa: \"请两天假\" (cũng hay nói \"请假两天\"), nhưng không nói \"请假两天假\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "邮件",
+   "pinyin": "yóujiàn",
+   "hanViet": "bưu kiện",
+   "pos": "Danh từ",
+   "vi": "email, thư",
+   "example": {
+    "hanzi": "一封邮件",
+    "pinyin": "yì fēng yóujiàn",
+    "vi": "một bức email"
+   }
+  },
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐngjià",
+   "hanViet": "thỉnh giả",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "请两天假",
+    "pinyin": "qǐng liǎng tiān jià",
+    "vi": "xin nghỉ hai ngày"
+   }
+  },
+  {
+   "hanzi": "称呼",
+   "pinyin": "chēnghu",
+   "hanViet": "xưng hô",
+   "pos": "Danh từ",
+   "vi": "lời xưng hô",
+   "example": {
+    "hanzi": "写称呼",
+    "pinyin": "xiě chēnghu",
+    "vi": "viết xưng hô"
+   }
+  },
+  {
+   "hanzi": "住院",
+   "pinyin": "zhùyuàn",
+   "hanViet": "trú viện",
+   "pos": "Động từ",
+   "vi": "nằm viện",
+   "example": {
+    "hanzi": "生病住院",
+    "pinyin": "shēngbìng zhùyuàn",
+    "vi": "ốm nằm viện"
+   }
+  },
+  {
+   "hanzi": "安排",
+   "pinyin": "ānpái",
+   "hanViet": "an bài",
+   "pos": "Động từ",
+   "vi": "sắp xếp",
+   "example": {
+    "hanzi": "安排工作",
+    "pinyin": "ānpái gōngzuò",
+    "vi": "sắp xếp công việc"
+   }
+  },
+  {
+   "hanzi": "批准",
+   "pinyin": "pīzhǔn",
+   "hanViet": "phê chuẩn",
+   "pos": "Động từ",
+   "vi": "phê duyệt",
+   "example": {
+    "hanzi": "希望批准",
+    "pinyin": "xīwàng pīzhǔn",
+    "vi": "mong phê duyệt"
+   }
+  },
+  {
+   "hanzi": "礼貌",
+   "pinyin": "lǐmào",
+   "hanViet": "lễ mạo",
+   "pos": "Tính từ",
+   "vi": "lịch sự",
+   "example": {
+    "hanzi": "很有礼貌",
+    "pinyin": "hěn yǒu lǐmào",
+    "vi": "rất lịch sự"
+   }
+  },
+  {
+   "hanzi": "简短",
+   "pinyin": "jiǎnduǎn",
+   "hanViet": "giản đoản",
+   "pos": "Tính từ",
+   "vi": "ngắn gọn",
+   "example": {
+    "hanzi": "简短的邮件",
+    "pinyin": "jiǎnduǎn de yóujiàn",
+    "vi": "email ngắn gọn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "安排 nghĩa là gì?",
+   "options": [
+    "sắp xếp",
+    "ngắn gọn",
+    "lịch sự",
+    "nằm viện"
+   ],
+   "answer": 0,
+   "explain": "安排 (ānpái): sắp xếp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu mở đầu email nào phù hợp nhất?",
+   "options": [
+    "王经理：您好！",
+    "喂，王经理！",
+    "王经理，你干什么？"
+   ],
+   "answer": 0,
+   "explain": "Xưng hô + 您好."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我想请两天假。",
+    "我想请假两天假。",
+    "我想两天请假假。"
+   ],
+   "answer": 0,
+   "explain": "请 + thời gian + 假."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "请假",
+     "xin nghỉ"
+    ],
+    [
+     "礼貌",
+     "lịch sự"
+    ],
+    [
+     "安排",
+     "sắp xếp"
+    ],
+    [
+     "住院",
+     "nằm viện"
+    ]
+   ],
+   "explain": "请假 xin nghỉ · 礼貌 lịch sự · 安排 sắp xếp · 住院 nằm viện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Email công việc cần thế nào?",
+   "options": [
+    "礼貌、简短、清楚",
+    "越长越好",
+    "多用网络语言"
+   ],
+   "answer": 0,
+   "explain": "Lịch sự, ngắn gọn, rõ ràng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "希望您能",
+   "after": "，谢谢！",
+   "options": [
+    "批准",
+    "批评",
+    "准备"
+   ],
+   "answer": 0,
+   "vi": "Mong anh phê duyệt, cảm ơn!",
+   "explain": "批准: phê duyệt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我手上的工作",
+    "已经",
+    "交给",
+    "小李了"
+   ],
+   "vi": "Việc đang làm tôi đã giao cho Tiểu Lý rồi.",
+   "explain": "S + 已经 + 交给 + người + 了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "住院",
+   "answer": "zhùyuàn",
+   "vi": "nằm viện",
+   "explain": "住院 đọc là zhùyuàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "批准",
+   "answer": "pīzhǔn",
+   "vi": "phê duyệt",
+   "explain": "批准 đọc là pīzhǔn."
+  }
+ ]
+}

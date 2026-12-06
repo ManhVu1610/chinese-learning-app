@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-11",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 11,
+ "title": "Câu tồn hiện",
+ "desc": "Câu tồn hiện: nơi chốn + V着/V了 + người/vật, diễn tả cái gì tồn tại, xuất hiện hay biến mất.",
+ "grammar": "nơi + V着 + N",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Thầy Lưu",
+   "color": "lilac"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "安娜，你描述一下你的房间吧。",
+   "pinyin": "Ānnà, nǐ miáoshù yíxià nǐ de fángjiān ba.",
+   "vi": "An Na, em tả phòng của em đi."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我的房间不大。墙上挂着一张中国地图。",
+   "pinyin": "Wǒ de fángjiān bú dà. Qiáng shang guà zhe yì zhāng Zhōngguó dìtú.",
+   "vi": "Phòng em không to. Trên tường treo một tấm bản đồ Trung Quốc."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "桌子上有什么？",
+   "pinyin": "Zhuōzi shang yǒu shénme?",
+   "vi": "Trên bàn có gì?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "桌子上放着一台电脑和几本书。窗户旁边摆着一盆花。",
+   "pinyin": "Zhuōzi shang fàng zhe yì tái diànnǎo hé jǐ běn shū. Chuānghu pángbiān bǎi zhe yì pén huā.",
+   "vi": "Trên bàn đặt một chiếc máy tính và mấy quyển sách. Cạnh cửa sổ bày một chậu hoa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。昨天你们宿舍来了什么人？",
+   "pinyin": "Hěn hǎo. Zuótiān nǐmen sùshè lái le shénme rén?",
+   "vi": "Rất tốt. Hôm qua ký túc xá các em có ai đến?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "昨天我们宿舍搬来了一个新同学，是从日本来的。",
+   "pinyin": "Zuótiān wǒmen sùshè bān lái le yí ge xīn tóngxué, shì cóng Rìběn lái de.",
+   "vi": "Hôm qua ký túc xá chúng em có một bạn mới chuyển đến, đến từ Nhật Bản."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "她叫什么名字？",
+   "pinyin": "Tā jiào shénme míngzi?",
+   "vi": "Bạn ấy tên gì?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "叫山田。门上贴着她的名字呢。",
+   "pinyin": "Jiào Shāntián. Mén shang tiē zhe tā de míngzi ne.",
+   "vi": "Tên Yamada. Trên cửa có dán tên bạn ấy đấy."
+  }
+ ],
+ "lecture": [
+  "Câu tồn hiện: nơi chốn + V着 + số lượng + N: ở đâu có cái gì (tồn tại).",
+  "Nơi chốn + V了/V来了 + N: ở đâu xuất hiện/biến mất cái gì (来了一个新同学, 走了一个人).",
+  "Chủ ngữ là nơi chốn, không dùng 在 trước: 墙上挂着…, không nói 在墙上挂着….",
+  "Danh từ phía sau thường chưa xác định: 一张地图, 几本书."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tồn tại",
+   "formula": "nơi + V着 + số + lượng từ + N",
+   "examples": [
+    {
+     "hanzi": "墙上挂着一张地图。",
+     "pinyin": "Qiáng shang guà zhe yì zhāng dìtú.",
+     "vi": "Trên tường treo một tấm bản đồ."
+    },
+    {
+     "hanzi": "桌子上放着几本书。",
+     "pinyin": "Zhuōzi shang fàng zhe jǐ běn shū.",
+     "vi": "Trên bàn đặt mấy quyển sách."
+    }
+   ]
+  },
+  {
+   "title": "Xuất hiện, biến mất",
+   "formula": "nơi/thời gian + V了/V来了 + N",
+   "examples": [
+    {
+     "hanzi": "我们班来了一个新同学。",
+     "pinyin": "Wǒmen bān lái le yí ge xīn tóngxué.",
+     "vi": "Lớp chúng tôi có một bạn mới đến."
+    },
+    {
+     "hanzi": "前面走过来一个人。",
+     "pinyin": "Qiánmian zǒu guòlai yí ge rén.",
+     "vi": "Phía trước có một người đi tới."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu tồn hiện rất hay dùng khi miêu tả phòng, tranh, cảnh vật."
+ ],
+ "vocab": [
+  {
+   "hanzi": "描述",
+   "pinyin": "miáoshù",
+   "hanViet": "miêu thuật",
+   "pos": "Động từ",
+   "vi": "miêu tả",
+   "example": {
+    "hanzi": "描述一下",
+    "pinyin": "miáoshù yíxià",
+    "vi": "miêu tả một chút"
+   }
+  },
+  {
+   "hanzi": "墙",
+   "pinyin": "qiáng",
+   "hanViet": "tường",
+   "pos": "Danh từ",
+   "vi": "bức tường",
+   "example": {
+    "hanzi": "墙上",
+    "pinyin": "qiáng shang",
+    "vi": "trên tường"
+   }
+  },
+  {
+   "hanzi": "地图",
+   "pinyin": "dìtú",
+   "hanViet": "địa đồ",
+   "pos": "Danh từ",
+   "vi": "bản đồ",
+   "example": {
+    "hanzi": "一张地图",
+    "pinyin": "yì zhāng dìtú",
+    "vi": "một tấm bản đồ"
+   }
+  },
+  {
+   "hanzi": "台",
+   "pinyin": "tái",
+   "hanViet": "đài",
+   "pos": "Lượng từ",
+   "vi": "chiếc (máy)",
+   "example": {
+    "hanzi": "一台电脑",
+    "pinyin": "yì tái diànnǎo",
+    "vi": "một chiếc máy tính"
+   }
+  },
+  {
+   "hanzi": "摆",
+   "pinyin": "bǎi",
+   "hanViet": "bãi",
+   "pos": "Động từ",
+   "vi": "bày",
+   "example": {
+    "hanzi": "摆着花",
+    "pinyin": "bǎi zhe huā",
+    "vi": "bày hoa"
+   }
+  },
+  {
+   "hanzi": "盆",
+   "pinyin": "pén",
+   "hanViet": "bồn",
+   "pos": "Lượng từ",
+   "vi": "chậu",
+   "example": {
+    "hanzi": "一盆花",
+    "pinyin": "yì pén huā",
+    "vi": "một chậu hoa"
+   }
+  },
+  {
+   "hanzi": "宿舍",
+   "pinyin": "sùshè",
+   "hanViet": "túc xá",
+   "pos": "Danh từ",
+   "vi": "ký túc xá",
+   "example": {
+    "hanzi": "学生宿舍",
+    "pinyin": "xuésheng sùshè",
+    "vi": "ký túc xá sinh viên"
+   }
+  },
+  {
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "hanViet": "đồng học",
+   "pos": "Danh từ",
+   "vi": "bạn học",
+   "example": {
+    "hanzi": "新同学",
+    "pinyin": "xīn tóngxué",
+    "vi": "bạn mới"
+   }
+  },
+  {
+   "hanzi": "贴",
+   "pinyin": "tiē",
+   "hanViet": "thiếp",
+   "pos": "Động từ",
+   "vi": "dán",
+   "example": {
+    "hanzi": "贴着名字",
+    "pinyin": "tiē zhe míngzi",
+    "vi": "dán tên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trên tường phòng An Na có gì?",
+   "audio": "我的房间不大。墙上挂着一张中国地图。",
+   "options": [
+    "Bản đồ Trung Quốc",
+    "Ảnh gia đình",
+    "Đồng hồ"
+   ],
+   "answer": 0,
+   "explain": "墙上挂着一张中国地图."
+  },
+  {
+   "type": "choice",
+   "prompt": "宿舍 nghĩa là gì?",
+   "options": [
+    "bức tường",
+    "dán",
+    "ký túc xá",
+    "chiếc (máy)"
+   ],
+   "answer": 2,
+   "explain": "宿舍 (sùshè): ký túc xá."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "桌子上放",
+   "after": "一台电脑。",
+   "options": [
+    "着",
+    "过",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Trên bàn đặt một chiếc máy tính.",
+   "explain": "nơi + V着 + N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们班",
+    "来了",
+    "一个",
+    "新",
+    "同学"
+   ],
+   "vi": "Lớp chúng tôi có một bạn mới đến.",
+   "explain": "nơi + V了 + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "同学",
+     "bạn học"
+    ],
+    [
+     "台",
+     "chiếc (máy)"
+    ],
+    [
+     "宿舍",
+     "ký túc xá"
+    ],
+    [
+     "盆",
+     "chậu"
+    ]
+   ],
+   "explain": "同学 bạn học · 台 chiếc (máy) · 宿舍 ký túc xá · 盆 chậu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "墙上挂着一张地图。",
+    "在墙上挂着一张地图。",
+    "一张地图挂着墙上。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn làm chủ ngữ, không cần 在."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "地图",
+   "answer": "dìtú",
+   "vi": "bản đồ",
+   "explain": "地图 đọc là dìtú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "桌子上放着一台电脑和几本书。窗户旁边摆着一盆花。",
+   "pinyin": "Zhuōzi shang fàng zhe yì tái diànnǎo hé jǐ běn shū. Chuānghu pángbiān bǎi zhe yì pén huā.",
+   "vi": "Trên bàn đặt một chiếc máy tính và mấy quyển sách. Cạnh cửa sổ bày một chậu hoa."
+  }
+ ]
+}

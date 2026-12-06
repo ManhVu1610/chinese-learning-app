@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-14",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 14,
+ "title": "Anh cao hơn em",
+ "desc": "So sánh hơn với A 比 B + tính từ và mức độ chênh lệch.",
+ "grammar": "A 比 B + adj",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王明，这是你哥哥吗？他比你高！",
+   "pinyin": "Wáng Míng, zhè shì nǐ gēge ma? Tā bǐ nǐ gāo!",
+   "vi": "Vương Minh, đây là anh trai bạn à? Anh ấy cao hơn bạn!"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对，他比我高十公分，也比我大三岁。",
+   "pinyin": "Duì, tā bǐ wǒ gāo shí gōngfēn, yě bǐ wǒ dà sān suì.",
+   "vi": "Ừ, anh ấy cao hơn mình 10 phân, cũng lớn hơn mình ba tuổi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你们俩谁的汉字写得好？",
+   "pinyin": "Nǐmen liǎ shéi de Hànzì xiě de hǎo?",
+   "vi": "Hai anh em ai viết chữ Hán đẹp hơn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "他写得比我好多了。可是我跑步跑得比他快。",
+   "pinyin": "Tā xiě de bǐ wǒ hǎo duō le. Kěshì wǒ pǎobù pǎo de bǐ tā kuài.",
+   "vi": "Anh ấy viết đẹp hơn mình nhiều. Nhưng mình chạy nhanh hơn anh ấy."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "今天比昨天热一点儿，我们去喝点儿果汁吧。",
+   "pinyin": "Jīntiān bǐ zuótiān rè yìdiǎnr, wǒmen qù hē diǎnr guǒzhī ba.",
+   "vi": "Hôm nay nóng hơn hôm qua một chút, mình đi uống nước ép nhé."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好！这家店的果汁比那家便宜。",
+   "pinyin": "Hǎo! Zhè jiā diàn de guǒzhī bǐ nà jiā piányi.",
+   "vi": "Được! Nước ép quán này rẻ hơn quán kia."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "也比那家好喝吗？",
+   "pinyin": "Yě bǐ nà jiā hǎohē ma?",
+   "vi": "Cũng ngon hơn quán kia à?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "当然！",
+   "pinyin": "Dāngrán!",
+   "vi": "Đương nhiên!"
+  }
+ ],
+ "lecture": [
+  "A 比 B + tính từ = A … hơn B: 他比我高.",
+  "Mức chênh đứng sau tính từ: 一点儿 (một chút), 多了 / 得多 (nhiều), số lượng cụ thể (高十公分, 大三岁).",
+  "Không dùng 很, 非常, 太 trước tính từ trong câu 比.",
+  "So sánh cách làm: V + 得 + 比 + B + adj: 我跑得比他快."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So sánh hơn",
+   "formula": "A + 比 + B + adj (+ mức chênh)",
+   "examples": [
+    {
+     "hanzi": "他比我大三岁。",
+     "pinyin": "Tā bǐ wǒ dà sān suì.",
+     "vi": "Anh ấy lớn hơn tôi ba tuổi."
+    },
+    {
+     "hanzi": "今天比昨天热一点儿。",
+     "pinyin": "Jīntiān bǐ zuótiān rè yìdiǎnr.",
+     "vi": "Hôm nay nóng hơn hôm qua một chút."
+    }
+   ]
+  },
+  {
+   "title": "So sánh cách làm",
+   "formula": "S + V + 得 + 比 + B + adj",
+   "examples": [
+    {
+     "hanzi": "我跑得比他快。",
+     "pinyin": "Wǒ pǎo de bǐ tā kuài.",
+     "vi": "Tôi chạy nhanh hơn anh ấy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi thường gặp: 他比我很高 ✗ → 他比我高多了 ✓."
+ ],
+ "vocab": [
+  {
+   "hanzi": "比",
+   "pinyin": "bǐ",
+   "hanViet": "tỷ",
+   "pos": "Giới từ",
+   "vi": "so với, hơn",
+   "example": {
+    "hanzi": "我比他大。",
+    "pinyin": "Wǒ bǐ tā dà.",
+    "vi": "Tôi lớn hơn anh ấy."
+   }
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "hanViet": "ca ca",
+   "pos": "Danh từ",
+   "vi": "anh trai",
+   "example": {
+    "hanzi": "我有一个哥哥。",
+    "pinyin": "Wǒ yǒu yí ge gēge.",
+    "vi": "Tôi có một anh trai."
+   }
+  },
+  {
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "hanViet": "cao",
+   "pos": "Tính từ",
+   "vi": "cao",
+   "example": {
+    "hanzi": "他很高。",
+    "pinyin": "Tā hěn gāo.",
+    "vi": "Anh ấy rất cao."
+   }
+  },
+  {
+   "hanzi": "公分",
+   "pinyin": "gōngfēn",
+   "hanViet": "công phân",
+   "pos": "Lượng từ",
+   "vi": "xen-ti-mét",
+   "example": {
+    "hanzi": "他一米八十公分。",
+    "pinyin": "Tā yì mǐ bāshí gōngfēn.",
+    "vi": "Anh ấy cao một mét tám mươi."
+   }
+  },
+  {
+   "hanzi": "俩",
+   "pinyin": "liǎ",
+   "hanViet": "lưỡng",
+   "pos": "Số từ",
+   "vi": "hai (người)",
+   "example": {
+    "hanzi": "你们俩",
+    "pinyin": "nǐmen liǎ",
+    "vi": "hai bạn"
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay rất nóng."
+   }
+  },
+  {
+   "hanzi": "果汁",
+   "pinyin": "guǒzhī",
+   "hanViet": "quả trấp",
+   "pos": "Danh từ",
+   "vi": "nước ép",
+   "example": {
+    "hanzi": "我要一杯果汁。",
+    "pinyin": "Wǒ yào yì bēi guǒzhī.",
+    "vi": "Tôi lấy một cốc nước ép."
+   }
+  },
+  {
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "hanViet": "tiện nghi",
+   "pos": "Tính từ",
+   "vi": "rẻ",
+   "example": {
+    "hanzi": "这个很便宜。",
+    "pinyin": "Zhège hěn piányi.",
+    "vi": "Cái này rất rẻ."
+   }
+  },
+  {
+   "hanzi": "当然",
+   "pinyin": "dāngrán",
+   "hanViet": "đương nhiên",
+   "pos": "Phó từ",
+   "vi": "đương nhiên",
+   "example": {
+    "hanzi": "当然可以。",
+    "pinyin": "Dāngrán kěyǐ.",
+    "vi": "Đương nhiên được."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Anh trai Vương Minh lớn hơn mấy tuổi?",
+   "audio": "他比我高十公分，也比我大三岁。",
+   "options": [
+    "Ba tuổi",
+    "Mười tuổi",
+    "Hai tuổi"
+   ],
+   "answer": 0,
+   "explain": "大三岁 = lớn hơn ba tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "便宜 nghĩa là gì?",
+   "options": [
+    "rẻ",
+    "cao",
+    "xen-ti-mét",
+    "hai (người)"
+   ],
+   "answer": 0,
+   "explain": "便宜 (piányi): rẻ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "今天比昨天热一",
+   "after": "。",
+   "options": [
+    "点儿",
+    "很",
+    "非常"
+   ],
+   "answer": 0,
+   "vi": "Hôm nay nóng hơn hôm qua một chút.",
+   "explain": "Câu 比 dùng 一点儿 sau tính từ, không dùng 很."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "跑得",
+    "比他",
+    "快"
+   ],
+   "vi": "Tôi chạy nhanh hơn anh ấy.",
+   "explain": "S + V得 + 比 B + adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "高",
+     "cao"
+    ],
+    [
+     "当然",
+     "đương nhiên"
+    ],
+    [
+     "热",
+     "nóng"
+    ],
+    [
+     "果汁",
+     "nước ép"
+    ]
+   ],
+   "explain": "高 cao · 当然 đương nhiên · 热 nóng · 果汁 nước ép."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他比我高多了。",
+    "他比我很高。",
+    "他很比我高。"
+   ],
+   "answer": 0,
+   "explain": "Mức chênh đặt sau tính từ: 高多了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "公分",
+   "answer": "gōngfēn",
+   "vi": "xen-ti-mét",
+   "explain": "公分 đọc là gōngfēn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他写得比我好多了。可是我跑步跑得比他快。",
+   "pinyin": "Tā xiě de bǐ wǒ hǎo duō le. Kěshì wǒ pǎobù pǎo de bǐ tā kuài.",
+   "vi": "Anh ấy viết đẹp hơn mình nhiều. Nhưng mình chạy nhanh hơn anh ấy."
+  }
+ ]
+}

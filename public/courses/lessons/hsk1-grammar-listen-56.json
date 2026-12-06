@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-56",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 56,
+ "title": "Chọn cái nào",
+ "desc": "Hỏi lựa chọn giữa hai thứ bằng 还是.",
+ "grammar": "还是",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ viên",
+   "color": "lilac"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "fw",
+   "hanzi": "您好！您喝茶还是喝咖啡？",
+   "pinyin": "Nín hǎo! Nín hē chá háishi hē kāfēi?",
+   "vi": "Chào anh! Anh uống trà hay cà phê?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我喝咖啡。",
+   "pinyin": "Wǒ hē kāfēi.",
+   "vi": "Tôi uống cà phê."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "要热的还是冰的？",
+   "pinyin": "Yào rè de háishi bīng de?",
+   "vi": "Anh lấy nóng hay đá?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "冰的。",
+   "pinyin": "Bīng de.",
+   "vi": "Đá."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "大杯还是小杯？",
+   "pinyin": "Dà bēi háishi xiǎo bēi?",
+   "vi": "Cốc lớn hay cốc nhỏ?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "小杯。我在这儿喝。",
+   "pinyin": "Xiǎo bēi. Wǒ zài zhèr hē.",
+   "vi": "Cốc nhỏ. Tôi uống ở đây."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好的，一共十八块。",
+   "pinyin": "Hǎo de, yígòng shíbā kuài.",
+   "vi": "Vâng, tổng cộng mười tám tệ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "给你二十块。",
+   "pinyin": "Gěi nǐ èrshí kuài.",
+   "vi": "Gửi chị hai mươi tệ."
+  }
+ ],
+ "lecture": [
+  "还是 = hay là, dùng trong câu hỏi lựa chọn: A 还是 B？",
+  "Người nghe chọn một trong hai, không trả lời 是 hay 不是.",
+  "Câu có 还是 không thêm 吗 ở cuối.",
+  "Có thể rút gọn khi đã rõ: 大杯还是小杯？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi lựa chọn",
+   "formula": "S + V + A + 还是 + B？",
+   "examples": [
+    {
+     "hanzi": "你喝茶还是喝咖啡？",
+     "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+     "vi": "Bạn uống trà hay cà phê?"
+    },
+    {
+     "hanzi": "你今天去还是明天去？",
+     "pinyin": "Nǐ jīntiān qù háishi míngtiān qù?",
+     "vi": "Bạn đi hôm nay hay ngày mai?"
+    }
+   ]
+  },
+  {
+   "title": "Rút gọn",
+   "formula": "A + 还是 + B？",
+   "examples": [
+    {
+     "hanzi": "热的还是冰的？",
+     "pinyin": "Rè de háishi bīng de?",
+     "vi": "Nóng hay đá?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "还是 dùng trong câu hỏi; trong câu kể \"hoặc\" dùng 或者 (HSK 3).",
+  "Không nói 你喝茶还是咖啡吗？ vì đã có 还是 thì bỏ 吗."
+ ],
+ "vocab": [
+  {
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "hanViet": "hoàn thị",
+   "pos": "Liên từ",
+   "vi": "hay là",
+   "example": {
+    "hanzi": "你去还是我去？",
+    "pinyin": "Nǐ qù háishi wǒ qù?",
+    "vi": "Bạn đi hay tôi đi?"
+   }
+  },
+  {
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "hanViet": "già phi",
+   "pos": "Danh từ",
+   "vi": "cà phê",
+   "example": {
+    "hanzi": "我每天喝咖啡。",
+    "pinyin": "Wǒ měi tiān hē kāfēi.",
+    "vi": "Tôi uống cà phê mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "热",
+   "pinyin": "rè",
+   "hanViet": "nhiệt",
+   "pos": "Tính từ",
+   "vi": "nóng",
+   "example": {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay rất nóng."
+   }
+  },
+  {
+   "hanzi": "冰",
+   "pinyin": "bīng",
+   "hanViet": "băng",
+   "pos": "Danh từ",
+   "vi": "đá, băng",
+   "example": {
+    "hanzi": "我要冰水。",
+    "pinyin": "Wǒ yào bīng shuǐ.",
+    "vi": "Tôi lấy nước đá."
+   }
+  },
+  {
+   "hanzi": "杯",
+   "pinyin": "bēi",
+   "hanViet": "bôi",
+   "pos": "Lượng từ",
+   "vi": "cốc, ly",
+   "example": {
+    "hanzi": "一杯茶",
+    "pinyin": "yì bēi chá",
+    "vi": "một cốc trà"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共多少钱？",
+    "pinyin": "Yígòng duōshao qián?",
+    "vi": "Tổng cộng bao nhiêu tiền?"
+   }
+  },
+  {
+   "hanzi": "这儿",
+   "pinyin": "zhèr",
+   "hanViet": "giá nhi",
+   "pos": "Đại từ",
+   "vi": "ở đây",
+   "example": {
+    "hanzi": "我在这儿。",
+    "pinyin": "Wǒ zài zhèr.",
+    "vi": "Tôi ở đây."
+   }
+  },
+  {
+   "hanzi": "二十",
+   "pinyin": "èrshí",
+   "hanViet": "nhị thập",
+   "pos": "Số từ",
+   "vi": "hai mươi",
+   "example": {
+    "hanzi": "二十个人",
+    "pinyin": "èrshí ge rén",
+    "vi": "hai mươi người"
+   }
+  },
+  {
+   "hanzi": "要",
+   "pinyin": "yào",
+   "hanViet": "yếu",
+   "pos": "Động từ",
+   "vi": "muốn, lấy",
+   "example": {
+    "hanzi": "我要这个。",
+    "pinyin": "Wǒ yào zhège.",
+    "vi": "Tôi lấy cái này."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: David uống gì?",
+   "audio": "我喝咖啡。",
+   "options": [
+    "Trà",
+    "Cà phê",
+    "Nước"
+   ],
+   "answer": 1,
+   "explain": "咖啡 = cà phê."
+  },
+  {
+   "type": "choice",
+   "prompt": "咖啡 nghĩa là gì?",
+   "options": [
+    "muốn",
+    "hay là",
+    "ở đây",
+    "cà phê"
+   ],
+   "answer": 3,
+   "explain": "咖啡 (kāfēi): cà phê."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "你喝茶",
+   "after": "喝咖啡？",
+   "options": [
+    "还是",
+    "和",
+    "也"
+   ],
+   "answer": 0,
+   "vi": "Bạn uống trà hay cà phê?",
+   "explain": "Câu hỏi lựa chọn dùng 还是."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "今天去",
+    "还是",
+    "明天去"
+   ],
+   "vi": "Bạn đi hôm nay hay ngày mai?",
+   "explain": "A + 还是 + B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "二十",
+     "hai mươi"
+    ],
+    [
+     "还是",
+     "hay là"
+    ],
+    [
+     "这儿",
+     "ở đây"
+    ],
+    [
+     "要",
+     "muốn"
+    ]
+   ],
+   "explain": "二十 hai mươi · 还是 hay là · 这儿 ở đây · 要 muốn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "你喝茶还是咖啡吗？",
+    "你喝茶还是喝咖啡？",
+    "你喝茶和咖啡吗？"
+   ],
+   "answer": 1,
+   "explain": "Câu có 还是 không thêm 吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "二十",
+   "answer": "èrshí",
+   "vi": "hai mươi",
+   "explain": "二十 đọc là èrshí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "您好！您喝茶还是喝咖啡？",
+   "pinyin": "Nín hǎo! Nín hē chá háishi hē kāfēi?",
+   "vi": "Chào anh! Anh uống trà hay cà phê?"
+  }
+ ]
+}

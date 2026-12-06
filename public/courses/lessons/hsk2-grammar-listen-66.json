@@ -1,0 +1,377 @@
+{
+ "id": "hsk2-grammar-listen-66",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 66,
+ "title": "Nghe hội thoại dài",
+ "desc": "Luyện nghe một hội thoại dài, nắm thời gian, địa điểm, lý do và kết quả.",
+ "grammar": "nghe hiểu",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，这个周末你有什么打算？",
+   "pinyin": "Dàwèi, zhège zhōumò nǐ yǒu shénme dǎsuàn?",
+   "vi": "Đại Vệ, cuối tuần này bạn có dự định gì?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我本来想去爬山，可是听说星期六要下雨。",
+   "pinyin": "Wǒ běnlái xiǎng qù pá shān, kěshì tīngshuō xīngqīliù yào xià yǔ.",
+   "vi": "Mình định đi leo núi, nhưng nghe nói thứ bảy trời mưa."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "那星期天呢？星期天是晴天。",
+   "pinyin": "Nà xīngqītiān ne? Xīngqītiān shì qíngtiān.",
+   "vi": "Thế chủ nhật thì sao? Chủ nhật trời nắng."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "星期天上午我要去机场接我姐姐。",
+   "pinyin": "Xīngqītiān shàngwǔ wǒ yào qù jīchǎng jiē wǒ jiějie.",
+   "vi": "Sáng chủ nhật mình phải ra sân bay đón chị gái."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你姐姐来中国旅游吗？",
+   "pinyin": "Nǐ jiějie lái Zhōngguó lǚyóu ma?",
+   "vi": "Chị bạn sang Trung Quốc du lịch à?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "不是，她来这儿工作，要住一年。",
+   "pinyin": "Bú shì, tā lái zhèr gōngzuò, yào zhù yì nián.",
+   "vi": "Không, chị ấy sang đây làm việc, sẽ ở một năm."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "太好了！下午你们有空吗？我请你们吃饭。",
+   "pinyin": "Tài hǎo le! Xiàwǔ nǐmen yǒu kòng ma? Wǒ qǐng nǐmen chīfàn.",
+   "vi": "Tuyệt quá! Chiều các bạn rảnh không? Mình mời hai chị em ăn cơm."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "她坐了十几个小时飞机，可能很累。晚上吧？",
+   "pinyin": "Tā zuò le shí jǐ ge xiǎoshí fēijī, kěnéng hěn lèi. Wǎnshang ba?",
+   "vi": "Chị ấy bay hơn mười tiếng, chắc rất mệt. Buổi tối nhé?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好，晚上六点，学校旁边那家饭馆儿怎么样？",
+   "pinyin": "Hǎo, wǎnshang liù diǎn, xuéxiào pángbiān nà jiā fànguǎnr zěnmeyàng?",
+   "vi": "Được, sáu giờ tối, quán cạnh trường thế nào?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "就是我们上次去的那家吗？那儿的鱼特别好吃。",
+   "pinyin": "Jiù shì wǒmen shàng cì qù de nà jiā ma? Nàr de yú tèbié hǎochī.",
+   "vi": "Có phải quán lần trước bọn mình đi không? Cá ở đó ngon cực."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "对，就那家。我先打电话订位子。",
+   "pinyin": "Duì, jiù nà jiā. Wǒ xiān dǎ diànhuà dìng wèizi.",
+   "vi": "Đúng, quán đó. Mình gọi điện đặt chỗ trước."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "谢谢你！我姐姐一定会很高兴。",
+   "pinyin": "Xièxie nǐ! Wǒ jiějie yídìng huì hěn gāoxìng.",
+   "vi": "Cảm ơn bạn! Chị mình chắc chắn sẽ rất vui."
+  }
+ ],
+ "lecture": [
+  "Nghe hội thoại dài: chú ý các thông tin then chốt: ai, khi nào, ở đâu, làm gì, vì sao.",
+  "Từ chuyển ý báo hiệu thay đổi kế hoạch: 本来……可是…….",
+  "Ghi nhanh số liệu: thời gian (六点), khoảng thời gian (一年, 十几个小时).",
+  "Câu hỏi đề thi thường hỏi lại chi tiết bằng từ đồng nghĩa: 晴天 = không mưa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kế hoạch thay đổi",
+   "formula": "本来 + kế hoạch，可是 + lý do",
+   "examples": [
+    {
+     "hanzi": "我本来想去，可是太忙了。",
+     "pinyin": "Wǒ běnlái xiǎng qù, kěshì tài máng le.",
+     "vi": "Tôi vốn định đi, nhưng bận quá."
+    },
+    {
+     "hanzi": "本来今天考试，可是老师病了。",
+     "pinyin": "Běnlái jīntiān kǎoshì, kěshì lǎoshī bìng le.",
+     "vi": "Vốn hôm nay thi, nhưng thầy bị ốm."
+    }
+   ]
+  },
+  {
+   "title": "Đề nghị và hẹn",
+   "formula": "……怎么样？ · ……吧？",
+   "examples": [
+    {
+     "hanzi": "晚上七点见，怎么样？",
+     "pinyin": "Wǎnshang qī diǎn jiàn, zěnmeyàng?",
+     "vi": "Bảy giờ tối gặp nhé, được không?"
+    },
+    {
+     "hanzi": "我们明天去吧？",
+     "pinyin": "Wǒmen míngtiān qù ba?",
+     "vi": "Mai chúng ta đi nhé?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Khi nghe, đọc trước câu hỏi và đáp án để biết cần chú ý thông tin nào."
+ ],
+ "vocab": [
+  {
+   "hanzi": "打算",
+   "pinyin": "dǎsuàn",
+   "hanViet": "đả toán",
+   "pos": "Danh từ",
+   "vi": "dự định",
+   "example": {
+    "hanzi": "你有什么打算？",
+    "pinyin": "Nǐ yǒu shénme dǎsuàn?",
+    "vi": "Bạn có dự định gì?"
+   }
+  },
+  {
+   "hanzi": "本来",
+   "pinyin": "běnlái",
+   "hanViet": "bản lai",
+   "pos": "Phó từ",
+   "vi": "vốn dĩ, lúc đầu",
+   "example": {
+    "hanzi": "我本来不想去。",
+    "pinyin": "Wǒ běnlái bù xiǎng qù.",
+    "vi": "Lúc đầu tôi không muốn đi."
+   }
+  },
+  {
+   "hanzi": "听说",
+   "pinyin": "tīngshuō",
+   "hanViet": "thính thuyết",
+   "pos": "Động từ",
+   "vi": "nghe nói",
+   "example": {
+    "hanzi": "听说他结婚了。",
+    "pinyin": "Tīngshuō tā jiéhūn le.",
+    "vi": "Nghe nói anh ấy cưới rồi."
+   }
+  },
+  {
+   "hanzi": "晴天",
+   "pinyin": "qíngtiān",
+   "hanViet": "tình thiên",
+   "pos": "Danh từ",
+   "vi": "trời nắng",
+   "example": {
+    "hanzi": "明天是晴天。",
+    "pinyin": "Míngtiān shì qíngtiān.",
+    "vi": "Mai trời nắng."
+   }
+  },
+  {
+   "hanzi": "机场",
+   "pinyin": "jīchǎng",
+   "hanViet": "cơ trường",
+   "pos": "Danh từ",
+   "vi": "sân bay",
+   "example": {
+    "hanzi": "我去机场接你。",
+    "pinyin": "Wǒ qù jīchǎng jiē nǐ.",
+    "vi": "Tôi ra sân bay đón bạn."
+   }
+  },
+  {
+   "hanzi": "接",
+   "pinyin": "jiē",
+   "hanViet": "tiếp",
+   "pos": "Động từ",
+   "vi": "đón",
+   "example": {
+    "hanzi": "我去接孩子。",
+    "pinyin": "Wǒ qù jiē háizi.",
+    "vi": "Tôi đi đón con."
+   }
+  },
+  {
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "hanViet": "phi cơ",
+   "pos": "Danh từ",
+   "vi": "máy bay",
+   "example": {
+    "hanzi": "坐飞机去北京。",
+    "pinyin": "Zuò fēijī qù Běijīng.",
+    "vi": "Đi máy bay đến Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "订",
+   "pinyin": "dìng",
+   "hanViet": "đính",
+   "pos": "Động từ",
+   "vi": "đặt (trước)",
+   "example": {
+    "hanzi": "我订了一个房间。",
+    "pinyin": "Wǒ dìng le yí ge fángjiān.",
+    "vi": "Tôi đặt một phòng."
+   }
+  },
+  {
+   "hanzi": "位子",
+   "pinyin": "wèizi",
+   "hanViet": "vị tử",
+   "pos": "Danh từ",
+   "vi": "chỗ ngồi",
+   "example": {
+    "hanzi": "这儿有位子吗？",
+    "pinyin": "Zhèr yǒu wèizi ma?",
+    "vi": "Ở đây có chỗ không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Đại Vệ không đi leo núi thứ bảy?",
+   "audio": "我本来想去爬山，可是听说星期六要下雨。",
+   "options": [
+    "Vì trời mưa",
+    "Vì bận học",
+    "Vì bị ốm"
+   ],
+   "answer": 0,
+   "explain": "听说星期六要下雨 = nghe nói thứ bảy mưa."
+  },
+  {
+   "type": "choice",
+   "prompt": "晴天 nghĩa là gì?",
+   "options": [
+    "sân bay",
+    "nghe nói",
+    "trời nắng",
+    "chỗ ngồi"
+   ],
+   "answer": 2,
+   "explain": "晴天 (qíngtiān): trời nắng."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Sáng chủ nhật Đại Vệ làm gì?",
+   "audio": "星期天上午我要去机场接我姐姐。",
+   "options": [
+    "Ra sân bay đón chị",
+    "Đi leo núi",
+    "Đi ăn cơm"
+   ],
+   "answer": 0,
+   "explain": "去机场接姐姐 = ra sân bay đón chị."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chị của Đại Vệ sang Trung Quốc làm gì?",
+   "audio": "不是，她来这儿工作，要住一年。",
+   "options": [
+    "Làm việc",
+    "Du lịch",
+    "Du học"
+   ],
+   "answer": 0,
+   "explain": "来这儿工作 = đến đây làm việc."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "订",
+     "đặt (trước)"
+    ],
+    [
+     "听说",
+     "nghe nói"
+    ],
+    [
+     "机场",
+     "sân bay"
+    ],
+    [
+     "飞机",
+     "máy bay"
+    ]
+   ],
+   "explain": "订 đặt (trước) · 听说 nghe nói · 机场 sân bay · 飞机 máy bay."
+  },
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Họ hẹn ăn tối lúc mấy giờ?",
+   "audio": "好，晚上六点，学校旁边那家饭馆儿怎么样？",
+   "options": [
+    "6 giờ",
+    "7 giờ",
+    "8 giờ"
+   ],
+   "answer": 0,
+   "explain": "晚上六点 = sáu giờ tối."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我",
+   "after": "想去爬山，可是下雨了。",
+   "options": [
+    "本来",
+    "一定",
+    "已经"
+   ],
+   "answer": 0,
+   "vi": "Tôi vốn định đi leo núi, nhưng trời mưa.",
+   "explain": "本来……可是……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "先",
+    "打电话",
+    "订",
+    "位子"
+   ],
+   "vi": "Mình gọi điện đặt chỗ trước.",
+   "explain": "先 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "本来",
+   "answer": "běnlái",
+   "vi": "vốn dĩ",
+   "explain": "本来 đọc là běnlái."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "就是我们上次去的那家吗？那儿的鱼特别好吃。",
+   "pinyin": "Jiù shì wǒmen shàng cì qù de nà jiā ma? Nàr de yú tèbié hǎochī.",
+   "vi": "Có phải quán lần trước bọn mình đi không? Cá ở đó ngon cực."
+  }
+ ]
+}

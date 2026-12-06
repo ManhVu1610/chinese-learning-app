@@ -1,0 +1,304 @@
+{
+ "id": "hsk3-writing-32",
+ "course": "hsk3",
+ "module": "writing",
+ "number": 32,
+ "title": "Viết câu bổ ngữ xu hướng",
+ "desc": "Viết câu với bổ ngữ xu hướng (来 去, 上来 下去, 进来 出去, 回来 起来) và vị trí tân ngữ.",
+ "grammar": "趋向补语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wl": {
+   "name": "王老师",
+   "hanViet": "Thầy Vương",
+   "color": "sage"
+  },
+  "mn": {
+   "name": "明娜",
+   "hanViet": "Minh Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wl",
+   "hanzi": "“来”表示向说话人走近，“去”表示离开说话人。",
+   "pinyin": "“Lái” biǎoshì xiàng shuōhuàrén zǒu jìn, “qù” biǎoshì líkāi shuōhuàrén.",
+   "vi": "\"来\" biểu thị hướng lại gần người nói, \"去\" biểu thị rời xa người nói."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我在楼上，叫朋友上来；我在楼下，叫他下来，对吗？",
+   "pinyin": "Wǒ zài lóu shang, jiào péngyou shànglái; wǒ zài lóu xià, jiào tā xiàlái, duì ma?",
+   "vi": "Em ở trên lầu thì gọi bạn \"lên đây\"; em ở dưới lầu thì gọi bạn \"xuống đây\", đúng không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "对。还有“进来、出去、回来、起来”。地方要放在“来、去”前面：他回家来了。",
+   "pinyin": "Duì. Hái yǒu “jìnlái, chūqù, huílái, qǐlái”. Dìfang yào fàng zài “lái, qù” qiánmiàn: tā huí jiā lái le.",
+   "vi": "Đúng. Còn có \"进来, 出去, 回来, 起来\". Nơi chốn phải đặt trước \"来, 去\": anh ấy về nhà rồi."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "那东西呢？“他买回来一本书”可以吗？",
+   "pinyin": "Nà dōngxi ne? “Tā mǎi huílái yì běn shū” kěyǐ ma?",
+   "vi": "Còn đồ vật thì sao? \"他买回来一本书\" được không ạ?"
+  },
+  {
+   "speaker": "wl",
+   "hanzi": "可以，也可以说“他买回一本书来”。但是地方一定要在“来、去”前面，不能说“回来家”。",
+   "pinyin": "Kěyǐ, yě kěyǐ shuō “tā mǎi huí yì běn shū lái”. Dànshì dìfang yídìng yào zài “lái, qù” qiánmiàn, bù néng shuō “huílái jiā”.",
+   "vi": "Được, cũng có thể nói \"他买回一本书来\". Nhưng nơi chốn nhất định phải trước \"来, 去\", không được nói \"回来家\"."
+  },
+  {
+   "speaker": "mn",
+   "hanzi": "我写一句：老师走进教室来，大家都站了起来。",
+   "pinyin": "Lǎoshī zǒu jìn jiàoshì lái, dàjiā dōu zhàn le qǐlái.",
+   "vi": "Em viết một câu: Thầy bước vào lớp, mọi người đều đứng dậy."
+  }
+ ],
+ "lecture": [
+  "来 = hướng về người nói; 去 = rời xa người nói.",
+  "Bổ ngữ kép: 上来 下来 进来 出来 回来 过来 起来 · 上去 下去 进去 出去 回去 过去.",
+  "Nơi chốn đặt giữa: V + 进/回/上 + nơi chốn + 来/去 (走进教室来, 回家去).",
+  "Đồ vật có thể đặt giữa hoặc sau: 拿出一本书来 = 拿出来一本书."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bổ ngữ xu hướng với nơi chốn",
+   "formula": "V + 进 hoặc 回 + nơi chốn + 来 hoặc 去",
+   "examples": [
+    {
+     "hanzi": "他跑回家去了。",
+     "pinyin": "Tā pǎo huí jiā qù le.",
+     "vi": "Anh ấy chạy về nhà rồi."
+    }
+   ]
+  },
+  {
+   "title": "Bổ ngữ xu hướng kép",
+   "formula": "V + 上来 hoặc 下去 hoặc 起来",
+   "examples": [
+    {
+     "hanzi": "请站起来。",
+     "pinyin": "Qǐng zhàn qǐlái.",
+     "vi": "Mời đứng dậy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Lỗi hay gặp: 他回来家了 (sai) → 他回家来了 (đúng)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "上来",
+   "pinyin": "shànglái",
+   "hanViet": "thượng lai",
+   "pos": "Động từ",
+   "vi": "lên đây",
+   "example": {
+    "hanzi": "快上来",
+    "pinyin": "kuài shànglái",
+    "vi": "mau lên đây"
+   }
+  },
+  {
+   "hanzi": "下去",
+   "pinyin": "xiàqù",
+   "hanViet": "hạ khứ",
+   "pos": "Động từ",
+   "vi": "xuống đó",
+   "example": {
+    "hanzi": "走下去",
+    "pinyin": "zǒu xiàqù",
+    "vi": "đi xuống"
+   }
+  },
+  {
+   "hanzi": "进来",
+   "pinyin": "jìnlái",
+   "hanViet": "tiến lai",
+   "pos": "Động từ",
+   "vi": "vào đây",
+   "example": {
+    "hanzi": "请进来",
+    "pinyin": "qǐng jìnlái",
+    "vi": "mời vào"
+   }
+  },
+  {
+   "hanzi": "出去",
+   "pinyin": "chūqù",
+   "hanViet": "xuất khứ",
+   "pos": "Động từ",
+   "vi": "ra ngoài",
+   "example": {
+    "hanzi": "出去玩儿",
+    "pinyin": "chūqù wánr",
+    "vi": "ra ngoài chơi"
+   }
+  },
+  {
+   "hanzi": "回来",
+   "pinyin": "huílái",
+   "hanViet": "hồi lai",
+   "pos": "Động từ",
+   "vi": "trở về",
+   "example": {
+    "hanzi": "回来了",
+    "pinyin": "huílái le",
+    "vi": "về rồi"
+   }
+  },
+  {
+   "hanzi": "起来",
+   "pinyin": "qǐlái",
+   "hanViet": "khởi lai",
+   "pos": "Động từ",
+   "vi": "đứng dậy, lên",
+   "example": {
+    "hanzi": "站起来",
+    "pinyin": "zhàn qǐlái",
+    "vi": "đứng dậy"
+   }
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "hanViet": "nã",
+   "pos": "Động từ",
+   "vi": "cầm, lấy",
+   "example": {
+    "hanzi": "拿出来",
+    "pinyin": "ná chūlái",
+    "vi": "lấy ra"
+   }
+  },
+  {
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "hanViet": "trạm",
+   "pos": "Động từ",
+   "vi": "đứng",
+   "example": {
+    "hanzi": "站着",
+    "pinyin": "zhàn zhe",
+    "vi": "đang đứng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "下去 nghĩa là gì?",
+   "options": [
+    "đứng dậy",
+    "vào đây",
+    "lên đây",
+    "xuống đó"
+   ],
+   "answer": 3,
+   "explain": "下去 (xiàqù): xuống đó."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他回家来了。",
+    "他回来家了。",
+    "他家回来了。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn trước 来."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn ở dưới lầu, gọi người trên lầu thế nào?",
+   "options": [
+    "下来",
+    "上来",
+    "下去"
+   ],
+   "answer": 0,
+   "explain": "Hướng về người nói dưới lầu: 下来."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "进来",
+     "vào đây"
+    ],
+    [
+     "站",
+     "đứng"
+    ],
+    [
+     "上来",
+     "lên đây"
+    ],
+    [
+     "拿",
+     "cầm"
+    ]
+   ],
+   "explain": "进来 vào đây · 站 đứng · 上来 lên đây · 拿 cầm."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mời đứng dậy\" viết thế nào?",
+   "options": [
+    "请站起来。",
+    "请站来起。",
+    "请起来站。"
+   ],
+   "answer": 0,
+   "explain": "V + 起来."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "老师走进教室",
+   "after": "了。",
+   "options": [
+    "来",
+    "去来",
+    "上"
+   ],
+   "answer": 0,
+   "vi": "Thầy bước vào lớp rồi.",
+   "explain": "V + 进 + nơi chốn + 来."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "跑回",
+    "家",
+    "去了"
+   ],
+   "vi": "Anh ấy chạy về nhà rồi.",
+   "explain": "V + 回 + nơi chốn + 去."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下去",
+   "answer": "xiàqù",
+   "vi": "xuống đó",
+   "explain": "下去 đọc là xiàqù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "出去",
+   "answer": "chūqù",
+   "vi": "ra ngoài",
+   "explain": "出去 đọc là chūqù."
+  }
+ ]
+}

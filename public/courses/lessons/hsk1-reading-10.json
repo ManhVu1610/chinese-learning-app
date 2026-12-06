@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-10",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 10,
+ "title": "Trường của tôi",
+ "desc": "Đọc đoạn tả ngôi trường: có gì, ở đâu.",
+ "grammar": "有 / 在",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "dw",
+   "hanzi": "我的学校在北京西边。",
+   "pinyin": "Wǒ de xuéxiào zài Běijīng xībian.",
+   "vi": "Trường tôi ở phía tây Bắc Kinh."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "学校很大，有很多树和花。",
+   "pinyin": "Xuéxiào hěn dà, yǒu hěn duō shù hé huā.",
+   "vi": "Trường rất rộng, có nhiều cây và hoa."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "学校里有两个食堂和一个大图书馆。",
+   "pinyin": "Xuéxiào lǐ yǒu liǎng ge shítáng hé yí ge dà túshūguǎn.",
+   "vi": "Trong trường có hai nhà ăn và một thư viện lớn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "图书馆在食堂后面。",
+   "pinyin": "Túshūguǎn zài shítáng hòumiàn.",
+   "vi": "Thư viện ở phía sau nhà ăn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我们的教室在三楼，很干净。",
+   "pinyin": "Wǒmen de jiàoshì zài sān lóu, hěn gānjìng.",
+   "vi": "Phòng học của chúng tôi ở tầng ba, rất sạch sẽ."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "我很喜欢我的学校。",
+   "pinyin": "Wǒ hěn xǐhuan wǒ de xuéxiào.",
+   "vi": "Tôi rất thích trường của mình."
+  }
+ ],
+ "lecture": [
+  "Đọc phân biệt hai cấu trúc chỉ vị trí.",
+  "Nơi + 有 + vật: ở đâu có gì (学校里有两个食堂).",
+  "Vật + 在 + nơi: vật ở đâu (图书馆在食堂后面).",
+  "Phương hướng: 东边 đông, 西边 tây, 南边 nam, 北边 bắc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nơi có gì",
+   "formula": "Nơi + 有 + N",
+   "examples": [
+    {
+     "hanzi": "公园里有很多人。",
+     "pinyin": "Gōngyuán lǐ yǒu hěn duō rén.",
+     "vi": "Trong công viên có nhiều người."
+    }
+   ]
+  },
+  {
+   "title": "Vật ở đâu",
+   "formula": "N + 在 + nơi",
+   "examples": [
+    {
+     "hanzi": "银行在学校东边。",
+     "pinyin": "Yínháng zài xuéxiào dōngbian.",
+     "vi": "Ngân hàng ở phía đông trường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "北京西边 = phía tây Bắc Kinh; phương hướng đứng sau địa danh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "西边",
+   "pinyin": "xībian",
+   "hanViet": "tây biên",
+   "pos": "Danh từ",
+   "vi": "phía tây",
+   "example": {
+    "hanzi": "在西边",
+    "pinyin": "zài xībian",
+    "vi": "ở phía tây"
+   }
+  },
+  {
+   "hanzi": "树",
+   "pinyin": "shù",
+   "hanViet": "thụ",
+   "pos": "Danh từ",
+   "vi": "cây",
+   "example": {
+    "hanzi": "很多树",
+    "pinyin": "hěn duō shù",
+    "vi": "nhiều cây"
+   }
+  },
+  {
+   "hanzi": "食堂",
+   "pinyin": "shítáng",
+   "hanViet": "thực đường",
+   "pos": "Danh từ",
+   "vi": "nhà ăn",
+   "example": {
+    "hanzi": "学校食堂",
+    "pinyin": "xuéxiào shítáng",
+    "vi": "nhà ăn trường"
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "大图书馆",
+    "pinyin": "dà túshūguǎn",
+    "vi": "thư viện lớn"
+   }
+  },
+  {
+   "hanzi": "后面",
+   "pinyin": "hòumiàn",
+   "hanViet": "hậu diện",
+   "pos": "Danh từ",
+   "vi": "phía sau",
+   "example": {
+    "hanzi": "在后面",
+    "pinyin": "zài hòumiàn",
+    "vi": "ở phía sau"
+   }
+  },
+  {
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "hanViet": "giáo thất",
+   "pos": "Danh từ",
+   "vi": "phòng học",
+   "example": {
+    "hanzi": "我们的教室",
+    "pinyin": "wǒmen de jiàoshì",
+    "vi": "phòng học của chúng tôi"
+   }
+  },
+  {
+   "hanzi": "楼",
+   "pinyin": "lóu",
+   "hanViet": "lâu",
+   "pos": "Danh từ",
+   "vi": "tầng",
+   "example": {
+    "hanzi": "三楼",
+    "pinyin": "sān lóu",
+    "vi": "tầng ba"
+   }
+  },
+  {
+   "hanzi": "干净",
+   "pinyin": "gānjìng",
+   "hanViet": "can tịnh",
+   "pos": "Tính từ",
+   "vi": "sạch sẽ",
+   "example": {
+    "hanzi": "很干净",
+    "pinyin": "hěn gānjìng",
+    "vi": "rất sạch"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: thư viện ở đâu?",
+   "audio": "图书馆在食堂后面。",
+   "options": [
+    "Trước nhà ăn",
+    "Sau nhà ăn",
+    "Tầng ba"
+   ],
+   "answer": 1,
+   "explain": "食堂后面 = sau nhà ăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "干净 nghĩa là gì?",
+   "options": [
+    "cây",
+    "sạch sẽ",
+    "tầng",
+    "thư viện"
+   ],
+   "answer": 1,
+   "explain": "干净 (gānjìng): sạch sẽ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, trong trường có mấy nhà ăn?",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "两个食堂."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phòng học của David ở tầng mấy?",
+   "options": [
+    "Tầng 2",
+    "Tầng 3",
+    "Tầng 4"
+   ],
+   "answer": 1,
+   "explain": "在三楼."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "后面",
+     "phía sau"
+    ],
+    [
+     "食堂",
+     "nhà ăn"
+    ],
+    [
+     "西边",
+     "phía tây"
+    ],
+    [
+     "图书馆",
+     "thư viện"
+    ]
+   ],
+   "explain": "后面 phía sau · 食堂 nhà ăn · 西边 phía tây · 图书馆 thư viện."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "学校里",
+    "有",
+    "很多",
+    "树"
+   ],
+   "vi": "Trong trường có nhiều cây.",
+   "explain": "Nơi + 有 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "干净",
+   "answer": "gānjìng",
+   "vi": "sạch sẽ",
+   "explain": "干净 đọc là gānjìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "学校里有两个食堂和一个大图书馆。",
+   "pinyin": "Xuéxiào lǐ yǒu liǎng ge shítáng hé yí ge dà túshūguǎn.",
+   "vi": "Trong trường có hai nhà ăn và một thư viện lớn."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "hsk1-writing-12",
+ "course": "hsk1",
+ "module": "writing",
+ "number": 12,
+ "title": "Bộ Thủ 扌",
+ "desc": "Viết các chữ có bộ 扌 chỉ hành động bằng tay.",
+ "grammar": "扌",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Cô Lý",
+   "color": "lilac"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "“扌”是“手”的意思，叫“提手旁”。",
+   "pinyin": "“扌” shì “shǒu” de yìsi, jiào “tíshǒupáng”.",
+   "vi": "\"扌\" có nghĩa là \"tay\", gọi là \"đề thủ bàng\"."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“打电话”的“打”有“扌”，打电话要用手。",
+   "pinyin": "“Dǎ diànhuà” de “dǎ” yǒu “扌”, dǎ diànhuà yào yòng shǒu.",
+   "vi": "\"Đả\" trong gọi điện có 扌, gọi điện phải dùng tay."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。“找”东西也要用手。",
+   "pinyin": "Duì. “Zhǎo” dōngxi yě yào yòng shǒu.",
+   "vi": "Đúng. \"Tìm\" đồ cũng phải dùng tay."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "“拿”上面是“合”，下面是“手”。",
+   "pinyin": "“Ná” shàngmian shì “hé”, xiàmian shì “shǒu”.",
+   "vi": "\"Nã\" trên là \"hợp\", dưới là \"thủ\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好！你的手机呢？",
+   "pinyin": "Hěn hǎo! Nǐ de shǒujī ne?",
+   "vi": "Rất tốt! Điện thoại của em đâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我在找我的手机……啊，在这儿！",
+   "pinyin": "Wǒ zài zhǎo wǒ de shǒujī…… à, zài zhèr!",
+   "vi": "Em đang tìm điện thoại... à, đây rồi!"
+  }
+ ],
+ "lecture": [
+  "Bộ 手 (thủ) = tay, viết 4 nét. Khi đứng bên trái biến thành 扌 (3 nét): ngang, sổ móc, hất.",
+  "Chữ có 扌 thường là động tác dùng tay: 打 đánh, gọi; 找 tìm; 拍 chụp, vỗ; 推 đẩy.",
+  "拿 = 合 + 手: 手 đứng dưới nên giữ nguyên dạng đầy đủ.",
+  "Nét hất của 扌 đi từ dưới trái lên trên phải, không viết thành nét ngang."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tay đứng bên trái",
+   "formula": "扌 + phần phải",
+   "examples": [
+    {
+     "hanzi": "打",
+     "pinyin": "dǎ",
+     "vi": "đánh; gọi (điện)"
+    },
+    {
+     "hanzi": "找",
+     "pinyin": "zhǎo",
+     "vi": "tìm"
+    }
+   ]
+  },
+  {
+   "title": "Tay đứng bên dưới",
+   "formula": "合 + 手 = 拿",
+   "examples": [
+    {
+     "hanzi": "拿",
+     "pinyin": "ná",
+     "vi": "cầm, lấy"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "打 dùng rất nhiều: 打电话 gọi điện, 打车 bắt taxi, 打球 chơi bóng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "手",
+   "pinyin": "shǒu",
+   "hanViet": "thủ",
+   "pos": "Danh từ",
+   "vi": "tay",
+   "example": {
+    "hanzi": "洗手",
+    "pinyin": "xǐ shǒu",
+    "vi": "rửa tay"
+   }
+  },
+  {
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "hanViet": "thủ cơ",
+   "pos": "Danh từ",
+   "vi": "điện thoại di động",
+   "example": {
+    "hanzi": "我的手机",
+    "pinyin": "wǒ de shǒujī",
+    "vi": "điện thoại của tôi"
+   }
+  },
+  {
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "hanViet": "đả điện thoại",
+   "pos": "Động từ",
+   "vi": "gọi điện thoại",
+   "example": {
+    "hanzi": "给他打电话",
+    "pinyin": "gěi tā dǎ diànhuà",
+    "vi": "gọi điện cho anh ấy"
+   }
+  },
+  {
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "tìm",
+   "example": {
+    "hanzi": "找书",
+    "pinyin": "zhǎo shū",
+    "vi": "tìm sách"
+   }
+  },
+  {
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "hanViet": "nã",
+   "pos": "Động từ",
+   "vi": "cầm, lấy",
+   "example": {
+    "hanzi": "拿杯子",
+    "pinyin": "ná bēizi",
+    "vi": "cầm cốc"
+   }
+  },
+  {
+   "hanzi": "报纸",
+   "pinyin": "bàozhǐ",
+   "hanViet": "báo chỉ",
+   "pos": "Danh từ",
+   "vi": "báo giấy",
+   "example": {
+    "hanzi": "看报纸",
+    "pinyin": "kàn bàozhǐ",
+    "vi": "đọc báo"
+   }
+  },
+  {
+   "hanzi": "打车",
+   "pinyin": "dǎchē",
+   "hanViet": "đả xa",
+   "pos": "Động từ",
+   "vi": "bắt taxi",
+   "example": {
+    "hanzi": "打车去",
+    "pinyin": "dǎchē qù",
+    "vi": "bắt taxi đi"
+   }
+  },
+  {
+   "hanzi": "拍照",
+   "pinyin": "pāizhào",
+   "hanViet": "phách chiếu",
+   "pos": "Động từ",
+   "vi": "chụp ảnh",
+   "example": {
+    "hanzi": "一起拍照",
+    "pinyin": "yìqǐ pāizhào",
+    "vi": "chụp ảnh cùng nhau"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "手机 nghĩa là gì?",
+   "options": [
+    "báo giấy",
+    "bắt taxi",
+    "điện thoại di động",
+    "cầm"
+   ],
+   "answer": 2,
+   "explain": "手机 (shǒujī): điện thoại di động."
+  },
+  {
+   "type": "choice",
+   "prompt": "扌 là dạng của bộ nào?",
+   "options": [
+    "Thủ (tay)",
+    "Mộc (cây)",
+    "Thủy (nước)"
+   ],
+   "answer": 0,
+   "explain": "扌 = 手 khi đứng bên trái."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào có bộ 扌?",
+   "options": [
+    "找",
+    "他",
+    "没"
+   ],
+   "answer": 0,
+   "explain": "找 = 扌 + 戈; 他 có 亻; 没 có 氵."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "拿",
+     "cầm"
+    ],
+    [
+     "手",
+     "tay"
+    ],
+    [
+     "打电话",
+     "gọi điện thoại"
+    ],
+    [
+     "找",
+     "tìm"
+    ]
+   ],
+   "explain": "拿 cầm · 手 tay · 打电话 gọi điện thoại · 找 tìm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần dưới chữ 拿 là gì?",
+   "options": [
+    "手",
+    "口",
+    "心"
+   ],
+   "answer": 0,
+   "explain": "拿 = 合 + 手."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "我在",
+   "after": "我的书。",
+   "options": [
+    "找",
+    "我",
+    "戈"
+   ],
+   "answer": 0,
+   "vi": "Tôi đang tìm sách của tôi.",
+   "explain": "找 = tìm (có bộ 扌)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "给",
+    "妈妈",
+    "打电话"
+   ],
+   "vi": "Tôi gọi điện cho mẹ.",
+   "explain": "S + 给 + người + 打电话."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "打车",
+   "answer": "dǎchē",
+   "vi": "bắt taxi",
+   "explain": "打车 đọc là dǎchē."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "拍照",
+   "answer": "pāizhào",
+   "vi": "chụp ảnh",
+   "explain": "拍照 đọc là pāizhào."
+  }
+ ]
+}

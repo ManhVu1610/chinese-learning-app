@@ -1,0 +1,327 @@
+{
+ "id": "hsk4-grammar-listen-69",
+ "course": "hsk4",
+ "module": "grammar-listen",
+ "number": 69,
+ "title": "Nghe: phỏng vấn trên đài",
+ "desc": "Luyện nghe phỏng vấn trên đài phát thanh: câu hỏi của MC, câu trả lời của khách mời.",
+ "grammar": "采访",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "zc": {
+   "name": "主持人",
+   "hanViet": "Người dẫn chương trình",
+   "color": "sage"
+  },
+  "ls": {
+   "name": "林老师",
+   "hanViet": "Cô Lâm",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zc",
+   "hanzi": "各位听众好，今天我们请到了乡村教师林老师。林老师，您在山区教书多少年了？",
+   "pinyin": "Gèwèi tīngzhòng hǎo, jīntiān wǒmen qǐngdào le xiāngcūn jiàoshī Lín lǎoshī. Lín lǎoshī, nín zài shānqū jiāo shū duōshao nián le?",
+   "vi": "Chào quý thính giả, hôm nay chúng tôi mời cô Lâm, giáo viên vùng quê. Cô Lâm, cô dạy học ở vùng núi bao nhiêu năm rồi?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "已经十五年了。大学毕业以后，我就来到了这个小村子。",
+   "pinyin": "Yǐjīng shíwǔ nián le. Dàxué bìyè yǐhòu, wǒ jiù lái dào le zhège xiǎo cūnzi.",
+   "vi": "Đã mười lăm năm. Tốt nghiệp đại học xong, tôi đến ngôi làng nhỏ này."
+  },
+  {
+   "speaker": "zc",
+   "hanzi": "当时为什么选择去山区？",
+   "pinyin": "Dāngshí wèi shénme xuǎnzé qù shānqū?",
+   "vi": "Lúc đó vì sao cô chọn lên vùng núi?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "我自己就是在山区长大的，我知道那里的孩子多么需要好老师。",
+   "pinyin": "Wǒ zìjǐ jiù shì zài shānqū zhǎngdà de, wǒ zhīdào nàlǐ de háizi duōme xūyào hǎo lǎoshī.",
+   "vi": "Bản thân tôi lớn lên ở vùng núi, tôi biết trẻ em ở đó cần giáo viên giỏi đến mức nào."
+  },
+  {
+   "speaker": "zc",
+   "hanzi": "这些年遇到的最大困难是什么？",
+   "pinyin": "Zhèxiē nián yùdào de zuì dà kùnnan shì shénme?",
+   "vi": "Những năm qua khó khăn lớn nhất cô gặp là gì?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "刚开始学校只有两间教室，没有电脑，冬天也没有暖气。",
+   "pinyin": "Gāng kāishǐ xuéxiào zhǐ yǒu liǎng jiān jiàoshì, méiyǒu diànnǎo, dōngtiān yě méiyǒu nuǎnqì.",
+   "vi": "Lúc mới đầu trường chỉ có hai phòng học, không có máy tính, mùa đông cũng không có sưởi."
+  },
+  {
+   "speaker": "zc",
+   "hanzi": "现在情况怎么样了？",
+   "pinyin": "Xiànzài qíngkuàng zěnmeyàng le?",
+   "vi": "Bây giờ tình hình thế nào rồi?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "变化很大。现在有了新教学楼，去年还有三个学生考上了大学。",
+   "pinyin": "Biànhuà hěn dà. Xiànzài yǒu le xīn jiàoxué lóu, qùnián hái yǒu sān ge xuésheng kǎo shàng le dàxué.",
+   "vi": "Thay đổi rất lớn. Bây giờ có tòa nhà học mới, năm ngoái còn có ba học sinh đỗ đại học."
+  }
+ ],
+ "lecture": [
+  "Câu hỏi phỏng vấn: ……多少年了? 为什么选择……? 最大的困难是什么? ……怎么样了?",
+  "Kể về quá khứ: 当时 (lúc đó), 刚开始 (lúc mới đầu), 这些年 (những năm qua).",
+  "Kể về hiện tại: 现在……, 变化很大, 有了…….",
+  "Khi nghe chú ý: nhân vật là ai, bao nhiêu năm, lý do, khó khăn, thành quả."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mức độ cảm thán",
+   "formula": "多么 + Adj / V",
+   "examples": [
+    {
+     "hanzi": "你不知道我多么想念家乡。",
+     "pinyin": "Nǐ bù zhīdào wǒ duōme xiǎngniàn jiāxiāng.",
+     "vi": "Bạn không biết tôi nhớ quê đến nhường nào."
+    },
+    {
+     "hanzi": "这里的风景多么美啊！",
+     "pinyin": "Zhèlǐ de fēngjǐng duōme měi a!",
+     "vi": "Phong cảnh ở đây đẹp biết bao!"
+    }
+   ]
+  },
+  {
+   "title": "Lúc đầu và bây giờ",
+   "formula": "刚开始……，现在……",
+   "examples": [
+    {
+     "hanzi": "刚开始我一句汉语都不会说，现在能当翻译了。",
+     "pinyin": "Gāng kāishǐ wǒ yí jù Hànyǔ dōu bú huì shuō, xiànzài néng dāng fānyì le.",
+     "vi": "Lúc đầu tôi không biết một câu tiếng Trung, bây giờ có thể làm phiên dịch."
+    },
+    {
+     "hanzi": "刚开始很不习惯，现在已经很喜欢这里了。",
+     "pinyin": "Gāng kāishǐ hěn bù xíguàn, xiànzài yǐjīng hěn xǐhuan zhèlǐ le.",
+     "vi": "Lúc đầu rất không quen, bây giờ đã rất thích nơi này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "山区 = vùng núi; 暖气 = hệ thống sưởi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "采访",
+   "pinyin": "cǎifǎng",
+   "hanViet": "thái phỏng",
+   "pos": "Động từ",
+   "vi": "phỏng vấn (báo chí)",
+   "example": {
+    "hanzi": "接受采访",
+    "pinyin": "jiēshòu cǎifǎng",
+    "vi": "nhận phỏng vấn"
+   }
+  },
+  {
+   "hanzi": "乡村",
+   "pinyin": "xiāngcūn",
+   "hanViet": "hương thôn",
+   "pos": "Danh từ",
+   "vi": "nông thôn",
+   "example": {
+    "hanzi": "乡村教师",
+    "pinyin": "xiāngcūn jiàoshī",
+    "vi": "giáo viên vùng quê"
+   }
+  },
+  {
+   "hanzi": "山区",
+   "pinyin": "shānqū",
+   "hanViet": "sơn khu",
+   "pos": "Danh từ",
+   "vi": "vùng núi",
+   "example": {
+    "hanzi": "山区的孩子",
+    "pinyin": "shānqū de háizi",
+    "vi": "trẻ em vùng núi"
+   }
+  },
+  {
+   "hanzi": "选择",
+   "pinyin": "xuǎnzé",
+   "hanViet": "tuyển trạch",
+   "pos": "Động từ",
+   "vi": "lựa chọn",
+   "example": {
+    "hanzi": "选择专业",
+    "pinyin": "xuǎnzé zhuānyè",
+    "vi": "chọn chuyên ngành"
+   }
+  },
+  {
+   "hanzi": "长大",
+   "pinyin": "zhǎngdà",
+   "hanViet": "trưởng đại",
+   "pos": "Động từ",
+   "vi": "lớn lên",
+   "example": {
+    "hanzi": "在农村长大",
+    "pinyin": "zài nóngcūn zhǎngdà",
+    "vi": "lớn lên ở nông thôn"
+   }
+  },
+  {
+   "hanzi": "多么",
+   "pinyin": "duōme",
+   "hanViet": "đa ma",
+   "pos": "Phó từ",
+   "vi": "biết bao",
+   "example": {
+    "hanzi": "多么美",
+    "pinyin": "duōme měi",
+    "vi": "đẹp biết bao"
+   }
+  },
+  {
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "hanViet": "giáo thất",
+   "pos": "Danh từ",
+   "vi": "phòng học",
+   "example": {
+    "hanzi": "两间教室",
+    "pinyin": "liǎng jiān jiàoshì",
+    "vi": "hai phòng học"
+   }
+  },
+  {
+   "hanzi": "暖气",
+   "pinyin": "nuǎnqì",
+   "hanViet": "noãn khí",
+   "pos": "Danh từ",
+   "vi": "hệ thống sưởi",
+   "example": {
+    "hanzi": "开暖气",
+    "pinyin": "kāi nuǎnqì",
+    "vi": "bật sưởi"
+   }
+  },
+  {
+   "hanzi": "想念",
+   "pinyin": "xiǎngniàn",
+   "hanViet": "tưởng niệm",
+   "pos": "Động từ",
+   "vi": "nhớ (nhung)",
+   "example": {
+    "hanzi": "想念家人",
+    "pinyin": "xiǎngniàn jiārén",
+    "vi": "nhớ gia đình"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cô Lâm dạy học ở vùng núi bao nhiêu năm?",
+   "audio": "已经十五年了。大学毕业以后，我就来到了这个小村子。",
+   "options": [
+    "15 năm",
+    "5 năm",
+    "50 năm"
+   ],
+   "answer": 0,
+   "explain": "已经十五年了."
+  },
+  {
+   "type": "choice",
+   "prompt": "乡村 nghĩa là gì?",
+   "options": [
+    "nông thôn",
+    "phỏng vấn (báo chí)",
+    "biết bao",
+    "vùng núi"
+   ],
+   "answer": 0,
+   "explain": "乡村 (xiāngcūn): nông thôn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这里的风景",
+   "after": "美啊！",
+   "options": [
+    "多么",
+    "什么",
+    "怎么"
+   ],
+   "answer": 0,
+   "vi": "Phong cảnh ở đây đẹp biết bao!",
+   "explain": "多么 + Adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "刚开始很不习惯",
+    "现在",
+    "已经很喜欢",
+    "这里了"
+   ],
+   "vi": "Lúc đầu rất không quen, bây giờ đã rất thích nơi này.",
+   "explain": "刚开始……，现在……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "暖气",
+     "hệ thống sưởi"
+    ],
+    [
+     "采访",
+     "phỏng vấn (báo chí)"
+    ],
+    [
+     "多么",
+     "biết bao"
+    ],
+    [
+     "想念",
+     "nhớ (nhung)"
+    ]
+   ],
+   "explain": "暖气 hệ thống sưởi · 采访 phỏng vấn (báo chí) · 多么 biết bao · 想念 nhớ (nhung)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao cô Lâm chọn lên vùng núi?",
+   "options": [
+    "Cô lớn lên ở vùng núi",
+    "Lương cao",
+    "Gia đình yêu cầu"
+   ],
+   "answer": 0,
+   "explain": "我自己就是在山区长大的."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "教室",
+   "answer": "jiàoshì",
+   "vi": "phòng học",
+   "explain": "教室 đọc là jiàoshì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "各位听众好，今天我们请到了乡村教师林老师。林老师，您在山区教书多少年了？",
+   "pinyin": "Gèwèi tīngzhòng hǎo, jīntiān wǒmen qǐngdào le xiāngcūn jiàoshī Lín lǎoshī. Lín lǎoshī, nín zài shānqū jiāo shū duōshao nián le?",
+   "vi": "Chào quý thính giả, hôm nay chúng tôi mời cô Lâm, giáo viên vùng quê. Cô Lâm, cô dạy học ở vùng núi bao nhiêu năm rồi?"
+  }
+ ]
+}

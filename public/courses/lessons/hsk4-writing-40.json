@@ -1,0 +1,305 @@
+{
+ "id": "hsk4-writing-40",
+ "course": "hsk4",
+ "module": "writing",
+ "number": 40,
+ "title": "Nhìn tranh viết câu: tình huống",
+ "desc": "Viết câu cho tranh tình huống: tắc đường, mưa to, đến muộn, bị ốm… dùng từ nối để nói nguyên nhân – kết quả.",
+ "grammar": "看图造句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张图：路上车很多，一个人看着手表，很着急。给的词是\"堵车\"。",
+   "pinyin": "Zhè zhāng tú: lù shang chē hěn duō, yí ge rén kànzhe shǒubiǎo, hěn zháojí. Gěi de cí shì \"dǔchē\".",
+   "vi": "Tranh này: trên đường nhiều xe, một người nhìn đồng hồ, rất sốt ruột. Từ cho sẵn là \"堵车\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"因为路上堵车，他上班迟到了。\"",
+   "pinyin": "\"Yīnwèi lù shang dǔchē, tā shàngbān chídào le.\"",
+   "vi": "\"Vì tắc đường, anh ấy đi làm muộn.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。对情景图，你要想：发生了什么事？为什么？结果怎么样？",
+   "pinyin": "Hěn hǎo. Duì qíngjǐng tú, nǐ yào xiǎng: fāshēng le shénme shì? Wèishénme? Jiéguǒ zěnmeyàng?",
+   "vi": "Rất tốt. Với tranh tình huống, em phải nghĩ: chuyện gì xảy ra? Vì sao? Kết quả ra sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那可以用\"由于……，所以\"、\"结果\"这些词。",
+   "pinyin": "Nà kěyǐ yòng \"yóuyú…, suǒyǐ\", \"jiéguǒ\" zhèxiē cí.",
+   "vi": "Vậy có thể dùng các từ \"由于……，所以\", \"结果\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。比如给的词是\"淋\"，图上一个人没带伞：\"他忘了带伞，结果被雨淋湿了。\"",
+   "pinyin": "Duì. Bǐrú gěi de cí shì \"lín\", tú shang yí ge rén méi dài sǎn: \"Tā wàng le dài sǎn, jiéguǒ bèi yǔ lín shī le.\"",
+   "vi": "Đúng. Ví dụ từ là \"淋\", tranh một người không mang ô: \"Anh ấy quên mang ô, kết quả bị mưa ướt hết.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这个句子用了\"被\"字句，真好。",
+   "pinyin": "Zhège jùzi yòng le \"bèi\" zì jù, zhēn hǎo.",
+   "vi": "Câu này dùng câu \"被\", hay thật."
+  }
+ ],
+ "lecture": [
+  "Hỏi 3 câu: chuyện gì? vì sao? kết quả?",
+  "Nguyên nhân – kết quả: 因为/由于……，所以……; ……，结果…….",
+  "Tình huống bất lợi hay dùng câu 被: 被雨淋湿了, 被车撞了.",
+  "Từ tình huống: 堵车, 迟到, 着急, 淋, 感冒, 排队, 停电."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nguyên nhân – kết quả",
+   "formula": "因为 + nguyên nhân，S + 结果/所以 + kết quả",
+   "examples": [
+    {
+     "hanzi": "因为路上堵车，他上班迟到了。",
+     "pinyin": "Yīnwèi lù shang dǔchē, tā shàngbān chídào le.",
+     "vi": "Vì tắc đường, anh ấy đi làm muộn."
+    }
+   ]
+  },
+  {
+   "title": "Kết quả không mong muốn",
+   "formula": "S + V……，结果 + 被 + N + V + 了",
+   "examples": [
+    {
+     "hanzi": "他忘了带伞，结果被雨淋湿了。",
+     "pinyin": "Tā wàng le dài sǎn, jiéguǒ bèi yǔ lín shī le.",
+     "vi": "Anh ấy quên mang ô, kết quả bị mưa ướt hết."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo: \"结果\" đứng đầu vế sau, nói kết quả (thường là không như mong muốn)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "堵车",
+   "pinyin": "dǔchē",
+   "hanViet": "đổ xa",
+   "pos": "Động từ",
+   "vi": "tắc đường",
+   "example": {
+    "hanzi": "路上堵车",
+    "pinyin": "lù shang dǔchē",
+    "vi": "trên đường tắc xe"
+   }
+  },
+  {
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "hanViet": "trì đáo",
+   "pos": "Động từ",
+   "vi": "đến muộn",
+   "example": {
+    "hanzi": "上班迟到",
+    "pinyin": "shàngbān chídào",
+    "vi": "đi làm muộn"
+   }
+  },
+  {
+   "hanzi": "着急",
+   "pinyin": "zháojí",
+   "hanViet": "trứ cấp",
+   "pos": "Tính từ",
+   "vi": "sốt ruột",
+   "example": {
+    "hanzi": "别着急",
+    "pinyin": "bié zháojí",
+    "vi": "đừng sốt ruột"
+   }
+  },
+  {
+   "hanzi": "情景",
+   "pinyin": "qíngjǐng",
+   "hanViet": "tình cảnh",
+   "pos": "Danh từ",
+   "vi": "tình huống, cảnh",
+   "example": {
+    "hanzi": "情景图",
+    "pinyin": "qíngjǐng tú",
+    "vi": "tranh tình huống"
+   }
+  },
+  {
+   "hanzi": "结果",
+   "pinyin": "jiéguǒ",
+   "hanViet": "kết quả",
+   "pos": "Liên từ",
+   "vi": "kết quả là",
+   "example": {
+    "hanzi": "结果迟到了",
+    "pinyin": "jiéguǒ chídào le",
+    "vi": "kết quả là đến muộn"
+   }
+  },
+  {
+   "hanzi": "淋",
+   "pinyin": "lín",
+   "hanViet": "lâm",
+   "pos": "Động từ",
+   "vi": "dầm, xối (mưa)",
+   "example": {
+    "hanzi": "被雨淋湿了",
+    "pinyin": "bèi yǔ lín shī le",
+    "vi": "bị mưa ướt"
+   }
+  },
+  {
+   "hanzi": "排队",
+   "pinyin": "páiduì",
+   "hanViet": "bài đội",
+   "pos": "Động từ",
+   "vi": "xếp hàng",
+   "example": {
+    "hanzi": "排队买票",
+    "pinyin": "páiduì mǎi piào",
+    "vi": "xếp hàng mua vé"
+   }
+  },
+  {
+   "hanzi": "手表",
+   "pinyin": "shǒubiǎo",
+   "hanViet": "thủ biểu",
+   "pos": "Danh từ",
+   "vi": "đồng hồ đeo tay",
+   "example": {
+    "hanzi": "看手表",
+    "pinyin": "kàn shǒubiǎo",
+    "vi": "nhìn đồng hồ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "迟到 nghĩa là gì?",
+   "options": [
+    "kết quả là",
+    "đồng hồ đeo tay",
+    "đến muộn",
+    "tắc đường"
+   ],
+   "answer": 2,
+   "explain": "迟到 (chídào): đến muộn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "因为路上堵车，他上班迟到了。",
+    "因为路上堵车，所以迟到他上班了。",
+    "他因为上班堵车路上迟到了。"
+   ],
+   "answer": 0,
+   "explain": "因为 + nguyên nhân，S + kết quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他忘了带伞，结果被雨淋湿了。",
+    "他忘了带伞，结果被淋湿雨了。",
+    "他被雨忘了带伞淋湿了。"
+   ],
+   "answer": 0,
+   "explain": "被 + tác nhân + V + bổ ngữ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "淋",
+     "dầm"
+    ],
+    [
+     "手表",
+     "đồng hồ đeo tay"
+    ],
+    [
+     "排队",
+     "xếp hàng"
+    ],
+    [
+     "情景",
+     "tình huống"
+    ]
+   ],
+   "explain": "淋 dầm · 手表 đồng hồ đeo tay · 排队 xếp hàng · 情景 tình huống."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tranh: nhiều người đứng thành hàng trước quầy vé. Từ hợp nhất?",
+   "options": [
+    "排队",
+    "堵车",
+    "迟到"
+   ],
+   "answer": 0,
+   "explain": "排队: xếp hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "由于昨天停电，",
+   "after": "我没能完成作业。",
+   "options": [
+    "所以",
+    "但是",
+    "而且"
+   ],
+   "answer": 0,
+   "vi": "Vì hôm qua mất điện nên tôi không làm xong bài tập.",
+   "explain": "由于……，所以……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "起床",
+    "太晚了，",
+    "结果",
+    "没赶上公共汽车"
+   ],
+   "vi": "Cô ấy dậy quá muộn, kết quả không kịp xe buýt.",
+   "explain": "……，结果……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "迟到",
+   "answer": "chídào",
+   "vi": "đến muộn",
+   "explain": "迟到 đọc là chídào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "情景",
+   "answer": "qíngjǐng",
+   "vi": "tình huống",
+   "explain": "情景 đọc là qíngjǐng."
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "hsk2-grammar-listen-56",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 56,
+ "title": "Ngày nào cũng đi",
+ "desc": "Cấu trúc 每……都 để nói \"mỗi … đều\", thói quen lặp lại không ngoại lệ.",
+ "grammar": "每……都",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "lilac"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "王明，你每天都来图书馆吗？",
+   "pinyin": "Wáng Míng, nǐ měi tiān dōu lái túshūguǎn ma?",
+   "vi": "Vương Minh, ngày nào bạn cũng đến thư viện à?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "对，我每天下午都在这儿看书。",
+   "pinyin": "Duì, wǒ měi tiān xiàwǔ dōu zài zhèr kàn shū.",
+   "vi": "Ừ, chiều nào mình cũng đọc sách ở đây."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你真用功！每本书都看完吗？",
+   "pinyin": "Nǐ zhēn yònggōng! Měi běn shū dōu kàn wán ma?",
+   "vi": "Bạn chăm thật! Quyển nào cũng đọc hết à?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不是每本都看完，有的书太难了。",
+   "pinyin": "Bú shì měi běn dōu kàn wán, yǒu de shū tài nán le.",
+   "vi": "Không phải quyển nào cũng đọc hết, có quyển khó quá."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我每个星期六都去游泳，你想一起去吗？",
+   "pinyin": "Wǒ měi ge xīngqīliù dōu qù yóuyǒng, nǐ xiǎng yìqǐ qù ma?",
+   "vi": "Thứ bảy nào mình cũng đi bơi, bạn muốn đi cùng không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好啊！每次去要多长时间？",
+   "pinyin": "Hǎo a! Měi cì qù yào duō cháng shíjiān?",
+   "vi": "Được! Mỗi lần đi mất bao lâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "一个小时左右。每个人都要带游泳衣。",
+   "pinyin": "Yí ge xiǎoshí zuǒyòu. Měi ge rén dōu yào dài yóuyǒngyī.",
+   "vi": "Khoảng một tiếng. Ai cũng phải mang đồ bơi."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没问题，星期六见！",
+   "pinyin": "Méi wèntí, xīngqīliù jiàn!",
+   "vi": "Không vấn đề gì, hẹn thứ bảy!"
+  }
+ ],
+ "lecture": [
+  "每 + (lượng từ) + danh từ + 都 + V: mỗi … đều …, không có ngoại lệ.",
+  "天, 年, 次 là lượng từ nên nói thẳng: 每天, 每年, 每次; danh từ khác cần lượng từ: 每个人, 每本书.",
+  "都 thường bắt buộc đi kèm 每 khi 每 ở chủ ngữ hoặc trạng ngữ.",
+  "不是每……都: không phải … nào cũng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mỗi … đều",
+   "formula": "每 + (lượng từ) + N + 都 + V",
+   "examples": [
+    {
+     "hanzi": "我每天都跑步。",
+     "pinyin": "Wǒ měi tiān dōu pǎobù.",
+     "vi": "Ngày nào tôi cũng chạy bộ."
+    },
+    {
+     "hanzi": "每个学生都有一本词典。",
+     "pinyin": "Měi ge xuésheng dōu yǒu yì běn cídiǎn.",
+     "vi": "Học sinh nào cũng có một quyển từ điển."
+    }
+   ]
+  },
+  {
+   "title": "Không phải … nào cũng",
+   "formula": "不是每 + … + 都 + V",
+   "examples": [
+    {
+     "hanzi": "不是每个人都喜欢运动。",
+     "pinyin": "Bú shì měi ge rén dōu xǐhuan yùndòng.",
+     "vi": "Không phải ai cũng thích vận động."
+    },
+    {
+     "hanzi": "不是每次都这么顺利。",
+     "pinyin": "Bú shì měi cì dōu zhème shùnlì.",
+     "vi": "Không phải lần nào cũng thuận lợi thế."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nói \"mỗi ngày\" là 每天, không nói 每个天."
+ ],
+ "vocab": [
+  {
+   "hanzi": "每",
+   "pinyin": "měi",
+   "hanViet": "mỗi",
+   "pos": "Đại từ",
+   "vi": "mỗi",
+   "example": {
+    "hanzi": "每天早上",
+    "pinyin": "měi tiān zǎoshang",
+    "vi": "mỗi buổi sáng"
+   }
+  },
+  {
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "hanViet": "đồ thư quán",
+   "pos": "Danh từ",
+   "vi": "thư viện",
+   "example": {
+    "hanzi": "我去图书馆看书。",
+    "pinyin": "Wǒ qù túshūguǎn kàn shū.",
+    "vi": "Tôi đến thư viện đọc sách."
+   }
+  },
+  {
+   "hanzi": "用功",
+   "pinyin": "yònggōng",
+   "hanViet": "dụng công",
+   "pos": "Tính từ",
+   "vi": "chăm chỉ",
+   "example": {
+    "hanzi": "他学习很用功。",
+    "pinyin": "Tā xuéxí hěn yònggōng.",
+    "vi": "Anh ấy học rất chăm."
+   }
+  },
+  {
+   "hanzi": "有的",
+   "pinyin": "yǒu de",
+   "hanViet": "hữu đích",
+   "pos": "Đại từ",
+   "vi": "có cái, có người",
+   "example": {
+    "hanzi": "有的人喜欢茶。",
+    "pinyin": "Yǒu de rén xǐhuan chá.",
+    "vi": "Có người thích trà."
+   }
+  },
+  {
+   "hanzi": "难",
+   "pinyin": "nán",
+   "hanViet": "nan",
+   "pos": "Tính từ",
+   "vi": "khó",
+   "example": {
+    "hanzi": "汉语不难。",
+    "pinyin": "Hànyǔ bù nán.",
+    "vi": "Tiếng Hán không khó."
+   }
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "hanViet": "du vịnh",
+   "pos": "Động từ",
+   "vi": "bơi",
+   "example": {
+    "hanzi": "我会游泳。",
+    "pinyin": "Wǒ huì yóuyǒng.",
+    "vi": "Tôi biết bơi."
+   }
+  },
+  {
+   "hanzi": "星期六",
+   "pinyin": "xīngqīliù",
+   "hanViet": "tinh kỳ lục",
+   "pos": "Danh từ",
+   "vi": "thứ bảy",
+   "example": {
+    "hanzi": "星期六不上课。",
+    "pinyin": "Xīngqīliù bú shàngkè.",
+    "vi": "Thứ bảy không đi học."
+   }
+  },
+  {
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "hanViet": "tiểu thời",
+   "pos": "Danh từ",
+   "vi": "giờ, tiếng đồng hồ",
+   "example": {
+    "hanzi": "我睡了八个小时。",
+    "pinyin": "Wǒ shuì le bā ge xiǎoshí.",
+    "vi": "Tôi ngủ tám tiếng."
+   }
+  },
+  {
+   "hanzi": "左右",
+   "pinyin": "zuǒyòu",
+   "hanViet": "tả hữu",
+   "pos": "Danh từ",
+   "vi": "khoảng, chừng",
+   "example": {
+    "hanzi": "十点左右",
+    "pinyin": "shí diǎn zuǒyòu",
+    "vi": "khoảng mười giờ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan đi bơi khi nào?",
+   "audio": "我每个星期六都去游泳",
+   "options": [
+    "Thứ bảy hàng tuần",
+    "Chủ nhật hàng tuần",
+    "Mỗi ngày"
+   ],
+   "answer": 0,
+   "explain": "每个星期六 = mỗi thứ bảy."
+  },
+  {
+   "type": "choice",
+   "prompt": "图书馆 nghĩa là gì?",
+   "options": [
+    "khoảng",
+    "mỗi",
+    "thứ bảy",
+    "thư viện"
+   ],
+   "answer": 3,
+   "explain": "图书馆 (túshūguǎn): thư viện."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我每天",
+   "after": "跑步。",
+   "options": [
+    "都",
+    "也",
+    "只"
+   ],
+   "answer": 0,
+   "vi": "Ngày nào tôi cũng chạy bộ.",
+   "explain": "每……都."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "每个",
+    "学生",
+    "都",
+    "有",
+    "词典"
+   ],
+   "vi": "Học sinh nào cũng có từ điển.",
+   "explain": "每 + 个 + N + 都 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "小时",
+     "giờ"
+    ],
+    [
+     "每",
+     "mỗi"
+    ],
+    [
+     "星期六",
+     "thứ bảy"
+    ],
+    [
+     "左右",
+     "khoảng"
+    ]
+   ],
+   "explain": "小时 giờ · 每 mỗi · 星期六 thứ bảy · 左右 khoảng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我每天都学习汉语。",
+    "我每个天都学习汉语。",
+    "我都每天学习汉语。"
+   ],
+   "answer": 0,
+   "explain": "天 là lượng từ: 每天, và 都 đứng trước động từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "星期六",
+   "answer": "xīngqīliù",
+   "vi": "thứ bảy",
+   "explain": "星期六 đọc là xīngqīliù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我每个星期六都去游泳，你想一起去吗？",
+   "pinyin": "Wǒ měi ge xīngqīliù dōu qù yóuyǒng, nǐ xiǎng yìqǐ qù ma?",
+   "vi": "Thứ bảy nào mình cũng đi bơi, bạn muốn đi cùng không?"
+  }
+ ]
+}

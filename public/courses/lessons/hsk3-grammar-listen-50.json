@@ -1,0 +1,329 @@
+{
+ "id": "hsk3-grammar-listen-50",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 50,
+ "title": "Cách và từ",
+ "desc": "Giới từ 离 (cách — khoảng cách giữa hai điểm) và 从 (từ — điểm xuất phát).",
+ "grammar": "离 · 从",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "王明，你家离学校远吗？",
+   "pinyin": "Wáng Míng, nǐ jiā lí xuéxiào yuǎn ma?",
+   "vi": "Vương Minh, nhà cậu cách trường xa không?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "不太远，从我家到学校骑车要十五分钟。",
+   "pinyin": "Bú tài yuǎn, cóng wǒ jiā dào xuéxiào qí chē yào shíwǔ fēnzhōng.",
+   "vi": "Không xa lắm, từ nhà mình đến trường đạp xe mất mười lăm phút."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我家离学校很近，走路五分钟就到。",
+   "pinyin": "Wǒ jiā lí xuéxiào hěn jìn, zǒulù wǔ fēnzhōng jiù dào.",
+   "vi": "Nhà mình rất gần trường, đi bộ năm phút là tới."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "真羡慕你！你是从哪儿来的？",
+   "pinyin": "Zhēn xiànmù nǐ! Nǐ shì cóng nǎr lái de?",
+   "vi": "Ghen tị với cậu quá! Cậu đến từ đâu?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "我是从巴黎来的。巴黎离北京有八千多公里。",
+   "pinyin": "Wǒ shì cóng Bālí lái de. Bālí lí Běijīng yǒu bāqiān duō gōnglǐ.",
+   "vi": "Mình đến từ Paris. Paris cách Bắc Kinh hơn tám nghìn cây số."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "好远啊！离寒假还有多长时间？你回家吗？",
+   "pinyin": "Hǎo yuǎn a! Lí hánjià hái yǒu duō cháng shíjiān? Nǐ huí jiā ma?",
+   "vi": "Xa thật! Còn bao lâu nữa đến kỳ nghỉ đông? Cậu có về nhà không?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "离寒假还有一个月。我从一月十号开始放假，打算回国。",
+   "pinyin": "Lí hánjià hái yǒu yí ge yuè. Wǒ cóng yī yuè shí hào kāishǐ fàngjià, dǎsuàn huí guó.",
+   "vi": "Còn một tháng nữa đến nghỉ đông. Mình nghỉ từ ngày 10 tháng 1, định về nước."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "祝你一路顺风！",
+   "pinyin": "Zhù nǐ yí lù shùnfēng!",
+   "vi": "Chúc cậu thượng lộ bình an!"
+  }
+ ],
+ "lecture": [
+  "A 离 B + 远/近/khoảng cách: A cách B (离学校很近, 离北京八千多公里).",
+  "离 + thời điểm + 还有 + thời gian: còn bao lâu đến … (离寒假还有一个月).",
+  "从 + điểm xuất phát (+ 到 + điểm đến): từ … (đến …).",
+  "从……开始: bắt đầu từ …."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khoảng cách",
+   "formula": "A + 离 + B + 远/近 / 有 + khoảng cách",
+   "examples": [
+    {
+     "hanzi": "我家离学校很近。",
+     "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+     "vi": "Nhà tôi rất gần trường."
+    },
+    {
+     "hanzi": "离考试还有三天。",
+     "pinyin": "Lí kǎoshì hái yǒu sān tiān.",
+     "vi": "Còn ba ngày nữa đến kỳ thi."
+    }
+   ]
+  },
+  {
+   "title": "Từ … đến …",
+   "formula": "从 + A + 到 + B",
+   "examples": [
+    {
+     "hanzi": "从我家到学校要十五分钟。",
+     "pinyin": "Cóng wǒ jiā dào xuéxiào yào shíwǔ fēnzhōng.",
+     "vi": "Từ nhà tôi đến trường mất mười lăm phút."
+    },
+    {
+     "hanzi": "我从九点工作到五点。",
+     "pinyin": "Wǒ cóng jiǔ diǎn gōngzuò dào wǔ diǎn.",
+     "vi": "Tôi làm từ chín giờ đến năm giờ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không nói 我家从学校很近; khoảng cách luôn dùng 离."
+ ],
+ "vocab": [
+  {
+   "hanzi": "离",
+   "pinyin": "lí",
+   "hanViet": "ly",
+   "pos": "Giới từ",
+   "vi": "cách",
+   "example": {
+    "hanzi": "离这儿",
+    "pinyin": "lí zhèr",
+    "vi": "cách đây"
+   }
+  },
+  {
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "hanViet": "tòng",
+   "pos": "Giới từ",
+   "vi": "từ",
+   "example": {
+    "hanzi": "从北京来",
+    "pinyin": "cóng Běijīng lái",
+    "vi": "đến từ Bắc Kinh"
+   }
+  },
+  {
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "hanViet": "viễn",
+   "pos": "Tính từ",
+   "vi": "xa",
+   "example": {
+    "hanzi": "很远",
+    "pinyin": "hěn yuǎn",
+    "vi": "rất xa"
+   }
+  },
+  {
+   "hanzi": "骑车",
+   "pinyin": "qí chē",
+   "hanViet": "kỵ xa",
+   "pos": "Động từ",
+   "vi": "đạp xe",
+   "example": {
+    "hanzi": "骑车去",
+    "pinyin": "qí chē qù",
+    "vi": "đạp xe đi"
+   }
+  },
+  {
+   "hanzi": "走路",
+   "pinyin": "zǒulù",
+   "hanViet": "tẩu lộ",
+   "pos": "Động từ",
+   "vi": "đi bộ",
+   "example": {
+    "hanzi": "走路去",
+    "pinyin": "zǒulù qù",
+    "vi": "đi bộ đi"
+   }
+  },
+  {
+   "hanzi": "羡慕",
+   "pinyin": "xiànmù",
+   "hanViet": "tiện mộ",
+   "pos": "Động từ",
+   "vi": "ngưỡng mộ, ghen tị",
+   "example": {
+    "hanzi": "真羡慕你",
+    "pinyin": "zhēn xiànmù nǐ",
+    "vi": "ghen tị với bạn quá"
+   }
+  },
+  {
+   "hanzi": "公里",
+   "pinyin": "gōnglǐ",
+   "hanViet": "công lý",
+   "pos": "Lượng từ",
+   "vi": "ki-lô-mét",
+   "example": {
+    "hanzi": "十公里",
+    "pinyin": "shí gōnglǐ",
+    "vi": "mười cây số"
+   }
+  },
+  {
+   "hanzi": "寒假",
+   "pinyin": "hánjià",
+   "hanViet": "hàn giả",
+   "pos": "Danh từ",
+   "vi": "nghỉ đông",
+   "example": {
+    "hanzi": "放寒假",
+    "pinyin": "fàng hánjià",
+    "vi": "nghỉ đông"
+   }
+  },
+  {
+   "hanzi": "一路顺风",
+   "pinyin": "yí lù shùnfēng",
+   "hanViet": "nhất lộ thuận phong",
+   "pos": "Thành ngữ",
+   "vi": "thượng lộ bình an",
+   "example": {
+    "hanzi": "祝你一路顺风",
+    "pinyin": "zhù nǐ yí lù shùnfēng",
+    "vi": "chúc bạn thượng lộ bình an"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Còn bao lâu nữa đến nghỉ đông?",
+   "audio": "离寒假还有一个月。我从一月十号开始放假，打算回国。",
+   "options": [
+    "Một tháng",
+    "Mười ngày",
+    "Một tuần"
+   ],
+   "answer": 0,
+   "explain": "离寒假还有一个月."
+  },
+  {
+   "type": "choice",
+   "prompt": "离 nghĩa là gì?",
+   "options": [
+    "cách",
+    "ki-lô-mét",
+    "đi bộ",
+    "thượng lộ bình an"
+   ],
+   "answer": 0,
+   "explain": "离 (lí): cách."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我家",
+   "after": "学校很近。",
+   "options": [
+    "离",
+    "从",
+    "向"
+   ],
+   "answer": 0,
+   "vi": "Nhà tôi rất gần trường.",
+   "explain": "A 离 B + 近."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "从",
+    "我家",
+    "到",
+    "学校",
+    "要",
+    "十五分钟"
+   ],
+   "vi": "Từ nhà tôi đến trường mất mười lăm phút.",
+   "explain": "从 A 到 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "从",
+     "từ"
+    ],
+    [
+     "离",
+     "cách"
+    ],
+    [
+     "骑车",
+     "đạp xe"
+    ],
+    [
+     "羡慕",
+     "ngưỡng mộ"
+    ]
+   ],
+   "explain": "从 từ · 离 cách · 骑车 đạp xe · 羡慕 ngưỡng mộ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "离考试还有三天。",
+    "从考试还有三天。",
+    "考试离还有三天。"
+   ],
+   "answer": 0,
+   "explain": "离 + thời điểm + 还有 + thời gian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一路顺风",
+   "answer": "yí lù shùnfēng",
+   "vi": "thượng lộ bình an",
+   "explain": "一路顺风 đọc là yí lù shùnfēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "离寒假还有一个月。我从一月十号开始放假，打算回国。",
+   "pinyin": "Lí hánjià hái yǒu yí ge yuè. Wǒ cóng yī yuè shí hào kāishǐ fàngjià, dǎsuàn huí guó.",
+   "vi": "Còn một tháng nữa đến nghỉ đông. Mình nghỉ từ ngày 10 tháng 1, định về nước."
+  }
+ ]
+}

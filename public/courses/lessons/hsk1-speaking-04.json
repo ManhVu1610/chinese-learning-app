@@ -1,0 +1,308 @@
+{
+ "id": "hsk1-speaking-04",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 4,
+ "title": "Nói tuổi",
+ "desc": "Hỏi tuổi trẻ nhỏ, bạn bè, người lớn cho đúng cách.",
+ "grammar": "……岁",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "apricot"
+  },
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，这个小朋友几岁？",
+   "pinyin": "Māma, zhège xiǎopéngyou jǐ suì?",
+   "vi": "Mẹ ơi, bạn nhỏ này mấy tuổi?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "她五岁。你问问她。",
+   "pinyin": "Tā wǔ suì. Nǐ wènwen tā.",
+   "vi": "Bé năm tuổi. Con hỏi bé xem."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "小妹妹，你几岁了？",
+   "pinyin": "Xiǎo mèimei, nǐ jǐ suì le?",
+   "vi": "Em gái ơi, em mấy tuổi rồi?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "小兰，你今年多大了？",
+   "pinyin": "Xiǎo Lán, nǐ jīnnián duō dà le?",
+   "vi": "Tiểu Lan, năm nay con bao nhiêu tuổi rồi?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "妈妈，我今年十九岁。您忘了？",
+   "pinyin": "Māma, wǒ jīnnián shíjiǔ suì. Nín wàng le?",
+   "vi": "Mẹ, năm nay con mười chín tuổi. Mẹ quên à?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "哈哈，时间太快了！",
+   "pinyin": "Hāha, shíjiān tài kuài le!",
+   "vi": "Haha, thời gian nhanh quá!"
+  }
+ ],
+ "lecture": [
+  "Hỏi trẻ em (dưới 10 tuổi): 你几岁了？",
+  "Hỏi bạn bè, người ngang tuổi: 你多大了？",
+  "Hỏi người lớn tuổi (lịch sự): 您多大年纪了？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi tuổi",
+   "formula": "几岁 (trẻ nhỏ) / 多大 (người ngang tuổi)",
+   "examples": [
+    {
+     "hanzi": "你几岁了？",
+     "pinyin": "Nǐ jǐ suì le?",
+     "vi": "Em mấy tuổi rồi?"
+    },
+    {
+     "hanzi": "你多大了？",
+     "pinyin": "Nǐ duō dà le?",
+     "vi": "Bạn bao nhiêu tuổi rồi?"
+    }
+   ]
+  },
+  {
+   "title": "Nói tuổi",
+   "formula": "S + (今年) + số + 岁",
+   "examples": [
+    {
+     "hanzi": "我今年二十岁。",
+     "pinyin": "Wǒ jīnnián èrshí suì.",
+     "vi": "Năm nay tôi hai mươi tuổi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nói tuổi không cần 是: 我十九岁."
+ ],
+ "vocab": [
+  {
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "hanViet": "tuế",
+   "pos": "Lượng từ",
+   "vi": "tuổi",
+   "example": {
+    "hanzi": "我十岁。",
+    "pinyin": "Wǒ shí suì.",
+    "vi": "Tôi mười tuổi."
+   }
+  },
+  {
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "hanViet": "kỷ",
+   "pos": "Đại từ",
+   "vi": "mấy",
+   "example": {
+    "hanzi": "你几岁？",
+    "pinyin": "Nǐ jǐ suì?",
+    "vi": "Em mấy tuổi?"
+   }
+  },
+  {
+   "hanzi": "多大",
+   "pinyin": "duō dà",
+   "hanViet": "đa đại",
+   "pos": "Cụm từ",
+   "vi": "bao nhiêu tuổi",
+   "example": {
+    "hanzi": "他多大？",
+    "pinyin": "Tā duō dà?",
+    "vi": "Anh ấy bao nhiêu tuổi?"
+   }
+  },
+  {
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "hanViet": "kim niên",
+   "pos": "Danh từ",
+   "vi": "năm nay",
+   "example": {
+    "hanzi": "今年是二零二六年。",
+    "pinyin": "Jīnnián shì èr líng èr liù nián.",
+    "vi": "Năm nay là năm 2026."
+   }
+  },
+  {
+   "hanzi": "小朋友",
+   "pinyin": "xiǎopéngyou",
+   "hanViet": "tiểu bằng hữu",
+   "pos": "Danh từ",
+   "vi": "bạn nhỏ, em bé",
+   "example": {
+    "hanzi": "小朋友，你好！",
+    "pinyin": "Xiǎopéngyou, nǐ hǎo!",
+    "vi": "Chào bạn nhỏ!"
+   }
+  },
+  {
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "hanViet": "vấn",
+   "pos": "Động từ",
+   "vi": "hỏi",
+   "example": {
+    "hanzi": "我问老师。",
+    "pinyin": "Wǒ wèn lǎoshī.",
+    "vi": "Tôi hỏi thầy giáo."
+   }
+  },
+  {
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "hanViet": "vong",
+   "pos": "Động từ",
+   "vi": "quên",
+   "example": {
+    "hanzi": "我忘了。",
+    "pinyin": "Wǒ wàng le.",
+    "vi": "Tôi quên rồi."
+   }
+  },
+  {
+   "hanzi": "十九",
+   "pinyin": "shíjiǔ",
+   "hanViet": "thập cửu",
+   "pos": "Số từ",
+   "vi": "mười chín",
+   "example": {
+    "hanzi": "十九个人",
+    "pinyin": "shíjiǔ ge rén",
+    "vi": "mười chín người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan bao nhiêu tuổi?",
+   "audio": "妈妈，我今年十九岁。",
+   "options": [
+    "9 tuổi",
+    "19 tuổi",
+    "90 tuổi"
+   ],
+   "answer": 1,
+   "explain": "十九 = 19."
+  },
+  {
+   "type": "choice",
+   "prompt": "忘 nghĩa là gì?",
+   "options": [
+    "năm nay",
+    "bạn nhỏ",
+    "quên",
+    "bao nhiêu tuổi"
+   ],
+   "answer": 2,
+   "explain": "忘 (wàng): quên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn hỏi tuổi một bé mẫu giáo. Câu nào hợp?",
+   "options": [
+    "你几岁了？",
+    "您多大年纪了？",
+    "你多少岁？"
+   ],
+   "answer": 0,
+   "explain": "Hỏi trẻ nhỏ dùng 几岁."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào nói tuổi đúng?",
+   "options": [
+    "我是二十岁。",
+    "我二十岁。",
+    "我有二十岁。"
+   ],
+   "answer": 1,
+   "explain": "Nói tuổi: S + số + 岁."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "岁",
+     "tuổi"
+    ],
+    [
+     "几",
+     "mấy"
+    ],
+    [
+     "十九",
+     "mười chín"
+    ],
+    [
+     "问",
+     "hỏi"
+    ]
+   ],
+   "explain": "岁 tuổi · 几 mấy · 十九 mười chín · 问 hỏi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "今年",
+    "二十",
+    "岁"
+   ],
+   "vi": "Năm nay tôi hai mươi tuổi.",
+   "explain": "S + 今年 + số + 岁."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "多大",
+   "answer": "duō dà",
+   "vi": "bao nhiêu tuổi",
+   "explain": "多大 đọc là duō dà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "妈妈，这个小朋友几岁？",
+   "pinyin": "Māma, zhège xiǎopéngyou jǐ suì?",
+   "vi": "Mẹ ơi, bạn nhỏ này mấy tuổi?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你今年多大了？",
+   "pinyin": "Xiǎo Lán, nǐ jīnnián duō dà le?",
+   "vi": "Tiểu Lan, năm nay con bao nhiêu tuổi rồi?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "妈妈，我今年十九岁。您忘了？",
+   "pinyin": "Māma, wǒ jīnnián shíjiǔ suì. Nín wàng le?",
+   "vi": "Mẹ, năm nay con mười chín tuổi. Mẹ quên à?"
+  }
+ ]
+}

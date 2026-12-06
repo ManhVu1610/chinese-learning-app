@@ -1,0 +1,326 @@
+{
+ "id": "hsk3-speaking-19",
+ "course": "hsk3",
+ "module": "speaking",
+ "number": 19,
+ "title": "Gọi món ở nhà hàng",
+ "desc": "Gọi món: hỏi món đặc sắc, yêu cầu khẩu vị, gọi đồ uống và thanh toán.",
+ "grammar": "点菜",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "fw": {
+   "name": "服务员",
+   "hanViet": "Phục vụ",
+   "color": "amber"
+  },
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "fw",
+   "hanzi": "欢迎光临！几位？",
+   "pinyin": "Huānyíng guānglín! Jǐ wèi?",
+   "vi": "Xin chào quý khách! Mấy vị ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "两位。有靠窗的位子吗？",
+   "pinyin": "Liǎng wèi. Yǒu kào chuāng de wèizi ma?",
+   "vi": "Hai người. Có chỗ cạnh cửa sổ không?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "有，这边请。这是菜单，您先看看。",
+   "pinyin": "Yǒu, zhèbiān qǐng. Zhè shì càidān, nín xiān kànkan.",
+   "vi": "Có ạ, mời bên này. Đây là thực đơn, chị xem trước ạ."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "你们这儿的招牌菜是什么？",
+   "pinyin": "Nǐmen zhèr de zhāopái cài shì shénme?",
+   "vi": "Món đặc trưng ở đây là gì?"
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "糖醋鱼和宫保鸡丁都很受欢迎。",
+   "pinyin": "Tángcù yú hé gōngbǎo jīdīng dōu hěn shòu huānyíng.",
+   "vi": "Cá chua ngọt và gà xào hạt điều đều rất được ưa chuộng."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那来一个糖醋鱼，一个宫保鸡丁，少放点儿辣椒。",
+   "pinyin": "Nà lái yí ge tángcù yú, yí ge gōngbǎo jīdīng, shǎo fàng diǎnr làjiāo.",
+   "vi": "Vậy cho một cá chua ngọt, một gà xào hạt điều, cho ít ớt thôi."
+  },
+  {
+   "speaker": "fw",
+   "hanzi": "好的。喝点儿什么？",
+   "pinyin": "Hǎo de. Hē diǎnr shénme?",
+   "vi": "Vâng. Uống gì ạ?"
+  },
+  {
+   "speaker": "an",
+   "hanzi": "两杯果汁，再要两碗米饭。",
+   "pinyin": "Liǎng bēi guǒzhī, zài yào liǎng wǎn mǐfàn.",
+   "vi": "Hai cốc nước ép, thêm hai bát cơm."
+  }
+ ],
+ "lecture": [
+  "Vào quán: 几位? / 有……的位子吗?",
+  "Hỏi món: 招牌菜是什么? / 有什么推荐的?",
+  "Gọi món: 来一个…… / 要…… / 再加一个…….",
+  "Yêu cầu khẩu vị: 少放(点儿)……, 不要放……, 辣一点儿; tính tiền: 服务员，买单/结账."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gọi món",
+   "formula": "来 + số + lượng từ + món",
+   "examples": [
+    {
+     "hanzi": "来一碗牛肉面。",
+     "pinyin": "Lái yì wǎn niúròu miàn.",
+     "vi": "Cho một bát mì bò."
+    },
+    {
+     "hanzi": "再来两瓶啤酒。",
+     "pinyin": "Zài lái liǎng píng píjiǔ.",
+     "vi": "Cho thêm hai chai bia."
+    }
+   ]
+  },
+  {
+   "title": "Khẩu vị",
+   "formula": "少放/别放/多放 + gia vị",
+   "examples": [
+    {
+     "hanzi": "别放香菜。",
+     "pinyin": "Bié fàng xiāngcài.",
+     "vi": "Đừng cho rau mùi."
+    },
+    {
+     "hanzi": "多放点儿醋。",
+     "pinyin": "Duō fàng diǎnr cù.",
+     "vi": "Cho nhiều giấm một chút."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "来 trong nhà hàng nghĩa là \"cho tôi\", rất tự nhiên khi gọi món."
+ ],
+ "vocab": [
+  {
+   "hanzi": "光临",
+   "pinyin": "guānglín",
+   "hanViet": "quang lâm",
+   "pos": "Động từ",
+   "vi": "ghé thăm (lịch sự)",
+   "example": {
+    "hanzi": "欢迎光临",
+    "pinyin": "huānyíng guānglín",
+    "vi": "xin chào quý khách"
+   }
+  },
+  {
+   "hanzi": "靠",
+   "pinyin": "kào",
+   "hanViet": "kháo",
+   "pos": "Động từ",
+   "vi": "sát, cạnh",
+   "example": {
+    "hanzi": "靠窗",
+    "pinyin": "kào chuāng",
+    "vi": "cạnh cửa sổ"
+   }
+  },
+  {
+   "hanzi": "招牌菜",
+   "pinyin": "zhāopái cài",
+   "hanViet": "chiêu bài thái",
+   "pos": "Danh từ",
+   "vi": "món đặc trưng",
+   "example": {
+    "hanzi": "这家的招牌菜",
+    "pinyin": "zhè jiā de zhāopái cài",
+    "vi": "món đặc trưng quán này"
+   }
+  },
+  {
+   "hanzi": "受欢迎",
+   "pinyin": "shòu huānyíng",
+   "hanViet": "thụ hoan nghênh",
+   "pos": "Động từ",
+   "vi": "được ưa chuộng",
+   "example": {
+    "hanzi": "很受欢迎",
+    "pinyin": "hěn shòu huānyíng",
+    "vi": "rất được ưa chuộng"
+   }
+  },
+  {
+   "hanzi": "辣椒",
+   "pinyin": "làjiāo",
+   "hanViet": "lạt tiêu",
+   "pos": "Danh từ",
+   "vi": "ớt",
+   "example": {
+    "hanzi": "放辣椒",
+    "pinyin": "fàng làjiāo",
+    "vi": "cho ớt"
+   }
+  },
+  {
+   "hanzi": "果汁",
+   "pinyin": "guǒzhī",
+   "hanViet": "quả trấp",
+   "pos": "Danh từ",
+   "vi": "nước ép",
+   "example": {
+    "hanzi": "苹果汁",
+    "pinyin": "píngguǒ zhī",
+    "vi": "nước ép táo"
+   }
+  },
+  {
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "hanViet": "oản",
+   "pos": "Lượng từ",
+   "vi": "bát",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "买单",
+   "pinyin": "mǎidān",
+   "hanViet": "mãi đơn",
+   "pos": "Động từ",
+   "vi": "tính tiền",
+   "example": {
+    "hanzi": "服务员，买单",
+    "pinyin": "fúwùyuán, mǎidān",
+    "vi": "phục vụ, tính tiền"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: An Na yêu cầu gì với món gà?",
+   "audio": "那来一个糖醋鱼，一个宫保鸡丁，少放点儿辣椒。",
+   "options": [
+    "Cho ít ớt",
+    "Cho nhiều ớt",
+    "Không cho muối"
+   ],
+   "answer": 0,
+   "explain": "少放点儿辣椒."
+  },
+  {
+   "type": "choice",
+   "prompt": "果汁 nghĩa là gì?",
+   "options": [
+    "tính tiền",
+    "bát",
+    "nước ép",
+    "ghé thăm (lịch sự)"
+   ],
+   "answer": 2,
+   "explain": "果汁 (guǒzhī): nước ép."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ăn xong bạn muốn thanh toán. Bạn nói gì?",
+   "options": [
+    "服务员，买单！",
+    "服务员，点菜！",
+    "服务员，欢迎光临！"
+   ],
+   "answer": 0,
+   "explain": "买单: tính tiền."
+  },
+  {
+   "type": "choice",
+   "prompt": "An Na gọi đồ uống gì?",
+   "options": [
+    "Hai cốc nước ép",
+    "Hai chai bia",
+    "Hai cốc trà"
+   ],
+   "answer": 0,
+   "explain": "两杯果汁."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "买单",
+     "tính tiền"
+    ],
+    [
+     "受欢迎",
+     "được ưa chuộng"
+    ],
+    [
+     "果汁",
+     "nước ép"
+    ],
+    [
+     "辣椒",
+     "ớt"
+    ]
+   ],
+   "explain": "买单 tính tiền · 受欢迎 được ưa chuộng · 果汁 nước ép · 辣椒 ớt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "再",
+    "来",
+    "两瓶",
+    "啤酒"
+   ],
+   "vi": "Cho thêm hai chai bia.",
+   "explain": "来 + số + lượng từ + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "辣椒",
+   "answer": "làjiāo",
+   "vi": "ớt",
+   "explain": "辣椒 đọc là làjiāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有，这边请。这是菜单，您先看看。",
+   "pinyin": "Yǒu, zhèbiān qǐng. Zhè shì càidān, nín xiān kànkan.",
+   "vi": "Có ạ, mời bên này. Đây là thực đơn, chị xem trước ạ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "糖醋鱼和宫保鸡丁都很受欢迎。",
+   "pinyin": "Tángcù yú hé gōngbǎo jīdīng dōu hěn shòu huānyíng.",
+   "vi": "Cá chua ngọt và gà xào hạt điều đều rất được ưa chuộng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那来一个糖醋鱼，一个宫保鸡丁，少放点儿辣椒。",
+   "pinyin": "Nà lái yí ge tángcù yú, yí ge gōngbǎo jīdīng, shǎo fàng diǎnr làjiāo.",
+   "vi": "Vậy cho một cá chua ngọt, một gà xào hạt điều, cho ít ớt thôi."
+  }
+ ]
+}

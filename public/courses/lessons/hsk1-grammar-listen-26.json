@@ -1,0 +1,323 @@
+{
+ "id": "hsk1-grammar-listen-26",
+ "course": "hsk1",
+ "module": "grammar-listen",
+ "number": 26,
+ "title": "Sở thích của tôi",
+ "desc": "Nói và hỏi về sở thích, việc thích làm lúc rảnh.",
+ "grammar": "喜欢 + V",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "小兰，你有空的时候喜欢做什么？",
+   "pinyin": "Xiǎo Lán, nǐ yǒu kòng de shíhou xǐhuan zuò shénme?",
+   "vi": "Tiểu Lan, lúc rảnh bạn thích làm gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我喜欢听音乐，也喜欢唱歌。",
+   "pinyin": "Wǒ xǐhuan tīng yīnyuè, yě xǐhuan chàng gē.",
+   "vi": "Mình thích nghe nhạc, cũng thích hát."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "你喜欢运动吗？",
+   "pinyin": "Nǐ xǐhuan yùndòng ma?",
+   "vi": "Bạn có thích thể thao không?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "不太喜欢。你呢？",
+   "pinyin": "Bú tài xǐhuan. Nǐ ne?",
+   "vi": "Không thích lắm. Còn bạn?"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我很喜欢打篮球，每个周末都打。",
+   "pinyin": "Wǒ hěn xǐhuan dǎ lánqiú, měi ge zhōumò dōu dǎ.",
+   "vi": "Mình rất thích chơi bóng rổ, cuối tuần nào cũng chơi."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我也喜欢看篮球比赛！",
+   "pinyin": "Wǒ yě xǐhuan kàn lánqiú bǐsài!",
+   "vi": "Mình cũng thích xem thi đấu bóng rổ!"
+  },
+  {
+   "speaker": "li",
+   "hanzi": "那这个周末我们一起去看吧！",
+   "pinyin": "Nà zhège zhōumò wǒmen yìqǐ qù kàn ba!",
+   "vi": "Vậy cuối tuần này mình cùng đi xem nhé!"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "好啊！",
+   "pinyin": "Hǎo a!",
+   "vi": "Được đấy!"
+  }
+ ],
+ "lecture": [
+  "喜欢 + danh từ: 我喜欢音乐. 喜欢 + động từ: 我喜欢听音乐.",
+  "Mức độ: 很喜欢 (rất thích), 不太喜欢 (không thích lắm), 不喜欢 (không thích).",
+  "Hỏi sở thích: 你喜欢做什么？",
+  "打 + bóng: 打篮球 (chơi bóng rổ); 踢足球 (đá bóng đá)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thích làm gì",
+   "formula": "S + (很) + 喜欢 + V + O",
+   "examples": [
+    {
+     "hanzi": "我喜欢听音乐。",
+     "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+     "vi": "Tôi thích nghe nhạc."
+    },
+    {
+     "hanzi": "他很喜欢打篮球。",
+     "pinyin": "Tā hěn xǐhuan dǎ lánqiú.",
+     "vi": "Anh ấy rất thích chơi bóng rổ."
+    }
+   ]
+  },
+  {
+   "title": "Không thích",
+   "formula": "S + 不（太）喜欢 + V + O",
+   "examples": [
+    {
+     "hanzi": "我不太喜欢运动。",
+     "pinyin": "Wǒ bú tài xǐhuan yùndòng.",
+     "vi": "Tôi không thích thể thao lắm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "很 đứng trước 喜欢: 很喜欢, không nói 喜欢很.",
+  "Chơi bóng rổ dùng 打, đá bóng đá dùng 踢."
+ ],
+ "vocab": [
+  {
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "hanViet": "hỉ hoan",
+   "pos": "Động từ",
+   "vi": "thích",
+   "example": {
+    "hanzi": "我喜欢唱歌。",
+    "pinyin": "Wǒ xǐhuan chàng gē.",
+    "vi": "Tôi thích hát."
+   }
+  },
+  {
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "hanViet": "thính",
+   "pos": "Động từ",
+   "vi": "nghe",
+   "example": {
+    "hanzi": "听音乐",
+    "pinyin": "tīng yīnyuè",
+    "vi": "nghe nhạc"
+   }
+  },
+  {
+   "hanzi": "音乐",
+   "pinyin": "yīnyuè",
+   "hanViet": "âm nhạc",
+   "pos": "Danh từ",
+   "vi": "âm nhạc",
+   "example": {
+    "hanzi": "你喜欢什么音乐？",
+    "pinyin": "Nǐ xǐhuan shénme yīnyuè?",
+    "vi": "Bạn thích nhạc gì?"
+   }
+  },
+  {
+   "hanzi": "唱歌",
+   "pinyin": "chàng gē",
+   "hanViet": "xướng ca",
+   "pos": "Động từ",
+   "vi": "hát",
+   "example": {
+    "hanzi": "她唱歌很好听。",
+    "pinyin": "Tā chàng gē hěn hǎotīng.",
+    "vi": "Cô ấy hát rất hay."
+   }
+  },
+  {
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "hanViet": "vận động",
+   "pos": "Danh từ",
+   "vi": "thể thao, vận động",
+   "example": {
+    "hanzi": "我每天运动。",
+    "pinyin": "Wǒ měi tiān yùndòng.",
+    "vi": "Tôi tập thể dục mỗi ngày."
+   }
+  },
+  {
+   "hanzi": "打篮球",
+   "pinyin": "dǎ lánqiú",
+   "hanViet": "đả lam cầu",
+   "pos": "Động từ",
+   "vi": "chơi bóng rổ",
+   "example": {
+    "hanzi": "我们去打篮球吧。",
+    "pinyin": "Wǒmen qù dǎ lánqiú ba.",
+    "vi": "Chúng ta đi chơi bóng rổ nhé."
+   }
+  },
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "周末你做什么？",
+    "pinyin": "Zhōumò nǐ zuò shénme?",
+    "vi": "Cuối tuần bạn làm gì?"
+   }
+  },
+  {
+   "hanzi": "比赛",
+   "pinyin": "bǐsài",
+   "hanViet": "tỷ tái",
+   "pos": "Danh từ",
+   "vi": "cuộc thi đấu",
+   "example": {
+    "hanzi": "篮球比赛",
+    "pinyin": "lánqiú bǐsài",
+    "vi": "trận bóng rổ"
+   }
+  },
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Cụm từ",
+   "vi": "rảnh rỗi",
+   "example": {
+    "hanzi": "你有空吗？",
+    "pinyin": "Nǐ yǒu kòng ma?",
+    "vi": "Bạn rảnh không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn sở thích của Tiểu Lan",
+   "audio": "我喜欢听音乐，也喜欢唱歌。",
+   "options": [
+    "Nghe nhạc và hát",
+    "Chơi bóng rổ",
+    "Đọc sách"
+   ],
+   "answer": 0,
+   "explain": "听音乐 = nghe nhạc; 唱歌 = hát."
+  },
+  {
+   "type": "choice",
+   "prompt": "打篮球 nghĩa là gì?",
+   "options": [
+    "rảnh rỗi",
+    "hát",
+    "nghe",
+    "chơi bóng rổ"
+   ],
+   "answer": 3,
+   "explain": "打篮球 (dǎ lánqiú): chơi bóng rổ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我不太",
+   "after": "运动。",
+   "options": [
+    "喜欢",
+    "想去",
+    "会是"
+   ],
+   "answer": 0,
+   "vi": "Tôi không thích thể thao lắm.",
+   "explain": "不太喜欢 = không thích lắm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "很",
+    "喜欢",
+    "打篮球"
+   ],
+   "vi": "Anh ấy rất thích chơi bóng rổ.",
+   "explain": "很 đứng trước 喜欢."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "喜欢",
+     "thích"
+    ],
+    [
+     "运动",
+     "thể thao"
+    ],
+    [
+     "有空",
+     "rảnh rỗi"
+    ],
+    [
+     "周末",
+     "cuối tuần"
+    ]
+   ],
+   "explain": "喜欢 thích · 运动 thể thao · 有空 rảnh rỗi · 周末 cuối tuần."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bạn thích làm gì?\" là câu nào?",
+   "options": [
+    "你喜欢做什么？",
+    "你做什么喜欢？",
+    "什么你喜欢做？"
+   ],
+   "answer": 0,
+   "explain": "S + 喜欢 + 做 + 什么."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "唱歌",
+   "answer": "chàng gē",
+   "vi": "hát",
+   "explain": "唱歌 đọc là chàng gē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你有空的时候喜欢做什么？",
+   "pinyin": "Xiǎo Lán, nǐ yǒu kòng de shíhou xǐhuan zuò shénme?",
+   "vi": "Tiểu Lan, lúc rảnh bạn thích làm gì?"
+  }
+ ]
+}

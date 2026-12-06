@@ -1,0 +1,328 @@
+{
+ "id": "hsk3-grammar-listen-34",
+ "course": "hsk3",
+ "module": "grammar-listen",
+ "number": 34,
+ "title": "Mới và đã",
+ "desc": "Phó từ 才 (muộn, nhiều hơn mong đợi) và 就 (sớm, ít hơn mong đợi).",
+ "grammar": "才 · 就",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "ma": {
+   "name": "妈妈",
+   "hanViet": "Mẹ",
+   "color": "rose"
+  },
+  "xm": {
+   "name": "小明",
+   "hanViet": "Tiểu Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ma",
+   "hanzi": "小明，你怎么十点才起床？",
+   "pinyin": "Xiǎomíng, nǐ zěnme shí diǎn cái qǐchuáng?",
+   "vi": "Tiểu Minh, sao mười giờ con mới dậy?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "昨天晚上两点才睡觉。哥哥呢？",
+   "pinyin": "Zuótiān wǎnshang liǎng diǎn cái shuìjiào. Gēge ne?",
+   "vi": "Tối qua hai giờ con mới ngủ. Anh đâu ạ?"
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "你哥哥六点就起床了，七点就去上班了。",
+   "pinyin": "Nǐ gēge liù diǎn jiù qǐchuáng le, qī diǎn jiù qù shàngbān le.",
+   "vi": "Anh con sáu giờ đã dậy, bảy giờ đã đi làm rồi."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "他真早。妈，这本书我看了一天就看完了。",
+   "pinyin": "Tā zhēn zǎo. Mā, zhè běn shū wǒ kàn le yì tiān jiù kàn wán le.",
+   "vi": "Anh dậy sớm thật. Mẹ ơi, quyển sách này con đọc một ngày đã xong."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "是吗？你哥哥看了一个星期才看完。",
+   "pinyin": "Shì ma? Nǐ gēge kàn le yí ge xīngqī cái kàn wán.",
+   "vi": "Thế à? Anh con đọc một tuần mới xong."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "因为我太喜欢这个故事了。",
+   "pinyin": "Yīnwèi wǒ tài xǐhuan zhège gùshi le.",
+   "vi": "Vì con thích câu chuyện này quá."
+  },
+  {
+   "speaker": "ma",
+   "hanzi": "好吧。以后早点儿睡，十一点就要睡觉。",
+   "pinyin": "Hǎo ba. Yǐhòu zǎo diǎnr shuì, shíyī diǎn jiù yào shuìjiào.",
+   "vi": "Được rồi. Sau này ngủ sớm, mười một giờ là phải ngủ."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "知道了，妈妈。",
+   "pinyin": "Zhīdao le, māma.",
+   "vi": "Con biết rồi, mẹ ạ."
+  }
+ ],
+ "lecture": [
+  "才 + V: muộn, chậm, khó hơn mong đợi (十点才起床, 一个星期才看完).",
+  "就 + V + 了: sớm, nhanh, dễ hơn mong đợi (六点就起床了, 一天就看完了).",
+  "Câu với 才 thường không có 了 cuối; câu với 就 thường có 了.",
+  "Từ chỉ thời gian/số lượng đứng trước 才/就."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Muộn hơn mong đợi",
+   "formula": "S + thời gian/số lượng + 才 + V",
+   "examples": [
+    {
+     "hanzi": "他十点才来。",
+     "pinyin": "Tā shí diǎn cái lái.",
+     "vi": "Mười giờ anh ấy mới đến."
+    },
+    {
+     "hanzi": "我等了一个小时才等到车。",
+     "pinyin": "Wǒ děng le yí ge xiǎoshí cái děng dào chē.",
+     "vi": "Tôi đợi một tiếng mới có xe."
+    }
+   ]
+  },
+  {
+   "title": "Sớm hơn mong đợi",
+   "formula": "S + thời gian/số lượng + 就 + V + 了",
+   "examples": [
+    {
+     "hanzi": "他八点就来了。",
+     "pinyin": "Tā bā diǎn jiù lái le.",
+     "vi": "Tám giờ anh ấy đã đến rồi."
+    },
+    {
+     "hanzi": "我十分钟就做完了。",
+     "pinyin": "Wǒ shí fēnzhōng jiù zuò wán le.",
+     "vi": "Tôi mười phút đã làm xong."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nghe 才 hay 就 để biết người nói thấy muộn hay sớm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "才",
+   "pinyin": "cái",
+   "hanViet": "tài",
+   "pos": "Phó từ",
+   "vi": "mới (muộn)",
+   "example": {
+    "hanzi": "十点才来",
+    "pinyin": "shí diǎn cái lái",
+    "vi": "mười giờ mới đến"
+   }
+  },
+  {
+   "hanzi": "就",
+   "pinyin": "jiù",
+   "hanViet": "tựu",
+   "pos": "Phó từ",
+   "vi": "đã (sớm)",
+   "example": {
+    "hanzi": "八点就来了",
+    "pinyin": "bā diǎn jiù lái le",
+    "vi": "tám giờ đã đến"
+   }
+  },
+  {
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "hanViet": "khởi sàng",
+   "pos": "Động từ",
+   "vi": "thức dậy",
+   "example": {
+    "hanzi": "早上起床",
+    "pinyin": "zǎoshang qǐchuáng",
+    "vi": "sáng dậy"
+   }
+  },
+  {
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "hanViet": "ca ca",
+   "pos": "Danh từ",
+   "vi": "anh trai",
+   "example": {
+    "hanzi": "我哥哥",
+    "pinyin": "wǒ gēge",
+    "vi": "anh trai tôi"
+   }
+  },
+  {
+   "hanzi": "上班",
+   "pinyin": "shàngbān",
+   "hanViet": "thượng ban",
+   "pos": "Động từ",
+   "vi": "đi làm",
+   "example": {
+    "hanzi": "去上班",
+    "pinyin": "qù shàngbān",
+    "vi": "đi làm"
+   }
+  },
+  {
+   "hanzi": "故事",
+   "pinyin": "gùshi",
+   "hanViet": "cố sự",
+   "pos": "Danh từ",
+   "vi": "câu chuyện",
+   "example": {
+    "hanzi": "讲故事",
+    "pinyin": "jiǎng gùshi",
+    "vi": "kể chuyện"
+   }
+  },
+  {
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "hanViet": "tinh kỳ",
+   "pos": "Danh từ",
+   "vi": "tuần",
+   "example": {
+    "hanzi": "一个星期",
+    "pinyin": "yí ge xīngqī",
+    "vi": "một tuần"
+   }
+  },
+  {
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "hanViet": "dĩ hậu",
+   "pos": "Danh từ",
+   "vi": "sau này",
+   "example": {
+    "hanzi": "以后再说",
+    "pinyin": "yǐhòu zài shuō",
+    "vi": "sau này hãy nói"
+   }
+  },
+  {
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "hanViet": "vãn thượng",
+   "pos": "Danh từ",
+   "vi": "buổi tối",
+   "example": {
+    "hanzi": "昨天晚上",
+    "pinyin": "zuótiān wǎnshang",
+    "vi": "tối qua"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Anh trai mấy giờ đi làm?",
+   "audio": "你哥哥六点就起床了，七点就去上班了。",
+   "options": [
+    "Bảy giờ",
+    "Sáu giờ",
+    "Mười giờ"
+   ],
+   "answer": 0,
+   "explain": "七点就去上班了."
+  },
+  {
+   "type": "choice",
+   "prompt": "故事 nghĩa là gì?",
+   "options": [
+    "sau này",
+    "thức dậy",
+    "câu chuyện",
+    "đi làm"
+   ],
+   "answer": 2,
+   "explain": "故事 (gùshi): câu chuyện."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他十点",
+   "after": "来，太晚了。",
+   "options": [
+    "才",
+    "就",
+    "再"
+   ],
+   "answer": 0,
+   "vi": "Mười giờ anh ấy mới đến, muộn quá.",
+   "explain": "才 = muộn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "十分钟",
+    "就",
+    "做完",
+    "了"
+   ],
+   "vi": "Tôi mười phút đã làm xong.",
+   "explain": "就 + V + 了."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "上班",
+     "đi làm"
+    ],
+    [
+     "星期",
+     "tuần"
+    ],
+    [
+     "晚上",
+     "buổi tối"
+    ],
+    [
+     "哥哥",
+     "anh trai"
+    ]
+   ],
+   "explain": "上班 đi làm · 星期 tuần · 晚上 buổi tối · 哥哥 anh trai."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"哥哥看了一个星期才看完\" — người nói thấy thế nào?",
+   "options": [
+    "Lâu",
+    "Nhanh",
+    "Bình thường"
+   ],
+   "answer": 0,
+   "explain": "才 = chậm hơn mong đợi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "以后",
+   "answer": "yǐhòu",
+   "vi": "sau này",
+   "explain": "以后 đọc là yǐhòu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他真早。妈，这本书我看了一天就看完了。",
+   "pinyin": "Tā zhēn zǎo. Mā, zhè běn shū wǒ kàn le yì tiān jiù kàn wán le.",
+   "vi": "Anh dậy sớm thật. Mẹ ơi, quyển sách này con đọc một ngày đã xong."
+  }
+ ]
+}

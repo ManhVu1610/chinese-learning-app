@@ -1,0 +1,285 @@
+{
+ "id": "hsk1-reading-19",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 19,
+ "title": "Hỏi đường",
+ "desc": "Đọc tin nhắn chỉ đường đến nhà bạn.",
+ "grammar": "在……旁边",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "lan",
+   "hanzi": "大卫，下面是去我家的路。",
+   "pinyin": "Dàwèi, xiàmiàn shì qù wǒ jiā de lù.",
+   "vi": "David, dưới đây là đường đến nhà mình."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "你在地铁站下车，从二号出口出来。",
+   "pinyin": "Nǐ zài dìtiězhàn xià chē, cóng èr hào chūkǒu chūlai.",
+   "vi": "Bạn xuống ở ga tàu điện ngầm, ra ở cửa số 2."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "一直往前走，到银行往右拐。",
+   "pinyin": "Yìzhí wǎng qián zǒu, dào yínháng wǎng yòu guǎi.",
+   "vi": "Đi thẳng, đến ngân hàng thì rẽ phải."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "走五分钟，你会看到一个超市。",
+   "pinyin": "Zǒu wǔ fēnzhōng, nǐ huì kàn dào yí ge chāoshì.",
+   "vi": "Đi năm phút, bạn sẽ thấy một siêu thị."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我家就在超市旁边，七号楼。",
+   "pinyin": "Wǒ jiā jiù zài chāoshì pángbiān, qī hào lóu.",
+   "vi": "Nhà mình ở ngay cạnh siêu thị, tòa số 7."
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "到了给我打电话！",
+   "pinyin": "Dào le gěi wǒ dǎ diànhuà!",
+   "vi": "Đến nơi thì gọi cho mình nhé!"
+  }
+ ],
+ "lecture": [
+  "Bài khóa là tin nhắn chỉ đường. Đọc và vẽ đường đi trong đầu theo từng bước.",
+  "从 + nơi + 出来 = ra từ…; 到 + nơi + 往右拐 = đến… thì rẽ phải.",
+  "看到 = nhìn thấy; 就在 = ngay ở."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đến đâu thì rẽ",
+   "formula": "到 + nơi + 往 + 左 / 右 + 拐",
+   "examples": [
+    {
+     "hanzi": "到医院往左拐。",
+     "pinyin": "Dào yīyuàn wǎng zuǒ guǎi.",
+     "vi": "Đến bệnh viện thì rẽ trái."
+    }
+   ]
+  },
+  {
+   "title": "Ngay ở",
+   "formula": "就在 + nơi",
+   "examples": [
+    {
+     "hanzi": "学校就在前面。",
+     "pinyin": "Xuéxiào jiù zài qiánmiàn.",
+     "vi": "Trường ở ngay phía trước."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "下车 = xuống xe; 上车 = lên xe."
+ ],
+ "vocab": [
+  {
+   "hanzi": "路",
+   "pinyin": "lù",
+   "hanViet": "lộ",
+   "pos": "Danh từ",
+   "vi": "đường",
+   "example": {
+    "hanzi": "去我家的路",
+    "pinyin": "qù wǒ jiā de lù",
+    "vi": "đường đến nhà tôi"
+   }
+  },
+  {
+   "hanzi": "地铁站",
+   "pinyin": "dìtiězhàn",
+   "hanViet": "địa thiết trạm",
+   "pos": "Danh từ",
+   "vi": "ga tàu điện ngầm",
+   "example": {
+    "hanzi": "在地铁站",
+    "pinyin": "zài dìtiězhàn",
+    "vi": "ở ga tàu điện ngầm"
+   }
+  },
+  {
+   "hanzi": "下车",
+   "pinyin": "xià chē",
+   "hanViet": "hạ xa",
+   "pos": "Động từ",
+   "vi": "xuống xe",
+   "example": {
+    "hanzi": "我在这儿下车。",
+    "pinyin": "Wǒ zài zhèr xià chē.",
+    "vi": "Tôi xuống ở đây."
+   }
+  },
+  {
+   "hanzi": "出口",
+   "pinyin": "chūkǒu",
+   "hanViet": "xuất khẩu",
+   "pos": "Danh từ",
+   "vi": "lối ra",
+   "example": {
+    "hanzi": "二号出口",
+    "pinyin": "èr hào chūkǒu",
+    "vi": "lối ra số 2"
+   }
+  },
+  {
+   "hanzi": "往",
+   "pinyin": "wǎng",
+   "hanViet": "vãng",
+   "pos": "Giới từ",
+   "vi": "về phía",
+   "example": {
+    "hanzi": "往右",
+    "pinyin": "wǎng yòu",
+    "vi": "về bên phải"
+   }
+  },
+  {
+   "hanzi": "拐",
+   "pinyin": "guǎi",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "rẽ",
+   "example": {
+    "hanzi": "往左拐",
+    "pinyin": "wǎng zuǒ guǎi",
+    "vi": "rẽ trái"
+   }
+  },
+  {
+   "hanzi": "看到",
+   "pinyin": "kàn dào",
+   "hanViet": "khán đáo",
+   "pos": "Động từ",
+   "vi": "nhìn thấy",
+   "example": {
+    "hanzi": "我看到他了。",
+    "pinyin": "Wǒ kàn dào tā le.",
+    "vi": "Tôi thấy anh ấy rồi."
+   }
+  },
+  {
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "hanViet": "siêu thị",
+   "pos": "Danh từ",
+   "vi": "siêu thị",
+   "example": {
+    "hanzi": "超市旁边",
+    "pinyin": "chāoshì pángbiān",
+    "vi": "cạnh siêu thị"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: đến ngân hàng thì làm gì?",
+   "audio": "一直往前走，到银行往右拐。",
+   "options": [
+    "Rẽ trái",
+    "Rẽ phải",
+    "Đi thẳng"
+   ],
+   "answer": 1,
+   "explain": "往右拐 = rẽ phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "拐 nghĩa là gì?",
+   "options": [
+    "siêu thị",
+    "nhìn thấy",
+    "rẽ",
+    "đường"
+   ],
+   "answer": 2,
+   "explain": "拐 (guǎi): rẽ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo tin nhắn, David nên ra ở cửa số mấy?",
+   "options": [
+    "Cửa số 1",
+    "Cửa số 2",
+    "Cửa số 7"
+   ],
+   "answer": 1,
+   "explain": "从二号出口出来."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà Tiểu Lan ở đâu?",
+   "options": [
+    "Cạnh siêu thị, tòa số 7",
+    "Sau ngân hàng",
+    "Trên ga tàu"
+   ],
+   "answer": 0,
+   "explain": "就在超市旁边，七号楼."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "超市",
+     "siêu thị"
+    ],
+    [
+     "出口",
+     "lối ra"
+    ],
+    [
+     "拐",
+     "rẽ"
+    ],
+    [
+     "往",
+     "về phía"
+    ]
+   ],
+   "explain": "超市 siêu thị · 出口 lối ra · 拐 rẽ · 往 về phía."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "到",
+    "医院",
+    "往",
+    "左",
+    "拐"
+   ],
+   "vi": "Đến bệnh viện thì rẽ trái.",
+   "explain": "到 + nơi + 往左拐."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "看到",
+   "answer": "kàn dào",
+   "vi": "nhìn thấy",
+   "explain": "看到 đọc là kàn dào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你在地铁站下车，从二号出口出来。",
+   "pinyin": "Nǐ zài dìtiězhàn xià chē, cóng èr hào chūkǒu chūlai.",
+   "vi": "Bạn xuống ở ga tàu điện ngầm, ra ở cửa số 2."
+  }
+ ]
+}

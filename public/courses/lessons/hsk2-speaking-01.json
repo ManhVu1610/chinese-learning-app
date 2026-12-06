@@ -1,0 +1,326 @@
+{
+ "id": "hsk2-speaking-01",
+ "course": "hsk2",
+ "module": "speaking",
+ "number": 1,
+ "title": "Hỏi thăm sức khỏe",
+ "desc": "Hỏi thăm khi gặp lại người quen, hỏi về sức khỏe và đáp lại tự nhiên.",
+ "grammar": "身体怎么样",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "an": {
+   "name": "安娜",
+   "hanViet": "An Na",
+   "color": "coral"
+  },
+  "ls": {
+   "name": "李老师",
+   "hanViet": "Thầy Lý",
+   "color": "lilac"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "an",
+   "hanzi": "李老师，好久不见！您最近身体怎么样？",
+   "pinyin": "Lǐ lǎoshī, hǎojiǔ bú jiàn! Nín zuìjìn shēntǐ zěnmeyàng?",
+   "vi": "Thầy Lý, lâu quá không gặp! Dạo này sức khỏe thầy thế nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "还不错，谢谢。你呢？听说你上个星期生病了。",
+   "pinyin": "Hái búcuò, xièxie. Nǐ ne? Tīngshuō nǐ shàng ge xīngqī shēngbìng le.",
+   "vi": "Cũng khá, cảm ơn em. Còn em? Nghe nói tuần trước em bị ốm."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "是的，感冒了，发烧三天。现在已经好多了。",
+   "pinyin": "Shì de, gǎnmào le, fāshāo sān tiān. Xiànzài yǐjīng hǎo duō le.",
+   "vi": "Vâng, em bị cảm, sốt ba ngày. Giờ đã đỡ nhiều rồi ạ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那就好。最近天气冷，你要多穿衣服，多喝水。",
+   "pinyin": "Nà jiù hǎo. Zuìjìn tiānqì lěng, nǐ yào duō chuān yīfu, duō hē shuǐ.",
+   "vi": "Vậy thì tốt. Dạo này trời lạnh, em phải mặc ấm, uống nhiều nước."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "谢谢老师关心。您工作忙不忙？",
+   "pinyin": "Xièxie lǎoshī guānxīn. Nín gōngzuò máng bu máng?",
+   "vi": "Cảm ơn thầy quan tâm. Công việc của thầy có bận không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "有点儿忙，不过我每天都去散步，身体很好。",
+   "pinyin": "Yǒudiǎnr máng, búguò wǒ měi tiān dōu qù sànbù, shēntǐ hěn hǎo.",
+   "vi": "Hơi bận, nhưng ngày nào thầy cũng đi dạo nên sức khỏe tốt."
+  },
+  {
+   "speaker": "an",
+   "hanzi": "那太好了。您多注意休息！",
+   "pinyin": "Nà tài hǎo le. Nín duō zhùyì xiūxi!",
+   "vi": "Vậy tốt quá. Thầy nhớ nghỉ ngơi nhiều nhé!"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好，你也是。再见！",
+   "pinyin": "Hǎo, nǐ yě shì. Zàijiàn!",
+   "vi": "Ừ, em cũng vậy. Tạm biệt!"
+  }
+ ],
+ "lecture": [
+  "Hỏi thăm: ……最近身体怎么样？ / 最近好吗？ / 最近忙不忙？",
+  "Đáp: 很好 / 还不错 / 还可以 / 马马虎虎 / 不太好.",
+  "Đáp lại khi người kia đã khỏe: 那就好; khi người kia ốm: 多注意身体, 多休息.",
+  "Với người lớn tuổi dùng 您 và thêm 老师, 叔叔, 阿姨 khi gọi."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỏi thăm",
+   "formula": "最近 + (身体 / 工作) + 怎么样？",
+   "examples": [
+    {
+     "hanzi": "你最近怎么样？",
+     "pinyin": "Nǐ zuìjìn zěnmeyàng?",
+     "vi": "Dạo này bạn thế nào?"
+    },
+    {
+     "hanzi": "你爸爸身体好吗？",
+     "pinyin": "Nǐ bàba shēntǐ hǎo ma?",
+     "vi": "Bố bạn có khỏe không?"
+    }
+   ]
+  },
+  {
+   "title": "Lời chúc, dặn dò",
+   "formula": "多 + V · 注意 + N",
+   "examples": [
+    {
+     "hanzi": "多喝水，多休息。",
+     "pinyin": "Duō hē shuǐ, duō xiūxi.",
+     "vi": "Uống nhiều nước, nghỉ ngơi nhiều."
+    },
+    {
+     "hanzi": "注意身体！",
+     "pinyin": "Zhùyì shēntǐ!",
+     "vi": "Giữ gìn sức khỏe nhé!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "还不错 nghe tự nhiên hơn 很好 khi nói chuyện thân mật; 马马虎虎 = tàm tạm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "hanViet": "tối cận",
+   "pos": "Danh từ",
+   "vi": "gần đây, dạo này",
+   "example": {
+    "hanzi": "最近我很忙。",
+    "pinyin": "Zuìjìn wǒ hěn máng.",
+    "vi": "Dạo này tôi rất bận."
+   }
+  },
+  {
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "hanViet": "sinh bệnh",
+   "pos": "Động từ",
+   "vi": "bị ốm",
+   "example": {
+    "hanzi": "他生病了。",
+    "pinyin": "Tā shēngbìng le.",
+    "vi": "Anh ấy bị ốm rồi."
+   }
+  },
+  {
+   "hanzi": "发烧",
+   "pinyin": "fāshāo",
+   "hanViet": "phát thiêu",
+   "pos": "Động từ",
+   "vi": "sốt",
+   "example": {
+    "hanzi": "孩子发烧了。",
+    "pinyin": "Háizi fāshāo le.",
+    "vi": "Đứa bé bị sốt."
+   }
+  },
+  {
+   "hanzi": "关心",
+   "pinyin": "guānxīn",
+   "hanViet": "quan tâm",
+   "pos": "Động từ",
+   "vi": "quan tâm",
+   "example": {
+    "hanzi": "谢谢你的关心。",
+    "pinyin": "Xièxie nǐ de guānxīn.",
+    "vi": "Cảm ơn bạn đã quan tâm."
+   }
+  },
+  {
+   "hanzi": "不错",
+   "pinyin": "búcuò",
+   "hanViet": "bất thác",
+   "pos": "Tính từ",
+   "vi": "khá tốt",
+   "example": {
+    "hanzi": "这个菜不错。",
+    "pinyin": "Zhège cài búcuò.",
+    "vi": "Món này khá ngon."
+   }
+  },
+  {
+   "hanzi": "散步",
+   "pinyin": "sànbù",
+   "hanViet": "tán bộ",
+   "pos": "Động từ",
+   "vi": "đi dạo",
+   "example": {
+    "hanzi": "晚饭后去散步。",
+    "pinyin": "Wǎnfàn hòu qù sànbù.",
+    "vi": "Sau bữa tối đi dạo."
+   }
+  },
+  {
+   "hanzi": "注意",
+   "pinyin": "zhùyì",
+   "hanViet": "chú ý",
+   "pos": "Động từ",
+   "vi": "chú ý, lưu ý",
+   "example": {
+    "hanzi": "注意安全！",
+    "pinyin": "Zhùyì ānquán!",
+    "vi": "Chú ý an toàn!"
+   }
+  },
+  {
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "hanViet": "mang",
+   "pos": "Tính từ",
+   "vi": "bận",
+   "example": {
+    "hanzi": "你忙吗？",
+    "pinyin": "Nǐ máng ma?",
+    "vi": "Bạn bận không?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tuần trước An Na bị sao?",
+   "audio": "是的，感冒了，发烧三天。",
+   "options": [
+    "Bị cảm, sốt",
+    "Bị đau chân",
+    "Bận thi"
+   ],
+   "answer": 0,
+   "explain": "感冒了，发烧三天 = bị cảm, sốt ba ngày."
+  },
+  {
+   "type": "choice",
+   "prompt": "忙 nghĩa là gì?",
+   "options": [
+    "sốt",
+    "quan tâm",
+    "bị ốm",
+    "bận"
+   ],
+   "answer": 3,
+   "explain": "忙 (máng): bận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn gặp lại cô giáo cũ sau nhiều năm. Bạn nói gì?",
+   "options": [
+    "老师，好久不见！您最近好吗？",
+    "老师，你吃了吗？",
+    "老师，你几岁？"
+   ],
+   "answer": 0,
+   "explain": "Gặp lại sau lâu: 好久不见 + hỏi thăm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn nghe tin bạn mình đã khỏi ốm. Bạn đáp thế nào?",
+   "options": [
+    "那就好！",
+    "太累了！",
+    "没关系！"
+   ],
+   "answer": 0,
+   "explain": "Nghe tin tốt: 那就好."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "散步",
+     "đi dạo"
+    ],
+    [
+     "关心",
+     "quan tâm"
+    ],
+    [
+     "忙",
+     "bận"
+    ],
+    [
+     "不错",
+     "khá tốt"
+    ]
+   ],
+   "explain": "散步 đi dạo · 关心 quan tâm · 忙 bận · 不错 khá tốt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "您",
+    "最近",
+    "身体",
+    "怎么样"
+   ],
+   "vi": "Dạo này sức khỏe thầy thế nào?",
+   "explain": "最近 + 身体 + 怎么样."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "注意",
+   "answer": "zhùyì",
+   "vi": "chú ý",
+   "explain": "注意 đọc là zhùyì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "还不错，谢谢。你呢？听说你上个星期生病了。",
+   "pinyin": "Hái búcuò, xièxie. Nǐ ne? Tīngshuō nǐ shàng ge xīngqī shēngbìng le.",
+   "vi": "Cũng khá, cảm ơn em. Còn em? Nghe nói tuần trước em bị ốm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是的，感冒了，发烧三天。现在已经好多了。",
+   "pinyin": "Shì de, gǎnmào le, fāshāo sān tiān. Xiànzài yǐjīng hǎo duō le.",
+   "vi": "Vâng, em bị cảm, sốt ba ngày. Giờ đã đỡ nhiều rồi ạ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那就好。最近天气冷，你要多穿衣服，多喝水。",
+   "pinyin": "Nà jiù hǎo. Zuìjìn tiānqì lěng, nǐ yào duō chuān yīfu, duō hē shuǐ.",
+   "vi": "Vậy thì tốt. Dạo này trời lạnh, em phải mặc ấm, uống nhiều nước."
+  }
+ ]
+}

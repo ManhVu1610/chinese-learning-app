@@ -1,0 +1,322 @@
+{
+ "id": "hsk2-grammar-listen-04",
+ "course": "hsk2",
+ "module": "grammar-listen",
+ "number": 4,
+ "title": "Bạn đã từng đến chưa",
+ "desc": "Dùng V + 过 để nói về kinh nghiệm đã từng làm.",
+ "grammar": "V + 过",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  },
+  "dw": {
+   "name": "大卫",
+   "hanViet": "Đại Vệ",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "大卫，你去过长城吗？",
+   "pinyin": "Dàwèi, nǐ qù guo Chángchéng ma?",
+   "vi": "Đại Vệ, bạn từng đến Vạn Lý Trường Thành chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "去过，去年去过一次。你呢？",
+   "pinyin": "Qù guo, qùnián qù guo yí cì. Nǐ ne?",
+   "vi": "Đến rồi, năm ngoái đến một lần. Còn bạn?"
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "我是北京人，去过很多次了。你吃过北京烤鸭吗？",
+   "pinyin": "Wǒ shì Běijīng rén, qù guo hěn duō cì le. Nǐ chī guo Běijīng kǎoyā ma?",
+   "vi": "Mình là người Bắc Kinh, đến nhiều lần rồi. Bạn ăn vịt quay Bắc Kinh chưa?"
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "还没吃过。听说很好吃。",
+   "pinyin": "Hái méi chī guo. Tīngshuō hěn hǎochī.",
+   "vi": "Chưa ăn bao giờ. Nghe nói ngon lắm."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "那这个周末我带你去吃吧。",
+   "pinyin": "Nà zhège zhōumò wǒ dài nǐ qù chī ba.",
+   "vi": "Vậy cuối tuần này mình dẫn bạn đi ăn nhé."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "好啊！我从来没看过京剧，也想去看看。",
+   "pinyin": "Hǎo a! Wǒ cónglái méi kàn guo jīngjù, yě xiǎng qù kànkan.",
+   "vi": "Hay quá! Mình chưa từng xem kinh kịch, cũng muốn đi xem thử."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "没问题，我们吃完烤鸭就去。",
+   "pinyin": "Méi wèntí, wǒmen chī wán kǎoyā jiù qù.",
+   "vi": "Không thành vấn đề, ăn vịt quay xong mình đi luôn."
+  },
+  {
+   "speaker": "dw",
+   "hanzi": "太好了，谢谢你！",
+   "pinyin": "Tài hǎo le, xièxie nǐ!",
+   "vi": "Tuyệt quá, cảm ơn bạn!"
+  }
+ ],
+ "lecture": [
+  "V + 过 nói về kinh nghiệm: đã từng làm việc đó trong quá khứ.",
+  "Phủ định: 没(有) + V + 过, giữ nguyên 过: 还没吃过.",
+  "从来没 + V + 过 = chưa bao giờ.",
+  "Nói số lần: V + 过 + số + 次: 去过一次."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã từng",
+   "formula": "S + V + 过 + O",
+   "examples": [
+    {
+     "hanzi": "我去过上海。",
+     "pinyin": "Wǒ qù guo Shànghǎi.",
+     "vi": "Tôi từng đến Thượng Hải."
+    },
+    {
+     "hanzi": "她学过日语。",
+     "pinyin": "Tā xué guo Rìyǔ.",
+     "vi": "Cô ấy từng học tiếng Nhật."
+    }
+   ]
+  },
+  {
+   "title": "Chưa từng",
+   "formula": "S + (从来)没 + V + 过 + O",
+   "examples": [
+    {
+     "hanzi": "我从来没喝过酒。",
+     "pinyin": "Wǒ cónglái méi hē guo jiǔ.",
+     "vi": "Tôi chưa bao giờ uống rượu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "So với 了: phủ định 过 vẫn giữ 过, còn phủ định 了 thì bỏ 了."
+ ],
+ "vocab": [
+  {
+   "hanzi": "长城",
+   "pinyin": "Chángchéng",
+   "hanViet": "Trường Thành",
+   "pos": "Danh từ",
+   "vi": "Vạn Lý Trường Thành",
+   "example": {
+    "hanzi": "我想去长城。",
+    "pinyin": "Wǒ xiǎng qù Chángchéng.",
+    "vi": "Tôi muốn đi Trường Thành."
+   }
+  },
+  {
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "hanViet": "khứ niên",
+   "pos": "Danh từ",
+   "vi": "năm ngoái",
+   "example": {
+    "hanzi": "去年我在北京。",
+    "pinyin": "Qùnián wǒ zài Běijīng.",
+    "vi": "Năm ngoái tôi ở Bắc Kinh."
+   }
+  },
+  {
+   "hanzi": "次",
+   "pinyin": "cì",
+   "hanViet": "thứ",
+   "pos": "Lượng từ",
+   "vi": "lần",
+   "example": {
+    "hanzi": "我去过两次。",
+    "pinyin": "Wǒ qù guo liǎng cì.",
+    "vi": "Tôi đã đến hai lần."
+   }
+  },
+  {
+   "hanzi": "烤鸭",
+   "pinyin": "kǎoyā",
+   "hanViet": "khảo áp",
+   "pos": "Danh từ",
+   "vi": "vịt quay",
+   "example": {
+    "hanzi": "北京烤鸭很有名。",
+    "pinyin": "Běijīng kǎoyā hěn yǒumíng.",
+    "vi": "Vịt quay Bắc Kinh rất nổi tiếng."
+   }
+  },
+  {
+   "hanzi": "听说",
+   "pinyin": "tīngshuō",
+   "hanViet": "thính thuyết",
+   "pos": "Động từ",
+   "vi": "nghe nói",
+   "example": {
+    "hanzi": "听说他回国了。",
+    "pinyin": "Tīngshuō tā huí guó le.",
+    "vi": "Nghe nói anh ấy về nước rồi."
+   }
+  },
+  {
+   "hanzi": "周末",
+   "pinyin": "zhōumò",
+   "hanViet": "chu mạt",
+   "pos": "Danh từ",
+   "vi": "cuối tuần",
+   "example": {
+    "hanzi": "周末你做什么？",
+    "pinyin": "Zhōumò nǐ zuò shénme?",
+    "vi": "Cuối tuần bạn làm gì?"
+   }
+  },
+  {
+   "hanzi": "从来",
+   "pinyin": "cónglái",
+   "hanViet": "tòng lai",
+   "pos": "Phó từ",
+   "vi": "từ trước đến nay",
+   "example": {
+    "hanzi": "我从来没去过。",
+    "pinyin": "Wǒ cónglái méi qù guo.",
+    "vi": "Tôi chưa bao giờ đến."
+   }
+  },
+  {
+   "hanzi": "京剧",
+   "pinyin": "jīngjù",
+   "hanViet": "kinh kịch",
+   "pos": "Danh từ",
+   "vi": "kinh kịch",
+   "example": {
+    "hanzi": "你喜欢京剧吗？",
+    "pinyin": "Nǐ xǐhuan jīngjù ma?",
+    "vi": "Bạn thích kinh kịch không?"
+   }
+  },
+  {
+   "hanzi": "有名",
+   "pinyin": "yǒumíng",
+   "hanViet": "hữu danh",
+   "pos": "Tính từ",
+   "vi": "nổi tiếng",
+   "example": {
+    "hanzi": "这家饭馆很有名。",
+    "pinyin": "Zhè jiā fànguǎn hěn yǒumíng.",
+    "vi": "Quán này rất nổi tiếng."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại Vệ đã đến Trường Thành mấy lần?",
+   "audio": "去过，去年去过一次。",
+   "options": [
+    "Một lần",
+    "Hai lần",
+    "Chưa lần nào"
+   ],
+   "answer": 0,
+   "explain": "一次 = một lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "从来 nghĩa là gì?",
+   "options": [
+    "nổi tiếng",
+    "cuối tuần",
+    "từ trước đến nay",
+    "lần"
+   ],
+   "answer": 2,
+   "explain": "从来 (cónglái): từ trước đến nay."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我从来没吃",
+   "after": "烤鸭。",
+   "options": [
+    "过",
+    "了",
+    "着"
+   ],
+   "answer": 0,
+   "vi": "Tôi chưa bao giờ ăn vịt quay.",
+   "explain": "没 + V + 过."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "去过",
+    "长城",
+    "吗"
+   ],
+   "vi": "Bạn từng đến Trường Thành chưa?",
+   "explain": "S + V过 + O + 吗？"
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "长城",
+     "Vạn Lý Trường Thành"
+    ],
+    [
+     "次",
+     "lần"
+    ],
+    [
+     "有名",
+     "nổi tiếng"
+    ],
+    [
+     "从来",
+     "từ trước đến nay"
+    ]
+   ],
+   "explain": "长城 Vạn Lý Trường Thành · 次 lần · 有名 nổi tiếng · 从来 từ trước đến nay."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi chưa từng học tiếng Nhật\" nói thế nào?",
+   "options": [
+    "我没学过日语。",
+    "我没学日语过。",
+    "我不学过日语。"
+   ],
+   "answer": 0,
+   "explain": "没 + V + 过 + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "从来",
+   "answer": "cónglái",
+   "vi": "từ trước đến nay",
+   "explain": "从来 đọc là cónglái."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我是北京人，去过很多次了。你吃过北京烤鸭吗？",
+   "pinyin": "Wǒ shì Běijīng rén, qù guo hěn duō cì le. Nǐ chī guo Běijīng kǎoyā ma?",
+   "vi": "Mình là người Bắc Kinh, đến nhiều lần rồi. Bạn ăn vịt quay Bắc Kinh chưa?"
+  }
+ ]
+}

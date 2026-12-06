@@ -1,0 +1,284 @@
+{
+ "id": "hsk1-reading-06",
+ "course": "hsk1",
+ "module": "reading",
+ "number": 6,
+ "title": "Ở nhà hàng",
+ "desc": "Đọc đoạn kể một bữa ăn ở nhà hàng.",
+ "grammar": "我们点了……",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "li": {
+   "name": "李华",
+   "hanViet": "Lý Hoa",
+   "color": "sand"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "li",
+   "hanzi": "昨天晚上，我和朋友去了一个中国饭馆。",
+   "pinyin": "Zuótiān wǎnshang, wǒ hé péngyou qù le yí ge Zhōngguó fànguǎn.",
+   "vi": "Tối qua tôi và bạn đi một nhà hàng Trung Quốc."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "饭馆不大，可是人很多。",
+   "pinyin": "Fànguǎn bú dà, kěshì rén hěn duō.",
+   "vi": "Nhà hàng không lớn nhưng rất đông người."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我们点了三个菜和两碗米饭。",
+   "pinyin": "Wǒmen diǎn le sān ge cài hé liǎng wǎn mǐfàn.",
+   "vi": "Chúng tôi gọi ba món và hai bát cơm."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "鱼很好吃，鸡肉有点儿辣。",
+   "pinyin": "Yú hěn hǎochī, jīròu yǒudiǎnr là.",
+   "vi": "Cá rất ngon, thịt gà hơi cay."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "我们还喝了很多茶。",
+   "pinyin": "Wǒmen hái hē le hěn duō chá.",
+   "vi": "Chúng tôi còn uống rất nhiều trà."
+  },
+  {
+   "speaker": "li",
+   "hanzi": "一共一百二十块，不太贵。",
+   "pinyin": "Yígòng yìbǎi èrshí kuài, bú tài guì.",
+   "vi": "Tổng cộng một trăm hai mươi tệ, không đắt lắm."
+  }
+ ],
+ "lecture": [
+  "Bài khóa kể lại bữa tối đã qua, nên có nhiều 了: 去了, 点了, 喝了.",
+  "可是 = nhưng: 不大，可是人很多.",
+  "点菜 = gọi món; 点了三个菜 = đã gọi ba món."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đã làm gì",
+   "formula": "S + V + 了 + số lượng + N",
+   "examples": [
+    {
+     "hanzi": "我们点了三个菜。",
+     "pinyin": "Wǒmen diǎn le sān ge cài.",
+     "vi": "Chúng tôi đã gọi ba món."
+    }
+   ]
+  },
+  {
+   "title": "Nhưng",
+   "formula": "A，可是 + B",
+   "examples": [
+    {
+     "hanzi": "这件衣服很漂亮，可是太贵了。",
+     "pinyin": "Zhè jiàn yīfu hěn piàoliang, kěshì tài guì le.",
+     "vi": "Chiếc áo này rất đẹp nhưng đắt quá."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "不太 + Adj = không… lắm: 不太贵."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "hanViet": "phạn quán",
+   "pos": "Danh từ",
+   "vi": "nhà hàng",
+   "example": {
+    "hanzi": "去饭馆",
+    "pinyin": "qù fànguǎn",
+    "vi": "đi nhà hàng"
+   }
+  },
+  {
+   "hanzi": "可是",
+   "pinyin": "kěshì",
+   "hanViet": "khả thị",
+   "pos": "Liên từ",
+   "vi": "nhưng",
+   "example": {
+    "hanzi": "可是我不去。",
+    "pinyin": "Kěshì wǒ bú qù.",
+    "vi": "Nhưng tôi không đi."
+   }
+  },
+  {
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "hanViet": "điểm",
+   "pos": "Động từ",
+   "vi": "gọi (món)",
+   "example": {
+    "hanzi": "点菜",
+    "pinyin": "diǎn cài",
+    "vi": "gọi món"
+   }
+  },
+  {
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "hanViet": "thái",
+   "pos": "Danh từ",
+   "vi": "món ăn",
+   "example": {
+    "hanzi": "三个菜",
+    "pinyin": "sān ge cài",
+    "vi": "ba món"
+   }
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "hanViet": "ngư",
+   "pos": "Danh từ",
+   "vi": "cá",
+   "example": {
+    "hanzi": "吃鱼",
+    "pinyin": "chī yú",
+    "vi": "ăn cá"
+   }
+  },
+  {
+   "hanzi": "鸡肉",
+   "pinyin": "jīròu",
+   "hanViet": "kê nhục",
+   "pos": "Danh từ",
+   "vi": "thịt gà",
+   "example": {
+    "hanzi": "鸡肉很好吃。",
+    "pinyin": "Jīròu hěn hǎochī.",
+    "vi": "Thịt gà rất ngon."
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "有点儿辣",
+    "pinyin": "yǒudiǎnr là",
+    "vi": "hơi cay"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共多少钱？",
+    "pinyin": "Yígòng duōshao qián?",
+    "vi": "Tổng cộng bao nhiêu?"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: món nào hơi cay?",
+   "audio": "鱼很好吃，鸡肉有点儿辣。",
+   "options": [
+    "Cá",
+    "Thịt gà",
+    "Canh"
+   ],
+   "answer": 1,
+   "explain": "鸡肉有点儿辣 = thịt gà hơi cay."
+  },
+  {
+   "type": "choice",
+   "prompt": "菜 nghĩa là gì?",
+   "options": [
+    "nhưng",
+    "món ăn",
+    "thịt gà",
+    "tổng cộng"
+   ],
+   "answer": 1,
+   "explain": "菜 (cài): món ăn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài khóa, nhà hàng thế nào?",
+   "options": [
+    "To và vắng",
+    "Không lớn nhưng đông",
+    "Rất đắt"
+   ],
+   "answer": 1,
+   "explain": "饭馆不大，可是人很多。"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bữa ăn hết bao nhiêu tiền?",
+   "options": [
+    "102 tệ",
+    "120 tệ",
+    "200 tệ"
+   ],
+   "answer": 1,
+   "explain": "一百二十块 = 120 tệ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可是",
+     "nhưng"
+    ],
+    [
+     "点",
+     "gọi (món)"
+    ],
+    [
+     "辣",
+     "cay"
+    ],
+    [
+     "鸡肉",
+     "thịt gà"
+    ]
+   ],
+   "explain": "可是 nhưng · 点 gọi (món) · 辣 cay · 鸡肉 thịt gà."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "点了",
+    "三个",
+    "菜"
+   ],
+   "vi": "Chúng tôi đã gọi ba món.",
+   "explain": "S + V + 了 + số lượng + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "鸡肉",
+   "answer": "jīròu",
+   "vi": "thịt gà",
+   "explain": "鸡肉 đọc là jīròu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "昨天晚上，我和朋友去了一个中国饭馆。",
+   "pinyin": "Zuótiān wǎnshang, wǒ hé péngyou qù le yí ge Zhōngguó fànguǎn.",
+   "vi": "Tối qua tôi và bạn đi một nhà hàng Trung Quốc."
+  }
+ ]
+}

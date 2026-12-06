@@ -1,0 +1,303 @@
+{
+ "id": "hsk1-speaking-27",
+ "course": "hsk1",
+ "module": "speaking",
+ "number": 27,
+ "title": "Nói muốn làm gì",
+ "desc": "Nói mong muốn, kế hoạch với 想.",
+ "grammar": "想 + V",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "lan": {
+   "name": "小兰",
+   "hanViet": "Tiểu Lan",
+   "color": "coral"
+  },
+  "wang": {
+   "name": "王明",
+   "hanViet": "Vương Minh",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wang",
+   "hanzi": "小兰，你饿了吗？想吃什么？",
+   "pinyin": "Xiǎo Lán, nǐ è le ma? Xiǎng chī shénme?",
+   "vi": "Tiểu Lan, bạn đói chưa? Muốn ăn gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我想吃米饭和鱼。",
+   "pinyin": "Wǒ xiǎng chī mǐfàn hé yú.",
+   "vi": "Mình muốn ăn cơm và cá."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "你想喝什么？",
+   "pinyin": "Nǐ xiǎng hē shénme?",
+   "vi": "Bạn muốn uống gì?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我不想喝东西，我想买一个西瓜。",
+   "pinyin": "Wǒ bù xiǎng hē dōngxi, wǒ xiǎng mǎi yí ge xīguā.",
+   "vi": "Mình không muốn uống gì, mình muốn mua một quả dưa hấu."
+  },
+  {
+   "speaker": "wang",
+   "hanzi": "吃饭以后你想去哪儿？",
+   "pinyin": "Chī fàn yǐhòu nǐ xiǎng qù nǎr?",
+   "vi": "Ăn xong bạn muốn đi đâu?"
+  },
+  {
+   "speaker": "lan",
+   "hanzi": "我想回家睡觉！",
+   "pinyin": "Wǒ xiǎng huí jiā shuìjiào!",
+   "vi": "Mình muốn về nhà ngủ!"
+  }
+ ],
+ "lecture": [
+  "想 + V = muốn làm gì: 想吃, 想去, 想买.",
+  "Phủ định: 不想 + V.",
+  "想 còn nghĩa là nhớ: 我想妈妈 (tôi nhớ mẹ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Muốn làm gì",
+   "formula": "S + 想 + V + O",
+   "examples": [
+    {
+     "hanzi": "我想去中国。",
+     "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+     "vi": "Tôi muốn đi Trung Quốc."
+    }
+   ]
+  },
+  {
+   "title": "Không muốn",
+   "formula": "S + 不想 + V",
+   "examples": [
+    {
+     "hanzi": "我不想睡觉。",
+     "pinyin": "Wǒ bù xiǎng shuìjiào.",
+     "vi": "Tôi không muốn ngủ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "想 nhẹ nhàng hơn 要; nói với người lạ, dùng 想 nghe lịch sự hơn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "hanViet": "tưởng",
+   "pos": "Động từ năng nguyện",
+   "vi": "muốn; nhớ",
+   "example": {
+    "hanzi": "我想喝水。",
+    "pinyin": "Wǒ xiǎng hē shuǐ.",
+    "vi": "Tôi muốn uống nước."
+   }
+  },
+  {
+   "hanzi": "饿",
+   "pinyin": "è",
+   "hanViet": "ngạ",
+   "pos": "Tính từ",
+   "vi": "đói",
+   "example": {
+    "hanzi": "我饿了。",
+    "pinyin": "Wǒ è le.",
+    "vi": "Tôi đói rồi."
+   }
+  },
+  {
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "hanViet": "mễ phạn",
+   "pos": "Danh từ",
+   "vi": "cơm",
+   "example": {
+    "hanzi": "一碗米饭",
+    "pinyin": "yì wǎn mǐfàn",
+    "vi": "một bát cơm"
+   }
+  },
+  {
+   "hanzi": "鱼",
+   "pinyin": "yú",
+   "hanViet": "ngư",
+   "pos": "Danh từ",
+   "vi": "cá",
+   "example": {
+    "hanzi": "我喜欢吃鱼。",
+    "pinyin": "Wǒ xǐhuan chī yú.",
+    "vi": "Tôi thích ăn cá."
+   }
+  },
+  {
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "hanViet": "đông tây",
+   "pos": "Danh từ",
+   "vi": "đồ, thứ",
+   "example": {
+    "hanzi": "买东西",
+    "pinyin": "mǎi dōngxi",
+    "vi": "mua đồ"
+   }
+  },
+  {
+   "hanzi": "西瓜",
+   "pinyin": "xīguā",
+   "hanViet": "tây qua",
+   "pos": "Danh từ",
+   "vi": "dưa hấu",
+   "example": {
+    "hanzi": "西瓜很甜。",
+    "pinyin": "Xīguā hěn tián.",
+    "vi": "Dưa hấu rất ngọt."
+   }
+  },
+  {
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "hanViet": "dĩ hậu",
+   "pos": "Danh từ",
+   "vi": "sau khi",
+   "example": {
+    "hanzi": "下课以后",
+    "pinyin": "xià kè yǐhòu",
+    "vi": "sau khi tan học"
+   }
+  },
+  {
+   "hanzi": "回家",
+   "pinyin": "huí jiā",
+   "hanViet": "hồi gia",
+   "pos": "Động từ",
+   "vi": "về nhà",
+   "example": {
+    "hanzi": "我想回家。",
+    "pinyin": "Wǒ xiǎng huí jiā.",
+    "vi": "Tôi muốn về nhà."
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiểu Lan muốn ăn gì?",
+   "audio": "我想吃米饭和鱼。",
+   "options": [
+    "Mì và thịt",
+    "Cơm và cá",
+    "Sủi cảo"
+   ],
+   "answer": 1,
+   "explain": "米饭和鱼 = cơm và cá."
+  },
+  {
+   "type": "choice",
+   "prompt": "饿 nghĩa là gì?",
+   "options": [
+    "đói",
+    "đồ",
+    "dưa hấu",
+    "sau khi"
+   ],
+   "answer": 0,
+   "explain": "饿 (è): đói."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Nhân viên hỏi bạn uống gì, bạn muốn trà. Nói gì?",
+   "options": [
+    "我想喝茶。",
+    "我想茶喝。",
+    "我茶想喝。"
+   ],
+   "answer": 0,
+   "explain": "S + 想 + V + O."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Tôi không muốn đi\" là câu nào?",
+   "options": [
+    "我想不去。",
+    "我不想去。",
+    "我没想去。"
+   ],
+   "answer": 1,
+   "explain": "Phủ định: 不想 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "饿",
+     "đói"
+    ],
+    [
+     "米饭",
+     "cơm"
+    ],
+    [
+     "回家",
+     "về nhà"
+    ],
+    [
+     "西瓜",
+     "dưa hấu"
+    ]
+   ],
+   "explain": "饿 đói · 米饭 cơm · 回家 về nhà · 西瓜 dưa hấu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "想",
+    "去",
+    "中国"
+   ],
+   "vi": "Tôi muốn đi Trung Quốc.",
+   "explain": "S + 想 + V + O."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "米饭",
+   "answer": "mǐfàn",
+   "vi": "cơm",
+   "explain": "米饭 đọc là mǐfàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "小兰，你饿了吗？想吃什么？",
+   "pinyin": "Xiǎo Lán, nǐ è le ma? Xiǎng chī shénme?",
+   "vi": "Tiểu Lan, bạn đói chưa? Muốn ăn gì?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我不想喝东西，我想买一个西瓜。",
+   "pinyin": "Wǒ bù xiǎng hē dōngxi, wǒ xiǎng mǎi yí ge xīguā.",
+   "vi": "Mình không muốn uống gì, mình muốn mua một quả dưa hấu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "吃饭以后你想去哪儿？",
+   "pinyin": "Chī fàn yǐhòu nǐ xiǎng qù nǎr?",
+   "vi": "Ăn xong bạn muốn đi đâu?"
+  }
+ ]
+}

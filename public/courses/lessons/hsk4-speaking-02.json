@@ -1,0 +1,325 @@
+{
+ "id": "hsk4-speaking-02",
+ "course": "hsk4",
+ "module": "speaking",
+ "number": 2,
+ "title": "Giới thiệu bản thân khi phỏng vấn",
+ "desc": "Tự giới thiệu trang trọng: học vấn, kinh nghiệm, điểm mạnh và lý do ứng tuyển.",
+ "grammar": "自我介绍",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "ms": {
+   "name": "面试官",
+   "hanViet": "Người phỏng vấn",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ms",
+   "hanzi": "请先简单介绍一下你自己。",
+   "pinyin": "Qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ.",
+   "vi": "Mời em giới thiệu ngắn gọn về bản thân trước."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "您好！我叫阮美玲，来自越南，毕业于河内国家大学中文系。",
+   "pinyin": "Nín hǎo! Wǒ jiào Ruǎn Měilíng, láizì Yuènán, bìyè yú Hénèi Guójiā Dàxué Zhōngwén xì.",
+   "vi": "Chào anh! Em tên Nguyễn Mỹ Linh, đến từ Việt Nam, tốt nghiệp khoa tiếng Trung Đại học Quốc gia Hà Nội."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "毕业后，我在一家旅游公司做了三年翻译，主要负责接待中国客人。",
+   "pinyin": "Bìyè hòu, wǒ zài yì jiā lǚyóu gōngsī zuò le sān nián fānyì, zhǔyào fùzé jiēdài Zhōngguó kèrén.",
+   "vi": "Sau khi tốt nghiệp, em làm phiên dịch ba năm ở một công ty du lịch, chủ yếu phụ trách tiếp đón khách Trung Quốc."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "你觉得自己最大的优点是什么？",
+   "pinyin": "Nǐ juéde zìjǐ zuì dà de yōudiǎn shì shénme?",
+   "vi": "Em thấy ưu điểm lớn nhất của mình là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我做事认真负责，而且很善于跟人沟通。去年我还被评为公司的优秀员工。",
+   "pinyin": "Wǒ zuò shì rènzhēn fùzé, érqiě hěn shànyú gēn rén gōutōng. Qùnián wǒ hái bèi píng wéi gōngsī de yōuxiù yuángōng.",
+   "vi": "Em làm việc chăm chỉ có trách nhiệm, hơn nữa rất giỏi giao tiếp. Năm ngoái em còn được bình chọn là nhân viên xuất sắc của công ty."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "为什么想来我们公司？",
+   "pinyin": "Wèi shénme xiǎng lái wǒmen gōngsī?",
+   "vi": "Vì sao em muốn đến công ty chúng tôi?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "贵公司是国际知名企业，我希望在这里发挥我的语言能力，也能学到更多东西。",
+   "pinyin": "Guì gōngsī shì guójì zhīmíng qǐyè, wǒ xīwàng zài zhèlǐ fāhuī wǒ de yǔyán nénglì, yě néng xué dào gèng duō dōngxi.",
+   "vi": "Quý công ty là doanh nghiệp nổi tiếng quốc tế, em mong phát huy năng lực ngôn ngữ ở đây, cũng học hỏi được nhiều hơn."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "好的，谢谢。我们会在一周内通知你结果。",
+   "pinyin": "Hǎo de, xièxie. Wǒmen huì zài yì zhōu nèi tōngzhī nǐ jiéguǒ.",
+   "vi": "Được, cảm ơn. Chúng tôi sẽ thông báo kết quả trong vòng một tuần."
+  }
+ ],
+ "lecture": [
+  "Trình tự trang trọng: tên, quê → học vấn (毕业于……) → kinh nghiệm (在……做了……年) → ưu điểm → lý do ứng tuyển.",
+  "Từ trang trọng: 贵公司 (quý công ty), 毕业于 (tốt nghiệp từ), 负责 (phụ trách), 发挥 (phát huy).",
+  "Nêu ưu điểm kèm ví dụ cụ thể: 去年我还被评为…….",
+  "Tránh khen mình quá mức; nói ngắn, rõ, khoảng 1 phút."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Học vấn và kinh nghiệm",
+   "formula": "毕业于 + trường · 在 + nơi + 做了 + thời gian + nghề",
+   "examples": [
+    {
+     "hanzi": "我毕业于北京语言大学。",
+     "pinyin": "Wǒ bìyè yú Běijīng Yǔyán Dàxué.",
+     "vi": "Tôi tốt nghiệp Đại học Ngôn ngữ Bắc Kinh."
+    },
+    {
+     "hanzi": "我在银行做了两年会计。",
+     "pinyin": "Wǒ zài yínháng zuò le liǎng nián kuàijì.",
+     "vi": "Tôi làm kế toán ở ngân hàng hai năm."
+    }
+   ]
+  },
+  {
+   "title": "Ưu điểm",
+   "formula": "我做事 + Adj，而且很善于 + V",
+   "examples": [
+    {
+     "hanzi": "我做事很仔细，而且很善于解决问题。",
+     "pinyin": "Wǒ zuò shì hěn zǐxì, érqiě hěn shànyú jiějué wèntí.",
+     "vi": "Tôi làm việc rất tỉ mỉ, hơn nữa rất giỏi giải quyết vấn đề."
+    },
+    {
+     "hanzi": "她很善于跟孩子交流。",
+     "pinyin": "Tā hěn shànyú gēn háizi jiāoliú.",
+     "vi": "Cô ấy rất giỏi giao tiếp với trẻ em."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "阮 = họ Nguyễn; 贵 + N = cách nói tôn trọng về đối phương (贵公司, 贵校)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "毕业于",
+   "pinyin": "bìyè yú",
+   "hanViet": "tất nghiệp vu",
+   "pos": "Động từ",
+   "vi": "tốt nghiệp từ",
+   "example": {
+    "hanzi": "毕业于大学",
+    "pinyin": "bìyè yú dàxué",
+    "vi": "tốt nghiệp đại học"
+   }
+  },
+  {
+   "hanzi": "接待",
+   "pinyin": "jiēdài",
+   "hanViet": "tiếp đãi",
+   "pos": "Động từ",
+   "vi": "tiếp đón",
+   "example": {
+    "hanzi": "接待客人",
+    "pinyin": "jiēdài kèrén",
+    "vi": "tiếp khách"
+   }
+  },
+  {
+   "hanzi": "优点",
+   "pinyin": "yōudiǎn",
+   "hanViet": "ưu điểm",
+   "pos": "Danh từ",
+   "vi": "ưu điểm",
+   "example": {
+    "hanzi": "最大的优点",
+    "pinyin": "zuì dà de yōudiǎn",
+    "vi": "ưu điểm lớn nhất"
+   }
+  },
+  {
+   "hanzi": "负责",
+   "pinyin": "fùzé",
+   "hanViet": "phụ trách",
+   "pos": "Tính từ",
+   "vi": "có trách nhiệm",
+   "example": {
+    "hanzi": "认真负责",
+    "pinyin": "rènzhēn fùzé",
+    "vi": "chăm chỉ trách nhiệm"
+   }
+  },
+  {
+   "hanzi": "善于",
+   "pinyin": "shànyú",
+   "hanViet": "thiện vu",
+   "pos": "Động từ",
+   "vi": "giỏi về",
+   "example": {
+    "hanzi": "善于沟通",
+    "pinyin": "shànyú gōutōng",
+    "vi": "giỏi giao tiếp"
+   }
+  },
+  {
+   "hanzi": "优秀",
+   "pinyin": "yōuxiù",
+   "hanViet": "ưu tú",
+   "pos": "Tính từ",
+   "vi": "xuất sắc",
+   "example": {
+    "hanzi": "优秀员工",
+    "pinyin": "yōuxiù yuángōng",
+    "vi": "nhân viên xuất sắc"
+   }
+  },
+  {
+   "hanzi": "企业",
+   "pinyin": "qǐyè",
+   "hanViet": "xí nghiệp",
+   "pos": "Danh từ",
+   "vi": "doanh nghiệp",
+   "example": {
+    "hanzi": "知名企业",
+    "pinyin": "zhīmíng qǐyè",
+    "vi": "doanh nghiệp nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "发挥",
+   "pinyin": "fāhuī",
+   "hanViet": "phát huy",
+   "pos": "Động từ",
+   "vi": "phát huy",
+   "example": {
+    "hanzi": "发挥能力",
+    "pinyin": "fāhuī nénglì",
+    "vi": "phát huy năng lực"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh đã làm phiên dịch bao lâu?",
+   "audio": "毕业后，我在一家旅游公司做了三年翻译，主要负责接待中国客人。",
+   "options": [
+    "Ba năm",
+    "Một năm",
+    "Năm năm"
+   ],
+   "answer": 0,
+   "explain": "做了三年翻译."
+  },
+  {
+   "type": "choice",
+   "prompt": "优点 nghĩa là gì?",
+   "options": [
+    "ưu điểm",
+    "phát huy",
+    "xuất sắc",
+    "doanh nghiệp"
+   ],
+   "answer": 0,
+   "explain": "优点 (yōudiǎn): ưu điểm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Phỏng vấn hỏi lý do ứng tuyển. Câu nào trang trọng nhất?",
+   "options": [
+    "我希望在贵公司发挥我的能力。",
+    "你们公司钱多。",
+    "我随便找个工作。"
+   ],
+   "answer": 0,
+   "explain": "贵公司 + 发挥能力."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ưu điểm Mỹ Linh nêu là gì?",
+   "options": [
+    "Chăm chỉ, trách nhiệm, giỏi giao tiếp",
+    "Biết lái xe",
+    "Nói được năm thứ tiếng"
+   ],
+   "answer": 0,
+   "explain": "认真负责，善于沟通."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "优秀",
+     "xuất sắc"
+    ],
+    [
+     "优点",
+     "ưu điểm"
+    ],
+    [
+     "负责",
+     "có trách nhiệm"
+    ],
+    [
+     "接待",
+     "tiếp đón"
+    ]
+   ],
+   "explain": "优秀 xuất sắc · 优点 ưu điểm · 负责 có trách nhiệm · 接待 tiếp đón."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "毕业于",
+    "北京语言大学"
+   ],
+   "vi": "Tôi tốt nghiệp Đại học Ngôn ngữ Bắc Kinh.",
+   "explain": "毕业于 + trường."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "毕业于",
+   "answer": "bìyè yú",
+   "vi": "tốt nghiệp từ",
+   "explain": "毕业于 đọc là bìyè yú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "毕业后，我在一家旅游公司做了三年翻译，主要负责接待中国客人。",
+   "pinyin": "Bìyè hòu, wǒ zài yì jiā lǚyóu gōngsī zuò le sān nián fānyì, zhǔyào fùzé jiēdài Zhōngguó kèrén.",
+   "vi": "Sau khi tốt nghiệp, em làm phiên dịch ba năm ở một công ty du lịch, chủ yếu phụ trách tiếp đón khách Trung Quốc."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我做事认真负责，而且很善于跟人沟通。去年我还被评为公司的优秀员工。",
+   "pinyin": "Wǒ zuò shì rènzhēn fùzé, érqiě hěn shànyú gēn rén gōutōng. Qùnián wǒ hái bèi píng wéi gōngsī de yōuxiù yuángōng.",
+   "vi": "Em làm việc chăm chỉ có trách nhiệm, hơn nữa rất giỏi giao tiếp. Năm ngoái em còn được bình chọn là nhân viên xuất sắc của công ty."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "贵公司是国际知名企业，我希望在这里发挥我的语言能力，也能学到更多东西。",
+   "pinyin": "Guì gōngsī shì guójì zhīmíng qǐyè, wǒ xīwàng zài zhèlǐ fāhuī wǒ de yǔyán nénglì, yě néng xué dào gèng duō dōngxi.",
+   "vi": "Quý công ty là doanh nghiệp nổi tiếng quốc tế, em mong phát huy năng lực ngôn ngữ ở đây, cũng học hỏi được nhiều hơn."
+  }
+ ]
+}
