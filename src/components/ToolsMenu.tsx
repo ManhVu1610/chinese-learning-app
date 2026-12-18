@@ -16,7 +16,9 @@ export default function ToolsMenu({ variant }: { variant: 'navbar' | 'tabbar' })
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
-  const active = tools.some((tool) => pathname.startsWith(tool.to))
+  // Trang đã có nút riêng trên thanh điều hướng thì không tô sáng "Công cụ" (tránh hai mục cùng sáng).
+  const ownNav = variant === 'tabbar' ? ['/courses', '/flashcard', '/test'] : ['/courses', '/vocabulary', '/flashcard', '/test']
+  const active = tools.some((tool) => tool.to !== '/' && !ownNav.includes(tool.to) && pathname.startsWith(tool.to))
 
   // Đóng khi đổi trang, bấm ra ngoài hoặc nhấn Esc.
   useEffect(() => setOpen(false), [pathname])
