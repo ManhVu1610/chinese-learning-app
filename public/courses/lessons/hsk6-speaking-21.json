@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-21",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 21,
+ "title": "Khởi nghiệp và gọi vốn",
+ "desc": "Luyện trình bày ý tưởng khởi nghiệp trước nhà đầu tư: vấn đề, giải pháp, thị trường, mô hình kinh doanh, số vốn cần; dùng 痛点, 目标用户, 盈利模式, 融资.",
+ "grammar": "融资",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "各位投资人好，我们的项目叫\"一起学\"，是一个帮外国人找语伴的应用。",
+   "pinyin": "Gè wèi tóuzīrén hǎo, wǒmen de xiàngmù jiào \"Yìqǐ xué\", shì yí ge bāng wàiguórén zhǎo yǔbàn de yìngyòng.",
+   "vi": "Chào các nhà đầu tư, dự án của chúng tôi tên \"Cùng học\", là ứng dụng giúp người nước ngoài tìm bạn luyện ngôn ngữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "很多学中文的人有个痛点：学了好几年，却没有机会和中国人真正聊天。",
+   "pinyin": "Hěn duō xué Zhōngwén de rén yǒu ge tòngdiǎn: xué le hǎo jǐ nián, què méiyǒu jīhuì hé Zhōngguó rén zhēnzhèng liáotiān.",
+   "vi": "Nhiều người học tiếng Trung có một nỗi khổ: học mấy năm rồi mà không có cơ hội thật sự trò chuyện với người Trung Quốc."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "市场上类似的应用不少，你们的优势在哪里？",
+   "pinyin": "Shìchǎng shàng lèisì de yìngyòng bù shǎo, nǐmen de yōushì zài nǎlǐ?",
+   "vi": "Trên thị trường ứng dụng tương tự không ít, ưu thế của các bạn ở đâu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们按兴趣和水平智能匹配，每次聊天后还有AI生成的纠错报告。",
+   "pinyin": "Wǒmen àn xìngqù hé shuǐpíng zhìnéng pǐpèi, měi cì liáotiān hòu hái yǒu AI shēngchéng de jiūcuò bàogào.",
+   "vi": "Chúng tôi ghép đôi thông minh theo sở thích và trình độ, sau mỗi lần trò chuyện còn có báo cáo sửa lỗi do AI tạo."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "你们的盈利模式是什么？",
+   "pinyin": "Nǐmen de yínglì móshì shì shénme?",
+   "vi": "Mô hình sinh lời của các bạn là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "基础功能免费，高级会员每月三十元。目前已有两万名用户，付费率百分之八。",
+   "pinyin": "Jīchǔ gōngnéng miǎnfèi, gāojí huìyuán měi yuè sānshí yuán. Mùqián yǐ yǒu liǎng wàn míng yònghù, fùfèilǜ bǎi fēn zhī bā.",
+   "vi": "Chức năng cơ bản miễn phí, hội viên cao cấp 30 tệ mỗi tháng. Hiện đã có 20.000 người dùng, tỷ lệ trả phí 8%."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这一轮我们计划融资五百万元，主要用于技术研发和海外推广。",
+   "pinyin": "Zhè yì lún wǒmen jìhuà róngzī wǔbǎi wàn yuán, zhǔyào yòngyú jìshù yánfā hé hǎiwài tuīguǎng.",
+   "vi": "Vòng này chúng tôi dự định gọi vốn 5 triệu tệ, chủ yếu cho nghiên cứu phát triển và quảng bá ở nước ngoài."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "数据很清楚。我们会认真考虑，下周给你答复。",
+   "pinyin": "Shùjù hěn qīngchu. Wǒmen huì rènzhēn kǎolǜ, xià zhōu gěi nǐ dáfù.",
+   "vi": "Số liệu rất rõ ràng. Chúng tôi sẽ cân nhắc kỹ, tuần sau trả lời bạn."
+  }
+ ],
+ "lecture": [
+  "Bố cục gọi vốn: tên dự án → nỗi đau người dùng (痛点) → giải pháp → ưu thế cạnh tranh (优势) → mô hình sinh lời (盈利模式) → số liệu → số vốn và mục đích.",
+  "Ngắn gọn, nhiều số liệu thật: 用户数, 付费率, 增长率.",
+  "Đáp câu hỏi so sánh với đối thủ: 我们的优势在于…….",
+  "用于: dùng vào (mục đích sử dụng vốn)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhưng lại (trái mong đợi)",
+   "formula": "A，却 + B",
+   "examples": [
+    {
+     "hanzi": "他学了三年，却不敢开口说。",
+     "pinyin": "Tā xué le sān nián, què bù gǎn kāikǒu shuō.",
+     "vi": "Anh ấy học ba năm mà lại không dám mở miệng nói."
+    },
+    {
+     "hanzi": "东西很贵，质量却很一般。",
+     "pinyin": "Dōngxi hěn guì, zhìliàng què hěn yìbān.",
+     "vi": "Đồ rất đắt mà chất lượng lại bình thường."
+    }
+   ]
+  },
+  {
+   "title": "Dùng vào",
+   "formula": "N + 主要用于 + V/N",
+   "examples": [
+    {
+     "hanzi": "这笔钱主要用于购买设备。",
+     "pinyin": "Zhè bǐ qián zhǔyào yòngyú gòumǎi shèbèi.",
+     "vi": "Khoản tiền này chủ yếu dùng mua thiết bị."
+    },
+    {
+     "hanzi": "这种药用于治疗感冒。",
+     "pinyin": "Zhè zhǒng yào yòngyú zhìliáo gǎnmào.",
+     "vi": "Thuốc này dùng để chữa cảm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "语伴 = bạn luyện ngôn ngữ; 痛点 = nỗi đau (vấn đề người dùng); 一轮 = một vòng (gọi vốn)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "投资人",
+   "pinyin": "tóuzīrén",
+   "hanViet": "đầu tư nhân",
+   "pos": "Danh từ",
+   "vi": "nhà đầu tư",
+   "example": {
+    "hanzi": "天使投资人",
+    "pinyin": "tiānshǐ tóuzīrén",
+    "vi": "nhà đầu tư thiên thần"
+   }
+  },
+  {
+   "hanzi": "痛点",
+   "pinyin": "tòngdiǎn",
+   "hanViet": "thống điểm",
+   "pos": "Danh từ",
+   "vi": "vấn đề nhức nhối",
+   "example": {
+    "hanzi": "用户痛点",
+    "pinyin": "yònghù tòngdiǎn",
+    "vi": "nỗi đau người dùng"
+   }
+  },
+  {
+   "hanzi": "类似",
+   "pinyin": "lèisì",
+   "hanViet": "loại tự",
+   "pos": "Tính từ",
+   "vi": "tương tự",
+   "example": {
+    "hanzi": "类似的问题",
+    "pinyin": "lèisì de wèntí",
+    "vi": "vấn đề tương tự"
+   }
+  },
+  {
+   "hanzi": "优势",
+   "pinyin": "yōushì",
+   "hanViet": "ưu thế",
+   "pos": "Danh từ",
+   "vi": "ưu thế",
+   "example": {
+    "hanzi": "发挥优势",
+    "pinyin": "fāhuī yōushì",
+    "vi": "phát huy ưu thế"
+   }
+  },
+  {
+   "hanzi": "匹配",
+   "pinyin": "pǐpèi",
+   "hanViet": "thất phối",
+   "pos": "Động từ",
+   "vi": "ghép đôi, khớp",
+   "example": {
+    "hanzi": "智能匹配",
+    "pinyin": "zhìnéng pǐpèi",
+    "vi": "ghép thông minh"
+   }
+  },
+  {
+   "hanzi": "盈利",
+   "pinyin": "yínglì",
+   "hanViet": "doanh lợi",
+   "pos": "Động từ",
+   "vi": "sinh lời",
+   "example": {
+    "hanzi": "盈利模式",
+    "pinyin": "yínglì móshì",
+    "vi": "mô hình sinh lời"
+   }
+  },
+  {
+   "hanzi": "融资",
+   "pinyin": "róngzī",
+   "hanViet": "dung tư",
+   "pos": "Động từ",
+   "vi": "gọi vốn",
+   "example": {
+    "hanzi": "获得融资",
+    "pinyin": "huòdé róngzī",
+    "vi": "nhận được vốn"
+   }
+  },
+  {
+   "hanzi": "研发",
+   "pinyin": "yánfā",
+   "hanViet": "nghiên phát",
+   "pos": "Động từ",
+   "vi": "nghiên cứu phát triển",
+   "example": {
+    "hanzi": "产品研发",
+    "pinyin": "chǎnpǐn yánfā",
+    "vi": "phát triển sản phẩm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ứng dụng \"Cùng học\" giải quyết vấn đề gì?",
+   "audio": "学了好几年，却没有机会和中国人真正聊天。",
+   "options": [
+    "Thiếu cơ hội nói chuyện với người Trung Quốc",
+    "Không có sách",
+    "Học phí đắt"
+   ],
+   "answer": 0,
+   "explain": "没有机会和中国人聊天."
+  },
+  {
+   "type": "choice",
+   "prompt": "研发 nghĩa là gì?",
+   "options": [
+    "nghiên cứu phát triển",
+    "nhà đầu tư",
+    "ghép đôi",
+    "ưu thế"
+   ],
+   "answer": 0,
+   "explain": "研发 (yánfā): nghiên cứu phát triển."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà đầu tư hỏi \"盈利模式\" là hỏi về gì?",
+   "options": [
+    "Cách kiếm tiền",
+    "Số nhân viên",
+    "Tên công ty"
+   ],
+   "answer": 0,
+   "explain": "盈利模式 = mô hình sinh lời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vốn gọi được dùng chủ yếu cho việc gì?",
+   "options": [
+    "Nghiên cứu phát triển và quảng bá nước ngoài",
+    "Thuê văn phòng",
+    "Trả lương"
+   ],
+   "answer": 0,
+   "explain": "技术研发和海外推广."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "类似",
+     "tương tự"
+    ],
+    [
+     "匹配",
+     "ghép đôi"
+    ],
+    [
+     "研发",
+     "nghiên cứu phát triển"
+    ],
+    [
+     "痛点",
+     "vấn đề nhức nhối"
+    ]
+   ],
+   "explain": "类似 tương tự · 匹配 ghép đôi · 研发 nghiên cứu phát triển · 痛点 vấn đề nhức nhối."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这笔钱",
+    "主要",
+    "用于",
+    "购买设备"
+   ],
+   "vi": "Khoản tiền này chủ yếu dùng mua thiết bị.",
+   "explain": "用于 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "盈利",
+   "answer": "yínglì",
+   "vi": "sinh lời",
+   "explain": "盈利 đọc là yínglì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "各位投资人好，我们的项目叫\"一起学\"，是一个帮外国人找语伴的应用。",
+   "pinyin": "Gè wèi tóuzīrén hǎo, wǒmen de xiàngmù jiào \"Yìqǐ xué\", shì yí ge bāng wàiguórén zhǎo yǔbàn de yìngyòng.",
+   "vi": "Chào các nhà đầu tư, dự án của chúng tôi tên \"Cùng học\", là ứng dụng giúp người nước ngoài tìm bạn luyện ngôn ngữ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很多学中文的人有个痛点：学了好几年，却没有机会和中国人真正聊天。",
+   "pinyin": "Hěn duō xué Zhōngwén de rén yǒu ge tòngdiǎn: xué le hǎo jǐ nián, què méiyǒu jīhuì hé Zhōngguó rén zhēnzhèng liáotiān.",
+   "vi": "Nhiều người học tiếng Trung có một nỗi khổ: học mấy năm rồi mà không có cơ hội thật sự trò chuyện với người Trung Quốc."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "基础功能免费，高级会员每月三十元。目前已有两万名用户，付费率百分之八。",
+   "pinyin": "Jīchǔ gōngnéng miǎnfèi, gāojí huìyuán měi yuè sānshí yuán. Mùqián yǐ yǒu liǎng wàn míng yònghù, fùfèilǜ bǎi fēn zhī bā.",
+   "vi": "Chức năng cơ bản miễn phí, hội viên cao cấp 30 tệ mỗi tháng. Hiện đã có 20.000 người dùng, tỷ lệ trả phí 8%."
+  }
+ ]
+}

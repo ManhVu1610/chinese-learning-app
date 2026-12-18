@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-36",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 36,
+ "title": "Nhân vật chính và phụ",
+ "desc": "Học cách xác định nhân vật chính (xuất hiện nhiều, quyết định diễn biến) và nhân vật phụ (giữ lại khi ảnh hưởng tình tiết, lược bỏ khi chỉ làm nền); gọi tên nhân vật nhất quán.",
+ "grammar": "人物",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "原文里有七八个人物，我全写进去，字数就不够了。",
+   "pinyin": "Yuánwén li yǒu qī bā ge rénwù, wǒ quán xiě jìnqù, zìshù jiù bú gòu le.",
+   "vi": "Bài gốc có bảy tám nhân vật, em viết hết vào thì không đủ chữ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "先找出主人公。他通常出现得最多，故事的发展也是围绕他的选择和行动。",
+   "pinyin": "Xiān zhǎochū zhǔréngōng. Tā tōngcháng chūxiàn de zuì duō, gùshi de fāzhǎn yě shì wéirào tā de xuǎnzé hé xíngdòng.",
+   "vi": "Trước hết tìm nhân vật chính. Người đó thường xuất hiện nhiều nhất, câu chuyện phát triển xoay quanh lựa chọn và hành động của họ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那其他人呢？",
+   "pinyin": "Nà qítā rén ne?",
+   "vi": "Còn những người khác thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "问自己：去掉这个人，故事还讲得通吗？如果讲不通，就要保留；如果只是路人、背景，就可以删掉或者合并成\"邻居们\"\"同事们\"。",
+   "pinyin": "Wèn zìjǐ: qùdiào zhège rén, gùshi hái jiǎng de tōng ma? Rúguǒ jiǎng bu tōng, jiù yào bǎoliú; rúguǒ zhǐshì lùrén, bèijǐng, jiù kěyǐ shāndiào huòzhě hébìng chéng \"línjūmen\" \"tóngshìmen\".",
+   "vi": "Tự hỏi: bỏ người này đi, câu chuyện còn thông không? Nếu không thông thì phải giữ; nếu chỉ là người qua đường, làm nền thì có thể bỏ hoặc gộp thành \"hàng xóm\", \"đồng nghiệp\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "原文的人名很难记，我能自己改个简单的名字吗？",
+   "pinyin": "Yuánwén de rénmíng hěn nán jì, wǒ néng zìjǐ gǎi ge jiǎndān de míngzi ma?",
+   "vi": "Tên người trong bài gốc khó nhớ, em có thể tự đổi tên đơn giản không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最好用原名。实在记不住，可以用身份称呼，比如\"老人\"\"年轻的医生\"，但全文要统一，不能一会儿这样叫一会儿那样叫。",
+   "pinyin": "Zuì hǎo yòng yuánmíng. Shízài jì bu zhù, kěyǐ yòng shēnfen chēnghu, bǐrú \"lǎorén\" \"niánqīng de yīshēng\", dàn quánwén yào tǒngyī, bù néng yíhuìr zhèyàng jiào yíhuìr nàyàng jiào.",
+   "vi": "Tốt nhất dùng tên gốc. Thật sự không nhớ được thì dùng cách gọi theo thân phận, như \"ông cụ\", \"bác sĩ trẻ\", nhưng toàn bài phải thống nhất, không thể lúc gọi thế này lúc gọi thế khác."
+  }
+ ],
+ "lecture": [
+  "Nhân vật chính: xuất hiện nhiều nhất, diễn biến xoay quanh hành động của họ.",
+  "Kiểm tra nhân vật phụ: bỏ đi mà truyện không thông → giữ; chỉ làm nền → bỏ hoặc gộp.",
+  "Gộp nhân vật nền: 邻居们, 同事们, 村民们.",
+  "Tên: ưu tiên tên gốc; không nhớ thì dùng cách gọi theo thân phận, thống nhất toàn bài."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xoay quanh",
+   "formula": "围绕 + N",
+   "examples": [
+    {
+     "hanzi": "故事围绕主人公的选择展开。",
+     "pinyin": "Gùshi wéirào zhǔréngōng de xuǎnzé zhǎnkāi.",
+     "vi": "Câu chuyện triển khai xoay quanh lựa chọn của nhân vật chính."
+    }
+   ]
+  },
+  {
+   "title": "Lúc thế này lúc thế kia",
+   "formula": "一会儿……一会儿……",
+   "examples": [
+    {
+     "hanzi": "不能一会儿叫老人，一会儿叫老张。",
+     "pinyin": "Bù néng yíhuìr jiào lǎorén, yíhuìr jiào Lǎo Zhāng.",
+     "vi": "Không được lúc gọi ông cụ, lúc gọi lão Trương."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "讲得通 = nói thông, hợp lý; 合并 = gộp; 统一 = thống nhất."
+ ],
+ "vocab": [
+  {
+   "hanzi": "人物",
+   "pinyin": "rénwù",
+   "hanViet": "nhân vật",
+   "pos": "Danh từ",
+   "vi": "nhân vật",
+   "example": {
+    "hanzi": "主要人物",
+    "pinyin": "zhǔyào rénwù",
+    "vi": "nhân vật chính"
+   }
+  },
+  {
+   "hanzi": "围绕",
+   "pinyin": "wéirào",
+   "hanViet": "vi nhiễu",
+   "pos": "Động từ",
+   "vi": "xoay quanh",
+   "example": {
+    "hanzi": "围绕主题",
+    "pinyin": "wéirào zhǔtí",
+    "vi": "xoay quanh chủ đề"
+   }
+  },
+  {
+   "hanzi": "行动",
+   "pinyin": "xíngdòng",
+   "hanViet": "hành động",
+   "pos": "Danh từ",
+   "vi": "hành động",
+   "example": {
+    "hanzi": "采取行动",
+    "pinyin": "cǎiqǔ xíngdòng",
+    "vi": "hành động"
+   }
+  },
+  {
+   "hanzi": "删掉",
+   "pinyin": "shāndiào",
+   "hanViet": "san điệu",
+   "pos": "Động từ",
+   "vi": "xóa bỏ",
+   "example": {
+    "hanzi": "删掉多余的话",
+    "pinyin": "shāndiào duōyú de huà",
+    "vi": "xóa lời thừa"
+   }
+  },
+  {
+   "hanzi": "合并",
+   "pinyin": "hébìng",
+   "hanViet": "hợp tịnh",
+   "pos": "Động từ",
+   "vi": "gộp",
+   "example": {
+    "hanzi": "合并成一段",
+    "pinyin": "hébìng chéng yí duàn",
+    "vi": "gộp thành một đoạn"
+   }
+  },
+  {
+   "hanzi": "背景",
+   "pinyin": "bèijǐng",
+   "hanViet": "bối cảnh",
+   "pos": "Danh từ",
+   "vi": "bối cảnh, nền",
+   "example": {
+    "hanzi": "故事背景",
+    "pinyin": "gùshi bèijǐng",
+    "vi": "bối cảnh câu chuyện"
+   }
+  },
+  {
+   "hanzi": "路人",
+   "pinyin": "lùrén",
+   "hanViet": "lộ nhân",
+   "pos": "Danh từ",
+   "vi": "người qua đường",
+   "example": {
+    "hanzi": "一个路人",
+    "pinyin": "yí ge lùrén",
+    "vi": "một người qua đường"
+   }
+  },
+  {
+   "hanzi": "统一",
+   "pinyin": "tǒngyī",
+   "hanViet": "thống nhất",
+   "pos": "Tính từ",
+   "vi": "thống nhất",
+   "example": {
+    "hanzi": "称呼统一",
+    "pinyin": "chēnghu tǒngyī",
+    "vi": "cách gọi thống nhất"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "围绕 nghĩa là gì?",
+   "options": [
+    "gộp",
+    "bối cảnh",
+    "xoay quanh",
+    "người qua đường"
+   ],
+   "answer": 2,
+   "explain": "围绕 (wéirào): xoay quanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Làm sao biết có nên giữ một nhân vật phụ?",
+   "options": [
+    "Bỏ đi mà truyện không thông thì giữ",
+    "Tên đẹp thì giữ",
+    "Luôn giữ hết"
+   ],
+   "answer": 0,
+   "explain": "去掉这个人，故事还讲得通吗."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhân vật chỉ làm nền nên xử lý thế nào?",
+   "options": [
+    "Viết chi tiết",
+    "Bỏ hoặc gộp thành 邻居们, 同事们",
+    "Đổi thành nhân vật chính"
+   ],
+   "answer": 1,
+   "explain": "可以删掉或者合并."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "统一",
+     "thống nhất"
+    ],
+    [
+     "人物",
+     "nhân vật"
+    ],
+    [
+     "围绕",
+     "xoay quanh"
+    ],
+    [
+     "路人",
+     "người qua đường"
+    ]
+   ],
+   "explain": "统一 thống nhất · 人物 nhân vật · 围绕 xoay quanh · 路人 người qua đường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Không nhớ tên nhân vật thì sao?",
+   "options": [
+    "Tự đặt tên mới",
+    "Dùng cách gọi theo thân phận, thống nhất toàn bài",
+    "Bỏ nhân vật đó"
+   ],
+   "answer": 1,
+   "explain": "用身份称呼……全文要统一."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "故事",
+   "after": "主人公的选择展开。",
+   "options": [
+    "围绕",
+    "围观",
+    "包围"
+   ],
+   "answer": 0,
+   "vi": "Câu chuyện triển khai xoay quanh lựa chọn của nhân vật chính.",
+   "explain": "围绕 + N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "去掉这个人",
+    "故事",
+    "还讲得通",
+    "吗"
+   ],
+   "vi": "Bỏ người này đi, câu chuyện còn thông không?",
+   "explain": "讲得通."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "路人",
+   "answer": "lùrén",
+   "vi": "người qua đường",
+   "explain": "路人 đọc là lùrén."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "删掉",
+   "answer": "shāndiào",
+   "vi": "xóa bỏ",
+   "explain": "删掉 đọc là shāndiào."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-15",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 15,
+ "title": "Thảo luận trong cuộc họp",
+ "desc": "Phát biểu, bổ sung ý kiến, hỏi lại và chốt việc trong cuộc họp.",
+ "grammar": "开会",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "今天开会主要讨论年底促销活动的方案，大家有什么想法？",
+   "pinyin": "Jīntiān kāihuì zhǔyào tǎolùn niándǐ cùxiāo huódòng de fāng'àn, dàjiā yǒu shénme xiǎngfǎ?",
+   "vi": "Hôm nay họp chủ yếu bàn phương án khuyến mãi cuối năm, mọi người có ý gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我先说几句。我觉得可以推出\"老客户带新客户\"的优惠。",
+   "pinyin": "Wǒ xiān shuō jǐ jù. Wǒ juéde kěyǐ tuīchū \"lǎo kèhù dài xīn kèhù\" de yōuhuì.",
+   "vi": "Tôi nói vài câu trước. Tôi nghĩ có thể đưa ra ưu đãi \"khách cũ dẫn khách mới\"."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "具体怎么操作？",
+   "pinyin": "Jùtǐ zěnme cāozuò?",
+   "vi": "Cụ thể làm thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "老客户每介绍一位新客户，双方都能打九折。",
+   "pinyin": "Lǎo kèhù měi jièshào yí wèi xīn kèhù, shuāngfāng dōu néng dǎ jiǔ zhé.",
+   "vi": "Khách cũ mỗi lần giới thiệu một khách mới, cả hai bên đều được giảm 10%."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "我补充一点：还可以在社交媒体上同时做宣传。",
+   "pinyin": "Wǒ bǔchōng yì diǎn: hái kěyǐ zài shèjiāo méitǐ shang tóngshí zuò xuānchuán.",
+   "vi": "Tôi bổ sung một điểm: còn có thể đồng thời quảng bá trên mạng xã hội."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不好意思，我想确认一下，宣传预算是多少？",
+   "pinyin": "Bù hǎoyìsi, wǒ xiǎng quèrèn yíxià, xuānchuán yùsuàn shì duōshao?",
+   "vi": "Xin lỗi, tôi muốn xác nhận lại, ngân sách quảng bá là bao nhiêu?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "大概五万元。那我们就这么定了：美玲负责优惠方案，我负责宣传。",
+   "pinyin": "Dàgài wǔ wàn yuán. Nà wǒmen jiù zhème dìng le: Měilíng fùzé yōuhuì fāng'àn, wǒ fùzé xuānchuán.",
+   "vi": "Khoảng năm vạn tệ. Vậy chúng ta chốt thế này: Mỹ Linh phụ trách phương án ưu đãi, tôi phụ trách quảng bá."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好的，我下周三之前把方案发给大家。",
+   "pinyin": "Hǎo de, wǒ xià zhōusān zhīqián bǎ fāng'àn fā gěi dàjiā.",
+   "vi": "Vâng, trước thứ tư tuần sau tôi gửi phương án cho mọi người."
+  }
+ ],
+ "lecture": [
+  "Mở đầu phát biểu: 我先说几句.",
+  "Bổ sung: 我补充一点; hỏi lại: 我想确认一下…….",
+  "Hỏi chi tiết: 具体怎么操作？",
+  "Chốt việc: 那我们就这么定了：A 负责……，B 负责……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bổ sung ý",
+   "formula": "我补充一点：……",
+   "examples": [
+    {
+     "hanzi": "我补充一点：还可以在社交媒体上做宣传。",
+     "pinyin": "Wǒ bǔchōng yì diǎn: hái kěyǐ zài shèjiāo méitǐ shang zuò xuānchuán.",
+     "vi": "Tôi bổ sung một điểm: còn có thể quảng bá trên mạng xã hội."
+    },
+    {
+     "hanzi": "我补充一点：时间最好定在周末。",
+     "pinyin": "Wǒ bǔchōng yì diǎn: shíjiān zuìhǎo dìng zài zhōumò.",
+     "vi": "Tôi bổ sung một điểm: thời gian tốt nhất là cuối tuần."
+    }
+   ]
+  },
+  {
+   "title": "Trước thời điểm",
+   "formula": "S + thời gian + 之前 + 把 + O + V",
+   "examples": [
+    {
+     "hanzi": "我下周三之前把方案发给大家。",
+     "pinyin": "Wǒ xià zhōusān zhīqián bǎ fāng'àn fā gěi dàjiā.",
+     "vi": "Trước thứ tư tuần sau tôi gửi phương án cho mọi người."
+    },
+    {
+     "hanzi": "请在周五之前把报告交上来。",
+     "pinyin": "Qǐng zài zhōuwǔ zhīqián bǎ bàogào jiāo shànglái.",
+     "vi": "Vui lòng nộp báo cáo trước thứ sáu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "打九折 = giảm 10% (trả 90%); 预算 = ngân sách."
+ ],
+ "vocab": [
+  {
+   "hanzi": "促销",
+   "pinyin": "cùxiāo",
+   "hanViet": "xúc tiêu",
+   "pos": "Động từ",
+   "vi": "khuyến mãi",
+   "example": {
+    "hanzi": "促销活动",
+    "pinyin": "cùxiāo huódòng",
+    "vi": "hoạt động khuyến mãi"
+   }
+  },
+  {
+   "hanzi": "推出",
+   "pinyin": "tuīchū",
+   "hanViet": "thôi xuất",
+   "pos": "Động từ",
+   "vi": "đưa ra, tung ra",
+   "example": {
+    "hanzi": "推出优惠",
+    "pinyin": "tuīchū yōuhuì",
+    "vi": "đưa ra ưu đãi"
+   }
+  },
+  {
+   "hanzi": "具体",
+   "pinyin": "jùtǐ",
+   "hanViet": "cụ thể",
+   "pos": "Tính từ",
+   "vi": "cụ thể",
+   "example": {
+    "hanzi": "具体怎么做",
+    "pinyin": "jùtǐ zěnme zuò",
+    "vi": "cụ thể làm thế nào"
+   }
+  },
+  {
+   "hanzi": "操作",
+   "pinyin": "cāozuò",
+   "hanViet": "thao tác",
+   "pos": "Động từ",
+   "vi": "vận hành, thực hiện",
+   "example": {
+    "hanzi": "怎么操作",
+    "pinyin": "zěnme cāozuò",
+    "vi": "làm thế nào"
+   }
+  },
+  {
+   "hanzi": "双方",
+   "pinyin": "shuāngfāng",
+   "hanViet": "song phương",
+   "pos": "Danh từ",
+   "vi": "hai bên",
+   "example": {
+    "hanzi": "双方都",
+    "pinyin": "shuāngfāng dōu",
+    "vi": "cả hai bên"
+   }
+  },
+  {
+   "hanzi": "补充",
+   "pinyin": "bǔchōng",
+   "hanViet": "bổ sung",
+   "pos": "Động từ",
+   "vi": "bổ sung",
+   "example": {
+    "hanzi": "补充一点",
+    "pinyin": "bǔchōng yì diǎn",
+    "vi": "bổ sung một điểm"
+   }
+  },
+  {
+   "hanzi": "媒体",
+   "pinyin": "méitǐ",
+   "hanViet": "môi thể",
+   "pos": "Danh từ",
+   "vi": "truyền thông",
+   "example": {
+    "hanzi": "社交媒体",
+    "pinyin": "shèjiāo méitǐ",
+    "vi": "mạng xã hội"
+   }
+  },
+  {
+   "hanzi": "预算",
+   "pinyin": "yùsuàn",
+   "hanViet": "dự toán",
+   "pos": "Danh từ",
+   "vi": "ngân sách",
+   "example": {
+    "hanzi": "宣传预算",
+    "pinyin": "xuānchuán yùsuàn",
+    "vi": "ngân sách quảng bá"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ngân sách quảng bá khoảng bao nhiêu?",
+   "audio": "大概五万元。",
+   "options": [
+    "Năm vạn tệ",
+    "Năm nghìn tệ",
+    "Năm mươi vạn tệ"
+   ],
+   "answer": 0,
+   "explain": "五万元."
+  },
+  {
+   "type": "choice",
+   "prompt": "操作 nghĩa là gì?",
+   "options": [
+    "vận hành",
+    "ngân sách",
+    "truyền thông",
+    "khuyến mãi"
+   ],
+   "answer": 0,
+   "explain": "操作 (cāozuò): vận hành, thực hiện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Trong cuộc họp bạn muốn thêm ý. Nói thế nào?",
+   "options": [
+    "我补充一点：……",
+    "你说得不对。",
+    "等一下再说。"
+   ],
+   "answer": 0,
+   "explain": "我补充一点."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh phụ trách việc gì?",
+   "options": [
+    "Phương án ưu đãi",
+    "Quảng bá",
+    "Ngân sách"
+   ],
+   "answer": 0,
+   "explain": "美玲负责优惠方案."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "媒体",
+     "truyền thông"
+    ],
+    [
+     "具体",
+     "cụ thể"
+    ],
+    [
+     "补充",
+     "bổ sung"
+    ],
+    [
+     "促销",
+     "khuyến mãi"
+    ]
+   ],
+   "explain": "媒体 truyền thông · 具体 cụ thể · 补充 bổ sung · 促销 khuyến mãi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请在周五之前",
+    "把报告",
+    "交",
+    "上来"
+   ],
+   "vi": "Vui lòng nộp báo cáo trước thứ sáu.",
+   "explain": "之前 + 把 + O + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "双方",
+   "answer": "shuāngfāng",
+   "vi": "hai bên",
+   "explain": "双方 đọc là shuāngfāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天开会主要讨论年底促销活动的方案，大家有什么想法？",
+   "pinyin": "Jīntiān kāihuì zhǔyào tǎolùn niándǐ cùxiāo huódòng de fāng'àn, dàjiā yǒu shénme xiǎngfǎ?",
+   "vi": "Hôm nay họp chủ yếu bàn phương án khuyến mãi cuối năm, mọi người có ý gì?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我先说几句。我觉得可以推出\"老客户带新客户\"的优惠。",
+   "pinyin": "Wǒ xiān shuō jǐ jù. Wǒ juéde kěyǐ tuīchū \"lǎo kèhù dài xīn kèhù\" de yōuhuì.",
+   "vi": "Tôi nói vài câu trước. Tôi nghĩ có thể đưa ra ưu đãi \"khách cũ dẫn khách mới\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大概五万元。那我们就这么定了：美玲负责优惠方案，我负责宣传。",
+   "pinyin": "Dàgài wǔ wàn yuán. Nà wǒmen jiù zhème dìng le: Měilíng fùzé yōuhuì fāng'àn, wǒ fùzé xuānchuán.",
+   "vi": "Khoảng năm vạn tệ. Vậy chúng ta chốt thế này: Mỹ Linh phụ trách phương án ưu đãi, tôi phụ trách quảng bá."
+  }
+ ]
+}

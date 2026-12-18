@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-28",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 28,
+ "title": "Đề HSK 5: hoàn thành câu (2)",
+ "desc": "Luyện tiếp dạng đề 91–98 với câu có bổ ngữ, câu 是……的, câu 连……都, câu tồn hiện và câu có trạng ngữ dài.",
+ "grammar": "完成句子",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "第一题：得　他　汉字　写　非常漂亮",
+   "pinyin": "Dì yī tí: de, tā, Hànzì, xiě, fēicháng piàoliang",
+   "vi": "Câu 1: 得 / 他 / 汉字 / 写 / 非常漂亮"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "他汉字写得非常漂亮。有宾语的时候，可以把宾语放在动词前面，或者重复动词：\"他写汉字写得非常漂亮。\"",
+   "pinyin": "Tā Hànzì xiě de fēicháng piàoliang. Yǒu bīnyǔ de shíhou, kěyǐ bǎ bīnyǔ fàng zài dòngcí qiánmian, huòzhě chóngfù dòngcí: \"Tā xiě Hànzì xiě de fēicháng piàoliang.\"",
+   "vi": "他汉字写得非常漂亮。Khi có tân ngữ, có thể đặt tân ngữ trước động từ, hoặc lặp động từ: \"他写汉字写得非常漂亮。\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。第二题：墙上　一张　挂着　世界地图",
+   "pinyin": "Hěn hǎo. Dì èr tí: qiáng shang, yì zhāng, guà zhe, shìjiè dìtú",
+   "vi": "Rất tốt. Câu 2: 墙上 / 一张 / 挂着 / 世界地图"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这是存现句：墙上挂着一张世界地图。地点在前，\"V＋着\"，后面是数量和名词。",
+   "pinyin": "Zhè shì cúnxiànjù: qiáng shang guà zhe yì zhāng shìjiè dìtú. Dìdiǎn zài qián, \"V + zhe\", hòumian shì shùliàng hé míngcí.",
+   "vi": "Đây là câu tồn hiện: 墙上挂着一张世界地图。Địa điểm đứng trước, \"V + 着\", sau là số lượng và danh từ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三题：是　这座桥　一九五七年　建成的",
+   "pinyin": "Dì sān tí: shì, zhè zuò qiáo, yī jiǔ wǔ qī nián, jiànchéng de",
+   "vi": "Câu 3: 是 / 这座桥 / 一九五七年 / 建成的"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这座桥是一九五七年建成的。\"是\"后面是要强调的时间。",
+   "pinyin": "Zhè zuò qiáo shì yī jiǔ wǔ qī nián jiànchéng de. \"Shì\" hòumian shì yào qiángdiào de shíjiān.",
+   "vi": "这座桥是一九五七年建成的。Sau \"是\" là thời gian cần nhấn mạnh."
+  }
+ ],
+ "lecture": [
+  "Bổ ngữ trình độ có tân ngữ: S + O + V + 得 + bổ ngữ, hoặc S + V + O + V + 得 + bổ ngữ.",
+  "Câu tồn hiện: nơi chốn + V + 着/了 + số lượng + N (墙上挂着一张地图).",
+  "是……的: S + 是 + thời gian/nơi chốn/cách thức + V + 的.",
+  "Kiểm tra cuối: câu có đủ chủ ngữ, động từ, dấu câu chưa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu tồn hiện",
+   "formula": "nơi chốn + V + 着 + số lượng + N",
+   "examples": [
+    {
+     "hanzi": "墙上挂着一张世界地图。",
+     "pinyin": "Qiáng shang guà zhe yì zhāng shìjiè dìtú.",
+     "vi": "Trên tường treo một tấm bản đồ thế giới."
+    }
+   ]
+  },
+  {
+   "title": "Bổ ngữ trình độ có tân ngữ",
+   "formula": "S + O + V + 得 + bổ ngữ",
+   "examples": [
+    {
+     "hanzi": "他汉字写得非常漂亮。",
+     "pinyin": "Tā Hànzì xiě de fēicháng piàoliang.",
+     "vi": "Anh ấy viết chữ Hán rất đẹp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không viết \"他写汉字得非常漂亮\" — 得 phải đứng ngay sau động từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "存现句",
+   "pinyin": "cúnxiànjù",
+   "hanViet": "tồn hiện cú",
+   "pos": "Danh từ",
+   "vi": "câu tồn hiện",
+   "example": {
+    "hanzi": "写存现句",
+    "pinyin": "xiě cúnxiànjù",
+    "vi": "viết câu tồn hiện"
+   }
+  },
+  {
+   "hanzi": "地图",
+   "pinyin": "dìtú",
+   "hanViet": "địa đồ",
+   "pos": "Danh từ",
+   "vi": "bản đồ",
+   "example": {
+    "hanzi": "世界地图",
+    "pinyin": "shìjiè dìtú",
+    "vi": "bản đồ thế giới"
+   }
+  },
+  {
+   "hanzi": "桥",
+   "pinyin": "qiáo",
+   "hanViet": "kiều",
+   "pos": "Danh từ",
+   "vi": "cây cầu",
+   "example": {
+    "hanzi": "这座桥",
+    "pinyin": "zhè zuò qiáo",
+    "vi": "cây cầu này"
+   }
+  },
+  {
+   "hanzi": "建成",
+   "pinyin": "jiànchéng",
+   "hanViet": "kiến thành",
+   "pos": "Động từ",
+   "vi": "xây xong",
+   "example": {
+    "hanzi": "建成的",
+    "pinyin": "jiànchéng de",
+    "vi": "được xây xong"
+   }
+  },
+  {
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "hanViet": "phiêu lượng",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "写得漂亮",
+    "pinyin": "xiě de piàoliang",
+    "vi": "viết đẹp"
+   }
+  },
+  {
+   "hanzi": "座",
+   "pinyin": "zuò",
+   "hanViet": "tọa",
+   "pos": "Lượng từ",
+   "vi": "(cầu, núi, tòa nhà)",
+   "example": {
+    "hanzi": "一座桥",
+    "pinyin": "yí zuò qiáo",
+    "vi": "một cây cầu"
+   }
+  },
+  {
+   "hanzi": "张",
+   "pinyin": "zhāng",
+   "hanViet": "trương",
+   "pos": "Lượng từ",
+   "vi": "tấm, tờ",
+   "example": {
+    "hanzi": "一张地图",
+    "pinyin": "yì zhāng dìtú",
+    "vi": "một tấm bản đồ"
+   }
+  },
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "lặp lại",
+   "example": {
+    "hanzi": "重复动词",
+    "pinyin": "chóngfù dòngcí",
+    "vi": "lặp động từ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "地图 nghĩa là gì?",
+   "options": [
+    "bản đồ",
+    "câu tồn hiện",
+    "tấm",
+    "cây cầu"
+   ],
+   "answer": 0,
+   "explain": "地图 (dìtú): bản đồ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xếp câu: 得 / 他 / 汉字 / 写 / 非常漂亮",
+   "options": [
+    "他汉字写得非常漂亮。",
+    "他写汉字得非常漂亮。",
+    "他汉字得写非常漂亮。"
+   ],
+   "answer": 0,
+   "explain": "得 ngay sau động từ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xếp câu: 墙上 / 一张 / 挂着 / 世界地图",
+   "options": [
+    "墙上挂着一张世界地图。",
+    "一张世界地图挂着墙上。",
+    "挂着墙上一张世界地图。"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn + V着 + số lượng + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "张",
+     "tấm"
+    ],
+    [
+     "桥",
+     "cây cầu"
+    ],
+    [
+     "座",
+     "(cầu"
+    ],
+    [
+     "建成",
+     "xây xong"
+    ]
+   ],
+   "explain": "张 tấm · 桥 cây cầu · 座 (cầu · 建成 xây xong."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xếp câu: 是 / 这座桥 / 一九五七年 / 建成的",
+   "options": [
+    "这座桥是一九五七年建成的。",
+    "这座桥一九五七年是建成的。",
+    "是这座桥一九五七年建成的。"
+   ],
+   "answer": 0,
+   "explain": "是 + thời gian + V + 的."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "桌子上放",
+   "after": "一束鲜花。",
+   "options": [
+    "着",
+    "得",
+    "的"
+   ],
+   "answer": 0,
+   "vi": "Trên bàn đặt một bó hoa tươi.",
+   "explain": "Câu tồn hiện: V + 着."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个问题",
+    "连",
+    "孩子",
+    "都知道"
+   ],
+   "vi": "Vấn đề này đến trẻ con cũng biết.",
+   "explain": "连 + N + 都 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "重复",
+   "answer": "chóngfù",
+   "vi": "lặp lại",
+   "explain": "重复 đọc là chóngfù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "存现句",
+   "answer": "cúnxiànjù",
+   "vi": "câu tồn hiện",
+   "explain": "存现句 đọc là cúnxiànjù."
+  }
+ ]
+}

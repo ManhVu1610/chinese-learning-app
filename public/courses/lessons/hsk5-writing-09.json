@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-09",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 9,
+ "title": "Ôn: chữ HSK 5",
+ "desc": "Ôn các cặp chữ dễ nhầm đã học (辩辨辫, 即既, 副幅富, 的地得, 再在, 候侯) qua bài sửa lỗi một đoạn văn ngắn.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，这是一位同学写的短文，里面有五个错别字，你能找出来吗？",
+   "pinyin": "Měilíng, zhè shì yí wèi tóngxué xiě de duǎnwén, lǐmian yǒu wǔ ge cuòbiézì, nǐ néng zhǎo chūlái ma?",
+   "vi": "Mỹ Linh, đây là đoạn văn một bạn viết, trong đó có năm lỗi chính tả, em tìm ra được không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我看看：\"小时侯，我家墙上挂着一副画。\"这里\"侯\"少了一竖，应该是\"时候\"；\"一副画\"应该是\"一幅画\"。",
+   "pinyin": "Wǒ kànkan: \"Xiǎo shíhóu, wǒ jiā qiáng shang guà zhe yí fù huà.\" Zhèlǐ \"hóu\" shǎo le yí shù, yīnggāi shì \"shíhou\"; \"yí fù huà\" yīnggāi shì \"yì fú huà\".",
+   "vi": "Để em xem: \"小时侯，我家墙上挂着一副画。\" Chỗ này \"侯\" thiếu một nét sổ, phải là \"时候\"; \"一副画\" phải là \"一幅画\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。接着看：\"爷爷总是认真的给我讲画里的故事。\"",
+   "pinyin": "Hěn hǎo. Jiēzhe kàn: \"Yéye zǒngshì rènzhēn de gěi wǒ jiǎng huà li de gùshi.\"",
+   "vi": "Rất tốt. Xem tiếp: \"爷爷总是认真的给我讲画里的故事。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"认真\"后面是动词\"讲\"，所以应该用\"地\"，不是\"的\"。",
+   "pinyin": "\"Rènzhēn\" hòumian shì dòngcí \"jiǎng\", suǒyǐ yīnggāi yòng \"de\", bú shì \"de\".",
+   "vi": "Sau \"认真\" là động từ \"讲\", nên phải dùng \"地\", không phải \"的\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。最后一句：\"既使过了很多年，我还能辩认出那幅画。\"",
+   "pinyin": "Duì. Zuìhòu yí jù: \"Jìshǐ guò le hěn duō nián, wǒ hái néng biànrèn chū nà fú huà.\"",
+   "vi": "Đúng. Câu cuối: \"既使过了很多年，我还能辩认出那幅画。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"既使\"应该是\"即使\"，读jí；\"辩认\"应该是\"辨认\"，用眼睛认，不是用嘴。一共五个！",
+   "pinyin": "\"Jìshǐ\" yīnggāi shì \"jíshǐ\", dú jí; \"biànrèn\" yīnggāi shì \"biànrèn\", yòng yǎnjing rèn, bú shì yòng zuǐ. Yígòng wǔ ge!",
+   "vi": "\"既使\" phải là \"即使\", đọc jí; \"辩认\" phải là \"辨认\", nhận bằng mắt chứ không bằng miệng. Tổng cộng năm lỗi!"
+  }
+ ],
+ "lecture": [
+  "Đoạn đúng: 小时候，我家墙上挂着一幅画。爷爷总是认真地给我讲画里的故事。即使过了很多年，我还能辨认出那幅画。",
+  "Năm lỗi: 时侯→时候, 一副画→一幅画, 认真的讲→认真地讲, 既使→即使, 辩认→辨认.",
+  "Cách soát lỗi: đọc chậm từng câu, chú ý chữ cùng âm (de, zài, jí/jì, biàn).",
+  "Nên soát lỗi sau khi viết xong, đừng vừa viết vừa sửa làm chậm tốc độ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cho dù … vẫn",
+   "formula": "即使 + A，还 / 也 + B",
+   "examples": [
+    {
+     "hanzi": "即使过了很多年，我还能辨认出那幅画。",
+     "pinyin": "Jíshǐ guò le hěn duō nián, wǒ hái néng biànrèn chū nà fú huà.",
+     "vi": "Cho dù đã nhiều năm, tôi vẫn nhận ra bức tranh ấy."
+    }
+   ]
+  },
+  {
+   "title": "Kể cho ai nghe",
+   "formula": "给 + người + 讲 + chuyện",
+   "examples": [
+    {
+     "hanzi": "爷爷总是认真地给我讲故事。",
+     "pinyin": "Yéye zǒngshì rènzhēn de gěi wǒ jiǎng gùshi.",
+     "vi": "Ông luôn chăm chú kể chuyện cho tôi nghe."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Bài thi HSK chấm cả chữ viết: mỗi lỗi chính tả đều bị trừ điểm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "接着",
+   "pinyin": "jiēzhe",
+   "hanViet": "tiếp trước",
+   "pos": "Phó từ",
+   "vi": "tiếp theo",
+   "example": {
+    "hanzi": "接着看",
+    "pinyin": "jiēzhe kàn",
+    "vi": "xem tiếp"
+   }
+  },
+  {
+   "hanzi": "辨认",
+   "pinyin": "biànrèn",
+   "hanViet": "biện nhận",
+   "pos": "Động từ",
+   "vi": "nhận ra",
+   "example": {
+    "hanzi": "辨认出来",
+    "pinyin": "biànrèn chūlái",
+    "vi": "nhận ra"
+   }
+  },
+  {
+   "hanzi": "故事",
+   "pinyin": "gùshi",
+   "hanViet": "cố sự",
+   "pos": "Danh từ",
+   "vi": "câu chuyện",
+   "example": {
+    "hanzi": "讲故事",
+    "pinyin": "jiǎng gùshi",
+    "vi": "kể chuyện"
+   }
+  },
+  {
+   "hanzi": "墙",
+   "pinyin": "qiáng",
+   "hanViet": "tường",
+   "pos": "Danh từ",
+   "vi": "bức tường",
+   "example": {
+    "hanzi": "墙上",
+    "pinyin": "qiáng shang",
+    "vi": "trên tường"
+   }
+  },
+  {
+   "hanzi": "检查",
+   "pinyin": "jiǎnchá",
+   "hanViet": "kiểm tra",
+   "pos": "Động từ",
+   "vi": "kiểm tra",
+   "example": {
+    "hanzi": "检查错别字",
+    "pinyin": "jiǎnchá cuòbiézì",
+    "vi": "soát lỗi chính tả"
+   }
+  },
+  {
+   "hanzi": "一共",
+   "pinyin": "yígòng",
+   "hanViet": "nhất cộng",
+   "pos": "Phó từ",
+   "vi": "tổng cộng",
+   "example": {
+    "hanzi": "一共五个",
+    "pinyin": "yígòng wǔ ge",
+    "vi": "tổng cộng năm cái"
+   }
+  },
+  {
+   "hanzi": "速度",
+   "pinyin": "sùdù",
+   "hanViet": "tốc độ",
+   "pos": "Danh từ",
+   "vi": "tốc độ",
+   "example": {
+    "hanzi": "写作速度",
+    "pinyin": "xiězuò sùdù",
+    "vi": "tốc độ viết"
+   }
+  },
+  {
+   "hanzi": "扣分",
+   "pinyin": "kòu fēn",
+   "hanViet": "khấu phân",
+   "pos": "Động từ",
+   "vi": "trừ điểm",
+   "example": {
+    "hanzi": "被扣分",
+    "pinyin": "bèi kòu fēn",
+    "vi": "bị trừ điểm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "一共 nghĩa là gì?",
+   "options": [
+    "câu chuyện",
+    "tiếp theo",
+    "tổng cộng",
+    "nhận ra"
+   ],
+   "answer": 2,
+   "explain": "一共 (yígòng): tổng cộng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn câu viết đúng.",
+   "options": [
+    "小时候，我家墙上挂着一幅画。",
+    "小时侯，我家墙上挂着一副画。",
+    "小时候，我家墙上挂着一副画。"
+   ],
+   "answer": 0,
+   "explain": "时候 + 一幅画."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn câu viết đúng.",
+   "options": [
+    "爷爷认真地给我讲故事。",
+    "爷爷认真的给我讲故事。",
+    "爷爷认真得给我讲故事。"
+   ],
+   "answer": 0,
+   "explain": "Adj + 地 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "扣分",
+     "trừ điểm"
+    ],
+    [
+     "墙",
+     "bức tường"
+    ],
+    [
+     "速度",
+     "tốc độ"
+    ],
+    [
+     "故事",
+     "câu chuyện"
+    ]
+   ],
+   "explain": "扣分 trừ điểm · 墙 bức tường · 速度 tốc độ · 故事 câu chuyện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn câu viết đúng.",
+   "options": [
+    "即使过了很多年，我还能辨认出来。",
+    "既使过了很多年，我还能辩认出来。",
+    "即使过了很多年，我还能辩认出来。"
+   ],
+   "answer": 0,
+   "explain": "即使 + 辨认."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请你",
+   "after": "说一遍。",
+   "options": [
+    "再",
+    "在",
+    "又"
+   ],
+   "answer": 0,
+   "vi": "Xin bạn nói lại một lần nữa.",
+   "explain": "再 = lặp lại, chưa xảy ra."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "爷爷",
+    "总是",
+    "认真地",
+    "给我讲故事"
+   ],
+   "vi": "Ông luôn chăm chú kể chuyện cho tôi.",
+   "explain": "Adj + 地 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "检查",
+   "answer": "jiǎnchá",
+   "vi": "kiểm tra",
+   "explain": "检查 đọc là jiǎnchá."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "速度",
+   "answer": "sùdù",
+   "vi": "tốc độ",
+   "explain": "速度 đọc là sùdù."
+  }
+ ]
+}

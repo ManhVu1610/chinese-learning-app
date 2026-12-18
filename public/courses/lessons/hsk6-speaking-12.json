@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-12",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 12,
+ "title": "Thuyết trình dự án",
+ "desc": "Luyện thuyết trình dự án trước lãnh đạo: bối cảnh, mục tiêu, kế hoạch, ngân sách, rủi ro; dùng 本项目旨在, 预计, 分为……个阶段.",
+ "grammar": "项目汇报",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "各位领导好，下面由我来汇报\"智慧社区\"项目。",
+   "pinyin": "Gè wèi lǐngdǎo hǎo, xiàmiàn yóu wǒ lái huìbào \"zhìhuì shèqū\" xiàngmù.",
+   "vi": "Kính chào các vị lãnh đạo, sau đây tôi xin báo cáo dự án \"Khu dân cư thông minh\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "本项目旨在利用手机应用，让居民在线缴费、报修和预约服务。",
+   "pinyin": "Běn xiàngmù zhǐzài lìyòng shǒujī yìngyòng, ràng jūmín zàixiàn jiǎofèi, bàoxiū hé yùyuē fúwù.",
+   "vi": "Dự án nhằm dùng ứng dụng điện thoại để cư dân nộp phí, báo sửa chữa và đặt dịch vụ trực tuyến."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "项目分为三个阶段：调研、开发和推广，预计总周期为八个月。",
+   "pinyin": "Xiàngmù fēn wéi sān ge jiēduàn: diàoyán, kāifā hé tuīguǎng, yùjì zǒng zhōuqī wéi bā ge yuè.",
+   "vi": "Dự án chia ba giai đoạn: khảo sát, phát triển và quảng bá, tổng thời gian dự kiến tám tháng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "总预算约为一百二十万元，其中百分之六十用于技术开发。",
+   "pinyin": "Zǒng yùsuàn yuē wéi yìbǎi èrshí wàn yuán, qízhōng bǎi fēn zhī liùshí yòngyú jìshù kāifā.",
+   "vi": "Tổng ngân sách khoảng 1,2 triệu tệ, trong đó 60% dùng cho phát triển kỹ thuật."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "老年居民不会用手机怎么办？这是不是一个风险？",
+   "pinyin": "Lǎonián jūmín bú huì yòng shǒujī zěnme bàn? Zhè shì bu shì yí ge fēngxiǎn?",
+   "vi": "Cư dân lớn tuổi không biết dùng điện thoại thì sao? Đó có phải rủi ro không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "您提的问题非常关键。我们会保留线下窗口，并安排志愿者上门教学。",
+   "pinyin": "Nín tí de wèntí fēicháng guānjiàn. Wǒmen huì bǎoliú xiànxià chuāngkǒu, bìng ānpái zhìyuànzhě shàngmén jiàoxué.",
+   "vi": "Câu hỏi anh nêu rất then chốt. Chúng tôi sẽ giữ quầy trực tiếp, đồng thời bố trí tình nguyện viên đến nhà hướng dẫn."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "考虑得很周到。那预期效果呢？",
+   "pinyin": "Kǎolǜ de hěn zhōudào. Nà yùqī xiàoguǒ ne?",
+   "vi": "Suy nghĩ rất chu đáo. Còn hiệu quả kỳ vọng?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "预计一年内，物业办事效率提高一半，居民满意度达到百分之九十以上。",
+   "pinyin": "Yùjì yì nián nèi, wùyè bànshì xiàolǜ tígāo yíbàn, jūmín mǎnyìdù dádào bǎi fēn zhī jiǔshí yǐshàng.",
+   "vi": "Dự kiến trong một năm, hiệu suất làm việc của ban quản lý tăng gấp rưỡi, mức hài lòng của cư dân đạt trên 90%."
+  }
+ ],
+ "lecture": [
+  "Bố cục thuyết trình dự án: bối cảnh → mục tiêu (本项目旨在……) → kế hoạch (分为……个阶段) → ngân sách (预算) → rủi ro và giải pháp → hiệu quả kỳ vọng.",
+  "Mở lời trang trọng: 各位领导好，下面由我来汇报…….",
+  "Đáp câu hỏi khó: 您提的问题非常关键 → giải pháp cụ thể.",
+  "Số liệu: 约为 (khoảng), 其中 (trong đó), 达到……以上 (đạt trên…)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhằm mục đích",
+   "formula": "本 + N + 旨在 + V",
+   "examples": [
+    {
+     "hanzi": "本活动旨在提高大家的环保意识。",
+     "pinyin": "Běn huódòng zhǐzài tígāo dàjiā de huánbǎo yìshí.",
+     "vi": "Hoạt động này nhằm nâng cao ý thức bảo vệ môi trường."
+    },
+    {
+     "hanzi": "这项研究旨在找出问题的原因。",
+     "pinyin": "Zhè xiàng yánjiū zhǐzài zhǎochū wèntí de yuányīn.",
+     "vi": "Nghiên cứu này nhằm tìm ra nguyên nhân vấn đề."
+    }
+   ]
+  },
+  {
+   "title": "Chia thành",
+   "formula": "A + 分为 + số + 个 + N",
+   "examples": [
+    {
+     "hanzi": "课程分为初级、中级和高级三个阶段。",
+     "pinyin": "Kèchéng fēn wéi chūjí, zhōngjí hé gāojí sān ge jiēduàn.",
+     "vi": "Khóa học chia ba giai đoạn sơ cấp, trung cấp và cao cấp."
+    },
+    {
+     "hanzi": "比赛分为上下两个半场。",
+     "pinyin": "Bǐsài fēn wéi shàng xià liǎng ge bànchǎng.",
+     "vi": "Trận đấu chia hai hiệp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "智慧社区 = khu dân cư thông minh; 线下 = trực tiếp (offline); 物业 = ban quản lý tòa nhà."
+ ],
+ "vocab": [
+  {
+   "hanzi": "汇报",
+   "pinyin": "huìbào",
+   "hanViet": "hối báo",
+   "pos": "Động từ",
+   "vi": "báo cáo (lên cấp trên)",
+   "example": {
+    "hanzi": "汇报工作",
+    "pinyin": "huìbào gōngzuò",
+    "vi": "báo cáo công việc"
+   }
+  },
+  {
+   "hanzi": "旨在",
+   "pinyin": "zhǐzài",
+   "hanViet": "chỉ tại",
+   "pos": "Động từ",
+   "vi": "nhằm mục đích",
+   "example": {
+    "hanzi": "旨在提高",
+    "pinyin": "zhǐzài tígāo",
+    "vi": "nhằm nâng cao"
+   }
+  },
+  {
+   "hanzi": "阶段",
+   "pinyin": "jiēduàn",
+   "hanViet": "giai đoạn",
+   "pos": "Danh từ",
+   "vi": "giai đoạn",
+   "example": {
+    "hanzi": "第一阶段",
+    "pinyin": "dì yī jiēduàn",
+    "vi": "giai đoạn một"
+   }
+  },
+  {
+   "hanzi": "周期",
+   "pinyin": "zhōuqī",
+   "hanViet": "chu kỳ",
+   "pos": "Danh từ",
+   "vi": "chu kỳ, thời hạn",
+   "example": {
+    "hanzi": "项目周期",
+    "pinyin": "xiàngmù zhōuqī",
+    "vi": "thời hạn dự án"
+   }
+  },
+  {
+   "hanzi": "预算",
+   "pinyin": "yùsuàn",
+   "hanViet": "dự toán",
+   "pos": "Danh từ",
+   "vi": "ngân sách",
+   "example": {
+    "hanzi": "超出预算",
+    "pinyin": "chāochū yùsuàn",
+    "vi": "vượt ngân sách"
+   }
+  },
+  {
+   "hanzi": "风险",
+   "pinyin": "fēngxiǎn",
+   "hanViet": "phong hiểm",
+   "pos": "Danh từ",
+   "vi": "rủi ro",
+   "example": {
+    "hanzi": "降低风险",
+    "pinyin": "jiàngdī fēngxiǎn",
+    "vi": "giảm rủi ro"
+   }
+  },
+  {
+   "hanzi": "周到",
+   "pinyin": "zhōudào",
+   "hanViet": "chu đáo",
+   "pos": "Tính từ",
+   "vi": "chu đáo",
+   "example": {
+    "hanzi": "服务周到",
+    "pinyin": "fúwù zhōudào",
+    "vi": "phục vụ chu đáo"
+   }
+  },
+  {
+   "hanzi": "满意度",
+   "pinyin": "mǎnyìdù",
+   "hanViet": "mãn ý độ",
+   "pos": "Danh từ",
+   "vi": "mức độ hài lòng",
+   "example": {
+    "hanzi": "客户满意度",
+    "pinyin": "kèhù mǎnyìdù",
+    "vi": "mức hài lòng khách hàng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Dự án chia mấy giai đoạn, kéo dài bao lâu?",
+   "audio": "项目分为三个阶段：调研、开发和推广，预计总周期为八个月。",
+   "options": [
+    "3 giai đoạn, 8 tháng",
+    "8 giai đoạn, 3 tháng",
+    "3 giai đoạn, 1 năm"
+   ],
+   "answer": 0,
+   "explain": "三个阶段……八个月."
+  },
+  {
+   "type": "choice",
+   "prompt": "旨在 nghĩa là gì?",
+   "options": [
+    "rủi ro",
+    "chu đáo",
+    "nhằm mục đích",
+    "ngân sách"
+   ],
+   "answer": 2,
+   "explain": "旨在 (zhǐzài): nhằm mục đích."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi lãnh đạo hỏi câu khó, nên mở lời thế nào?",
+   "options": [
+    "您提的问题非常关键。",
+    "这个问题不重要。",
+    "我不知道。"
+   ],
+   "answer": 0,
+   "explain": "Ghi nhận câu hỏi rồi trả lời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giải pháp cho người cao tuổi là gì?",
+   "options": [
+    "Giữ quầy trực tiếp và tình nguyện viên hướng dẫn",
+    "Không cho họ dùng",
+    "Tăng phí"
+   ],
+   "answer": 0,
+   "explain": "保留线下窗口……志愿者上门教学."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "预算",
+     "ngân sách"
+    ],
+    [
+     "汇报",
+     "báo cáo (lên cấp trên)"
+    ],
+    [
+     "阶段",
+     "giai đoạn"
+    ],
+    [
+     "周期",
+     "chu kỳ"
+    ]
+   ],
+   "explain": "预算 ngân sách · 汇报 báo cáo (lên cấp trên) · 阶段 giai đoạn · 周期 chu kỳ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "本活动",
+    "旨在",
+    "提高大家的",
+    "环保意识"
+   ],
+   "vi": "Hoạt động này nhằm nâng cao ý thức bảo vệ môi trường.",
+   "explain": "旨在 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "周到",
+   "answer": "zhōudào",
+   "vi": "chu đáo",
+   "explain": "周到 đọc là zhōudào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "本项目旨在利用手机应用，让居民在线缴费、报修和预约服务。",
+   "pinyin": "Běn xiàngmù zhǐzài lìyòng shǒujī yìngyòng, ràng jūmín zàixiàn jiǎofèi, bàoxiū hé yùyuē fúwù.",
+   "vi": "Dự án nhằm dùng ứng dụng điện thoại để cư dân nộp phí, báo sửa chữa và đặt dịch vụ trực tuyến."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "您提的问题非常关键。我们会保留线下窗口，并安排志愿者上门教学。",
+   "pinyin": "Nín tí de wèntí fēicháng guānjiàn. Wǒmen huì bǎoliú xiànxià chuāngkǒu, bìng ānpái zhìyuànzhě shàngmén jiàoxué.",
+   "vi": "Câu hỏi anh nêu rất then chốt. Chúng tôi sẽ giữ quầy trực tiếp, đồng thời bố trí tình nguyện viên đến nhà hướng dẫn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "预计一年内，物业办事效率提高一半，居民满意度达到百分之九十以上。",
+   "pinyin": "Yùjì yì nián nèi, wùyè bànshì xiàolǜ tígāo yíbàn, jūmín mǎnyìdù dádào bǎi fēn zhī jiǔshí yǐshàng.",
+   "vi": "Dự kiến trong một năm, hiệu suất làm việc của ban quản lý tăng gấp rưỡi, mức hài lòng của cư dân đạt trên 90%."
+  }
+ ]
+}

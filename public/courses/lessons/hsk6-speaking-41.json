@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-41",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 41,
+ "title": "Ôn: chủ đề xã hội (1)",
+ "desc": "Ôn các chủ đề xã hội: già hóa, đô thị hóa, giáo dục, bình đẳng giới, môi trường, AI, kinh tế số, sức khỏe tinh thần, đọc sách; luyện trả lời nhanh một câu hỏi bất kỳ.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "快问快答：我说一个话题，你用三句话说出观点。准备好了吗？",
+   "pinyin": "Kuài wèn kuài dá: wǒ shuō yí ge huàtí, nǐ yòng sān jù huà shuō chū guāndiǎn. Zhǔnbèi hǎo le ma?",
+   "vi": "Hỏi nhanh đáp nhanh: mình nói một chủ đề, cậu dùng ba câu nêu quan điểm. Sẵn sàng chưa?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "准备好了，来吧！",
+   "pinyin": "Zhǔnbèi hǎo le, lái ba!",
+   "vi": "Sẵn sàng rồi, bắt đầu đi!"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "第一个：人工智能。",
+   "pinyin": "Dì yī ge: réngōng zhìnéng.",
+   "vi": "Chủ đề một: trí tuệ nhân tạo."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "AI是工具，不是敌人。它会取代一部分工作，但也会创造新的岗位。与其担心，不如学会利用它。",
+   "pinyin": "AI shì gōngjù, bú shì dírén. Tā huì qǔdài yí bùfen gōngzuò, dàn yě huì chuàngzào xīn de gǎngwèi. Yǔqí dānxīn, bùrú xuéhuì lìyòng tā.",
+   "vi": "AI là công cụ, không phải kẻ thù. Nó sẽ thay thế một phần công việc, nhưng cũng tạo ra vị trí mới. Thay vì lo lắng, chi bằng học cách tận dụng nó."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "第二个：城市化。",
+   "pinyin": "Dì èr ge: chéngshìhuà.",
+   "vi": "Chủ đề hai: đô thị hóa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "城市化是不可避免的。它带动了经济，与此同时也带来了城乡差距。关键是让乡村也能发展起来。",
+   "pinyin": "Chéngshìhuà shì bù kě bìmiǎn de. Tā dàidòng le jīngjì, yǔ cǐ tóngshí yě dàilái le chéngxiāng chājù. Guānjiàn shì ràng xiāngcūn yě néng fāzhǎn qǐlái.",
+   "vi": "Đô thị hóa là không tránh khỏi. Nó thúc đẩy kinh tế, đồng thời cũng gây chênh lệch thành thị – nông thôn. Mấu chốt là để nông thôn cũng phát triển được."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "太快了！你发现规律了吗？",
+   "pinyin": "Tài kuài le! Nǐ fāxiàn guīlǜ le ma?",
+   "vi": "Nhanh quá! Cậu có nhận ra quy luật không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "发现了：第一句定性，第二句说两面，第三句给出路。这个\"三句法\"什么话题都能用。",
+   "pinyin": "Fāxiàn le: dì yī jù dìngxìng, dì èr jù shuō liǎng miàn, dì sān jù gěi chūlù. Zhège \"sān jù fǎ\" shénme huàtí dōu néng yòng.",
+   "vi": "Nhận ra rồi: câu một xác định bản chất, câu hai nói hai mặt, câu ba đưa lối ra. \"Phép ba câu\" này chủ đề nào cũng dùng được."
+  }
+ ],
+ "lecture": [
+  "\"Phép ba câu\" (三句法): câu 1 định tính (A 是…… / A 是不可避免的) → câu 2 hai mặt (……，但也……) → câu 3 lối ra (关键是…… / 与其……不如……).",
+  "Ôn từ khóa chủ đề: 老龄化, 城市化, 应试教育, 平等, 可持续发展, 人工智能, 冲动消费, 心理健康, 碎片化阅读.",
+  "Mở rộng ba câu thành bài 2 phút: thêm ví dụ và số liệu vào câu 2.",
+  "Luyện phản xạ: chọn ngẫu nhiên chủ đề, nói ngay không chuẩn bị."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không phải A mà là B (định tính)",
+   "formula": "A 是 B，不是 C",
+   "examples": [
+    {
+     "hanzi": "失败是老师，不是敌人。",
+     "pinyin": "Shībài shì lǎoshī, bú shì dírén.",
+     "vi": "Thất bại là người thầy, không phải kẻ thù."
+    },
+    {
+     "hanzi": "手机是工具，不是生活的全部。",
+     "pinyin": "Shǒujī shì gōngjù, bú shì shēnghuó de quánbù.",
+     "vi": "Điện thoại là công cụ, không phải toàn bộ cuộc sống."
+    }
+   ]
+  },
+  {
+   "title": "V lên được (phát triển)",
+   "formula": "V + 起来 (bắt đầu và tiếp diễn)",
+   "examples": [
+    {
+     "hanzi": "小镇慢慢热闹起来了。",
+     "pinyin": "Xiǎozhèn mànmàn rènao qǐlái le.",
+     "vi": "Thị trấn dần nhộn nhịp lên."
+    },
+    {
+     "hanzi": "经济终于发展起来了。",
+     "pinyin": "Jīngjì zhōngyú fāzhǎn qǐlái le.",
+     "vi": "Kinh tế cuối cùng đã phát triển lên."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "快问快答 = hỏi nhanh đáp nhanh; 定性 = xác định bản chất; 出路 = lối ra."
+ ],
+ "vocab": [
+  {
+   "hanzi": "话题",
+   "pinyin": "huàtí",
+   "hanViet": "thoại đề",
+   "pos": "Danh từ",
+   "vi": "chủ đề",
+   "example": {
+    "hanzi": "热门话题",
+    "pinyin": "rèmén huàtí",
+    "vi": "chủ đề nóng"
+   }
+  },
+  {
+   "hanzi": "敌人",
+   "pinyin": "dírén",
+   "hanViet": "địch nhân",
+   "pos": "Danh từ",
+   "vi": "kẻ thù",
+   "example": {
+    "hanzi": "共同的敌人",
+    "pinyin": "gòngtóng de dírén",
+    "vi": "kẻ thù chung"
+   }
+  },
+  {
+   "hanzi": "岗位",
+   "pinyin": "gǎngwèi",
+   "hanViet": "cương vị",
+   "pos": "Danh từ",
+   "vi": "vị trí việc làm",
+   "example": {
+    "hanzi": "工作岗位",
+    "pinyin": "gōngzuò gǎngwèi",
+    "vi": "vị trí công việc"
+   }
+  },
+  {
+   "hanzi": "创造",
+   "pinyin": "chuàngzào",
+   "hanViet": "sáng tạo",
+   "pos": "Động từ",
+   "vi": "tạo ra",
+   "example": {
+    "hanzi": "创造机会",
+    "pinyin": "chuàngzào jīhuì",
+    "vi": "tạo cơ hội"
+   }
+  },
+  {
+   "hanzi": "乡村",
+   "pinyin": "xiāngcūn",
+   "hanViet": "hương thôn",
+   "pos": "Danh từ",
+   "vi": "nông thôn",
+   "example": {
+    "hanzi": "乡村振兴",
+    "pinyin": "xiāngcūn zhènxīng",
+    "vi": "chấn hưng nông thôn"
+   }
+  },
+  {
+   "hanzi": "规律",
+   "pinyin": "guīlǜ",
+   "hanViet": "quy luật",
+   "pos": "Danh từ",
+   "vi": "quy luật",
+   "example": {
+    "hanzi": "发现规律",
+    "pinyin": "fāxiàn guīlǜ",
+    "vi": "phát hiện quy luật"
+   }
+  },
+  {
+   "hanzi": "定性",
+   "pinyin": "dìngxìng",
+   "hanViet": "định tính",
+   "pos": "Động từ",
+   "vi": "xác định bản chất",
+   "example": {
+    "hanzi": "给问题定性",
+    "pinyin": "gěi wèntí dìngxìng",
+    "vi": "xác định bản chất vấn đề"
+   }
+  },
+  {
+   "hanzi": "出路",
+   "pinyin": "chūlù",
+   "hanViet": "xuất lộ",
+   "pos": "Danh từ",
+   "vi": "lối ra",
+   "example": {
+    "hanzi": "寻找出路",
+    "pinyin": "xúnzhǎo chūlù",
+    "vi": "tìm lối ra"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: \"Phép ba câu\" của Mỹ Linh gồm những gì?",
+   "audio": "第一句定性，第二句说两面，第三句给出路。",
+   "options": [
+    "Định tính – hai mặt – lối ra",
+    "Mở đầu – ví dụ – cảm ơn",
+    "Câu hỏi – số liệu – kết luận"
+   ],
+   "answer": 0,
+   "explain": "定性、两面、出路."
+  },
+  {
+   "type": "choice",
+   "prompt": "规律 nghĩa là gì?",
+   "options": [
+    "quy luật",
+    "xác định bản chất",
+    "vị trí việc làm",
+    "nông thôn"
+   ],
+   "answer": 0,
+   "explain": "规律 (guīlǜ): quy luật."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào hợp làm câu 1 \"định tính\" về AI?",
+   "options": [
+    "AI是工具，不是敌人。",
+    "与其担心，不如利用。",
+    "它会取代一部分工作。"
+   ],
+   "answer": 0,
+   "explain": "定性."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu ba về đô thị hóa của Mỹ Linh là gì?",
+   "options": [
+    "Mấu chốt là để nông thôn cũng phát triển",
+    "Đô thị hóa không tránh khỏi",
+    "Kinh tế phát triển"
+   ],
+   "answer": 0,
+   "explain": "关键是让乡村也能发展起来."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "规律",
+     "quy luật"
+    ],
+    [
+     "定性",
+     "xác định bản chất"
+    ],
+    [
+     "敌人",
+     "kẻ thù"
+    ],
+    [
+     "出路",
+     "lối ra"
+    ]
+   ],
+   "explain": "规律 quy luật · 定性 xác định bản chất · 敌人 kẻ thù · 出路 lối ra."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "手机",
+    "是工具",
+    "不是",
+    "生活的全部"
+   ],
+   "vi": "Điện thoại là công cụ, không phải toàn bộ cuộc sống.",
+   "explain": "是……不是……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "定性",
+   "answer": "dìngxìng",
+   "vi": "xác định bản chất",
+   "explain": "定性 đọc là dìngxìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "AI是工具，不是敌人。它会取代一部分工作，但也会创造新的岗位。与其担心，不如学会利用它。",
+   "pinyin": "AI shì gōngjù, bú shì dírén. Tā huì qǔdài yí bùfen gōngzuò, dàn yě huì chuàngzào xīn de gǎngwèi. Yǔqí dānxīn, bùrú xuéhuì lìyòng tā.",
+   "vi": "AI là công cụ, không phải kẻ thù. Nó sẽ thay thế một phần công việc, nhưng cũng tạo ra vị trí mới. Thay vì lo lắng, chi bằng học cách tận dụng nó."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "城市化是不可避免的。它带动了经济，与此同时也带来了城乡差距。关键是让乡村也能发展起来。",
+   "pinyin": "Chéngshìhuà shì bù kě bìmiǎn de. Tā dàidòng le jīngjì, yǔ cǐ tóngshí yě dàilái le chéngxiāng chājù. Guānjiàn shì ràng xiāngcūn yě néng fāzhǎn qǐlái.",
+   "vi": "Đô thị hóa là không tránh khỏi. Nó thúc đẩy kinh tế, đồng thời cũng gây chênh lệch thành thị – nông thôn. Mấu chốt là để nông thôn cũng phát triển được."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "发现了：第一句定性，第二句说两面，第三句给出路。这个\"三句法\"什么话题都能用。",
+   "pinyin": "Fāxiàn le: dì yī jù dìngxìng, dì èr jù shuō liǎng miàn, dì sān jù gěi chūlù. Zhège \"sān jù fǎ\" shénme huàtí dōu néng yòng.",
+   "vi": "Nhận ra rồi: câu một xác định bản chất, câu hai nói hai mặt, câu ba đưa lối ra. \"Phép ba câu\" này chủ đề nào cũng dùng được."
+  }
+ ]
+}

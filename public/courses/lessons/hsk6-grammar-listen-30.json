@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-grammar-listen-30",
+ "course": "hsk6",
+ "module": "grammar-listen",
+ "number": 30,
+ "title": "Trừ phi … nếu không",
+ "desc": "除非……否则/不然 nêu điều kiện duy nhất: trừ phi A, nếu không thì B; còn có dạng 除非……才.",
+ "grammar": "除非……否则",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "zl": {
+   "name": "赵磊",
+   "hanViet": "Triệu Lỗi",
+   "color": "sky"
+  },
+  "sq": {
+   "name": "孙倩",
+   "hanViet": "Tôn Thiến",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zl",
+   "hanzi": "这次的年度报告周五必须交，你来得及吗？",
+   "pinyin": "Zhè cì de niándù bàogào zhōuwǔ bìxū jiāo, nǐ lái de jí ma?",
+   "vi": "Báo cáo năm lần này thứ Sáu phải nộp, cậu kịp không?"
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "除非财务部今天把数据给我，否则肯定来不及。",
+   "pinyin": "Chúfēi cáiwùbù jīntiān bǎ shùjù gěi wǒ, fǒuzé kěndìng lái bu jí.",
+   "vi": "Trừ phi hôm nay phòng tài chính đưa số liệu cho mình, nếu không chắc chắn không kịp."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "我刚问过了，他们说除非经理签字，才能把数据发出来。",
+   "pinyin": "Wǒ gāng wèn guo le, tāmen shuō chúfēi jīnglǐ qiānzì, cái néng bǎ shùjù fā chūlai.",
+   "vi": "Mình vừa hỏi rồi, họ nói chỉ khi giám đốc ký thì mới gửi số liệu được."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "经理今天在外地开会，除非他马上回邮件，不然又要等一天。",
+   "pinyin": "Jīnglǐ jīntiān zài wàidì kāihuì, chúfēi tā mǎshàng huí yóujiàn, bùrán yòu yào děng yì tiān.",
+   "vi": "Hôm nay giám đốc họp ở tỉnh ngoài, trừ phi ông ấy trả lời email ngay, không thì lại phải đợi một ngày."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "我给他打个电话试试。",
+   "pinyin": "Wǒ gěi tā dǎ ge diànhuà shìshi.",
+   "vi": "Để mình gọi điện cho ông ấy thử."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "太好了。除非有特别重要的事，他一般都会接电话。",
+   "pinyin": "Tài hǎo le. Chúfēi yǒu tèbié zhòngyào de shì, tā yìbān dōu huì jiē diànhuà.",
+   "vi": "Tốt quá. Trừ khi có việc đặc biệt quan trọng, ông ấy thường đều nghe máy."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "接通了，他说半小时内就签。",
+   "pinyin": "Jiētōng le, tā shuō bàn xiǎoshí nèi jiù qiān.",
+   "vi": "Gọi được rồi, ông ấy nói trong nửa tiếng sẽ ký."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "谢天谢地！那我今晚加个班就能写完。",
+   "pinyin": "Xiè tiān xiè dì! Nà wǒ jīn wǎn jiā ge bān jiù néng xiě wán.",
+   "vi": "Ơn trời! Vậy tối nay mình tăng ca là viết xong."
+  }
+ ],
+ "lecture": [
+  "除非 A，否则/不然 B: trừ phi A, nếu không thì B. A là điều kiện duy nhất để tránh B.",
+  "除非 A，才 B: chỉ khi A thì mới B (A là điều kiện duy nhất để có B).",
+  "除非 A，(S) 不/没 + B = 除非 A，否则不 B: trừ khi A, không thì không B.",
+  "除非 còn dùng như \"trừ khi\": 除非有特殊情况，他都会来 (trừ khi có trường hợp đặc biệt, anh ấy đều đến)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Điều kiện duy nhất để tránh kết quả",
+   "formula": "除非 + A，否则/不然 + B",
+   "examples": [
+    {
+     "hanzi": "除非你亲自去，否则他不会答应。",
+     "pinyin": "Chúfēi nǐ qīnzì qù, fǒuzé tā bú huì dāying.",
+     "vi": "Trừ phi cậu đích thân đi, nếu không anh ấy sẽ không đồng ý."
+    },
+    {
+     "hanzi": "除非明天不下雨，不然比赛就要推迟。",
+     "pinyin": "Chúfēi míngtiān bú xià yǔ, bùrán bǐsài jiù yào tuīchí.",
+     "vi": "Trừ phi mai không mưa, không thì trận đấu sẽ phải hoãn."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ khi … mới",
+   "formula": "除非 + A，S + 才 + B",
+   "examples": [
+    {
+     "hanzi": "除非你道歉，我才原谅你。",
+     "pinyin": "Chúfēi nǐ dàoqiàn, wǒ cái yuánliàng nǐ.",
+     "vi": "Chỉ khi cậu xin lỗi, tôi mới tha thứ."
+    },
+    {
+     "hanzi": "除非多练习，才能说得流利。",
+     "pinyin": "Chúfēi duō liànxí, cái néng shuō de liúlì.",
+     "vi": "Chỉ có luyện nhiều mới nói lưu loát được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "来得及 = kịp; 来不及 = không kịp. 谢天谢地 = ơn trời (nhẹ nhõm)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "年度",
+   "pinyin": "niándù",
+   "hanViet": "niên độ",
+   "pos": "Danh từ",
+   "vi": "hằng năm, năm",
+   "example": {
+    "hanzi": "年度报告",
+    "pinyin": "niándù bàogào",
+    "vi": "báo cáo năm"
+   }
+  },
+  {
+   "hanzi": "除非",
+   "pinyin": "chúfēi",
+   "hanViet": "trừ phi",
+   "pos": "Liên từ",
+   "vi": "trừ phi",
+   "example": {
+    "hanzi": "除非下雨",
+    "pinyin": "chúfēi xià yǔ",
+    "vi": "trừ phi trời mưa"
+   }
+  },
+  {
+   "hanzi": "否则",
+   "pinyin": "fǒuzé",
+   "hanViet": "phủ tắc",
+   "pos": "Liên từ",
+   "vi": "nếu không thì",
+   "example": {
+    "hanzi": "否则来不及",
+    "pinyin": "fǒuzé lái bu jí",
+    "vi": "nếu không sẽ không kịp"
+   }
+  },
+  {
+   "hanzi": "财务",
+   "pinyin": "cáiwù",
+   "hanViet": "tài vụ",
+   "pos": "Danh từ",
+   "vi": "tài chính, tài vụ",
+   "example": {
+    "hanzi": "财务部",
+    "pinyin": "cáiwùbù",
+    "vi": "phòng tài chính"
+   }
+  },
+  {
+   "hanzi": "签字",
+   "pinyin": "qiānzì",
+   "hanViet": "thiêm tự",
+   "pos": "Động từ",
+   "vi": "ký tên",
+   "example": {
+    "hanzi": "经理签字",
+    "pinyin": "jīnglǐ qiānzì",
+    "vi": "giám đốc ký"
+   }
+  },
+  {
+   "hanzi": "接通",
+   "pinyin": "jiētōng",
+   "hanViet": "tiếp thông",
+   "pos": "Động từ",
+   "vi": "kết nối được (điện thoại)",
+   "example": {
+    "hanzi": "电话接通了",
+    "pinyin": "diànhuà jiētōng le",
+    "vi": "gọi được rồi"
+   }
+  },
+  {
+   "hanzi": "亲自",
+   "pinyin": "qīnzì",
+   "hanViet": "thân tự",
+   "pos": "Phó từ",
+   "vi": "đích thân",
+   "example": {
+    "hanzi": "亲自去",
+    "pinyin": "qīnzì qù",
+    "vi": "đích thân đi"
+   }
+  },
+  {
+   "hanzi": "原谅",
+   "pinyin": "yuánliàng",
+   "hanViet": "nguyên lượng",
+   "pos": "Động từ",
+   "vi": "tha thứ",
+   "example": {
+    "hanzi": "请原谅我",
+    "pinyin": "qǐng yuánliàng wǒ",
+    "vi": "xin hãy tha thứ cho tôi"
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "hanViet": "lưu lợi",
+   "pos": "Tính từ",
+   "vi": "lưu loát",
+   "example": {
+    "hanzi": "说得流利",
+    "pinyin": "shuō de liúlì",
+    "vi": "nói lưu loát"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Phòng tài chính cần gì mới gửi số liệu?",
+   "audio": "他们说除非经理签字，才能把数据发出来。",
+   "options": [
+    "Giám đốc ký",
+    "Tôn Thiến đến lấy",
+    "Đợi đến thứ Sáu"
+   ],
+   "answer": 0,
+   "explain": "除非经理签字，才能把数据发出来."
+  },
+  {
+   "type": "choice",
+   "prompt": "亲自 nghĩa là gì?",
+   "options": [
+    "nếu không thì",
+    "đích thân",
+    "ký tên",
+    "lưu loát"
+   ],
+   "answer": 1,
+   "explain": "亲自 (qīnzì): đích thân."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "除非你亲自去，",
+   "after": "他不会答应。",
+   "options": [
+    "否则",
+    "何况",
+    "甚至"
+   ],
+   "answer": 0,
+   "vi": "Trừ phi cậu đích thân đi, nếu không anh ấy sẽ không đồng ý.",
+   "explain": "除非……否则."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "除非",
+    "多练习，",
+    "才能",
+    "说得流利"
+   ],
+   "vi": "Chỉ có luyện nhiều mới nói lưu loát được.",
+   "explain": "除非……才."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "签字",
+     "ký tên"
+    ],
+    [
+     "接通",
+     "kết nối được (điện thoại)"
+    ],
+    [
+     "除非",
+     "trừ phi"
+    ],
+    [
+     "原谅",
+     "tha thứ"
+    ]
+   ],
+   "explain": "签字 ký tên · 接通 kết nối được (điện thoại) · 除非 trừ phi · 原谅 tha thứ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối cùng giám đốc nói gì?",
+   "options": [
+    "Sẽ ký trong nửa tiếng",
+    "Ngày mai mới ký",
+    "Không ký được"
+   ],
+   "answer": 0,
+   "explain": "他说半小时内就签."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "流利",
+   "answer": "liúlì",
+   "vi": "lưu loát",
+   "explain": "流利 đọc là liúlì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "经理今天在外地开会，除非他马上回邮件，不然又要等一天。",
+   "pinyin": "Jīnglǐ jīntiān zài wàidì kāihuì, chúfēi tā mǎshàng huí yóujiàn, bùrán yòu yào děng yì tiān.",
+   "vi": "Hôm nay giám đốc họp ở tỉnh ngoài, trừ phi ông ấy trả lời email ngay, không thì lại phải đợi một ngày."
+  }
+ ]
+}

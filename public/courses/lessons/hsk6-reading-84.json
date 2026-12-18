@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-84",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 84,
+ "title": "Điền câu vào đoạn văn",
+ "desc": "Học dạng đề chọn câu điền vào đoạn văn HSK 6 (5 chỗ trống, 5 câu): dựa vào từ nối, đại từ chỉ thay, chủ ngữ ngầm, quan hệ ý nghĩa và vị trí đầu–giữa–cuối đoạn.",
+ "grammar": "选句填空",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "阅读第三部分是选句填空：一篇短文有五个空，要从五个句子中选出合适的填进去。",
+   "pinyin": "Yuèdú dì sān bùfen shì xuǎn jù tiánkòng: yì piān duǎnwén yǒu wǔ ge kòng, yào cóng wǔ ge jùzi zhōng xuǎnchū héshì de tián jìnqù.",
+   "vi": "Phần ba bài đọc là chọn câu điền trống: một đoạn văn ngắn có năm chỗ trống, chọn từ năm câu cho thích hợp."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第一个线索是关联词。如果空格后面是\"而且\"，前面很可能需要\"不仅\"开头的句子。",
+   "pinyin": "Dì yī ge xiànsuǒ shì guānliáncí. Rúguǒ kònggé hòumiàn shì \"érqiě\", qiánmiàn hěn kěnéng xūyào \"bùjǐn\" kāitóu de jùzi.",
+   "vi": "Manh mối thứ nhất là từ quan hệ. Nếu sau chỗ trống là \"而且\", phía trước rất có thể cần câu mở đầu bằng \"不仅\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第二个线索是代词。选项中如果有\"这\"\"它\"\"此\"，要往前找它指代的内容。",
+   "pinyin": "Dì èr ge xiànsuǒ shì dàicí. Xuǎnxiàng zhōng rúguǒ yǒu \"zhè\" \"tā\" \"cǐ\", yào wǎng qián zhǎo tā zhǐdài de nèiróng.",
+   "vi": "Manh mối thứ hai là đại từ. Nếu phương án có \"这\", \"它\", \"此\", phải tìm ngược lên nội dung nó thay thế."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三个线索是主语。有的选项没有主语，说明它和前一句共用主语，必须紧跟其后。",
+   "pinyin": "Dì sān ge xiànsuǒ shì zhǔyǔ. Yǒu de xuǎnxiàng méiyǒu zhǔyǔ, shuōmíng tā hé qián yí jù gòngyòng zhǔyǔ, bìxū jǐn gēn qí hòu.",
+   "vi": "Manh mối thứ ba là chủ ngữ. Có phương án không có chủ ngữ, tức là dùng chung chủ ngữ với câu trước, phải đi ngay sau nó."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第四个线索是位置。段首的句子常常是总起句，段尾的句子常常带有总结性，如\"总之\"\"可见\"。",
+   "pinyin": "Dì sì ge xiànsuǒ shì wèizhì. Duàn shǒu de jùzi chángcháng shì zǒngqǐjù, duàn wěi de jùzi chángcháng dài yǒu zǒngjiéxìng, rú \"zǒngzhī\" \"kějiàn\".",
+   "vi": "Manh mối thứ tư là vị trí. Câu đầu đoạn thường là câu mở tổng quát, câu cuối đoạn thường mang tính tổng kết, như \"总之\", \"可见\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后还要看语义是否连贯：填进去之后，把前后三句连起来读一遍，看是否通顺。",
+   "pinyin": "Zuìhòu hái yào kàn yǔyì shìfǒu liánguàn: tián jìnqù zhīhòu, bǎ qiánhòu sān jù lián qǐlái dú yí biàn, kàn shìfǒu tōngshùn.",
+   "vi": "Cuối cùng phải xem ý có liền mạch: điền xong, đọc nối ba câu trước–giữa–sau xem có trôi chảy không."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "策略上，先做最有把握的空，每用掉一个选项，剩下的选择就少一个，难度也随之降低。",
+   "pinyin": "Cèlüè shang, xiān zuò zuì yǒu bǎwò de kòng, měi yòng diào yí ge xuǎnxiàng, shèngxià de xuǎnzé jiù shǎo yí ge, nándù yě suí zhī jiàngdī.",
+   "vi": "Về chiến lược, làm trước chỗ trống chắc nhất, mỗi lần dùng một phương án thì lựa chọn còn lại bớt một, độ khó cũng giảm theo."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "注意每个选项只能用一次，如果发现有两个空都想填同一句，就要重新检查。",
+   "pinyin": "Zhùyì měi ge xuǎnxiàng zhǐ néng yòng yí cì, rúguǒ fāxiàn yǒu liǎng ge kòng dōu xiǎng tián tóng yí jù, jiù yào chóngxīn jiǎnchá.",
+   "vi": "Chú ý mỗi phương án chỉ dùng một lần, nếu thấy hai chỗ trống đều muốn điền cùng một câu thì phải kiểm tra lại."
+  }
+ ],
+ "lecture": [
+  "Giới thiệu dạng đề: 5 chỗ trống, 5 câu.",
+  "Năm manh mối: từ quan hệ, đại từ, chủ ngữ ngầm, vị trí, liền mạch ý.",
+  "Chiến lược: làm chỗ chắc nhất trước, loại dần.",
+  "Lưu ý: mỗi phương án chỉ dùng một lần."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thay thế, chỉ đến",
+   "formula": "指代",
+   "examples": [
+    {
+     "hanzi": "要往前找\"这\"指代的内容。",
+     "pinyin": "Yào wǎng qián zhǎo \"zhè\" zhǐdài de nèiróng.",
+     "vi": "Phải tìm ngược lên nội dung \"这\" thay thế."
+    },
+    {
+     "hanzi": "\"它\"在这里指代那只猫。",
+     "pinyin": "\"Tā\" zài zhèlǐ zhǐdài nà zhī māo.",
+     "vi": "\"它\" ở đây chỉ con mèo đó."
+    }
+   ]
+  },
+  {
+   "title": "Theo đó mà",
+   "formula": "随之 + V",
+   "examples": [
+    {
+     "hanzi": "难度也随之降低。",
+     "pinyin": "Nándù yě suí zhī jiàngdī.",
+     "vi": "Độ khó cũng giảm theo."
+    },
+    {
+     "hanzi": "收入增加了，消费也随之提高。",
+     "pinyin": "Shōurù zēngjiā le, xiāofèi yě suí zhī tígāo.",
+     "vi": "Thu nhập tăng, tiêu dùng cũng tăng theo."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "线索 = manh mối; 总起句 = câu mở tổng quát; 连贯 = liền mạch; 通顺 = trôi chảy."
+ ],
+ "vocab": [
+  {
+   "hanzi": "线索",
+   "pinyin": "xiànsuǒ",
+   "hanViet": "tuyến tác",
+   "pos": "Danh từ",
+   "vi": "manh mối",
+   "example": {
+    "hanzi": "寻找线索",
+    "pinyin": "xúnzhǎo xiànsuǒ",
+    "vi": "tìm manh mối"
+   }
+  },
+  {
+   "hanzi": "代词",
+   "pinyin": "dàicí",
+   "hanViet": "đại từ",
+   "pos": "Danh từ",
+   "vi": "đại từ",
+   "example": {
+    "hanzi": "人称代词",
+    "pinyin": "rénchēng dàicí",
+    "vi": "đại từ nhân xưng"
+   }
+  },
+  {
+   "hanzi": "指代",
+   "pinyin": "zhǐdài",
+   "hanViet": "chỉ đại",
+   "pos": "Động từ",
+   "vi": "thay thế, chỉ đến",
+   "example": {
+    "hanzi": "指代对象",
+    "pinyin": "zhǐdài duìxiàng",
+    "vi": "đối tượng thay thế"
+   }
+  },
+  {
+   "hanzi": "紧跟",
+   "pinyin": "jǐn gēn",
+   "hanViet": "khẩn cân",
+   "pos": "Động từ",
+   "vi": "bám sát, theo ngay",
+   "example": {
+    "hanzi": "紧跟其后",
+    "pinyin": "jǐn gēn qí hòu",
+    "vi": "theo ngay sau"
+   }
+  },
+  {
+   "hanzi": "连贯",
+   "pinyin": "liánguàn",
+   "hanViet": "liên quán",
+   "pos": "Tính từ",
+   "vi": "liền mạch",
+   "example": {
+    "hanzi": "语义连贯",
+    "pinyin": "yǔyì liánguàn",
+    "vi": "ý liền mạch"
+   }
+  },
+  {
+   "hanzi": "通顺",
+   "pinyin": "tōngshùn",
+   "hanViet": "thông thuận",
+   "pos": "Tính từ",
+   "vi": "trôi chảy",
+   "example": {
+    "hanzi": "文章通顺",
+    "pinyin": "wénzhāng tōngshùn",
+    "vi": "bài văn trôi chảy"
+   }
+  },
+  {
+   "hanzi": "策略",
+   "pinyin": "cèlüè",
+   "hanViet": "sách lược",
+   "pos": "Danh từ",
+   "vi": "chiến lược",
+   "example": {
+    "hanzi": "考试策略",
+    "pinyin": "kǎoshì cèlüè",
+    "vi": "chiến lược làm bài"
+   }
+  },
+  {
+   "hanzi": "随之",
+   "pinyin": "suí zhī",
+   "hanViet": "tùy chi",
+   "pos": "Phó từ",
+   "vi": "theo đó",
+   "example": {
+    "hanzi": "随之而来",
+    "pinyin": "suí zhī ér lái",
+    "vi": "kéo theo"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "紧跟 nghĩa là gì?",
+   "options": [
+    "theo đó",
+    "manh mối",
+    "bám sát",
+    "trôi chảy"
+   ],
+   "answer": 2,
+   "explain": "紧跟 (jǐn gēn): bám sát, theo ngay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nếu một phương án không có chủ ngữ, điều đó cho biết gì?",
+   "options": [
+    "Nó là câu đầu đoạn",
+    "Nó dùng chung chủ ngữ với câu trước, phải đi ngay sau",
+    "Nó là câu tổng kết"
+   ],
+   "answer": 1,
+   "explain": "说明它和前一句共用主语，必须紧跟其后."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu cuối đoạn thường có đặc điểm gì?",
+   "options": [
+    "Mang tính tổng kết, như 总之, 可见",
+    "Luôn bắt đầu bằng 而且",
+    "Không bao giờ có chủ ngữ"
+   ],
+   "answer": 0,
+   "explain": "段尾的句子常常带有总结性."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "线索",
+     "manh mối"
+    ],
+    [
+     "随之",
+     "theo đó"
+    ],
+    [
+     "指代",
+     "thay thế"
+    ],
+    [
+     "紧跟",
+     "bám sát"
+    ]
+   ],
+   "explain": "线索 manh mối · 随之 theo đó · 指代 thay thế · 紧跟 bám sát."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "收入增加了，消费也",
+   "after": "提高。",
+   "options": [
+    "随之",
+    "随便",
+    "随意"
+   ],
+   "answer": 0,
+   "vi": "Thu nhập tăng, tiêu dùng cũng tăng theo.",
+   "explain": "随之 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "它",
+    "在这里",
+    "指代",
+    "那只猫"
+   ],
+   "vi": "\"它\" ở đây chỉ con mèo đó.",
+   "explain": "指代."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "策略",
+   "answer": "cèlüè",
+   "vi": "chiến lược",
+   "explain": "策略 đọc là cèlüè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "第四个线索是位置。段首的句子常常是总起句，段尾的句子常常带有总结性，如\"总之\"\"可见\"。",
+   "pinyin": "Dì sì ge xiànsuǒ shì wèizhì. Duàn shǒu de jùzi chángcháng shì zǒngqǐjù, duàn wěi de jùzi chángcháng dài yǒu zǒngjiéxìng, rú \"zǒngzhī\" \"kějiàn\".",
+   "vi": "Manh mối thứ tư là vị trí. Câu đầu đoạn thường là câu mở tổng quát, câu cuối đoạn thường mang tính tổng kết, như \"总之\", \"可见\"."
+  }
+ ]
+}

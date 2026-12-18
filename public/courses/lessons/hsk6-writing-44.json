@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-44",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 44,
+ "title": "Viết phần diễn biến",
+ "desc": "Luyện viết phần diễn biến (经过) khoảng 200 chữ: chọn 3–4 sự việc then chốt, mỗi sự việc 1–2 câu, nối bằng từ chỉ trình tự và nhân quả; giữ hành động, bỏ miêu tả.",
+ "grammar": "经过",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "经过是缩写的主体，要占一半的字数。关键是选出三到四件推动故事发展的事。",
+   "pinyin": "Jīngguò shì suōxiě de zhǔtǐ, yào zhàn yíbàn de zìshù. Guānjiàn shì xuǎn chū sān dào sì jiàn tuīdòng gùshi fāzhǎn de shì.",
+   "vi": "Diễn biến là phần chính của bài tóm tắt, chiếm một nửa số chữ. Mấu chốt là chọn ba đến bốn sự việc thúc đẩy câu chuyện."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "以王医生的故事为例，我选了：他自学针灸、上门给老人看病、用自己的工资买药、被村民们信任。",
+   "pinyin": "Yǐ Wáng yīshēng de gùshi wéi lì, wǒ xuǎn le: tā zìxué zhēnjiǔ, shàngmén gěi lǎorén kànbìng, yòng zìjǐ de gōngzī mǎi yào, bèi cūnmínmen xìnrèn.",
+   "vi": "Lấy truyện bác sĩ Vương làm ví dụ, em chọn: anh tự học châm cứu, đến nhà khám cho người già, dùng lương mình mua thuốc, được dân làng tin tưởng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。每件事用一两句话写，中间用\"起初\"\"后来\"\"渐渐地\"连接。",
+   "pinyin": "Hěn hǎo. Měi jiàn shì yòng yì liǎng jù huà xiě, zhōngjiān yòng \"qǐchū\" \"hòulái\" \"jiànjiàn de\" liánjiē.",
+   "vi": "Rất tốt. Mỗi sự việc viết một hai câu, ở giữa nối bằng \"起初\", \"后来\", \"渐渐地\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"起初，村民们并不相信这个年轻医生。为了赢得信任，他每天背着药箱走村串户……\"",
+   "pinyin": "\"Qǐchū, cūnmínmen bìng bù xiāngxìn zhège niánqīng yīshēng. Wèile yíngdé xìnrèn, tā měi tiān bēi zhe yàoxiāng zǒucūnchuànhù……\"",
+   "vi": "\"Lúc đầu dân làng không tin bác sĩ trẻ này. Để giành lòng tin, ngày nào anh cũng đeo hòm thuốc đi khắp làng…\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，有原因也有行动。注意别写\"他一边走一边看着远处的群山\"这样的描写，跟情节无关。",
+   "pinyin": "Hěn hǎo, yǒu yuányīn yě yǒu xíngdòng. Zhùyì bié xiě \"tā yìbiān zǒu yìbiān kàn zhe yuǎnchù de qúnshān\" zhèyàng de miáoxiě, gēn qíngjié wúguān.",
+   "vi": "Rất tốt, có nguyên nhân có hành động. Chú ý đừng viết miêu tả kiểu \"anh vừa đi vừa ngắm dãy núi xa\", không liên quan tình tiết."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了，经过要写\"做了什么\"，而不是\"看到了什么\"。",
+   "pinyin": "Míngbai le, jīngguò yào xiě \"zuò le shénme\", ér bú shì \"kàndào le shénme\".",
+   "vi": "Em hiểu rồi, diễn biến phải viết \"đã làm gì\", chứ không phải \"đã thấy gì\"."
+  }
+ ],
+ "lecture": [
+  "Diễn biến ~200 chữ, chiếm khoảng một nửa bài.",
+  "Chọn 3–4 sự việc then chốt, mỗi sự việc 1–2 câu.",
+  "Nối bằng từ trình tự (起初, 后来, 渐渐地) và nhân quả (为了, 因此).",
+  "Viết hành động (做了什么), bỏ miêu tả không liên quan tình tiết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Để giành",
+   "formula": "为了 + V，……",
+   "examples": [
+    {
+     "hanzi": "为了赢得信任，他每天走村串户。",
+     "pinyin": "Wèile yíngdé xìnrèn, tā měi tiān zǒucūnchuànhù.",
+     "vi": "Để giành lòng tin, ngày nào anh cũng đi khắp làng."
+    }
+   ]
+  },
+  {
+   "title": "Lấy … làm ví dụ",
+   "formula": "以……为例",
+   "examples": [
+    {
+     "hanzi": "以王医生的故事为例。",
+     "pinyin": "Yǐ Wáng yīshēng de gùshi wéi lì.",
+     "vi": "Lấy câu chuyện bác sĩ Vương làm ví dụ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "走村串户 = đi khắp các làng, từng nhà; 针灸 = châm cứu; 主体 = phần chính."
+ ],
+ "vocab": [
+  {
+   "hanzi": "主体",
+   "pinyin": "zhǔtǐ",
+   "hanViet": "chủ thể",
+   "pos": "Danh từ",
+   "vi": "phần chính",
+   "example": {
+    "hanzi": "文章主体",
+    "pinyin": "wénzhāng zhǔtǐ",
+    "vi": "phần thân bài"
+   }
+  },
+  {
+   "hanzi": "自学",
+   "pinyin": "zìxué",
+   "hanViet": "tự học",
+   "pos": "Động từ",
+   "vi": "tự học",
+   "example": {
+    "hanzi": "自学成才",
+    "pinyin": "zìxué chéngcái",
+    "vi": "tự học thành tài"
+   }
+  },
+  {
+   "hanzi": "针灸",
+   "pinyin": "zhēnjiǔ",
+   "hanViet": "châm cứu",
+   "pos": "Danh từ",
+   "vi": "châm cứu",
+   "example": {
+    "hanzi": "针灸治疗",
+    "pinyin": "zhēnjiǔ zhìliáo",
+    "vi": "chữa bằng châm cứu"
+   }
+  },
+  {
+   "hanzi": "上门",
+   "pinyin": "shàngmén",
+   "hanViet": "thượng môn",
+   "pos": "Động từ",
+   "vi": "đến tận nhà",
+   "example": {
+    "hanzi": "上门服务",
+    "pinyin": "shàngmén fúwù",
+    "vi": "phục vụ tận nhà"
+   }
+  },
+  {
+   "hanzi": "工资",
+   "pinyin": "gōngzī",
+   "hanViet": "công tư",
+   "pos": "Danh từ",
+   "vi": "lương",
+   "example": {
+    "hanzi": "发工资",
+    "pinyin": "fā gōngzī",
+    "vi": "phát lương"
+   }
+  },
+  {
+   "hanzi": "村民",
+   "pinyin": "cūnmín",
+   "hanViet": "thôn dân",
+   "pos": "Danh từ",
+   "vi": "dân làng",
+   "example": {
+    "hanzi": "当地村民",
+    "pinyin": "dāngdì cūnmín",
+    "vi": "dân làng địa phương"
+   }
+  },
+  {
+   "hanzi": "走村串户",
+   "pinyin": "zǒucūnchuànhù",
+   "hanViet": "tẩu thôn xuyến hộ",
+   "pos": "Thành ngữ",
+   "vi": "đi khắp làng từng nhà",
+   "example": {
+    "hanzi": "医生走村串户",
+    "pinyin": "yīshēng zǒucūnchuànhù",
+    "vi": "bác sĩ đi khắp làng"
+   }
+  },
+  {
+   "hanzi": "无关",
+   "pinyin": "wúguān",
+   "hanViet": "vô quan",
+   "pos": "Động từ",
+   "vi": "không liên quan",
+   "example": {
+    "hanzi": "与此无关",
+    "pinyin": "yǔ cǐ wúguān",
+    "vi": "không liên quan việc này"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "走村串户 nghĩa là gì?",
+   "options": [
+    "đến tận nhà",
+    "tự học",
+    "lương",
+    "đi khắp làng từng nhà"
+   ],
+   "answer": 3,
+   "explain": "走村串户 (zǒucūnchuànhù): đi khắp làng từng nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần diễn biến nên chọn bao nhiêu sự việc then chốt?",
+   "options": [
+    "1 sự việc",
+    "3–4 sự việc",
+    "10 sự việc"
+   ],
+   "answer": 1,
+   "explain": "选出三到四件推动故事发展的事."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào KHÔNG nên đưa vào phần diễn biến?",
+   "options": [
+    "他用自己的工资买药。",
+    "他一边走一边看着远处的群山。",
+    "他每天上门给老人看病。"
+   ],
+   "answer": 1,
+   "explain": "Miêu tả không liên quan tình tiết."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "针灸",
+     "châm cứu"
+    ],
+    [
+     "无关",
+     "không liên quan"
+    ],
+    [
+     "工资",
+     "lương"
+    ],
+    [
+     "上门",
+     "đến tận nhà"
+    ]
+   ],
+   "explain": "针灸 châm cứu · 无关 không liên quan · 工资 lương · 上门 đến tận nhà."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần diễn biến nên tập trung vào điều gì?",
+   "options": [
+    "Nhân vật đã làm gì",
+    "Nhân vật đã thấy gì",
+    "Cảm nghĩ của người viết"
+   ],
+   "answer": 0,
+   "explain": "要写\"做了什么\"."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "赢得信任，他每天走村串户。",
+   "options": [
+    "为了",
+    "因为",
+    "由于"
+   ],
+   "answer": 0,
+   "vi": "Để giành lòng tin, ngày nào anh cũng đi khắp làng.",
+   "explain": "为了 + mục đích."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "起初",
+    "村民们",
+    "并不相信",
+    "这个年轻医生"
+   ],
+   "vi": "Lúc đầu dân làng không tin bác sĩ trẻ này.",
+   "explain": "起初."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "自学",
+   "answer": "zìxué",
+   "vi": "tự học",
+   "explain": "自学 đọc là zìxué."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "主体",
+   "answer": "zhǔtǐ",
+   "vi": "phần chính",
+   "explain": "主体 đọc là zhǔtǐ."
+  }
+ ]
+}

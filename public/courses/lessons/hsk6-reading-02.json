@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-02",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 2,
+ "title": "Hợp đồng thuê nhà",
+ "desc": "Đọc các điều khoản chính của hợp đồng thuê nhà: bên cho thuê và bên thuê, tiền thuê, đặt cọc, sửa chữa, chấm dứt hợp đồng; làm quen văn phong pháp lý.",
+ "grammar": "租房合同",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ht": {
+   "name": "合同",
+   "hanViet": "Hợp đồng",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ht",
+   "hanzi": "甲方（出租方）将位于本市东城区的一套两室一厅住房出租给乙方（承租方）使用。",
+   "pinyin": "Jiǎfāng (chūzūfāng) jiāng wèiyú běn shì Dōngchéng qū de yí tào liǎng shì yì tīng zhùfáng chūzū gěi yǐfāng (chéngzūfāng) shǐyòng.",
+   "vi": "Bên A (bên cho thuê) cho bên B (bên thuê) thuê sử dụng một căn hộ hai phòng ngủ một phòng khách tại quận Đông Thành thành phố này."
+  },
+  {
+   "speaker": "ht",
+   "hanzi": "租赁期限为一年，自2027年3月1日起至2028年2月29日止。",
+   "pinyin": "Zūlìn qīxiàn wéi yì nián, zì 2027 nián 3 yuè 1 rì qǐ zhì 2028 nián 2 yuè 29 rì zhǐ.",
+   "vi": "Thời hạn thuê là một năm, từ ngày 1/3/2027 đến hết ngày 29/2/2028."
+  },
+  {
+   "speaker": "ht",
+   "hanzi": "月租金为人民币四千五百元，乙方应于每月五日前支付当月租金。",
+   "pinyin": "Yuè zūjīn wéi rénmínbì sìqiān wǔbǎi yuán, yǐfāng yīng yú měi yuè wǔ rì qián zhīfù dāngyuè zūjīn.",
+   "vi": "Tiền thuê tháng là 4.500 nhân dân tệ, bên B phải thanh toán tiền thuê tháng đó trước ngày 5 hằng tháng."
+  },
+  {
+   "speaker": "ht",
+   "hanzi": "签订合同时，乙方须向甲方交纳一个月租金作为押金，合同期满且房屋无损坏的，押金全额退还。",
+   "pinyin": "Qiāndìng hétong shí, yǐfāng xū xiàng jiǎfāng jiāonà yí ge yuè zūjīn zuòwéi yājīn, hétong qīmǎn qiě fángwū wú sǔnhuài de, yājīn quán'é tuìhuán.",
+   "vi": "Khi ký hợp đồng, bên B phải nộp cho bên A một tháng tiền thuê làm tiền cọc; khi hết hạn hợp đồng mà nhà không hư hại thì hoàn trả toàn bộ tiền cọc."
+  },
+  {
+   "speaker": "ht",
+   "hanzi": "房屋及设施因自然老化出现故障的，由甲方负责维修；因乙方使用不当造成损坏的，由乙方承担费用。",
+   "pinyin": "Fángwū jí shèshī yīn zìrán lǎohuà chūxiàn gùzhàng de, yóu jiǎfāng fùzé wéixiū; yīn yǐfāng shǐyòng búdàng zàochéng sǔnhuài de, yóu yǐfāng chéngdān fèiyòng.",
+   "vi": "Nhà và thiết bị hỏng do lão hóa tự nhiên thì bên A chịu trách nhiệm sửa; hư hại do bên B sử dụng không đúng thì bên B chịu chi phí."
+  },
+  {
+   "speaker": "ht",
+   "hanzi": "未经甲方书面同意，乙方不得将房屋转租给他人。",
+   "pinyin": "Wèi jīng jiǎfāng shūmiàn tóngyì, yǐfāng bù dé jiāng fángwū zhuǎnzū gěi tārén.",
+   "vi": "Chưa được bên A đồng ý bằng văn bản, bên B không được cho người khác thuê lại nhà."
+  },
+  {
+   "speaker": "ht",
+   "hanzi": "任何一方需提前解除合同的，应提前三十天书面通知对方，并赔偿对方一个月租金。",
+   "pinyin": "Rènhé yì fāng xū tíqián jiěchú hétong de, yīng tíqián sānshí tiān shūmiàn tōngzhī duìfāng, bìng péicháng duìfāng yí ge yuè zūjīn.",
+   "vi": "Bên nào cần chấm dứt hợp đồng trước hạn phải báo bằng văn bản cho bên kia trước ba mươi ngày, đồng thời bồi thường cho bên kia một tháng tiền thuê."
+  },
+  {
+   "speaker": "ht",
+   "hanzi": "本合同一式两份，甲乙双方各执一份，自双方签字之日起生效。",
+   "pinyin": "Běn hétong yí shì liǎng fèn, jiǎ yǐ shuāngfāng gè zhí yí fèn, zì shuāngfāng qiānzì zhī rì qǐ shēngxiào.",
+   "vi": "Hợp đồng này lập thành hai bản, mỗi bên giữ một bản, có hiệu lực kể từ ngày hai bên ký."
+  }
+ ],
+ "lecture": [
+  "甲方/乙方 = bên A/bên B; đọc kỹ ai có nghĩa vụ gì (由……负责, 由……承担).",
+  "Thời gian dùng 自……起至……止; số tiền, hạn nộp là chi tiết hay bị hỏi.",
+  "Từ bắt buộc/cấm: 应, 须 (phải), 不得 (không được), 未经……同意 (chưa được đồng ý).",
+  "Cấu trúc 因……的，由…… nêu điều kiện và người chịu trách nhiệm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từ… đến hết",
+   "formula": "自 + thời gian + 起至 + thời gian + 止",
+   "examples": [
+    {
+     "hanzi": "自三月一日起至五月一日止。",
+     "pinyin": "Zì sān yuè yī rì qǐ zhì wǔ yuè yī rì zhǐ.",
+     "vi": "Từ ngày 1/3 đến hết ngày 1/5."
+    },
+    {
+     "hanzi": "活动自即日起至月底止。",
+     "pinyin": "Huódòng zì jírì qǐ zhì yuèdǐ zhǐ.",
+     "vi": "Hoạt động từ hôm nay đến cuối tháng."
+    }
+   ]
+  },
+  {
+   "title": "Không được",
+   "formula": "不得 + V (văn viết, cấm)",
+   "examples": [
+    {
+     "hanzi": "乙方不得转租。",
+     "pinyin": "Yǐfāng bù dé zhuǎnzū.",
+     "vi": "Bên B không được cho thuê lại."
+    },
+    {
+     "hanzi": "考场内不得使用手机。",
+     "pinyin": "Kǎochǎng nèi bù dé shǐyòng shǒujī.",
+     "vi": "Trong phòng thi không được dùng điện thoại."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "押金 = tiền cọc; 转租 = cho thuê lại; 一式两份 = lập thành hai bản; 生效 = có hiệu lực."
+ ],
+ "vocab": [
+  {
+   "hanzi": "出租",
+   "pinyin": "chūzū",
+   "hanViet": "xuất tô",
+   "pos": "Động từ",
+   "vi": "cho thuê",
+   "example": {
+    "hanzi": "出租房屋",
+    "pinyin": "chūzū fángwū",
+    "vi": "cho thuê nhà"
+   }
+  },
+  {
+   "hanzi": "租赁",
+   "pinyin": "zūlìn",
+   "hanViet": "tô nhẫm",
+   "pos": "Động từ",
+   "vi": "thuê, cho thuê",
+   "example": {
+    "hanzi": "租赁期限",
+    "pinyin": "zūlìn qīxiàn",
+    "vi": "thời hạn thuê"
+   }
+  },
+  {
+   "hanzi": "押金",
+   "pinyin": "yājīn",
+   "hanViet": "áp kim",
+   "pos": "Danh từ",
+   "vi": "tiền cọc",
+   "example": {
+    "hanzi": "退还押金",
+    "pinyin": "tuìhuán yājīn",
+    "vi": "trả lại tiền cọc"
+   }
+  },
+  {
+   "hanzi": "设施",
+   "pinyin": "shèshī",
+   "hanViet": "thiết thi",
+   "pos": "Danh từ",
+   "vi": "thiết bị, cơ sở vật chất",
+   "example": {
+    "hanzi": "公共设施",
+    "pinyin": "gōnggòng shèshī",
+    "vi": "cơ sở công cộng"
+   }
+  },
+  {
+   "hanzi": "承担",
+   "pinyin": "chéngdān",
+   "hanViet": "thừa đảm",
+   "pos": "Động từ",
+   "vi": "gánh chịu",
+   "example": {
+    "hanzi": "承担费用",
+    "pinyin": "chéngdān fèiyòng",
+    "vi": "chịu chi phí"
+   }
+  },
+  {
+   "hanzi": "转租",
+   "pinyin": "zhuǎnzū",
+   "hanViet": "chuyển tô",
+   "pos": "Động từ",
+   "vi": "cho thuê lại",
+   "example": {
+    "hanzi": "禁止转租",
+    "pinyin": "jìnzhǐ zhuǎnzū",
+    "vi": "cấm cho thuê lại"
+   }
+  },
+  {
+   "hanzi": "解除",
+   "pinyin": "jiěchú",
+   "hanViet": "giải trừ",
+   "pos": "Động từ",
+   "vi": "hủy bỏ, chấm dứt",
+   "example": {
+    "hanzi": "解除合同",
+    "pinyin": "jiěchú hétong",
+    "vi": "chấm dứt hợp đồng"
+   }
+  },
+  {
+   "hanzi": "生效",
+   "pinyin": "shēngxiào",
+   "hanViet": "sinh hiệu",
+   "pos": "Động từ",
+   "vi": "có hiệu lực",
+   "example": {
+    "hanzi": "立即生效",
+    "pinyin": "lìjí shēngxiào",
+    "vi": "có hiệu lực ngay"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "押金 nghĩa là gì?",
+   "options": [
+    "tiền cọc",
+    "có hiệu lực",
+    "cho thuê lại",
+    "hủy bỏ"
+   ],
+   "answer": 0,
+   "explain": "押金 (yājīn): tiền cọc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bên B phải trả tiền thuê khi nào?",
+   "options": [
+    "Trước ngày 5 hằng tháng",
+    "Cuối mỗi tháng",
+    "Một lần cho cả năm"
+   ],
+   "answer": 0,
+   "explain": "每月五日前支付."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ hỏng do lão hóa tự nhiên thì ai sửa?",
+   "options": [
+    "Bên B",
+    "Hai bên chia đôi",
+    "Bên A"
+   ],
+   "answer": 2,
+   "explain": "因自然老化……由甲方负责维修."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "转租",
+     "cho thuê lại"
+    ],
+    [
+     "押金",
+     "tiền cọc"
+    ],
+    [
+     "设施",
+     "thiết bị"
+    ],
+    [
+     "租赁",
+     "thuê"
+    ]
+   ],
+   "explain": "转租 cho thuê lại · 押金 tiền cọc · 设施 thiết bị · 租赁 thuê."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "考场内",
+   "after": "使用手机。",
+   "options": [
+    "不得",
+    "不必",
+    "不免"
+   ],
+   "answer": 0,
+   "vi": "Trong phòng thi không được dùng điện thoại.",
+   "explain": "不得 = không được (cấm)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "本合同",
+    "自",
+    "双方签字之日起",
+    "生效"
+   ],
+   "vi": "Hợp đồng có hiệu lực kể từ ngày hai bên ký.",
+   "explain": "自……起."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "出租",
+   "answer": "chūzū",
+   "vi": "cho thuê",
+   "explain": "出租 đọc là chūzū."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "房屋及设施因自然老化出现故障的，由甲方负责维修；因乙方使用不当造成损坏的，由乙方承担费用。",
+   "pinyin": "Fángwū jí shèshī yīn zìrán lǎohuà chūxiàn gùzhàng de, yóu jiǎfāng fùzé wéixiū; yīn yǐfāng shǐyòng búdàng zàochéng sǔnhuài de, yóu yǐfāng chéngdān fèiyòng.",
+   "vi": "Nhà và thiết bị hỏng do lão hóa tự nhiên thì bên A chịu trách nhiệm sửa; hư hại do bên B sử dụng không đúng thì bên B chịu chi phí."
+  }
+ ]
+}

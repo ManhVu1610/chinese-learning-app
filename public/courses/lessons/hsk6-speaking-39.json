@@ -1,0 +1,325 @@
+{
+ "id": "hsk6-speaking-39",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 39,
+ "title": "Sức khỏe tinh thần",
+ "desc": "Luyện nói về sức khỏe tinh thần một cách cởi mở: dấu hiệu, định kiến, cách hỗ trợ bản thân và người khác; dùng 不容忽视, 倾诉, 寻求帮助, 不必.",
+ "grammar": "心理健康",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "最近公司有个同事因为抑郁请了长假，大家私下议论纷纷。",
+   "pinyin": "Zuìjìn gōngsī yǒu ge tóngshì yīnwèi yìyù qǐng le cháng jià, dàjiā sīxià yìlùn fēnfēn.",
+   "vi": "Gần đây công ty có đồng nghiệp nghỉ dài vì trầm cảm, mọi người bàn tán riêng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "心理健康问题不容忽视，可很多人还是觉得这是\"想太多\"或者\"不够坚强\"。",
+   "pinyin": "Xīnlǐ jiànkāng wèntí bù róng hūshì, kě hěn duō rén háishi juéde zhè shì \"xiǎng tài duō\" huòzhě \"bú gòu jiānqiáng\".",
+   "vi": "Vấn đề sức khỏe tinh thần không thể xem nhẹ, nhưng nhiều người vẫn cho là \"nghĩ nhiều\" hay \"chưa đủ mạnh mẽ\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "其实就像感冒一样，心理也会\"生病\"，生病了就需要治疗，这很正常。",
+   "pinyin": "Qíshí jiù xiàng gǎnmào yíyàng, xīnlǐ yě huì \"shēngbìng\", shēngbìng le jiù xūyào zhìliáo, zhè hěn zhèngcháng.",
+   "vi": "Thật ra giống như cảm cúm, tâm lý cũng có thể \"bị ốm\", ốm thì cần chữa, rất bình thường."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "那怎么判断自己是不是压力太大了？",
+   "pinyin": "Nà zěnme pànduàn zìjǐ shì bu shì yālì tài dà le?",
+   "vi": "Vậy làm sao biết mình có bị áp lực quá lớn không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果连续两周睡不好、对什么都提不起兴趣，就要注意了。这时候不必硬撑，可以找朋友倾诉，或者寻求专业帮助。",
+   "pinyin": "Rúguǒ liánxù liǎng zhōu shuì bu hǎo, duì shénme dōu tí bu qǐ xìngqù, jiù yào zhùyì le. Zhè shíhou búbì yìng chēng, kěyǐ zhǎo péngyou qīngsù, huòzhě xúnqiú zhuānyè bāngzhù.",
+   "vi": "Nếu liên tục hai tuần ngủ không ngon, chẳng hứng thú với gì, thì phải chú ý. Lúc ấy không cần gắng gượng, có thể tâm sự với bạn bè hoặc tìm trợ giúp chuyên môn."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "那我们作为同事，能做些什么？",
+   "pinyin": "Nà wǒmen zuòwéi tóngshì, néng zuò xiē shénme?",
+   "vi": "Vậy là đồng nghiệp, chúng ta làm được gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最重要的是不议论、不贴标签。等他回来，像平常一样对待他，让他知道有人愿意听他说话。",
+   "pinyin": "Zuì zhòngyào de shì bú yìlùn, bù tiē biāoqiān. Děng tā huílái, xiàng píngcháng yíyàng duìdài tā, ràng tā zhīdào yǒu rén yuànyì tīng tā shuōhuà.",
+   "vi": "Quan trọng nhất là không bàn tán, không dán nhãn. Khi anh ấy quay lại, đối xử như bình thường, để anh ấy biết có người sẵn sàng lắng nghe."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "你说得对，我们得先改变自己的态度。",
+   "pinyin": "Nǐ shuō de duì, wǒmen děi xiān gǎibiàn zìjǐ de tàidu.",
+   "vi": "Cậu nói đúng, chúng ta phải thay đổi thái độ của mình trước."
+  }
+ ],
+ "lecture": [
+  "Nói về chủ đề nhạy cảm: dùng từ trung tính, tránh phán xét; so sánh dễ hiểu (就像感冒一样).",
+  "Dấu hiệu: 连续两周睡不好, 提不起兴趣.",
+  "Lời khuyên: 不必硬撑 → 倾诉 → 寻求专业帮助.",
+  "Hỗ trợ người khác: 不议论、不贴标签、像平常一样对待."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không thể xem nhẹ",
+   "formula": "N + 不容忽视",
+   "examples": [
+    {
+     "hanzi": "食品安全问题不容忽视。",
+     "pinyin": "Shípǐn ānquán wèntí bù róng hūshì.",
+     "vi": "Vấn đề an toàn thực phẩm không thể xem nhẹ."
+    },
+    {
+     "hanzi": "他的作用不容忽视。",
+     "pinyin": "Tā de zuòyòng bù róng hūshì.",
+     "vi": "Vai trò của anh ấy không thể xem nhẹ."
+    }
+   ]
+  },
+  {
+   "title": "Không cần",
+   "formula": "不必 + V",
+   "examples": [
+    {
+     "hanzi": "你不必担心，一切都安排好了。",
+     "pinyin": "Nǐ búbì dānxīn, yíqiè dōu ānpái hǎo le.",
+     "vi": "Cậu không cần lo, mọi thứ đã sắp xếp xong."
+    },
+    {
+     "hanzi": "不必客气，这是我应该做的。",
+     "pinyin": "Búbì kèqi, zhè shì wǒ yīnggāi zuò de.",
+     "vi": "Không cần khách sáo, đây là việc tôi nên làm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "硬撑 = gắng gượng; 贴标签 = dán nhãn; 议论纷纷 = bàn tán xôn xao."
+ ],
+ "vocab": [
+  {
+   "hanzi": "心理",
+   "pinyin": "xīnlǐ",
+   "hanViet": "tâm lý",
+   "pos": "Danh từ",
+   "vi": "tâm lý",
+   "example": {
+    "hanzi": "心理健康",
+    "pinyin": "xīnlǐ jiànkāng",
+    "vi": "sức khỏe tinh thần"
+   }
+  },
+  {
+   "hanzi": "抑郁",
+   "pinyin": "yìyù",
+   "hanViet": "ức uất",
+   "pos": "Tính từ",
+   "vi": "trầm cảm, buồn bực",
+   "example": {
+    "hanzi": "抑郁症",
+    "pinyin": "yìyùzhèng",
+    "vi": "bệnh trầm cảm"
+   }
+  },
+  {
+   "hanzi": "忽视",
+   "pinyin": "hūshì",
+   "hanViet": "hốt thị",
+   "pos": "Động từ",
+   "vi": "xem nhẹ",
+   "example": {
+    "hanzi": "不容忽视",
+    "pinyin": "bù róng hūshì",
+    "vi": "không thể xem nhẹ"
+   }
+  },
+  {
+   "hanzi": "坚强",
+   "pinyin": "jiānqiáng",
+   "hanViet": "kiên cường",
+   "pos": "Tính từ",
+   "vi": "mạnh mẽ",
+   "example": {
+    "hanzi": "坚强的人",
+    "pinyin": "jiānqiáng de rén",
+    "vi": "người mạnh mẽ"
+   }
+  },
+  {
+   "hanzi": "治疗",
+   "pinyin": "zhìliáo",
+   "hanViet": "trị liệu",
+   "pos": "Động từ",
+   "vi": "điều trị",
+   "example": {
+    "hanzi": "接受治疗",
+    "pinyin": "jiēshòu zhìliáo",
+    "vi": "được điều trị"
+   }
+  },
+  {
+   "hanzi": "倾诉",
+   "pinyin": "qīngsù",
+   "hanViet": "khuynh tố",
+   "pos": "Động từ",
+   "vi": "tâm sự, giãi bày",
+   "example": {
+    "hanzi": "向朋友倾诉",
+    "pinyin": "xiàng péngyou qīngsù",
+    "vi": "tâm sự với bạn"
+   }
+  },
+  {
+   "hanzi": "寻求",
+   "pinyin": "xúnqiú",
+   "hanViet": "tầm cầu",
+   "pos": "Động từ",
+   "vi": "tìm kiếm",
+   "example": {
+    "hanzi": "寻求帮助",
+    "pinyin": "xúnqiú bāngzhù",
+    "vi": "tìm sự giúp đỡ"
+   }
+  },
+  {
+   "hanzi": "标签",
+   "pinyin": "biāoqiān",
+   "hanViet": "tiêu thiêm",
+   "pos": "Danh từ",
+   "vi": "nhãn",
+   "example": {
+    "hanzi": "贴标签",
+    "pinyin": "tiē biāoqiān",
+    "vi": "dán nhãn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Dấu hiệu cần chú ý là gì?",
+   "audio": "如果连续两周睡不好、对什么都提不起兴趣，就要注意了。",
+   "options": [
+    "Hai tuần ngủ kém, mất hứng thú",
+    "Ăn nhiều hơn",
+    "Hay cười"
+   ],
+   "answer": 0,
+   "explain": "连续两周睡不好."
+  },
+  {
+   "type": "choice",
+   "prompt": "寻求 nghĩa là gì?",
+   "options": [
+    "mạnh mẽ",
+    "xem nhẹ",
+    "tìm kiếm",
+    "tâm sự"
+   ],
+   "answer": 2,
+   "explain": "寻求 (xúnqiú): tìm kiếm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh so sánh vấn đề tâm lý với gì?",
+   "options": [
+    "Bị cảm cúm",
+    "Gãy chân",
+    "Đi du lịch"
+   ],
+   "answer": 0,
+   "explain": "就像感冒一样."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồng nghiệp nên làm gì?",
+   "options": [
+    "Không bàn tán, đối xử như bình thường",
+    "Hỏi han liên tục",
+    "Tránh mặt anh ấy"
+   ],
+   "answer": 0,
+   "explain": "不议论、不贴标签."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "坚强",
+     "mạnh mẽ"
+    ],
+    [
+     "心理",
+     "tâm lý"
+    ],
+    [
+     "倾诉",
+     "tâm sự"
+    ],
+    [
+     "抑郁",
+     "trầm cảm"
+    ]
+   ],
+   "explain": "坚强 mạnh mẽ · 心理 tâm lý · 倾诉 tâm sự · 抑郁 trầm cảm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "食品安全问题",
+    "不容",
+    "忽视"
+   ],
+   "vi": "Vấn đề an toàn thực phẩm không thể xem nhẹ.",
+   "explain": "不容忽视."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "寻求",
+   "answer": "xúnqiú",
+   "vi": "tìm kiếm",
+   "explain": "寻求 đọc là xúnqiú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "心理健康问题不容忽视，可很多人还是觉得这是\"想太多\"或者\"不够坚强\"。",
+   "pinyin": "Xīnlǐ jiànkāng wèntí bù róng hūshì, kě hěn duō rén háishi juéde zhè shì \"xiǎng tài duō\" huòzhě \"bú gòu jiānqiáng\".",
+   "vi": "Vấn đề sức khỏe tinh thần không thể xem nhẹ, nhưng nhiều người vẫn cho là \"nghĩ nhiều\" hay \"chưa đủ mạnh mẽ\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "如果连续两周睡不好、对什么都提不起兴趣，就要注意了。这时候不必硬撑，可以找朋友倾诉，或者寻求专业帮助。",
+   "pinyin": "Rúguǒ liánxù liǎng zhōu shuì bu hǎo, duì shénme dōu tí bu qǐ xìngqù, jiù yào zhùyì le. Zhè shíhou búbì yìng chēng, kěyǐ zhǎo péngyou qīngsù, huòzhě xúnqiú zhuānyè bāngzhù.",
+   "vi": "Nếu liên tục hai tuần ngủ không ngon, chẳng hứng thú với gì, thì phải chú ý. Lúc ấy không cần gắng gượng, có thể tâm sự với bạn bè hoặc tìm trợ giúp chuyên môn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最重要的是不议论、不贴标签。等他回来，像平常一样对待他，让他知道有人愿意听他说话。",
+   "pinyin": "Zuì zhòngyào de shì bú yìlùn, bù tiē biāoqiān. Děng tā huílái, xiàng píngcháng yíyàng duìdài tā, ràng tā zhīdào yǒu rén yuànyì tīng tā shuōhuà.",
+   "vi": "Quan trọng nhất là không bàn tán, không dán nhãn. Khi anh ấy quay lại, đối xử như bình thường, để anh ấy biết có người sẵn sàng lắng nghe."
+  }
+ ]
+}

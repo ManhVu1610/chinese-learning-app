@@ -1,0 +1,303 @@
+{
+ "id": "hsk6-writing-48",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 48,
+ "title": "Thay từ khó bằng từ quen",
+ "desc": "Học chiến lược thay thế khi không nhớ hoặc không chắc cách viết chữ khó trong bài gốc: dùng từ đồng nghĩa quen thuộc, diễn giải bằng cụm từ, đổi cấu trúc câu; tránh viết sai và bỏ trống.",
+ "grammar": "替换",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "原文里有\"踌躇\"这个词，我认识，但不会写，怎么办？",
+   "pinyin": "Yuánwén li yǒu \"chóuchú\" zhège cí, wǒ rènshi, dàn bú huì xiě, zěnme bàn?",
+   "vi": "Bài gốc có từ \"踌躇\", em biết nhưng không viết được, làm sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "换成你会写的近义词，比如\"犹豫\"。意思一样，还不会写错。",
+   "pinyin": "Huàn chéng nǐ huì xiě de jìnyìcí, bǐrú \"yóuyù\". Yìsi yíyàng, hái bú huì xiě cuò.",
+   "vi": "Đổi thành từ gần nghĩa em viết được, như \"犹豫\". Nghĩa như nhau mà không viết sai."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果找不到近义词呢？比如\"凛冽\"。",
+   "pinyin": "Rúguǒ zhǎo bu dào jìnyìcí ne? Bǐrú \"lǐnliè\".",
+   "vi": "Nếu không tìm được từ gần nghĩa thì sao ạ? Ví dụ \"凛冽\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以用一个短语解释，\"凛冽的寒风\"写成\"刺骨的冷风\"或者\"冷得让人发抖的风\"。",
+   "pinyin": "Kěyǐ yòng yí ge duǎnyǔ jiěshì, \"lǐnliè de hánfēng\" xiě chéng \"cìgǔ de lěngfēng\" huòzhě \"lěng de ràng rén fādǒu de fēng\".",
+   "vi": "Có thể dùng cụm từ giải thích, \"gió lạnh buốt\" viết thành \"gió lạnh thấu xương\" hoặc \"gió lạnh đến run người\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "千万不能空着格子或者写拼音吧？",
+   "pinyin": "Qiānwàn bù néng kòng zhe gézi huòzhě xiě pīnyīn ba?",
+   "vi": "Tuyệt đối không được để trống ô hay viết pinyin chứ ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，写拼音和空格都会扣分。用简单准确的词，比用复杂但写错的词好得多。",
+   "pinyin": "Duì, xiě pīnyīn hé kòng gé dōu huì kòu fēn. Yòng jiǎndān zhǔnquè de cí, bǐ yòng fùzá dàn xiě cuò de cí hǎo de duō.",
+   "vi": "Đúng, viết pinyin và để trống đều bị trừ điểm. Dùng từ đơn giản chính xác tốt hơn nhiều so với từ phức tạp nhưng viết sai."
+  }
+ ],
+ "lecture": [
+  "Không chắc cách viết → đổi từ gần nghĩa quen (踌躇 → 犹豫).",
+  "Không có từ gần nghĩa → diễn giải bằng cụm từ (凛冽 → 刺骨的 / 冷得让人发抖).",
+  "Có thể đổi cấu trúc câu để tránh từ khó.",
+  "Không viết pinyin, không để trống; từ đơn giản đúng > từ khó viết sai."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hơn nhiều",
+   "formula": "A 比 B + Adj + 得多",
+   "examples": [
+    {
+     "hanzi": "简单准确的词比写错的难词好得多。",
+     "pinyin": "Jiǎndān zhǔnquè de cí bǐ xiě cuò de nán cí hǎo de duō.",
+     "vi": "Từ đơn giản chính xác tốt hơn nhiều so với từ khó viết sai."
+    }
+   ]
+  },
+  {
+   "title": "Lạnh đến mức",
+   "formula": "冷得让人 + V",
+   "examples": [
+    {
+     "hanzi": "那是一阵冷得让人发抖的风。",
+     "pinyin": "Nà shì yí zhèn lěng de ràng rén fādǒu de fēng.",
+     "vi": "Đó là một cơn gió lạnh đến run người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "踌躇 = do dự (văn viết); 凛冽 = lạnh buốt; 近义词 = từ gần nghĩa; 短语 = cụm từ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "踌躇",
+   "pinyin": "chóuchú",
+   "hanViet": "trù trừ",
+   "pos": "Động từ",
+   "vi": "do dự",
+   "example": {
+    "hanzi": "踌躇不决",
+    "pinyin": "chóuchú bù jué",
+    "vi": "do dự không quyết"
+   }
+  },
+  {
+   "hanzi": "近义词",
+   "pinyin": "jìnyìcí",
+   "hanViet": "cận nghĩa từ",
+   "pos": "Danh từ",
+   "vi": "từ gần nghĩa",
+   "example": {
+    "hanzi": "找近义词",
+    "pinyin": "zhǎo jìnyìcí",
+    "vi": "tìm từ gần nghĩa"
+   }
+  },
+  {
+   "hanzi": "凛冽",
+   "pinyin": "lǐnliè",
+   "hanViet": "lẫm liệt",
+   "pos": "Tính từ",
+   "vi": "lạnh buốt",
+   "example": {
+    "hanzi": "寒风凛冽",
+    "pinyin": "hánfēng lǐnliè",
+    "vi": "gió lạnh buốt"
+   }
+  },
+  {
+   "hanzi": "短语",
+   "pinyin": "duǎnyǔ",
+   "hanViet": "đoản ngữ",
+   "pos": "Danh từ",
+   "vi": "cụm từ",
+   "example": {
+    "hanzi": "用短语解释",
+    "pinyin": "yòng duǎnyǔ jiěshì",
+    "vi": "giải thích bằng cụm từ"
+   }
+  },
+  {
+   "hanzi": "刺骨",
+   "pinyin": "cìgǔ",
+   "hanViet": "thứ cốt",
+   "pos": "Tính từ",
+   "vi": "thấu xương",
+   "example": {
+    "hanzi": "寒风刺骨",
+    "pinyin": "hánfēng cìgǔ",
+    "vi": "gió lạnh thấu xương"
+   }
+  },
+  {
+   "hanzi": "发抖",
+   "pinyin": "fādǒu",
+   "hanViet": "phát đẩu",
+   "pos": "Động từ",
+   "vi": "run",
+   "example": {
+    "hanzi": "冷得发抖",
+    "pinyin": "lěng de fādǒu",
+    "vi": "lạnh run"
+   }
+  },
+  {
+   "hanzi": "拼音",
+   "pinyin": "pīnyīn",
+   "hanViet": "bính âm",
+   "pos": "Danh từ",
+   "vi": "pinyin",
+   "example": {
+    "hanzi": "写拼音",
+    "pinyin": "xiě pīnyīn",
+    "vi": "viết pinyin"
+   }
+  },
+  {
+   "hanzi": "替换",
+   "pinyin": "tìhuàn",
+   "hanViet": "thế hoán",
+   "pos": "Động từ",
+   "vi": "thay thế",
+   "example": {
+    "hanzi": "替换词语",
+    "pinyin": "tìhuàn cíyǔ",
+    "vi": "thay từ ngữ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "凛冽 nghĩa là gì?",
+   "options": [
+    "thấu xương",
+    "pinyin",
+    "thay thế",
+    "lạnh buốt"
+   ],
+   "answer": 3,
+   "explain": "凛冽 (lǐnliè): lạnh buốt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Không viết được \"踌躇\" thì nên dùng từ nào?",
+   "options": [
+    "犹豫",
+    "踌蹰",
+    "拼音 chóuchú"
+   ],
+   "answer": 0,
+   "explain": "Đổi sang từ gần nghĩa quen: 犹豫."
+  },
+  {
+   "type": "choice",
+   "prompt": "Có nên viết pinyin khi quên chữ không?",
+   "options": [
+    "Nên",
+    "Không, sẽ bị trừ điểm",
+    "Chỉ khi là tên người"
+   ],
+   "answer": 1,
+   "explain": "写拼音和空格都会扣分."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "凛冽",
+     "lạnh buốt"
+    ],
+    [
+     "近义词",
+     "từ gần nghĩa"
+    ],
+    [
+     "拼音",
+     "pinyin"
+    ],
+    [
+     "刺骨",
+     "thấu xương"
+    ]
+   ],
+   "explain": "凛冽 lạnh buốt · 近义词 từ gần nghĩa · 拼音 pinyin · 刺骨 thấu xương."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"凛冽的寒风\" có thể viết lại thế nào?",
+   "options": [
+    "刺骨的冷风",
+    "凛列的寒风",
+    "空着不写"
+   ],
+   "answer": 0,
+   "explain": "Diễn giải bằng cụm từ quen."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他站在门口，",
+   "after": "了很久才敲门。",
+   "options": [
+    "犹豫",
+    "犹如",
+    "由于"
+   ],
+   "answer": 0,
+   "vi": "Anh đứng ở cửa do dự rất lâu mới gõ cửa.",
+   "explain": "犹豫 = do dự."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "简单准确的词",
+    "比写错的难词",
+    "好得多"
+   ],
+   "vi": "Từ đơn giản chính xác tốt hơn nhiều so với từ khó viết sai.",
+   "explain": "A比B……得多."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "短语",
+   "answer": "duǎnyǔ",
+   "vi": "cụm từ",
+   "explain": "短语 đọc là duǎnyǔ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "拼音",
+   "answer": "pīnyīn",
+   "vi": "pinyin",
+   "explain": "拼音 đọc là pīnyīn."
+  }
+ ]
+}

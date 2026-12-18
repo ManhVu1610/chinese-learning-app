@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-86",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 86,
+ "title": "Phân tích bài điểm thấp",
+ "desc": "Phân tích một bài tóm tắt điểm thấp (bài tự soạn): không tiêu đề, chép nguyên câu dài, mất cân đối, ngôi kể lẫn lộn, thêm bình luận. Học cách chẩn đoán và sửa từng lỗi.",
+ "grammar": "评析",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这篇缩写只得了四十分。我们像医生一样，一个一个\"诊断\"问题。",
+   "pinyin": "Zhè piān suōxiě zhǐ dé le sìshí fēn. Wǒmen xiàng yīshēng yíyàng, yí ge yí ge \"zhěnduàn\" wèntí.",
+   "vi": "Bài tóm tắt này chỉ được 40 điểm. Chúng ta như bác sĩ, \"chẩn đoán\" từng vấn đề một."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "第一，没有标题。第二，前三段几乎是照抄原文，连原文的长句都一字不改。",
+   "pinyin": "Dì yī, méiyǒu biāotí. Dì èr, qián sān duàn jīhū shì zhàochāo yuánwén, lián yuánwén de chángjù dōu yí zì bù gǎi.",
+   "vi": "Thứ nhất, không có tiêu đề. Thứ hai, ba đoạn đầu gần như chép nguyên bài gốc, ngay cả câu dài cũng không sửa chữ nào."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "照抄说明他背了原文，但没有概括能力。还有呢？",
+   "pinyin": "Zhàochāo shuōmíng tā bèi le yuánwén, dàn méiyǒu gàikuò nénglì. Hái yǒu ne?",
+   "vi": "Chép nguyên chứng tỏ cậu học thuộc bài gốc nhưng không có khả năng khái quát. Còn gì nữa?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比例失调：开头写了两百字，高潮和结局只有三行。",
+   "pinyin": "Bǐlì shītiáo: kāitóu xiě le liǎngbǎi zì, gāocháo hé jiéjú zhǐ yǒu sān háng.",
+   "vi": "Mất cân đối: mở bài viết 200 chữ, cao trào và kết cục chỉ có ba dòng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "还有人称混乱，一会儿用\"他\"，一会儿用\"我\"；最后还加了一段\"我的感想\"。",
+   "pinyin": "Hái yǒu rénchēng hùnluàn, yíhuìr yòng \"tā\", yíhuìr yòng \"wǒ\"; zuìhòu hái jiā le yí duàn \"wǒ de gǎnxiǎng\".",
+   "vi": "Còn ngôi kể lộn xộn, lúc dùng \"anh ấy\", lúc dùng \"tôi\"; cuối cùng còn thêm một đoạn \"cảm nghĩ của tôi\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "诊断完全正确。治疗方法：加标题，用自己的话概括，调整比例，统一第三人称，删掉感想。",
+   "pinyin": "Zhěnduàn wánquán zhèngquè. Zhìliáo fāngfǎ: jiā biāotí, yòng zìjǐ de huà gàikuò, tiáozhěng bǐlì, tǒngyī dì sān rénchēng, shāndiào gǎnxiǎng.",
+   "vi": "Chẩn đoán hoàn toàn đúng. Cách chữa: thêm tiêu đề, khái quát bằng lời của mình, điều chỉnh tỉ lệ, thống nhất ngôi thứ ba, xóa cảm nghĩ."
+  }
+ ],
+ "lecture": [
+  "Lỗi 1: không có tiêu đề → luôn đặt tiêu đề.",
+  "Lỗi 2: chép nguyên (照抄) → khái quát bằng lời của mình.",
+  "Lỗi 3: mất cân đối (比例失调) → diễn biến và cao trào phải dài nhất.",
+  "Lỗi 4–5: ngôi kể lộn xộn, thêm cảm nghĩ → thống nhất ngôi thứ ba, xóa cảm nghĩ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lúc thì…lúc thì…",
+   "formula": "一会儿……，一会儿……",
+   "examples": [
+    {
+     "hanzi": "他一会儿用\"他\"，一会儿用\"我\"。",
+     "pinyin": "Tā yíhuìr yòng \"tā\", yíhuìr yòng \"wǒ\".",
+     "vi": "Cậu lúc dùng \"anh ấy\", lúc dùng \"tôi\"."
+    }
+   ]
+  },
+  {
+   "title": "Không sửa một chữ",
+   "formula": "一 + N + 不/没 + V",
+   "examples": [
+    {
+     "hanzi": "原文的长句一字不改。",
+     "pinyin": "Yuánwén de chángjù yí zì bù gǎi.",
+     "vi": "Câu dài của bài gốc không sửa chữ nào."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Chép nguyên là lỗi nặng nhất: giám khảo chấm khả năng khái quát, không chấm trí nhớ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "评析",
+   "pinyin": "píngxī",
+   "hanViet": "bình tích",
+   "pos": "Động từ",
+   "vi": "bình và phân tích",
+   "example": {
+    "hanzi": "评析作文",
+    "pinyin": "píngxī zuòwén",
+    "vi": "phân tích bài văn"
+   }
+  },
+  {
+   "hanzi": "诊断",
+   "pinyin": "zhěnduàn",
+   "hanViet": "chẩn đoán",
+   "pos": "Động từ",
+   "vi": "chẩn đoán",
+   "example": {
+    "hanzi": "诊断问题",
+    "pinyin": "zhěnduàn wèntí",
+    "vi": "chẩn đoán vấn đề"
+   }
+  },
+  {
+   "hanzi": "照抄",
+   "pinyin": "zhàochāo",
+   "hanViet": "chiếu sao",
+   "pos": "Động từ",
+   "vi": "chép nguyên",
+   "example": {
+    "hanzi": "照抄原文",
+    "pinyin": "zhàochāo yuánwén",
+    "vi": "chép nguyên bài gốc"
+   }
+  },
+  {
+   "hanzi": "比例",
+   "pinyin": "bǐlì",
+   "hanViet": "tỉ lệ",
+   "pos": "Danh từ",
+   "vi": "tỉ lệ",
+   "example": {
+    "hanzi": "比例失调",
+    "pinyin": "bǐlì shītiáo",
+    "vi": "mất cân đối"
+   }
+  },
+  {
+   "hanzi": "失调",
+   "pinyin": "shītiáo",
+   "hanViet": "thất điều",
+   "pos": "Động từ",
+   "vi": "mất cân đối",
+   "example": {
+    "hanzi": "营养失调",
+    "pinyin": "yíngyǎng shītiáo",
+    "vi": "mất cân bằng dinh dưỡng"
+   }
+  },
+  {
+   "hanzi": "人称",
+   "pinyin": "rénchēng",
+   "hanViet": "nhân xưng",
+   "pos": "Danh từ",
+   "vi": "ngôi (kể)",
+   "example": {
+    "hanzi": "第三人称",
+    "pinyin": "dì sān rénchēng",
+    "vi": "ngôi thứ ba"
+   }
+  },
+  {
+   "hanzi": "混乱",
+   "pinyin": "hùnluàn",
+   "hanViet": "hỗn loạn",
+   "pos": "Tính từ",
+   "vi": "lộn xộn",
+   "example": {
+    "hanzi": "人称混乱",
+    "pinyin": "rénchēng hùnluàn",
+    "vi": "ngôi kể lộn xộn"
+   }
+  },
+  {
+   "hanzi": "感想",
+   "pinyin": "gǎnxiǎng",
+   "hanViet": "cảm tưởng",
+   "pos": "Danh từ",
+   "vi": "cảm nghĩ",
+   "example": {
+    "hanzi": "谈谈感想",
+    "pinyin": "tántan gǎnxiǎng",
+    "vi": "nói cảm nghĩ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "诊断 nghĩa là gì?",
+   "options": [
+    "ngôi (kể)",
+    "tỉ lệ",
+    "bình và phân tích",
+    "chẩn đoán"
+   ],
+   "answer": 3,
+   "explain": "诊断 (zhěnduàn): chẩn đoán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lỗi \"照抄\" là gì?",
+   "options": [
+    "Chép nguyên bài gốc",
+    "Bỏ sót ý",
+    "Sai dấu câu"
+   ],
+   "answer": 0,
+   "explain": "照抄原文."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"比例失调\" trong bài này thể hiện thế nào?",
+   "options": [
+    "Mở bài dài, cao trào và kết quá ngắn",
+    "Thiếu tiêu đề",
+    "Sai chữ"
+   ],
+   "answer": 0,
+   "explain": "开头两百字，高潮和结局只有三行."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "混乱",
+     "lộn xộn"
+    ],
+    [
+     "比例",
+     "tỉ lệ"
+    ],
+    [
+     "感想",
+     "cảm nghĩ"
+    ],
+    [
+     "诊断",
+     "chẩn đoán"
+    ]
+   ],
+   "explain": "混乱 lộn xộn · 比例 tỉ lệ · 感想 cảm nghĩ · 诊断 chẩn đoán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài tóm tắt nên dùng ngôi kể nào?",
+   "options": [
+    "Ngôi thứ ba thống nhất",
+    "Lúc \"tôi\" lúc \"anh ấy\"",
+    "Ngôi thứ hai"
+   ],
+   "answer": 0,
+   "explain": "统一第三人称."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他",
+   "after": "用\"他\"，一会儿用\"我\"。",
+   "options": [
+    "一会儿",
+    "一下子",
+    "一边"
+   ],
+   "answer": 0,
+   "vi": "Cậu lúc dùng \"anh ấy\", lúc dùng \"tôi\".",
+   "explain": "一会儿……一会儿……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "原文的长句",
+    "一字",
+    "不改",
+    "都"
+   ],
+   "vi": "Câu dài của bài gốc không sửa chữ nào cả.",
+   "explain": "一字不改."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "人称",
+   "answer": "rénchēng",
+   "vi": "ngôi (kể)",
+   "explain": "人称 đọc là rénchēng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "照抄",
+   "answer": "zhàochāo",
+   "vi": "chép nguyên",
+   "explain": "照抄 đọc là zhàochāo."
+  }
+ ]
+}

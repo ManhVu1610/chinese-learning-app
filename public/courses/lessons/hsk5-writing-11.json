@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-11",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 11,
+ "title": "Viết câu bị động 被 叫 让 由",
+ "desc": "Viết câu bị động với 被, 叫, 让 (khẩu ngữ) và 由 (do ai phụ trách), chú ý vị trí phủ định và thành phần sau động từ.",
+ "grammar": "被动",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "汉语的被动句除了\"被\"，还可以用\"叫\"和\"让\"，它们多用在口语里。",
+   "pinyin": "Hànyǔ de bèidòngjù chúle \"bèi\", hái kěyǐ yòng \"jiào\" hé \"ràng\", tāmen duō yòng zài kǒuyǔ li.",
+   "vi": "Câu bị động tiếng Trung ngoài \"被\" còn có thể dùng \"叫\" và \"让\", chúng thường dùng trong khẩu ngữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如：\"我的自行车叫人骑走了。\"\"蛋糕让弟弟吃光了。\"",
+   "pinyin": "Bǐrú: \"Wǒ de zìxíngchē jiào rén qí zǒu le.\" \"Dàngāo ràng dìdi chī guāng le.\"",
+   "vi": "Ví dụ: \"Xe đạp của em bị người ta đạp đi mất rồi.\" \"Bánh kem bị em trai ăn hết sạch rồi.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。要注意，用\"叫\"和\"让\"的时候，后面一定要有施事者，不能省略；\"被\"后面可以省略。",
+   "pinyin": "Duì. Yào zhùyì, yòng \"jiào\" hé \"ràng\" de shíhou, hòumian yídìng yào yǒu shīshìzhě, bù néng shěnglüè; \"bèi\" hòumian kěyǐ shěnglüè.",
+   "vi": "Đúng. Cần chú ý, khi dùng \"叫\" và \"让\", phía sau nhất định phải có người thực hiện, không được lược bỏ; sau \"被\" thì có thể lược."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以可以说\"钱包被偷了\"，但不能说\"钱包让偷了\"。",
+   "pinyin": "Suǒyǐ kěyǐ shuō \"qiánbāo bèi tōu le\", dàn bù néng shuō \"qiánbāo ràng tōu le\".",
+   "vi": "Vậy có thể nói \"钱包被偷了\", nhưng không thể nói \"钱包让偷了\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没错。另外，\"由\"表示某件事由谁负责，比如\"这个项目由王经理负责\"。它常用在正式的书面语中。",
+   "pinyin": "Méi cuò. Lìngwài, \"yóu\" biǎoshì mǒu jiàn shì yóu shéi fùzé, bǐrú \"zhège xiàngmù yóu Wáng jīnglǐ fùzé\". Tā cháng yòng zài zhèngshì de shūmiànyǔ zhōng.",
+   "vi": "Đúng vậy. Ngoài ra, \"由\" biểu thị việc gì do ai phụ trách, ví dụ \"dự án này do giám đốc Vương phụ trách\". Nó thường dùng trong văn viết trang trọng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。那否定的时候呢？\"我的建议没有被老板接受\"，\"没有\"放在\"被\"前面。",
+   "pinyin": "Míngbai le. Nà fǒudìng de shíhou ne? \"Wǒ de jiànyì méiyǒu bèi lǎobǎn jiēshòu\", \"méiyǒu\" fàng zài \"bèi\" qiánmian.",
+   "vi": "Em hiểu rồi. Còn khi phủ định thì sao? \"Đề xuất của tôi không được sếp chấp nhận\", \"没有\" đặt trước \"被\"."
+  }
+ ],
+ "lecture": [
+  "被: dùng cả khẩu ngữ lẫn văn viết, có thể lược người thực hiện (钱包被偷了).",
+  "叫 / 让: khẩu ngữ, bắt buộc có người thực hiện (叫人骑走了, 让弟弟吃光了).",
+  "由: \"do … phụ trách / quyết định\", văn viết trang trọng (由王经理负责).",
+  "Phủ định và năng nguyện đặt trước 被: 没有被接受, 不会被发现."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bị (khẩu ngữ)",
+   "formula": "O + 叫 / 让 + người + V + kết quả",
+   "examples": [
+    {
+     "hanzi": "蛋糕让弟弟吃光了。",
+     "pinyin": "Dàngāo ràng dìdi chī guāng le.",
+     "vi": "Bánh kem bị em trai ăn hết sạch."
+    }
+   ]
+  },
+  {
+   "title": "Do ai phụ trách",
+   "formula": "việc + 由 + người + 负责 / 决定",
+   "examples": [
+    {
+     "hanzi": "这个项目由王经理负责。",
+     "pinyin": "Zhège xiàngmù yóu Wáng jīnglǐ fùzé.",
+     "vi": "Dự án này do giám đốc Vương phụ trách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Câu bị động tiếng Trung thường mang sắc thái không mong muốn (bị mất, bị phạt…)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "被动句",
+   "pinyin": "bèidòngjù",
+   "hanViet": "bị động cú",
+   "pos": "Danh từ",
+   "vi": "câu bị động",
+   "example": {
+    "hanzi": "写被动句",
+    "pinyin": "xiě bèidòngjù",
+    "vi": "viết câu bị động"
+   }
+  },
+  {
+   "hanzi": "口语",
+   "pinyin": "kǒuyǔ",
+   "hanViet": "khẩu ngữ",
+   "pos": "Danh từ",
+   "vi": "khẩu ngữ",
+   "example": {
+    "hanzi": "多用在口语里",
+    "pinyin": "duō yòng zài kǒuyǔ li",
+    "vi": "thường dùng trong khẩu ngữ"
+   }
+  },
+  {
+   "hanzi": "省略",
+   "pinyin": "shěnglüè",
+   "hanViet": "tỉnh lược",
+   "pos": "Động từ",
+   "vi": "lược bỏ",
+   "example": {
+    "hanzi": "不能省略",
+    "pinyin": "bù néng shěnglüè",
+    "vi": "không được lược"
+   }
+  },
+  {
+   "hanzi": "偷",
+   "pinyin": "tōu",
+   "hanViet": "thâu",
+   "pos": "Động từ",
+   "vi": "ăn trộm",
+   "example": {
+    "hanzi": "被偷了",
+    "pinyin": "bèi tōu le",
+    "vi": "bị trộm"
+   }
+  },
+  {
+   "hanzi": "负责",
+   "pinyin": "fùzé",
+   "hanViet": "phụ trách",
+   "pos": "Động từ",
+   "vi": "phụ trách",
+   "example": {
+    "hanzi": "由他负责",
+    "pinyin": "yóu tā fùzé",
+    "vi": "do anh ấy phụ trách"
+   }
+  },
+  {
+   "hanzi": "项目",
+   "pinyin": "xiàngmù",
+   "hanViet": "hạng mục",
+   "pos": "Danh từ",
+   "vi": "dự án",
+   "example": {
+    "hanzi": "这个项目",
+    "pinyin": "zhège xiàngmù",
+    "vi": "dự án này"
+   }
+  },
+  {
+   "hanzi": "正式",
+   "pinyin": "zhèngshì",
+   "hanViet": "chính thức",
+   "pos": "Tính từ",
+   "vi": "trang trọng, chính thức",
+   "example": {
+    "hanzi": "正式场合",
+    "pinyin": "zhèngshì chǎnghé",
+    "vi": "dịp trang trọng"
+   }
+  },
+  {
+   "hanzi": "接受",
+   "pinyin": "jiēshòu",
+   "hanViet": "tiếp thụ",
+   "pos": "Động từ",
+   "vi": "chấp nhận",
+   "example": {
+    "hanzi": "被接受",
+    "pinyin": "bèi jiēshòu",
+    "vi": "được chấp nhận"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "正式 nghĩa là gì?",
+   "options": [
+    "câu bị động",
+    "khẩu ngữ",
+    "trang trọng",
+    "ăn trộm"
+   ],
+   "answer": 2,
+   "explain": "正式 (zhèngshì): trang trọng, chính thức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "钱包被偷了。",
+    "钱包让偷了。",
+    "钱包叫偷了。"
+   ],
+   "answer": 0,
+   "explain": "让/叫 bắt buộc có người thực hiện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我的建议没有被老板接受。",
+    "我的建议被老板没有接受。",
+    "我的建议被没有老板接受。"
+   ],
+   "answer": 0,
+   "explain": "没有 đứng trước 被."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "接受",
+     "chấp nhận"
+    ],
+    [
+     "负责",
+     "phụ trách"
+    ],
+    [
+     "口语",
+     "khẩu ngữ"
+    ],
+    [
+     "偷",
+     "ăn trộm"
+    ]
+   ],
+   "explain": "接受 chấp nhận · 负责 phụ trách · 口语 khẩu ngữ · 偷 ăn trộm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào phù hợp văn viết trang trọng?",
+   "options": [
+    "这个项目由王经理负责。",
+    "这个项目让王经理负责了。",
+    "这个项目叫王经理负责。"
+   ],
+   "answer": 0,
+   "explain": "由 + người + 负责."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "蛋糕",
+   "after": "弟弟吃光了。",
+   "options": [
+    "让",
+    "把",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Bánh kem bị em trai ăn hết sạch.",
+   "explain": "让 + người + V (bị động)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我的自行车",
+    "叫人",
+    "骑走",
+    "了"
+   ],
+   "vi": "Xe đạp của tôi bị người ta đạp đi mất rồi.",
+   "explain": "O + 叫 + người + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "口语",
+   "answer": "kǒuyǔ",
+   "vi": "khẩu ngữ",
+   "explain": "口语 đọc là kǒuyǔ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "被动句",
+   "answer": "bèidòngjù",
+   "vi": "câu bị động",
+   "explain": "被动句 đọc là bèidòngjù."
+  }
+ ]
+}

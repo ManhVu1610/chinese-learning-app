@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-11",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 11,
+ "title": "Ôn: bày tỏ ý kiến",
+ "desc": "Ôn quan điểm, đồng ý/phản đối, ưu nhược điểm, so sánh và lời khuyên qua một cuộc bàn bạc.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "我弟弟高中毕业，在犹豫是出国留学还是在国内上大学。",
+   "pinyin": "Wǒ dìdi gāozhōng bìyè, zài yóuyù shì chūguó liúxué háishi zài guónèi shàng dàxué.",
+   "vi": "Em trai mình tốt nghiệp cấp ba, đang do dự đi du học hay học đại học trong nước."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我认为出国留学能开阔眼界，这是最大的优点。",
+   "pinyin": "Wǒ rènwéi chūguó liúxué néng kāikuò yǎnjiè, zhè shì zuì dà de yōudiǎn.",
+   "vi": "Mình cho là du học giúp mở mang tầm mắt, đó là ưu điểm lớn nhất."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "你说的有一定道理，不过留学费用太高了。",
+   "pinyin": "Nǐ shuō de yǒu yídìng dàolǐ, búguò liúxué fèiyòng tài gāo le.",
+   "vi": "Cậu nói có lý, nhưng chi phí du học cao quá."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这倒也是。相比之下，国内大学便宜得多。",
+   "pinyin": "Zhè dào yě shì. Xiāngbǐ zhī xià, guónèi dàxué piányi de duō.",
+   "vi": "Cái đó cũng đúng. So ra thì đại học trong nước rẻ hơn nhiều."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "而且他性格比较内向，一个人在国外我怕他不适应。",
+   "pinyin": "Érqiě tā xìnggé bǐjiào nèixiàng, yí ge rén zài guówài wǒ pà tā bú shìyìng.",
+   "vi": "Hơn nữa tính nó khá hướng nội, một mình ở nước ngoài mình sợ nó không thích nghi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那与其现在出国，不如先在国内读本科，以后再出国读研究生。",
+   "pinyin": "Nà yǔqí xiànzài chūguó, bùrú xiān zài guónèi dú běnkē, yǐhòu zài chūguó dú yánjiūshēng.",
+   "vi": "Vậy thay vì đi ngay, chẳng bằng học đại học trong nước trước, sau này hãy đi học cao học."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "这个主意不错！我回去跟他商量商量。",
+   "pinyin": "Zhège zhǔyi búcuò! Wǒ huíqù gēn tā shāngliang shāngliang.",
+   "vi": "Ý này hay đấy! Mình về bàn với nó xem."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你不妨也问问他自己的想法，毕竟是他的人生。",
+   "pinyin": "Nǐ bùfáng yě wènwen tā zìjǐ de xiǎngfǎ, bìjìng shì tā de rénshēng.",
+   "vi": "Cậu cũng thử hỏi suy nghĩ của chính nó xem, dù sao cũng là cuộc đời nó."
+  }
+ ],
+ "lecture": [
+  "Ôn: 我认为 (quan điểm), 你说的有一定道理，不过 (phản đối mềm).",
+  "Ôn: 这倒也是 (thừa nhận), 相比之下 (so sánh).",
+  "Ôn: 与其……不如 (chọn phương án), 不妨 (khuyên nhẹ).",
+  "毕竟 = dù sao thì, nhấn mạnh sự thật cơ bản."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dù sao thì",
+   "formula": "……，毕竟 + sự thật",
+   "examples": [
+    {
+     "hanzi": "你不妨问问他自己的想法，毕竟是他的人生。",
+     "pinyin": "Nǐ bùfáng wènwen tā zìjǐ de xiǎngfǎ, bìjìng shì tā de rénshēng.",
+     "vi": "Cậu thử hỏi suy nghĩ của nó xem, dù sao cũng là cuộc đời nó."
+    },
+    {
+     "hanzi": "别怪他了，他毕竟还是个孩子。",
+     "pinyin": "Bié guài tā le, tā bìjìng hái shì ge háizi.",
+     "vi": "Đừng trách nó nữa, dù sao nó vẫn là đứa trẻ."
+    }
+   ]
+  },
+  {
+   "title": "Đang do dự giữa",
+   "formula": "在犹豫 + 是 A 还是 B",
+   "examples": [
+    {
+     "hanzi": "他在犹豫是出国留学还是在国内上大学。",
+     "pinyin": "Tā zài yóuyù shì chūguó liúxué háishi zài guónèi shàng dàxué.",
+     "vi": "Nó đang do dự đi du học hay học trong nước."
+    },
+    {
+     "hanzi": "我在犹豫是买红色的还是蓝色的。",
+     "pinyin": "Wǒ zài yóuyù shì mǎi hóngsè de háishi lánsè de.",
+     "vi": "Mình đang phân vân mua cái đỏ hay cái xanh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "本科 = đại học (hệ cử nhân); 研究生 = cao học, nghiên cứu sinh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "犹豫",
+   "pinyin": "yóuyù",
+   "hanViet": "do dự",
+   "pos": "Động từ",
+   "vi": "do dự",
+   "example": {
+    "hanzi": "在犹豫",
+    "pinyin": "zài yóuyù",
+    "vi": "đang do dự"
+   }
+  },
+  {
+   "hanzi": "开阔",
+   "pinyin": "kāikuò",
+   "hanViet": "khai khoát",
+   "pos": "Động từ",
+   "vi": "mở rộng",
+   "example": {
+    "hanzi": "开阔眼界",
+    "pinyin": "kāikuò yǎnjiè",
+    "vi": "mở mang tầm mắt"
+   }
+  },
+  {
+   "hanzi": "眼界",
+   "pinyin": "yǎnjiè",
+   "hanViet": "nhãn giới",
+   "pos": "Danh từ",
+   "vi": "tầm mắt",
+   "example": {
+    "hanzi": "眼界开阔",
+    "pinyin": "yǎnjiè kāikuò",
+    "vi": "tầm nhìn rộng"
+   }
+  },
+  {
+   "hanzi": "内向",
+   "pinyin": "nèixiàng",
+   "hanViet": "nội hướng",
+   "pos": "Tính từ",
+   "vi": "hướng nội",
+   "example": {
+    "hanzi": "性格内向",
+    "pinyin": "xìnggé nèixiàng",
+    "vi": "tính hướng nội"
+   }
+  },
+  {
+   "hanzi": "适应",
+   "pinyin": "shìyìng",
+   "hanViet": "thích ứng",
+   "pos": "Động từ",
+   "vi": "thích nghi",
+   "example": {
+    "hanzi": "不适应",
+    "pinyin": "bú shìyìng",
+    "vi": "không thích nghi"
+   }
+  },
+  {
+   "hanzi": "本科",
+   "pinyin": "běnkē",
+   "hanViet": "bản khoa",
+   "pos": "Danh từ",
+   "vi": "hệ đại học",
+   "example": {
+    "hanzi": "读本科",
+    "pinyin": "dú běnkē",
+    "vi": "học đại học"
+   }
+  },
+  {
+   "hanzi": "商量",
+   "pinyin": "shāngliang",
+   "hanViet": "thương lượng",
+   "pos": "Động từ",
+   "vi": "bàn bạc",
+   "example": {
+    "hanzi": "跟他商量",
+    "pinyin": "gēn tā shāngliang",
+    "vi": "bàn với nó"
+   }
+  },
+  {
+   "hanzi": "毕竟",
+   "pinyin": "bìjìng",
+   "hanViet": "tất cánh",
+   "pos": "Phó từ",
+   "vi": "dù sao thì",
+   "example": {
+    "hanzi": "毕竟是孩子",
+    "pinyin": "bìjìng shì háizi",
+    "vi": "dù sao vẫn là trẻ con"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Theo Mỹ Linh, ưu điểm lớn nhất của du học là gì?",
+   "audio": "我认为出国留学能开阔眼界，这是最大的优点。",
+   "options": [
+    "Mở mang tầm mắt",
+    "Dễ tìm việc",
+    "Học phí rẻ"
+   ],
+   "answer": 0,
+   "explain": "开阔眼界."
+  },
+  {
+   "type": "choice",
+   "prompt": "商量 nghĩa là gì?",
+   "options": [
+    "do dự",
+    "mở rộng",
+    "bàn bạc",
+    "hướng nội"
+   ],
+   "answer": 2,
+   "explain": "商量 (shāngliang): bàn bạc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn thừa nhận ý của bạn mình cũng đúng. Nói gì?",
+   "options": [
+    "这倒也是。",
+    "你错了。",
+    "那又怎样？"
+   ],
+   "answer": 0,
+   "explain": "这倒也是 = cái đó cũng đúng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh đề xuất phương án nào?",
+   "options": [
+    "Học đại học trong nước, sau đó du học cao học",
+    "Đi du học ngay",
+    "Đi làm luôn"
+   ],
+   "answer": 0,
+   "explain": "先在国内读本科，以后再出国读研究生."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "毕竟",
+     "dù sao thì"
+    ],
+    [
+     "适应",
+     "thích nghi"
+    ],
+    [
+     "开阔",
+     "mở rộng"
+    ],
+    [
+     "内向",
+     "hướng nội"
+    ]
+   ],
+   "explain": "毕竟 dù sao thì · 适应 thích nghi · 开阔 mở rộng · 内向 hướng nội."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "别怪他了，",
+    "他毕竟",
+    "还是",
+    "个孩子"
+   ],
+   "vi": "Đừng trách nó nữa, dù sao nó vẫn là đứa trẻ.",
+   "explain": "毕竟 + sự thật."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "内向",
+   "answer": "nèixiàng",
+   "vi": "hướng nội",
+   "explain": "内向 đọc là nèixiàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我弟弟高中毕业，在犹豫是出国留学还是在国内上大学。",
+   "pinyin": "Wǒ dìdi gāozhōng bìyè, zài yóuyù shì chūguó liúxué háishi zài guónèi shàng dàxué.",
+   "vi": "Em trai mình tốt nghiệp cấp ba, đang do dự đi du học hay học đại học trong nước."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "而且他性格比较内向，一个人在国外我怕他不适应。",
+   "pinyin": "Érqiě tā xìnggé bǐjiào nèixiàng, yí ge rén zài guówài wǒ pà tā bú shìyìng.",
+   "vi": "Hơn nữa tính nó khá hướng nội, một mình ở nước ngoài mình sợ nó không thích nghi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那与其现在出国，不如先在国内读本科，以后再出国读研究生。",
+   "pinyin": "Nà yǔqí xiànzài chūguó, bùrú xiān zài guónèi dú běnkē, yǐhòu zài chūguó dú yánjiūshēng.",
+   "vi": "Vậy thay vì đi ngay, chẳng bằng học đại học trong nước trước, sau này hãy đi học cao học."
+  }
+ ]
+}

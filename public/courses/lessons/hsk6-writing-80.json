@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-80",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 80,
+ "title": "Lỗi thường gặp: câu không thông",
+ "desc": "Sửa câu không thông (病句) hay gặp trong bài tóm tắt: thiếu chủ ngữ, kết hợp sai động từ – tân ngữ, thừa từ, trật tự trạng ngữ sai.",
+ "grammar": "病句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "第一句：\"通过这件事，使他明白了诚信的重要。\"有什么问题？",
+   "pinyin": "Dì yī jù: \"Tōngguò zhè jiàn shì, shǐ tā míngbai le chéngxìn de zhòngyào.\" Yǒu shénme wèntí?",
+   "vi": "Câu thứ nhất: \"通过这件事，使他明白了诚信的重要。\" Có vấn đề gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "缺少主语。\"通过……使……\"连用，句子就没有主语了。去掉\"通过\"或者去掉\"使\"都可以。",
+   "pinyin": "Quēshǎo zhǔyǔ. \"Tōngguò…… shǐ……\" liányòng, jùzi jiù méiyǒu zhǔyǔ le. Qùdiào \"tōngguò\" huòzhě qùdiào \"shǐ\" dōu kěyǐ.",
+   "vi": "Thiếu chủ ngữ. Dùng liền \"通过……使……\" thì câu không có chủ ngữ. Bỏ \"通过\" hoặc bỏ \"使\" đều được."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。改成\"这件事使他明白了诚信的重要\"。第二句：\"他提高了大家的环境意识和卫生习惯。\"",
+   "pinyin": "Duì. Gǎi chéng \"zhè jiàn shì shǐ tā míngbai le chéngxìn de zhòngyào\". Dì èr jù: \"Tā tígāo le dàjiā de huánjìng yìshí hé wèishēng xíguàn.\"",
+   "vi": "Đúng. Sửa thành \"这件事使他明白了诚信的重要\". Câu thứ hai: \"他提高了大家的环境意识和卫生习惯。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "搭配不当。\"提高\"可以搭配\"意识\"，但不能搭配\"习惯\"，要说\"养成了卫生习惯\"。",
+   "pinyin": "Dāpèi búdàng. \"Tígāo\" kěyǐ dāpèi \"yìshí\", dàn bù néng dāpèi \"xíguàn\", yào shuō \"yǎngchéng le wèishēng xíguàn\".",
+   "vi": "Kết hợp không thỏa đáng. \"提高\" kết hợp được với \"意识\" nhưng không với \"习惯\", phải nói \"养成了卫生习惯\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。第三句：\"大约十个左右的乘客下了车。\"",
+   "pinyin": "Hěn hǎo. Dì sān jù: \"Dàyuē shí ge zuǒyòu de chéngkè xià le chē.\"",
+   "vi": "Rất tốt. Câu thứ ba: \"大约十个左右的乘客下了车。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"大约\"和\"左右\"意思重复了，只留一个：\"大约十个乘客\"或者\"十个左右的乘客\"。",
+   "pinyin": "\"Dàyuē\" hé \"zuǒyòu\" yìsi chóngfù le, zhǐ liú yí ge: \"dàyuē shí ge chéngkè\" huòzhě \"shí ge zuǒyòu de chéngkè\".",
+   "vi": "\"大约\" và \"左右\" trùng nghĩa, chỉ giữ một: \"大约十个乘客\" hoặc \"十个左右的乘客\"."
+  }
+ ],
+ "lecture": [
+  "Thiếu chủ ngữ: 通过/经过…… + 使/让…… → bỏ một bên.",
+  "Kết hợp sai: 提高 + 意识/水平; 养成 + 习惯.",
+  "Thừa từ, trùng nghĩa: 大约……左右 → chỉ giữ một.",
+  "Trật tự: thời gian/nơi chốn đặt trước động từ (他在图书馆看书)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "A khiến B…",
+   "formula": "A + 使 + B + V/Adj",
+   "examples": [
+    {
+     "hanzi": "这件事使他明白了诚信的重要。",
+     "pinyin": "Zhè jiàn shì shǐ tā míngbai le chéngxìn de zhòngyào.",
+     "vi": "Việc này khiến cậu hiểu tầm quan trọng của chữ tín."
+    }
+   ]
+  },
+  {
+   "title": "Hình thành thói quen",
+   "formula": "养成 + 习惯",
+   "examples": [
+    {
+     "hanzi": "大家养成了卫生习惯。",
+     "pinyin": "Dàjiā yǎngchéng le wèishēng xíguàn.",
+     "vi": "Mọi người hình thành thói quen vệ sinh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Soát câu theo ba câu hỏi: có chủ ngữ chưa? Động từ – tân ngữ có hợp không? Có từ nào thừa không?"
+ ],
+ "vocab": [
+  {
+   "hanzi": "病句",
+   "pinyin": "bìngjù",
+   "hanViet": "bệnh cú",
+   "pos": "Danh từ",
+   "vi": "câu sai",
+   "example": {
+    "hanzi": "修改病句",
+    "pinyin": "xiūgǎi bìngjù",
+    "vi": "sửa câu sai"
+   }
+  },
+  {
+   "hanzi": "主语",
+   "pinyin": "zhǔyǔ",
+   "hanViet": "chủ ngữ",
+   "pos": "Danh từ",
+   "vi": "chủ ngữ",
+   "example": {
+    "hanzi": "缺少主语",
+    "pinyin": "quēshǎo zhǔyǔ",
+    "vi": "thiếu chủ ngữ"
+   }
+  },
+  {
+   "hanzi": "搭配",
+   "pinyin": "dāpèi",
+   "hanViet": "đáp phối",
+   "pos": "Động từ",
+   "vi": "kết hợp",
+   "example": {
+    "hanzi": "搭配不当",
+    "pinyin": "dāpèi búdàng",
+    "vi": "kết hợp không thỏa đáng"
+   }
+  },
+  {
+   "hanzi": "意识",
+   "pinyin": "yìshí",
+   "hanViet": "ý thức",
+   "pos": "Danh từ",
+   "vi": "ý thức",
+   "example": {
+    "hanzi": "环保意识",
+    "pinyin": "huánbǎo yìshí",
+    "vi": "ý thức bảo vệ môi trường"
+   }
+  },
+  {
+   "hanzi": "养成",
+   "pinyin": "yǎngchéng",
+   "hanViet": "dưỡng thành",
+   "pos": "Động từ",
+   "vi": "hình thành (thói quen)",
+   "example": {
+    "hanzi": "养成习惯",
+    "pinyin": "yǎngchéng xíguàn",
+    "vi": "hình thành thói quen"
+   }
+  },
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "lặp lại, trùng",
+   "example": {
+    "hanzi": "意思重复",
+    "pinyin": "yìsi chóngfù",
+    "vi": "trùng nghĩa"
+   }
+  },
+  {
+   "hanzi": "缺少",
+   "pinyin": "quēshǎo",
+   "hanViet": "khuyết thiểu",
+   "pos": "Động từ",
+   "vi": "thiếu",
+   "example": {
+    "hanzi": "缺少经验",
+    "pinyin": "quēshǎo jīngyàn",
+    "vi": "thiếu kinh nghiệm"
+   }
+  },
+  {
+   "hanzi": "卫生",
+   "pinyin": "wèishēng",
+   "hanViet": "vệ sinh",
+   "pos": "Danh từ",
+   "vi": "vệ sinh",
+   "example": {
+    "hanzi": "讲卫生",
+    "pinyin": "jiǎng wèishēng",
+    "vi": "giữ vệ sinh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "缺少 nghĩa là gì?",
+   "options": [
+    "ý thức",
+    "kết hợp",
+    "lặp lại",
+    "thiếu"
+   ],
+   "answer": 3,
+   "explain": "缺少 (quēshǎo): thiếu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"通过这件事，使他明白了……\" sai ở đâu?",
+   "options": [
+    "Thiếu chủ ngữ",
+    "Sai dấu câu",
+    "Thừa tân ngữ"
+   ],
+   "answer": 0,
+   "explain": "通过……使…… làm mất chủ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cách nói nào đúng?",
+   "options": [
+    "养成卫生习惯",
+    "提高卫生习惯",
+    "增加卫生习惯"
+   ],
+   "answer": 0,
+   "explain": "养成 + 习惯."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "搭配",
+     "kết hợp"
+    ],
+    [
+     "主语",
+     "chủ ngữ"
+    ],
+    [
+     "养成",
+     "hình thành (thói quen)"
+    ],
+    [
+     "病句",
+     "câu sai"
+    ]
+   ],
+   "explain": "搭配 kết hợp · 主语 chủ ngữ · 养成 hình thành (thói quen) · 病句 câu sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào KHÔNG thừa từ?",
+   "options": [
+    "大约十个乘客",
+    "大约十个左右的乘客",
+    "约大约十个乘客"
+   ],
+   "answer": 0,
+   "explain": "大约 và 左右 trùng nghĩa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这件事",
+   "after": "他明白了诚信的重要。",
+   "options": [
+    "使",
+    "被",
+    "把"
+   ],
+   "answer": 0,
+   "vi": "Việc này khiến cậu hiểu tầm quan trọng của chữ tín.",
+   "explain": "A + 使 + B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "大家",
+    "养成了",
+    "良好的",
+    "卫生习惯"
+   ],
+   "vi": "Mọi người hình thành thói quen vệ sinh tốt.",
+   "explain": "养成 + 习惯."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "缺少",
+   "answer": "quēshǎo",
+   "vi": "thiếu",
+   "explain": "缺少 đọc là quēshǎo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "主语",
+   "answer": "zhǔyǔ",
+   "vi": "chủ ngữ",
+   "explain": "主语 đọc là zhǔyǔ."
+  }
+ ]
+}

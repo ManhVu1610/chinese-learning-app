@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-grammar-listen-110",
+ "course": "hsk6",
+ "module": "grammar-listen",
+ "number": 110,
+ "title": "Nghe phỏng vấn nhân vật",
+ "desc": "Nghe một cuộc phỏng vấn với nhà thiết kế trẻ: hỏi về khởi đầu, khó khăn, bí quyết; luyện cấu trúc 之所以……是因为 và 从……起.",
+ "grammar": "采访",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "zl": {
+   "name": "赵磊",
+   "hanViet": "Triệu Lỗi",
+   "color": "sky"
+  },
+  "sq": {
+   "name": "孙倩",
+   "hanViet": "Tôn Thiến",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sq",
+   "hanzi": "赵先生，欢迎来到我们的节目。您是从什么时候起对设计感兴趣的？",
+   "pinyin": "Zhào xiānsheng, huānyíng láidào wǒmen de jiémù. Nín shì cóng shénme shíhou qǐ duì shèjì gǎn xìngqù de?",
+   "vi": "Anh Triệu, chào mừng anh đến chương trình. Anh bắt đầu thích thiết kế từ khi nào?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "从小学起我就喜欢画画儿，后来才慢慢接触到家具设计。",
+   "pinyin": "Cóng xiǎoxué qǐ wǒ jiù xǐhuan huà huàr, hòulái cái mànmàn jiēchù dào jiājù shèjì.",
+   "vi": "Từ tiểu học tôi đã thích vẽ, sau này mới dần tiếp xúc với thiết kế đồ nội thất."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "您的作品之所以受欢迎，您觉得是什么原因？",
+   "pinyin": "Nín de zuòpǐn zhī suǒyǐ shòu huānyíng, nín juéde shì shénme yuányīn?",
+   "vi": "Tác phẩm của anh được ưa chuộng, anh nghĩ là vì sao?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "之所以受欢迎，是因为我总是从用户的角度出发。",
+   "pinyin": "Zhī suǒyǐ shòu huānyíng, shì yīnwèi wǒ zǒngshì cóng yònghù de jiǎodù chūfā.",
+   "vi": "Sở dĩ được ưa chuộng là vì tôi luôn xuất phát từ góc độ người dùng."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "创业初期，您遇到过什么困难吗？",
+   "pinyin": "Chuàngyè chūqī, nín yùdào guò shénme kùnnan ma?",
+   "vi": "Thời kỳ đầu khởi nghiệp, anh có gặp khó khăn gì không?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "最大的困难是资金不足，有一段时间连房租都交不起。",
+   "pinyin": "Zuì dà de kùnnan shì zījīn bùzú, yǒu yí duàn shíjiān lián fángzū dōu jiāo bu qǐ.",
+   "vi": "Khó khăn lớn nhất là thiếu vốn, có thời gian đến tiền thuê nhà cũng không trả nổi."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "那您是怎么坚持下来的呢？",
+   "pinyin": "Nà nín shì zěnme jiānchí xiàlái de ne?",
+   "vi": "Vậy anh đã kiên trì vượt qua thế nào?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "靠家人的支持，还有对设计的热爱。我相信只要作品好，总会有人欣赏。",
+   "pinyin": "Kào jiārén de zhīchí, hái yǒu duì shèjì de rè'ài. Wǒ xiāngxìn zhǐyào zuòpǐn hǎo, zǒng huì yǒu rén xīnshǎng.",
+   "vi": "Nhờ sự ủng hộ của gia đình và tình yêu với thiết kế. Tôi tin chỉ cần tác phẩm tốt, sẽ có người trân trọng."
+  }
+ ],
+ "lecture": [
+  "Bài phỏng vấn (采访) thường theo trình tự: khởi đầu → thành công → khó khăn → bí quyết → dự định.",
+  "之所以 A，是因为 B: sở dĩ A là vì B (nêu kết quả trước, nguyên nhân sau; nhấn mạnh nguyên nhân).",
+  "从……起: bắt đầu từ (thời điểm) trở đi; tương đương 从……开始.",
+  "Mẹo nghe: câu hỏi HSK 6 phần 2 thường hỏi \"nguyên nhân thành công\", \"khó khăn lớn nhất\", \"quan điểm của khách mời\"."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sở dĩ… là vì",
+   "formula": "之所以 A，是因为 B",
+   "examples": [
+    {
+     "hanzi": "他之所以迟到，是因为路上堵车了。",
+     "pinyin": "Tā zhī suǒyǐ chídào, shì yīnwèi lù shàng dǔchē le.",
+     "vi": "Sở dĩ anh ấy đến muộn là vì trên đường bị tắc."
+    },
+    {
+     "hanzi": "这本书之所以畅销，是因为内容贴近生活。",
+     "pinyin": "Zhè běn shū zhī suǒyǐ chàngxiāo, shì yīnwèi nèiróng tiējìn shēnghuó.",
+     "vi": "Cuốn sách này bán chạy là vì nội dung gần gũi đời sống."
+    }
+   ]
+  },
+  {
+   "title": "Bắt đầu từ",
+   "formula": "从 + thời điểm + 起",
+   "examples": [
+    {
+     "hanzi": "从明天起，我每天早上跑步。",
+     "pinyin": "Cóng míngtiān qǐ, wǒ měitiān zǎoshang pǎobù.",
+     "vi": "Từ ngày mai, mỗi sáng tôi chạy bộ."
+    },
+    {
+     "hanzi": "从那时起，他再也没抽过烟。",
+     "pinyin": "Cóng nà shí qǐ, tā zài yě méi chōu guò yān.",
+     "vi": "Từ đó trở đi, anh ấy không hút thuốc nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "角度 = góc độ; 资金 = vốn; 交不起 = không trả nổi; 欣赏 = thưởng thức, trân trọng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "采访",
+   "pinyin": "cǎifǎng",
+   "hanViet": "thái phỏng",
+   "pos": "Động từ",
+   "vi": "phỏng vấn",
+   "example": {
+    "hanzi": "接受采访",
+    "pinyin": "jiēshòu cǎifǎng",
+    "vi": "nhận lời phỏng vấn"
+   }
+  },
+  {
+   "hanzi": "接触",
+   "pinyin": "jiēchù",
+   "hanViet": "tiếp xúc",
+   "pos": "Động từ",
+   "vi": "tiếp xúc",
+   "example": {
+    "hanzi": "接触新事物",
+    "pinyin": "jiēchù xīn shìwù",
+    "vi": "tiếp xúc cái mới"
+   }
+  },
+  {
+   "hanzi": "之所以",
+   "pinyin": "zhī suǒyǐ",
+   "hanViet": "chi sở dĩ",
+   "pos": "Liên từ",
+   "vi": "sở dĩ",
+   "example": {
+    "hanzi": "之所以成功",
+    "pinyin": "zhī suǒyǐ chénggōng",
+    "vi": "sở dĩ thành công"
+   }
+  },
+  {
+   "hanzi": "角度",
+   "pinyin": "jiǎodù",
+   "hanViet": "giác độ",
+   "pos": "Danh từ",
+   "vi": "góc độ",
+   "example": {
+    "hanzi": "换个角度",
+    "pinyin": "huàn ge jiǎodù",
+    "vi": "đổi góc nhìn"
+   }
+  },
+  {
+   "hanzi": "出发",
+   "pinyin": "chūfā",
+   "hanViet": "xuất phát",
+   "pos": "Động từ",
+   "vi": "xuất phát",
+   "example": {
+    "hanzi": "从实际出发",
+    "pinyin": "cóng shíjì chūfā",
+    "vi": "xuất phát từ thực tế"
+   }
+  },
+  {
+   "hanzi": "创业",
+   "pinyin": "chuàngyè",
+   "hanViet": "sáng nghiệp",
+   "pos": "Động từ",
+   "vi": "khởi nghiệp",
+   "example": {
+    "hanzi": "自主创业",
+    "pinyin": "zìzhǔ chuàngyè",
+    "vi": "tự khởi nghiệp"
+   }
+  },
+  {
+   "hanzi": "资金",
+   "pinyin": "zījīn",
+   "hanViet": "tư kim",
+   "pos": "Danh từ",
+   "vi": "vốn, tiền vốn",
+   "example": {
+    "hanzi": "资金不足",
+    "pinyin": "zījīn bùzú",
+    "vi": "thiếu vốn"
+   }
+  },
+  {
+   "hanzi": "热爱",
+   "pinyin": "rè'ài",
+   "hanViet": "nhiệt ái",
+   "pos": "Động từ",
+   "vi": "yêu tha thiết",
+   "example": {
+    "hanzi": "热爱生活",
+    "pinyin": "rè'ài shēnghuó",
+    "vi": "yêu cuộc sống"
+   }
+  },
+  {
+   "hanzi": "欣赏",
+   "pinyin": "xīnshǎng",
+   "hanViet": "hân thưởng",
+   "pos": "Động từ",
+   "vi": "thưởng thức, đánh giá cao",
+   "example": {
+    "hanzi": "欣赏音乐",
+    "pinyin": "xīnshǎng yīnyuè",
+    "vi": "thưởng thức âm nhạc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao tác phẩm của anh Triệu được ưa chuộng?",
+   "audio": "之所以受欢迎，是因为我总是从用户的角度出发。",
+   "options": [
+    "Luôn xuất phát từ góc độ người dùng",
+    "Giá rẻ",
+    "Quảng cáo nhiều"
+   ],
+   "answer": 0,
+   "explain": "从用户的角度出发."
+  },
+  {
+   "type": "choice",
+   "prompt": "热爱 nghĩa là gì?",
+   "options": [
+    "thưởng thức",
+    "tiếp xúc",
+    "khởi nghiệp",
+    "yêu tha thiết"
+   ],
+   "answer": 3,
+   "explain": "热爱 (rè'ài): yêu tha thiết."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他",
+   "after": "迟到，是因为路上堵车了。",
+   "options": [
+    "之所以",
+    "所以",
+    "因此"
+   ],
+   "answer": 0,
+   "vi": "Sở dĩ anh ấy đến muộn là vì trên đường tắc.",
+   "explain": "之所以……是因为……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "从小学起",
+    "我",
+    "就",
+    "喜欢画画儿"
+   ],
+   "vi": "Từ tiểu học tôi đã thích vẽ.",
+   "explain": "从……起 = bắt đầu từ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "资金",
+     "vốn"
+    ],
+    [
+     "创业",
+     "khởi nghiệp"
+    ],
+    [
+     "热爱",
+     "yêu tha thiết"
+    ],
+    [
+     "之所以",
+     "sở dĩ"
+    ]
+   ],
+   "explain": "资金 vốn · 创业 khởi nghiệp · 热爱 yêu tha thiết · 之所以 sở dĩ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khó khăn lớn nhất thời khởi nghiệp là gì?",
+   "options": [
+    "Thiếu vốn",
+    "Thiếu nhân viên",
+    "Không có khách"
+   ],
+   "answer": 0,
+   "explain": "最大的困难是资金不足."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "之所以",
+   "answer": "zhī suǒyǐ",
+   "vi": "sở dĩ",
+   "explain": "之所以 đọc là zhī suǒyǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "靠家人的支持，还有对设计的热爱。我相信只要作品好，总会有人欣赏。",
+   "pinyin": "Kào jiārén de zhīchí, hái yǒu duì shèjì de rè'ài. Wǒ xiāngxìn zhǐyào zuòpǐn hǎo, zǒng huì yǒu rén xīnshǎng.",
+   "vi": "Nhờ sự ủng hộ của gia đình và tình yêu với thiết kế. Tôi tin chỉ cần tác phẩm tốt, sẽ có người trân trọng."
+  }
+ ]
+}

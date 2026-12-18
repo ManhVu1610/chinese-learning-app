@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-05",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 5,
+ "title": "So sánh hai lựa chọn",
+ "desc": "So sánh hai phương án và đưa ra lựa chọn có lý do.",
+ "grammar": "相比之下",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "我在考虑买房还是租房，你有什么建议？",
+   "pinyin": "Wǒ zài kǎolǜ mǎi fáng háishi zū fáng, nǐ yǒu shénme jiànyì?",
+   "vi": "Mình đang cân nhắc mua nhà hay thuê nhà, cậu có gợi ý gì không?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "这得看你的情况。买房虽然压力大，但是房子是自己的，住得安心。",
+   "pinyin": "Zhè děi kàn nǐ de qíngkuàng. Mǎi fáng suīrán yālì dà, dànshì fángzi shì zìjǐ de, zhù de ānxīn.",
+   "vi": "Còn tùy hoàn cảnh cậu. Mua nhà tuy áp lực lớn, nhưng nhà là của mình, ở yên tâm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可是我的工作不太稳定，说不定哪天要换城市。",
+   "pinyin": "Kěshì wǒ de gōngzuò bú tài wěndìng, shuōbudìng nǎ tiān yào huàn chéngshì.",
+   "vi": "Nhưng công việc của mình không ổn định lắm, biết đâu ngày nào đó phải đổi thành phố."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "那相比之下，租房更灵活，随时可以搬家。",
+   "pinyin": "Nà xiāngbǐ zhī xià, zū fáng gèng línghuó, suíshí kěyǐ bānjiā.",
+   "vi": "Vậy so ra thì thuê nhà linh hoạt hơn, lúc nào cũng có thể chuyển nhà."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "而且租房的话，每个月的开支也少一些。",
+   "pinyin": "Érqiě zū fáng dehuà, měi ge yuè de kāizhī yě shǎo yìxiē.",
+   "vi": "Hơn nữa thuê nhà thì chi tiêu mỗi tháng cũng ít hơn một chút."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "没错。与其现在背上大笔贷款，不如先存钱，等稳定了再买。",
+   "pinyin": "Méi cuò. Yǔqí xiànzài bēi shang dà bǐ dàikuǎn, bùrú xiān cún qián, děng wěndìng le zài mǎi.",
+   "vi": "Đúng vậy. Thay vì bây giờ gánh khoản vay lớn, chẳng bằng tiết kiệm trước, đợi ổn định rồi hãy mua."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你说得对，那我还是先租吧。",
+   "pinyin": "Nǐ shuō de duì, nà wǒ háishi xiān zū ba.",
+   "vi": "Cậu nói đúng, vậy mình cứ thuê trước đã."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "嗯，这个选择比较适合你现在的情况。",
+   "pinyin": "Èn, zhège xuǎnzé bǐjiào shìhé nǐ xiànzài de qíngkuàng.",
+   "vi": "Ừ, lựa chọn này khá hợp với hoàn cảnh hiện tại của cậu."
+  }
+ ],
+ "lecture": [
+  "Nêu hai phương án: A 还是 B？",
+  "So sánh: 相比之下 (so ra thì), A 比 B 更…….",
+  "Chọn bằng 与其 A，不如 B: thay vì A chẳng bằng B (B tốt hơn).",
+  "Kết: 这个选择比较适合……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So ra thì",
+   "formula": "相比之下，B + 更 + Adj",
+   "examples": [
+    {
+     "hanzi": "相比之下，租房更灵活。",
+     "pinyin": "Xiāngbǐ zhī xià, zū fáng gèng línghuó.",
+     "vi": "So ra thì thuê nhà linh hoạt hơn."
+    },
+    {
+     "hanzi": "相比之下，坐高铁更舒服。",
+     "pinyin": "Xiāngbǐ zhī xià, zuò gāotiě gèng shūfu.",
+     "vi": "So ra thì đi tàu cao tốc thoải mái hơn."
+    }
+   ]
+  },
+  {
+   "title": "Thay vì A chẳng bằng B",
+   "formula": "与其 + A，不如 + B",
+   "examples": [
+    {
+     "hanzi": "与其现在背上大笔贷款，不如先存钱。",
+     "pinyin": "Yǔqí xiànzài bēi shang dà bǐ dàikuǎn, bùrú xiān cún qián.",
+     "vi": "Thay vì giờ gánh khoản vay lớn, chẳng bằng tiết kiệm trước."
+    },
+    {
+     "hanzi": "与其在家发愁，不如出去走走。",
+     "pinyin": "Yǔqí zài jiā fāchóu, bùrú chūqù zǒuzou.",
+     "vi": "Thay vì ở nhà lo buồn, chẳng bằng ra ngoài đi dạo."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "背贷款 = gánh khoản vay; 说不定 = biết đâu, có khi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "考虑",
+   "pinyin": "kǎolǜ",
+   "hanViet": "khảo lự",
+   "pos": "Động từ",
+   "vi": "cân nhắc",
+   "example": {
+    "hanzi": "考虑买房",
+    "pinyin": "kǎolǜ mǎi fáng",
+    "vi": "cân nhắc mua nhà"
+   }
+  },
+  {
+   "hanzi": "租",
+   "pinyin": "zū",
+   "hanViet": "tô",
+   "pos": "Động từ",
+   "vi": "thuê",
+   "example": {
+    "hanzi": "租房",
+    "pinyin": "zū fáng",
+    "vi": "thuê nhà"
+   }
+  },
+  {
+   "hanzi": "稳定",
+   "pinyin": "wěndìng",
+   "hanViet": "ổn định",
+   "pos": "Tính từ",
+   "vi": "ổn định",
+   "example": {
+    "hanzi": "工作稳定",
+    "pinyin": "gōngzuò wěndìng",
+    "vi": "công việc ổn định"
+   }
+  },
+  {
+   "hanzi": "说不定",
+   "pinyin": "shuōbudìng",
+   "hanViet": "thuyết bất định",
+   "pos": "Phó từ",
+   "vi": "biết đâu",
+   "example": {
+    "hanzi": "说不定哪天",
+    "pinyin": "shuōbudìng nǎ tiān",
+    "vi": "biết đâu ngày nào"
+   }
+  },
+  {
+   "hanzi": "随时",
+   "pinyin": "suíshí",
+   "hanViet": "tùy thời",
+   "pos": "Phó từ",
+   "vi": "bất cứ lúc nào",
+   "example": {
+    "hanzi": "随时搬家",
+    "pinyin": "suíshí bānjiā",
+    "vi": "chuyển nhà bất cứ lúc nào"
+   }
+  },
+  {
+   "hanzi": "开支",
+   "pinyin": "kāizhī",
+   "hanViet": "khai chi",
+   "pos": "Danh từ",
+   "vi": "chi tiêu",
+   "example": {
+    "hanzi": "每月开支",
+    "pinyin": "měi yuè kāizhī",
+    "vi": "chi tiêu hằng tháng"
+   }
+  },
+  {
+   "hanzi": "贷款",
+   "pinyin": "dàikuǎn",
+   "hanViet": "thải khoản",
+   "pos": "Danh từ",
+   "vi": "khoản vay",
+   "example": {
+    "hanzi": "大笔贷款",
+    "pinyin": "dà bǐ dàikuǎn",
+    "vi": "khoản vay lớn"
+   }
+  },
+  {
+   "hanzi": "与其",
+   "pinyin": "yǔqí",
+   "hanViet": "dữ kỳ",
+   "pos": "Liên từ",
+   "vi": "thay vì",
+   "example": {
+    "hanzi": "与其……不如",
+    "pinyin": "yǔqí … bùrú",
+    "vi": "thay vì … chẳng bằng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Mỹ Linh lo khi mua nhà?",
+   "audio": "可是我的工作不太稳定，说不定哪天要换城市。",
+   "options": [
+    "Công việc chưa ổn định",
+    "Không thích căn nhà",
+    "Nhà quá xa"
+   ],
+   "answer": 0,
+   "explain": "工作不太稳定."
+  },
+  {
+   "type": "choice",
+   "prompt": "随时 nghĩa là gì?",
+   "options": [
+    "bất cứ lúc nào",
+    "ổn định",
+    "biết đâu",
+    "thuê"
+   ],
+   "answer": 0,
+   "explain": "随时 (suíshí): bất cứ lúc nào."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn khuyên \"thay vì lo lắng thì hãy hành động\". Câu nào đúng?",
+   "options": [
+    "与其担心，不如马上行动。",
+    "虽然担心，所以行动。",
+    "因为担心，但是行动。"
+   ],
+   "answer": 0,
+   "explain": "与其 A，不如 B."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh quyết định thế nào?",
+   "options": [
+    "Thuê nhà trước",
+    "Mua nhà ngay",
+    "Ở nhà bố mẹ"
+   ],
+   "answer": 0,
+   "explain": "我还是先租吧."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "说不定",
+     "biết đâu"
+    ],
+    [
+     "开支",
+     "chi tiêu"
+    ],
+    [
+     "与其",
+     "thay vì"
+    ],
+    [
+     "贷款",
+     "khoản vay"
+    ]
+   ],
+   "explain": "说不定 biết đâu · 开支 chi tiêu · 与其 thay vì · 贷款 khoản vay."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "相比之下，",
+    "坐高铁",
+    "更",
+    "舒服"
+   ],
+   "vi": "So ra thì đi tàu cao tốc thoải mái hơn.",
+   "explain": "相比之下 + 更."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "开支",
+   "answer": "kāizhī",
+   "vi": "chi tiêu",
+   "explain": "开支 đọc là kāizhī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这得看你的情况。买房虽然压力大，但是房子是自己的，住得安心。",
+   "pinyin": "Zhè děi kàn nǐ de qíngkuàng. Mǎi fáng suīrán yālì dà, dànshì fángzi shì zìjǐ de, zhù de ānxīn.",
+   "vi": "Còn tùy hoàn cảnh cậu. Mua nhà tuy áp lực lớn, nhưng nhà là của mình, ở yên tâm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可是我的工作不太稳定，说不定哪天要换城市。",
+   "pinyin": "Kěshì wǒ de gōngzuò bú tài wěndìng, shuōbudìng nǎ tiān yào huàn chéngshì.",
+   "vi": "Nhưng công việc của mình không ổn định lắm, biết đâu ngày nào đó phải đổi thành phố."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "没错。与其现在背上大笔贷款，不如先存钱，等稳定了再买。",
+   "pinyin": "Méi cuò. Yǔqí xiànzài bēi shang dà bǐ dàikuǎn, bùrú xiān cún qián, děng wěndìng le zài mǎi.",
+   "vi": "Đúng vậy. Thay vì bây giờ gánh khoản vay lớn, chẳng bằng tiết kiệm trước, đợi ổn định rồi hãy mua."
+  }
+ ]
+}

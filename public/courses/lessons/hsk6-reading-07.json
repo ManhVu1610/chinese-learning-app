@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-07",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 7,
+ "title": "Đơn xin nghỉ phép",
+ "desc": "Đọc một đơn xin nghỉ phép và ý kiến phê duyệt: lý do, thời gian, bàn giao công việc, cách liên lạc; nhận biết văn phong đơn từ.",
+ "grammar": "请假申请",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "sq": {
+   "name": "申请",
+   "hanViet": "Đơn",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sq",
+   "hanzi": "尊敬的张经理：您好！因家中老人突发疾病住院，需要我回老家照顾，特向您申请事假。",
+   "pinyin": "Zūnjìng de Zhāng jīnglǐ: Nín hǎo! Yīn jiā zhōng lǎorén tūfā jíbìng zhùyuàn, xūyào wǒ huí lǎojiā zhàogù, tè xiàng nín shēnqǐng shìjià.",
+   "vi": "Kính gửi giám đốc Trương: Xin chào! Do người già trong nhà đột ngột lâm bệnh phải nhập viện, cần tôi về quê chăm sóc, nay xin phép anh cho nghỉ việc riêng."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "请假时间为12月16日至12月22日，共五个工作日，预计23日正常上班。",
+   "pinyin": "Qǐngjià shíjiān wéi 12 yuè 16 rì zhì 12 yuè 22 rì, gòng wǔ ge gōngzuòrì, yùjì 23 rì zhèngcháng shàngbān.",
+   "vi": "Thời gian nghỉ từ 16/12 đến 22/12, tổng cộng năm ngày làm việc, dự kiến ngày 23 đi làm bình thường."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "请假期间，我负责的客户回访工作已交由同事刘洋代为处理，相关资料已整理好并发给他。",
+   "pinyin": "Qǐngjià qījiān, wǒ fùzé de kèhù huífǎng gōngzuò yǐ jiāo yóu tóngshì Liú Yáng dàiwéi chǔlǐ, xiāngguān zīliào yǐ zhěnglǐ hǎo bìng fā gěi tā.",
+   "vi": "Trong thời gian nghỉ, công việc gọi lại chăm sóc khách hàng tôi phụ trách đã giao cho đồng nghiệp Lưu Dương xử lý thay, tài liệu liên quan đã sắp xếp xong và gửi cho anh ấy."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "月底的季度报告初稿我会在请假前完成，如有需要修改的地方，我可以远程配合。",
+   "pinyin": "Yuèdǐ de jìdù bàogào chūgǎo wǒ huì zài qǐngjià qián wánchéng, rú yǒu xūyào xiūgǎi de dìfang, wǒ kěyǐ yuǎnchéng pèihé.",
+   "vi": "Bản thảo báo cáo quý cuối tháng tôi sẽ hoàn thành trước khi nghỉ, nếu có chỗ cần sửa, tôi có thể phối hợp từ xa."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "请假期间我的手机保持畅通，如遇紧急情况，可以随时联系我。",
+   "pinyin": "Qǐngjià qījiān wǒ de shǒujī bǎochí chàngtōng, rú yù jǐnjí qíngkuàng, kěyǐ suíshí liánxì wǒ.",
+   "vi": "Trong thời gian nghỉ điện thoại tôi luôn liên lạc được, nếu có việc khẩn cấp có thể liên hệ tôi bất cứ lúc nào."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "给您和同事们带来不便，敬请谅解。望批准为盼！申请人：陈静 12月12日",
+   "pinyin": "Gěi nín hé tóngshìmen dàilái búbiàn, jìng qǐng liàngjiě. Wàng pīzhǔn wéi pàn! Shēnqǐngrén: Chén Jìng, 12 yuè 12 rì",
+   "vi": "Gây bất tiện cho anh và đồng nghiệp, kính mong thông cảm. Rất mong được phê duyệt! Người làm đơn: Trần Tĩnh, ngày 12/12"
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "审批意见：同意。工作交接清楚，请安心照顾家人。若需延长假期，请提前电话告知。",
+   "pinyin": "Shěnpī yìjiàn: Tóngyì. Gōngzuò jiāojiē qīngchu, qǐng ānxīn zhàogù jiārén. Ruò xū yáncháng jiàqī, qǐng tíqián diànhuà gàozhī.",
+   "vi": "Ý kiến phê duyệt: Đồng ý. Bàn giao công việc rõ ràng, yên tâm chăm sóc gia đình. Nếu cần kéo dài thời gian nghỉ, xin báo trước qua điện thoại."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "审批人：张伟 12月13日",
+   "pinyin": "Shěnpīrén: Zhāng Wěi, 12 yuè 13 rì",
+   "vi": "Người phê duyệt: Trương Vĩ, ngày 13/12"
+  }
+ ],
+ "lecture": [
+  "Đơn xin nghỉ: lý do (因……) → thời gian (……至……，共……) → bàn giao (交由……代为处理) → liên lạc → lời kết.",
+  "Câu xin trang trọng: 特向您申请……；望批准为盼.",
+  "Ý kiến phê duyệt ngắn gọn: 同意 + nhận xét + lưu ý (若……，请……).",
+  "Phân biệt người làm đơn (申请人) và người phê duyệt (审批人)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Giao cho ai làm thay",
+   "formula": "交由 + người + 代为 + V",
+   "examples": [
+    {
+     "hanzi": "工作已交由刘洋代为处理。",
+     "pinyin": "Gōngzuò yǐ jiāo yóu Liú Yáng dàiwéi chǔlǐ.",
+     "vi": "Công việc đã giao cho Lưu Dương xử lý thay."
+    },
+    {
+     "hanzi": "此事交由秘书代为转达。",
+     "pinyin": "Cǐ shì jiāo yóu mìshū dàiwéi zhuǎndá.",
+     "vi": "Việc này giao cho thư ký chuyển lời thay."
+    }
+   ]
+  },
+  {
+   "title": "Rất mong",
+   "formula": "望 + V + 为盼",
+   "examples": [
+    {
+     "hanzi": "望批准为盼。",
+     "pinyin": "Wàng pīzhǔn wéi pàn.",
+     "vi": "Rất mong được phê duyệt."
+    },
+    {
+     "hanzi": "望早日回复为盼。",
+     "pinyin": "Wàng zǎorì huífù wéi pàn.",
+     "vi": "Rất mong sớm nhận được hồi âm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "事假 = nghỉ việc riêng; 病假 = nghỉ ốm; 交接 = bàn giao; 审批 = xét duyệt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "事假",
+   "pinyin": "shìjià",
+   "hanViet": "sự giá",
+   "pos": "Danh từ",
+   "vi": "nghỉ việc riêng",
+   "example": {
+    "hanzi": "请事假",
+    "pinyin": "qǐng shìjià",
+    "vi": "xin nghỉ việc riêng"
+   }
+  },
+  {
+   "hanzi": "回访",
+   "pinyin": "huífǎng",
+   "hanViet": "hồi phỏng",
+   "pos": "Động từ",
+   "vi": "thăm lại, gọi lại chăm sóc",
+   "example": {
+    "hanzi": "客户回访",
+    "pinyin": "kèhù huífǎng",
+    "vi": "chăm sóc lại khách hàng"
+   }
+  },
+  {
+   "hanzi": "代为",
+   "pinyin": "dàiwéi",
+   "hanViet": "đại vi",
+   "pos": "Phó từ",
+   "vi": "làm thay",
+   "example": {
+    "hanzi": "代为处理",
+    "pinyin": "dàiwéi chǔlǐ",
+    "vi": "xử lý thay"
+   }
+  },
+  {
+   "hanzi": "季度",
+   "pinyin": "jìdù",
+   "hanViet": "quý độ",
+   "pos": "Danh từ",
+   "vi": "quý (ba tháng)",
+   "example": {
+    "hanzi": "季度报告",
+    "pinyin": "jìdù bàogào",
+    "vi": "báo cáo quý"
+   }
+  },
+  {
+   "hanzi": "畅通",
+   "pinyin": "chàngtōng",
+   "hanViet": "sướng thông",
+   "pos": "Tính từ",
+   "vi": "thông suốt",
+   "example": {
+    "hanzi": "电话畅通",
+    "pinyin": "diànhuà chàngtōng",
+    "vi": "điện thoại thông suốt"
+   }
+  },
+  {
+   "hanzi": "谅解",
+   "pinyin": "liàngjiě",
+   "hanViet": "lượng giải",
+   "pos": "Động từ",
+   "vi": "thông cảm",
+   "example": {
+    "hanzi": "敬请谅解",
+    "pinyin": "jìng qǐng liàngjiě",
+    "vi": "kính mong thông cảm"
+   }
+  },
+  {
+   "hanzi": "交接",
+   "pinyin": "jiāojiē",
+   "hanViet": "giao tiếp",
+   "pos": "Động từ",
+   "vi": "bàn giao",
+   "example": {
+    "hanzi": "工作交接",
+    "pinyin": "gōngzuò jiāojiē",
+    "vi": "bàn giao công việc"
+   }
+  },
+  {
+   "hanzi": "审批",
+   "pinyin": "shěnpī",
+   "hanViet": "thẩm phê",
+   "pos": "Động từ",
+   "vi": "xét duyệt",
+   "example": {
+    "hanzi": "审批手续",
+    "pinyin": "shěnpī shǒuxù",
+    "vi": "thủ tục xét duyệt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "事假 nghĩa là gì?",
+   "options": [
+    "xét duyệt",
+    "quý (ba tháng)",
+    "bàn giao",
+    "nghỉ việc riêng"
+   ],
+   "answer": 3,
+   "explain": "事假 (shìjià): nghỉ việc riêng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trần Tĩnh xin nghỉ vì lý do gì?",
+   "options": [
+    "Đi du lịch",
+    "Người già trong nhà nhập viện",
+    "Bản thân bị ốm"
+   ],
+   "answer": 1,
+   "explain": "家中老人突发疾病住院."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nếu muốn kéo dài thời gian nghỉ thì phải làm gì?",
+   "options": [
+    "Báo trước qua điện thoại",
+    "Viết đơn mới",
+    "Không cần báo"
+   ],
+   "answer": 0,
+   "explain": "若需延长假期，请提前电话告知."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "畅通",
+     "thông suốt"
+    ],
+    [
+     "代为",
+     "làm thay"
+    ],
+    [
+     "交接",
+     "bàn giao"
+    ],
+    [
+     "事假",
+     "nghỉ việc riêng"
+    ]
+   ],
+   "explain": "畅通 thông suốt · 代为 làm thay · 交接 bàn giao · 事假 nghỉ việc riêng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "此事交由秘书",
+   "after": "转达。",
+   "options": [
+    "代为",
+    "作为",
+    "成为"
+   ],
+   "answer": 0,
+   "vi": "Việc này giao cho thư ký chuyển lời thay.",
+   "explain": "交由……代为……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "望",
+    "早日",
+    "回复",
+    "为盼"
+   ],
+   "vi": "Rất mong sớm nhận được hồi âm.",
+   "explain": "望……为盼."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "交接",
+   "answer": "jiāojiē",
+   "vi": "bàn giao",
+   "explain": "交接 đọc là jiāojiē."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请假期间，我负责的客户回访工作已交由同事刘洋代为处理，相关资料已整理好并发给他。",
+   "pinyin": "Qǐngjià qījiān, wǒ fùzé de kèhù huífǎng gōngzuò yǐ jiāo yóu tóngshì Liú Yáng dàiwéi chǔlǐ, xiāngguān zīliào yǐ zhěnglǐ hǎo bìng fā gěi tā.",
+   "vi": "Trong thời gian nghỉ, công việc gọi lại chăm sóc khách hàng tôi phụ trách đã giao cho đồng nghiệp Lưu Dương xử lý thay, tài liệu liên quan đã sắp xếp xong và gửi cho anh ấy."
+  }
+ ]
+}

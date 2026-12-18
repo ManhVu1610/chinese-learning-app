@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-01",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 1,
+ "title": "Ôn tập: giao tiếp HSK 4",
+ "desc": "Ôn cách hỏi thăm, kể chuyện và đưa ý kiến đã học ở HSK 4 qua cuộc gặp lại bạn cũ.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "美玲！好久不见，你一点儿都没变。",
+   "pinyin": "Měilíng! Hǎojiǔ bú jiàn, nǐ yìdiǎnr dōu méi biàn.",
+   "vi": "Mỹ Linh! Lâu quá không gặp, cậu chẳng thay đổi chút nào."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "陈磊！真巧，在这儿碰到你。你最近忙什么呢？",
+   "pinyin": "Chén Lěi! Zhēn qiǎo, zài zhèr pèngdào nǐ. Nǐ zuìjìn máng shénme ne?",
+   "vi": "Trần Lỗi! Thật trùng hợp, gặp cậu ở đây. Dạo này cậu bận gì thế?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "我换了一份工作，现在在一家科技公司做设计。你呢？",
+   "pinyin": "Wǒ huàn le yí fèn gōngzuò, xiànzài zài yì jiā kējì gōngsī zuò shèjì. Nǐ ne?",
+   "vi": "Mình đổi việc rồi, giờ làm thiết kế ở một công ty công nghệ. Còn cậu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我还在旅行社，不过已经升为部门经理了。",
+   "pinyin": "Wǒ hái zài lǚxíngshè, búguò yǐjīng shēng wéi bùmén jīnglǐ le.",
+   "vi": "Mình vẫn ở công ty du lịch, nhưng đã lên làm trưởng phòng rồi."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "太厉害了！恭喜恭喜。工作压力大不大？",
+   "pinyin": "Tài lìhai le! Gōngxǐ gōngxǐ. Gōngzuò yālì dà bu dà?",
+   "vi": "Giỏi quá! Chúc mừng nhé. Áp lực công việc có lớn không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "说实话，挺大的。但是我觉得能学到很多东西，值得。",
+   "pinyin": "Shuō shíhuà, tǐng dà de. Dànshì wǒ juéde néng xué dào hěn duō dōngxi, zhíde.",
+   "vi": "Nói thật là khá lớn. Nhưng mình thấy học được nhiều thứ, đáng lắm."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "改天一起吃个饭吧，好好聊聊。",
+   "pinyin": "Gǎitiān yìqǐ chī ge fàn ba, hǎohāo liáoliao.",
+   "vi": "Hôm nào cùng đi ăn bữa cơm nhé, nói chuyện cho đã."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好啊，周六怎么样？我知道一家很不错的越南餐厅。",
+   "pinyin": "Hǎo a, zhōuliù zěnmeyàng? Wǒ zhīdào yì jiā hěn búcuò de Yuènán cāntīng.",
+   "vi": "Được, thứ bảy thế nào? Mình biết một nhà hàng Việt Nam rất ngon."
+  }
+ ],
+ "lecture": [
+  "Gặp lại: 好久不见 → 你一点儿都没变 → 最近忙什么呢？",
+  "Kể thay đổi: 换了一份工作, 升为……了.",
+  "Khen và chúc: 太厉害了！恭喜恭喜。",
+  "Hẹn gặp: 改天一起……吧 → 周六怎么样？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không … chút nào",
+   "formula": "一点儿 + 都/也 + 不/没 + V/Adj",
+   "examples": [
+    {
+     "hanzi": "你一点儿都没变。",
+     "pinyin": "Nǐ yìdiǎnr dōu méi biàn.",
+     "vi": "Cậu chẳng thay đổi chút nào."
+    },
+    {
+     "hanzi": "这道菜一点儿也不辣。",
+     "pinyin": "Zhè dào cài yìdiǎnr yě bú là.",
+     "vi": "Món này không cay chút nào."
+    }
+   ]
+  },
+  {
+   "title": "Được thăng lên",
+   "formula": "S + 升为 + chức vụ + 了",
+   "examples": [
+    {
+     "hanzi": "她已经升为部门经理了。",
+     "pinyin": "Tā yǐjīng shēng wéi bùmén jīnglǐ le.",
+     "vi": "Cô ấy đã lên làm trưởng phòng rồi."
+    },
+    {
+     "hanzi": "他去年升为主任了。",
+     "pinyin": "Tā qùnián shēng wéi zhǔrèn le.",
+     "vi": "Năm ngoái anh ấy được lên làm chủ nhiệm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "改天 = hôm khác (hẹn chung chung); muốn chắc chắn thì hỏi luôn ngày cụ thể."
+ ],
+ "vocab": [
+  {
+   "hanzi": "碰到",
+   "pinyin": "pèngdào",
+   "hanViet": "bính đáo",
+   "pos": "Động từ",
+   "vi": "tình cờ gặp",
+   "example": {
+    "hanzi": "碰到朋友",
+    "pinyin": "pèngdào péngyou",
+    "vi": "tình cờ gặp bạn"
+   }
+  },
+  {
+   "hanzi": "设计",
+   "pinyin": "shèjì",
+   "hanViet": "thiết kế",
+   "pos": "Danh từ",
+   "vi": "thiết kế",
+   "example": {
+    "hanzi": "做设计",
+    "pinyin": "zuò shèjì",
+    "vi": "làm thiết kế"
+   }
+  },
+  {
+   "hanzi": "旅行社",
+   "pinyin": "lǚxíngshè",
+   "hanViet": "lữ hành xã",
+   "pos": "Danh từ",
+   "vi": "công ty du lịch",
+   "example": {
+    "hanzi": "在旅行社工作",
+    "pinyin": "zài lǚxíngshè gōngzuò",
+    "vi": "làm ở công ty du lịch"
+   }
+  },
+  {
+   "hanzi": "部门",
+   "pinyin": "bùmén",
+   "hanViet": "bộ môn",
+   "pos": "Danh từ",
+   "vi": "phòng ban",
+   "example": {
+    "hanzi": "部门经理",
+    "pinyin": "bùmén jīnglǐ",
+    "vi": "trưởng phòng"
+   }
+  },
+  {
+   "hanzi": "恭喜",
+   "pinyin": "gōngxǐ",
+   "hanViet": "cung hỷ",
+   "pos": "Động từ",
+   "vi": "chúc mừng",
+   "example": {
+    "hanzi": "恭喜你",
+    "pinyin": "gōngxǐ nǐ",
+    "vi": "chúc mừng cậu"
+   }
+  },
+  {
+   "hanzi": "压力",
+   "pinyin": "yālì",
+   "hanViet": "áp lực",
+   "pos": "Danh từ",
+   "vi": "áp lực",
+   "example": {
+    "hanzi": "压力很大",
+    "pinyin": "yālì hěn dà",
+    "vi": "áp lực lớn"
+   }
+  },
+  {
+   "hanzi": "值得",
+   "pinyin": "zhíde",
+   "hanViet": "trị đắc",
+   "pos": "Động từ",
+   "vi": "đáng",
+   "example": {
+    "hanzi": "很值得",
+    "pinyin": "hěn zhíde",
+    "vi": "rất đáng"
+   }
+  },
+  {
+   "hanzi": "改天",
+   "pinyin": "gǎitiān",
+   "hanViet": "cải thiên",
+   "pos": "Danh từ",
+   "vi": "hôm khác",
+   "example": {
+    "hanzi": "改天再聊",
+    "pinyin": "gǎitiān zài liáo",
+    "vi": "hôm khác nói tiếp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trần Lỗi đang làm gì?",
+   "audio": "我换了一份工作，现在在一家科技公司做设计。",
+   "options": [
+    "Thiết kế ở công ty công nghệ",
+    "Hướng dẫn viên du lịch",
+    "Giáo viên"
+   ],
+   "answer": 0,
+   "explain": "在科技公司做设计."
+  },
+  {
+   "type": "choice",
+   "prompt": "改天 nghĩa là gì?",
+   "options": [
+    "công ty du lịch",
+    "phòng ban",
+    "thiết kế",
+    "hôm khác"
+   ],
+   "answer": 3,
+   "explain": "改天 (gǎitiān): hôm khác."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn nghe tin bạn mình được thăng chức. Nói gì hợp nhất?",
+   "options": [
+    "太厉害了！恭喜恭喜。",
+    "是吗？那又怎么样。",
+    "你怎么升的？"
+   ],
+   "answer": 0,
+   "explain": "Khen + chúc mừng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Họ hẹn đi ăn ở đâu?",
+   "options": [
+    "Nhà hàng Việt Nam",
+    "Nhà hàng Ý",
+    "Ở nhà Mỹ Linh"
+   ],
+   "answer": 0,
+   "explain": "很不错的越南餐厅."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "压力",
+     "áp lực"
+    ],
+    [
+     "部门",
+     "phòng ban"
+    ],
+    [
+     "改天",
+     "hôm khác"
+    ],
+    [
+     "恭喜",
+     "chúc mừng"
+    ]
+   ],
+   "explain": "压力 áp lực · 部门 phòng ban · 改天 hôm khác · 恭喜 chúc mừng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这道菜",
+    "一点儿",
+    "也不",
+    "辣"
+   ],
+   "vi": "Món này không cay chút nào.",
+   "explain": "一点儿也不 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "压力",
+   "answer": "yālì",
+   "vi": "áp lực",
+   "explain": "压力 đọc là yālì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我换了一份工作，现在在一家科技公司做设计。你呢？",
+   "pinyin": "Wǒ huàn le yí fèn gōngzuò, xiànzài zài yì jiā kējì gōngsī zuò shèjì. Nǐ ne?",
+   "vi": "Mình đổi việc rồi, giờ làm thiết kế ở một công ty công nghệ. Còn cậu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "说实话，挺大的。但是我觉得能学到很多东西，值得。",
+   "pinyin": "Shuō shíhuà, tǐng dà de. Dànshì wǒ juéde néng xué dào hěn duō dōngxi, zhíde.",
+   "vi": "Nói thật là khá lớn. Nhưng mình thấy học được nhiều thứ, đáng lắm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好啊，周六怎么样？我知道一家很不错的越南餐厅。",
+   "pinyin": "Hǎo a, zhōuliù zěnmeyàng? Wǒ zhīdào yì jiā hěn búcuò de Yuènán cāntīng.",
+   "vi": "Được, thứ bảy thế nào? Mình biết một nhà hàng Việt Nam rất ngon."
+  }
+ ]
+}

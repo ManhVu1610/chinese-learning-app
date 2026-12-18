@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-09",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 9,
+ "title": "Xin lỗi và giải thích",
+ "desc": "Xin lỗi chân thành, giải thích nguyên nhân và đưa ra cách khắc phục.",
+ "grammar": "道歉",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "陈磊，实在对不起，我把你借给我的书弄脏了。",
+   "pinyin": "Chén Lěi, shízài duìbuqǐ, wǒ bǎ nǐ jiè gěi wǒ de shū nòng zāng le.",
+   "vi": "Trần Lỗi, thật sự xin lỗi, mình làm bẩn cuốn sách cậu cho mượn rồi."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "啊？怎么回事？",
+   "pinyin": "Á? Zěnme huí shì?",
+   "vi": "Hả? Sao vậy?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "昨天在咖啡馆看书，不小心把咖啡洒在上面了。都怪我太粗心。",
+   "pinyin": "Zuótiān zài kāfēiguǎn kàn shū, bù xiǎoxīn bǎ kāfēi sǎ zài shàngmiàn le. Dōu guài wǒ tài cūxīn.",
+   "vi": "Hôm qua đọc sách ở quán cà phê, không cẩn thận làm đổ cà phê lên. Đều tại mình quá cẩu thả."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "没事儿，人没烫着就好。",
+   "pinyin": "Méi shìr, rén méi tàng zháo jiù hǎo.",
+   "vi": "Không sao, người không bị bỏng là được."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我已经在网上又买了一本新的，明天就能到。",
+   "pinyin": "Wǒ yǐjīng zài wǎngshang yòu mǎi le yì běn xīn de, míngtiān jiù néng dào.",
+   "vi": "Mình đã mua lại một cuốn mới trên mạng rồi, mai là tới."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "你太客气了，其实不用买新的。",
+   "pinyin": "Nǐ tài kèqi le, qíshí búyòng mǎi xīn de.",
+   "vi": "Cậu khách sáo quá, thật ra không cần mua mới đâu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "应该的。以后借东西我一定会更加小心。",
+   "pinyin": "Yīnggāi de. Yǐhòu jiè dōngxi wǒ yídìng huì gèngjiā xiǎoxīn.",
+   "vi": "Nên mà. Sau này mượn đồ mình nhất định sẽ cẩn thận hơn."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "好了好了，别放在心上。",
+   "pinyin": "Hǎo le hǎo le, bié fàng zài xīn shang.",
+   "vi": "Thôi được rồi, đừng để bụng."
+  }
+ ],
+ "lecture": [
+  "Xin lỗi đủ ý: 实在对不起 → kể việc → nhận lỗi (都怪我……) → khắc phục → hứa (以后一定……).",
+  "实在 làm lời xin lỗi chân thành hơn 对不起 đơn thuần.",
+  "Đáp lại lời xin lỗi: 没事儿 / 别放在心上.",
+  "都怪 + người: đều tại ai."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đều tại",
+   "formula": "都怪 + người + (太) + Adj",
+   "examples": [
+    {
+     "hanzi": "都怪我太粗心。",
+     "pinyin": "Dōu guài wǒ tài cūxīn.",
+     "vi": "Đều tại mình quá cẩu thả."
+    },
+    {
+     "hanzi": "都怪我起晚了，害大家等了半天。",
+     "pinyin": "Dōu guài wǒ qǐ wǎn le, hài dàjiā děng le bàntiān.",
+     "vi": "Đều tại mình dậy muộn, làm mọi người đợi mãi."
+    }
+   ]
+  },
+  {
+   "title": "Làm cho (kết quả)",
+   "formula": "把 + O + V + kết quả + 了",
+   "examples": [
+    {
+     "hanzi": "我把你借给我的书弄脏了。",
+     "pinyin": "Wǒ bǎ nǐ jiè gěi wǒ de shū nòng zāng le.",
+     "vi": "Mình làm bẩn cuốn sách cậu cho mượn rồi."
+    },
+    {
+     "hanzi": "他把杯子打破了。",
+     "pinyin": "Tā bǎ bēizi dǎpò le.",
+     "vi": "Anh ấy làm vỡ cái cốc rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "别放在心上 = đừng để bụng; 应该的 = việc nên làm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "实在",
+   "pinyin": "shízài",
+   "hanViet": "thực tại",
+   "pos": "Phó từ",
+   "vi": "thật sự",
+   "example": {
+    "hanzi": "实在对不起",
+    "pinyin": "shízài duìbuqǐ",
+    "vi": "thật sự xin lỗi"
+   }
+  },
+  {
+   "hanzi": "弄脏",
+   "pinyin": "nòng zāng",
+   "hanViet": "lộng tạng",
+   "pos": "Động từ",
+   "vi": "làm bẩn",
+   "example": {
+    "hanzi": "弄脏了书",
+    "pinyin": "nòng zāng le shū",
+    "vi": "làm bẩn sách"
+   }
+  },
+  {
+   "hanzi": "洒",
+   "pinyin": "sǎ",
+   "hanViet": "sái",
+   "pos": "Động từ",
+   "vi": "làm đổ, vương vãi",
+   "example": {
+    "hanzi": "把咖啡洒了",
+    "pinyin": "bǎ kāfēi sǎ le",
+    "vi": "làm đổ cà phê"
+   }
+  },
+  {
+   "hanzi": "怪",
+   "pinyin": "guài",
+   "hanViet": "quái",
+   "pos": "Động từ",
+   "vi": "trách, đổ lỗi",
+   "example": {
+    "hanzi": "都怪我",
+    "pinyin": "dōu guài wǒ",
+    "vi": "đều tại tôi"
+   }
+  },
+  {
+   "hanzi": "粗心",
+   "pinyin": "cūxīn",
+   "hanViet": "thô tâm",
+   "pos": "Tính từ",
+   "vi": "cẩu thả",
+   "example": {
+    "hanzi": "太粗心",
+    "pinyin": "tài cūxīn",
+    "vi": "quá cẩu thả"
+   }
+  },
+  {
+   "hanzi": "烫",
+   "pinyin": "tàng",
+   "hanViet": "thang",
+   "pos": "Động từ",
+   "vi": "bỏng",
+   "example": {
+    "hanzi": "没烫着",
+    "pinyin": "méi tàng zháo",
+    "vi": "không bị bỏng"
+   }
+  },
+  {
+   "hanzi": "客气",
+   "pinyin": "kèqi",
+   "hanViet": "khách khí",
+   "pos": "Tính từ",
+   "vi": "khách sáo",
+   "example": {
+    "hanzi": "太客气了",
+    "pinyin": "tài kèqi le",
+    "vi": "khách sáo quá"
+   }
+  },
+  {
+   "hanzi": "更加",
+   "pinyin": "gèngjiā",
+   "hanViet": "cánh gia",
+   "pos": "Phó từ",
+   "vi": "càng thêm",
+   "example": {
+    "hanzi": "更加小心",
+    "pinyin": "gèngjiā xiǎoxīn",
+    "vi": "cẩn thận hơn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuốn sách bị bẩn vì sao?",
+   "audio": "不小心把咖啡洒在上面了。",
+   "options": [
+    "Đổ cà phê lên",
+    "Bị mưa ướt",
+    "Trẻ con vẽ lên"
+   ],
+   "answer": 0,
+   "explain": "把咖啡洒在上面."
+  },
+  {
+   "type": "choice",
+   "prompt": "烫 nghĩa là gì?",
+   "options": [
+    "làm đổ",
+    "thật sự",
+    "bỏng",
+    "làm bẩn"
+   ],
+   "answer": 2,
+   "explain": "烫 (tàng): bỏng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn đến muộn khiến mọi người phải đợi. Câu xin lỗi nào chân thành nhất?",
+   "options": [
+    "实在对不起，都怪我起晚了。",
+    "没办法，路上堵车。",
+    "你们怎么不先走？"
+   ],
+   "answer": 0,
+   "explain": "实在对不起 + nhận lỗi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh đã khắc phục thế nào?",
+   "options": [
+    "Mua cuốn sách mới",
+    "Trả tiền mặt",
+    "Lau sạch sách"
+   ],
+   "answer": 0,
+   "explain": "又买了一本新的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "更加",
+     "càng thêm"
+    ],
+    [
+     "怪",
+     "trách"
+    ],
+    [
+     "客气",
+     "khách sáo"
+    ],
+    [
+     "洒",
+     "làm đổ"
+    ]
+   ],
+   "explain": "更加 càng thêm · 怪 trách · 客气 khách sáo · 洒 làm đổ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "把杯子",
+    "打破",
+    "了"
+   ],
+   "vi": "Anh ấy làm vỡ cái cốc rồi.",
+   "explain": "把 + O + V + kết quả."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "客气",
+   "answer": "kèqi",
+   "vi": "khách sáo",
+   "explain": "客气 đọc là kèqi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "陈磊，实在对不起，我把你借给我的书弄脏了。",
+   "pinyin": "Chén Lěi, shízài duìbuqǐ, wǒ bǎ nǐ jiè gěi wǒ de shū nòng zāng le.",
+   "vi": "Trần Lỗi, thật sự xin lỗi, mình làm bẩn cuốn sách cậu cho mượn rồi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "昨天在咖啡馆看书，不小心把咖啡洒在上面了。都怪我太粗心。",
+   "pinyin": "Zuótiān zài kāfēiguǎn kàn shū, bù xiǎoxīn bǎ kāfēi sǎ zài shàngmiàn le. Dōu guài wǒ tài cūxīn.",
+   "vi": "Hôm qua đọc sách ở quán cà phê, không cẩn thận làm đổ cà phê lên. Đều tại mình quá cẩu thả."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我已经在网上又买了一本新的，明天就能到。",
+   "pinyin": "Wǒ yǐjīng zài wǎngshang yòu mǎi le yì běn xīn de, míngtiān jiù néng dào.",
+   "vi": "Mình đã mua lại một cuốn mới trên mạng rồi, mai là tới."
+  }
+ ]
+}

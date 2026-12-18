@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-speaking-76",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 76,
+ "title": "Đọc to đoạn văn: ngắt nghỉ",
+ "desc": "Luyện ngắt nghỉ (停顿) khi đọc to: theo dấu câu, theo cụm nghĩa, ngắt nhấn mạnh; tránh ngắt sai làm đổi nghĩa.",
+ "grammar": "朗读 · 停顿",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "美玲，读长句子的时候，你在哪儿换气？",
+   "pinyin": "Měilíng, dú cháng jùzi de shíhou, nǐ zài nǎr huàn qì?",
+   "vi": "Mỹ Linh, khi đọc câu dài, em lấy hơi ở đâu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "没气了就停，有时候停在一个词的中间。",
+   "pinyin": "Méi qì le jiù tíng, yǒu shíhou tíng zài yí ge cí de zhōngjiān.",
+   "vi": "Hết hơi thì dừng, có lúc dừng giữa một từ."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "这就是问题。停顿首先要看标点：逗号短停，句号长停，段落之间停得更长。",
+   "pinyin": "Zhè jiù shì wèntí. Tíngdùn shǒuxiān yào kàn biāodiǎn: dòuhào duǎn tíng, jùhào cháng tíng, duànluò zhījiān tíng de gèng cháng.",
+   "vi": "Đó chính là vấn đề. Ngắt nghỉ trước hết nhìn dấu câu: dấu phẩy nghỉ ngắn, dấu chấm nghỉ dài, giữa các đoạn nghỉ dài hơn nữa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可是没有标点的长句子怎么办？",
+   "pinyin": "Kěshì méiyǒu biāodiǎn de cháng jùzi zěnme bàn?",
+   "vi": "Nhưng câu dài không có dấu câu thì làm sao?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "按意思分组。比如\"那位从南方来的年轻老师/给我们上了第一课\"，主语和谓语之间可以停一下。",
+   "pinyin": "Àn yìsi fēnzǔ. Bǐrú \"nà wèi cóng nánfāng lái de niánqīng lǎoshī / gěi wǒmen shàng le dì yī kè\", zhǔyǔ hé wèiyǔ zhījiān kěyǐ tíng yíxià.",
+   "vi": "Chia nhóm theo ý nghĩa. Ví dụ \"Cô giáo trẻ đến từ miền Nam ấy / dạy chúng tôi bài đầu tiên\", giữa chủ ngữ và vị ngữ có thể nghỉ một chút."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果停错了地方，意思会不会变？",
+   "pinyin": "Rúguǒ tíng cuò le dìfang, yìsi huì bu huì biàn?",
+   "vi": "Nếu ngắt sai chỗ, ý có bị đổi không?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "会的。\"我看见她/笑了\"和\"我看见/她笑了\"，重点就不一样。",
+   "pinyin": "Huì de. \"Wǒ kànjiàn tā / xiào le\" hé \"wǒ kànjiàn / tā xiào le\", zhòngdiǎn jiù bù yíyàng.",
+   "vi": "Có. \"Tôi nhìn thấy cô ấy / (rồi tôi) cười\" và \"Tôi thấy / cô ấy cười\", trọng tâm khác nhau."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我以后先在文章上画好停顿符号，再练习换气。",
+   "pinyin": "Nà wǒ yǐhòu xiān zài wénzhāng shang huà hǎo tíngdùn fúhào, zài liànxí huàn qì.",
+   "vi": "Vậy sau này em sẽ vẽ ký hiệu ngắt nghỉ lên bài trước, rồi luyện lấy hơi."
+  }
+ ],
+ "lecture": [
+  "Ngắt theo dấu câu: 逗号 nghỉ ngắn, 句号 nghỉ dài, giữa đoạn nghỉ dài hơn.",
+  "Câu dài không dấu: ngắt theo cụm nghĩa, thường giữa chủ ngữ dài và vị ngữ.",
+  "Không bao giờ ngắt giữa một từ; lấy hơi (换气) ở chỗ nghỉ.",
+  "Ngắt sai có thể đổi trọng tâm hoặc nghĩa câu; đánh dấu \"/\" trước khi đọc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dựa theo",
+   "formula": "按 + tiêu chí + V",
+   "examples": [
+    {
+     "hanzi": "按意思分组。",
+     "pinyin": "Àn yìsi fēnzǔ.",
+     "vi": "Chia nhóm theo ý nghĩa."
+    },
+    {
+     "hanzi": "请按顺序排队。",
+     "pinyin": "Qǐng àn shùnxù páiduì.",
+     "vi": "Xin xếp hàng theo thứ tự."
+    }
+   ]
+  },
+  {
+   "title": "Giữa A và B",
+   "formula": "A 和 B 之间",
+   "examples": [
+    {
+     "hanzi": "段落之间要停得长一些。",
+     "pinyin": "Duànluò zhījiān yào tíng de cháng yìxiē.",
+     "vi": "Giữa các đoạn phải nghỉ lâu hơn."
+    },
+    {
+     "hanzi": "朋友之间应该互相信任。",
+     "pinyin": "Péngyou zhījiān yīnggāi hùxiāng xìnrèn.",
+     "vi": "Giữa bạn bè nên tin tưởng nhau."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "停顿 = ngắt nghỉ; 换气 = lấy hơi; 标点 = dấu câu; 逗号 = dấu phẩy."
+ ],
+ "vocab": [
+  {
+   "hanzi": "停顿",
+   "pinyin": "tíngdùn",
+   "hanViet": "đình đốn",
+   "pos": "Động từ",
+   "vi": "ngắt, nghỉ",
+   "example": {
+    "hanzi": "适当停顿",
+    "pinyin": "shìdàng tíngdùn",
+    "vi": "ngắt nghỉ hợp lý"
+   }
+  },
+  {
+   "hanzi": "换气",
+   "pinyin": "huàn qì",
+   "hanViet": "hoán khí",
+   "pos": "Động từ",
+   "vi": "lấy hơi",
+   "example": {
+    "hanzi": "学会换气",
+    "pinyin": "xuéhuì huàn qì",
+    "vi": "học cách lấy hơi"
+   }
+  },
+  {
+   "hanzi": "标点",
+   "pinyin": "biāodiǎn",
+   "hanViet": "tiêu điểm",
+   "pos": "Danh từ",
+   "vi": "dấu câu",
+   "example": {
+    "hanzi": "标点符号",
+    "pinyin": "biāodiǎn fúhào",
+    "vi": "dấu chấm câu"
+   }
+  },
+  {
+   "hanzi": "逗号",
+   "pinyin": "dòuhào",
+   "hanViet": "đậu hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu phẩy",
+   "example": {
+    "hanzi": "加个逗号",
+    "pinyin": "jiā ge dòuhào",
+    "vi": "thêm dấu phẩy"
+   }
+  },
+  {
+   "hanzi": "段落",
+   "pinyin": "duànluò",
+   "hanViet": "đoạn lạc",
+   "pos": "Danh từ",
+   "vi": "đoạn văn",
+   "example": {
+    "hanzi": "第一段落",
+    "pinyin": "dì yī duànluò",
+    "vi": "đoạn thứ nhất"
+   }
+  },
+  {
+   "hanzi": "主语",
+   "pinyin": "zhǔyǔ",
+   "hanViet": "chủ ngữ",
+   "pos": "Danh từ",
+   "vi": "chủ ngữ",
+   "example": {
+    "hanzi": "找出主语",
+    "pinyin": "zhǎo chū zhǔyǔ",
+    "vi": "tìm chủ ngữ"
+   }
+  },
+  {
+   "hanzi": "谓语",
+   "pinyin": "wèiyǔ",
+   "hanViet": "vị ngữ",
+   "pos": "Danh từ",
+   "vi": "vị ngữ",
+   "example": {
+    "hanzi": "主语和谓语",
+    "pinyin": "zhǔyǔ hé wèiyǔ",
+    "vi": "chủ ngữ và vị ngữ"
+   }
+  },
+  {
+   "hanzi": "符号",
+   "pinyin": "fúhào",
+   "hanViet": "phù hiệu",
+   "pos": "Danh từ",
+   "vi": "ký hiệu",
+   "example": {
+    "hanzi": "停顿符号",
+    "pinyin": "tíngdùn fúhào",
+    "vi": "ký hiệu ngắt nghỉ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Gặp dấu phẩy thì sao?",
+   "audio": "停顿首先要看标点：逗号短停，句号长停。",
+   "options": [
+    "Nghỉ dài",
+    "Nghỉ ngắn",
+    "Không nghỉ"
+   ],
+   "answer": 1,
+   "explain": "逗号短停."
+  },
+  {
+   "type": "choice",
+   "prompt": "主语 nghĩa là gì?",
+   "options": [
+    "lấy hơi",
+    "đoạn văn",
+    "dấu phẩy",
+    "chủ ngữ"
+   ],
+   "answer": 3,
+   "explain": "主语 (zhǔyǔ): chủ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu dài không có dấu câu nên ngắt ở đâu?",
+   "options": [
+    "Bất cứ khi nào hết hơi",
+    "Giữa cụm nghĩa, như giữa chủ ngữ và vị ngữ",
+    "Giữa một từ"
+   ],
+   "answer": 1,
+   "explain": "按意思分组."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngắt sai chỗ có thể gây ra điều gì?",
+   "options": [
+    "Không ảnh hưởng gì",
+    "Đổi trọng tâm hoặc nghĩa",
+    "Chỉ làm đọc chậm hơn"
+   ],
+   "answer": 1,
+   "explain": "重点就不一样."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "谓语",
+     "vị ngữ"
+    ],
+    [
+     "换气",
+     "lấy hơi"
+    ],
+    [
+     "逗号",
+     "dấu phẩy"
+    ],
+    [
+     "标点",
+     "dấu câu"
+    ]
+   ],
+   "explain": "谓语 vị ngữ · 换气 lấy hơi · 逗号 dấu phẩy · 标点 dấu câu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "段落",
+    "之间",
+    "要",
+    "停得",
+    "长一些"
+   ],
+   "vi": "Giữa các đoạn phải nghỉ lâu hơn.",
+   "explain": "A和B之间."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "符号",
+   "answer": "fúhào",
+   "vi": "ký hiệu",
+   "explain": "符号 đọc là fúhào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这就是问题。停顿首先要看标点：逗号短停，句号长停，段落之间停得更长。",
+   "pinyin": "Zhè jiù shì wèntí. Tíngdùn shǒuxiān yào kàn biāodiǎn: dòuhào duǎn tíng, jùhào cháng tíng, duànluò zhījiān tíng de gèng cháng.",
+   "vi": "Đó chính là vấn đề. Ngắt nghỉ trước hết nhìn dấu câu: dấu phẩy nghỉ ngắn, dấu chấm nghỉ dài, giữa các đoạn nghỉ dài hơn nữa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "按意思分组。比如\"那位从南方来的年轻老师/给我们上了第一课\"，主语和谓语之间可以停一下。",
+   "pinyin": "Àn yìsi fēnzǔ. Bǐrú \"nà wèi cóng nánfāng lái de niánqīng lǎoshī / gěi wǒmen shàng le dì yī kè\", zhǔyǔ hé wèiyǔ zhījiān kěyǐ tíng yíxià.",
+   "vi": "Chia nhóm theo ý nghĩa. Ví dụ \"Cô giáo trẻ đến từ miền Nam ấy / dạy chúng tôi bài đầu tiên\", giữa chủ ngữ và vị ngữ có thể nghỉ một chút."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "会的。\"我看见她/笑了\"和\"我看见/她笑了\"，重点就不一样。",
+   "pinyin": "Huì de. \"Wǒ kànjiàn tā / xiào le\" hé \"wǒ kànjiàn / tā xiào le\", zhòngdiǎn jiù bù yíyàng.",
+   "vi": "Có. \"Tôi nhìn thấy cô ấy / (rồi tôi) cười\" và \"Tôi thấy / cô ấy cười\", trọng tâm khác nhau."
+  }
+ ]
+}

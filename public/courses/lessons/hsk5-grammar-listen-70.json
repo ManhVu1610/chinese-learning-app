@@ -1,0 +1,327 @@
+{
+ "id": "hsk5-grammar-listen-70",
+ "course": "hsk5",
+ "module": "grammar-listen",
+ "number": 70,
+ "title": "Nghe tin tức ngắn",
+ "desc": "Luyện nghe bản tin ngắn về thời tiết, giao thông và đời sống thành phố.",
+ "grammar": "新闻",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "王浩",
+   "hanViet": "Vương Hạo",
+   "color": "sky"
+  },
+  "ly": {
+   "name": "林悦",
+   "hanViet": "Lâm Duyệt",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ly",
+   "hanzi": "各位听众早上好，下面播报今天的新闻。",
+   "pinyin": "Gèwèi tīngzhòng zǎoshang hǎo, xiàmiàn bōbào jīntiān de xīnwén.",
+   "vi": "Chào buổi sáng quý thính giả, sau đây là bản tin hôm nay."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "据气象台预报，本周末将有大雨，请市民注意出行安全。",
+   "pinyin": "Jù qìxiàngtái yùbào, běn zhōumò jiāng yǒu dàyǔ, qǐng shìmín zhùyì chūxíng ānquán.",
+   "vi": "Theo dự báo của đài khí tượng, cuối tuần này sẽ có mưa lớn, đề nghị người dân chú ý an toàn khi đi lại."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "另外，地铁五号线从下个月起正式开通。",
+   "pinyin": "Lìngwài, dìtiě wǔ hào xiàn cóng xià ge yuè qǐ zhèngshì kāitōng.",
+   "vi": "Ngoài ra, tuyến tàu điện ngầm số 5 chính thức khai thông từ tháng sau."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "据统计，开通后每天可以减少约两万辆私家车。",
+   "pinyin": "Jù tǒngjì, kāitōng hòu měi tiān kěyǐ jiǎnshǎo yuē liǎng wàn liàng sījiāchē.",
+   "vi": "Theo thống kê, sau khi khai thông mỗi ngày có thể giảm khoảng hai vạn xe riêng."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "五号线终于要开了！我上班就方便多了。",
+   "pinyin": "Wǔ hào xiàn zhōngyú yào kāi le! Wǒ shàngbān jiù fāngbiàn duō le.",
+   "vi": "Tuyến số 5 cuối cùng sắp chạy rồi! Mình đi làm sẽ tiện hơn nhiều."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "最后一条：市图书馆将于本月二十日举办读书节。",
+   "pinyin": "Zuìhòu yì tiáo: shì túshūguǎn jiāng yú běn yuè èrshí rì jǔbàn dúshūjié.",
+   "vi": "Tin cuối: thư viện thành phố sẽ tổ chức lễ hội đọc sách vào ngày 20 tháng này."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "读书节？我们一起去看看吧。",
+   "pinyin": "Dúshūjié? Wǒmen yìqǐ qù kànkan ba.",
+   "vi": "Lễ hội đọc sách? Chúng ta cùng đi xem nhé."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "好啊，不过要先看看那天下不下雨。",
+   "pinyin": "Hǎo a, búguò yào xiān kànkan nà tiān xià bu xià yǔ.",
+   "vi": "Được, nhưng phải xem hôm đó có mưa không đã."
+  }
+ ],
+ "lecture": [
+  "Tin tức hay mở đầu bằng 据 + nguồn (据气象台预报, 据统计): theo ….",
+  "将 = sẽ (văn viết), 于 = vào (thời gian, địa điểm): 将于本月二十日举办.",
+  "Từ nối giữa các tin: 另外 (ngoài ra), 此外 (ngoài ra), 最后 (cuối cùng).",
+  "Khi nghe tin, chú ý con số, thời gian và địa điểm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Theo … (nguồn tin)",
+   "formula": "据 + nguồn + V，……",
+   "examples": [
+    {
+     "hanzi": "据气象台预报，本周末将有大雨。",
+     "pinyin": "Jù qìxiàngtái yùbào, běn zhōumò jiāng yǒu dàyǔ.",
+     "vi": "Theo dự báo của đài khí tượng, cuối tuần này sẽ có mưa lớn."
+    },
+    {
+     "hanzi": "据统计，每天可以减少约两万辆私家车。",
+     "pinyin": "Jù tǒngjì, měi tiān kěyǐ jiǎnshǎo yuē liǎng wàn liàng sījiāchē.",
+     "vi": "Theo thống kê, mỗi ngày có thể giảm khoảng hai vạn xe riêng."
+    }
+   ]
+  },
+  {
+   "title": "Sẽ vào (văn viết)",
+   "formula": "S + 将于 + thời gian + V",
+   "examples": [
+    {
+     "hanzi": "市图书馆将于本月二十日举办读书节。",
+     "pinyin": "Shì túshūguǎn jiāng yú běn yuè èrshí rì jǔbàn dúshūjié.",
+     "vi": "Thư viện thành phố sẽ tổ chức lễ hội đọc sách vào ngày 20 tháng này."
+    },
+    {
+     "hanzi": "会议将于明天上午九点开始。",
+     "pinyin": "Huìyì jiāng yú míngtiān shàngwǔ jiǔ diǎn kāishǐ.",
+     "vi": "Cuộc họp sẽ bắt đầu lúc 9 giờ sáng mai."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "播报 = phát thanh, đưa tin; 听众 = thính giả (đài), 观众 = khán giả (TV)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "听众",
+   "pinyin": "tīngzhòng",
+   "hanViet": "thính chúng",
+   "pos": "Danh từ",
+   "vi": "thính giả",
+   "example": {
+    "hanzi": "各位听众",
+    "pinyin": "gèwèi tīngzhòng",
+    "vi": "quý thính giả"
+   }
+  },
+  {
+   "hanzi": "播报",
+   "pinyin": "bōbào",
+   "hanViet": "bá báo",
+   "pos": "Động từ",
+   "vi": "đưa tin",
+   "example": {
+    "hanzi": "播报新闻",
+    "pinyin": "bōbào xīnwén",
+    "vi": "đưa tin"
+   }
+  },
+  {
+   "hanzi": "气象台",
+   "pinyin": "qìxiàngtái",
+   "hanViet": "khí tượng đài",
+   "pos": "Danh từ",
+   "vi": "đài khí tượng",
+   "example": {
+    "hanzi": "气象台预报",
+    "pinyin": "qìxiàngtái yùbào",
+    "vi": "đài khí tượng dự báo"
+   }
+  },
+  {
+   "hanzi": "市民",
+   "pinyin": "shìmín",
+   "hanViet": "thị dân",
+   "pos": "Danh từ",
+   "vi": "người dân thành phố",
+   "example": {
+    "hanzi": "请市民注意",
+    "pinyin": "qǐng shìmín zhùyì",
+    "vi": "đề nghị người dân chú ý"
+   }
+  },
+  {
+   "hanzi": "出行",
+   "pinyin": "chūxíng",
+   "hanViet": "xuất hành",
+   "pos": "Động từ",
+   "vi": "đi lại, ra đường",
+   "example": {
+    "hanzi": "出行安全",
+    "pinyin": "chūxíng ānquán",
+    "vi": "an toàn đi lại"
+   }
+  },
+  {
+   "hanzi": "开通",
+   "pinyin": "kāitōng",
+   "hanViet": "khai thông",
+   "pos": "Động từ",
+   "vi": "đưa vào hoạt động",
+   "example": {
+    "hanzi": "正式开通",
+    "pinyin": "zhèngshì kāitōng",
+    "vi": "chính thức khai thông"
+   }
+  },
+  {
+   "hanzi": "统计",
+   "pinyin": "tǒngjì",
+   "hanViet": "thống kê",
+   "pos": "Danh từ",
+   "vi": "thống kê",
+   "example": {
+    "hanzi": "据统计",
+    "pinyin": "jù tǒngjì",
+    "vi": "theo thống kê"
+   }
+  },
+  {
+   "hanzi": "私家车",
+   "pinyin": "sījiāchē",
+   "hanViet": "tư gia xa",
+   "pos": "Danh từ",
+   "vi": "xe riêng",
+   "example": {
+    "hanzi": "减少私家车",
+    "pinyin": "jiǎnshǎo sījiāchē",
+    "vi": "giảm xe riêng"
+   }
+  },
+  {
+   "hanzi": "举办",
+   "pinyin": "jǔbàn",
+   "hanViet": "cử biện",
+   "pos": "Động từ",
+   "vi": "tổ chức",
+   "example": {
+    "hanzi": "举办读书节",
+    "pinyin": "jǔbàn dúshūjié",
+    "vi": "tổ chức lễ hội đọc sách"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuối tuần này thời tiết thế nào?",
+   "audio": "据气象台预报，本周末将有大雨。",
+   "options": [
+    "Mưa lớn",
+    "Nắng nóng",
+    "Có tuyết"
+   ],
+   "answer": 0,
+   "explain": "本周末将有大雨."
+  },
+  {
+   "type": "choice",
+   "prompt": "私家车 nghĩa là gì?",
+   "options": [
+    "đi lại",
+    "thống kê",
+    "xe riêng",
+    "đưa tin"
+   ],
+   "answer": 2,
+   "explain": "私家车 (sījiāchē): xe riêng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "统计，每天可以减少约两万辆私家车。",
+   "options": [
+    "据",
+    "从",
+    "对"
+   ],
+   "answer": 0,
+   "vi": "Theo thống kê, mỗi ngày giảm khoảng hai vạn xe riêng.",
+   "explain": "据 + nguồn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "会议",
+    "将于",
+    "明天上午九点",
+    "开始"
+   ],
+   "vi": "Cuộc họp sẽ bắt đầu lúc 9 giờ sáng mai.",
+   "explain": "将于 + thời gian + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "私家车",
+     "xe riêng"
+    ],
+    [
+     "听众",
+     "thính giả"
+    ],
+    [
+     "举办",
+     "tổ chức"
+    ],
+    [
+     "播报",
+     "đưa tin"
+    ]
+   ],
+   "explain": "私家车 xe riêng · 听众 thính giả · 举办 tổ chức · 播报 đưa tin."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lễ hội đọc sách tổ chức khi nào?",
+   "options": [
+    "Ngày 20 tháng này",
+    "Cuối tuần này",
+    "Tháng sau"
+   ],
+   "answer": 0,
+   "explain": "将于本月二十日举办."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "举办",
+   "answer": "jǔbàn",
+   "vi": "tổ chức",
+   "explain": "举办 đọc là jǔbàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "据气象台预报，本周末将有大雨，请市民注意出行安全。",
+   "pinyin": "Jù qìxiàngtái yùbào, běn zhōumò jiāng yǒu dàyǔ, qǐng shìmín zhùyì chūxíng ānquán.",
+   "vi": "Theo dự báo của đài khí tượng, cuối tuần này sẽ có mưa lớn, đề nghị người dân chú ý an toàn khi đi lại."
+  }
+ ]
+}

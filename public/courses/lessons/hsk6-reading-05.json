@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-05",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 5,
+ "title": "Cẩm nang du lịch",
+ "desc": "Đọc một bài cẩm nang du lịch Lệ Giang: thời điểm nên đi, giao thông, điểm tham quan, ẩm thực, lưu ý; luyện đọc lướt tìm thông tin.",
+ "grammar": "旅游指南",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zn": {
+   "name": "指南",
+   "hanViet": "Cẩm nang",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zn",
+   "hanzi": "丽江位于云南省西北部，古城、雪山和纳西族文化让它成为了热门旅游目的地。",
+   "pinyin": "Lìjiāng wèiyú Yúnnán shěng xīběi bù, gǔchéng, xuěshān hé Nàxīzú wénhuà ràng tā chéngwéi le rèmén lǚyóu mùdìdì.",
+   "vi": "Lệ Giang nằm ở tây bắc tỉnh Vân Nam, cổ trấn, núi tuyết và văn hóa dân tộc Nạp Tây đã biến nơi đây thành điểm du lịch nổi tiếng."
+  },
+  {
+   "speaker": "zn",
+   "hanzi": "最佳旅游时间是三月到五月以及九月到十一月，此时气候宜人，游客相对较少。",
+   "pinyin": "Zuìjiā lǚyóu shíjiān shì sān yuè dào wǔ yuè yǐjí jiǔ yuè dào shíyī yuè, cǐ shí qìhòu yírén, yóukè xiāngduì jiào shǎo.",
+   "vi": "Thời gian du lịch tốt nhất là tháng 3 đến tháng 5 và tháng 9 đến tháng 11, lúc này khí hậu dễ chịu, du khách tương đối ít."
+  },
+  {
+   "speaker": "zn",
+   "hanzi": "从昆明出发，可乘坐高铁，约三个半小时即可到达；也可以选择飞机，航程不到一小时。",
+   "pinyin": "Cóng Kūnmíng chūfā, kě chéngzuò gāotiě, yuē sān ge bàn xiǎoshí jí kě dàodá; yě kěyǐ xuǎnzé fēijī, hángchéng bú dào yì xiǎoshí.",
+   "vi": "Xuất phát từ Côn Minh, có thể đi tàu cao tốc, khoảng ba tiếng rưỡi là đến; cũng có thể chọn máy bay, đường bay chưa đến một tiếng."
+  },
+  {
+   "speaker": "zn",
+   "hanzi": "古城内不允许机动车通行，建议游客步行游览，慢慢感受石板路和小桥流水。",
+   "pinyin": "Gǔchéng nèi bù yǔnxǔ jīdòngchē tōngxíng, jiànyì yóukè bùxíng yóulǎn, mànmàn gǎnshòu shíbǎnlù hé xiǎo qiáo liú shuǐ.",
+   "vi": "Trong cổ trấn không cho phép xe cơ giới lưu thông, khuyên du khách đi bộ tham quan, từ từ cảm nhận đường lát đá và cầu nhỏ nước chảy."
+  },
+  {
+   "speaker": "zn",
+   "hanzi": "玉龙雪山海拔高，上山前最好准备好厚衣服和氧气瓶，有心脏病的游客应慎重考虑。",
+   "pinyin": "Yùlóng xuěshān hǎibá gāo, shàng shān qián zuìhǎo zhǔnbèi hǎo hòu yīfu hé yǎngqìpíng, yǒu xīnzàngbìng de yóukè yīng shènzhòng kǎolǜ.",
+   "vi": "Núi tuyết Ngọc Long có độ cao lớn, trước khi lên núi tốt nhất chuẩn bị áo dày và bình oxy, du khách có bệnh tim nên cân nhắc thận trọng."
+  },
+  {
+   "speaker": "zn",
+   "hanzi": "当地美食推荐腊排骨火锅和鸡豆凉粉，价格实惠，味道地道。",
+   "pinyin": "Dāngdì měishí tuījiàn làpáigǔ huǒguō hé jīdòu liángfěn, jiàgé shíhuì, wèidào dìdao.",
+   "vi": "Món ngon địa phương đề xuất lẩu sườn hun khói và thạch đậu gà, giá phải chăng, hương vị chuẩn vị."
+  },
+  {
+   "speaker": "zn",
+   "hanzi": "需要提醒的是，古城维护费需在指定窗口缴纳，切勿相信路边的\"低价导游\"。",
+   "pinyin": "Xūyào tíxǐng de shì, gǔchéng wéihùfèi xū zài zhǐdìng chuāngkǒu jiǎonà, qiè wù xiāngxìn lù biān de \"dījià dǎoyóu\".",
+   "vi": "Cần nhắc là phí bảo tồn cổ trấn phải nộp tại quầy chỉ định, tuyệt đối đừng tin \"hướng dẫn viên giá rẻ\" bên đường."
+  },
+  {
+   "speaker": "zn",
+   "hanzi": "总之，丽江适合放慢脚步，与其匆匆打卡，不如找一家客栈住几天。",
+   "pinyin": "Zǒngzhī, Lìjiāng shìhé fàngmàn jiǎobù, yǔqí cōngcōng dǎkǎ, bùrú zhǎo yì jiā kèzhàn zhù jǐ tiān.",
+   "vi": "Tóm lại, Lệ Giang hợp để chậm bước, thay vì vội vàng check-in, chi bằng tìm một nhà trọ ở vài ngày."
+  }
+ ],
+ "lecture": [
+  "Cẩm nang thường theo thứ tự: giới thiệu → thời điểm → giao thông → điểm tham quan → ẩm thực → lưu ý.",
+  "Đọc lướt (跳读) tìm từ khóa câu hỏi: 最佳时间, 乘坐, 不允许, 推荐, 切勿.",
+  "Lời khuyên: 建议, 最好, 应慎重; lời cảnh báo: 需要提醒的是, 切勿.",
+  "Câu kết 与其……不如…… thể hiện quan điểm của người viết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tuyệt đối đừng",
+   "formula": "切勿 + V (văn viết)",
+   "examples": [
+    {
+     "hanzi": "切勿相信路边的低价导游。",
+     "pinyin": "Qiè wù xiāngxìn lù biān de dījià dǎoyóu.",
+     "vi": "Tuyệt đối đừng tin hướng dẫn viên giá rẻ bên đường."
+    },
+    {
+     "hanzi": "药品切勿让儿童接触。",
+     "pinyin": "Yàopǐn qiè wù ràng értóng jiēchù.",
+     "vi": "Tuyệt đối không để trẻ em tiếp xúc thuốc."
+    }
+   ]
+  },
+  {
+   "title": "Thay vì… chi bằng",
+   "formula": "与其 A，不如 B",
+   "examples": [
+    {
+     "hanzi": "与其匆匆打卡，不如住几天。",
+     "pinyin": "Yǔqí cōngcōng dǎkǎ, bùrú zhù jǐ tiān.",
+     "vi": "Thay vì vội vàng check-in, chi bằng ở lại vài ngày."
+    },
+    {
+     "hanzi": "与其抱怨，不如行动。",
+     "pinyin": "Yǔqí bàoyuàn, bùrú xíngdòng.",
+     "vi": "Thay vì than phiền, chi bằng hành động."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "纳西族 = dân tộc Nạp Tây; 海拔 = độ cao so với mặt biển; 客栈 = nhà trọ kiểu cổ; 打卡 (du lịch) = check-in."
+ ],
+ "vocab": [
+  {
+   "hanzi": "目的地",
+   "pinyin": "mùdìdì",
+   "hanViet": "mục đích địa",
+   "pos": "Danh từ",
+   "vi": "điểm đến",
+   "example": {
+    "hanzi": "旅游目的地",
+    "pinyin": "lǚyóu mùdìdì",
+    "vi": "điểm đến du lịch"
+   }
+  },
+  {
+   "hanzi": "宜人",
+   "pinyin": "yírén",
+   "hanViet": "nghi nhân",
+   "pos": "Tính từ",
+   "vi": "dễ chịu",
+   "example": {
+    "hanzi": "气候宜人",
+    "pinyin": "qìhòu yírén",
+    "vi": "khí hậu dễ chịu"
+   }
+  },
+  {
+   "hanzi": "游览",
+   "pinyin": "yóulǎn",
+   "hanViet": "du lãm",
+   "pos": "Động từ",
+   "vi": "tham quan",
+   "example": {
+    "hanzi": "游览古城",
+    "pinyin": "yóulǎn gǔchéng",
+    "vi": "tham quan cổ trấn"
+   }
+  },
+  {
+   "hanzi": "海拔",
+   "pinyin": "hǎibá",
+   "hanViet": "hải bạt",
+   "pos": "Danh từ",
+   "vi": "độ cao so với mặt biển",
+   "example": {
+    "hanzi": "海拔很高",
+    "pinyin": "hǎibá hěn gāo",
+    "vi": "độ cao rất lớn"
+   }
+  },
+  {
+   "hanzi": "慎重",
+   "pinyin": "shènzhòng",
+   "hanViet": "thận trọng",
+   "pos": "Tính từ",
+   "vi": "thận trọng",
+   "example": {
+    "hanzi": "慎重考虑",
+    "pinyin": "shènzhòng kǎolǜ",
+    "vi": "cân nhắc thận trọng"
+   }
+  },
+  {
+   "hanzi": "实惠",
+   "pinyin": "shíhuì",
+   "hanViet": "thực huệ",
+   "pos": "Tính từ",
+   "vi": "phải chăng, lợi",
+   "example": {
+    "hanzi": "价格实惠",
+    "pinyin": "jiàgé shíhuì",
+    "vi": "giá phải chăng"
+   }
+  },
+  {
+   "hanzi": "地道",
+   "pinyin": "dìdao",
+   "hanViet": "địa đạo",
+   "pos": "Tính từ",
+   "vi": "chuẩn vị, chính gốc",
+   "example": {
+    "hanzi": "地道的川菜",
+    "pinyin": "dìdao de chuāncài",
+    "vi": "món Tứ Xuyên chính gốc"
+   }
+  },
+  {
+   "hanzi": "缴纳",
+   "pinyin": "jiǎonà",
+   "hanViet": "giao nạp",
+   "pos": "Động từ",
+   "vi": "nộp (phí)",
+   "example": {
+    "hanzi": "缴纳费用",
+    "pinyin": "jiǎonà fèiyòng",
+    "vi": "nộp phí"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "慎重 nghĩa là gì?",
+   "options": [
+    "thận trọng",
+    "tham quan",
+    "độ cao so với mặt biển",
+    "dễ chịu"
+   ],
+   "answer": 0,
+   "explain": "慎重 (shènzhòng): thận trọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao nên đi Lệ Giang vào tháng 3–5 hoặc 9–11?",
+   "options": [
+    "Vé máy bay rẻ",
+    "Khí hậu dễ chịu, ít khách",
+    "Có lễ hội lớn"
+   ],
+   "answer": 1,
+   "explain": "气候宜人，游客相对较少."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai nên cân nhắc thận trọng khi lên núi tuyết Ngọc Long?",
+   "options": [
+    "Người có bệnh tim",
+    "Trẻ em",
+    "Người đi một mình"
+   ],
+   "answer": 0,
+   "explain": "有心脏病的游客应慎重考虑."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "海拔",
+     "độ cao so với mặt biển"
+    ],
+    [
+     "实惠",
+     "phải chăng"
+    ],
+    [
+     "缴纳",
+     "nộp (phí)"
+    ],
+    [
+     "地道",
+     "chuẩn vị"
+    ]
+   ],
+   "explain": "海拔 độ cao so với mặt biển · 实惠 phải chăng · 缴纳 nộp (phí) · 地道 chuẩn vị."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "与其抱怨，",
+   "after": "行动。",
+   "options": [
+    "不如",
+    "何况",
+    "不然"
+   ],
+   "answer": 0,
+   "vi": "Thay vì than phiền, chi bằng hành động.",
+   "explain": "与其……不如……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "药品",
+    "切勿",
+    "让儿童",
+    "接触"
+   ],
+   "vi": "Tuyệt đối không để trẻ em tiếp xúc thuốc.",
+   "explain": "切勿."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "慎重",
+   "answer": "shènzhòng",
+   "vi": "thận trọng",
+   "explain": "慎重 đọc là shènzhòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "从昆明出发，可乘坐高铁，约三个半小时即可到达；也可以选择飞机，航程不到一小时。",
+   "pinyin": "Cóng Kūnmíng chūfā, kě chéngzuò gāotiě, yuē sān ge bàn xiǎoshí jí kě dàodá; yě kěyǐ xuǎnzé fēijī, hángchéng bú dào yì xiǎoshí.",
+   "vi": "Xuất phát từ Côn Minh, có thể đi tàu cao tốc, khoảng ba tiếng rưỡi là đến; cũng có thể chọn máy bay, đường bay chưa đến một tiếng."
+  }
+ ]
+}

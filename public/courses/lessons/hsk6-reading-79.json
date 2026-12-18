@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-79",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 79,
+ "title": "Tìm câu sai: mâu thuẫn logic",
+ "desc": "Học cách phát hiện câu sai do mâu thuẫn logic: tự mâu thuẫn trước sau, hai mặt đối một mặt, phân loại chồng chéo, và quan hệ nhân quả không hợp lý.",
+ "grammar": "病句 · 逻辑",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "有些句子语法上挑不出毛病，读起来却不合逻辑，这类病句往往最难发现。",
+   "pinyin": "Yǒuxiē jùzi yǔfǎ shang tiāo bu chū máobìng, dú qǐlái què bù hé luójí, zhè lèi bìngjù wǎngwǎng zuì nán fāxiàn.",
+   "vi": "Có câu về ngữ pháp không bắt lỗi được, đọc lại không hợp logic, loại câu sai này thường khó phát hiện nhất."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第一种是前后矛盾。比如\"他是我们班最高的同学之一，也是全班最高的\"，\"之一\"和\"最\"不能同时成立。",
+   "pinyin": "Dì yī zhǒng shì qiánhòu máodùn. Bǐrú \"tā shì wǒmen bān zuì gāo de tóngxué zhī yī, yě shì quán bān zuì gāo de\", \"zhī yī\" hé \"zuì\" bù néng tóngshí chénglì.",
+   "vi": "Loại một là trước sau mâu thuẫn. Ví dụ \"Cậu ấy là một trong những bạn cao nhất lớp, cũng là người cao nhất lớp\", \"之一\" và \"最\" không thể cùng đúng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "再如\"我估计他肯定会来\"，\"估计\"表示不确定，\"肯定\"表示确定，放在一起就自相矛盾。",
+   "pinyin": "Zài rú \"wǒ gūjì tā kěndìng huì lái\", \"gūjì\" biǎoshì bú quèdìng, \"kěndìng\" biǎoshì quèdìng, fàng zài yìqǐ jiù zìxiāng máodùn.",
+   "vi": "Lại như \"Tôi ước đoán anh ấy chắc chắn sẽ đến\", \"估计\" chỉ không chắc, \"肯定\" chỉ chắc chắn, đặt cạnh nhau thì tự mâu thuẫn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第二种是\"两面对一面\"。比如\"能否保持良好的心态，是考试成功的关键\"，前面是两面，后面只有一面。",
+   "pinyin": "Dì èr zhǒng shì \"liǎng miàn duì yí miàn\". Bǐrú \"néngfǒu bǎochí liánghǎo de xīntài, shì kǎoshì chénggōng de guānjiàn\", qiánmiàn shì liǎng miàn, hòumiàn zhǐyǒu yí miàn.",
+   "vi": "Loại hai là \"hai mặt đối một mặt\". Ví dụ \"Có giữ được tâm lý tốt hay không là chìa khóa để thi thành công\", vế trước hai mặt, vế sau chỉ một mặt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "应改为\"能否保持良好的心态，是考试能否成功的关键\"，或者去掉\"能否\"。",
+   "pinyin": "Yīng gǎi wéi \"néngfǒu bǎochí liánghǎo de xīntài, shì kǎoshì néngfǒu chénggōng de guānjiàn\", huòzhě qùdiào \"néngfǒu\".",
+   "vi": "Nên sửa thành \"…là chìa khóa để thi có thành công hay không\", hoặc bỏ \"能否\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三种是分类不当，比如\"商店里有苹果、香蕉、水果和蔬菜\"，\"水果\"包含了\"苹果\"和\"香蕉\"，不能并列。",
+   "pinyin": "Dì sān zhǒng shì fēnlèi búdàng, bǐrú \"shāngdiàn li yǒu píngguǒ, xiāngjiāo, shuǐguǒ hé shūcài\", \"shuǐguǒ\" bāohán le \"píngguǒ\" hé \"xiāngjiāo\", bù néng bìngliè.",
+   "vi": "Loại ba là phân loại sai, ví dụ \"Cửa hàng có táo, chuối, hoa quả và rau\", \"hoa quả\" bao gồm táo và chuối, không thể đặt ngang hàng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第四种是因果不当，比如\"因为他身体很好，所以他考上了大学\"，前后并没有必然的因果关系。",
+   "pinyin": "Dì sì zhǒng shì yīnguǒ búdàng, bǐrú \"yīnwèi tā shēntǐ hěn hǎo, suǒyǐ tā kǎo shàng le dàxué\", qiánhòu bìng méiyǒu bìrán de yīnguǒ guānxi.",
+   "vi": "Loại bốn là nhân quả sai, ví dụ \"Vì anh ấy khỏe nên anh ấy đỗ đại học\", trước sau không có quan hệ nhân quả tất yếu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "判断这类病句，关键是要读懂句意，问问自己\"这样说合理吗\"。",
+   "pinyin": "Pànduàn zhè lèi bìngjù, guānjiàn shì yào dú dǒng jùyì, wènwen zìjǐ \"zhèyàng shuō hélǐ ma\".",
+   "vi": "Để nhận ra loại câu sai này, mấu chốt là hiểu ý câu và tự hỏi \"nói thế có hợp lý không\"."
+  }
+ ],
+ "lecture": [
+  "Loại lỗi khó nhất: ngữ pháp đúng nhưng logic sai.",
+  "Tự mâu thuẫn: 之一 + 最, 估计 + 肯定.",
+  "Hai mặt đối một mặt: 能否 chỉ ở một vế.",
+  "Phân loại chồng chéo và nhân quả không tất yếu; mẹo tự hỏi 合理吗."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có … hay không",
+   "formula": "能否 + V",
+   "examples": [
+    {
+     "hanzi": "能否成功，关键在于坚持。",
+     "pinyin": "Néngfǒu chénggōng, guānjiàn zàiyú jiānchí.",
+     "vi": "Có thành công hay không, mấu chốt ở kiên trì."
+    },
+    {
+     "hanzi": "不知道他能否按时完成。",
+     "pinyin": "Bù zhīdào tā néngfǒu ànshí wánchéng.",
+     "vi": "Không biết anh ấy có hoàn thành đúng hạn không."
+    }
+   ]
+  },
+  {
+   "title": "Tự mâu thuẫn",
+   "formula": "自相矛盾",
+   "examples": [
+    {
+     "hanzi": "这两句话自相矛盾。",
+     "pinyin": "Zhè liǎng jù huà zìxiāng máodùn.",
+     "vi": "Hai câu này tự mâu thuẫn."
+    },
+    {
+     "hanzi": "他的说法前后自相矛盾。",
+     "pinyin": "Tā de shuōfǎ qiánhòu zìxiāng máodùn.",
+     "vi": "Lời anh ta trước sau mâu thuẫn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "两面对一面 = vế một có hai mặt (能否/是否/好坏) mà vế kia chỉ một mặt; 并列 = ngang hàng; 必然 = tất yếu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "逻辑",
+   "pinyin": "luójí",
+   "hanViet": "la-tập",
+   "pos": "Danh từ",
+   "vi": "logic",
+   "example": {
+    "hanzi": "不合逻辑",
+    "pinyin": "bù hé luójí",
+    "vi": "không hợp logic"
+   }
+  },
+  {
+   "hanzi": "矛盾",
+   "pinyin": "máodùn",
+   "hanViet": "mâu thuẫn",
+   "pos": "Danh từ",
+   "vi": "mâu thuẫn",
+   "example": {
+    "hanzi": "前后矛盾",
+    "pinyin": "qiánhòu máodùn",
+    "vi": "trước sau mâu thuẫn"
+   }
+  },
+  {
+   "hanzi": "成立",
+   "pinyin": "chénglì",
+   "hanViet": "thành lập",
+   "pos": "Động từ",
+   "vi": "đứng vững (lập luận)",
+   "example": {
+    "hanzi": "观点不成立",
+    "pinyin": "guāndiǎn bù chénglì",
+    "vi": "quan điểm không đứng vững"
+   }
+  },
+  {
+   "hanzi": "自相矛盾",
+   "pinyin": "zìxiāngmáodùn",
+   "hanViet": "tự tương mâu thuẫn",
+   "pos": "Thành ngữ",
+   "vi": "tự mâu thuẫn",
+   "example": {
+    "hanzi": "说法自相矛盾",
+    "pinyin": "shuōfǎ zìxiāngmáodùn",
+    "vi": "cách nói tự mâu thuẫn"
+   }
+  },
+  {
+   "hanzi": "能否",
+   "pinyin": "néngfǒu",
+   "hanViet": "năng phủ",
+   "pos": "Phó từ",
+   "vi": "có thể hay không",
+   "example": {
+    "hanzi": "能否参加",
+    "pinyin": "néngfǒu cānjiā",
+    "vi": "có tham gia được không"
+   }
+  },
+  {
+   "hanzi": "并列",
+   "pinyin": "bìngliè",
+   "hanViet": "tịnh liệt",
+   "pos": "Động từ",
+   "vi": "đặt ngang hàng",
+   "example": {
+    "hanzi": "并列第一",
+    "pinyin": "bìngliè dì yī",
+    "vi": "đồng hạng nhất"
+   }
+  },
+  {
+   "hanzi": "必然",
+   "pinyin": "bìrán",
+   "hanViet": "tất nhiên",
+   "pos": "Tính từ",
+   "vi": "tất yếu",
+   "example": {
+    "hanzi": "必然结果",
+    "pinyin": "bìrán jiéguǒ",
+    "vi": "kết quả tất yếu"
+   }
+  },
+  {
+   "hanzi": "合理",
+   "pinyin": "hélǐ",
+   "hanViet": "hợp lý",
+   "pos": "Tính từ",
+   "vi": "hợp lý",
+   "example": {
+    "hanzi": "安排合理",
+    "pinyin": "ānpái hélǐ",
+    "vi": "sắp xếp hợp lý"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "合理 nghĩa là gì?",
+   "options": [
+    "logic",
+    "hợp lý",
+    "đặt ngang hàng",
+    "đứng vững (lập luận)"
+   ],
+   "answer": 1,
+   "explain": "合理 (hélǐ): hợp lý."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào có lỗi \"hai mặt đối một mặt\"?",
+   "options": [
+    "能否保持良好的心态，是考试成功的关键。",
+    "保持良好的心态，是考试成功的关键。",
+    "能否保持良好的心态，是考试能否成功的关键。"
+   ],
+   "answer": 0,
+   "explain": "Vế trước có 能否 (hai mặt) nhưng vế sau chỉ một mặt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào phân loại sai?",
+   "options": [
+    "商店里有苹果、香蕉和蔬菜。",
+    "商店里有苹果、香蕉、水果和蔬菜。",
+    "商店里有各种水果和蔬菜。"
+   ],
+   "answer": 1,
+   "explain": "水果 bao gồm 苹果 và 香蕉, không thể đặt ngang hàng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "合理",
+     "hợp lý"
+    ],
+    [
+     "自相矛盾",
+     "tự mâu thuẫn"
+    ],
+    [
+     "必然",
+     "tất yếu"
+    ],
+    [
+     "并列",
+     "đặt ngang hàng"
+    ]
+   ],
+   "explain": "合理 hợp lý · 自相矛盾 tự mâu thuẫn · 必然 tất yếu · 并列 đặt ngang hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他的说法前后",
+   "after": "，让人难以相信。",
+   "options": [
+    "自相矛盾",
+    "自言自语",
+    "自由自在"
+   ],
+   "answer": 0,
+   "vi": "Lời anh ta trước sau mâu thuẫn, khó tin.",
+   "explain": "自相矛盾."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "不知道",
+    "他",
+    "能否",
+    "按时完成"
+   ],
+   "vi": "Không biết anh ấy có hoàn thành đúng hạn không.",
+   "explain": "能否 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "合理",
+   "answer": "hélǐ",
+   "vi": "hợp lý",
+   "explain": "合理 đọc là hélǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "第三种是分类不当，比如\"商店里有苹果、香蕉、水果和蔬菜\"，\"水果\"包含了\"苹果\"和\"香蕉\"，不能并列。",
+   "pinyin": "Dì sān zhǒng shì fēnlèi búdàng, bǐrú \"shāngdiàn li yǒu píngguǒ, xiāngjiāo, shuǐguǒ hé shūcài\", \"shuǐguǒ\" bāohán le \"píngguǒ\" hé \"xiāngjiāo\", bù néng bìngliè.",
+   "vi": "Loại ba là phân loại sai, ví dụ \"Cửa hàng có táo, chuối, hoa quả và rau\", \"hoa quả\" bao gồm táo và chuối, không thể đặt ngang hàng."
+  }
+ ]
+}

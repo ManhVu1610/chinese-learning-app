@@ -1,0 +1,327 @@
+{
+ "id": "hsk5-grammar-listen-25",
+ "course": "hsk5",
+ "module": "grammar-listen",
+ "number": 25,
+ "title": "Bổ ngữ động lượng",
+ "desc": "Số lần của hành động: V + 一下/一趟/一遍/一顿/一场; vị trí khi có tân ngữ là người hoặc vật.",
+ "grammar": "动量补语",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "王浩",
+   "hanViet": "Vương Hạo",
+   "color": "sky"
+  },
+  "ly": {
+   "name": "林悦",
+   "hanViet": "Lâm Duyệt",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ly",
+   "hanzi": "这份合同你看一遍了吗？",
+   "pinyin": "Zhè fèn hétong nǐ kàn yí biàn le ma?",
+   "vi": "Bản hợp đồng này cậu xem một lượt chưa?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "看了两遍，没发现什么问题。",
+   "pinyin": "Kàn le liǎng biàn, méi fāxiàn shénme wèntí.",
+   "vi": "Xem hai lượt rồi, không phát hiện vấn đề gì."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "那我下午去一趟客户公司，把合同送过去。",
+   "pinyin": "Nà wǒ xiàwǔ qù yí tàng kèhù gōngsī, bǎ hétong sòng guòqu.",
+   "vi": "Vậy chiều mình đi một chuyến đến công ty khách hàng, đưa hợp đồng qua."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "好。顺便替我问候一下王经理。",
+   "pinyin": "Hǎo. Shùnbiàn tì wǒ wènhòu yíxià Wáng jīnglǐ.",
+   "vi": "Được. Tiện thể gửi lời hỏi thăm giám đốc Vương giúp mình."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "没问题。听说上周你被老板批评了一顿？",
+   "pinyin": "Méi wèntí. Tīngshuō shàng zhōu nǐ bèi lǎobǎn pīpíng le yí dùn?",
+   "vi": "Không vấn đề. Nghe nói tuần trước cậu bị sếp mắng một trận?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "别提了。不过我也想通了，哭了一场就好了。",
+   "pinyin": "Bié tí le. Búguò wǒ yě xiǎng tōng le, kū le yì chǎng jiù hǎo le.",
+   "vi": "Đừng nhắc nữa. Nhưng mình cũng nghĩ thông rồi, khóc một trận là ổn."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "哈哈，你哭了？下次请你吃一顿好的。",
+   "pinyin": "Hāhā, nǐ kū le? Xià cì qǐng nǐ chī yí dùn hǎo de.",
+   "vi": "Haha, cậu khóc à? Lần sau mời cậu một bữa ngon."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "一言为定！",
+   "pinyin": "Yì yán wéi dìng!",
+   "vi": "Nhất ngôn đã định!"
+  }
+ ],
+ "lecture": [
+  "一下: thử, nhanh (看一下); 一遍: một lượt từ đầu đến cuối (读一遍).",
+  "一趟: một chuyến đi về (去一趟); 一顿: một bữa, một trận (吃一顿, 批评一顿).",
+  "一场: một trận, một cơn (哭一场, 下了一场雨, 看一场电影).",
+  "Tân ngữ là người (đại từ): V + người + số lần (见过他一次); tân ngữ là vật: V + số lần + vật (看了一遍书)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Số lần với vật",
+   "formula": "V + (了) + số + 遍/趟/次 + O",
+   "examples": [
+    {
+     "hanzi": "我去了一趟北京。",
+     "pinyin": "Wǒ qù le yí tàng Běijīng.",
+     "vi": "Tôi đã đi một chuyến Bắc Kinh."
+    },
+    {
+     "hanzi": "这本书我看了两遍。",
+     "pinyin": "Zhè běn shū wǒ kàn le liǎng biàn.",
+     "vi": "Cuốn sách này tôi đọc hai lượt."
+    }
+   ]
+  },
+  {
+   "title": "Số lần với người",
+   "formula": "V + 了 + đại từ + số + 次/顿",
+   "examples": [
+    {
+     "hanzi": "老板批评了他一顿。",
+     "pinyin": "Lǎobǎn pīpíng le tā yí dùn.",
+     "vi": "Sếp mắng anh ấy một trận."
+    },
+    {
+     "hanzi": "我见过她一次。",
+     "pinyin": "Wǒ jiàn guo tā yí cì.",
+     "vi": "Tôi gặp cô ấy một lần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一言为定 = nhất ngôn đã định, nói là làm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "合同",
+   "pinyin": "hétong",
+   "hanViet": "hợp đồng",
+   "pos": "Danh từ",
+   "vi": "hợp đồng",
+   "example": {
+    "hanzi": "签合同",
+    "pinyin": "qiān hétong",
+    "vi": "ký hợp đồng"
+   }
+  },
+  {
+   "hanzi": "遍",
+   "pinyin": "biàn",
+   "hanViet": "biến",
+   "pos": "Lượng từ",
+   "vi": "lượt",
+   "example": {
+    "hanzi": "看一遍",
+    "pinyin": "kàn yí biàn",
+    "vi": "xem một lượt"
+   }
+  },
+  {
+   "hanzi": "趟",
+   "pinyin": "tàng",
+   "hanViet": "thảng",
+   "pos": "Lượng từ",
+   "vi": "chuyến",
+   "example": {
+    "hanzi": "去一趟",
+    "pinyin": "qù yí tàng",
+    "vi": "đi một chuyến"
+   }
+  },
+  {
+   "hanzi": "顺便",
+   "pinyin": "shùnbiàn",
+   "hanViet": "thuận tiện",
+   "pos": "Phó từ",
+   "vi": "tiện thể",
+   "example": {
+    "hanzi": "顺便买菜",
+    "pinyin": "shùnbiàn mǎi cài",
+    "vi": "tiện thể mua đồ ăn"
+   }
+  },
+  {
+   "hanzi": "问候",
+   "pinyin": "wènhòu",
+   "hanViet": "vấn hậu",
+   "pos": "Động từ",
+   "vi": "hỏi thăm",
+   "example": {
+    "hanzi": "问候你的家人",
+    "pinyin": "wènhòu nǐ de jiārén",
+    "vi": "hỏi thăm gia đình bạn"
+   }
+  },
+  {
+   "hanzi": "顿",
+   "pinyin": "dùn",
+   "hanViet": "đốn",
+   "pos": "Lượng từ",
+   "vi": "bữa, trận",
+   "example": {
+    "hanzi": "吃一顿",
+    "pinyin": "chī yí dùn",
+    "vi": "ăn một bữa"
+   }
+  },
+  {
+   "hanzi": "别提了",
+   "pinyin": "bié tí le",
+   "hanViet": "biệt đề liễu",
+   "pos": "Cụm từ",
+   "vi": "đừng nhắc nữa",
+   "example": {
+    "hanzi": "唉，别提了",
+    "pinyin": "āi, bié tí le",
+    "vi": "haizz, đừng nhắc nữa"
+   }
+  },
+  {
+   "hanzi": "想通",
+   "pinyin": "xiǎng tōng",
+   "hanViet": "tưởng thông",
+   "pos": "Động từ",
+   "vi": "nghĩ thông",
+   "example": {
+    "hanzi": "我想通了",
+    "pinyin": "wǒ xiǎng tōng le",
+    "vi": "tôi nghĩ thông rồi"
+   }
+  },
+  {
+   "hanzi": "场",
+   "pinyin": "chǎng",
+   "hanViet": "trường",
+   "pos": "Lượng từ",
+   "vi": "trận, cơn",
+   "example": {
+    "hanzi": "哭了一场",
+    "pinyin": "kū le yì chǎng",
+    "vi": "khóc một trận"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Chiều nay Lâm Duyệt làm gì?",
+   "audio": "我下午去一趟客户公司，把合同送过去。",
+   "options": [
+    "Mang hợp đồng đến công ty khách hàng",
+    "Đi gặp sếp",
+    "Đi mua sắm"
+   ],
+   "answer": 0,
+   "explain": "去一趟客户公司."
+  },
+  {
+   "type": "choice",
+   "prompt": "趟 nghĩa là gì?",
+   "options": [
+    "bữa",
+    "lượt",
+    "chuyến",
+    "đừng nhắc nữa"
+   ],
+   "answer": 2,
+   "explain": "趟 (tàng): chuyến."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn lượng từ đúng",
+   "before": "这篇文章我读了三",
+   "after": "。",
+   "options": [
+    "遍",
+    "顿",
+    "趟"
+   ],
+   "answer": 0,
+   "vi": "Bài văn này tôi đọc ba lượt.",
+   "explain": "遍: một lượt từ đầu đến cuối."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "老板",
+    "批评了",
+    "他",
+    "一顿"
+   ],
+   "vi": "Sếp mắng anh ấy một trận.",
+   "explain": "V + người + 一顿."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "顺便",
+     "tiện thể"
+    ],
+    [
+     "遍",
+     "lượt"
+    ],
+    [
+     "合同",
+     "hợp đồng"
+    ],
+    [
+     "场",
+     "trận"
+    ]
+   ],
+   "explain": "顺便 tiện thể · 遍 lượt · 合同 hợp đồng · 场 trận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lâm Duyệt hứa gì với Vương Hạo?",
+   "options": [
+    "Mời một bữa ngon",
+    "Giúp sửa hợp đồng",
+    "Đi xem phim"
+   ],
+   "answer": 0,
+   "explain": "下次请你吃一顿好的."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "想通",
+   "answer": "xiǎng tōng",
+   "vi": "nghĩ thông",
+   "explain": "想通 đọc là xiǎng tōng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "别提了。不过我也想通了，哭了一场就好了。",
+   "pinyin": "Bié tí le. Búguò wǒ yě xiǎng tōng le, kū le yì chǎng jiù hǎo le.",
+   "vi": "Đừng nhắc nữa. Nhưng mình cũng nghĩ thông rồi, khóc một trận là ổn."
+  }
+ ]
+}

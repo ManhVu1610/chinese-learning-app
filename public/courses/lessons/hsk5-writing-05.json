@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-05",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 5,
+ "title": "Chữ đồng âm: 的 地 得",
+ "desc": "Phân biệt ba trợ từ \"de\": 的 (trước danh từ), 地 (trước động từ), 得 (sau động từ, trước bổ ngữ) — lỗi viết phổ biến nhất.",
+ "grammar": "的 地 得",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，阅卷老师说，HSK写作里最常见的错别字就是\"的、地、得\"用错了。",
+   "pinyin": "Měilíng, yuèjuàn lǎoshī shuō, HSK xiězuò li zuì chángjiàn de cuòbiézì jiù shì \"de, de, de\" yòng cuò le.",
+   "vi": "Mỹ Linh, giám khảo chấm bài nói, lỗi chính tả phổ biến nhất trong bài viết HSK là dùng sai \"的, 地, 得\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我知道它们都读\"de\"，可是写的时候常常随便用一个。",
+   "pinyin": "Wǒ zhīdào tāmen dōu dú \"de\", kěshì xiě de shíhou chángcháng suíbiàn yòng yí ge.",
+   "vi": "Em biết chúng đều đọc \"de\", nhưng khi viết hay dùng bừa một chữ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "有个简单的方法：看后面。后面是名词，用\"的\"，比如\"美丽的花\"；后面是动词，用\"地\"，比如\"认真地学习\"。",
+   "pinyin": "Yǒu ge jiǎndān de fāngfǎ: kàn hòumian. Hòumian shì míngcí, yòng \"de\", bǐrú \"měilì de huā\"; hòumian shì dòngcí, yòng \"de\", bǐrú \"rènzhēn de xuéxí\".",
+   "vi": "Có cách đơn giản: nhìn phía sau. Sau là danh từ thì dùng \"的\", ví dụ \"bông hoa đẹp\"; sau là động từ thì dùng \"地\", ví dụ \"chăm chỉ học tập\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"得\"呢？是不是看前面？比如\"跑得很快\"，前面是动词\"跑\"。",
+   "pinyin": "Nà \"de\" ne? Shì bu shì kàn qiánmian? Bǐrú \"pǎo de hěn kuài\", qiánmian shì dòngcí \"pǎo\".",
+   "vi": "Còn \"得\" thì sao ạ? Có phải nhìn phía trước không? Ví dụ \"chạy rất nhanh\", phía trước là động từ \"chạy\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对！\"得\"前面是动词或形容词，后面是补语，说明程度或结果，比如\"高兴得跳了起来\"。",
+   "pinyin": "Duì! \"De\" qiánmian shì dòngcí huò xíngróngcí, hòumian shì bǔyǔ, shuōmíng chéngdù huò jiéguǒ, bǐrú \"gāoxìng de tiào le qǐlái\".",
+   "vi": "Đúng! Trước \"得\" là động từ hoặc tính từ, sau là bổ ngữ chỉ mức độ hoặc kết quả, ví dụ \"vui đến nhảy cẫng lên\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我试一句：她高兴地告诉我，她的汉语说得越来越流利了。三个\"de\"都对吗？",
+   "pinyin": "Wǒ shì yí jù: tā gāoxìng de gàosu wǒ, tā de Hànyǔ shuō de yuè lái yuè liúlì le. Sān ge \"de\" dōu duì ma?",
+   "vi": "Em thử một câu: Cô ấy vui vẻ nói với em, tiếng Trung của cô ấy nói ngày càng lưu loát. Ba chữ \"de\" đều đúng chứ ạ?"
+  }
+ ],
+ "lecture": [
+  "的: định ngữ + 的 + danh từ (我的书, 美丽的城市).",
+  "地: trạng ngữ + 地 + động từ (认真地学习, 慢慢地走).",
+  "得: động từ/tính từ + 得 + bổ ngữ (跑得快, 累得不想动).",
+  "Mẹo: 白勺的 + danh từ; 土也地 + động từ; 双人得 sau động từ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trạng ngữ + 地",
+   "formula": "tính từ / từ láy + 地 + động từ",
+   "examples": [
+    {
+     "hanzi": "她高兴地告诉我这个好消息。",
+     "pinyin": "Tā gāoxìng de gàosu wǒ zhège hǎo xiāoxi.",
+     "vi": "Cô ấy vui vẻ báo tin tốt này cho tôi."
+    }
+   ]
+  },
+  {
+   "title": "Bổ ngữ trình độ",
+   "formula": "V / Adj + 得 + bổ ngữ",
+   "examples": [
+    {
+     "hanzi": "她的汉语说得越来越流利了。",
+     "pinyin": "Tā de Hànyǔ shuō de yuè lái yuè liúlì le.",
+     "vi": "Tiếng Trung của cô ấy nói ngày càng lưu loát."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Nếu sau \"de\" là danh từ → 的; là động từ → 地; trước \"de\" là động từ và sau là bổ ngữ → 得."
+ ],
+ "vocab": [
+  {
+   "hanzi": "阅卷",
+   "pinyin": "yuèjuàn",
+   "hanViet": "duyệt quyển",
+   "pos": "Động từ",
+   "vi": "chấm bài",
+   "example": {
+    "hanzi": "阅卷老师",
+    "pinyin": "yuèjuàn lǎoshī",
+    "vi": "giám khảo chấm bài"
+   }
+  },
+  {
+   "hanzi": "错别字",
+   "pinyin": "cuòbiézì",
+   "hanViet": "thác biệt tự",
+   "pos": "Danh từ",
+   "vi": "chữ viết sai",
+   "example": {
+    "hanzi": "写错别字",
+    "pinyin": "xiě cuòbiézì",
+    "vi": "viết sai chính tả"
+   }
+  },
+  {
+   "hanzi": "随便",
+   "pinyin": "suíbiàn",
+   "hanViet": "tùy tiện",
+   "pos": "Tính từ",
+   "vi": "tùy tiện, bừa",
+   "example": {
+    "hanzi": "随便用",
+    "pinyin": "suíbiàn yòng",
+    "vi": "dùng bừa"
+   }
+  },
+  {
+   "hanzi": "美丽",
+   "pinyin": "měilì",
+   "hanViet": "mỹ lệ",
+   "pos": "Tính từ",
+   "vi": "đẹp",
+   "example": {
+    "hanzi": "美丽的花",
+    "pinyin": "měilì de huā",
+    "vi": "bông hoa đẹp"
+   }
+  },
+  {
+   "hanzi": "认真",
+   "pinyin": "rènzhēn",
+   "hanViet": "nhận chân",
+   "pos": "Tính từ",
+   "vi": "chăm chỉ, nghiêm túc",
+   "example": {
+    "hanzi": "认真地学习",
+    "pinyin": "rènzhēn de xuéxí",
+    "vi": "học chăm chỉ"
+   }
+  },
+  {
+   "hanzi": "补语",
+   "pinyin": "bǔyǔ",
+   "hanViet": "bổ ngữ",
+   "pos": "Danh từ",
+   "vi": "bổ ngữ",
+   "example": {
+    "hanzi": "程度补语",
+    "pinyin": "chéngdù bǔyǔ",
+    "vi": "bổ ngữ trình độ"
+   }
+  },
+  {
+   "hanzi": "程度",
+   "pinyin": "chéngdù",
+   "hanViet": "trình độ",
+   "pos": "Danh từ",
+   "vi": "mức độ",
+   "example": {
+    "hanzi": "说明程度",
+    "pinyin": "shuōmíng chéngdù",
+    "vi": "chỉ mức độ"
+   }
+  },
+  {
+   "hanzi": "流利",
+   "pinyin": "liúlì",
+   "hanViet": "lưu lợi",
+   "pos": "Tính từ",
+   "vi": "lưu loát",
+   "example": {
+    "hanzi": "说得流利",
+    "pinyin": "shuō de liúlì",
+    "vi": "nói lưu loát"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "认真 nghĩa là gì?",
+   "options": [
+    "chăm chỉ",
+    "tùy tiện",
+    "đẹp",
+    "chữ viết sai"
+   ],
+   "answer": 0,
+   "explain": "认真 (rènzhēn): chăm chỉ, nghiêm túc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 他（ ）房间很干净。",
+   "options": [
+    "的",
+    "地",
+    "得"
+   ],
+   "answer": 0,
+   "explain": "Sau là danh từ 房间 → 的."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 孩子们开心（ ）唱起歌来。",
+   "options": [
+    "地",
+    "的",
+    "得"
+   ],
+   "answer": 0,
+   "explain": "Sau là động từ 唱 → 地."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "美丽",
+     "đẹp"
+    ],
+    [
+     "补语",
+     "bổ ngữ"
+    ],
+    [
+     "流利",
+     "lưu loát"
+    ],
+    [
+     "程度",
+     "mức độ"
+    ]
+   ],
+   "explain": "美丽 đẹp · 补语 bổ ngữ · 流利 lưu loát · 程度 mức độ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 他累（ ）一句话也不想说。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "explain": "Tính từ + 得 + bổ ngữ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "她跑",
+   "after": "比我快多了。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Cô ấy chạy nhanh hơn tôi nhiều.",
+   "explain": "V + 得 + bổ ngữ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "她",
+    "高兴地",
+    "告诉我",
+    "这个好消息"
+   ],
+   "vi": "Cô ấy vui vẻ báo tin tốt này cho tôi.",
+   "explain": "Adj + 地 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "认真",
+   "answer": "rènzhēn",
+   "vi": "chăm chỉ",
+   "explain": "认真 đọc là rènzhēn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "流利",
+   "answer": "liúlì",
+   "vi": "lưu loát",
+   "explain": "流利 đọc là liúlì."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-52",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 52,
+ "title": "Lỗi sai thường gặp HSK 5",
+ "desc": "Nhận diện và sửa các lỗi câu (病句) hay gặp trong bài viết HSK 5: thiếu thành phần, kết hợp sai, trật tự sai, thừa từ, lẫn lộn liên từ.",
+ "grammar": "病句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天看几个作文里常见的病句。第一句：\"通过这次活动，使我明白了很多道理。\"有什么问题？",
+   "pinyin": "Jīntiān kàn jǐ ge zuòwén li chángjiàn de bìngjù. Dì yī jù: \"Tōngguò zhè cì huódòng, shǐ wǒ míngbai le hěn duō dàolǐ.\" Yǒu shénme wèntí?",
+   "vi": "Hôm nay xem vài câu sai thường gặp trong bài văn. Câu một: \"通过这次活动，使我明白了很多道理。\" Có vấn đề gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "没有主语！\"通过……\"和\"使\"放在一起，句子就没有主语了。可以去掉\"通过\"：\"这次活动使我明白了很多道理。\"",
+   "pinyin": "Méiyǒu zhǔyǔ! \"Tōngguò……\" hé \"shǐ\" fàng zài yìqǐ, jùzi jiù méiyǒu zhǔyǔ le. Kěyǐ qùdiào \"tōngguò\": \"Zhè cì huódòng shǐ wǒ míngbai le hěn duō dàolǐ.\"",
+   "vi": "Thiếu chủ ngữ ạ! \"通过……\" và \"使\" đặt cùng nhau thì câu mất chủ ngữ. Có thể bỏ \"通过\": \"这次活动使我明白了很多道理。\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。第二句：\"他的汉语水平提高得非常快速。\"\"我们要努力提高生活环境。\"",
+   "pinyin": "Hěn hǎo. Dì èr jù: \"Tā de Hànyǔ shuǐpíng tígāo de fēicháng kuàisù.\" \"Wǒmen yào nǔlì tígāo shēnghuó huánjìng.\"",
+   "vi": "Rất tốt. Câu hai: \"他的汉语水平提高得非常快速。\" \"我们要努力提高生活环境。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"提高环境\"搭配不对，应该是\"改善环境\"。\"快速\"一般不做补语，改成\"提高得非常快\"。",
+   "pinyin": "\"Tígāo huánjìng\" dāpèi bú duì, yīnggāi shì \"gǎishàn huánjìng\". \"Kuàisù\" yìbān bú zuò bǔyǔ, gǎi chéng \"tígāo de fēicháng kuài\".",
+   "vi": "\"提高环境\" kết hợp sai, phải là \"改善环境\". \"快速\" thường không làm bổ ngữ, sửa thành \"提高得非常快\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三句：\"虽然天气很冷，所以他还是去跑步了。\"\"大约有五十个左右的学生参加了比赛。\"",
+   "pinyin": "Dì sān jù: \"Suīrán tiānqì hěn lěng, suǒyǐ tā háishi qù pǎobù le.\" \"Dàyuē yǒu wǔshí ge zuǒyòu de xuésheng cānjiā le bǐsài.\"",
+   "vi": "Câu ba: \"虽然天气很冷，所以他还是去跑步了。\" \"大约有五十个左右的学生参加了比赛。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"虽然\"要配\"但是\"，不能配\"所以\"。\"大约\"和\"左右\"意思重复，只能用一个。",
+   "pinyin": "\"Suīrán\" yào pèi \"dànshì\", bù néng pèi \"suǒyǐ\". \"Dàyuē\" hé \"zuǒyòu\" yìsi chóngfù, zhǐ néng yòng yí ge.",
+   "vi": "\"虽然\" phải đi với \"但是\", không đi với \"所以\". \"大约\" và \"左右\" trùng nghĩa, chỉ được dùng một."
+  }
+ ],
+ "lecture": [
+  "Thiếu chủ ngữ: 通过/经过……，使…… → bỏ 通过 hoặc bỏ 使.",
+  "Kết hợp sai: 提高 + 水平/质量 (không 提高环境); 改善 + 环境/条件.",
+  "Lẫn liên từ: 虽然……但是 (không 虽然……所以); 因为……所以 (không 因为……但是).",
+  "Thừa từ, trùng nghĩa: 大约……左右, 凯旋而归, 过分溺爱 → chỉ giữ một."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khiến tôi hiểu",
+   "formula": "这次 + 活动/经历 + 使我 + 明白了……",
+   "examples": [
+    {
+     "hanzi": "这次活动使我明白了很多道理。",
+     "pinyin": "Zhè cì huódòng shǐ wǒ míngbai le hěn duō dàolǐ.",
+     "vi": "Hoạt động này giúp tôi hiểu nhiều đạo lý."
+    }
+   ]
+  },
+  {
+   "title": "Khoảng (không trùng)",
+   "formula": "大约 + số / số + 左右",
+   "examples": [
+    {
+     "hanzi": "大约有五十个学生参加了比赛。",
+     "pinyin": "Dàyuē yǒu wǔshí ge xuésheng cānjiā le bǐsài.",
+     "vi": "Khoảng năm mươi học sinh tham gia cuộc thi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo soát lỗi: tìm chủ ngữ – động từ – tân ngữ chính của từng câu; kiểm tra cặp liên từ có \"khớp\" không."
+ ],
+ "vocab": [
+  {
+   "hanzi": "病句",
+   "pinyin": "bìngjù",
+   "hanViet": "bệnh cú",
+   "pos": "Danh từ",
+   "vi": "câu sai",
+   "example": {
+    "hanzi": "修改病句",
+    "pinyin": "xiūgǎi bìngjù",
+    "vi": "sửa câu sai"
+   }
+  },
+  {
+   "hanzi": "活动",
+   "pinyin": "huódòng",
+   "hanViet": "hoạt động",
+   "pos": "Danh từ",
+   "vi": "hoạt động",
+   "example": {
+    "hanzi": "这次活动",
+    "pinyin": "zhè cì huódòng",
+    "vi": "hoạt động lần này"
+   }
+  },
+  {
+   "hanzi": "去掉",
+   "pinyin": "qùdiào",
+   "hanViet": "khứ điệu",
+   "pos": "Động từ",
+   "vi": "bỏ đi",
+   "example": {
+    "hanzi": "去掉通过",
+    "pinyin": "qùdiào tōngguò",
+    "vi": "bỏ 通过"
+   }
+  },
+  {
+   "hanzi": "水平",
+   "pinyin": "shuǐpíng",
+   "hanViet": "thủy bình",
+   "pos": "Danh từ",
+   "vi": "trình độ",
+   "example": {
+    "hanzi": "汉语水平",
+    "pinyin": "Hànyǔ shuǐpíng",
+    "vi": "trình độ tiếng Trung"
+   }
+  },
+  {
+   "hanzi": "快速",
+   "pinyin": "kuàisù",
+   "hanViet": "khoái tốc",
+   "pos": "Tính từ",
+   "vi": "nhanh chóng",
+   "example": {
+    "hanzi": "快速发展",
+    "pinyin": "kuàisù fāzhǎn",
+    "vi": "phát triển nhanh"
+   }
+  },
+  {
+   "hanzi": "配",
+   "pinyin": "pèi",
+   "hanViet": "phối",
+   "pos": "Động từ",
+   "vi": "đi cặp",
+   "example": {
+    "hanzi": "配\"但是\"",
+    "pinyin": "pèi \"dànshì\"",
+    "vi": "đi với 但是"
+   }
+  },
+  {
+   "hanzi": "大约",
+   "pinyin": "dàyuē",
+   "hanViet": "đại ước",
+   "pos": "Phó từ",
+   "vi": "khoảng",
+   "example": {
+    "hanzi": "大约五十个",
+    "pinyin": "dàyuē wǔshí ge",
+    "vi": "khoảng năm mươi"
+   }
+  },
+  {
+   "hanzi": "意思重复",
+   "pinyin": "yìsi chóngfù",
+   "hanViet": "ý tứ trùng phục",
+   "pos": "Cụm từ",
+   "vi": "trùng nghĩa",
+   "example": {
+    "hanzi": "意思重复",
+    "pinyin": "yìsi chóngfù",
+    "vi": "trùng nghĩa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "大约 nghĩa là gì?",
+   "options": [
+    "khoảng",
+    "trùng nghĩa",
+    "câu sai",
+    "bỏ đi"
+   ],
+   "answer": 0,
+   "explain": "大约 (dàyuē): khoảng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "这次活动使我明白了很多道理。",
+    "通过这次活动，使我明白了很多道理。",
+    "通过这次活动使明白了很多道理。"
+   ],
+   "answer": 0,
+   "explain": "Không dùng 通过 cùng 使 (mất chủ ngữ)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我们要努力改善生活环境。",
+    "我们要努力提高生活环境。",
+    "我们要努力增加生活环境。"
+   ],
+   "answer": 0,
+   "explain": "改善 + 环境."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "快速",
+     "nhanh chóng"
+    ],
+    [
+     "意思重复",
+     "trùng nghĩa"
+    ],
+    [
+     "大约",
+     "khoảng"
+    ],
+    [
+     "病句",
+     "câu sai"
+    ]
+   ],
+   "explain": "快速 nhanh chóng · 意思重复 trùng nghĩa · 大约 khoảng · 病句 câu sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "虽然天气很冷，但是他还是去跑步了。",
+    "虽然天气很冷，所以他还是去跑步了。",
+    "因为天气很冷，但是他还是去跑步了。"
+   ],
+   "answer": 0,
+   "explain": "虽然……但是……."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "有五十个学生参加了比赛。",
+   "options": [
+    "大约",
+    "左右",
+    "大约左右"
+   ],
+   "answer": 0,
+   "vi": "Khoảng năm mươi học sinh tham gia cuộc thi.",
+   "explain": "大约 và 左右 không dùng cùng nhau."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他的汉语水平",
+    "提高得",
+    "非常",
+    "快"
+   ],
+   "vi": "Trình độ tiếng Trung của anh ấy tiến bộ rất nhanh.",
+   "explain": "提高得 + 很快 (không dùng 快速 làm bổ ngữ)."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "去掉",
+   "answer": "qùdiào",
+   "vi": "bỏ đi",
+   "explain": "去掉 đọc là qùdiào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "意思重复",
+   "answer": "yìsi chóngfù",
+   "vi": "trùng nghĩa",
+   "explain": "意思重复 đọc là yìsi chóngfù."
+  }
+ ]
+}

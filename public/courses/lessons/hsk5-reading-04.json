@@ -1,0 +1,309 @@
+{
+ "id": "hsk5-reading-04",
+ "course": "hsk5",
+ "module": "reading",
+ "number": 4,
+ "title": "Hướng dẫn sử dụng thuốc",
+ "desc": "Đọc tờ hướng dẫn sử dụng thuốc: công dụng, liều dùng, chống chỉ định và lưu ý.",
+ "grammar": "药品说明书",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "sm": {
+   "name": "说明书",
+   "hanViet": "Hướng dẫn",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sm",
+   "hanzi": "【药品名称】感冒清热颗粒",
+   "pinyin": "【Yàopǐn míngchēng】Gǎnmào Qīngrè Kēlì",
+   "vi": "【Tên thuốc】Cốm thanh nhiệt cảm cúm"
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "【功能主治】用于感冒引起的头痛、发烧、咳嗽、咽喉疼痛等症状。",
+   "pinyin": "【Gōngnéng zhǔzhì】Yòng yú gǎnmào yǐnqǐ de tóutòng, fāshāo, késou, yānhóu téngtòng děng zhèngzhuàng.",
+   "vi": "【Công dụng】Dùng cho các triệu chứng do cảm cúm gây ra như đau đầu, sốt, ho, đau họng."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "【用法用量】开水冲服，成人一次一袋，一日三次；儿童用量请咨询医生。",
+   "pinyin": "【Yòngfǎ yòngliàng】Kāishuǐ chōngfú, chéngrén yí cì yí dài, yí rì sān cì; értóng yòngliàng qǐng zīxún yīshēng.",
+   "vi": "【Cách dùng, liều dùng】Pha với nước sôi để uống, người lớn mỗi lần một gói, ngày ba lần; liều cho trẻ em xin hỏi bác sĩ."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "【禁忌】对本品过敏者禁用。",
+   "pinyin": "【Jìnjì】Duì běn pǐn guòmǐn zhě jìnyòng.",
+   "vi": "【Chống chỉ định】Người dị ứng với sản phẩm này không được dùng."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "【注意事项】一、服药期间忌烟、酒及辛辣食物。",
+   "pinyin": "【Zhùyì shìxiàng】Yī, fúyào qījiān jì yān, jiǔ jí xīnlà shíwù.",
+   "vi": "【Lưu ý】Một, trong thời gian dùng thuốc kiêng thuốc lá, rượu và đồ cay."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "二、服药三天后症状没有改善，或者出现高烧不退，应立即去医院就诊。",
+   "pinyin": "Èr, fúyào sān tiān hòu zhèngzhuàng méiyǒu gǎishàn, huòzhě chūxiàn gāoshāo bú tuì, yīng lìjí qù yīyuàn jiùzhěn.",
+   "vi": "Hai, sau ba ngày dùng thuốc triệu chứng không cải thiện, hoặc sốt cao không hạ, nên lập tức đến bệnh viện khám."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "三、孕妇及哺乳期妇女应在医生指导下服用。",
+   "pinyin": "Sān, yùnfù jí bǔrǔqī fùnǚ yīng zài yīshēng zhǐdǎo xià fúyòng.",
+   "vi": "Ba, phụ nữ mang thai và cho con bú nên dùng dưới sự hướng dẫn của bác sĩ."
+  },
+  {
+   "speaker": "sm",
+   "hanzi": "【贮藏】密封，置于阴凉干燥处，放在儿童接触不到的地方。",
+   "pinyin": "【Zhùcáng】Mìfēng, zhì yú yīnliáng gānzào chù, fàng zài értóng jiēchù bu dào de dìfang.",
+   "vi": "【Bảo quản】Đậy kín, để nơi khô mát, để xa tầm tay trẻ em."
+  }
+ ],
+ "lecture": [
+  "Tờ hướng dẫn chia mục bằng 【】: 功能主治, 用法用量, 禁忌, 注意事项, 贮藏.",
+  "Từ văn viết: 用于 (dùng cho), 者 (người), 禁用 (cấm dùng), 忌 (kiêng), 置于 (đặt ở).",
+  "应 = nên (văn viết của 应该): 应立即去医院.",
+  "Đề thi hay hỏi liều dùng, ai không được dùng, khi nào phải đi viện."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dùng cho",
+   "formula": "用于 + N/V",
+   "examples": [
+    {
+     "hanzi": "用于感冒引起的头痛、发烧等症状。",
+     "pinyin": "Yòng yú gǎnmào yǐnqǐ de tóutòng, fāshāo děng zhèngzhuàng.",
+     "vi": "Dùng cho các triệu chứng do cảm cúm như đau đầu, sốt."
+    },
+    {
+     "hanzi": "这笔钱将用于修建学校。",
+     "pinyin": "Zhè bǐ qián jiāng yòng yú xiūjiàn xuéxiào.",
+     "vi": "Khoản tiền này sẽ dùng để xây trường học."
+    }
+   ]
+  },
+  {
+   "title": "Dưới sự hướng dẫn",
+   "formula": "在 + người + 指导下 + V",
+   "examples": [
+    {
+     "hanzi": "孕妇应在医生指导下服用。",
+     "pinyin": "Yùnfù yīng zài yīshēng zhǐdǎo xià fúyòng.",
+     "vi": "Phụ nữ mang thai nên dùng dưới sự hướng dẫn của bác sĩ."
+    },
+    {
+     "hanzi": "在老师的指导下，他完成了论文。",
+     "pinyin": "Zài lǎoshī de zhǐdǎo xià, tā wánchéng le lùnwén.",
+     "vi": "Dưới sự hướng dẫn của thầy, anh ấy đã hoàn thành luận văn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "颗粒 = thuốc dạng cốm; 冲服 = pha nước uống; 哺乳期 = thời kỳ cho con bú."
+ ],
+ "vocab": [
+  {
+   "hanzi": "症状",
+   "pinyin": "zhèngzhuàng",
+   "hanViet": "chứng trạng",
+   "pos": "Danh từ",
+   "vi": "triệu chứng",
+   "example": {
+    "hanzi": "感冒症状",
+    "pinyin": "gǎnmào zhèngzhuàng",
+    "vi": "triệu chứng cảm"
+   }
+  },
+  {
+   "hanzi": "用量",
+   "pinyin": "yòngliàng",
+   "hanViet": "dụng lượng",
+   "pos": "Danh từ",
+   "vi": "liều dùng",
+   "example": {
+    "hanzi": "儿童用量",
+    "pinyin": "értóng yòngliàng",
+    "vi": "liều trẻ em"
+   }
+  },
+  {
+   "hanzi": "咨询",
+   "pinyin": "zīxún",
+   "hanViet": "tư tuân",
+   "pos": "Động từ",
+   "vi": "hỏi ý kiến",
+   "example": {
+    "hanzi": "咨询医生",
+    "pinyin": "zīxún yīshēng",
+    "vi": "hỏi bác sĩ"
+   }
+  },
+  {
+   "hanzi": "过敏",
+   "pinyin": "guòmǐn",
+   "hanViet": "quá mẫn",
+   "pos": "Động từ",
+   "vi": "dị ứng",
+   "example": {
+    "hanzi": "对药过敏",
+    "pinyin": "duì yào guòmǐn",
+    "vi": "dị ứng thuốc"
+   }
+  },
+  {
+   "hanzi": "辛辣",
+   "pinyin": "xīnlà",
+   "hanViet": "tân lạt",
+   "pos": "Tính từ",
+   "vi": "cay nồng",
+   "example": {
+    "hanzi": "辛辣食物",
+    "pinyin": "xīnlà shíwù",
+    "vi": "đồ cay"
+   }
+  },
+  {
+   "hanzi": "改善",
+   "pinyin": "gǎishàn",
+   "hanViet": "cải thiện",
+   "pos": "Động từ",
+   "vi": "cải thiện",
+   "example": {
+    "hanzi": "没有改善",
+    "pinyin": "méiyǒu gǎishàn",
+    "vi": "không cải thiện"
+   }
+  },
+  {
+   "hanzi": "立即",
+   "pinyin": "lìjí",
+   "hanViet": "lập tức",
+   "pos": "Phó từ",
+   "vi": "lập tức",
+   "example": {
+    "hanzi": "立即就诊",
+    "pinyin": "lìjí jiùzhěn",
+    "vi": "đi khám ngay"
+   }
+  },
+  {
+   "hanzi": "指导",
+   "pinyin": "zhǐdǎo",
+   "hanViet": "chỉ đạo",
+   "pos": "Danh từ",
+   "vi": "sự hướng dẫn",
+   "example": {
+    "hanzi": "医生指导",
+    "pinyin": "yīshēng zhǐdǎo",
+    "vi": "hướng dẫn của bác sĩ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "立即 nghĩa là gì?",
+   "options": [
+    "dị ứng",
+    "cay nồng",
+    "lập tức",
+    "hỏi ý kiến"
+   ],
+   "answer": 2,
+   "explain": "立即 (lìjí): lập tức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người lớn uống thuốc này thế nào?",
+   "options": [
+    "Mỗi lần một gói, ngày ba lần",
+    "Mỗi lần hai gói, ngày hai lần",
+    "Ngày một gói"
+   ],
+   "answer": 0,
+   "explain": "一次一袋，一日三次."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi nào phải đi bệnh viện ngay?",
+   "options": [
+    "Sau ba ngày không đỡ hoặc sốt cao không hạ",
+    "Sau một ngày uống thuốc",
+    "Khi hết thuốc"
+   ],
+   "answer": 0,
+   "explain": "三天后没有改善，或者高烧不退."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "症状",
+     "triệu chứng"
+    ],
+    [
+     "用量",
+     "liều dùng"
+    ],
+    [
+     "指导",
+     "sự hướng dẫn"
+    ],
+    [
+     "改善",
+     "cải thiện"
+    ]
+   ],
+   "explain": "症状 triệu chứng · 用量 liều dùng · 指导 sự hướng dẫn · 改善 cải thiện."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这笔钱将",
+   "after": "修建学校。",
+   "options": [
+    "用于",
+    "对于",
+    "由于"
+   ],
+   "answer": 0,
+   "vi": "Khoản tiền này sẽ dùng để xây trường học.",
+   "explain": "用于 = dùng cho."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "在老师的指导下，",
+    "他",
+    "完成了",
+    "论文"
+   ],
+   "vi": "Dưới sự hướng dẫn của thầy, anh ấy đã hoàn thành luận văn.",
+   "explain": "在……指导下."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "用量",
+   "answer": "yòngliàng",
+   "vi": "liều dùng",
+   "explain": "用量 đọc là yòngliàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "【用法用量】开水冲服，成人一次一袋，一日三次；儿童用量请咨询医生。",
+   "pinyin": "【Yòngfǎ yòngliàng】Kāishuǐ chōngfú, chéngrén yí cì yí dài, yí rì sān cì; értóng yòngliàng qǐng zīxún yīshēng.",
+   "vi": "【Cách dùng, liều dùng】Pha với nước sôi để uống, người lớn mỗi lần một gói, ngày ba lần; liều cho trẻ em xin hỏi bác sĩ."
+  }
+ ]
+}

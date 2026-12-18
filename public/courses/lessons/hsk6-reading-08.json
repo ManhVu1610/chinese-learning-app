@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-08",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 8,
+ "title": "Biên bản cuộc họp",
+ "desc": "Đọc biên bản cuộc họp dự án: thời gian, người dự, nội dung thảo luận, quyết định, phân công và hạn chót; luyện đọc tìm \"ai làm gì, khi nào\".",
+ "grammar": "会议纪要",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jy": {
+   "name": "纪要",
+   "hanViet": "Biên bản",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jy",
+   "hanzi": "会议名称：新产品上市筹备会。时间：12月9日下午两点。地点：三楼会议室。主持人：王总。",
+   "pinyin": "Huìyì míngchēng: xīn chǎnpǐn shàngshì chóubèihuì. Shíjiān: 12 yuè 9 rì xiàwǔ liǎng diǎn. Dìdiǎn: sān lóu huìyìshì. Zhǔchírén: Wáng zǒng.",
+   "vi": "Tên cuộc họp: họp chuẩn bị ra mắt sản phẩm mới. Thời gian: 2 giờ chiều 9/12. Địa điểm: phòng họp tầng 3. Chủ trì: giám đốc Vương."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "出席人员：市场部、研发部、销售部负责人及项目组成员共十二人；缺席：财务部李经理（出差）。",
+   "pinyin": "Chūxí rényuán: shìchǎngbù, yánfābù, xiāoshòubù fùzérén jí xiàngmùzǔ chéngyuán gòng shí'èr rén; quēxí: cáiwùbù Lǐ jīnglǐ (chūchāi).",
+   "vi": "Người tham dự: phụ trách phòng Thị trường, Nghiên cứu phát triển, Kinh doanh và thành viên nhóm dự án tổng cộng 12 người; vắng: giám đốc Lý phòng Tài chính (đi công tác)."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "一、研发部汇报：产品测试已基本完成，但电池续航时间比预期短约百分之十，需进一步优化。",
+   "pinyin": "Yī, yánfābù huìbào: chǎnpǐn cèshì yǐ jīběn wánchéng, dàn diànchí xùháng shíjiān bǐ yùqī duǎn yuē bǎi fēn zhī shí, xū jìn yí bù yōuhuà.",
+   "vi": "Một, phòng Nghiên cứu phát triển báo cáo: thử nghiệm sản phẩm cơ bản hoàn thành, nhưng thời lượng pin ngắn hơn dự kiến khoảng 10%, cần tối ưu thêm."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "二、关于上市时间，与会人员意见不一。市场部建议按原计划一月上市，研发部则希望推迟两周。",
+   "pinyin": "Èr, guānyú shàngshì shíjiān, yùhuì rényuán yìjiàn bù yī. Shìchǎngbù jiànyì àn yuán jìhuà yī yuè shàngshì, yánfābù zé xīwàng tuīchí liǎng zhōu.",
+   "vi": "Hai, về thời gian ra mắt, người dự họp ý kiến không thống nhất. Phòng Thị trường đề nghị ra mắt tháng 1 theo kế hoạch cũ, phòng Nghiên cứu phát triển thì muốn lùi hai tuần."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "经讨论，会议决定：上市时间推迟至二月上旬，确保产品质量。",
+   "pinyin": "Jīng tǎolùn, huìyì juédìng: shàngshì shíjiān tuīchí zhì èr yuè shàngxún, quèbǎo chǎnpǐn zhìliàng.",
+   "vi": "Qua thảo luận, cuộc họp quyết định: thời gian ra mắt lùi đến thượng tuần tháng 2, đảm bảo chất lượng sản phẩm."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "三、任务分工：研发部于1月15日前完成电池优化；市场部于1月20日前提交推广方案。",
+   "pinyin": "Sān, rènwu fēngōng: yánfābù yú 1 yuè 15 rì qián wánchéng diànchí yōuhuà; shìchǎngbù yú 1 yuè 20 rì qián tíjiāo tuīguǎng fāng'àn.",
+   "vi": "Ba, phân công nhiệm vụ: phòng Nghiên cứu phát triển hoàn thành tối ưu pin trước 15/1; phòng Thị trường nộp phương án quảng bá trước 20/1."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "销售部负责与主要经销商沟通新的上市时间，并收集反馈意见。",
+   "pinyin": "Xiāoshòubù fùzé yǔ zhǔyào jīngxiāoshāng gōutōng xīn de shàngshì shíjiān, bìng shōují fǎnkuì yìjiàn.",
+   "vi": "Phòng Kinh doanh phụ trách trao đổi thời gian ra mắt mới với các nhà phân phối chính, đồng thời thu thập ý kiến phản hồi."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "下次会议时间另行通知。记录人：赵敏。",
+   "pinyin": "Xià cì huìyì shíjiān lìngxíng tōngzhī. Jìlùrén: Zhào Mǐn.",
+   "vi": "Thời gian cuộc họp lần sau sẽ thông báo sau. Người ghi biên bản: Triệu Mẫn."
+  }
+ ],
+ "lecture": [
+  "Phần đầu biên bản: tên, thời gian, địa điểm, chủ trì, người dự, người vắng (và lý do).",
+  "Nội dung chia 一、二、三: báo cáo → ý kiến (意见不一, ……则……) → quyết định (经讨论，会议决定).",
+  "Phân công: bộ phận + 于……前 + việc cần làm; đây là chi tiết hay bị hỏi.",
+  "另行通知 = sẽ thông báo sau."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Còn… thì",
+   "formula": "A……，B 则…… (đối lập)",
+   "examples": [
+    {
+     "hanzi": "市场部建议一月上市，研发部则希望推迟。",
+     "pinyin": "Shìchǎngbù jiànyì yī yuè shàngshì, yánfābù zé xīwàng tuīchí.",
+     "vi": "Phòng Thị trường đề nghị ra mắt tháng 1, còn phòng Nghiên cứu thì muốn lùi."
+    },
+    {
+     "hanzi": "哥哥喜欢安静，弟弟则很活泼。",
+     "pinyin": "Gēge xǐhuan ānjìng, dìdi zé hěn huópō.",
+     "vi": "Anh thích yên tĩnh, còn em thì rất hiếu động."
+    }
+   ]
+  },
+  {
+   "title": "Trước ngày",
+   "formula": "于 + thời gian + 前 + V",
+   "examples": [
+    {
+     "hanzi": "研发部于1月15日前完成优化。",
+     "pinyin": "Yánfābù yú 1 yuè 15 rì qián wánchéng yōuhuà.",
+     "vi": "Phòng Nghiên cứu hoàn thành tối ưu trước 15/1."
+    },
+    {
+     "hanzi": "请于本周五前提交报告。",
+     "pinyin": "Qǐng yú běn zhōuwǔ qián tíjiāo bàogào.",
+     "vi": "Xin nộp báo cáo trước thứ Sáu tuần này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "筹备 = trù bị, chuẩn bị; 与会 = dự họp; 上旬 = thượng tuần (10 ngày đầu tháng); 经销商 = nhà phân phối."
+ ],
+ "vocab": [
+  {
+   "hanzi": "筹备",
+   "pinyin": "chóubèi",
+   "hanViet": "trù bị",
+   "pos": "Động từ",
+   "vi": "chuẩn bị",
+   "example": {
+    "hanzi": "筹备会议",
+    "pinyin": "chóubèi huìyì",
+    "vi": "chuẩn bị cuộc họp"
+   }
+  },
+  {
+   "hanzi": "出席",
+   "pinyin": "chūxí",
+   "hanViet": "xuất tịch",
+   "pos": "Động từ",
+   "vi": "có mặt, dự",
+   "example": {
+    "hanzi": "出席会议",
+    "pinyin": "chūxí huìyì",
+    "vi": "dự họp"
+   }
+  },
+  {
+   "hanzi": "缺席",
+   "pinyin": "quēxí",
+   "hanViet": "khuyết tịch",
+   "pos": "Động từ",
+   "vi": "vắng mặt",
+   "example": {
+    "hanzi": "缺席会议",
+    "pinyin": "quēxí huìyì",
+    "vi": "vắng họp"
+   }
+  },
+  {
+   "hanzi": "续航",
+   "pinyin": "xùháng",
+   "hanViet": "tục hàng",
+   "pos": "Động từ",
+   "vi": "thời lượng hoạt động (pin)",
+   "example": {
+    "hanzi": "续航时间",
+    "pinyin": "xùháng shíjiān",
+    "vi": "thời lượng pin"
+   }
+  },
+  {
+   "hanzi": "优化",
+   "pinyin": "yōuhuà",
+   "hanViet": "ưu hóa",
+   "pos": "Động từ",
+   "vi": "tối ưu hóa",
+   "example": {
+    "hanzi": "优化设计",
+    "pinyin": "yōuhuà shèjì",
+    "vi": "tối ưu thiết kế"
+   }
+  },
+  {
+   "hanzi": "推迟",
+   "pinyin": "tuīchí",
+   "hanViet": "thôi trì",
+   "pos": "Động từ",
+   "vi": "hoãn, lùi",
+   "example": {
+    "hanzi": "推迟上市",
+    "pinyin": "tuīchí shàngshì",
+    "vi": "lùi ngày ra mắt"
+   }
+  },
+  {
+   "hanzi": "分工",
+   "pinyin": "fēngōng",
+   "hanViet": "phân công",
+   "pos": "Danh từ",
+   "vi": "sự phân công",
+   "example": {
+    "hanzi": "明确分工",
+    "pinyin": "míngquè fēngōng",
+    "vi": "phân công rõ ràng"
+   }
+  },
+  {
+   "hanzi": "另行",
+   "pinyin": "lìngxíng",
+   "hanViet": "lánh hành",
+   "pos": "Phó từ",
+   "vi": "(làm) riêng, sau",
+   "example": {
+    "hanzi": "另行通知",
+    "pinyin": "lìngxíng tōngzhī",
+    "vi": "thông báo sau"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "分工 nghĩa là gì?",
+   "options": [
+    "hoãn",
+    "tối ưu hóa",
+    "(làm) riêng",
+    "sự phân công"
+   ],
+   "answer": 3,
+   "explain": "分工 (fēngōng): sự phân công."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai vắng mặt trong cuộc họp?",
+   "options": [
+    "Giám đốc Vương",
+    "Giám đốc Lý phòng Tài chính",
+    "Triệu Mẫn"
+   ],
+   "answer": 1,
+   "explain": "缺席：财务部李经理."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuộc họp quyết định ra mắt sản phẩm khi nào?",
+   "options": [
+    "Tháng 1 theo kế hoạch cũ",
+    "Lùi hai tháng",
+    "Thượng tuần tháng 2"
+   ],
+   "answer": 2,
+   "explain": "推迟至二月上旬."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "出席",
+     "có mặt"
+    ],
+    [
+     "优化",
+     "tối ưu hóa"
+    ],
+    [
+     "缺席",
+     "vắng mặt"
+    ],
+    [
+     "筹备",
+     "chuẩn bị"
+    ]
+   ],
+   "explain": "出席 có mặt · 优化 tối ưu hóa · 缺席 vắng mặt · 筹备 chuẩn bị."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "哥哥喜欢安静，弟弟",
+   "after": "很活泼。",
+   "options": [
+    "则",
+    "即",
+    "乃"
+   ],
+   "answer": 0,
+   "vi": "Anh thích yên tĩnh, còn em thì rất hiếu động.",
+   "explain": "则 = còn… thì (đối lập)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "于本周五前",
+    "提交",
+    "报告"
+   ],
+   "vi": "Xin nộp báo cáo trước thứ Sáu tuần này.",
+   "explain": "于……前."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "另行",
+   "answer": "lìngxíng",
+   "vi": "(làm) riêng",
+   "explain": "另行 đọc là lìngxíng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "出席人员：市场部、研发部、销售部负责人及项目组成员共十二人；缺席：财务部李经理（出差）。",
+   "pinyin": "Chūxí rényuán: shìchǎngbù, yánfābù, xiāoshòubù fùzérén jí xiàngmùzǔ chéngyuán gòng shí'èr rén; quēxí: cáiwùbù Lǐ jīnglǐ (chūchāi).",
+   "vi": "Người tham dự: phụ trách phòng Thị trường, Nghiên cứu phát triển, Kinh doanh và thành viên nhóm dự án tổng cộng 12 người; vắng: giám đốc Lý phòng Tài chính (đi công tác)."
+  }
+ ]
+}

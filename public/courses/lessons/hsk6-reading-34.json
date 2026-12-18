@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-34",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 34,
+ "title": "Khoa học: khám phá vũ trụ",
+ "desc": "Đọc bài khoa học về khám phá vũ trụ: lý do con người lên vũ trụ, thành tựu (trạm không gian, thăm dò Mặt Trăng, sao Hỏa), tranh luận về chi phí và lợi ích.",
+ "grammar": "太空探索",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "kx": {
+   "name": "科普",
+   "hanViet": "Khoa học",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "kx",
+   "hanzi": "自从人类第一次进入太空，至今已经过去了六十多年。",
+   "pinyin": "Zìcóng rénlèi dì yī cì jìnrù tàikōng, zhìjīn yǐjīng guòqù le liùshí duō nián.",
+   "vi": "Kể từ lần đầu con người bay vào vũ trụ, đến nay đã hơn sáu mươi năm."
+  },
+  {
+   "speaker": "kx",
+   "hanzi": "在这段时间里，人类建成了长期有人驻留的空间站，探测器也已登陆月球背面和火星表面。",
+   "pinyin": "Zài zhè duàn shíjiān lǐ, rénlèi jiànchéng le chángqī yǒu rén zhùliú de kōngjiānzhàn, tàncèqì yě yǐ dēnglù yuèqiú bèimiàn hé huǒxīng biǎomiàn.",
+   "vi": "Trong thời gian này, con người đã xây trạm không gian có người ở lâu dài, tàu thăm dò cũng đã đáp xuống mặt sau Mặt Trăng và bề mặt sao Hỏa."
+  },
+  {
+   "speaker": "kx",
+   "hanzi": "不少人质疑：地球上还有那么多问题没有解决，为什么要花巨资去探索遥远的太空？",
+   "pinyin": "Bù shǎo rén zhìyí: dìqiú shang hái yǒu nàme duō wèntí méiyǒu jiějué, wèi shénme yào huā jùzī qù tànsuǒ yáoyuǎn de tàikōng?",
+   "vi": "Không ít người chất vấn: trên Trái Đất còn bao vấn đề chưa giải quyết, sao phải tiêu khoản tiền khổng lồ để khám phá vũ trụ xa xôi?"
+  },
+  {
+   "speaker": "kx",
+   "hanzi": "事实上，航天技术早已悄悄走进了我们的日常生活。",
+   "pinyin": "Shìshí shang, hángtiān jìshù zǎo yǐ qiāoqiāo zǒu jìn le wǒmen de rìcháng shēnghuó.",
+   "vi": "Thực tế, công nghệ hàng không vũ trụ đã lặng lẽ đi vào cuộc sống hằng ngày của chúng ta từ lâu."
+  },
+  {
+   "speaker": "kx",
+   "hanzi": "天气预报依靠气象卫星，手机导航离不开定位卫星，就连家里的净水器和记忆枕，最初也是为航天员设计的。",
+   "pinyin": "Tiānqì yùbào yīkào qìxiàng wèixīng, shǒujī dǎoháng lí bu kāi dìngwèi wèixīng, jiù lián jiā lǐ de jìngshuǐqì hé jìyìzhěn, zuìchū yě shì wèi hángtiānyuán shèjì de.",
+   "vi": "Dự báo thời tiết dựa vào vệ tinh khí tượng, định vị trên điện thoại không thể thiếu vệ tinh định vị, ngay cả máy lọc nước và gối nhớ trong nhà ban đầu cũng được thiết kế cho phi hành gia."
+  },
+  {
+   "speaker": "kx",
+   "hanzi": "此外，在太空失重环境下进行的实验，为新材料和新药物的研发提供了地面无法实现的条件。",
+   "pinyin": "Cǐwài, zài tàikōng shīzhòng huánjìng xià jìnxíng de shíyàn, wèi xīn cáiliào hé xīn yàowù de yánfā tígōng le dìmiàn wúfǎ shíxiàn de tiáojiàn.",
+   "vi": "Ngoài ra, các thí nghiệm trong môi trường không trọng lực đã cung cấp điều kiện mà mặt đất không thể có cho việc nghiên cứu vật liệu và thuốc mới."
+  },
+  {
+   "speaker": "kx",
+   "hanzi": "更深层的意义在于，探索太空帮助人类回答一些最根本的问题：生命从哪里来？宇宙中我们是孤独的吗？",
+   "pinyin": "Gèng shēncéng de yìyì zàiyú, tànsuǒ tàikōng bāngzhù rénlèi huídá yìxiē zuì gēnběn de wèntí: shēngmìng cóng nǎlǐ lái? Yǔzhòu zhōng wǒmen shì gūdú de ma?",
+   "vi": "Ý nghĩa sâu xa hơn là khám phá vũ trụ giúp con người trả lời những câu hỏi căn bản nhất: sự sống từ đâu đến? Trong vũ trụ chúng ta có cô độc không?"
+  },
+  {
+   "speaker": "kx",
+   "hanzi": "正如一位科学家所说：\"仰望星空的民族，才会有未来。\"",
+   "pinyin": "Zhèngrú yí wèi kēxuéjiā suǒ shuō: \"Yǎngwàng xīngkōng de mínzú, cái huì yǒu wèilái.\"",
+   "vi": "Đúng như một nhà khoa học nói: \"Dân tộc biết ngước nhìn bầu trời sao mới có tương lai.\""
+  }
+ ],
+ "lecture": [
+  "Bài theo dạng \"đặt câu hỏi – trả lời\": 不少人质疑…… → 事实上…….",
+  "Lợi ích được sắp từ gần đến xa: đời sống hằng ngày → nghiên cứu khoa học → ý nghĩa triết học.",
+  "Ví dụ cụ thể (气象卫星, 导航, 净水器, 记忆枕) làm luận điểm thuyết phục.",
+  "Câu trích dẫn 正如……所说 kết thúc bài, nâng tầm ý nghĩa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kể từ",
+   "formula": "自从……，至今……",
+   "examples": [
+    {
+     "hanzi": "自从人类进入太空，至今已六十多年。",
+     "pinyin": "Zìcóng rénlèi jìnrù tàikōng, zhìjīn yǐ liùshí duō nián.",
+     "vi": "Kể từ khi con người vào vũ trụ, đến nay đã hơn 60 năm."
+    },
+    {
+     "hanzi": "自从搬家以后，我就没见过他。",
+     "pinyin": "Zìcóng bānjiā yǐhòu, wǒ jiù méi jiàn guo tā.",
+     "vi": "Kể từ khi chuyển nhà tôi không gặp anh ấy nữa."
+    }
+   ]
+  },
+  {
+   "title": "Đúng như… đã nói",
+   "formula": "正如 + người + 所说",
+   "examples": [
+    {
+     "hanzi": "正如一位科学家所说，……",
+     "pinyin": "Zhèngrú yí wèi kēxuéjiā suǒ shuō, ……",
+     "vi": "Đúng như một nhà khoa học đã nói, …"
+    },
+    {
+     "hanzi": "正如老师所说，坚持就是胜利。",
+     "pinyin": "Zhèngrú lǎoshī suǒ shuō, jiānchí jiù shì shènglì.",
+     "vi": "Đúng như thầy nói, kiên trì là thắng lợi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "空间站 = trạm không gian; 探测器 = tàu thăm dò; 失重 = không trọng lực; 仰望 = ngước nhìn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "驻留",
+   "pinyin": "zhùliú",
+   "hanViet": "trú lưu",
+   "pos": "Động từ",
+   "vi": "lưu trú",
+   "example": {
+    "hanzi": "长期驻留",
+    "pinyin": "chángqī zhùliú",
+    "vi": "lưu trú lâu dài"
+   }
+  },
+  {
+   "hanzi": "探测",
+   "pinyin": "tàncè",
+   "hanViet": "thám trắc",
+   "pos": "Động từ",
+   "vi": "thăm dò",
+   "example": {
+    "hanzi": "探测月球",
+    "pinyin": "tàncè yuèqiú",
+    "vi": "thăm dò Mặt Trăng"
+   }
+  },
+  {
+   "hanzi": "登陆",
+   "pinyin": "dēnglù",
+   "hanViet": "đăng lục",
+   "pos": "Động từ",
+   "vi": "đáp xuống, đổ bộ",
+   "example": {
+    "hanzi": "登陆火星",
+    "pinyin": "dēnglù huǒxīng",
+    "vi": "đáp xuống sao Hỏa"
+   }
+  },
+  {
+   "hanzi": "质疑",
+   "pinyin": "zhìyí",
+   "hanViet": "chất nghi",
+   "pos": "Động từ",
+   "vi": "chất vấn, nghi ngờ",
+   "example": {
+    "hanzi": "提出质疑",
+    "pinyin": "tíchū zhìyí",
+    "vi": "đưa ra chất vấn"
+   }
+  },
+  {
+   "hanzi": "巨资",
+   "pinyin": "jùzī",
+   "hanViet": "cự tư",
+   "pos": "Danh từ",
+   "vi": "số tiền khổng lồ",
+   "example": {
+    "hanzi": "投入巨资",
+    "pinyin": "tóurù jùzī",
+    "vi": "đầu tư khoản tiền lớn"
+   }
+  },
+  {
+   "hanzi": "航天",
+   "pinyin": "hángtiān",
+   "hanViet": "hàng thiên",
+   "pos": "Danh từ",
+   "vi": "hàng không vũ trụ",
+   "example": {
+    "hanzi": "航天员",
+    "pinyin": "hángtiānyuán",
+    "vi": "phi hành gia"
+   }
+  },
+  {
+   "hanzi": "卫星",
+   "pinyin": "wèixīng",
+   "hanViet": "vệ tinh",
+   "pos": "Danh từ",
+   "vi": "vệ tinh",
+   "example": {
+    "hanzi": "发射卫星",
+    "pinyin": "fāshè wèixīng",
+    "vi": "phóng vệ tinh"
+   }
+  },
+  {
+   "hanzi": "仰望",
+   "pinyin": "yǎngwàng",
+   "hanViet": "ngưỡng vọng",
+   "pos": "Động từ",
+   "vi": "ngước nhìn",
+   "example": {
+    "hanzi": "仰望星空",
+    "pinyin": "yǎngwàng xīngkōng",
+    "vi": "ngước nhìn bầu trời sao"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "航天 nghĩa là gì?",
+   "options": [
+    "hàng không vũ trụ",
+    "số tiền khổng lồ",
+    "ngước nhìn",
+    "vệ tinh"
+   ],
+   "answer": 0,
+   "explain": "航天 (hángtiān): hàng không vũ trụ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ví dụ nào cho thấy công nghệ vũ trụ đi vào đời sống?",
+   "options": [
+    "Gối nhớ ban đầu thiết kế cho phi hành gia",
+    "Xây trạm không gian",
+    "Đáp xuống sao Hỏa"
+   ],
+   "answer": 0,
+   "explain": "记忆枕，最初也是为航天员设计的."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài, ý nghĩa sâu xa nhất của khám phá vũ trụ là gì?",
+   "options": [
+    "Kiếm lợi nhuận",
+    "Trả lời các câu hỏi căn bản về sự sống",
+    "Tìm đất mới để ở"
+   ],
+   "answer": 1,
+   "explain": "帮助人类回答一些最根本的问题."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "探测",
+     "thăm dò"
+    ],
+    [
+     "仰望",
+     "ngước nhìn"
+    ],
+    [
+     "航天",
+     "hàng không vũ trụ"
+    ],
+    [
+     "登陆",
+     "đáp xuống"
+    ]
+   ],
+   "explain": "探测 thăm dò · 仰望 ngước nhìn · 航天 hàng không vũ trụ · 登陆 đáp xuống."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "老师所说，坚持就是胜利。",
+   "options": [
+    "正如",
+    "正好",
+    "正在"
+   ],
+   "answer": 0,
+   "vi": "Đúng như thầy nói, kiên trì là thắng lợi.",
+   "explain": "正如……所说."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "自从搬家以后",
+    "我",
+    "就",
+    "没见过他"
+   ],
+   "vi": "Kể từ khi chuyển nhà tôi không gặp anh ấy nữa.",
+   "explain": "自从……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "登陆",
+   "answer": "dēnglù",
+   "vi": "đáp xuống",
+   "explain": "登陆 đọc là dēnglù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "天气预报依靠气象卫星，手机导航离不开定位卫星，就连家里的净水器和记忆枕，最初也是为航天员设计的。",
+   "pinyin": "Tiānqì yùbào yīkào qìxiàng wèixīng, shǒujī dǎoháng lí bu kāi dìngwèi wèixīng, jiù lián jiā lǐ de jìngshuǐqì hé jìyìzhěn, zuìchū yě shì wèi hángtiānyuán shèjì de.",
+   "vi": "Dự báo thời tiết dựa vào vệ tinh khí tượng, định vị trên điện thoại không thể thiếu vệ tinh định vị, ngay cả máy lọc nước và gối nhớ trong nhà ban đầu cũng được thiết kế cho phi hành gia."
+  }
+ ]
+}

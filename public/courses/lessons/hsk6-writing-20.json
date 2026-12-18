@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-20",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 20,
+ "title": "Ôn: phong cách văn viết",
+ "desc": "Ôn tập phong cách văn viết qua việc sửa một đoạn tóm tắt nhiều khẩu ngữ: đổi từ, dùng 之/其/于/以, gộp câu bằng định ngữ, thêm một câu song song ở kết bài.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "我们来改一段缩写：\"有个小伙子，他叫小王。他特别喜欢画画，可是家里挺穷的，买不起颜料。\"",
+   "pinyin": "Wǒmen lái gǎi yí duàn suōxiě: \"Yǒu ge xiǎohuǒzi, tā jiào Xiǎo Wáng. Tā tèbié xǐhuan huà huà, kěshì jiāli tǐng qióng de, mǎi bu qǐ yánliào.\"",
+   "vi": "Ta sửa một đoạn tóm tắt: \"Có anh chàng tên Tiểu Vương. Cậu cực thích vẽ, nhưng nhà khá nghèo, không mua nổi màu vẽ.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "第一步把短句合起来：\"热爱绘画的小王家境贫寒，买不起颜料。\"",
+   "pinyin": "Dì yī bù bǎ duǎnjù hé qǐlái: \"Rè'ài huìhuà de Xiǎo Wáng jiājìng pínhán, mǎi bu qǐ yánliào.\"",
+   "vi": "Bước một gộp câu ngắn: \"Tiểu Vương yêu hội họa, gia cảnh nghèo khó, không mua nổi màu vẽ.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，\"特别喜欢\"变成\"热爱\"，\"挺穷\"变成\"家境贫寒\"。下一句：\"后来他想了个办法，用树叶的汁当颜料。\"",
+   "pinyin": "Hěn hǎo, \"tèbié xǐhuan\" biàn chéng \"rè'ài\", \"tǐng qióng\" biàn chéng \"jiājìng pínhán\". Xià yí jù: \"Hòulái tā xiǎng le ge bànfǎ, yòng shùyè de zhī dàng yánliào.\"",
+   "vi": "Rất tốt, \"特别喜欢\" thành \"热爱\", \"挺穷\" thành \"家境贫寒\". Câu tiếp: \"Sau đó cậu nghĩ ra cách, dùng nước lá cây làm màu.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可以改成：\"他设法以树叶之汁代替颜料。\"用了\"设法\"\"以\"\"之\"。",
+   "pinyin": "Kěyǐ gǎi chéng: \"Tā shèfǎ yǐ shùyè zhī zhī dàitì yánliào.\" Yòng le \"shèfǎ\" \"yǐ\" \"zhī\".",
+   "vi": "Có thể sửa thành: \"他设法以树叶之汁代替颜料.\" Dùng \"设法\", \"以\", \"之\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "不错，不过\"之汁\"两个字读音一样，读起来有点拗口，写\"以树叶的汁液代替颜料\"更自然。",
+   "pinyin": "Búcuò, búguò \"zhī zhī\" liǎng ge zì dúyīn yíyàng, dú qǐlái yǒudiǎn àokǒu, xiě \"yǐ shùyè de zhīyè dàitì yánliào\" gèng zìrán.",
+   "vi": "Không tệ, nhưng \"之汁\" hai chữ cùng âm, đọc hơi trúc trắc, viết \"以树叶的汁液代替颜料\" tự nhiên hơn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "原来书面语也要读着顺口，不能为了正式而生硬。",
+   "pinyin": "Yuánlái shūmiànyǔ yě yào dú zhe shùnkǒu, bù néng wèile zhèngshì ér shēngyìng.",
+   "vi": "Ra văn viết cũng phải đọc trôi miệng, không được vì trang trọng mà cứng nhắc."
+  }
+ ],
+ "lecture": [
+  "Bước 1: gộp câu ngắn bằng định ngữ (热爱绘画的小王).",
+  "Bước 2: đổi khẩu ngữ → văn viết (特别喜欢 → 热爱, 挺穷 → 家境贫寒).",
+  "Bước 3: dùng giới từ/hư từ văn viết hợp lý (设法, 以……代替).",
+  "Bước 4: đọc lại cho trôi miệng, tránh trúc trắc (之汁 → 的汁液)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thay thế",
+   "formula": "以 + A + 代替 + B",
+   "examples": [
+    {
+     "hanzi": "他以树叶的汁液代替颜料。",
+     "pinyin": "Tā yǐ shùyè de zhīyè dàitì yánliào.",
+     "vi": "Cậu dùng nước lá cây thay cho màu vẽ."
+    }
+   ]
+  },
+  {
+   "title": "Gia cảnh",
+   "formula": "家境 + Adj",
+   "examples": [
+    {
+     "hanzi": "小王家境贫寒，却从不放弃梦想。",
+     "pinyin": "Xiǎo Wáng jiājìng pínhán, què cóng bù fàngqì mèngxiǎng.",
+     "vi": "Tiểu Vương gia cảnh nghèo khó nhưng chưa bao giờ bỏ ước mơ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "拗口 = trúc trắc, khó đọc; 顺口 = trôi miệng. Văn viết tốt = trang trọng + tự nhiên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "热爱",
+   "pinyin": "rè'ài",
+   "hanViet": "nhiệt ái",
+   "pos": "Động từ",
+   "vi": "yêu tha thiết",
+   "example": {
+    "hanzi": "热爱生活",
+    "pinyin": "rè'ài shēnghuó",
+    "vi": "yêu cuộc sống"
+   }
+  },
+  {
+   "hanzi": "绘画",
+   "pinyin": "huìhuà",
+   "hanViet": "hội họa",
+   "pos": "Danh từ",
+   "vi": "hội họa",
+   "example": {
+    "hanzi": "学习绘画",
+    "pinyin": "xuéxí huìhuà",
+    "vi": "học vẽ"
+   }
+  },
+  {
+   "hanzi": "家境",
+   "pinyin": "jiājìng",
+   "hanViet": "gia cảnh",
+   "pos": "Danh từ",
+   "vi": "hoàn cảnh gia đình",
+   "example": {
+    "hanzi": "家境富裕",
+    "pinyin": "jiājìng fùyù",
+    "vi": "gia cảnh khá giả"
+   }
+  },
+  {
+   "hanzi": "贫寒",
+   "pinyin": "pínhán",
+   "hanViet": "bần hàn",
+   "pos": "Tính từ",
+   "vi": "nghèo khó",
+   "example": {
+    "hanzi": "出身贫寒",
+    "pinyin": "chūshēn pínhán",
+    "vi": "xuất thân nghèo"
+   }
+  },
+  {
+   "hanzi": "颜料",
+   "pinyin": "yánliào",
+   "hanViet": "nhan liệu",
+   "pos": "Danh từ",
+   "vi": "màu vẽ",
+   "example": {
+    "hanzi": "买颜料",
+    "pinyin": "mǎi yánliào",
+    "vi": "mua màu"
+   }
+  },
+  {
+   "hanzi": "代替",
+   "pinyin": "dàitì",
+   "hanViet": "đại thế",
+   "pos": "Động từ",
+   "vi": "thay thế",
+   "example": {
+    "hanzi": "用机器代替人工",
+    "pinyin": "yòng jīqì dàitì réngōng",
+    "vi": "dùng máy thay người"
+   }
+  },
+  {
+   "hanzi": "拗口",
+   "pinyin": "àokǒu",
+   "hanViet": "ảo khẩu",
+   "pos": "Tính từ",
+   "vi": "trúc trắc, khó đọc",
+   "example": {
+    "hanzi": "读起来拗口",
+    "pinyin": "dú qǐlái àokǒu",
+    "vi": "đọc trúc trắc"
+   }
+  },
+  {
+   "hanzi": "顺口",
+   "pinyin": "shùnkǒu",
+   "hanViet": "thuận khẩu",
+   "pos": "Tính từ",
+   "vi": "trôi miệng",
+   "example": {
+    "hanzi": "读着顺口",
+    "pinyin": "dú zhe shùnkǒu",
+    "vi": "đọc trôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "家境 nghĩa là gì?",
+   "options": [
+    "thay thế",
+    "hoàn cảnh gia đình",
+    "màu vẽ",
+    "trúc trắc"
+   ],
+   "answer": 1,
+   "explain": "家境 (jiājìng): hoàn cảnh gia đình."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"挺穷的\" trong văn viết nên đổi thành gì?",
+   "options": [
+    "家境贫寒",
+    "非常穷呀",
+    "穷得要命"
+   ],
+   "answer": 0,
+   "explain": "挺穷 → 家境贫寒."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao \"以树叶之汁\" chưa tốt?",
+   "options": [
+    "Sai ngữ pháp",
+    "Hai chữ 之汁 cùng âm, đọc trúc trắc",
+    "Quá ngắn"
+   ],
+   "answer": 1,
+   "explain": "\"之汁\"两个字读音一样……拗口."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "代替",
+     "thay thế"
+    ],
+    [
+     "贫寒",
+     "nghèo khó"
+    ],
+    [
+     "顺口",
+     "trôi miệng"
+    ],
+    [
+     "颜料",
+     "màu vẽ"
+    ]
+   ],
+   "explain": "代替 thay thế · 贫寒 nghèo khó · 顺口 trôi miệng · 颜料 màu vẽ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Văn viết tốt cần gì?",
+   "options": [
+    "Càng nhiều từ cổ càng tốt",
+    "Trang trọng nhưng vẫn tự nhiên, trôi chảy",
+    "Giống hệt văn nói"
+   ],
+   "answer": 1,
+   "explain": "不能为了正式而生硬."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他以树叶的汁液",
+   "after": "颜料。",
+   "options": [
+    "代替",
+    "代表",
+    "交替"
+   ],
+   "answer": 0,
+   "vi": "Cậu dùng nước lá cây thay cho màu vẽ.",
+   "explain": "以A代替B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "小王",
+    "家境贫寒",
+    "却从不",
+    "放弃梦想"
+   ],
+   "vi": "Tiểu Vương gia cảnh nghèo khó nhưng chưa bao giờ bỏ ước mơ.",
+   "explain": "家境 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "颜料",
+   "answer": "yánliào",
+   "vi": "màu vẽ",
+   "explain": "颜料 đọc là yánliào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "绘画",
+   "answer": "huìhuà",
+   "vi": "hội họa",
+   "explain": "绘画 đọc là huìhuà."
+  }
+ ]
+}

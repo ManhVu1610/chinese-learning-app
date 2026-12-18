@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-02",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 2,
+ "title": "Trình bày quan điểm cá nhân",
+ "desc": "Nêu quan điểm rõ ràng: mở ý, đưa lý do, ví dụ và kết luận.",
+ "grammar": "我认为",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "你觉得大学生应不应该一边上学一边打工？",
+   "pinyin": "Nǐ juéde dàxuéshēng yīng bu yīnggāi yìbiān shàngxué yìbiān dǎgōng?",
+   "vi": "Cậu nghĩ sinh viên có nên vừa đi học vừa làm thêm không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我认为应该，不过要把握好时间。",
+   "pinyin": "Wǒ rènwéi yīnggāi, búguò yào bǎwò hǎo shíjiān.",
+   "vi": "Mình cho là nên, nhưng phải cân đối thời gian cho tốt."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "为什么这么说？",
+   "pinyin": "Wèishénme zhème shuō?",
+   "vi": "Sao cậu nói vậy?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一方面，打工能积累社会经验；另一方面，也能减轻家里的经济负担。",
+   "pinyin": "Yì fāngmiàn, dǎgōng néng jīlěi shèhuì jīngyàn; lìng yì fāngmiàn, yě néng jiǎnqīng jiāli de jīngjì fùdān.",
+   "vi": "Một mặt, làm thêm tích lũy được kinh nghiệm xã hội; mặt khác, cũng giảm gánh nặng kinh tế cho gia đình."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "可是会不会影响学习？",
+   "pinyin": "Kěshì huì bu huì yǐngxiǎng xuéxí?",
+   "vi": "Nhưng có ảnh hưởng việc học không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "拿我自己来说，大学时我每周只打工十个小时，成绩一点儿没受影响。",
+   "pinyin": "Ná wǒ zìjǐ lái shuō, dàxué shí wǒ měi zhōu zhǐ dǎgōng shí ge xiǎoshí, chéngjì yìdiǎnr méi shòu yǐngxiǎng.",
+   "vi": "Lấy bản thân mình làm ví dụ, hồi đại học mỗi tuần mình chỉ làm thêm mười tiếng, điểm số không bị ảnh hưởng chút nào."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "看来关键在于控制时间。",
+   "pinyin": "Kànlái guānjiàn zàiyú kòngzhì shíjiān.",
+   "vi": "Xem ra mấu chốt nằm ở việc kiểm soát thời gian."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "没错。总的来说，适当打工是利大于弊的。",
+   "pinyin": "Méi cuò. Zǒng de lái shuō, shìdàng dǎgōng shì lì dà yú bì de.",
+   "vi": "Đúng thế. Nói chung, làm thêm vừa phải thì lợi nhiều hơn hại."
+  }
+ ],
+ "lecture": [
+  "Bố cục 4 bước: 我认为 (quan điểm) → 一方面……另一方面 (lý do) → 拿……来说 (ví dụ) → 总的来说 (kết luận).",
+  "Giữ quan điểm nhưng thêm điều kiện: 我认为应该，不过…….",
+  "关键在于 + N/V: mấu chốt nằm ở.",
+  "利大于弊 = lợi nhiều hơn hại — câu kết rất hay dùng trong HSKK."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy … làm ví dụ",
+   "formula": "拿 + N + 来说，……",
+   "examples": [
+    {
+     "hanzi": "拿我自己来说，成绩一点儿没受影响。",
+     "pinyin": "Ná wǒ zìjǐ lái shuō, chéngjì yìdiǎnr méi shòu yǐngxiǎng.",
+     "vi": "Lấy bản thân mình làm ví dụ, điểm số không bị ảnh hưởng."
+    },
+    {
+     "hanzi": "拿北京来说，冬天非常干燥。",
+     "pinyin": "Ná Běijīng lái shuō, dōngtiān fēicháng gānzào.",
+     "vi": "Lấy Bắc Kinh làm ví dụ, mùa đông rất khô."
+    }
+   ]
+  },
+  {
+   "title": "Mấu chốt nằm ở",
+   "formula": "关键在于 + N/V",
+   "examples": [
+    {
+     "hanzi": "看来关键在于控制时间。",
+     "pinyin": "Kànlái guānjiàn zàiyú kòngzhì shíjiān.",
+     "vi": "Xem ra mấu chốt nằm ở việc kiểm soát thời gian."
+    },
+    {
+     "hanzi": "学好外语，关键在于多练。",
+     "pinyin": "Xué hǎo wàiyǔ, guānjiàn zàiyú duō liàn.",
+     "vi": "Học giỏi ngoại ngữ, mấu chốt là luyện nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "利 = lợi, 弊 = hại; 大于 = lớn hơn (văn viết)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "打工",
+   "pinyin": "dǎgōng",
+   "hanViet": "đả công",
+   "pos": "Động từ",
+   "vi": "làm thêm",
+   "example": {
+    "hanzi": "一边上学一边打工",
+    "pinyin": "yìbiān shàngxué yìbiān dǎgōng",
+    "vi": "vừa học vừa làm"
+   }
+  },
+  {
+   "hanzi": "把握",
+   "pinyin": "bǎwò",
+   "hanViet": "bả ác",
+   "pos": "Động từ",
+   "vi": "nắm bắt, cân đối",
+   "example": {
+    "hanzi": "把握时间",
+    "pinyin": "bǎwò shíjiān",
+    "vi": "cân đối thời gian"
+   }
+  },
+  {
+   "hanzi": "积累",
+   "pinyin": "jīlěi",
+   "hanViet": "tích lũy",
+   "pos": "Động từ",
+   "vi": "tích lũy",
+   "example": {
+    "hanzi": "积累经验",
+    "pinyin": "jīlěi jīngyàn",
+    "vi": "tích lũy kinh nghiệm"
+   }
+  },
+  {
+   "hanzi": "减轻",
+   "pinyin": "jiǎnqīng",
+   "hanViet": "giảm khinh",
+   "pos": "Động từ",
+   "vi": "giảm nhẹ",
+   "example": {
+    "hanzi": "减轻负担",
+    "pinyin": "jiǎnqīng fùdān",
+    "vi": "giảm gánh nặng"
+   }
+  },
+  {
+   "hanzi": "负担",
+   "pinyin": "fùdān",
+   "hanViet": "phụ đảm",
+   "pos": "Danh từ",
+   "vi": "gánh nặng",
+   "example": {
+    "hanzi": "经济负担",
+    "pinyin": "jīngjì fùdān",
+    "vi": "gánh nặng kinh tế"
+   }
+  },
+  {
+   "hanzi": "控制",
+   "pinyin": "kòngzhì",
+   "hanViet": "khống chế",
+   "pos": "Động từ",
+   "vi": "kiểm soát",
+   "example": {
+    "hanzi": "控制时间",
+    "pinyin": "kòngzhì shíjiān",
+    "vi": "kiểm soát thời gian"
+   }
+  },
+  {
+   "hanzi": "适当",
+   "pinyin": "shìdàng",
+   "hanViet": "thích đáng",
+   "pos": "Tính từ",
+   "vi": "vừa phải",
+   "example": {
+    "hanzi": "适当打工",
+    "pinyin": "shìdàng dǎgōng",
+    "vi": "làm thêm vừa phải"
+   }
+  },
+  {
+   "hanzi": "在于",
+   "pinyin": "zàiyú",
+   "hanViet": "tại vu",
+   "pos": "Động từ",
+   "vi": "nằm ở",
+   "example": {
+    "hanzi": "关键在于",
+    "pinyin": "guānjiàn zàiyú",
+    "vi": "mấu chốt nằm ở"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hồi đại học Mỹ Linh làm thêm bao lâu mỗi tuần?",
+   "audio": "大学时我每周只打工十个小时。",
+   "options": [
+    "Mười tiếng",
+    "Hai mươi tiếng",
+    "Năm tiếng"
+   ],
+   "answer": 0,
+   "explain": "每周只打工十个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "积累 nghĩa là gì?",
+   "options": [
+    "tích lũy",
+    "nằm ở",
+    "kiểm soát",
+    "vừa phải"
+   ],
+   "answer": 0,
+   "explain": "积累 (jīlěi): tích lũy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn đưa ra ví dụ từ bản thân. Mở đầu thế nào?",
+   "options": [
+    "拿我自己来说，……",
+    "总的来说，……",
+    "另一方面，……"
+   ],
+   "answer": 0,
+   "explain": "拿……来说 = lấy … làm ví dụ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kết luận của Mỹ Linh là gì?",
+   "options": [
+    "Làm thêm vừa phải lợi nhiều hơn hại",
+    "Không nên làm thêm",
+    "Nên bỏ học đi làm"
+   ],
+   "answer": 0,
+   "explain": "利大于弊."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "控制",
+     "kiểm soát"
+    ],
+    [
+     "积累",
+     "tích lũy"
+    ],
+    [
+     "减轻",
+     "giảm nhẹ"
+    ],
+    [
+     "把握",
+     "nắm bắt"
+    ]
+   ],
+   "explain": "控制 kiểm soát · 积累 tích lũy · 减轻 giảm nhẹ · 把握 nắm bắt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "学好外语，",
+    "关键",
+    "在于",
+    "多练"
+   ],
+   "vi": "Học giỏi ngoại ngữ, mấu chốt là luyện nhiều.",
+   "explain": "关键在于 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "打工",
+   "answer": "dǎgōng",
+   "vi": "làm thêm",
+   "explain": "打工 đọc là dǎgōng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你觉得大学生应不应该一边上学一边打工？",
+   "pinyin": "Nǐ juéde dàxuéshēng yīng bu yīnggāi yìbiān shàngxué yìbiān dǎgōng?",
+   "vi": "Cậu nghĩ sinh viên có nên vừa đi học vừa làm thêm không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一方面，打工能积累社会经验；另一方面，也能减轻家里的经济负担。",
+   "pinyin": "Yì fāngmiàn, dǎgōng néng jīlěi shèhuì jīngyàn; lìng yì fāngmiàn, yě néng jiǎnqīng jiāli de jīngjì fùdān.",
+   "vi": "Một mặt, làm thêm tích lũy được kinh nghiệm xã hội; mặt khác, cũng giảm gánh nặng kinh tế cho gia đình."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "拿我自己来说，大学时我每周只打工十个小时，成绩一点儿没受影响。",
+   "pinyin": "Ná wǒ zìjǐ lái shuō, dàxué shí wǒ měi zhōu zhǐ dǎgōng shí ge xiǎoshí, chéngjì yìdiǎnr méi shòu yǐngxiǎng.",
+   "vi": "Lấy bản thân mình làm ví dụ, hồi đại học mỗi tuần mình chỉ làm thêm mười tiếng, điểm số không bị ảnh hưởng chút nào."
+  }
+ ]
+}

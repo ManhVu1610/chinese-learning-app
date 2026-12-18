@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-04",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 4,
+ "title": "Nêu ưu và nhược điểm",
+ "desc": "Phân tích ưu điểm và nhược điểm của một sự việc một cách cân bằng.",
+ "grammar": "优点 · 缺点",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "你在家办公已经半年了，感觉怎么样？",
+   "pinyin": "Nǐ zài jiā bàngōng yǐjīng bàn nián le, gǎnjué zěnmeyàng?",
+   "vi": "Cậu làm việc ở nhà nửa năm rồi, cảm thấy thế nào?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "有好处也有坏处。好处是不用挤地铁，省下了不少时间。",
+   "pinyin": "Yǒu hǎochù yě yǒu huàichù. Hǎochù shì búyòng jǐ dìtiě, shěng xià le bù shǎo shíjiān.",
+   "vi": "Có lợi cũng có hại. Lợi là không phải chen tàu điện, tiết kiệm được khá nhiều thời gian."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那坏处呢？",
+   "pinyin": "Nà huàichù ne?",
+   "vi": "Vậy hại thì sao?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "最大的缺点是缺少交流，有时候一整天都不说话。",
+   "pinyin": "Zuì dà de quēdiǎn shì quēshǎo jiāoliú, yǒu shíhou yì zhěng tiān dōu bù shuōhuà.",
+   "vi": "Nhược điểm lớn nhất là thiếu giao lưu, có khi cả ngày chẳng nói câu nào."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "听起来有点儿孤单。工作效率会不会受影响？",
+   "pinyin": "Tīng qǐlai yǒudiǎnr gūdān. Gōngzuò xiàolǜ huì bu huì shòu yǐngxiǎng?",
+   "vi": "Nghe có vẻ hơi cô đơn. Hiệu suất làm việc có bị ảnh hưởng không?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "这要看个人。像我这样自律的人，效率反而更高。",
+   "pinyin": "Zhè yào kàn gèrén. Xiàng wǒ zhèyàng zìlǜ de rén, xiàolǜ fǎn'ér gèng gāo.",
+   "vi": "Cái này tùy mỗi người. Người tự giác như mình thì hiệu suất ngược lại còn cao hơn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "哈哈，你还挺会夸自己的。",
+   "pinyin": "Hāha, nǐ hái tǐng huì kuā zìjǐ de.",
+   "vi": "Haha, cậu cũng khéo tự khen mình đấy."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "总之，在家办公既有优点，也有缺点，关键是找到平衡。",
+   "pinyin": "Zǒngzhī, zài jiā bàngōng jì yǒu yōudiǎn, yě yǒu quēdiǎn, guānjiàn shì zhǎodào pínghéng.",
+   "vi": "Tóm lại, làm việc ở nhà vừa có ưu điểm vừa có nhược điểm, quan trọng là tìm được sự cân bằng."
+  }
+ ],
+ "lecture": [
+  "Mở đầu cân bằng: 有好处也有坏处 / 既有优点，也有缺点.",
+  "Nêu từng mặt: 好处是……；最大的缺点是…….",
+  "这要看个人 / 这要看情况: tùy người, tùy tình huống — tránh khẳng định tuyệt đối.",
+  "Kết: 总之……关键是……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vừa có … vừa có",
+   "formula": "既 + V/Adj，也 + V/Adj",
+   "examples": [
+    {
+     "hanzi": "在家办公既有优点，也有缺点。",
+     "pinyin": "Zài jiā bàngōng jì yǒu yōudiǎn, yě yǒu quēdiǎn.",
+     "vi": "Làm việc ở nhà vừa có ưu điểm vừa có nhược điểm."
+    },
+    {
+     "hanzi": "这个手机既便宜，也好用。",
+     "pinyin": "Zhège shǒujī jì piányi, yě hǎoyòng.",
+     "vi": "Chiếc điện thoại này vừa rẻ vừa dễ dùng."
+    }
+   ]
+  },
+  {
+   "title": "Tùy vào",
+   "formula": "这要看 + N",
+   "examples": [
+    {
+     "hanzi": "这要看个人。",
+     "pinyin": "Zhè yào kàn gèrén.",
+     "vi": "Cái này tùy mỗi người."
+    },
+    {
+     "hanzi": "去不去，这要看天气。",
+     "pinyin": "Qù bu qù, zhè yào kàn tiānqì.",
+     "vi": "Đi hay không còn tùy thời tiết."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "自律 = tự giác, kỷ luật bản thân; 夸 = khen."
+ ],
+ "vocab": [
+  {
+   "hanzi": "办公",
+   "pinyin": "bàngōng",
+   "hanViet": "biện công",
+   "pos": "Động từ",
+   "vi": "làm việc (văn phòng)",
+   "example": {
+    "hanzi": "在家办公",
+    "pinyin": "zài jiā bàngōng",
+    "vi": "làm việc ở nhà"
+   }
+  },
+  {
+   "hanzi": "好处",
+   "pinyin": "hǎochù",
+   "hanViet": "hảo xứ",
+   "pos": "Danh từ",
+   "vi": "cái lợi",
+   "example": {
+    "hanzi": "有好处",
+    "pinyin": "yǒu hǎochù",
+    "vi": "có lợi"
+   }
+  },
+  {
+   "hanzi": "坏处",
+   "pinyin": "huàichù",
+   "hanViet": "hoại xứ",
+   "pos": "Danh từ",
+   "vi": "cái hại",
+   "example": {
+    "hanzi": "有坏处",
+    "pinyin": "yǒu huàichù",
+    "vi": "có hại"
+   }
+  },
+  {
+   "hanzi": "缺点",
+   "pinyin": "quēdiǎn",
+   "hanViet": "khuyết điểm",
+   "pos": "Danh từ",
+   "vi": "nhược điểm",
+   "example": {
+    "hanzi": "最大的缺点",
+    "pinyin": "zuì dà de quēdiǎn",
+    "vi": "nhược điểm lớn nhất"
+   }
+  },
+  {
+   "hanzi": "缺少",
+   "pinyin": "quēshǎo",
+   "hanViet": "khuyết thiểu",
+   "pos": "Động từ",
+   "vi": "thiếu",
+   "example": {
+    "hanzi": "缺少交流",
+    "pinyin": "quēshǎo jiāoliú",
+    "vi": "thiếu giao lưu"
+   }
+  },
+  {
+   "hanzi": "孤单",
+   "pinyin": "gūdān",
+   "hanViet": "cô đơn",
+   "pos": "Tính từ",
+   "vi": "cô đơn",
+   "example": {
+    "hanzi": "有点儿孤单",
+    "pinyin": "yǒudiǎnr gūdān",
+    "vi": "hơi cô đơn"
+   }
+  },
+  {
+   "hanzi": "自律",
+   "pinyin": "zìlǜ",
+   "hanViet": "tự luật",
+   "pos": "Tính từ",
+   "vi": "tự giác",
+   "example": {
+    "hanzi": "自律的人",
+    "pinyin": "zìlǜ de rén",
+    "vi": "người tự giác"
+   }
+  },
+  {
+   "hanzi": "平衡",
+   "pinyin": "pínghéng",
+   "hanViet": "bình hành",
+   "pos": "Danh từ",
+   "vi": "sự cân bằng",
+   "example": {
+    "hanzi": "找到平衡",
+    "pinyin": "zhǎodào pínghéng",
+    "vi": "tìm sự cân bằng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhược điểm lớn nhất của làm việc ở nhà theo Trần Lỗi là gì?",
+   "audio": "最大的缺点是缺少交流。",
+   "options": [
+    "Thiếu giao lưu",
+    "Tốn tiền điện",
+    "Mạng chậm"
+   ],
+   "answer": 0,
+   "explain": "缺少交流."
+  },
+  {
+   "type": "choice",
+   "prompt": "自律 nghĩa là gì?",
+   "options": [
+    "nhược điểm",
+    "thiếu",
+    "tự giác",
+    "cái hại"
+   ],
+   "answer": 2,
+   "explain": "自律 (zìlǜ): tự giác."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Ai đó hỏi \"Ở nhà làm việc có hiệu quả không?\" và bạn thấy còn tùy. Đáp gì?",
+   "options": [
+    "这要看个人。",
+    "当然没有。",
+    "我不知道。"
+   ],
+   "answer": 0,
+   "explain": "这要看 + N."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lợi ích Trần Lỗi nhắc đến là gì?",
+   "options": [
+    "Không phải chen tàu điện, tiết kiệm thời gian",
+    "Lương cao hơn",
+    "Được nghỉ nhiều hơn"
+   ],
+   "answer": 0,
+   "explain": "不用挤地铁."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "办公",
+     "làm việc (văn phòng)"
+    ],
+    [
+     "好处",
+     "cái lợi"
+    ],
+    [
+     "平衡",
+     "sự cân bằng"
+    ],
+    [
+     "孤单",
+     "cô đơn"
+    ]
+   ],
+   "explain": "办公 làm việc (văn phòng) · 好处 cái lợi · 平衡 sự cân bằng · 孤单 cô đơn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个手机",
+    "既便宜，",
+    "也",
+    "好用"
+   ],
+   "vi": "Chiếc điện thoại này vừa rẻ vừa dễ dùng.",
+   "explain": "既……也……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "好处",
+   "answer": "hǎochù",
+   "vi": "cái lợi",
+   "explain": "好处 đọc là hǎochù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有好处也有坏处。好处是不用挤地铁，省下了不少时间。",
+   "pinyin": "Yǒu hǎochù yě yǒu huàichù. Hǎochù shì búyòng jǐ dìtiě, shěng xià le bù shǎo shíjiān.",
+   "vi": "Có lợi cũng có hại. Lợi là không phải chen tàu điện, tiết kiệm được khá nhiều thời gian."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最大的缺点是缺少交流，有时候一整天都不说话。",
+   "pinyin": "Zuì dà de quēdiǎn shì quēshǎo jiāoliú, yǒu shíhou yì zhěng tiān dōu bù shuōhuà.",
+   "vi": "Nhược điểm lớn nhất là thiếu giao lưu, có khi cả ngày chẳng nói câu nào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "总之，在家办公既有优点，也有缺点，关键是找到平衡。",
+   "pinyin": "Zǒngzhī, zài jiā bàngōng jì yǒu yōudiǎn, yě yǒu quēdiǎn, guānjiàn shì zhǎodào pínghéng.",
+   "vi": "Tóm lại, làm việc ở nhà vừa có ưu điểm vừa có nhược điểm, quan trọng là tìm được sự cân bằng."
+  }
+ ]
+}

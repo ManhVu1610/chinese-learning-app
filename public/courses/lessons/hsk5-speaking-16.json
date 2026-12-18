@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-16",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 16,
+ "title": "Đàm phán giá cả",
+ "desc": "Mặc cả và đàm phán giá trong kinh doanh: đưa giá, nhượng bộ, chốt điều kiện.",
+ "grammar": "谈判",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "ll": {
+   "name": "刘经理",
+   "hanViet": "Giám đốc Lưu",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ll",
+   "hanzi": "阮经理，这是我们酒店的报价，每间每晚八百元。",
+   "pinyin": "Ruǎn jīnglǐ, zhè shì wǒmen jiǔdiàn de bàojià, měi jiān měi wǎn bābǎi yuán.",
+   "vi": "Giám đốc Nguyễn, đây là báo giá khách sạn chúng tôi, mỗi phòng mỗi đêm 800 tệ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "刘经理，这个价格比我们的预算高了不少。我们每年至少能带来两千个客人。",
+   "pinyin": "Liú jīnglǐ, zhège jiàgé bǐ wǒmen de yùsuàn gāo le bù shǎo. Wǒmen měi nián zhìshǎo néng dàilái liǎng qiān ge kèrén.",
+   "vi": "Giám đốc Lưu, giá này cao hơn ngân sách chúng tôi khá nhiều. Mỗi năm chúng tôi ít nhất mang đến hai nghìn khách."
+  },
+  {
+   "speaker": "ll",
+   "hanzi": "那您觉得多少比较合适？",
+   "pinyin": "Nà nín juéde duōshao bǐjiào héshì?",
+   "vi": "Vậy chị thấy bao nhiêu thì hợp?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果能降到六百，我们可以签三年的合同。",
+   "pinyin": "Rúguǒ néng jiàng dào liùbǎi, wǒmen kěyǐ qiān sān nián de hétong.",
+   "vi": "Nếu giảm xuống 600, chúng tôi có thể ký hợp đồng ba năm."
+  },
+  {
+   "speaker": "ll",
+   "hanzi": "六百太低了，我们的成本都不够。最多只能让到七百。",
+   "pinyin": "Liùbǎi tài dī le, wǒmen de chéngběn dōu bú gòu. Zuìduō zhǐ néng ràng dào qībǎi.",
+   "vi": "600 thấp quá, không đủ chi phí. Nhiều nhất chỉ nhượng xuống 700."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样吧，我们各退一步，六百五，另外含早餐。",
+   "pinyin": "Zhèyàng ba, wǒmen gè tuì yí bù, liùbǎi wǔ, lìngwài hán zǎocān.",
+   "vi": "Thế này nhé, mỗi bên lùi một bước, 650, ngoài ra bao gồm bữa sáng."
+  },
+  {
+   "speaker": "ll",
+   "hanzi": "六百五可以，不过早餐只能给一半的客人。",
+   "pinyin": "Liùbǎi wǔ kěyǐ, búguò zǎocān zhǐ néng gěi yíbàn de kèrén.",
+   "vi": "650 được, nhưng bữa sáng chỉ cho được một nửa số khách."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好，成交！希望我们合作愉快。",
+   "pinyin": "Hǎo, chéngjiāo! Xīwàng wǒmen hézuò yúkuài.",
+   "vi": "Được, chốt! Mong chúng ta hợp tác vui vẻ."
+  }
+ ],
+ "lecture": [
+  "Đàm phán: nêu lý do muốn giảm (số lượng khách) → đưa giá + điều kiện (如果……我们可以……).",
+  "Nhượng bộ: 最多只能让到…… ; thỏa hiệp: 我们各退一步.",
+  "Thêm điều kiện phụ: 另外含…….",
+  "Chốt: 成交！合作愉快。"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mỗi bên lùi một bước",
+   "formula": "我们各退一步，……",
+   "examples": [
+    {
+     "hanzi": "这样吧，我们各退一步，六百五。",
+     "pinyin": "Zhèyàng ba, wǒmen gè tuì yí bù, liùbǎi wǔ.",
+     "vi": "Thế này nhé, mỗi bên lùi một bước, 650."
+    },
+    {
+     "hanzi": "别吵了，大家各退一步吧。",
+     "pinyin": "Bié chǎo le, dàjiā gè tuì yí bù ba.",
+     "vi": "Đừng cãi nữa, mọi người mỗi bên lùi một bước đi."
+    }
+   ]
+  },
+  {
+   "title": "Nhiều nhất chỉ",
+   "formula": "最多只能 + V + 到 + mức",
+   "examples": [
+    {
+     "hanzi": "最多只能让到七百。",
+     "pinyin": "Zuìduō zhǐ néng ràng dào qībǎi.",
+     "vi": "Nhiều nhất chỉ nhượng xuống 700."
+    },
+    {
+     "hanzi": "这件衣服最多只能便宜到三百。",
+     "pinyin": "Zhè jiàn yīfu zuìduō zhǐ néng piányi dào sānbǎi.",
+     "vi": "Cái áo này nhiều nhất chỉ bớt xuống 300."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "报价 = báo giá; 成交 = chốt giao dịch; 让 ở đây là nhượng giá."
+ ],
+ "vocab": [
+  {
+   "hanzi": "报价",
+   "pinyin": "bàojià",
+   "hanViet": "báo giá",
+   "pos": "Danh từ",
+   "vi": "báo giá",
+   "example": {
+    "hanzi": "酒店的报价",
+    "pinyin": "jiǔdiàn de bàojià",
+    "vi": "báo giá khách sạn"
+   }
+  },
+  {
+   "hanzi": "至少",
+   "pinyin": "zhìshǎo",
+   "hanViet": "chí thiểu",
+   "pos": "Phó từ",
+   "vi": "ít nhất",
+   "example": {
+    "hanzi": "至少两千",
+    "pinyin": "zhìshǎo liǎng qiān",
+    "vi": "ít nhất hai nghìn"
+   }
+  },
+  {
+   "hanzi": "合适",
+   "pinyin": "héshì",
+   "hanViet": "hợp thích",
+   "pos": "Tính từ",
+   "vi": "phù hợp",
+   "example": {
+    "hanzi": "比较合适",
+    "pinyin": "bǐjiào héshì",
+    "vi": "khá hợp"
+   }
+  },
+  {
+   "hanzi": "降",
+   "pinyin": "jiàng",
+   "hanViet": "giáng",
+   "pos": "Động từ",
+   "vi": "giảm",
+   "example": {
+    "hanzi": "降到六百",
+    "pinyin": "jiàng dào liùbǎi",
+    "vi": "giảm xuống 600"
+   }
+  },
+  {
+   "hanzi": "成本",
+   "pinyin": "chéngběn",
+   "hanViet": "thành bản",
+   "pos": "Danh từ",
+   "vi": "chi phí, giá vốn",
+   "example": {
+    "hanzi": "成本不够",
+    "pinyin": "chéngběn bú gòu",
+    "vi": "không đủ chi phí"
+   }
+  },
+  {
+   "hanzi": "让",
+   "pinyin": "ràng",
+   "hanViet": "nhượng",
+   "pos": "Động từ",
+   "vi": "nhượng (giá)",
+   "example": {
+    "hanzi": "让到七百",
+    "pinyin": "ràng dào qībǎi",
+    "vi": "nhượng xuống 700"
+   }
+  },
+  {
+   "hanzi": "成交",
+   "pinyin": "chéngjiāo",
+   "hanViet": "thành giao",
+   "pos": "Động từ",
+   "vi": "chốt giao dịch",
+   "example": {
+    "hanzi": "好，成交",
+    "pinyin": "hǎo, chéngjiāo",
+    "vi": "được, chốt"
+   }
+  },
+  {
+   "hanzi": "合作",
+   "pinyin": "hézuò",
+   "hanViet": "hợp tác",
+   "pos": "Động từ",
+   "vi": "hợp tác",
+   "example": {
+    "hanzi": "合作愉快",
+    "pinyin": "hézuò yúkuài",
+    "vi": "hợp tác vui vẻ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Giá chốt cuối cùng là bao nhiêu?",
+   "audio": "六百五可以。",
+   "options": [
+    "650 tệ",
+    "600 tệ",
+    "700 tệ"
+   ],
+   "answer": 0,
+   "explain": "六百五."
+  },
+  {
+   "type": "choice",
+   "prompt": "合作 nghĩa là gì?",
+   "options": [
+    "nhượng (giá)",
+    "hợp tác",
+    "ít nhất",
+    "phù hợp"
+   ],
+   "answer": 1,
+   "explain": "合作 (hézuò): hợp tác."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Hai bên đàm phán bế tắc, bạn muốn đề nghị thỏa hiệp. Nói gì?",
+   "options": [
+    "我们各退一步吧。",
+    "不行就算了。",
+    "你必须听我的。"
+   ],
+   "answer": 0,
+   "explain": "各退一步 = mỗi bên lùi một bước."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh dùng điều gì để đòi giảm giá?",
+   "options": [
+    "Mỗi năm mang đến ít nhất 2000 khách",
+    "Có khách sạn khác rẻ hơn",
+    "Khách sạn quá cũ"
+   ],
+   "answer": 0,
+   "explain": "每年至少能带来两千个客人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "降",
+     "giảm"
+    ],
+    [
+     "至少",
+     "ít nhất"
+    ],
+    [
+     "让",
+     "nhượng (giá)"
+    ],
+    [
+     "合适",
+     "phù hợp"
+    ]
+   ],
+   "explain": "降 giảm · 至少 ít nhất · 让 nhượng (giá) · 合适 phù hợp."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这件衣服",
+    "最多",
+    "只能便宜到",
+    "三百"
+   ],
+   "vi": "Cái áo này nhiều nhất chỉ bớt xuống 300.",
+   "explain": "最多只能 + V + 到."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "合作",
+   "answer": "hézuò",
+   "vi": "hợp tác",
+   "explain": "合作 đọc là hézuò."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "阮经理，这是我们酒店的报价，每间每晚八百元。",
+   "pinyin": "Ruǎn jīnglǐ, zhè shì wǒmen jiǔdiàn de bàojià, měi jiān měi wǎn bābǎi yuán.",
+   "vi": "Giám đốc Nguyễn, đây là báo giá khách sạn chúng tôi, mỗi phòng mỗi đêm 800 tệ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "刘经理，这个价格比我们的预算高了不少。我们每年至少能带来两千个客人。",
+   "pinyin": "Liú jīnglǐ, zhège jiàgé bǐ wǒmen de yùsuàn gāo le bù shǎo. Wǒmen měi nián zhìshǎo néng dàilái liǎng qiān ge kèrén.",
+   "vi": "Giám đốc Lưu, giá này cao hơn ngân sách chúng tôi khá nhiều. Mỗi năm chúng tôi ít nhất mang đến hai nghìn khách."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "六百太低了，我们的成本都不够。最多只能让到七百。",
+   "pinyin": "Liùbǎi tài dī le, wǒmen de chéngběn dōu bú gòu. Zuìduō zhǐ néng ràng dào qībǎi.",
+   "vi": "600 thấp quá, không đủ chi phí. Nhiều nhất chỉ nhượng xuống 700."
+  }
+ ]
+}

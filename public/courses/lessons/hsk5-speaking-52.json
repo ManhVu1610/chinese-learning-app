@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-52",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 52,
+ "title": "Nói về tin tức thời sự",
+ "desc": "Kể lại một tin tức, nêu nguồn, đưa nhận xét và hỏi ý kiến người khác.",
+ "grammar": "时事",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "你看今天的新闻了吗？据报道，咱们市明年起要全面禁止在公共场所吸烟。",
+   "pinyin": "Nǐ kàn jīntiān de xīnwén le ma? Jù bàodào, zánmen shì míngnián qǐ yào quánmiàn jìnzhǐ zài gōnggòng chǎngsuǒ xīyān.",
+   "vi": "Cậu xem tin hôm nay chưa? Theo báo đưa, thành phố mình từ năm sau cấm hoàn toàn hút thuốc nơi công cộng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "看了。我觉得这是一件好事，二手烟对身体危害很大。",
+   "pinyin": "Kàn le. Wǒ juéde zhè shì yí jiàn hǎoshì, èrshǒuyān duì shēntǐ wēihài hěn dà.",
+   "vi": "Xem rồi. Mình thấy đây là chuyện tốt, khói thuốc thụ động rất có hại cho sức khỏe."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "不过也有人反对，说这样会影响餐厅和酒吧的生意。",
+   "pinyin": "Búguò yě yǒu rén fǎnduì, shuō zhèyàng huì yǐngxiǎng cāntīng hé jiǔbā de shēngyi.",
+   "vi": "Nhưng cũng có người phản đối, nói vậy sẽ ảnh hưởng việc buôn bán của nhà hàng và quán bar."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "短期内可能会有影响，但是从长远来看，环境好了，反而会吸引更多客人。",
+   "pinyin": "Duǎnqī nèi kěnéng huì yǒu yǐngxiǎng, dànshì cóng chángyuǎn lái kàn, huánjìng hǎo le, fǎn'ér huì xīyǐn gèng duō kèrén.",
+   "vi": "Trong ngắn hạn có thể có ảnh hưởng, nhưng nhìn về lâu dài, môi trường tốt lên ngược lại sẽ thu hút nhiều khách hơn."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "有道理。听说别的城市实行以后，效果确实不错。",
+   "pinyin": "Yǒu dàolǐ. Tīngshuō biéde chéngshì shíxíng yǐhòu, xiàoguǒ quèshí búcuò.",
+   "vi": "Có lý. Nghe nói các thành phố khác thực hiện xong, hiệu quả đúng là tốt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "关键是怎么执行。如果只有规定没有检查，那就成了一纸空文。",
+   "pinyin": "Guānjiàn shì zěnme zhíxíng. Rúguǒ zhǐ yǒu guīdìng méiyǒu jiǎnchá, nà jiù chéng le yì zhǐ kōngwén.",
+   "vi": "Mấu chốt là thực thi thế nào. Nếu chỉ có quy định mà không kiểm tra thì thành văn bản suông."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "你说得对。你觉得罚款应该定多少比较合适？",
+   "pinyin": "Nǐ shuō de duì. Nǐ juéde fákuǎn yīnggāi dìng duōshao bǐjiào héshì?",
+   "vi": "Cậu nói đúng. Cậu thấy mức phạt nên đặt bao nhiêu thì hợp?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这我就说不好了，得听听专家的意见。",
+   "pinyin": "Zhè wǒ jiù shuō bu hǎo le, děi tīngting zhuānjiā de yìjiàn.",
+   "vi": "Cái này thì mình không dám nói, phải nghe ý kiến chuyên gia."
+  }
+ ],
+ "lecture": [
+  "Kể tin: 据报道 + nội dung.",
+  "Nhận xét hai mặt: 有人支持/反对……; 短期……，从长远来看…….",
+  "一纸空文: văn bản suông (có quy định mà không thực hiện).",
+  "Khi không chắc: 这我就说不好了 — trung thực, không đoán bừa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Về lâu dài",
+   "formula": "短期内 + A，但是从长远来看 + B",
+   "examples": [
+    {
+     "hanzi": "短期内可能会有影响，但是从长远来看，反而会吸引更多客人。",
+     "pinyin": "Duǎnqī nèi kěnéng huì yǒu yǐngxiǎng, dànshì cóng chángyuǎn lái kàn, fǎn'ér huì xīyǐn gèng duō kèrén.",
+     "vi": "Ngắn hạn có thể ảnh hưởng, nhưng về lâu dài ngược lại sẽ thu hút nhiều khách hơn."
+    },
+    {
+     "hanzi": "从长远来看，学外语是很有用的投资。",
+     "pinyin": "Cóng chángyuǎn lái kàn, xué wàiyǔ shì hěn yǒuyòng de tóuzī.",
+     "vi": "Về lâu dài, học ngoại ngữ là khoản đầu tư rất có ích."
+    }
+   ]
+  },
+  {
+   "title": "Theo báo đưa",
+   "formula": "据报道，……",
+   "examples": [
+    {
+     "hanzi": "据报道，咱们市明年起要全面禁止在公共场所吸烟。",
+     "pinyin": "Jù bàodào, zánmen shì míngnián qǐ yào quánmiàn jìnzhǐ zài gōnggòng chǎngsuǒ xīyān.",
+     "vi": "Theo báo đưa, thành phố mình từ năm sau cấm hoàn toàn hút thuốc nơi công cộng."
+    },
+    {
+     "hanzi": "据报道，今年的游客人数创了新高。",
+     "pinyin": "Jù bàodào, jīnnián de yóukè rénshù chuàng le xīn gāo.",
+     "vi": "Theo báo đưa, số du khách năm nay lập kỷ lục mới."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "二手烟 = khói thuốc thụ động; 一纸空文 = văn bản suông."
+ ],
+ "vocab": [
+  {
+   "hanzi": "报道",
+   "pinyin": "bàodào",
+   "hanViet": "báo đạo",
+   "pos": "Động từ",
+   "vi": "đưa tin",
+   "example": {
+    "hanzi": "据报道",
+    "pinyin": "jù bàodào",
+    "vi": "theo báo đưa"
+   }
+  },
+  {
+   "hanzi": "禁止",
+   "pinyin": "jìnzhǐ",
+   "hanViet": "cấm chỉ",
+   "pos": "Động từ",
+   "vi": "cấm",
+   "example": {
+    "hanzi": "禁止吸烟",
+    "pinyin": "jìnzhǐ xīyān",
+    "vi": "cấm hút thuốc"
+   }
+  },
+  {
+   "hanzi": "场所",
+   "pinyin": "chǎngsuǒ",
+   "hanViet": "trường sở",
+   "pos": "Danh từ",
+   "vi": "nơi, địa điểm",
+   "example": {
+    "hanzi": "公共场所",
+    "pinyin": "gōnggòng chǎngsuǒ",
+    "vi": "nơi công cộng"
+   }
+  },
+  {
+   "hanzi": "危害",
+   "pinyin": "wēihài",
+   "hanViet": "nguy hại",
+   "pos": "Danh từ",
+   "vi": "tác hại",
+   "example": {
+    "hanzi": "危害很大",
+    "pinyin": "wēihài hěn dà",
+    "vi": "rất có hại"
+   }
+  },
+  {
+   "hanzi": "长远",
+   "pinyin": "chángyuǎn",
+   "hanViet": "trường viễn",
+   "pos": "Tính từ",
+   "vi": "lâu dài",
+   "example": {
+    "hanzi": "从长远来看",
+    "pinyin": "cóng chángyuǎn lái kàn",
+    "vi": "về lâu dài"
+   }
+  },
+  {
+   "hanzi": "实行",
+   "pinyin": "shíxíng",
+   "hanViet": "thực hành",
+   "pos": "Động từ",
+   "vi": "thực hiện",
+   "example": {
+    "hanzi": "实行以后",
+    "pinyin": "shíxíng yǐhòu",
+    "vi": "sau khi thực hiện"
+   }
+  },
+  {
+   "hanzi": "执行",
+   "pinyin": "zhíxíng",
+   "hanViet": "chấp hành",
+   "pos": "Động từ",
+   "vi": "thi hành",
+   "example": {
+    "hanzi": "怎么执行",
+    "pinyin": "zěnme zhíxíng",
+    "vi": "thi hành thế nào"
+   }
+  },
+  {
+   "hanzi": "罚款",
+   "pinyin": "fákuǎn",
+   "hanViet": "phạt khoản",
+   "pos": "Danh từ",
+   "vi": "tiền phạt",
+   "example": {
+    "hanzi": "定罚款",
+    "pinyin": "dìng fákuǎn",
+    "vi": "định mức phạt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tin tức nói về điều gì?",
+   "audio": "咱们市明年起要全面禁止在公共场所吸烟。",
+   "options": [
+    "Cấm hút thuốc nơi công cộng",
+    "Cấm xe máy",
+    "Tăng giá vé xe buýt"
+   ],
+   "answer": 0,
+   "explain": "禁止在公共场所吸烟."
+  },
+  {
+   "type": "choice",
+   "prompt": "执行 nghĩa là gì?",
+   "options": [
+    "thi hành",
+    "tiền phạt",
+    "đưa tin",
+    "nơi"
+   ],
+   "answer": 0,
+   "explain": "执行 (zhíxíng): thi hành."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Có người hỏi điều bạn không chắc. Trả lời thế nào trung thực?",
+   "options": [
+    "这我就说不好了，得问问专家。",
+    "肯定是一千块。",
+    "随便吧。"
+   ],
+   "answer": 0,
+   "explain": "这我就说不好了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Mỹ Linh, mấu chốt của quy định là gì?",
+   "options": [
+    "Thực thi thế nào",
+    "Mức phạt cao",
+    "Tuyên truyền trên TV"
+   ],
+   "answer": 0,
+   "explain": "关键是怎么执行."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "长远",
+     "lâu dài"
+    ],
+    [
+     "罚款",
+     "tiền phạt"
+    ],
+    [
+     "执行",
+     "thi hành"
+    ],
+    [
+     "报道",
+     "đưa tin"
+    ]
+   ],
+   "explain": "长远 lâu dài · 罚款 tiền phạt · 执行 thi hành · 报道 đưa tin."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "从长远来看，",
+    "学外语",
+    "是很有用的",
+    "投资"
+   ],
+   "vi": "Về lâu dài, học ngoại ngữ là khoản đầu tư rất có ích.",
+   "explain": "从长远来看."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "实行",
+   "answer": "shíxíng",
+   "vi": "thực hiện",
+   "explain": "实行 đọc là shíxíng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你看今天的新闻了吗？据报道，咱们市明年起要全面禁止在公共场所吸烟。",
+   "pinyin": "Nǐ kàn jīntiān de xīnwén le ma? Jù bàodào, zánmen shì míngnián qǐ yào quánmiàn jìnzhǐ zài gōnggòng chǎngsuǒ xīyān.",
+   "vi": "Cậu xem tin hôm nay chưa? Theo báo đưa, thành phố mình từ năm sau cấm hoàn toàn hút thuốc nơi công cộng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "短期内可能会有影响，但是从长远来看，环境好了，反而会吸引更多客人。",
+   "pinyin": "Duǎnqī nèi kěnéng huì yǒu yǐngxiǎng, dànshì cóng chángyuǎn lái kàn, huánjìng hǎo le, fǎn'ér huì xīyǐn gèng duō kèrén.",
+   "vi": "Trong ngắn hạn có thể có ảnh hưởng, nhưng nhìn về lâu dài, môi trường tốt lên ngược lại sẽ thu hút nhiều khách hơn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "关键是怎么执行。如果只有规定没有检查，那就成了一纸空文。",
+   "pinyin": "Guānjiàn shì zěnme zhíxíng. Rúguǒ zhǐ yǒu guīdìng méiyǒu jiǎnchá, nà jiù chéng le yì zhǐ kōngwén.",
+   "vi": "Mấu chốt là thực thi thế nào. Nếu chỉ có quy định mà không kiểm tra thì thành văn bản suông."
+  }
+ ]
+}

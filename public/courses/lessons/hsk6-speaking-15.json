@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-15",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 15,
+ "title": "Xử lý khiếu nại khách hàng",
+ "desc": "Luyện xử lý khiếu nại với thái độ chuyên nghiệp: lắng nghe, xin lỗi, giải thích, đưa phương án bồi thường; dùng 给您带来不便, 深表歉意, 您看这样处理行吗.",
+ "grammar": "处理投诉",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "我上周在你们网站订的沙发，到现在还没送到，客服电话也打不通！",
+   "pinyin": "Wǒ shàng zhōu zài nǐmen wǎngzhàn dìng de shāfā, dào xiànzài hái méi sòng dào, kèfú diànhuà yě dǎ bu tōng!",
+   "vi": "Tôi đặt sofa trên web các người tuần trước, đến giờ chưa giao, gọi chăm sóc khách hàng cũng không được!"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先生，非常抱歉给您带来了不便。请您把订单号告诉我，我马上帮您查。",
+   "pinyin": "Xiānsheng, fēicháng bàoqiàn gěi nín dàilái le búbiàn. Qǐng nín bǎ dìngdān hào gàosu wǒ, wǒ mǎshàng bāng nín chá.",
+   "vi": "Thưa anh, rất xin lỗi đã gây bất tiện cho anh. Anh cho tôi mã đơn hàng, tôi kiểm tra ngay."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "是2023开头的那个，我已经请了两次假在家等了。",
+   "pinyin": "Shì èr líng èr sān kāitóu de nàge, wǒ yǐjīng qǐng le liǎng cì jià zài jiā děng le.",
+   "vi": "Là mã bắt đầu bằng 2023, tôi đã xin nghỉ hai lần ở nhà chờ rồi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "查到了。由于仓库系统出错，您的货被发到了另一个城市。这完全是我们的责任，对此我们深表歉意。",
+   "pinyin": "Chá dào le. Yóuyú cāngkù xìtǒng chūcuò, nín de huò bèi fā dào le lìng yí ge chéngshì. Zhè wánquán shì wǒmen de zérèn, duì cǐ wǒmen shēn biǎo qiànyì.",
+   "vi": "Tìm thấy rồi. Do hệ thống kho bị lỗi, hàng của anh bị gửi sang thành phố khác. Đây hoàn toàn là trách nhiệm của chúng tôi, chúng tôi vô cùng xin lỗi."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "那我的损失谁来承担？",
+   "pinyin": "Nà wǒ de sǔnshī shéi lái chéngdān?",
+   "vi": "Thế thiệt hại của tôi ai chịu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们会在后天上午免费为您送货并安装，另外退还您百分之十的货款作为补偿。您看这样处理行吗？",
+   "pinyin": "Wǒmen huì zài hòutiān shàngwǔ miǎnfèi wèi nín sònghuò bìng ānzhuāng, lìngwài tuìhuán nín bǎi fēn zhī shí de huòkuǎn zuòwéi bǔcháng. Nín kàn zhèyàng chǔlǐ xíng ma?",
+   "vi": "Sáng ngày kia chúng tôi sẽ giao và lắp đặt miễn phí, ngoài ra hoàn lại anh 10% tiền hàng làm bồi thường. Anh xem xử lý như vậy được không?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "好吧，这次就算了，希望别再出这种问题。",
+   "pinyin": "Hǎo ba, zhè cì jiù suàn le, xīwàng bié zài chū zhè zhǒng wèntí.",
+   "vi": "Thôi được, lần này bỏ qua, mong đừng xảy ra chuyện này nữa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "感谢您的理解！我会把您的意见反馈给相关部门。",
+   "pinyin": "Gǎnxiè nín de lǐjiě! Wǒ huì bǎ nín de yìjiàn fǎnkuì gěi xiāngguān bùmén.",
+   "vi": "Cảm ơn anh đã thông cảm! Tôi sẽ phản hồi ý kiến của anh đến bộ phận liên quan."
+  }
+ ],
+ "lecture": [
+  "Năm bước xử lý khiếu nại: xin lỗi ngay (给您带来不便) → hỏi thông tin → giải thích nguyên nhân → nhận trách nhiệm (这完全是我们的责任) → phương án bồi thường + hỏi ý (您看这样处理行吗？).",
+  "Giữ bình tĩnh, không tranh cãi với khách đang giận.",
+  "对此我们深表歉意: chúng tôi vô cùng xin lỗi về việc này (rất trang trọng).",
+  "Kết: 感谢您的理解 + 反馈给相关部门."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xin lỗi trang trọng",
+   "formula": "对此 + (我们) + 深表歉意",
+   "examples": [
+    {
+     "hanzi": "对于航班延误，我们深表歉意。",
+     "pinyin": "Duìyú hángbān yánwù, wǒmen shēn biǎo qiànyì.",
+     "vi": "Về việc chuyến bay bị trễ, chúng tôi vô cùng xin lỗi."
+    },
+    {
+     "hanzi": "给大家添麻烦了，对此深表歉意。",
+     "pinyin": "Gěi dàjiā tiān máfan le, duì cǐ shēn biǎo qiànyì.",
+     "vi": "Gây phiền phức cho mọi người, chúng tôi vô cùng xin lỗi."
+    }
+   ]
+  },
+  {
+   "title": "Làm (vai trò)",
+   "formula": "A + 作为 + B",
+   "examples": [
+    {
+     "hanzi": "我们退还百分之十作为补偿。",
+     "pinyin": "Wǒmen tuìhuán bǎi fēn zhī shí zuòwéi bǔcháng.",
+     "vi": "Chúng tôi hoàn 10% làm bồi thường."
+    },
+    {
+     "hanzi": "他送了我一本书作为礼物。",
+     "pinyin": "Tā sòng le wǒ yì běn shū zuòwéi lǐwù.",
+     "vi": "Anh ấy tặng tôi một cuốn sách làm quà."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "打不通 = gọi không được; 货款 = tiền hàng; 算了 = thôi bỏ qua."
+ ],
+ "vocab": [
+  {
+   "hanzi": "投诉",
+   "pinyin": "tóusù",
+   "hanViet": "đầu tố",
+   "pos": "Động từ",
+   "vi": "khiếu nại",
+   "example": {
+    "hanzi": "投诉服务",
+    "pinyin": "tóusù fúwù",
+    "vi": "khiếu nại dịch vụ"
+   }
+  },
+  {
+   "hanzi": "不便",
+   "pinyin": "búbiàn",
+   "hanViet": "bất tiện",
+   "pos": "Danh từ",
+   "vi": "sự bất tiện",
+   "example": {
+    "hanzi": "带来不便",
+    "pinyin": "dàilái búbiàn",
+    "vi": "gây bất tiện"
+   }
+  },
+  {
+   "hanzi": "仓库",
+   "pinyin": "cāngkù",
+   "hanViet": "thương khố",
+   "pos": "Danh từ",
+   "vi": "kho hàng",
+   "example": {
+    "hanzi": "仓库管理",
+    "pinyin": "cāngkù guǎnlǐ",
+    "vi": "quản lý kho"
+   }
+  },
+  {
+   "hanzi": "歉意",
+   "pinyin": "qiànyì",
+   "hanViet": "khiểm ý",
+   "pos": "Danh từ",
+   "vi": "lời xin lỗi",
+   "example": {
+    "hanzi": "深表歉意",
+    "pinyin": "shēn biǎo qiànyì",
+    "vi": "vô cùng xin lỗi"
+   }
+  },
+  {
+   "hanzi": "损失",
+   "pinyin": "sǔnshī",
+   "hanViet": "tổn thất",
+   "pos": "Danh từ",
+   "vi": "thiệt hại",
+   "example": {
+    "hanzi": "经济损失",
+    "pinyin": "jīngjì sǔnshī",
+    "vi": "thiệt hại kinh tế"
+   }
+  },
+  {
+   "hanzi": "承担",
+   "pinyin": "chéngdān",
+   "hanViet": "thừa đảm",
+   "pos": "Động từ",
+   "vi": "gánh chịu",
+   "example": {
+    "hanzi": "承担责任",
+    "pinyin": "chéngdān zérèn",
+    "vi": "chịu trách nhiệm"
+   }
+  },
+  {
+   "hanzi": "补偿",
+   "pinyin": "bǔcháng",
+   "hanViet": "bổ thường",
+   "pos": "Động từ",
+   "vi": "bồi thường",
+   "example": {
+    "hanzi": "给予补偿",
+    "pinyin": "jǐyǔ bǔcháng",
+    "vi": "bồi thường"
+   }
+  },
+  {
+   "hanzi": "反馈",
+   "pinyin": "fǎnkuì",
+   "hanViet": "phản quỹ",
+   "pos": "Động từ",
+   "vi": "phản hồi",
+   "example": {
+    "hanzi": "及时反馈",
+    "pinyin": "jíshí fǎnkuì",
+    "vi": "phản hồi kịp thời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao sofa chưa được giao?",
+   "audio": "由于仓库系统出错，您的货被发到了另一个城市。",
+   "options": [
+    "Hệ thống kho lỗi, hàng gửi nhầm thành phố",
+    "Hết hàng",
+    "Khách nhập sai địa chỉ"
+   ],
+   "answer": 0,
+   "explain": "仓库系统出错."
+  },
+  {
+   "type": "choice",
+   "prompt": "歉意 nghĩa là gì?",
+   "options": [
+    "lời xin lỗi",
+    "phản hồi",
+    "bồi thường",
+    "khiếu nại"
+   ],
+   "answer": 0,
+   "explain": "歉意 (qiànyì): lời xin lỗi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu đầu tiên nên nói khi khách khiếu nại?",
+   "options": [
+    "非常抱歉给您带来了不便。",
+    "这不是我的问题。",
+    "你等着吧。"
+   ],
+   "answer": 0,
+   "explain": "Xin lỗi ngay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Công ty bồi thường thế nào?",
+   "options": [
+    "Giao và lắp miễn phí, hoàn 10%",
+    "Tặng ghế mới",
+    "Hoàn tiền toàn bộ"
+   ],
+   "answer": 0,
+   "explain": "免费送货安装 + 退还百分之十."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "补偿",
+     "bồi thường"
+    ],
+    [
+     "仓库",
+     "kho hàng"
+    ],
+    [
+     "承担",
+     "gánh chịu"
+    ],
+    [
+     "投诉",
+     "khiếu nại"
+    ]
+   ],
+   "explain": "补偿 bồi thường · 仓库 kho hàng · 承担 gánh chịu · 投诉 khiếu nại."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "退还百分之十",
+    "作为",
+    "补偿"
+   ],
+   "vi": "Chúng tôi hoàn 10% làm bồi thường.",
+   "explain": "作为 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "损失",
+   "answer": "sǔnshī",
+   "vi": "thiệt hại",
+   "explain": "损失 đọc là sǔnshī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "先生，非常抱歉给您带来了不便。请您把订单号告诉我，我马上帮您查。",
+   "pinyin": "Xiānsheng, fēicháng bàoqiàn gěi nín dàilái le búbiàn. Qǐng nín bǎ dìngdān hào gàosu wǒ, wǒ mǎshàng bāng nín chá.",
+   "vi": "Thưa anh, rất xin lỗi đã gây bất tiện cho anh. Anh cho tôi mã đơn hàng, tôi kiểm tra ngay."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "查到了。由于仓库系统出错，您的货被发到了另一个城市。这完全是我们的责任，对此我们深表歉意。",
+   "pinyin": "Chá dào le. Yóuyú cāngkù xìtǒng chūcuò, nín de huò bèi fā dào le lìng yí ge chéngshì. Zhè wánquán shì wǒmen de zérèn, duì cǐ wǒmen shēn biǎo qiànyì.",
+   "vi": "Tìm thấy rồi. Do hệ thống kho bị lỗi, hàng của anh bị gửi sang thành phố khác. Đây hoàn toàn là trách nhiệm của chúng tôi, chúng tôi vô cùng xin lỗi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们会在后天上午免费为您送货并安装，另外退还您百分之十的货款作为补偿。您看这样处理行吗？",
+   "pinyin": "Wǒmen huì zài hòutiān shàngwǔ miǎnfèi wèi nín sònghuò bìng ānzhuāng, lìngwài tuìhuán nín bǎi fēn zhī shí de huòkuǎn zuòwéi bǔcháng. Nín kàn zhèyàng chǔlǐ xíng ma?",
+   "vi": "Sáng ngày kia chúng tôi sẽ giao và lắp đặt miễn phí, ngoài ra hoàn lại anh 10% tiền hàng làm bồi thường. Anh xem xử lý như vậy được không?"
+  }
+ ]
+}

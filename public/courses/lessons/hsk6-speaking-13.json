@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-13",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 13,
+ "title": "Đề xuất phương án",
+ "desc": "Luyện đề xuất một phương án với cấp trên hoặc đồng nghiệp: nêu vấn đề, đưa phương án, so sánh, xin ý kiến; dùng 我建议, 不妨, 相比之下, 您看是否可行.",
+ "grammar": "提案",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "何经理，关于员工迟到的问题，我有个想法，想听听您的意见。",
+   "pinyin": "Hé jīnglǐ, guānyú yuángōng chídào de wèntí, wǒ yǒu ge xiǎngfǎ, xiǎng tīngting nín de yìjiàn.",
+   "vi": "Giám đốc Hà, về vấn đề nhân viên đi muộn, tôi có một ý tưởng, muốn nghe ý kiến anh."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "你说说看。",
+   "pinyin": "Nǐ shuōshuo kàn.",
+   "vi": "Cô nói thử xem."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "现在上班时间是八点半，可是早高峰堵车严重，很多人不是故意迟到的。",
+   "pinyin": "Xiànzài shàngbān shíjiān shì bā diǎn bàn, kěshì zǎo gāofēng dǔchē yánzhòng, hěn duō rén bú shì gùyì chídào de.",
+   "vi": "Giờ làm hiện là 8 giờ rưỡi, nhưng giờ cao điểm sáng tắc đường nặng, nhiều người không cố ý đi muộn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我建议实行弹性上班制，员工可以在八点到十点之间到岗，只要每天工作满八小时。",
+   "pinyin": "Wǒ jiànyì shíxíng tánxìng shàngbān zhì, yuángōng kěyǐ zài bā diǎn dào shí diǎn zhī jiān dào gǎng, zhǐyào měitiān gōngzuò mǎn bā xiǎoshí.",
+   "vi": "Tôi đề xuất áp dụng giờ làm linh hoạt, nhân viên đến trong khoảng 8–10 giờ, miễn là mỗi ngày làm đủ tám tiếng."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "那开会时间怎么安排？",
+   "pinyin": "Nà kāihuì shíjiān zěnme ānpái?",
+   "vi": "Thế giờ họp sắp xếp thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们不妨把会议都安排在十点以后。相比之下，罚款只会影响士气。",
+   "pinyin": "Wǒmen bùfáng bǎ huìyì dōu ānpái zài shí diǎn yǐhòu. Xiāng bǐ zhī xià, fákuǎn zhǐ huì yǐngxiǎng shìqì.",
+   "vi": "Chúng ta thử xếp các cuộc họp sau 10 giờ. So ra, phạt tiền chỉ làm giảm tinh thần."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "您看是否可行？可以先在我们部门试行一个月。",
+   "pinyin": "Nín kàn shìfǒu kěxíng? Kěyǐ xiān zài wǒmen bùmén shìxíng yí ge yuè.",
+   "vi": "Anh xem có khả thi không? Có thể thử ở phòng ta một tháng trước."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "思路很清楚。你写个书面方案，下周例会上讨论。",
+   "pinyin": "Sīlù hěn qīngchu. Nǐ xiě ge shūmiàn fāng'àn, xià zhōu lìhuì shàng tǎolùn.",
+   "vi": "Ý tưởng rất rõ. Cô viết phương án bằng văn bản, họp định kỳ tuần sau thảo luận."
+  }
+ ],
+ "lecture": [
+  "Bố cục đề xuất: xin phép (想听听您的意见) → nêu vấn đề → phương án (我建议……) → chi tiết → so sánh (相比之下) → xin ý kiến (您看是否可行？) → đề nghị thử nghiệm.",
+  "不妨 + V: thử… xem sao (đề xuất nhẹ nhàng).",
+  "只要……: miễn là (điều kiện tối thiểu).",
+  "Đề nghị thử trước (先试行) giúp cấp trên dễ đồng ý."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thử… xem sao",
+   "formula": "不妨 + V",
+   "examples": [
+    {
+     "hanzi": "你不妨换个方法试试。",
+     "pinyin": "Nǐ bùfáng huàn ge fāngfǎ shìshi.",
+     "vi": "Cậu thử đổi cách xem sao."
+    },
+    {
+     "hanzi": "有问题不妨直接问老师。",
+     "pinyin": "Yǒu wèntí bùfáng zhíjiē wèn lǎoshī.",
+     "vi": "Có vấn đề cứ hỏi thẳng thầy cũng được."
+    }
+   ]
+  },
+  {
+   "title": "Có… hay không (trang trọng)",
+   "formula": "是否 + V/Adj",
+   "examples": [
+    {
+     "hanzi": "请问这个方案是否可行？",
+     "pinyin": "Qǐngwèn zhège fāng'àn shìfǒu kěxíng?",
+     "vi": "Xin hỏi phương án này có khả thi không?"
+    },
+    {
+     "hanzi": "他是否同意还不清楚。",
+     "pinyin": "Tā shìfǒu tóngyì hái bù qīngchu.",
+     "vi": "Anh ấy có đồng ý hay không còn chưa rõ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "弹性上班 = giờ làm linh hoạt; 早高峰 = giờ cao điểm sáng; 例会 = họp định kỳ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "提案",
+   "pinyin": "tí'àn",
+   "hanViet": "đề án",
+   "pos": "Danh từ",
+   "vi": "đề xuất, đề án",
+   "example": {
+    "hanzi": "提出提案",
+    "pinyin": "tíchū tí'àn",
+    "vi": "đưa ra đề xuất"
+   }
+  },
+  {
+   "hanzi": "故意",
+   "pinyin": "gùyì",
+   "hanViet": "cố ý",
+   "pos": "Phó từ",
+   "vi": "cố ý",
+   "example": {
+    "hanzi": "不是故意的",
+    "pinyin": "bú shì gùyì de",
+    "vi": "không cố ý"
+   }
+  },
+  {
+   "hanzi": "实行",
+   "pinyin": "shíxíng",
+   "hanViet": "thực hành",
+   "pos": "Động từ",
+   "vi": "thực hiện, áp dụng",
+   "example": {
+    "hanzi": "实行新制度",
+    "pinyin": "shíxíng xīn zhìdù",
+    "vi": "áp dụng chế độ mới"
+   }
+  },
+  {
+   "hanzi": "弹性",
+   "pinyin": "tánxìng",
+   "hanViet": "đàn tính",
+   "pos": "Danh từ",
+   "vi": "tính linh hoạt",
+   "example": {
+    "hanzi": "弹性工作",
+    "pinyin": "tánxìng gōngzuò",
+    "vi": "làm việc linh hoạt"
+   }
+  },
+  {
+   "hanzi": "不妨",
+   "pinyin": "bùfáng",
+   "hanViet": "bất phương",
+   "pos": "Phó từ",
+   "vi": "thử, cũng được",
+   "example": {
+    "hanzi": "不妨试试",
+    "pinyin": "bùfáng shìshi",
+    "vi": "thử xem"
+   }
+  },
+  {
+   "hanzi": "士气",
+   "pinyin": "shìqì",
+   "hanViet": "sĩ khí",
+   "pos": "Danh từ",
+   "vi": "tinh thần, nhuệ khí",
+   "example": {
+    "hanzi": "鼓舞士气",
+    "pinyin": "gǔwǔ shìqì",
+    "vi": "khích lệ tinh thần"
+   }
+  },
+  {
+   "hanzi": "可行",
+   "pinyin": "kěxíng",
+   "hanViet": "khả hành",
+   "pos": "Tính từ",
+   "vi": "khả thi",
+   "example": {
+    "hanzi": "切实可行",
+    "pinyin": "qièshí kěxíng",
+    "vi": "thiết thực khả thi"
+   }
+  },
+  {
+   "hanzi": "试行",
+   "pinyin": "shìxíng",
+   "hanViet": "thí hành",
+   "pos": "Động từ",
+   "vi": "thử nghiệm",
+   "example": {
+    "hanzi": "先试行一个月",
+    "pinyin": "xiān shìxíng yí ge yuè",
+    "vi": "thử trước một tháng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh đề xuất gì?",
+   "audio": "我建议实行弹性上班制，员工可以在八点到十点之间到岗。",
+   "options": [
+    "Giờ làm linh hoạt 8–10 giờ",
+    "Phạt tiền đi muộn",
+    "Làm việc tại nhà"
+   ],
+   "answer": 0,
+   "explain": "弹性上班制."
+  },
+  {
+   "type": "choice",
+   "prompt": "不妨 nghĩa là gì?",
+   "options": [
+    "thử",
+    "đề xuất",
+    "thử nghiệm",
+    "tính linh hoạt"
+   ],
+   "answer": 0,
+   "explain": "不妨 (bùfáng): thử, cũng được."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào xin ý kiến cấp trên lịch sự?",
+   "options": [
+    "您看是否可行？",
+    "你必须同意。",
+    "就这么定了。"
+   ],
+   "answer": 0,
+   "explain": "是否可行."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối cùng giám đốc yêu cầu gì?",
+   "options": [
+    "Viết phương án bằng văn bản",
+    "Áp dụng ngay",
+    "Hủy đề xuất"
+   ],
+   "answer": 0,
+   "explain": "写个书面方案."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "弹性",
+     "tính linh hoạt"
+    ],
+    [
+     "试行",
+     "thử nghiệm"
+    ],
+    [
+     "故意",
+     "cố ý"
+    ],
+    [
+     "可行",
+     "khả thi"
+    ]
+   ],
+   "explain": "弹性 tính linh hoạt · 试行 thử nghiệm · 故意 cố ý · 可行 khả thi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "不妨",
+    "换个方法",
+    "试试"
+   ],
+   "vi": "Cậu thử đổi cách xem sao.",
+   "explain": "不妨 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不妨",
+   "answer": "bùfáng",
+   "vi": "thử",
+   "explain": "不妨 đọc là bùfáng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "现在上班时间是八点半，可是早高峰堵车严重，很多人不是故意迟到的。",
+   "pinyin": "Xiànzài shàngbān shíjiān shì bā diǎn bàn, kěshì zǎo gāofēng dǔchē yánzhòng, hěn duō rén bú shì gùyì chídào de.",
+   "vi": "Giờ làm hiện là 8 giờ rưỡi, nhưng giờ cao điểm sáng tắc đường nặng, nhiều người không cố ý đi muộn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我建议实行弹性上班制，员工可以在八点到十点之间到岗，只要每天工作满八小时。",
+   "pinyin": "Wǒ jiànyì shíxíng tánxìng shàngbān zhì, yuángōng kěyǐ zài bā diǎn dào shí diǎn zhī jiān dào gǎng, zhǐyào měitiān gōngzuò mǎn bā xiǎoshí.",
+   "vi": "Tôi đề xuất áp dụng giờ làm linh hoạt, nhân viên đến trong khoảng 8–10 giờ, miễn là mỗi ngày làm đủ tám tiếng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们不妨把会议都安排在十点以后。相比之下，罚款只会影响士气。",
+   "pinyin": "Wǒmen bùfáng bǎ huìyì dōu ānpái zài shí diǎn yǐhòu. Xiāng bǐ zhī xià, fákuǎn zhǐ huì yǐngxiǎng shìqì.",
+   "vi": "Chúng ta thử xếp các cuộc họp sau 10 giờ. So ra, phạt tiền chỉ làm giảm tinh thần."
+  }
+ ]
+}

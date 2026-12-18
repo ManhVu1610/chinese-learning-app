@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-51",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 51,
+ "title": "Ôn: các thể loại viết",
+ "desc": "Ôn bốn thể loại viết (kể chuyện, nghị luận, thuyết minh, thư) — nhận diện dấu hiệu và chọn thể loại phù hợp với từng đề HSK 5.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "我们学过四种文体：记叙文、议论文、说明文和书信。考试时，看到题目要先判断用哪种文体。",
+   "pinyin": "Wǒmen xué guo sì zhǒng wéntǐ: jìxùwén, yìlùnwén, shuōmíngwén hé shūxìn. Kǎoshì shí, kàndào tímù yào xiān pànduàn yòng nǎ zhǒng wéntǐ.",
+   "vi": "Chúng ta đã học bốn thể loại: tự sự, nghị luận, thuyết minh và thư. Khi thi, thấy đề phải xác định trước dùng thể loại nào."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果五个词是\"昨天、突然、帮助、感动、陌生\"，我会写记叙文，因为有时间，像在讲一件事。",
+   "pinyin": "Rúguǒ wǔ ge cí shì \"zuótiān, tūrán, bāngzhù, gǎndòng, mòshēng\", wǒ huì xiě jìxùwén, yīnwèi yǒu shíjiān, xiàng zài jiǎng yí jiàn shì.",
+   "vi": "Nếu năm từ là \"hôm qua, đột nhiên, giúp đỡ, cảm động, xa lạ\", em sẽ viết tự sự, vì có thời gian, giống như đang kể một việc."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。如果是\"观点、竞争、压力、社会、发展\"呢？",
+   "pinyin": "Duì. Rúguǒ shì \"guāndiǎn, jìngzhēng, yālì, shèhuì, fāzhǎn\" ne?",
+   "vi": "Đúng. Nếu là \"quan điểm, cạnh tranh, áp lực, xã hội, phát triển\" thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这些词比较抽象，适合写议论文：先说观点，再分析原因。如果是\"历史、特色、位于、游客、著名\"，就写说明文，介绍一个地方。",
+   "pinyin": "Zhèxiē cí bǐjiào chōuxiàng, shìhé xiě yìlùnwén: xiān shuō guāndiǎn, zài fēnxī yuányīn. Rúguǒ shì \"lìshǐ, tèsè, wèiyú, yóukè, zhùmíng\", jiù xiě shuōmíngwén, jièshào yí ge dìfang.",
+   "vi": "Những từ này khá trừu tượng, hợp viết nghị luận: trước nêu quan điểm, rồi phân tích nguyên nhân. Nếu là \"lịch sử, đặc sắc, nằm ở, du khách, nổi tiếng\" thì viết thuyết minh, giới thiệu một nơi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确。看图写作大多是记叙文，但有些社会现象的图片也可以写成\"故事＋观点\"的形式。",
+   "pinyin": "Wánquán zhèngquè. Kàn tú xiězuò dàduō shì jìxùwén, dàn yǒuxiē shèhuì xiànxiàng de túpiàn yě kěyǐ xiě chéng \"gùshi + guāndiǎn\" de xíngshì.",
+   "vi": "Hoàn toàn đúng. Viết theo tranh phần lớn là tự sự, nhưng một số tranh về hiện tượng xã hội cũng có thể viết theo dạng \"câu chuyện + quan điểm\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "像上次写的加班那张图，前面讲李明的故事，后面说\"我认为……\"，就是这种形式。",
+   "pinyin": "Xiàng shàng cì xiě de jiābān nà zhāng tú, qiánmian jiǎng Lǐ Míng de gùshi, hòumian shuō \"wǒ rènwéi……\", jiù shì zhè zhǒng xíngshì.",
+   "vi": "Như bức tranh làm thêm giờ lần trước, phần đầu kể chuyện Lý Minh, phần sau nói \"tôi cho rằng…\", chính là dạng này."
+  }
+ ],
+ "lecture": [
+  "Tự sự (记叙文): từ chỉ thời gian, hành động, cảm xúc (昨天, 突然, 感动) → kể một việc.",
+  "Nghị luận (议论文): từ trừu tượng (观点, 社会, 发展) → quan điểm + lý do + kết luận.",
+  "Thuyết minh (说明文): từ về đặc điểm (历史, 特色, 位于, 著名) → giới thiệu sự vật.",
+  "Thư (书信): đề nói rõ đối tượng (给老师写一封信) → định dạng thư."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thích hợp để viết",
+   "formula": "这些词 + 适合写 + thể loại",
+   "examples": [
+    {
+     "hanzi": "这些词比较抽象，适合写议论文。",
+     "pinyin": "Zhèxiē cí bǐjiào chōuxiàng, shìhé xiě yìlùnwén.",
+     "vi": "Những từ này khá trừu tượng, hợp viết nghị luận."
+    }
+   ]
+  },
+  {
+   "title": "Nằm ở",
+   "formula": "A + 位于 + nơi chốn",
+   "examples": [
+    {
+     "hanzi": "下龙湾位于越南北部。",
+     "pinyin": "Xiàlóngwān wèiyú Yuènán běibù.",
+     "vi": "Vịnh Hạ Long nằm ở miền Bắc Việt Nam."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Dạng kết hợp \"câu chuyện + quan điểm\" rất hiệu quả cho câu 100 khi tranh nói về hiện tượng xã hội."
+ ],
+ "vocab": [
+  {
+   "hanzi": "文体",
+   "pinyin": "wéntǐ",
+   "hanViet": "văn thể",
+   "pos": "Danh từ",
+   "vi": "thể loại văn",
+   "example": {
+    "hanzi": "四种文体",
+    "pinyin": "sì zhǒng wéntǐ",
+    "vi": "bốn thể loại"
+   }
+  },
+  {
+   "hanzi": "判断",
+   "pinyin": "pànduàn",
+   "hanViet": "phán đoán",
+   "pos": "Động từ",
+   "vi": "xác định, phán đoán",
+   "example": {
+    "hanzi": "先判断",
+    "pinyin": "xiān pànduàn",
+    "vi": "xác định trước"
+   }
+  },
+  {
+   "hanzi": "抽象",
+   "pinyin": "chōuxiàng",
+   "hanViet": "trừu tượng",
+   "pos": "Tính từ",
+   "vi": "trừu tượng",
+   "example": {
+    "hanzi": "比较抽象",
+    "pinyin": "bǐjiào chōuxiàng",
+    "vi": "khá trừu tượng"
+   }
+  },
+  {
+   "hanzi": "位于",
+   "pinyin": "wèiyú",
+   "hanViet": "vị ư",
+   "pos": "Động từ",
+   "vi": "nằm ở",
+   "example": {
+    "hanzi": "位于北部",
+    "pinyin": "wèiyú běibù",
+    "vi": "nằm ở miền Bắc"
+   }
+  },
+  {
+   "hanzi": "著名",
+   "pinyin": "zhùmíng",
+   "hanViet": "trứ danh",
+   "pos": "Tính từ",
+   "vi": "nổi tiếng",
+   "example": {
+    "hanzi": "著名景点",
+    "pinyin": "zhùmíng jǐngdiǎn",
+    "vi": "điểm du lịch nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "形式",
+   "pinyin": "xíngshì",
+   "hanViet": "hình thức",
+   "pos": "Danh từ",
+   "vi": "hình thức",
+   "example": {
+    "hanzi": "这种形式",
+    "pinyin": "zhè zhǒng xíngshì",
+    "vi": "dạng này"
+   }
+  },
+  {
+   "hanzi": "陌生",
+   "pinyin": "mòshēng",
+   "hanViet": "mạch sinh",
+   "pos": "Tính từ",
+   "vi": "xa lạ",
+   "example": {
+    "hanzi": "陌生的城市",
+    "pinyin": "mòshēng de chéngshì",
+    "vi": "thành phố xa lạ"
+   }
+  },
+  {
+   "hanzi": "发展",
+   "pinyin": "fāzhǎn",
+   "hanViet": "phát triển",
+   "pos": "Động từ",
+   "vi": "phát triển",
+   "example": {
+    "hanzi": "社会发展",
+    "pinyin": "shèhuì fāzhǎn",
+    "vi": "xã hội phát triển"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "判断 nghĩa là gì?",
+   "options": [
+    "thể loại văn",
+    "nổi tiếng",
+    "xác định",
+    "trừu tượng"
+   ],
+   "answer": 2,
+   "explain": "判断 (pànduàn): xác định, phán đoán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Năm từ \"昨天、突然、帮助、感动、陌生\" hợp với thể loại nào?",
+   "options": [
+    "Tự sự",
+    "Thuyết minh",
+    "Thư"
+   ],
+   "answer": 0,
+   "explain": "Có thời gian, hành động → 记叙文."
+  },
+  {
+   "type": "choice",
+   "prompt": "Năm từ \"历史、特色、位于、游客、著名\" hợp với thể loại nào?",
+   "options": [
+    "Thuyết minh",
+    "Nghị luận",
+    "Tự sự"
+   ],
+   "answer": 0,
+   "explain": "Giới thiệu nơi chốn → 说明文."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "陌生",
+     "xa lạ"
+    ],
+    [
+     "文体",
+     "thể loại văn"
+    ],
+    [
+     "著名",
+     "nổi tiếng"
+    ],
+    [
+     "形式",
+     "hình thức"
+    ]
+   ],
+   "explain": "陌生 xa lạ · 文体 thể loại văn · 著名 nổi tiếng · 形式 hình thức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Năm từ \"观点、竞争、压力、社会、发展\" hợp với thể loại nào?",
+   "options": [
+    "Nghị luận",
+    "Thư",
+    "Tự sự"
+   ],
+   "answer": 0,
+   "explain": "Từ trừu tượng → 议论文."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "下龙湾",
+   "after": "于越南北部。",
+   "options": [
+    "位",
+    "在",
+    "是"
+   ],
+   "answer": 0,
+   "vi": "Vịnh Hạ Long nằm ở miền Bắc Việt Nam.",
+   "explain": "位于 + nơi chốn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这些词",
+    "比较抽象",
+    "适合写",
+    "议论文"
+   ],
+   "vi": "Những từ này khá trừu tượng, hợp viết nghị luận.",
+   "explain": "适合写 + thể loại."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "发展",
+   "answer": "fāzhǎn",
+   "vi": "phát triển",
+   "explain": "发展 đọc là fāzhǎn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "文体",
+   "answer": "wéntǐ",
+   "vi": "thể loại văn",
+   "explain": "文体 đọc là wéntǐ."
+  }
+ ]
+}

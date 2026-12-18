@@ -1,0 +1,327 @@
+{
+ "id": "hsk5-grammar-listen-71",
+ "course": "hsk5",
+ "module": "grammar-listen",
+ "number": 71,
+ "title": "Nghe phỏng vấn",
+ "desc": "Luyện nghe một cuộc phỏng vấn ngắn với chủ một quán cà phê sách.",
+ "grammar": "采访",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "王浩",
+   "hanViet": "Vương Hạo",
+   "color": "sky"
+  },
+  "ly": {
+   "name": "林悦",
+   "hanViet": "Lâm Duyệt",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ly",
+   "hanzi": "王先生，您好！听说您的书店咖啡馆很受欢迎，能介绍一下吗？",
+   "pinyin": "Wáng xiānsheng, nín hǎo! Tīngshuō nín de shūdiàn kāfēiguǎn hěn shòu huānyíng, néng jièshào yíxià ma?",
+   "vi": "Chào anh Vương! Nghe nói quán cà phê sách của anh rất được yêu thích, anh giới thiệu một chút được không?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "好的。我们店一半是书店，一半是咖啡馆，顾客可以边喝咖啡边看书。",
+   "pinyin": "Hǎo de. Wǒmen diàn yíbàn shì shūdiàn, yíbàn shì kāfēiguǎn, gùkè kěyǐ biān hē kāfēi biān kàn shū.",
+   "vi": "Vâng. Quán chúng tôi một nửa là hiệu sách, một nửa là quán cà phê, khách có thể vừa uống cà phê vừa đọc sách."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "您当初为什么想开这样一家店？",
+   "pinyin": "Nín dāngchū wèishénme xiǎng kāi zhèyàng yì jiā diàn?",
+   "vi": "Ban đầu vì sao anh muốn mở một quán như vậy?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "说实话，主要是因为我自己爱看书，又想给大家提供一个安静的空间。",
+   "pinyin": "Shuō shíhuà, zhǔyào shì yīnwèi wǒ zìjǐ ài kàn shū, yòu xiǎng gěi dàjiā tígōng yí ge ānjìng de kōngjiān.",
+   "vi": "Nói thật, chủ yếu vì bản thân tôi thích đọc sách, lại muốn cho mọi người một không gian yên tĩnh."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "开店过程中遇到过什么困难吗？",
+   "pinyin": "Kāi diàn guòchéng zhōng yùdào guo shénme kùnnan ma?",
+   "vi": "Trong quá trình mở quán anh từng gặp khó khăn gì không?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "当然。头一年几乎没有盈利，我差点儿就放弃了。",
+   "pinyin": "Dāngrán. Tóu yì nián jīhū méiyǒu yínglì, wǒ chàdiǎnr jiù fàngqì le.",
+   "vi": "Đương nhiên. Năm đầu gần như không có lãi, tôi suýt nữa thì bỏ cuộc."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "那后来是怎么坚持下来的？",
+   "pinyin": "Nà hòulái shì zěnme jiānchí xiàlái de?",
+   "vi": "Vậy sau đó anh đã kiên trì thế nào?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "我们开始办读书会，慢慢地有了一批老顾客。",
+   "pinyin": "Wǒmen kāishǐ bàn dúshūhuì, mànmàn de yǒu le yì pī lǎo gùkè.",
+   "vi": "Chúng tôi bắt đầu tổ chức câu lạc bộ đọc sách, dần dần có được một nhóm khách quen."
+  }
+ ],
+ "lecture": [
+  "Phỏng vấn thường theo trình tự: giới thiệu → lý do → khó khăn → cách vượt qua.",
+  "Câu hỏi hay gặp: 为什么……？遇到过什么困难？是怎么……的？",
+  "是……的 nhấn mạnh cách thức: 是怎么坚持下来的？",
+  "Từ báo hiệu ý chính: 主要是因为, 说实话, 后来."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhấn mạnh cách thức",
+   "formula": "S + 是 + 怎么 + V + 的？",
+   "examples": [
+    {
+     "hanzi": "那后来是怎么坚持下来的？",
+     "pinyin": "Nà hòulái shì zěnme jiānchí xiàlái de?",
+     "vi": "Vậy sau đó anh đã kiên trì thế nào?"
+    },
+    {
+     "hanzi": "你是怎么学会做菜的？",
+     "pinyin": "Nǐ shì zěnme xuéhuì zuò cài de?",
+     "vi": "Cậu đã học nấu ăn thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Suýt nữa thì",
+   "formula": "S + 差点儿 + (就) + V + 了",
+   "examples": [
+    {
+     "hanzi": "我差点儿就放弃了。",
+     "pinyin": "Wǒ chàdiǎnr jiù fàngqì le.",
+     "vi": "Tôi suýt nữa thì bỏ cuộc."
+    },
+    {
+     "hanzi": "今天我差点儿迟到了。",
+     "pinyin": "Jīntiān wǒ chàdiǎnr chídào le.",
+     "vi": "Hôm nay mình suýt nữa thì đến muộn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "盈利 = có lãi; 老顾客 = khách quen."
+ ],
+ "vocab": [
+  {
+   "hanzi": "受欢迎",
+   "pinyin": "shòu huānyíng",
+   "hanViet": "thụ hoan nghênh",
+   "pos": "Cụm từ",
+   "vi": "được yêu thích",
+   "example": {
+    "hanzi": "很受欢迎",
+    "pinyin": "hěn shòu huānyíng",
+    "vi": "rất được yêu thích"
+   }
+  },
+  {
+   "hanzi": "顾客",
+   "pinyin": "gùkè",
+   "hanViet": "cố khách",
+   "pos": "Danh từ",
+   "vi": "khách hàng",
+   "example": {
+    "hanzi": "老顾客",
+    "pinyin": "lǎo gùkè",
+    "vi": "khách quen"
+   }
+  },
+  {
+   "hanzi": "当初",
+   "pinyin": "dāngchū",
+   "hanViet": "đương sơ",
+   "pos": "Danh từ",
+   "vi": "lúc đầu",
+   "example": {
+    "hanzi": "当初为什么",
+    "pinyin": "dāngchū wèishénme",
+    "vi": "lúc đầu vì sao"
+   }
+  },
+  {
+   "hanzi": "提供",
+   "pinyin": "tígōng",
+   "hanViet": "đề cung",
+   "pos": "Động từ",
+   "vi": "cung cấp",
+   "example": {
+    "hanzi": "提供空间",
+    "pinyin": "tígōng kōngjiān",
+    "vi": "cung cấp không gian"
+   }
+  },
+  {
+   "hanzi": "空间",
+   "pinyin": "kōngjiān",
+   "hanViet": "không gian",
+   "pos": "Danh từ",
+   "vi": "không gian",
+   "example": {
+    "hanzi": "安静的空间",
+    "pinyin": "ānjìng de kōngjiān",
+    "vi": "không gian yên tĩnh"
+   }
+  },
+  {
+   "hanzi": "过程",
+   "pinyin": "guòchéng",
+   "hanViet": "quá trình",
+   "pos": "Danh từ",
+   "vi": "quá trình",
+   "example": {
+    "hanzi": "开店过程",
+    "pinyin": "kāi diàn guòchéng",
+    "vi": "quá trình mở quán"
+   }
+  },
+  {
+   "hanzi": "困难",
+   "pinyin": "kùnnan",
+   "hanViet": "khốn nan",
+   "pos": "Danh từ",
+   "vi": "khó khăn",
+   "example": {
+    "hanzi": "遇到困难",
+    "pinyin": "yùdào kùnnan",
+    "vi": "gặp khó khăn"
+   }
+  },
+  {
+   "hanzi": "盈利",
+   "pinyin": "yínglì",
+   "hanViet": "doanh lợi",
+   "pos": "Danh từ",
+   "vi": "lợi nhuận, lãi",
+   "example": {
+    "hanzi": "没有盈利",
+    "pinyin": "méiyǒu yínglì",
+    "vi": "không có lãi"
+   }
+  },
+  {
+   "hanzi": "几乎",
+   "pinyin": "jīhū",
+   "hanViet": "cơ hồ",
+   "pos": "Phó từ",
+   "vi": "gần như",
+   "example": {
+    "hanzi": "几乎没有",
+    "pinyin": "jīhū méiyǒu",
+    "vi": "gần như không có"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Năm đầu quán thế nào?",
+   "audio": "头一年几乎没有盈利。",
+   "options": [
+    "Gần như không có lãi",
+    "Rất đông khách",
+    "Lãi nhiều"
+   ],
+   "answer": 0,
+   "explain": "几乎没有盈利."
+  },
+  {
+   "type": "choice",
+   "prompt": "当初 nghĩa là gì?",
+   "options": [
+    "lợi nhuận",
+    "lúc đầu",
+    "không gian",
+    "cung cấp"
+   ],
+   "answer": 1,
+   "explain": "当初 (dāngchū): lúc đầu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "我",
+   "after": "就放弃了。",
+   "options": [
+    "差点儿",
+    "几乎",
+    "当初"
+   ],
+   "answer": 0,
+   "vi": "Tôi suýt nữa thì bỏ cuộc.",
+   "explain": "差点儿 + 就 + V + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "是怎么",
+    "学会做菜",
+    "的"
+   ],
+   "vi": "Cậu đã học nấu ăn thế nào?",
+   "explain": "是 + 怎么 + V + 的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "提供",
+     "cung cấp"
+    ],
+    [
+     "当初",
+     "lúc đầu"
+    ],
+    [
+     "盈利",
+     "lợi nhuận"
+    ],
+    [
+     "顾客",
+     "khách hàng"
+    ]
+   ],
+   "explain": "提供 cung cấp · 当初 lúc đầu · 盈利 lợi nhuận · 顾客 khách hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhờ đâu quán có khách quen?",
+   "options": [
+    "Tổ chức câu lạc bộ đọc sách",
+    "Giảm giá cà phê",
+    "Quảng cáo trên TV"
+   ],
+   "answer": 0,
+   "explain": "开始办读书会."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "几乎",
+   "answer": "jīhū",
+   "vi": "gần như",
+   "explain": "几乎 đọc là jīhū."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的。我们店一半是书店，一半是咖啡馆，顾客可以边喝咖啡边看书。",
+   "pinyin": "Hǎo de. Wǒmen diàn yíbàn shì shūdiàn, yíbàn shì kāfēiguǎn, gùkè kěyǐ biān hē kāfēi biān kàn shū.",
+   "vi": "Vâng. Quán chúng tôi một nửa là hiệu sách, một nửa là quán cà phê, khách có thể vừa uống cà phê vừa đọc sách."
+  }
+ ]
+}

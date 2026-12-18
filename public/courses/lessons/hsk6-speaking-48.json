@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-48",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 48,
+ "title": "Truyền thông và tin giả",
+ "desc": "Luyện bàn về truyền thông và tin giả: cách tin giả lan truyền, tác hại, cách kiểm chứng; dùng 以讹传讹, 核实, 来源, 不明真相.",
+ "grammar": "媒体",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "我妈昨天在家族群里转发了一条\"吃大蒜能防病毒\"的消息，还说是专家说的。",
+   "pinyin": "Wǒ mā zuótiān zài jiāzú qún lǐ zhuǎnfā le yì tiáo \"chī dàsuàn néng fáng bìngdú\" de xiāoxi, hái shuō shì zhuānjiā shuō de.",
+   "vi": "Hôm qua mẹ mình chuyển tiếp vào nhóm gia đình tin \"ăn tỏi phòng được virus\", còn bảo là chuyên gia nói."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这种消息太常见了。不明真相的人一转发，以讹传讹，假的也变成\"真的\"了。",
+   "pinyin": "Zhè zhǒng xiāoxi tài chángjiàn le. Bù míng zhēnxiàng de rén yì zhuǎnfā, yǐ é chuán é, jiǎ de yě biàn chéng \"zhēn de\" le.",
+   "vi": "Tin kiểu này quá phổ biến. Người không rõ sự thật cứ chuyển tiếp, tam sao thất bản, giả cũng thành \"thật\"."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "为什么假新闻传得比真新闻还快？",
+   "pinyin": "Wèi shénme jiǎ xīnwén chuán de bǐ zhēn xīnwén hái kuài?",
+   "vi": "Sao tin giả lan nhanh hơn tin thật?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "因为它往往抓住人们的恐惧或者好奇心，标题也特别吓人。而真相通常比较平淡。",
+   "pinyin": "Yīnwèi tā wǎngwǎng zhuāzhù rénmen de kǒngjù huòzhě hàoqíxīn, biāotí yě tèbié xiàrén. Ér zhēnxiàng tōngcháng bǐjiào píngdàn.",
+   "vi": "Vì nó thường đánh vào nỗi sợ hay sự tò mò của người ta, tiêu đề cũng rất giật gân. Còn sự thật thường khá nhạt."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "那怎么判断一条消息是真是假？",
+   "pinyin": "Nà zěnme pànduàn yì tiáo xiāoxi shì zhēn shì jiǎ?",
+   "vi": "Vậy làm sao phân biệt tin thật giả?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先看来源，是不是权威媒体；再看有没有具体的时间、地点和数据；最后可以多找几个渠道核实一下。",
+   "pinyin": "Xiān kàn láiyuán, shì bu shì quánwēi méitǐ; zài kàn yǒu méiyǒu jùtǐ de shíjiān, dìdiǎn hé shùjù; zuìhòu kěyǐ duō zhǎo jǐ ge qúdào héshí yíxià.",
+   "vi": "Trước xem nguồn, có phải báo chí uy tín không; rồi xem có thời gian, địa điểm, số liệu cụ thể không; cuối cùng tìm thêm vài kênh kiểm chứng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最重要的是，没核实之前不要转发。每个人都可以成为谣言的终点，而不是中转站。",
+   "pinyin": "Zuì zhòngyào de shì, méi héshí zhīqián búyào zhuǎnfā. Měi ge rén dōu kěyǐ chéngwéi yáoyán de zhōngdiǎn, ér bú shì zhōngzhuǎnzhàn.",
+   "vi": "Quan trọng nhất là chưa kiểm chứng thì đừng chuyển tiếp. Mỗi người đều có thể trở thành điểm dừng của tin đồn, chứ không phải trạm trung chuyển."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "\"谣言的终点\"，我要把这句话发给我妈。",
+   "pinyin": "\"Yáoyán de zhōngdiǎn\", wǒ yào bǎ zhè jù huà fā gěi wǒ mā.",
+   "vi": "\"Điểm dừng của tin đồn\", mình phải gửi câu này cho mẹ."
+  }
+ ],
+ "lecture": [
+  "Mở bằng ví dụ gia đình gần gũi (家族群).",
+  "Giải thích nguyên nhân: 抓住恐惧或好奇心, 标题吓人; 真相通常平淡.",
+  "Ba bước kiểm chứng: 看来源 → 看细节 → 多渠道核实.",
+  "Kêu gọi: 没核实之前不要转发 / 成为谣言的终点，而不是中转站."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tam sao thất bản",
+   "formula": "……，以讹传讹",
+   "examples": [
+    {
+     "hanzi": "这个故事以讹传讹，越传越离谱。",
+     "pinyin": "Zhège gùshi yǐ é chuán é, yuè chuán yuè lípǔ.",
+     "vi": "Câu chuyện này tam sao thất bản, càng truyền càng quá đáng."
+    },
+    {
+     "hanzi": "不要以讹传讹，先弄清楚事实。",
+     "pinyin": "Búyào yǐ é chuán é, xiān nòng qīngchu shìshí.",
+     "vi": "Đừng tam sao thất bản, làm rõ sự thật trước đã."
+    }
+   ]
+  },
+  {
+   "title": "Trước khi chưa",
+   "formula": "没 + V + 之前，……",
+   "examples": [
+    {
+     "hanzi": "没调查之前，不要下结论。",
+     "pinyin": "Méi diàochá zhīqián, búyào xià jiélùn.",
+     "vi": "Chưa điều tra thì đừng kết luận."
+    },
+    {
+     "hanzi": "没看完之前，别剧透。",
+     "pinyin": "Méi kàn wán zhīqián, bié jùtòu.",
+     "vi": "Chưa xem xong thì đừng spoil."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "家族群 = nhóm chat gia đình; 中转站 = trạm trung chuyển; 吓人 = giật gân, đáng sợ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "转发",
+   "pinyin": "zhuǎnfā",
+   "hanViet": "chuyển phát",
+   "pos": "Động từ",
+   "vi": "chuyển tiếp, chia sẻ",
+   "example": {
+    "hanzi": "转发消息",
+    "pinyin": "zhuǎnfā xiāoxi",
+    "vi": "chuyển tiếp tin"
+   }
+  },
+  {
+   "hanzi": "真相",
+   "pinyin": "zhēnxiàng",
+   "hanViet": "chân tướng",
+   "pos": "Danh từ",
+   "vi": "sự thật",
+   "example": {
+    "hanzi": "不明真相",
+    "pinyin": "bù míng zhēnxiàng",
+    "vi": "không rõ sự thật"
+   }
+  },
+  {
+   "hanzi": "以讹传讹",
+   "pinyin": "yǐ é chuán é",
+   "hanViet": "dĩ ngoa truyền ngoa",
+   "pos": "Thành ngữ",
+   "vi": "tam sao thất bản",
+   "example": {
+    "hanzi": "以讹传讹的消息",
+    "pinyin": "yǐ é chuán é de xiāoxi",
+    "vi": "tin tam sao thất bản"
+   }
+  },
+  {
+   "hanzi": "恐惧",
+   "pinyin": "kǒngjù",
+   "hanViet": "khủng cụ",
+   "pos": "Danh từ",
+   "vi": "nỗi sợ",
+   "example": {
+    "hanzi": "恐惧心理",
+    "pinyin": "kǒngjù xīnlǐ",
+    "vi": "tâm lý sợ hãi"
+   }
+  },
+  {
+   "hanzi": "来源",
+   "pinyin": "láiyuán",
+   "hanViet": "lai nguyên",
+   "pos": "Danh từ",
+   "vi": "nguồn",
+   "example": {
+    "hanzi": "消息来源",
+    "pinyin": "xiāoxi láiyuán",
+    "vi": "nguồn tin"
+   }
+  },
+  {
+   "hanzi": "权威",
+   "pinyin": "quánwēi",
+   "hanViet": "quyền uy",
+   "pos": "Tính từ",
+   "vi": "uy tín, có thẩm quyền",
+   "example": {
+    "hanzi": "权威媒体",
+    "pinyin": "quánwēi méitǐ",
+    "vi": "báo chí uy tín"
+   }
+  },
+  {
+   "hanzi": "核实",
+   "pinyin": "héshí",
+   "hanViet": "hạch thực",
+   "pos": "Động từ",
+   "vi": "kiểm chứng",
+   "example": {
+    "hanzi": "核实信息",
+    "pinyin": "héshí xìnxī",
+    "vi": "kiểm chứng thông tin"
+   }
+  },
+  {
+   "hanzi": "谣言",
+   "pinyin": "yáoyán",
+   "hanViet": "dao ngôn",
+   "pos": "Danh từ",
+   "vi": "tin đồn",
+   "example": {
+    "hanzi": "散布谣言",
+    "pinyin": "sànbù yáoyán",
+    "vi": "tung tin đồn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bước đầu tiên để phân biệt tin thật giả là gì?",
+   "audio": "先看来源，是不是权威媒体。",
+   "options": [
+    "Xem nguồn tin",
+    "Xem số lượt thích",
+    "Hỏi bạn bè"
+   ],
+   "answer": 0,
+   "explain": "先看来源."
+  },
+  {
+   "type": "choice",
+   "prompt": "以讹传讹 nghĩa là gì?",
+   "options": [
+    "nguồn",
+    "kiểm chứng",
+    "tin đồn",
+    "tam sao thất bản"
+   ],
+   "answer": 3,
+   "explain": "以讹传讹 (yǐ é chuán é): tam sao thất bản."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao tin giả lan nhanh?",
+   "options": [
+    "Đánh vào nỗi sợ và tò mò, tiêu đề giật gân",
+    "Vì luôn đúng",
+    "Vì báo đăng"
+   ],
+   "answer": 0,
+   "explain": "恐惧或好奇心."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh kêu gọi mỗi người làm gì?",
+   "options": [
+    "Trở thành điểm dừng của tin đồn",
+    "Chuyển tiếp thật nhanh",
+    "Bỏ dùng mạng xã hội"
+   ],
+   "answer": 0,
+   "explain": "谣言的终点."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "以讹传讹",
+     "tam sao thất bản"
+    ],
+    [
+     "真相",
+     "sự thật"
+    ],
+    [
+     "核实",
+     "kiểm chứng"
+    ],
+    [
+     "来源",
+     "nguồn"
+    ]
+   ],
+   "explain": "以讹传讹 tam sao thất bản · 真相 sự thật · 核实 kiểm chứng · 来源 nguồn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "没调查之前",
+    "不要",
+    "下",
+    "结论"
+   ],
+   "vi": "Chưa điều tra thì đừng kết luận.",
+   "explain": "没……之前."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "恐惧",
+   "answer": "kǒngjù",
+   "vi": "nỗi sợ",
+   "explain": "恐惧 đọc là kǒngjù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "因为它往往抓住人们的恐惧或者好奇心，标题也特别吓人。而真相通常比较平淡。",
+   "pinyin": "Yīnwèi tā wǎngwǎng zhuāzhù rénmen de kǒngjù huòzhě hàoqíxīn, biāotí yě tèbié xiàrén. Ér zhēnxiàng tōngcháng bǐjiào píngdàn.",
+   "vi": "Vì nó thường đánh vào nỗi sợ hay sự tò mò của người ta, tiêu đề cũng rất giật gân. Còn sự thật thường khá nhạt."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "先看来源，是不是权威媒体；再看有没有具体的时间、地点和数据；最后可以多找几个渠道核实一下。",
+   "pinyin": "Xiān kàn láiyuán, shì bu shì quánwēi méitǐ; zài kàn yǒu méiyǒu jùtǐ de shíjiān, dìdiǎn hé shùjù; zuìhòu kěyǐ duō zhǎo jǐ ge qúdào héshí yíxià.",
+   "vi": "Trước xem nguồn, có phải báo chí uy tín không; rồi xem có thời gian, địa điểm, số liệu cụ thể không; cuối cùng tìm thêm vài kênh kiểm chứng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最重要的是，没核实之前不要转发。每个人都可以成为谣言的终点，而不是中转站。",
+   "pinyin": "Zuì zhòngyào de shì, méi héshí zhīqián búyào zhuǎnfā. Měi ge rén dōu kěyǐ chéngwéi yáoyán de zhōngdiǎn, ér bú shì zhōngzhuǎnzhàn.",
+   "vi": "Quan trọng nhất là chưa kiểm chứng thì đừng chuyển tiếp. Mỗi người đều có thể trở thành điểm dừng của tin đồn, chứ không phải trạm trung chuyển."
+  }
+ ]
+}

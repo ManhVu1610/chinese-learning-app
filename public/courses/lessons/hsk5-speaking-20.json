@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-20",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 20,
+ "title": "Kể lại một sự kiện",
+ "desc": "Kể sự kiện đầy đủ: thời gian, địa điểm, nhân vật, diễn biến và kết quả.",
+ "grammar": "叙述",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "你的手怎么受伤了？",
+   "pinyin": "Nǐ de shǒu zěnme shòushāng le?",
+   "vi": "Tay cậu sao bị thương thế?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "说来话长。上周六早上，我在公园跑步，突然看见一个小孩儿掉进了湖里。",
+   "pinyin": "Shuō lái huà cháng. Shàng zhōuliù zǎoshang, wǒ zài gōngyuán pǎobù, tūrán kànjiàn yí ge xiǎoháir diào jìn le hú li.",
+   "vi": "Chuyện dài lắm. Sáng thứ bảy tuần trước, mình chạy bộ trong công viên, đột nhiên thấy một đứa bé rơi xuống hồ."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "天哪！后来呢？",
+   "pinyin": "Tiān na! Hòulái ne?",
+   "vi": "Trời ơi! Sau đó thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "当时周围没有别人，我来不及多想，就跳下去了。",
+   "pinyin": "Dāngshí zhōuwéi méiyǒu biérén, wǒ láibují duō xiǎng, jiù tiào xiàqù le.",
+   "vi": "Lúc đó xung quanh không có ai, mình không kịp nghĩ nhiều, liền nhảy xuống."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "你会游泳吗？",
+   "pinyin": "Nǐ huì yóuyǒng ma?",
+   "vi": "Cậu biết bơi không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "会一点儿。我抓住他以后，慢慢游回岸边，手就是那时候被石头划破的。",
+   "pinyin": "Huì yìdiǎnr. Wǒ zhuā zhù tā yǐhòu, mànmàn yóu huí ànbiān, shǒu jiùshì nà shíhou bèi shítou huá pò de.",
+   "vi": "Biết chút ít. Sau khi túm được nó, mình từ từ bơi về bờ, tay chính lúc đó bị đá cứa rách."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "孩子没事吧？",
+   "pinyin": "Háizi méi shì ba?",
+   "vi": "Đứa bé không sao chứ?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "没事。他妈妈赶到以后，一直哭着感谢我。到现在想起来还有点儿后怕。",
+   "pinyin": "Méi shì. Tā māma gǎndào yǐhòu, yìzhí kū zhe gǎnxiè wǒ. Dào xiànzài xiǎng qǐlai hái yǒudiǎnr hòupà.",
+   "vi": "Không sao. Mẹ nó chạy tới rồi cứ khóc cảm ơn mình. Đến giờ nghĩ lại vẫn còn hơi sợ."
+  }
+ ],
+ "lecture": [
+  "Kể chuyện: mở (说来话长) → thời gian, địa điểm → biến cố (突然……) → hành động → kết quả → cảm nghĩ.",
+  "Người nghe giữ mạch: 后来呢？ / 然后呢？",
+  "来不及 + V: không kịp làm gì.",
+  "Kết bằng cảm xúc: 到现在想起来还……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không kịp",
+   "formula": "S + 来不及 + V",
+   "examples": [
+    {
+     "hanzi": "我来不及多想，就跳下去了。",
+     "pinyin": "Wǒ láibují duō xiǎng, jiù tiào xiàqù le.",
+     "vi": "Mình không kịp nghĩ nhiều, liền nhảy xuống."
+    },
+    {
+     "hanzi": "时间太紧，来不及吃早饭了。",
+     "pinyin": "Shíjiān tài jǐn, láibují chī zǎofàn le.",
+     "vi": "Thời gian gấp quá, không kịp ăn sáng."
+    }
+   ]
+  },
+  {
+   "title": "Nghĩ lại thấy",
+   "formula": "(到现在) + 想起来 + 还 + cảm xúc",
+   "examples": [
+    {
+     "hanzi": "到现在想起来还有点儿后怕。",
+     "pinyin": "Dào xiànzài xiǎng qǐlai hái yǒudiǎnr hòupà.",
+     "vi": "Đến giờ nghĩ lại vẫn còn hơi sợ."
+    },
+    {
+     "hanzi": "那件事想起来还觉得好笑。",
+     "pinyin": "Nà jiàn shì xiǎng qǐlai hái juéde hǎoxiào.",
+     "vi": "Chuyện đó nghĩ lại vẫn thấy buồn cười."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "说来话长 = chuyện dài lắm; 后怕 = sợ sau khi sự việc đã qua."
+ ],
+ "vocab": [
+  {
+   "hanzi": "受伤",
+   "pinyin": "shòushāng",
+   "hanViet": "thụ thương",
+   "pos": "Động từ",
+   "vi": "bị thương",
+   "example": {
+    "hanzi": "手受伤了",
+    "pinyin": "shǒu shòushāng le",
+    "vi": "tay bị thương"
+   }
+  },
+  {
+   "hanzi": "突然",
+   "pinyin": "tūrán",
+   "hanViet": "đột nhiên",
+   "pos": "Phó từ",
+   "vi": "đột nhiên",
+   "example": {
+    "hanzi": "突然看见",
+    "pinyin": "tūrán kànjiàn",
+    "vi": "đột nhiên thấy"
+   }
+  },
+  {
+   "hanzi": "周围",
+   "pinyin": "zhōuwéi",
+   "hanViet": "chu vi",
+   "pos": "Danh từ",
+   "vi": "xung quanh",
+   "example": {
+    "hanzi": "周围没有人",
+    "pinyin": "zhōuwéi méiyǒu rén",
+    "vi": "xung quanh không có ai"
+   }
+  },
+  {
+   "hanzi": "来不及",
+   "pinyin": "láibují",
+   "hanViet": "lai bất cập",
+   "pos": "Động từ",
+   "vi": "không kịp",
+   "example": {
+    "hanzi": "来不及多想",
+    "pinyin": "láibují duō xiǎng",
+    "vi": "không kịp nghĩ nhiều"
+   }
+  },
+  {
+   "hanzi": "抓",
+   "pinyin": "zhuā",
+   "hanViet": "trảo",
+   "pos": "Động từ",
+   "vi": "túm, bắt",
+   "example": {
+    "hanzi": "抓住他",
+    "pinyin": "zhuā zhù tā",
+    "vi": "túm được nó"
+   }
+  },
+  {
+   "hanzi": "岸",
+   "pinyin": "àn",
+   "hanViet": "ngạn",
+   "pos": "Danh từ",
+   "vi": "bờ",
+   "example": {
+    "hanzi": "游回岸边",
+    "pinyin": "yóu huí ànbiān",
+    "vi": "bơi về bờ"
+   }
+  },
+  {
+   "hanzi": "感谢",
+   "pinyin": "gǎnxiè",
+   "hanViet": "cảm tạ",
+   "pos": "Động từ",
+   "vi": "cảm ơn",
+   "example": {
+    "hanzi": "一直感谢我",
+    "pinyin": "yìzhí gǎnxiè wǒ",
+    "vi": "cứ cảm ơn tôi"
+   }
+  },
+  {
+   "hanzi": "后怕",
+   "pinyin": "hòupà",
+   "hanViet": "hậu phạ",
+   "pos": "Động từ",
+   "vi": "sợ về sau",
+   "example": {
+    "hanzi": "有点儿后怕",
+    "pinyin": "yǒudiǎnr hòupà",
+    "vi": "hơi sợ về sau"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tay Mỹ Linh bị thương vì sao?",
+   "audio": "手就是那时候被石头划破的。",
+   "options": [
+    "Bị đá cứa",
+    "Bị chó cắn",
+    "Bị ngã xe"
+   ],
+   "answer": 0,
+   "explain": "被石头划破."
+  },
+  {
+   "type": "choice",
+   "prompt": "周围 nghĩa là gì?",
+   "options": [
+    "bờ",
+    "xung quanh",
+    "túm",
+    "cảm ơn"
+   ],
+   "answer": 1,
+   "explain": "周围 (zhōuwéi): xung quanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn bè đang kể chuyện và bạn muốn nghe tiếp. Nói gì?",
+   "options": [
+    "后来呢？",
+    "够了。",
+    "我知道了。"
+   ],
+   "answer": 0,
+   "explain": "后来呢 giữ mạch kể."
+  },
+  {
+   "type": "choice",
+   "prompt": "Sự việc xảy ra ở đâu?",
+   "options": [
+    "Hồ trong công viên",
+    "Bể bơi",
+    "Bãi biển"
+   ],
+   "answer": 0,
+   "explain": "在公园……掉进了湖里."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "岸",
+     "bờ"
+    ],
+    [
+     "来不及",
+     "không kịp"
+    ],
+    [
+     "后怕",
+     "sợ về sau"
+    ],
+    [
+     "抓",
+     "túm"
+    ]
+   ],
+   "explain": "岸 bờ · 来不及 không kịp · 后怕 sợ về sau · 抓 túm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "时间太紧，",
+    "来不及",
+    "吃",
+    "早饭了"
+   ],
+   "vi": "Thời gian gấp quá, không kịp ăn sáng.",
+   "explain": "来不及 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "周围",
+   "answer": "zhōuwéi",
+   "vi": "xung quanh",
+   "explain": "周围 đọc là zhōuwéi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "说来话长。上周六早上，我在公园跑步，突然看见一个小孩儿掉进了湖里。",
+   "pinyin": "Shuō lái huà cháng. Shàng zhōuliù zǎoshang, wǒ zài gōngyuán pǎobù, tūrán kànjiàn yí ge xiǎoháir diào jìn le hú li.",
+   "vi": "Chuyện dài lắm. Sáng thứ bảy tuần trước, mình chạy bộ trong công viên, đột nhiên thấy một đứa bé rơi xuống hồ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "会一点儿。我抓住他以后，慢慢游回岸边，手就是那时候被石头划破的。",
+   "pinyin": "Huì yìdiǎnr. Wǒ zhuā zhù tā yǐhòu, mànmàn yóu huí ànbiān, shǒu jiùshì nà shíhou bèi shítou huá pò de.",
+   "vi": "Biết chút ít. Sau khi túm được nó, mình từ từ bơi về bờ, tay chính lúc đó bị đá cứa rách."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "没事。他妈妈赶到以后，一直哭着感谢我。到现在想起来还有点儿后怕。",
+   "pinyin": "Méi shì. Tā māma gǎndào yǐhòu, yìzhí kū zhe gǎnxiè wǒ. Dào xiànzài xiǎng qǐlai hái yǒudiǎnr hòupà.",
+   "vi": "Không sao. Mẹ nó chạy tới rồi cứ khóc cảm ơn mình. Đến giờ nghĩ lại vẫn còn hơi sợ."
+  }
+ ]
+}

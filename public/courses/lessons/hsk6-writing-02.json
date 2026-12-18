@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-02",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 2,
+ "title": "Chữ dễ nhầm: 籍 藉",
+ "desc": "Phân biệt 籍 (bộ trúc: sổ sách, quốc tịch, sách vở) và 藉 (bộ thảo: mượn cớ, an ủi, ngổn ngang) — hai chữ cùng phần 耤 nên rất dễ viết lẫn.",
+ "grammar": "籍 藉",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，我写\"国籍\"的时候，总是分不清上面是竹字头还是草字头。",
+   "pinyin": "Lǎoshī, wǒ xiě \"guójí\" de shíhou, zǒngshì fēn bu qīng shàngmiàn shì zhú zì tóu háishi cǎo zì tóu.",
+   "vi": "Cô ơi, lúc viết \"quốc tịch\" em luôn không phân biệt được trên đầu là bộ trúc hay bộ thảo."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"籍\"是竹字头。古代的书和名册都写在竹简上，所以\"书籍\"\"国籍\"\"户籍\"都用竹字头。",
+   "pinyin": "\"Jí\" shì zhú zì tóu. Gǔdài de shū hé míngcè dōu xiě zài zhújiǎn shang, suǒyǐ \"shūjí\" \"guójí\" \"hùjí\" dōu yòng zhú zì tóu.",
+   "vi": "\"籍\" là bộ trúc. Sách và danh sách thời xưa đều viết trên thẻ tre, nên \"sách vở\", \"quốc tịch\", \"hộ tịch\" đều dùng bộ trúc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那草字头的\"藉\"呢？",
+   "pinyin": "Nà cǎo zì tóu de \"jiè\" ne?",
+   "vi": "Thế chữ \"藉\" bộ thảo thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"藉\"本义是用草垫着，引申为\"凭借、借口\"，如\"慰藉\"；读jí时有\"狼藉\"，表示乱七八糟。",
+   "pinyin": "\"Jiè\" běnyì shì yòng cǎo diàn zhe, yǐnshēn wéi \"píngjiè, jièkǒu\", rú \"wèijiè\"; dú jí shí yǒu \"lángjí\", biǎoshì luànqībāzāo.",
+   "vi": "\"藉\" nghĩa gốc là lót bằng cỏ, mở rộng thành \"dựa vào, mượn cớ\", như \"an ủi\"; khi đọc jí có \"狼藉\", chỉ bừa bộn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "原来如此！跟书、名册有关的用竹字头，跟垫、乱有关的用草字头。",
+   "pinyin": "Yuánlái rúcǐ! Gēn shū, míngcè yǒuguān de yòng zhú zì tóu, gēn diàn, luàn yǒuguān de yòng cǎo zì tóu.",
+   "vi": "Ra là vậy! Liên quan sách, danh sách thì dùng bộ trúc, liên quan lót, bừa bộn thì dùng bộ thảo."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。比如\"他把书籍整理好了，房间不再一片狼藉\"，一句话里两个字都有。",
+   "pinyin": "Duì. Bǐrú \"tā bǎ shūjí zhěnglǐ hǎo le, fángjiān bú zài yí piàn lángjí\", yí jù huà li liǎng ge zì dōu yǒu.",
+   "vi": "Đúng. Ví dụ \"Anh ấy sắp xếp sách vở xong, căn phòng không còn bừa bộn nữa\", một câu có cả hai chữ."
+  }
+ ],
+ "lecture": [
+  "籍 (jí, bộ 竹): sổ sách, sách — 书籍, 国籍, 户籍, 籍贯.",
+  "藉 (jiè, bộ 艹): dựa vào, an ủi — 慰藉, 藉口 (nay thường viết 借口).",
+  "藉 (jí) trong 狼藉: bừa bộn, ngổn ngang — 声名狼藉, 杯盘狼藉.",
+  "Mẹo: sách vở và danh sách viết trên thẻ tre → bộ trúc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liên quan đến",
+   "formula": "跟 + N + 有关",
+   "examples": [
+    {
+     "hanzi": "跟书有关的字用竹字头。",
+     "pinyin": "Gēn shū yǒuguān de zì yòng zhú zì tóu.",
+     "vi": "Chữ liên quan đến sách dùng bộ trúc."
+    }
+   ]
+  },
+  {
+   "title": "Ra là vậy",
+   "formula": "原来如此",
+   "examples": [
+    {
+     "hanzi": "原来如此，我终于明白了。",
+     "pinyin": "Yuánlái rúcǐ, wǒ zhōngyú míngbai le.",
+     "vi": "Ra là vậy, cuối cùng tôi cũng hiểu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "籍贯 = quê quán; 声名狼藉 = tiếng xấu đồn xa; 杯盘狼藉 = bát đĩa bừa bộn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "国籍",
+   "pinyin": "guójí",
+   "hanViet": "quốc tịch",
+   "pos": "Danh từ",
+   "vi": "quốc tịch",
+   "example": {
+    "hanzi": "中国国籍",
+    "pinyin": "Zhōngguó guójí",
+    "vi": "quốc tịch Trung Quốc"
+   }
+  },
+  {
+   "hanzi": "书籍",
+   "pinyin": "shūjí",
+   "hanViet": "thư tịch",
+   "pos": "Danh từ",
+   "vi": "sách vở",
+   "example": {
+    "hanzi": "整理书籍",
+    "pinyin": "zhěnglǐ shūjí",
+    "vi": "sắp xếp sách"
+   }
+  },
+  {
+   "hanzi": "户籍",
+   "pinyin": "hùjí",
+   "hanViet": "hộ tịch",
+   "pos": "Danh từ",
+   "vi": "hộ khẩu",
+   "example": {
+    "hanzi": "户籍制度",
+    "pinyin": "hùjí zhìdù",
+    "vi": "chế độ hộ khẩu"
+   }
+  },
+  {
+   "hanzi": "籍贯",
+   "pinyin": "jíguàn",
+   "hanViet": "tịch quán",
+   "pos": "Danh từ",
+   "vi": "quê quán",
+   "example": {
+    "hanzi": "填写籍贯",
+    "pinyin": "tiánxiě jíguàn",
+    "vi": "điền quê quán"
+   }
+  },
+  {
+   "hanzi": "慰藉",
+   "pinyin": "wèijiè",
+   "hanViet": "úy tạ",
+   "pos": "Danh từ",
+   "vi": "sự an ủi",
+   "example": {
+    "hanzi": "心灵的慰藉",
+    "pinyin": "xīnlíng de wèijiè",
+    "vi": "sự an ủi tâm hồn"
+   }
+  },
+  {
+   "hanzi": "狼藉",
+   "pinyin": "lángjí",
+   "hanViet": "lang tịch",
+   "pos": "Tính từ",
+   "vi": "bừa bộn",
+   "example": {
+    "hanzi": "一片狼藉",
+    "pinyin": "yí piàn lángjí",
+    "vi": "bừa bộn khắp nơi"
+   }
+  },
+  {
+   "hanzi": "竹简",
+   "pinyin": "zhújiǎn",
+   "hanViet": "trúc giản",
+   "pos": "Danh từ",
+   "vi": "thẻ tre",
+   "example": {
+    "hanzi": "写在竹简上",
+    "pinyin": "xiě zài zhújiǎn shang",
+    "vi": "viết trên thẻ tre"
+   }
+  },
+  {
+   "hanzi": "引申",
+   "pinyin": "yǐnshēn",
+   "hanViet": "dẫn thân",
+   "pos": "Động từ",
+   "vi": "mở rộng nghĩa",
+   "example": {
+    "hanzi": "引申义",
+    "pinyin": "yǐnshēnyì",
+    "vi": "nghĩa mở rộng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "户籍 nghĩa là gì?",
+   "options": [
+    "hộ khẩu",
+    "mở rộng nghĩa",
+    "bừa bộn",
+    "thẻ tre"
+   ],
+   "answer": 0,
+   "explain": "户籍 (hùjí): hộ khẩu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào đúng trong \"quốc tịch\"?",
+   "options": [
+    "国藉",
+    "国籍",
+    "国借"
+   ],
+   "answer": 1,
+   "explain": "籍 bộ trúc: sổ sách, danh sách."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào đúng trong \"an ủi tâm hồn\"?",
+   "options": [
+    "心灵的慰籍",
+    "心灵的慰藉",
+    "心灵的尉藉"
+   ],
+   "answer": 1,
+   "explain": "慰藉 dùng bộ thảo."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "狼藉",
+     "bừa bộn"
+    ],
+    [
+     "户籍",
+     "hộ khẩu"
+    ],
+    [
+     "籍贯",
+     "quê quán"
+    ],
+    [
+     "书籍",
+     "sách vở"
+    ]
+   ],
+   "explain": "狼藉 bừa bộn · 户籍 hộ khẩu · 籍贯 quê quán · 书籍 sách vở."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"一片狼藉\" nghĩa là gì?",
+   "options": [
+    "Một bầy sói",
+    "Bừa bộn khắp nơi",
+    "Một quyển sách"
+   ],
+   "answer": 1,
+   "explain": "狼藉 = bừa bộn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "请在表格上填写你的",
+   "after": "。",
+   "options": [
+    "籍贯",
+    "藉口",
+    "书架"
+   ],
+   "answer": 0,
+   "vi": "Hãy điền quê quán vào bảng.",
+   "explain": "籍贯 = quê quán."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "把书籍",
+    "整理",
+    "好了"
+   ],
+   "vi": "Anh ấy đã sắp xếp sách vở xong.",
+   "explain": "把 + O + V + 好."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "国籍",
+   "answer": "guójí",
+   "vi": "quốc tịch",
+   "explain": "国籍 đọc là guójí."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "户籍",
+   "answer": "hùjí",
+   "vi": "hộ khẩu",
+   "explain": "户籍 đọc là hùjí."
+  }
+ ]
+}

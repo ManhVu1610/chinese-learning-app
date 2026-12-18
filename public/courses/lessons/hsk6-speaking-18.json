@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-18",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 18,
+ "title": "Đánh giá nhân viên",
+ "desc": "Luyện nói khi đánh giá hiệu quả công việc của nhân viên: ghi nhận ưu điểm, chỉ ra điểm cần cải thiện, đặt mục tiêu; dùng 值得肯定的是, 有待提高, 希望你在……方面.",
+ "grammar": "绩效评估",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "何宇，今天我们来做一下年度绩效评估。先说说你对自己这一年的看法吧。",
+   "pinyin": "Hé Yǔ, jīntiān wǒmen lái zuò yíxià niándù jìxiào pínggū. Xiān shuōshuo nǐ duì zìjǐ zhè yì nián de kànfǎ ba.",
+   "vi": "Hà Vũ, hôm nay ta làm đánh giá hiệu quả năm. Trước hết anh nói nhận xét về bản thân năm qua."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "我觉得完成了大部分任务，但有两个项目延期了。",
+   "pinyin": "Wǒ juéde wánchéng le dà bùfen rènwu, dàn yǒu liǎng ge xiàngmù yánqī le.",
+   "vi": "Tôi thấy đã hoàn thành phần lớn nhiệm vụ, nhưng có hai dự án bị trễ hạn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你能主动反思，这很好。值得肯定的是，你负责的客户满意度是全组最高的。",
+   "pinyin": "Nǐ néng zhǔdòng fǎnsī, zhè hěn hǎo. Zhíde kěndìng de shì, nǐ fùzé de kèhù mǎnyìdù shì quán zǔ zuì gāo de.",
+   "vi": "Anh chủ động tự nhìn lại, rất tốt. Đáng ghi nhận là mức hài lòng của khách hàng anh phụ trách cao nhất nhóm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不过，时间管理方面还有待提高。延期的主要原因是什么？",
+   "pinyin": "Búguò, shíjiān guǎnlǐ fāngmiàn hái yǒudài tígāo. Yánqī de zhǔyào yuányīn shì shénme?",
+   "vi": "Tuy nhiên, quản lý thời gian còn cần cải thiện. Nguyên nhân chính trễ hạn là gì?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "主要是我接的任务太多，不好意思拒绝别人。",
+   "pinyin": "Zhǔyào shì wǒ jiē de rènwu tài duō, bù hǎoyìsi jùjué biérén.",
+   "vi": "Chủ yếu là tôi nhận quá nhiều việc, ngại từ chối người khác."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "学会说\"不\"也是一种能力。希望你明年在任务排序方面多下功夫。",
+   "pinyin": "Xuéhuì shuō \"bù\" yě shì yì zhǒng nénglì. Xīwàng nǐ míngnián zài rènwu páixù fāngmiàn duō xià gōngfu.",
+   "vi": "Biết nói \"không\" cũng là một năng lực. Mong năm sau anh dành nhiều công sức hơn cho việc sắp xếp thứ tự ưu tiên."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "好的，我会每周做一个优先级清单。",
+   "pinyin": "Hǎo de, wǒ huì měi zhōu zuò yí ge yōuxiānjí qīngdān.",
+   "vi": "Vâng, tôi sẽ lập danh sách ưu tiên mỗi tuần."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "很好。总体来说你今年表现优秀，继续加油！",
+   "pinyin": "Hěn hǎo. Zǒngtǐ lái shuō nǐ jīnnián biǎoxiàn yōuxiù, jìxù jiāyóu!",
+   "vi": "Rất tốt. Nhìn chung năm nay anh thể hiện xuất sắc, tiếp tục cố gắng nhé!"
+  }
+ ],
+ "lecture": [
+  "Mô hình \"bánh kẹp\": khen (值得肯定的是……) → góp ý (……方面还有待提高) → khích lệ (总体来说……继续加油).",
+  "Hỏi nguyên nhân thay vì trách: ……的主要原因是什么？",
+  "Đặt mục tiêu cụ thể: 希望你在……方面多下功夫.",
+  "Nhân viên đáp: thừa nhận + kế hoạch cụ thể (每周做一个优先级清单)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Còn cần",
+   "formula": "N + (还) + 有待 + V",
+   "examples": [
+    {
+     "hanzi": "你的口语还有待提高。",
+     "pinyin": "Nǐ de kǒuyǔ hái yǒudài tígāo.",
+     "vi": "Khẩu ngữ của cậu còn cần nâng cao."
+    },
+    {
+     "hanzi": "这个问题有待进一步研究。",
+     "pinyin": "Zhège wèntí yǒudài jìn yí bù yánjiū.",
+     "vi": "Vấn đề này còn cần nghiên cứu thêm."
+    }
+   ]
+  },
+  {
+   "title": "Dồn công sức vào",
+   "formula": "在 + N + 方面 + 下功夫",
+   "examples": [
+    {
+     "hanzi": "他在发音方面下了很大功夫。",
+     "pinyin": "Tā zài fāyīn fāngmiàn xià le hěn dà gōngfu.",
+     "vi": "Anh ấy bỏ nhiều công sức vào phát âm."
+    },
+    {
+     "hanzi": "要想写好汉字，得在笔顺上下功夫。",
+     "pinyin": "Yào xiǎng xiě hǎo Hànzì, děi zài bǐshùn shàng xià gōngfu.",
+     "vi": "Muốn viết đẹp chữ Hán phải dồn công vào thứ tự nét."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "绩效 = hiệu quả công việc; 延期 = trễ hạn; 优先级 = mức ưu tiên."
+ ],
+ "vocab": [
+  {
+   "hanzi": "绩效",
+   "pinyin": "jìxiào",
+   "hanViet": "tích hiệu",
+   "pos": "Danh từ",
+   "vi": "hiệu quả công việc",
+   "example": {
+    "hanzi": "绩效考核",
+    "pinyin": "jìxiào kǎohé",
+    "vi": "đánh giá hiệu quả"
+   }
+  },
+  {
+   "hanzi": "评估",
+   "pinyin": "pínggū",
+   "hanViet": "bình cổ",
+   "pos": "Động từ",
+   "vi": "đánh giá",
+   "example": {
+    "hanzi": "风险评估",
+    "pinyin": "fēngxiǎn pínggū",
+    "vi": "đánh giá rủi ro"
+   }
+  },
+  {
+   "hanzi": "延期",
+   "pinyin": "yánqī",
+   "hanViet": "diên kỳ",
+   "pos": "Động từ",
+   "vi": "trễ hạn, hoãn",
+   "example": {
+    "hanzi": "项目延期",
+    "pinyin": "xiàngmù yánqī",
+    "vi": "dự án trễ hạn"
+   }
+  },
+  {
+   "hanzi": "反思",
+   "pinyin": "fǎnsī",
+   "hanViet": "phản tư",
+   "pos": "Động từ",
+   "vi": "tự nhìn lại",
+   "example": {
+    "hanzi": "深刻反思",
+    "pinyin": "shēnkè fǎnsī",
+    "vi": "nhìn lại sâu sắc"
+   }
+  },
+  {
+   "hanzi": "肯定",
+   "pinyin": "kěndìng",
+   "hanViet": "khẳng định",
+   "pos": "Động từ",
+   "vi": "ghi nhận",
+   "example": {
+    "hanzi": "值得肯定",
+    "pinyin": "zhíde kěndìng",
+    "vi": "đáng ghi nhận"
+   }
+  },
+  {
+   "hanzi": "有待",
+   "pinyin": "yǒudài",
+   "hanViet": "hữu đãi",
+   "pos": "Động từ",
+   "vi": "còn cần, chờ",
+   "example": {
+    "hanzi": "有待改进",
+    "pinyin": "yǒudài gǎijìn",
+    "vi": "còn cần cải tiến"
+   }
+  },
+  {
+   "hanzi": "下功夫",
+   "pinyin": "xià gōngfu",
+   "hanViet": "hạ công phu",
+   "pos": "Cụm từ",
+   "vi": "bỏ công sức",
+   "example": {
+    "hanzi": "多下功夫",
+    "pinyin": "duō xià gōngfu",
+    "vi": "bỏ nhiều công sức"
+   }
+  },
+  {
+   "hanzi": "清单",
+   "pinyin": "qīngdān",
+   "hanViet": "thanh đơn",
+   "pos": "Danh từ",
+   "vi": "danh sách",
+   "example": {
+    "hanzi": "购物清单",
+    "pinyin": "gòuwù qīngdān",
+    "vi": "danh sách mua sắm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Điều gì ở Hà Vũ đáng ghi nhận?",
+   "audio": "值得肯定的是，你负责的客户满意度是全组最高的。",
+   "options": [
+    "Khách hàng hài lòng cao nhất nhóm",
+    "Không bao giờ trễ hạn",
+    "Làm nhiều giờ nhất"
+   ],
+   "answer": 0,
+   "explain": "客户满意度……最高."
+  },
+  {
+   "type": "choice",
+   "prompt": "下功夫 nghĩa là gì?",
+   "options": [
+    "hiệu quả công việc",
+    "bỏ công sức",
+    "ghi nhận",
+    "danh sách"
+   ],
+   "answer": 1,
+   "explain": "下功夫 (xià gōngfu): bỏ công sức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cách góp ý nhẹ nhàng về điểm yếu?",
+   "options": [
+    "时间管理方面还有待提高。",
+    "你的时间管理太差了。",
+    "你怎么总是迟交？"
+   ],
+   "answer": 0,
+   "explain": "有待提高."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao dự án bị trễ hạn?",
+   "options": [
+    "Nhận quá nhiều việc, ngại từ chối",
+    "Bị ốm",
+    "Thiếu thiết bị"
+   ],
+   "answer": 0,
+   "explain": "不好意思拒绝别人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "清单",
+     "danh sách"
+    ],
+    [
+     "反思",
+     "tự nhìn lại"
+    ],
+    [
+     "下功夫",
+     "bỏ công sức"
+    ],
+    [
+     "延期",
+     "trễ hạn"
+    ]
+   ],
+   "explain": "清单 danh sách · 反思 tự nhìn lại · 下功夫 bỏ công sức · 延期 trễ hạn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你的口语",
+    "还",
+    "有待",
+    "提高"
+   ],
+   "vi": "Khẩu ngữ của cậu còn cần nâng cao.",
+   "explain": "有待 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "反思",
+   "answer": "fǎnsī",
+   "vi": "tự nhìn lại",
+   "explain": "反思 đọc là fǎnsī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "何宇，今天我们来做一下年度绩效评估。先说说你对自己这一年的看法吧。",
+   "pinyin": "Hé Yǔ, jīntiān wǒmen lái zuò yíxià niándù jìxiào pínggū. Xiān shuōshuo nǐ duì zìjǐ zhè yì nián de kànfǎ ba.",
+   "vi": "Hà Vũ, hôm nay ta làm đánh giá hiệu quả năm. Trước hết anh nói nhận xét về bản thân năm qua."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你能主动反思，这很好。值得肯定的是，你负责的客户满意度是全组最高的。",
+   "pinyin": "Nǐ néng zhǔdòng fǎnsī, zhè hěn hǎo. Zhíde kěndìng de shì, nǐ fùzé de kèhù mǎnyìdù shì quán zǔ zuì gāo de.",
+   "vi": "Anh chủ động tự nhìn lại, rất tốt. Đáng ghi nhận là mức hài lòng của khách hàng anh phụ trách cao nhất nhóm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "学会说\"不\"也是一种能力。希望你明年在任务排序方面多下功夫。",
+   "pinyin": "Xuéhuì shuō \"bù\" yě shì yì zhǒng nénglì. Xīwàng nǐ míngnián zài rènwu páixù fāngmiàn duō xià gōngfu.",
+   "vi": "Biết nói \"không\" cũng là một năng lực. Mong năm sau anh dành nhiều công sức hơn cho việc sắp xếp thứ tự ưu tiên."
+  }
+ ]
+}

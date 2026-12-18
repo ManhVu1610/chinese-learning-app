@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-02",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 2,
+ "title": "Chữ dễ nhầm: 辩 辨 辫",
+ "desc": "Phân biệt ba chữ cùng âm biàn: 辩 (tranh luận, bộ ngôn), 辨 (phân biệt, nét chấm phẩy), 辫 (bím tóc, bộ mịch).",
+ "grammar": "辩 辨 辫",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们学三个长得很像的字：辩论的\"辩\"、分辨的\"辨\"和辫子的\"辫\"。",
+   "pinyin": "Jīntiān wǒmen xué sān ge zhǎng de hěn xiàng de zì: biànlùn de \"biàn\", fēnbiàn de \"biàn\" hé biànzi de \"biàn\".",
+   "vi": "Hôm nay chúng ta học ba chữ trông rất giống nhau: \"辩\" trong tranh luận, \"辨\" trong phân biệt và \"辫\" trong bím tóc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "它们两边都是\"辛\"，只有中间不一样，我经常写错。",
+   "pinyin": "Tāmen liǎng biān dōu shì \"xīn\", zhǐyǒu zhōngjiān bù yíyàng, wǒ jīngcháng xiě cuò.",
+   "vi": "Hai bên chúng đều là \"辛\", chỉ có ở giữa khác nhau, em thường viết sai."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "记住中间的部分就行了。\"辩\"中间是\"讠\"，说话才能辩论，所以和语言有关。",
+   "pinyin": "Jìzhù zhōngjiān de bùfen jiù xíng le. \"Biàn\" zhōngjiān shì \"yán\", shuōhuà cái néng biànlùn, suǒyǐ hé yǔyán yǒuguān.",
+   "vi": "Nhớ phần ở giữa là được. \"辩\" giữa là bộ ngôn, phải nói mới tranh luận được, nên liên quan đến lời nói."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"辨\"中间是一点一撇，像用刀把东西分开，所以表示分辨、辨别。",
+   "pinyin": "Nà \"biàn\" zhōngjiān shì yì diǎn yì piě, xiàng yòng dāo bǎ dōngxi fēnkāi, suǒyǐ biǎoshì fēnbiàn, biànbié.",
+   "vi": "Vậy \"辨\" giữa là một chấm một phẩy, như dùng dao tách đồ vật ra, nên biểu thị phân biệt, nhận biết."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。\"辫\"中间是\"纟\"，和丝线有关，头发编起来就是辫子。",
+   "pinyin": "Hěn hǎo. \"Biàn\" zhōngjiān shì \"mì\", hé sīxiàn yǒuguān, tóufa biān qǐlái jiù shì biànzi.",
+   "vi": "Rất tốt. \"辫\" giữa là bộ mịch, liên quan đến sợi tơ, tóc tết lại chính là bím tóc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我明白了：辩论用嘴，辨别用眼，辫子用手编。",
+   "pinyin": "Wǒ míngbai le: biànlùn yòng zuǐ, biànbié yòng yǎn, biànzi yòng shǒu biān.",
+   "vi": "Em hiểu rồi: tranh luận dùng miệng, phân biệt dùng mắt, bím tóc dùng tay tết."
+  }
+ ],
+ "lecture": [
+  "辩 (biện): giữa là 讠 → lời nói: 辩论, 辩解, 争辩.",
+  "辨 (biện): giữa là 丶丿 → tách ra: 分辨, 辨别, 辨认.",
+  "辫 (biện): giữa là 纟 → sợi: 辫子, 小辫儿.",
+  "Mẹo: 辩论用嘴、辨别用眼、辫子用手."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tranh luận về",
+   "formula": "就 + vấn đề + 进行辩论",
+   "examples": [
+    {
+     "hanzi": "同学们就这个问题进行了辩论。",
+     "pinyin": "Tóngxuémen jiù zhège wèntí jìnxíng le biànlùn.",
+     "vi": "Các bạn đã tranh luận về vấn đề này."
+    }
+   ]
+  },
+  {
+   "title": "Phân biệt A và B",
+   "formula": "分辨 / 辨别 + A 和 B",
+   "examples": [
+    {
+     "hanzi": "你能辨别真假吗？",
+     "pinyin": "Nǐ néng biànbié zhēn jiǎ ma?",
+     "vi": "Bạn có phân biệt được thật giả không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Ba chữ cùng đọc biàn, thanh 4; chỉ phần giữa quyết định nghĩa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "辩论",
+   "pinyin": "biànlùn",
+   "hanViet": "biện luận",
+   "pos": "Động từ",
+   "vi": "tranh luận",
+   "example": {
+    "hanzi": "进行辩论",
+    "pinyin": "jìnxíng biànlùn",
+    "vi": "tiến hành tranh luận"
+   }
+  },
+  {
+   "hanzi": "辩解",
+   "pinyin": "biànjiě",
+   "hanViet": "biện giải",
+   "pos": "Động từ",
+   "vi": "thanh minh",
+   "example": {
+    "hanzi": "为自己辩解",
+    "pinyin": "wèi zìjǐ biànjiě",
+    "vi": "thanh minh cho mình"
+   }
+  },
+  {
+   "hanzi": "分辨",
+   "pinyin": "fēnbiàn",
+   "hanViet": "phân biện",
+   "pos": "Động từ",
+   "vi": "phân biệt",
+   "example": {
+    "hanzi": "分辨颜色",
+    "pinyin": "fēnbiàn yánsè",
+    "vi": "phân biệt màu sắc"
+   }
+  },
+  {
+   "hanzi": "辨别",
+   "pinyin": "biànbié",
+   "hanViet": "biện biệt",
+   "pos": "Động từ",
+   "vi": "nhận biết, phân biệt",
+   "example": {
+    "hanzi": "辨别真假",
+    "pinyin": "biànbié zhēn jiǎ",
+    "vi": "phân biệt thật giả"
+   }
+  },
+  {
+   "hanzi": "辨认",
+   "pinyin": "biànrèn",
+   "hanViet": "biện nhận",
+   "pos": "Động từ",
+   "vi": "nhận ra",
+   "example": {
+    "hanzi": "辨认笔迹",
+    "pinyin": "biànrèn bǐjì",
+    "vi": "nhận ra nét chữ"
+   }
+  },
+  {
+   "hanzi": "辫子",
+   "pinyin": "biànzi",
+   "hanViet": "biện tử",
+   "pos": "Danh từ",
+   "vi": "bím tóc",
+   "example": {
+    "hanzi": "梳辫子",
+    "pinyin": "shū biànzi",
+    "vi": "tết tóc"
+   }
+  },
+  {
+   "hanzi": "编",
+   "pinyin": "biān",
+   "hanViet": "biên",
+   "pos": "Động từ",
+   "vi": "tết, đan",
+   "example": {
+    "hanzi": "编辫子",
+    "pinyin": "biān biànzi",
+    "vi": "tết bím"
+   }
+  },
+  {
+   "hanzi": "争辩",
+   "pinyin": "zhēngbiàn",
+   "hanViet": "tranh biện",
+   "pos": "Động từ",
+   "vi": "cãi lý",
+   "example": {
+    "hanzi": "和他争辩",
+    "pinyin": "hé tā zhēngbiàn",
+    "vi": "cãi lý với anh ấy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "分辨 nghĩa là gì?",
+   "options": [
+    "phân biệt",
+    "cãi lý",
+    "bím tóc",
+    "tết"
+   ],
+   "answer": 0,
+   "explain": "分辨 (fēnbiàn): phân biệt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 同学们就这个问题进行了（ ）论。",
+   "options": [
+    "辩",
+    "辨",
+    "辫"
+   ],
+   "answer": 0,
+   "explain": "辩论 → bộ ngôn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 你能（ ）别真假吗？",
+   "options": [
+    "辨",
+    "辩",
+    "辫"
+   ],
+   "answer": 0,
+   "explain": "辨别 → tách ra, phân biệt."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "辫子",
+     "bím tóc"
+    ],
+    [
+     "分辨",
+     "phân biệt"
+    ],
+    [
+     "辨别",
+     "nhận biết"
+    ],
+    [
+     "辩解",
+     "thanh minh"
+    ]
+   ],
+   "explain": "辫子 bím tóc · 分辨 phân biệt · 辨别 nhận biết · 辩解 thanh minh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 小女孩梳着两条长（ ）子。",
+   "options": [
+    "辫",
+    "辩",
+    "辨"
+   ],
+   "answer": 0,
+   "explain": "辫子 → bộ mịch."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他不停地为自己",
+   "after": "解。",
+   "options": [
+    "辩",
+    "辨",
+    "辫"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy không ngừng thanh minh cho mình.",
+   "explain": "辩解 → lời nói."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "同学们",
+    "就这个问题",
+    "进行了",
+    "辩论"
+   ],
+   "vi": "Các bạn đã tranh luận về vấn đề này.",
+   "explain": "就 + vấn đề + 进行辩论."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "争辩",
+   "answer": "zhēngbiàn",
+   "vi": "cãi lý",
+   "explain": "争辩 đọc là zhēngbiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "辩论",
+   "answer": "biànlùn",
+   "vi": "tranh luận",
+   "explain": "辩论 đọc là biànlùn."
+  }
+ ]
+}

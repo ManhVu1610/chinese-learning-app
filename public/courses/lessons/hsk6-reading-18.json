@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-18",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 18,
+ "title": "Tin tức: y tế từ xa",
+ "desc": "Đọc bài báo về khám chữa bệnh từ xa: lợi ích cho vùng xa, công nghệ hỗ trợ, giới hạn về chẩn đoán và bảo mật dữ liệu, ý kiến bác sĩ.",
+ "grammar": "远程医疗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "xw": {
+   "name": "新闻",
+   "hanViet": "Tin tức",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "xw",
+   "hanzi": "家住偏远山区的李大爷患高血压多年，过去每次复查都要坐四个小时的车去县医院。",
+   "pinyin": "Jiā zhù piānyuǎn shānqū de Lǐ dàye huàn gāoxuèyā duō nián, guòqù měi cì fùchá dōu yào zuò sì ge xiǎoshí de chē qù xiàn yīyuàn.",
+   "vi": "Ông Lý sống ở vùng núi xa xôi mắc cao huyết áp nhiều năm, trước đây mỗi lần tái khám phải đi xe bốn tiếng lên bệnh viện huyện."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "如今，他只需走到村卫生室，通过视频就能和省城的专家\"面对面\"交流。",
+   "pinyin": "Rújīn, tā zhǐ xū zǒu dào cūn wèishēngshì, tōngguò shìpín jiù néng hé shěngchéng de zhuānjiā \"miàn duì miàn\" jiāoliú.",
+   "vi": "Nay ông chỉ cần đi bộ đến trạm y tế thôn, qua video là có thể \"trực tiếp\" trao đổi với chuyên gia ở tỉnh."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "远程医疗借助互联网和智能设备，让优质医疗资源突破了地域限制。",
+   "pinyin": "Yuǎnchéng yīliáo jièzhù hùliánwǎng hé zhìnéng shèbèi, ràng yōuzhì yīliáo zīyuán tūpò le dìyù xiànzhì.",
+   "vi": "Y tế từ xa nhờ vào internet và thiết bị thông minh, giúp nguồn lực y tế chất lượng vượt qua giới hạn địa lý."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "村医用便携设备测量血压、做心电图，数据实时上传，专家据此调整用药方案。",
+   "pinyin": "Cūnyī yòng biànxié shèbèi cèliáng xuèyā, zuò xīndiàntú, shùjù shíshí shàngchuán, zhuānjiā jùcǐ tiáozhěng yòngyào fāng'àn.",
+   "vi": "Bác sĩ thôn dùng thiết bị cầm tay đo huyết áp, làm điện tâm đồ, dữ liệu tải lên tức thời, chuyên gia dựa vào đó điều chỉnh phác đồ thuốc."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "不过，远程医疗并非万能。一位心内科医生坦言，有些检查必须到医院完成，视频无法代替触诊。",
+   "pinyin": "Búguò, yuǎnchéng yīliáo bìngfēi wànnéng. Yí wèi xīnnèikē yīshēng tǎnyán, yǒuxiē jiǎnchá bìxū dào yīyuàn wánchéng, shìpín wúfǎ dàitì chùzhěn.",
+   "vi": "Tuy nhiên, y tế từ xa không phải vạn năng. Một bác sĩ tim mạch thẳng thắn nói, có những xét nghiệm phải đến bệnh viện làm, video không thể thay thế việc sờ khám."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "此外，患者的健康数据如何保存、谁有权查看，也是社会关注的焦点。",
+   "pinyin": "Cǐwài, huànzhě de jiànkāng shùjù rúhé bǎocún, shéi yǒu quán chákàn, yě shì shèhuì guānzhù de jiāodiǎn.",
+   "vi": "Ngoài ra, dữ liệu sức khỏe của bệnh nhân lưu giữ thế nào, ai có quyền xem, cũng là tiêu điểm xã hội quan tâm."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "据了解，相关部门正在制定医疗数据安全标准，要求平台对数据进行加密处理。",
+   "pinyin": "Jù liǎojiě, xiāngguān bùmén zhèngzài zhìdìng yīliáo shùjù ānquán biāozhǔn, yāoqiú píngtái duì shùjù jìnxíng jiāmì chǔlǐ.",
+   "vi": "Được biết, cơ quan liên quan đang xây dựng tiêu chuẩn an toàn dữ liệu y tế, yêu cầu nền tảng mã hóa dữ liệu."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "\"它不是要取代医院，而是让病人少跑路、让医生多一双眼睛。\"这位医生这样总结。",
+   "pinyin": "\"Tā bú shì yào qǔdài yīyuàn, ér shì ràng bìngrén shǎo pǎolù, ràng yīshēng duō yì shuāng yǎnjing.\" Zhè wèi yīshēng zhèyàng zǒngjié.",
+   "vi": "\"Nó không nhằm thay thế bệnh viện, mà để bệnh nhân bớt đi lại, bác sĩ có thêm một đôi mắt.\" Vị bác sĩ tổng kết như vậy."
+  }
+ ],
+ "lecture": [
+  "Mở bằng câu chuyện một người (李大爷): 过去……如今…… cho thấy thay đổi.",
+  "Giải thích cơ chế: 借助……, 数据实时上传, 据此…….",
+  "Mặt hạn chế: 并非万能, 坦言, 此外…… cũng là tiêu điểm.",
+  "Câu trích kết thúc bằng 不是……而是…… nêu đúng vai trò của sự việc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhờ vào",
+   "formula": "借助 + N + V",
+   "examples": [
+    {
+     "hanzi": "借助互联网，资源突破了地域限制。",
+     "pinyin": "Jièzhù hùliánwǎng, zīyuán tūpò le dìyù xiànzhì.",
+     "vi": "Nhờ internet, nguồn lực vượt qua giới hạn địa lý."
+    },
+    {
+     "hanzi": "他借助词典读懂了这篇文章。",
+     "pinyin": "Tā jièzhù cídiǎn dú dǒng le zhè piān wénzhāng.",
+     "vi": "Anh ấy nhờ từ điển đọc hiểu bài này."
+    }
+   ]
+  },
+  {
+   "title": "Không phải là",
+   "formula": "并非 + N/Adj (văn viết)",
+   "examples": [
+    {
+     "hanzi": "远程医疗并非万能。",
+     "pinyin": "Yuǎnchéng yīliáo bìngfēi wànnéng.",
+     "vi": "Y tế từ xa không phải vạn năng."
+    },
+    {
+     "hanzi": "成功并非偶然。",
+     "pinyin": "Chénggōng bìngfēi ǒurán.",
+     "vi": "Thành công không phải ngẫu nhiên."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "复查 = tái khám; 心电图 = điện tâm đồ; 触诊 = sờ khám; 加密 = mã hóa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "偏远",
+   "pinyin": "piānyuǎn",
+   "hanViet": "thiên viễn",
+   "pos": "Tính từ",
+   "vi": "xa xôi, hẻo lánh",
+   "example": {
+    "hanzi": "偏远地区",
+    "pinyin": "piānyuǎn dìqū",
+    "vi": "vùng xa xôi"
+   }
+  },
+  {
+   "hanzi": "复查",
+   "pinyin": "fùchá",
+   "hanViet": "phục tra",
+   "pos": "Động từ",
+   "vi": "tái khám",
+   "example": {
+    "hanzi": "定期复查",
+    "pinyin": "dìngqī fùchá",
+    "vi": "tái khám định kỳ"
+   }
+  },
+  {
+   "hanzi": "借助",
+   "pinyin": "jièzhù",
+   "hanViet": "tá trợ",
+   "pos": "Động từ",
+   "vi": "nhờ vào",
+   "example": {
+    "hanzi": "借助工具",
+    "pinyin": "jièzhù gōngjù",
+    "vi": "nhờ công cụ"
+   }
+  },
+  {
+   "hanzi": "地域",
+   "pinyin": "dìyù",
+   "hanViet": "địa vực",
+   "pos": "Danh từ",
+   "vi": "vùng, địa lý",
+   "example": {
+    "hanzi": "地域差异",
+    "pinyin": "dìyù chāyì",
+    "vi": "khác biệt vùng miền"
+   }
+  },
+  {
+   "hanzi": "便携",
+   "pinyin": "biànxié",
+   "hanViet": "tiện huề",
+   "pos": "Tính từ",
+   "vi": "cầm tay, mang theo được",
+   "example": {
+    "hanzi": "便携设备",
+    "pinyin": "biànxié shèbèi",
+    "vi": "thiết bị cầm tay"
+   }
+  },
+  {
+   "hanzi": "坦言",
+   "pinyin": "tǎnyán",
+   "hanViet": "thản ngôn",
+   "pos": "Động từ",
+   "vi": "nói thẳng",
+   "example": {
+    "hanzi": "他坦言自己错了",
+    "pinyin": "tā tǎnyán zìjǐ cuò le",
+    "vi": "anh ấy thẳng thắn nhận sai"
+   }
+  },
+  {
+   "hanzi": "焦点",
+   "pinyin": "jiāodiǎn",
+   "hanViet": "tiêu điểm",
+   "pos": "Danh từ",
+   "vi": "tiêu điểm",
+   "example": {
+    "hanzi": "关注的焦点",
+    "pinyin": "guānzhù de jiāodiǎn",
+    "vi": "tiêu điểm quan tâm"
+   }
+  },
+  {
+   "hanzi": "加密",
+   "pinyin": "jiāmì",
+   "hanViet": "gia mật",
+   "pos": "Động từ",
+   "vi": "mã hóa",
+   "example": {
+    "hanzi": "数据加密",
+    "pinyin": "shùjù jiāmì",
+    "vi": "mã hóa dữ liệu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "焦点 nghĩa là gì?",
+   "options": [
+    "xa xôi",
+    "tiêu điểm",
+    "cầm tay",
+    "mã hóa"
+   ],
+   "answer": 1,
+   "explain": "焦点 (jiāodiǎn): tiêu điểm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trước đây ông Lý tái khám mất bao lâu đi xe?",
+   "options": [
+    "Bốn tiếng",
+    "Một tiếng",
+    "Hai ngày"
+   ],
+   "answer": 0,
+   "explain": "坐四个小时的车."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bác sĩ, y tế từ xa có vai trò gì?",
+   "options": [
+    "Thay thế bệnh viện",
+    "Giảm lương bác sĩ",
+    "Giúp bệnh nhân bớt đi lại, bác sĩ có thêm \"đôi mắt\""
+   ],
+   "answer": 2,
+   "explain": "让病人少跑路、让医生多一双眼睛."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "加密",
+     "mã hóa"
+    ],
+    [
+     "地域",
+     "vùng"
+    ],
+    [
+     "焦点",
+     "tiêu điểm"
+    ],
+    [
+     "借助",
+     "nhờ vào"
+    ]
+   ],
+   "explain": "加密 mã hóa · 地域 vùng · 焦点 tiêu điểm · 借助 nhờ vào."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "成功",
+   "after": "偶然。",
+   "options": [
+    "并非",
+    "并且",
+    "并列"
+   ],
+   "answer": 0,
+   "vi": "Thành công không phải ngẫu nhiên.",
+   "explain": "并非 = không phải là."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "借助词典",
+    "读懂了",
+    "这篇文章"
+   ],
+   "vi": "Anh ấy nhờ từ điển đọc hiểu bài này.",
+   "explain": "借助."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "地域",
+   "answer": "dìyù",
+   "vi": "vùng",
+   "explain": "地域 đọc là dìyù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不过，远程医疗并非万能。一位心内科医生坦言，有些检查必须到医院完成，视频无法代替触诊。",
+   "pinyin": "Búguò, yuǎnchéng yīliáo bìngfēi wànnéng. Yí wèi xīnnèikē yīshēng tǎnyán, yǒuxiē jiǎnchá bìxū dào yīyuàn wánchéng, shìpín wúfǎ dàitì chùzhěn.",
+   "vi": "Tuy nhiên, y tế từ xa không phải vạn năng. Một bác sĩ tim mạch thẳng thắn nói, có những xét nghiệm phải đến bệnh viện làm, video không thể thay thế việc sờ khám."
+  }
+ ]
+}

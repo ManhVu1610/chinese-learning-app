@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-34",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 34,
+ "title": "Giáo dục và thi cử",
+ "desc": "Luyện tranh luận về giáo dục thiên về thi cử: ưu – nhược, công bằng, phát triển toàn diện; dùng 以……为导向, 片面, 综合素质, 不可否认.",
+ "grammar": "应试教育",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "有人说高考决定一生，你同意吗？",
+   "pinyin": "Yǒu rén shuō gāokǎo juédìng yì shēng, nǐ tóngyì ma?",
+   "vi": "Có người nói thi đại học quyết định cả đời, cậu đồng ý không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我不完全同意。不可否认，高考是目前相对公平的选拔方式，给了很多普通家庭的孩子改变命运的机会。",
+   "pinyin": "Wǒ bù wánquán tóngyì. Bù kě fǒurèn, gāokǎo shì mùqián xiāngduì gōngpíng de xuǎnbá fāngshì, gěi le hěn duō pǔtōng jiātíng de háizi gǎibiàn mìngyùn de jīhuì.",
+   "vi": "Tôi không hoàn toàn đồng ý. Không thể phủ nhận, thi đại học là cách tuyển chọn tương đối công bằng hiện nay, cho nhiều con em gia đình bình thường cơ hội đổi đời."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "但是以分数为导向的教育太片面了，学生只会做题，缺乏创造力和动手能力。",
+   "pinyin": "Dànshì yǐ fēnshù wéi dǎoxiàng de jiàoyù tài piànmiàn le, xuésheng zhǐ huì zuò tí, quēfá chuàngzàolì hé dòngshǒu nénglì.",
+   "vi": "Nhưng giáo dục lấy điểm số làm định hướng quá phiến diện, học sinh chỉ biết giải đề, thiếu sáng tạo và kỹ năng thực hành."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "可如果不看分数，又用什么标准呢？",
+   "pinyin": "Kě rúguǒ bú kàn fēnshù, yòu yòng shénme biāozhǔn ne?",
+   "vi": "Nhưng nếu không xét điểm thì dùng tiêu chuẩn gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "分数可以是标准之一，但不应该是唯一的。可以把综合素质评价也纳入进来，比如社会实践、特长。",
+   "pinyin": "Fēnshù kěyǐ shì biāozhǔn zhī yī, dàn bù yīnggāi shì wéiyī de. Kěyǐ bǎ zōnghé sùzhì píngjià yě nàrù jìnlái, bǐrú shèhuì shíjiàn, tècháng.",
+   "vi": "Điểm số có thể là một trong các tiêu chuẩn, nhưng không nên là duy nhất. Có thể đưa đánh giá phẩm chất tổng hợp vào, như hoạt động xã hội, năng khiếu."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "可是综合评价容易受人为因素影响，反而不公平。",
+   "pinyin": "Kěshì zōnghé píngjià róngyì shòu rénwéi yīnsù yǐngxiǎng, fǎn'ér bù gōngpíng.",
+   "vi": "Nhưng đánh giá tổng hợp dễ bị yếu tố con người chi phối, trái lại không công bằng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这正是难点所在。所以改革只能一步一步来，同时要有严格的监督。",
+   "pinyin": "Zhè zhèng shì nándiǎn suǒzài. Suǒyǐ gǎigé zhǐ néng yí bù yí bù lái, tóngshí yào yǒu yángé de jiāndū.",
+   "vi": "Đó chính là chỗ khó. Nên cải cách chỉ có thể từng bước, đồng thời phải có giám sát nghiêm ngặt."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "你既看到了问题，又承认了难点，很客观。",
+   "pinyin": "Nǐ jì kàndào le wèntí, yòu chéngrèn le nándiǎn, hěn kèguān.",
+   "vi": "Cậu vừa thấy vấn đề lại vừa thừa nhận chỗ khó, rất khách quan."
+  }
+ ],
+ "lecture": [
+  "Không đồng ý hoàn toàn: 我不完全同意 → 不可否认…… (thừa nhận) → 但是…… (phê phán).",
+  "以 A 为导向: lấy A làm định hướng; 片面 (phiến diện) ↔ 全面 (toàn diện).",
+  "A 是标准之一，但不应该是唯一的.",
+  "Khi bị phản bác đúng: 这正是难点所在 + đề xuất thận trọng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy… làm định hướng",
+   "formula": "以 + N + 为导向",
+   "examples": [
+    {
+     "hanzi": "我们的产品以用户需求为导向。",
+     "pinyin": "Wǒmen de chǎnpǐn yǐ yònghù xūqiú wéi dǎoxiàng.",
+     "vi": "Sản phẩm của chúng tôi lấy nhu cầu người dùng làm định hướng."
+    },
+    {
+     "hanzi": "教育不应该只以考试为导向。",
+     "pinyin": "Jiàoyù bù yīnggāi zhǐ yǐ kǎoshì wéi dǎoxiàng.",
+     "vi": "Giáo dục không nên chỉ lấy thi cử làm định hướng."
+    }
+   ]
+  },
+  {
+   "title": "Không thể phủ nhận",
+   "formula": "不可否认，……",
+   "examples": [
+    {
+     "hanzi": "不可否认，网络让生活更方便了。",
+     "pinyin": "Bù kě fǒurèn, wǎngluò ràng shēnghuó gèng fāngbiàn le.",
+     "vi": "Không thể phủ nhận, mạng internet khiến cuộc sống tiện hơn."
+    },
+    {
+     "hanzi": "不可否认，他是一个有才华的人。",
+     "pinyin": "Bù kě fǒurèn, tā shì yí ge yǒu cáihuá de rén.",
+     "vi": "Không thể phủ nhận anh ấy là người tài năng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "高考 = kỳ thi đại học; 特长 = năng khiếu, sở trường; 人为因素 = yếu tố con người."
+ ],
+ "vocab": [
+  {
+   "hanzi": "不可否认",
+   "pinyin": "bù kě fǒurèn",
+   "hanViet": "bất khả phủ nhận",
+   "pos": "Thành ngữ",
+   "vi": "không thể phủ nhận",
+   "example": {
+    "hanzi": "不可否认的事实",
+    "pinyin": "bù kě fǒurèn de shìshí",
+    "vi": "sự thật không thể phủ nhận"
+   }
+  },
+  {
+   "hanzi": "选拔",
+   "pinyin": "xuǎnbá",
+   "hanViet": "tuyển bạt",
+   "pos": "Động từ",
+   "vi": "tuyển chọn",
+   "example": {
+    "hanzi": "选拔人才",
+    "pinyin": "xuǎnbá réncái",
+    "vi": "tuyển chọn nhân tài"
+   }
+  },
+  {
+   "hanzi": "导向",
+   "pinyin": "dǎoxiàng",
+   "hanViet": "đạo hướng",
+   "pos": "Danh từ",
+   "vi": "định hướng",
+   "example": {
+    "hanzi": "市场导向",
+    "pinyin": "shìchǎng dǎoxiàng",
+    "vi": "định hướng thị trường"
+   }
+  },
+  {
+   "hanzi": "片面",
+   "pinyin": "piànmiàn",
+   "hanViet": "phiến diện",
+   "pos": "Tính từ",
+   "vi": "phiến diện",
+   "example": {
+    "hanzi": "看问题片面",
+    "pinyin": "kàn wèntí piànmiàn",
+    "vi": "nhìn vấn đề phiến diện"
+   }
+  },
+  {
+   "hanzi": "综合",
+   "pinyin": "zōnghé",
+   "hanViet": "tổng hợp",
+   "pos": "Tính từ",
+   "vi": "tổng hợp",
+   "example": {
+    "hanzi": "综合素质",
+    "pinyin": "zōnghé sùzhì",
+    "vi": "phẩm chất tổng hợp"
+   }
+  },
+  {
+   "hanzi": "唯一",
+   "pinyin": "wéiyī",
+   "hanViet": "duy nhất",
+   "pos": "Tính từ",
+   "vi": "duy nhất",
+   "example": {
+    "hanzi": "唯一的办法",
+    "pinyin": "wéiyī de bànfǎ",
+    "vi": "cách duy nhất"
+   }
+  },
+  {
+   "hanzi": "改革",
+   "pinyin": "gǎigé",
+   "hanViet": "cải cách",
+   "pos": "Động từ",
+   "vi": "cải cách",
+   "example": {
+    "hanzi": "教育改革",
+    "pinyin": "jiàoyù gǎigé",
+    "vi": "cải cách giáo dục"
+   }
+  },
+  {
+   "hanzi": "监督",
+   "pinyin": "jiāndū",
+   "hanViet": "giám đốc",
+   "pos": "Động từ",
+   "vi": "giám sát",
+   "example": {
+    "hanzi": "加强监督",
+    "pinyin": "jiāqiáng jiāndū",
+    "vi": "tăng cường giám sát"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh thừa nhận ưu điểm gì của thi đại học?",
+   "audio": "高考是目前相对公平的选拔方式。",
+   "options": [
+    "Tương đối công bằng",
+    "Rất dễ",
+    "Không tốn tiền"
+   ],
+   "answer": 0,
+   "explain": "相对公平."
+  },
+  {
+   "type": "choice",
+   "prompt": "唯一 nghĩa là gì?",
+   "options": [
+    "duy nhất",
+    "tổng hợp",
+    "giám sát",
+    "cải cách"
+   ],
+   "answer": 0,
+   "explain": "唯一 (wéiyī): duy nhất."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn không đồng ý một phần, mở lời thế nào?",
+   "options": [
+    "我不完全同意。不可否认……",
+    "你说得完全错了。",
+    "随便。"
+   ],
+   "answer": 0,
+   "explain": "不完全同意 + 不可否认."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hà Vũ lo ngại gì về đánh giá tổng hợp?",
+   "options": [
+    "Dễ bị yếu tố con người chi phối",
+    "Quá tốn tiền",
+    "Học sinh không thích"
+   ],
+   "answer": 0,
+   "explain": "人为因素."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "选拔",
+     "tuyển chọn"
+    ],
+    [
+     "监督",
+     "giám sát"
+    ],
+    [
+     "唯一",
+     "duy nhất"
+    ],
+    [
+     "导向",
+     "định hướng"
+    ]
+   ],
+   "explain": "选拔 tuyển chọn · 监督 giám sát · 唯一 duy nhất · 导向 định hướng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "教育",
+    "不应该",
+    "只以考试",
+    "为导向"
+   ],
+   "vi": "Giáo dục không nên chỉ lấy thi cử làm định hướng.",
+   "explain": "以……为导向."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "导向",
+   "answer": "dǎoxiàng",
+   "vi": "định hướng",
+   "explain": "导向 đọc là dǎoxiàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我不完全同意。不可否认，高考是目前相对公平的选拔方式，给了很多普通家庭的孩子改变命运的机会。",
+   "pinyin": "Wǒ bù wánquán tóngyì. Bù kě fǒurèn, gāokǎo shì mùqián xiāngduì gōngpíng de xuǎnbá fāngshì, gěi le hěn duō pǔtōng jiātíng de háizi gǎibiàn mìngyùn de jīhuì.",
+   "vi": "Tôi không hoàn toàn đồng ý. Không thể phủ nhận, thi đại học là cách tuyển chọn tương đối công bằng hiện nay, cho nhiều con em gia đình bình thường cơ hội đổi đời."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "但是以分数为导向的教育太片面了，学生只会做题，缺乏创造力和动手能力。",
+   "pinyin": "Dànshì yǐ fēnshù wéi dǎoxiàng de jiàoyù tài piànmiàn le, xuésheng zhǐ huì zuò tí, quēfá chuàngzàolì hé dòngshǒu nénglì.",
+   "vi": "Nhưng giáo dục lấy điểm số làm định hướng quá phiến diện, học sinh chỉ biết giải đề, thiếu sáng tạo và kỹ năng thực hành."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "分数可以是标准之一，但不应该是唯一的。可以把综合素质评价也纳入进来，比如社会实践、特长。",
+   "pinyin": "Fēnshù kěyǐ shì biāozhǔn zhī yī, dàn bù yīnggāi shì wéiyī de. Kěyǐ bǎ zōnghé sùzhì píngjià yě nàrù jìnlái, bǐrú shèhuì shíjiàn, tècháng.",
+   "vi": "Điểm số có thể là một trong các tiêu chuẩn, nhưng không nên là duy nhất. Có thể đưa đánh giá phẩm chất tổng hợp vào, như hoạt động xã hội, năng khiếu."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-47",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 47,
+ "title": "Giải thích một quy trình",
+ "desc": "Giải thích các bước làm một việc theo thứ tự rõ ràng, có lưu ý.",
+ "grammar": "步骤",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "你上次做的越南春卷太好吃了，能教教我吗？",
+   "pinyin": "Nǐ shàng cì zuò de Yuènán chūnjuǎn tài hǎochī le, néng jiāojiao wǒ ma?",
+   "vi": "Nem cuốn Việt Nam lần trước cậu làm ngon quá, dạy mình được không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "没问题，其实很简单。首先，把虾煮熟，切成两半；猪肉也煮熟，切成薄片。",
+   "pinyin": "Méi wèntí, qíshí hěn jiǎndān. Shǒuxiān, bǎ xiā zhǔ shú, qiē chéng liǎng bàn; zhūròu yě zhǔ shú, qiē chéng báo piàn.",
+   "vi": "Không vấn đề, thật ra rất đơn giản. Trước hết, luộc chín tôm, cắt làm đôi; thịt lợn cũng luộc chín, thái lát mỏng."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "然后呢？",
+   "pinyin": "Ránhòu ne?",
+   "vi": "Sau đó thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "接着，把米纸在温水里泡几秒钟，等它变软了，铺在盘子上。",
+   "pinyin": "Jiēzhe, bǎ mǐzhǐ zài wēnshuǐ li pào jǐ miǎozhōng, děng tā biàn ruǎn le, pū zài pánzi shang.",
+   "vi": "Tiếp theo, nhúng bánh tráng vào nước ấm vài giây, đợi nó mềm thì trải lên đĩa."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "泡多长时间合适？",
+   "pinyin": "Pào duō cháng shíjiān héshì?",
+   "vi": "Nhúng bao lâu thì vừa?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "千万别泡太久，不然会破。大概三五秒就行。然后放上米粉、生菜、肉和虾，最后卷起来。",
+   "pinyin": "Qiānwàn bié pào tài jiǔ, bùrán huì pò. Dàgài sān wǔ miǎo jiù xíng. Ránhòu fàng shang mǐfěn, shēngcài, ròu hé xiā, zuìhòu juǎn qǐlai.",
+   "vi": "Nhất định đừng nhúng lâu, không thì sẽ rách. Khoảng ba năm giây là được. Sau đó đặt bún, rau sống, thịt và tôm lên, cuối cùng cuộn lại."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "蘸什么酱？",
+   "pinyin": "Zhàn shénme jiàng?",
+   "vi": "Chấm nước sốt gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "蘸花生酱或者鱼露都可以。你按照这个步骤做一遍，保证成功！",
+   "pinyin": "Zhàn huāshēngjiàng huòzhě yúlù dōu kěyǐ. Nǐ ànzhào zhège bùzhòu zuò yí biàn, bǎozhèng chénggōng!",
+   "vi": "Chấm tương lạc hoặc nước mắm đều được. Cậu làm theo các bước này một lần, đảm bảo thành công!"
+  }
+ ],
+ "lecture": [
+  "Trình tự các bước: 首先 → 接着 → 然后 → 最后.",
+  "Mỗi bước dùng câu 把: 把虾煮熟, 把米纸泡…….",
+  "Lưu ý quan trọng: 千万别……，不然…….",
+  "Kết: 你按照这个步骤做……，保证……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhất định đừng … kẻo",
+   "formula": "千万别 + V，不然 + hậu quả",
+   "examples": [
+    {
+     "hanzi": "千万别泡太久，不然会破。",
+     "pinyin": "Qiānwàn bié pào tài jiǔ, bùrán huì pò.",
+     "vi": "Nhất định đừng nhúng lâu, không thì sẽ rách."
+    },
+    {
+     "hanzi": "千万别忘了带护照，不然上不了飞机。",
+     "pinyin": "Qiānwàn bié wàng le dài hùzhào, bùrán shàng bu liǎo fēijī.",
+     "vi": "Nhất định đừng quên mang hộ chiếu, không thì không lên được máy bay."
+    }
+   ]
+  },
+  {
+   "title": "Làm theo",
+   "formula": "按照 + N + V",
+   "examples": [
+    {
+     "hanzi": "你按照这个步骤做一遍，保证成功！",
+     "pinyin": "Nǐ ànzhào zhège bùzhòu zuò yí biàn, bǎozhèng chénggōng!",
+     "vi": "Cậu làm theo các bước này một lần, đảm bảo thành công!"
+    },
+    {
+     "hanzi": "请按照说明书使用。",
+     "pinyin": "Qǐng ànzhào shuōmíngshū shǐyòng.",
+     "vi": "Vui lòng sử dụng theo hướng dẫn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "春卷 ở đây chỉ gỏi cuốn/nem cuốn tươi; 米纸 = bánh tráng; 鱼露 = nước mắm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "春卷",
+   "pinyin": "chūnjuǎn",
+   "hanViet": "xuân quyển",
+   "pos": "Danh từ",
+   "vi": "nem cuốn",
+   "example": {
+    "hanzi": "越南春卷",
+    "pinyin": "Yuènán chūnjuǎn",
+    "vi": "nem cuốn Việt Nam"
+   }
+  },
+  {
+   "hanzi": "煮",
+   "pinyin": "zhǔ",
+   "hanViet": "chử",
+   "pos": "Động từ",
+   "vi": "luộc, nấu",
+   "example": {
+    "hanzi": "煮熟",
+    "pinyin": "zhǔ shú",
+    "vi": "luộc chín"
+   }
+  },
+  {
+   "hanzi": "切",
+   "pinyin": "qiē",
+   "hanViet": "thiết",
+   "pos": "Động từ",
+   "vi": "cắt, thái",
+   "example": {
+    "hanzi": "切成薄片",
+    "pinyin": "qiē chéng báo piàn",
+    "vi": "thái lát mỏng"
+   }
+  },
+  {
+   "hanzi": "泡",
+   "pinyin": "pào",
+   "hanViet": "phao",
+   "pos": "Động từ",
+   "vi": "ngâm, nhúng",
+   "example": {
+    "hanzi": "在水里泡",
+    "pinyin": "zài shuǐ li pào",
+    "vi": "nhúng nước"
+   }
+  },
+  {
+   "hanzi": "铺",
+   "pinyin": "pū",
+   "hanViet": "phô",
+   "pos": "Động từ",
+   "vi": "trải",
+   "example": {
+    "hanzi": "铺在盘子上",
+    "pinyin": "pū zài pánzi shang",
+    "vi": "trải lên đĩa"
+   }
+  },
+  {
+   "hanzi": "卷",
+   "pinyin": "juǎn",
+   "hanViet": "quyển",
+   "pos": "Động từ",
+   "vi": "cuộn",
+   "example": {
+    "hanzi": "卷起来",
+    "pinyin": "juǎn qǐlai",
+    "vi": "cuộn lại"
+   }
+  },
+  {
+   "hanzi": "蘸",
+   "pinyin": "zhàn",
+   "hanViet": "trám",
+   "pos": "Động từ",
+   "vi": "chấm",
+   "example": {
+    "hanzi": "蘸酱",
+    "pinyin": "zhàn jiàng",
+    "vi": "chấm nước sốt"
+   }
+  },
+  {
+   "hanzi": "步骤",
+   "pinyin": "bùzhòu",
+   "hanViet": "bộ sậu",
+   "pos": "Danh từ",
+   "vi": "bước, trình tự",
+   "example": {
+    "hanzi": "按照步骤",
+    "pinyin": "ànzhào bùzhòu",
+    "vi": "theo các bước"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhúng bánh tráng bao lâu là được?",
+   "audio": "大概三五秒就行。",
+   "options": [
+    "Ba đến năm giây",
+    "Một phút",
+    "Mười giây"
+   ],
+   "answer": 0,
+   "explain": "三五秒."
+  },
+  {
+   "type": "choice",
+   "prompt": "步骤 nghĩa là gì?",
+   "options": [
+    "bước",
+    "chấm",
+    "cắt",
+    "trải"
+   ],
+   "answer": 0,
+   "explain": "步骤 (bùzhòu): bước, trình tự."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn nhắc ai đó đừng quên hộ chiếu. Câu nào đúng?",
+   "options": [
+    "千万别忘了带护照，不然上不了飞机。",
+    "千万忘了带护照。",
+    "别千万护照忘了。"
+   ],
+   "answer": 0,
+   "explain": "千万别……不然……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Có thể chấm nem cuốn với gì?",
+   "options": [
+    "Tương lạc hoặc nước mắm",
+    "Xì dầu hoặc giấm",
+    "Tương ớt hoặc mayonnaise"
+   ],
+   "answer": 0,
+   "explain": "花生酱或者鱼露."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "步骤",
+     "bước"
+    ],
+    [
+     "春卷",
+     "nem cuốn"
+    ],
+    [
+     "煮",
+     "luộc"
+    ],
+    [
+     "泡",
+     "ngâm"
+    ]
+   ],
+   "explain": "步骤 bước · 春卷 nem cuốn · 煮 luộc · 泡 ngâm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请",
+    "按照",
+    "说明书",
+    "使用"
+   ],
+   "vi": "Vui lòng sử dụng theo hướng dẫn.",
+   "explain": "按照 + N + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "春卷",
+   "answer": "chūnjuǎn",
+   "vi": "nem cuốn",
+   "explain": "春卷 đọc là chūnjuǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "没问题，其实很简单。首先，把虾煮熟，切成两半；猪肉也煮熟，切成薄片。",
+   "pinyin": "Méi wèntí, qíshí hěn jiǎndān. Shǒuxiān, bǎ xiā zhǔ shú, qiē chéng liǎng bàn; zhūròu yě zhǔ shú, qiē chéng báo piàn.",
+   "vi": "Không vấn đề, thật ra rất đơn giản. Trước hết, luộc chín tôm, cắt làm đôi; thịt lợn cũng luộc chín, thái lát mỏng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "千万别泡太久，不然会破。大概三五秒就行。然后放上米粉、生菜、肉和虾，最后卷起来。",
+   "pinyin": "Qiānwàn bié pào tài jiǔ, bùrán huì pò. Dàgài sān wǔ miǎo jiù xíng. Ránhòu fàng shang mǐfěn, shēngcài, ròu hé xiā, zuìhòu juǎn qǐlai.",
+   "vi": "Nhất định đừng nhúng lâu, không thì sẽ rách. Khoảng ba năm giây là được. Sau đó đặt bún, rau sống, thịt và tôm lên, cuối cùng cuộn lại."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "蘸花生酱或者鱼露都可以。你按照这个步骤做一遍，保证成功！",
+   "pinyin": "Zhàn huāshēngjiàng huòzhě yúlù dōu kěyǐ. Nǐ ànzhào zhège bùzhòu zuò yí biàn, bǎozhèng chénggōng!",
+   "vi": "Chấm tương lạc hoặc nước mắm đều được. Cậu làm theo các bước này một lần, đảm bảo thành công!"
+  }
+ ]
+}

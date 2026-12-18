@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-18",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 18,
+ "title": "Ôn: trật tự từ trong câu",
+ "desc": "Ôn trật tự từ qua dạng đề xếp câu HSK 5: tìm động từ chính, xếp chủ–vị–tân, rồi gắn định ngữ, trạng ngữ, bổ ngữ và các mẫu đặc biệt.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天我们做几道排序题。第一题：被　他的　老板　批准了　请假申请。",
+   "pinyin": "Jīntiān wǒmen zuò jǐ dào páixù tí. Dì yī tí: bèi, tā de, lǎobǎn, pīzhǔn le, qǐngjià shēnqǐng.",
+   "vi": "Hôm nay chúng ta làm vài bài xếp câu. Câu 1: 被 / 他的 / 老板 / 批准了 / 请假申请."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先找动词\"批准了\"，有\"被\"，所以是被动句：他的请假申请被老板批准了。",
+   "pinyin": "Xiān zhǎo dòngcí \"pīzhǔn le\", yǒu \"bèi\", suǒyǐ shì bèidòngjù: tā de qǐngjià shēnqǐng bèi lǎobǎn pīzhǔn le.",
+   "vi": "Tìm động từ \"批准了\" trước, có \"被\" nên là câu bị động: Đơn xin nghỉ của anh ấy đã được sếp phê duyệt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。第二题：连　这个　都　孩子　问题　知道。",
+   "pinyin": "Hěn hǎo. Dì èr tí: lián, zhège, dōu, háizi, wèntí, zhīdào.",
+   "vi": "Rất tốt. Câu 2: 连 / 这个 / 都 / 孩子 / 问题 / 知道."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"连……都\"中间放最不可能的东西：这个问题连孩子都知道。",
+   "pinyin": "\"Lián……dōu\" zhōngjiān fàng zuì bù kěnéng de dōngxi: zhège wèntí lián háizi dōu zhīdào.",
+   "vi": "Giữa \"连……都\" đặt thứ ít có khả năng nhất: Vấn đề này đến trẻ con cũng biết."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三题：把　请　材料　整理好　在周五之前。",
+   "pinyin": "Dì sān tí: bǎ, qǐng, cáiliào, zhěnglǐ hǎo, zài zhōuwǔ zhīqián.",
+   "vi": "Câu 3: 把 / 请 / 材料 / 整理好 / 在周五之前."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "时间状语放在\"把\"前面：请在周五之前把材料整理好。",
+   "pinyin": "Shíjiān zhuàngyǔ fàng zài \"bǎ\" qiánmian: qǐng zài zhōuwǔ zhīqián bǎ cáiliào zhěnglǐ hǎo.",
+   "vi": "Trạng ngữ thời gian đặt trước \"把\": Hãy sắp xếp xong tài liệu trước thứ Sáu."
+  }
+ ],
+ "lecture": [
+  "Bước 1: tìm động từ chính (thường có 了/过/补语 đi kèm).",
+  "Bước 2: xác định mẫu đặc biệt (把, 被, 连……都, 是……的, 比) để biết khung câu.",
+  "Bước 3: gắn định ngữ trước danh từ, trạng ngữ (thời gian, nơi chốn) trước 把/被/động từ.",
+  "Bước 4: đọc lại cả câu, kiểm tra dấu câu ở cuối (。？！)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trạng ngữ trước 把",
+   "formula": "S + thời gian + 把 + O + V + kết quả",
+   "examples": [
+    {
+     "hanzi": "请在周五之前把材料整理好。",
+     "pinyin": "Qǐng zài zhōuwǔ zhīqián bǎ cáiliào zhěnglǐ hǎo.",
+     "vi": "Hãy sắp xếp xong tài liệu trước thứ Sáu."
+    }
+   ]
+  },
+  {
+   "title": "Bị động có định ngữ",
+   "formula": "定语 + O + 被 + S + V + 了",
+   "examples": [
+    {
+     "hanzi": "他的请假申请被老板批准了。",
+     "pinyin": "Tā de qǐngjià shēnqǐng bèi lǎobǎn pīzhǔn le.",
+     "vi": "Đơn xin nghỉ của anh ấy đã được sếp phê duyệt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề xếp câu HSK 5 có 8 câu (91–98); mỗi câu nên làm trong khoảng 1 phút."
+ ],
+ "vocab": [
+  {
+   "hanzi": "批准",
+   "pinyin": "pīzhǔn",
+   "hanViet": "phê chuẩn",
+   "pos": "Động từ",
+   "vi": "phê duyệt",
+   "example": {
+    "hanzi": "批准申请",
+    "pinyin": "pīzhǔn shēnqǐng",
+    "vi": "phê duyệt đơn"
+   }
+  },
+  {
+   "hanzi": "请假",
+   "pinyin": "qǐngjià",
+   "hanViet": "thỉnh giả",
+   "pos": "Động từ",
+   "vi": "xin nghỉ",
+   "example": {
+    "hanzi": "请假申请",
+    "pinyin": "qǐngjià shēnqǐng",
+    "vi": "đơn xin nghỉ"
+   }
+  },
+  {
+   "hanzi": "申请",
+   "pinyin": "shēnqǐng",
+   "hanViet": "thân thỉnh",
+   "pos": "Danh từ",
+   "vi": "đơn xin",
+   "example": {
+    "hanzi": "提交申请",
+    "pinyin": "tíjiāo shēnqǐng",
+    "vi": "nộp đơn"
+   }
+  },
+  {
+   "hanzi": "材料",
+   "pinyin": "cáiliào",
+   "hanViet": "tài liệu",
+   "pos": "Danh từ",
+   "vi": "tài liệu",
+   "example": {
+    "hanzi": "整理材料",
+    "pinyin": "zhěnglǐ cáiliào",
+    "vi": "sắp xếp tài liệu"
+   }
+  },
+  {
+   "hanzi": "之前",
+   "pinyin": "zhīqián",
+   "hanViet": "chi tiền",
+   "pos": "Danh từ",
+   "vi": "trước khi",
+   "example": {
+    "hanzi": "周五之前",
+    "pinyin": "zhōuwǔ zhīqián",
+    "vi": "trước thứ Sáu"
+   }
+  },
+  {
+   "hanzi": "标点",
+   "pinyin": "biāodiǎn",
+   "hanViet": "tiêu điểm",
+   "pos": "Danh từ",
+   "vi": "dấu câu",
+   "example": {
+    "hanzi": "标点符号",
+    "pinyin": "biāodiǎn fúhào",
+    "vi": "dấu chấm câu"
+   }
+  },
+  {
+   "hanzi": "框架",
+   "pinyin": "kuàngjià",
+   "hanViet": "khuông giá",
+   "pos": "Danh từ",
+   "vi": "khung",
+   "example": {
+    "hanzi": "句子框架",
+    "pinyin": "jùzi kuàngjià",
+    "vi": "khung câu"
+   }
+  },
+  {
+   "hanzi": "老板",
+   "pinyin": "lǎobǎn",
+   "hanViet": "lão bản",
+   "pos": "Danh từ",
+   "vi": "ông chủ, sếp",
+   "example": {
+    "hanzi": "被老板批评",
+    "pinyin": "bèi lǎobǎn pīpíng",
+    "vi": "bị sếp phê bình"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "框架 nghĩa là gì?",
+   "options": [
+    "phê duyệt",
+    "khung",
+    "trước khi",
+    "ông chủ"
+   ],
+   "answer": 1,
+   "explain": "框架 (kuàngjià): khung."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xếp câu đúng: 被 / 他的 / 老板 / 批准了 / 请假申请",
+   "options": [
+    "他的请假申请被老板批准了。",
+    "老板被他的请假申请批准了。",
+    "他的老板被请假申请批准了。"
+   ],
+   "answer": 0,
+   "explain": "O + 被 + S + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xếp câu đúng: 连 / 这个问题 / 都 / 孩子 / 知道",
+   "options": [
+    "这个问题连孩子都知道。",
+    "连这个问题孩子都知道。",
+    "孩子连都知道这个问题。"
+   ],
+   "answer": 0,
+   "explain": "连 + người + 都 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "老板",
+     "ông chủ"
+    ],
+    [
+     "材料",
+     "tài liệu"
+    ],
+    [
+     "框架",
+     "khung"
+    ],
+    [
+     "申请",
+     "đơn xin"
+    ]
+   ],
+   "explain": "老板 ông chủ · 材料 tài liệu · 框架 khung · 申请 đơn xin."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước đầu tiên khi làm bài xếp câu là gì?",
+   "options": [
+    "Tìm động từ chính",
+    "Tìm chủ ngữ dài nhất",
+    "Đọc từ cuối lên"
+   ],
+   "answer": 0,
+   "explain": "先找动词."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "请在周五之前",
+   "after": "材料整理好。",
+   "options": [
+    "把",
+    "被",
+    "让"
+   ],
+   "answer": 0,
+   "vi": "Hãy sắp xếp xong tài liệu trước thứ Sáu.",
+   "explain": "把 + O + V + kết quả."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这本小说",
+    "是",
+    "去年",
+    "出版的"
+   ],
+   "vi": "Cuốn tiểu thuyết này xuất bản năm ngoái.",
+   "explain": "是 + thời gian + V + 的."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "材料",
+   "answer": "cáiliào",
+   "vi": "tài liệu",
+   "explain": "材料 đọc là cáiliào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "申请",
+   "answer": "shēnqǐng",
+   "vi": "đơn xin",
+   "explain": "申请 đọc là shēnqǐng."
+  }
+ ]
+}

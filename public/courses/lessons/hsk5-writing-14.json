@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-14",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 14,
+ "title": "Định ngữ và trạng ngữ dài",
+ "desc": "Viết câu có định ngữ nhiều tầng và trạng ngữ nhiều thành phần đúng thứ tự: thời gian → nơi chốn → cách thức → đối tượng.",
+ "grammar": "定语状语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "五级的排序题里，句子越来越长，关键是要知道定语和状语的顺序。",
+   "pinyin": "Wǔ jí de páixù tí li, jùzi yuè lái yuè cháng, guānjiàn shì yào zhīdào dìngyǔ hé zhuàngyǔ de shùnxù.",
+   "vi": "Trong bài xếp câu HSK 5, câu ngày càng dài, then chốt là phải biết thứ tự định ngữ và trạng ngữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "定语我学过：谁的＋数量＋形容词＋名词，比如\"我的那两本新书\"。",
+   "pinyin": "Dìngyǔ wǒ xué guo: shéi de + shùliàng + xíngróngcí + míngcí, bǐrú \"wǒ de nà liǎng běn xīn shū\".",
+   "vi": "Định ngữ em học rồi: của ai + số lượng + tính từ + danh từ, ví dụ \"hai cuốn sách mới đó của tôi\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。如果有\"的\"的长定语，一般放在数量词后面，比如\"那位刚从国外回来的年轻教授\"。",
+   "pinyin": "Hěn hǎo. Rúguǒ yǒu \"de\" de cháng dìngyǔ, yìbān fàng zài shùliàngcí hòumian, bǐrú \"nà wèi gāng cóng guówài huílái de niánqīng jiàoshòu\".",
+   "vi": "Rất tốt. Nếu có định ngữ dài kèm \"的\", thường đặt sau số lượng từ, ví dụ \"vị giáo sư trẻ vừa từ nước ngoài về ấy\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那状语呢？如果有时间、地点、方式，顺序是什么？",
+   "pinyin": "Nà zhuàngyǔ ne? Rúguǒ yǒu shíjiān, dìdiǎn, fāngshì, shùnxù shì shénme?",
+   "vi": "Còn trạng ngữ thì sao ạ? Nếu có thời gian, địa điểm, cách thức thì thứ tự thế nào?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "一般是：时间＋地点＋方式＋对象＋动词。比如：\"他昨天在图书馆认真地跟同学讨论了这个问题。\"",
+   "pinyin": "Yìbān shì: shíjiān + dìdiǎn + fāngshì + duìxiàng + dòngcí. Bǐrú: \"Tā zuótiān zài túshūguǎn rènzhēn de gēn tóngxué tǎolùn le zhège wèntí.\"",
+   "vi": "Thông thường là: thời gian + địa điểm + cách thức + đối tượng + động từ. Ví dụ: \"Hôm qua ở thư viện anh ấy đã nghiêm túc thảo luận vấn đề này với bạn học.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我明白了。我也写一句：我们明天上午在会议室跟客户详细地介绍新产品。",
+   "pinyin": "Wǒ míngbai le. Wǒ yě xiě yí jù: wǒmen míngtiān shàngwǔ zài huìyìshì gēn kèhù xiángxì de jièshào xīn chǎnpǐn.",
+   "vi": "Em hiểu rồi. Em cũng viết một câu: Sáng mai chúng tôi giới thiệu chi tiết sản phẩm mới với khách hàng tại phòng họp."
+  }
+ ],
+ "lecture": [
+  "Định ngữ: sở hữu + chỉ thị + số lượng + định ngữ có 的 + tính từ không 的 + danh từ.",
+  "Ví dụ: 我们公司 + 那 + 两位 + 刚来的 + 年轻 + 工程师.",
+  "Trạng ngữ: thời gian → nơi chốn → cách thức (地) → đối tượng (跟/给/对) → động từ.",
+  "Trạng ngữ cách thức (认真地, 详细地) có thể đứng trước hoặc sau nhóm đối tượng: 认真地跟同学讨论 = 跟同学认真地讨论."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trật tự trạng ngữ",
+   "formula": "S + thời gian + 在 nơi + cách thức 地 + 跟 người + V",
+   "examples": [
+    {
+     "hanzi": "他昨天在图书馆认真地跟同学讨论了这个问题。",
+     "pinyin": "Tā zuótiān zài túshūguǎn rènzhēn de gēn tóngxué tǎolùn le zhège wèntí.",
+     "vi": "Hôm qua ở thư viện anh ấy nghiêm túc thảo luận vấn đề này với bạn."
+    }
+   ]
+  },
+  {
+   "title": "Định ngữ nhiều tầng",
+   "formula": "那 + lượng từ + định ngữ 的 + tính từ + N",
+   "examples": [
+    {
+     "hanzi": "那位刚从国外回来的年轻教授很受欢迎。",
+     "pinyin": "Nà wèi gāng cóng guówài huílái de niánqīng jiàoshòu hěn shòu huānyíng.",
+     "vi": "Vị giáo sư trẻ vừa từ nước ngoài về ấy rất được yêu thích."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Mẹo làm bài xếp câu: tìm động từ chính trước, rồi xếp chủ ngữ, tân ngữ, cuối cùng chèn định ngữ, trạng ngữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "排序",
+   "pinyin": "páixù",
+   "hanViet": "bài tự",
+   "pos": "Động từ",
+   "vi": "sắp xếp thứ tự",
+   "example": {
+    "hanzi": "排序题",
+    "pinyin": "páixù tí",
+    "vi": "bài xếp thứ tự"
+   }
+  },
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "长定语",
+    "pinyin": "cháng dìngyǔ",
+    "vi": "định ngữ dài"
+   }
+  },
+  {
+   "hanzi": "状语",
+   "pinyin": "zhuàngyǔ",
+   "hanViet": "trạng ngữ",
+   "pos": "Danh từ",
+   "vi": "trạng ngữ",
+   "example": {
+    "hanzi": "时间状语",
+    "pinyin": "shíjiān zhuàngyǔ",
+    "vi": "trạng ngữ thời gian"
+   }
+  },
+  {
+   "hanzi": "顺序",
+   "pinyin": "shùnxù",
+   "hanViet": "thuận tự",
+   "pos": "Danh từ",
+   "vi": "thứ tự",
+   "example": {
+    "hanzi": "状语的顺序",
+    "pinyin": "zhuàngyǔ de shùnxù",
+    "vi": "thứ tự trạng ngữ"
+   }
+  },
+  {
+   "hanzi": "教授",
+   "pinyin": "jiàoshòu",
+   "hanViet": "giáo thụ",
+   "pos": "Danh từ",
+   "vi": "giáo sư",
+   "example": {
+    "hanzi": "年轻教授",
+    "pinyin": "niánqīng jiàoshòu",
+    "vi": "giáo sư trẻ"
+   }
+  },
+  {
+   "hanzi": "讨论",
+   "pinyin": "tǎolùn",
+   "hanViet": "thảo luận",
+   "pos": "Động từ",
+   "vi": "thảo luận",
+   "example": {
+    "hanzi": "讨论问题",
+    "pinyin": "tǎolùn wèntí",
+    "vi": "thảo luận vấn đề"
+   }
+  },
+  {
+   "hanzi": "详细",
+   "pinyin": "xiángxì",
+   "hanViet": "tường tế",
+   "pos": "Tính từ",
+   "vi": "chi tiết",
+   "example": {
+    "hanzi": "详细地介绍",
+    "pinyin": "xiángxì de jièshào",
+    "vi": "giới thiệu chi tiết"
+   }
+  },
+  {
+   "hanzi": "产品",
+   "pinyin": "chǎnpǐn",
+   "hanViet": "sản phẩm",
+   "pos": "Danh từ",
+   "vi": "sản phẩm",
+   "example": {
+    "hanzi": "新产品",
+    "pinyin": "xīn chǎnpǐn",
+    "vi": "sản phẩm mới"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "产品 nghĩa là gì?",
+   "options": [
+    "sản phẩm",
+    "trạng ngữ",
+    "định ngữ",
+    "giáo sư"
+   ],
+   "answer": 0,
+   "explain": "产品 (chǎnpǐn): sản phẩm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng thứ tự?",
+   "options": [
+    "他昨天在图书馆跟同学讨论了这个问题。",
+    "他在图书馆昨天跟同学讨论了这个问题。",
+    "他跟同学昨天讨论了在图书馆这个问题。"
+   ],
+   "answer": 0,
+   "explain": "Thời gian → nơi chốn → đối tượng → V."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cụm định ngữ nào đúng?",
+   "options": [
+    "我的那两本新书",
+    "那两本我的新书",
+    "新的我的两本那书"
+   ],
+   "answer": 0,
+   "explain": "Sở hữu + chỉ thị + số lượng + tính từ + N."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "状语",
+     "trạng ngữ"
+    ],
+    [
+     "定语",
+     "định ngữ"
+    ],
+    [
+     "讨论",
+     "thảo luận"
+    ],
+    [
+     "排序",
+     "sắp xếp thứ tự"
+    ]
+   ],
+   "explain": "状语 trạng ngữ · 定语 định ngữ · 讨论 thảo luận · 排序 sắp xếp thứ tự."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "那位刚从国外回来的年轻教授很受欢迎。",
+    "刚从国外回来的那位年轻的教授很受欢迎。",
+    "年轻那位刚从国外回来的教授很受欢迎。"
+   ],
+   "answer": 0,
+   "explain": "那位 + định ngữ 的 + tính từ + N."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "我们明天上午在会议室跟客户详细",
+   "after": "介绍新产品。",
+   "options": [
+    "地",
+    "的",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Sáng mai chúng tôi giới thiệu chi tiết sản phẩm mới với khách hàng tại phòng họp.",
+   "explain": "Cách thức + 地 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "昨天",
+    "在图书馆",
+    "认真地学习了一天"
+   ],
+   "vi": "Hôm qua anh ấy học chăm chỉ cả ngày ở thư viện.",
+   "explain": "Thời gian → nơi chốn → cách thức → V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "顺序",
+   "answer": "shùnxù",
+   "vi": "thứ tự",
+   "explain": "顺序 đọc là shùnxù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "状语",
+   "answer": "zhuàngyǔ",
+   "vi": "trạng ngữ",
+   "explain": "状语 đọc là zhuàngyǔ."
+  }
+ ]
+}

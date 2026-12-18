@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-67",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 67,
+ "title": "Dẫn chương trình sự kiện",
+ "desc": "Luyện dẫn chương trình (主持): mở màn, chuyển tiếp giữa các tiết mục, xử lý sự cố, kết thúc; dùng 首先映入眼帘, 精彩继续, 接下来请欣赏, 感谢……的精彩表演.",
+ "grammar": "主持",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "亲爱的同事们，晚上好！欢迎来到\"新春联欢晚会\"！我是主持人美玲。",
+   "pinyin": "Qīn'ài de tóngshìmen, wǎnshang hǎo! Huānyíng lái dào \"xīnchūn liánhuān wǎnhuì\"! Wǒ shì zhǔchírén Měilíng.",
+   "vi": "Các đồng nghiệp thân mến, chào buổi tối! Chào mừng đến \"Đêm liên hoan mừng xuân\"! Tôi là MC Mỹ Linh."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "我是主持人何宇。辛苦了一年，今晚让我们放下工作，尽情欢乐！",
+   "pinyin": "Wǒ shì zhǔchírén Hé Yǔ. Xīnkǔ le yì nián, jīn wǎn ràng wǒmen fàngxià gōngzuò, jìnqíng huānlè!",
+   "vi": "Tôi là MC Hà Vũ. Vất vả cả năm, tối nay hãy gác công việc, vui hết mình!"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "首先，请欣赏市场部带来的舞蹈《青春飞扬》，掌声有请！",
+   "pinyin": "Shǒuxiān, qǐng xīnshǎng shìchǎngbù dàilái de wǔdǎo \"Qīngchūn fēiyáng\", zhǎngshēng yǒuqǐng!",
+   "vi": "Trước tiên, mời thưởng thức điệu múa \"Tuổi xuân bay bổng\" của phòng Thị trường, xin một tràng pháo tay!"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "感谢市场部的精彩表演！没想到平时谈客户的他们，跳起舞来也这么专业。",
+   "pinyin": "Gǎnxiè shìchǎngbù de jīngcǎi biǎoyǎn! Méi xiǎngdào píngshí tán kèhù de tāmen, tiào qǐ wǔ lái yě zhème zhuānyè.",
+   "vi": "Cảm ơn màn trình diễn đặc sắc của phòng Thị trường! Không ngờ những người thường ngày đàm phán khách hàng, nhảy lên cũng chuyên nghiệp vậy."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "是啊。不过下一个节目的演员还在换衣服，我们先来个小游戏吧！",
+   "pinyin": "Shì a. Búguò xià yí ge jiémù de yǎnyuán hái zài huàn yīfu, wǒmen xiān lái ge xiǎo yóuxì ba!",
+   "vi": "Đúng thế. Nhưng diễn viên tiết mục sau còn đang thay đồ, chúng ta chơi một trò nhỏ trước nhé!"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "反应真快！谁能答对下面的问题，就能获得一份神秘礼物。",
+   "pinyin": "Fǎnyìng zhēn kuài! Shéi néng dá duì xiàmiàn de wèntí, jiù néng huòdé yí fèn shénmì lǐwù.",
+   "vi": "Phản ứng nhanh thật! Ai trả lời đúng câu hỏi sau sẽ nhận một món quà bí mật."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "游戏结束，精彩继续！接下来请欣赏技术部的相声《程序员的一天》。",
+   "pinyin": "Yóuxì jiéshù, jīngcǎi jìxù! Jiē xiàlái qǐng xīnshǎng jìshùbù de xiàngsheng \"Chéngxùyuán de yì tiān\".",
+   "vi": "Trò chơi kết thúc, tiết mục tiếp tục! Tiếp theo mời thưởng thức tấu nói \"Một ngày của lập trình viên\" của phòng Kỹ thuật."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "主持最考验的就是临场应变，你刚才救场救得太好了。",
+   "pinyin": "Zhǔchí zuì kǎoyàn de jiù shì línchǎng yìngbiàn, nǐ gāngcái jiù chǎng jiù de tài hǎo le.",
+   "vi": "Dẫn chương trình thử thách nhất là ứng biến tại chỗ, cậu vừa cứu nguy rất hay."
+  }
+ ],
+ "lecture": [
+  "Mở màn: chào + tên chương trình + giới thiệu MC + không khí (尽情欢乐).",
+  "Giới thiệu tiết mục: 首先/接下来，请欣赏……带来的……，掌声有请！",
+  "Chuyển tiếp: cảm ơn + nhận xét ngắn vui (感谢……的精彩表演！没想到……) → tiết mục sau.",
+  "Xử lý sự cố (救场): chèn trò chơi nhỏ; câu nối 游戏结束，精彩继续！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mời thưởng thức",
+   "formula": "请欣赏 + đơn vị + 带来的 + tiết mục",
+   "examples": [
+    {
+     "hanzi": "请欣赏一年级同学带来的合唱。",
+     "pinyin": "Qǐng xīnshǎng yī niánjí tóngxué dàilái de héchàng.",
+     "vi": "Mời thưởng thức tiết mục hợp xướng của các bạn lớp một."
+    },
+    {
+     "hanzi": "下面请欣赏钢琴独奏。",
+     "pinyin": "Xiàmiàn qǐng xīnshǎng gāngqín dúzòu.",
+     "vi": "Sau đây mời thưởng thức độc tấu piano."
+    }
+   ]
+  },
+  {
+   "title": "V lên thì cũng",
+   "formula": "V 起 + O + 来 + 也……",
+   "examples": [
+    {
+     "hanzi": "他说起话来很幽默。",
+     "pinyin": "Tā shuō qǐ huà lái hěn yōumò.",
+     "vi": "Anh ấy nói chuyện rất hài hước."
+    },
+    {
+     "hanzi": "她做起饭来又快又好。",
+     "pinyin": "Tā zuò qǐ fàn lái yòu kuài yòu hǎo.",
+     "vi": "Cô ấy nấu cơm vừa nhanh vừa ngon."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "联欢晚会 = đêm liên hoan; 相声 = tấu nói; 救场 = cứu nguy (sân khấu)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "主持",
+   "pinyin": "zhǔchí",
+   "hanViet": "chủ trì",
+   "pos": "Động từ",
+   "vi": "dẫn chương trình",
+   "example": {
+    "hanzi": "主持晚会",
+    "pinyin": "zhǔchí wǎnhuì",
+    "vi": "dẫn đêm hội"
+   }
+  },
+  {
+   "hanzi": "尽情",
+   "pinyin": "jìnqíng",
+   "hanViet": "tận tình",
+   "pos": "Phó từ",
+   "vi": "thỏa thích",
+   "example": {
+    "hanzi": "尽情欢乐",
+    "pinyin": "jìnqíng huānlè",
+    "vi": "vui hết mình"
+   }
+  },
+  {
+   "hanzi": "舞蹈",
+   "pinyin": "wǔdǎo",
+   "hanViet": "vũ đạo",
+   "pos": "Danh từ",
+   "vi": "điệu múa",
+   "example": {
+    "hanzi": "表演舞蹈",
+    "pinyin": "biǎoyǎn wǔdǎo",
+    "vi": "biểu diễn múa"
+   }
+  },
+  {
+   "hanzi": "节目",
+   "pinyin": "jiémù",
+   "hanViet": "tiết mục",
+   "pos": "Danh từ",
+   "vi": "tiết mục",
+   "example": {
+    "hanzi": "精彩节目",
+    "pinyin": "jīngcǎi jiémù",
+    "vi": "tiết mục đặc sắc"
+   }
+  },
+  {
+   "hanzi": "神秘",
+   "pinyin": "shénmì",
+   "hanViet": "thần bí",
+   "pos": "Tính từ",
+   "vi": "bí mật, bí ẩn",
+   "example": {
+    "hanzi": "神秘礼物",
+    "pinyin": "shénmì lǐwù",
+    "vi": "quà bí mật"
+   }
+  },
+  {
+   "hanzi": "相声",
+   "pinyin": "xiàngsheng",
+   "hanViet": "tướng thanh",
+   "pos": "Danh từ",
+   "vi": "tấu nói",
+   "example": {
+    "hanzi": "说相声",
+    "pinyin": "shuō xiàngsheng",
+    "vi": "diễn tấu nói"
+   }
+  },
+  {
+   "hanzi": "应变",
+   "pinyin": "yìngbiàn",
+   "hanViet": "ứng biến",
+   "pos": "Động từ",
+   "vi": "ứng biến",
+   "example": {
+    "hanzi": "临场应变",
+    "pinyin": "línchǎng yìngbiàn",
+    "vi": "ứng biến tại chỗ"
+   }
+  },
+  {
+   "hanzi": "救场",
+   "pinyin": "jiù chǎng",
+   "hanViet": "cứu trường",
+   "pos": "Động từ",
+   "vi": "cứu nguy (sân khấu)",
+   "example": {
+    "hanzi": "及时救场",
+    "pinyin": "jíshí jiù chǎng",
+    "vi": "cứu nguy kịp thời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tiết mục đầu tiên là gì?",
+   "audio": "首先，请欣赏市场部带来的舞蹈《青春飞扬》。",
+   "options": [
+    "Điệu múa của phòng Thị trường",
+    "Tấu nói phòng Kỹ thuật",
+    "Trò chơi nhỏ"
+   ],
+   "answer": 0,
+   "explain": "市场部……舞蹈."
+  },
+  {
+   "type": "choice",
+   "prompt": "神秘 nghĩa là gì?",
+   "options": [
+    "dẫn chương trình",
+    "tấu nói",
+    "cứu nguy (sân khấu)",
+    "bí mật"
+   ],
+   "answer": 3,
+   "explain": "神秘 (shénmì): bí mật, bí ẩn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi diễn viên chưa sẵn sàng, Mỹ Linh làm gì?",
+   "options": [
+    "Chèn một trò chơi nhỏ",
+    "Kết thúc chương trình",
+    "Xin lỗi rồi im lặng"
+   ],
+   "answer": 0,
+   "explain": "先来个小游戏."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nối sau trò chơi để quay lại tiết mục?",
+   "options": [
+    "游戏结束，精彩继续！",
+    "好了，没了。",
+    "大家回家吧。"
+   ],
+   "answer": 0,
+   "explain": "精彩继续."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "舞蹈",
+     "điệu múa"
+    ],
+    [
+     "神秘",
+     "bí mật"
+    ],
+    [
+     "主持",
+     "dẫn chương trình"
+    ],
+    [
+     "应变",
+     "ứng biến"
+    ]
+   ],
+   "explain": "舞蹈 điệu múa · 神秘 bí mật · 主持 dẫn chương trình · 应变 ứng biến."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "说起话来",
+    "很",
+    "幽默"
+   ],
+   "vi": "Anh ấy nói chuyện rất hài hước.",
+   "explain": "V起……来."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "救场",
+   "answer": "jiù chǎng",
+   "vi": "cứu nguy (sân khấu)",
+   "explain": "救场 đọc là jiù chǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "亲爱的同事们，晚上好！欢迎来到\"新春联欢晚会\"！我是主持人美玲。",
+   "pinyin": "Qīn'ài de tóngshìmen, wǎnshang hǎo! Huānyíng lái dào \"xīnchūn liánhuān wǎnhuì\"! Wǒ shì zhǔchírén Měilíng.",
+   "vi": "Các đồng nghiệp thân mến, chào buổi tối! Chào mừng đến \"Đêm liên hoan mừng xuân\"! Tôi là MC Mỹ Linh."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "感谢市场部的精彩表演！没想到平时谈客户的他们，跳起舞来也这么专业。",
+   "pinyin": "Gǎnxiè shìchǎngbù de jīngcǎi biǎoyǎn! Méi xiǎngdào píngshí tán kèhù de tāmen, tiào qǐ wǔ lái yě zhème zhuānyè.",
+   "vi": "Cảm ơn màn trình diễn đặc sắc của phòng Thị trường! Không ngờ những người thường ngày đàm phán khách hàng, nhảy lên cũng chuyên nghiệp vậy."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "游戏结束，精彩继续！接下来请欣赏技术部的相声《程序员的一天》。",
+   "pinyin": "Yóuxì jiéshù, jīngcǎi jìxù! Jiē xiàlái qǐng xīnshǎng jìshùbù de xiàngsheng \"Chéngxùyuán de yì tiān\".",
+   "vi": "Trò chơi kết thúc, tiết mục tiếp tục! Tiếp theo mời thưởng thức tấu nói \"Một ngày của lập trình viên\" của phòng Kỹ thuật."
+  }
+ ]
+}

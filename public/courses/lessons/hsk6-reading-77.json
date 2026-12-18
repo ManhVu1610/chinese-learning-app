@@ -1,0 +1,308 @@
+{
+ "id": "hsk6-reading-77",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 77,
+ "title": "Tìm câu sai: thừa và lặp ý",
+ "desc": "Học cách phát hiện câu sai do thừa thành phần và lặp ý: từ đồng nghĩa chồng nhau, phó từ thừa, \"khoảng\" đi với \"trên dưới\", và nhầm phủ định kép.",
+ "grammar": "病句 · 赘余",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "与成分残缺相反，有些句子的毛病是\"多了\"，我们叫它成分赘余。",
+   "pinyin": "Yǔ chéngfèn cánquē xiāngfǎn, yǒuxiē jùzi de máobìng shì \"duō le\", wǒmen jiào tā chéngfèn zhuìyú.",
+   "vi": "Ngược với thiếu thành phần, có câu mắc lỗi \"thừa\", ta gọi là thừa thành phần."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最典型的是语义重复。比如\"他每天早上都要喝一杯热开水\"，\"开水\"本来就是热的。",
+   "pinyin": "Zuì diǎnxíng de shì yǔyì chóngfù. Bǐrú \"tā měi tiān zǎoshang dōu yào hē yì bēi rè kāishuǐ\", \"kāishuǐ\" běnlái jiù shì rè de.",
+   "vi": "Điển hình nhất là lặp nghĩa. Ví dụ \"mỗi sáng anh ấy uống một cốc nước sôi nóng\", \"nước sôi\" vốn đã nóng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "再如\"大约有五百人左右参加了会议\"，\"大约\"和\"左右\"意思相同，只能保留一个。",
+   "pinyin": "Zài rú \"dàyuē yǒu wǔbǎi rén zuǒyòu cānjiā le huìyì\", \"dàyuē\" hé \"zuǒyòu\" yìsi xiāngtóng, zhǐ néng bǎoliú yí ge.",
+   "vi": "Lại như \"khoảng chừng 500 người trên dưới dự họp\", \"大约\" và \"左右\" cùng nghĩa, chỉ giữ một."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "类似的还有\"凯旋而归\"，\"凯旋\"已经包含了\"归来\"的意思。",
+   "pinyin": "Lèisì de hái yǒu \"kǎixuán ér guī\", \"kǎixuán\" yǐjīng bāohán le \"guīlái\" de yìsi.",
+   "vi": "Tương tự còn có \"khải hoàn mà về\", \"凯旋\" đã bao hàm nghĩa \"trở về\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "还有一种是多余的否定，导致意思完全相反。",
+   "pinyin": "Hái yǒu yì zhǒng shì duōyú de fǒudìng, dǎozhì yìsi wánquán xiāngfǎn.",
+   "vi": "Còn một loại là phủ định thừa, khiến ý nghĩa hoàn toàn ngược lại."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "比如\"为了防止今后不再发生类似事故，公司加强了管理。\"\"防止\"已含否定，再加\"不再\"就成了希望事故发生。",
+   "pinyin": "Bǐrú \"wèile fángzhǐ jīnhòu bú zài fāshēng lèisì shìgù, gōngsī jiāqiáng le guǎnlǐ.\" \"Fángzhǐ\" yǐ hán fǒudìng, zài jiā \"bú zài\" jiù chéng le xīwàng shìgù fāshēng.",
+   "vi": "Ví dụ \"Để ngăn sau này không xảy ra sự cố tương tự nữa, công ty tăng cường quản lý.\" \"防止\" đã chứa phủ định, thêm \"不再\" thành ra mong sự cố xảy ra."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "类似容易出错的词还有\"避免\"\"切忌\"\"难免\"等，遇到它们要仔细推敲。",
+   "pinyin": "Lèisì róngyì chūcuò de cí hái yǒu \"bìmiǎn\" \"qièjì\" \"nánmiǎn\" děng, yùdào tāmen yào zǐxì tuīqiāo.",
+   "vi": "Các từ dễ sai tương tự còn có \"避免\", \"切忌\", \"难免\", gặp chúng phải cân nhắc kỹ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "总之，好的句子应当简洁明了，每个词都要有它存在的理由。",
+   "pinyin": "Zǒngzhī, hǎo de jùzi yīngdāng jiǎnjié míngliǎo, měi ge cí dōu yào yǒu tā cúnzài de lǐyóu.",
+   "vi": "Tóm lại, câu tốt nên ngắn gọn rõ ràng, mỗi từ đều phải có lý do để tồn tại."
+  }
+ ],
+ "lecture": [
+  "Định nghĩa 成分赘余 = câu thừa thành phần, đối lập với 残缺.",
+  "Lặp nghĩa: 热开水, 大约……左右, 凯旋而归.",
+  "Phủ định thừa: 防止/避免/切忌 + 不 làm nghĩa đảo ngược.",
+  "Kết: câu tốt phải 简洁明了."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vốn đã",
+   "formula": "本来就……",
+   "examples": [
+    {
+     "hanzi": "开水本来就是热的。",
+     "pinyin": "Kāishuǐ běnlái jiù shì rè de.",
+     "vi": "Nước sôi vốn đã nóng."
+    },
+    {
+     "hanzi": "这件事本来就不复杂。",
+     "pinyin": "Zhè jiàn shì běnlái jiù bú fùzá.",
+     "vi": "Việc này vốn chẳng phức tạp."
+    }
+   ]
+  },
+  {
+   "title": "Dẫn đến",
+   "formula": "导致 + kết quả",
+   "examples": [
+    {
+     "hanzi": "多余的否定导致意思相反。",
+     "pinyin": "Duōyú de fǒudìng dǎozhì yìsi xiāngfǎn.",
+     "vi": "Phủ định thừa dẫn đến ý nghĩa ngược lại."
+    },
+    {
+     "hanzi": "疲劳驾驶容易导致事故。",
+     "pinyin": "Píláo jiàshǐ róngyì dǎozhì shìgù.",
+     "vi": "Lái xe mệt mỏi dễ dẫn đến tai nạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "赘余 = thừa thãi; 凯旋 = khải hoàn (đã gồm \"trở về\"); 防止/避免 đã mang nghĩa phủ định."
+ ],
+ "vocab": [
+  {
+   "hanzi": "赘余",
+   "pinyin": "zhuìyú",
+   "hanViet": "chuế dư",
+   "pos": "Tính từ",
+   "vi": "thừa thãi",
+   "example": {
+    "hanzi": "成分赘余",
+    "pinyin": "chéngfèn zhuìyú",
+    "vi": "thừa thành phần"
+   }
+  },
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "lặp lại",
+   "example": {
+    "hanzi": "语义重复",
+    "pinyin": "yǔyì chóngfù",
+    "vi": "lặp nghĩa"
+   }
+  },
+  {
+   "hanzi": "凯旋",
+   "pinyin": "kǎixuán",
+   "hanViet": "khải hoàn",
+   "pos": "Động từ",
+   "vi": "thắng trận trở về",
+   "example": {
+    "hanzi": "凯旋归来",
+    "pinyin": "kǎixuán guīlái",
+    "vi": "khải hoàn trở về"
+   }
+  },
+  {
+   "hanzi": "包含",
+   "pinyin": "bāohán",
+   "hanViet": "bao hàm",
+   "pos": "Động từ",
+   "vi": "bao gồm",
+   "example": {
+    "hanzi": "包含多层意思",
+    "pinyin": "bāohán duō céng yìsi",
+    "vi": "bao hàm nhiều tầng nghĩa"
+   }
+  },
+  {
+   "hanzi": "多余",
+   "pinyin": "duōyú",
+   "hanViet": "đa dư",
+   "pos": "Tính từ",
+   "vi": "thừa",
+   "example": {
+    "hanzi": "多余的话",
+    "pinyin": "duōyú de huà",
+    "vi": "lời thừa"
+   }
+  },
+  {
+   "hanzi": "防止",
+   "pinyin": "fángzhǐ",
+   "hanViet": "phòng chỉ",
+   "pos": "Động từ",
+   "vi": "ngăn ngừa",
+   "example": {
+    "hanzi": "防止火灾",
+    "pinyin": "fángzhǐ huǒzāi",
+    "vi": "ngăn ngừa hỏa hoạn"
+   }
+  },
+  {
+   "hanzi": "推敲",
+   "pinyin": "tuīqiāo",
+   "hanViet": "thôi xao",
+   "pos": "Động từ",
+   "vi": "cân nhắc câu chữ",
+   "example": {
+    "hanzi": "反复推敲",
+    "pinyin": "fǎnfù tuīqiāo",
+    "vi": "cân nhắc kỹ"
+   }
+  },
+  {
+   "hanzi": "简洁",
+   "pinyin": "jiǎnjié",
+   "hanViet": "giản khiết",
+   "pos": "Tính từ",
+   "vi": "ngắn gọn",
+   "example": {
+    "hanzi": "语言简洁",
+    "pinyin": "yǔyán jiǎnjié",
+    "vi": "ngôn ngữ ngắn gọn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "凯旋 nghĩa là gì?",
+   "options": [
+    "thắng trận trở về",
+    "cân nhắc câu chữ",
+    "ngăn ngừa",
+    "ngắn gọn"
+   ],
+   "answer": 0,
+   "explain": "凯旋 (kǎixuán): thắng trận trở về."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào có lỗi lặp nghĩa?",
+   "options": [
+    "大约有五百人参加了会议。",
+    "大约有五百人左右参加了会议。",
+    "有五百人左右参加了会议。"
+   ],
+   "answer": 1,
+   "explain": "大约 và 左右 cùng nghĩa, chỉ giữ một."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào có lỗi phủ định thừa?",
+   "options": [
+    "为了防止今后不再发生类似事故，公司加强了管理。",
+    "为了防止今后发生类似事故，公司加强了管理。",
+    "为了今后不再发生类似事故，公司加强了管理。"
+   ],
+   "answer": 0,
+   "explain": "防止 đã chứa nghĩa phủ định, thêm 不再 làm nghĩa ngược."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "推敲",
+     "cân nhắc câu chữ"
+    ],
+    [
+     "重复",
+     "lặp lại"
+    ],
+    [
+     "简洁",
+     "ngắn gọn"
+    ],
+    [
+     "防止",
+     "ngăn ngừa"
+    ]
+   ],
+   "explain": "推敲 cân nhắc câu chữ · 重复 lặp lại · 简洁 ngắn gọn · 防止 ngăn ngừa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "疲劳驾驶容易",
+   "after": "事故。",
+   "options": [
+    "导致",
+    "导游",
+    "引导"
+   ],
+   "answer": 0,
+   "vi": "Lái xe mệt mỏi dễ dẫn đến tai nạn.",
+   "explain": "导致 + kết quả xấu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这件事",
+    "本来就",
+    "不复杂"
+   ],
+   "vi": "Việc này vốn chẳng phức tạp.",
+   "explain": "本来就……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "推敲",
+   "answer": "tuīqiāo",
+   "vi": "cân nhắc câu chữ",
+   "explain": "推敲 đọc là tuīqiāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "比如\"为了防止今后不再发生类似事故，公司加强了管理。\"\"防止\"已含否定，再加\"不再\"就成了希望事故发生。",
+   "pinyin": "Bǐrú \"wèile fángzhǐ jīnhòu bú zài fāshēng lèisì shìgù, gōngsī jiāqiáng le guǎnlǐ.\" \"Fángzhǐ\" yǐ hán fǒudìng, zài jiā \"bú zài\" jiù chéng le xīwàng shìgù fāshēng.",
+   "vi": "Ví dụ \"Để ngăn sau này không xảy ra sự cố tương tự nữa, công ty tăng cường quản lý.\" \"防止\" đã chứa phủ định, thêm \"不再\" thành ra mong sự cố xảy ra."
+  }
+ ]
+}

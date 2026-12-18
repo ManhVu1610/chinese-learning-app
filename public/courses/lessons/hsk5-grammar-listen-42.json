@@ -1,0 +1,327 @@
+{
+ "id": "hsk5-grammar-listen-42",
+ "course": "hsk5",
+ "module": "grammar-listen",
+ "number": 42,
+ "title": "Trừ phi … mới",
+ "desc": "除非 A，才 B (chỉ khi A mới B) và 除非 A，否则/不然 B (trừ phi A, nếu không thì B).",
+ "grammar": "除非……才",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "王浩",
+   "hanViet": "Vương Hạo",
+   "color": "sky"
+  },
+  "ly": {
+   "name": "林悦",
+   "hanViet": "Lâm Duyệt",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ly",
+   "hanzi": "我想请小周帮忙设计海报，你觉得他会答应吗？",
+   "pinyin": "Wǒ xiǎng qǐng Xiǎo Zhōu bāngmáng shèjì hǎibào, nǐ juéde tā huì dāying ma?",
+   "vi": "Mình muốn nhờ Tiểu Chu thiết kế giúp áp phích, cậu nghĩ cậu ấy có nhận lời không?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "他最近很忙，除非你亲自去请他，他才可能答应。",
+   "pinyin": "Tā zuìjìn hěn máng, chúfēi nǐ qīnzì qù qǐng tā, tā cái kěnéng dāying.",
+   "vi": "Dạo này cậu ấy rất bận, trừ phi cậu đích thân đến nhờ, cậu ấy mới có thể nhận lời."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "好，我下午就去找他。",
+   "pinyin": "Hǎo, wǒ xiàwǔ jiù qù zhǎo tā.",
+   "vi": "Được, chiều mình đi tìm cậu ấy."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "而且除非报酬合理，否则他不会接这种工作。",
+   "pinyin": "Érqiě chúfēi bàochou hélǐ, fǒuzé tā bú huì jiē zhè zhǒng gōngzuò.",
+   "vi": "Hơn nữa trừ phi thù lao hợp lý, nếu không cậu ấy sẽ không nhận việc kiểu này."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "这个我明白。那海报什么时候能做好？",
+   "pinyin": "Zhège wǒ míngbai. Nà hǎibào shénme shíhou néng zuò hǎo?",
+   "vi": "Cái này mình hiểu. Vậy áp phích bao giờ làm xong?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "除非他放下别的工作，不然至少要一个星期。",
+   "pinyin": "Chúfēi tā fàngxià bié de gōngzuò, bùrán zhìshǎo yào yí ge xīngqī.",
+   "vi": "Trừ phi cậu ấy gác việc khác lại, không thì ít nhất cũng mất một tuần."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "一个星期也行，活动是下个月的。",
+   "pinyin": "Yí ge xīngqī yě xíng, huódòng shì xià ge yuè de.",
+   "vi": "Một tuần cũng được, hoạt động là tháng sau."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "那就没问题了。",
+   "pinyin": "Nà jiù méi wèntí le.",
+   "vi": "Vậy thì không vấn đề gì."
+  }
+ ],
+ "lecture": [
+  "除非 A，才 B: chỉ khi A thì B mới xảy ra (A là điều kiện duy nhất).",
+  "除非 A，否则/不然 B: trừ phi A, nếu không thì B (B là kết quả khi không có A).",
+  "Giống 只有……才 nhưng nhấn mạnh hơn.",
+  "除非 đứng đầu vế trước."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Điều kiện duy nhất",
+   "formula": "除非 + A，S + 才 + B",
+   "examples": [
+    {
+     "hanzi": "除非你亲自去请他，他才可能答应。",
+     "pinyin": "Chúfēi nǐ qīnzì qù qǐng tā, tā cái kěnéng dāying.",
+     "vi": "Trừ phi bạn đích thân đến nhờ, anh ấy mới có thể nhận lời."
+    },
+    {
+     "hanzi": "除非天气好，我们才去爬山。",
+     "pinyin": "Chúfēi tiānqì hǎo, wǒmen cái qù pá shān.",
+     "vi": "Chỉ khi trời đẹp chúng tôi mới đi leo núi."
+    }
+   ]
+  },
+  {
+   "title": "Nếu không thì",
+   "formula": "除非 + A，否则/不然 + B",
+   "examples": [
+    {
+     "hanzi": "除非报酬合理，否则他不会接这种工作。",
+     "pinyin": "Chúfēi bàochou hélǐ, fǒuzé tā bú huì jiē zhè zhǒng gōngzuò.",
+     "vi": "Trừ phi thù lao hợp lý, nếu không anh ấy sẽ không nhận việc này."
+    },
+    {
+     "hanzi": "除非他放下别的工作，不然至少要一个星期。",
+     "pinyin": "Chúfēi tā fàngxià bié de gōngzuò, bùrán zhìshǎo yào yí ge xīngqī.",
+     "vi": "Trừ phi anh ấy gác việc khác, không thì ít nhất mất một tuần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "除非 (chúfēi) khác 除了 (chúle): 除了 = ngoài … ra."
+ ],
+ "vocab": [
+  {
+   "hanzi": "除非",
+   "pinyin": "chúfēi",
+   "hanViet": "trừ phi",
+   "pos": "Liên từ",
+   "vi": "trừ phi",
+   "example": {
+    "hanzi": "除非你去",
+    "pinyin": "chúfēi nǐ qù",
+    "vi": "trừ phi bạn đi"
+   }
+  },
+  {
+   "hanzi": "设计",
+   "pinyin": "shèjì",
+   "hanViet": "thiết kế",
+   "pos": "Động từ",
+   "vi": "thiết kế",
+   "example": {
+    "hanzi": "设计海报",
+    "pinyin": "shèjì hǎibào",
+    "vi": "thiết kế áp phích"
+   }
+  },
+  {
+   "hanzi": "海报",
+   "pinyin": "hǎibào",
+   "hanViet": "hải báo",
+   "pos": "Danh từ",
+   "vi": "áp phích",
+   "example": {
+    "hanzi": "一张海报",
+    "pinyin": "yì zhāng hǎibào",
+    "vi": "một tấm áp phích"
+   }
+  },
+  {
+   "hanzi": "答应",
+   "pinyin": "dāying",
+   "hanViet": "đáp ứng",
+   "pos": "Động từ",
+   "vi": "nhận lời",
+   "example": {
+    "hanzi": "答应帮忙",
+    "pinyin": "dāying bāngmáng",
+    "vi": "nhận lời giúp"
+   }
+  },
+  {
+   "hanzi": "亲自",
+   "pinyin": "qīnzì",
+   "hanViet": "thân tự",
+   "pos": "Phó từ",
+   "vi": "đích thân",
+   "example": {
+    "hanzi": "亲自去",
+    "pinyin": "qīnzì qù",
+    "vi": "đích thân đi"
+   }
+  },
+  {
+   "hanzi": "报酬",
+   "pinyin": "bàochou",
+   "hanViet": "báo thù",
+   "pos": "Danh từ",
+   "vi": "thù lao",
+   "example": {
+    "hanzi": "报酬合理",
+    "pinyin": "bàochou hélǐ",
+    "vi": "thù lao hợp lý"
+   }
+  },
+  {
+   "hanzi": "合理",
+   "pinyin": "hélǐ",
+   "hanViet": "hợp lý",
+   "pos": "Tính từ",
+   "vi": "hợp lý",
+   "example": {
+    "hanzi": "价格合理",
+    "pinyin": "jiàgé hélǐ",
+    "vi": "giá hợp lý"
+   }
+  },
+  {
+   "hanzi": "否则",
+   "pinyin": "fǒuzé",
+   "hanViet": "phủ tắc",
+   "pos": "Liên từ",
+   "vi": "nếu không thì",
+   "example": {
+    "hanzi": "否则来不及",
+    "pinyin": "fǒuzé lái bu jí",
+    "vi": "nếu không thì không kịp"
+   }
+  },
+  {
+   "hanzi": "至少",
+   "pinyin": "zhìshǎo",
+   "hanViet": "chí thiểu",
+   "pos": "Phó từ",
+   "vi": "ít nhất",
+   "example": {
+    "hanzi": "至少一个星期",
+    "pinyin": "zhìshǎo yí ge xīngqī",
+    "vi": "ít nhất một tuần"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Áp phích cần ít nhất bao lâu?",
+   "audio": "不然至少要一个星期。",
+   "options": [
+    "Một tuần",
+    "Một ngày",
+    "Một tháng"
+   ],
+   "answer": 0,
+   "explain": "至少要一个星期."
+  },
+  {
+   "type": "choice",
+   "prompt": "亲自 nghĩa là gì?",
+   "options": [
+    "ít nhất",
+    "nếu không thì",
+    "hợp lý",
+    "đích thân"
+   ],
+   "answer": 3,
+   "explain": "亲自 (qīnzì): đích thân."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "除非天气好，我们",
+   "after": "去爬山。",
+   "options": [
+    "才",
+    "就",
+    "也"
+   ],
+   "answer": 0,
+   "vi": "Chỉ khi trời đẹp chúng tôi mới đi leo núi.",
+   "explain": "除非……才."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "除非",
+    "报酬合理，",
+    "否则",
+    "他不会接"
+   ],
+   "vi": "Trừ phi thù lao hợp lý, nếu không anh ấy sẽ không nhận.",
+   "explain": "除非……否则."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "合理",
+     "hợp lý"
+    ],
+    [
+     "至少",
+     "ít nhất"
+    ],
+    [
+     "除非",
+     "trừ phi"
+    ],
+    [
+     "亲自",
+     "đích thân"
+    ]
+   ],
+   "explain": "合理 hợp lý · 至少 ít nhất · 除非 trừ phi · 亲自 đích thân."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn Tiểu Chu nhận lời, Lâm Duyệt phải làm gì?",
+   "options": [
+    "Đích thân đến nhờ",
+    "Gửi email",
+    "Nhờ sếp nói"
+   ],
+   "answer": 0,
+   "explain": "除非你亲自去请他."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "至少",
+   "answer": "zhìshǎo",
+   "vi": "ít nhất",
+   "explain": "至少 đọc là zhìshǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "他最近很忙，除非你亲自去请他，他才可能答应。",
+   "pinyin": "Tā zuìjìn hěn máng, chúfēi nǐ qīnzì qù qǐng tā, tā cái kěnéng dāying.",
+   "vi": "Dạo này cậu ấy rất bận, trừ phi cậu đích thân đến nhờ, cậu ấy mới có thể nhận lời."
+  }
+ ]
+}

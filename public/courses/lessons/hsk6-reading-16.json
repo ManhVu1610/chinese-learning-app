@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-16",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 16,
+ "title": "Tin tức: năng lượng mới",
+ "desc": "Đọc bài báo về xe năng lượng mới và điện mặt trời: tốc độ tăng trưởng, chính sách hỗ trợ, nút thắt về pin và hạ tầng sạc, triển vọng.",
+ "grammar": "新能源",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "xw": {
+   "name": "新闻",
+   "hanViet": "Tin tức",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "xw",
+   "hanzi": "据统计，今年前十个月，全国新能源汽车销量突破九百万辆，占新车总销量的比例超过百分之四十。",
+   "pinyin": "Jù tǒngjì, jīnnián qián shí ge yuè, quánguó xīn néngyuán qìchē xiāoliàng tūpò jiǔbǎi wàn liàng, zhàn xīnchē zǒng xiāoliàng de bǐlì chāoguò bǎi fēn zhī sìshí.",
+   "vi": "Theo thống kê, 10 tháng đầu năm nay, doanh số xe năng lượng mới toàn quốc vượt 9 triệu chiếc, chiếm hơn 40% tổng doanh số xe mới."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "这意味着，每卖出十辆新车，就有四辆以上是新能源汽车。",
+   "pinyin": "Zhè yìwèizhe, měi mài chū shí liàng xīnchē, jiù yǒu sì liàng yǐshàng shì xīn néngyuán qìchē.",
+   "vi": "Điều này có nghĩa là cứ bán 10 xe mới thì có hơn 4 xe là xe năng lượng mới."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "快速增长的背后，离不开政策的大力支持，包括购置税减免、免费上牌等一系列措施。",
+   "pinyin": "Kuàisù zēngzhǎng de bèihòu, lí bu kāi zhèngcè de dàlì zhīchí, bāokuò gòuzhìshuì jiǎnmiǎn, miǎnfèi shàng pái děng yí xìliè cuòshī.",
+   "vi": "Đằng sau tăng trưởng nhanh không thể thiếu sự hỗ trợ mạnh của chính sách, bao gồm hàng loạt biện pháp như giảm miễn thuế mua xe, cấp biển miễn phí."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "与此同时，电池技术不断进步，主流车型的续航里程已从几年前的三百公里提升到六百公里以上。",
+   "pinyin": "Yǔ cǐ tóngshí, diànchí jìshù búduàn jìnbù, zhǔliú chēxíng de xùháng lǐchéng yǐ cóng jǐ nián qián de sānbǎi gōnglǐ tíshēng dào liùbǎi gōnglǐ yǐshàng.",
+   "vi": "Đồng thời, công nghệ pin không ngừng tiến bộ, quãng đường của các mẫu xe chủ lực đã tăng từ 300 km vài năm trước lên trên 600 km."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "不过，充电难仍是不少车主的烦恼，尤其是在老旧小区和节假日的高速公路服务区。",
+   "pinyin": "Búguò, chōngdiàn nán réng shì bù shǎo chēzhǔ de fánnǎo, yóuqí shì zài lǎojiù xiǎoqū hé jiéjiàrì de gāosù gōnglù fúwùqū.",
+   "vi": "Tuy nhiên, khó sạc vẫn là nỗi phiền của không ít chủ xe, nhất là ở khu dân cư cũ và trạm dừng cao tốc dịp lễ."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "另一个引发关注的问题是废旧电池的回收，处理不当会对土壤和水源造成污染。",
+   "pinyin": "Lìng yí ge yǐnfā guānzhù de wèntí shì fèijiù diànchí de huíshōu, chǔlǐ búdàng huì duì tǔrǎng hé shuǐyuán zàochéng wūrǎn.",
+   "vi": "Một vấn đề khác gây chú ý là thu hồi pin cũ, xử lý không đúng sẽ gây ô nhiễm đất và nguồn nước."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "对此，有关部门表示，将在三年内实现县城充电设施全覆盖，并建立电池回收追溯体系。",
+   "pinyin": "Duì cǐ, yǒuguān bùmén biǎoshì, jiāng zài sān nián nèi shíxiàn xiànchéng chōngdiàn shèshī quán fùgài, bìng jiànlì diànchí huíshōu zhuīsù tǐxì.",
+   "vi": "Về việc này, cơ quan liên quan cho biết sẽ phủ kín trạm sạc đến cấp huyện trong ba năm, và xây dựng hệ thống truy xuất thu hồi pin."
+  },
+  {
+   "speaker": "xw",
+   "hanzi": "业内普遍认为，新能源汽车已经从\"政策驱动\"进入\"市场驱动\"的新阶段。",
+   "pinyin": "Yènèi pǔbiàn rènwéi, xīn néngyuán qìchē yǐjīng cóng \"zhèngcè qūdòng\" jìnrù \"shìchǎng qūdòng\" de xīn jiēduàn.",
+   "vi": "Trong ngành phổ biến cho rằng, xe năng lượng mới đã từ \"chính sách thúc đẩy\" bước vào giai đoạn mới \"thị trường thúc đẩy\"."
+  }
+ ],
+ "lecture": [
+  "Mở đầu bằng số liệu (据统计……) rồi giải thích ý nghĩa (这意味着……).",
+  "Nguyên nhân tăng trưởng: 背后离不开…… + 与此同时…… (hai nguyên nhân).",
+  "Vấn đề: 不过…… / 另一个引发关注的问题是…… → giải pháp: 对此，有关部门表示…….",
+  "Kết: nhận định chung của ngành (业内普遍认为)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Điều này có nghĩa là",
+   "formula": "这意味着……",
+   "examples": [
+    {
+     "hanzi": "这意味着四辆以上是新能源车。",
+     "pinyin": "Zhè yìwèizhe sì liàng yǐshàng shì xīn néngyuán chē.",
+     "vi": "Điều này có nghĩa hơn 4 xe là xe năng lượng mới."
+    },
+    {
+     "hanzi": "降价意味着利润减少。",
+     "pinyin": "Jiàng jià yìwèizhe lìrùn jiǎnshǎo.",
+     "vi": "Giảm giá đồng nghĩa lợi nhuận giảm."
+    }
+   ]
+  },
+  {
+   "title": "Nhất là",
+   "formula": "……，尤其是……",
+   "examples": [
+    {
+     "hanzi": "充电难，尤其是在老旧小区。",
+     "pinyin": "Chōngdiàn nán, yóuqí shì zài lǎojiù xiǎoqū.",
+     "vi": "Khó sạc, nhất là ở khu dân cư cũ."
+    },
+    {
+     "hanzi": "我喜欢水果，尤其是芒果。",
+     "pinyin": "Wǒ xǐhuan shuǐguǒ, yóuqí shì mángguǒ.",
+     "vi": "Tôi thích trái cây, nhất là xoài."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "购置税 = thuế mua sắm (xe); 上牌 = đăng ký biển số; 续航里程 = quãng đường đi được; 追溯 = truy xuất."
+ ],
+ "vocab": [
+  {
+   "hanzi": "突破",
+   "pinyin": "tūpò",
+   "hanViet": "đột phá",
+   "pos": "Động từ",
+   "vi": "vượt qua, đột phá",
+   "example": {
+    "hanzi": "突破纪录",
+    "pinyin": "tūpò jìlù",
+    "vi": "phá kỷ lục"
+   }
+  },
+  {
+   "hanzi": "意味着",
+   "pinyin": "yìwèizhe",
+   "hanViet": "ý vị trứ",
+   "pos": "Động từ",
+   "vi": "có nghĩa là",
+   "example": {
+    "hanzi": "这意味着什么",
+    "pinyin": "zhè yìwèizhe shénme",
+    "vi": "điều này nghĩa là gì"
+   }
+  },
+  {
+   "hanzi": "减免",
+   "pinyin": "jiǎnmiǎn",
+   "hanViet": "giảm miễn",
+   "pos": "Động từ",
+   "vi": "giảm miễn",
+   "example": {
+    "hanzi": "减免税收",
+    "pinyin": "jiǎnmiǎn shuìshōu",
+    "vi": "giảm miễn thuế"
+   }
+  },
+  {
+   "hanzi": "里程",
+   "pinyin": "lǐchéng",
+   "hanViet": "lý trình",
+   "pos": "Danh từ",
+   "vi": "quãng đường",
+   "example": {
+    "hanzi": "行驶里程",
+    "pinyin": "xíngshǐ lǐchéng",
+    "vi": "quãng đường đã chạy"
+   }
+  },
+  {
+   "hanzi": "烦恼",
+   "pinyin": "fánnǎo",
+   "hanViet": "phiền não",
+   "pos": "Danh từ",
+   "vi": "phiền muộn",
+   "example": {
+    "hanzi": "自寻烦恼",
+    "pinyin": "zì xún fánnǎo",
+    "vi": "tự chuốc phiền"
+   }
+  },
+  {
+   "hanzi": "回收",
+   "pinyin": "huíshōu",
+   "hanViet": "hồi thu",
+   "pos": "Động từ",
+   "vi": "thu hồi, tái chế",
+   "example": {
+    "hanzi": "回收利用",
+    "pinyin": "huíshōu lìyòng",
+    "vi": "tái chế sử dụng"
+   }
+  },
+  {
+   "hanzi": "覆盖",
+   "pinyin": "fùgài",
+   "hanViet": "phúc cái",
+   "pos": "Động từ",
+   "vi": "bao phủ",
+   "example": {
+    "hanzi": "全覆盖",
+    "pinyin": "quán fùgài",
+    "vi": "phủ toàn bộ"
+   }
+  },
+  {
+   "hanzi": "驱动",
+   "pinyin": "qūdòng",
+   "hanViet": "khu động",
+   "pos": "Động từ",
+   "vi": "thúc đẩy, dẫn động",
+   "example": {
+    "hanzi": "创新驱动",
+    "pinyin": "chuàngxīn qūdòng",
+    "vi": "đổi mới thúc đẩy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "驱动 nghĩa là gì?",
+   "options": [
+    "thu hồi",
+    "thúc đẩy",
+    "có nghĩa là",
+    "giảm miễn"
+   ],
+   "answer": 1,
+   "explain": "驱动 (qūdòng): thúc đẩy, dẫn động."
+  },
+  {
+   "type": "choice",
+   "prompt": "Quãng đường của xe chủ lực hiện nay là bao nhiêu?",
+   "options": [
+    "Khoảng 300 km",
+    "Trên 600 km",
+    "Khoảng 900 km"
+   ],
+   "answer": 1,
+   "explain": "提升到六百公里以上."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ở đâu khó sạc nhất theo bài báo?",
+   "options": [
+    "Khu dân cư cũ và trạm dừng cao tốc dịp lễ",
+    "Trung tâm thành phố",
+    "Bãi đỗ xe công ty"
+   ],
+   "answer": 0,
+   "explain": "尤其是在老旧小区和节假日的高速公路服务区."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "里程",
+     "quãng đường"
+    ],
+    [
+     "意味着",
+     "có nghĩa là"
+    ],
+    [
+     "回收",
+     "thu hồi"
+    ],
+    [
+     "减免",
+     "giảm miễn"
+    ]
+   ],
+   "explain": "里程 quãng đường · 意味着 có nghĩa là · 回收 thu hồi · 减免 giảm miễn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "我喜欢水果，",
+   "after": "是芒果。",
+   "options": [
+    "尤其",
+    "甚至",
+    "何况"
+   ],
+   "answer": 0,
+   "vi": "Tôi thích trái cây, nhất là xoài.",
+   "explain": "尤其是 = nhất là."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "降价",
+    "意味着",
+    "利润",
+    "减少"
+   ],
+   "vi": "Giảm giá đồng nghĩa lợi nhuận giảm.",
+   "explain": "意味着."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "突破",
+   "answer": "tūpò",
+   "vi": "vượt qua",
+   "explain": "突破 đọc là tūpò."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "据统计，今年前十个月，全国新能源汽车销量突破九百万辆，占新车总销量的比例超过百分之四十。",
+   "pinyin": "Jù tǒngjì, jīnnián qián shí ge yuè, quánguó xīn néngyuán qìchē xiāoliàng tūpò jiǔbǎi wàn liàng, zhàn xīnchē zǒng xiāoliàng de bǐlì chāoguò bǎi fēn zhī sìshí.",
+   "vi": "Theo thống kê, 10 tháng đầu năm nay, doanh số xe năng lượng mới toàn quốc vượt 9 triệu chiếc, chiếm hơn 40% tổng doanh số xe mới."
+  }
+ ]
+}

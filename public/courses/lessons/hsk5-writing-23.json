@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-23",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 23,
+ "title": "Viết câu 以便 以免",
+ "desc": "Viết câu mục đích với 以便 (để tiện cho), 以免 (để tránh) và 为了, chú ý vị trí ở vế sau và sắc thái văn viết.",
+ "grammar": "目的",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "表示目的，你最熟悉的是\"为了\"。五级还要会用\"以便\"和\"以免\"，它们在书面语里很常见。",
+   "pinyin": "Biǎoshì mùdì, nǐ zuì shúxī de shì \"wèile\". Wǔ jí hái yào huì yòng \"yǐbiàn\" hé \"yǐmiǎn\", tāmen zài shūmiànyǔ li hěn chángjiàn.",
+   "vi": "Để biểu thị mục đích, em quen nhất là \"为了\". HSK 5 còn phải biết dùng \"以便\" và \"以免\", chúng rất phổ biến trong văn viết."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "它们放在哪里？和\"为了\"一样放在句子前面吗？",
+   "pinyin": "Tāmen fàng zài nǎlǐ? Hé \"wèile\" yíyàng fàng zài jùzi qiánmian ma?",
+   "vi": "Chúng đặt ở đâu ạ? Giống \"为了\" đặt ở đầu câu không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "不一样。\"以便\"和\"以免\"一般放在后半句开头。\"以便\"表示希望某个结果容易实现，比如\"请留下电话号码，以便我们及时联系您\"。",
+   "pinyin": "Bù yíyàng. \"Yǐbiàn\" hé \"yǐmiǎn\" yìbān fàng zài hòu bàn jù kāitóu. \"Yǐbiàn\" biǎoshì xīwàng mǒu ge jiéguǒ róngyì shíxiàn, bǐrú \"qǐng liú xià diànhuà hàomǎ, yǐbiàn wǒmen jíshí liánxì nín\".",
+   "vi": "Không giống. \"以便\" và \"以免\" thường đặt ở đầu nửa câu sau. \"以便\" biểu thị mong một kết quả nào đó dễ thực hiện, ví dụ \"xin để lại số điện thoại, để chúng tôi kịp thời liên hệ với quý vị\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"以免\"就是避免不好的结果吧？比如\"出门前检查一下门窗，以免发生危险\"。",
+   "pinyin": "Nà \"yǐmiǎn\" jiù shì bìmiǎn bù hǎo de jiéguǒ ba? Bǐrú \"chūmén qián jiǎnchá yíxià ménchuāng, yǐmiǎn fāshēng wēixiǎn\".",
+   "vi": "Vậy \"以免\" là tránh kết quả xấu phải không ạ? Ví dụ \"trước khi ra ngoài kiểm tra cửa nẻo, để tránh xảy ra nguy hiểm\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确。\"以免\"后面是不希望发生的事。在通知、说明书里，这两个词特别常用。",
+   "pinyin": "Wánquán zhèngquè. \"Yǐmiǎn\" hòumian shì bù xīwàng fāshēng de shì. Zài tōngzhī, shuōmíngshū li, zhè liǎng ge cí tèbié chángyòng.",
+   "vi": "Hoàn toàn đúng. Sau \"以免\" là việc không mong xảy ra. Trong thông báo, sách hướng dẫn, hai từ này đặc biệt thường dùng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我写一句：开会时请把手机调成静音，以免影响别人。",
+   "pinyin": "Wǒ xiě yí jù: kāihuì shí qǐng bǎ shǒujī tiáo chéng jìngyīn, yǐmiǎn yǐngxiǎng biérén.",
+   "vi": "Em viết một câu: Khi họp xin để điện thoại ở chế độ im lặng, để tránh ảnh hưởng người khác."
+  }
+ ],
+ "lecture": [
+  "为了 + mục đích，hành động: đặt ở vế trước (为了健康，他每天跑步).",
+  "Hành động，以便 + kết quả mong muốn dễ đạt được (vế sau).",
+  "Hành động，以免 + kết quả không mong muốn (vế sau) = 免得 (khẩu ngữ).",
+  "Thường gặp trong thông báo, hướng dẫn, thư công việc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Để tiện cho",
+   "formula": "hành động，以便 + kết quả",
+   "examples": [
+    {
+     "hanzi": "请留下电话号码，以便我们及时联系您。",
+     "pinyin": "Qǐng liú xià diànhuà hàomǎ, yǐbiàn wǒmen jíshí liánxì nín.",
+     "vi": "Xin để lại số điện thoại để chúng tôi kịp thời liên hệ."
+    }
+   ]
+  },
+  {
+   "title": "Để tránh",
+   "formula": "hành động，以免 + kết quả xấu",
+   "examples": [
+    {
+     "hanzi": "开会时请把手机调成静音，以免影响别人。",
+     "pinyin": "Kāihuì shí qǐng bǎ shǒujī tiáo chéng jìngyīn, yǐmiǎn yǐngxiǎng biérén.",
+     "vi": "Khi họp xin để điện thoại im lặng để tránh ảnh hưởng người khác."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "免得 (miǎnde) cùng nghĩa 以免 nhưng dùng trong khẩu ngữ: 多穿点儿，免得感冒."
+ ],
+ "vocab": [
+  {
+   "hanzi": "以便",
+   "pinyin": "yǐbiàn",
+   "hanViet": "dĩ tiện",
+   "pos": "Liên từ",
+   "vi": "để tiện cho",
+   "example": {
+    "hanzi": "以便联系",
+    "pinyin": "yǐbiàn liánxì",
+    "vi": "để tiện liên hệ"
+   }
+  },
+  {
+   "hanzi": "以免",
+   "pinyin": "yǐmiǎn",
+   "hanViet": "dĩ miễn",
+   "pos": "Liên từ",
+   "vi": "để tránh",
+   "example": {
+    "hanzi": "以免迟到",
+    "pinyin": "yǐmiǎn chídào",
+    "vi": "để tránh muộn"
+   }
+  },
+  {
+   "hanzi": "熟悉",
+   "pinyin": "shúxī",
+   "hanViet": "thục tất",
+   "pos": "Động từ",
+   "vi": "quen thuộc",
+   "example": {
+    "hanzi": "最熟悉",
+    "pinyin": "zuì shúxī",
+    "vi": "quen nhất"
+   }
+  },
+  {
+   "hanzi": "实现",
+   "pinyin": "shíxiàn",
+   "hanViet": "thực hiện",
+   "pos": "Động từ",
+   "vi": "thực hiện được",
+   "example": {
+    "hanzi": "容易实现",
+    "pinyin": "róngyì shíxiàn",
+    "vi": "dễ thực hiện"
+   }
+  },
+  {
+   "hanzi": "及时",
+   "pinyin": "jíshí",
+   "hanViet": "cập thời",
+   "pos": "Phó từ",
+   "vi": "kịp thời",
+   "example": {
+    "hanzi": "及时联系",
+    "pinyin": "jíshí liánxì",
+    "vi": "kịp thời liên hệ"
+   }
+  },
+  {
+   "hanzi": "避免",
+   "pinyin": "bìmiǎn",
+   "hanViet": "tị miễn",
+   "pos": "Động từ",
+   "vi": "tránh",
+   "example": {
+    "hanzi": "避免危险",
+    "pinyin": "bìmiǎn wēixiǎn",
+    "vi": "tránh nguy hiểm"
+   }
+  },
+  {
+   "hanzi": "静音",
+   "pinyin": "jìngyīn",
+   "hanViet": "tĩnh âm",
+   "pos": "Danh từ",
+   "vi": "chế độ im lặng",
+   "example": {
+    "hanzi": "调成静音",
+    "pinyin": "tiáo chéng jìngyīn",
+    "vi": "chuyển sang im lặng"
+   }
+  },
+  {
+   "hanzi": "说明书",
+   "pinyin": "shuōmíngshū",
+   "hanViet": "thuyết minh thư",
+   "pos": "Danh từ",
+   "vi": "sách hướng dẫn",
+   "example": {
+    "hanzi": "看说明书",
+    "pinyin": "kàn shuōmíngshū",
+    "vi": "đọc hướng dẫn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "避免 nghĩa là gì?",
+   "options": [
+    "chế độ im lặng",
+    "thực hiện được",
+    "kịp thời",
+    "tránh"
+   ],
+   "answer": 3,
+   "explain": "避免 (bìmiǎn): tránh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "请留下电话号码，以便我们及时联系您。",
+    "以便我们及时联系您，请留下电话号码。",
+    "请以便留下电话号码联系您。"
+   ],
+   "answer": 0,
+   "explain": "以便 đặt ở vế sau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn từ đúng: 出门前检查一下门窗，（ ）发生危险。",
+   "options": [
+    "以免",
+    "以便",
+    "为了"
+   ],
+   "answer": 0,
+   "explain": "Tránh kết quả xấu → 以免."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "实现",
+     "thực hiện được"
+    ],
+    [
+     "熟悉",
+     "quen thuộc"
+    ],
+    [
+     "说明书",
+     "sách hướng dẫn"
+    ],
+    [
+     "及时",
+     "kịp thời"
+    ]
+   ],
+   "explain": "实现 thực hiện được · 熟悉 quen thuộc · 说明书 sách hướng dẫn · 及时 kịp thời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ nào là khẩu ngữ, cùng nghĩa với 以免?",
+   "options": [
+    "免得",
+    "以便",
+    "为了"
+   ],
+   "answer": 0,
+   "explain": "免得 = 以免 (khẩu ngữ)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "开会时请把手机调成静音，",
+   "after": "影响别人。",
+   "options": [
+    "以免",
+    "以便",
+    "为了"
+   ],
+   "answer": 0,
+   "vi": "Khi họp xin để điện thoại im lặng để tránh ảnh hưởng người khác.",
+   "explain": "以免 + kết quả xấu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "为了健康",
+    "他",
+    "每天",
+    "坚持跑步"
+   ],
+   "vi": "Vì sức khỏe, anh ấy kiên trì chạy bộ mỗi ngày.",
+   "explain": "为了 + mục đích，hành động."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "说明书",
+   "answer": "shuōmíngshū",
+   "vi": "sách hướng dẫn",
+   "explain": "说明书 đọc là shuōmíngshū."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "以免",
+   "answer": "yǐmiǎn",
+   "vi": "để tránh",
+   "explain": "以免 đọc là yǐmiǎn."
+  }
+ ]
+}

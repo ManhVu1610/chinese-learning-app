@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-18",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 18,
+ "title": "Gọi điện công việc",
+ "desc": "Gọi điện công việc: tự giới thiệu, gặp đúng người, để lại lời nhắn, hẹn lịch.",
+ "grammar": "商务电话",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "qt": {
+   "name": "前台",
+   "hanViet": "Lễ tân",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "qt",
+   "hanzi": "您好，华美贸易公司，请问您找哪位？",
+   "pinyin": "Nín hǎo, Huáměi Màoyì Gōngsī, qǐngwèn nín zhǎo nǎ wèi?",
+   "vi": "Xin chào, công ty thương mại Hoa Mỹ, xin hỏi quý khách tìm ai?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "您好，我是越南阳光旅行社的阮美玲，麻烦您帮我转一下市场部的王经理。",
+   "pinyin": "Nín hǎo, wǒ shì Yuènán Yángguāng Lǚxíngshè de Ruǎn Měilíng, máfan nín bāng wǒ zhuǎn yíxià shìchǎngbù de Wáng jīnglǐ.",
+   "vi": "Xin chào, tôi là Nguyễn Mỹ Linh của công ty du lịch Dương Quang Việt Nam, phiền chị nối máy giúp tôi tới giám đốc Vương phòng thị trường."
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "请稍等……不好意思，王经理正在开会，可能要一个小时以后才结束。",
+   "pinyin": "Qǐng shāo děng … Bù hǎoyìsi, Wáng jīnglǐ zhèngzài kāihuì, kěnéng yào yí ge xiǎoshí yǐhòu cái jiéshù.",
+   "vi": "Xin chờ một chút… Xin lỗi, giám đốc Vương đang họp, có lẽ một tiếng nữa mới xong."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我能留个言吗？",
+   "pinyin": "Nà wǒ néng liú ge yán ma?",
+   "vi": "Vậy tôi để lại lời nhắn được không?"
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "当然可以，请讲。",
+   "pinyin": "Dāngrán kěyǐ, qǐng jiǎng.",
+   "vi": "Tất nhiên, xin mời chị nói."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "请转告他，关于下个月员工旅游的合同，我想约他周四下午见面谈一谈。",
+   "pinyin": "Qǐng zhuǎngào tā, guānyú xià ge yuè yuángōng lǚyóu de hétong, wǒ xiǎng yuē tā zhōusì xiàwǔ jiànmiàn tán yi tán.",
+   "vi": "Phiền chị nhắn lại với anh ấy, về hợp đồng du lịch nhân viên tháng sau, tôi muốn hẹn anh ấy chiều thứ năm gặp mặt bàn bạc."
+  },
+  {
+   "speaker": "qt",
+   "hanzi": "好的，请留一下您的电话号码。",
+   "pinyin": "Hǎo de, qǐng liú yíxià nín de diànhuà hàomǎ.",
+   "vi": "Vâng, xin chị để lại số điện thoại."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我的手机是一三九八八六七五二一零。谢谢您，再见。",
+   "pinyin": "Wǒ de shǒujī shì yāo sān jiǔ bā bā liù qī wǔ èr yāo líng. Xièxie nín, zàijiàn.",
+   "vi": "Số di động của tôi là 139 8867 5210. Cảm ơn chị, chào chị."
+  }
+ ],
+ "lecture": [
+  "Gọi điện: 您好，我是 + công ty + tên → 麻烦您转一下 + người.",
+  "Người cần gặp vắng: 我能留个言吗？",
+  "Nhắn lại: 请转告他，关于…… , 我想…….",
+  "Đọc số điện thoại: số 1 đọc là yāo."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phiền nhắn lại",
+   "formula": "请转告 + người，……",
+   "examples": [
+    {
+     "hanzi": "请转告他，我想约他周四下午见面。",
+     "pinyin": "Qǐng zhuǎngào tā, wǒ xiǎng yuē tā zhōusì xiàwǔ jiànmiàn.",
+     "vi": "Phiền nhắn với anh ấy, tôi muốn hẹn anh ấy chiều thứ năm gặp mặt."
+    },
+    {
+     "hanzi": "请转告王老师，明天的课取消了。",
+     "pinyin": "Qǐng zhuǎngào Wáng lǎoshī, míngtiān de kè qǔxiāo le.",
+     "vi": "Phiền nhắn với thầy Vương, buổi học mai bị hủy."
+    }
+   ]
+  },
+  {
+   "title": "Phiền … giúp",
+   "formula": "麻烦您 + 帮我 + V + 一下",
+   "examples": [
+    {
+     "hanzi": "麻烦您帮我转一下市场部的王经理。",
+     "pinyin": "Máfan nín bāng wǒ zhuǎn yíxià shìchǎngbù de Wáng jīnglǐ.",
+     "vi": "Phiền chị nối máy giúp tôi tới giám đốc Vương phòng thị trường."
+    },
+    {
+     "hanzi": "麻烦您帮我看一下这份文件。",
+     "pinyin": "Máfan nín bāng wǒ kàn yíxià zhè fèn wénjiàn.",
+     "vi": "Phiền anh xem giúp tôi tài liệu này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "转 = nối máy; 留言 = để lại lời nhắn; 稍等 = chờ một chút."
+ ],
+ "vocab": [
+  {
+   "hanzi": "贸易",
+   "pinyin": "màoyì",
+   "hanViet": "mậu dịch",
+   "pos": "Danh từ",
+   "vi": "thương mại",
+   "example": {
+    "hanzi": "贸易公司",
+    "pinyin": "màoyì gōngsī",
+    "vi": "công ty thương mại"
+   }
+  },
+  {
+   "hanzi": "转",
+   "pinyin": "zhuǎn",
+   "hanViet": "chuyển",
+   "pos": "Động từ",
+   "vi": "nối máy, chuyển",
+   "example": {
+    "hanzi": "转一下",
+    "pinyin": "zhuǎn yíxià",
+    "vi": "nối máy giúp"
+   }
+  },
+  {
+   "hanzi": "市场部",
+   "pinyin": "shìchǎngbù",
+   "hanViet": "thị trường bộ",
+   "pos": "Danh từ",
+   "vi": "phòng thị trường",
+   "example": {
+    "hanzi": "市场部经理",
+    "pinyin": "shìchǎngbù jīnglǐ",
+    "vi": "giám đốc phòng thị trường"
+   }
+  },
+  {
+   "hanzi": "稍等",
+   "pinyin": "shāo děng",
+   "hanViet": "sảo đẳng",
+   "pos": "Động từ",
+   "vi": "chờ một chút",
+   "example": {
+    "hanzi": "请稍等",
+    "pinyin": "qǐng shāo děng",
+    "vi": "xin chờ một chút"
+   }
+  },
+  {
+   "hanzi": "留言",
+   "pinyin": "liúyán",
+   "hanViet": "lưu ngôn",
+   "pos": "Động từ",
+   "vi": "để lại lời nhắn",
+   "example": {
+    "hanzi": "留个言",
+    "pinyin": "liú ge yán",
+    "vi": "để lại lời nhắn"
+   }
+  },
+  {
+   "hanzi": "转告",
+   "pinyin": "zhuǎngào",
+   "hanViet": "chuyển cáo",
+   "pos": "Động từ",
+   "vi": "nhắn lại",
+   "example": {
+    "hanzi": "请转告他",
+    "pinyin": "qǐng zhuǎngào tā",
+    "vi": "phiền nhắn với anh ấy"
+   }
+  },
+  {
+   "hanzi": "员工",
+   "pinyin": "yuángōng",
+   "hanViet": "viên công",
+   "pos": "Danh từ",
+   "vi": "nhân viên",
+   "example": {
+    "hanzi": "员工旅游",
+    "pinyin": "yuángōng lǚyóu",
+    "vi": "du lịch nhân viên"
+   }
+  },
+  {
+   "hanzi": "约",
+   "pinyin": "yuē",
+   "hanViet": "ước",
+   "pos": "Động từ",
+   "vi": "hẹn",
+   "example": {
+    "hanzi": "约他见面",
+    "pinyin": "yuē tā jiànmiàn",
+    "vi": "hẹn gặp anh ấy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Giám đốc Vương đang làm gì?",
+   "audio": "王经理正在开会，可能要一个小时以后才结束。",
+   "options": [
+    "Đang họp",
+    "Đi công tác",
+    "Nghỉ phép"
+   ],
+   "answer": 0,
+   "explain": "正在开会."
+  },
+  {
+   "type": "choice",
+   "prompt": "员工 nghĩa là gì?",
+   "options": [
+    "thương mại",
+    "nhân viên",
+    "để lại lời nhắn",
+    "hẹn"
+   ],
+   "answer": 1,
+   "explain": "员工 (yuángōng): nhân viên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người bạn cần gặp không có ở đó. Bạn nói gì?",
+   "options": [
+    "那我能留个言吗？",
+    "那算了。",
+    "他去哪儿了？"
+   ],
+   "answer": 0,
+   "explain": "留言 = để lại lời nhắn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh muốn hẹn gặp khi nào?",
+   "options": [
+    "Chiều thứ năm",
+    "Sáng thứ hai",
+    "Tối thứ sáu"
+   ],
+   "answer": 0,
+   "explain": "周四下午."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "约",
+     "hẹn"
+    ],
+    [
+     "稍等",
+     "chờ một chút"
+    ],
+    [
+     "员工",
+     "nhân viên"
+    ],
+    [
+     "市场部",
+     "phòng thị trường"
+    ]
+   ],
+   "explain": "约 hẹn · 稍等 chờ một chút · 员工 nhân viên · 市场部 phòng thị trường."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "麻烦您",
+    "帮我",
+    "看一下",
+    "这份文件"
+   ],
+   "vi": "Phiền anh xem giúp tôi tài liệu này.",
+   "explain": "麻烦您帮我 + V + 一下."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "市场部",
+   "answer": "shìchǎngbù",
+   "vi": "phòng thị trường",
+   "explain": "市场部 đọc là shìchǎngbù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "您好，我是越南阳光旅行社的阮美玲，麻烦您帮我转一下市场部的王经理。",
+   "pinyin": "Nín hǎo, wǒ shì Yuènán Yángguāng Lǚxíngshè de Ruǎn Měilíng, máfan nín bāng wǒ zhuǎn yíxià shìchǎngbù de Wáng jīnglǐ.",
+   "vi": "Xin chào, tôi là Nguyễn Mỹ Linh của công ty du lịch Dương Quang Việt Nam, phiền chị nối máy giúp tôi tới giám đốc Vương phòng thị trường."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请稍等……不好意思，王经理正在开会，可能要一个小时以后才结束。",
+   "pinyin": "Qǐng shāo děng … Bù hǎoyìsi, Wáng jīnglǐ zhèngzài kāihuì, kěnéng yào yí ge xiǎoshí yǐhòu cái jiéshù.",
+   "vi": "Xin chờ một chút… Xin lỗi, giám đốc Vương đang họp, có lẽ một tiếng nữa mới xong."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请转告他，关于下个月员工旅游的合同，我想约他周四下午见面谈一谈。",
+   "pinyin": "Qǐng zhuǎngào tā, guānyú xià ge yuè yuángōng lǚyóu de hétong, wǒ xiǎng yuē tā zhōusì xiàwǔ jiànmiàn tán yi tán.",
+   "vi": "Phiền chị nhắn lại với anh ấy, về hợp đồng du lịch nhân viên tháng sau, tôi muốn hẹn anh ấy chiều thứ năm gặp mặt bàn bạc."
+  }
+ ]
+}

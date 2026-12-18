@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-78",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 78,
+ "title": "Tìm câu sai: trật tự từ",
+ "desc": "Học cách phát hiện câu sai do trật tự từ: vị trí trạng ngữ, thứ tự nhiều định ngữ, vị trí từ quan hệ trong câu phức cùng/khác chủ ngữ, và thứ tự logic từ nhẹ đến nặng.",
+ "grammar": "病句 · 语序",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "汉语是一种非常重视语序的语言，词序一变，意思可能就变了，甚至句子就不通了。",
+   "pinyin": "Hànyǔ shì yì zhǒng fēicháng zhòngshì yǔxù de yǔyán, cíxù yí biàn, yìsi kěnéng jiù biàn le, shènzhì jùzi jiù bù tōng le.",
+   "vi": "Tiếng Hán rất coi trọng trật tự từ, thứ tự đổi thì nghĩa có thể đổi, thậm chí câu không thông."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第一种是多个定语顺序不当。一般顺序是：领属、数量、形容词、名词性定语，比如\"我们学校的两位年轻的语文老师\"。",
+   "pinyin": "Dì yī zhǒng shì duō ge dìngyǔ shùnxù búdàng. Yìbān shùnxù shì: lǐngshǔ, shùliàng, xíngróngcí, míngcíxìng dìngyǔ, bǐrú \"wǒmen xuéxiào de liǎng wèi niánqīng de yǔwén lǎoshī\".",
+   "vi": "Loại một là thứ tự nhiều định ngữ sai. Thứ tự thường là: sở hữu, số lượng, tính từ, định ngữ danh từ, ví dụ \"hai thầy cô ngữ văn trẻ của trường chúng tôi\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第二种是状语位置不当。\"我们在会上广泛地听取了大家的意见\"是对的，若说成\"我们在会上听取了大家广泛的意见\"，修饰对象就变了。",
+   "pinyin": "Dì èr zhǒng shì zhuàngyǔ wèizhì búdàng. \"Wǒmen zài huì shang guǎngfàn de tīngqǔ le dàjiā de yìjiàn\" shì duì de, ruò shuō chéng \"wǒmen zài huì shang tīngqǔ le dàjiā guǎngfàn de yìjiàn\", xiūshì duìxiàng jiù biàn le.",
+   "vi": "Loại hai là vị trí trạng ngữ sai. \"Chúng tôi tại hội nghị đã rộng rãi lắng nghe ý kiến mọi người\" là đúng; nếu nói \"lắng nghe ý kiến rộng rãi của mọi người\" thì đối tượng được bổ nghĩa đã đổi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三种是关联词位置不当。两个分句主语相同时，关联词放在主语后面：他不但会说汉语，而且会写汉字。",
+   "pinyin": "Dì sān zhǒng shì guānliáncí wèizhì búdàng. Liǎng ge fēnjù zhǔyǔ xiāngtóng shí, guānliáncí fàng zài zhǔyǔ hòumiàn: tā búdàn huì shuō Hànyǔ, érqiě huì xiě Hànzì.",
+   "vi": "Loại ba là vị trí từ quan hệ sai. Khi hai vế cùng chủ ngữ, từ quan hệ đặt sau chủ ngữ: anh ấy không những nói được tiếng Hán mà còn viết được chữ Hán."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "主语不同时，关联词放在主语前面：不但他会说汉语，而且他妹妹也会。",
+   "pinyin": "Zhǔyǔ bùtóng shí, guānliáncí fàng zài zhǔyǔ qiánmiàn: búdàn tā huì shuō Hànyǔ, érqiě tā mèimei yě huì.",
+   "vi": "Khi khác chủ ngữ, từ quan hệ đặt trước chủ ngữ: không những anh ấy biết tiếng Hán, mà em gái anh ấy cũng biết."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第四种是逻辑顺序颠倒，比如\"这个问题我们要认真研究并充分讨论\"，按常理应该先讨论再研究，或者先\"发现\"再\"解决\"。",
+   "pinyin": "Dì sì zhǒng shì luójí shùnxù diāndǎo, bǐrú \"zhège wèntí wǒmen yào rènzhēn yánjiū bìng chōngfèn tǎolùn\", àn chánglǐ yīnggāi xiān tǎolùn zài yánjiū, huòzhě xiān \"fāxiàn\" zài \"jiějué\".",
+   "vi": "Loại bốn là đảo lộn thứ tự logic, ví dụ \"vấn đề này chúng ta phải nghiên cứu kỹ và thảo luận đầy đủ\", theo lẽ thường nên thảo luận trước rồi nghiên cứu, hoặc \"phát hiện\" trước rồi \"giải quyết\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "还有程度递进的顺序，比如\"不但……而且……\"后面的内容应该比前面程度更深。",
+   "pinyin": "Hái yǒu chéngdù dìjìn de shùnxù, bǐrú \"búdàn…… érqiě……\" hòumiàn de nèiróng yīnggāi bǐ qiánmiàn chéngdù gèng shēn.",
+   "vi": "Còn có thứ tự tăng tiến mức độ, ví dụ sau \"不但……而且……\" nội dung vế sau phải sâu hơn vế trước."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"他不但是全国冠军，而且是省冠军\"就说反了，应当把范围小的放在前面。",
+   "pinyin": "\"Tā búdàn shì quánguó guànjūn, érqiě shì shěng guànjūn\" jiù shuō fǎn le, yīngdāng bǎ fànwéi xiǎo de fàng zài qiánmiàn.",
+   "vi": "\"Anh ấy không những là quán quân toàn quốc mà còn là quán quân tỉnh\" là nói ngược, phải đặt phạm vi nhỏ lên trước."
+  }
+ ],
+ "lecture": [
+  "Nhấn mạnh tầm quan trọng của 语序 trong tiếng Hán.",
+  "Lỗi thứ tự định ngữ và vị trí trạng ngữ.",
+  "Vị trí từ quan hệ: cùng chủ ngữ → sau chủ ngữ; khác chủ ngữ → trước chủ ngữ.",
+  "Lỗi thứ tự logic và thứ tự tăng tiến trong 不但……而且……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không những … mà còn (cùng chủ ngữ)",
+   "formula": "S + 不但……，而且……",
+   "examples": [
+    {
+     "hanzi": "他不但会说汉语，而且会写汉字。",
+     "pinyin": "Tā búdàn huì shuō Hànyǔ, érqiě huì xiě Hànzì.",
+     "vi": "Anh ấy không những nói được tiếng Hán mà còn viết được chữ Hán."
+    },
+    {
+     "hanzi": "这家店不但便宜，而且好吃。",
+     "pinyin": "Zhè jiā diàn búdàn piányi, érqiě hǎochī.",
+     "vi": "Quán này không những rẻ mà còn ngon."
+    }
+   ]
+  },
+  {
+   "title": "Không những … mà (khác chủ ngữ)",
+   "formula": "不但 + S1……，而且 + S2……",
+   "examples": [
+    {
+     "hanzi": "不但他会说汉语，而且他妹妹也会。",
+     "pinyin": "Búdàn tā huì shuō Hànyǔ, érqiě tā mèimei yě huì.",
+     "vi": "Không những anh ấy biết tiếng Hán mà em gái anh ấy cũng biết."
+    },
+    {
+     "hanzi": "不但学生喜欢她，而且家长也很信任她。",
+     "pinyin": "Búdàn xuésheng xǐhuan tā, érqiě jiāzhǎng yě hěn xìnrèn tā.",
+     "vi": "Không những học sinh thích cô, mà phụ huynh cũng rất tin cô."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "语序 = trật tự từ; 定语 = định ngữ; 状语 = trạng ngữ; 关联词 = từ quan hệ; 递进 = tăng tiến."
+ ],
+ "vocab": [
+  {
+   "hanzi": "语序",
+   "pinyin": "yǔxù",
+   "hanViet": "ngữ tự",
+   "pos": "Danh từ",
+   "vi": "trật tự từ",
+   "example": {
+    "hanzi": "注意语序",
+    "pinyin": "zhùyì yǔxù",
+    "vi": "chú ý trật tự từ"
+   }
+  },
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "多层定语",
+    "pinyin": "duō céng dìngyǔ",
+    "vi": "định ngữ nhiều tầng"
+   }
+  },
+  {
+   "hanzi": "状语",
+   "pinyin": "zhuàngyǔ",
+   "hanViet": "trạng ngữ",
+   "pos": "Danh từ",
+   "vi": "trạng ngữ",
+   "example": {
+    "hanzi": "时间状语",
+    "pinyin": "shíjiān zhuàngyǔ",
+    "vi": "trạng ngữ thời gian"
+   }
+  },
+  {
+   "hanzi": "关联词",
+   "pinyin": "guānliáncí",
+   "hanViet": "quan liên từ",
+   "pos": "Danh từ",
+   "vi": "từ quan hệ",
+   "example": {
+    "hanzi": "使用关联词",
+    "pinyin": "shǐyòng guānliáncí",
+    "vi": "dùng từ quan hệ"
+   }
+  },
+  {
+   "hanzi": "分句",
+   "pinyin": "fēnjù",
+   "hanViet": "phân cú",
+   "pos": "Danh từ",
+   "vi": "vế câu",
+   "example": {
+    "hanzi": "两个分句",
+    "pinyin": "liǎng ge fēnjù",
+    "vi": "hai vế câu"
+   }
+  },
+  {
+   "hanzi": "颠倒",
+   "pinyin": "diāndǎo",
+   "hanViet": "điên đảo",
+   "pos": "Động từ",
+   "vi": "đảo lộn",
+   "example": {
+    "hanzi": "顺序颠倒",
+    "pinyin": "shùnxù diāndǎo",
+    "vi": "thứ tự bị đảo"
+   }
+  },
+  {
+   "hanzi": "常理",
+   "pinyin": "chánglǐ",
+   "hanViet": "thường lý",
+   "pos": "Danh từ",
+   "vi": "lẽ thường",
+   "example": {
+    "hanzi": "按常理",
+    "pinyin": "àn chánglǐ",
+    "vi": "theo lẽ thường"
+   }
+  },
+  {
+   "hanzi": "递进",
+   "pinyin": "dìjìn",
+   "hanViet": "đệ tiến",
+   "pos": "Động từ",
+   "vi": "tăng tiến",
+   "example": {
+    "hanzi": "递进关系",
+    "pinyin": "dìjìn guānxi",
+    "vi": "quan hệ tăng tiến"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "状语 nghĩa là gì?",
+   "options": [
+    "từ quan hệ",
+    "trạng ngữ",
+    "tăng tiến",
+    "định ngữ"
+   ],
+   "answer": 1,
+   "explain": "状语 (zhuàngyǔ): trạng ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào sai trật tự tăng tiến?",
+   "options": [
+    "他不但是省冠军，而且是全国冠军。",
+    "他不但是全国冠军，而且是省冠军。",
+    "他是省冠军，后来又成了全国冠军。"
+   ],
+   "answer": 1,
+   "explain": "Vế sau phải có phạm vi lớn hơn: tỉnh → toàn quốc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đặt từ quan hệ đúng?",
+   "options": [
+    "他不但会说汉语，而且会写汉字。",
+    "不但他会说汉语，而且会写汉字。",
+    "他不但会说汉语，而且他妹妹也会。"
+   ],
+   "answer": 0,
+   "explain": "Cùng chủ ngữ → 不但 đặt sau chủ ngữ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "语序",
+     "trật tự từ"
+    ],
+    [
+     "定语",
+     "định ngữ"
+    ],
+    [
+     "常理",
+     "lẽ thường"
+    ],
+    [
+     "颠倒",
+     "đảo lộn"
+    ]
+   ],
+   "explain": "语序 trật tự từ · 定语 định ngữ · 常理 lẽ thường · 颠倒 đảo lộn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这家店",
+   "after": "便宜，而且好吃。",
+   "options": [
+    "不但",
+    "不管",
+    "不如"
+   ],
+   "answer": 0,
+   "vi": "Quán này không những rẻ mà còn ngon.",
+   "explain": "不但……而且……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们学校的",
+    "两位",
+    "年轻的",
+    "语文老师"
+   ],
+   "vi": "Hai thầy cô ngữ văn trẻ của trường chúng tôi.",
+   "explain": "Thứ tự định ngữ: sở hữu → số lượng → tính từ → danh từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "关联词",
+   "answer": "guānliáncí",
+   "vi": "từ quan hệ",
+   "explain": "关联词 đọc là guānliáncí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "第二种是状语位置不当。\"我们在会上广泛地听取了大家的意见\"是对的，若说成\"我们在会上听取了大家广泛的意见\"，修饰对象就变了。",
+   "pinyin": "Dì èr zhǒng shì zhuàngyǔ wèizhì búdàng. \"Wǒmen zài huì shang guǎngfàn de tīngqǔ le dàjiā de yìjiàn\" shì duì de, ruò shuō chéng \"wǒmen zài huì shang tīngqǔ le dàjiā guǎngfàn de yìjiàn\", xiūshì duìxiàng jiù biàn le.",
+   "vi": "Loại hai là vị trí trạng ngữ sai. \"Chúng tôi tại hội nghị đã rộng rãi lắng nghe ý kiến mọi người\" là đúng; nếu nói \"lắng nghe ý kiến rộng rãi của mọi người\" thì đối tượng được bổ nghĩa đã đổi."
+  }
+ ]
+}

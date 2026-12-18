@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-07",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 7,
+ "title": "Chữ dễ nhầm: 候 侯",
+ "desc": "Phân biệt 候 (hòu, đợi, thời điểm — có nét sổ nhỏ ở giữa) và 侯 (hóu, tước hầu — không có nét đó).",
+ "grammar": "候 侯",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，请你写一下\"时候\"和\"气候\"。",
+   "pinyin": "Měilíng, qǐng nǐ xiě yíxià \"shíhou\" hé \"qìhòu\".",
+   "vi": "Mỹ Linh, em viết thử \"时候\" và \"气候\" xem."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "写好了。……咦，老师，您为什么摇头？",
+   "pinyin": "Xiě hǎo le. …… Yí, lǎoshī, nín wèishénme yáotóu?",
+   "vi": "Em viết xong rồi. … Ơ, cô ơi, sao cô lắc đầu?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你写的是\"侯\"，少了一笔。\"候\"的单人旁右边有一条小竖，\"侯\"没有。",
+   "pinyin": "Nǐ xiě de shì \"hóu\", shǎo le yì bǐ. \"Hòu\" de dānrénpáng yòubiān yǒu yì tiáo xiǎo shù, \"hóu\" méiyǒu.",
+   "vi": "Em viết thành \"侯\", thiếu một nét. \"候\" có một nét sổ nhỏ bên phải bộ nhân đứng, \"侯\" thì không."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "原来是这样！那\"侯\"是什么意思？",
+   "pinyin": "Yuánlái shì zhèyàng! Nà \"hóu\" shì shénme yìsi?",
+   "vi": "Ra là vậy! Thế \"侯\" nghĩa là gì ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"侯\"是古代的一种爵位，比如\"王侯\"，也是一个姓。日常写作中用得很少。而\"候\"很常用：时候、气候、问候、等候。",
+   "pinyin": "\"Hóu\" shì gǔdài de yì zhǒng juéwèi, bǐrú \"wánghóu\", yě shì yí ge xìng. Rìcháng xiězuò zhōng yòng de hěn shǎo. Ér \"hòu\" hěn chángyòng: shíhou, qìhòu, wènhòu, děnghòu.",
+   "vi": "\"侯\" là một tước vị thời xưa, như \"vương hầu\", cũng là một họ. Trong viết thường ngày rất ít dùng. Còn \"候\" rất thông dụng: lúc, khí hậu, hỏi thăm, chờ đợi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我记住了：等候要多等一会儿，所以多一笔。",
+   "pinyin": "Wǒ jìzhù le: děnghòu yào duō děng yíhuìr, suǒyǐ duō yì bǐ.",
+   "vi": "Em nhớ rồi: chờ đợi phải đợi thêm một lúc, nên thêm một nét."
+  }
+ ],
+ "lecture": [
+  "候 (hòu): có nét sổ nhỏ giữa 亻 và phần bên phải: 时候, 气候, 问候, 等候, 候选人.",
+  "侯 (hóu): không có nét đó: 王侯, 侯爵, họ Hầu.",
+  "Trong bài thi HSK gần như luôn là 候; viết 侯 là lỗi chính tả.",
+  "Mẹo: \"等候要多等一会儿，所以多一笔\"."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khi …",
+   "formula": "……的时候，……",
+   "examples": [
+    {
+     "hanzi": "我小的时候，常常去外婆家。",
+     "pinyin": "Wǒ xiǎo de shíhou, chángcháng qù wàipó jiā.",
+     "vi": "Hồi nhỏ, tôi thường đến nhà bà ngoại."
+    }
+   ]
+  },
+  {
+   "title": "Gửi lời hỏi thăm",
+   "formula": "替我 + 问候 + người",
+   "examples": [
+    {
+     "hanzi": "请替我问候你的父母。",
+     "pinyin": "Qǐng tì wǒ wènhòu nǐ de fùmǔ.",
+     "vi": "Cho tôi gửi lời hỏi thăm bố mẹ bạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "气候 = khí hậu (lâu dài); 天气 = thời tiết (ngắn hạn)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "hanViet": "thời hậu",
+   "pos": "Danh từ",
+   "vi": "lúc, khi",
+   "example": {
+    "hanzi": "小的时候",
+    "pinyin": "xiǎo de shíhou",
+    "vi": "hồi nhỏ"
+   }
+  },
+  {
+   "hanzi": "气候",
+   "pinyin": "qìhòu",
+   "hanViet": "khí hậu",
+   "pos": "Danh từ",
+   "vi": "khí hậu",
+   "example": {
+    "hanzi": "气候温暖",
+    "pinyin": "qìhòu wēnnuǎn",
+    "vi": "khí hậu ấm áp"
+   }
+  },
+  {
+   "hanzi": "问候",
+   "pinyin": "wènhòu",
+   "hanViet": "vấn hậu",
+   "pos": "Động từ",
+   "vi": "hỏi thăm",
+   "example": {
+    "hanzi": "问候父母",
+    "pinyin": "wènhòu fùmǔ",
+    "vi": "hỏi thăm bố mẹ"
+   }
+  },
+  {
+   "hanzi": "等候",
+   "pinyin": "děnghòu",
+   "hanViet": "đẳng hậu",
+   "pos": "Động từ",
+   "vi": "chờ đợi",
+   "example": {
+    "hanzi": "耐心等候",
+    "pinyin": "nàixīn děnghòu",
+    "vi": "kiên nhẫn chờ đợi"
+   }
+  },
+  {
+   "hanzi": "候选人",
+   "pinyin": "hòuxuǎnrén",
+   "hanViet": "hậu tuyển nhân",
+   "pos": "Danh từ",
+   "vi": "ứng cử viên",
+   "example": {
+    "hanzi": "三位候选人",
+    "pinyin": "sān wèi hòuxuǎnrén",
+    "vi": "ba ứng cử viên"
+   }
+  },
+  {
+   "hanzi": "摇头",
+   "pinyin": "yáotóu",
+   "hanViet": "dao đầu",
+   "pos": "Động từ",
+   "vi": "lắc đầu",
+   "example": {
+    "hanzi": "摇了摇头",
+    "pinyin": "yáo le yáo tóu",
+    "vi": "lắc đầu"
+   }
+  },
+  {
+   "hanzi": "古代",
+   "pinyin": "gǔdài",
+   "hanViet": "cổ đại",
+   "pos": "Danh từ",
+   "vi": "thời xưa",
+   "example": {
+    "hanzi": "古代的爵位",
+    "pinyin": "gǔdài de juéwèi",
+    "vi": "tước vị thời xưa"
+   }
+  },
+  {
+   "hanzi": "日常",
+   "pinyin": "rìcháng",
+   "hanViet": "nhật thường",
+   "pos": "Tính từ",
+   "vi": "hằng ngày",
+   "example": {
+    "hanzi": "日常生活",
+    "pinyin": "rìcháng shēnghuó",
+    "vi": "cuộc sống hằng ngày"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "时候 nghĩa là gì?",
+   "options": [
+    "hằng ngày",
+    "chờ đợi",
+    "thời xưa",
+    "lúc"
+   ],
+   "answer": 3,
+   "explain": "时候 (shíhou): lúc, khi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 这里的气（ ）很温暖。",
+   "options": [
+    "候",
+    "侯",
+    "后"
+   ],
+   "answer": 0,
+   "explain": "气候 → có nét sổ nhỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ 候 khác chữ 侯 ở điểm nào?",
+   "options": [
+    "Có thêm một nét sổ nhỏ",
+    "Có thêm bộ thủy",
+    "Không có bộ nhân"
+   ],
+   "answer": 0,
+   "explain": "\"候\"……有一条小竖."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "候选人",
+     "ứng cử viên"
+    ],
+    [
+     "问候",
+     "hỏi thăm"
+    ],
+    [
+     "古代",
+     "thời xưa"
+    ],
+    [
+     "时候",
+     "lúc"
+    ]
+   ],
+   "explain": "候选人 ứng cử viên · 问候 hỏi thăm · 古代 thời xưa · 时候 lúc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 请大家在这里耐心等（ ）。",
+   "options": [
+    "候",
+    "侯",
+    "后"
+   ],
+   "answer": 0,
+   "explain": "等候 = chờ đợi."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "请替我问",
+   "after": "你的父母。",
+   "options": [
+    "候",
+    "侯",
+    "后"
+   ],
+   "answer": 0,
+   "vi": "Cho tôi gửi lời hỏi thăm bố mẹ bạn.",
+   "explain": "问候 = hỏi thăm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我小的时候",
+    "常常",
+    "去",
+    "外婆家"
+   ],
+   "vi": "Hồi nhỏ tôi thường đến nhà bà ngoại.",
+   "explain": "……的时候 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "古代",
+   "answer": "gǔdài",
+   "vi": "thời xưa",
+   "explain": "古代 đọc là gǔdài."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "时候",
+   "answer": "shíhou",
+   "vi": "lúc",
+   "explain": "时候 đọc là shíhou."
+  }
+ ]
+}

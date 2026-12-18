@@ -1,0 +1,327 @@
+{
+ "id": "hsk5-grammar-listen-27",
+ "course": "hsk5",
+ "module": "grammar-listen",
+ "number": 27,
+ "title": "Câu bị động không dùng 被",
+ "desc": "Câu bị động về nghĩa: chủ ngữ là vật chịu tác động, không cần 被 (信寄出去了, 作业做完了).",
+ "grammar": "意义被动句",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "王浩",
+   "hanViet": "Vương Hạo",
+   "color": "sky"
+  },
+  "ly": {
+   "name": "林悦",
+   "hanViet": "Lâm Duyệt",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wh",
+   "hanzi": "准备得怎么样？明天的活动没问题吧？",
+   "pinyin": "Zhǔnbèi de zěnmeyàng? Míngtiān de huódòng méi wèntí ba?",
+   "vi": "Chuẩn bị thế nào rồi? Hoạt động ngày mai không vấn đề chứ?"
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "放心吧。邀请信都寄出去了，会场也布置好了。",
+   "pinyin": "Fàngxīn ba. Yāoqǐngxìn dōu jì chūqu le, huìchǎng yě bùzhì hǎo le.",
+   "vi": "Yên tâm. Thư mời đều gửi đi rồi, hội trường cũng bố trí xong."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "饮料和水果买了吗？",
+   "pinyin": "Yǐnliào hé shuǐguǒ mǎi le ma?",
+   "vi": "Đồ uống và hoa quả mua chưa?"
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "饮料买了，水果明天早上送来。",
+   "pinyin": "Yǐnliào mǎi le, shuǐguǒ míngtiān zǎoshang sòng lái.",
+   "vi": "Đồ uống mua rồi, hoa quả sáng mai giao đến."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "节目单打印出来了吗？",
+   "pinyin": "Jiémùdān dǎyìn chūlai le ma?",
+   "vi": "Chương trình in ra chưa?"
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "打印好了，放在门口的桌子上。",
+   "pinyin": "Dǎyìn hǎo le, fàng zài ménkǒu de zhuōzi shang.",
+   "vi": "In xong rồi, để trên bàn ở cửa."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "你办事真让人放心。",
+   "pinyin": "Nǐ bànshì zhēn ràng rén fàngxīn.",
+   "vi": "Cậu làm việc thật khiến người ta yên tâm."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "过奖了，大家一起帮忙才完成的。",
+   "pinyin": "Guòjiǎng le, dàjiā yìqǐ bāngmáng cái wánchéng de.",
+   "vi": "Quá khen, mọi người cùng giúp mới xong được."
+  }
+ ],
+ "lecture": [
+  "Tiếng Trung thường không dùng 被 khi chủ ngữ là vật và không cần nêu người làm.",
+  "Mẫu: Vật + V + bổ ngữ + 了 (信寄出去了, 房间打扫干净了).",
+  "被 thường dùng khi kết quả không mong muốn hoặc cần nhấn mạnh người làm.",
+  "Tiếng Việt cũng tương tự: \"thư gửi rồi\" (không cần \"được gửi\")."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bị động về nghĩa",
+   "formula": "Vật + V + bổ ngữ + 了",
+   "examples": [
+    {
+     "hanzi": "邀请信都寄出去了。",
+     "pinyin": "Yāoqǐngxìn dōu jì chūqu le.",
+     "vi": "Thư mời đều gửi đi rồi."
+    },
+    {
+     "hanzi": "会场布置好了。",
+     "pinyin": "Huìchǎng bùzhì hǎo le.",
+     "vi": "Hội trường bố trí xong rồi."
+    }
+   ]
+  },
+  {
+   "title": "So sánh với 被",
+   "formula": "Vật + 被 + người + V + 了 (nhấn mạnh, bất lợi)",
+   "examples": [
+    {
+     "hanzi": "我的蛋糕被弟弟吃了。",
+     "pinyin": "Wǒ de dàngāo bèi dìdi chī le.",
+     "vi": "Bánh của tôi bị em trai ăn mất."
+    },
+    {
+     "hanzi": "作业做完了。",
+     "pinyin": "Zuòyè zuò wán le.",
+     "vi": "Bài tập làm xong rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "过奖了 = quá khen, lời đáp khiêm tốn khi được khen."
+ ],
+ "vocab": [
+  {
+   "hanzi": "放心",
+   "pinyin": "fàngxīn",
+   "hanViet": "phóng tâm",
+   "pos": "Động từ",
+   "vi": "yên tâm",
+   "example": {
+    "hanzi": "放心吧",
+    "pinyin": "fàngxīn ba",
+    "vi": "yên tâm đi"
+   }
+  },
+  {
+   "hanzi": "邀请信",
+   "pinyin": "yāoqǐngxìn",
+   "hanViet": "yêu thỉnh tín",
+   "pos": "Danh từ",
+   "vi": "thư mời",
+   "example": {
+    "hanzi": "寄邀请信",
+    "pinyin": "jì yāoqǐngxìn",
+    "vi": "gửi thư mời"
+   }
+  },
+  {
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "gửi (bưu điện)",
+   "example": {
+    "hanzi": "寄出去",
+    "pinyin": "jì chūqu",
+    "vi": "gửi đi"
+   }
+  },
+  {
+   "hanzi": "会场",
+   "pinyin": "huìchǎng",
+   "hanViet": "hội trường",
+   "pos": "Danh từ",
+   "vi": "hội trường",
+   "example": {
+    "hanzi": "布置会场",
+    "pinyin": "bùzhì huìchǎng",
+    "vi": "bố trí hội trường"
+   }
+  },
+  {
+   "hanzi": "布置",
+   "pinyin": "bùzhì",
+   "hanViet": "bố trí",
+   "pos": "Động từ",
+   "vi": "bố trí",
+   "example": {
+    "hanzi": "布置好了",
+    "pinyin": "bùzhì hǎo le",
+    "vi": "bố trí xong"
+   }
+  },
+  {
+   "hanzi": "饮料",
+   "pinyin": "yǐnliào",
+   "hanViet": "ẩm liệu",
+   "pos": "Danh từ",
+   "vi": "đồ uống",
+   "example": {
+    "hanzi": "买饮料",
+    "pinyin": "mǎi yǐnliào",
+    "vi": "mua đồ uống"
+   }
+  },
+  {
+   "hanzi": "节目单",
+   "pinyin": "jiémùdān",
+   "hanViet": "tiết mục đơn",
+   "pos": "Danh từ",
+   "vi": "chương trình (tờ)",
+   "example": {
+    "hanzi": "打印节目单",
+    "pinyin": "dǎyìn jiémùdān",
+    "vi": "in chương trình"
+   }
+  },
+  {
+   "hanzi": "办事",
+   "pinyin": "bànshì",
+   "hanViet": "biện sự",
+   "pos": "Động từ",
+   "vi": "làm việc",
+   "example": {
+    "hanzi": "办事认真",
+    "pinyin": "bànshì rènzhēn",
+    "vi": "làm việc cẩn thận"
+   }
+  },
+  {
+   "hanzi": "过奖",
+   "pinyin": "guòjiǎng",
+   "hanViet": "quá thưởng",
+   "pos": "Động từ",
+   "vi": "quá khen",
+   "example": {
+    "hanzi": "您过奖了",
+    "pinyin": "nín guòjiǎng le",
+    "vi": "anh quá khen"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hoa quả khi nào được giao?",
+   "audio": "水果明天早上送来。",
+   "options": [
+    "Sáng mai",
+    "Tối nay",
+    "Chiều mai"
+   ],
+   "answer": 0,
+   "explain": "明天早上送来."
+  },
+  {
+   "type": "choice",
+   "prompt": "邀请信 nghĩa là gì?",
+   "options": [
+    "thư mời",
+    "quá khen",
+    "đồ uống",
+    "chương trình (tờ)"
+   ],
+   "answer": 0,
+   "explain": "邀请信 (yāoqǐngxìn): thư mời."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn câu tự nhiên nhất",
+   "before": "作业",
+   "after": "了，我可以出去玩吗？",
+   "options": [
+    "做完",
+    "被做完",
+    "把做完"
+   ],
+   "answer": 0,
+   "vi": "Bài tập làm xong rồi, con đi chơi được không?",
+   "explain": "Vật + V + bổ ngữ + 了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "邀请信",
+    "都",
+    "寄",
+    "出去了"
+   ],
+   "vi": "Thư mời đều gửi đi rồi.",
+   "explain": "Bị động về nghĩa."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "邀请信",
+     "thư mời"
+    ],
+    [
+     "饮料",
+     "đồ uống"
+    ],
+    [
+     "过奖",
+     "quá khen"
+    ],
+    [
+     "节目单",
+     "chương trình (tờ)"
+    ]
+   ],
+   "explain": "邀请信 thư mời · 饮料 đồ uống · 过奖 quá khen · 节目单 chương trình (tờ)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chương trình in xong được để ở đâu?",
+   "options": [
+    "Trên bàn ở cửa",
+    "Trong văn phòng",
+    "Trên sân khấu"
+   ],
+   "answer": 0,
+   "explain": "放在门口的桌子上."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "办事",
+   "answer": "bànshì",
+   "vi": "làm việc",
+   "explain": "办事 đọc là bànshì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "放心吧。邀请信都寄出去了，会场也布置好了。",
+   "pinyin": "Fàngxīn ba. Yāoqǐngxìn dōu jì chūqu le, huìchǎng yě bùzhì hǎo le.",
+   "vi": "Yên tâm. Thư mời đều gửi đi rồi, hội trường cũng bố trí xong."
+  }
+ ]
+}

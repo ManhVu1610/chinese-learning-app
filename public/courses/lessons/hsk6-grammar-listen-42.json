@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-grammar-listen-42",
+ "course": "hsk6",
+ "module": "grammar-listen",
+ "number": 42,
+ "title": "Không phải … mà là",
+ "desc": "Phân biệt 不是 A 而是 B (phủ định A, khẳng định B) với 不是 A 就是 B (không A thì B, một trong hai) và 不是……吗 (chẳng phải … sao).",
+ "grammar": "不是……而是",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "zl": {
+   "name": "赵磊",
+   "hanViet": "Triệu Lỗi",
+   "color": "sky"
+  },
+  "sq": {
+   "name": "孙倩",
+   "hanViet": "Tôn Thiến",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sq",
+   "hanzi": "你最近怎么总是不来健身房？",
+   "pinyin": "Nǐ zuìjìn zěnme zǒngshì bù lái jiànshēnfáng?",
+   "vi": "Gần đây sao cậu toàn không đến phòng tập vậy?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "不是我不想来，而是最近项目太忙了。",
+   "pinyin": "Bú shì wǒ bù xiǎng lái, ér shì zuìjìn xiàngmù tài máng le.",
+   "vi": "Không phải mình không muốn đến, mà là dạo này dự án bận quá."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "你上个月不是说要坚持每周三次吗？",
+   "pinyin": "Nǐ shàng ge yuè bú shì shuō yào jiānchí měi zhōu sān cì ma?",
+   "vi": "Tháng trước cậu chẳng phải nói sẽ kiên trì mỗi tuần ba lần sao?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "是啊。可是我每天不是开会就是出差，根本没时间。",
+   "pinyin": "Shì a. Kěshì wǒ měitiān bú shì kāihuì jiù shì chūchāi, gēnběn méi shíjiān.",
+   "vi": "Đúng vậy. Nhưng ngày nào mình không họp thì đi công tác, hoàn toàn không có thời gian."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "健身不是为了练肌肉，而是为了健康。哪怕每天在家做二十分钟也好。",
+   "pinyin": "Jiànshēn bú shì wèile liàn jīròu, ér shì wèile jiànkāng. Nǎpà měitiān zài jiā zuò èrshí fēnzhōng yě hǎo.",
+   "vi": "Tập thể dục không phải để luyện cơ bắp mà là vì sức khỏe. Dù mỗi ngày tập ở nhà hai mươi phút cũng tốt."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "你说得对。问题不是时间，而是习惯。",
+   "pinyin": "Nǐ shuō de duì. Wèntí bú shì shíjiān, ér shì xíguàn.",
+   "vi": "Cậu nói đúng. Vấn đề không phải thời gian mà là thói quen."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "周末不是有空吗？一起去游泳吧。",
+   "pinyin": "Zhōumò bú shì yǒu kòng ma? Yìqǐ qù yóuyǒng ba.",
+   "vi": "Cuối tuần chẳng phải rảnh sao? Cùng đi bơi đi."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "好，就这么定了！",
+   "pinyin": "Hǎo, jiù zhème dìng le!",
+   "vi": "Được, chốt vậy nhé!"
+  }
+ ],
+ "lecture": [
+  "不是 A，而是 B: không phải A mà là B. Phủ định A, khẳng định B (đính chính).",
+  "不是 A，就是 B: không A thì B (một trong hai khả năng, hoặc liệt kê tình trạng lặp đi lặp lại).",
+  "不是……吗？: chẳng phải … sao? Câu hỏi tu từ, nhắc lại điều người nghe đã biết.",
+  "Lưu ý: 不是……而是 dùng để đính chính; 不是……就是 dùng để liệt kê khả năng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Một trong hai",
+   "formula": "S + 不是 + A，就是 + B",
+   "examples": [
+    {
+     "hanzi": "他每天晚上不是看书，就是听音乐。",
+     "pinyin": "Tā měitiān wǎnshang bú shì kàn shū, jiù shì tīng yīnyuè.",
+     "vi": "Tối nào anh ấy không đọc sách thì nghe nhạc."
+    },
+    {
+     "hanzi": "这几天不是刮风就是下雨。",
+     "pinyin": "Zhè jǐ tiān bú shì guā fēng jiù shì xià yǔ.",
+     "vi": "Mấy hôm nay không gió thì mưa."
+    }
+   ]
+  },
+  {
+   "title": "Chẳng phải … sao",
+   "formula": "S + 不是 + V/Adj + 吗？",
+   "examples": [
+    {
+     "hanzi": "你不是喜欢吃辣的吗？怎么不吃了？",
+     "pinyin": "Nǐ bú shì xǐhuan chī là de ma? Zěnme bù chī le?",
+     "vi": "Chẳng phải cậu thích ăn cay sao? Sao không ăn nữa?"
+    },
+    {
+     "hanzi": "他不是已经回国了吗？",
+     "pinyin": "Tā bú shì yǐjīng huí guó le ma?",
+     "vi": "Chẳng phải anh ấy đã về nước rồi sao?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "健身房 = phòng gym; 就这么定了 = chốt vậy nhé."
+ ],
+ "vocab": [
+  {
+   "hanzi": "健身房",
+   "pinyin": "jiànshēnfáng",
+   "hanViet": "kiện thân phòng",
+   "pos": "Danh từ",
+   "vi": "phòng tập gym",
+   "example": {
+    "hanzi": "去健身房",
+    "pinyin": "qù jiànshēnfáng",
+    "vi": "đi tập gym"
+   }
+  },
+  {
+   "hanzi": "出差",
+   "pinyin": "chūchāi",
+   "hanViet": "xuất sai",
+   "pos": "Động từ",
+   "vi": "đi công tác",
+   "example": {
+    "hanzi": "去上海出差",
+    "pinyin": "qù Shànghǎi chūchāi",
+    "vi": "đi công tác Thượng Hải"
+   }
+  },
+  {
+   "hanzi": "健身",
+   "pinyin": "jiànshēn",
+   "hanViet": "kiện thân",
+   "pos": "Động từ",
+   "vi": "tập thể hình",
+   "example": {
+    "hanzi": "坚持健身",
+    "pinyin": "jiānchí jiànshēn",
+    "vi": "kiên trì tập"
+   }
+  },
+  {
+   "hanzi": "肌肉",
+   "pinyin": "jīròu",
+   "hanViet": "cơ nhục",
+   "pos": "Danh từ",
+   "vi": "cơ bắp",
+   "example": {
+    "hanzi": "练肌肉",
+    "pinyin": "liàn jīròu",
+    "vi": "luyện cơ bắp"
+   }
+  },
+  {
+   "hanzi": "有空",
+   "pinyin": "yǒu kòng",
+   "hanViet": "hữu không",
+   "pos": "Động từ",
+   "vi": "rảnh",
+   "example": {
+    "hanzi": "周末有空",
+    "pinyin": "zhōumò yǒu kòng",
+    "vi": "cuối tuần rảnh"
+   }
+  },
+  {
+   "hanzi": "游泳",
+   "pinyin": "yóuyǒng",
+   "hanViet": "du vịnh",
+   "pos": "Động từ",
+   "vi": "bơi",
+   "example": {
+    "hanzi": "去游泳",
+    "pinyin": "qù yóuyǒng",
+    "vi": "đi bơi"
+   }
+  },
+  {
+   "hanzi": "刮风",
+   "pinyin": "guā fēng",
+   "hanViet": "quát phong",
+   "pos": "Động từ",
+   "vi": "nổi gió",
+   "example": {
+    "hanzi": "刮大风",
+    "pinyin": "guā dà fēng",
+    "vi": "gió to"
+   }
+  },
+  {
+   "hanzi": "辣",
+   "pinyin": "là",
+   "hanViet": "lạt",
+   "pos": "Tính từ",
+   "vi": "cay",
+   "example": {
+    "hanzi": "吃辣的",
+    "pinyin": "chī là de",
+    "vi": "ăn cay"
+   }
+  },
+  {
+   "hanzi": "习惯",
+   "pinyin": "xíguàn",
+   "hanViet": "tập quán",
+   "pos": "Danh từ",
+   "vi": "thói quen",
+   "example": {
+    "hanzi": "好习惯",
+    "pinyin": "hǎo xíguàn",
+    "vi": "thói quen tốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Dạo này Triệu Lỗi bận việc gì?",
+   "audio": "可是我每天不是开会就是出差，根本没时间。",
+   "options": [
+    "Họp hoặc đi công tác",
+    "Chăm con",
+    "Học thêm buổi tối"
+   ],
+   "answer": 0,
+   "explain": "不是开会就是出差."
+  },
+  {
+   "type": "choice",
+   "prompt": "有空 nghĩa là gì?",
+   "options": [
+    "thói quen",
+    "cay",
+    "nổi gió",
+    "rảnh"
+   ],
+   "answer": 3,
+   "explain": "有空 (yǒu kòng): rảnh."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这几天不是刮风",
+   "after": "下雨。",
+   "options": [
+    "就是",
+    "而是",
+    "还是"
+   ],
+   "answer": 0,
+   "vi": "Mấy hôm nay không gió thì mưa.",
+   "explain": "不是……就是: một trong hai."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "问题",
+    "不是时间，",
+    "而是",
+    "习惯"
+   ],
+   "vi": "Vấn đề không phải thời gian mà là thói quen.",
+   "explain": "不是……而是: đính chính."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "刮风",
+     "nổi gió"
+    ],
+    [
+     "习惯",
+     "thói quen"
+    ],
+    [
+     "健身房",
+     "phòng tập gym"
+    ],
+    [
+     "有空",
+     "rảnh"
+    ]
+   ],
+   "explain": "刮风 nổi gió · 习惯 thói quen · 健身房 phòng tập gym · 有空 rảnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Họ hẹn cuối tuần làm gì?",
+   "options": [
+    "Đi bơi",
+    "Đi tập gym",
+    "Đi leo núi"
+   ],
+   "answer": 0,
+   "explain": "一起去游泳吧."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "肌肉",
+   "answer": "jīròu",
+   "vi": "cơ bắp",
+   "explain": "肌肉 đọc là jīròu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "健身不是为了练肌肉，而是为了健康。哪怕每天在家做二十分钟也好。",
+   "pinyin": "Jiànshēn bú shì wèile liàn jīròu, ér shì wèile jiànkāng. Nǎpà měitiān zài jiā zuò èrshí fēnzhōng yě hǎo.",
+   "vi": "Tập thể dục không phải để luyện cơ bắp mà là vì sức khỏe. Dù mỗi ngày tập ở nhà hai mươi phút cũng tốt."
+  }
+ ]
+}

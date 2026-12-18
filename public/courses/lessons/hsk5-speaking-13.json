@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-13",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 13,
+ "title": "Phỏng vấn xin việc nâng cao",
+ "desc": "Trả lời các câu hỏi khó khi phỏng vấn: điểm yếu, mức lương, kế hoạch năm năm.",
+ "grammar": "面试",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "ms": {
+   "name": "面试官",
+   "hanViet": "Người phỏng vấn",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ms",
+   "hanzi": "你觉得自己最大的缺点是什么？",
+   "pinyin": "Nǐ juéde zìjǐ zuì dà de quēdiǎn shì shénme?",
+   "vi": "Em thấy khuyết điểm lớn nhất của mình là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我有时候对细节要求太高，导致工作速度慢一些。不过我正在学习合理安排时间。",
+   "pinyin": "Wǒ yǒu shíhou duì xìjié yāoqiú tài gāo, dǎozhì gōngzuò sùdù màn yìxiē. Búguò wǒ zhèngzài xuéxí hélǐ ānpái shíjiān.",
+   "vi": "Đôi khi em đòi hỏi chi tiết quá cao, dẫn đến tốc độ làm việc chậm hơn. Nhưng em đang học cách sắp xếp thời gian hợp lý."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "你为什么离开上一家公司？",
+   "pinyin": "Nǐ wèishénme líkāi shàng yì jiā gōngsī?",
+   "vi": "Vì sao em rời công ty trước?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我在那里学到了很多，但是发展空间有限，我希望迎接新的挑战。",
+   "pinyin": "Wǒ zài nàlǐ xué dào le hěn duō, dànshì fāzhǎn kōngjiān yǒuxiàn, wǒ xīwàng yíngjiē xīn de tiǎozhàn.",
+   "vi": "Em học được nhiều ở đó, nhưng không gian phát triển có hạn, em mong đón nhận thử thách mới."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "你对薪水有什么要求？",
+   "pinyin": "Nǐ duì xīnshui yǒu shénme yāoqiú?",
+   "vi": "Em có yêu cầu gì về lương?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我希望能在一万五左右，当然也可以根据公司的规定再商量。",
+   "pinyin": "Wǒ xīwàng néng zài yí wàn wǔ zuǒyòu, dāngrán yě kěyǐ gēnjù gōngsī de guīdìng zài shāngliang.",
+   "vi": "Em mong khoảng mười lăm nghìn, tất nhiên cũng có thể bàn thêm theo quy định công ty."
+  },
+  {
+   "speaker": "ms",
+   "hanzi": "五年以后，你希望自己是什么样子？",
+   "pinyin": "Wǔ nián yǐhòu, nǐ xīwàng zìjǐ shì shénme yàngzi?",
+   "vi": "Năm năm sau em mong mình thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我希望成为这个领域的专家，并且能带领一个优秀的团队。",
+   "pinyin": "Wǒ xīwàng chéngwéi zhège lǐngyù de zhuānjiā, bìngqiě néng dàilǐng yí ge yōuxiù de tuánduì.",
+   "vi": "Em mong trở thành chuyên gia trong lĩnh vực này, đồng thời dẫn dắt được một nhóm xuất sắc."
+  }
+ ],
+ "lecture": [
+  "Nói điểm yếu: nêu một điểm thật nhưng không nghiêm trọng + cách đang khắc phục (不过我正在……).",
+  "Lý do nghỉ việc: nói tích cực (学到了很多，但是……), không chê công ty cũ.",
+  "Lương: đưa khoảng (……左右) và để ngỏ thương lượng.",
+  "Kế hoạch tương lai: 我希望成为…… , 并且……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dẫn đến",
+   "formula": "A，导致 + kết quả (xấu)",
+   "examples": [
+    {
+     "hanzi": "我对细节要求太高，导致工作速度慢一些。",
+     "pinyin": "Wǒ duì xìjié yāoqiú tài gāo, dǎozhì gōngzuò sùdù màn yìxiē.",
+     "vi": "Em đòi hỏi chi tiết quá cao, dẫn đến làm việc chậm hơn."
+    },
+    {
+     "hanzi": "他经常熬夜，导致身体越来越差。",
+     "pinyin": "Tā jīngcháng áoyè, dǎozhì shēntǐ yuè lái yuè chà.",
+     "vi": "Anh ấy hay thức khuya, dẫn đến sức khỏe ngày càng kém."
+    }
+   ]
+  },
+  {
+   "title": "Căn cứ vào",
+   "formula": "根据 + N + V",
+   "examples": [
+    {
+     "hanzi": "也可以根据公司的规定再商量。",
+     "pinyin": "Yě kěyǐ gēnjù gōngsī de guīdìng zài shāngliang.",
+     "vi": "Cũng có thể bàn thêm theo quy định công ty."
+    },
+    {
+     "hanzi": "我们会根据你的表现决定。",
+     "pinyin": "Wǒmen huì gēnjù nǐ de biǎoxiàn juédìng.",
+     "vi": "Chúng tôi sẽ quyết định dựa trên biểu hiện của em."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "薪水 = lương (trang trọng hơn 工资 một chút); 领域 = lĩnh vực."
+ ],
+ "vocab": [
+  {
+   "hanzi": "细节",
+   "pinyin": "xìjié",
+   "hanViet": "tế tiết",
+   "pos": "Danh từ",
+   "vi": "chi tiết",
+   "example": {
+    "hanzi": "注意细节",
+    "pinyin": "zhùyì xìjié",
+    "vi": "chú ý chi tiết"
+   }
+  },
+  {
+   "hanzi": "导致",
+   "pinyin": "dǎozhì",
+   "hanViet": "đạo trí",
+   "pos": "Động từ",
+   "vi": "dẫn đến",
+   "example": {
+    "hanzi": "导致问题",
+    "pinyin": "dǎozhì wèntí",
+    "vi": "dẫn đến vấn đề"
+   }
+  },
+  {
+   "hanzi": "合理",
+   "pinyin": "hélǐ",
+   "hanViet": "hợp lý",
+   "pos": "Tính từ",
+   "vi": "hợp lý",
+   "example": {
+    "hanzi": "合理安排",
+    "pinyin": "hélǐ ānpái",
+    "vi": "sắp xếp hợp lý"
+   }
+  },
+  {
+   "hanzi": "有限",
+   "pinyin": "yǒuxiàn",
+   "hanViet": "hữu hạn",
+   "pos": "Tính từ",
+   "vi": "có hạn",
+   "example": {
+    "hanzi": "空间有限",
+    "pinyin": "kōngjiān yǒuxiàn",
+    "vi": "không gian có hạn"
+   }
+  },
+  {
+   "hanzi": "挑战",
+   "pinyin": "tiǎozhàn",
+   "hanViet": "khiêu chiến",
+   "pos": "Danh từ",
+   "vi": "thử thách",
+   "example": {
+    "hanzi": "迎接挑战",
+    "pinyin": "yíngjiē tiǎozhàn",
+    "vi": "đón nhận thử thách"
+   }
+  },
+  {
+   "hanzi": "薪水",
+   "pinyin": "xīnshui",
+   "hanViet": "tân thủy",
+   "pos": "Danh từ",
+   "vi": "tiền lương",
+   "example": {
+    "hanzi": "薪水要求",
+    "pinyin": "xīnshui yāoqiú",
+    "vi": "yêu cầu lương"
+   }
+  },
+  {
+   "hanzi": "领域",
+   "pinyin": "lǐngyù",
+   "hanViet": "lĩnh vực",
+   "pos": "Danh từ",
+   "vi": "lĩnh vực",
+   "example": {
+    "hanzi": "这个领域",
+    "pinyin": "zhège lǐngyù",
+    "vi": "lĩnh vực này"
+   }
+  },
+  {
+   "hanzi": "带领",
+   "pinyin": "dàilǐng",
+   "hanViet": "đới lĩnh",
+   "pos": "Động từ",
+   "vi": "dẫn dắt",
+   "example": {
+    "hanzi": "带领团队",
+    "pinyin": "dàilǐng tuánduì",
+    "vi": "dẫn dắt nhóm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh mong mức lương bao nhiêu?",
+   "audio": "我希望能在一万五左右。",
+   "options": [
+    "Khoảng 15 nghìn",
+    "Khoảng 5 nghìn",
+    "Khoảng 50 nghìn"
+   ],
+   "answer": 0,
+   "explain": "一万五左右."
+  },
+  {
+   "type": "choice",
+   "prompt": "挑战 nghĩa là gì?",
+   "options": [
+    "thử thách",
+    "chi tiết",
+    "dẫn dắt",
+    "có hạn"
+   ],
+   "answer": 0,
+   "explain": "挑战 (tiǎozhàn): thử thách."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Hỏi lý do nghỉ việc cũ. Trả lời nào tốt nhất?",
+   "options": [
+    "我学到了很多，但是希望迎接新的挑战。",
+    "老板太差了。",
+    "那家公司要倒闭了。"
+   ],
+   "answer": 0,
+   "explain": "Nói tích cực, không chê công ty cũ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khuyết điểm Mỹ Linh nêu là gì?",
+   "options": [
+    "Đòi hỏi chi tiết quá cao",
+    "Hay đi muộn",
+    "Không thích làm nhóm"
+   ],
+   "answer": 0,
+   "explain": "对细节要求太高."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "有限",
+     "có hạn"
+    ],
+    [
+     "带领",
+     "dẫn dắt"
+    ],
+    [
+     "导致",
+     "dẫn đến"
+    ],
+    [
+     "领域",
+     "lĩnh vực"
+    ]
+   ],
+   "explain": "有限 có hạn · 带领 dẫn dắt · 导致 dẫn đến · 领域 lĩnh vực."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他经常熬夜，",
+    "导致",
+    "身体",
+    "越来越差"
+   ],
+   "vi": "Anh ấy hay thức khuya, dẫn đến sức khỏe ngày càng kém.",
+   "explain": "导致 + kết quả."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "挑战",
+   "answer": "tiǎozhàn",
+   "vi": "thử thách",
+   "explain": "挑战 đọc là tiǎozhàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我有时候对细节要求太高，导致工作速度慢一些。不过我正在学习合理安排时间。",
+   "pinyin": "Wǒ yǒu shíhou duì xìjié yāoqiú tài gāo, dǎozhì gōngzuò sùdù màn yìxiē. Búguò wǒ zhèngzài xuéxí hélǐ ānpái shíjiān.",
+   "vi": "Đôi khi em đòi hỏi chi tiết quá cao, dẫn đến tốc độ làm việc chậm hơn. Nhưng em đang học cách sắp xếp thời gian hợp lý."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我在那里学到了很多，但是发展空间有限，我希望迎接新的挑战。",
+   "pinyin": "Wǒ zài nàlǐ xué dào le hěn duō, dànshì fāzhǎn kōngjiān yǒuxiàn, wǒ xīwàng yíngjiē xīn de tiǎozhàn.",
+   "vi": "Em học được nhiều ở đó, nhưng không gian phát triển có hạn, em mong đón nhận thử thách mới."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我希望能在一万五左右，当然也可以根据公司的规定再商量。",
+   "pinyin": "Wǒ xīwàng néng zài yí wàn wǔ zuǒyòu, dāngrán yě kěyǐ gēnjù gōngsī de guīdìng zài shāngliang.",
+   "vi": "Em mong khoảng mười lăm nghìn, tất nhiên cũng có thể bàn thêm theo quy định công ty."
+  }
+ ]
+}

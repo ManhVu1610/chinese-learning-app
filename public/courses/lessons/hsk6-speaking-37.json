@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-37",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 37,
+ "title": "Trí tuệ nhân tạo",
+ "desc": "Luyện thảo luận về trí tuệ nhân tạo: cơ hội, lo ngại về việc làm và đạo đức, cách con người thích nghi; dùng 取代, 与其担心……不如, 前所未有.",
+ "grammar": "人工智能",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "人工智能发展得这么快，你担心自己的工作被取代吗？",
+   "pinyin": "Réngōng zhìnéng fāzhǎn de zhème kuài, nǐ dānxīn zìjǐ de gōngzuò bèi qǔdài ma?",
+   "vi": "Trí tuệ nhân tạo phát triển nhanh thế, cậu có lo công việc của mình bị thay thế không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "说不担心是假的。现在AI翻译已经相当准确了，我们做翻译的压力前所未有。",
+   "pinyin": "Shuō bù dānxīn shì jiǎ de. Xiànzài AI fānyì yǐjīng xiāngdāng zhǔnquè le, wǒmen zuò fānyì de yālì qián suǒ wèi yǒu.",
+   "vi": "Nói không lo là nói dối. Giờ dịch bằng AI đã khá chính xác, áp lực với người làm dịch như chúng tôi chưa từng có."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不过，AI能翻译文字，却很难理解文字背后的文化和情感。比如一句笑话，直译往往一点儿也不好笑。",
+   "pinyin": "Búguò, AI néng fānyì wénzì, què hěn nán lǐjiě wénzì bèihòu de wénhuà hé qínggǎn. Bǐrú yí jù xiàohua, zhíyì wǎngwǎng yìdiǎnr yě bù hǎoxiào.",
+   "vi": "Tuy nhiên, AI dịch được chữ nhưng khó hiểu văn hóa và cảm xúc đằng sau chữ. Ví dụ một câu đùa, dịch thẳng thường chẳng buồn cười chút nào."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "除了工作，你还担心什么？",
+   "pinyin": "Chúle gōngzuò, nǐ hái dānxīn shénme?",
+   "vi": "Ngoài công việc, cậu còn lo gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "隐私和伦理问题。比如AI可以模仿任何人的声音，如果被坏人利用，后果不堪设想。",
+   "pinyin": "Yǐnsī hé lúnlǐ wèntí. Bǐrú AI kěyǐ mófǎng rènhé rén de shēngyīn, rúguǒ bèi huàirén lìyòng, hòuguǒ bù kān shè xiǎng.",
+   "vi": "Vấn đề quyền riêng tư và đạo đức. Ví dụ AI bắt chước được giọng bất kỳ ai, nếu bị kẻ xấu lợi dụng, hậu quả không lường được."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "那普通人应该怎么面对？",
+   "pinyin": "Nà pǔtōng rén yīnggāi zěnme miànduì?",
+   "vi": "Vậy người bình thường nên đối mặt thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "与其担心被取代，不如学会利用它。我现在用AI做初稿，自己负责润色，效率提高了一倍。",
+   "pinyin": "Yǔqí dānxīn bèi qǔdài, bùrú xuéhuì lìyòng tā. Wǒ xiànzài yòng AI zuò chūgǎo, zìjǐ fùzé rùnsè, xiàolǜ tígāo le yí bèi.",
+   "vi": "Thay vì lo bị thay thế, chi bằng học cách tận dụng nó. Giờ tôi dùng AI làm bản đầu, tự mình trau chuốt, hiệu suất tăng gấp đôi."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "工具本身没有好坏，关键看人怎么用。",
+   "pinyin": "Gōngjù běnshēn méiyǒu hǎo huài, guānjiàn kàn rén zěnme yòng.",
+   "vi": "Công cụ tự nó không tốt không xấu, mấu chốt là con người dùng thế nào."
+  }
+ ],
+ "lecture": [
+  "Nói thật cảm xúc: 说不担心是假的 (nói không lo là nói dối).",
+  "Phân tích giới hạn của AI: 能……，却很难…….",
+  "Lo ngại: 隐私 (riêng tư), 伦理 (đạo đức), 后果不堪设想 (hậu quả khôn lường).",
+  "Thái độ chủ động: 与其担心……，不如学会……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chưa từng có",
+   "formula": "前所未有的 + N / ……前所未有",
+   "examples": [
+    {
+     "hanzi": "这次比赛的规模前所未有。",
+     "pinyin": "Zhè cì bǐsài de guīmó qián suǒ wèi yǒu.",
+     "vi": "Quy mô cuộc thi lần này chưa từng có."
+    },
+    {
+     "hanzi": "我们面临着前所未有的挑战。",
+     "pinyin": "Wǒmen miànlín zhe qián suǒ wèi yǒu de tiǎozhàn.",
+     "vi": "Chúng ta đang đối mặt thách thức chưa từng có."
+    }
+   ]
+  },
+  {
+   "title": "Hậu quả khôn lường",
+   "formula": "如果……，后果不堪设想",
+   "examples": [
+    {
+     "hanzi": "如果刹车坏了，后果不堪设想。",
+     "pinyin": "Rúguǒ shāchē huài le, hòuguǒ bù kān shè xiǎng.",
+     "vi": "Nếu phanh hỏng, hậu quả không lường được."
+    },
+    {
+     "hanzi": "如果数据泄露，后果不堪设想。",
+     "pinyin": "Rúguǒ shùjù xièlòu, hòuguǒ bù kān shè xiǎng.",
+     "vi": "Nếu lộ dữ liệu, hậu quả khôn lường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "直译 = dịch thẳng; 润色 = trau chuốt câu chữ; 初稿 = bản nháp đầu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "人工智能",
+   "pinyin": "réngōng zhìnéng",
+   "hanViet": "nhân công trí năng",
+   "pos": "Danh từ",
+   "vi": "trí tuệ nhân tạo",
+   "example": {
+    "hanzi": "发展人工智能",
+    "pinyin": "fāzhǎn réngōng zhìnéng",
+    "vi": "phát triển AI"
+   }
+  },
+  {
+   "hanzi": "取代",
+   "pinyin": "qǔdài",
+   "hanViet": "thủ đại",
+   "pos": "Động từ",
+   "vi": "thay thế",
+   "example": {
+    "hanzi": "被机器取代",
+    "pinyin": "bèi jīqì qǔdài",
+    "vi": "bị máy thay thế"
+   }
+  },
+  {
+   "hanzi": "前所未有",
+   "pinyin": "qián suǒ wèi yǒu",
+   "hanViet": "tiền sở vị hữu",
+   "pos": "Thành ngữ",
+   "vi": "chưa từng có",
+   "example": {
+    "hanzi": "前所未有的变化",
+    "pinyin": "qián suǒ wèi yǒu de biànhuà",
+    "vi": "thay đổi chưa từng có"
+   }
+  },
+  {
+   "hanzi": "隐私",
+   "pinyin": "yǐnsī",
+   "hanViet": "ẩn tư",
+   "pos": "Danh từ",
+   "vi": "quyền riêng tư",
+   "example": {
+    "hanzi": "保护隐私",
+    "pinyin": "bǎohù yǐnsī",
+    "vi": "bảo vệ riêng tư"
+   }
+  },
+  {
+   "hanzi": "伦理",
+   "pinyin": "lúnlǐ",
+   "hanViet": "luân lý",
+   "pos": "Danh từ",
+   "vi": "đạo đức, luân lý",
+   "example": {
+    "hanzi": "伦理问题",
+    "pinyin": "lúnlǐ wèntí",
+    "vi": "vấn đề đạo đức"
+   }
+  },
+  {
+   "hanzi": "不堪设想",
+   "pinyin": "bù kān shè xiǎng",
+   "hanViet": "bất kham thiết tưởng",
+   "pos": "Thành ngữ",
+   "vi": "không dám tưởng tượng",
+   "example": {
+    "hanzi": "后果不堪设想",
+    "pinyin": "hòuguǒ bù kān shè xiǎng",
+    "vi": "hậu quả khôn lường"
+   }
+  },
+  {
+   "hanzi": "利用",
+   "pinyin": "lìyòng",
+   "hanViet": "lợi dụng",
+   "pos": "Động từ",
+   "vi": "tận dụng, lợi dụng",
+   "example": {
+    "hanzi": "充分利用",
+    "pinyin": "chōngfèn lìyòng",
+    "vi": "tận dụng triệt để"
+   }
+  },
+  {
+   "hanzi": "润色",
+   "pinyin": "rùnsè",
+   "hanViet": "nhuận sắc",
+   "pos": "Động từ",
+   "vi": "trau chuốt",
+   "example": {
+    "hanzi": "润色文章",
+    "pinyin": "rùnsè wénzhāng",
+    "vi": "trau chuốt bài văn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh dùng AI thế nào trong công việc?",
+   "audio": "我现在用AI做初稿，自己负责润色，效率提高了一倍。",
+   "options": [
+    "AI làm bản đầu, cô tự trau chuốt",
+    "Để AI làm hết",
+    "Không dùng AI"
+   ],
+   "answer": 0,
+   "explain": "AI做初稿，自己润色."
+  },
+  {
+   "type": "choice",
+   "prompt": "隐私 nghĩa là gì?",
+   "options": [
+    "trí tuệ nhân tạo",
+    "thay thế",
+    "không dám tưởng tượng",
+    "quyền riêng tư"
+   ],
+   "answer": 3,
+   "explain": "隐私 (yǐnsī): quyền riêng tư."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Mỹ Linh, AI khó làm được điều gì?",
+   "options": [
+    "Hiểu văn hóa và cảm xúc sau chữ",
+    "Dịch chữ",
+    "Làm nhanh"
+   ],
+   "answer": 0,
+   "explain": "很难理解文化和情感."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thái độ chủ động với AI được diễn đạt thế nào?",
+   "options": [
+    "与其担心被取代，不如学会利用它。",
+    "AI太可怕了。",
+    "我不想听AI。"
+   ],
+   "answer": 0,
+   "explain": "与其……不如……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "取代",
+     "thay thế"
+    ],
+    [
+     "利用",
+     "tận dụng"
+    ],
+    [
+     "润色",
+     "trau chuốt"
+    ],
+    [
+     "人工智能",
+     "trí tuệ nhân tạo"
+    ]
+   ],
+   "explain": "取代 thay thế · 利用 tận dụng · 润色 trau chuốt · 人工智能 trí tuệ nhân tạo."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "面临着",
+    "前所未有的",
+    "挑战"
+   ],
+   "vi": "Chúng ta đang đối mặt thách thức chưa từng có.",
+   "explain": "前所未有."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "人工智能",
+   "answer": "réngōng zhìnéng",
+   "vi": "trí tuệ nhân tạo",
+   "explain": "人工智能 đọc là réngōng zhìnéng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不过，AI能翻译文字，却很难理解文字背后的文化和情感。比如一句笑话，直译往往一点儿也不好笑。",
+   "pinyin": "Búguò, AI néng fānyì wénzì, què hěn nán lǐjiě wénzì bèihòu de wénhuà hé qínggǎn. Bǐrú yí jù xiàohua, zhíyì wǎngwǎng yìdiǎnr yě bù hǎoxiào.",
+   "vi": "Tuy nhiên, AI dịch được chữ nhưng khó hiểu văn hóa và cảm xúc đằng sau chữ. Ví dụ một câu đùa, dịch thẳng thường chẳng buồn cười chút nào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "隐私和伦理问题。比如AI可以模仿任何人的声音，如果被坏人利用，后果不堪设想。",
+   "pinyin": "Yǐnsī hé lúnlǐ wèntí. Bǐrú AI kěyǐ mófǎng rènhé rén de shēngyīn, rúguǒ bèi huàirén lìyòng, hòuguǒ bù kān shè xiǎng.",
+   "vi": "Vấn đề quyền riêng tư và đạo đức. Ví dụ AI bắt chước được giọng bất kỳ ai, nếu bị kẻ xấu lợi dụng, hậu quả không lường được."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "与其担心被取代，不如学会利用它。我现在用AI做初稿，自己负责润色，效率提高了一倍。",
+   "pinyin": "Yǔqí dānxīn bèi qǔdài, bùrú xuéhuì lìyòng tā. Wǒ xiànzài yòng AI zuò chūgǎo, zìjǐ fùzé rùnsè, xiàolǜ tígāo le yí bèi.",
+   "vi": "Thay vì lo bị thay thế, chi bằng học cách tận dụng nó. Giờ tôi dùng AI làm bản đầu, tự mình trau chuốt, hiệu suất tăng gấp đôi."
+  }
+ ]
+}

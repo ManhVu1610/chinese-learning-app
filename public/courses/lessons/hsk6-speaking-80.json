@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-speaking-80",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 80,
+ "title": "Trả lời câu hỏi về quan điểm",
+ "desc": "Luyện trả lời câu hỏi quan điểm: nêu rõ lập trường, 2–3 lý do, thừa nhận mặt khác, kết luận; dùng 我比较赞同, 一方面……另一方面, 当然, 所以我认为.",
+ "grammar": "观点题",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "题目：\"有人说，孩子应该从小学习编程。你同意吗？\"请回答。",
+   "pinyin": "Tímù: \"Yǒu rén shuō, háizi yīnggāi cóngxiǎo xuéxí biānchéng. Nǐ tóngyì ma?\" Qǐng huídá.",
+   "vi": "Đề: \"Có người nói trẻ em nên học lập trình từ nhỏ. Bạn có đồng ý không?\" Mời trả lời."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我比较赞同这个说法，但是有一个前提：不能给孩子太大压力。",
+   "pinyin": "Wǒ bǐjiào zàntóng zhè ge shuōfǎ, dànshì yǒu yí ge qiántí: bù néng gěi háizi tài dà yālì.",
+   "vi": "Em khá tán thành ý kiến này, nhưng có một tiền đề: không được tạo áp lực quá lớn cho trẻ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一方面，编程能锻炼逻辑思维；另一方面，未来很多工作都离不开技术。",
+   "pinyin": "Yì fāngmiàn, biānchéng néng duànliàn luójí sīwéi; lìng yì fāngmiàn, wèilái hěn duō gōngzuò dōu lí bu kāi jìshù.",
+   "vi": "Một mặt, lập trình rèn tư duy logic; mặt khác, tương lai nhiều công việc không thể tách khỏi công nghệ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "当然，也有人担心孩子看屏幕时间太长，这一点确实需要注意。",
+   "pinyin": "Dāngrán, yě yǒu rén dānxīn háizi kàn píngmù shíjiān tài cháng, zhè yì diǎn quèshí xūyào zhùyì.",
+   "vi": "Tất nhiên, cũng có người lo trẻ nhìn màn hình quá lâu, điểm này quả thật cần chú ý."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以我认为，可以通过游戏和动手活动让孩子接触编程，而不是逼他们考证书。",
+   "pinyin": "Suǒyǐ wǒ rènwéi, kěyǐ tōngguò yóuxì hé dòngshǒu huódòng ràng háizi jiēchù biānchéng, ér bú shì bī tāmen kǎo zhèngshū.",
+   "vi": "Vì vậy em cho rằng có thể cho trẻ tiếp xúc lập trình qua trò chơi và hoạt động thực hành, chứ không phải ép chúng thi chứng chỉ."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "结构很清楚：观点、理由、反方、结论。\"有一个前提\"这个说法很成熟。",
+   "pinyin": "Jiégòu hěn qīngchu: guāndiǎn, lǐyóu, fǎnfāng, jiélùn. \"Yǒu yí ge qiántí\" zhè ge shuōfǎ hěn chéngshú.",
+   "vi": "Cấu trúc rất rõ: quan điểm, lý do, phía phản đối, kết luận. Cách nói \"có một tiền đề\" rất chín chắn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我发现观点题不需要绝对的\"是\"或\"不是\"，有条件的同意反而更有说服力。",
+   "pinyin": "Wǒ fāxiàn guāndiǎntí bù xūyào juéduì de \"shì\" huò \"bú shì\", yǒu tiáojiàn de tóngyì fǎn'ér gèng yǒu shuōfúlì.",
+   "vi": "Em thấy câu hỏi quan điểm không cần \"có\" hay \"không\" tuyệt đối, đồng ý có điều kiện lại càng thuyết phục."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "没错，但立场一定要在第一句就说明白，不能让考官猜。",
+   "pinyin": "Méi cuò, dàn lìchǎng yídìng yào zài dì yī jù jiù shuō míngbai, bù néng ràng kǎoguān cāi.",
+   "vi": "Đúng, nhưng lập trường nhất định phải nói rõ ngay câu đầu, không để giám khảo phải đoán."
+  }
+ ],
+ "lecture": [
+  "Câu đầu nêu lập trường: 我比较赞同/我不太同意…… (có thể kèm 前提).",
+  "2 lý do: 一方面……另一方面…… hoặc 首先……其次……",
+  "Thừa nhận ý kiến khác: 当然，也有人担心……，这一点确实……",
+  "Kết luận: 所以我认为…… + đề xuất cụ thể."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hai mặt",
+   "formula": "一方面……，另一方面……",
+   "examples": [
+    {
+     "hanzi": "一方面可以省钱，另一方面可以锻炼身体。",
+     "pinyin": "Yì fāngmiàn kěyǐ shěng qián, lìng yì fāngmiàn kěyǐ duànliàn shēntǐ.",
+     "vi": "Một mặt tiết kiệm tiền, mặt khác rèn luyện sức khỏe."
+    },
+    {
+     "hanzi": "一方面要努力，另一方面要注意休息。",
+     "pinyin": "Yì fāngmiàn yào nǔlì, lìng yì fāngmiàn yào zhùyì xiūxi.",
+     "vi": "Một mặt phải cố gắng, mặt khác phải chú ý nghỉ ngơi."
+    }
+   ]
+  },
+  {
+   "title": "Không thể thiếu",
+   "formula": "离不开 + N",
+   "examples": [
+    {
+     "hanzi": "很多工作都离不开技术。",
+     "pinyin": "Hěn duō gōngzuò dōu lí bu kāi jìshù.",
+     "vi": "Nhiều công việc không thể thiếu công nghệ."
+    },
+    {
+     "hanzi": "成功离不开大家的帮助。",
+     "pinyin": "Chénggōng lí bu kāi dàjiā de bāngzhù.",
+     "vi": "Thành công không thể thiếu sự giúp đỡ của mọi người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "立场 = lập trường; 前提 = tiền đề; 说服力 = sức thuyết phục; 考官 = giám khảo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "赞同",
+   "pinyin": "zàntóng",
+   "hanViet": "tán đồng",
+   "pos": "Động từ",
+   "vi": "tán thành",
+   "example": {
+    "hanzi": "表示赞同",
+    "pinyin": "biǎoshì zàntóng",
+    "vi": "bày tỏ tán thành"
+   }
+  },
+  {
+   "hanzi": "前提",
+   "pinyin": "qiántí",
+   "hanViet": "tiền đề",
+   "pos": "Danh từ",
+   "vi": "tiền đề, điều kiện",
+   "example": {
+    "hanzi": "有一个前提",
+    "pinyin": "yǒu yí ge qiántí",
+    "vi": "có một tiền đề"
+   }
+  },
+  {
+   "hanzi": "编程",
+   "pinyin": "biānchéng",
+   "hanViet": "biên trình",
+   "pos": "Động từ",
+   "vi": "lập trình",
+   "example": {
+    "hanzi": "学习编程",
+    "pinyin": "xuéxí biānchéng",
+    "vi": "học lập trình"
+   }
+  },
+  {
+   "hanzi": "逻辑",
+   "pinyin": "luójí",
+   "hanViet": "la-gích",
+   "pos": "Danh từ",
+   "vi": "logic",
+   "example": {
+    "hanzi": "逻辑思维",
+    "pinyin": "luójí sīwéi",
+    "vi": "tư duy logic"
+   }
+  },
+  {
+   "hanzi": "屏幕",
+   "pinyin": "píngmù",
+   "hanViet": "bình mạc",
+   "pos": "Danh từ",
+   "vi": "màn hình",
+   "example": {
+    "hanzi": "看屏幕",
+    "pinyin": "kàn píngmù",
+    "vi": "nhìn màn hình"
+   }
+  },
+  {
+   "hanzi": "逼",
+   "pinyin": "bī",
+   "hanViet": "bức",
+   "pos": "Động từ",
+   "vi": "ép buộc",
+   "example": {
+    "hanzi": "逼孩子学习",
+    "pinyin": "bī háizi xuéxí",
+    "vi": "ép trẻ học"
+   }
+  },
+  {
+   "hanzi": "立场",
+   "pinyin": "lìchǎng",
+   "hanViet": "lập trường",
+   "pos": "Danh từ",
+   "vi": "lập trường",
+   "example": {
+    "hanzi": "表明立场",
+    "pinyin": "biǎomíng lìchǎng",
+    "vi": "nêu lập trường"
+   }
+  },
+  {
+   "hanzi": "说服力",
+   "pinyin": "shuōfúlì",
+   "hanViet": "thuyết phục lực",
+   "pos": "Danh từ",
+   "vi": "sức thuyết phục",
+   "example": {
+    "hanzi": "很有说服力",
+    "pinyin": "hěn yǒu shuōfúlì",
+    "vi": "rất thuyết phục"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh đồng ý với tiền đề gì?",
+   "audio": "我比较赞同这个说法，但是有一个前提：不能给孩子太大压力。",
+   "options": [
+    "Phải học thật sớm",
+    "Phải thi chứng chỉ",
+    "Không tạo áp lực quá lớn"
+   ],
+   "answer": 2,
+   "explain": "不能给孩子太大压力."
+  },
+  {
+   "type": "choice",
+   "prompt": "立场 nghĩa là gì?",
+   "options": [
+    "logic",
+    "lập trình",
+    "ép buộc",
+    "lập trường"
+   ],
+   "answer": 3,
+   "explain": "立场 (lìchǎng): lập trường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh thừa nhận lo ngại nào của người khác?",
+   "options": [
+    "Trẻ nhìn màn hình quá lâu",
+    "Học phí quá đắt",
+    "Không có giáo viên"
+   ],
+   "answer": 0,
+   "explain": "看屏幕时间太长."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Hà Vũ, lập trường phải nêu ở đâu?",
+   "options": [
+    "Cuối bài",
+    "Ngay câu đầu tiên",
+    "Không cần nêu"
+   ],
+   "answer": 1,
+   "explain": "第一句就说明白."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "编程",
+     "lập trình"
+    ],
+    [
+     "前提",
+     "tiền đề"
+    ],
+    [
+     "屏幕",
+     "màn hình"
+    ],
+    [
+     "赞同",
+     "tán thành"
+    ]
+   ],
+   "explain": "编程 lập trình · 前提 tiền đề · 屏幕 màn hình · 赞同 tán thành."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "很多",
+    "工作",
+    "都",
+    "离不开",
+    "技术"
+   ],
+   "vi": "Nhiều công việc không thể thiếu công nghệ.",
+   "explain": "离不开."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "逻辑",
+   "answer": "luójí",
+   "vi": "logic",
+   "explain": "逻辑 đọc là luójí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "所以我认为，可以通过游戏和动手活动让孩子接触编程，而不是逼他们考证书。",
+   "pinyin": "Suǒyǐ wǒ rènwéi, kěyǐ tōngguò yóuxì hé dòngshǒu huódòng ràng háizi jiēchù biānchéng, ér bú shì bī tāmen kǎo zhèngshū.",
+   "vi": "Vì vậy em cho rằng có thể cho trẻ tiếp xúc lập trình qua trò chơi và hoạt động thực hành, chứ không phải ép chúng thi chứng chỉ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "结构很清楚：观点、理由、反方、结论。\"有一个前提\"这个说法很成熟。",
+   "pinyin": "Jiégòu hěn qīngchu: guāndiǎn, lǐyóu, fǎnfāng, jiélùn. \"Yǒu yí ge qiántí\" zhè ge shuōfǎ hěn chéngshú.",
+   "vi": "Cấu trúc rất rõ: quan điểm, lý do, phía phản đối, kết luận. Cách nói \"có một tiền đề\" rất chín chắn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我发现观点题不需要绝对的\"是\"或\"不是\"，有条件的同意反而更有说服力。",
+   "pinyin": "Wǒ fāxiàn guāndiǎntí bù xūyào juéduì de \"shì\" huò \"bú shì\", yǒu tiáojiàn de tóngyì fǎn'ér gèng yǒu shuōfúlì.",
+   "vi": "Em thấy câu hỏi quan điểm không cần \"có\" hay \"không\" tuyệt đối, đồng ý có điều kiện lại càng thuyết phục."
+  }
+ ]
+}

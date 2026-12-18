@@ -1,0 +1,325 @@
+{
+ "id": "hsk5-speaking-53",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 53,
+ "title": "Tranh luận một vấn đề",
+ "desc": "Tranh luận có lý lẽ: đưa luận điểm, phản bác, dùng dẫn chứng và giữ thái độ tôn trọng.",
+ "grammar": "辩论",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "我们来辩一辩：\"人工智能会不会让很多人失业？\"我认为会。",
+   "pinyin": "Wǒmen lái biàn yi biàn: \"Réngōng zhìnéng huì bu huì ràng hěn duō rén shīyè?\" Wǒ rènwéi huì.",
+   "vi": "Chúng ta tranh luận thử: \"Trí tuệ nhân tạo có khiến nhiều người thất nghiệp không?\" Mình cho là có."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好，我站反方。你的理由是什么？",
+   "pinyin": "Hǎo, wǒ zhàn fǎnfāng. Nǐ de lǐyóu shì shénme?",
+   "vi": "Được, mình đứng phe phản đối. Lý do của cậu là gì?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "很多重复性的工作，比如收银员、客服，机器都能做，而且做得更快、更便宜。",
+   "pinyin": "Hěn duō chóngfùxìng de gōngzuò, bǐrú shōuyínyuán, kèfú, jīqì dōu néng zuò, érqiě zuò de gèng kuài, gèng piányi.",
+   "vi": "Nhiều công việc lặp đi lặp lại, ví dụ thu ngân, CSKH, máy đều làm được, hơn nữa làm nhanh hơn, rẻ hơn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我不否认有些工作会消失，但是历史证明，每次技术革命都会创造新的工作。",
+   "pinyin": "Wǒ bù fǒurèn yǒuxiē gōngzuò huì xiāoshī, dànshì lìshǐ zhèngmíng, měi cì jìshù gémìng dōu huì chuàngzào xīn de gōngzuò.",
+   "vi": "Mình không phủ nhận một số công việc sẽ biến mất, nhưng lịch sử chứng minh, mỗi cuộc cách mạng công nghệ đều tạo ra công việc mới."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "比如说？",
+   "pinyin": "Bǐrú shuō?",
+   "vi": "Ví dụ?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "二十年前谁听说过\"短视频博主\"这个职业？现在却有几百万人靠它生活。",
+   "pinyin": "Èrshí nián qián shéi tīngshuō guo \"duǎn shìpín bózhǔ\" zhège zhíyè? Xiànzài què yǒu jǐ bǎi wàn rén kào tā shēnghuó.",
+   "vi": "Hai mươi năm trước ai nghe đến nghề \"người làm video ngắn\"? Giờ lại có mấy triệu người sống nhờ nó."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "可是年纪大的人很难学会新技能，他们怎么办？",
+   "pinyin": "Kěshì niánjì dà de rén hěn nán xuéhuì xīn jìnéng, tāmen zěnme bàn?",
+   "vi": "Nhưng người lớn tuổi khó học kỹ năng mới, họ phải làm sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这个问题提得好。所以政府和企业应该提供培训，帮助他们转行。看来我们的观点并不完全对立。",
+   "pinyin": "Zhège wèntí tí de hǎo. Suǒyǐ zhèngfǔ hé qǐyè yīnggāi tígōng péixùn, bāngzhù tāmen zhuǎnháng. Kànlái wǒmen de guāndiǎn bìng bù wánquán duìlì.",
+   "vi": "Câu hỏi hay đấy. Vì vậy chính phủ và doanh nghiệp nên cung cấp đào tạo, giúp họ chuyển nghề. Xem ra quan điểm của chúng ta không hoàn toàn đối lập."
+  }
+ ],
+ "lecture": [
+  "Tranh luận: nêu lập trường (我认为…… / 我站反方) → lý do → dẫn chứng.",
+  "Phản bác lịch sự: 我不否认……，但是…….",
+  "Dẫn chứng bằng lịch sử, ví dụ: 历史证明……; 二十年前谁听说过……？",
+  "Ghi nhận câu hỏi hay của đối phương: 这个问题提得好."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không phủ nhận … nhưng",
+   "formula": "我不否认 + A，但是 + B",
+   "examples": [
+    {
+     "hanzi": "我不否认有些工作会消失，但是每次技术革命都会创造新的工作。",
+     "pinyin": "Wǒ bù fǒurèn yǒuxiē gōngzuò huì xiāoshī, dànshì měi cì jìshù gémìng dōu huì chuàngzào xīn de gōngzuò.",
+     "vi": "Mình không phủ nhận một số việc sẽ mất, nhưng mỗi cuộc cách mạng công nghệ đều tạo việc mới."
+    },
+    {
+     "hanzi": "我不否认他很聪明，但是他不够努力。",
+     "pinyin": "Wǒ bù fǒurèn tā hěn cōngming, dànshì tā bú gòu nǔlì.",
+     "vi": "Mình không phủ nhận cậu ấy thông minh, nhưng cậu ấy chưa đủ cố gắng."
+    }
+   ]
+  },
+  {
+   "title": "Hoàn toàn không",
+   "formula": "S + 并不 + Adj/V",
+   "examples": [
+    {
+     "hanzi": "我们的观点并不完全对立。",
+     "pinyin": "Wǒmen de guāndiǎn bìng bù wánquán duìlì.",
+     "vi": "Quan điểm của chúng ta không hoàn toàn đối lập."
+    },
+    {
+     "hanzi": "这个问题并不简单。",
+     "pinyin": "Zhège wèntí bìng bù jiǎndān.",
+     "vi": "Vấn đề này không hề đơn giản."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "反方 = phe phản đối, 正方 = phe ủng hộ; 博主 = blogger, người làm nội dung."
+ ],
+ "vocab": [
+  {
+   "hanzi": "人工智能",
+   "pinyin": "réngōng zhìnéng",
+   "hanViet": "nhân công trí năng",
+   "pos": "Danh từ",
+   "vi": "trí tuệ nhân tạo",
+   "example": {
+    "hanzi": "人工智能技术",
+    "pinyin": "réngōng zhìnéng jìshù",
+    "vi": "công nghệ AI"
+   }
+  },
+  {
+   "hanzi": "失业",
+   "pinyin": "shīyè",
+   "hanViet": "thất nghiệp",
+   "pos": "Động từ",
+   "vi": "thất nghiệp",
+   "example": {
+    "hanzi": "让人失业",
+    "pinyin": "ràng rén shīyè",
+    "vi": "khiến người thất nghiệp"
+   }
+  },
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "lặp lại",
+   "example": {
+    "hanzi": "重复性的工作",
+    "pinyin": "chóngfùxìng de gōngzuò",
+    "vi": "công việc lặp lại"
+   }
+  },
+  {
+   "hanzi": "否认",
+   "pinyin": "fǒurèn",
+   "hanViet": "phủ nhận",
+   "pos": "Động từ",
+   "vi": "phủ nhận",
+   "example": {
+    "hanzi": "不否认",
+    "pinyin": "bù fǒurèn",
+    "vi": "không phủ nhận"
+   }
+  },
+  {
+   "hanzi": "证明",
+   "pinyin": "zhèngmíng",
+   "hanViet": "chứng minh",
+   "pos": "Động từ",
+   "vi": "chứng minh",
+   "example": {
+    "hanzi": "历史证明",
+    "pinyin": "lìshǐ zhèngmíng",
+    "vi": "lịch sử chứng minh"
+   }
+  },
+  {
+   "hanzi": "创造",
+   "pinyin": "chuàngzào",
+   "hanViet": "sáng tạo",
+   "pos": "Động từ",
+   "vi": "tạo ra",
+   "example": {
+    "hanzi": "创造工作",
+    "pinyin": "chuàngzào gōngzuò",
+    "vi": "tạo việc làm"
+   }
+  },
+  {
+   "hanzi": "转行",
+   "pinyin": "zhuǎnháng",
+   "hanViet": "chuyển hàng",
+   "pos": "Động từ",
+   "vi": "chuyển nghề",
+   "example": {
+    "hanzi": "帮助转行",
+    "pinyin": "bāngzhù zhuǎnháng",
+    "vi": "giúp chuyển nghề"
+   }
+  },
+  {
+   "hanzi": "对立",
+   "pinyin": "duìlì",
+   "hanViet": "đối lập",
+   "pos": "Động từ",
+   "vi": "đối lập",
+   "example": {
+    "hanzi": "观点对立",
+    "pinyin": "guāndiǎn duìlì",
+    "vi": "quan điểm đối lập"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trần Lỗi lấy những nghề nào làm ví dụ?",
+   "audio": "很多重复性的工作，比如收银员、客服，机器都能做。",
+   "options": [
+    "Thu ngân và CSKH",
+    "Bác sĩ và giáo viên",
+    "Lái xe và đầu bếp"
+   ],
+   "answer": 0,
+   "explain": "收银员、客服."
+  },
+  {
+   "type": "choice",
+   "prompt": "对立 nghĩa là gì?",
+   "options": [
+    "lặp lại",
+    "trí tuệ nhân tạo",
+    "thất nghiệp",
+    "đối lập"
+   ],
+   "answer": 3,
+   "explain": "对立 (duìlì): đối lập."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn phản bác nhưng thừa nhận một phần. Câu nào hợp?",
+   "options": [
+    "我不否认……，但是……",
+    "你完全错了。",
+    "这个没什么好说的。"
+   ],
+   "answer": 0,
+   "explain": "我不否认……但是……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cuối cùng Mỹ Linh đề xuất giải pháp gì?",
+   "options": [
+    "Cung cấp đào tạo để chuyển nghề",
+    "Cấm trí tuệ nhân tạo",
+    "Giảm giờ làm"
+   ],
+   "answer": 0,
+   "explain": "提供培训，帮助他们转行."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "重复",
+     "lặp lại"
+    ],
+    [
+     "证明",
+     "chứng minh"
+    ],
+    [
+     "失业",
+     "thất nghiệp"
+    ],
+    [
+     "转行",
+     "chuyển nghề"
+    ]
+   ],
+   "explain": "重复 lặp lại · 证明 chứng minh · 失业 thất nghiệp · 转行 chuyển nghề."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个问题",
+    "并不",
+    "简单"
+   ],
+   "vi": "Vấn đề này không hề đơn giản.",
+   "explain": "并不 + Adj."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "创造",
+   "answer": "chuàngzào",
+   "vi": "tạo ra",
+   "explain": "创造 đọc là chuàngzào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很多重复性的工作，比如收银员、客服，机器都能做，而且做得更快、更便宜。",
+   "pinyin": "Hěn duō chóngfùxìng de gōngzuò, bǐrú shōuyínyuán, kèfú, jīqì dōu néng zuò, érqiě zuò de gèng kuài, gèng piányi.",
+   "vi": "Nhiều công việc lặp đi lặp lại, ví dụ thu ngân, CSKH, máy đều làm được, hơn nữa làm nhanh hơn, rẻ hơn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我不否认有些工作会消失，但是历史证明，每次技术革命都会创造新的工作。",
+   "pinyin": "Wǒ bù fǒurèn yǒuxiē gōngzuò huì xiāoshī, dànshì lìshǐ zhèngmíng, měi cì jìshù gémìng dōu huì chuàngzào xīn de gōngzuò.",
+   "vi": "Mình không phủ nhận một số công việc sẽ biến mất, nhưng lịch sử chứng minh, mỗi cuộc cách mạng công nghệ đều tạo ra công việc mới."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这个问题提得好。所以政府和企业应该提供培训，帮助他们转行。看来我们的观点并不完全对立。",
+   "pinyin": "Zhège wèntí tí de hǎo. Suǒyǐ zhèngfǔ hé qǐyè yīnggāi tígōng péixùn, bāngzhù tāmen zhuǎnháng. Kànlái wǒmen de guāndiǎn bìng bù wánquán duìlì.",
+   "vi": "Câu hỏi hay đấy. Vì vậy chính phủ và doanh nghiệp nên cung cấp đào tạo, giúp họ chuyển nghề. Xem ra quan điểm của chúng ta không hoàn toàn đối lập."
+  }
+ ]
+}

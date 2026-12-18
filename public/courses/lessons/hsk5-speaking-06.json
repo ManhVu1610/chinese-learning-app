@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-06",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 6,
+ "title": "Đưa ra lời khuyên",
+ "desc": "Khuyên người khác một cách tế nhị, kèm lý do và cách làm cụ thể.",
+ "grammar": "建议",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "最近我总是失眠，白天上班一点儿精神都没有。",
+   "pinyin": "Zuìjìn wǒ zǒngshì shīmián, báitiān shàngbān yìdiǎnr jīngshen dōu méiyǒu.",
+   "vi": "Dạo này mình toàn mất ngủ, ban ngày đi làm chẳng có chút sức lực nào."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你是不是晚上喝咖啡了？",
+   "pinyin": "Nǐ shì bu shì wǎnshang hē kāfēi le?",
+   "vi": "Có phải buổi tối cậu uống cà phê không?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "嗯，加班的时候经常喝。",
+   "pinyin": "Èn, jiābān de shíhou jīngcháng hē.",
+   "vi": "Ừ, lúc làm thêm giờ hay uống."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我建议你下午三点以后别再喝咖啡了，可以换成花茶。",
+   "pinyin": "Wǒ jiànyì nǐ xiàwǔ sān diǎn yǐhòu bié zài hē kāfēi le, kěyǐ huàn chéng huāchá.",
+   "vi": "Mình khuyên cậu sau ba giờ chiều đừng uống cà phê nữa, có thể đổi sang trà hoa."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "还有别的办法吗？",
+   "pinyin": "Hái yǒu bié de bànfǎ ma?",
+   "vi": "Còn cách nào khác không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你不妨试试睡前散散步，或者做点儿简单的运动。",
+   "pinyin": "Nǐ bùfáng shìshi shuì qián sànsan bù, huòzhě zuò diǎnr jiǎndān de yùndòng.",
+   "vi": "Cậu thử đi dạo trước khi ngủ xem sao, hoặc tập chút vận động đơn giản."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "好，我先试一个星期。",
+   "pinyin": "Hǎo, wǒ xiān shì yí ge xīngqī.",
+   "vi": "Được, mình thử một tuần trước."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果还是不行的话，最好去看看医生，别硬撑着。",
+   "pinyin": "Rúguǒ háishi bùxíng dehuà, zuìhǎo qù kànkan yīshēng, bié yìng chēng zhe.",
+   "vi": "Nếu vẫn không được thì tốt nhất đi khám bác sĩ, đừng cố gượng."
+  }
+ ],
+ "lecture": [
+  "Hỏi nguyên nhân trước: 你是不是……了？",
+  "Khuyên trực tiếp: 我建议你…… ; khuyên nhẹ: 你不妨试试…….",
+  "Đưa phương án thay thế: 可以换成…….",
+  "Lời khuyên cuối khi cần: 最好……，别……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thử … xem sao",
+   "formula": "S + 不妨 + V",
+   "examples": [
+    {
+     "hanzi": "你不妨试试睡前散散步。",
+     "pinyin": "Nǐ bùfáng shìshi shuì qián sànsan bù.",
+     "vi": "Cậu thử đi dạo trước khi ngủ xem sao."
+    },
+    {
+     "hanzi": "你不妨问问老师的意见。",
+     "pinyin": "Nǐ bùfáng wènwen lǎoshī de yìjiàn.",
+     "vi": "Cậu thử hỏi ý kiến thầy cô xem."
+    }
+   ]
+  },
+  {
+   "title": "Tốt nhất là",
+   "formula": "最好 + V，别 + V",
+   "examples": [
+    {
+     "hanzi": "最好去看看医生，别硬撑着。",
+     "pinyin": "Zuìhǎo qù kànkan yīshēng, bié yìng chēng zhe.",
+     "vi": "Tốt nhất đi khám bác sĩ, đừng cố gượng."
+    },
+    {
+     "hanzi": "最好早点儿出发，别迟到。",
+     "pinyin": "Zuìhǎo zǎo diǎnr chūfā, bié chídào.",
+     "vi": "Tốt nhất đi sớm một chút, đừng đến muộn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "硬撑 = cố gượng; 不妨 nhẹ nhàng hơn 应该."
+ ],
+ "vocab": [
+  {
+   "hanzi": "失眠",
+   "pinyin": "shīmián",
+   "hanViet": "thất miên",
+   "pos": "Động từ",
+   "vi": "mất ngủ",
+   "example": {
+    "hanzi": "总是失眠",
+    "pinyin": "zǒngshì shīmián",
+    "vi": "toàn mất ngủ"
+   }
+  },
+  {
+   "hanzi": "精神",
+   "pinyin": "jīngshen",
+   "hanViet": "tinh thần",
+   "pos": "Danh từ",
+   "vi": "sức sống",
+   "example": {
+    "hanzi": "没有精神",
+    "pinyin": "méiyǒu jīngshen",
+    "vi": "không có sức sống"
+   }
+  },
+  {
+   "hanzi": "加班",
+   "pinyin": "jiābān",
+   "hanViet": "gia ban",
+   "pos": "Động từ",
+   "vi": "làm thêm giờ",
+   "example": {
+    "hanzi": "经常加班",
+    "pinyin": "jīngcháng jiābān",
+    "vi": "thường làm thêm giờ"
+   }
+  },
+  {
+   "hanzi": "建议",
+   "pinyin": "jiànyì",
+   "hanViet": "kiến nghị",
+   "pos": "Động từ",
+   "vi": "khuyên, đề nghị",
+   "example": {
+    "hanzi": "我建议你",
+    "pinyin": "wǒ jiànyì nǐ",
+    "vi": "tôi khuyên cậu"
+   }
+  },
+  {
+   "hanzi": "花茶",
+   "pinyin": "huāchá",
+   "hanViet": "hoa trà",
+   "pos": "Danh từ",
+   "vi": "trà hoa",
+   "example": {
+    "hanzi": "喝花茶",
+    "pinyin": "hē huāchá",
+    "vi": "uống trà hoa"
+   }
+  },
+  {
+   "hanzi": "不妨",
+   "pinyin": "bùfáng",
+   "hanViet": "bất phương",
+   "pos": "Phó từ",
+   "vi": "thử, không ngại",
+   "example": {
+    "hanzi": "不妨试试",
+    "pinyin": "bùfáng shìshi",
+    "vi": "thử xem"
+   }
+  },
+  {
+   "hanzi": "散步",
+   "pinyin": "sànbù",
+   "hanViet": "tản bộ",
+   "pos": "Động từ",
+   "vi": "đi dạo",
+   "example": {
+    "hanzi": "睡前散步",
+    "pinyin": "shuì qián sànbù",
+    "vi": "đi dạo trước khi ngủ"
+   }
+  },
+  {
+   "hanzi": "撑",
+   "pinyin": "chēng",
+   "hanViet": "xanh",
+   "pos": "Động từ",
+   "vi": "chống, gượng",
+   "example": {
+    "hanzi": "硬撑着",
+    "pinyin": "yìng chēng zhe",
+    "vi": "cố gượng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh khuyên đổi cà phê sang gì?",
+   "audio": "可以换成花茶。",
+   "options": [
+    "Trà hoa",
+    "Sữa nóng",
+    "Nước ép"
+   ],
+   "answer": 0,
+   "explain": "换成花茶."
+  },
+  {
+   "type": "choice",
+   "prompt": "建议 nghĩa là gì?",
+   "options": [
+    "sức sống",
+    "khuyên",
+    "thử",
+    "chống"
+   ],
+   "answer": 1,
+   "explain": "建议 (jiànyì): khuyên, đề nghị."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn khuyên nhẹ nhàng bạn mình hỏi ý kiến thầy. Nói gì?",
+   "options": [
+    "你不妨问问老师的意见。",
+    "你必须问老师。",
+    "你怎么不问老师？"
+   ],
+   "answer": 0,
+   "explain": "不妨 nhẹ nhàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nếu sau một tuần vẫn mất ngủ thì nên làm gì?",
+   "options": [
+    "Đi khám bác sĩ",
+    "Uống thêm cà phê",
+    "Nghỉ việc"
+   ],
+   "answer": 0,
+   "explain": "最好去看看医生."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "精神",
+     "sức sống"
+    ],
+    [
+     "加班",
+     "làm thêm giờ"
+    ],
+    [
+     "散步",
+     "đi dạo"
+    ],
+    [
+     "不妨",
+     "thử"
+    ]
+   ],
+   "explain": "精神 sức sống · 加班 làm thêm giờ · 散步 đi dạo · 不妨 thử."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "最好",
+    "早点儿出发，",
+    "别",
+    "迟到"
+   ],
+   "vi": "Tốt nhất đi sớm một chút, đừng đến muộn.",
+   "explain": "最好……，别……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不妨",
+   "answer": "bùfáng",
+   "vi": "thử",
+   "explain": "不妨 đọc là bùfáng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我建议你下午三点以后别再喝咖啡了，可以换成花茶。",
+   "pinyin": "Wǒ jiànyì nǐ xiàwǔ sān diǎn yǐhòu bié zài hē kāfēi le, kěyǐ huàn chéng huāchá.",
+   "vi": "Mình khuyên cậu sau ba giờ chiều đừng uống cà phê nữa, có thể đổi sang trà hoa."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你不妨试试睡前散散步，或者做点儿简单的运动。",
+   "pinyin": "Nǐ bùfáng shìshi shuì qián sànsan bù, huòzhě zuò diǎnr jiǎndān de yùndòng.",
+   "vi": "Cậu thử đi dạo trước khi ngủ xem sao, hoặc tập chút vận động đơn giản."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "如果还是不行的话，最好去看看医生，别硬撑着。",
+   "pinyin": "Rúguǒ háishi bùxíng dehuà, zuìhǎo qù kànkan yīshēng, bié yìng chēng zhe.",
+   "vi": "Nếu vẫn không được thì tốt nhất đi khám bác sĩ, đừng cố gượng."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-96",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 96,
+ "title": "Đề viết HSK 6 (5)",
+ "desc": "Đề luyện 5 (truyện tự soạn, hồi tưởng): kiến trúc sư thành danh trở về ngôi trường cũ sắp bị phá, nhớ lại thầy giáo đã khuyến khích ước mơ vẽ nhà của mình, rồi quyết định thiết kế lại ngôi trường. Luyện câu vào – ra hồi tưởng.",
+ "grammar": "đề thi",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "原文是倒叙：著名建筑师周明回到即将拆除的小学，站在破旧的教室里，想起了三十年前的事。",
+   "pinyin": "Yuánwén shì dàoxù: zhùmíng jiànzhùshī Zhōu Míng huí dào jíjiāng chāichú de xiǎoxué, zhàn zài pòjiù de jiàoshì li, xiǎng qǐ le sānshí nián qián de shì.",
+   "vi": "Bài gốc kể hồi tưởng: kiến trúc sư nổi tiếng Chu Minh trở về ngôi trường tiểu học sắp bị phá, đứng trong lớp học cũ nát, nhớ lại chuyện ba mươi năm trước."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "开头：\"著名建筑师周明回到即将拆除的母校。站在破旧的教室里，他的思绪回到了三十年前。\"",
+   "pinyin": "Kāitóu: \"Zhùmíng jiànzhùshī Zhōu Míng huí dào jíjiāng chāichú de mǔxiào. Zhàn zài pòjiù de jiàoshì li, tā de sīxù huí dào le sānshí nián qián.\"",
+   "vi": "Mở bài: \"Kiến trúc sư nổi tiếng Chu Minh trở về ngôi trường cũ sắp bị phá. Đứng trong lớp học cũ nát, dòng suy nghĩ của anh trở về ba mươi năm trước.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "回忆部分：同学们都笑他上课画房子，只有王老师把他的画贴在了墙上。",
+   "pinyin": "Huíyì bùfen: Tóngxuémen dōu xiào tā shàngkè huà fángzi, zhǐyǒu Wáng lǎoshī bǎ tā de huà tiē zài le qiáng shang.",
+   "vi": "Phần hồi tưởng: bạn bè đều cười cậu vẽ nhà trong giờ học, chỉ có thầy Vương dán tranh của cậu lên tường."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"那时，他总在课本上画房子，同学们都笑他。王老师却把他的画贴在墙上，说：'将来你一定能盖出最好的房子。'\"",
+   "pinyin": "\"Nà shí, tā zǒng zài kèběn shang huà fángzi, tóngxuémen dōu xiào tā. Wáng lǎoshī què bǎ tā de huà tiē zài qiáng shang, shuō: 'Jiānglái nǐ yídìng néng gài chū zuì hǎo de fángzi.'\"",
+   "vi": "\"Hồi ấy, cậu luôn vẽ nhà trong sách giáo khoa, bạn bè đều cười cậu. Thầy Vương lại dán tranh của cậu lên tường, nói: 'Sau này em nhất định xây được những ngôi nhà đẹp nhất.'\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后回到现在：他决定免费为学校设计新校舍。",
+   "pinyin": "Zuìhòu huí dào xiànzài: tā juédìng miǎnfèi wèi xuéxiào shèjì xīn xiàoshè.",
+   "vi": "Cuối cùng trở về hiện tại: anh quyết định thiết kế miễn phí trường mới cho trường."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "结尾：\"如今，他决定亲手为母校设计新的教学楼，完成老师当年的期望。\"标题：\"墙上的画\"。",
+   "pinyin": "Jiéwěi: \"Rújīn, tā juédìng qīnshǒu wèi mǔxiào shèjì xīn de jiàoxuélóu, wánchéng lǎoshī dāngnián de qīwàng.\" Biāotí: \"Qiáng shang de huà\".",
+   "vi": "Kết bài: \"Giờ đây, anh quyết định tự tay thiết kế dãy nhà học mới cho trường cũ, hoàn thành kỳ vọng năm xưa của thầy.\" Tiêu đề: \"Bức tranh trên tường\"."
+  }
+ ],
+ "lecture": [
+  "Vào hồi tưởng: 他的思绪回到了三十年前.",
+  "Trong hồi tưởng: đối lập 同学们都笑他 ↔ 王老师却…….",
+  "Ra khỏi hồi tưởng: 如今…….",
+  "Giữ một câu dẫn trực tiếp then chốt của thầy."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sắp…",
+   "formula": "即将 + V",
+   "examples": [
+    {
+     "hanzi": "母校即将被拆除。",
+     "pinyin": "Mǔxiào jíjiāng bèi chāichú.",
+     "vi": "Trường cũ sắp bị phá."
+    }
+   ]
+  },
+  {
+   "title": "Tự tay…",
+   "formula": "亲手 + V",
+   "examples": [
+    {
+     "hanzi": "他决定亲手设计新教学楼。",
+     "pinyin": "Tā juédìng qīnshǒu shèjì xīn jiàoxuélóu.",
+     "vi": "Anh quyết định tự tay thiết kế dãy nhà học mới."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đề hồi tưởng: hai câu chuyển (vào – ra) là \"bản lề\" giúp giám khảo theo kịp thời gian."
+ ],
+ "vocab": [
+  {
+   "hanzi": "建筑师",
+   "pinyin": "jiànzhùshī",
+   "hanViet": "kiến trúc sư",
+   "pos": "Danh từ",
+   "vi": "kiến trúc sư",
+   "example": {
+    "hanzi": "著名建筑师",
+    "pinyin": "zhùmíng jiànzhùshī",
+    "vi": "kiến trúc sư nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "即将",
+   "pinyin": "jíjiāng",
+   "hanViet": "tức tương",
+   "pos": "Phó từ",
+   "vi": "sắp",
+   "example": {
+    "hanzi": "即将开始",
+    "pinyin": "jíjiāng kāishǐ",
+    "vi": "sắp bắt đầu"
+   }
+  },
+  {
+   "hanzi": "拆除",
+   "pinyin": "chāichú",
+   "hanViet": "sách trừ",
+   "pos": "Động từ",
+   "vi": "phá dỡ",
+   "example": {
+    "hanzi": "拆除旧楼",
+    "pinyin": "chāichú jiù lóu",
+    "vi": "phá dỡ tòa nhà cũ"
+   }
+  },
+  {
+   "hanzi": "母校",
+   "pinyin": "mǔxiào",
+   "hanViet": "mẫu hiệu",
+   "pos": "Danh từ",
+   "vi": "trường cũ",
+   "example": {
+    "hanzi": "回到母校",
+    "pinyin": "huí dào mǔxiào",
+    "vi": "trở về trường cũ"
+   }
+  },
+  {
+   "hanzi": "破旧",
+   "pinyin": "pòjiù",
+   "hanViet": "phá cựu",
+   "pos": "Tính từ",
+   "vi": "cũ nát",
+   "example": {
+    "hanzi": "破旧的房子",
+    "pinyin": "pòjiù de fángzi",
+    "vi": "ngôi nhà cũ nát"
+   }
+  },
+  {
+   "hanzi": "亲手",
+   "pinyin": "qīnshǒu",
+   "hanViet": "thân thủ",
+   "pos": "Phó từ",
+   "vi": "tự tay",
+   "example": {
+    "hanzi": "亲手制作",
+    "pinyin": "qīnshǒu zhìzuò",
+    "vi": "tự tay làm"
+   }
+  },
+  {
+   "hanzi": "校舍",
+   "pinyin": "xiàoshè",
+   "hanViet": "hiệu xá",
+   "pos": "Danh từ",
+   "vi": "nhà trường, phòng học",
+   "example": {
+    "hanzi": "新校舍",
+    "pinyin": "xīn xiàoshè",
+    "vi": "trường học mới"
+   }
+  },
+  {
+   "hanzi": "期望",
+   "pinyin": "qīwàng",
+   "hanViet": "kỳ vọng",
+   "pos": "Danh từ",
+   "vi": "kỳ vọng",
+   "example": {
+    "hanzi": "老师的期望",
+    "pinyin": "lǎoshī de qīwàng",
+    "vi": "kỳ vọng của thầy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "破旧 nghĩa là gì?",
+   "options": [
+    "cũ nát",
+    "kiến trúc sư",
+    "phá dỡ",
+    "sắp"
+   ],
+   "answer": 0,
+   "explain": "破旧 (pòjiù): cũ nát."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đưa người đọc vào hồi tưởng?",
+   "options": [
+    "他的思绪回到了三十年前",
+    "如今他决定……",
+    "标题是墙上的画"
+   ],
+   "answer": 0,
+   "explain": "Câu chuyển vào hồi ức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai khuyến khích ước mơ của Chu Minh?",
+   "options": [
+    "Thầy Vương",
+    "Bạn cùng lớp",
+    "Cha mẹ"
+   ],
+   "answer": 0,
+   "explain": "王老师把他的画贴在墙上."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "期望",
+     "kỳ vọng"
+    ],
+    [
+     "破旧",
+     "cũ nát"
+    ],
+    [
+     "即将",
+     "sắp"
+    ],
+    [
+     "校舍",
+     "nhà trường"
+    ]
+   ],
+   "explain": "期望 kỳ vọng · 破旧 cũ nát · 即将 sắp · 校舍 nhà trường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đưa người đọc về hiện tại?",
+   "options": [
+    "如今，他决定……",
+    "那时，他总在……",
+    "同学们都笑他"
+   ],
+   "answer": 0,
+   "explain": "如今 kéo về hiện tại."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他决定",
+   "after": "为母校设计新的教学楼。",
+   "options": [
+    "亲手",
+    "亲自去",
+    "亲眼"
+   ],
+   "answer": 0,
+   "vi": "Anh quyết định tự tay thiết kế dãy nhà học mới cho trường cũ.",
+   "explain": "亲手 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "著名建筑师周明",
+    "回到了",
+    "即将拆除的",
+    "母校"
+   ],
+   "vi": "Kiến trúc sư nổi tiếng Chu Minh trở về ngôi trường cũ sắp bị phá.",
+   "explain": "即将 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "拆除",
+   "answer": "chāichú",
+   "vi": "phá dỡ",
+   "explain": "拆除 đọc là chāichú."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "破旧",
+   "answer": "pòjiù",
+   "vi": "cũ nát",
+   "explain": "破旧 đọc là pòjiù."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-grammar-listen-76",
+ "course": "hsk6",
+ "module": "grammar-listen",
+ "number": 76,
+ "title": "Câu nhấn mạnh",
+ "desc": "Cách nhấn mạnh trong câu: 是……的 (nhấn mạnh thời gian, nơi chốn, cách thức của việc đã xảy ra), 连……都/也 (ngay cả), và 是 nhấn mạnh (quả thật là).",
+ "grammar": "是……的 · 连……都",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "zl": {
+   "name": "赵磊",
+   "hanViet": "Triệu Lỗi",
+   "color": "sky"
+  },
+  "sq": {
+   "name": "孙倩",
+   "hanViet": "Tôn Thiến",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sq",
+   "hanzi": "你这次去欧洲是坐飞机去的还是坐火车去的？",
+   "pinyin": "Nǐ zhè cì qù Ōuzhōu shì zuò fēijī qù de háishi zuò huǒchē qù de?",
+   "vi": "Lần này cậu đi châu Âu bằng máy bay hay tàu hỏa?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "是坐火车去的。从北京到莫斯科，再到柏林。",
+   "pinyin": "Shì zuò huǒchē qù de. Cóng Běijīng dào Mòsīkē, zài dào Bólín.",
+   "vi": "Đi bằng tàu hỏa. Từ Bắc Kinh đến Moskva, rồi đến Berlin."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "天哪，那要坐多久？",
+   "pinyin": "Tiān na, nà yào zuò duō jiǔ?",
+   "vi": "Trời ơi, vậy phải ngồi bao lâu?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "一个多星期。最后几天累得我连话都不想说。",
+   "pinyin": "Yí ge duō xīngqī. Zuìhòu jǐ tiān lèi de wǒ lián huà dōu bù xiǎng shuō.",
+   "vi": "Hơn một tuần. Mấy ngày cuối mệt đến mức ngay cả nói mình cũng không muốn."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "你是什么时候决定这么去的？",
+   "pinyin": "Nǐ shì shénme shíhou juédìng zhème qù de?",
+   "vi": "Cậu quyết định đi như vậy từ bao giờ?"
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "是去年冬天决定的。这个想法是我爸爸给我的，他年轻时也这样走过。",
+   "pinyin": "Shì qùnián dōngtiān juédìng de. Zhège xiǎngfǎ shì wǒ bàba gěi wǒ de, tā niánqīng shí yě zhèyàng zǒu guo.",
+   "vi": "Mùa đông năm ngoái quyết định. Ý tưởng này là bố mình gợi cho, hồi trẻ ông cũng đi như vậy."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "真浪漫。我连国内的火车都没坐过这么久。",
+   "pinyin": "Zhēn làngmàn. Wǒ lián guónèi de huǒchē dōu méi zuò guo zhème jiǔ.",
+   "vi": "Lãng mạn thật. Mình ngay cả tàu trong nước cũng chưa ngồi lâu như vậy."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "这种旅行是很辛苦，但是值得。",
+   "pinyin": "Zhè zhǒng lǚxíng shì hěn xīnkǔ, dànshì zhíde.",
+   "vi": "Kiểu du lịch này đúng là vất vả, nhưng đáng."
+  }
+ ],
+ "lecture": [
+  "是……的: nhấn mạnh thời gian, địa điểm, cách thức, người làm của sự việc ĐÃ xảy ra: 我是坐火车去的. 是 có thể lược trong câu khẳng định, nhưng 的 không lược.",
+  "连 A 都/也 + V: ngay cả A cũng …; A là trường hợp cực đoan: 连话都不想说.",
+  "是 + Adj/V (đọc nhấn): quả thật là, đúng là … (thừa nhận rồi chuyển ý): 是很辛苦，但是值得.",
+  "Phủ định của 是……的: 不是……的 (我不是坐飞机去的)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhấn mạnh chi tiết sự việc đã xảy ra",
+   "formula": "S + 是 + thời gian/nơi/cách thức + V + 的",
+   "examples": [
+    {
+     "hanzi": "我是在网上认识他的。",
+     "pinyin": "Wǒ shì zài wǎngshang rènshi tā de.",
+     "vi": "Tôi quen anh ấy qua mạng."
+    },
+    {
+     "hanzi": "这本书是鲁迅写的。",
+     "pinyin": "Zhè běn shū shì Lǔ Xùn xiě de.",
+     "vi": "Cuốn sách này là do Lỗ Tấn viết."
+    }
+   ]
+  },
+  {
+   "title": "Ngay cả",
+   "formula": "连 + A + 都/也 + (不/没) + V",
+   "examples": [
+    {
+     "hanzi": "他忙得连饭都没时间吃。",
+     "pinyin": "Tā máng de lián fàn dōu méi shíjiān chī.",
+     "vi": "Anh ấy bận đến nỗi ngay cả ăn cũng không có thời gian."
+    },
+    {
+     "hanzi": "这个问题连老师也回答不了。",
+     "pinyin": "Zhège wèntí lián lǎoshī yě huídá bu liǎo.",
+     "vi": "Câu hỏi này ngay cả thầy giáo cũng không trả lời được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "莫斯科 = Moskva; 柏林 = Berlin; 天哪 = trời ơi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "欧洲",
+   "pinyin": "Ōuzhōu",
+   "hanViet": "Âu châu",
+   "pos": "Danh từ",
+   "vi": "châu Âu",
+   "example": {
+    "hanzi": "去欧洲旅行",
+    "pinyin": "qù Ōuzhōu lǚxíng",
+    "vi": "du lịch châu Âu"
+   }
+  },
+  {
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "hanViet": "hỏa xa",
+   "pos": "Danh từ",
+   "vi": "tàu hỏa",
+   "example": {
+    "hanzi": "坐火车",
+    "pinyin": "zuò huǒchē",
+    "vi": "đi tàu hỏa"
+   }
+  },
+  {
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "hanViet": "tinh kỳ",
+   "pos": "Danh từ",
+   "vi": "tuần",
+   "example": {
+    "hanzi": "一个多星期",
+    "pinyin": "yí ge duō xīngqī",
+    "vi": "hơn một tuần"
+   }
+  },
+  {
+   "hanzi": "决定",
+   "pinyin": "juédìng",
+   "hanViet": "quyết định",
+   "pos": "Động từ",
+   "vi": "quyết định",
+   "example": {
+    "hanzi": "做决定",
+    "pinyin": "zuò juédìng",
+    "vi": "ra quyết định"
+   }
+  },
+  {
+   "hanzi": "想法",
+   "pinyin": "xiǎngfǎ",
+   "hanViet": "tưởng pháp",
+   "pos": "Danh từ",
+   "vi": "ý tưởng, suy nghĩ",
+   "example": {
+    "hanzi": "好想法",
+    "pinyin": "hǎo xiǎngfǎ",
+    "vi": "ý hay"
+   }
+  },
+  {
+   "hanzi": "国内",
+   "pinyin": "guónèi",
+   "hanViet": "quốc nội",
+   "pos": "Danh từ",
+   "vi": "trong nước",
+   "example": {
+    "hanzi": "国内旅游",
+    "pinyin": "guónèi lǚyóu",
+    "vi": "du lịch trong nước"
+   }
+  },
+  {
+   "hanzi": "值得",
+   "pinyin": "zhíde",
+   "hanViet": "trị đắc",
+   "pos": "Động từ",
+   "vi": "đáng",
+   "example": {
+    "hanzi": "值得去",
+    "pinyin": "zhíde qù",
+    "vi": "đáng đi"
+   }
+  },
+  {
+   "hanzi": "辛苦",
+   "pinyin": "xīnkǔ",
+   "hanViet": "tân khổ",
+   "pos": "Tính từ",
+   "vi": "vất vả",
+   "example": {
+    "hanzi": "工作辛苦",
+    "pinyin": "gōngzuò xīnkǔ",
+    "vi": "công việc vất vả"
+   }
+  },
+  {
+   "hanzi": "浪漫",
+   "pinyin": "làngmàn",
+   "hanViet": "lãng mạn",
+   "pos": "Tính từ",
+   "vi": "lãng mạn",
+   "example": {
+    "hanzi": "浪漫的旅行",
+    "pinyin": "làngmàn de lǚxíng",
+    "vi": "chuyến đi lãng mạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Triệu Lỗi đi châu Âu bằng phương tiện gì?",
+   "audio": "是坐火车去的。从北京到莫斯科，再到柏林。",
+   "options": [
+    "Tàu hỏa",
+    "Máy bay",
+    "Ô tô"
+   ],
+   "answer": 0,
+   "explain": "是坐火车去的."
+  },
+  {
+   "type": "choice",
+   "prompt": "国内 nghĩa là gì?",
+   "options": [
+    "vất vả",
+    "tuần",
+    "quyết định",
+    "trong nước"
+   ],
+   "answer": 3,
+   "explain": "国内 (guónèi): trong nước."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这个问题连老师",
+   "after": "回答不了。",
+   "options": [
+    "也",
+    "就",
+    "才"
+   ],
+   "answer": 0,
+   "vi": "Câu hỏi này ngay cả thầy giáo cũng không trả lời được.",
+   "explain": "连……也."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "是在网上",
+    "认识他",
+    "的"
+   ],
+   "vi": "Tôi quen anh ấy qua mạng.",
+   "explain": "是……的 nhấn mạnh cách thức."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "值得",
+     "đáng"
+    ],
+    [
+     "星期",
+     "tuần"
+    ],
+    [
+     "决定",
+     "quyết định"
+    ],
+    [
+     "辛苦",
+     "vất vả"
+    ]
+   ],
+   "explain": "值得 đáng · 星期 tuần · 决定 quyết định · 辛苦 vất vả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ai đã gợi ý cho Triệu Lỗi đi tàu đến châu Âu?",
+   "options": [
+    "Bố anh",
+    "Bạn đại học",
+    "Một blogger du lịch"
+   ],
+   "answer": 0,
+   "explain": "这个想法是我爸爸给我的."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "想法",
+   "answer": "xiǎngfǎ",
+   "vi": "ý tưởng",
+   "explain": "想法 đọc là xiǎngfǎ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是去年冬天决定的。这个想法是我爸爸给我的，他年轻时也这样走过。",
+   "pinyin": "Shì qùnián dōngtiān juédìng de. Zhège xiǎngfǎ shì wǒ bàba gěi wǒ de, tā niánqīng shí yě zhèyàng zǒu guo.",
+   "vi": "Mùa đông năm ngoái quyết định. Ý tưởng này là bố mình gợi cho, hồi trẻ ông cũng đi như vậy."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-speaking-75",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 75,
+ "title": "Đọc to đoạn văn: ngữ điệu",
+ "desc": "Luyện đọc to (朗读) với ngữ điệu: câu kể hạ giọng, câu hỏi lên giọng, câu cảm thán mạnh; đọc theo cảm xúc của văn bản.",
+ "grammar": "朗读 · 语调",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "何老师，我朗读的时候总是一个调子，听起来像机器人。",
+   "pinyin": "Hé lǎoshī, wǒ lǎngdú de shíhou zǒng shì yí ge diàozi, tīng qǐlái xiàng jīqìrén.",
+   "vi": "Thầy Hà, khi đọc to em lúc nào cũng một giọng, nghe như rô-bốt."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "那是因为你只注意了声调，没注意语调。语调是整句话的高低变化。",
+   "pinyin": "Nà shì yīnwèi nǐ zhǐ zhùyì le shēngdiào, méi zhùyì yǔdiào. Yǔdiào shì zhěng jù huà de gāodī biànhuà.",
+   "vi": "Đó là vì em chỉ chú ý thanh điệu, không chú ý ngữ điệu. Ngữ điệu là độ cao thấp của cả câu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那陈述句、疑问句、感叹句的语调有什么不同？",
+   "pinyin": "Nà chénshùjù, yíwènjù, gǎntànjù de yǔdiào yǒu shénme bùtóng?",
+   "vi": "Vậy ngữ điệu câu kể, câu hỏi, câu cảm thán khác nhau thế nào?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "陈述句句尾一般平稳下降；疑问句，特别是没有\"吗\"的，句尾要上扬。",
+   "pinyin": "Chénshùjù jùwěi yìbān píngwěn xiàjiàng; yíwènjù, tèbié shì méiyǒu \"ma\" de, jùwěi yào shàngyáng.",
+   "vi": "Câu kể cuối câu thường hạ xuống đều; câu hỏi, nhất là câu không có \"吗\", cuối câu phải lên giọng."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "感叹句要读得强烈一些，比如\"多美的夜晚啊！\"，\"多\"要拉长。",
+   "pinyin": "Gǎntànjù yào dú de qiángliè yìxiē, bǐrú \"duō měi de yèwǎn a!\", \"duō\" yào lācháng.",
+   "vi": "Câu cảm thán đọc mạnh hơn, ví dụ \"多美的夜晚啊！\", chữ \"多\" phải kéo dài."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我明白了。那遇到悲伤的段落，是不是要读得慢一点、低一点？",
+   "pinyin": "Wǒ míngbai le. Nà yù dào bēishāng de duànluò, shì bu shì yào dú de màn yìdiǎn, dī yìdiǎn?",
+   "vi": "Em hiểu rồi. Vậy gặp đoạn buồn thì có phải đọc chậm hơn, thấp hơn không?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "对。高兴时轻快，悲伤时低沉，紧张时急促。语调要跟着感情走。",
+   "pinyin": "Duì. Gāoxìng shí qīngkuài, bēishāng shí dīchén, jǐnzhāng shí jícù. Yǔdiào yào gēnzhe gǎnqíng zǒu.",
+   "vi": "Đúng. Vui thì nhẹ nhanh, buồn thì trầm, căng thẳng thì dồn dập. Ngữ điệu phải theo cảm xúc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "下次朗读前，我先把每一段的感情标出来再读。",
+   "pinyin": "Xià cì lǎngdú qián, wǒ xiān bǎ měi yí duàn de gǎnqíng biāo chūlái zài dú.",
+   "vi": "Lần sau trước khi đọc, em sẽ đánh dấu cảm xúc từng đoạn rồi mới đọc."
+  }
+ ],
+ "lecture": [
+  "声调 là thanh của từng chữ; 语调 là đường lên xuống của cả câu.",
+  "Câu kể: cuối câu hạ đều. Câu hỏi không có 吗: cuối câu lên giọng.",
+  "Câu cảm thán: đọc mạnh, kéo dài từ chỉ mức độ (多, 太, 真).",
+  "Theo cảm xúc: vui → 轻快, buồn → 低沉, căng thẳng → 急促."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cảm thán mức độ",
+   "formula": "多 + Adj + (的 N) + 啊！",
+   "examples": [
+    {
+     "hanzi": "多美的夜晚啊！",
+     "pinyin": "Duō měi de yèwǎn a!",
+     "vi": "Đêm thật đẹp biết bao!"
+    },
+    {
+     "hanzi": "这孩子多聪明啊！",
+     "pinyin": "Zhè háizi duō cōngming a!",
+     "vi": "Đứa trẻ này thông minh biết bao!"
+    }
+   ]
+  },
+  {
+   "title": "Theo sát",
+   "formula": "跟着 + N + V",
+   "examples": [
+    {
+     "hanzi": "语调要跟着感情走。",
+     "pinyin": "Yǔdiào yào gēnzhe gǎnqíng zǒu.",
+     "vi": "Ngữ điệu phải đi theo cảm xúc."
+    },
+    {
+     "hanzi": "跟着音乐一起唱。",
+     "pinyin": "Gēnzhe yīnyuè yìqǐ chàng.",
+     "vi": "Hát theo nhạc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "朗读 = đọc to diễn cảm; 语调 = ngữ điệu; 陈述句 = câu kể; 感叹句 = câu cảm thán."
+ ],
+ "vocab": [
+  {
+   "hanzi": "朗读",
+   "pinyin": "lǎngdú",
+   "hanViet": "lãng độc",
+   "pos": "Động từ",
+   "vi": "đọc to, đọc diễn cảm",
+   "example": {
+    "hanzi": "朗读课文",
+    "pinyin": "lǎngdú kèwén",
+    "vi": "đọc to bài khóa"
+   }
+  },
+  {
+   "hanzi": "语调",
+   "pinyin": "yǔdiào",
+   "hanViet": "ngữ điệu",
+   "pos": "Danh từ",
+   "vi": "ngữ điệu",
+   "example": {
+    "hanzi": "语调自然",
+    "pinyin": "yǔdiào zìrán",
+    "vi": "ngữ điệu tự nhiên"
+   }
+  },
+  {
+   "hanzi": "陈述",
+   "pinyin": "chénshù",
+   "hanViet": "trần thuật",
+   "pos": "Động từ",
+   "vi": "trình bày, kể",
+   "example": {
+    "hanzi": "陈述事实",
+    "pinyin": "chénshù shìshí",
+    "vi": "trình bày sự thật"
+   }
+  },
+  {
+   "hanzi": "上扬",
+   "pinyin": "shàngyáng",
+   "hanViet": "thượng dương",
+   "pos": "Động từ",
+   "vi": "lên cao",
+   "example": {
+    "hanzi": "句尾上扬",
+    "pinyin": "jùwěi shàngyáng",
+    "vi": "cuối câu lên giọng"
+   }
+  },
+  {
+   "hanzi": "强烈",
+   "pinyin": "qiángliè",
+   "hanViet": "cường liệt",
+   "pos": "Tính từ",
+   "vi": "mạnh mẽ",
+   "example": {
+    "hanzi": "感情强烈",
+    "pinyin": "gǎnqíng qiángliè",
+    "vi": "cảm xúc mạnh"
+   }
+  },
+  {
+   "hanzi": "悲伤",
+   "pinyin": "bēishāng",
+   "hanViet": "bi thương",
+   "pos": "Tính từ",
+   "vi": "buồn đau",
+   "example": {
+    "hanzi": "悲伤的故事",
+    "pinyin": "bēishāng de gùshi",
+    "vi": "câu chuyện buồn"
+   }
+  },
+  {
+   "hanzi": "低沉",
+   "pinyin": "dīchén",
+   "hanViet": "đê trầm",
+   "pos": "Tính từ",
+   "vi": "trầm thấp",
+   "example": {
+    "hanzi": "声音低沉",
+    "pinyin": "shēngyīn dīchén",
+    "vi": "giọng trầm"
+   }
+  },
+  {
+   "hanzi": "急促",
+   "pinyin": "jícù",
+   "hanViet": "cấp xúc",
+   "pos": "Tính từ",
+   "vi": "gấp gáp, dồn dập",
+   "example": {
+    "hanzi": "呼吸急促",
+    "pinyin": "hūxī jícù",
+    "vi": "thở gấp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Câu hỏi không có \"吗\" đọc thế nào?",
+   "audio": "疑问句，特别是没有\"吗\"的，句尾要上扬。",
+   "options": [
+    "Cuối câu hạ xuống",
+    "Cuối câu lên giọng",
+    "Đọc thật nhanh"
+   ],
+   "answer": 1,
+   "explain": "句尾要上扬."
+  },
+  {
+   "type": "choice",
+   "prompt": "上扬 nghĩa là gì?",
+   "options": [
+    "lên cao",
+    "buồn đau",
+    "trầm thấp",
+    "trình bày"
+   ],
+   "answer": 0,
+   "explain": "上扬 (shàngyáng): lên cao."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đoạn văn buồn nên đọc thế nào?",
+   "options": [
+    "Nhẹ và nhanh",
+    "Chậm và trầm",
+    "Dồn dập"
+   ],
+   "answer": 1,
+   "explain": "悲伤时低沉."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Mỹ Linh đọc nghe như rô-bốt?",
+   "options": [
+    "Phát âm sai thanh điệu",
+    "Không chú ý ngữ điệu",
+    "Đọc quá to"
+   ],
+   "answer": 1,
+   "explain": "没注意语调."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "上扬",
+     "lên cao"
+    ],
+    [
+     "低沉",
+     "trầm thấp"
+    ],
+    [
+     "陈述",
+     "trình bày"
+    ],
+    [
+     "强烈",
+     "mạnh mẽ"
+    ]
+   ],
+   "explain": "上扬 lên cao · 低沉 trầm thấp · 陈述 trình bày · 强烈 mạnh mẽ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "语调",
+    "要",
+    "跟着",
+    "感情",
+    "走"
+   ],
+   "vi": "Ngữ điệu phải đi theo cảm xúc.",
+   "explain": "跟着……走."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "悲伤",
+   "answer": "bēishāng",
+   "vi": "buồn đau",
+   "explain": "悲伤 đọc là bēishāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那是因为你只注意了声调，没注意语调。语调是整句话的高低变化。",
+   "pinyin": "Nà shì yīnwèi nǐ zhǐ zhùyì le shēngdiào, méi zhùyì yǔdiào. Yǔdiào shì zhěng jù huà de gāodī biànhuà.",
+   "vi": "Đó là vì em chỉ chú ý thanh điệu, không chú ý ngữ điệu. Ngữ điệu là độ cao thấp của cả câu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "陈述句句尾一般平稳下降；疑问句，特别是没有\"吗\"的，句尾要上扬。",
+   "pinyin": "Chénshùjù jùwěi yìbān píngwěn xiàjiàng; yíwènjù, tèbié shì méiyǒu \"ma\" de, jùwěi yào shàngyáng.",
+   "vi": "Câu kể cuối câu thường hạ xuống đều; câu hỏi, nhất là câu không có \"吗\", cuối câu phải lên giọng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "感叹句要读得强烈一些，比如\"多美的夜晚啊！\"，\"多\"要拉长。",
+   "pinyin": "Gǎntànjù yào dú de qiángliè yìxiē, bǐrú \"duō měi de yèwǎn a!\", \"duō\" yào lācháng.",
+   "vi": "Câu cảm thán đọc mạnh hơn, ví dụ \"多美的夜晚啊！\", chữ \"多\" phải kéo dài."
+  }
+ ]
+}

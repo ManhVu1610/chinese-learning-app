@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-83",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 83,
+ "title": "Lỗi thường gặp: quá ngắn hoặc quá dài",
+ "desc": "Điều chỉnh độ dài bài tóm tắt HSK 6 (khoảng 400 chữ): quá ngắn thì bổ sung diễn biến, quá dài thì cắt miêu tả và thoại. Cách ước lượng số chữ trên giấy ô vuông.",
+ "grammar": "字数",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "考试要求缩写四百字左右。你上次写了不到两百字，这次又写了六百多字。",
+   "pinyin": "Kǎoshì yāoqiú suōxiě sìbǎi zì zuǒyòu. Nǐ shàng cì xiě le bú dào liǎngbǎi zì, zhè cì yòu xiě le liùbǎi duō zì.",
+   "vi": "Đề yêu cầu tóm tắt khoảng 400 chữ. Lần trước em viết chưa đến 200 chữ, lần này lại viết hơn 600 chữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "太短的时候，我只写了开头和结尾，经过几乎没写。",
+   "pinyin": "Tài duǎn de shíhou, wǒ zhǐ xiě le kāitóu hé jiéwěi, jīngguò jīhū méi xiě.",
+   "vi": "Khi quá ngắn, em chỉ viết mở và kết, phần diễn biến gần như không viết."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。经过一般应该占全文的一半以上。太长的问题呢？",
+   "pinyin": "Duì. Jīngguò yìbān yīnggāi zhàn quánwén de yíbàn yǐshàng. Tài cháng de wèntí ne?",
+   "vi": "Đúng. Phần diễn biến thường nên chiếm hơn nửa bài. Còn vấn đề quá dài?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "太长是因为我保留了很多环境描写和对话。",
+   "pinyin": "Tài cháng shì yīnwèi wǒ bǎoliú le hěn duō huánjìng miáoxiě hé duìhuà.",
+   "vi": "Quá dài là vì em giữ nhiều miêu tả cảnh và đối thoại."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那就先删环境描写，再把对话改成转述。答题纸每行二十个格子，二十行就是四百字，写的时候可以随时估算。",
+   "pinyin": "Nà jiù xiān shān huánjìng miáoxiě, zài bǎ duìhuà gǎi chéng zhuǎnshù. Dátízhǐ měi háng èrshí ge gézi, èrshí háng jiù shì sìbǎi zì, xiě de shíhou kěyǐ suíshí gūsuàn.",
+   "vi": "Vậy trước tiên xóa miêu tả cảnh, rồi đổi đối thoại thành thuật lại. Giấy làm bài mỗi dòng 20 ô, 20 dòng là 400 chữ, khi viết có thể ước lượng bất cứ lúc nào."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好的：开头两三行，经过十二行左右，结尾两三行。",
+   "pinyin": "Hǎo de: kāitóu liǎng sān háng, jīngguò shí'èr háng zuǒyòu, jiéwěi liǎng sān háng.",
+   "vi": "Vâng: mở bài hai ba dòng, diễn biến khoảng mười hai dòng, kết bài hai ba dòng."
+  }
+ ],
+ "lecture": [
+  "Mục tiêu: khoảng 400 chữ (~20 dòng × 20 ô).",
+  "Quá ngắn → bổ sung phần diễn biến (经过 ≥ 1/2 bài).",
+  "Quá dài → xóa miêu tả cảnh trước, rồi đổi thoại thành thuật lại.",
+  "Phân bổ: mở 2–3 dòng, diễn biến ~12 dòng, kết 2–3 dòng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chiếm hơn…",
+   "formula": "占 + 全文的 + phân số + 以上",
+   "examples": [
+    {
+     "hanzi": "经过应该占全文的一半以上。",
+     "pinyin": "Jīngguò yīnggāi zhàn quánwén de yíbàn yǐshàng.",
+     "vi": "Phần diễn biến nên chiếm hơn nửa bài."
+    }
+   ]
+  },
+  {
+   "title": "Chưa đến…",
+   "formula": "不到 + số lượng",
+   "examples": [
+    {
+     "hanzi": "他写了不到两百字。",
+     "pinyin": "Tā xiě le bú dào liǎngbǎi zì.",
+     "vi": "Cậu viết chưa đến 200 chữ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Đếm dòng thay vì đếm chữ: nhanh và đủ chính xác trong phòng thi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "字数",
+   "pinyin": "zìshù",
+   "hanViet": "tự số",
+   "pos": "Danh từ",
+   "vi": "số chữ",
+   "example": {
+    "hanzi": "字数要求",
+    "pinyin": "zìshù yāoqiú",
+    "vi": "yêu cầu số chữ"
+   }
+  },
+  {
+   "hanzi": "左右",
+   "pinyin": "zuǒyòu",
+   "hanViet": "tả hữu",
+   "pos": "Danh từ",
+   "vi": "khoảng",
+   "example": {
+    "hanzi": "四百字左右",
+    "pinyin": "sìbǎi zì zuǒyòu",
+    "vi": "khoảng 400 chữ"
+   }
+  },
+  {
+   "hanzi": "占",
+   "pinyin": "zhàn",
+   "hanViet": "chiếm",
+   "pos": "Động từ",
+   "vi": "chiếm",
+   "example": {
+    "hanzi": "占一半",
+    "pinyin": "zhàn yíbàn",
+    "vi": "chiếm một nửa"
+   }
+  },
+  {
+   "hanzi": "描写",
+   "pinyin": "miáoxiě",
+   "hanViet": "miêu tả",
+   "pos": "Động từ",
+   "vi": "miêu tả",
+   "example": {
+    "hanzi": "环境描写",
+    "pinyin": "huánjìng miáoxiě",
+    "vi": "miêu tả cảnh"
+   }
+  },
+  {
+   "hanzi": "答题纸",
+   "pinyin": "dátízhǐ",
+   "hanViet": "đáp đề chỉ",
+   "pos": "Danh từ",
+   "vi": "giấy làm bài",
+   "example": {
+    "hanzi": "写在答题纸上",
+    "pinyin": "xiě zài dátízhǐ shang",
+    "vi": "viết lên giấy làm bài"
+   }
+  },
+  {
+   "hanzi": "格子",
+   "pinyin": "gézi",
+   "hanViet": "cách tử",
+   "pos": "Danh từ",
+   "vi": "ô vuông",
+   "example": {
+    "hanzi": "一行二十个格子",
+    "pinyin": "yì háng èrshí ge gézi",
+    "vi": "mỗi dòng 20 ô"
+   }
+  },
+  {
+   "hanzi": "估算",
+   "pinyin": "gūsuàn",
+   "hanViet": "cổ toán",
+   "pos": "Động từ",
+   "vi": "ước tính",
+   "example": {
+    "hanzi": "估算字数",
+    "pinyin": "gūsuàn zìshù",
+    "vi": "ước tính số chữ"
+   }
+  },
+  {
+   "hanzi": "随时",
+   "pinyin": "suíshí",
+   "hanViet": "tùy thời",
+   "pos": "Phó từ",
+   "vi": "bất cứ lúc nào",
+   "example": {
+    "hanzi": "随时检查",
+    "pinyin": "suíshí jiǎnchá",
+    "vi": "kiểm tra bất cứ lúc nào"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "估算 nghĩa là gì?",
+   "options": [
+    "giấy làm bài",
+    "số chữ",
+    "ước tính",
+    "miêu tả"
+   ],
+   "answer": 2,
+   "explain": "估算 (gūsuàn): ước tính."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài quá ngắn thường thiếu phần nào?",
+   "options": [
+    "Diễn biến",
+    "Tiêu đề",
+    "Dấu câu"
+   ],
+   "answer": 0,
+   "explain": "经过几乎没写."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài quá dài nên xóa gì trước?",
+   "options": [
+    "Miêu tả cảnh",
+    "Nguyên nhân",
+    "Kết cục"
+   ],
+   "answer": 0,
+   "explain": "先删环境描写."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "左右",
+     "khoảng"
+    ],
+    [
+     "描写",
+     "miêu tả"
+    ],
+    [
+     "答题纸",
+     "giấy làm bài"
+    ],
+    [
+     "随时",
+     "bất cứ lúc nào"
+    ]
+   ],
+   "explain": "左右 khoảng · 描写 miêu tả · 答题纸 giấy làm bài · 随时 bất cứ lúc nào."
+  },
+  {
+   "type": "choice",
+   "prompt": "20 dòng trên giấy làm bài tương đương bao nhiêu chữ?",
+   "options": [
+    "400",
+    "200",
+    "600"
+   ],
+   "answer": 0,
+   "explain": "每行二十个格子."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "经过应该",
+   "after": "全文的一半以上。",
+   "options": [
+    "占",
+    "站",
+    "战"
+   ],
+   "answer": 0,
+   "vi": "Phần diễn biến nên chiếm hơn nửa bài.",
+   "explain": "占 = chiếm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他上次",
+    "写了",
+    "不到",
+    "两百字"
+   ],
+   "vi": "Lần trước cậu viết chưa đến 200 chữ.",
+   "explain": "不到 + số lượng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "左右",
+   "answer": "zuǒyòu",
+   "vi": "khoảng",
+   "explain": "左右 đọc là zuǒyòu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "格子",
+   "answer": "gézi",
+   "vi": "ô vuông",
+   "explain": "格子 đọc là gézi."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-03",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 3,
+ "title": "Thông cáo báo chí",
+ "desc": "Đọc một thông cáo báo chí của doanh nghiệp về ra mắt sản phẩm: tiêu đề, thời gian địa điểm, nội dung chính, trích lời lãnh đạo, thông tin liên hệ.",
+ "grammar": "新闻发布",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "fb": {
+   "name": "新闻稿",
+   "hanViet": "Thông cáo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "fb",
+   "hanzi": "本报讯 12月10日，绿源科技公司在深圳举行新品发布会，正式推出一款可折叠的电动自行车。",
+   "pinyin": "Běn bào xùn: 12 yuè 10 rì, Lǜyuán Kējì gōngsī zài Shēnzhèn jǔxíng xīnpǐn fābùhuì, zhèngshì tuīchū yì kuǎn kě zhédié de diàndòng zìxíngchē.",
+   "vi": "Tin từ báo ta: Ngày 10/12, công ty Công nghệ Lục Nguyên tổ chức lễ ra mắt sản phẩm mới tại Thâm Quyến, chính thức tung ra một mẫu xe đạp điện gấp được."
+  },
+  {
+   "speaker": "fb",
+   "hanzi": "据介绍，该车重量仅为十二公斤，折叠后可以放进汽车后备箱，也可以带上地铁。",
+   "pinyin": "Jù jièshào, gāi chē zhòngliàng jǐn wéi shí'èr gōngjīn, zhédié hòu kěyǐ fàng jìn qìchē hòubèixiāng, yě kěyǐ dài shàng dìtiě.",
+   "vi": "Theo giới thiệu, xe chỉ nặng 12 kg, gấp lại có thể để vào cốp ô tô, cũng có thể mang lên tàu điện ngầm."
+  },
+  {
+   "speaker": "fb",
+   "hanzi": "充满一次电只需三个小时，最远可行驶六十公里，能满足大部分城市上班族的通勤需求。",
+   "pinyin": "Chōng mǎn yí cì diàn zhǐ xū sān ge xiǎoshí, zuì yuǎn kě xíngshǐ liùshí gōnglǐ, néng mǎnzú dà bùfen chéngshì shàngbānzú de tōngqín xūqiú.",
+   "vi": "Sạc đầy một lần chỉ cần ba tiếng, đi xa nhất 60 km, đáp ứng nhu cầu đi lại của phần lớn dân văn phòng đô thị."
+  },
+  {
+   "speaker": "fb",
+   "hanzi": "公司总经理李明在发布会上表示：\"我们希望解决城市交通的'最后一公里'问题。\"",
+   "pinyin": "Gōngsī zǒngjīnglǐ Lǐ Míng zài fābùhuì shang biǎoshì: \"Wǒmen xīwàng jiějué chéngshì jiāotōng de 'zuìhòu yì gōnglǐ' wèntí.\"",
+   "vi": "Tổng giám đốc công ty Lý Minh phát biểu tại buổi ra mắt: \"Chúng tôi hy vọng giải quyết vấn đề 'một cây số cuối cùng' của giao thông đô thị.\""
+  },
+  {
+   "speaker": "fb",
+   "hanzi": "他透露，新产品的研发历时两年，团队先后修改了三十多版设计。",
+   "pinyin": "Tā tòulù, xīn chǎnpǐn de yánfā lìshí liǎng nián, tuánduì xiānhòu xiūgǎi le sānshí duō bǎn shèjì.",
+   "vi": "Ông tiết lộ, việc nghiên cứu phát triển sản phẩm mới kéo dài hai năm, đội ngũ đã lần lượt sửa hơn ba mươi phiên bản thiết kế."
+  },
+  {
+   "speaker": "fb",
+   "hanzi": "该产品将于明年1月起在全国各大城市同步上市，首批售价为三千九百九十九元。",
+   "pinyin": "Gāi chǎnpǐn jiāng yú míngnián 1 yuè qǐ zài quánguó gè dà chéngshì tóngbù shàngshì, shǒupī shòujià wéi sānqiān jiǔbǎi jiǔshíjiǔ yuán.",
+   "vi": "Sản phẩm sẽ đồng loạt lên kệ tại các thành phố lớn trên cả nước từ tháng 1 năm sau, giá bán đợt đầu 3.999 tệ."
+  },
+  {
+   "speaker": "fb",
+   "hanzi": "业内人士认为，随着环保意识的增强，轻便交通工具的市场前景十分广阔。",
+   "pinyin": "Yènèi rénshì rènwéi, suízhe huánbǎo yìshí de zēngqiáng, qīngbiàn jiāotōng gōngjù de shìchǎng qiánjǐng shífēn guǎngkuò.",
+   "vi": "Người trong ngành cho rằng, cùng với ý thức môi trường tăng lên, triển vọng thị trường phương tiện gọn nhẹ rất rộng mở."
+  },
+  {
+   "speaker": "fb",
+   "hanzi": "如需了解更多信息，请联系公司市场部，电话：0755-8888 6666。",
+   "pinyin": "Rú xū liǎojiě gèng duō xìnxī, qǐng liánxì gōngsī shìchǎngbù, diànhuà: 0755-8888 6666.",
+   "vi": "Nếu cần thêm thông tin, xin liên hệ phòng Thị trường công ty, điện thoại: 0755-8888 6666."
+  }
+ ],
+ "lecture": [
+  "Mở đầu thông cáo: 本报讯 + thời gian + địa điểm + sự kiện chính (5W).",
+  "Thông số và số liệu (仅为, 只需, 最远) là chi tiết hay bị hỏi.",
+  "Trích lời lãnh đạo: ……表示：\"……\"；他透露……",
+  "Đoạn cuối: đánh giá của chuyên gia (业内人士认为) và thông tin liên hệ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chỉ là",
+   "formula": "仅为 + số lượng (văn viết)",
+   "examples": [
+    {
+     "hanzi": "该车重量仅为十二公斤。",
+     "pinyin": "Gāi chē zhòngliàng jǐn wéi shí'èr gōngjīn.",
+     "vi": "Xe chỉ nặng 12 kg."
+    },
+    {
+     "hanzi": "合格率仅为百分之六十。",
+     "pinyin": "Hégélǜ jǐn wéi bǎi fēn zhī liùshí.",
+     "vi": "Tỉ lệ đạt chỉ là 60%."
+    }
+   ]
+  },
+  {
+   "title": "Cùng với",
+   "formula": "随着 + N + 的 + V，……",
+   "examples": [
+    {
+     "hanzi": "随着环保意识的增强，市场越来越大。",
+     "pinyin": "Suízhe huánbǎo yìshí de zēngqiáng, shìchǎng yuè lái yuè dà.",
+     "vi": "Cùng với ý thức môi trường tăng lên, thị trường ngày càng lớn."
+    },
+    {
+     "hanzi": "随着年龄的增长，他变得更成熟了。",
+     "pinyin": "Suízhe niánlíng de zēngzhǎng, tā biàn de gèng chéngshú le.",
+     "vi": "Cùng với tuổi tác tăng lên, anh ấy chín chắn hơn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "本报讯 = tin từ báo ta; 该 = (văn viết) này, đó; 业内人士 = người trong ngành."
+ ],
+ "vocab": [
+  {
+   "hanzi": "发布会",
+   "pinyin": "fābùhuì",
+   "hanViet": "phát bố hội",
+   "pos": "Danh từ",
+   "vi": "buổi họp báo, lễ ra mắt",
+   "example": {
+    "hanzi": "新品发布会",
+    "pinyin": "xīnpǐn fābùhuì",
+    "vi": "lễ ra mắt sản phẩm mới"
+   }
+  },
+  {
+   "hanzi": "折叠",
+   "pinyin": "zhédié",
+   "hanViet": "chiết điệp",
+   "pos": "Động từ",
+   "vi": "gấp lại",
+   "example": {
+    "hanzi": "可折叠",
+    "pinyin": "kě zhédié",
+    "vi": "có thể gấp"
+   }
+  },
+  {
+   "hanzi": "行驶",
+   "pinyin": "xíngshǐ",
+   "hanViet": "hành sử",
+   "pos": "Động từ",
+   "vi": "chạy (xe)",
+   "example": {
+    "hanzi": "安全行驶",
+    "pinyin": "ānquán xíngshǐ",
+    "vi": "chạy an toàn"
+   }
+  },
+  {
+   "hanzi": "需求",
+   "pinyin": "xūqiú",
+   "hanViet": "nhu cầu",
+   "pos": "Danh từ",
+   "vi": "nhu cầu",
+   "example": {
+    "hanzi": "满足需求",
+    "pinyin": "mǎnzú xūqiú",
+    "vi": "đáp ứng nhu cầu"
+   }
+  },
+  {
+   "hanzi": "透露",
+   "pinyin": "tòulù",
+   "hanViet": "thấu lộ",
+   "pos": "Động từ",
+   "vi": "tiết lộ",
+   "example": {
+    "hanzi": "透露消息",
+    "pinyin": "tòulù xiāoxi",
+    "vi": "tiết lộ tin tức"
+   }
+  },
+  {
+   "hanzi": "研发",
+   "pinyin": "yánfā",
+   "hanViet": "nghiên phát",
+   "pos": "Động từ",
+   "vi": "nghiên cứu phát triển",
+   "example": {
+    "hanzi": "研发新产品",
+    "pinyin": "yánfā xīn chǎnpǐn",
+    "vi": "phát triển sản phẩm mới"
+   }
+  },
+  {
+   "hanzi": "上市",
+   "pinyin": "shàngshì",
+   "hanViet": "thượng thị",
+   "pos": "Động từ",
+   "vi": "lên kệ, ra thị trường",
+   "example": {
+    "hanzi": "即将上市",
+    "pinyin": "jíjiāng shàngshì",
+    "vi": "sắp ra thị trường"
+   }
+  },
+  {
+   "hanzi": "前景",
+   "pinyin": "qiánjǐng",
+   "hanViet": "tiền cảnh",
+   "pos": "Danh từ",
+   "vi": "triển vọng",
+   "example": {
+    "hanzi": "前景广阔",
+    "pinyin": "qiánjǐng guǎngkuò",
+    "vi": "triển vọng rộng mở"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "前景 nghĩa là gì?",
+   "options": [
+    "triển vọng",
+    "tiết lộ",
+    "lên kệ",
+    "gấp lại"
+   ],
+   "answer": 0,
+   "explain": "前景 (qiánjǐng): triển vọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Sạc đầy một lần xe đi được xa nhất bao nhiêu?",
+   "options": [
+    "12 km",
+    "60 km",
+    "30 km"
+   ],
+   "answer": 1,
+   "explain": "最远可行驶六十公里."
+  },
+  {
+   "type": "choice",
+   "prompt": "Việc phát triển sản phẩm mất bao lâu?",
+   "options": [
+    "Hai năm",
+    "Ba tháng",
+    "Mười năm"
+   ],
+   "answer": 0,
+   "explain": "研发历时两年."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "折叠",
+     "gấp lại"
+    ],
+    [
+     "透露",
+     "tiết lộ"
+    ],
+    [
+     "发布会",
+     "buổi họp báo"
+    ],
+    [
+     "前景",
+     "triển vọng"
+    ]
+   ],
+   "explain": "折叠 gấp lại · 透露 tiết lộ · 发布会 buổi họp báo · 前景 triển vọng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "年龄的增长，他变得更成熟了。",
+   "options": [
+    "随着",
+    "跟着",
+    "接着"
+   ],
+   "answer": 0,
+   "vi": "Cùng với tuổi tác tăng lên, anh ấy chín chắn hơn.",
+   "explain": "随着……的增长."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "该车",
+    "重量",
+    "仅为",
+    "十二公斤"
+   ],
+   "vi": "Xe chỉ nặng 12 kg.",
+   "explain": "仅为."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "需求",
+   "answer": "xūqiú",
+   "vi": "nhu cầu",
+   "explain": "需求 đọc là xūqiú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "本报讯 12月10日，绿源科技公司在深圳举行新品发布会，正式推出一款可折叠的电动自行车。",
+   "pinyin": "Běn bào xùn: 12 yuè 10 rì, Lǜyuán Kējì gōngsī zài Shēnzhèn jǔxíng xīnpǐn fābùhuì, zhèngshì tuīchū yì kuǎn kě zhédié de diàndòng zìxíngchē.",
+   "vi": "Tin từ báo ta: Ngày 10/12, công ty Công nghệ Lục Nguyên tổ chức lễ ra mắt sản phẩm mới tại Thâm Quyến, chính thức tung ra một mẫu xe đạp điện gấp được."
+  }
+ ]
+}

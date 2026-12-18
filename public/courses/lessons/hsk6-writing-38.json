@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-38",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 38,
+ "title": "Chuyển lời thoại thành lời kể",
+ "desc": "Học cách chuyển lời thoại trực tiếp thành lời kể gián tiếp (转述): đổi ngôi (我→他), bỏ dấu ngoặc kép, dùng động từ thuật lại (告诉, 劝, 答应, 要求, 表示); rút gọn nhiều lượt thoại thành một câu.",
+ "grammar": "转述",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "原文里常有大段对话。缩写时，一般要把直接引语改成间接转述，这样能省很多字。",
+   "pinyin": "Yuánwén li cháng yǒu dà duàn duìhuà. Suōxiě shí, yìbān yào bǎ zhíjiē yǐnyǔ gǎi chéng jiànjiē zhuǎnshù, zhèyàng néng shěng hěn duō zì.",
+   "vi": "Bài gốc thường có đoạn hội thoại dài. Khi tóm tắt, thường phải đổi lời dẫn trực tiếp thành thuật lại gián tiếp, như vậy tiết kiệm được nhiều chữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如原文：\"妈妈说：'你明天一定要早点回来，我给你做好吃的。'\"怎么改？",
+   "pinyin": "Bǐrú yuánwén: \"Māma shuō: 'Nǐ míngtiān yídìng yào zǎo diǎn huílái, wǒ gěi nǐ zuò hǎochī de.'\" Zěnme gǎi?",
+   "vi": "Ví dụ bài gốc: \"Mẹ nói: 'Mai con nhất định phải về sớm, mẹ nấu món ngon cho con.'\" Sửa thế nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以改成：\"妈妈叮嘱他第二天早点回家，说要给他做好吃的。\"\"你\"变成\"他\"，\"我\"变成\"妈妈\"，\"明天\"变成\"第二天\"。",
+   "pinyin": "Kěyǐ gǎi chéng: \"Māma dīngzhǔ tā dì èr tiān zǎo diǎn huí jiā, shuō yào gěi tā zuò hǎochī de.\" \"Nǐ\" biàn chéng \"tā\", \"wǒ\" biàn chéng \"māma\", \"míngtiān\" biàn chéng \"dì èr tiān\".",
+   "vi": "Có thể sửa: \"Mẹ dặn cậu hôm sau về nhà sớm, nói sẽ nấu món ngon cho cậu.\" \"你\" thành \"他\", \"我\" thành \"mẹ\", \"明天\" thành \"第二天\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果是好几个人你一句我一句地说呢？",
+   "pinyin": "Rúguǒ shì hǎo jǐ ge rén nǐ yí jù wǒ yí jù de shuō ne?",
+   "vi": "Nếu nhiều người mỗi người một câu thì sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "那就只概括结果，比如\"经过一番争论，大家最终同意了他的计划\"。不用每句都转述。",
+   "pinyin": "Nà jiù zhǐ gàikuò jiéguǒ, bǐrú \"jīngguò yì fān zhēnglùn, dàjiā zuìzhōng tóngyì le tā de jìhuà\". Búyòng měi jù dōu zhuǎnshù.",
+   "vi": "Thì chỉ khái quát kết quả, như \"sau một hồi tranh luận, mọi người cuối cùng đồng ý kế hoạch của anh\". Không cần thuật lại từng câu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "有没有常用的转述动词？",
+   "pinyin": "Yǒu méiyǒu chángyòng de zhuǎnshù dòngcí?",
+   "vi": "Có động từ thuật lại hay dùng không ạ?"
+  }
+ ],
+ "lecture": [
+  "Đổi ngôi: 我 → tên/他, 你 → 他/她; đổi thời gian: 明天 → 第二天, 今天 → 当天.",
+  "Bỏ dấu ngoặc kép, dùng động từ thuật lại: 告诉, 叮嘱, 劝, 答应, 要求, 表示, 问.",
+  "Nhiều lượt thoại → chỉ khái quát kết quả (经过一番争论，……).",
+  "Có thể giữ 1 câu thoại ngắn then chốt (câu nêu chủ đề) trong ngoặc kép."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dặn dò",
+   "formula": "叮嘱 + người + V",
+   "examples": [
+    {
+     "hanzi": "妈妈叮嘱他早点回家。",
+     "pinyin": "Māma dīngzhǔ tā zǎo diǎn huí jiā.",
+     "vi": "Mẹ dặn cậu về nhà sớm."
+    }
+   ]
+  },
+  {
+   "title": "Sau một hồi",
+   "formula": "经过一番 + N",
+   "examples": [
+    {
+     "hanzi": "经过一番争论，大家同意了。",
+     "pinyin": "Jīngguò yì fān zhēnglùn, dàjiā tóngyì le.",
+     "vi": "Sau một hồi tranh luận, mọi người đồng ý."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "直接引语 = lời dẫn trực tiếp; 间接引语 = lời dẫn gián tiếp; 一番 = một hồi, một phen."
+ ],
+ "vocab": [
+  {
+   "hanzi": "对话",
+   "pinyin": "duìhuà",
+   "hanViet": "đối thoại",
+   "pos": "Danh từ",
+   "vi": "hội thoại",
+   "example": {
+    "hanzi": "大段对话",
+    "pinyin": "dà duàn duìhuà",
+    "vi": "đoạn hội thoại dài"
+   }
+  },
+  {
+   "hanzi": "引语",
+   "pinyin": "yǐnyǔ",
+   "hanViet": "dẫn ngữ",
+   "pos": "Danh từ",
+   "vi": "lời dẫn",
+   "example": {
+    "hanzi": "直接引语",
+    "pinyin": "zhíjiē yǐnyǔ",
+    "vi": "lời dẫn trực tiếp"
+   }
+  },
+  {
+   "hanzi": "叮嘱",
+   "pinyin": "dīngzhǔ",
+   "hanViet": "đinh chúc",
+   "pos": "Động từ",
+   "vi": "dặn dò",
+   "example": {
+    "hanzi": "再三叮嘱",
+    "pinyin": "zàisān dīngzhǔ",
+    "vi": "dặn đi dặn lại"
+   }
+  },
+  {
+   "hanzi": "劝",
+   "pinyin": "quàn",
+   "hanViet": "khuyến",
+   "pos": "Động từ",
+   "vi": "khuyên",
+   "example": {
+    "hanzi": "劝他休息",
+    "pinyin": "quàn tā xiūxi",
+    "vi": "khuyên anh ấy nghỉ"
+   }
+  },
+  {
+   "hanzi": "答应",
+   "pinyin": "dāying",
+   "hanViet": "đáp ứng",
+   "pos": "Động từ",
+   "vi": "nhận lời",
+   "example": {
+    "hanzi": "答应帮忙",
+    "pinyin": "dāying bāngmáng",
+    "vi": "nhận lời giúp"
+   }
+  },
+  {
+   "hanzi": "表示",
+   "pinyin": "biǎoshì",
+   "hanViet": "biểu thị",
+   "pos": "Động từ",
+   "vi": "bày tỏ",
+   "example": {
+    "hanzi": "表示感谢",
+    "pinyin": "biǎoshì gǎnxiè",
+    "vi": "bày tỏ cảm ơn"
+   }
+  },
+  {
+   "hanzi": "争论",
+   "pinyin": "zhēnglùn",
+   "hanViet": "tranh luận",
+   "pos": "Động từ",
+   "vi": "tranh luận",
+   "example": {
+    "hanzi": "激烈争论",
+    "pinyin": "jīliè zhēnglùn",
+    "vi": "tranh luận gay gắt"
+   }
+  },
+  {
+   "hanzi": "一番",
+   "pinyin": "yì fān",
+   "hanViet": "nhất phiên",
+   "pos": "Lượng từ",
+   "vi": "một hồi",
+   "example": {
+    "hanzi": "一番话",
+    "pinyin": "yì fān huà",
+    "vi": "một phen lời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "争论 nghĩa là gì?",
+   "options": [
+    "một hồi",
+    "khuyên",
+    "tranh luận",
+    "bày tỏ"
+   ],
+   "answer": 2,
+   "explain": "争论 (zhēnglùn): tranh luận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi thuật lại, \"明天\" nên đổi thành gì?",
+   "options": [
+    "今天",
+    "第二天",
+    "昨天"
+   ],
+   "answer": 1,
+   "explain": "明天 → 第二天."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhiều người tranh luận nhiều lượt nên xử lý thế nào?",
+   "options": [
+    "Thuật lại từng câu",
+    "Chỉ khái quát kết quả",
+    "Giữ nguyên hội thoại"
+   ],
+   "answer": 1,
+   "explain": "只概括结果."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "表示",
+     "bày tỏ"
+    ],
+    [
+     "引语",
+     "lời dẫn"
+    ],
+    [
+     "答应",
+     "nhận lời"
+    ],
+    [
+     "争论",
+     "tranh luận"
+    ]
+   ],
+   "explain": "表示 bày tỏ · 引语 lời dẫn · 答应 nhận lời · 争论 tranh luận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Động từ nào KHÔNG phải động từ thuật lại?",
+   "options": [
+    "叮嘱",
+    "答应",
+    "跑步"
+   ],
+   "answer": 2,
+   "explain": "跑步 = chạy bộ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "经过一番",
+   "after": "，大家最终同意了他的计划。",
+   "options": [
+    "争论",
+    "争取",
+    "竞争"
+   ],
+   "answer": 0,
+   "vi": "Sau một hồi tranh luận, mọi người cuối cùng đồng ý kế hoạch của anh.",
+   "explain": "经过一番争论."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "妈妈",
+    "叮嘱他",
+    "第二天",
+    "早点回家"
+   ],
+   "vi": "Mẹ dặn cậu hôm sau về nhà sớm.",
+   "explain": "叮嘱 + người + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "对话",
+   "answer": "duìhuà",
+   "vi": "hội thoại",
+   "explain": "对话 đọc là duìhuà."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "争论",
+   "answer": "zhēnglùn",
+   "vi": "tranh luận",
+   "explain": "争论 đọc là zhēnglùn."
+  }
+ ]
+}

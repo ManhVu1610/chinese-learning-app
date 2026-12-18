@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-54",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 54,
+ "title": "Câu hỏi tu từ",
+ "desc": "Luyện dùng câu hỏi tu từ (反问句) để nhấn mạnh, phản bác, cảm thán: 难道……吗, 何尝不, 不是……吗, 怎么能, 谁不…… ; chú ý ngữ điệu và không quá gay gắt.",
+ "grammar": "反问",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hy",
+   "hanzi": "我觉得学外语没必要学语法，多说就行了。",
+   "pinyin": "Wǒ juéde xué wàiyǔ méi bìyào xué yǔfǎ, duō shuō jiù xíng le.",
+   "vi": "Mình thấy học ngoại ngữ không cần học ngữ pháp, nói nhiều là được."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "难道你说话的时候不需要语法吗？没有语法，别人怎么能听懂你的意思呢？",
+   "pinyin": "Nándào nǐ shuōhuà de shíhou bù xūyào yǔfǎ ma? Méiyǒu yǔfǎ, biérén zěnme néng tīngdǒng nǐ de yìsi ne?",
+   "vi": "Lẽ nào lúc nói cậu không cần ngữ pháp sao? Không có ngữ pháp, người khác làm sao hiểu được ý cậu?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "可小孩子学母语，不也是先会说话吗？",
+   "pinyin": "Kě xiǎo háizi xué mǔyǔ, bù yě shì xiān huì shuōhuà ma?",
+   "vi": "Nhưng trẻ con học tiếng mẹ đẻ chẳng phải cũng biết nói trước sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那是因为他们每天十几个小时都在听。我们一周才上几节课，哪有那样的环境？",
+   "pinyin": "Nà shì yīnwèi tāmen měitiān shí jǐ ge xiǎoshí dōu zài tīng. Wǒmen yì zhōu cái shàng jǐ jié kè, nǎ yǒu nàyàng de huánjìng?",
+   "vi": "Đó là vì mỗi ngày chúng nghe mười mấy tiếng. Chúng ta một tuần mới có vài tiết, lấy đâu ra môi trường như thế?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "嗯……你说得也有道理。",
+   "pinyin": "Ǹg…… nǐ shuō de yě yǒu dàolǐ.",
+   "vi": "Ừm… cậu nói cũng có lý."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我何尝不想只说不学语法呢？可是成年人学外语，语法就是一条捷径啊。",
+   "pinyin": "Wǒ hécháng bù xiǎng zhǐ shuō bù xué yǔfǎ ne? Kěshì chéngniánrén xué wàiyǔ, yǔfǎ jiù shì yì tiáo jiéjìng a.",
+   "vi": "Mình đâu phải không muốn chỉ nói mà không học ngữ pháp? Nhưng người lớn học ngoại ngữ, ngữ pháp chính là đường tắt."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "不过反问句用多了，会不会显得太咄咄逼人？",
+   "pinyin": "Búguò fǎnwènjù yòng duō le, huì bu huì xiǎnde tài duōduō bī rén?",
+   "vi": "Nhưng dùng nhiều câu hỏi tu từ có quá hùng hổ không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "会的，所以要注意语气，用一两个加强效果，后面再平和地解释。",
+   "pinyin": "Huì de, suǒyǐ yào zhùyì yǔqì, yòng yì liǎng ge jiāqiáng xiàoguǒ, hòumiàn zài pínghé de jiěshì.",
+   "vi": "Có đấy, nên phải chú ý ngữ khí, dùng một hai câu để tăng hiệu quả, sau đó giải thích ôn hòa."
+  }
+ ],
+ "lecture": [
+  "Câu hỏi tu từ (反问句): hỏi mà không cần trả lời, để nhấn mạnh hoặc phản bác.",
+  "Mẫu thường gặp: 难道……吗？(lẽ nào…) / 不是……吗？(chẳng phải…) / 怎么能……呢？(sao có thể…) / 哪有……？(lấy đâu ra…) / 何尝不……？(đâu phải không…).",
+  "Nghĩa ngược với hình thức: 难道你不需要吗？= bạn cần.",
+  "Dùng có chừng mực, tránh 咄咄逼人; sau đó giải thích bình tĩnh."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy đâu ra",
+   "formula": "哪有 + N/V？",
+   "examples": [
+    {
+     "hanzi": "我哪有时间看电视？",
+     "pinyin": "Wǒ nǎ yǒu shíjiān kàn diànshì?",
+     "vi": "Tôi lấy đâu ra thời gian xem tivi?"
+    },
+    {
+     "hanzi": "哪有你这样说话的？",
+     "pinyin": "Nǎ yǒu nǐ zhèyàng shuōhuà de?",
+     "vi": "Làm gì có ai nói chuyện như cậu?"
+    }
+   ]
+  },
+  {
+   "title": "Chẳng phải… sao",
+   "formula": "不是 + ……吗？",
+   "examples": [
+    {
+     "hanzi": "你不是说今天休息吗？",
+     "pinyin": "Nǐ bú shì shuō jīntiān xiūxi ma?",
+     "vi": "Chẳng phải cậu nói hôm nay nghỉ sao?"
+    },
+    {
+     "hanzi": "这不是我们上次去的那家店吗？",
+     "pinyin": "Zhè bú shì wǒmen shàng cì qù de nà jiā diàn ma?",
+     "vi": "Đây chẳng phải là quán lần trước chúng ta đến sao?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "母语 = tiếng mẹ đẻ; 捷径 = đường tắt; 咄咄逼人 = hùng hổ dọa người."
+ ],
+ "vocab": [
+  {
+   "hanzi": "反问",
+   "pinyin": "fǎnwèn",
+   "hanViet": "phản vấn",
+   "pos": "Động từ",
+   "vi": "hỏi tu từ, hỏi lại",
+   "example": {
+    "hanzi": "反问句",
+    "pinyin": "fǎnwènjù",
+    "vi": "câu hỏi tu từ"
+   }
+  },
+  {
+   "hanzi": "语法",
+   "pinyin": "yǔfǎ",
+   "hanViet": "ngữ pháp",
+   "pos": "Danh từ",
+   "vi": "ngữ pháp",
+   "example": {
+    "hanzi": "语法规则",
+    "pinyin": "yǔfǎ guīzé",
+    "vi": "quy tắc ngữ pháp"
+   }
+  },
+  {
+   "hanzi": "母语",
+   "pinyin": "mǔyǔ",
+   "hanViet": "mẫu ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng mẹ đẻ",
+   "example": {
+    "hanzi": "母语是越南语",
+    "pinyin": "mǔyǔ shì Yuènányǔ",
+    "vi": "tiếng mẹ đẻ là tiếng Việt"
+   }
+  },
+  {
+   "hanzi": "成年人",
+   "pinyin": "chéngniánrén",
+   "hanViet": "thành niên nhân",
+   "pos": "Danh từ",
+   "vi": "người trưởng thành",
+   "example": {
+    "hanzi": "成年人的世界",
+    "pinyin": "chéngniánrén de shìjiè",
+    "vi": "thế giới người lớn"
+   }
+  },
+  {
+   "hanzi": "捷径",
+   "pinyin": "jiéjìng",
+   "hanViet": "tiệp kính",
+   "pos": "Danh từ",
+   "vi": "đường tắt",
+   "example": {
+    "hanzi": "走捷径",
+    "pinyin": "zǒu jiéjìng",
+    "vi": "đi đường tắt"
+   }
+  },
+  {
+   "hanzi": "咄咄逼人",
+   "pinyin": "duōduō bī rén",
+   "hanViet": "đốt đốt bức nhân",
+   "pos": "Thành ngữ",
+   "vi": "hùng hổ, hống hách",
+   "example": {
+    "hanzi": "语气咄咄逼人",
+    "pinyin": "yǔqì duōduō bī rén",
+    "vi": "giọng hùng hổ"
+   }
+  },
+  {
+   "hanzi": "语气",
+   "pinyin": "yǔqì",
+   "hanViet": "ngữ khí",
+   "pos": "Danh từ",
+   "vi": "giọng điệu",
+   "example": {
+    "hanzi": "语气温和",
+    "pinyin": "yǔqì wēnhé",
+    "vi": "giọng ôn hòa"
+   }
+  },
+  {
+   "hanzi": "平和",
+   "pinyin": "pínghé",
+   "hanViet": "bình hòa",
+   "pos": "Tính từ",
+   "vi": "ôn hòa",
+   "example": {
+    "hanzi": "心态平和",
+    "pinyin": "xīntài pínghé",
+    "vi": "tâm thái ôn hòa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Theo Mỹ Linh, vì sao trẻ học tiếng mẹ đẻ không cần ngữ pháp?",
+   "audio": "那是因为他们每天十几个小时都在听。",
+   "options": [
+    "Vì mỗi ngày nghe mười mấy tiếng",
+    "Vì trẻ thông minh hơn",
+    "Vì tiếng mẹ đẻ dễ"
+   ],
+   "answer": 0,
+   "explain": "每天十几个小时都在听."
+  },
+  {
+   "type": "choice",
+   "prompt": "语法 nghĩa là gì?",
+   "options": [
+    "ngữ pháp",
+    "hùng hổ",
+    "ôn hòa",
+    "hỏi tu từ"
+   ],
+   "answer": 0,
+   "explain": "语法 (yǔfǎ): ngữ pháp."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"难道你不需要语法吗？\" thực ra muốn nói gì?",
+   "options": [
+    "Bạn cần ngữ pháp",
+    "Bạn không cần ngữ pháp",
+    "Tôi không biết"
+   ],
+   "answer": 0,
+   "explain": "反问 = khẳng định ngược."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dùng câu hỏi tu từ cần chú ý gì?",
+   "options": [
+    "Chú ý giọng điệu, đừng quá hùng hổ",
+    "Dùng càng nhiều càng tốt",
+    "Luôn nói to"
+   ],
+   "answer": 0,
+   "explain": "注意语气."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "反问",
+     "hỏi tu từ"
+    ],
+    [
+     "语法",
+     "ngữ pháp"
+    ],
+    [
+     "咄咄逼人",
+     "hùng hổ"
+    ],
+    [
+     "语气",
+     "giọng điệu"
+    ]
+   ],
+   "explain": "反问 hỏi tu từ · 语法 ngữ pháp · 咄咄逼人 hùng hổ · 语气 giọng điệu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "不是说",
+    "今天休息",
+    "吗"
+   ],
+   "vi": "Chẳng phải cậu nói hôm nay nghỉ sao?",
+   "explain": "不是……吗."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "语气",
+   "answer": "yǔqì",
+   "vi": "giọng điệu",
+   "explain": "语气 đọc là yǔqì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "难道你说话的时候不需要语法吗？没有语法，别人怎么能听懂你的意思呢？",
+   "pinyin": "Nándào nǐ shuōhuà de shíhou bù xūyào yǔfǎ ma? Méiyǒu yǔfǎ, biérén zěnme néng tīngdǒng nǐ de yìsi ne?",
+   "vi": "Lẽ nào lúc nói cậu không cần ngữ pháp sao? Không có ngữ pháp, người khác làm sao hiểu được ý cậu?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那是因为他们每天十几个小时都在听。我们一周才上几节课，哪有那样的环境？",
+   "pinyin": "Nà shì yīnwèi tāmen měitiān shí jǐ ge xiǎoshí dōu zài tīng. Wǒmen yì zhōu cái shàng jǐ jié kè, nǎ yǒu nàyàng de huánjìng?",
+   "vi": "Đó là vì mỗi ngày chúng nghe mười mấy tiếng. Chúng ta một tuần mới có vài tiết, lấy đâu ra môi trường như thế?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我何尝不想只说不学语法呢？可是成年人学外语，语法就是一条捷径啊。",
+   "pinyin": "Wǒ hécháng bù xiǎng zhǐ shuō bù xué yǔfǎ ne? Kěshì chéngniánrén xué wàiyǔ, yǔfǎ jiù shì yì tiáo jiéjìng a.",
+   "vi": "Mình đâu phải không muốn chỉ nói mà không học ngữ pháp? Nhưng người lớn học ngoại ngữ, ngữ pháp chính là đường tắt."
+  }
+ ]
+}

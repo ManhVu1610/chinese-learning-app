@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-13",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 13,
+ "title": "Thư mời hội thảo",
+ "desc": "Đọc một thư mời tham dự hội thảo học thuật: chủ đề, thời gian địa điểm, nội dung chương trình, chi phí, cách xác nhận tham dự; văn phong trang trọng.",
+ "grammar": "邀请函",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "yq": {
+   "name": "邀请函",
+   "hanViet": "Thư mời",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yq",
+   "hanzi": "尊敬的陈教授：您好！由我校国际教育学院主办的\"第五届汉语教学与人工智能研讨会\"将于明年四月举行。",
+   "pinyin": "Zūnjìng de Chén jiàoshòu: Nín hǎo! Yóu wǒ xiào guójì jiàoyù xuéyuàn zhǔbàn de \"dì wǔ jiè Hànyǔ jiàoxué yǔ réngōng zhìnéng yántǎohuì\" jiāng yú míngnián sì yuè jǔxíng.",
+   "vi": "Kính gửi giáo sư Trần: Xin chào! \"Hội thảo lần thứ 5 về giảng dạy tiếng Hán và trí tuệ nhân tạo\" do Học viện Giáo dục quốc tế trường chúng tôi chủ trì sẽ tổ chức vào tháng 4 năm sau."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "鉴于您在语言测试领域的深厚造诣，我们诚挚地邀请您出席会议并作主题发言。",
+   "pinyin": "Jiànyú nín zài yǔyán cèshì lǐngyù de shēnhòu zàoyì, wǒmen chéngzhì de yāoqǐng nín chūxí huìyì bìng zuò zhǔtí fāyán.",
+   "vi": "Xét đến trình độ uyên thâm của ông trong lĩnh vực đánh giá ngôn ngữ, chúng tôi trân trọng mời ông tham dự hội thảo và phát biểu chủ đề."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "会议时间：4月18日至19日；地点：北京友谊宾馆。会议将围绕智能评测、个性化学习等议题展开讨论。",
+   "pinyin": "Huìyì shíjiān: 4 yuè 18 rì zhì 19 rì; dìdiǎn: Běijīng Yǒuyì Bīnguǎn. Huìyì jiāng wéirào zhìnéng píngcè, gèxìnghuà xuéxí děng yìtí zhǎnkāi tǎolùn.",
+   "vi": "Thời gian: 18–19/4; địa điểm: khách sạn Hữu Nghị Bắc Kinh. Hội thảo sẽ thảo luận xoay quanh các chủ đề như đánh giá thông minh, học tập cá nhân hóa."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "您的发言时间为三十分钟，另有十分钟的提问环节。请于三月十日前将发言题目和摘要发送至会务组邮箱。",
+   "pinyin": "Nín de fāyán shíjiān wéi sānshí fēnzhōng, lìng yǒu shí fēnzhōng de tíwèn huánjié. Qǐng yú sān yuè shí rì qián jiāng fāyán tímù hé zhāiyào fāsòng zhì huìwùzǔ yóuxiāng.",
+   "vi": "Thời gian phát biểu của ông là 30 phút, thêm 10 phút hỏi đáp. Xin gửi tiêu đề và tóm tắt bài phát biểu đến email ban tổ chức trước ngày 10/3."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "会议期间的食宿由主办方统一安排，往返交通费用凭票据实报销。",
+   "pinyin": "Huìyì qījiān de shísù yóu zhǔbànfāng tǒngyī ānpái, wǎngfǎn jiāotōng fèiyòng píng piào jù shí bàoxiāo.",
+   "vi": "Ăn ở trong thời gian hội thảo do ban tổ chức sắp xếp thống nhất, chi phí đi lại khứ hồi thanh toán theo thực tế dựa vào vé."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "会议论文集将在会后正式出版，欢迎您提交全文。",
+   "pinyin": "Huìyì lùnwénjí jiāng zài huì hòu zhèngshì chūbǎn, huānyíng nín tíjiāo quánwén.",
+   "vi": "Kỷ yếu hội thảo sẽ được xuất bản chính thức sau hội thảo, hoan nghênh ông gửi toàn văn."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "如蒙应允，敬请于二月底前回复确认，以便我们做好接待工作。",
+   "pinyin": "Rú méng yìngyǔn, jìng qǐng yú èr yuè dǐ qián huífù quèrèn, yǐbiàn wǒmen zuò hǎo jiēdài gōngzuò.",
+   "vi": "Nếu được ông nhận lời, kính mong hồi âm xác nhận trước cuối tháng 2, để chúng tôi chuẩn bị tốt công tác đón tiếp."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "期待您的光临！联系人：李老师，电话：010-6233 0000。国际教育学院 12月15日",
+   "pinyin": "Qīdài nín de guānglín! Liánxìrén: Lǐ lǎoshī, diànhuà: 010-6233 0000. Guójì jiàoyù xuéyuàn, 12 yuè 15 rì",
+   "vi": "Mong ông quang lâm! Người liên hệ: cô Lý, điện thoại 010-6233 0000. Học viện Giáo dục quốc tế, ngày 15/12"
+  }
+ ],
+ "lecture": [
+  "Thư mời: ai tổ chức (由……主办) → mời ai, vì sao (鉴于……) → thời gian địa điểm chủ đề → yêu cầu → chi phí → hạn xác nhận.",
+  "Có nhiều mốc thời gian khác nhau: hội thảo (18–19/4), gửi tóm tắt (10/3), xác nhận (cuối tháng 2).",
+  "Chi phí: 由主办方统一安排 (ban tổ chức lo) và 凭票据实报销 (thanh toán theo vé).",
+  "Từ ngữ lịch sự: 诚挚地邀请, 如蒙应允, 敬请, 期待您的光临."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xét đến",
+   "formula": "鉴于 + N/mệnh đề，……",
+   "examples": [
+    {
+     "hanzi": "鉴于您的贡献，我们邀请您发言。",
+     "pinyin": "Jiànyú nín de gòngxiàn, wǒmen yāoqǐng nín fāyán.",
+     "vi": "Xét đến đóng góp của ông, chúng tôi mời ông phát biểu."
+    },
+    {
+     "hanzi": "鉴于天气原因，比赛延期。",
+     "pinyin": "Jiànyú tiānqì yuányīn, bǐsài yánqī.",
+     "vi": "Do thời tiết, trận đấu bị hoãn."
+    }
+   ]
+  },
+  {
+   "title": "Để tiện",
+   "formula": "……，以便 + V",
+   "examples": [
+    {
+     "hanzi": "请提前回复，以便我们安排。",
+     "pinyin": "Qǐng tíqián huífù, yǐbiàn wǒmen ānpái.",
+     "vi": "Xin hồi âm trước để chúng tôi tiện sắp xếp."
+    },
+    {
+     "hanzi": "请留下电话，以便联系。",
+     "pinyin": "Qǐng liúxià diànhuà, yǐbiàn liánxì.",
+     "vi": "Xin để lại số điện thoại để tiện liên lạc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "研讨会 = hội thảo; 造诣 = trình độ uyên thâm; 如蒙应允 = nếu được nhận lời; 光临 = quang lâm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "主办",
+   "pinyin": "zhǔbàn",
+   "hanViet": "chủ biện",
+   "pos": "Động từ",
+   "vi": "chủ trì tổ chức",
+   "example": {
+    "hanzi": "主办单位",
+    "pinyin": "zhǔbàn dānwèi",
+    "vi": "đơn vị chủ trì"
+   }
+  },
+  {
+   "hanzi": "研讨会",
+   "pinyin": "yántǎohuì",
+   "hanViet": "nghiên thảo hội",
+   "pos": "Danh từ",
+   "vi": "hội thảo",
+   "example": {
+    "hanzi": "学术研讨会",
+    "pinyin": "xuéshù yántǎohuì",
+    "vi": "hội thảo khoa học"
+   }
+  },
+  {
+   "hanzi": "鉴于",
+   "pinyin": "jiànyú",
+   "hanViet": "giám vu",
+   "pos": "Giới từ",
+   "vi": "xét đến, do",
+   "example": {
+    "hanzi": "鉴于此",
+    "pinyin": "jiànyú cǐ",
+    "vi": "xét điều này"
+   }
+  },
+  {
+   "hanzi": "造诣",
+   "pinyin": "zàoyì",
+   "hanViet": "tạo nghệ",
+   "pos": "Danh từ",
+   "vi": "trình độ (học thuật)",
+   "example": {
+    "hanzi": "造诣很深",
+    "pinyin": "zàoyì hěn shēn",
+    "vi": "trình độ rất sâu"
+   }
+  },
+  {
+   "hanzi": "诚挚",
+   "pinyin": "chéngzhì",
+   "hanViet": "thành chí",
+   "pos": "Tính từ",
+   "vi": "chân thành",
+   "example": {
+    "hanzi": "诚挚邀请",
+    "pinyin": "chéngzhì yāoqǐng",
+    "vi": "trân trọng mời"
+   }
+  },
+  {
+   "hanzi": "摘要",
+   "pinyin": "zhāiyào",
+   "hanViet": "trích yếu",
+   "pos": "Danh từ",
+   "vi": "tóm tắt",
+   "example": {
+    "hanzi": "论文摘要",
+    "pinyin": "lùnwén zhāiyào",
+    "vi": "tóm tắt luận văn"
+   }
+  },
+  {
+   "hanzi": "食宿",
+   "pinyin": "shísù",
+   "hanViet": "thực túc",
+   "pos": "Danh từ",
+   "vi": "ăn ở",
+   "example": {
+    "hanzi": "安排食宿",
+    "pinyin": "ānpái shísù",
+    "vi": "sắp xếp ăn ở"
+   }
+  },
+  {
+   "hanzi": "应允",
+   "pinyin": "yìngyǔn",
+   "hanViet": "ứng doãn",
+   "pos": "Động từ",
+   "vi": "nhận lời",
+   "example": {
+    "hanzi": "点头应允",
+    "pinyin": "diǎntóu yìngyǔn",
+    "vi": "gật đầu nhận lời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "诚挚 nghĩa là gì?",
+   "options": [
+    "chân thành",
+    "chủ trì tổ chức",
+    "nhận lời",
+    "trình độ (học thuật)"
+   ],
+   "answer": 0,
+   "explain": "诚挚 (chéngzhì): chân thành."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giáo sư Trần cần gửi tiêu đề và tóm tắt trước ngày nào?",
+   "options": [
+    "Cuối tháng 2",
+    "18 tháng 4",
+    "10 tháng 3"
+   ],
+   "answer": 2,
+   "explain": "请于三月十日前将发言题目和摘要发送."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chi phí đi lại của giáo sư được xử lý thế nào?",
+   "options": [
+    "Thanh toán theo vé thực tế",
+    "Tự chi trả",
+    "Ban tổ chức đặt vé"
+   ],
+   "answer": 0,
+   "explain": "往返交通费用凭票据实报销."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "造诣",
+     "trình độ (học thuật)"
+    ],
+    [
+     "应允",
+     "nhận lời"
+    ],
+    [
+     "研讨会",
+     "hội thảo"
+    ],
+    [
+     "食宿",
+     "ăn ở"
+    ]
+   ],
+   "explain": "造诣 trình độ (học thuật) · 应允 nhận lời · 研讨会 hội thảo · 食宿 ăn ở."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "请留下电话，",
+   "after": "联系。",
+   "options": [
+    "以便",
+    "以免",
+    "以至"
+   ],
+   "answer": 0,
+   "vi": "Xin để lại số điện thoại để tiện liên lạc.",
+   "explain": "以便 = để tiện."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "鉴于",
+    "天气原因",
+    "比赛",
+    "延期"
+   ],
+   "vi": "Do thời tiết, trận đấu bị hoãn.",
+   "explain": "鉴于."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "诚挚",
+   "answer": "chéngzhì",
+   "vi": "chân thành",
+   "explain": "诚挚 đọc là chéngzhì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "尊敬的陈教授：您好！由我校国际教育学院主办的\"第五届汉语教学与人工智能研讨会\"将于明年四月举行。",
+   "pinyin": "Zūnjìng de Chén jiàoshòu: Nín hǎo! Yóu wǒ xiào guójì jiàoyù xuéyuàn zhǔbàn de \"dì wǔ jiè Hànyǔ jiàoxué yǔ réngōng zhìnéng yántǎohuì\" jiāng yú míngnián sì yuè jǔxíng.",
+   "vi": "Kính gửi giáo sư Trần: Xin chào! \"Hội thảo lần thứ 5 về giảng dạy tiếng Hán và trí tuệ nhân tạo\" do Học viện Giáo dục quốc tế trường chúng tôi chủ trì sẽ tổ chức vào tháng 4 năm sau."
+  }
+ ]
+}

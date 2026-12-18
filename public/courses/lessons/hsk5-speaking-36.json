@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-36",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 36,
+ "title": "Nói về cuộc sống thành phố",
+ "desc": "So sánh sống ở thành phố lớn và thị trấn nhỏ, nêu lựa chọn của mình.",
+ "grammar": "城市生活",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "我最近在想，要不要离开上海，回老家的小城市发展。",
+   "pinyin": "Wǒ zuìjìn zài xiǎng, yào bu yào líkāi Shànghǎi, huí lǎojiā de xiǎo chéngshì fāzhǎn.",
+   "vi": "Dạo này mình đang nghĩ có nên rời Thượng Hải, về quê ở thành phố nhỏ phát triển không."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "为什么突然有这个想法？",
+   "pinyin": "Wèishénme tūrán yǒu zhège xiǎngfǎ?",
+   "vi": "Sao tự nhiên có ý nghĩ này?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "在大城市生活压力太大了，房租贵，上下班路上就要花两个小时。",
+   "pinyin": "Zài dà chéngshì shēnghuó yālì tài dà le, fángzū guì, shàngxiàbān lùshang jiù yào huā liǎng ge xiǎoshí.",
+   "vi": "Sống ở thành phố lớn áp lực quá, tiền thuê nhà đắt, riêng đường đi làm về đã mất hai tiếng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可是大城市机会多，工资也比小城市高得多。",
+   "pinyin": "Kěshì dà chéngshì jīhuì duō, gōngzī yě bǐ xiǎo chéngshì gāo de duō.",
+   "vi": "Nhưng thành phố lớn nhiều cơ hội, lương cũng cao hơn thành phố nhỏ nhiều."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "话是这么说，但是生活质量也很重要啊。在老家，下班就能陪父母吃饭。",
+   "pinyin": "Huà shì zhème shuō, dànshì shēnghuó zhìliàng yě hěn zhòngyào a. Zài lǎojiā, xiàbān jiù néng péi fùmǔ chīfàn.",
+   "vi": "Nói thì nói vậy, nhưng chất lượng cuộc sống cũng quan trọng. Ở quê, tan làm là được ăn cơm cùng bố mẹ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这倒是。而且现在很多工作都可以远程做，在哪儿都一样。",
+   "pinyin": "Zhè dàoshì. Érqiě xiànzài hěn duō gōngzuò dōu kěyǐ yuǎnchéng zuò, zài nǎr dōu yíyàng.",
+   "vi": "Cái này cũng đúng. Hơn nữa giờ nhiều việc có thể làm từ xa, ở đâu cũng như nhau."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "对，我正打算跟公司申请远程办公。",
+   "pinyin": "Duì, wǒ zhèng dǎsuàn gēn gōngsī shēnqǐng yuǎnchéng bàngōng.",
+   "vi": "Đúng, mình đang định xin công ty làm việc từ xa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果能申请成功，那就两全其美了。",
+   "pinyin": "Rúguǒ néng shēnqǐng chénggōng, nà jiù liǎngquán-qíměi le.",
+   "vi": "Nếu xin được thì vẹn cả đôi đường rồi."
+  }
+ ],
+ "lecture": [
+  "So sánh hai nơi: lợi bên này (机会多, 工资高) — lợi bên kia (压力小, 陪父母).",
+  "话是这么说，但是……: nói thì vậy nhưng — phản biện nhẹ.",
+  "这倒是: thừa nhận ý đối phương.",
+  "两全其美: vẹn cả đôi đường."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói thì vậy nhưng",
+   "formula": "话是这么说，但是 + ý khác",
+   "examples": [
+    {
+     "hanzi": "话是这么说，但是生活质量也很重要啊。",
+     "pinyin": "Huà shì zhème shuō, dànshì shēnghuó zhìliàng yě hěn zhòngyào a.",
+     "vi": "Nói thì vậy, nhưng chất lượng cuộc sống cũng quan trọng."
+    },
+    {
+     "hanzi": "话是这么说，但是做起来不容易。",
+     "pinyin": "Huà shì zhème shuō, dànshì zuò qǐlai bù róngyì.",
+     "vi": "Nói thì vậy, nhưng làm không dễ."
+    }
+   ]
+  },
+  {
+   "title": "Hơn nhiều",
+   "formula": "A + 比 + B + Adj + 得多",
+   "examples": [
+    {
+     "hanzi": "大城市的工资比小城市高得多。",
+     "pinyin": "Dà chéngshì de gōngzī bǐ xiǎo chéngshì gāo de duō.",
+     "vi": "Lương thành phố lớn cao hơn thành phố nhỏ nhiều."
+    },
+    {
+     "hanzi": "坐高铁比坐汽车快得多。",
+     "pinyin": "Zuò gāotiě bǐ zuò qìchē kuài de duō.",
+     "vi": "Đi tàu cao tốc nhanh hơn đi ô tô nhiều."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "老家 = quê nhà; 远程办公 = làm việc từ xa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "老家",
+   "pinyin": "lǎojiā",
+   "hanViet": "lão gia",
+   "pos": "Danh từ",
+   "vi": "quê nhà",
+   "example": {
+    "hanzi": "回老家",
+    "pinyin": "huí lǎojiā",
+    "vi": "về quê"
+   }
+  },
+  {
+   "hanzi": "发展",
+   "pinyin": "fāzhǎn",
+   "hanViet": "phát triển",
+   "pos": "Động từ",
+   "vi": "phát triển (sự nghiệp)",
+   "example": {
+    "hanzi": "回老家发展",
+    "pinyin": "huí lǎojiā fāzhǎn",
+    "vi": "về quê phát triển"
+   }
+  },
+  {
+   "hanzi": "房租",
+   "pinyin": "fángzū",
+   "hanViet": "phòng tô",
+   "pos": "Danh từ",
+   "vi": "tiền thuê nhà",
+   "example": {
+    "hanzi": "房租贵",
+    "pinyin": "fángzū guì",
+    "vi": "tiền thuê đắt"
+   }
+  },
+  {
+   "hanzi": "机会",
+   "pinyin": "jīhuì",
+   "hanViet": "cơ hội",
+   "pos": "Danh từ",
+   "vi": "cơ hội",
+   "example": {
+    "hanzi": "机会多",
+    "pinyin": "jīhuì duō",
+    "vi": "nhiều cơ hội"
+   }
+  },
+  {
+   "hanzi": "生活质量",
+   "pinyin": "shēnghuó zhìliàng",
+   "hanViet": "sinh hoạt chất lượng",
+   "pos": "Danh từ",
+   "vi": "chất lượng cuộc sống",
+   "example": {
+    "hanzi": "提高生活质量",
+    "pinyin": "tígāo shēnghuó zhìliàng",
+    "vi": "nâng chất lượng sống"
+   }
+  },
+  {
+   "hanzi": "远程",
+   "pinyin": "yuǎnchéng",
+   "hanViet": "viễn trình",
+   "pos": "Tính từ",
+   "vi": "từ xa",
+   "example": {
+    "hanzi": "远程办公",
+    "pinyin": "yuǎnchéng bàngōng",
+    "vi": "làm việc từ xa"
+   }
+  },
+  {
+   "hanzi": "申请",
+   "pinyin": "shēnqǐng",
+   "hanViet": "thân thỉnh",
+   "pos": "Động từ",
+   "vi": "xin, đăng ký",
+   "example": {
+    "hanzi": "申请成功",
+    "pinyin": "shēnqǐng chénggōng",
+    "vi": "xin thành công"
+   }
+  },
+  {
+   "hanzi": "两全其美",
+   "pinyin": "liǎngquán-qíměi",
+   "hanViet": "lưỡng toàn kỳ mỹ",
+   "pos": "Thành ngữ",
+   "vi": "vẹn cả đôi đường",
+   "example": {
+    "hanzi": "那就两全其美了",
+    "pinyin": "nà jiù liǎngquán-qíměi le",
+    "vi": "thế là vẹn cả đôi đường"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trần Lỗi mất bao lâu trên đường đi làm về?",
+   "audio": "上下班路上就要花两个小时。",
+   "options": [
+    "Hai tiếng",
+    "Một tiếng",
+    "Ba tiếng"
+   ],
+   "answer": 0,
+   "explain": "两个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "发展 nghĩa là gì?",
+   "options": [
+    "chất lượng cuộc sống",
+    "từ xa",
+    "phát triển (sự nghiệp)",
+    "xin"
+   ],
+   "answer": 2,
+   "explain": "发展 (fāzhǎn): phát triển (sự nghiệp)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn phản biện nhẹ \"nói thì vậy nhưng làm khó\". Câu nào đúng?",
+   "options": [
+    "话是这么说，但是做起来不容易。",
+    "你说的都是假的。",
+    "别这么说话。"
+   ],
+   "answer": 0,
+   "explain": "话是这么说，但是……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trần Lỗi định giải quyết thế nào?",
+   "options": [
+    "Xin làm việc từ xa",
+    "Nghỉ việc ngay",
+    "Chuyển sang Bắc Kinh"
+   ],
+   "answer": 0,
+   "explain": "申请远程办公."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "两全其美",
+     "vẹn cả đôi đường"
+    ],
+    [
+     "老家",
+     "quê nhà"
+    ],
+    [
+     "发展",
+     "phát triển (sự nghiệp)"
+    ],
+    [
+     "申请",
+     "xin"
+    ]
+   ],
+   "explain": "两全其美 vẹn cả đôi đường · 老家 quê nhà · 发展 phát triển (sự nghiệp) · 申请 xin."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "坐高铁",
+    "比坐汽车",
+    "快",
+    "得多"
+   ],
+   "vi": "Đi tàu cao tốc nhanh hơn đi ô tô nhiều.",
+   "explain": "比……得多."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "申请",
+   "answer": "shēnqǐng",
+   "vi": "xin",
+   "explain": "申请 đọc là shēnqǐng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在大城市生活压力太大了，房租贵，上下班路上就要花两个小时。",
+   "pinyin": "Zài dà chéngshì shēnghuó yālì tài dà le, fángzū guì, shàngxiàbān lùshang jiù yào huā liǎng ge xiǎoshí.",
+   "vi": "Sống ở thành phố lớn áp lực quá, tiền thuê nhà đắt, riêng đường đi làm về đã mất hai tiếng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "话是这么说，但是生活质量也很重要啊。在老家，下班就能陪父母吃饭。",
+   "pinyin": "Huà shì zhème shuō, dànshì shēnghuó zhìliàng yě hěn zhòngyào a. Zài lǎojiā, xiàbān jiù néng péi fùmǔ chīfàn.",
+   "vi": "Nói thì nói vậy, nhưng chất lượng cuộc sống cũng quan trọng. Ở quê, tan làm là được ăn cơm cùng bố mẹ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这倒是。而且现在很多工作都可以远程做，在哪儿都一样。",
+   "pinyin": "Zhè dàoshì. Érqiě xiànzài hěn duō gōngzuò dōu kěyǐ yuǎnchéng zuò, zài nǎr dōu yíyàng.",
+   "vi": "Cái này cũng đúng. Hơn nữa giờ nhiều việc có thể làm từ xa, ở đâu cũng như nhau."
+  }
+ ]
+}

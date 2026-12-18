@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-42",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 42,
+ "title": "Ôn: kỹ năng tóm lược",
+ "desc": "Ôn tập kỹ năng tóm lược đã học (đọc hai lượt, sáu yếu tố, chọn nhân vật, lược chi tiết, chuyển lời thoại, ngôi thứ ba, trình tự thời gian, tiêu đề) qua việc phân tích một đoạn gốc 200 chữ thành 80 chữ.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这段原文有两百字：\"那年冬天特别冷，北风呼呼地刮着。十二岁的小林每天天不亮就起床，走两个小时山路去上学……\"",
+   "pinyin": "Zhè duàn yuánwén yǒu liǎngbǎi zì: \"Nà nián dōngtiān tèbié lěng, běifēng hūhū de guā zhe. Shí'èr suì de Xiǎo Lín měi tiān tiān bú liàng jiù qǐchuáng, zǒu liǎng ge xiǎoshí shānlù qù shàngxué……\"",
+   "vi": "Đoạn gốc này có 200 chữ: \"Mùa đông năm ấy đặc biệt lạnh, gió bấc thổi vù vù. Tiểu Lâm mười hai tuổi ngày nào trời chưa sáng đã dậy, đi hai tiếng đường núi đến trường…\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我先找六要素：时间是那年冬天，人物是小林，地点是山村和学校。",
+   "pinyin": "Wǒ xiān zhǎo liù yàosù: shíjiān shì nà nián dōngtiān, rénwù shì Xiǎo Lín, dìdiǎn shì shāncūn hé xuéxiào.",
+   "vi": "Em tìm sáu yếu tố trước: thời gian là mùa đông năm ấy, nhân vật là Tiểu Lâm, địa điểm là làng núi và trường học."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"北风呼呼地刮着\"要不要留？",
+   "pinyin": "\"Běifēng hūhū de guā zhe\" yào bu yào liú?",
+   "vi": "\"Gió bấc thổi vù vù\" có giữ không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可以和\"特别冷\"合并，写成\"那年冬天格外寒冷\"就够了。",
+   "pinyin": "Kěyǐ hé \"tèbié lěng\" hébìng, xiě chéng \"nà nián dōngtiān géwài hánlěng\" jiù gòu le.",
+   "vi": "Có thể gộp với \"đặc biệt lạnh\", viết \"mùa đông năm ấy lạnh lạ thường\" là đủ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。原文里还有一段老师和小林的对话，老师说：\"以后下雪天你就别来了。\"小林说：\"我不怕冷，我想读书。\"",
+   "pinyin": "Hěn hǎo. Yuánwén li hái yǒu yí duàn lǎoshī hé Xiǎo Lín de duìhuà, lǎoshī shuō: \"Yǐhòu xià xuě tiān nǐ jiù bié lái le.\" Xiǎo Lín shuō: \"Wǒ bú pà lěng, wǒ xiǎng dúshū.\"",
+   "vi": "Rất tốt. Bài gốc còn đoạn thoại giữa thầy và Tiểu Lâm, thầy nói: \"Sau này ngày tuyết em đừng đến nữa.\" Tiểu Lâm nói: \"Em không sợ lạnh, em muốn đi học.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "转述成：\"老师劝他下雪天不必来上学，小林却表示自己不怕冷，只想读书。\"",
+   "pinyin": "Zhuǎnshù chéng: \"Lǎoshī quàn tā xià xuě tiān búbì lái shàngxué, Xiǎo Lín què biǎoshì zìjǐ bú pà lěng, zhǐ xiǎng dúshū.\"",
+   "vi": "Thuật lại thành: \"Thầy khuyên cậu ngày tuyết không cần đến lớp, Tiểu Lâm lại bày tỏ mình không sợ lạnh, chỉ muốn đi học.\""
+  }
+ ],
+ "lecture": [
+  "Bước 1: tìm sáu yếu tố (thời gian, địa điểm, nhân vật…).",
+  "Bước 2: nén tả cảnh (北风呼呼 + 特别冷 → 格外寒冷).",
+  "Bước 3: chuyển lời thoại thành lời kể (劝, 表示) và dùng 却 tạo đối lập.",
+  "Bước 4: kiểm tra ngôi thứ ba, trình tự thời gian, số chữ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lạ thường",
+   "formula": "格外 + Adj",
+   "examples": [
+    {
+     "hanzi": "那年冬天格外寒冷。",
+     "pinyin": "Nà nián dōngtiān géwài hánlěng.",
+     "vi": "Mùa đông năm ấy lạnh lạ thường."
+    }
+   ]
+  },
+  {
+   "title": "Khuyên … không cần",
+   "formula": "劝 + người + 不必 + V",
+   "examples": [
+    {
+     "hanzi": "老师劝他不必来上学。",
+     "pinyin": "Lǎoshī quàn tā búbì lái shàngxué.",
+     "vi": "Thầy khuyên cậu không cần đến lớp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tỉ lệ tóm lược ~2/5: đoạn gốc 200 chữ → khoảng 80 chữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "呼呼",
+   "pinyin": "hūhū",
+   "hanViet": "hô hô",
+   "pos": "Tượng thanh",
+   "vi": "vù vù",
+   "example": {
+    "hanzi": "风呼呼地刮",
+    "pinyin": "fēng hūhū de guā",
+    "vi": "gió thổi vù vù"
+   }
+  },
+  {
+   "hanzi": "刮",
+   "pinyin": "guā",
+   "hanViet": "quát",
+   "pos": "Động từ",
+   "vi": "thổi (gió)",
+   "example": {
+    "hanzi": "刮大风",
+    "pinyin": "guā dàfēng",
+    "vi": "gió to"
+   }
+  },
+  {
+   "hanzi": "天不亮",
+   "pinyin": "tiān bú liàng",
+   "hanViet": "thiên bất lượng",
+   "pos": "Cụm từ",
+   "vi": "trời chưa sáng",
+   "example": {
+    "hanzi": "天不亮就出门",
+    "pinyin": "tiān bú liàng jiù chūmén",
+    "vi": "trời chưa sáng đã ra đi"
+   }
+  },
+  {
+   "hanzi": "山路",
+   "pinyin": "shānlù",
+   "hanViet": "sơn lộ",
+   "pos": "Danh từ",
+   "vi": "đường núi",
+   "example": {
+    "hanzi": "走山路",
+    "pinyin": "zǒu shānlù",
+    "vi": "đi đường núi"
+   }
+  },
+  {
+   "hanzi": "格外",
+   "pinyin": "géwài",
+   "hanViet": "cách ngoại",
+   "pos": "Phó từ",
+   "vi": "lạ thường",
+   "example": {
+    "hanzi": "格外高兴",
+    "pinyin": "géwài gāoxìng",
+    "vi": "vui lạ thường"
+   }
+  },
+  {
+   "hanzi": "寒冷",
+   "pinyin": "hánlěng",
+   "hanViet": "hàn lãnh",
+   "pos": "Tính từ",
+   "vi": "lạnh giá",
+   "example": {
+    "hanzi": "天气寒冷",
+    "pinyin": "tiānqì hánlěng",
+    "vi": "trời lạnh giá"
+   }
+  },
+  {
+   "hanzi": "不必",
+   "pinyin": "búbì",
+   "hanViet": "bất tất",
+   "pos": "Phó từ",
+   "vi": "không cần",
+   "example": {
+    "hanzi": "不必担心",
+    "pinyin": "búbì dānxīn",
+    "vi": "không cần lo"
+   }
+  },
+  {
+   "hanzi": "读书",
+   "pinyin": "dúshū",
+   "hanViet": "độc thư",
+   "pos": "Động từ",
+   "vi": "đi học, đọc sách",
+   "example": {
+    "hanzi": "想读书",
+    "pinyin": "xiǎng dúshū",
+    "vi": "muốn đi học"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "格外 nghĩa là gì?",
+   "options": [
+    "lạ thường",
+    "đi học",
+    "không cần",
+    "đường núi"
+   ],
+   "answer": 0,
+   "explain": "格外 (géwài): lạ thường."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"北风呼呼地刮着，特别冷\" nên nén thế nào?",
+   "options": [
+    "那年冬天格外寒冷",
+    "北风呼呼地刮着特别特别冷",
+    "删掉时间"
+   ],
+   "answer": 0,
+   "explain": "Gộp tả cảnh thành một cụm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lời thầy \"以后下雪天你就别来了\" thuật lại bằng động từ nào hợp nhất?",
+   "options": [
+    "劝",
+    "骂",
+    "问"
+   ],
+   "answer": 0,
+   "explain": "劝 = khuyên."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "刮",
+     "thổi (gió)"
+    ],
+    [
+     "不必",
+     "không cần"
+    ],
+    [
+     "格外",
+     "lạ thường"
+    ],
+    [
+     "山路",
+     "đường núi"
+    ]
+   ],
+   "explain": "刮 thổi (gió) · 不必 không cần · 格外 lạ thường · 山路 đường núi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đoạn gốc 200 chữ nên tóm còn khoảng bao nhiêu?",
+   "options": [
+    "20 chữ",
+    "80 chữ",
+    "180 chữ"
+   ],
+   "answer": 1,
+   "explain": "Tỉ lệ ~2/5."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "那年冬天",
+   "after": "寒冷。",
+   "options": [
+    "格外",
+    "另外",
+    "以外"
+   ],
+   "answer": 0,
+   "vi": "Mùa đông năm ấy lạnh lạ thường.",
+   "explain": "格外 + Adj."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "老师",
+    "劝他",
+    "不必",
+    "来上学"
+   ],
+   "vi": "Thầy khuyên cậu không cần đến lớp.",
+   "explain": "劝 + người + 不必 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "寒冷",
+   "answer": "hánlěng",
+   "vi": "lạnh giá",
+   "explain": "寒冷 đọc là hánlěng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "读书",
+   "answer": "dúshū",
+   "vi": "đi học",
+   "explain": "读书 đọc là dúshū."
+  }
+ ]
+}

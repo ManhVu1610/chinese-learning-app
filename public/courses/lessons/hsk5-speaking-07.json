@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-07",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 7,
+ "title": "Thuyết phục người khác",
+ "desc": "Thuyết phục bằng lý do, lợi ích cụ thể và đáp lại sự lo ngại của người nghe.",
+ "grammar": "说服",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "陈磊，下个月公司组织去爬黄山，你一起去吧！",
+   "pinyin": "Chén Lěi, xià ge yuè gōngsī zǔzhī qù pá Huáng Shān, nǐ yìqǐ qù ba!",
+   "vi": "Trần Lỗi, tháng sau công ty tổ chức leo Hoàng Sơn, cậu đi cùng nhé!"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "算了吧，我体力不好，怕爬不上去。",
+   "pinyin": "Suàn le ba, wǒ tǐlì bù hǎo, pà pá bu shàngqù.",
+   "vi": "Thôi đi, sức mình kém, sợ leo không nổi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你放心，山上有缆车，累了就可以坐缆车。",
+   "pinyin": "Nǐ fàngxīn, shān shang yǒu lǎnchē, lèi le jiù kěyǐ zuò lǎnchē.",
+   "vi": "Cậu yên tâm, trên núi có cáp treo, mệt thì có thể đi cáp treo."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "可是要花两天时间，我手上的工作还没做完呢。",
+   "pinyin": "Kěshì yào huā liǎng tiān shíjiān, wǒ shǒu shang de gōngzuò hái méi zuò wán ne.",
+   "vi": "Nhưng mất hai ngày, việc trong tay mình còn chưa xong."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "正好是周末，不会耽误工作。再说，费用全部由公司出。",
+   "pinyin": "Zhènghǎo shì zhōumò, bú huì dānwu gōngzuò. Zàishuō, fèiyòng quánbù yóu gōngsī chū.",
+   "vi": "Đúng vào cuối tuần, không lỡ việc đâu. Hơn nữa, chi phí công ty trả toàn bộ."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "这么好的机会，听起来不去确实可惜。",
+   "pinyin": "Zhème hǎo de jīhuì, tīng qǐlai bú qù quèshí kěxī.",
+   "vi": "Cơ hội tốt vậy, nghe ra không đi thì đúng là tiếc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "就是嘛！而且黄山的日出特别美，错过了你一定会后悔的。",
+   "pinyin": "Jiùshì ma! Érqiě Huáng Shān de rìchū tèbié měi, cuòguò le nǐ yídìng huì hòuhuǐ de.",
+   "vi": "Đúng thế còn gì! Hơn nữa bình minh ở Hoàng Sơn đẹp lắm, bỏ lỡ cậu nhất định sẽ hối hận."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "好吧，你把我说服了，算我一个。",
+   "pinyin": "Hǎo ba, nǐ bǎ wǒ shuōfú le, suàn wǒ yí ge.",
+   "vi": "Thôi được, cậu thuyết phục được mình rồi, tính mình một suất."
+  }
+ ],
+ "lecture": [
+  "Thuyết phục từng bước: nghe lo ngại → giải tỏa (你放心，……) → thêm lợi ích (再说……) → cảm xúc (错过了会后悔的).",
+  "再说 = hơn nữa (khẩu ngữ), dùng để thêm lý do.",
+  "由 + người + V: do ai làm/chịu (费用由公司出).",
+  "Đồng ý cuối: 你把我说服了 / 算我一个."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Do ai chịu",
+   "formula": "N + 由 + người + V",
+   "examples": [
+    {
+     "hanzi": "费用全部由公司出。",
+     "pinyin": "Fèiyòng quánbù yóu gōngsī chū.",
+     "vi": "Chi phí công ty trả toàn bộ."
+    },
+    {
+     "hanzi": "这件事由我负责。",
+     "pinyin": "Zhè jiàn shì yóu wǒ fùzé.",
+     "vi": "Việc này do tôi phụ trách."
+    }
+   ]
+  },
+  {
+   "title": "Hơn nữa (khẩu ngữ)",
+   "formula": "lý do 1。再说，lý do 2",
+   "examples": [
+    {
+     "hanzi": "正好是周末，不会耽误工作。再说，费用全部由公司出。",
+     "pinyin": "Zhènghǎo shì zhōumò, bú huì dānwu gōngzuò. Zàishuō, fèiyòng quánbù yóu gōngsī chū.",
+     "vi": "Đúng cuối tuần, không lỡ việc. Hơn nữa công ty trả hết."
+    },
+    {
+     "hanzi": "太晚了，再说外面还在下雨，明天再去吧。",
+     "pinyin": "Tài wǎn le, zàishuō wàimiàn hái zài xià yǔ, míngtiān zài qù ba.",
+     "vi": "Muộn quá rồi, hơn nữa bên ngoài còn mưa, mai hãy đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "算我一个 = tính tôi một suất (nhận tham gia)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "组织",
+   "pinyin": "zǔzhī",
+   "hanViet": "tổ chức",
+   "pos": "Động từ",
+   "vi": "tổ chức",
+   "example": {
+    "hanzi": "公司组织",
+    "pinyin": "gōngsī zǔzhī",
+    "vi": "công ty tổ chức"
+   }
+  },
+  {
+   "hanzi": "体力",
+   "pinyin": "tǐlì",
+   "hanViet": "thể lực",
+   "pos": "Danh từ",
+   "vi": "sức lực",
+   "example": {
+    "hanzi": "体力不好",
+    "pinyin": "tǐlì bù hǎo",
+    "vi": "sức kém"
+   }
+  },
+  {
+   "hanzi": "缆车",
+   "pinyin": "lǎnchē",
+   "hanViet": "lãm xa",
+   "pos": "Danh từ",
+   "vi": "cáp treo",
+   "example": {
+    "hanzi": "坐缆车",
+    "pinyin": "zuò lǎnchē",
+    "vi": "đi cáp treo"
+   }
+  },
+  {
+   "hanzi": "耽误",
+   "pinyin": "dānwu",
+   "hanViet": "đam ngộ",
+   "pos": "Động từ",
+   "vi": "làm lỡ",
+   "example": {
+    "hanzi": "耽误工作",
+    "pinyin": "dānwu gōngzuò",
+    "vi": "lỡ việc"
+   }
+  },
+  {
+   "hanzi": "费用",
+   "pinyin": "fèiyòng",
+   "hanViet": "phí dụng",
+   "pos": "Danh từ",
+   "vi": "chi phí",
+   "example": {
+    "hanzi": "费用全部",
+    "pinyin": "fèiyòng quánbù",
+    "vi": "toàn bộ chi phí"
+   }
+  },
+  {
+   "hanzi": "可惜",
+   "pinyin": "kěxī",
+   "hanViet": "khả tích",
+   "pos": "Tính từ",
+   "vi": "đáng tiếc",
+   "example": {
+    "hanzi": "确实可惜",
+    "pinyin": "quèshí kěxī",
+    "vi": "đúng là tiếc"
+   }
+  },
+  {
+   "hanzi": "后悔",
+   "pinyin": "hòuhuǐ",
+   "hanViet": "hậu hối",
+   "pos": "Động từ",
+   "vi": "hối hận",
+   "example": {
+    "hanzi": "一定会后悔",
+    "pinyin": "yídìng huì hòuhuǐ",
+    "vi": "chắc chắn hối hận"
+   }
+  },
+  {
+   "hanzi": "说服",
+   "pinyin": "shuōfú",
+   "hanViet": "thuyết phục",
+   "pos": "Động từ",
+   "vi": "thuyết phục",
+   "example": {
+    "hanzi": "把我说服了",
+    "pinyin": "bǎ wǒ shuōfú le",
+    "vi": "thuyết phục được tôi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ai trả chi phí chuyến đi?",
+   "audio": "费用全部由公司出。",
+   "options": [
+    "Công ty",
+    "Mỗi người tự trả",
+    "Mỹ Linh"
+   ],
+   "answer": 0,
+   "explain": "由公司出."
+  },
+  {
+   "type": "choice",
+   "prompt": "组织 nghĩa là gì?",
+   "options": [
+    "thuyết phục",
+    "làm lỡ",
+    "hối hận",
+    "tổ chức"
+   ],
+   "answer": 3,
+   "explain": "组织 (zǔzhī): tổ chức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn thêm một lý do nữa khi thuyết phục. Từ nào phù hợp?",
+   "options": [
+    "再说",
+    "可是",
+    "难怪"
+   ],
+   "answer": 0,
+   "explain": "再说 = hơn nữa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lúc đầu Trần Lỗi lo điều gì?",
+   "options": [
+    "Sức kém và việc chưa xong",
+    "Sợ độ cao",
+    "Không có tiền"
+   ],
+   "answer": 0,
+   "explain": "体力不好，工作还没做完."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "费用",
+     "chi phí"
+    ],
+    [
+     "缆车",
+     "cáp treo"
+    ],
+    [
+     "后悔",
+     "hối hận"
+    ],
+    [
+     "组织",
+     "tổ chức"
+    ]
+   ],
+   "explain": "费用 chi phí · 缆车 cáp treo · 后悔 hối hận · 组织 tổ chức."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这件事",
+    "由",
+    "我",
+    "负责"
+   ],
+   "vi": "Việc này do tôi phụ trách.",
+   "explain": "由 + người + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "后悔",
+   "answer": "hòuhuǐ",
+   "vi": "hối hận",
+   "explain": "后悔 đọc là hòuhuǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "陈磊，下个月公司组织去爬黄山，你一起去吧！",
+   "pinyin": "Chén Lěi, xià ge yuè gōngsī zǔzhī qù pá Huáng Shān, nǐ yìqǐ qù ba!",
+   "vi": "Trần Lỗi, tháng sau công ty tổ chức leo Hoàng Sơn, cậu đi cùng nhé!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "正好是周末，不会耽误工作。再说，费用全部由公司出。",
+   "pinyin": "Zhènghǎo shì zhōumò, bú huì dānwu gōngzuò. Zàishuō, fèiyòng quánbù yóu gōngsī chū.",
+   "vi": "Đúng vào cuối tuần, không lỡ việc đâu. Hơn nữa, chi phí công ty trả toàn bộ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "就是嘛！而且黄山的日出特别美，错过了你一定会后悔的。",
+   "pinyin": "Jiùshì ma! Érqiě Huáng Shān de rìchū tèbié měi, cuòguò le nǐ yídìng huì hòuhuǐ de.",
+   "vi": "Đúng thế còn gì! Hơn nữa bình minh ở Hoàng Sơn đẹp lắm, bỏ lỡ cậu nhất định sẽ hối hận."
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "id": "hsk6-reading-06",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 6,
+ "title": "Thư khiếu nại",
+ "desc": "Đọc một thư khiếu nại gửi công ty chuyển phát: sự việc, thiệt hại, yêu cầu bồi thường, thời hạn trả lời; nhận biết giọng điệu lịch sự mà kiên quyết.",
+ "grammar": "投诉信",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ts": {
+   "name": "投诉信",
+   "hanViet": "Thư khiếu nại",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ts",
+   "hanzi": "顺达快递客户服务部：您好！我是贵公司的长期客户，现就一次快递事故向贵公司正式投诉。",
+   "pinyin": "Shùndá Kuàidì kèhù fúwùbù: Nín hǎo! Wǒ shì guì gōngsī de chángqī kèhù, xiàn jiù yí cì kuàidì shìgù xiàng guì gōngsī zhèngshì tóusù.",
+   "vi": "Phòng Chăm sóc khách hàng chuyển phát Thuận Đạt: Xin chào! Tôi là khách hàng lâu năm của quý công ty, nay xin chính thức khiếu nại về một sự cố chuyển phát."
+  },
+  {
+   "speaker": "ts",
+   "hanzi": "11月20日，我通过贵公司寄出一台笔记本电脑，运单号为SD20271120，并购买了保价服务。",
+   "pinyin": "11 yuè 20 rì, wǒ tōngguò guì gōngsī jì chū yì tái bǐjìběn diànnǎo, yùndānhào wéi SD20271120, bìng gòumǎi le bǎojià fúwù.",
+   "vi": "Ngày 20/11, tôi gửi một máy tính xách tay qua quý công ty, mã vận đơn SD20271120, đồng thời mua dịch vụ bảo hiểm giá trị hàng."
+  },
+  {
+   "speaker": "ts",
+   "hanzi": "按照承诺，包裹应在两天内送达，但收件人直到第六天才收到，而且外包装已经严重变形。",
+   "pinyin": "Ànzhào chéngnuò, bāoguǒ yīng zài liǎng tiān nèi sòngdá, dàn shōujiànrén zhídào dì liù tiān cái shōu dào, érqiě wài bāozhuāng yǐjīng yánzhòng biànxíng.",
+   "vi": "Theo cam kết, bưu kiện phải giao trong hai ngày, nhưng người nhận đến ngày thứ sáu mới nhận được, hơn nữa bao bì bên ngoài đã móp méo nghiêm trọng."
+  },
+  {
+   "speaker": "ts",
+   "hanzi": "打开后发现，电脑屏幕已经碎裂，无法开机。维修店的检测报告显示，维修费用为两千八百元。",
+   "pinyin": "Dǎkāi hòu fāxiàn, diànnǎo píngmù yǐjīng suìliè, wúfǎ kāijī. Wéixiūdiàn de jiǎncè bàogào xiǎnshì, wéixiū fèiyòng wéi liǎngqiān bābǎi yuán.",
+   "vi": "Mở ra phát hiện màn hình máy tính đã vỡ, không thể khởi động. Báo cáo kiểm tra của cửa hàng sửa chữa cho thấy chi phí sửa là 2.800 tệ."
+  },
+  {
+   "speaker": "ts",
+   "hanzi": "此后，我先后三次拨打客服电话，每次都被告知\"正在处理\"，至今没有任何结果。",
+   "pinyin": "Cǐhòu, wǒ xiānhòu sān cì bōdǎ kèfú diànhuà, měi cì dōu bèi gàozhī \"zhèngzài chǔlǐ\", zhìjīn méiyǒu rènhé jiéguǒ.",
+   "vi": "Sau đó, tôi lần lượt gọi tổng đài ba lần, lần nào cũng được báo \"đang xử lý\", đến nay không có kết quả nào."
+  },
+  {
+   "speaker": "ts",
+   "hanzi": "为此，我提出以下要求：一、全额赔偿维修费用；二、退还本次运费；三、对延误和处理不及时作出书面解释。",
+   "pinyin": "Wèicǐ, wǒ tíchū yǐxià yāoqiú: yī, quán'é péicháng wéixiū fèiyòng; èr, tuìhuán běn cì yùnfèi; sān, duì yánwù hé chǔlǐ bù jíshí zuòchū shūmiàn jiěshì.",
+   "vi": "Vì vậy, tôi đưa ra các yêu cầu sau: một, bồi thường toàn bộ chi phí sửa chữa; hai, hoàn lại phí vận chuyển lần này; ba, giải thích bằng văn bản về việc chậm trễ và xử lý không kịp thời."
+  },
+  {
+   "speaker": "ts",
+   "hanzi": "相关照片和检测报告已附在邮件中。请贵公司于本月三十日前给予答复。",
+   "pinyin": "Xiāngguān zhàopiàn hé jiǎncè bàogào yǐ fù zài yóujiàn zhōng. Qǐng guì gōngsī yú běn yuè sānshí rì qián jǐyǔ dáfù.",
+   "vi": "Ảnh và báo cáo kiểm tra liên quan đã đính kèm trong thư. Đề nghị quý công ty trả lời trước ngày 30 tháng này."
+  },
+  {
+   "speaker": "ts",
+   "hanzi": "如逾期未收到答复，我将向消费者协会反映此事。此致敬礼！客户：王芳",
+   "pinyin": "Rú yúqī wèi shōu dào dáfù, wǒ jiāng xiàng xiāofèizhě xiéhuì fǎnyìng cǐ shì. Cǐ zhì jìnglǐ! Kèhù: Wáng Fāng",
+   "vi": "Nếu quá hạn chưa nhận được trả lời, tôi sẽ phản ánh việc này lên Hội bảo vệ người tiêu dùng. Trân trọng! Khách hàng: Vương Phương"
+  }
+ ],
+ "lecture": [
+  "Bố cục thư khiếu nại: mở đầu (现就……正式投诉) → sự việc → thiệt hại → yêu cầu → thời hạn → hậu quả nếu không trả lời.",
+  "Bằng chứng cụ thể: ngày, mã vận đơn, số tiền, số lần gọi.",
+  "Yêu cầu liệt kê bằng 一、二、三; giọng lịch sự (贵公司, 请……给予答复) mà kiên quyết (如逾期……我将……).",
+  "Kết thư trang trọng: 此致敬礼."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Về việc",
+   "formula": "就 + vấn đề + V",
+   "examples": [
+    {
+     "hanzi": "现就一次快递事故正式投诉。",
+     "pinyin": "Xiàn jiù yí cì kuàidì shìgù zhèngshì tóusù.",
+     "vi": "Nay xin chính thức khiếu nại về một sự cố chuyển phát."
+    },
+    {
+     "hanzi": "双方就合作问题进行了讨论。",
+     "pinyin": "Shuāngfāng jiù hézuò wèntí jìnxíng le tǎolùn.",
+     "vi": "Hai bên đã thảo luận về vấn đề hợp tác."
+    }
+   ]
+  },
+  {
+   "title": "Nếu quá hạn",
+   "formula": "如逾期 + 未……，将……",
+   "examples": [
+    {
+     "hanzi": "如逾期未答复，我将向消协反映。",
+     "pinyin": "Rú yúqī wèi dáfù, wǒ jiāng xiàng xiāoxié fǎnyìng.",
+     "vi": "Nếu quá hạn chưa trả lời, tôi sẽ phản ánh lên Hội người tiêu dùng."
+    },
+    {
+     "hanzi": "如逾期未付款，合同自动解除。",
+     "pinyin": "Rú yúqī wèi fùkuǎn, hétong zìdòng jiěchú.",
+     "vi": "Nếu quá hạn chưa thanh toán, hợp đồng tự động chấm dứt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "运单号 = mã vận đơn; 保价 = bảo hiểm giá trị hàng; 消费者协会 (消协) = Hội bảo vệ người tiêu dùng; 此致敬礼 = trân trọng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "投诉",
+   "pinyin": "tóusù",
+   "hanViet": "đầu tố",
+   "pos": "Động từ",
+   "vi": "khiếu nại",
+   "example": {
+    "hanzi": "投诉服务",
+    "pinyin": "tóusù fúwù",
+    "vi": "khiếu nại dịch vụ"
+   }
+  },
+  {
+   "hanzi": "事故",
+   "pinyin": "shìgù",
+   "hanViet": "sự cố",
+   "pos": "Danh từ",
+   "vi": "sự cố, tai nạn",
+   "example": {
+    "hanzi": "交通事故",
+    "pinyin": "jiāotōng shìgù",
+    "vi": "tai nạn giao thông"
+   }
+  },
+  {
+   "hanzi": "包裹",
+   "pinyin": "bāoguǒ",
+   "hanViet": "bao khỏa",
+   "pos": "Danh từ",
+   "vi": "bưu kiện",
+   "example": {
+    "hanzi": "寄包裹",
+    "pinyin": "jì bāoguǒ",
+    "vi": "gửi bưu kiện"
+   }
+  },
+  {
+   "hanzi": "变形",
+   "pinyin": "biànxíng",
+   "hanViet": "biến hình",
+   "pos": "Động từ",
+   "vi": "biến dạng, móp",
+   "example": {
+    "hanzi": "严重变形",
+    "pinyin": "yánzhòng biànxíng",
+    "vi": "móp nghiêm trọng"
+   }
+  },
+  {
+   "hanzi": "赔偿",
+   "pinyin": "péicháng",
+   "hanViet": "bồi thường",
+   "pos": "Động từ",
+   "vi": "bồi thường",
+   "example": {
+    "hanzi": "全额赔偿",
+    "pinyin": "quán'é péicháng",
+    "vi": "bồi thường toàn bộ"
+   }
+  },
+  {
+   "hanzi": "延误",
+   "pinyin": "yánwù",
+   "hanViet": "diên ngộ",
+   "pos": "Động từ",
+   "vi": "chậm trễ",
+   "example": {
+    "hanzi": "航班延误",
+    "pinyin": "hángbān yánwù",
+    "vi": "chuyến bay chậm"
+   }
+  },
+  {
+   "hanzi": "答复",
+   "pinyin": "dáfù",
+   "hanViet": "đáp phục",
+   "pos": "Danh từ",
+   "vi": "trả lời (chính thức)",
+   "example": {
+    "hanzi": "给予答复",
+    "pinyin": "jǐyǔ dáfù",
+    "vi": "đưa ra trả lời"
+   }
+  },
+  {
+   "hanzi": "逾期",
+   "pinyin": "yúqī",
+   "hanViet": "du kỳ",
+   "pos": "Động từ",
+   "vi": "quá hạn",
+   "example": {
+    "hanzi": "逾期不候",
+    "pinyin": "yúqī bú hòu",
+    "vi": "quá hạn không chờ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "变形 nghĩa là gì?",
+   "options": [
+    "sự cố",
+    "biến dạng",
+    "chậm trễ",
+    "quá hạn"
+   ],
+   "answer": 1,
+   "explain": "变形 (biànxíng): biến dạng, móp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo cam kết, bưu kiện phải giao trong bao lâu?",
+   "options": [
+    "Hai ngày",
+    "Sáu ngày",
+    "Một tuần"
+   ],
+   "answer": 0,
+   "explain": "应在两天内送达."
+  },
+  {
+   "type": "choice",
+   "prompt": "Yêu cầu nào KHÔNG có trong thư?",
+   "options": [
+    "Bồi thường chi phí sửa",
+    "Hoàn phí vận chuyển",
+    "Đổi một máy tính mới"
+   ],
+   "answer": 2,
+   "explain": "一、赔偿维修费；二、退还运费；三、书面解释."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "事故",
+     "sự cố"
+    ],
+    [
+     "包裹",
+     "bưu kiện"
+    ],
+    [
+     "答复",
+     "trả lời (chính thức)"
+    ],
+    [
+     "延误",
+     "chậm trễ"
+    ]
+   ],
+   "explain": "事故 sự cố · 包裹 bưu kiện · 答复 trả lời (chính thức) · 延误 chậm trễ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "双方",
+   "after": "合作问题进行了讨论。",
+   "options": [
+    "就",
+    "把",
+    "被"
+   ],
+   "answer": 0,
+   "vi": "Hai bên đã thảo luận về vấn đề hợp tác.",
+   "explain": "就 + vấn đề + 进行讨论."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "如逾期",
+    "未答复",
+    "我",
+    "将",
+    "向消协反映"
+   ],
+   "vi": "Nếu quá hạn chưa trả lời, tôi sẽ phản ánh lên Hội người tiêu dùng.",
+   "explain": "如逾期未……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "赔偿",
+   "answer": "péicháng",
+   "vi": "bồi thường",
+   "explain": "赔偿 đọc là péicháng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "为此，我提出以下要求：一、全额赔偿维修费用；二、退还本次运费；三、对延误和处理不及时作出书面解释。",
+   "pinyin": "Wèicǐ, wǒ tíchū yǐxià yāoqiú: yī, quán'é péicháng wéixiū fèiyòng; èr, tuìhuán běn cì yùnfèi; sān, duì yánwù hé chǔlǐ bù jíshí zuòchū shūmiàn jiěshì.",
+   "vi": "Vì vậy, tôi đưa ra các yêu cầu sau: một, bồi thường toàn bộ chi phí sửa chữa; hai, hoàn lại phí vận chuyển lần này; ba, giải thích bằng văn bản về việc chậm trễ và xử lý không kịp thời."
+  }
+ ]
+}

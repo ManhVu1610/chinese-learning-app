@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-10",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 10,
+ "title": "Phàn nàn và khiếu nại",
+ "desc": "Khiếu nại dịch vụ một cách rõ ràng, có căn cứ và nêu yêu cầu cụ thể.",
+ "grammar": "投诉",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "kf": {
+   "name": "客服",
+   "hanViet": "Nhân viên CSKH",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "kf",
+   "hanzi": "您好，这里是客服中心，请问有什么可以帮您？",
+   "pinyin": "Nín hǎo, zhèlǐ shì kèfú zhōngxīn, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+   "vi": "Xin chào, đây là trung tâm CSKH, xin hỏi tôi có thể giúp gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你好，我上周在你们网站买了一台洗衣机，到现在还没送到。",
+   "pinyin": "Nǐ hǎo, wǒ shàng zhōu zài nǐmen wǎngzhàn mǎi le yì tái xǐyījī, dào xiànzài hái méi sòng dào.",
+   "vi": "Chào chị, tuần trước tôi mua một máy giặt trên trang của các chị, đến giờ vẫn chưa giao."
+  },
+  {
+   "speaker": "kf",
+   "hanzi": "非常抱歉，请您提供一下订单号。",
+   "pinyin": "Fēicháng bàoqiàn, qǐng nín tígōng yíxià dìngdānhào.",
+   "vi": "Rất xin lỗi, phiền chị cung cấp mã đơn hàng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "订单号是2023156。当时说三天之内送到，可是已经过了一个星期了。",
+   "pinyin": "Dìngdānhào shì èr líng èr sān yāo wǔ liù. Dāngshí shuō sān tiān zhī nèi sòng dào, kěshì yǐjīng guò le yí ge xīngqī le.",
+   "vi": "Mã đơn là 2023156. Lúc đó nói trong vòng ba ngày giao, nhưng đã qua một tuần rồi."
+  },
+  {
+   "speaker": "kf",
+   "hanzi": "我查了一下，是物流那边出了问题，给您添麻烦了。",
+   "pinyin": "Wǒ chá le yíxià, shì wùliú nàbiān chū le wèntí, gěi nín tiān máfan le.",
+   "vi": "Tôi kiểm tra rồi, là bên vận chuyển có vấn đề, làm phiền chị rồi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我希望你们明天之内必须送到，否则我要求退款。",
+   "pinyin": "Wǒ xīwàng nǐmen míngtiān zhī nèi bìxū sòng dào, fǒuzé wǒ yāoqiú tuìkuǎn.",
+   "vi": "Tôi mong các chị trong ngày mai phải giao tới, nếu không tôi yêu cầu hoàn tiền."
+  },
+  {
+   "speaker": "kf",
+   "hanzi": "好的，我们保证明天上午送到，另外再送您一张一百元的优惠券。",
+   "pinyin": "Hǎo de, wǒmen bǎozhèng míngtiān shàngwǔ sòng dào, lìngwài zài sòng nín yì zhāng yìbǎi yuán de yōuhuìquàn.",
+   "vi": "Vâng, chúng tôi đảm bảo sáng mai giao tới, ngoài ra tặng chị thêm một phiếu giảm giá 100 tệ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好吧，希望这次别再出问题了。",
+   "pinyin": "Hǎo ba, xīwàng zhè cì bié zài chū wèntí le.",
+   "vi": "Thôi được, mong lần này đừng có vấn đề nữa."
+  }
+ ],
+ "lecture": [
+  "Khiếu nại 4 bước: nêu việc (买了……还没……) → căn cứ (订单号, 当时说……) → yêu cầu (希望……) → hậu quả (否则……).",
+  "Giữ giọng bình tĩnh, nói số liệu cụ thể.",
+  "Nhân viên thường đáp: 非常抱歉 / 给您添麻烦了 / 我们保证…….",
+  "否则 = nếu không thì, dùng nêu điều kiện cứng rắn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nếu không thì",
+   "formula": "yêu cầu，否则 + hậu quả",
+   "examples": [
+    {
+     "hanzi": "明天之内必须送到，否则我要求退款。",
+     "pinyin": "Míngtiān zhī nèi bìxū sòng dào, fǒuzé wǒ yāoqiú tuìkuǎn.",
+     "vi": "Trong ngày mai phải giao tới, nếu không tôi yêu cầu hoàn tiền."
+    },
+    {
+     "hanzi": "快点儿走吧，否则就赶不上火车了。",
+     "pinyin": "Kuài diǎnr zǒu ba, fǒuzé jiù gǎn bu shàng huǒchē le.",
+     "vi": "Đi nhanh lên, nếu không sẽ lỡ tàu."
+    }
+   ]
+  },
+  {
+   "title": "Trong vòng",
+   "formula": "thời gian + 之内 + V",
+   "examples": [
+    {
+     "hanzi": "当时说三天之内送到。",
+     "pinyin": "Dāngshí shuō sān tiān zhī nèi sòng dào.",
+     "vi": "Lúc đó nói trong vòng ba ngày giao tới."
+    },
+    {
+     "hanzi": "请在一周之内回复。",
+     "pinyin": "Qǐng zài yì zhōu zhī nèi huífù.",
+     "vi": "Vui lòng trả lời trong vòng một tuần."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "客服 = chăm sóc khách hàng; 订单号 = mã đơn hàng; 优惠券 = phiếu giảm giá."
+ ],
+ "vocab": [
+  {
+   "hanzi": "客服",
+   "pinyin": "kèfú",
+   "hanViet": "khách phục",
+   "pos": "Danh từ",
+   "vi": "CSKH",
+   "example": {
+    "hanzi": "客服中心",
+    "pinyin": "kèfú zhōngxīn",
+    "vi": "trung tâm CSKH"
+   }
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "hanViet": "đính đơn",
+   "pos": "Danh từ",
+   "vi": "đơn hàng",
+   "example": {
+    "hanzi": "订单号",
+    "pinyin": "dìngdānhào",
+    "vi": "mã đơn hàng"
+   }
+  },
+  {
+   "hanzi": "抱歉",
+   "pinyin": "bàoqiàn",
+   "hanViet": "bão khiểm",
+   "pos": "Tính từ",
+   "vi": "xin lỗi, áy náy",
+   "example": {
+    "hanzi": "非常抱歉",
+    "pinyin": "fēicháng bàoqiàn",
+    "vi": "rất xin lỗi"
+   }
+  },
+  {
+   "hanzi": "物流",
+   "pinyin": "wùliú",
+   "hanViet": "vật lưu",
+   "pos": "Danh từ",
+   "vi": "vận chuyển, logistics",
+   "example": {
+    "hanzi": "物流问题",
+    "pinyin": "wùliú wèntí",
+    "vi": "vấn đề vận chuyển"
+   }
+  },
+  {
+   "hanzi": "否则",
+   "pinyin": "fǒuzé",
+   "hanViet": "phủ tắc",
+   "pos": "Liên từ",
+   "vi": "nếu không thì",
+   "example": {
+    "hanzi": "否则退款",
+    "pinyin": "fǒuzé tuìkuǎn",
+    "vi": "nếu không thì hoàn tiền"
+   }
+  },
+  {
+   "hanzi": "退款",
+   "pinyin": "tuìkuǎn",
+   "hanViet": "thoái khoản",
+   "pos": "Động từ",
+   "vi": "hoàn tiền",
+   "example": {
+    "hanzi": "要求退款",
+    "pinyin": "yāoqiú tuìkuǎn",
+    "vi": "yêu cầu hoàn tiền"
+   }
+  },
+  {
+   "hanzi": "保证",
+   "pinyin": "bǎozhèng",
+   "hanViet": "bảo chứng",
+   "pos": "Động từ",
+   "vi": "đảm bảo",
+   "example": {
+    "hanzi": "保证送到",
+    "pinyin": "bǎozhèng sòng dào",
+    "vi": "đảm bảo giao tới"
+   }
+  },
+  {
+   "hanzi": "优惠券",
+   "pinyin": "yōuhuìquàn",
+   "hanViet": "ưu huệ khoán",
+   "pos": "Danh từ",
+   "vi": "phiếu giảm giá",
+   "example": {
+    "hanzi": "一张优惠券",
+    "pinyin": "yì zhāng yōuhuìquàn",
+    "vi": "một phiếu giảm giá"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lúc mua, cửa hàng hứa giao trong bao lâu?",
+   "audio": "当时说三天之内送到。",
+   "options": [
+    "Ba ngày",
+    "Một tuần",
+    "Một ngày"
+   ],
+   "answer": 0,
+   "explain": "三天之内."
+  },
+  {
+   "type": "choice",
+   "prompt": "优惠券 nghĩa là gì?",
+   "options": [
+    "đơn hàng",
+    "phiếu giảm giá",
+    "đảm bảo",
+    "vận chuyển"
+   ],
+   "answer": 1,
+   "explain": "优惠券 (yōuhuìquàn): phiếu giảm giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nêu yêu cầu cứng rắn khi khiếu nại. Câu nào phù hợp?",
+   "options": [
+    "请明天之内送到，否则我要求退款。",
+    "随便你们吧。",
+    "你们太差了！"
+   ],
+   "answer": 0,
+   "explain": "Yêu cầu + 否则."
+  },
+  {
+   "type": "choice",
+   "prompt": "Công ty bù đắp cho Mỹ Linh thế nào?",
+   "options": [
+    "Phiếu giảm giá 100 tệ",
+    "Hoàn tiền toàn bộ",
+    "Tặng máy giặt mới"
+   ],
+   "answer": 0,
+   "explain": "一百元的优惠券."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "否则",
+     "nếu không thì"
+    ],
+    [
+     "抱歉",
+     "xin lỗi"
+    ],
+    [
+     "客服",
+     "CSKH"
+    ],
+    [
+     "物流",
+     "vận chuyển"
+    ]
+   ],
+   "explain": "否则 nếu không thì · 抱歉 xin lỗi · 客服 CSKH · 物流 vận chuyển."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "快点儿走吧，",
+    "否则",
+    "就赶不上",
+    "火车了"
+   ],
+   "vi": "Đi nhanh lên, nếu không sẽ lỡ tàu.",
+   "explain": "否则 + hậu quả."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "客服",
+   "answer": "kèfú",
+   "vi": "CSKH",
+   "explain": "客服 đọc là kèfú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你好，我上周在你们网站买了一台洗衣机，到现在还没送到。",
+   "pinyin": "Nǐ hǎo, wǒ shàng zhōu zài nǐmen wǎngzhàn mǎi le yì tái xǐyījī, dào xiànzài hái méi sòng dào.",
+   "vi": "Chào chị, tuần trước tôi mua một máy giặt trên trang của các chị, đến giờ vẫn chưa giao."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "订单号是2023156。当时说三天之内送到，可是已经过了一个星期了。",
+   "pinyin": "Dìngdānhào shì èr líng èr sān yāo wǔ liù. Dāngshí shuō sān tiān zhī nèi sòng dào, kěshì yǐjīng guò le yí ge xīngqī le.",
+   "vi": "Mã đơn là 2023156. Lúc đó nói trong vòng ba ngày giao, nhưng đã qua một tuần rồi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好的，我们保证明天上午送到，另外再送您一张一百元的优惠券。",
+   "pinyin": "Hǎo de, wǒmen bǎozhèng míngtiān shàngwǔ sòng dào, lìngwài zài sòng nín yì zhāng yìbǎi yuán de yōuhuìquàn.",
+   "vi": "Vâng, chúng tôi đảm bảo sáng mai giao tới, ngoài ra tặng chị thêm một phiếu giảm giá 100 tệ."
+  }
+ ]
+}

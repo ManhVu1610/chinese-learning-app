@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-14",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 14,
+ "title": "Báo cáo công việc với cấp trên",
+ "desc": "Báo cáo tiến độ, kết quả và vấn đề một cách ngắn gọn, có số liệu.",
+ "grammar": "汇报",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zj": {
+   "name": "赵总",
+   "hanViet": "Giám đốc Triệu",
+   "color": "sage"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zj",
+   "hanzi": "美玲，上个月的销售情况怎么样？",
+   "pinyin": "Měilíng, shàng ge yuè de xiāoshòu qíngkuàng zěnmeyàng?",
+   "vi": "Mỹ Linh, tình hình bán hàng tháng trước thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "赵总，我简单汇报一下。上个月一共接待了八百位游客，比去年同期增长了百分之二十。",
+   "pinyin": "Zhào zǒng, wǒ jiǎndān huìbào yíxià. Shàng ge yuè yígòng jiēdài le bābǎi wèi yóukè, bǐ qùnián tóngqī zēngzhǎng le bǎi fēn zhī èrshí.",
+   "vi": "Thưa giám đốc Triệu, tôi xin báo cáo ngắn gọn. Tháng trước đón tổng cộng 800 du khách, tăng 20% so với cùng kỳ năm ngoái."
+  },
+  {
+   "speaker": "zj",
+   "hanzi": "不错。主要是哪条线路卖得好？",
+   "pinyin": "Búcuò. Zhǔyào shì nǎ tiáo xiànlù mài de hǎo?",
+   "vi": "Tốt. Chủ yếu tuyến nào bán chạy?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "越南中部的线路最受欢迎，占了总人数的一半左右。",
+   "pinyin": "Yuènán zhōngbù de xiànlù zuì shòu huānyíng, zhàn le zǒng rénshù de yíbàn zuǒyòu.",
+   "vi": "Tuyến miền Trung Việt Nam được ưa chuộng nhất, chiếm khoảng một nửa tổng số khách."
+  },
+  {
+   "speaker": "zj",
+   "hanzi": "有没有遇到什么问题？",
+   "pinyin": "Yǒu méiyǒu yùdào shénme wèntí?",
+   "vi": "Có gặp vấn đề gì không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "有一个问题：旺季酒店房间紧张，有几个团差点儿订不到房。",
+   "pinyin": "Yǒu yí ge wèntí: wàngjì jiǔdiàn fángjiān jǐnzhāng, yǒu jǐ ge tuán chàdiǎnr dìng bu dào fáng.",
+   "vi": "Có một vấn đề: mùa cao điểm phòng khách sạn khan hiếm, có mấy đoàn suýt không đặt được phòng."
+  },
+  {
+   "speaker": "zj",
+   "hanzi": "你有什么解决办法？",
+   "pinyin": "Nǐ yǒu shénme jiějué bànfǎ?",
+   "vi": "Cô có giải pháp gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我建议跟几家酒店签长期合同，提前锁定房间。",
+   "pinyin": "Wǒ jiànyì gēn jǐ jiā jiǔdiàn qiān chángqī hétong, tíqián suǒdìng fángjiān.",
+   "vi": "Tôi đề nghị ký hợp đồng dài hạn với vài khách sạn, chốt phòng trước."
+  }
+ ],
+ "lecture": [
+  "Báo cáo 3 phần: kết quả (số liệu) → điểm nổi bật → vấn đề + giải pháp.",
+  "Mở đầu: 我简单汇报一下.",
+  "So sánh số liệu: 比去年同期增长了百分之……; tỉ lệ: 占……的一半.",
+  "Có vấn đề thì luôn kèm đề xuất: 我建议……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tăng so với",
+   "formula": "比 + mốc + 增长了 + số",
+   "examples": [
+    {
+     "hanzi": "比去年同期增长了百分之二十。",
+     "pinyin": "Bǐ qùnián tóngqī zēngzhǎng le bǎi fēn zhī èrshí.",
+     "vi": "Tăng 20% so với cùng kỳ năm ngoái."
+    },
+    {
+     "hanzi": "今年的收入比去年增长了一倍。",
+     "pinyin": "Jīnnián de shōurù bǐ qùnián zēngzhǎng le yí bèi.",
+     "vi": "Thu nhập năm nay tăng gấp đôi so với năm ngoái."
+    }
+   ]
+  },
+  {
+   "title": "Chiếm",
+   "formula": "A + 占 + tổng + 的 + tỉ lệ",
+   "examples": [
+    {
+     "hanzi": "越南中部的线路占了总人数的一半左右。",
+     "pinyin": "Yuènán zhōngbù de xiànlù zhàn le zǒng rénshù de yíbàn zuǒyòu.",
+     "vi": "Tuyến miền Trung chiếm khoảng một nửa tổng số khách."
+    },
+    {
+     "hanzi": "女生占全班的百分之六十。",
+     "pinyin": "Nǚshēng zhàn quán bān de bǎi fēn zhī liùshí.",
+     "vi": "Nữ sinh chiếm 60% cả lớp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "赵总 = cách gọi giám đốc họ Triệu (总 = 总经理); 同期 = cùng kỳ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "销售",
+   "pinyin": "xiāoshòu",
+   "hanViet": "tiêu thụ",
+   "pos": "Danh từ",
+   "vi": "bán hàng",
+   "example": {
+    "hanzi": "销售情况",
+    "pinyin": "xiāoshòu qíngkuàng",
+    "vi": "tình hình bán hàng"
+   }
+  },
+  {
+   "hanzi": "汇报",
+   "pinyin": "huìbào",
+   "hanViet": "hội báo",
+   "pos": "Động từ",
+   "vi": "báo cáo",
+   "example": {
+    "hanzi": "简单汇报",
+    "pinyin": "jiǎndān huìbào",
+    "vi": "báo cáo ngắn gọn"
+   }
+  },
+  {
+   "hanzi": "同期",
+   "pinyin": "tóngqī",
+   "hanViet": "đồng kỳ",
+   "pos": "Danh từ",
+   "vi": "cùng kỳ",
+   "example": {
+    "hanzi": "去年同期",
+    "pinyin": "qùnián tóngqī",
+    "vi": "cùng kỳ năm ngoái"
+   }
+  },
+  {
+   "hanzi": "增长",
+   "pinyin": "zēngzhǎng",
+   "hanViet": "tăng trưởng",
+   "pos": "Động từ",
+   "vi": "tăng",
+   "example": {
+    "hanzi": "增长百分之二十",
+    "pinyin": "zēngzhǎng bǎi fēn zhī èrshí",
+    "vi": "tăng 20%"
+   }
+  },
+  {
+   "hanzi": "占",
+   "pinyin": "zhàn",
+   "hanViet": "chiếm",
+   "pos": "Động từ",
+   "vi": "chiếm",
+   "example": {
+    "hanzi": "占一半",
+    "pinyin": "zhàn yíbàn",
+    "vi": "chiếm một nửa"
+   }
+  },
+  {
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "hanViet": "khẩn trương",
+   "pos": "Tính từ",
+   "vi": "khan hiếm, căng",
+   "example": {
+    "hanzi": "房间紧张",
+    "pinyin": "fángjiān jǐnzhāng",
+    "vi": "phòng khan hiếm"
+   }
+  },
+  {
+   "hanzi": "合同",
+   "pinyin": "hétong",
+   "hanViet": "hợp đồng",
+   "pos": "Danh từ",
+   "vi": "hợp đồng",
+   "example": {
+    "hanzi": "签合同",
+    "pinyin": "qiān hétong",
+    "vi": "ký hợp đồng"
+   }
+  },
+  {
+   "hanzi": "锁定",
+   "pinyin": "suǒdìng",
+   "hanViet": "tỏa định",
+   "pos": "Động từ",
+   "vi": "chốt, khóa lại",
+   "example": {
+    "hanzi": "锁定房间",
+    "pinyin": "suǒdìng fángjiān",
+    "vi": "chốt phòng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Số khách tháng trước tăng bao nhiêu so với cùng kỳ?",
+   "audio": "比去年同期增长了百分之二十。",
+   "options": [
+    "20%",
+    "10%",
+    "50%"
+   ],
+   "answer": 0,
+   "explain": "增长了百分之二十."
+  },
+  {
+   "type": "choice",
+   "prompt": "锁定 nghĩa là gì?",
+   "options": [
+    "chốt",
+    "cùng kỳ",
+    "báo cáo",
+    "chiếm"
+   ],
+   "answer": 0,
+   "explain": "锁定 (suǒdìng): chốt, khóa lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn bắt đầu báo cáo với sếp. Câu nào phù hợp?",
+   "options": [
+    "我简单汇报一下。",
+    "我跟你说个事儿。",
+    "你听好了。"
+   ],
+   "answer": 0,
+   "explain": "Mở đầu trang trọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh đề xuất giải pháp gì?",
+   "options": [
+    "Ký hợp đồng dài hạn với khách sạn",
+    "Giảm số đoàn",
+    "Tăng giá tour"
+   ],
+   "answer": 0,
+   "explain": "签长期合同，提前锁定房间."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "同期",
+     "cùng kỳ"
+    ],
+    [
+     "汇报",
+     "báo cáo"
+    ],
+    [
+     "紧张",
+     "khan hiếm"
+    ],
+    [
+     "销售",
+     "bán hàng"
+    ]
+   ],
+   "explain": "同期 cùng kỳ · 汇报 báo cáo · 紧张 khan hiếm · 销售 bán hàng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "女生",
+    "占",
+    "全班的",
+    "百分之六十"
+   ],
+   "vi": "Nữ sinh chiếm 60% cả lớp.",
+   "explain": "占 + tỉ lệ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "汇报",
+   "answer": "huìbào",
+   "vi": "báo cáo",
+   "explain": "汇报 đọc là huìbào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "赵总，我简单汇报一下。上个月一共接待了八百位游客，比去年同期增长了百分之二十。",
+   "pinyin": "Zhào zǒng, wǒ jiǎndān huìbào yíxià. Shàng ge yuè yígòng jiēdài le bābǎi wèi yóukè, bǐ qùnián tóngqī zēngzhǎng le bǎi fēn zhī èrshí.",
+   "vi": "Thưa giám đốc Triệu, tôi xin báo cáo ngắn gọn. Tháng trước đón tổng cộng 800 du khách, tăng 20% so với cùng kỳ năm ngoái."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "越南中部的线路最受欢迎，占了总人数的一半左右。",
+   "pinyin": "Yuènán zhōngbù de xiànlù zuì shòu huānyíng, zhàn le zǒng rénshù de yíbàn zuǒyòu.",
+   "vi": "Tuyến miền Trung Việt Nam được ưa chuộng nhất, chiếm khoảng một nửa tổng số khách."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有一个问题：旺季酒店房间紧张，有几个团差点儿订不到房。",
+   "pinyin": "Yǒu yí ge wèntí: wàngjì jiǔdiàn fángjiān jǐnzhāng, yǒu jǐ ge tuán chàdiǎnr dìng bu dào fáng.",
+   "vi": "Có một vấn đề: mùa cao điểm phòng khách sạn khan hiếm, có mấy đoàn suýt không đặt được phòng."
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "hsk6-reading-09",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 9,
+ "title": "Bản tin tài chính",
+ "desc": "Đọc bản tin tài chính tóm tắt của một doanh nghiệp: doanh thu, lợi nhuận, tăng giảm so với cùng kỳ, nguyên nhân và dự báo; làm quen cách diễn đạt số liệu.",
+ "grammar": "财务简报",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "cw": {
+   "name": "简报",
+   "hanViet": "Bản tin",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cw",
+   "hanzi": "据公司第三季度财务简报，本季度营业收入达到八点六亿元，同比增长百分之十二。",
+   "pinyin": "Jù gōngsī dì sān jìdù cáiwù jiǎnbào, běn jìdù yíngyè shōurù dádào bā diǎn liù yì yuán, tóngbǐ zēngzhǎng bǎi fēn zhī shí'èr.",
+   "vi": "Theo bản tin tài chính quý 3 của công ty, doanh thu quý này đạt 860 triệu tệ, tăng 12% so với cùng kỳ."
+  },
+  {
+   "speaker": "cw",
+   "hanzi": "然而，净利润仅为五千万元，与去年同期相比下降了百分之八。",
+   "pinyin": "Rán'ér, jìng lìrùn jǐn wéi wǔqiān wàn yuán, yǔ qùnián tóngqī xiāngbǐ xiàjiàng le bǎi fēn zhī bā.",
+   "vi": "Tuy nhiên, lợi nhuận ròng chỉ 50 triệu tệ, giảm 8% so với cùng kỳ năm ngoái."
+  },
+  {
+   "speaker": "cw",
+   "hanzi": "收入增长而利润下滑，主要原因在于原材料价格持续上涨，生产成本明显提高。",
+   "pinyin": "Shōurù zēngzhǎng ér lìrùn xiàhuá, zhǔyào yuányīn zàiyú yuáncáiliào jiàgé chíxù shàngzhǎng, shēngchǎn chéngběn míngxiǎn tígāo.",
+   "vi": "Doanh thu tăng mà lợi nhuận giảm, nguyên nhân chính là giá nguyên liệu liên tục tăng, chi phí sản xuất tăng rõ rệt."
+  },
+  {
+   "speaker": "cw",
+   "hanzi": "此外，公司加大了海外市场的投入，广告和渠道费用较上季度增加了三成。",
+   "pinyin": "Cǐwài, gōngsī jiādà le hǎiwài shìchǎng de tóurù, guǎnggào hé qúdào fèiyòng jiào shàng jìdù zēngjiā le sān chéng.",
+   "vi": "Ngoài ra, công ty tăng đầu tư thị trường nước ngoài, chi phí quảng cáo và kênh phân phối tăng 30% so với quý trước."
+  },
+  {
+   "speaker": "cw",
+   "hanzi": "从业务结构来看，线上销售占总收入的比重首次超过一半，达到百分之五十三。",
+   "pinyin": "Cóng yèwù jiégòu lái kàn, xiànshàng xiāoshòu zhàn zǒng shōurù de bǐzhòng shǒucì chāoguò yíbàn, dádào bǎi fēn zhī wǔshísān.",
+   "vi": "Xét theo cơ cấu kinh doanh, bán hàng trực tuyến lần đầu chiếm hơn một nửa tổng doanh thu, đạt 53%."
+  },
+  {
+   "speaker": "cw",
+   "hanzi": "海外收入虽然只占百分之十五，但增速最快，比去年同期翻了一番。",
+   "pinyin": "Hǎiwài shōurù suīrán zhǐ zhàn bǎi fēn zhī shíwǔ, dàn zēngsù zuì kuài, bǐ qùnián tóngqī fān le yì fān.",
+   "vi": "Doanh thu nước ngoài tuy chỉ chiếm 15% nhưng tăng nhanh nhất, gấp đôi so với cùng kỳ năm ngoái."
+  },
+  {
+   "speaker": "cw",
+   "hanzi": "管理层预计，随着原材料价格趋于稳定，第四季度利润有望回升。",
+   "pinyin": "Guǎnlǐcéng yùjì, suízhe yuáncáiliào jiàgé qūyú wěndìng, dì sì jìdù lìrùn yǒuwàng huíshēng.",
+   "vi": "Ban lãnh đạo dự báo, khi giá nguyên liệu dần ổn định, lợi nhuận quý 4 có triển vọng tăng trở lại."
+  },
+  {
+   "speaker": "cw",
+   "hanzi": "公司表示，将继续控制成本，同时把海外市场作为未来三年的发展重点。",
+   "pinyin": "Gōngsī biǎoshì, jiāng jìxù kòngzhì chéngběn, tóngshí bǎ hǎiwài shìchǎng zuòwéi wèilái sān nián de fāzhǎn zhòngdiǎn.",
+   "vi": "Công ty cho biết sẽ tiếp tục kiểm soát chi phí, đồng thời coi thị trường nước ngoài là trọng tâm phát triển ba năm tới."
+  }
+ ],
+ "lecture": [
+  "同比 = so với cùng kỳ năm trước; 环比/较上季度 = so với kỳ trước.",
+  "Phân biệt 收入 (doanh thu) và 利润/净利润 (lợi nhuận/lợi nhuận ròng).",
+  "Cách nói số liệu: 增长/下降了百分之……; 三成 = 30%; 翻了一番 = gấp đôi; 占……的比重.",
+  "Nguyên nhân: 主要原因在于……；此外…… Dự báo: 预计……有望……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nguyên nhân nằm ở",
+   "formula": "原因在于 + mệnh đề",
+   "examples": [
+    {
+     "hanzi": "主要原因在于成本提高。",
+     "pinyin": "Zhǔyào yuányīn zàiyú chéngběn tígāo.",
+     "vi": "Nguyên nhân chính là chi phí tăng."
+    },
+    {
+     "hanzi": "问题的关键在于沟通。",
+     "pinyin": "Wèntí de guānjiàn zàiyú gōutōng.",
+     "vi": "Mấu chốt vấn đề nằm ở giao tiếp."
+    }
+   ]
+  },
+  {
+   "title": "Có triển vọng",
+   "formula": "有望 + V",
+   "examples": [
+    {
+     "hanzi": "第四季度利润有望回升。",
+     "pinyin": "Dì sì jìdù lìrùn yǒuwàng huíshēng.",
+     "vi": "Lợi nhuận quý 4 có triển vọng tăng lại."
+    },
+    {
+     "hanzi": "这项技术有望在明年推广。",
+     "pinyin": "Zhè xiàng jìshù yǒuwàng zài míngnián tuīguǎng.",
+     "vi": "Công nghệ này có triển vọng phổ biến vào năm sau."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "亿 = trăm triệu; 成 = 10% (三成 = 30%); 翻一番 = gấp đôi; 渠道 = kênh (phân phối)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "营业",
+   "pinyin": "yíngyè",
+   "hanViet": "doanh nghiệp",
+   "pos": "Động từ",
+   "vi": "kinh doanh",
+   "example": {
+    "hanzi": "营业收入",
+    "pinyin": "yíngyè shōurù",
+    "vi": "doanh thu"
+   }
+  },
+  {
+   "hanzi": "同比",
+   "pinyin": "tóngbǐ",
+   "hanViet": "đồng tỉ",
+   "pos": "Động từ",
+   "vi": "so với cùng kỳ",
+   "example": {
+    "hanzi": "同比增长",
+    "pinyin": "tóngbǐ zēngzhǎng",
+    "vi": "tăng so với cùng kỳ"
+   }
+  },
+  {
+   "hanzi": "利润",
+   "pinyin": "lìrùn",
+   "hanViet": "lợi nhuận",
+   "pos": "Danh từ",
+   "vi": "lợi nhuận",
+   "example": {
+    "hanzi": "净利润",
+    "pinyin": "jìng lìrùn",
+    "vi": "lợi nhuận ròng"
+   }
+  },
+  {
+   "hanzi": "下滑",
+   "pinyin": "xiàhuá",
+   "hanViet": "hạ hoạt",
+   "pos": "Động từ",
+   "vi": "giảm sút",
+   "example": {
+    "hanzi": "业绩下滑",
+    "pinyin": "yèjì xiàhuá",
+    "vi": "thành tích giảm sút"
+   }
+  },
+  {
+   "hanzi": "原材料",
+   "pinyin": "yuáncáiliào",
+   "hanViet": "nguyên tài liệu",
+   "pos": "Danh từ",
+   "vi": "nguyên vật liệu",
+   "example": {
+    "hanzi": "原材料价格",
+    "pinyin": "yuáncáiliào jiàgé",
+    "vi": "giá nguyên liệu"
+   }
+  },
+  {
+   "hanzi": "比重",
+   "pinyin": "bǐzhòng",
+   "hanViet": "tỉ trọng",
+   "pos": "Danh từ",
+   "vi": "tỉ trọng",
+   "example": {
+    "hanzi": "所占比重",
+    "pinyin": "suǒ zhàn bǐzhòng",
+    "vi": "tỉ trọng chiếm"
+   }
+  },
+  {
+   "hanzi": "翻番",
+   "pinyin": "fānfān",
+   "hanViet": "phiên phiên",
+   "pos": "Động từ",
+   "vi": "tăng gấp đôi",
+   "example": {
+    "hanzi": "收入翻番",
+    "pinyin": "shōurù fānfān",
+    "vi": "thu nhập gấp đôi"
+   }
+  },
+  {
+   "hanzi": "有望",
+   "pinyin": "yǒuwàng",
+   "hanViet": "hữu vọng",
+   "pos": "Động từ",
+   "vi": "có triển vọng",
+   "example": {
+    "hanzi": "有望成功",
+    "pinyin": "yǒuwàng chénggōng",
+    "vi": "có triển vọng thành công"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "比重 nghĩa là gì?",
+   "options": [
+    "lợi nhuận",
+    "kinh doanh",
+    "tỉ trọng",
+    "so với cùng kỳ"
+   ],
+   "answer": 2,
+   "explain": "比重 (bǐzhòng): tỉ trọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lợi nhuận ròng quý 3 thay đổi thế nào so với cùng kỳ?",
+   "options": [
+    "Tăng 12%",
+    "Giảm 8%",
+    "Gấp đôi"
+   ],
+   "answer": 1,
+   "explain": "净利润……下降了百分之八."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mảng nào tăng trưởng nhanh nhất?",
+   "options": [
+    "Doanh thu nước ngoài",
+    "Bán hàng trực tuyến",
+    "Bán hàng tại cửa hàng"
+   ],
+   "answer": 0,
+   "explain": "海外收入……增速最快."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "有望",
+     "có triển vọng"
+    ],
+    [
+     "下滑",
+     "giảm sút"
+    ],
+    [
+     "翻番",
+     "tăng gấp đôi"
+    ],
+    [
+     "利润",
+     "lợi nhuận"
+    ]
+   ],
+   "explain": "有望 có triển vọng · 下滑 giảm sút · 翻番 tăng gấp đôi · 利润 lợi nhuận."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这项技术",
+   "after": "在明年推广。",
+   "options": [
+    "有望",
+    "有关",
+    "有利"
+   ],
+   "answer": 0,
+   "vi": "Công nghệ này có triển vọng phổ biến vào năm sau.",
+   "explain": "有望 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "问题的关键",
+    "在于",
+    "沟通"
+   ],
+   "vi": "Mấu chốt vấn đề nằm ở giao tiếp.",
+   "explain": "在于."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "有望",
+   "answer": "yǒuwàng",
+   "vi": "có triển vọng",
+   "explain": "有望 đọc là yǒuwàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "据公司第三季度财务简报，本季度营业收入达到八点六亿元，同比增长百分之十二。",
+   "pinyin": "Jù gōngsī dì sān jìdù cáiwù jiǎnbào, běn jìdù yíngyè shōurù dádào bā diǎn liù yì yuán, tóngbǐ zēngzhǎng bǎi fēn zhī shí'èr.",
+   "vi": "Theo bản tin tài chính quý 3 của công ty, doanh thu quý này đạt 860 triệu tệ, tăng 12% so với cùng kỳ."
+  }
+ ]
+}

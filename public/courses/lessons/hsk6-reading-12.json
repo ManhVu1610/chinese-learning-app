@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-12",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 12,
+ "title": "Điều khoản bảo hiểm",
+ "desc": "Đọc trích điều khoản bảo hiểm du lịch: phạm vi bảo hiểm, trường hợp miễn trừ, thời gian chờ, thủ tục yêu cầu bồi thường; chú ý chữ nhỏ trong hợp đồng.",
+ "grammar": "保险条款",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "bx": {
+   "name": "条款",
+   "hanViet": "Điều khoản",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "bx",
+   "hanzi": "保险责任：被保险人在旅行期间因意外伤害导致就医的，保险公司按实际医疗费用的百分之九十给予赔付，最高不超过五万元。",
+   "pinyin": "Bǎoxiǎn zérèn: bèi bǎoxiǎnrén zài lǚxíng qījiān yīn yìwài shānghài dǎozhì jiùyī de, bǎoxiǎn gōngsī àn shíjì yīliáo fèiyòng de bǎi fēn zhī jiǔshí jǐyǔ péifù, zuìgāo bù chāoguò wǔ wàn yuán.",
+   "vi": "Trách nhiệm bảo hiểm: người được bảo hiểm trong thời gian du lịch phải khám chữa bệnh do thương tích bất ngờ, công ty bảo hiểm bồi thường 90% chi phí y tế thực tế, tối đa không quá 50.000 tệ."
+  },
+  {
+   "speaker": "bx",
+   "hanzi": "因航班延误超过四小时的，每延误四小时赔付二百元，累计最高一千元。",
+   "pinyin": "Yīn hángbān yánwù chāoguò sì xiǎoshí de, měi yánwù sì xiǎoshí péifù èrbǎi yuán, lěijì zuìgāo yìqiān yuán.",
+   "vi": "Chuyến bay chậm quá 4 giờ, cứ mỗi 4 giờ chậm bồi thường 200 tệ, cộng dồn tối đa 1.000 tệ."
+  },
+  {
+   "speaker": "bx",
+   "hanzi": "责任免除：因下列情形之一造成损失的，保险公司不承担赔偿责任：",
+   "pinyin": "Zérèn miǎnchú: yīn xiàliè qíngxíng zhī yī zàochéng sǔnshī de, bǎoxiǎn gōngsī bù chéngdān péicháng zérèn:",
+   "vi": "Miễn trừ trách nhiệm: tổn thất do một trong các tình huống sau, công ty bảo hiểm không chịu trách nhiệm bồi thường:"
+  },
+  {
+   "speaker": "bx",
+   "hanzi": "（一）被保险人醉酒或故意自伤；（二）参加潜水、跳伞等高风险运动；（三）投保前已患有的疾病。",
+   "pinyin": "(Yī) bèi bǎoxiǎnrén zuìjiǔ huò gùyì zìshāng; (èr) cānjiā qiánshuǐ, tiàosǎn děng gāo fēngxiǎn yùndòng; (sān) tóubǎo qián yǐ huàn yǒu de jíbìng.",
+   "vi": "(1) Người được bảo hiểm say rượu hoặc cố ý tự gây thương tích; (2) tham gia các môn rủi ro cao như lặn, nhảy dù; (3) bệnh đã mắc trước khi mua bảo hiểm."
+  },
+  {
+   "speaker": "bx",
+   "hanzi": "等待期：本保险自投保次日零时起生效，无等待期；但疾病医疗责任设有七天等待期。",
+   "pinyin": "Děngdàiqī: běn bǎoxiǎn zì tóubǎo cì rì língshí qǐ shēngxiào, wú děngdàiqī; dàn jíbìng yīliáo zérèn shè yǒu qī tiān děngdàiqī.",
+   "vi": "Thời gian chờ: bảo hiểm có hiệu lực từ 0 giờ ngày hôm sau khi mua, không có thời gian chờ; nhưng trách nhiệm chữa bệnh do bệnh tật có thời gian chờ 7 ngày."
+  },
+  {
+   "speaker": "bx",
+   "hanzi": "理赔流程：出险后被保险人应在四十八小时内拨打客服电话报案，并保留相关单据。",
+   "pinyin": "Lǐpéi liúchéng: chūxiǎn hòu bèi bǎoxiǎnrén yīng zài sìshíbā xiǎoshí nèi bōdǎ kèfú diànhuà bào'àn, bìng bǎoliú xiāngguān dānjù.",
+   "vi": "Quy trình bồi thường: sau khi xảy ra sự cố, người được bảo hiểm phải gọi tổng đài báo trong vòng 48 giờ, và giữ lại chứng từ liên quan."
+  },
+  {
+   "speaker": "bx",
+   "hanzi": "申请理赔时需提交病历、发票、航空公司出具的延误证明等材料。",
+   "pinyin": "Shēnqǐng lǐpéi shí xū tíjiāo bìnglì, fāpiào, hángkōng gōngsī chūjù de yánwù zhèngmíng děng cáiliào.",
+   "vi": "Khi yêu cầu bồi thường cần nộp bệnh án, hóa đơn, giấy xác nhận chậm chuyến do hãng hàng không cấp và các giấy tờ khác."
+  },
+  {
+   "speaker": "bx",
+   "hanzi": "保险公司在收到完整材料后十个工作日内作出核定，并将结果通知被保险人。",
+   "pinyin": "Bǎoxiǎn gōngsī zài shōu dào wánzhěng cáiliào hòu shí ge gōngzuòrì nèi zuòchū hédìng, bìng jiāng jiéguǒ tōngzhī bèi bǎoxiǎnrén.",
+   "vi": "Công ty bảo hiểm thẩm định trong 10 ngày làm việc sau khi nhận đủ hồ sơ, và thông báo kết quả cho người được bảo hiểm."
+  }
+ ],
+ "lecture": [
+  "Điều khoản bảo hiểm có 4 phần chính: 保险责任 → 责任免除 → 等待期 → 理赔流程.",
+  "Đọc kỹ con số và giới hạn: 百分之九十, 最高不超过, 每……累计最高.",
+  "责任免除 (miễn trừ) là \"chữ nhỏ\" quan trọng: liệt kê bằng （一）（二）（三）.",
+  "Thời hạn: báo trong 48 giờ; thẩm định trong 10 ngày làm việc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Một trong các",
+   "formula": "下列……之一",
+   "examples": [
+    {
+     "hanzi": "因下列情形之一造成损失的，不予赔偿。",
+     "pinyin": "Yīn xiàliè qíngxíng zhī yī zàochéng sǔnshī de, bù yǔ péicháng.",
+     "vi": "Tổn thất do một trong các tình huống sau thì không bồi thường."
+    },
+    {
+     "hanzi": "符合下列条件之一即可报名。",
+     "pinyin": "Fúhé xiàliè tiáojiàn zhī yī jí kě bàomíng.",
+     "vi": "Đáp ứng một trong các điều kiện sau là có thể đăng ký."
+    }
+   ]
+  },
+  {
+   "title": "Cứ mỗi",
+   "formula": "每 + V + 数量，……",
+   "examples": [
+    {
+     "hanzi": "每延误四小时赔付二百元。",
+     "pinyin": "Měi yánwù sì xiǎoshí péifù èrbǎi yuán.",
+     "vi": "Cứ mỗi 4 giờ chậm bồi thường 200 tệ."
+    },
+    {
+     "hanzi": "每消费一百元送十元优惠券。",
+     "pinyin": "Měi xiāofèi yìbǎi yuán sòng shí yuán yōuhuìquàn.",
+     "vi": "Cứ mỗi 100 tệ chi tiêu tặng phiếu giảm giá 10 tệ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "被保险人 = người được bảo hiểm; 投保 = mua bảo hiểm; 出险 = xảy ra sự cố được bảo hiểm; 理赔 = giải quyết bồi thường."
+ ],
+ "vocab": [
+  {
+   "hanzi": "赔付",
+   "pinyin": "péifù",
+   "hanViet": "bồi phó",
+   "pos": "Động từ",
+   "vi": "chi trả bồi thường",
+   "example": {
+    "hanzi": "按比例赔付",
+    "pinyin": "àn bǐlì péifù",
+    "vi": "bồi thường theo tỉ lệ"
+   }
+  },
+  {
+   "hanzi": "累计",
+   "pinyin": "lěijì",
+   "hanViet": "lũy kế",
+   "pos": "Động từ",
+   "vi": "cộng dồn",
+   "example": {
+    "hanzi": "累计金额",
+    "pinyin": "lěijì jīn'é",
+    "vi": "số tiền cộng dồn"
+   }
+  },
+  {
+   "hanzi": "免除",
+   "pinyin": "miǎnchú",
+   "hanViet": "miễn trừ",
+   "pos": "Động từ",
+   "vi": "miễn trừ",
+   "example": {
+    "hanzi": "免除责任",
+    "pinyin": "miǎnchú zérèn",
+    "vi": "miễn trách nhiệm"
+   }
+  },
+  {
+   "hanzi": "情形",
+   "pinyin": "qíngxíng",
+   "hanViet": "tình hình",
+   "pos": "Danh từ",
+   "vi": "tình huống, trường hợp",
+   "example": {
+    "hanzi": "特殊情形",
+    "pinyin": "tèshū qíngxíng",
+    "vi": "trường hợp đặc biệt"
+   }
+  },
+  {
+   "hanzi": "投保",
+   "pinyin": "tóubǎo",
+   "hanViet": "đầu bảo",
+   "pos": "Động từ",
+   "vi": "mua bảo hiểm",
+   "example": {
+    "hanzi": "投保人",
+    "pinyin": "tóubǎorén",
+    "vi": "người mua bảo hiểm"
+   }
+  },
+  {
+   "hanzi": "理赔",
+   "pinyin": "lǐpéi",
+   "hanViet": "lý bồi",
+   "pos": "Động từ",
+   "vi": "giải quyết bồi thường",
+   "example": {
+    "hanzi": "申请理赔",
+    "pinyin": "shēnqǐng lǐpéi",
+    "vi": "yêu cầu bồi thường"
+   }
+  },
+  {
+   "hanzi": "单据",
+   "pinyin": "dānjù",
+   "hanViet": "đơn cứ",
+   "pos": "Danh từ",
+   "vi": "chứng từ",
+   "example": {
+    "hanzi": "保留单据",
+    "pinyin": "bǎoliú dānjù",
+    "vi": "giữ chứng từ"
+   }
+  },
+  {
+   "hanzi": "核定",
+   "pinyin": "hédìng",
+   "hanViet": "hạch định",
+   "pos": "Động từ",
+   "vi": "thẩm định, xác định",
+   "example": {
+    "hanzi": "核定金额",
+    "pinyin": "hédìng jīn'é",
+    "vi": "xác định số tiền"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "累计 nghĩa là gì?",
+   "options": [
+    "giải quyết bồi thường",
+    "chứng từ",
+    "cộng dồn",
+    "mua bảo hiểm"
+   ],
+   "answer": 2,
+   "explain": "累计 (lěijì): cộng dồn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chuyến bay chậm 9 tiếng được bồi thường bao nhiêu?",
+   "options": [
+    "200 tệ",
+    "400 tệ",
+    "1.000 tệ"
+   ],
+   "answer": 1,
+   "explain": "每延误四小时赔付二百元 → 2 lần × 200."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trường hợp nào KHÔNG được bồi thường?",
+   "options": [
+    "Bị thương khi lặn biển",
+    "Bị ngã khi đi bộ",
+    "Chuyến bay chậm 5 tiếng"
+   ],
+   "answer": 0,
+   "explain": "潜水等高风险运动 thuộc 责任免除."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "投保",
+     "mua bảo hiểm"
+    ],
+    [
+     "赔付",
+     "chi trả bồi thường"
+    ],
+    [
+     "免除",
+     "miễn trừ"
+    ],
+    [
+     "情形",
+     "tình huống"
+    ]
+   ],
+   "explain": "投保 mua bảo hiểm · 赔付 chi trả bồi thường · 免除 miễn trừ · 情形 tình huống."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "符合下列条件",
+   "after": "即可报名。",
+   "options": [
+    "之一",
+    "之间",
+    "之后"
+   ],
+   "answer": 0,
+   "vi": "Đáp ứng một trong các điều kiện sau là có thể đăng ký.",
+   "explain": "下列……之一."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "每消费",
+    "一百元",
+    "送",
+    "十元优惠券"
+   ],
+   "vi": "Cứ mỗi 100 tệ chi tiêu tặng phiếu giảm giá 10 tệ.",
+   "explain": "每……送……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "单据",
+   "answer": "dānjù",
+   "vi": "chứng từ",
+   "explain": "单据 đọc là dānjù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "保险责任：被保险人在旅行期间因意外伤害导致就医的，保险公司按实际医疗费用的百分之九十给予赔付，最高不超过五万元。",
+   "pinyin": "Bǎoxiǎn zérèn: bèi bǎoxiǎnrén zài lǚxíng qījiān yīn yìwài shānghài dǎozhì jiùyī de, bǎoxiǎn gōngsī àn shíjì yīliáo fèiyòng de bǎi fēn zhī jiǔshí jǐyǔ péifù, zuìgāo bù chāoguò wǔ wàn yuán.",
+   "vi": "Trách nhiệm bảo hiểm: người được bảo hiểm trong thời gian du lịch phải khám chữa bệnh do thương tích bất ngờ, công ty bảo hiểm bồi thường 90% chi phí y tế thực tế, tối đa không quá 50.000 tệ."
+  }
+ ]
+}

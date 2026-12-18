@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-79",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 79,
+ "title": "Lỗi thường gặp: sai chữ và dấu câu",
+ "desc": "Sửa lỗi chữ và dấu câu hay gặp trong bài tóm tắt HSK 6: nhầm 的/地/得, chữ đồng âm, dấu chấm phẩy kiểu \"câu dài một dấu phẩy\", dấu ngoặc kép cho lời dẫn.",
+ "grammar": "错字标点",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "我们来看一篇缩写的错误。第一句：\"他高兴的跑了出去。\"哪里错了？",
+   "pinyin": "Wǒmen lái kàn yì piān suōxiě de cuòwù. Dì yī jù: \"Tā gāoxìng de pǎo le chūqù.\" Nǎli cuò le?",
+   "vi": "Chúng ta xem lỗi của một bài tóm tắt. Câu đầu: \"他高兴的跑了出去。\" Sai ở đâu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "修饰动词要用\"地\"，应该是\"他高兴地跑了出去\"。",
+   "pinyin": "Xiūshì dòngcí yào yòng \"de (地)\", yīnggāi shì \"tā gāoxìng de pǎo le chūqù\".",
+   "vi": "Bổ nghĩa cho động từ phải dùng \"地\", phải là \"他高兴地跑了出去\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。第二句：\"他终于再次见到了以前的老师，心里非常激动，眼泪不停地流，他紧紧握住老师的手，说不出话来，过了很久才平静下来。\"",
+   "pinyin": "Duì. Dì èr jù: \"Tā zhōngyú zàicì jiàn dào le yǐqián de lǎoshī, xīn li fēicháng jīdòng, yǎnlèi bù tíng de liú, tā jǐnjǐn wòzhù lǎoshī de shǒu, shuō bu chū huà lái, guò le hěn jiǔ cái píngjìng xiàlái.\"",
+   "vi": "Đúng. Câu thứ hai: một câu rất dài chỉ toàn dấu phẩy, kể chuyện cậu gặp lại thầy cũ, xúc động, khóc, nắm tay thầy, không nói nên lời, rất lâu sau mới bình tĩnh lại."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这是\"一逗到底\"，太长了。应该在\"流\"后面加句号，分成两句。",
+   "pinyin": "Zhè shì \"yí dòu dào dǐ\", tài cháng le. Yīnggāi zài \"liú\" hòumiàn jiā jùhào, fēn chéng liǎng jù.",
+   "vi": "Đây là lỗi \"một dấu phẩy đến cuối\", quá dài. Nên thêm dấu chấm sau chữ \"流\", tách thành hai câu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。还有，人物说的话要用冒号和引号，像这样：他说：\"谢谢您。\"",
+   "pinyin": "Hěn hǎo. Hái yǒu, rénwù shuō de huà yào yòng màohào hé yǐnhào, xiàng zhèyàng: tā shuō: \"Xièxie nín.\"",
+   "vi": "Rất tốt. Ngoài ra, lời nhân vật phải dùng dấu hai chấm và ngoặc kép, như thế này: 他说：\"谢谢您。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "还有同音字要小心，比如\"在次\"应该是\"再次\"，\"以经\"应该是\"已经\"。",
+   "pinyin": "Hái yǒu tóngyīnzì yào xiǎoxīn, bǐrú \"zài cì (在次)\" yīnggāi shì \"zàicì (再次)\", \"yǐjīng (以经)\" yīnggāi shì \"yǐjīng (已经)\".",
+   "vi": "Còn chữ đồng âm cũng phải cẩn thận, như \"在次\" phải là \"再次\", \"以经\" phải là \"已经\"."
+  }
+ ],
+ "lecture": [
+  "的 + danh từ; 地 + động từ; động từ + 得 + bổ ngữ.",
+  "Tránh \"一逗到底\": câu quá dài phải tách bằng dấu chấm (句号).",
+  "Lời dẫn trực tiếp: 说 + ：+ \"……\".",
+  "Soát chữ đồng âm: 再次 (không phải 在次), 已经 (không phải 以经)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Adj + 地 + V",
+   "formula": "形容词 + 地 + 动词",
+   "examples": [
+    {
+     "hanzi": "他高兴地跑了出去。",
+     "pinyin": "Tā gāoxìng de pǎo le chūqù.",
+     "vi": "Cậu vui vẻ chạy ra ngoài."
+    }
+   ]
+  },
+  {
+   "title": "V + 得 + bổ ngữ",
+   "formula": "动词 + 得 + 补语",
+   "examples": [
+    {
+     "hanzi": "他跑得很快。",
+     "pinyin": "Tā pǎo de hěn kuài.",
+     "vi": "Cậu chạy rất nhanh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Bài viết HSK bị trừ điểm vì chữ sai và dấu câu; dành 2–3 phút cuối để soát."
+ ],
+ "vocab": [
+  {
+   "hanzi": "修饰",
+   "pinyin": "xiūshì",
+   "hanViet": "tu sức",
+   "pos": "Động từ",
+   "vi": "bổ nghĩa",
+   "example": {
+    "hanzi": "修饰名词",
+    "pinyin": "xiūshì míngcí",
+    "vi": "bổ nghĩa cho danh từ"
+   }
+  },
+  {
+   "hanzi": "句号",
+   "pinyin": "jùhào",
+   "hanViet": "cú hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu chấm",
+   "example": {
+    "hanzi": "加句号",
+    "pinyin": "jiā jùhào",
+    "vi": "thêm dấu chấm"
+   }
+  },
+  {
+   "hanzi": "逗号",
+   "pinyin": "dòuhào",
+   "hanViet": "đậu hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu phẩy",
+   "example": {
+    "hanzi": "用逗号",
+    "pinyin": "yòng dòuhào",
+    "vi": "dùng dấu phẩy"
+   }
+  },
+  {
+   "hanzi": "冒号",
+   "pinyin": "màohào",
+   "hanViet": "mạo hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu hai chấm",
+   "example": {
+    "hanzi": "冒号后面",
+    "pinyin": "màohào hòumiàn",
+    "vi": "sau dấu hai chấm"
+   }
+  },
+  {
+   "hanzi": "引号",
+   "pinyin": "yǐnhào",
+   "hanViet": "dẫn hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu ngoặc kép",
+   "example": {
+    "hanzi": "加引号",
+    "pinyin": "jiā yǐnhào",
+    "vi": "thêm ngoặc kép"
+   }
+  },
+  {
+   "hanzi": "同音字",
+   "pinyin": "tóngyīnzì",
+   "hanViet": "đồng âm tự",
+   "pos": "Danh từ",
+   "vi": "chữ đồng âm",
+   "example": {
+    "hanzi": "分清同音字",
+    "pinyin": "fēnqīng tóngyīnzì",
+    "vi": "phân biệt chữ đồng âm"
+   }
+  },
+  {
+   "hanzi": "再次",
+   "pinyin": "zàicì",
+   "hanViet": "tái thứ",
+   "pos": "Phó từ",
+   "vi": "lần nữa",
+   "example": {
+    "hanzi": "再次见面",
+    "pinyin": "zàicì jiànmiàn",
+    "vi": "gặp lại lần nữa"
+   }
+  },
+  {
+   "hanzi": "平静",
+   "pinyin": "píngjìng",
+   "hanViet": "bình tĩnh",
+   "pos": "Tính từ",
+   "vi": "bình tĩnh, lắng xuống",
+   "example": {
+    "hanzi": "平静下来",
+    "pinyin": "píngjìng xiàlái",
+    "vi": "bình tĩnh lại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "平静 nghĩa là gì?",
+   "options": [
+    "bổ nghĩa",
+    "bình tĩnh",
+    "chữ đồng âm",
+    "dấu phẩy"
+   ],
+   "answer": 1,
+   "explain": "平静 (píngjìng): bình tĩnh, lắng xuống."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他高兴地跑了出去。",
+    "他高兴的跑了出去。",
+    "他高兴得跑了出去。"
+   ],
+   "answer": 0,
+   "explain": "Adj + 地 + V."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"一逗到底\" là lỗi gì?",
+   "options": [
+    "Cả câu dài chỉ dùng dấu phẩy",
+    "Thiếu dấu ngoặc kép",
+    "Sai chữ đồng âm"
+   ],
+   "answer": 0,
+   "explain": "Câu quá dài phải tách."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "平静",
+     "bình tĩnh"
+    ],
+    [
+     "冒号",
+     "dấu hai chấm"
+    ],
+    [
+     "再次",
+     "lần nữa"
+    ],
+    [
+     "同音字",
+     "chữ đồng âm"
+    ]
+   ],
+   "explain": "平静 bình tĩnh · 冒号 dấu hai chấm · 再次 lần nữa · 同音字 chữ đồng âm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chữ nào đúng trong \"他___见到了老师\"?",
+   "options": [
+    "再次",
+    "在次",
+    "载次"
+   ],
+   "answer": 0,
+   "explain": "再次 = lần nữa."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他跑",
+   "after": "很快。",
+   "options": [
+    "得",
+    "的",
+    "地"
+   ],
+   "answer": 0,
+   "vi": "Cậu chạy rất nhanh.",
+   "explain": "V + 得 + bổ ngữ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "高兴地",
+    "跑了",
+    "出去"
+   ],
+   "vi": "Cậu vui vẻ chạy ra ngoài.",
+   "explain": "Adj + 地 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "平静",
+   "answer": "píngjìng",
+   "vi": "bình tĩnh",
+   "explain": "平静 đọc là píngjìng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "冒号",
+   "answer": "màohào",
+   "vi": "dấu hai chấm",
+   "explain": "冒号 đọc là màohào."
+  }
+ ]
+}

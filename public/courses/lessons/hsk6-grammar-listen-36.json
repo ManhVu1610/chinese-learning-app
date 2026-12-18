@@ -1,0 +1,327 @@
+{
+ "id": "hsk6-grammar-listen-36",
+ "course": "hsk6",
+ "module": "grammar-listen",
+ "number": 36,
+ "title": "Mà, còn (đối lập)",
+ "desc": "而 nối hai vế tương phản hoặc bổ sung (mà, còn, nhưng); 而是 dùng trong 不是……而是 để phủ định A, khẳng định B.",
+ "grammar": "而 · 而是",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "zl": {
+   "name": "赵磊",
+   "hanViet": "Triệu Lỗi",
+   "color": "sky"
+  },
+  "sq": {
+   "name": "孙倩",
+   "hanViet": "Tôn Thiến",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zl",
+   "hanzi": "你和你姐姐性格差别大吗？",
+   "pinyin": "Nǐ hé nǐ jiějie xìnggé chābié dà ma?",
+   "vi": "Tính cách cậu và chị gái có khác nhau nhiều không?"
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "很大。她喜欢热闹，而我喜欢安静。",
+   "pinyin": "Hěn dà. Tā xǐhuan rènao, ér wǒ xǐhuan ānjìng.",
+   "vi": "Rất nhiều. Chị ấy thích náo nhiệt, còn mình thích yên tĩnh."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "你们工作也不一样吧？",
+   "pinyin": "Nǐmen gōngzuò yě bù yíyàng ba?",
+   "vi": "Công việc hai người cũng khác nhau nhỉ?"
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "她学的是法律，而我学的是设计。她做律师，不是因为喜欢，而是因为父母希望她做。",
+   "pinyin": "Tā xué de shì fǎlǜ, ér wǒ xué de shì shèjì. Tā zuò lǜshī, bú shì yīnwèi xǐhuan, ér shì yīnwèi fùmǔ xīwàng tā zuò.",
+   "vi": "Chị ấy học luật, còn mình học thiết kế. Chị ấy làm luật sư không phải vì thích, mà là vì bố mẹ muốn."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "那她现在觉得幸福吗？",
+   "pinyin": "Nà tā xiànzài juéde xìngfú ma?",
+   "vi": "Vậy giờ chị ấy có thấy hạnh phúc không?"
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "她说成功不是赚多少钱，而是每天做自己喜欢的事。所以她打算换工作。",
+   "pinyin": "Tā shuō chénggōng bú shì zhuàn duōshao qián, ér shì měitiān zuò zìjǐ xǐhuan de shì. Suǒyǐ tā dǎsuàn huàn gōngzuò.",
+   "vi": "Chị ấy nói thành công không phải kiếm bao nhiêu tiền, mà là mỗi ngày làm việc mình thích. Nên chị ấy định đổi việc."
+  },
+  {
+   "speaker": "zl",
+   "hanzi": "很有勇气。很多人想改变，而没有行动。",
+   "pinyin": "Hěn yǒu yǒngqì. Hěn duō rén xiǎng gǎibiàn, ér méiyǒu xíngdòng.",
+   "vi": "Rất có dũng khí. Nhiều người muốn thay đổi mà không hành động."
+  },
+  {
+   "speaker": "sq",
+   "hanzi": "是啊，我很支持她。",
+   "pinyin": "Shì a, wǒ hěn zhīchí tā.",
+   "vi": "Đúng vậy, mình rất ủng hộ chị ấy."
+  }
+ ],
+ "lecture": [
+  "而 (ér) nối hai vế: (1) tương phản: 他喜欢热闹，而我喜欢安静 (còn, trong khi); (2) chuyển ý: 想改变而没有行动 (mà không); (3) bổ sung: 简单而有效 (mà, và).",
+  "而 là văn viết, nối tính từ/động từ/mệnh đề; không nối hai danh từ: Sai: 我而他.",
+  "不是 A，而是 B: không phải A mà là B; phủ định A, khẳng định B.",
+  "Phân biệt: 而是 luôn đi với 不是 ở vế trước; 而 đứng một mình."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tương phản giữa hai vế",
+   "formula": "S1 + V/Adj，而 + S2 + V/Adj",
+   "examples": [
+    {
+     "hanzi": "北方冬天很冷，而南方很暖和。",
+     "pinyin": "Běifāng dōngtiān hěn lěng, ér nánfāng hěn nuǎnhuo.",
+     "vi": "Mùa đông miền Bắc rất lạnh, còn miền Nam ấm áp."
+    },
+    {
+     "hanzi": "这个方法简单而有效。",
+     "pinyin": "Zhège fāngfǎ jiǎndān ér yǒuxiào.",
+     "vi": "Phương pháp này đơn giản mà hiệu quả."
+    }
+   ]
+  },
+  {
+   "title": "Không phải A mà là B",
+   "formula": "不是 + A，而是 + B",
+   "examples": [
+    {
+     "hanzi": "我不是不想去，而是没有时间。",
+     "pinyin": "Wǒ bú shì bù xiǎng qù, ér shì méiyǒu shíjiān.",
+     "vi": "Tôi không phải không muốn đi, mà là không có thời gian."
+    },
+    {
+     "hanzi": "问题不是钱，而是时间。",
+     "pinyin": "Wèntí bú shì qián, ér shì shíjiān.",
+     "vi": "Vấn đề không phải tiền mà là thời gian."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "差别 = sự khác biệt; 热闹 = náo nhiệt; 行动 = hành động."
+ ],
+ "vocab": [
+  {
+   "hanzi": "而",
+   "pinyin": "ér",
+   "hanViet": "nhi",
+   "pos": "Liên từ",
+   "vi": "mà, còn",
+   "example": {
+    "hanzi": "简单而有效",
+    "pinyin": "jiǎndān ér yǒuxiào",
+    "vi": "đơn giản mà hiệu quả"
+   }
+  },
+  {
+   "hanzi": "而是",
+   "pinyin": "ér shì",
+   "hanViet": "nhi thị",
+   "pos": "Liên từ",
+   "vi": "mà là",
+   "example": {
+    "hanzi": "不是你而是我",
+    "pinyin": "bú shì nǐ ér shì wǒ",
+    "vi": "không phải bạn mà là tôi"
+   }
+  },
+  {
+   "hanzi": "性格",
+   "pinyin": "xìnggé",
+   "hanViet": "tính cách",
+   "pos": "Danh từ",
+   "vi": "tính cách",
+   "example": {
+    "hanzi": "性格开朗",
+    "pinyin": "xìnggé kāilǎng",
+    "vi": "tính cách cởi mở"
+   }
+  },
+  {
+   "hanzi": "差别",
+   "pinyin": "chābié",
+   "hanViet": "sai biệt",
+   "pos": "Danh từ",
+   "vi": "khác biệt",
+   "example": {
+    "hanzi": "差别很大",
+    "pinyin": "chābié hěn dà",
+    "vi": "khác biệt lớn"
+   }
+  },
+  {
+   "hanzi": "热闹",
+   "pinyin": "rènao",
+   "hanViet": "nhiệt náo",
+   "pos": "Tính từ",
+   "vi": "náo nhiệt",
+   "example": {
+    "hanzi": "很热闹",
+    "pinyin": "hěn rènao",
+    "vi": "rất náo nhiệt"
+   }
+  },
+  {
+   "hanzi": "法律",
+   "pinyin": "fǎlǜ",
+   "hanViet": "pháp luật",
+   "pos": "Danh từ",
+   "vi": "pháp luật",
+   "example": {
+    "hanzi": "学法律",
+    "pinyin": "xué fǎlǜ",
+    "vi": "học luật"
+   }
+  },
+  {
+   "hanzi": "幸福",
+   "pinyin": "xìngfú",
+   "hanViet": "hạnh phúc",
+   "pos": "Tính từ",
+   "vi": "hạnh phúc",
+   "example": {
+    "hanzi": "生活幸福",
+    "pinyin": "shēnghuó xìngfú",
+    "vi": "cuộc sống hạnh phúc"
+   }
+  },
+  {
+   "hanzi": "行动",
+   "pinyin": "xíngdòng",
+   "hanViet": "hành động",
+   "pos": "Danh từ",
+   "vi": "hành động",
+   "example": {
+    "hanzi": "马上行动",
+    "pinyin": "mǎshàng xíngdòng",
+    "vi": "hành động ngay"
+   }
+  },
+  {
+   "hanzi": "支持",
+   "pinyin": "zhīchí",
+   "hanViet": "chi trì",
+   "pos": "Động từ",
+   "vi": "ủng hộ",
+   "example": {
+    "hanzi": "支持你",
+    "pinyin": "zhīchí nǐ",
+    "vi": "ủng hộ bạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao chị gái Tôn Thiến làm luật sư?",
+   "audio": "她做律师，不是因为喜欢，而是因为父母希望她做。",
+   "options": [
+    "Vì bố mẹ muốn",
+    "Vì lương cao",
+    "Vì thích luật"
+   ],
+   "answer": 0,
+   "explain": "而是因为父母希望她做."
+  },
+  {
+   "type": "choice",
+   "prompt": "而是 nghĩa là gì?",
+   "options": [
+    "hành động",
+    "pháp luật",
+    "mà là",
+    "ủng hộ"
+   ],
+   "answer": 2,
+   "explain": "而是 (ér shì): mà là."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "我不是不想去，",
+   "after": "没有时间。",
+   "options": [
+    "而是",
+    "于是",
+    "因而"
+   ],
+   "answer": 0,
+   "vi": "Tôi không phải không muốn đi, mà là không có thời gian.",
+   "explain": "不是……而是."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "北方冬天很冷，",
+    "而",
+    "南方",
+    "很暖和"
+   ],
+   "vi": "Mùa đông miền Bắc rất lạnh, còn miền Nam ấm áp.",
+   "explain": "而 nối hai vế tương phản."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "支持",
+     "ủng hộ"
+    ],
+    [
+     "行动",
+     "hành động"
+    ],
+    [
+     "而",
+     "mà"
+    ],
+    [
+     "而是",
+     "mà là"
+    ]
+   ],
+   "explain": "支持 ủng hộ · 行动 hành động · 而 mà · 而是 mà là."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo chị gái Tôn Thiến, thành công là gì?",
+   "options": [
+    "Mỗi ngày làm việc mình thích",
+    "Kiếm nhiều tiền",
+    "Có địa vị cao"
+   ],
+   "answer": 0,
+   "explain": "而是每天做自己喜欢的事."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "行动",
+   "answer": "xíngdòng",
+   "vi": "hành động",
+   "explain": "行动 đọc là xíngdòng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "她学的是法律，而我学的是设计。她做律师，不是因为喜欢，而是因为父母希望她做。",
+   "pinyin": "Tā xué de shì fǎlǜ, ér wǒ xué de shì shèjì. Tā zuò lǜshī, bú shì yīnwèi xǐhuan, ér shì yīnwèi fùmǔ xīwàng tā zuò.",
+   "vi": "Chị ấy học luật, còn mình học thiết kế. Chị ấy làm luật sư không phải vì thích, mà là vì bố mẹ muốn."
+  }
+ ]
+}

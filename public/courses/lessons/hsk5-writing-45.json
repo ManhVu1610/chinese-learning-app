@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-45",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 45,
+ "title": "Từ nối giữa các câu",
+ "desc": "Học cách liên kết các câu trong đoạn văn bằng từ nối thời gian, liệt kê, chuyển ý, nhân quả và tổng kết để đoạn văn mạch lạc.",
+ "grammar": "衔接",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "很多同学的短文，每句话都对，但读起来不连贯，就是因为缺少衔接词。",
+   "pinyin": "Hěn duō tóngxué de duǎnwén, měi jù huà dōu duì, dàn dú qǐlái bù liánguàn, jiù shì yīnwèi quēshǎo xiánjiēcí.",
+   "vi": "Đoạn văn của nhiều bạn, câu nào cũng đúng, nhưng đọc lên không mạch lạc, chính là vì thiếu từ liên kết."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "衔接词有哪些种类？",
+   "pinyin": "Xiánjiēcí yǒu nǎxiē zhǒnglèi?",
+   "vi": "Từ liên kết có những loại nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "表示时间顺序的：首先、然后、接着、最后；表示补充的：而且、另外、此外；表示转折的：但是、然而、不过；表示因果的：因此、所以、于是；表示总结的：总之、总的来说。",
+   "pinyin": "Biǎoshì shíjiān shùnxù de: shǒuxiān, ránhòu, jiēzhe, zuìhòu; biǎoshì bǔchōng de: érqiě, lìngwài, cǐwài; biǎoshì zhuǎnzhé de: dànshì, rán'ér, búguò; biǎoshì yīnguǒ de: yīncǐ, suǒyǐ, yúshì; biǎoshì zǒngjié de: zǒngzhī, zǒng de lái shuō.",
+   "vi": "Chỉ trình tự thời gian: 首先, 然后, 接着, 最后; chỉ bổ sung: 而且, 另外, 此外; chỉ chuyển ý: 但是, 然而, 不过; chỉ nhân quả: 因此, 所以, 于是; chỉ tổng kết: 总之, 总的来说."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我把一段话改一改：\"我起床了。我吃早饭。我去上班。路上堵车。我迟到了。\"改成：\"我起床以后，先吃了早饭，然后就去上班了。没想到路上堵车，于是我迟到了。\"",
+   "pinyin": "Wǒ bǎ yí duàn huà gǎi yi gǎi: \"Wǒ qǐchuáng le. Wǒ chī zǎofàn. Wǒ qù shàngbān. Lù shang dǔchē. Wǒ chídào le.\" Gǎi chéng: \"Wǒ qǐchuáng yǐhòu, xiān chī le zǎofàn, ránhòu jiù qù shàngbān le. Méi xiǎngdào lù shang dǔchē, yúshì wǒ chídào le.\"",
+   "vi": "Em sửa một đoạn: \"Tôi dậy. Tôi ăn sáng. Tôi đi làm. Trên đường tắc. Tôi đến muộn.\" Sửa thành: \"Sau khi dậy, tôi ăn sáng trước, rồi đi làm. Không ngờ trên đường tắc, thế là tôi đến muộn.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好多了！\"先……然后……\"表示顺序，\"没想到\"表示意外，\"于是\"表示结果。句子连起来就自然了。",
+   "pinyin": "Hǎo duō le! \"Xiān…… ránhòu……\" biǎoshì shùnxù, \"méi xiǎngdào\" biǎoshì yìwài, \"yúshì\" biǎoshì jiéguǒ. Jùzi lián qǐlái jiù zìrán le.",
+   "vi": "Hay hơn nhiều! \"先……然后……\" chỉ trình tự, \"没想到\" chỉ bất ngờ, \"于是\" chỉ kết quả. Các câu nối lại thì tự nhiên."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"于是\"和\"所以\"有什么不同？",
+   "pinyin": "\"Yúshì\" hé \"suǒyǐ\" yǒu shénme bùtóng?",
+   "vi": "\"于是\" và \"所以\" khác nhau thế nào ạ?"
+  }
+ ],
+ "lecture": [
+  "Thời gian: 首先 → 然后 / 接着 → 最后; 先……然后……; ……以后.",
+  "Bổ sung: 而且, 另外, 此外; chuyển ý: 但是, 然而, 不过, 没想到.",
+  "Nhân quả: 因此, 所以, 于是 (于是 = tiếp theo đó thì, kể hành động nối tiếp); tổng kết: 总之, 总的来说.",
+  "于是 dùng khi việc sau xảy ra tiếp theo việc trước (kể chuyện); 所以 nhấn quan hệ nhân quả logic."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trước … rồi",
+   "formula": "先 + V1，然后 + V2",
+   "examples": [
+    {
+     "hanzi": "我起床以后，先吃了早饭，然后去上班了。",
+     "pinyin": "Wǒ qǐchuáng yǐhòu, xiān chī le zǎofàn, ránhòu qù shàngbān le.",
+     "vi": "Dậy xong, tôi ăn sáng trước rồi đi làm."
+    }
+   ]
+  },
+  {
+   "title": "Không ngờ … thế là",
+   "formula": "没想到 + A，于是 + B",
+   "examples": [
+    {
+     "hanzi": "没想到路上堵车，于是我迟到了。",
+     "pinyin": "Méi xiǎngdào lù shang dǔchē, yúshì wǒ chídào le.",
+     "vi": "Không ngờ đường tắc, thế là tôi đến muộn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Một đoạn 80 chữ nên có 3–4 từ liên kết thuộc các loại khác nhau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "连贯",
+   "pinyin": "liánguàn",
+   "hanViet": "liên quán",
+   "pos": "Tính từ",
+   "vi": "mạch lạc",
+   "example": {
+    "hanzi": "读起来连贯",
+    "pinyin": "dú qǐlái liánguàn",
+    "vi": "đọc mạch lạc"
+   }
+  },
+  {
+   "hanzi": "衔接",
+   "pinyin": "xiánjiē",
+   "hanViet": "hàm tiếp",
+   "pos": "Động từ",
+   "vi": "liên kết",
+   "example": {
+    "hanzi": "衔接词",
+    "pinyin": "xiánjiēcí",
+    "vi": "từ liên kết"
+   }
+  },
+  {
+   "hanzi": "缺少",
+   "pinyin": "quēshǎo",
+   "hanViet": "khuyết thiểu",
+   "pos": "Động từ",
+   "vi": "thiếu",
+   "example": {
+    "hanzi": "缺少衔接",
+    "pinyin": "quēshǎo xiánjiē",
+    "vi": "thiếu liên kết"
+   }
+  },
+  {
+   "hanzi": "种类",
+   "pinyin": "zhǒnglèi",
+   "hanViet": "chủng loại",
+   "pos": "Danh từ",
+   "vi": "loại",
+   "example": {
+    "hanzi": "有哪些种类",
+    "pinyin": "yǒu nǎxiē zhǒnglèi",
+    "vi": "có những loại nào"
+   }
+  },
+  {
+   "hanzi": "此外",
+   "pinyin": "cǐwài",
+   "hanViet": "thử ngoại",
+   "pos": "Liên từ",
+   "vi": "ngoài ra",
+   "example": {
+    "hanzi": "此外，……",
+    "pinyin": "cǐwài",
+    "vi": "ngoài ra"
+   }
+  },
+  {
+   "hanzi": "然而",
+   "pinyin": "rán'ér",
+   "hanViet": "nhiên nhi",
+   "pos": "Liên từ",
+   "vi": "tuy nhiên",
+   "example": {
+    "hanzi": "然而，……",
+    "pinyin": "rán'ér",
+    "vi": "tuy nhiên"
+   }
+  },
+  {
+   "hanzi": "于是",
+   "pinyin": "yúshì",
+   "hanViet": "ư thị",
+   "pos": "Liên từ",
+   "vi": "thế là",
+   "example": {
+    "hanzi": "于是我迟到了",
+    "pinyin": "yúshì wǒ chídào le",
+    "vi": "thế là tôi đến muộn"
+   }
+  },
+  {
+   "hanzi": "意外",
+   "pinyin": "yìwài",
+   "hanViet": "ý ngoại",
+   "pos": "Danh từ",
+   "vi": "bất ngờ",
+   "example": {
+    "hanzi": "表示意外",
+    "pinyin": "biǎoshì yìwài",
+    "vi": "chỉ sự bất ngờ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "此外 nghĩa là gì?",
+   "options": [
+    "mạch lạc",
+    "bất ngờ",
+    "thế là",
+    "ngoài ra"
+   ],
+   "answer": 3,
+   "explain": "此外 (cǐwài): ngoài ra."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ nào chỉ sự bổ sung?",
+   "options": [
+    "此外",
+    "然而",
+    "于是"
+   ],
+   "answer": 0,
+   "explain": "此外 = ngoài ra (bổ sung)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ nào chỉ sự chuyển ý?",
+   "options": [
+    "然而",
+    "首先",
+    "总之"
+   ],
+   "answer": 0,
+   "explain": "然而 = tuy nhiên."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "意外",
+     "bất ngờ"
+    ],
+    [
+     "衔接",
+     "liên kết"
+    ],
+    [
+     "种类",
+     "loại"
+    ],
+    [
+     "连贯",
+     "mạch lạc"
+    ]
+   ],
+   "explain": "意外 bất ngờ · 衔接 liên kết · 种类 loại · 连贯 mạch lạc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đoạn nào mạch lạc hơn?",
+   "options": [
+    "我起床以后，先吃了早饭，然后去上班了。",
+    "我起床了。我吃早饭。我去上班。",
+    "我去上班，我起床，我吃早饭。"
+   ],
+   "answer": 0,
+   "explain": "Có từ nối trình tự."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "没想到路上堵车，",
+   "after": "我迟到了。",
+   "options": [
+    "于是",
+    "首先",
+    "此外"
+   ],
+   "answer": 0,
+   "vi": "Không ngờ đường tắc, thế là tôi đến muộn.",
+   "explain": "于是 = thế là."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "总的来说",
+    "这次旅行",
+    "非常",
+    "成功"
+   ],
+   "vi": "Nhìn chung, chuyến đi này rất thành công.",
+   "explain": "总的来说 + kết luận."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "此外",
+   "answer": "cǐwài",
+   "vi": "ngoài ra",
+   "explain": "此外 đọc là cǐwài."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "意外",
+   "answer": "yìwài",
+   "vi": "bất ngờ",
+   "explain": "意外 đọc là yìwài."
+  }
+ ]
+}

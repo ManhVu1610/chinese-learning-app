@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-11",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 11,
+ "title": "Bản kế hoạch dự án",
+ "desc": "Đọc tóm tắt bản kế hoạch dự án \"thư viện cộng đồng thông minh\": bối cảnh, mục tiêu, các giai đoạn, ngân sách, rủi ro và đánh giá hiệu quả.",
+ "grammar": "项目计划书",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "jh": {
+   "name": "计划书",
+   "hanViet": "Kế hoạch",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jh",
+   "hanzi": "项目背景：本社区居民约两万人，但附近没有公共图书馆，居民借书需前往五公里外的市图书馆。",
+   "pinyin": "Xiàngmù bèijǐng: běn shèqū jūmín yuē liǎng wàn rén, dàn fùjìn méiyǒu gōnggòng túshūguǎn, jūmín jiè shū xū qiánwǎng wǔ gōnglǐ wài de shì túshūguǎn.",
+   "vi": "Bối cảnh dự án: khu dân cư có khoảng 20.000 người, nhưng gần đó không có thư viện công cộng, cư dân mượn sách phải đến thư viện thành phố cách 5 km."
+  },
+  {
+   "speaker": "jh",
+   "hanzi": "项目目标：建设一座二十四小时开放的智能社区图书馆，藏书一万册，年服务人次达到三万。",
+   "pinyin": "Xiàngmù mùbiāo: jiànshè yí zuò èrshísì xiǎoshí kāifàng de zhìnéng shèqū túshūguǎn, cángshū yí wàn cè, nián fúwù rénci dádào sān wàn.",
+   "vi": "Mục tiêu dự án: xây một thư viện cộng đồng thông minh mở cửa 24 giờ, 10.000 đầu sách, lượt phục vụ mỗi năm đạt 30.000."
+  },
+  {
+   "speaker": "jh",
+   "hanzi": "实施步骤分为三个阶段：第一阶段（一至三月）完成选址和装修；第二阶段（四至五月）采购图书和自助借还设备。",
+   "pinyin": "Shíshī bùzhòu fēn wéi sān ge jiēduàn: dì yī jiēduàn (yī zhì sān yuè) wánchéng xuǎnzhǐ hé zhuāngxiū; dì èr jiēduàn (sì zhì wǔ yuè) cǎigòu túshū hé zìzhù jiè huán shèbèi.",
+   "vi": "Các bước thực hiện chia ba giai đoạn: giai đoạn 1 (tháng 1–3) chọn địa điểm và sửa sang; giai đoạn 2 (tháng 4–5) mua sách và thiết bị tự mượn trả."
+  },
+  {
+   "speaker": "jh",
+   "hanzi": "第三阶段（六月）试运行并招募志愿者，七月一日正式对外开放。",
+   "pinyin": "Dì sān jiēduàn (liù yuè) shì yùnxíng bìng zhāomù zhìyuànzhě, qī yuè yī rì zhèngshì duìwài kāifàng.",
+   "vi": "Giai đoạn 3 (tháng 6) vận hành thử và tuyển tình nguyện viên, ngày 1/7 chính thức mở cửa."
+  },
+  {
+   "speaker": "jh",
+   "hanzi": "经费预算：总计八十万元，其中装修三十万元，图书二十五万元，设备二十万元，其余为运营费用。",
+   "pinyin": "Jīngfèi yùsuàn: zǒngjì bāshí wàn yuán, qízhōng zhuāngxiū sānshí wàn yuán, túshū èrshíwǔ wàn yuán, shèbèi èrshí wàn yuán, qíyú wéi yùnyíng fèiyòng.",
+   "vi": "Dự toán kinh phí: tổng cộng 800.000 tệ, trong đó sửa sang 300.000, sách 250.000, thiết bị 200.000, còn lại là chi phí vận hành."
+  },
+  {
+   "speaker": "jh",
+   "hanzi": "可能存在的风险：夜间无人值守时的安全问题，以及图书丢失或损坏。",
+   "pinyin": "Kěnéng cúnzài de fēngxiǎn: yèjiān wúrén zhíshǒu shí de ānquán wèntí, yǐjí túshū diūshī huò sǔnhuài.",
+   "vi": "Rủi ro có thể có: vấn đề an ninh khi ban đêm không người trực, và sách bị mất hoặc hư hỏng."
+  },
+  {
+   "speaker": "jh",
+   "hanzi": "应对措施：安装监控系统，实行刷脸进入；借书与个人信用挂钩，逾期不还将暂停借阅资格。",
+   "pinyin": "Yìngduì cuòshī: ānzhuāng jiānkòng xìtǒng, shíxíng shuāliǎn jìnrù; jiè shū yǔ gèrén xìnyòng guàgōu, yúqī bù huán jiāng zàntíng jièyuè zīgé.",
+   "vi": "Biện pháp ứng phó: lắp hệ thống giám sát, áp dụng quét mặt để vào; mượn sách gắn với tín dụng cá nhân, quá hạn không trả sẽ tạm dừng quyền mượn."
+  },
+  {
+   "speaker": "jh",
+   "hanzi": "效果评估：每半年进行一次居民满意度调查，并根据借阅数据调整图书种类。",
+   "pinyin": "Xiàoguǒ pínggū: měi bàn nián jìnxíng yí cì jūmín mǎnyìdù diàochá, bìng gēnjù jièyuè shùjù tiáozhěng túshū zhǒnglèi.",
+   "vi": "Đánh giá hiệu quả: mỗi nửa năm khảo sát mức độ hài lòng của cư dân một lần, và điều chỉnh loại sách dựa trên dữ liệu mượn."
+  }
+ ],
+ "lecture": [
+  "Bố cục kế hoạch: 背景 → 目标 → 实施步骤 (阶段) → 预算 → 风险 → 应对措施 → 评估.",
+  "Mục tiêu thường có số liệu cụ thể (一万册, 三万人次).",
+  "Ngân sách: 总计……，其中……，其余为……; có thể tự tính phần còn lại (80 − 30 − 25 − 20 = 5 vạn).",
+  "Rủi ro và biện pháp đi theo cặp: 风险 ↔ 应对措施."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trong đó… còn lại",
+   "formula": "总计……，其中……，其余为……",
+   "examples": [
+    {
+     "hanzi": "总计八十万元，其余为运营费用。",
+     "pinyin": "Zǒngjì bāshí wàn yuán, qíyú wéi yùnyíng fèiyòng.",
+     "vi": "Tổng cộng 800.000 tệ, còn lại là chi phí vận hành."
+    },
+    {
+     "hanzi": "全班四十人，其中女生二十五人，其余为男生。",
+     "pinyin": "Quán bān sìshí rén, qízhōng nǚshēng èrshíwǔ rén, qíyú wéi nánshēng.",
+     "vi": "Cả lớp 40 người, trong đó 25 nữ, còn lại là nam."
+    }
+   ]
+  },
+  {
+   "title": "Gắn với",
+   "formula": "A 与 B 挂钩",
+   "examples": [
+    {
+     "hanzi": "借书与个人信用挂钩。",
+     "pinyin": "Jiè shū yǔ gèrén xìnyòng guàgōu.",
+     "vi": "Mượn sách gắn với tín dụng cá nhân."
+    },
+    {
+     "hanzi": "奖金与业绩挂钩。",
+     "pinyin": "Jiǎngjīn yǔ yèjì guàgōu.",
+     "vi": "Tiền thưởng gắn với kết quả làm việc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "人次 = lượt người; 选址 = chọn địa điểm; 值守 = trực; 刷脸 = quét mặt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "实施",
+   "pinyin": "shíshī",
+   "hanViet": "thực thi",
+   "pos": "Động từ",
+   "vi": "thực hiện",
+   "example": {
+    "hanzi": "实施计划",
+    "pinyin": "shíshī jìhuà",
+    "vi": "thực hiện kế hoạch"
+   }
+  },
+  {
+   "hanzi": "阶段",
+   "pinyin": "jiēduàn",
+   "hanViet": "giai đoạn",
+   "pos": "Danh từ",
+   "vi": "giai đoạn",
+   "example": {
+    "hanzi": "第一阶段",
+    "pinyin": "dì yī jiēduàn",
+    "vi": "giai đoạn một"
+   }
+  },
+  {
+   "hanzi": "采购",
+   "pinyin": "cǎigòu",
+   "hanViet": "thái cấu",
+   "pos": "Động từ",
+   "vi": "mua sắm (cho tổ chức)",
+   "example": {
+    "hanzi": "采购设备",
+    "pinyin": "cǎigòu shèbèi",
+    "vi": "mua thiết bị"
+   }
+  },
+  {
+   "hanzi": "招募",
+   "pinyin": "zhāomù",
+   "hanViet": "chiêu mộ",
+   "pos": "Động từ",
+   "vi": "tuyển, chiêu mộ",
+   "example": {
+    "hanzi": "招募志愿者",
+    "pinyin": "zhāomù zhìyuànzhě",
+    "vi": "tuyển tình nguyện viên"
+   }
+  },
+  {
+   "hanzi": "预算",
+   "pinyin": "yùsuàn",
+   "hanViet": "dự toán",
+   "pos": "Danh từ",
+   "vi": "ngân sách, dự toán",
+   "example": {
+    "hanzi": "经费预算",
+    "pinyin": "jīngfèi yùsuàn",
+    "vi": "dự toán kinh phí"
+   }
+  },
+  {
+   "hanzi": "监控",
+   "pinyin": "jiānkòng",
+   "hanViet": "giám khống",
+   "pos": "Động từ",
+   "vi": "giám sát",
+   "example": {
+    "hanzi": "监控系统",
+    "pinyin": "jiānkòng xìtǒng",
+    "vi": "hệ thống giám sát"
+   }
+  },
+  {
+   "hanzi": "挂钩",
+   "pinyin": "guàgōu",
+   "hanViet": "quải câu",
+   "pos": "Động từ",
+   "vi": "gắn với, móc nối",
+   "example": {
+    "hanzi": "与收入挂钩",
+    "pinyin": "yǔ shōurù guàgōu",
+    "vi": "gắn với thu nhập"
+   }
+  },
+  {
+   "hanzi": "评估",
+   "pinyin": "pínggū",
+   "hanViet": "bình cổ",
+   "pos": "Động từ",
+   "vi": "đánh giá",
+   "example": {
+    "hanzi": "效果评估",
+    "pinyin": "xiàoguǒ pínggū",
+    "vi": "đánh giá hiệu quả"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "挂钩 nghĩa là gì?",
+   "options": [
+    "thực hiện",
+    "giai đoạn",
+    "gắn với",
+    "tuyển"
+   ],
+   "answer": 2,
+   "explain": "挂钩 (guàgōu): gắn với, móc nối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thư viện chính thức mở cửa khi nào?",
+   "options": [
+    "Tháng 3",
+    "Tháng 6",
+    "Ngày 1 tháng 7"
+   ],
+   "answer": 2,
+   "explain": "七月一日正式对外开放."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chi phí vận hành trong dự toán là bao nhiêu?",
+   "options": [
+    "50.000 tệ",
+    "200.000 tệ",
+    "300.000 tệ"
+   ],
+   "answer": 0,
+   "explain": "80 − 30 − 25 − 20 = 5 (万)."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "评估",
+     "đánh giá"
+    ],
+    [
+     "预算",
+     "ngân sách"
+    ],
+    [
+     "阶段",
+     "giai đoạn"
+    ],
+    [
+     "招募",
+     "tuyển"
+    ]
+   ],
+   "explain": "评估 đánh giá · 预算 ngân sách · 阶段 giai đoạn · 招募 tuyển."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "奖金与业绩",
+   "after": "。",
+   "options": [
+    "挂钩",
+    "挂号",
+    "挂念"
+   ],
+   "answer": 0,
+   "vi": "Tiền thưởng gắn với kết quả làm việc.",
+   "explain": "A与B挂钩."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "全班四十人",
+    "其中",
+    "女生二十五人",
+    "其余为男生"
+   ],
+   "vi": "Cả lớp 40 người, trong đó 25 nữ, còn lại là nam.",
+   "explain": "其中……其余为……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "招募",
+   "answer": "zhāomù",
+   "vi": "tuyển",
+   "explain": "招募 đọc là zhāomù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "实施步骤分为三个阶段：第一阶段（一至三月）完成选址和装修；第二阶段（四至五月）采购图书和自助借还设备。",
+   "pinyin": "Shíshī bùzhòu fēn wéi sān ge jiēduàn: dì yī jiēduàn (yī zhì sān yuè) wánchéng xuǎnzhǐ hé zhuāngxiū; dì èr jiēduàn (sì zhì wǔ yuè) cǎigòu túshū hé zìzhù jiè huán shèbèi.",
+   "vi": "Các bước thực hiện chia ba giai đoạn: giai đoạn 1 (tháng 1–3) chọn địa điểm và sửa sang; giai đoạn 2 (tháng 4–5) mua sách và thiết bị tự mượn trả."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-04",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 4,
+ "title": "Chữ dễ nhầm: 副 幅 富",
+ "desc": "Phân biệt 副 (fù, phó, cặp), 幅 (fú, bức tranh) và 富 (fù, giàu) — cùng phần 畐, khác bộ thủ.",
+ "grammar": "副 幅 富",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，你看这三个字：\"副经理\"的\"副\"、\"一幅画\"的\"幅\"、\"丰富\"的\"富\"。它们有什么共同点？",
+   "pinyin": "Měilíng, nǐ kàn zhè sān ge zì: \"fù jīnglǐ\" de \"fù\", \"yì fú huà\" de \"fú\", \"fēngfù\" de \"fù\". Tāmen yǒu shénme gòngtóngdiǎn?",
+   "vi": "Mỹ Linh, em xem ba chữ này: \"副\" trong phó giám đốc, \"幅\" trong một bức tranh, \"富\" trong phong phú. Chúng có điểm gì chung?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "都有\"畐\"这个部分，读音也都差不多，fù或者fú。",
+   "pinyin": "Dōu yǒu \"fú\" zhège bùfen, dúyīn yě dōu chàbuduō, fù huòzhě fú.",
+   "vi": "Đều có phần \"畐\", âm đọc cũng na ná, fù hoặc fú."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。\"副\"右边是立刀旁，原来指用刀把东西分成两半，后来有了\"第二的、辅助的\"意思，比如副经理、副作用。",
+   "pinyin": "Duì. \"Fù\" yòubiān shì lìdāopáng, yuánlái zhǐ yòng dāo bǎ dōngxi fēn chéng liǎng bàn, hòulái yǒu le \"dì èr de, fǔzhù de\" yìsi, bǐrú fù jīnglǐ, fùzuòyòng.",
+   "vi": "Đúng. \"副\" bên phải là bộ đao đứng, vốn chỉ dùng dao chia đồ vật làm đôi, sau có nghĩa \"thứ hai, phụ\", ví dụ phó giám đốc, tác dụng phụ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"副\"还是量词吧？一副眼镜、一副手套。",
+   "pinyin": "\"Fù\" hái shì liàngcí ba? Yí fù yǎnjìng, yí fù shǒutào.",
+   "vi": "\"副\" còn là lượng từ phải không ạ? Một cặp kính, một đôi găng tay."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没错，成对的东西用\"副\"。\"幅\"左边是巾字旁，和布有关，所以画、地图、照片用\"幅\"。\"富\"上面是宝盖头，家里东西多就是富。",
+   "pinyin": "Méi cuò, chéng duì de dōngxi yòng \"fù\". \"Fú\" zuǒbiān shì jīnzìpáng, hé bù yǒuguān, suǒyǐ huà, dìtú, zhàopiàn yòng \"fú\". \"Fù\" shàngmian shì bǎogàitóu, jiā li dōngxi duō jiù shì fù.",
+   "vi": "Đúng vậy, đồ thành cặp dùng \"副\". \"幅\" bên trái là bộ cân, liên quan vải, nên tranh, bản đồ, ảnh dùng \"幅\". \"富\" trên là bộ miên, trong nhà nhiều đồ là giàu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我记住了：刀分成两半是\"副\"，布上画画是\"幅\"，房子里有财富是\"富\"。",
+   "pinyin": "Wǒ jìzhù le: dāo fēn chéng liǎng bàn shì \"fù\", bù shang huà huà shì \"fú\", fángzi li yǒu cáifù shì \"fù\".",
+   "vi": "Em nhớ rồi: dao chia đôi là \"副\", vẽ trên vải là \"幅\", trong nhà có của cải là \"富\"."
+  }
+ ],
+ "lecture": [
+  "副 (fù): bộ 刂 → phó, phụ, cặp: 副经理, 副作用, 一副眼镜.",
+  "幅 (fú): bộ 巾 → tấm vải, bức: 一幅画, 幅度, 大幅.",
+  "富 (fù): bộ 宀 → giàu: 丰富, 富有, 财富.",
+  "Lỗi hay gặp: viết \"一副画\" (sai) → đúng là \"一幅画\"."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lượng từ cho đồ thành cặp",
+   "formula": "一副 + 眼镜 / 手套 / 耳环",
+   "examples": [
+    {
+     "hanzi": "他戴着一副黑框眼镜。",
+     "pinyin": "Tā dài zhe yí fù hēikuàng yǎnjìng.",
+     "vi": "Anh ấy đeo một cặp kính gọng đen."
+    }
+   ]
+  },
+  {
+   "title": "Lượng từ cho tranh, ảnh",
+   "formula": "一幅 + 画 / 地图 / 照片",
+   "examples": [
+    {
+     "hanzi": "墙上挂着一幅山水画。",
+     "pinyin": "Qiáng shang guà zhe yì fú shānshuǐhuà.",
+     "vi": "Trên tường treo một bức tranh sơn thủy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "大幅 = mức độ lớn (大幅提高 = tăng mạnh); không viết 大副 (đó là \"thuyền phó\")."
+ ],
+ "vocab": [
+  {
+   "hanzi": "副",
+   "pinyin": "fù",
+   "hanViet": "phó",
+   "pos": "Tính từ",
+   "vi": "phó, phụ",
+   "example": {
+    "hanzi": "副经理",
+    "pinyin": "fù jīnglǐ",
+    "vi": "phó giám đốc"
+   }
+  },
+  {
+   "hanzi": "副作用",
+   "pinyin": "fùzuòyòng",
+   "hanViet": "phó tác dụng",
+   "pos": "Danh từ",
+   "vi": "tác dụng phụ",
+   "example": {
+    "hanzi": "药的副作用",
+    "pinyin": "yào de fùzuòyòng",
+    "vi": "tác dụng phụ của thuốc"
+   }
+  },
+  {
+   "hanzi": "幅",
+   "pinyin": "fú",
+   "hanViet": "bức",
+   "pos": "Lượng từ",
+   "vi": "bức (tranh)",
+   "example": {
+    "hanzi": "一幅画",
+    "pinyin": "yì fú huà",
+    "vi": "một bức tranh"
+   }
+  },
+  {
+   "hanzi": "幅度",
+   "pinyin": "fúdù",
+   "hanViet": "bức độ",
+   "pos": "Danh từ",
+   "vi": "biên độ, mức độ",
+   "example": {
+    "hanzi": "大幅度",
+    "pinyin": "dà fúdù",
+    "vi": "mức độ lớn"
+   }
+  },
+  {
+   "hanzi": "丰富",
+   "pinyin": "fēngfù",
+   "hanViet": "phong phú",
+   "pos": "Tính từ",
+   "vi": "phong phú",
+   "example": {
+    "hanzi": "内容丰富",
+    "pinyin": "nèiróng fēngfù",
+    "vi": "nội dung phong phú"
+   }
+  },
+  {
+   "hanzi": "财富",
+   "pinyin": "cáifù",
+   "hanViet": "tài phú",
+   "pos": "Danh từ",
+   "vi": "của cải",
+   "example": {
+    "hanzi": "精神财富",
+    "pinyin": "jīngshén cáifù",
+    "vi": "của cải tinh thần"
+   }
+  },
+  {
+   "hanzi": "手套",
+   "pinyin": "shǒutào",
+   "hanViet": "thủ sáo",
+   "pos": "Danh từ",
+   "vi": "găng tay",
+   "example": {
+    "hanzi": "一副手套",
+    "pinyin": "yí fù shǒutào",
+    "vi": "một đôi găng tay"
+   }
+  },
+  {
+   "hanzi": "挂",
+   "pinyin": "guà",
+   "hanViet": "quải",
+   "pos": "Động từ",
+   "vi": "treo",
+   "example": {
+    "hanzi": "挂在墙上",
+    "pinyin": "guà zài qiáng shang",
+    "vi": "treo trên tường"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "手套 nghĩa là gì?",
+   "options": [
+    "biên độ",
+    "phong phú",
+    "găng tay",
+    "bức (tranh)"
+   ],
+   "answer": 2,
+   "explain": "手套 (shǒutào): găng tay."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 墙上挂着一（ ）山水画。",
+   "options": [
+    "幅",
+    "副",
+    "富"
+   ],
+   "answer": 0,
+   "explain": "Tranh → 幅 (bộ 巾)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 这种药没有（ ）作用。",
+   "options": [
+    "副",
+    "幅",
+    "富"
+   ],
+   "answer": 0,
+   "explain": "副作用 = tác dụng phụ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "副",
+     "phó"
+    ],
+    [
+     "副作用",
+     "tác dụng phụ"
+    ],
+    [
+     "挂",
+     "treo"
+    ],
+    [
+     "财富",
+     "của cải"
+    ]
+   ],
+   "explain": "副 phó · 副作用 tác dụng phụ · 挂 treo · 财富 của cải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn chữ đúng: 这本书内容很丰（ ）。",
+   "options": [
+    "富",
+    "副",
+    "幅"
+   ],
+   "answer": 0,
+   "explain": "丰富 → bộ 宀."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn chữ đúng",
+   "before": "他戴着一",
+   "after": "黑框眼镜。",
+   "options": [
+    "副",
+    "幅",
+    "富"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy đeo một cặp kính gọng đen.",
+   "explain": "Đồ thành cặp → 副."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "今年的收入",
+    "大幅度",
+    "提高",
+    "了"
+   ],
+   "vi": "Thu nhập năm nay tăng mạnh.",
+   "explain": "大幅度 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "副作用",
+   "answer": "fùzuòyòng",
+   "vi": "tác dụng phụ",
+   "explain": "副作用 đọc là fùzuòyòng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "丰富",
+   "answer": "fēngfù",
+   "vi": "phong phú",
+   "explain": "丰富 đọc là fēngfù."
+  }
+ ]
+}

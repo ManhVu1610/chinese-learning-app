@@ -1,0 +1,326 @@
+{
+ "id": "hsk6-speaking-17",
+ "course": "hsk6",
+ "module": "speaking",
+ "number": 17,
+ "title": "Phỏng vấn tuyển dụng (vai nhà tuyển dụng)",
+ "desc": "Luyện đóng vai nhà tuyển dụng: đặt câu hỏi hành vi, hỏi sâu, giới thiệu chế độ; dùng 请举一个例子, 具体来说, 你怎么看待.",
+ "grammar": "招聘",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "hy": {
+   "name": "何宇",
+   "hanViet": "Hà Vũ",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "何宇你好，我是人事部的阮美玲。请先简单介绍一下你自己。",
+   "pinyin": "Hé Yǔ nǐ hǎo, wǒ shì rénshìbù de Ruǎn Měilíng. Qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ.",
+   "vi": "Chào Hà Vũ, tôi là Nguyễn Mỹ Linh phòng nhân sự. Mời anh giới thiệu ngắn về bản thân."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "我毕业于传媒专业，在一家广告公司做了四年文案策划。",
+   "pinyin": "Wǒ bìyè yú chuánméi zhuānyè, zài yì jiā guǎnggào gōngsī zuò le sì nián wén'àn cèhuà.",
+   "vi": "Tôi tốt nghiệp ngành truyền thông, làm biên tập nội dung ở một công ty quảng cáo bốn năm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "你简历上写着\"擅长团队合作\"。请举一个具体的例子。",
+   "pinyin": "Nǐ jiǎnlì shàng xiě zhe \"shàncháng tuánduì hézuò\". Qǐng jǔ yí ge jùtǐ de lìzi.",
+   "vi": "CV của anh ghi \"giỏi làm việc nhóm\". Mời anh đưa một ví dụ cụ thể."
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "去年有个项目，设计和文案意见不合，我主动组织了一次讨论，最后找到了两全其美的方案。",
+   "pinyin": "Qùnián yǒu ge xiàngmù, shèjì hé wén'àn yìjiàn bù hé, wǒ zhǔdòng zǔzhī le yí cì tǎolùn, zuìhòu zhǎodào le liǎng quán qí měi de fāng'àn.",
+   "vi": "Năm ngoái có dự án, thiết kế và nội dung bất đồng, tôi chủ động tổ chức một buổi thảo luận, cuối cùng tìm ra phương án vẹn cả đôi đường."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "具体来说，你在讨论中起了什么作用？",
+   "pinyin": "Jùtǐ lái shuō, nǐ zài tǎolùn zhōng qǐ le shénme zuòyòng?",
+   "vi": "Cụ thể, anh đóng vai trò gì trong buổi thảo luận?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "我负责把双方的需求列出来，找到共同点。",
+   "pinyin": "Wǒ fùzé bǎ shuāngfāng de xūqiú liè chūlái, zhǎodào gòngtóngdiǎn.",
+   "vi": "Tôi phụ trách liệt kê nhu cầu hai bên, tìm điểm chung."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "很好。最后一个问题：你怎么看待加班？",
+   "pinyin": "Hěn hǎo. Zuìhòu yí ge wèntí: nǐ zěnme kàndài jiābān?",
+   "vi": "Tốt lắm. Câu hỏi cuối: anh nhìn nhận việc tăng ca thế nào?"
+  },
+  {
+   "speaker": "hy",
+   "hanzi": "项目紧急时加班可以理解，但我更重视提高工作效率，尽量在工作时间内完成任务。",
+   "pinyin": "Xiàngmù jǐnjí shí jiābān kěyǐ lǐjiě, dàn wǒ gèng zhòngshì tígāo gōngzuò xiàolǜ, jǐnliàng zài gōngzuò shíjiān nèi wánchéng rènwu.",
+   "vi": "Khi dự án gấp thì tăng ca có thể hiểu được, nhưng tôi coi trọng nâng cao hiệu suất hơn, cố gắng hoàn thành nhiệm vụ trong giờ làm."
+  }
+ ],
+ "lecture": [
+  "Câu hỏi hành vi: 请举一个具体的例子 / 你遇到过……的情况吗？当时你是怎么做的？",
+  "Hỏi sâu: 具体来说…… / 你在其中起了什么作用？/ 结果怎么样？",
+  "Hỏi quan điểm: 你怎么看待……？/ 你为什么想离开现在的公司？",
+  "Ứng viên trả lời theo STAR: tình huống → nhiệm vụ → hành động → kết quả."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tốt nghiệp từ",
+   "formula": "S + 毕业于 + trường/ngành",
+   "examples": [
+    {
+     "hanzi": "她毕业于北京大学中文系。",
+     "pinyin": "Tā bìyè yú Běijīng Dàxué Zhōngwén xì.",
+     "vi": "Cô ấy tốt nghiệp khoa Trung văn Đại học Bắc Kinh."
+    },
+    {
+     "hanzi": "我毕业于河内国家大学。",
+     "pinyin": "Wǒ bìyè yú Hénèi Guójiā Dàxué.",
+     "vi": "Tôi tốt nghiệp Đại học Quốc gia Hà Nội."
+    }
+   ]
+  },
+  {
+   "title": "Nhìn nhận thế nào",
+   "formula": "你怎么看待 + N？",
+   "examples": [
+    {
+     "hanzi": "你怎么看待远程办公？",
+     "pinyin": "Nǐ zěnme kàndài yuǎnchéng bàngōng?",
+     "vi": "Anh nhìn nhận làm việc từ xa thế nào?"
+    },
+    {
+     "hanzi": "你怎么看待失败？",
+     "pinyin": "Nǐ zěnme kàndài shībài?",
+     "vi": "Anh nhìn nhận thất bại thế nào?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "文案策划 = biên tập nội dung quảng cáo; 两全其美 = vẹn cả đôi đường; 人事部 = phòng nhân sự."
+ ],
+ "vocab": [
+  {
+   "hanzi": "招聘",
+   "pinyin": "zhāopìn",
+   "hanViet": "chiêu sính",
+   "pos": "Động từ",
+   "vi": "tuyển dụng",
+   "example": {
+    "hanzi": "招聘员工",
+    "pinyin": "zhāopìn yuángōng",
+    "vi": "tuyển nhân viên"
+   }
+  },
+  {
+   "hanzi": "擅长",
+   "pinyin": "shàncháng",
+   "hanViet": "thiện trường",
+   "pos": "Động từ",
+   "vi": "giỏi về",
+   "example": {
+    "hanzi": "擅长沟通",
+    "pinyin": "shàncháng gōutōng",
+    "vi": "giỏi giao tiếp"
+   }
+  },
+  {
+   "hanzi": "简历",
+   "pinyin": "jiǎnlì",
+   "hanViet": "giản lịch",
+   "pos": "Danh từ",
+   "vi": "sơ yếu lý lịch, CV",
+   "example": {
+    "hanzi": "投简历",
+    "pinyin": "tóu jiǎnlì",
+    "vi": "nộp CV"
+   }
+  },
+  {
+   "hanzi": "两全其美",
+   "pinyin": "liǎng quán qí měi",
+   "hanViet": "lưỡng toàn kỳ mỹ",
+   "pos": "Thành ngữ",
+   "vi": "vẹn cả đôi đường",
+   "example": {
+    "hanzi": "两全其美的办法",
+    "pinyin": "liǎng quán qí měi de bànfǎ",
+    "vi": "cách vẹn cả đôi đường"
+   }
+  },
+  {
+   "hanzi": "作用",
+   "pinyin": "zuòyòng",
+   "hanViet": "tác dụng",
+   "pos": "Danh từ",
+   "vi": "vai trò, tác dụng",
+   "example": {
+    "hanzi": "起作用",
+    "pinyin": "qǐ zuòyòng",
+    "vi": "có tác dụng"
+   }
+  },
+  {
+   "hanzi": "需求",
+   "pinyin": "xūqiú",
+   "hanViet": "nhu cầu",
+   "pos": "Danh từ",
+   "vi": "nhu cầu",
+   "example": {
+    "hanzi": "满足需求",
+    "pinyin": "mǎnzú xūqiú",
+    "vi": "đáp ứng nhu cầu"
+   }
+  },
+  {
+   "hanzi": "看待",
+   "pinyin": "kàndài",
+   "hanViet": "khán đãi",
+   "pos": "Động từ",
+   "vi": "nhìn nhận",
+   "example": {
+    "hanzi": "正确看待",
+    "pinyin": "zhèngquè kàndài",
+    "vi": "nhìn nhận đúng"
+   }
+  },
+  {
+   "hanzi": "效率",
+   "pinyin": "xiàolǜ",
+   "hanViet": "hiệu suất",
+   "pos": "Danh từ",
+   "vi": "hiệu suất",
+   "example": {
+    "hanzi": "工作效率",
+    "pinyin": "gōngzuò xiàolǜ",
+    "vi": "hiệu suất làm việc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hà Vũ làm công việc gì trước đây?",
+   "audio": "我毕业于传媒专业，在一家广告公司做了四年文案策划。",
+   "options": [
+    "Biên tập nội dung ở công ty quảng cáo",
+    "Thiết kế đồ họa",
+    "Phóng viên"
+   ],
+   "answer": 0,
+   "explain": "广告公司……文案策划."
+  },
+  {
+   "type": "choice",
+   "prompt": "擅长 nghĩa là gì?",
+   "options": [
+    "vẹn cả đôi đường",
+    "sơ yếu lý lịch",
+    "giỏi về",
+    "nhìn nhận"
+   ],
+   "answer": 2,
+   "explain": "擅长 (shàncháng): giỏi về."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhà tuyển dụng muốn ví dụ cụ thể, hỏi thế nào?",
+   "options": [
+    "请举一个具体的例子。",
+    "你说的是真的吗？",
+    "下一个问题。"
+   ],
+   "answer": 0,
+   "explain": "请举一个具体的例子."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hà Vũ nhìn nhận việc tăng ca thế nào?",
+   "options": [
+    "Hiểu được khi gấp, nhưng coi trọng hiệu suất hơn",
+    "Rất thích tăng ca",
+    "Không bao giờ tăng ca"
+   ],
+   "answer": 0,
+   "explain": "更重视提高工作效率."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "两全其美",
+     "vẹn cả đôi đường"
+    ],
+    [
+     "作用",
+     "vai trò"
+    ],
+    [
+     "擅长",
+     "giỏi về"
+    ],
+    [
+     "招聘",
+     "tuyển dụng"
+    ]
+   ],
+   "explain": "两全其美 vẹn cả đôi đường · 作用 vai trò · 擅长 giỏi về · 招聘 tuyển dụng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "你",
+    "怎么",
+    "看待",
+    "远程办公"
+   ],
+   "vi": "Anh nhìn nhận làm việc từ xa thế nào?",
+   "explain": "怎么看待 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "效率",
+   "answer": "xiàolǜ",
+   "vi": "hiệu suất",
+   "explain": "效率 đọc là xiàolǜ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "何宇你好，我是人事部的阮美玲。请先简单介绍一下你自己。",
+   "pinyin": "Hé Yǔ nǐ hǎo, wǒ shì rénshìbù de Ruǎn Měilíng. Qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ.",
+   "vi": "Chào Hà Vũ, tôi là Nguyễn Mỹ Linh phòng nhân sự. Mời anh giới thiệu ngắn về bản thân."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "去年有个项目，设计和文案意见不合，我主动组织了一次讨论，最后找到了两全其美的方案。",
+   "pinyin": "Qùnián yǒu ge xiàngmù, shèjì hé wén'àn yìjiàn bù hé, wǒ zhǔdòng zǔzhī le yí cì tǎolùn, zuìhòu zhǎodào le liǎng quán qí měi de fāng'àn.",
+   "vi": "Năm ngoái có dự án, thiết kế và nội dung bất đồng, tôi chủ động tổ chức một buổi thảo luận, cuối cùng tìm ra phương án vẹn cả đôi đường."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "项目紧急时加班可以理解，但我更重视提高工作效率，尽量在工作时间内完成任务。",
+   "pinyin": "Xiàngmù jǐnjí shí jiābān kěyǐ lǐjiě, dàn wǒ gèng zhòngshì tígāo gōngzuò xiàolǜ, jǐnliàng zài gōngzuò shíjiān nèi wánchéng rènwu.",
+   "vi": "Khi dự án gấp thì tăng ca có thể hiểu được, nhưng tôi coi trọng nâng cao hiệu suất hơn, cố gắng hoàn thành nhiệm vụ trong giờ làm."
+  }
+ ]
+}

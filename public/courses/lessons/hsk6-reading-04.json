@@ -1,0 +1,308 @@
+{
+ "id": "hsk6-reading-04",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 4,
+ "title": "Quy chế công ty",
+ "desc": "Đọc trích đoạn quy chế nội bộ công ty: giờ làm việc, chấm công, làm thêm giờ, nghỉ phép năm, kỷ luật; nhận biết từ ngữ quy định.",
+ "grammar": "公司制度",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "zd": {
+   "name": "制度",
+   "hanViet": "Quy chế",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zd",
+   "hanzi": "第一条 公司实行弹性工作制，员工每日工作八小时，上班时间可在八点至十点之间自行选择。",
+   "pinyin": "Dì yī tiáo: Gōngsī shíxíng tánxìng gōngzuòzhì, yuángōng měi rì gōngzuò bā xiǎoshí, shàngbān shíjiān kě zài bā diǎn zhì shí diǎn zhījiān zìxíng xuǎnzé.",
+   "vi": "Điều 1: Công ty áp dụng chế độ giờ làm linh hoạt, nhân viên làm 8 tiếng mỗi ngày, giờ vào làm có thể tự chọn trong khoảng 8 giờ đến 10 giờ."
+  },
+  {
+   "speaker": "zd",
+   "hanzi": "第二条 员工须通过手机应用打卡，漏打卡的，应在当天内向部门主管说明情况。",
+   "pinyin": "Dì èr tiáo: Yuángōng xū tōngguò shǒujī yìngyòng dǎkǎ, lòu dǎkǎ de, yīng zài dàngtiān nèi xiàng bùmén zhǔguǎn shuōmíng qíngkuàng.",
+   "vi": "Điều 2: Nhân viên phải chấm công qua ứng dụng điện thoại; trường hợp quên chấm công phải trình bày với trưởng bộ phận trong ngày."
+  },
+  {
+   "speaker": "zd",
+   "hanzi": "第三条 因工作需要加班的，须提前填写加班申请，经主管批准后方可计入加班时间。",
+   "pinyin": "Dì sān tiáo: Yīn gōngzuò xūyào jiābān de, xū tíqián tiánxiě jiābān shēnqǐng, jīng zhǔguǎn pīzhǔn hòu fāng kě jìrù jiābān shíjiān.",
+   "vi": "Điều 3: Trường hợp làm thêm giờ do công việc, phải điền đơn làm thêm trước, được trưởng bộ phận phê duyệt mới được tính vào giờ làm thêm."
+  },
+  {
+   "speaker": "zd",
+   "hanzi": "加班时间可以按一比一的比例调休，也可以按国家规定领取加班费。",
+   "pinyin": "Jiābān shíjiān kěyǐ àn yī bǐ yī de bǐlì tiáoxiū, yě kěyǐ àn guójiā guīdìng lǐngqǔ jiābānfèi.",
+   "vi": "Giờ làm thêm có thể nghỉ bù theo tỉ lệ một đổi một, cũng có thể nhận phí làm thêm theo quy định nhà nước."
+  },
+  {
+   "speaker": "zd",
+   "hanzi": "第四条 员工入职满一年的，每年享有带薪年假五天；满五年的，年假增加至十天。",
+   "pinyin": "Dì sì tiáo: Yuángōng rùzhí mǎn yì nián de, měi nián xiǎngyǒu dàixīn niánjià wǔ tiān; mǎn wǔ nián de, niánjià zēngjiā zhì shí tiān.",
+   "vi": "Điều 4: Nhân viên vào làm đủ một năm được hưởng 5 ngày phép năm có lương mỗi năm; đủ năm năm, phép năm tăng lên 10 ngày."
+  },
+  {
+   "speaker": "zd",
+   "hanzi": "年假原则上应在当年休完，确因工作原因无法休完的，可顺延至次年三月底。",
+   "pinyin": "Niánjià yuánzé shang yīng zài dāngnián xiū wán, què yīn gōngzuò yuányīn wúfǎ xiū wán de, kě shùnyán zhì cì nián sān yuè dǐ.",
+   "vi": "Phép năm về nguyên tắc phải nghỉ hết trong năm; nếu thực sự vì công việc không nghỉ hết được, có thể dời sang đến cuối tháng 3 năm sau."
+  },
+  {
+   "speaker": "zd",
+   "hanzi": "第五条 员工一个月内迟到超过三次的，扣除当月全勤奖。",
+   "pinyin": "Dì wǔ tiáo: Yuángōng yí ge yuè nèi chídào chāoguò sān cì de, kòuchú dāngyuè quánqínjiǎng.",
+   "vi": "Điều 5: Nhân viên đi muộn quá ba lần trong một tháng sẽ bị trừ thưởng chuyên cần tháng đó."
+  },
+  {
+   "speaker": "zd",
+   "hanzi": "本制度自发布之日起施行，解释权归公司人力资源部。",
+   "pinyin": "Běn zhìdù zì fābù zhī rì qǐ shīxíng, jiěshìquán guī gōngsī rénlì zīyuánbù.",
+   "vi": "Quy chế này được thi hành kể từ ngày ban hành, quyền giải thích thuộc phòng Nhân sự công ty."
+  }
+ ],
+ "lecture": [
+  "Quy chế chia theo 第……条; mỗi điều một nội dung (giờ làm, chấm công, làm thêm, phép, kỷ luật).",
+  "Mẫu điều kiện: ……的，…… (trường hợp nào thì xử lý thế nào).",
+  "经……批准后方可…… = phải được ai duyệt mới được làm gì.",
+  "Chú ý số liệu: 满一年 → 5 ngày, 满五年 → 10 ngày; 超过三次 → trừ thưởng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mới được",
+   "formula": "经 + người + 批准后，方可 + V",
+   "examples": [
+    {
+     "hanzi": "经主管批准后方可加班。",
+     "pinyin": "Jīng zhǔguǎn pīzhǔn hòu fāng kě jiābān.",
+     "vi": "Phải được trưởng bộ phận phê duyệt mới được làm thêm."
+    },
+    {
+     "hanzi": "经老师同意后方可离开。",
+     "pinyin": "Jīng lǎoshī tóngyì hòu fāng kě líkāi.",
+     "vi": "Phải được giáo viên đồng ý mới được rời đi."
+    }
+   ]
+  },
+  {
+   "title": "Tăng đến",
+   "formula": "增加至 / 延至 + mốc",
+   "examples": [
+    {
+     "hanzi": "年假增加至十天。",
+     "pinyin": "Niánjià zēngjiā zhì shí tiān.",
+     "vi": "Phép năm tăng lên 10 ngày."
+    },
+    {
+     "hanzi": "会议推迟至下周一。",
+     "pinyin": "Huìyì tuīchí zhì xià zhōuyī.",
+     "vi": "Cuộc họp hoãn đến thứ Hai tuần sau."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "弹性工作制 = chế độ giờ làm linh hoạt; 打卡 = chấm công; 调休 = nghỉ bù; 全勤奖 = thưởng chuyên cần."
+ ],
+ "vocab": [
+  {
+   "hanzi": "实行",
+   "pinyin": "shíxíng",
+   "hanViet": "thực hành",
+   "pos": "Động từ",
+   "vi": "thực hiện, áp dụng",
+   "example": {
+    "hanzi": "实行新制度",
+    "pinyin": "shíxíng xīn zhìdù",
+    "vi": "áp dụng chế độ mới"
+   }
+  },
+  {
+   "hanzi": "弹性",
+   "pinyin": "tánxìng",
+   "hanViet": "đàn tính",
+   "pos": "Danh từ",
+   "vi": "tính linh hoạt",
+   "example": {
+    "hanzi": "弹性时间",
+    "pinyin": "tánxìng shíjiān",
+    "vi": "giờ linh hoạt"
+   }
+  },
+  {
+   "hanzi": "打卡",
+   "pinyin": "dǎkǎ",
+   "hanViet": "đả ca",
+   "pos": "Động từ",
+   "vi": "chấm công",
+   "example": {
+    "hanzi": "上班打卡",
+    "pinyin": "shàngbān dǎkǎ",
+    "vi": "chấm công vào làm"
+   }
+  },
+  {
+   "hanzi": "批准",
+   "pinyin": "pīzhǔn",
+   "hanViet": "phê chuẩn",
+   "pos": "Động từ",
+   "vi": "phê duyệt",
+   "example": {
+    "hanzi": "获得批准",
+    "pinyin": "huòdé pīzhǔn",
+    "vi": "được phê duyệt"
+   }
+  },
+  {
+   "hanzi": "调休",
+   "pinyin": "tiáoxiū",
+   "hanViet": "điều hưu",
+   "pos": "Động từ",
+   "vi": "nghỉ bù",
+   "example": {
+    "hanzi": "周末加班可调休",
+    "pinyin": "zhōumò jiābān kě tiáoxiū",
+    "vi": "làm cuối tuần được nghỉ bù"
+   }
+  },
+  {
+   "hanzi": "带薪",
+   "pinyin": "dàixīn",
+   "hanViet": "đới tân",
+   "pos": "Động từ",
+   "vi": "có lương",
+   "example": {
+    "hanzi": "带薪休假",
+    "pinyin": "dàixīn xiūjià",
+    "vi": "nghỉ có lương"
+   }
+  },
+  {
+   "hanzi": "顺延",
+   "pinyin": "shùnyán",
+   "hanViet": "thuận diên",
+   "pos": "Động từ",
+   "vi": "dời lại, lùi lại",
+   "example": {
+    "hanzi": "活动顺延",
+    "pinyin": "huódòng shùnyán",
+    "vi": "hoạt động lùi lại"
+   }
+  },
+  {
+   "hanzi": "扣除",
+   "pinyin": "kòuchú",
+   "hanViet": "khấu trừ",
+   "pos": "Động từ",
+   "vi": "khấu trừ",
+   "example": {
+    "hanzi": "扣除工资",
+    "pinyin": "kòuchú gōngzī",
+    "vi": "trừ lương"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "顺延 nghĩa là gì?",
+   "options": [
+    "phê duyệt",
+    "nghỉ bù",
+    "dời lại",
+    "chấm công"
+   ],
+   "answer": 2,
+   "explain": "顺延 (shùnyán): dời lại, lùi lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nhân viên làm đủ năm năm được bao nhiêu ngày phép năm?",
+   "options": [
+    "5 ngày",
+    "10 ngày",
+    "15 ngày"
+   ],
+   "answer": 1,
+   "explain": "满五年的，年假增加至十天."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn được tính giờ làm thêm thì cần gì?",
+   "options": [
+    "Chỉ cần ở lại muộn",
+    "Báo đồng nghiệp",
+    "Điền đơn trước và được trưởng bộ phận duyệt"
+   ],
+   "answer": 2,
+   "explain": "须提前填写加班申请，经主管批准."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "实行",
+     "thực hiện"
+    ],
+    [
+     "弹性",
+     "tính linh hoạt"
+    ],
+    [
+     "扣除",
+     "khấu trừ"
+    ],
+    [
+     "带薪",
+     "có lương"
+    ]
+   ],
+   "explain": "实行 thực hiện · 弹性 tính linh hoạt · 扣除 khấu trừ · 带薪 có lương."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "经老师同意后",
+   "after": "离开。",
+   "options": [
+    "方可",
+    "不可",
+    "何必"
+   ],
+   "answer": 0,
+   "vi": "Phải được giáo viên đồng ý mới được rời đi.",
+   "explain": "经……后方可……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "会议",
+    "推迟至",
+    "下周一"
+   ],
+   "vi": "Cuộc họp hoãn đến thứ Hai tuần sau.",
+   "explain": "V + 至."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "弹性",
+   "answer": "tánxìng",
+   "vi": "tính linh hoạt",
+   "explain": "弹性 đọc là tánxìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "第一条 公司实行弹性工作制，员工每日工作八小时，上班时间可在八点至十点之间自行选择。",
+   "pinyin": "Dì yī tiáo: Gōngsī shíxíng tánxìng gōngzuòzhì, yuángōng měi rì gōngzuò bā xiǎoshí, shàngbān shíjiān kě zài bā diǎn zhì shí diǎn zhījiān zìxíng xuǎnzé.",
+   "vi": "Điều 1: Công ty áp dụng chế độ giờ làm linh hoạt, nhân viên làm 8 tiếng mỗi ngày, giờ vào làm có thể tự chọn trong khoảng 8 giờ đến 10 giờ."
+  }
+ ]
+}

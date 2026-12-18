@@ -1,0 +1,309 @@
+{
+ "id": "hsk6-reading-14",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 14,
+ "title": "Ôn: văn bản thực dụng",
+ "desc": "Ôn tập đọc văn bản thực dụng qua một thông báo của ban quản lý tòa nhà về cắt nước: thông tin chính, đối tượng, thời gian, yêu cầu và liên hệ.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "tz": {
+   "name": "通知",
+   "hanViet": "Thông báo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "tz",
+   "hanzi": "关于阳光花园小区停水的通知",
+   "pinyin": "Guānyú Yángguāng Huāyuán xiǎoqū tíng shuǐ de tōngzhī",
+   "vi": "Thông báo về việc cắt nước tại khu dân cư Dương Quang Hoa Viên"
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "各位业主：因市政供水管道改造，本小区将于12月20日（周六）上午八点至晚上八点暂停供水。",
+   "pinyin": "Gè wèi yèzhǔ: Yīn shìzhèng gōngshuǐ guǎndào gǎizào, běn xiǎoqū jiāng yú 12 yuè 20 rì (zhōuliù) shàngwǔ bā diǎn zhì wǎnshang bā diǎn zàntíng gōngshuǐ.",
+   "vi": "Kính gửi các chủ hộ: Do cải tạo đường ống cấp nước của thành phố, khu dân cư sẽ tạm ngừng cấp nước từ 8 giờ sáng đến 8 giờ tối ngày 20/12 (thứ Bảy)."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "受影响的范围为一至八号楼，九号楼及商业区因使用独立管道，不受影响。",
+   "pinyin": "Shòu yǐngxiǎng de fànwéi wéi yī zhì bā hào lóu, jiǔ hào lóu jí shāngyèqū yīn shǐyòng dúlì guǎndào, bú shòu yǐngxiǎng.",
+   "vi": "Phạm vi bị ảnh hưởng là tòa 1 đến 8; tòa 9 và khu thương mại dùng đường ống riêng nên không bị ảnh hưởng."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "请各位业主提前做好储水准备，停水期间请关闭家中水龙头，以免恢复供水时造成浪费或漏水。",
+   "pinyin": "Qǐng gè wèi yèzhǔ tíqián zuò hǎo chǔ shuǐ zhǔnbèi, tíng shuǐ qījiān qǐng guānbì jiā zhōng shuǐlóngtóu, yǐmiǎn huīfù gōngshuǐ shí zàochéng làngfèi huò lòu shuǐ.",
+   "vi": "Đề nghị các chủ hộ chuẩn bị trữ nước trước, trong thời gian cắt nước hãy khóa vòi nước trong nhà, tránh lãng phí hoặc rò rỉ khi cấp nước trở lại."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "恢复供水初期，水质可能略显浑浊，属正常现象，放水两三分钟后即可正常使用。",
+   "pinyin": "Huīfù gōngshuǐ chūqī, shuǐzhì kěnéng lüè xiǎn húnzhuó, shǔ zhèngcháng xiànxiàng, fàng shuǐ liǎng sān fēnzhōng hòu jí kě zhèngcháng shǐyòng.",
+   "vi": "Khi mới cấp nước trở lại, nước có thể hơi đục, đây là hiện tượng bình thường, xả nước hai ba phút là dùng bình thường được."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "物业将在小区东门设置临时供水点，供有需要的老人和行动不便的业主使用。",
+   "pinyin": "Wùyè jiāng zài xiǎoqū dōng mén shèzhì línshí gōngshuǐdiǎn, gōng yǒu xūyào de lǎorén hé xíngdòng búbiàn de yèzhǔ shǐyòng.",
+   "vi": "Ban quản lý sẽ đặt điểm cấp nước tạm thời ở cổng Đông, dành cho người già có nhu cầu và chủ hộ đi lại khó khăn."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "如工程提前完成，将提前恢复供水，不再另行通知。",
+   "pinyin": "Rú gōngchéng tíqián wánchéng, jiāng tíqián huīfù gōngshuǐ, bú zài lìngxíng tōngzhī.",
+   "vi": "Nếu công trình xong sớm sẽ cấp nước sớm, không thông báo riêng nữa."
+  },
+  {
+   "speaker": "tz",
+   "hanzi": "由此带来的不便，敬请谅解。咨询电话：8765 4321。阳光花园物业服务中心 12月16日",
+   "pinyin": "Yóucǐ dàilái de búbiàn, jìng qǐng liàngjiě. Zīxún diànhuà: 8765 4321. Yángguāng Huāyuán wùyè fúwù zhōngxīn, 12 yuè 16 rì",
+   "vi": "Mong thông cảm cho sự bất tiện này. Điện thoại tư vấn: 8765 4321. Trung tâm dịch vụ quản lý Dương Quang Hoa Viên, ngày 16/12"
+  }
+ ],
+ "lecture": [
+  "Tiêu đề 关于……的通知 nêu ngay chủ đề.",
+  "Thông tin chính: nguyên nhân (因……) → thời gian → phạm vi (受影响 / 不受影响) → yêu cầu → hỗ trợ.",
+  "Câu dặn dò kèm mục đích tránh hậu quả: ……，以免…….",
+  "Câu ôn lại các mẫu văn bản thực dụng: 属正常现象, 不再另行通知, 敬请谅解."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Để tránh",
+   "formula": "……，以免 + kết quả xấu",
+   "examples": [
+    {
+     "hanzi": "请关闭水龙头，以免漏水。",
+     "pinyin": "Qǐng guānbì shuǐlóngtóu, yǐmiǎn lòu shuǐ.",
+     "vi": "Hãy khóa vòi nước để tránh rò rỉ."
+    },
+    {
+     "hanzi": "出门带伞，以免淋雨。",
+     "pinyin": "Chūmén dài sǎn, yǐmiǎn lín yǔ.",
+     "vi": "Ra ngoài mang ô để tránh bị mưa ướt."
+    }
+   ]
+  },
+  {
+   "title": "Dành cho ai dùng",
+   "formula": "供 + người + V",
+   "examples": [
+    {
+     "hanzi": "设置临时供水点，供老人使用。",
+     "pinyin": "Shèzhì línshí gōngshuǐdiǎn, gōng lǎorén shǐyòng.",
+     "vi": "Đặt điểm cấp nước tạm dành cho người già dùng."
+    },
+    {
+     "hanzi": "这些资料仅供参考。",
+     "pinyin": "Zhèxiē zīliào jǐn gōng cānkǎo.",
+     "vi": "Những tài liệu này chỉ để tham khảo."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "业主 = chủ hộ; 物业 = ban quản lý tòa nhà; 市政 = công trình đô thị; 浑浊 = đục."
+ ],
+ "vocab": [
+  {
+   "hanzi": "业主",
+   "pinyin": "yèzhǔ",
+   "hanViet": "nghiệp chủ",
+   "pos": "Danh từ",
+   "vi": "chủ hộ, chủ sở hữu",
+   "example": {
+    "hanzi": "全体业主",
+    "pinyin": "quántǐ yèzhǔ",
+    "vi": "toàn thể chủ hộ"
+   }
+  },
+  {
+   "hanzi": "管道",
+   "pinyin": "guǎndào",
+   "hanViet": "quản đạo",
+   "pos": "Danh từ",
+   "vi": "đường ống",
+   "example": {
+    "hanzi": "供水管道",
+    "pinyin": "gōngshuǐ guǎndào",
+    "vi": "đường ống cấp nước"
+   }
+  },
+  {
+   "hanzi": "改造",
+   "pinyin": "gǎizào",
+   "hanViet": "cải tạo",
+   "pos": "Động từ",
+   "vi": "cải tạo",
+   "example": {
+    "hanzi": "旧城改造",
+    "pinyin": "jiùchéng gǎizào",
+    "vi": "cải tạo khu phố cũ"
+   }
+  },
+  {
+   "hanzi": "储",
+   "pinyin": "chǔ",
+   "hanViet": "trữ",
+   "pos": "Động từ",
+   "vi": "tích trữ",
+   "example": {
+    "hanzi": "储水",
+    "pinyin": "chǔ shuǐ",
+    "vi": "trữ nước"
+   }
+  },
+  {
+   "hanzi": "以免",
+   "pinyin": "yǐmiǎn",
+   "hanViet": "dĩ miễn",
+   "pos": "Liên từ",
+   "vi": "để tránh",
+   "example": {
+    "hanzi": "以免出错",
+    "pinyin": "yǐmiǎn chūcuò",
+    "vi": "để tránh sai sót"
+   }
+  },
+  {
+   "hanzi": "浑浊",
+   "pinyin": "húnzhuó",
+   "hanViet": "hồn trọc",
+   "pos": "Tính từ",
+   "vi": "đục",
+   "example": {
+    "hanzi": "水质浑浊",
+    "pinyin": "shuǐzhì húnzhuó",
+    "vi": "nước đục"
+   }
+  },
+  {
+   "hanzi": "物业",
+   "pinyin": "wùyè",
+   "hanViet": "vật nghiệp",
+   "pos": "Danh từ",
+   "vi": "ban quản lý (tòa nhà)",
+   "example": {
+    "hanzi": "物业管理",
+    "pinyin": "wùyè guǎnlǐ",
+    "vi": "quản lý tòa nhà"
+   }
+  },
+  {
+   "hanzi": "咨询",
+   "pinyin": "zīxún",
+   "hanViet": "tư tuân",
+   "pos": "Động từ",
+   "vi": "tư vấn, hỏi",
+   "example": {
+    "hanzi": "咨询电话",
+    "pinyin": "zīxún diànhuà",
+    "vi": "điện thoại tư vấn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "咨询 nghĩa là gì?",
+   "options": [
+    "tư vấn",
+    "cải tạo",
+    "đường ống",
+    "để tránh"
+   ],
+   "answer": 0,
+   "explain": "咨询 (zīxún): tư vấn, hỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tòa nào KHÔNG bị cắt nước?",
+   "options": [
+    "Tòa 1",
+    "Tòa 9",
+    "Tòa 8"
+   ],
+   "answer": 1,
+   "explain": "九号楼及商业区……不受影响."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nước hơi đục khi mới cấp lại thì nên làm gì?",
+   "options": [
+    "Xả nước hai ba phút",
+    "Gọi điện khiếu nại",
+    "Không dùng cả ngày"
+   ],
+   "answer": 0,
+   "explain": "放水两三分钟后即可正常使用."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "改造",
+     "cải tạo"
+    ],
+    [
+     "管道",
+     "đường ống"
+    ],
+    [
+     "浑浊",
+     "đục"
+    ],
+    [
+     "业主",
+     "chủ hộ"
+    ]
+   ],
+   "explain": "改造 cải tạo · 管道 đường ống · 浑浊 đục · 业主 chủ hộ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "出门带伞，",
+   "after": "淋雨。",
+   "options": [
+    "以免",
+    "以便",
+    "以为"
+   ],
+   "answer": 0,
+   "vi": "Ra ngoài mang ô để tránh bị mưa ướt.",
+   "explain": "以免 + kết quả xấu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这些",
+    "资料",
+    "仅供",
+    "参考"
+   ],
+   "vi": "Những tài liệu này chỉ để tham khảo.",
+   "explain": "供 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "管道",
+   "answer": "guǎndào",
+   "vi": "đường ống",
+   "explain": "管道 đọc là guǎndào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "由此带来的不便，敬请谅解。咨询电话：8765 4321。阳光花园物业服务中心 12月16日",
+   "pinyin": "Yóucǐ dàilái de búbiàn, jìng qǐng liàngjiě. Zīxún diànhuà: 8765 4321. Yángguāng Huāyuán wùyè fúwù zhōngxīn, 12 yuè 16 rì",
+   "vi": "Mong thông cảm cho sự bất tiện này. Điện thoại tư vấn: 8765 4321. Trung tâm dịch vụ quản lý Dương Quang Hoa Viên, ngày 16/12"
+  }
+ ]
+}

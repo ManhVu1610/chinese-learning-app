@@ -1,0 +1,303 @@
+{
+ "id": "hsk6-writing-82",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 82,
+ "title": "Lỗi thường gặp: thiếu ý chính",
+ "desc": "Kiểm tra bài tóm tắt có bỏ sót ý chính không: thiếu nguyên nhân, thiếu bước ngoặt, thiếu kết cục. Dùng \"sáu yếu tố\" và \"chuỗi nhân quả\" để soát.",
+ "grammar": "遗漏",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这篇缩写读起来很顺，但读者看不懂主人公为什么突然辞职了。问题出在哪儿？",
+   "pinyin": "Zhè piān suōxiě dú qǐlái hěn shùn, dàn dúzhě kàn bu dǒng zhǔréngōng wèi shénme tūrán cízhí le. Wèntí chū zài nǎr?",
+   "vi": "Bài tóm tắt này đọc rất trôi, nhưng người đọc không hiểu vì sao nhân vật chính bỗng nghỉ việc. Vấn đề nằm ở đâu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "遗漏了原因。原文里他是因为母亲生病，才回老家的。这一句不能省。",
+   "pinyin": "Yílòu le yuányīn. Yuánwén li tā shì yīnwèi mǔqīn shēngbìng, cái huí lǎojiā de. Zhè yí jù bù néng shěng.",
+   "vi": "Bỏ sót nguyên nhân. Trong bài gốc anh về quê vì mẹ bị bệnh. Câu này không được bỏ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。怎么检查有没有遗漏？",
+   "pinyin": "Duì. Zěnme jiǎnchá yǒu méiyǒu yílòu?",
+   "vi": "Đúng. Kiểm tra có bỏ sót hay không bằng cách nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对照六要素：时间、地点、人物、起因、经过、结果，看看每一项是否都写到了。",
+   "pinyin": "Duìzhào liù yàosù: shíjiān, dìdiǎn, rénwù, qǐyīn, jīngguò, jiéguǒ, kànkan měi yí xiàng shìfǒu dōu xiě dào le.",
+   "vi": "Đối chiếu sáu yếu tố: thời gian, địa điểm, nhân vật, nguyên nhân, diễn biến, kết quả, xem từng mục có viết đến chưa."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "还可以检查因果链：每一个\"结果\"前面，有没有交代它的\"原因\"。",
+   "pinyin": "Hái kěyǐ jiǎnchá yīnguǒ liàn: měi yí ge \"jiéguǒ\" qiánmiàn, yǒu méiyǒu jiāodài tā de \"yuányīn\".",
+   "vi": "Còn có thể kiểm tra chuỗi nhân quả: trước mỗi \"kết quả\" đã nêu \"nguyên nhân\" của nó chưa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。少了原因，故事就像断了的链子，读者接不上。",
+   "pinyin": "Míngbai le. Shǎo le yuányīn, gùshi jiù xiàng duàn le de liànzi, dúzhě jiē bu shàng.",
+   "vi": "Em hiểu rồi. Thiếu nguyên nhân, câu chuyện như sợi xích bị đứt, người đọc không nối được."
+  }
+ ],
+ "lecture": [
+  "Ý hay bị sót: nguyên nhân (起因), bước ngoặt (转折), kết cục (结果).",
+  "Soát bằng sáu yếu tố: 时间、地点、人物、起因、经过、结果.",
+  "Soát chuỗi nhân quả: mỗi kết quả phải có nguyên nhân phía trước.",
+  "Thiếu ý chính bị trừ điểm nặng hơn thiếu chi tiết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có…hay không",
+   "formula": "是否 + V",
+   "examples": [
+    {
+     "hanzi": "看看每一项是否都写到了。",
+     "pinyin": "Kànkan měi yí xiàng shìfǒu dōu xiě dào le.",
+     "vi": "Xem từng mục đã viết đến hay chưa."
+    }
+   ]
+  },
+  {
+   "title": "Vì…nên mới…",
+   "formula": "是因为……，才……的",
+   "examples": [
+    {
+     "hanzi": "他是因为母亲生病，才回老家的。",
+     "pinyin": "Tā shì yīnwèi mǔqīn shēngbìng, cái huí lǎojiā de.",
+     "vi": "Anh về quê là vì mẹ bị bệnh."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Viết xong, đọc lại như người chưa đọc bài gốc: chỗ nào \"khó hiểu\" là chỗ bị sót."
+ ],
+ "vocab": [
+  {
+   "hanzi": "遗漏",
+   "pinyin": "yílòu",
+   "hanViet": "di lậu",
+   "pos": "Động từ",
+   "vi": "bỏ sót",
+   "example": {
+    "hanzi": "遗漏要点",
+    "pinyin": "yílòu yàodiǎn",
+    "vi": "bỏ sót ý chính"
+   }
+  },
+  {
+   "hanzi": "主人公",
+   "pinyin": "zhǔréngōng",
+   "hanViet": "chủ nhân công",
+   "pos": "Danh từ",
+   "vi": "nhân vật chính",
+   "example": {
+    "hanzi": "故事的主人公",
+    "pinyin": "gùshi de zhǔréngōng",
+    "vi": "nhân vật chính của truyện"
+   }
+  },
+  {
+   "hanzi": "辞职",
+   "pinyin": "cízhí",
+   "hanViet": "từ chức",
+   "pos": "Động từ",
+   "vi": "nghỉ việc",
+   "example": {
+    "hanzi": "突然辞职",
+    "pinyin": "tūrán cízhí",
+    "vi": "bỗng nghỉ việc"
+   }
+  },
+  {
+   "hanzi": "对照",
+   "pinyin": "duìzhào",
+   "hanViet": "đối chiếu",
+   "pos": "Động từ",
+   "vi": "đối chiếu",
+   "example": {
+    "hanzi": "对照原文",
+    "pinyin": "duìzhào yuánwén",
+    "vi": "đối chiếu bài gốc"
+   }
+  },
+  {
+   "hanzi": "要素",
+   "pinyin": "yàosù",
+   "hanViet": "yếu tố",
+   "pos": "Danh từ",
+   "vi": "yếu tố",
+   "example": {
+    "hanzi": "六要素",
+    "pinyin": "liù yàosù",
+    "vi": "sáu yếu tố"
+   }
+  },
+  {
+   "hanzi": "是否",
+   "pinyin": "shìfǒu",
+   "hanViet": "thị phủ",
+   "pos": "Phó từ",
+   "vi": "có hay không",
+   "example": {
+    "hanzi": "是否正确",
+    "pinyin": "shìfǒu zhèngquè",
+    "vi": "có đúng không"
+   }
+  },
+  {
+   "hanzi": "因果",
+   "pinyin": "yīnguǒ",
+   "hanViet": "nhân quả",
+   "pos": "Danh từ",
+   "vi": "nhân quả",
+   "example": {
+    "hanzi": "因果关系",
+    "pinyin": "yīnguǒ guānxì",
+    "vi": "quan hệ nhân quả"
+   }
+  },
+  {
+   "hanzi": "链子",
+   "pinyin": "liànzi",
+   "hanViet": "liên tử",
+   "pos": "Danh từ",
+   "vi": "sợi xích",
+   "example": {
+    "hanzi": "断了的链子",
+    "pinyin": "duàn le de liànzi",
+    "vi": "sợi xích bị đứt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "遗漏 nghĩa là gì?",
+   "options": [
+    "bỏ sót",
+    "đối chiếu",
+    "nghỉ việc",
+    "yếu tố"
+   ],
+   "answer": 0,
+   "explain": "遗漏 (yílòu): bỏ sót."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài tóm tắt khiến người đọc không hiểu vì sao nhân vật nghỉ việc. Lỗi gì?",
+   "options": [
+    "Bỏ sót nguyên nhân",
+    "Thêm ý cá nhân",
+    "Sai dấu câu"
+   ],
+   "answer": 0,
+   "explain": "遗漏了原因."
+  },
+  {
+   "type": "choice",
+   "prompt": "Công cụ nào giúp soát bỏ sót?",
+   "options": [
+    "Sáu yếu tố",
+    "Đếm số dấu phẩy",
+    "Thêm thành ngữ"
+   ],
+   "answer": 0,
+   "explain": "对照六要素."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "遗漏",
+     "bỏ sót"
+    ],
+    [
+     "要素",
+     "yếu tố"
+    ],
+    [
+     "对照",
+     "đối chiếu"
+    ],
+    [
+     "因果",
+     "nhân quả"
+    ]
+   ],
+   "explain": "遗漏 bỏ sót · 要素 yếu tố · 对照 đối chiếu · 因果 nhân quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bỏ sót loại nào bị trừ điểm nặng hơn?",
+   "options": [
+    "Ý chính",
+    "Chi tiết miêu tả",
+    "Tên phụ"
+   ],
+   "answer": 0,
+   "explain": "Ý chính quan trọng hơn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "看看每一项",
+   "after": "都写到了。",
+   "options": [
+    "是否",
+    "是的",
+    "否则"
+   ],
+   "answer": 0,
+   "vi": "Xem từng mục đã viết đến hay chưa.",
+   "explain": "是否 = có… hay không."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他是因为",
+    "母亲生病",
+    "才回老家的"
+   ],
+   "vi": "Anh về quê là vì mẹ bị bệnh.",
+   "explain": "是因为……才……的."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "是否",
+   "answer": "shìfǒu",
+   "vi": "có hay không",
+   "explain": "是否 đọc là shìfǒu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "主人公",
+   "answer": "zhǔréngōng",
+   "vi": "nhân vật chính",
+   "explain": "主人公 đọc là zhǔréngōng."
+  }
+ ]
+}

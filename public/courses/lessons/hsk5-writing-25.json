@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-25",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 25,
+ "title": "Viết câu 之所以……是因为",
+ "desc": "Viết câu nhân quả đảo (kết quả trước, nguyên nhân sau) với 之所以……是因为 / 是由于, và phân biệt với 因为……所以.",
+ "grammar": "之所以",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "一般我们先说原因再说结果：\"因为他很努力，所以成功了。\"但如果想强调原因，可以用\"之所以……是因为……\"。",
+   "pinyin": "Yìbān wǒmen xiān shuō yuányīn zài shuō jiéguǒ: \"Yīnwèi tā hěn nǔlì, suǒyǐ chénggōng le.\" Dàn rúguǒ xiǎng qiángdiào yuányīn, kěyǐ yòng \"zhīsuǒyǐ……shì yīnwèi……\".",
+   "vi": "Thông thường ta nói nguyên nhân trước rồi kết quả: \"Vì anh ấy rất cố gắng nên đã thành công.\" Nhưng nếu muốn nhấn mạnh nguyên nhân có thể dùng \"之所以……是因为……\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那就是：\"他之所以成功，是因为他很努力。\"结果在前，原因在后。",
+   "pinyin": "Nà jiù shì: \"Tā zhīsuǒyǐ chénggōng, shì yīnwèi tā hěn nǔlì.\" Jiéguǒ zài qián, yuányīn zài hòu.",
+   "vi": "Vậy là: \"Anh ấy sở dĩ thành công là vì rất cố gắng.\" Kết quả đứng trước, nguyên nhân đứng sau."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。这种句子在议论文里很常见，听起来更正式、更有说服力。\"之所以\"要放在主语后面。",
+   "pinyin": "Duì. Zhè zhǒng jùzi zài yìlùnwén li hěn chángjiàn, tīng qǐlái gèng zhèngshì, gèng yǒu shuōfúlì. \"Zhīsuǒyǐ\" yào fàng zài zhǔyǔ hòumian.",
+   "vi": "Đúng. Kiểu câu này rất phổ biến trong văn nghị luận, nghe trang trọng và thuyết phục hơn. \"之所以\" phải đặt sau chủ ngữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "能说\"之所以他成功\"吗？",
+   "pinyin": "Néng shuō \"zhīsuǒyǐ tā chénggōng\" ma?",
+   "vi": "Có thể nói \"之所以他成功\" không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最好不要。另外，后半句的\"是因为\"也可以换成\"是由于\"或者\"就在于\"，比如\"这本书之所以受欢迎，就在于它的语言很生动\"。",
+   "pinyin": "Zuìhǎo búyào. Lìngwài, hòu bàn jù de \"shì yīnwèi\" yě kěyǐ huàn chéng \"shì yóuyú\" huòzhě \"jiù zàiyú\", bǐrú \"zhè běn shū zhīsuǒyǐ shòu huānyíng, jiù zàiyú tā de yǔyán hěn shēngdòng\".",
+   "vi": "Tốt nhất là không. Ngoài ra \"是因为\" ở vế sau có thể đổi thành \"是由于\" hoặc \"就在于\", ví dụ \"cuốn sách này sở dĩ được yêu thích là ở chỗ ngôn ngữ của nó rất sinh động\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我写一句：我之所以选择学汉语，是因为我对中国文化很感兴趣。",
+   "pinyin": "Wǒ xiě yí jù: wǒ zhīsuǒyǐ xuǎnzé xué Hànyǔ, shì yīnwèi wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+   "vi": "Em viết một câu: Em sở dĩ chọn học tiếng Trung là vì em rất hứng thú với văn hóa Trung Quốc."
+  }
+ ],
+ "lecture": [
+  "主语 + 之所以 + kết quả，是因为 / 是由于 / 就在于 + nguyên nhân.",
+  "Kết quả trước, nguyên nhân sau → nhấn mạnh nguyên nhân.",
+  "之所以 đặt sau chủ ngữ: 他之所以…… (không viết 之所以他……).",
+  "Rất hợp để mở hoặc kết đoạn nêu lý do trong bài viết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sở dĩ … là vì",
+   "formula": "S + 之所以 + A，是因为 + B",
+   "examples": [
+    {
+     "hanzi": "我之所以选择学汉语，是因为我对中国文化很感兴趣。",
+     "pinyin": "Wǒ zhīsuǒyǐ xuǎnzé xué Hànyǔ, shì yīnwèi wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+     "vi": "Tôi chọn học tiếng Trung là vì rất hứng thú với văn hóa Trung Quốc."
+    }
+   ]
+  },
+  {
+   "title": "Là ở chỗ",
+   "formula": "S + 之所以 + A，就在于 + B",
+   "examples": [
+    {
+     "hanzi": "这本书之所以受欢迎，就在于它的语言很生动。",
+     "pinyin": "Zhè běn shū zhīsuǒyǐ shòu huānyíng, jiù zàiyú tā de yǔyán hěn shēngdòng.",
+     "vi": "Cuốn sách này được yêu thích là ở chỗ ngôn ngữ sinh động."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Không dùng 所以 trong câu 之所以 ở vế sau: không viết \"之所以……所以……\"."
+ ],
+ "vocab": [
+  {
+   "hanzi": "之所以",
+   "pinyin": "zhīsuǒyǐ",
+   "hanViet": "chi sở dĩ",
+   "pos": "Liên từ",
+   "vi": "sở dĩ",
+   "example": {
+    "hanzi": "之所以成功",
+    "pinyin": "zhīsuǒyǐ chénggōng",
+    "vi": "sở dĩ thành công"
+   }
+  },
+  {
+   "hanzi": "原因",
+   "pinyin": "yuányīn",
+   "hanViet": "nguyên nhân",
+   "pos": "Danh từ",
+   "vi": "nguyên nhân",
+   "example": {
+    "hanzi": "主要原因",
+    "pinyin": "zhǔyào yuányīn",
+    "vi": "nguyên nhân chính"
+   }
+  },
+  {
+   "hanzi": "结果",
+   "pinyin": "jiéguǒ",
+   "hanViet": "kết quả",
+   "pos": "Danh từ",
+   "vi": "kết quả",
+   "example": {
+    "hanzi": "结果在前",
+    "pinyin": "jiéguǒ zài qián",
+    "vi": "kết quả đứng trước"
+   }
+  },
+  {
+   "hanzi": "说服力",
+   "pinyin": "shuōfúlì",
+   "hanViet": "thuyết phục lực",
+   "pos": "Danh từ",
+   "vi": "sức thuyết phục",
+   "example": {
+    "hanzi": "有说服力",
+    "pinyin": "yǒu shuōfúlì",
+    "vi": "có sức thuyết phục"
+   }
+  },
+  {
+   "hanzi": "议论文",
+   "pinyin": "yìlùnwén",
+   "hanViet": "nghị luận văn",
+   "pos": "Danh từ",
+   "vi": "văn nghị luận",
+   "example": {
+    "hanzi": "写议论文",
+    "pinyin": "xiě yìlùnwén",
+    "vi": "viết văn nghị luận"
+   }
+  },
+  {
+   "hanzi": "在于",
+   "pinyin": "zàiyú",
+   "hanViet": "tại ư",
+   "pos": "Động từ",
+   "vi": "ở chỗ",
+   "example": {
+    "hanzi": "就在于",
+    "pinyin": "jiù zàiyú",
+    "vi": "chính là ở chỗ"
+   }
+  },
+  {
+   "hanzi": "生动",
+   "pinyin": "shēngdòng",
+   "hanViet": "sinh động",
+   "pos": "Tính từ",
+   "vi": "sinh động",
+   "example": {
+    "hanzi": "语言生动",
+    "pinyin": "yǔyán shēngdòng",
+    "vi": "ngôn ngữ sinh động"
+   }
+  },
+  {
+   "hanzi": "感兴趣",
+   "pinyin": "gǎn xìngqù",
+   "hanViet": "cảm hưng thú",
+   "pos": "Động từ",
+   "vi": "hứng thú",
+   "example": {
+    "hanzi": "对文化感兴趣",
+    "pinyin": "duì wénhuà gǎn xìngqù",
+    "vi": "hứng thú với văn hóa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "结果 nghĩa là gì?",
+   "options": [
+    "ở chỗ",
+    "sức thuyết phục",
+    "kết quả",
+    "nguyên nhân"
+   ],
+   "answer": 2,
+   "explain": "结果 (jiéguǒ): kết quả."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他之所以成功，是因为他很努力。",
+    "之所以他成功，是因为他很努力。",
+    "他之所以成功，所以他很努力。"
+   ],
+   "answer": 0,
+   "explain": "S + 之所以 + KQ，是因为 + NN."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"之所以……是因为……\" nhấn mạnh điều gì?",
+   "options": [
+    "Nguyên nhân",
+    "Thời gian",
+    "Địa điểm"
+   ],
+   "answer": 0,
+   "explain": "结果在前，原因在后 → nhấn mạnh nguyên nhân."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "说服力",
+     "sức thuyết phục"
+    ],
+    [
+     "之所以",
+     "sở dĩ"
+    ],
+    [
+     "生动",
+     "sinh động"
+    ],
+    [
+     "感兴趣",
+     "hứng thú"
+    ]
+   ],
+   "explain": "说服力 sức thuyết phục · 之所以 sở dĩ · 生动 sinh động · 感兴趣 hứng thú."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ nào có thể thay \"是因为\" trong câu 之所以?",
+   "options": [
+    "就在于",
+    "所以",
+    "因此"
+   ],
+   "answer": 0,
+   "explain": "是因为 = 是由于 = 就在于."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这本书之所以受欢迎，就",
+   "after": "于它的语言很生动。",
+   "options": [
+    "在",
+    "是",
+    "因"
+   ],
+   "answer": 0,
+   "vi": "Cuốn sách này được yêu thích là ở chỗ ngôn ngữ sinh động.",
+   "explain": "就在于."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我之所以选择学汉语",
+    "是因为",
+    "我对中国文化",
+    "很感兴趣"
+   ],
+   "vi": "Tôi chọn học tiếng Trung vì rất hứng thú với văn hóa Trung Quốc.",
+   "explain": "之所以……是因为……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "生动",
+   "answer": "shēngdòng",
+   "vi": "sinh động",
+   "explain": "生动 đọc là shēngdòng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "之所以",
+   "answer": "zhīsuǒyǐ",
+   "vi": "sở dĩ",
+   "explain": "之所以 đọc là zhīsuǒyǐ."
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "hsk5-grammar-listen-53",
+ "course": "hsk5",
+ "module": "grammar-listen",
+ "number": 53,
+ "title": "Thế nhưng, lại",
+ "desc": "却 (lại, nhưng lại — sau chủ ngữ) và 倒 (ngược lại, lại — trái dự đoán, đôi khi nhượng bộ).",
+ "grammar": "却 · 倒",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "王浩",
+   "hanViet": "Vương Hạo",
+   "color": "sky"
+  },
+  "ly": {
+   "name": "林悦",
+   "hanViet": "Lâm Duyệt",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ly",
+   "hanzi": "我花了很多时间准备，成绩却不太理想。",
+   "pinyin": "Wǒ huā le hěn duō shíjiān zhǔnbèi, chéngjì què bú tài lǐxiǎng.",
+   "vi": "Mình bỏ nhiều thời gian chuẩn bị, kết quả lại không như ý lắm."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "别难过。我没怎么复习，倒考得还可以。",
+   "pinyin": "Bié nánguò. Wǒ méi zěnme fùxí, dào kǎo de hái kěyǐ.",
+   "vi": "Đừng buồn. Mình chẳng ôn mấy, lại thi được khá."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "你这么说，我心里更不舒服了！",
+   "pinyin": "Nǐ zhème shuō, wǒ xīnli gèng bù shūfu le!",
+   "vi": "Cậu nói thế mình càng khó chịu hơn!"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "哈哈，对不起。其实这次题目很奇怪，简单的题大家都错了，难的题却都对了。",
+   "pinyin": "Hāhā, duìbuqǐ. Qíshí zhè cì tímù hěn qíguài, jiǎndān de tí dàjiā dōu cuò le, nán de tí què dōu duì le.",
+   "vi": "Haha, xin lỗi. Thực ra đề lần này lạ lắm, câu dễ thì mọi người đều sai, câu khó lại đều đúng."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "是吗？那我心里倒好受一点儿了。",
+   "pinyin": "Shì ma? Nà wǒ xīnli dào hǎoshòu yìdiǎnr le.",
+   "vi": "Thế à? Vậy mình lại thấy dễ chịu hơn chút."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "这家店的东西不贵，质量倒挺好的，我们去看看吧。",
+   "pinyin": "Zhè jiā diàn de dōngxi bú guì, zhìliàng dào tǐng hǎo de, wǒmen qù kànkan ba.",
+   "vi": "Đồ ở cửa hàng này không đắt, chất lượng lại khá tốt, mình vào xem đi."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "好啊，买点儿东西让自己开心一下。",
+   "pinyin": "Hǎo a, mǎi diǎnr dōngxi ràng zìjǐ kāixīn yíxià.",
+   "vi": "Được, mua chút đồ cho vui."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "走吧！",
+   "pinyin": "Zǒu ba!",
+   "vi": "Đi thôi!"
+  }
+ ],
+ "lecture": [
+  "却 (què): nhưng lại, mà lại — chuyển ý trái ngược, đứng sau chủ ngữ, trước động từ.",
+  "倒 (dào): ngược lại, lại — kết quả trái với dự đoán (thường bất ngờ tích cực).",
+  "倒 còn dùng để nhượng bộ: 东西不贵，质量倒挺好 (không đắt mà chất lượng lại tốt).",
+  "Cả hai không đứng đầu câu: \"却他……\" ✗ → \"他却……\" ✓."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhưng lại",
+   "formula": "A，S + 却 + B",
+   "examples": [
+    {
+     "hanzi": "我花了很多时间准备，成绩却不太理想。",
+     "pinyin": "Wǒ huā le hěn duō shíjiān zhǔnbèi, chéngjì què bú tài lǐxiǎng.",
+     "vi": "Tôi bỏ nhiều thời gian chuẩn bị, kết quả lại không như ý."
+    },
+    {
+     "hanzi": "简单的题大家都错了，难的题却都对了。",
+     "pinyin": "Jiǎndān de tí dàjiā dōu cuò le, nán de tí què dōu duì le.",
+     "vi": "Câu dễ mọi người đều sai, câu khó lại đều đúng."
+    }
+   ]
+  },
+  {
+   "title": "Trái dự đoán",
+   "formula": "A，S + 倒 + B",
+   "examples": [
+    {
+     "hanzi": "我没怎么复习，倒考得还可以。",
+     "pinyin": "Wǒ méi zěnme fùxí, dào kǎo de hái kěyǐ.",
+     "vi": "Tôi chẳng ôn mấy, lại thi được khá."
+    },
+    {
+     "hanzi": "东西不贵，质量倒挺好的。",
+     "pinyin": "Dōngxi bú guì, zhìliàng dào tǐng hǎo de.",
+     "vi": "Đồ không đắt, chất lượng lại khá tốt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "好受 = dễ chịu (trong lòng); 不好受 = khó chịu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "却",
+   "pinyin": "què",
+   "hanViet": "khước",
+   "pos": "Phó từ",
+   "vi": "nhưng lại",
+   "example": {
+    "hanzi": "却不理想",
+    "pinyin": "què bù lǐxiǎng",
+    "vi": "lại không như ý"
+   }
+  },
+  {
+   "hanzi": "倒",
+   "pinyin": "dào",
+   "hanViet": "đảo",
+   "pos": "Phó từ",
+   "vi": "lại, ngược lại",
+   "example": {
+    "hanzi": "倒挺好的",
+    "pinyin": "dào tǐng hǎo de",
+    "vi": "lại khá tốt"
+   }
+  },
+  {
+   "hanzi": "成绩",
+   "pinyin": "chéngjì",
+   "hanViet": "thành tích",
+   "pos": "Danh từ",
+   "vi": "điểm, kết quả",
+   "example": {
+    "hanzi": "成绩不错",
+    "pinyin": "chéngjì búcuò",
+    "vi": "điểm khá"
+   }
+  },
+  {
+   "hanzi": "理想",
+   "pinyin": "lǐxiǎng",
+   "hanViet": "lý tưởng",
+   "pos": "Tính từ",
+   "vi": "như ý",
+   "example": {
+    "hanzi": "不太理想",
+    "pinyin": "bú tài lǐxiǎng",
+    "vi": "không như ý lắm"
+   }
+  },
+  {
+   "hanzi": "难过",
+   "pinyin": "nánguò",
+   "hanViet": "nan quá",
+   "pos": "Tính từ",
+   "vi": "buồn",
+   "example": {
+    "hanzi": "别难过",
+    "pinyin": "bié nánguò",
+    "vi": "đừng buồn"
+   }
+  },
+  {
+   "hanzi": "奇怪",
+   "pinyin": "qíguài",
+   "hanViet": "kỳ quái",
+   "pos": "Tính từ",
+   "vi": "lạ",
+   "example": {
+    "hanzi": "很奇怪",
+    "pinyin": "hěn qíguài",
+    "vi": "rất lạ"
+   }
+  },
+  {
+   "hanzi": "好受",
+   "pinyin": "hǎoshòu",
+   "hanViet": "hảo thụ",
+   "pos": "Tính từ",
+   "vi": "dễ chịu",
+   "example": {
+    "hanzi": "心里好受",
+    "pinyin": "xīnli hǎoshòu",
+    "vi": "trong lòng dễ chịu"
+   }
+  },
+  {
+   "hanzi": "挺",
+   "pinyin": "tǐng",
+   "hanViet": "đĩnh",
+   "pos": "Phó từ",
+   "vi": "khá",
+   "example": {
+    "hanzi": "挺好的",
+    "pinyin": "tǐng hǎo de",
+    "vi": "khá tốt"
+   }
+  },
+  {
+   "hanzi": "心里",
+   "pinyin": "xīnli",
+   "hanViet": "tâm lý",
+   "pos": "Danh từ",
+   "vi": "trong lòng",
+   "example": {
+    "hanzi": "心里不舒服",
+    "pinyin": "xīnli bù shūfu",
+    "vi": "trong lòng khó chịu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Hạo thi thế nào?",
+   "audio": "我没怎么复习，倒考得还可以。",
+   "options": [
+    "Khá dù không ôn nhiều",
+    "Rất tệ",
+    "Điểm cao nhất lớp"
+   ],
+   "answer": 0,
+   "explain": "倒考得还可以."
+  },
+  {
+   "type": "choice",
+   "prompt": "挺 nghĩa là gì?",
+   "options": [
+    "lạ",
+    "nhưng lại",
+    "lại",
+    "khá"
+   ],
+   "answer": 3,
+   "explain": "挺 (tǐng): khá."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "我花了很多时间准备，成绩",
+   "after": "不太理想。",
+   "options": [
+    "却",
+    "还",
+    "就"
+   ],
+   "answer": 0,
+   "vi": "Tôi bỏ nhiều thời gian chuẩn bị, kết quả lại không như ý.",
+   "explain": "S + 却 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这家店的东西不贵，",
+    "质量",
+    "倒",
+    "挺好的"
+   ],
+   "vi": "Đồ ở cửa hàng này không đắt, chất lượng lại khá tốt.",
+   "explain": "S + 倒 + Adj."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "成绩",
+     "điểm"
+    ],
+    [
+     "理想",
+     "như ý"
+    ],
+    [
+     "难过",
+     "buồn"
+    ],
+    [
+     "心里",
+     "trong lòng"
+    ]
+   ],
+   "explain": "成绩 điểm · 理想 như ý · 难过 buồn · 心里 trong lòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "他却不同意。",
+    "却他不同意。",
+    "他不同意却。"
+   ],
+   "answer": 0,
+   "explain": "却 sau chủ ngữ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "奇怪",
+   "answer": "qíguài",
+   "vi": "lạ",
+   "explain": "奇怪 đọc là qíguài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "哈哈，对不起。其实这次题目很奇怪，简单的题大家都错了，难的题却都对了。",
+   "pinyin": "Hāhā, duìbuqǐ. Qíshí zhè cì tímù hěn qíguài, jiǎndān de tí dàjiā dōu cuò le, nán de tí què dōu duì le.",
+   "vi": "Haha, xin lỗi. Thực ra đề lần này lạ lắm, câu dễ thì mọi người đều sai, câu khó lại đều đúng."
+  }
+ ]
+}

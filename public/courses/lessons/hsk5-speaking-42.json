@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-42",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 42,
+ "title": "Phát biểu ngắn trước đám đông",
+ "desc": "Chuẩn bị và trình bày một bài phát biểu ngắn: mở đầu, nội dung chính, kết thúc.",
+ "grammar": "发言",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "明天公司年会，经理让我代表新员工发言，我紧张死了。",
+   "pinyin": "Míngtiān gōngsī niánhuì, jīnglǐ ràng wǒ dàibiǎo xīn yuángōng fāyán, wǒ jǐnzhāng sǐ le.",
+   "vi": "Mai tiệc tất niên công ty, giám đốc bảo mình đại diện nhân viên mới phát biểu, mình hồi hộp chết mất."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "别紧张，你先说给我听听。",
+   "pinyin": "Bié jǐnzhāng, nǐ xiān shuō gěi wǒ tīngting.",
+   "vi": "Đừng lo, cậu nói thử cho mình nghe trước đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好。\"尊敬的各位领导、亲爱的同事们，大家晚上好！我是市场部的阮美玲。\"",
+   "pinyin": "Hǎo. \"Zūnjìng de gèwèi lǐngdǎo, qīn'ài de tóngshìmen, dàjiā wǎnshang hǎo! Wǒ shì shìchǎngbù de Ruǎn Měilíng.\"",
+   "vi": "Được. \"Kính thưa các vị lãnh đạo, các đồng nghiệp thân mến, chào buổi tối mọi người! Tôi là Nguyễn Mỹ Linh phòng thị trường.\""
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "开头很好。接下来呢？",
+   "pinyin": "Kāitóu hěn hǎo. Jiē xiàlái ne?",
+   "vi": "Mở đầu rất tốt. Tiếp theo thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"来公司这一年，我最大的收获是学会了团队合作。在这里，我要特别感谢我的同事们，是你们让我很快适应了新环境。\"",
+   "pinyin": "\"Lái gōngsī zhè yì nián, wǒ zuì dà de shōuhuò shì xuéhuì le tuánduì hézuò. Zài zhèlǐ, wǒ yào tèbié gǎnxiè wǒ de tóngshìmen, shì nǐmen ràng wǒ hěn kuài shìyìng le xīn huánjìng.\"",
+   "vi": "\"Một năm ở công ty, thu hoạch lớn nhất của tôi là học được cách làm việc nhóm. Nhân đây, tôi đặc biệt cảm ơn các đồng nghiệp, chính các bạn giúp tôi nhanh chóng thích nghi môi trường mới.\""
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "内容很真诚。结尾准备怎么说？",
+   "pinyin": "Nèiróng hěn zhēnchéng. Jiéwěi zhǔnbèi zěnme shuō?",
+   "vi": "Nội dung rất chân thành. Phần kết định nói thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"新的一年，我会继续努力，争取做得更好。最后，祝大家新年快乐，万事如意！谢谢！\"",
+   "pinyin": "\"Xīn de yì nián, wǒ huì jìxù nǔlì, zhēngqǔ zuò de gèng hǎo. Zuìhòu, zhù dàjiā xīnnián kuàilè, wànshì rúyì! Xièxie!\"",
+   "vi": "\"Năm mới, tôi sẽ tiếp tục cố gắng, phấn đấu làm tốt hơn. Cuối cùng, chúc mọi người năm mới vui vẻ, vạn sự như ý! Xin cảm ơn!\""
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "非常完美！记得说的时候看着大家，语速慢一点儿。",
+   "pinyin": "Fēicháng wánměi! Jìde shuō de shíhou kàn zhe dàjiā, yǔsù màn yìdiǎnr.",
+   "vi": "Rất hoàn hảo! Nhớ lúc nói nhìn mọi người, nói chậm một chút."
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 尊敬的各位领导、亲爱的同事们，大家好！ + tự giới thiệu.",
+  "Thân bài: thu hoạch (最大的收获是……) + cảm ơn (在这里，我要特别感谢……).",
+  "Kết: hứa hẹn (我会继续努力，争取……) + lời chúc + 谢谢.",
+  "Khi nói: giao tiếp bằng mắt, nói chậm, rõ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phấn đấu",
+   "formula": "我会继续努力，争取 + V + 得更好",
+   "examples": [
+    {
+     "hanzi": "新的一年，我会继续努力，争取做得更好。",
+     "pinyin": "Xīn de yì nián, wǒ huì jìxù nǔlì, zhēngqǔ zuò de gèng hǎo.",
+     "vi": "Năm mới, tôi sẽ tiếp tục cố gắng, phấn đấu làm tốt hơn."
+    },
+    {
+     "hanzi": "我们争取明年完成这个项目。",
+     "pinyin": "Wǒmen zhēngqǔ míngnián wánchéng zhège xiàngmù.",
+     "vi": "Chúng tôi phấn đấu năm sau hoàn thành dự án này."
+    }
+   ]
+  },
+  {
+   "title": "Chính … đã",
+   "formula": "是 + người + 让 + 我 + V",
+   "examples": [
+    {
+     "hanzi": "是你们让我很快适应了新环境。",
+     "pinyin": "Shì nǐmen ràng wǒ hěn kuài shìyìng le xīn huánjìng.",
+     "vi": "Chính các bạn giúp tôi nhanh chóng thích nghi môi trường mới."
+    },
+    {
+     "hanzi": "是这本书让我爱上了中文。",
+     "pinyin": "Shì zhè běn shū ràng wǒ ài shang le Zhōngwén.",
+     "vi": "Chính cuốn sách này khiến tôi yêu tiếng Trung."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "年会 = tiệc tổng kết cuối năm của công ty; 万事如意 = vạn sự như ý."
+ ],
+ "vocab": [
+  {
+   "hanzi": "年会",
+   "pinyin": "niánhuì",
+   "hanViet": "niên hội",
+   "pos": "Danh từ",
+   "vi": "tiệc tất niên công ty",
+   "example": {
+    "hanzi": "公司年会",
+    "pinyin": "gōngsī niánhuì",
+    "vi": "tiệc cuối năm công ty"
+   }
+  },
+  {
+   "hanzi": "代表",
+   "pinyin": "dàibiǎo",
+   "hanViet": "đại biểu",
+   "pos": "Động từ",
+   "vi": "đại diện",
+   "example": {
+    "hanzi": "代表新员工",
+    "pinyin": "dàibiǎo xīn yuángōng",
+    "vi": "đại diện nhân viên mới"
+   }
+  },
+  {
+   "hanzi": "发言",
+   "pinyin": "fāyán",
+   "hanViet": "phát ngôn",
+   "pos": "Động từ",
+   "vi": "phát biểu",
+   "example": {
+    "hanzi": "代表发言",
+    "pinyin": "dàibiǎo fāyán",
+    "vi": "phát biểu đại diện"
+   }
+  },
+  {
+   "hanzi": "尊敬",
+   "pinyin": "zūnjìng",
+   "hanViet": "tôn kính",
+   "pos": "Tính từ",
+   "vi": "kính thưa",
+   "example": {
+    "hanzi": "尊敬的领导",
+    "pinyin": "zūnjìng de lǐngdǎo",
+    "vi": "kính thưa lãnh đạo"
+   }
+  },
+  {
+   "hanzi": "收获",
+   "pinyin": "shōuhuò",
+   "hanViet": "thu hoạch",
+   "pos": "Danh từ",
+   "vi": "thu hoạch, điều học được",
+   "example": {
+    "hanzi": "最大的收获",
+    "pinyin": "zuì dà de shōuhuò",
+    "vi": "thu hoạch lớn nhất"
+   }
+  },
+  {
+   "hanzi": "真诚",
+   "pinyin": "zhēnchéng",
+   "hanViet": "chân thành",
+   "pos": "Tính từ",
+   "vi": "chân thành",
+   "example": {
+    "hanzi": "内容真诚",
+    "pinyin": "nèiróng zhēnchéng",
+    "vi": "nội dung chân thành"
+   }
+  },
+  {
+   "hanzi": "争取",
+   "pinyin": "zhēngqǔ",
+   "hanViet": "tranh thủ",
+   "pos": "Động từ",
+   "vi": "phấn đấu",
+   "example": {
+    "hanzi": "争取做得更好",
+    "pinyin": "zhēngqǔ zuò de gèng hǎo",
+    "vi": "phấn đấu làm tốt hơn"
+   }
+  },
+  {
+   "hanzi": "语速",
+   "pinyin": "yǔsù",
+   "hanViet": "ngữ tốc",
+   "pos": "Danh từ",
+   "vi": "tốc độ nói",
+   "example": {
+    "hanzi": "语速慢一点儿",
+    "pinyin": "yǔsù màn yìdiǎnr",
+    "vi": "nói chậm chút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thu hoạch lớn nhất của Mỹ Linh là gì?",
+   "audio": "我最大的收获是学会了团队合作。",
+   "options": [
+    "Biết làm việc nhóm",
+    "Biết đàm phán",
+    "Nói tiếng Trung tốt hơn"
+   ],
+   "answer": 0,
+   "explain": "学会了团队合作."
+  },
+  {
+   "type": "choice",
+   "prompt": "收获 nghĩa là gì?",
+   "options": [
+    "thu hoạch",
+    "tốc độ nói",
+    "phấn đấu",
+    "kính thưa"
+   ],
+   "answer": 0,
+   "explain": "收获 (shōuhuò): thu hoạch, điều học được."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Mở đầu bài phát biểu trang trọng ở công ty. Câu nào phù hợp?",
+   "options": [
+    "尊敬的各位领导、亲爱的同事们，大家好！",
+    "喂，大家听我说！",
+    "嗨，你们好吗？"
+   ],
+   "answer": 0,
+   "explain": "Mở đầu trang trọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trần Lỗi nhắc Mỹ Linh điều gì khi nói?",
+   "options": [
+    "Nhìn mọi người và nói chậm",
+    "Nói thật to",
+    "Cầm giấy đọc"
+   ],
+   "answer": 0,
+   "explain": "看着大家，语速慢一点儿."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "代表",
+     "đại diện"
+    ],
+    [
+     "争取",
+     "phấn đấu"
+    ],
+    [
+     "收获",
+     "thu hoạch"
+    ],
+    [
+     "尊敬",
+     "kính thưa"
+    ]
+   ],
+   "explain": "代表 đại diện · 争取 phấn đấu · 收获 thu hoạch · 尊敬 kính thưa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "争取",
+    "明年完成",
+    "这个项目"
+   ],
+   "vi": "Chúng tôi phấn đấu năm sau hoàn thành dự án này.",
+   "explain": "争取 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "尊敬",
+   "answer": "zūnjìng",
+   "vi": "kính thưa",
+   "explain": "尊敬 đọc là zūnjìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。\"尊敬的各位领导、亲爱的同事们，大家晚上好！我是市场部的阮美玲。\"",
+   "pinyin": "Hǎo. \"Zūnjìng de gèwèi lǐngdǎo, qīn'ài de tóngshìmen, dàjiā wǎnshang hǎo! Wǒ shì shìchǎngbù de Ruǎn Měilíng.\"",
+   "vi": "Được. \"Kính thưa các vị lãnh đạo, các đồng nghiệp thân mến, chào buổi tối mọi người! Tôi là Nguyễn Mỹ Linh phòng thị trường.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"来公司这一年，我最大的收获是学会了团队合作。在这里，我要特别感谢我的同事们，是你们让我很快适应了新环境。\"",
+   "pinyin": "\"Lái gōngsī zhè yì nián, wǒ zuì dà de shōuhuò shì xuéhuì le tuánduì hézuò. Zài zhèlǐ, wǒ yào tèbié gǎnxiè wǒ de tóngshìmen, shì nǐmen ràng wǒ hěn kuài shìyìng le xīn huánjìng.\"",
+   "vi": "\"Một năm ở công ty, thu hoạch lớn nhất của tôi là học được cách làm việc nhóm. Nhân đây, tôi đặc biệt cảm ơn các đồng nghiệp, chính các bạn giúp tôi nhanh chóng thích nghi môi trường mới.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"新的一年，我会继续努力，争取做得更好。最后，祝大家新年快乐，万事如意！谢谢！\"",
+   "pinyin": "\"Xīn de yì nián, wǒ huì jìxù nǔlì, zhēngqǔ zuò de gèng hǎo. Zuìhòu, zhù dàjiā xīnnián kuàilè, wànshì rúyì! Xièxie!\"",
+   "vi": "\"Năm mới, tôi sẽ tiếp tục cố gắng, phấn đấu làm tốt hơn. Cuối cùng, chúc mọi người năm mới vui vẻ, vạn sự như ý! Xin cảm ơn!\""
+  }
+ ]
+}

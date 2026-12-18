@@ -1,0 +1,327 @@
+{
+ "id": "hsk5-grammar-listen-72",
+ "course": "hsk5",
+ "module": "grammar-listen",
+ "number": 72,
+ "title": "Nghe bài giảng ngắn",
+ "desc": "Luyện nghe một bài giảng ngắn về giấc ngủ và sức khỏe, chú ý các từ chia ý.",
+ "grammar": "讲座",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "wh": {
+   "name": "王浩",
+   "hanViet": "Vương Hạo",
+   "color": "sky"
+  },
+  "ly": {
+   "name": "林悦",
+   "hanViet": "Lâm Duyệt",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wh",
+   "hanzi": "大家好，今天我想和大家谈谈睡眠和健康的关系。",
+   "pinyin": "Dàjiā hǎo, jīntiān wǒ xiǎng hé dàjiā tántan shuìmián hé jiànkāng de guānxì.",
+   "vi": "Chào mọi người, hôm nay tôi muốn nói về mối quan hệ giữa giấc ngủ và sức khỏe."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "首先，成年人每天最好睡七到八个小时。",
+   "pinyin": "Shǒuxiān, chéngniánrén měi tiān zuìhǎo shuì qī dào bā ge xiǎoshí.",
+   "vi": "Trước hết, người trưởng thành mỗi ngày tốt nhất nên ngủ bảy đến tám tiếng."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "其次，睡前一个小时尽量不要看手机，因为屏幕的光会影响睡眠。",
+   "pinyin": "Qícì, shuì qián yí ge xiǎoshí jǐnliàng búyào kàn shǒujī, yīnwèi píngmù de guāng huì yǐngxiǎng shuìmián.",
+   "vi": "Thứ hai, một tiếng trước khi ngủ cố gắng đừng xem điện thoại, vì ánh sáng màn hình ảnh hưởng giấc ngủ."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "再次，每天按时起床，周末也不例外。",
+   "pinyin": "Zàicì, měi tiān ànshí qǐchuáng, zhōumò yě bú lìwài.",
+   "vi": "Thứ ba, mỗi ngày dậy đúng giờ, cuối tuần cũng không ngoại lệ."
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "总之，好的睡眠习惯能让我们更有精神。",
+   "pinyin": "Zǒngzhī, hǎo de shuìmián xíguàn néng ràng wǒmen gèng yǒu jīngshen.",
+   "vi": "Tóm lại, thói quen ngủ tốt giúp chúng ta tỉnh táo hơn."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "老师，如果晚上睡不着，该怎么办？",
+   "pinyin": "Lǎoshī, rúguǒ wǎnshang shuì bu zháo, gāi zěnme bàn?",
+   "vi": "Thưa thầy, nếu buổi tối không ngủ được thì nên làm sao?"
+  },
+  {
+   "speaker": "wh",
+   "hanzi": "可以试试睡前洗个热水澡，或者听点儿轻音乐。",
+   "pinyin": "Kěyǐ shìshi shuì qián xǐ ge rèshuǐzǎo, huòzhě tīng diǎnr qīng yīnyuè.",
+   "vi": "Có thể thử tắm nước nóng trước khi ngủ, hoặc nghe chút nhạc nhẹ."
+  },
+  {
+   "speaker": "ly",
+   "hanzi": "谢谢老师，我今晚就试试。",
+   "pinyin": "Xièxie lǎoshī, wǒ jīn wǎn jiù shìshi.",
+   "vi": "Cảm ơn thầy, tối nay em thử ngay."
+  }
+ ],
+ "lecture": [
+  "Bài giảng chia ý bằng 首先 → 其次 → 再次 → 总之 (trước hết → thứ hai → thứ ba → tóm lại).",
+  "Câu mở đầu nêu chủ đề: 今天我想和大家谈谈…….",
+  "Câu sau 总之 thường là ý chính của cả bài, hay được hỏi trong đề.",
+  "尽量 + V: cố gắng hết mức; 尽量不要 = cố đừng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chia ý trình bày",
+   "formula": "首先……，其次……，再次……，总之……",
+   "examples": [
+    {
+     "hanzi": "首先，成年人每天最好睡七到八个小时。",
+     "pinyin": "Shǒuxiān, chéngniánrén měi tiān zuìhǎo shuì qī dào bā ge xiǎoshí.",
+     "vi": "Trước hết, người trưởng thành tốt nhất nên ngủ bảy đến tám tiếng."
+    },
+    {
+     "hanzi": "总之，好的睡眠习惯能让我们更有精神。",
+     "pinyin": "Zǒngzhī, hǎo de shuìmián xíguàn néng ràng wǒmen gèng yǒu jīngshen.",
+     "vi": "Tóm lại, thói quen ngủ tốt giúp chúng ta tỉnh táo hơn."
+    }
+   ]
+  },
+  {
+   "title": "Cố gắng hết mức",
+   "formula": "S + 尽量 + (不要) + V",
+   "examples": [
+    {
+     "hanzi": "睡前一个小时尽量不要看手机。",
+     "pinyin": "Shuì qián yí ge xiǎoshí jǐnliàng búyào kàn shǒujī.",
+     "vi": "Một tiếng trước khi ngủ cố đừng xem điện thoại."
+    },
+    {
+     "hanzi": "请大家尽量早点儿到。",
+     "pinyin": "Qǐng dàjiā jǐnliàng zǎo diǎnr dào.",
+     "vi": "Mời mọi người cố gắng đến sớm một chút."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "睡不着 = không ngủ được; 不例外 = không ngoại lệ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "睡眠",
+   "pinyin": "shuìmián",
+   "hanViet": "thụy miên",
+   "pos": "Danh từ",
+   "vi": "giấc ngủ",
+   "example": {
+    "hanzi": "影响睡眠",
+    "pinyin": "yǐngxiǎng shuìmián",
+    "vi": "ảnh hưởng giấc ngủ"
+   }
+  },
+  {
+   "hanzi": "成年人",
+   "pinyin": "chéngniánrén",
+   "hanViet": "thành niên nhân",
+   "pos": "Danh từ",
+   "vi": "người trưởng thành",
+   "example": {
+    "hanzi": "成年人每天",
+    "pinyin": "chéngniánrén měi tiān",
+    "vi": "người lớn mỗi ngày"
+   }
+  },
+  {
+   "hanzi": "其次",
+   "pinyin": "qícì",
+   "hanViet": "kỳ thứ",
+   "pos": "Liên từ",
+   "vi": "thứ hai, tiếp theo",
+   "example": {
+    "hanzi": "首先……其次",
+    "pinyin": "shǒuxiān … qícì",
+    "vi": "trước hết … tiếp theo"
+   }
+  },
+  {
+   "hanzi": "尽量",
+   "pinyin": "jǐnliàng",
+   "hanViet": "tận lượng",
+   "pos": "Phó từ",
+   "vi": "cố gắng hết mức",
+   "example": {
+    "hanzi": "尽量不要",
+    "pinyin": "jǐnliàng búyào",
+    "vi": "cố đừng"
+   }
+  },
+  {
+   "hanzi": "屏幕",
+   "pinyin": "píngmù",
+   "hanViet": "bình mạc",
+   "pos": "Danh từ",
+   "vi": "màn hình",
+   "example": {
+    "hanzi": "屏幕的光",
+    "pinyin": "píngmù de guāng",
+    "vi": "ánh sáng màn hình"
+   }
+  },
+  {
+   "hanzi": "按时",
+   "pinyin": "ànshí",
+   "hanViet": "án thời",
+   "pos": "Phó từ",
+   "vi": "đúng giờ",
+   "example": {
+    "hanzi": "按时起床",
+    "pinyin": "ànshí qǐchuáng",
+    "vi": "dậy đúng giờ"
+   }
+  },
+  {
+   "hanzi": "例外",
+   "pinyin": "lìwài",
+   "hanViet": "lệ ngoại",
+   "pos": "Động từ",
+   "vi": "ngoại lệ",
+   "example": {
+    "hanzi": "不例外",
+    "pinyin": "bú lìwài",
+    "vi": "không ngoại lệ"
+   }
+  },
+  {
+   "hanzi": "总之",
+   "pinyin": "zǒngzhī",
+   "hanViet": "tổng chi",
+   "pos": "Liên từ",
+   "vi": "tóm lại",
+   "example": {
+    "hanzi": "总之……",
+    "pinyin": "zǒngzhī …",
+    "vi": "tóm lại …"
+   }
+  },
+  {
+   "hanzi": "精神",
+   "pinyin": "jīngshen",
+   "hanViet": "tinh thần",
+   "pos": "Danh từ",
+   "vi": "sức sống, tỉnh táo",
+   "example": {
+    "hanzi": "有精神",
+    "pinyin": "yǒu jīngshen",
+    "vi": "tỉnh táo"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Người lớn nên ngủ bao lâu mỗi ngày?",
+   "audio": "成年人每天最好睡七到八个小时。",
+   "options": [
+    "7–8 tiếng",
+    "5–6 tiếng",
+    "9–10 tiếng"
+   ],
+   "answer": 0,
+   "explain": "七到八个小时."
+  },
+  {
+   "type": "choice",
+   "prompt": "成年人 nghĩa là gì?",
+   "options": [
+    "người trưởng thành",
+    "giấc ngủ",
+    "đúng giờ",
+    "cố gắng hết mức"
+   ],
+   "answer": 0,
+   "explain": "成年人 (chéngniánrén): người trưởng thành."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "睡前一个小时",
+   "after": "不要看手机。",
+   "options": [
+    "尽量",
+    "几乎",
+    "按时"
+   ],
+   "answer": 0,
+   "vi": "Một tiếng trước khi ngủ cố đừng xem điện thoại.",
+   "explain": "尽量 + 不要 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "总之，",
+    "好的睡眠习惯",
+    "能让我们",
+    "更有精神"
+   ],
+   "vi": "Tóm lại, thói quen ngủ tốt giúp chúng ta tỉnh táo hơn.",
+   "explain": "总之 + ý chính."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "屏幕",
+     "màn hình"
+    ],
+    [
+     "总之",
+     "tóm lại"
+    ],
+    [
+     "成年人",
+     "người trưởng thành"
+    ],
+    [
+     "其次",
+     "thứ hai"
+    ]
+   ],
+   "explain": "屏幕 màn hình · 总之 tóm lại · 成年人 người trưởng thành · 其次 thứ hai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nếu không ngủ được, giảng viên khuyên gì?",
+   "options": [
+    "Tắm nước nóng hoặc nghe nhạc nhẹ",
+    "Uống cà phê",
+    "Xem điện thoại"
+   ],
+   "answer": 0,
+   "explain": "洗个热水澡，或者听点儿轻音乐."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "成年人",
+   "answer": "chéngniánrén",
+   "vi": "người trưởng thành",
+   "explain": "成年人 đọc là chéngniánrén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "其次，睡前一个小时尽量不要看手机，因为屏幕的光会影响睡眠。",
+   "pinyin": "Qícì, shuì qián yí ge xiǎoshí jǐnliàng búyào kàn shǒujī, yīnwèi píngmù de guāng huì yǐngxiǎng shuìmián.",
+   "vi": "Thứ hai, một tiếng trước khi ngủ cố gắng đừng xem điện thoại, vì ánh sáng màn hình ảnh hưởng giấc ngủ."
+  }
+ ]
+}

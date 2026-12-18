@@ -1,0 +1,304 @@
+{
+ "id": "hsk5-writing-15",
+ "course": "hsk5",
+ "module": "writing",
+ "number": 15,
+ "title": "Câu liên động và kiêm ngữ",
+ "desc": "Viết câu liên động (nhiều động từ cùng chủ ngữ: 去…买…) và câu kiêm ngữ (请/让/叫/派/鼓励 + người + V), chú ý vị trí 了 và phủ định.",
+ "grammar": "连动兼语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "连动句是一个主语后面有两个或两个以上的动词，比如\"我去超市买东西\"。动词的顺序按照动作发生的先后。",
+   "pinyin": "Liándòngjù shì yí ge zhǔyǔ hòumian yǒu liǎng ge huò liǎng ge yǐshàng de dòngcí, bǐrú \"wǒ qù chāoshì mǎi dōngxi\". Dòngcí de shùnxù ànzhào dòngzuò fāshēng de xiānhòu.",
+   "vi": "Câu liên động là sau một chủ ngữ có hai động từ trở lên, ví dụ \"tôi đi siêu thị mua đồ\". Thứ tự động từ theo trước sau của hành động."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果加\"了\"，放在哪里？\"我去了超市买东西\"还是\"我去超市买了东西\"？",
+   "pinyin": "Rúguǒ jiā \"le\", fàng zài nǎlǐ? \"Wǒ qù le chāoshì mǎi dōngxi\" háishi \"wǒ qù chāoshì mǎi le dōngxi\"?",
+   "vi": "Nếu thêm \"了\" thì đặt ở đâu ạ? \"我去了超市买东西\" hay \"我去超市买了东西\"?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "一般放在第二个动词后面：我去超市买了很多东西。",
+   "pinyin": "Yìbān fàng zài dì èr ge dòngcí hòumian: wǒ qù chāoshì mǎi le hěn duō dōngxi.",
+   "vi": "Thường đặt sau động từ thứ hai: Tôi đi siêu thị mua rất nhiều đồ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "兼语句不一样：第一个动词的宾语，同时是第二个动词的主语。常用的动词有\"请、让、叫、派、鼓励、要求\"。",
+   "pinyin": "Jiānyǔjù bù yíyàng: dì yī ge dòngcí de bīnyǔ, tóngshí shì dì èr ge dòngcí de zhǔyǔ. Chángyòng de dòngcí yǒu \"qǐng, ràng, jiào, pài, gǔlì, yāoqiú\".",
+   "vi": "Câu kiêm ngữ thì khác: tân ngữ của động từ thứ nhất đồng thời là chủ ngữ của động từ thứ hai. Động từ thường dùng có \"请, 让, 叫, 派, 鼓励, 要求\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如：\"公司派我去上海出差。\"\"老师要求我们每天写一篇日记。\"",
+   "pinyin": "Bǐrú: \"Gōngsī pài wǒ qù Shànghǎi chūchāi.\" \"Lǎoshī yāoqiú wǒmen měi tiān xiě yì piān rìjì.\"",
+   "vi": "Ví dụ: \"Công ty cử tôi đi công tác Thượng Hải.\" \"Cô giáo yêu cầu chúng tôi mỗi ngày viết một bài nhật ký.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。否定词要放在第一个动词前面：妈妈不让我晚上出去。不能说\"妈妈让我不晚上出去\"。",
+   "pinyin": "Duì. Fǒudìngcí yào fàng zài dì yī ge dòngcí qiánmian: māma bú ràng wǒ wǎnshang chūqù. Bù néng shuō \"māma ràng wǒ bù wǎnshang chūqù\".",
+   "vi": "Đúng. Từ phủ định phải đặt trước động từ thứ nhất: Mẹ không cho tôi ra ngoài buổi tối. Không nói \"妈妈让我不晚上出去\"."
+  }
+ ],
+ "lecture": [
+  "Liên động: S + V1 (+ O1) + V2 (+ O2); thứ tự theo diễn biến hoặc V1 là cách thức (坐飞机去北京).",
+  "了 trong câu liên động thường đặt sau V2: 去超市买了东西.",
+  "Kiêm ngữ: S + 请/让/叫/派/鼓励/要求 + người + V2: người vừa là tân ngữ vừa là chủ ngữ.",
+  "Phủ định câu kiêm ngữ: 不/没 trước V1 (不让我去, 没请他来)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu liên động",
+   "formula": "S + V1 + O1 + V2 + 了 + O2",
+   "examples": [
+    {
+     "hanzi": "我去超市买了很多东西。",
+     "pinyin": "Wǒ qù chāoshì mǎi le hěn duō dōngxi.",
+     "vi": "Tôi đi siêu thị mua rất nhiều đồ."
+    }
+   ]
+  },
+  {
+   "title": "Câu kiêm ngữ",
+   "formula": "S + 派 / 要求 / 鼓励 + người + V",
+   "examples": [
+    {
+     "hanzi": "公司派我去上海出差。",
+     "pinyin": "Gōngsī pài wǒ qù Shànghǎi chūchāi.",
+     "vi": "Công ty cử tôi đi công tác Thượng Hải."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "坐飞机去北京: V1 là phương tiện; 去北京坐飞机 nghĩa khác (đến Bắc Kinh để đi máy bay)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "连动句",
+   "pinyin": "liándòngjù",
+   "hanViet": "liên động cú",
+   "pos": "Danh từ",
+   "vi": "câu liên động",
+   "example": {
+    "hanzi": "写连动句",
+    "pinyin": "xiě liándòngjù",
+    "vi": "viết câu liên động"
+   }
+  },
+  {
+   "hanzi": "兼语句",
+   "pinyin": "jiānyǔjù",
+   "hanViet": "kiêm ngữ cú",
+   "pos": "Danh từ",
+   "vi": "câu kiêm ngữ",
+   "example": {
+    "hanzi": "兼语句的特点",
+    "pinyin": "jiānyǔjù de tèdiǎn",
+    "vi": "đặc điểm câu kiêm ngữ"
+   }
+  },
+  {
+   "hanzi": "主语",
+   "pinyin": "zhǔyǔ",
+   "hanViet": "chủ ngữ",
+   "pos": "Danh từ",
+   "vi": "chủ ngữ",
+   "example": {
+    "hanzi": "同一个主语",
+    "pinyin": "tóng yí ge zhǔyǔ",
+    "vi": "cùng một chủ ngữ"
+   }
+  },
+  {
+   "hanzi": "宾语",
+   "pinyin": "bīnyǔ",
+   "hanViet": "tân ngữ",
+   "pos": "Danh từ",
+   "vi": "tân ngữ",
+   "example": {
+    "hanzi": "动词的宾语",
+    "pinyin": "dòngcí de bīnyǔ",
+    "vi": "tân ngữ của động từ"
+   }
+  },
+  {
+   "hanzi": "派",
+   "pinyin": "pài",
+   "hanViet": "phái",
+   "pos": "Động từ",
+   "vi": "cử, phái",
+   "example": {
+    "hanzi": "派我去",
+    "pinyin": "pài wǒ qù",
+    "vi": "cử tôi đi"
+   }
+  },
+  {
+   "hanzi": "出差",
+   "pinyin": "chūchāi",
+   "hanViet": "xuất sai",
+   "pos": "Động từ",
+   "vi": "đi công tác",
+   "example": {
+    "hanzi": "去上海出差",
+    "pinyin": "qù Shànghǎi chūchāi",
+    "vi": "đi công tác Thượng Hải"
+   }
+  },
+  {
+   "hanzi": "要求",
+   "pinyin": "yāoqiú",
+   "hanViet": "yêu cầu",
+   "pos": "Động từ",
+   "vi": "yêu cầu",
+   "example": {
+    "hanzi": "要求我们",
+    "pinyin": "yāoqiú wǒmen",
+    "vi": "yêu cầu chúng tôi"
+   }
+  },
+  {
+   "hanzi": "日记",
+   "pinyin": "rìjì",
+   "hanViet": "nhật ký",
+   "pos": "Danh từ",
+   "vi": "nhật ký",
+   "example": {
+    "hanzi": "写日记",
+    "pinyin": "xiě rìjì",
+    "vi": "viết nhật ký"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "宾语 nghĩa là gì?",
+   "options": [
+    "tân ngữ",
+    "nhật ký",
+    "yêu cầu",
+    "câu liên động"
+   ],
+   "answer": 0,
+   "explain": "宾语 (bīnyǔ): tân ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "我去超市买了很多东西。",
+    "我去了超市买很多东西了。",
+    "我买了去超市很多东西。"
+   ],
+   "answer": 0,
+   "explain": "了 sau V2."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng?",
+   "options": [
+    "妈妈不让我晚上出去。",
+    "妈妈让我不晚上出去。",
+    "妈妈让不我晚上出去。"
+   ],
+   "answer": 0,
+   "explain": "Phủ định trước V1."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "要求",
+     "yêu cầu"
+    ],
+    [
+     "主语",
+     "chủ ngữ"
+    ],
+    [
+     "出差",
+     "đi công tác"
+    ],
+    [
+     "连动句",
+     "câu liên động"
+    ]
+   ],
+   "explain": "要求 yêu cầu · 主语 chủ ngữ · 出差 đi công tác · 连动句 câu liên động."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào là câu kiêm ngữ?",
+   "options": [
+    "老师要求我们每天写日记。",
+    "我坐飞机去北京。",
+    "他去图书馆看书。"
+   ],
+   "answer": 0,
+   "explain": "我们 vừa là tân ngữ của 要求 vừa là chủ ngữ của 写."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "公司",
+   "after": "我去上海出差。",
+   "options": [
+    "派",
+    "去",
+    "让我"
+   ],
+   "answer": 0,
+   "vi": "Công ty cử tôi đi công tác Thượng Hải.",
+   "explain": "派 + người + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "老师",
+    "鼓励",
+    "我们",
+    "多说汉语"
+   ],
+   "vi": "Cô giáo khuyến khích chúng tôi nói tiếng Trung nhiều hơn.",
+   "explain": "鼓励 + người + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "主语",
+   "answer": "zhǔyǔ",
+   "vi": "chủ ngữ",
+   "explain": "主语 đọc là zhǔyǔ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "连动句",
+   "answer": "liándòngjù",
+   "vi": "câu liên động",
+   "explain": "连动句 đọc là liándòngjù."
+  }
+ ]
+}

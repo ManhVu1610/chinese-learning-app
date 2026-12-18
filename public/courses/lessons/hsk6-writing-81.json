@@ -1,0 +1,304 @@
+{
+ "id": "hsk6-writing-81",
+ "course": "hsk6",
+ "module": "writing",
+ "number": 81,
+ "title": "Lỗi thường gặp: thêm ý cá nhân",
+ "desc": "Nhận ra và xóa những câu người viết tự thêm vào bài tóm tắt: lời bình, suy đoán, chi tiết không có trong bài gốc, câu kêu gọi \"chúng ta nên…\".",
+ "grammar": "添加",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这篇缩写里有三句话是原文没有的，你能找出来吗？",
+   "pinyin": "Zhè piān suōxiě li yǒu sān jù huà shì yuánwén méiyǒu de, nǐ néng zhǎo chūlái ma?",
+   "vi": "Trong bài tóm tắt này có ba câu bài gốc không có, em tìm ra được không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "第一句：\"我觉得他是一个非常伟大的人。\"这是作者自己的评价。",
+   "pinyin": "Dì yī jù: \"Wǒ juéde tā shì yí ge fēicháng wěidà de rén.\" Zhè shì zuòzhě zìjǐ de píngjià.",
+   "vi": "Câu thứ nhất: \"Tôi thấy anh ấy là một người vô cùng vĩ đại.\" Đây là đánh giá riêng của người viết."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "第二句：\"他心里可能在想，如果失败了怎么办。\"原文没写他想什么，这是猜测。",
+   "pinyin": "Dì èr jù: \"Tā xīn li kěnéng zài xiǎng, rúguǒ shībài le zěnme bàn.\" Yuánwén méi xiě tā xiǎng shénme, zhè shì cāicè.",
+   "vi": "Câu thứ hai: \"Có lẽ trong lòng anh ấy đang nghĩ nếu thất bại thì làm sao.\" Bài gốc không viết anh nghĩ gì, đây là suy đoán."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。第三句呢？",
+   "pinyin": "Duì. Dì sān jù ne?",
+   "vi": "Đúng. Câu thứ ba thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后一句：\"我们每个人都应该向他学习。\"这是号召，也不属于原文。",
+   "pinyin": "Zuìhòu yí jù: \"Wǒmen měi ge rén dōu yīnggāi xiàng tā xuéxí.\" Zhè shì hàozhào, yě bù shǔyú yuánwén.",
+   "vi": "Câu cuối: \"Mỗi chúng ta đều nên học tập anh ấy.\" Đây là lời kêu gọi, cũng không thuộc bài gốc."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确。记住：缩写只能\"减\"，不能\"加\"。凡是原文没有的观点和情节，一律删除。",
+   "pinyin": "Wánquán zhèngquè. Jìzhù: suōxiě zhǐ néng \"jiǎn\", bù néng \"jiā\". Fánshì yuánwén méiyǒu de guāndiǎn hé qíngjié, yílǜ shānchú.",
+   "vi": "Hoàn toàn chính xác. Nhớ: tóm tắt chỉ được \"bớt\", không được \"thêm\". Phàm là quan điểm và tình tiết bài gốc không có, nhất loạt xóa."
+  }
+ ],
+ "lecture": [
+  "Ba kiểu \"thêm\" hay gặp: lời đánh giá (我觉得……), suy đoán (可能在想……), kêu gọi (我们应该……).",
+  "Nguyên tắc: chỉ được bớt (减), không được thêm (加).",
+  "Dấu hiệu nhận biết: 我、我们、我觉得、可能、应该.",
+  "Quan điểm, tình tiết ngoài bài gốc → xóa hết (一律删除)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phàm là…đều…",
+   "formula": "凡是……，一律/都……",
+   "examples": [
+    {
+     "hanzi": "凡是原文没有的内容，一律删除。",
+     "pinyin": "Fánshì yuánwén méiyǒu de nèiróng, yílǜ shānchú.",
+     "vi": "Phàm nội dung bài gốc không có, nhất loạt xóa."
+    }
+   ]
+  },
+  {
+   "title": "Không thuộc về…",
+   "formula": "不属于 + N",
+   "examples": [
+    {
+     "hanzi": "这句话不属于原文。",
+     "pinyin": "Zhè jù huà bù shǔyú yuánwén.",
+     "vi": "Câu này không thuộc bài gốc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Bài tóm tắt viết ở ngôi thứ ba, không có \"tôi\" của người viết."
+ ],
+ "vocab": [
+  {
+   "hanzi": "伟大",
+   "pinyin": "wěidà",
+   "hanViet": "vĩ đại",
+   "pos": "Tính từ",
+   "vi": "vĩ đại",
+   "example": {
+    "hanzi": "伟大的人",
+    "pinyin": "wěidà de rén",
+    "vi": "người vĩ đại"
+   }
+  },
+  {
+   "hanzi": "猜测",
+   "pinyin": "cāicè",
+   "hanViet": "sai trắc",
+   "pos": "Động từ",
+   "vi": "suy đoán",
+   "example": {
+    "hanzi": "随意猜测",
+    "pinyin": "suíyì cāicè",
+    "vi": "tùy tiện suy đoán"
+   }
+  },
+  {
+   "hanzi": "号召",
+   "pinyin": "hàozhào",
+   "hanViet": "hiệu triệu",
+   "pos": "Động từ",
+   "vi": "kêu gọi",
+   "example": {
+    "hanzi": "号召大家",
+    "pinyin": "hàozhào dàjiā",
+    "vi": "kêu gọi mọi người"
+   }
+  },
+  {
+   "hanzi": "属于",
+   "pinyin": "shǔyú",
+   "hanViet": "thuộc vu",
+   "pos": "Động từ",
+   "vi": "thuộc về",
+   "example": {
+    "hanzi": "属于原文",
+    "pinyin": "shǔyú yuánwén",
+    "vi": "thuộc bài gốc"
+   }
+  },
+  {
+   "hanzi": "凡是",
+   "pinyin": "fánshì",
+   "hanViet": "phàm thị",
+   "pos": "Phó từ",
+   "vi": "phàm là",
+   "example": {
+    "hanzi": "凡是……都……",
+    "pinyin": "fánshì…… dōu……",
+    "vi": "phàm là… đều…"
+   }
+  },
+  {
+   "hanzi": "一律",
+   "pinyin": "yílǜ",
+   "hanViet": "nhất luật",
+   "pos": "Phó từ",
+   "vi": "nhất loạt",
+   "example": {
+    "hanzi": "一律删除",
+    "pinyin": "yílǜ shānchú",
+    "vi": "nhất loạt xóa"
+   }
+  },
+  {
+   "hanzi": "观点",
+   "pinyin": "guāndiǎn",
+   "hanViet": "quan điểm",
+   "pos": "Danh từ",
+   "vi": "quan điểm",
+   "example": {
+    "hanzi": "个人观点",
+    "pinyin": "gèrén guāndiǎn",
+    "vi": "quan điểm cá nhân"
+   }
+  },
+  {
+   "hanzi": "删除",
+   "pinyin": "shānchú",
+   "hanViet": "san trừ",
+   "pos": "Động từ",
+   "vi": "xóa bỏ",
+   "example": {
+    "hanzi": "删除多余内容",
+    "pinyin": "shānchú duōyú nèiróng",
+    "vi": "xóa nội dung thừa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "凡是 nghĩa là gì?",
+   "options": [
+    "phàm là",
+    "quan điểm",
+    "kêu gọi",
+    "nhất loạt"
+   ],
+   "answer": 0,
+   "explain": "凡是 (fánshì): phàm là."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào là lời đánh giá người viết tự thêm?",
+   "options": [
+    "我觉得他是一个非常伟大的人。",
+    "他冒雨把钱包送了回去。",
+    "三年后，他成功了。"
+   ],
+   "answer": 0,
+   "explain": "我觉得 = đánh giá riêng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nguyên tắc của tóm tắt là gì?",
+   "options": [
+    "Chỉ được bớt, không được thêm",
+    "Được thêm ý hay",
+    "Phải thêm cảm nhận"
+   ],
+   "answer": 0,
+   "explain": "只能减，不能加."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一律",
+     "nhất loạt"
+    ],
+    [
+     "伟大",
+     "vĩ đại"
+    ],
+    [
+     "号召",
+     "kêu gọi"
+    ],
+    [
+     "观点",
+     "quan điểm"
+    ]
+   ],
+   "explain": "一律 nhất loạt · 伟大 vĩ đại · 号召 kêu gọi · 观点 quan điểm."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"我们每个人都应该向他学习\" thuộc kiểu nào?",
+   "options": [
+    "Lời kêu gọi",
+    "Tình tiết chính",
+    "Mở bài"
+   ],
+   "answer": 0,
+   "explain": "号召."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "原文没有的内容，一律删除。",
+   "options": [
+    "凡是",
+    "但是",
+    "于是"
+   ],
+   "answer": 0,
+   "vi": "Phàm nội dung bài gốc không có, nhất loạt xóa.",
+   "explain": "凡是……一律……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这句话",
+    "不属于",
+    "原文的",
+    "内容"
+   ],
+   "vi": "Câu này không thuộc nội dung bài gốc.",
+   "explain": "不属于 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "观点",
+   "answer": "guāndiǎn",
+   "vi": "quan điểm",
+   "explain": "观点 đọc là guāndiǎn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "一律",
+   "answer": "yílǜ",
+   "vi": "nhất loạt",
+   "explain": "一律 đọc là yílǜ."
+  }
+ ]
+}

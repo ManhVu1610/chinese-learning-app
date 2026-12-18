@@ -1,0 +1,326 @@
+{
+ "id": "hsk5-speaking-17",
+ "course": "hsk5",
+ "module": "speaking",
+ "number": 17,
+ "title": "Giới thiệu sản phẩm",
+ "desc": "Giới thiệu sản phẩm: đặc điểm, lợi ích, đối tượng và trả lời thắc mắc của khách.",
+ "grammar": "介绍产品",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "cl": {
+   "name": "陈磊",
+   "hanViet": "Trần Lỗi",
+   "color": "sky"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cl",
+   "hanzi": "欢迎光临！这是我们公司最新推出的智能手表。",
+   "pinyin": "Huānyíng guānglín! Zhè shì wǒmen gōngsī zuì xīn tuīchū de zhìnéng shǒubiǎo.",
+   "vi": "Chào mừng quý khách! Đây là đồng hồ thông minh công ty chúng tôi mới ra mắt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "它有什么特别的功能？",
+   "pinyin": "Tā yǒu shénme tèbié de gōngnéng?",
+   "vi": "Nó có chức năng gì đặc biệt?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "除了能看时间、接电话以外，它还能监测心跳和睡眠。",
+   "pinyin": "Chúle néng kàn shíjiān, jiē diànhuà yǐwài, tā hái néng jiāncè xīntiào hé shuìmián.",
+   "vi": "Ngoài xem giờ, nghe điện thoại, nó còn đo được nhịp tim và giấc ngủ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "电池能用多久？",
+   "pinyin": "Diànchí néng yòng duōjiǔ?",
+   "vi": "Pin dùng được bao lâu?"
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "充一次电可以用七天，而且是防水的，游泳的时候也能戴。",
+   "pinyin": "Chōng yí cì diàn kěyǐ yòng qī tiān, érqiě shì fángshuǐ de, yóuyǒng de shíhou yě néng dài.",
+   "vi": "Sạc một lần dùng được bảy ngày, hơn nữa chống nước, bơi cũng đeo được."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "听起来不错，就是不知道价格怎么样。",
+   "pinyin": "Tīng qǐlai búcuò, jiùshì bù zhīdào jiàgé zěnmeyàng.",
+   "vi": "Nghe hay đấy, chỉ không biết giá thế nào."
+  },
+  {
+   "speaker": "cl",
+   "hanzi": "原价一千五，这个月搞活动，只要一千二，还送一条表带。",
+   "pinyin": "Yuánjià yìqiān wǔ, zhège yuè gǎo huódòng, zhǐyào yìqiān èr, hái sòng yì tiáo biǎodài.",
+   "vi": "Giá gốc 1500, tháng này có chương trình, chỉ 1200, còn tặng một dây đeo."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "特别适合我爸爸这样关注健康的人。我买一个。",
+   "pinyin": "Tèbié shìhé wǒ bàba zhèyàng guānzhù jiànkāng de rén. Wǒ mǎi yí ge.",
+   "vi": "Rất hợp với người quan tâm sức khỏe như bố tôi. Tôi mua một cái."
+  }
+ ],
+ "lecture": [
+  "Giới thiệu sản phẩm: tên + điểm mới (最新推出) → chức năng (除了……以外，还……) → thông số → giá + ưu đãi.",
+  "Nêu lợi ích cho người dùng, không chỉ liệt kê tính năng: 游泳的时候也能戴.",
+  "Ưu đãi: 原价…… , 只要…… , 还送…….",
+  "Gợi ý đối tượng phù hợp: 特别适合……的人."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ngoài … còn",
+   "formula": "除了 + A + 以外，S + 还 + B",
+   "examples": [
+    {
+     "hanzi": "除了能看时间以外，它还能监测心跳。",
+     "pinyin": "Chúle néng kàn shíjiān yǐwài, tā hái néng jiāncè xīntiào.",
+     "vi": "Ngoài xem giờ, nó còn đo được nhịp tim."
+    },
+    {
+     "hanzi": "除了中文以外，她还会说法语。",
+     "pinyin": "Chúle Zhōngwén yǐwài, tā hái huì shuō Fǎyǔ.",
+     "vi": "Ngoài tiếng Trung, cô ấy còn nói được tiếng Pháp."
+    }
+   ]
+  },
+  {
+   "title": "Rất hợp với",
+   "formula": "特别适合 + N + 这样 + 的人",
+   "examples": [
+    {
+     "hanzi": "特别适合我爸爸这样关注健康的人。",
+     "pinyin": "Tèbié shìhé wǒ bàba zhèyàng guānzhù jiànkāng de rén.",
+     "vi": "Rất hợp với người quan tâm sức khỏe như bố tôi."
+    },
+    {
+     "hanzi": "这本书特别适合初学者。",
+     "pinyin": "Zhè běn shū tèbié shìhé chūxuézhě.",
+     "vi": "Cuốn sách này rất hợp với người mới học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "搞活动 = có chương trình khuyến mãi (khẩu ngữ); 原价 = giá gốc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "智能",
+   "pinyin": "zhìnéng",
+   "hanViet": "trí năng",
+   "pos": "Tính từ",
+   "vi": "thông minh (thiết bị)",
+   "example": {
+    "hanzi": "智能手表",
+    "pinyin": "zhìnéng shǒubiǎo",
+    "vi": "đồng hồ thông minh"
+   }
+  },
+  {
+   "hanzi": "功能",
+   "pinyin": "gōngnéng",
+   "hanViet": "công năng",
+   "pos": "Danh từ",
+   "vi": "chức năng",
+   "example": {
+    "hanzi": "特别的功能",
+    "pinyin": "tèbié de gōngnéng",
+    "vi": "chức năng đặc biệt"
+   }
+  },
+  {
+   "hanzi": "监测",
+   "pinyin": "jiāncè",
+   "hanViet": "giám trắc",
+   "pos": "Động từ",
+   "vi": "theo dõi, đo",
+   "example": {
+    "hanzi": "监测心跳",
+    "pinyin": "jiāncè xīntiào",
+    "vi": "đo nhịp tim"
+   }
+  },
+  {
+   "hanzi": "电池",
+   "pinyin": "diànchí",
+   "hanViet": "điện trì",
+   "pos": "Danh từ",
+   "vi": "pin",
+   "example": {
+    "hanzi": "电池能用多久",
+    "pinyin": "diànchí néng yòng duōjiǔ",
+    "vi": "pin dùng bao lâu"
+   }
+  },
+  {
+   "hanzi": "充电",
+   "pinyin": "chōngdiàn",
+   "hanViet": "sung điện",
+   "pos": "Động từ",
+   "vi": "sạc điện",
+   "example": {
+    "hanzi": "充一次电",
+    "pinyin": "chōng yí cì diàn",
+    "vi": "sạc một lần"
+   }
+  },
+  {
+   "hanzi": "防水",
+   "pinyin": "fángshuǐ",
+   "hanViet": "phòng thủy",
+   "pos": "Tính từ",
+   "vi": "chống nước",
+   "example": {
+    "hanzi": "是防水的",
+    "pinyin": "shì fángshuǐ de",
+    "vi": "chống nước"
+   }
+  },
+  {
+   "hanzi": "原价",
+   "pinyin": "yuánjià",
+   "hanViet": "nguyên giá",
+   "pos": "Danh từ",
+   "vi": "giá gốc",
+   "example": {
+    "hanzi": "原价一千五",
+    "pinyin": "yuánjià yìqiān wǔ",
+    "vi": "giá gốc 1500"
+   }
+  },
+  {
+   "hanzi": "关注",
+   "pinyin": "guānzhù",
+   "hanViet": "quan chú",
+   "pos": "Động từ",
+   "vi": "quan tâm",
+   "example": {
+    "hanzi": "关注健康",
+    "pinyin": "guānzhù jiànkāng",
+    "vi": "quan tâm sức khỏe"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Pin sạc một lần dùng được bao lâu?",
+   "audio": "充一次电可以用七天。",
+   "options": [
+    "Bảy ngày",
+    "Ba ngày",
+    "Mười ngày"
+   ],
+   "answer": 0,
+   "explain": "可以用七天."
+  },
+  {
+   "type": "choice",
+   "prompt": "功能 nghĩa là gì?",
+   "options": [
+    "pin",
+    "theo dõi",
+    "chức năng",
+    "giá gốc"
+   ],
+   "answer": 2,
+   "explain": "功能 (gōngnéng): chức năng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bạn muốn nói sản phẩm hợp với người mới học. Câu nào đúng?",
+   "options": [
+    "这本书特别适合初学者。",
+    "这本书除了初学者。",
+    "这本书以外初学者。"
+   ],
+   "answer": 0,
+   "explain": "特别适合 + đối tượng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Giá khuyến mãi tháng này là bao nhiêu?",
+   "options": [
+    "1200 tệ",
+    "1500 tệ",
+    "1000 tệ"
+   ],
+   "answer": 0,
+   "explain": "只要一千二."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "电池",
+     "pin"
+    ],
+    [
+     "充电",
+     "sạc điện"
+    ],
+    [
+     "功能",
+     "chức năng"
+    ],
+    [
+     "智能",
+     "thông minh (thiết bị)"
+    ]
+   ],
+   "explain": "电池 pin · 充电 sạc điện · 功能 chức năng · 智能 thông minh (thiết bị)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "除了中文以外，",
+    "她",
+    "还会说",
+    "法语"
+   ],
+   "vi": "Ngoài tiếng Trung, cô ấy còn nói được tiếng Pháp.",
+   "explain": "除了……以外，还……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "关注",
+   "answer": "guānzhù",
+   "vi": "quan tâm",
+   "explain": "关注 đọc là guānzhù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "除了能看时间、接电话以外，它还能监测心跳和睡眠。",
+   "pinyin": "Chúle néng kàn shíjiān, jiē diànhuà yǐwài, tā hái néng jiāncè xīntiào hé shuìmián.",
+   "vi": "Ngoài xem giờ, nghe điện thoại, nó còn đo được nhịp tim và giấc ngủ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "充一次电可以用七天，而且是防水的，游泳的时候也能戴。",
+   "pinyin": "Chōng yí cì diàn kěyǐ yòng qī tiān, érqiě shì fángshuǐ de, yóuyǒng de shíhou yě néng dài.",
+   "vi": "Sạc một lần dùng được bảy ngày, hơn nữa chống nước, bơi cũng đeo được."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "原价一千五，这个月搞活动，只要一千二，还送一条表带。",
+   "pinyin": "Yuánjià yìqiān wǔ, zhège yuè gǎo huódòng, zhǐyào yìqiān èr, hái sòng yì tiáo biǎodài.",
+   "vi": "Giá gốc 1500, tháng này có chương trình, chỉ 1200, còn tặng một dây đeo."
+  }
+ ]
+}

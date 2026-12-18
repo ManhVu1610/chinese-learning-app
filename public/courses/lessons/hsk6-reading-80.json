@@ -1,0 +1,310 @@
+{
+ "id": "hsk6-reading-80",
+ "course": "hsk6",
+ "module": "reading",
+ "number": 80,
+ "title": "Ôn: tìm câu sai",
+ "desc": "Ôn tập tổng hợp các loại câu sai: dùng từ, thiếu, thừa, trật tự, logic; luyện quy trình 4 bước khi làm bài: đọc ý, rút gọn câu, kiểm tra kết hợp, xét logic.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "到这里，我们已经学完了五类常见语病：用词不当、成分残缺、成分赘余、语序不当和不合逻辑。",
+   "pinyin": "Dào zhèlǐ, wǒmen yǐjīng xué wán le wǔ lèi chángjiàn yǔbìng: yòngcí búdàng, chéngfèn cánquē, chéngfèn zhuìyú, yǔxù búdàng hé bù hé luójí.",
+   "vi": "Đến đây ta đã học xong năm loại lỗi câu thường gặp: dùng từ sai, thiếu thành phần, thừa thành phần, sai trật tự và không hợp logic."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "考试时间有限，每道题大约只有一分钟，所以要有一套固定的步骤。",
+   "pinyin": "Kǎoshì shíjiān yǒuxiàn, měi dào tí dàyuē zhǐyǒu yì fēnzhōng, suǒyǐ yào yǒu yí tào gùdìng de bùzhòu.",
+   "vi": "Thời gian thi có hạn, mỗi câu chỉ khoảng một phút, nên cần một quy trình cố định."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第一步，快速通读四个句子，凭语感找出读着\"别扭\"的那一句。",
+   "pinyin": "Dì yī bù, kuàisù tōngdú sì ge jùzi, píng yǔgǎn zhǎochū dú zhe \"bièniu\" de nà yí jù.",
+   "vi": "Bước một, đọc nhanh bốn câu, dựa vào ngữ cảm tìm câu đọc thấy \"gượng\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第二步，对可疑的句子进行缩句，检查主干是否完整。",
+   "pinyin": "Dì èr bù, duì kěyí de jùzi jìnxíng suō jù, jiǎnchá zhǔgàn shìfǒu wánzhěng.",
+   "vi": "Bước hai, rút gọn câu đáng ngờ, kiểm tra nòng cốt có đủ không."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第三步，看搭配：主谓、动宾、修饰语和中心语是否相配。",
+   "pinyin": "Dì sān bù, kàn dāpèi: zhǔ wèi, dòng bīn, xiūshìyǔ hé zhōngxīnyǔ shìfǒu xiāngpèi.",
+   "vi": "Bước ba, xem kết hợp: chủ–vị, động–tân, bổ ngữ và trung tâm ngữ có hợp nhau không."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "第四步，想逻辑：有没有重复、矛盾、两面对一面或者因果不当。",
+   "pinyin": "Dì sì bù, xiǎng luójí: yǒu méiyǒu chóngfù, máodùn, liǎng miàn duì yí miàn huòzhě yīnguǒ búdàng.",
+   "vi": "Bước bốn, nghĩ logic: có lặp, mâu thuẫn, hai mặt đối một mặt hay nhân quả sai không."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "比如\"随着生活水平的提高，使人们越来越重视健康\"，缩句后发现缺主语，去掉\"使\"就对了。",
+   "pinyin": "Bǐrú \"suízhe shēnghuó shuǐpíng de tígāo, shǐ rénmen yuè lái yuè zhòngshì jiànkāng\", suō jù hòu fāxiàn quē zhǔyǔ, qùdiào \"shǐ\" jiù duì le.",
+   "vi": "Ví dụ \"Cùng với mức sống nâng cao, khiến mọi người ngày càng coi trọng sức khỏe\", rút gọn thấy thiếu chủ ngữ, bỏ \"使\" là đúng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "如果实在拿不准，就用排除法，先确定三个正确的句子，剩下的就是答案。",
+   "pinyin": "Rúguǒ shízài ná bu zhǔn, jiù yòng páichúfǎ, xiān quèdìng sān ge zhèngquè de jùzi, shèngxià de jiù shì dá'àn.",
+   "vi": "Nếu thật sự không chắc thì dùng phương pháp loại trừ, xác định trước ba câu đúng, câu còn lại là đáp án."
+  }
+ ],
+ "lecture": [
+  "Tổng kết năm loại lỗi câu đã học.",
+  "Quy trình bốn bước: ngữ cảm → rút gọn → kết hợp → logic.",
+  "Ví dụ minh họa: 随着……使…… thiếu chủ ngữ.",
+  "Mẹo cuối: phương pháp loại trừ khi không chắc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng với",
+   "formula": "随着 + N + 的 + V",
+   "examples": [
+    {
+     "hanzi": "随着生活水平的提高，人们越来越重视健康。",
+     "pinyin": "Suízhe shēnghuó shuǐpíng de tígāo, rénmen yuè lái yuè zhòngshì jiànkāng.",
+     "vi": "Cùng với mức sống nâng cao, người ta ngày càng coi trọng sức khỏe."
+    },
+    {
+     "hanzi": "随着年龄的增长，他变得更加稳重。",
+     "pinyin": "Suízhe niánlíng de zēngzhǎng, tā biàn de gèngjiā wěnzhòng.",
+     "vi": "Cùng với tuổi tác, anh ấy trở nên chín chắn hơn."
+    }
+   ]
+  },
+  {
+   "title": "Không nắm chắc",
+   "formula": "拿不准",
+   "examples": [
+    {
+     "hanzi": "实在拿不准，就用排除法。",
+     "pinyin": "Shízài ná bu zhǔn, jiù yòng páichúfǎ.",
+     "vi": "Thật không chắc thì dùng loại trừ."
+    },
+    {
+     "hanzi": "我也拿不准他明天来不来。",
+     "pinyin": "Wǒ yě ná bu zhǔn tā míngtiān lái bu lái.",
+     "vi": "Tôi cũng không chắc mai anh ấy có đến không."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "语感 = ngữ cảm; 别扭 = gượng gạo; 排除法 = phương pháp loại trừ; 缩句 = rút gọn câu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "通读",
+   "pinyin": "tōngdú",
+   "hanViet": "thông độc",
+   "pos": "Động từ",
+   "vi": "đọc lướt toàn bộ",
+   "example": {
+    "hanzi": "通读全文",
+    "pinyin": "tōngdú quánwén",
+    "vi": "đọc qua toàn bài"
+   }
+  },
+  {
+   "hanzi": "语感",
+   "pinyin": "yǔgǎn",
+   "hanViet": "ngữ cảm",
+   "pos": "Danh từ",
+   "vi": "cảm giác ngôn ngữ",
+   "example": {
+    "hanzi": "培养语感",
+    "pinyin": "péiyǎng yǔgǎn",
+    "vi": "bồi dưỡng ngữ cảm"
+   }
+  },
+  {
+   "hanzi": "别扭",
+   "pinyin": "bièniu",
+   "hanViet": "biệt nữu",
+   "pos": "Tính từ",
+   "vi": "gượng gạo, khó chịu",
+   "example": {
+    "hanzi": "读着别扭",
+    "pinyin": "dú zhe bièniu",
+    "vi": "đọc thấy gượng"
+   }
+  },
+  {
+   "hanzi": "可疑",
+   "pinyin": "kěyí",
+   "hanViet": "khả nghi",
+   "pos": "Tính từ",
+   "vi": "đáng ngờ",
+   "example": {
+    "hanzi": "形迹可疑",
+    "pinyin": "xíngjì kěyí",
+    "vi": "hành tung đáng ngờ"
+   }
+  },
+  {
+   "hanzi": "主干",
+   "pinyin": "zhǔgàn",
+   "hanViet": "chủ cán",
+   "pos": "Danh từ",
+   "vi": "nòng cốt",
+   "example": {
+    "hanzi": "句子主干",
+    "pinyin": "jùzi zhǔgàn",
+    "vi": "nòng cốt câu"
+   }
+  },
+  {
+   "hanzi": "相配",
+   "pinyin": "xiāngpèi",
+   "hanViet": "tương phối",
+   "pos": "Động từ",
+   "vi": "xứng hợp",
+   "example": {
+    "hanzi": "颜色相配",
+    "pinyin": "yánsè xiāngpèi",
+    "vi": "màu sắc hợp nhau"
+   }
+  },
+  {
+   "hanzi": "排除",
+   "pinyin": "páichú",
+   "hanViet": "bài trừ",
+   "pos": "Động từ",
+   "vi": "loại trừ",
+   "example": {
+    "hanzi": "排除干扰",
+    "pinyin": "páichú gānrǎo",
+    "vi": "loại trừ nhiễu"
+   }
+  },
+  {
+   "hanzi": "拿不准",
+   "pinyin": "ná bu zhǔn",
+   "hanViet": "nã bất chuẩn",
+   "pos": "Cụm từ",
+   "vi": "không chắc chắn",
+   "example": {
+    "hanzi": "心里拿不准",
+    "pinyin": "xīnli ná bu zhǔn",
+    "vi": "trong lòng không chắc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "排除 nghĩa là gì?",
+   "options": [
+    "đáng ngờ",
+    "gượng gạo",
+    "xứng hợp",
+    "loại trừ"
+   ],
+   "answer": 3,
+   "explain": "排除 (páichú): loại trừ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào có lỗi?",
+   "options": [
+    "随着生活水平的提高，使人们越来越重视健康。",
+    "随着生活水平的提高，人们越来越重视健康。",
+    "生活水平的提高使人们越来越重视健康。"
+   ],
+   "answer": 0,
+   "explain": "随着……使…… làm mất chủ ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước thứ hai trong quy trình là gì?",
+   "options": [
+    "Xét logic",
+    "Rút gọn câu kiểm tra nòng cốt",
+    "Dùng loại trừ"
+   ],
+   "answer": 1,
+   "explain": "第二步，对可疑的句子进行缩句."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "别扭",
+     "gượng gạo"
+    ],
+    [
+     "语感",
+     "cảm giác ngôn ngữ"
+    ],
+    [
+     "主干",
+     "nòng cốt"
+    ],
+    [
+     "通读",
+     "đọc lướt toàn bộ"
+    ]
+   ],
+   "explain": "别扭 gượng gạo · 语感 cảm giác ngôn ngữ · 主干 nòng cốt · 通读 đọc lướt toàn bộ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "年龄的增长，他变得更加稳重。",
+   "options": [
+    "随着",
+    "随便",
+    "随时"
+   ],
+   "answer": 0,
+   "vi": "Cùng với tuổi tác, anh ấy trở nên chín chắn hơn.",
+   "explain": "随着 + N + 的 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我",
+    "也",
+    "拿不准",
+    "他",
+    "明天来不来"
+   ],
+   "vi": "Tôi cũng không chắc mai anh ấy có đến không.",
+   "explain": "拿不准."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "排除",
+   "answer": "páichú",
+   "vi": "loại trừ",
+   "explain": "排除 đọc là páichú."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "到这里，我们已经学完了五类常见语病：用词不当、成分残缺、成分赘余、语序不当和不合逻辑。",
+   "pinyin": "Dào zhèlǐ, wǒmen yǐjīng xué wán le wǔ lèi chángjiàn yǔbìng: yòngcí búdàng, chéngfèn cánquē, chéngfèn zhuìyú, yǔxù búdàng hé bù hé luójí.",
+   "vi": "Đến đây ta đã học xong năm loại lỗi câu thường gặp: dùng từ sai, thiếu thành phần, thừa thành phần, sai trật tự và không hợp logic."
+  }
+ ]
+}
