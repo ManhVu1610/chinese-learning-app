@@ -1,6 +1,5 @@
-import { collection, deleteDoc, doc, getDocs, setDoc, writeBatch } from 'firebase/firestore'
 import type { CardState } from '../types'
-import { db } from './firebase'
+import { getDb } from './firebase'
 
 export const LOCAL_KEY = 'srs_cards'
 
@@ -25,33 +24,63 @@ export function clearLocalCards(): void {
 }
 
 // ---------- Firestore: users/{uid}/cards/{wordId} = CardState ----------
+// Firestore chỉ được tải (dynamic import) khi thật sự cần.
 
-export const cardsCollection = (uid: string) => {
+async function fs(uid: string) {
+  const [db, m] = await Promise.all([getDb(), import('firebase/firestore')])
   if (!db) throw new Error('Firestore chưa được cấu hình')
-  return collection(db, 'users', uid, 'cards')
+  return { db, m, col: m.collection(db, 'users', uid, 'cards') }
+}
+
+/** Lắng nghe realtime bộ thẻ trên cloud. Trả về hàm huỷ lắng nghe. */
+export function subscribeCloudCards(uid: string, onData: (cards: CardState[]) => void, onError: (err: Error) => void): () => void {
+  let unsub: (() => void) | undefined
+  let alive = true
+  fs(uid)
+    .then(({ m, col }) => {
+      if (!alive) return
+      unsub = m.onSnapshot(col, (snap) => onData(snap.docs.map((d) => d.data() as CardState)), onError)
+    })
+    .catch(onError)
+  return () => {
+    alive = false
+    unsub?.()
+  }
 }
 
 export async function loadCloudCards(uid: string): Promise<CardState[]> {
-  const snap = await getDocs(cardsCollection(uid))
+  const { m, col } = await fs(uid)
+  const snap = await m.getDocs(col)
   return snap.docs.map((d) => d.data() as CardState)
 }
 
 export async function saveCloudCard(uid: string, card: CardState): Promise<void> {
-  await setDoc(doc(cardsCollection(uid), card.wordId), card, { merge: true })
+  const { m, col } = await fs(uid)
+  await m.setDoc(m.doc(col, card.wordId), card, { merge: true })
 }
 
 export async function deleteCloudCard(uid: string, wordId: string): Promise<void> {
-  await deleteDoc(doc(cardsCollection(uid), wordId))
+  const { m, col } = await fs(uid)
+  await m.deleteDoc(m.doc(col, wordId))
 }
 
 /** Ghi nhiều thẻ bằng batch (Firestore giới hạn 500 thao tác mỗi batch). */
 export async function saveCloudCards(uid: string, cards: CardState[]): Promise<void> {
-  if (!db) throw new Error('Firestore chưa được cấu hình')
+  const { db, m, col } = await fs(uid)
   for (let i = 0; i < cards.length; i += 500) {
-    const batch = writeBatch(db)
-    for (const card of cards.slice(i, i + 500)) {
-      batch.set(doc(cardsCollection(uid), card.wordId), card, { merge: true })
-    }
+    const batch = m.writeBatch(db)
+    for (const card of cards.slice(i, i + 500)) batch.set(m.doc(col, card.wordId), card, { merge: true })
+    await batch.commit()
+  }
+}
+
+/** Xoá toàn bộ thẻ trên cloud (dùng khi xoá tài khoản). */
+export async function deleteAllCloudCards(uid: string): Promise<void> {
+  const { db, m, col } = await fs(uid)
+  const snap = await m.getDocs(col)
+  for (let i = 0; i < snap.docs.length; i += 500) {
+    const batch = m.writeBatch(db)
+    for (const d of snap.docs.slice(i, i + 500)) batch.delete(d.ref)
     await batch.commit()
   }
 }

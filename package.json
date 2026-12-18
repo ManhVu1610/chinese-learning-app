@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "predev": "node scripts/split-vocab.mjs",
     "build": "tsc -b && vite build",
+    "prebuild": "node scripts/split-vocab.mjs",
     "lint": "oxlint",
     "preview": "vite preview",
     "shadowing": "node scripts/shadowing/make-lesson.mjs",

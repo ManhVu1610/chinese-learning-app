@@ -2,19 +2,11 @@ import clsx from 'clsx'
 import { ArrowRight, Check, Mic, Play, RotateCcw, Square, Volume2, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { canRecord, useRecorder } from '../../components/practice/useRecorder'
+import { shuffle } from '../../lib/random'
 import { playResult } from '../../lib/sfx'
 import type { Exercise } from '../data'
 import { plainPinyin, speakLine, speechSupported } from '../speech'
 import { ProgressBar } from '../ui'
-
-const shuffle = <T,>(a: T[]) => {
-  const b = [...a]
-  for (let i = b.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[b[i], b[j]] = [b[j], b[i]]
-  }
-  return b
-}
 
 const TYPE_LABEL: Record<Exercise['type'], string> = {
   'listen-choice': 'Nghe chọn đáp án',

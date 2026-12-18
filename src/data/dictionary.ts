@@ -1,30 +1,72 @@
 import type { HSKLevel, Word } from '../types'
 
 /**
- * Từ điển = bộ từ vựng HSK 1–6 của người dùng (data-src/hsk/HSK1..6.json),
- * được scripts/import-learn-data.mjs chuyển thành generated/vocabulary.json
- * (giữ id cũ để tiến độ Flashcard không mất). Dữ liệu lớn nên chỉ tải khi trang cần.
+ * Từ điển = bộ từ vựng HSK 2.0 (cấp 1–6, mặc định) và HSK 3.0 (cấp 1–9).
+ * Nguồn: src/data/generated/vocabulary.json và vocabulary-v3.json (giữ id cũ để tiến độ Flashcard không mất).
+ * Lúc build, scripts/split-vocab.mjs tách thành public/data/vocab/<v2|v3>-<cấp>.json:
+ * trang chỉ tải cấp đang xem; cần cả bộ thì tải song song mọi cấp (mỗi cấp chỉ tải một lần).
  */
-let cache: Promise<Word[]> | null = null
-let cacheV3: Promise<Word[]> | null = null
+export type DictVersion = '2.0' | '3.0'
+const KEY: Record<DictVersion, string> = { '2.0': 'v2', '3.0': 'v3' }
 
-type RawWord = Omit<Word, 'hsk_level'> & { hsk_level: number }
-const toWords = (m: { default: unknown }) =>
-  (m.default as RawWord[]).map((w) => ({ ...w, hsk_level: w.hsk_level as HSKLevel }))
+type VocabIndex = Record<string, Record<string, number>>
+let indexP: Promise<VocabIndex> | null = null
+const levelCache = new Map<string, Promise<Word[]>>()
+const allCache = new Map<DictVersion, Promise<Word[]>>()
 
-export function loadDictionary(): Promise<Word[]> {
-  cache ??= import('./generated/vocabulary.json').then(toWords)
-  return cache
+const getJson = <T,>(url: string): Promise<T> =>
+  fetch(url).then((r) => {
+    if (!r.ok) throw new Error(`Không tải được ${url} (${r.status})`)
+    return r.json() as Promise<T>
+  })
+
+/** Số từ mỗi cấp của từng bộ (tệp rất nhỏ). */
+export function loadVocabIndex(): Promise<VocabIndex> {
+  indexP ??= getJson<VocabIndex>('/data/vocab/index.json').catch((e) => {
+    indexP = null
+    throw e
+  })
+  return indexP
 }
 
-/**
- * Từ vựng HSK 3.0 (cấp 1–9, 11.470 từ) từ data-src/hsk3/tu-vung-hsk-3.0.md,
- * do scripts/build-hsk3.mjs tạo. Chỉ trang Từ vựng dùng; các trang khác vẫn dùng bộ 2.0.
- */
-export function loadDictionaryV3(): Promise<Word[]> {
-  cacheV3 ??= import('./generated/vocabulary-v3.json').then(toWords)
-  return cacheV3
+export function levelCounts(version: DictVersion): Promise<Record<number, number>> {
+  return loadVocabIndex().then((idx) => Object.fromEntries(Object.entries(idx[KEY[version]] ?? {}).map(([k, v]) => [Number(k), v])))
 }
+
+/** Từ của một cấp. */
+export function loadLevel(version: DictVersion, level: HSKLevel): Promise<Word[]> {
+  const id = `${KEY[version]}-${level}`
+  let p = levelCache.get(id)
+  if (!p) {
+    p = getJson<Word[]>(`/data/vocab/${id}.json`).catch((e) => {
+      levelCache.delete(id)
+      throw e
+    })
+    levelCache.set(id, p)
+  }
+  return p
+}
+
+/** Toàn bộ một bộ từ (mọi cấp, theo thứ tự cấp). */
+export function loadAll(version: DictVersion): Promise<Word[]> {
+  let p = allCache.get(version)
+  if (!p) {
+    p = levelCounts(version)
+      .then((counts) => Promise.all(Object.keys(counts).map((lv) => loadLevel(version, Number(lv) as HSKLevel))))
+      .then((lists) => lists.flat())
+      .catch((e) => {
+        allCache.delete(version)
+        throw e
+      })
+    allCache.set(version, p)
+  }
+  return p
+}
+
+export const loadDictionary = (): Promise<Word[]> => loadAll('2.0')
+
+/** Từ vựng HSK 3.0 (cấp 1–9, 11.470 từ). Chỉ trang Từ vựng và hộp "Lấy từ" dùng; các trang khác dùng bộ 2.0. */
+export const loadDictionaryV3 = (): Promise<Word[]> => loadAll('3.0')
 
 /** Bỏ dấu, viết thường, bỏ khoảng trắng: để "ni hao" khớp "nǐ hǎo", "xin chao" khớp "Xin chào". */
 export const normalize = (s: string) =>

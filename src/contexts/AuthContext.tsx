@@ -1,8 +1,7 @@
 import type { User } from 'firebase/auth'
-import { signOut } from 'firebase/auth'
 import { createContext, useCallback, useContext, useMemo, type ReactNode } from 'react'
 import { useAuth as useFirebaseAuth } from '../hooks/useAuth'
-import { auth } from '../lib/firebase'
+import { getAuthInstance, SIGNED_IN_FLAG } from '../lib/firebase'
 import { clearLocalCards } from '../lib/srsStore'
 
 interface AuthContextValue {
@@ -17,7 +16,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const { user, loading } = useFirebaseAuth()
 
   const logout = useCallback(async () => {
-    if (auth) await signOut(auth)
+    const auth = await getAuthInstance()
+    if (auth) await (await import('firebase/auth')).signOut(auth)
+    localStorage.removeItem(SIGNED_IN_FLAG)
     clearLocalCards()
   }, [])
 

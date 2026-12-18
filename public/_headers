@@ -1,0 +1,33 @@
+# Cloudflare Pages: cache headers.
+# /assets/* co hash trong ten file -> cache vinh vien.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Font: ten file co ma bam noi dung (scripts/build-fonts.mjs) -> cache vinh vien.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Net chu Han: du lieu co dinh.
+/strokes/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/sounds/*
+  Cache-Control: public, max-age=2592000
+
+# Du lieu JSON co the cap nhat: cache ngan, dung ban cu trong luc tai lai.
+/courses/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/games/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/stories/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/shadowing/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/data/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+# Service worker va trang chinh luon kiem tra ban moi.
+/sw.js
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache

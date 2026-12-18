@@ -1,27 +1,33 @@
 import { useEffect, useState } from 'react'
-import { loadDictionary, loadDictionaryV3 } from '../data/dictionary'
-import type { Word } from '../types'
+import { loadAll, loadLevel, type DictVersion } from '../data/dictionary'
+import type { HSKLevel, Word } from '../types'
 
 /**
- * Toàn bộ từ vựng: bộ HSK 2.0 (cấp 1–6, mặc định) hoặc HSK 3.0 (cấp 1–9).
+ * Từ vựng: bộ HSK 2.0 (cấp 1–6, mặc định) hoặc HSK 3.0 (cấp 1–9).
+ * Truyền `level` để chỉ tải một cấp (nhẹ hơn nhiều); bỏ trống hoặc 'all' = cả bộ.
  * `loading` = true cho tới khi tải xong.
  */
-export function useDictionary(version: '2.0' | '3.0' = '2.0') {
+export function useDictionary(version: DictVersion = '2.0', level: HSKLevel | 'all' = 'all') {
   const [words, setWords] = useState<Word[]>([])
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
     let alive = true
     setLoading(true)
-    ;(version === '3.0' ? loadDictionaryV3() : loadDictionary()).then((all) => {
-      if (!alive) return
-      setWords(all)
-      setLoading(false)
-    })
+    ;(level === 'all' ? loadAll(version) : loadLevel(version, level))
+      .then((list) => {
+        if (!alive) return
+        setWords(list)
+        setLoading(false)
+      })
+      .catch((e) => {
+        console.error(e)
+        if (alive) setLoading(false)
+      })
     return () => {
       alive = false
     }
-  }, [version])
+  }, [version, level])
 
   return { words, loading }
 }

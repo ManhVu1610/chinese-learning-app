@@ -304,7 +304,10 @@ function WorksheetEditor({ template }: { template: Template }) {
   const addHsk = (level: HSKLevel) => {
     const have = new Set(hanChars(hanText))
     const add: string[] = []
-    for (const w of dictionary) if (w.hsk_level === level) for (const c of hanChars(w.hanzi)) if (!have.has(c)) (have.add(c), add.push(c))
+    for (const w of dictionary) if (w.hsk_level === level) for (const c of hanChars(w.hanzi)) if (!have.has(c)) {
+      have.add(c)
+      add.push(c)
+    }
     setHanText((s) => s + add.join(''))
   }
 

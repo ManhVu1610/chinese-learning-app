@@ -185,7 +185,10 @@ export default function FindChar() {
     let bestD = HIT_RADIUS
     round.big.medians.forEach((med, i) => {
       const d = distToPolyline(p.x, p.y, med)
-      if (d < bestD) ((bestD = d), (hit = i))
+      if (d < bestD) {
+        bestD = d
+        hit = i
+      }
     })
     return hit
   }

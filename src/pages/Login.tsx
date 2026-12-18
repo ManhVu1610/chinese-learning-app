@@ -1,8 +1,8 @@
 import { GoogleAuthProvider, signInWithPopup } from 'firebase/auth'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useNavigate } from 'react-router-dom'
-import { auth, isFirebaseConfigured } from '../lib/firebase'
+import { getAuthInstance, isFirebaseConfigured, SIGNED_IN_FLAG } from '../lib/firebase'
 import { migrateLocalToCloud } from '../lib/srsStore'
 
 export default function Login() {
@@ -10,13 +10,19 @@ export default function Login() {
   const navigate = useNavigate()
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  // Tải sẵn Firebase Auth để cửa sổ đăng nhập mở ngay khi bấm (tránh bị chặn popup).
+  useEffect(() => {
+    void getAuthInstance()
+  }, [])
 
   const loginWithGoogle = async () => {
+    const auth = await getAuthInstance()
     if (!auth) return
     setLoading(true)
     setError(null)
     try {
       const { user } = await signInWithPopup(auth, new GoogleAuthProvider())
+      localStorage.setItem(SIGNED_IN_FLAG, '1')
       try {
         // Đưa tiến độ ôn tập offline lên cloud; localStorage chỉ bị xóa khi upload xong.
         await migrateLocalToCloud(user.uid)

@@ -23,14 +23,8 @@ const KEY = 'practice_source'
 const COUNTS = [10, 20, 50, 0] as const // 0 = tất cả
 const LEVELS: HSKLevel[] = [1, 2, 3, 4, 5, 6]
 
-export function shuffle<T>(arr: T[]): T[] {
-  const a = [...arr]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
+import { shuffle } from '../../lib/random'
+export { shuffle }
 
 const readSaved = (): { sources: Sources; count: number } => {
   const fallback = { sources: { levels: [1 as HSKLevel], sets: [], folders: [] }, count: 10 }

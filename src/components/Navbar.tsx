@@ -3,6 +3,7 @@ import { BookOpen, ClipboardCheck, GraduationCap, Home, Languages, Layers, LogIn
 import { useTranslation } from 'react-i18next'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
+import { setLanguage } from '../lib/i18n'
 import ToolsMenu from './ToolsMenu'
 import UserMenu from './UserMenu'
 
@@ -45,7 +46,7 @@ export default function Navbar() {
   const { t, i18n } = useTranslation()
   const { user, loading, logout } = useAuth()
   const navigate = useNavigate()
-  const toggleLang = () => i18n.changeLanguage(i18n.language === 'vi' ? 'en' : 'vi')
+  const toggleLang = () => void setLanguage(i18n.language === 'vi' ? 'en' : 'vi')
 
   const handleLogout = async () => {
     await logout()

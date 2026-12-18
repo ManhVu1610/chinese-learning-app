@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import SaveButton from '../components/SaveButton'
 import WordCard from '../components/WordCard'
-import { normalize } from '../data/dictionary'
+import { levelCounts, normalize } from '../data/dictionary'
 import { useDictionary } from '../hooks/useDictionary'
 import type { HSKLevel } from '../types'
 import Page from '../components/layout/Page'
@@ -29,9 +29,20 @@ const readVersion = (): Version => {
 export default function Vocabulary() {
   const { t } = useTranslation()
   const [version, setVersion] = useState<Version>(readVersion)
-  const { words, loading } = useDictionary(version)
   const [query, setQuery] = useState('')
   const [level, setLevel] = useState<HSKLevel | 'all'>(1)
+  // Chỉ tải cấp đang xem; khi tìm kiếm hoặc chọn "Tất cả" mới tải cả bộ.
+  const { words, loading } = useDictionary(version, query.trim() ? 'all' : level)
+  const [counts, setCounts] = useState<Record<number, number>>({})
+  useEffect(() => {
+    let alive = true
+    levelCounts(version)
+      .then((c) => alive && setCounts(c))
+      .catch(() => {})
+    return () => {
+      alive = false
+    }
+  }, [version])
   const [shown, setShown] = useState(PAGE)
   const levels = LEVELS[version]
 
@@ -48,12 +59,6 @@ export default function Vocabulary() {
       /* bỏ qua khi không lưu được */
     }
   }
-
-  const counts = useMemo(() => {
-    const c: Record<number, number> = {}
-    for (const w of words) c[w.hsk_level] = (c[w.hsk_level] ?? 0) + 1
-    return c
-  }, [words])
 
   const filtered = useMemo(() => {
     const raw = query.trim()
@@ -114,12 +119,12 @@ export default function Vocabulary() {
         ))}
       </div>
 
-      {loading ? (
+      {loading && filtered.length === 0 ? (
         <p className="box mt-6 p-8 text-center text-ink-soft">{t('common.loading')}</p>
       ) : (
         <>
           <p className="mt-5 text-sm font-medium text-ink-soft">
-            {t('vocab.showing', { count: filtered.length, total: words.length })}
+            {t('vocab.showing', { count: filtered.length, total: Object.values(counts).reduce((a, b) => a + b, 0) || words.length })}
           </p>
 
           {filtered.length === 0 ? (

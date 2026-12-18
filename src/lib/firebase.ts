@@ -1,7 +1,12 @@
-import { initializeApp, type FirebaseApp } from 'firebase/app'
-import { getAuth, type Auth } from 'firebase/auth'
-import { getFirestore, type Firestore } from 'firebase/firestore'
+import type { FirebaseApp } from 'firebase/app'
+import type { Auth } from 'firebase/auth'
+import type { Firestore } from 'firebase/firestore'
 
+/**
+ * Firebase tải lười (dynamic import) để không nằm trong bundle mở trang đầu:
+ *  - Auth: tải ngay sau khi trang hiện (hoặc khi cần đăng nhập).
+ *  - Firestore: chỉ tải khi đã đăng nhập và cần đọc/ghi thẻ.
+ */
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
@@ -13,17 +18,23 @@ const firebaseConfig = {
 
 /** false khi .env.local chưa được điền: app vẫn chạy, chỉ tắt đăng nhập. */
 export const isFirebaseConfigured = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId)
+if (!isFirebaseConfigured) console.warn('Firebase chưa được cấu hình: hãy điền các biến VITE_FIREBASE_* trong .env.local')
 
-let app: FirebaseApp | null = null
-let auth: Auth | null = null
-let db: Firestore | null = null
+/** Cờ trong localStorage: máy này từng đăng nhập, nên chờ Auth trước khi coi là "khách". */
+export const SIGNED_IN_FLAG = 'fb_signed_in'
 
-if (isFirebaseConfigured) {
-  app = initializeApp(firebaseConfig)
-  auth = getAuth(app)
-  db = getFirestore(app)
-} else {
-  console.warn('Firebase chưa được cấu hình: hãy điền các biến VITE_FIREBASE_* trong .env.local')
+let appP: Promise<FirebaseApp> | null = null
+let authP: Promise<Auth | null> | null = null
+let dbP: Promise<Firestore | null> | null = null
+
+const getApp = () => (appP ??= import('firebase/app').then((m) => m.initializeApp(firebaseConfig)))
+
+export function getAuthInstance(): Promise<Auth | null> {
+  if (!isFirebaseConfigured) return Promise.resolve(null)
+  return (authP ??= Promise.all([getApp(), import('firebase/auth')]).then(([app, m]) => m.getAuth(app)))
 }
 
-export { app, auth, db }
+export function getDb(): Promise<Firestore | null> {
+  if (!isFirebaseConfigured) return Promise.resolve(null)
+  return (dbP ??= Promise.all([getApp(), import('firebase/firestore')]).then(([app, m]) => m.getFirestore(app)))
+}

@@ -13,3 +13,10 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 )
+
+// PWA: service worker (public/sw.js) cache để mở lại nhanh và dùng khi mất mạng. Không bật ở máy dev.
+if ('serviceWorker' in navigator && import.meta.env.PROD && !['localhost', '127.0.0.1'].includes(location.hostname)) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').catch(() => {})
+  })
+}

@@ -3,11 +3,12 @@ import { useTranslation } from 'react-i18next'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import { AuthProvider } from './contexts/AuthContext'
-import Flashcard from './pages/Flashcard'
 import Home from './pages/Home'
-import Login from './pages/Login'
-import Test from './pages/Test'
-import Vocabulary from './pages/Vocabulary'
+
+const Vocabulary = lazy(() => import('./pages/Vocabulary'))
+const Flashcard = lazy(() => import('./pages/Flashcard'))
+const Test = lazy(() => import('./pages/Test'))
+const Login = lazy(() => import('./pages/Login'))
 
 // Các trang công cụ có dữ liệu lớn: chỉ tải khi mở.
 // Bảng Pinyin tạm ẩn (sắp có), mã và dữ liệu giữ nguyên: pages/Pinyin.tsx

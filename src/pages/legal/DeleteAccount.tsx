@@ -1,25 +1,16 @@
 import { deleteUser, GoogleAuthProvider, reauthenticateWithPopup } from 'firebase/auth'
-import { getDocs, writeBatch } from 'firebase/firestore'
 import { AlertTriangle, CheckCircle2, Loader2, Trash2 } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAuth } from '../../contexts/AuthContext'
-import { auth, db, isFirebaseConfigured } from '../../lib/firebase'
-import { cardsCollection } from '../../lib/srsStore'
+import { getAuthInstance, isFirebaseConfigured } from '../../lib/firebase'
+import { deleteAllCloudCards } from '../../lib/srsStore'
 import { Contact, LEGAL } from './legal'
 
 const CONFIRM_WORD = 'XOÁ'
 
 /** Xoá mọi thẻ ôn tập của tài khoản trên Firestore (users/{uid}/cards). */
-async function deleteCloudData(uid: string) {
-  if (!db) return
-  const snap = await getDocs(cardsCollection(uid))
-  for (let i = 0; i < snap.docs.length; i += 500) {
-    const batch = writeBatch(db)
-    for (const d of snap.docs.slice(i, i + 500)) batch.delete(d.ref)
-    await batch.commit()
-  }
-}
+const deleteCloudData = (uid: string) => deleteAllCloudCards(uid)
 
 /**
  * Xoá tài khoản: xoá dữ liệu trên máy chủ (thẻ ôn tập) rồi xoá tài khoản đăng nhập Firebase.
@@ -35,6 +26,7 @@ export default function DeleteAccount() {
   const [localDone, setLocalDone] = useState(false)
 
   const deleteAccount = async () => {
+    const auth = await getAuthInstance()
     if (!user || !auth?.currentUser) return
     setBusy(true)
     setError('')

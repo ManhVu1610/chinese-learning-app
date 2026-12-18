@@ -88,7 +88,12 @@ function normalize(strokes: Pt[][]): Pt[][] {
     x1 = -Infinity,
     y1 = -Infinity
   for (const s of strokes)
-    for (const [x, y] of s) ((x0 = Math.min(x0, x)), (y0 = Math.min(y0, y)), (x1 = Math.max(x1, x)), (y1 = Math.max(y1, y)))
+    for (const [x, y] of s) {
+      x0 = Math.min(x0, x)
+      y0 = Math.min(y0, y)
+      x1 = Math.max(x1, x)
+      y1 = Math.max(y1, y)
+    }
   const w = Math.max(x1 - x0, 60)
   const h = Math.max(y1 - y0, 60)
   return strokes.map((s) => s.map(([x, y]) => [(x - x0) / w, (y - y0) / h] as Pt))

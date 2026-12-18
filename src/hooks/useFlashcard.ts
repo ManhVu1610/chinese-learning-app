@@ -1,7 +1,6 @@
-import { onSnapshot } from 'firebase/firestore'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useAuth } from '../contexts/AuthContext'
-import { cardsCollection, deleteCloudCard, loadLocalCards, saveCloudCard, saveCloudCards, saveLocalCards } from '../lib/srsStore'
+import { deleteCloudCard, loadLocalCards, saveCloudCard, saveCloudCards, saveLocalCards, subscribeCloudCards } from '../lib/srsStore'
 import type { CardState, Rating, Word } from '../types'
 
 const DAY_MS = 86_400_000
@@ -105,10 +104,10 @@ export function useFlashcard() {
     }
 
     setCardsLoading(true)
-    return onSnapshot(
-      cardsCollection(uid),
-      (snap) => {
-        setCards(snap.docs.map((d) => d.data() as CardState))
+    return subscribeCloudCards(
+      uid,
+      (list) => {
+        setCards(list)
         setCardsLoading(false)
       },
       (err) => {

@@ -425,9 +425,16 @@ export default function ShadowingLesson() {
         e.preventDefault()
         if (dictation) dTogglePlay()
         else togglePlay()
-      } else if (e.key === 'ArrowLeft') dictation ? goDict(dIdx - 1) : prev()
-      else if (e.key === 'ArrowRight') dictation ? goDict(dIdx + 1) : next()
-      else if (k === 'r') dictation ? playSentence(dIdx) : goSeg(active)
+      } else if (e.key === 'ArrowLeft') {
+        if (dictation) goDict(dIdx - 1)
+        else prev()
+      } else if (e.key === 'ArrowRight') {
+        if (dictation) goDict(dIdx + 1)
+        else next()
+      } else if (k === 'r') {
+        if (dictation) playSentence(dIdx)
+        else goSeg(active)
+      }
       else if (k === 'l' && !dictation) toggleLoop()
       else if (k === 'h') setV({ hideVideo: !view.hideVideo })
       else if (e.key === '?') setKeysOpen((o) => !o)
