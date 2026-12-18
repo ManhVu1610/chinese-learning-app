@@ -1,4 +1,4 @@
-import { GoogleAuthProvider, signInWithPopup } from 'firebase/auth'
+import { browserPopupRedirectResolver, GoogleAuthProvider, signInWithPopup } from 'firebase/auth'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useNavigate } from 'react-router-dom'
@@ -21,7 +21,7 @@ export default function Login() {
     setLoading(true)
     setError(null)
     try {
-      const { user } = await signInWithPopup(auth, new GoogleAuthProvider())
+      const { user } = await signInWithPopup(auth, new GoogleAuthProvider(), browserPopupRedirectResolver)
       localStorage.setItem(SIGNED_IN_FLAG, '1')
       try {
         // Đưa tiến độ ôn tập offline lên cloud; localStorage chỉ bị xóa khi upload xong.

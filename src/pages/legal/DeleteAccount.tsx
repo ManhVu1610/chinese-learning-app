@@ -1,4 +1,4 @@
-import { deleteUser, GoogleAuthProvider, reauthenticateWithPopup } from 'firebase/auth'
+import { browserPopupRedirectResolver, deleteUser, GoogleAuthProvider, reauthenticateWithPopup } from 'firebase/auth'
 import { AlertTriangle, CheckCircle2, Loader2, Trash2 } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -36,7 +36,7 @@ export default function DeleteAccount() {
         await deleteUser(auth.currentUser)
       } catch (e) {
         if ((e as { code?: string }).code !== 'auth/requires-recent-login') throw e
-        await reauthenticateWithPopup(auth.currentUser, new GoogleAuthProvider())
+        await reauthenticateWithPopup(auth.currentUser, new GoogleAuthProvider(), browserPopupRedirectResolver)
         await deleteUser(auth.currentUser)
       }
       await logout()

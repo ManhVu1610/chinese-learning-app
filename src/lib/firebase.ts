@@ -31,7 +31,11 @@ const getApp = () => (appP ??= import('firebase/app').then((m) => m.initializeAp
 
 export function getAuthInstance(): Promise<Auth | null> {
   if (!isFirebaseConfigured) return Promise.resolve(null)
-  return (authP ??= Promise.all([getApp(), import('firebase/auth')]).then(([app, m]) => m.getAuth(app)))
+  // initializeAuth không kèm popupRedirectResolver: không tải iframe Google (gapi ~130 KB) lúc mở trang.
+  // Nơi mở cửa sổ đăng nhập truyền browserPopupRedirectResolver khi gọi signInWithPopup/reauthenticateWithPopup.
+  return (authP ??= Promise.all([getApp(), import('firebase/auth')]).then(([app, m]) =>
+    m.initializeAuth(app, { persistence: [m.indexedDBLocalPersistence, m.browserLocalPersistence] }),
+  ))
 }
 
 export function getDb(): Promise<Firestore | null> {
