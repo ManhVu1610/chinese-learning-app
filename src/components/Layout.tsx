@@ -20,7 +20,8 @@ export default function Layout() {
       <div className="print:hidden">
         <Navbar />
       </div>
-      <main className="pt-22 print:p-0">
+      {/* min-h: giữ chân trang dưới màn hình trong lúc trang đang tải, tránh nhảy bố cục (CLS). */}
+      <main className="min-h-svh pt-22 print:min-h-0 print:p-0">
         {/* Trang tải lazy: giữ thanh điều hướng, chỉ phần nội dung hiện "Đang tải". */}
         <Suspense fallback={<PageLoading />}>
           <Outlet />
