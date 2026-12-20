@@ -37,7 +37,11 @@ export default function Home() {
   // Tổng số bài ngữ pháp: nạp sau để trang chủ không phải tải cả dữ liệu ngữ pháp ngay.
   const [grammarTotal, setGrammarTotal] = useState<number | null>(null)
   useEffect(() => {
-    import('../data/grammar').then((m) => setGrammarTotal(m.grammarPoints.length))
+    // Tải lúc trình duyệt rảnh, sau khi trang chủ đã hiện xong.
+    const load = () => void import('../data/grammar').then((m) => setGrammarTotal(m.grammarPoints.length))
+    const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }
+    if (w.requestIdleCallback) w.requestIdleCallback(load, { timeout: 3000 })
+    else setTimeout(load, 500)
   }, [])
   const navigate = useNavigate()
   const [q, setQ] = useState('')

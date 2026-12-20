@@ -23,6 +23,26 @@ if (!isFirebaseConfigured) console.warn('Firebase chưa được cấu hình: h�
 /** Cờ trong localStorage: máy này từng đăng nhập, nên chờ Auth trước khi coi là "khách". */
 export const SIGNED_IN_FLAG = 'fb_signed_in'
 
+/** Sự kiện phát ra khi Firebase Auth vừa được tải (bởi bất kỳ trang nào). */
+export const AUTH_READY_EVENT = 'fb-auth-ready'
+
+/**
+ * Máy này có thể còn phiên đăng nhập cũ (từ trước khi có cờ SIGNED_IN_FLAG)?
+ * Firebase lưu phiên trong IndexedDB "firebaseLocalStorageDb" hoặc localStorage "firebase:authUser:…".
+ * Trình duyệt không liệt kê được IndexedDB thì trả về true cho chắc.
+ */
+export async function mayHaveSession(): Promise<boolean> {
+  if (localStorage.getItem(SIGNED_IN_FLAG) === '1') return true
+  for (let i = 0; i < localStorage.length; i++) if (localStorage.key(i)?.startsWith('firebase:authUser')) return true
+  const idb = indexedDB as IDBFactory & { databases?: () => Promise<{ name?: string }[]> }
+  if (!idb.databases) return true
+  try {
+    return (await idb.databases()).some((d) => d.name === 'firebaseLocalStorageDb')
+  } catch {
+    return true
+  }
+}
+
 let appP: Promise<FirebaseApp> | null = null
 let authP: Promise<Auth | null> | null = null
 let dbP: Promise<Firestore | null> | null = null
@@ -33,9 +53,12 @@ export function getAuthInstance(): Promise<Auth | null> {
   if (!isFirebaseConfigured) return Promise.resolve(null)
   // initializeAuth không kèm popupRedirectResolver: không tải iframe Google (gapi ~130 KB) lúc mở trang.
   // Nơi mở cửa sổ đăng nhập truyền browserPopupRedirectResolver khi gọi signInWithPopup/reauthenticateWithPopup.
-  return (authP ??= Promise.all([getApp(), import('firebase/auth')]).then(([app, m]) =>
-    m.initializeAuth(app, { persistence: [m.indexedDBLocalPersistence, m.browserLocalPersistence] }),
-  ))
+  return (authP ??= Promise.all([getApp(), import('firebase/auth')]).then(([app, m]) => {
+    const auth = m.initializeAuth(app, { persistence: [m.indexedDBLocalPersistence, m.browserLocalPersistence] })
+    // Báo cho useAuth bắt đầu lắng nghe (khách chưa từng đăng nhập chỉ tải Auth khi mở trang Đăng nhập).
+    queueMicrotask(() => window.dispatchEvent(new Event(AUTH_READY_EVENT)))
+    return auth
+  }))
 }
 
 export function getDb(): Promise<Firestore | null> {
