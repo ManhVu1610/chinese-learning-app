@@ -243,24 +243,28 @@
 
 /* ---------- Nối thẻ: dây nối giữa hai lá sen ---------- */
 
-/* Dây vẽ dần từ lá đầu sang lá sau (path có pathLength = 1), rồi mờ đi. */
+/* Dây leo hiện dần từ lá đầu sang lá sau rồi mờ đi. */
 @keyframes g-link {
   0% {
-    stroke-dashoffset: 1;
     opacity: 1;
+    clip-path: inset(-40% 100% -40% 0);
   }
-  55% {
-    stroke-dashoffset: 0;
+  45% {
     opacity: 1;
+    clip-path: inset(-40% 0 -40% 0);
+  }
+  75% {
+    opacity: 1;
+    clip-path: inset(-40% 0 -40% 0);
   }
   100% {
-    stroke-dashoffset: 0;
     opacity: 0;
+    clip-path: inset(-40% 0 -40% 0);
   }
 }
 .g-link {
-  stroke-dasharray: 1;
-  animation: g-link 0.22s ease-out forwards;
+  pointer-events: none;
+  animation: g-link 0.5s ease-out forwards;
 }
 
 /* Lá sen lật (chế độ úp lá): hai mặt, xoay quanh trục dọc. */
@@ -325,18 +329,18 @@
 @keyframes g-squish {
   0%,
   17% {
-    transform: rotate(180deg) scale(1);
+    transform: scale(1);
     opacity: 1;
   }
   22% {
-    transform: rotate(180deg) scale(1.55, 0.22);
+    transform: scale(1.4, 0.3);
   }
   80% {
-    transform: rotate(180deg) scale(1.55, 0.22);
+    transform: scale(1.4, 0.3);
     opacity: 1;
   }
   100% {
-    transform: rotate(180deg) scale(1.55, 0.22);
+    transform: scale(1.4, 0.3);
     opacity: 0;
   }
 }
@@ -373,20 +377,210 @@
 
 /* Thẻ thông tin (Xếp từ): nền mờ dần, thẻ lật từ dưới lên theo trục ngang rồi đứng thẳng */
 @keyframes g-info-bg {
-  from { opacity: 0; }
+  from {
+    opacity: 0;
+  }
 }
 .g-info-bg {
   animation: g-info-bg 0.2s ease-out both;
 }
 @keyframes g-info-in {
-  0% { opacity: 0; transform: perspective(700px) translateY(40px) rotateX(-55deg) scale(0.85); }
-  60% { opacity: 1; transform: perspective(700px) translateY(-4px) rotateX(8deg) scale(1.01); }
-  100% { transform: perspective(700px) translateY(0) rotateX(0) scale(1); }
+  0% {
+    opacity: 0;
+    transform: perspective(700px) translateY(40px) rotateX(-55deg) scale(0.85);
+  }
+  60% {
+    opacity: 1;
+    transform: perspective(700px) translateY(-4px) rotateX(8deg) scale(1.01);
+  }
+  100% {
+    transform: perspective(700px) translateY(0) rotateX(0) scale(1);
+  }
 }
 .g-info-in {
   transform-origin: 50% 100%;
   animation: g-info-in 0.42s cubic-bezier(0.25, 0.8, 0.3, 1) both;
 }
 @media (prefers-reduced-motion: reduce) {
-  .g-info-in, .g-info-bg { animation: none; }
+  .g-info-in,
+  .g-info-bg {
+    animation: none;
+  }
+}
+
+/* ---------- Hình watercolor ---------- */
+
+/* Khói / bụi nở ra rồi tan. */
+@keyframes g-puff {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  30% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.35) translateY(-14px);
+  }
+}
+.g-puff {
+  pointer-events: none;
+  animation: g-puff 0.7s ease-out both;
+}
+
+/* Vệt cọ quét từ trái sang phải rồi mờ. */
+@keyframes g-sweep {
+  0% {
+    opacity: 1;
+    clip-path: inset(0 100% 0 0);
+  }
+  55% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    opacity: 0;
+    clip-path: inset(0 0 0 0);
+  }
+}
+.g-sweep {
+  pointer-events: none;
+  animation: g-sweep 0.7s ease-out both;
+}
+
+/* Hiện lên rồi mờ dần tại chỗ (quầng sáng, dấu cọ). */
+@keyframes g-blink {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  25%,
+  60% {
+    opacity: 1;
+  }
+}
+.g-blink {
+  pointer-events: none;
+  animation: g-blink 0.9s ease-out both;
+}
+
+/* Quầng gợi ý phập phồng. */
+@keyframes g-glow {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.g-glow {
+  pointer-events: none;
+  animation: g-glow 1.4s ease-in-out infinite;
+}
+
+/* Rung liên tục (đồng hồ sắp hết giờ). */
+@keyframes g-ringing {
+  0%,
+  100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(8deg);
+  }
+}
+.g-ringing {
+  animation: g-ringing 0.18s ease-in-out infinite;
+}
+
+/* Bắn từ: pháo hoa xa khi qua mốc. */
+@keyframes g-firework {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.1);
+  }
+  35% {
+    opacity: 1;
+    transform: translateY(0) scale(0.3);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10px) scale(1.12);
+  }
+}
+.g-firework {
+  pointer-events: none;
+  animation: g-firework 1.5s ease-out both;
+}
+
+/* Nối thẻ: hoa sen nở qua 4 hình, mỗi hình chờ đến lượt (--i) rồi nhường hình sau; hình cuối ở lại. */
+@keyframes g-stage {
+  0%,
+  99% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.g-stage {
+  opacity: 0;
+  animation: g-stage 0.11s linear calc(var(--i) * 0.11s);
+}
+.g-stage-last {
+  opacity: 0;
+  animation: g-stage-last 0.35s ease-out 0.33s forwards;
+}
+@keyframes g-stage-last {
+  0% {
+    opacity: 1;
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Nối thẻ: cánh sen trôi ngang mặt ao khi dọn sạch. */
+@keyframes g-drift {
+  0% {
+    opacity: 0;
+    transform: translateX(-40px) rotate(0);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(var(--dx)) rotate(var(--r));
+  }
+}
+.g-drift {
+  pointer-events: none;
+  animation: g-drift 1.3s ease-in-out var(--d) both;
+}
+
+/* Nối thẻ: hoa sen nở xong đứng yên một nhịp rồi tan. */
+@keyframes g-pad-done {
+  0%,
+  70% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+}
+.g-pad-done {
+  animation: g-pad-done 1.1s ease-in forwards;
 }

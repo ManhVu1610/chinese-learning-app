@@ -1,5 +1,5 @@
 import clsx from 'clsx'
-import { Flame, Pause, Play, Rocket } from 'lucide-react'
+import { Pause, Play } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Choice } from '../components/practice/PracticeSetup'
@@ -7,8 +7,9 @@ import { hanChars, splitPinyin } from '../data/lookup'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
+import { artMap, cover, fill, frame, shared, usePreloadArt } from './art'
 import { gameSfx } from './gameSfx'
-import { GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
+import { ArtIcon, GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
 
 /**
  * Chọn thanh điệu — chữ Hán rơi nối đuôi nhau; chọn đúng pinyin CÓ THANH ĐIỆU (3 đáp án chỉ khác thanh) cho chữ
@@ -31,6 +32,12 @@ const BASE_POINTS = 40
 const COMBO_BONUS = 10
 /** Khoảng cách từ đáy sân tới vạch đỏ (px). */
 const LINE_BOTTOM = 64
+
+const art = artMap(import.meta.glob('./art/tones/*.webp', { eager: true, import: 'default' }))
+/** Ô đáp án đúng / sai dùng chung hình với Quiz. */
+const answerArt = artMap(import.meta.glob('./art/quiz/answer-{right,wrong}.webp', { eager: true, import: 'default' }))
+/** Hình ô chữ: mây chiếm phần trên, tấm bảng (chỗ viết chữ) chiếm bấy nhiêu chiều cao ở dưới. */
+const SIGN_PART = 0.545
 
 /* ---------- Thanh điệu ---------- */
 
@@ -135,6 +142,7 @@ interface Mark {
 export default function Tones() {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
+  usePreloadArt(art)
   const [phase, setPhase] = useState<Phase>('setup')
   const [savedSpeed, setSpeed] = useSetting<Speed>('game_tones_speed', 'normal')
   const speed: Speed = savedSpeed in FALL_MS ? savedSpeed : 'normal'
@@ -384,7 +392,7 @@ export default function Tones() {
           <Stat label={t('game.score')}>
             <span className="relative">
               <span key={st.score} className="g-pop inline-block">
-                ⭐ {st.score}
+                <ArtIcon name="star" /> {st.score}
               </span>
               {scorePop && (
                 <span key={scorePop.t} className="g-fade-up absolute -top-5 right-0 text-xs font-extrabold text-emerald-700">
@@ -394,7 +402,7 @@ export default function Tones() {
             </span>
           </Stat>
           <Stat className={st.combo > 1 ? 'bg-sand' : undefined} label={t('game.combo')}>
-            <Flame size={14} />×{st.combo}
+            <ArtIcon name="flame" />×{st.combo}
           </Stat>
           <Lives left={Math.max(0, st.lives)} total={LIVES} />
           <button
@@ -412,10 +420,7 @@ export default function Tones() {
       <div
         ref={fieldRef}
         className="relative h-[46vh] min-h-72 overflow-hidden rounded-3xl sm:h-[58vh] sm:min-h-80 border-2 border-ink shadow-block select-none"
-        style={{
-          background:
-            'radial-gradient(rgba(255,255,255,.6) 1.4px, transparent 1.6px) 0 0 / 22px 22px, linear-gradient(170deg, #fff4e3 0%, #fde3e7 55%, #e6e3ff 100%)',
-        }}
+        style={cover(art.bg, 'bottom')}
       >
         {/* Đường ngắm: chấm vàng từ bệ phóng tới chữ mục tiêu */}
         {tg && (
@@ -441,18 +446,29 @@ export default function Tones() {
             <div
               key={c.i}
               className={clsx(
-                'absolute flex flex-col items-center justify-center rounded-2xl border-2 border-ink bg-card text-center shadow-block-sm',
-                isTarget && 'z-10 ring-4 ring-amber-300',
+                'absolute flex flex-col items-center justify-center text-center',
+                isTarget && 'z-10',
                 c.dead === 'hit' && 'g-squish',
                 c.dead && c.dead !== 'hit' && 'opacity-0 transition-opacity duration-300',
               )}
               style={{ left: c.x, top: c.y, width: c.w, height: c.h }}
             >
+              {/* tấm bảng treo dưới đám mây; chọn sai thì nứt */}
+              <img
+                src={art[c.dead && c.dead !== 'hit' ? 'tile-cracked' : 'tile']}
+                alt=""
+                className="absolute bottom-0 left-0 w-full max-w-none"
+                style={{ height: c.h / SIGN_PART }}
+              />
               {isTarget && (
-                <span className="g-breathe pointer-events-none absolute -inset-3 rounded-[1.4rem] border-4 border-dashed border-amber-400" aria-hidden />
+                <img
+                  src={art.target}
+                  alt=""
+                  className="g-glow absolute -inset-x-6 -inset-y-5 h-[calc(100%+2.5rem)] w-[calc(100%+3rem)] max-w-none"
+                />
               )}
-              <span className="font-kai text-3xl leading-none font-bold sm:text-4xl">{it.word.hanzi}</span>
-              <span className="mt-0.5 max-w-full truncate px-1 text-[11px] font-semibold text-ink-soft">{it.word.meaning_vi}</span>
+              <span className="relative font-kai text-3xl leading-none font-bold sm:text-4xl">{it.word.hanzi}</span>
+              <span className="relative mt-0.5 max-w-full truncate px-2 text-[11px] font-semibold text-ink-soft">{it.word.meaning_vi}</span>
             </div>
           )
         })}
@@ -460,18 +476,26 @@ export default function Tones() {
         {/* Viên đạn bay lên */}
         {st.shot && shotK < 1 && (
           <span
-            className="pointer-events-none absolute z-20 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-ink bg-sand"
+            className="pointer-events-none absolute z-20"
             style={{
               left: st.shot.x0 + (st.shot.x1 - st.shot.x0) * shotK,
               top: st.shot.y0 + (st.shot.y1 - st.shot.y0) * shotK,
+              rotate: `${Math.atan2(st.shot.y1 - st.shot.y0, st.shot.x1 - st.shot.x0)}rad`,
             }}
             aria-hidden
-          />
+          >
+            <img src={art.trail} alt="" className="absolute right-0 h-8 max-w-none -translate-y-1/2" />
+            <img src={art.star} alt="" className="absolute h-8 w-8 max-w-none -translate-x-1/2 -translate-y-1/2" />
+          </span>
         )}
 
         {/* Dấu báo: nổ (đúng) · ✕ (sai) · 💔 (chạm vạch) */}
         {st.marks.map((m) => (
-          <div key={m.id} className="pointer-events-none absolute z-20 -translate-x-1/2 -translate-y-1/2 text-center" style={{ left: m.x, top: m.y }}>
+          <div
+            key={m.id}
+            className="pointer-events-none absolute z-20 -translate-x-1/2 -translate-y-1/2 text-center"
+            style={{ left: m.x, top: m.y }}
+          >
             {m.kind === 'hit' ? (
               <span className="relative block h-20 w-20">
                 <span className="absolute inset-0">
@@ -480,9 +504,7 @@ export default function Tones() {
               </span>
             ) : (
               <span className="g-answer flex flex-col items-center">
-                <span className={clsx('text-5xl leading-none font-extrabold', m.kind === 'bad' ? 'text-brick' : '')}>
-                  {m.kind === 'bad' ? '✕' : '💔'}
-                </span>
+                <img src={m.kind === 'bad' ? art.cross : shared['heart-broken']} alt="" className="h-14 w-14 object-contain" />
                 <span className="mt-1 rounded-xl border-2 border-ink bg-card px-2 py-0.5 text-lg font-extrabold text-brick">{m.py}</span>
                 <span className="mt-0.5 rounded-lg bg-card/90 px-2 text-xs font-semibold text-ink-soft">
                   {m.kind === 'bad' ? t('game.tones.right_is', { m: m.meaning }) : m.meaning}
@@ -493,17 +515,21 @@ export default function Tones() {
         ))}
 
         {/* Vạch đỏ: chữ chạm vạch là trượt */}
-        <div className="absolute inset-x-0 border-t-[3px] border-dashed border-rose-400" style={{ bottom: LINE_BOTTOM }} />
+        {st.marks.some((m) => m.kind === 'miss') && (
+          <div className="g-blink absolute inset-x-0 h-24" style={{ ...fill(art.glow), bottom: LINE_BOTTOM - 48 }} aria-hidden />
+        )}
+        <div className="absolute inset-x-0 h-4" style={{ ...fill(art.line), bottom: LINE_BOTTOM - 8 }} />
 
         {/* Bệ phóng */}
-        <div
-          className="absolute z-10 -translate-x-1/2"
-          style={{ left: st.launcherX, bottom: LINE_BOTTOM - 6 }}
-          aria-hidden
-        >
-          <span className={clsx('sticker flex h-11 w-11 items-center justify-center bg-coral', st.shot && 'g-pop')}>
-            <Rocket size={22} className="-rotate-45" />
-          </span>
+        <div className="absolute z-10 -translate-x-1/2" style={{ left: st.launcherX, bottom: 4 }} aria-hidden>
+          {st.shot && <img src={art.puff} alt="" className="g-puff absolute -top-8 left-1/2 -ml-6 h-12 w-12 max-w-none" />}
+          {/* hai hình chồng nhau, chỉ đổi độ trong để không nháy khi bắn */}
+          <img src={art.cannon} alt="" className={clsx('h-16 max-w-none', st.shot && 'opacity-0')} />
+          <img
+            src={art['cannon-fire']}
+            alt=""
+            className={clsx('absolute bottom-0 left-1/2 h-13 max-w-none -translate-x-1/2', !st.shot && 'opacity-0')}
+          />
         </div>
 
         {paused && (
@@ -531,9 +557,10 @@ export default function Tones() {
               onClick={() => choose(k)}
               disabled={!opt || paused}
               className={clsx(
-                'relative min-h-16 rounded-2xl border-2 border-ink px-2 py-3 text-center text-lg font-extrabold shadow-block-sm transition-transform active:translate-y-0.5 sm:text-2xl',
-                fl ? (fl.ok ? 'bg-sage' : 'animate-wiggle bg-coral') : ['bg-card', 'bg-sand/60', 'bg-sky/60'][k],
+                'relative min-h-16 rounded-2xl border-2 px-2 py-3 text-center text-lg font-extrabold transition-transform hover:-translate-y-0.5 active:translate-y-0.5 sm:text-2xl',
+                fl && !fl.ok && 'animate-wiggle',
               )}
+              style={frame(fl ? answerArt[fl.ok ? 'answer-right' : 'answer-wrong'] : art[`button-${k + 1}`])}
             >
               <span className="tag absolute top-1.5 left-1.5 px-1.5 text-[10px]">{k + 1}</span>
               {opt}
@@ -546,27 +573,39 @@ export default function Tones() {
   )
 }
 
-/** Vụ nổ khi bắn trúng (vòng sáng + tia lấp lánh của các game khác). */
+/** Vụ nổ khi bắn trúng: vòng hổ phách loang ra, giọt màu tỏa tròn, vụn giấy văng lên rồi rơi. */
 function BurstHere() {
   return (
     <span className="absolute inset-0">
-      <span className="g-ring absolute inset-2 rounded-full border-4 border-amber-400" />
+      <img src={art.ring} alt="" className="g-ring absolute inset-0 h-full w-full max-w-none" />
       {Array.from({ length: 10 }, (_, i) => {
         const a = (i / 10) * Math.PI * 2
         return (
-          <span
+          <img
             key={i}
-            className="g-spark absolute top-1/2 left-1/2 h-2.5 w-2.5 rounded-full"
-            style={
-              {
-                background: ['#ffb02e', '#e8735a', '#ffd166', '#c9a3ff', '#7fd1ae'][i % 5],
-                '--dx': `${Math.cos(a) * 56}px`,
-                '--dy': `${Math.sin(a) * 56}px`,
-              } as React.CSSProperties
-            }
+            src={art[`drop-${(i % 5) + 1}`]}
+            alt=""
+            className="g-spark absolute top-1/2 left-1/2 h-3.5 w-3.5"
+            style={{ '--dx': `${Math.cos(a) * 60}px`, '--dy': `${Math.sin(a) * 60}px` } as React.CSSProperties}
           />
         )
       })}
+      {Array.from({ length: 6 }, (_, i) => (
+        <img
+          key={`s${i}`}
+          src={art[`scrap-${(i % 3) + 1}`]}
+          alt=""
+          className="g-shard absolute top-1/2 left-1/2 w-5"
+          style={
+            {
+              '--dx': `${(i - 2.5) * 26}px`,
+              '--py': '-44px',
+              '--dy': `${60 + (i % 3) * 18}px`,
+              '--r': `${(i - 2.5) * 120}deg`,
+            } as React.CSSProperties
+          }
+        />
+      ))}
     </span>
   )
 }

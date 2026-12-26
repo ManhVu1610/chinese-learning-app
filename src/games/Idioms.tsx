@@ -8,6 +8,7 @@ import SettingsSection from '../components/ui/SettingsSection'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong, setSfxEnabled, sfxEnabled } from '../lib/sfx'
 import type { Word } from '../types'
+import { artMap, cover, fill, usePreloadArt } from './art'
 import { gameSfx } from './gameSfx'
 import {
   DIFFS,
@@ -30,6 +31,9 @@ import { Confetti, fmtTime, GameFrame, GameOver, Stat, useSetting } from './shar
  * Mỗi lượt sáng một ô; chạm đúng chữ trong khay (luôn có chữ đúng) để điền. Xong hàng thì dọn hàng.
  * Giao diện theo khung chung của các trò (Page + SettingsSection, GameFrame, GameOver). Chi tiết: docs/games/ghep-thanh-ngu.md
  */
+
+const art = artMap(import.meta.glob('./art/idioms/*.webp', { eager: true, import: 'default' }))
+const PETALS = [1, 2, 3, 4, 5].map((n) => art[`petal-${n}`])
 
 const SAVE_KEY = 'idioms_current'
 const BEST_KEY = 'idioms_best'
@@ -65,9 +69,10 @@ const readJSON = <T,>(k: string, d: T): T => {
   }
 }
 
-const asWord = (i: Idiom) => ({ id: String(i.id), hanzi: i.chars, pinyin: i.pinyin, meaning_vi: i.vi, meaning_en: '', hsk_level: 6 }) as unknown as Word
+const asWord = (i: Idiom) =>
+  ({ id: String(i.id), hanzi: i.chars, pinyin: i.pinyin, meaning_vi: i.vi, meaning_en: '', hsk_level: 6 }) as unknown as Word
 
-/** Quân mạt chược theo màu của app: mặt thẻ, viền mực, bóng khối. */
+/** Quân mạt chược watercolor; mặt quân chiếm ~88% phía trên, dưới là cạnh quân. */
 function Tile({
   ch,
   state = 'filled',
@@ -76,7 +81,7 @@ function Tile({
   innerRef,
 }: {
   ch?: string
-  state?: 'filled' | 'blank' | 'active' | 'down'
+  state?: 'filled' | 'blank' | 'active' | 'down' | 'done'
   size?: 'md' | 'sm'
   label?: string
   innerRef?: (el: HTMLSpanElement | null) => void
@@ -86,18 +91,26 @@ function Tile({
       ref={innerRef}
       aria-label={label}
       className={clsx(
-        'relative flex items-center justify-center rounded-xl border-2 border-ink font-kai font-bold select-none',
-        size === 'md' ? 'h-16 w-14 text-4xl sm:h-20 sm:w-16 sm:text-5xl' : 'h-14 w-12 text-3xl sm:h-16 sm:w-14 sm:text-4xl',
-        state === 'down' ? 'bg-sage shadow-block-sm' : 'bg-card shadow-block-sm',
-        state === 'active' && 'idioms-blink bg-sand',
+        'relative flex items-center justify-center pb-2.5 font-kai font-bold text-ink select-none',
+        size === 'md'
+          ? 'h-20 w-[3.1rem] text-4xl sm:h-24 sm:w-15 sm:text-5xl'
+          : 'h-[4.4rem] w-11 text-3xl sm:h-20 sm:w-[3.1rem] sm:text-4xl',
       )}
+      style={
+        state === 'active' ? undefined : fill(art[{ filled: 'tile', blank: 'tile-empty', down: 'tile-back', done: 'tile-done' }[state]])
+      }
     >
-      {state === 'down' ? (
-        <span className="absolute inset-1.5 rounded-lg border-2 border-ink/20" />
-      ) : state === 'blank' ? (
-        <span className="text-3xl text-ink-muted/50 sm:text-4xl">?</span>
+      {/* ô đang chờ chữ: hình có quầng hồng rộng hơn quân bài, phập phồng */}
+      {state === 'active' && (
+        <>
+          <span className="absolute inset-0" style={fill(art.tile)} />
+          <span className="g-glow absolute" style={{ inset: '-10% -15% -10% -14%', ...fill(art['tile-active']) }} />
+        </>
+      )}
+      {state === 'down' ? null : state === 'blank' ? (
+        <span className="text-2xl text-ink-muted/60 sm:text-3xl">?</span>
       ) : state === 'active' ? (
-        <span className="text-3xl text-brick sm:text-4xl">?</span>
+        <span className="relative text-3xl text-brick sm:text-4xl">?</span>
       ) : (
         ch
       )}
@@ -108,6 +121,7 @@ function Tile({
 export default function Idioms() {
   const { t: tr } = useTranslation()
   const { speak, supported } = useSpeech()
+  usePreloadArt(art)
   const [idioms, setIdioms] = useState<Idiom[]>([])
   const [phase, setPhase] = useState<'setup' | 'play' | 'over'>('setup')
   const [diff, setDiff] = useSetting<Diff>('idioms_diff', 'easy')
@@ -115,6 +129,7 @@ export default function Idioms() {
   const [sound, setSound] = useState(sfxEnabled())
   const [banner, setBanner] = useState<{ ok: boolean; row?: number; t: number } | null>(null)
   const [shake, setShake] = useState<number | null>(null)
+  const [landed, setLanded] = useState('')
   const [fly, setFly] = useState<{ ch: string; from: DOMRect; to: DOMRect; go: boolean } | null>(null)
   const [trayBusy, setTrayBusy] = useState(false)
   const [rowBurst, setRowBurst] = useState(0)
@@ -218,6 +233,7 @@ export default function Idioms() {
         requestAnimationFrame(() => requestAnimationFrame(() => setFly((f) => (f ? { ...f, go: true } : f))))
         setTimeout(() => {
           setFly(null)
+          setLanded(`${turn.row}-${turn.pos}`)
           advance(g, g.t + 1)
         }, 300)
       } else advance(g, g.t + 1)
@@ -398,11 +414,6 @@ export default function Idioms() {
         </>
       }
     >
-      <style>{`
-        @keyframes idioms-blink { 0%,100% { outline: 0 solid transparent } 50% { outline: 4px solid color-mix(in srgb, var(--color-brick) 35%, transparent) } }
-        .idioms-blink { animation: idioms-blink 1.1s ease-in-out infinite }
-        @media (prefers-reduced-motion: reduce) { .idioms-blink { animation: none } }
-      `}</style>
       <div className="pb-72 md:pb-0">
         {/* Tiến độ theo tầng */}
         <div className="flex items-center gap-2">
@@ -423,8 +434,18 @@ export default function Idioms() {
         </div>
 
         {/* Bàn chơi */}
-        <div className="box relative mt-3 overflow-hidden bg-paper px-2 py-5" style={{ minHeight: 300 }}>
-          {rowBurst > 0 && Date.now() - rowBurst < 1500 && <Confetti key={rowBurst} count={26} />}
+        <div className="box relative mt-3 overflow-hidden px-2 py-6" style={{ minHeight: 330, ...cover(art.bg) }}>
+          {rowBurst > 0 && Date.now() - rowBurst < 1500 && <Confetti key={rowBurst} count={26} images={PETALS} />}
+          {/* Hàng vừa xong: bốn quân xanh bạc hà, vệt cọ quét qua rồi tan */}
+          {rowBurst > 0 && bannerRow && Date.now() - rowBurst < 1000 && (
+            <div key={`done-${rowBurst}`} className="g-blink absolute inset-x-0 top-6 z-10 flex justify-center gap-2" aria-hidden>
+              {[...bannerRow.chars].map((ch, i) => (
+                <Tile key={i} ch={ch} state="done" />
+              ))}
+              <img src={art.sweep} alt="" className="g-sweep absolute top-1/2 left-1/2 -mt-14 -ml-44 h-24 w-88 max-w-none" />
+              <img src={art.sparkles} alt="" className="g-ring absolute top-0 h-24" />
+            </div>
+          )}
           <div className="flex flex-col items-center gap-3">
             {[cur, cur + 1].map((ri, k) =>
               ri < n ? (
@@ -438,27 +459,35 @@ export default function Idioms() {
                     const isActive = k === 0 && game.t < b.turns.length && turn.row === ri && turn.pos === pos
                     const filled = filledAt(ri, pos)
                     return (
-                      <Tile
-                        key={pos}
-                        ch={ch}
-                        size={k === 0 ? 'md' : 'sm'}
-                        state={isActive ? 'active' : filled ? 'filled' : 'blank'}
-                        label={isActive ? 'Ô đang sáng' : filled ? ch : 'Ô trống'}
-                        innerRef={(el) => {
-                          if (el) cellRefs.current.set(`${ri}-${pos}`, el)
-                        }}
-                      />
+                      <span key={pos} className="relative">
+                        {landed === `${ri}-${pos}` && (
+                          <img src={art.dust} alt="" className="g-puff absolute -bottom-3 -left-1/4 w-[150%] max-w-none" />
+                        )}
+                        <Tile
+                          ch={ch}
+                          size={k === 0 ? 'md' : 'sm'}
+                          state={isActive ? 'active' : filled ? 'filled' : 'blank'}
+                          label={isActive ? 'Ô đang sáng' : filled ? ch : 'Ô trống'}
+                          innerRef={(el) => {
+                            if (el) cellRefs.current.set(`${ri}-${pos}`, el)
+                          }}
+                        />
+                      </span>
                     )
                   })}
                 </div>
               ) : (
-                <div key={`empty-${k}`} className="h-16 sm:h-20" />
+                <div key={`empty-${k}`} className="h-[4.4rem] sm:h-20" />
               ),
             )}
             {/* Các tầng sâu: quân úp mặt, xếp chồng lấp ló */}
-            <div className="relative h-16 w-[15rem] sm:w-[17.5rem]" aria-hidden>
+            <div className="relative h-24 w-[15rem] sm:h-28 sm:w-[17.5rem]" aria-hidden>
               {deeper.map((_, d) => (
-                <div key={cur + 2 + d} className="absolute inset-x-0 flex justify-center gap-2" style={{ top: d * 14, zIndex: 3 - d, opacity: 1 - d * 0.2 }}>
+                <div
+                  key={cur + 2 + d}
+                  className="absolute inset-x-0 flex justify-center gap-2"
+                  style={{ top: d * 14, zIndex: 3 - d, opacity: 1 - d * 0.2 }}
+                >
                   {[0, 1, 2, 3].map((c) => (
                     <Tile key={c} state="down" size="sm" />
                   ))}
@@ -469,17 +498,17 @@ export default function Idioms() {
         </div>
 
         {/* Phản hồi */}
-        <div className="mt-3 min-h-12" aria-live="polite">
+        <div className="mt-3 min-h-20" aria-live="polite">
           {banner &&
             (banner.ok && bannerRow ? (
-              <p key={banner.t} className="g-bounce-in rounded-2xl border-2 border-ink bg-sage px-4 py-2 text-center">
+              <p key={banner.t} className="g-bounce-in mx-auto max-w-xl px-8 py-4 text-center" style={fill(art['banner-ok'])}>
                 <b>Chính xác!</b> <span className="font-kai text-xl font-bold">{bannerRow.chars}</span>
                 <span className="block text-sm text-ink-soft">
                   {bannerRow.pinyin} · {bannerRow.vi}
                 </span>
               </p>
             ) : (
-              <p key={banner.t} className="g-bounce-in rounded-2xl border-2 border-ink bg-apricot px-4 py-2 text-center font-bold">
+              <p key={banner.t} className="g-bounce-in mx-auto max-w-xl px-8 py-4 text-center font-bold" style={fill(art['banner-bad'])}>
                 Chưa đúng. Thử chữ khác nhé.
               </p>
             ))}
@@ -488,8 +517,13 @@ export default function Idioms() {
         {/* Khay chữ: trên điện thoại ghim ở cuối màn hình */}
         {game.t < b.turns.length && (
           <div className="fixed inset-x-0 bottom-20 z-30 px-3 md:static md:mt-1 md:px-0">
-            <div className="relative mx-auto flex max-w-xl flex-wrap justify-center gap-2 rounded-3xl border-2 border-ink bg-sand px-3 py-3 shadow-block">
-              {trayBusy && <Loader2 size={14} className="absolute top-2 right-2 animate-spin text-ink-soft" aria-label="Đang làm mới khay" />}
+            <div
+              className="relative mx-auto flex max-w-xl flex-wrap justify-center gap-x-2 gap-y-1 px-10 pt-3 pb-9 sm:pb-10"
+              style={fill(art.tray)}
+            >
+              {trayBusy && (
+                <Loader2 size={14} className="absolute top-2 right-2 animate-spin text-ink-soft" aria-label="Đang làm mới khay" />
+              )}
               {turn.tray.map((ch, k) => (
                 <button
                   key={`${game.t}-${k}`}
@@ -501,7 +535,7 @@ export default function Idioms() {
                   aria-label={`Chữ ${ch}, phím ${k + 1}`}
                   className={clsx(
                     'g-fade-up relative transition-transform hover:-translate-y-1 active:translate-y-1',
-                    shake === k && 'animate-wiggle [&>span]:bg-apricot',
+                    shake === k && 'animate-wiggle',
                   )}
                   style={{ animationDelay: `${k * 35}ms` }}
                 >
@@ -540,6 +574,8 @@ export default function Idioms() {
           }}
           aria-hidden
         >
+          {/* vệt vàng kéo theo và bụi khi quân chạm bàn */}
+          <img src={art.trail} alt="" className="g-puff absolute top-1/2 right-1/2 w-28 max-w-none" />
           <Tile ch={fly.ch} size="md" />
         </span>
       )}

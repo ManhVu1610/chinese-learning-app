@@ -227,7 +227,7 @@ export default function HanziWrite() {
             )}
             {g.status === 'word-result' && lastResult && (
               <div className="hw-in absolute inset-0 z-20 flex flex-col items-center justify-center rounded-2xl bg-card/90 p-4 text-center backdrop-blur-sm">
-                {lastResult.stars > 0 && <Burst color="#ffd166" size={110} />}
+                {lastResult.stars > 0 && <Burst size={110} />}
                 <p className={clsx('text-3xl font-extrabold', lastResult.missed ? 'text-brick' : 'text-[#3f9d6b]')}>{lastResult.missed ? '✕' : '✓'}</p>
                 <p className="font-kai text-5xl font-bold">{onlyHanText(lastResult.word.hanzi) || lastResult.word.hanzi}</p>
                 <p className="mt-1 text-ink-soft italic">{lastResult.word.pinyin}</p>

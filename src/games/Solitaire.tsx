@@ -1,13 +1,11 @@
 import clsx from 'clsx'
 import {
   ArrowRight,
-  WandSparkles,
   CircleAlert,
   Check,
   Clock,
   Crown,
   Layers3,
-  Lightbulb,
   ListChecks,
   RefreshCw,
   Play,
@@ -24,6 +22,7 @@ import { Choice } from '../components/practice/PracticeSetup'
 import { useSpeech } from '../hooks/useSpeech'
 import { playWrong } from '../lib/sfx'
 import type { Word } from '../types'
+import { artMap, fill, usePreloadArt } from './art'
 import { gameSfx } from './gameSfx'
 import { Burst, fmtTime, GameFrame, GameOver, GameSetup, Stat, useSetting, useStopwatch, type Phase } from './shared'
 import {
@@ -61,6 +60,8 @@ import {
  * Mỗi thẻ có nút thông tin (ⓘ) mở thẻ lớn ghi đủ chữ Hán, pinyin, nghĩa. Luật: solitaireEngine.ts, docs/games/xep-tu.md
  */
 
+const art = artMap(import.meta.glob('./art/solitaire/*.webp', { eager: true, import: 'default' }))
+
 /** Kích thước thẻ (px): chữ nhật đứng như lá bài, tỉ lệ cao/rộng 1.4, thu nhỏ trên màn hình hẹp. */
 function useCardSize(cols: number) {
   const [vw, setVw] = useState(() => (typeof window === 'undefined' ? 1024 : window.innerWidth))
@@ -97,6 +98,7 @@ const readProgress = (): Record<string, number> => {
 export default function Solitaire() {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
+  usePreloadArt(art)
   const [phase, setPhase] = useState<Phase>('setup')
   const [mode, setMode] = useSetting<'stages' | 'custom'>('game_sol_mode', 'stages')
   const [level, setLevel] = useSetting<Level>('game_sol_level', 'normal')
@@ -126,7 +128,7 @@ export default function Solitaire() {
   const [maxDown, setMaxDown] = useState(0)
   // Hiệu ứng: thẻ vừa rút (trượt từ chồng bài sang), ô đích vừa hoàn thành nhóm (nổ sáng).
   const [drawnId, setDrawnId] = useState<string | null>(null)
-  const [burstSlot, setBurstSlot] = useState<{ i: number; t: number } | null>(null)
+  const [burstSlot, setBurstSlot] = useState<{ i: number; t: number; wand?: boolean } | null>(null)
   // Các thẻ đang úp ở lần vẽ trước: thẻ nào vừa lật ngửa thì chạy hiệu ứng lật.
   const prevDown = useRef(new Set<string>())
   // Đang kéo một chồng thẻ: nguồn, các thẻ, vị trí con trỏ, độ lệch so với góc thẻ, chỗ đang rê tới (data-drop).
@@ -472,7 +474,7 @@ export default function Solitaire() {
     setSel(null)
     setHint(null)
     const t = performance.now()
-    setBurstSlot({ i: r.slot, t })
+    setBurstSlot({ i: r.slot, t, wand: r.state.done.length === state.done.length })
     setTimeout(() => setBurstSlot((b) => (b?.t === t ? null : b)), 800)
     ;(r.state.done.length > state.done.length ? gameSfx.groupDone : gameSfx.slot)()
     if (isWon(r.state, cats) || r.state.moves >= budget) finish(r.state)
@@ -554,7 +556,6 @@ export default function Solitaire() {
     setHint(null)
   }
 
-
   const hintFrom = hint?.move?.kind === 'move' ? hint.move.from : null
   const hintTo = hint?.move?.kind === 'move' ? hint.move.to : null
   const hintDraw = hint?.move?.kind === 'draw'
@@ -570,8 +571,8 @@ export default function Solitaire() {
   const colSpace = maxDown * PEEK_DOWN + (maxUp - 1) * PEEK_UP + H
 
   const draggingIds = drag?.moved ? new Set(drag.cards.map((c) => c.id)) : null
-  /** Viền nơi đặt khi đang rê chồng thẻ tới: xanh = đặt được, đỏ = không. */
-  const dropRing = (id: string) => (drag?.moved && drag.over === id ? (drag.ok ? 'ring-4 ring-emerald-400' : 'ring-4 ring-rose-400') : '')
+  /** Quầng màu nơi đặt khi đang rê chồng thẻ tới: xanh = đặt được, đỏ = không. */
+  const dropGlow = (id: string) => (drag?.moved && drag.over === id ? <Glow kind={drag.ok ? 'green' : 'red'} /> : null)
 
   /** Số thẻ từ cùng nhóm đang nằm liền với thẻ chủ đề trong cột (hoặc trong chồng đang kéo), hiện trên thẻ chủ đề. */
   const groupCount = (c: SCard) => {
@@ -626,10 +627,7 @@ export default function Solitaire() {
     >
       <div
         className="relative mx-auto max-w-2xl overflow-hidden rounded-[2rem] border-2 border-ink p-3 shadow-block sm:p-5"
-        style={{
-          background:
-            'radial-gradient(rgba(255,255,255,.55) 1.4px, transparent 1.6px) 0 0 / 22px 22px, radial-gradient(circle at 15% 0%, #fff6d9 0, transparent 45%), linear-gradient(165deg, #d6f1ea 0%, #c4e6f2 55%, #e3dcff 100%)',
-        }}
+        style={fill(art.bg)}
       >
         {/* Hàng trên: lượt còn lại · bài lật · chồng bài */}
         <div className="flex items-start gap-2 sm:gap-3">
@@ -671,18 +669,19 @@ export default function Solitaire() {
                 </div>
               </>
             ) : (
-              <span className="block h-full rounded-2xl border-2 border-dashed border-ink/25" style={{ width: W }} />
+              <span className="block h-full" style={{ width: W, ...fill(art['card-empty']) }} />
             )}
           </div>
           <button
             type="button"
             onClick={() => run({ kind: 'draw' })}
             disabled={!state.stock.length && !state.waste.length}
-            className={clsx('relative shrink-0 rounded-2xl', hintDraw && 'g-breathe ring-4 ring-amber-300')}
+            className="relative shrink-0 rounded-2xl"
             style={{ width: W, height: H }}
             aria-label={state.stock.length ? t('game.solitaire.draw') : t('game.solitaire.recycle')}
             title={state.stock.length ? t('game.solitaire.draw') : t('game.solitaire.recycle')}
           >
+            {hintDraw && <Glow kind="gold" />}
             {state.stock.length ? (
               <CardBack>
                 <span className="absolute bottom-1 left-1 rounded-lg bg-ink/70 px-1.5 text-xs font-bold text-white tabular-nums">
@@ -690,7 +689,7 @@ export default function Solitaire() {
                 </span>
               </CardBack>
             ) : (
-              <span className="flex h-full items-center justify-center rounded-2xl border-2 border-dashed border-ink/40 text-ink-soft">
+              <span className="flex h-full items-center justify-center text-ink-soft" style={fill(art['card-empty'])}>
                 <RefreshCw size={22} />
               </span>
             )}
@@ -704,30 +703,36 @@ export default function Solitaire() {
             const id = `slot${i}`
             const cat = slot ? cats[slot.cat] : null
             return (
-              <div
-                key={i}
-                data-drop={`slot-${i}`}
-                className={clsx('relative mx-auto rounded-2xl', dropRing(`slot-${i}`))}
-                style={{ width: W, height: H }}
-              >
-                {burstSlot?.i === i && <Burst key={burstSlot.t} color="#c9a3ff" size={W} />}
+              <div key={i} data-drop={`slot-${i}`} className="relative mx-auto rounded-2xl" style={{ width: W, height: H }}>
+                {dropGlow(`slot-${i}`)}
+                {target && <Glow kind="gold" />}
+                {burstSlot?.i === i && (
+                  <span key={burstSlot.t}>
+                    <Burst ring={art.ring} size={W * 1.3} />
+                    {burstSlot.wand ? (
+                      <img src={art.trail} alt="" className="g-sweep absolute top-1/4 left-1/4 z-20 w-40 max-w-none" />
+                    ) : (
+                      <img src={art.crowns} alt="" className="g-ring absolute inset-0 z-20 h-full w-full max-w-none object-contain" />
+                    )}
+                  </span>
+                )}
                 <div
                   className={clsx(
-                    'relative h-full w-full overflow-hidden rounded-2xl border-2 text-center transition-colors',
-                    slot ? 'border-ink shadow-block-sm' : 'border-dashed border-ink/30 bg-white/40 text-ink-muted',
-                    target && 'g-breathe ring-4 ring-amber-300',
+                    'relative h-full w-full overflow-hidden rounded-2xl text-center',
+                    !slot && 'text-ink-soft',
                     bad === id && 'animate-wiggle',
                   )}
-                  style={{ background: slot ? CAT_BG : undefined }}
+                  style={fill(slot ? art['card-topic'] : art['card-empty'])}
                 >
                   {slot && cat ? (
                     <span className="flex h-full flex-col items-center justify-center gap-0.5 px-1 pt-4 pb-5 leading-tight">
                       <span key={`${slot.cat}-${slot.count}`} className="g-pop flex items-center gap-1 text-xs font-extrabold">
-                        <Crown size={12} />
                         {slot.count}/{cat.words.length}
                       </span>
                       <HanziFit text={cat.title} w={W - 10} h={H - 58} max={18} />
-                      {slot.last?.word && <span className="max-w-full truncate font-kai text-xs text-ink-soft">{slot.last.word.hanzi}</span>}
+                      {slot.last?.word && (
+                        <span className="max-w-full truncate font-kai text-xs text-ink-soft">{slot.last.word.hanzi}</span>
+                      )}
                       <span className="mt-0.5 flex gap-0.5">
                         {cat.words.map((_, k) => (
                           <span key={k} className={clsx('h-1.5 w-1.5 rounded-full', k < slot.count ? 'bg-ink' : 'bg-ink/20')} />
@@ -776,19 +781,23 @@ export default function Solitaire() {
               <div
                 key={ci}
                 data-drop={`col-${ci}`}
-                className={clsx('relative mx-auto rounded-2xl', target && 'g-breathe ring-4 ring-amber-300')}
+                className="relative mx-auto rounded-2xl"
                 style={{ width: W, height: Math.max(colSpace, height) + 8 }}
               >
+                {/* Gợi ý: quầng vàng quanh phần thẻ đang có trong cột */}
+                {target && (
+                  <span className="pointer-events-none absolute inset-x-0 top-0" style={{ height: Math.max(H, height) }}>
+                    <Glow kind="gold" />
+                  </span>
+                )}
                 {!col.length && (
                   <div
-                    className={clsx(
-                      'block w-full rounded-2xl border-2 border-dashed border-ink/25 bg-white/30',
-                      bad === `col${ci}` && 'animate-wiggle',
-                      dropRing(`col-${ci}`),
-                    )}
-                    style={{ height: H }}
+                    className={clsx('relative block w-full', bad === `col${ci}` && 'animate-wiggle')}
+                    style={{ height: H, ...fill(art['card-empty']) }}
                     aria-label={t('game.solitaire.empty_col')}
-                  />
+                  >
+                    {dropGlow(`col-${ci}`)}
+                  </div>
                 )}
                 {/* Đang rê chồng thẻ tới cột này: viền màu bao quanh nhóm thẻ ngửa trên cùng (chỗ sẽ ghép vào), không bao cả cột */}
                 {col.length > 0 &&
@@ -799,11 +808,9 @@ export default function Solitaire() {
                     const top = col.slice(0, start).reduce((h, x) => h + (x.up ? PEEK_UP : PEEK_DOWN), 0)
                     const h = (col.length - 1 - start) * PEEK_UP + H
                     return (
-                      <div
-                        className={clsx('pointer-events-none absolute inset-x-0 z-30 rounded-2xl', dropRing(`col-${ci}`))}
-                        style={{ top, height: h }}
-                        aria-hidden
-                      />
+                      <div className="pointer-events-none absolute inset-x-0 z-30" style={{ top, height: h }} aria-hidden>
+                        {dropGlow(`col-${ci}`)}
+                      </div>
                     )
                   })()}
                 {col.map((c, i) => {
@@ -872,7 +879,12 @@ export default function Solitaire() {
                   <Shuffle size={15} />
                   {t('game.new_game')}
                 </button>
-                <button type="button" onClick={undo} disabled={!history.length} className="btn bg-sky px-3 py-1 text-sm disabled:opacity-40">
+                <button
+                  type="button"
+                  onClick={undo}
+                  disabled={!history.length}
+                  className="btn bg-sky px-3 py-1 text-sm disabled:opacity-40"
+                >
                   <Undo2 size={15} />
                   {t('game.undo')}
                 </button>
@@ -901,13 +913,12 @@ export default function Solitaire() {
 
       {/* Công cụ */}
       <div className="mt-4 flex flex-wrap justify-center gap-x-2 gap-y-3 sm:gap-x-4">
-        <ToolButton icon={<Lightbulb size={22} />} label={t('game.hint')} color="bg-sand" onClick={askHint} />
-        <ToolButton icon={<Undo2 size={22} />} label={t('game.undo')} color="bg-sky" onClick={undo} disabled={!history.length} />
-        <ToolButton icon={<Shuffle size={22} />} label={t('game.new_game')} color="bg-coral" onClick={() => begin()} />
+        <ToolButton image={art['tool-hint']} label={t('game.hint')} onClick={askHint} />
+        <ToolButton image={art['tool-undo']} label={t('game.undo')} onClick={undo} disabled={!history.length} />
+        <ToolButton image={art['tool-shuffle']} label={t('game.new_game')} onClick={() => begin()} />
         <ToolButton
-          icon={<WandSparkles size={22} />}
+          image={art['tool-wand']}
           label={t('game.solitaire.pull')}
-          color="bg-lilac"
           onClick={pullCard}
           disabled={!hiddenForSlots(state).length}
           title={t('game.solitaire.pull_title')}
@@ -944,8 +955,8 @@ function FannedCard({
   const size = Math.max(9, Math.min(16, strip * 0.7, (height - 16) / Math.max(1, [...text].length)))
   return (
     <div
-      className="absolute top-0 rounded-2xl border-2 border-ink/70 shadow-block-sm"
-      style={{ left, width, height, zIndex: z, background: cat ? CAT_BG : '#f6efe0' }}
+      className="absolute top-0 drop-shadow-[0_2px_1px_rgba(87,69,89,.35)]"
+      style={{ left, width, height, zIndex: z, ...fill(art[cat ? 'card-topic' : 'card']) }}
       aria-hidden
     >
       <span
@@ -962,17 +973,15 @@ function FannedCard({
 const CAT_BG = 'linear-gradient(160deg, #efe6ff 0%, #ffd9e6 100%)'
 
 function ToolButton({
-  icon,
+  image,
   label,
-  color,
   onClick,
   disabled,
   pressed,
   title,
 }: {
-  icon: ReactNode
+  image: string
   label: string
-  color: string
   onClick: () => void
   disabled?: boolean
   pressed?: boolean
@@ -987,9 +996,11 @@ function ToolButton({
       title={title}
       className="group flex w-16 flex-col items-center gap-1 text-center disabled:opacity-40"
     >
-      <span className={clsx('sticker h-12 w-12 transition-transform group-hover:-translate-y-0.5 group-active:translate-y-0.5', color)}>
-        {icon}
-      </span>
+      <img
+        src={image}
+        alt=""
+        className="h-14 w-14 transition-transform group-hover:-translate-y-0.5 group-hover:-rotate-3 group-active:translate-y-0.5"
+      />
       <span className="text-xs font-bold">{label}</span>
     </button>
   )
@@ -997,17 +1008,9 @@ function ToolButton({
 
 function CardBack({ children }: { children?: ReactNode }) {
   return (
-    <span
-      className="relative block h-full w-full rounded-2xl border-2 border-ink shadow-block-sm"
-      style={{
-        background: 'repeating-linear-gradient(135deg, #9d8cf0 0 7px, #b5a8f6 7px 14px)',
-        boxShadow: 'inset 0 0 0 3px #fffaf0, 0 3px 0 0 var(--color-ink)',
-      }}
-    >
+    <span className="relative block h-full w-full drop-shadow-[0_2px_1px_rgba(87,69,89,.35)]" style={fill(art['card-back'])}>
       <span className="absolute inset-0 flex items-center justify-center">
-        <span className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-white/80 bg-white/25 font-kai text-xl font-bold text-white">
-          字
-        </span>
+        <span className="font-kai text-xl font-bold text-[#8a74b8]">字</span>
       </span>
       {children}
     </span>
@@ -1045,6 +1048,17 @@ function HanziFit({ text, w, h, max, className }: { text: string; w: number; h: 
         </span>
       ))}
     </span>
+  )
+}
+
+/** Quầng màu loang quanh một thẻ / chỗ đặt: vàng = gợi ý, xanh = đặt được, đỏ = không được. Lề âm bù phần loang của hình. */
+function Glow({ kind }: { kind: 'gold' | 'green' | 'red' }) {
+  return (
+    <span
+      className={clsx('pointer-events-none absolute z-20', kind === 'gold' && 'g-glow')}
+      style={{ inset: '-20% -27% -23% -28%', ...fill(art[`glow-${kind}`]) }}
+      aria-hidden
+    />
   )
 }
 
@@ -1086,7 +1100,10 @@ function InfoCard({ info, onClose }: { info: { word?: Word; cat?: Category }; on
     return () => window.removeEventListener('keydown', onKey)
   }, [onClose])
   return (
-    <div className="g-info-bg absolute inset-0 z-40 flex items-start justify-center bg-ink/25 p-3 pt-[12%] backdrop-blur-[2px]" onClick={onClose}>
+    <div
+      className="g-info-bg absolute inset-0 z-40 flex items-start justify-center bg-ink/25 p-3 pt-[12%] backdrop-blur-[2px]"
+      onClick={onClose}
+    >
       <div
         role="dialog"
         aria-label={hanzi}
@@ -1176,13 +1193,13 @@ function FaceCard({
   const innerW = width - 10
   // Thẻ trên bàn chỉ ghi chữ Hán (pinyin, nghĩa xem bằng nút ⓘ). Khung chữ: trừ nhãn góc trên và nút loa dưới.
   // Nhãn góc trên trái: đọc được khi thẻ bị thẻ khác đè; từ dài thì xuống 2 dòng (chia đều) và thu nhỏ.
-  const label = fitHanzi(main, width - 34 - (cat ? 12 : 0), 26, 12)
+  const label = fitHanzi(main, width - 34 - (cat ? width * 0.24 : 0), 26, 12)
   const labelH = 4 + label.lines.length * Math.ceil(label.size * 1.12) + 3
   const textH = height - labelH - 22
   return (
     <div
       className={clsx(
-        'relative h-full w-full rounded-2xl border-2 border-ink shadow-block-sm transition-transform',
+        'relative h-full w-full rounded-xl drop-shadow-[0_2px_1px_rgba(87,69,89,.35)] transition-transform',
         flipIn && 'g-flip-in',
         selected && '-translate-y-1.5 ring-4 ring-amber-300',
         bad && 'animate-wiggle',
@@ -1190,8 +1207,9 @@ function FaceCard({
         onPointerDown && 'cursor-grab touch-none active:cursor-grabbing',
       )}
       onPointerDown={onPointerDown}
-      style={{ background: bad ? 'var(--color-coral)' : cat ? CAT_BG : '#fffaf0' }}
+      style={fill(art[cat ? 'card-topic' : 'card'])}
     >
+      {bad && <Glow kind="red" />}
       <button
         type="button"
         onDoubleClick={onDoubleClick}
@@ -1199,7 +1217,8 @@ function FaceCard({
         style={{ paddingTop: labelH }}
       >
         <span className="absolute top-1 left-1.5 flex items-start gap-0.5 text-left font-extrabold">
-          {cat && <Crown size={10} className="mt-px shrink-0" />}
+          {/* chừa chỗ cho vương miện vẽ sẵn trên thẻ chủ đề */}
+          {cat && <span className="shrink-0" style={{ width: width * 0.24 }} />}
           <span className={clsx('flex flex-col font-kai', !cat && 'text-ink-soft')} style={{ fontSize: label.size, lineHeight: 1.12 }}>
             {label.lines.map((l, i) => (
               <span key={i} className="whitespace-nowrap">

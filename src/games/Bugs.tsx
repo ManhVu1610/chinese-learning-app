@@ -1,5 +1,5 @@
 import clsx from 'clsx'
-import { Bug, Flame, Gauge, Pause, Play } from 'lucide-react'
+import { Bug, Gauge, Pause, Play } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Choice } from '../components/practice/PracticeSetup'
@@ -7,8 +7,9 @@ import { hasMeaning } from '../components/practice/checks'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
+import { artMap, cover, usePreloadArt } from './art'
 import { gameSfx, preloadGameSounds } from './gameSfx'
-import { GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
+import { ArtIcon, GameFrame, GameOver, GameSetup, Lives, shuffle, Stat, useSetting, type Phase } from './shared'
 
 /**
  * Diệt bọ — chủ đề "Vườn rau": mỗi lượt một con bọ mang NGHĨA tiếng Việt bò xuống luống cải. Chọn nhanh chữ Hán đúng
@@ -20,7 +21,8 @@ type Speed = 'slow' | 'normal' | 'fast'
 const TRAVEL: Record<Speed, number> = { slow: 12000, normal: 9000, fast: 6500 }
 const LIVES = 3
 const COUNTS = [10, 20, 30] as const
-const SPRITES = ['🐛', '🐞', '🪲', '🐜']
+const SPRITES = ['caterpillar', 'ladybug', 'beetle', 'ant']
+const art = artMap(import.meta.glob('./art/bugs/*.webp', { eager: true, import: 'default' }))
 
 interface Round {
   answer: Word
@@ -51,6 +53,7 @@ export default function Bugs() {
   const { speak, supported } = useSpeech()
   // Nạp sẵn tiếng "bẹp" để lần đập đầu tiên không bị trễ.
   useEffect(() => preloadGameSounds(), [])
+  usePreloadArt(art)
   const [phase, setPhase] = useState<Phase>('setup')
   const [savedSpeed, setSpeed] = useSetting<Speed>('game_bugs_speed', 'normal')
   const speed: Speed = savedSpeed in TRAVEL ? savedSpeed : 'normal'
@@ -233,12 +236,12 @@ export default function Bugs() {
           </Stat>
           <Stat label={t('game.score')}>
             <span key={score} className="g-pop inline-block">
-              ⭐ {score}
+              <ArtIcon name="star" /> {score}
             </span>
           </Stat>
           {combo > 1 && (
             <Stat className="bg-sand" label={t('game.combo')}>
-              <Flame size={14} />x{combo}
+              <ArtIcon name="flame" />x{combo}
             </Stat>
           )}
           <Lives left={Math.max(0, lives)} total={LIVES} />
@@ -261,9 +264,8 @@ export default function Bugs() {
       {/* Vườn: đất nâu kẻ luống, rau ở đáy */}
       <div
         className="relative h-[50vh] min-h-72 overflow-hidden rounded-3xl border-2 border-ink select-none"
-        style={{ background: 'repeating-linear-gradient(90deg, #c99a6b 0 46px, #b98a5d 46px 50px), #c99a6b' }}
+        style={cover(art.bg, 'bottom')}
       >
-        <div className="absolute inset-x-0 top-0 h-6 bg-[#8fcf7a]/70" />
         <div
           className={clsx('absolute flex -translate-x-1/2 flex-col items-center transition-[opacity,scale] duration-500')}
           style={{ left: `${round.x + Math.sin(round.age / 260) * 1.5}%`, top: `${2 + p * 70}%` }}
@@ -272,24 +274,39 @@ export default function Bugs() {
             {a.meaning_vi}
           </span>
           {/* bọ: bị dép đập thì dẹt lép xuống */}
-          <span className={clsx('text-4xl', round.result === 'caught' && 'g-squish')} style={{ transform: 'rotate(180deg)' }}>
-            {round.sprite}
+          <span className={clsx('relative block h-16 w-16 sm:h-20 sm:w-20', round.result === 'caught' && 'g-squish')} aria-hidden>
+            {/* hai tư thế chân đổi qua lại khi bò */}
+            {[1, 2].map((n) => (
+              <img
+                key={n}
+                src={art[`${round.sprite}-${n}`]}
+                alt=""
+                className={clsx('absolute inset-0 h-full w-full object-contain', Math.floor(round.age / 170) % 2 !== n - 1 && 'opacity-0')}
+                style={{ rotate: `${Math.sin(round.age / 85) * 4}deg` }}
+              />
+            ))}
           </span>
         </div>
         {/* Diệt được: dép tông đập xuống chỗ con bọ, để lại vết bẹp */}
         {round.result === 'caught' && (
-          <div className="pointer-events-none absolute z-20 h-0 w-0" style={{ left: `${round.x}%`, top: `calc(${2 + p * 70}% + 52px)` }}>
-            <svg viewBox="0 0 100 70" className="g-splat absolute top-0 left-0 h-20 w-28" aria-hidden>
-              <path
-                d="M50 8 C62 4 70 16 78 14 C92 12 96 28 86 34 C98 42 90 58 76 54 C70 66 54 64 48 58 C38 68 22 62 24 50 C8 52 4 36 16 30 C6 20 18 6 30 14 C36 4 44 10 50 8 Z"
-                fill="#8fbf4f"
-                opacity="0.85"
+          <div className="pointer-events-none absolute z-20 h-0 w-0" style={{ left: `${round.x}%`, top: `calc(${2 + p * 70}% + 70px)` }}>
+            <img src={art.splat} alt="" className="g-splat absolute top-0 left-0 w-32 max-w-none" />
+            {[1, 2].map((n) => (
+              <img
+                key={n}
+                src={art[`dust-${n}`]}
+                alt=""
+                className="g-puff absolute top-0 w-14 max-w-none"
+                style={{ left: n === 1 ? -92 : 40, animationDelay: '.16s' }}
               />
-              <circle cx="88" cy="16" r="4" fill="#8fbf4f" />
-              <circle cx="10" cy="58" r="3" fill="#8fbf4f" />
-              <circle cx="60" cy="66" r="2.5" fill="#8fbf4f" />
-            </svg>
-            <span className="g-slap absolute -top-24 -left-16 block text-8xl drop-shadow-[0_6px_4px_rgba(0,0,0,.35)]">🩴</span>
+            ))}
+            <img src={art.impact} alt="" className="g-puff absolute -top-24 -left-12 w-24 max-w-none" style={{ animationDelay: '.16s' }} />
+            <img src={art.dizzy} alt="" className="g-puff absolute -top-14 -left-12 w-24 max-w-none" style={{ animationDelay: '.62s' }} />
+            <img
+              src={art.sandal}
+              alt=""
+              className="g-slap absolute -top-24 -left-8 h-36 max-w-none drop-shadow-[0_6px_4px_rgba(0,0,0,.35)]"
+            />
           </div>
         )}
         {round.result && (
@@ -304,11 +321,9 @@ export default function Bugs() {
             </span>
           </div>
         )}
-        <div className="absolute inset-x-0 bottom-0 flex h-16 items-end justify-around border-t-4 border-dashed border-[#6b4a2e]/40 bg-[#7cb35f] pb-1">
+        <div className="absolute inset-x-0 bottom-0 flex items-end justify-around px-4 pb-1">
           {Array.from({ length: LIVES }, (_, i) => (
-            <span key={i} className={clsx('text-4xl transition-all', i >= lives && 'scale-50 opacity-30 grayscale')}>
-              🥬
-            </span>
+            <Cabbage key={i} alive={i < lives} />
           ))}
         </div>
         {paused && (
@@ -345,5 +360,40 @@ export default function Bugs() {
       </div>
       <p className="mt-2 text-center text-xs text-ink-muted">{t('game.bugs.tip')}</p>
     </GameFrame>
+  )
+}
+
+/** Một cây cải (một mạng): bị gặm thì hiện vết cắn, vụn lá văng ra, rồi chỉ còn gốc. */
+function Cabbage({ alive }: { alive: boolean }) {
+  const was = useRef(alive)
+  const [bitten, setBitten] = useState(false)
+  useEffect(() => {
+    const lost = was.current && !alive
+    was.current = alive
+    if (!lost) return
+    setBitten(true)
+    const id = setTimeout(() => setBitten(false), 450)
+    return () => clearTimeout(id)
+  }, [alive])
+  return (
+    <span className="relative block h-16 w-16 sm:h-20 sm:w-20">
+      <img
+        src={art[alive ? 'cabbage' : bitten ? 'cabbage-bitten' : 'cabbage-stump']}
+        alt=""
+        className={clsx('h-full w-full object-contain', bitten && 'animate-wiggle')}
+      />
+      {!alive &&
+        [1, 2, 3, 4].map((n) => (
+          <img
+            key={n}
+            src={art[`leaf-${n}`]}
+            alt=""
+            className="g-shard absolute top-1/3 left-1/3 w-6"
+            style={
+              { '--dx': `${(n - 2.5) * 34}px`, '--py': '-46px', '--dy': '30px', '--r': `${(n - 2.5) * 160}deg` } as React.CSSProperties
+            }
+          />
+        ))}
+    </span>
   )
 }

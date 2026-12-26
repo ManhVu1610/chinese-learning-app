@@ -7,6 +7,7 @@ import { hasMeaning } from '../components/practice/checks'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong } from '../lib/sfx'
 import type { Word } from '../types'
+import { artMap, cover, usePreloadArt } from './art'
 import { gameSfx } from './gameSfx'
 import { Burst, fmtTime, GameFrame, GameOver, GameSetup, shuffle, Stat, useSetting, useStopwatch, type Phase } from './shared'
 
@@ -60,9 +61,12 @@ function makeBoard(words: Word[], pair: Pair): Card[] {
   )
 }
 
+const art = artMap(import.meta.glob('./art/match/*.webp', { eager: true, import: 'default' }))
+
 export default function Match() {
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
+  usePreloadArt(art)
   const [phase, setPhase] = useState<Phase>('setup')
   const [pair, setPair] = useSetting<Pair>('game_match_pair', 'meaning')
   const [mode, setMode] = useSetting<Mode>('game_match_mode', 'open')
@@ -217,7 +221,7 @@ export default function Match() {
           y2: rb.top + rb.height / 2 - o.top,
           t,
         })
-        setTimeout(() => setLink((l) => (l?.t === t ? null : l)), 260)
+        setTimeout(() => setLink((l) => (l?.t === t ? null : l)), 520)
       }
       setTimeout(() => {
         const next = cards.map((x) => (x.word.id === c.word.id ? { ...x, state: 'done' as const } : x))
@@ -228,7 +232,7 @@ export default function Match() {
           setTimeout(() => {
             if (board >= boards) setPhase('over')
             else deal(pool, board + 1, new Set(seen.map((w) => w.id)))
-          }, 600)
+          }, 1300)
         }
       }, 200)
     } else {
@@ -284,13 +288,7 @@ export default function Match() {
         <span className="w-10 text-right text-sm font-bold tabular-nums">{Math.ceil(Math.max(0, deadline.at - now) / 1000)}s</span>
       </div>
       {/* Mặt ao */}
-      <div
-        className="rounded-3xl border-2 border-ink p-3 sm:p-5"
-        style={{
-          background:
-            'radial-gradient(circle at 20% 30%, rgba(255,255,255,.35) 0 6%, transparent 7%), radial-gradient(circle at 80% 70%, rgba(255,255,255,.25) 0 8%, transparent 9%), linear-gradient(160deg, #9ad7d9, #6fb7c6 60%, #5aa0b8)',
-        }}
-      >
+      <div className="rounded-3xl border-2 border-ink p-3 sm:p-5" style={cover(art.bg)}>
         <div ref={pondRef} className={clsx('relative grid gap-2.5 sm:gap-4', cols)}>
           {cards.map((c, i) => {
             const open = mode === 'open' || picked.includes(c.id) || c.state === 'done'
@@ -306,25 +304,25 @@ export default function Match() {
                 disabled={c.state === 'done'}
                 aria-label={open ? c.text : t('game.match.hidden')}
                 className={clsx(
-                  'g-card-in g-flip-card relative aspect-square w-full transition-[translate,scale,opacity] duration-300',
-                  c.state === 'done' && 'pointer-events-none scale-75 opacity-0',
+                  'g-flip-card relative aspect-square w-full transition-[translate] duration-300',
+                  c.state === 'done' ? 'g-pad-done pointer-events-none' : 'g-card-in',
                   sel && !isBad && '-translate-y-1',
                 )}
-                style={{ transitionDelay: c.state === 'done' ? '250ms' : undefined, animationDelay: `${i * 35}ms` }}
+                style={{ animationDelay: c.state === 'done' ? undefined : `${i * 35}ms` }}
               >
                 {/* nối đúng: hai lá lóe sáng trước khi nở hoa */}
-                {sel && picked.length === 2 && !bad.length && <Burst color="#ff8fab" size={72} />}
+                {/* chạm chọn: gợn nước loang quanh lá */}
+                {sel && !isBad && <img src={art.ripple} alt="" className="g-ring absolute inset-0 h-full w-full max-w-none" />}
+                {sel && picked.length === 2 && !bad.length && <Burst ring={art['spark-ring']} size={84} />}
                 <span className={clsx('g-flip-inner', !open && 'is-back', isBad && 'animate-wiggle')}>
                   {/* Mặt trước: lá sen sáng màu + chữ */}
                   <span className="g-face flex items-center justify-center">
-                    <LilyPad variant={variant} turn={(i * 37) % 360} />
+                    {c.state === 'done' ? <LotusBloom /> : <LilyPad variant={variant} turn={(i * 37) % 360} />}
                     <span
                       className="relative flex max-w-[78%] flex-col items-center"
                       style={{ textShadow: '0 1px 0 rgba(255,255,255,.7)' }}
                     >
-                      {c.state === 'done' ? (
-                        <span className="g-bounce-in text-4xl">🪷</span>
-                      ) : (
+                      {c.state === 'done' ? null : (
                         <span
                           className={clsx(
                             'line-clamp-3 leading-tight font-bold break-words',
@@ -342,41 +340,50 @@ export default function Match() {
                   {/* Mặt sau (úp lá): lá sen sẫm màu, có chú ếch ngồi */}
                   <span className="g-face g-face-back flex items-center justify-center">
                     <LilyPad variant="back" turn={(i * 53) % 360} />
-                    <span className="relative text-3xl opacity-80">🐸</span>
+                    <img src={art.frog} alt="" className="relative w-[58%]" style={{ rotate: `${((i * 47) % 60) - 30}deg` }} />
                   </span>
                 </span>
               </button>
             )
           })}
-          {/* Dây nối giữa hai lá vừa nối đúng */}
+          {/* Dọn sạch ao: cánh sen trôi ngang mặt nước */}
+          {cards.length > 0 &&
+            cards.every((c) => c.state === 'done') &&
+            Array.from({ length: 12 }, (_, i) => (
+              <img
+                key={i}
+                src={art[`petal-${(i % 4) + 1}`]}
+                alt=""
+                className="g-drift absolute w-7"
+                style={
+                  {
+                    left: `${(i * 29) % 80}%`,
+                    top: `${8 + ((i * 37) % 84)}%`,
+                    '--dx': `${120 + ((i * 53) % 120)}px`,
+                    '--r': `${((i * 71) % 240) - 120}deg`,
+                    '--d': `${(i % 5) * 0.06}s`,
+                  } as React.CSSProperties
+                }
+              />
+            ))}
+          {/* Dây leo nối giữa hai lá vừa nối đúng */}
           {link && (
-            <svg key={link.t} className="pointer-events-none absolute inset-0 z-20 h-full w-full overflow-visible" aria-hidden>
-              <defs>
-                <filter id="vine-glow" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="3" result="b" />
-                  <feMerge>
-                    <feMergeNode in="b" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
-              {[
-                { stroke: '#ffe27a', w: 7, glow: true },
-                { stroke: '#3f8f46', w: 3, glow: false },
-              ].map((ln) => (
-                <path
-                  key={ln.stroke}
-                  className="g-link"
-                  pathLength={1}
-                  d={`M ${link.x1} ${link.y1} Q ${(link.x1 + link.x2) / 2 + (link.y2 - link.y1) * 0.18} ${(link.y1 + link.y2) / 2 - (link.x2 - link.x1) * 0.18} ${link.x2} ${link.y2}`}
-                  fill="none"
-                  stroke={ln.stroke}
-                  strokeWidth={ln.w}
-                  strokeLinecap="round"
-                  filter={ln.glow ? 'url(#vine-glow)' : undefined}
-                />
-              ))}
-            </svg>
+            <span
+              key={link.t}
+              className="pointer-events-none absolute z-20"
+              style={{
+                left: link.x1,
+                top: link.y1,
+                width: Math.hypot(link.x2 - link.x1, link.y2 - link.y1),
+                height: 0,
+                transformOrigin: '0 0',
+                rotate: `${Math.atan2(link.y2 - link.y1, link.x2 - link.x1)}rad`,
+              }}
+              aria-hidden
+            >
+              <img src={art['vine-glow']} alt="" className="g-link absolute left-0 h-20 w-full max-w-none -translate-y-1/2" />
+              <img src={art.vine} alt="" className="g-link absolute left-0 h-14 w-full max-w-none -translate-y-1/2" />
+            </span>
           )}
         </div>
       </div>
@@ -387,47 +394,33 @@ export default function Match() {
   )
 }
 
-/** Màu lá sen theo trạng thái: [mép, giữa, gân]. */
-const PAD_COLORS = {
-  han: ['#4f9f3f', '#9fdc7c', '#e8ffd8'],
-  other: ['#6aa84a', '#c4ec97', '#f4ffe6'],
-  sel: ['#b58a1c', '#ffe08a', '#fff8d9'],
-  bad: ['#c0504d', '#ffb3b3', '#fff0f0'],
-  back: ['#2f6f3a', '#5fae55', '#b9e6a6'],
-} as const
-
-/**
- * Lá sen vẽ bằng SVG: hình tròn đầy đủ, màu đậm ở mép nhạt dần vào giữa, gân lá tỏa từ tâm ra (như lá sen thật),
- * chấm sáng ở tâm. `turn` xoay gân lá để mỗi lá trông khác nhau.
- */
-function LilyPad({ variant, turn }: { variant: keyof typeof PAD_COLORS; turn: number }) {
-  const [edge, mid, vein] = PAD_COLORS[variant]
-  const id = `pad-${variant}`
-  const veins = 11
+/** Lá sen theo trạng thái; `turn` xoay gân lá để mỗi lá trông khác nhau. */
+function LilyPad({ variant, turn }: { variant: 'han' | 'other' | 'sel' | 'bad' | 'back'; turn: number }) {
   return (
-    <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full drop-shadow-[0_4px_0_rgba(40,70,60,.35)]" aria-hidden>
-      <defs>
-        <radialGradient id={id} cx="45%" cy="40%" r="60%">
-          <stop offset="0%" stopColor={mid} />
-          <stop offset="70%" stopColor={mid} stopOpacity="0.92" />
-          <stop offset="100%" stopColor={edge} />
-        </radialGradient>
-      </defs>
-      <circle cx="50" cy="50" r="47" fill={`url(#${id})`} stroke="#574559" strokeWidth="2" />
-      <g transform={`rotate(${turn} 50 50)`} stroke={vein} strokeLinecap="round" fill="none" opacity="0.5">
-        {Array.from({ length: veins }, (_, k) => {
-          const a = (k / veins) * Math.PI * 2
-          const x = 50 + Math.cos(a) * 44
-          const y = 50 + Math.sin(a) * 44
-          // gân hơi cong cho tự nhiên
-          const cx = 50 + Math.cos(a + 0.12) * 22
-          const cy = 50 + Math.sin(a + 0.12) * 22
-          return <path key={k} d={`M 50 50 Q ${cx} ${cy} ${x} ${y}`} strokeWidth={k % 2 ? 0.9 : 1.3} />
-        })}
-      </g>
-      <circle cx="50" cy="50" r="2.6" fill={vein} />
-      {/* ánh sáng phản chiếu trên mặt lá */}
-      <ellipse cx="36" cy="30" rx="16" ry="8" fill="#ffffff" opacity="0.18" transform="rotate(-25 36 30)" />
-    </svg>
+    <img
+      src={art[`pad-${variant}`]}
+      alt=""
+      draggable={false}
+      className="absolute inset-0 h-full w-full drop-shadow-[0_4px_3px_rgba(30,70,80,.35)]"
+      style={{ rotate: `${turn}deg` }}
+    />
+  )
+}
+
+/** Nối đúng: hoa sen nở từ nụ tới bông qua 4 hình. */
+function LotusBloom() {
+  return (
+    <>
+      {[1, 2, 3].map((n) => (
+        <img
+          key={n}
+          src={art[`lotus-${n}`]}
+          alt=""
+          className="g-stage absolute inset-0 h-full w-full object-contain"
+          style={{ '--i': n - 1 } as React.CSSProperties}
+        />
+      ))}
+      <img src={art['lotus-4']} alt="" className="g-stage-last absolute inset-0 h-full w-full object-contain" />
+    </>
   )
 }

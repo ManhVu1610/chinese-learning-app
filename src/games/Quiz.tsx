@@ -1,5 +1,5 @@
 import clsx from 'clsx'
-import { ArrowRight, Check, Clock, Pause, Play, Star, Volume2, VolumeX, X } from 'lucide-react'
+import { ArrowRight, Check, Pause, Play, Volume2, VolumeX } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import Page from '../components/layout/Page'
@@ -9,9 +9,10 @@ import SettingsSection from '../components/ui/SettingsSection'
 import { useSpeech } from '../hooks/useSpeech'
 import { playCorrect, playWrong, SFX_GAP_MS, setSfxEnabled, sfxEnabled } from '../lib/sfx'
 import type { Word } from '../types'
+import { artMap, fill, frame, usePreloadArt } from './art'
 import { gameSfx } from './gameSfx'
 import { loadQuizBank, pickDistractors, type QuizWord } from './quiz/quizData'
-import { Confetti, GameFrame, GameOver, Stat } from './shared'
+import { ArtIcon, Scene, Confetti, GameFrame, GameOver, Stat } from './shared'
 import { shuffle } from './util'
 import { useSavedWordSource, useWordPool, WordSourcePanel } from './WordSource'
 
@@ -70,9 +71,14 @@ const toQuiz = (w: Word): QuizWord => ({
   hsk: w.custom ? 0 : w.hsk_level,
   type: w.word_type || undefined,
 })
-const toWord = (q: QuizWord) => ({ id: q.id, hanzi: q.hanzi, pinyin: q.pinyin, meaning_vi: q.meaningVi, meaning_en: '', hsk_level: q.hsk || 1 }) as unknown as Word
+const toWord = (q: QuizWord) =>
+  ({ id: q.id, hanzi: q.hanzi, pinyin: q.pinyin, meaning_vi: q.meaningVi, meaning_en: '', hsk_level: q.hsk || 1 }) as unknown as Word
+
+const art = artMap(import.meta.glob('./art/quiz/*.webp', { eager: true, import: 'default' }))
+const PAPER_STARS = [1, 2, 3, 4, 5].map((n) => art[`paper-star-${n}`])
 
 export default function Quiz() {
+  usePreloadArt(art)
   const { t } = useTranslation()
   const { speak, supported } = useSpeech()
   const [source, setSource] = useSavedWordSource()
@@ -278,10 +284,18 @@ export default function Quiz() {
   if (phase === 'config') {
     const rules = t('game.quiz.rules', { returnObjects: true }) as string[]
     return (
-      <Page feature="games" size="narrow" title={t('game.quiz.name')} description={t('game.quiz.intro')} crumbs={[{ label: t('game.quiz.name') }]}>
+      <Page
+        feature="games"
+        size="narrow"
+        title={t('game.quiz.name')}
+        description={t('game.quiz.intro')}
+        crumbs={[{ label: t('game.quiz.name') }]}
+      >
         <div className="space-y-3">
           <SettingsSection title={t('game.how_to')} defaultOpen storageKey="howto_quiz">
-            <ul className="list-disc space-y-1 pl-5 text-sm text-ink-soft">{Array.isArray(rules) && rules.map((r, i) => <li key={i}>{r}</li>)}</ul>
+            <ul className="list-disc space-y-1 pl-5 text-sm text-ink-soft">
+              {Array.isArray(rules) && rules.map((r, i) => <li key={i}>{r}</li>)}
+            </ul>
           </SettingsSection>
 
           <WordSourcePanel
@@ -377,7 +391,7 @@ export default function Quiz() {
             {s.correct}
           </Stat>
           <Stat label="XP">
-            <Star size={14} />
+            <ArtIcon name="star" />
             {xp}
           </Stat>
           <button
@@ -401,131 +415,183 @@ export default function Quiz() {
         </>
       }
     >
-      <div className="relative mx-auto max-w-2xl pb-24 md:pb-0">
-        {phase === 'countdown' ? (
-          <div className="box flex min-h-80 flex-col items-center justify-center p-6">
-            <p className="text-sm font-bold text-ink-soft">{t('game.quiz.ready')}</p>
-            <p key={s.prep} className="g-bounce-in mt-2 text-8xl font-extrabold text-brick tabular-nums">
-              {s.prep}
-            </p>
-            <p className="mt-4 text-sm font-bold text-ink-soft">{data.label}</p>
-          </div>
-        ) : (
-          <>
-            {/* Thẻ câu hỏi */}
-            <div key={s.index} className="box relative overflow-hidden px-4 py-5 text-center">
-              {burst > 0 && revealed && q.result === 'right' && <Confetti key={burst} count={26} />}
-              <div className="flex items-center justify-center gap-2 text-xs font-bold">
-                <span className="tag px-2 py-0.5">{toZh ? 'VI → 中' : '中 → VI'}</span>
-                {q.word.hsk > 0 && <span className="tag bg-sky px-2 py-0.5">HSK {q.word.hsk}</span>}
-              </div>
-              {toZh ? (
-                <p className="mt-3 text-3xl leading-tight font-extrabold text-brick sm:text-4xl">{q.word.meaningVi}</p>
-              ) : (
-                <>
-                  <p className="mt-3 font-kai text-6xl font-bold">{q.word.hanzi}</p>
-                  <p className="mt-1 text-lg text-ink-soft italic">{q.word.pinyin}</p>
-                </>
-              )}
-              <p className="mt-2 text-sm font-bold text-ink-soft">{toZh ? t('game.quiz.ask_zh') : t('game.quiz.ask_vi')}</p>
+      <Scene bg={art.bg}>
+        <div className="relative mx-auto max-w-xl">
+          {phase === 'countdown' ? (
+            <div className="flex min-h-80 flex-col items-center justify-center p-6">
+              <p className="text-sm font-bold text-ink-soft">{t('game.quiz.ready')}</p>
+              <p
+                key={s.prep}
+                className="g-bounce-in mt-2 flex h-48 w-48 items-center justify-center text-8xl font-extrabold tabular-nums"
+                style={fill(art[`bloom-${((s.prep + 2) % 3) + 1}`])}
+              >
+                {s.prep}
+              </p>
+              <p className="mt-4 text-sm font-bold text-ink-soft">{data.label}</p>
             </div>
+          ) : (
+            <>
+              {/* Thẻ câu hỏi */}
+              <div key={s.index} className="g-fade-up relative px-6 pt-12 pb-6 text-center" style={fill(art.question)}>
+                {burst > 0 && revealed && q.result === 'right' && <Confetti key={burst} count={26} images={PAPER_STARS} />}
+                {revealed && q.result === 'timeout' && <img src={art.cloud} alt="" className="g-puff absolute top-1/4 right-4 w-28" />}
+                <div className="flex items-center justify-center gap-2 text-xs font-bold">
+                  <span className="tag px-2 py-0.5">{toZh ? 'VI → 中' : '中 → VI'}</span>
+                  {q.word.hsk > 0 && <span className="tag bg-sky px-2 py-0.5">HSK {q.word.hsk}</span>}
+                </div>
+                {toZh ? (
+                  <p className="mt-3 text-3xl leading-tight font-extrabold text-brick sm:text-4xl">{q.word.meaningVi}</p>
+                ) : (
+                  <>
+                    <p className="mt-3 font-kai text-6xl font-bold">{q.word.hanzi}</p>
+                    <p className="mt-1 text-lg text-ink-soft italic">{q.word.pinyin}</p>
+                  </>
+                )}
+                <p className="mt-2 text-sm font-bold text-ink-soft">{toZh ? t('game.quiz.ask_zh') : t('game.quiz.ask_vi')}</p>
+              </div>
 
-            {/* Đáp án */}
-            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {q.options.map((o, i) => {
-                const isAns = o.id === q.word.id
-                const isPicked = q.picked === o.id
-                return (
-                  <button
-                    key={o.id}
-                    type="button"
-                    onClick={() => choose(o.id)}
-                    disabled={revealed || paused}
-                    aria-pressed={isPicked}
-                    className={clsx(
-                      'relative flex min-h-16 flex-col items-center justify-center rounded-2xl border-2 px-9 py-2 text-center transition-all sm:min-h-20',
-                      !revealed && (isPicked ? 'border-ink bg-sand shadow-block-sm' : 'border-ink bg-card shadow-block-sm hover:-translate-y-0.5'),
-                      revealed && isAns && 'border-ink bg-sage shadow-block-sm',
-                      revealed && isPicked && !isAns && 'animate-wiggle border-ink bg-apricot',
-                      revealed && !isAns && !isPicked && 'border-line bg-card opacity-50',
-                    )}
-                  >
-                    <span className="absolute top-1.5 left-2.5 text-xs font-bold text-ink-muted" aria-hidden>
-                      {i + 1}
-                    </span>
-                    {revealed && isAns && <Check size={18} strokeWidth={3} className="absolute top-2 right-2" />}
-                    {revealed && isPicked && !isAns && <X size={18} strokeWidth={3} className="absolute top-2 right-2 text-brick" />}
-                    {toZh ? (
-                      <>
-                        <span className="font-kai text-3xl leading-tight font-bold">{o.hanzi}</span>
-                        <span className="text-sm text-ink-soft italic">{o.pinyin}</span>
-                        {revealed && !isAns && <span className="mt-0.5 text-xs font-bold text-ink-soft">{o.meaningVi}</span>}
-                      </>
-                    ) : (
-                      <>
-                        <span className="line-clamp-3 text-base leading-snug font-semibold" title={o.meaningVi}>
-                          {o.meaningVi}
-                        </span>
-                        {revealed && (
-                          <span className="mt-0.5 text-xs text-ink-soft">
-                            <span className="font-kai text-sm font-bold text-ink">{o.hanzi}</span> · {o.pinyin}
+              {/* Đáp án */}
+              <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {q.options.map((o, i) => {
+                  const isAns = o.id === q.word.id
+                  const isPicked = q.picked === o.id
+                  return (
+                    <button
+                      key={o.id}
+                      type="button"
+                      onClick={() => choose(o.id)}
+                      disabled={revealed || paused}
+                      aria-pressed={isPicked}
+                      className={clsx(
+                        'relative flex min-h-16 flex-col items-center justify-center rounded-2xl border-2 px-9 py-2 text-center transition-all sm:min-h-20',
+                        !revealed && !isPicked && 'hover:-translate-y-0.5',
+                        revealed && isPicked && !isAns && 'animate-wiggle',
+                        revealed && !isAns && !isPicked && 'opacity-60',
+                      )}
+                      style={frame(
+                        art[
+                          revealed
+                            ? isAns
+                              ? 'answer-right'
+                              : isPicked
+                                ? 'answer-wrong'
+                                : 'answer-off'
+                            : isPicked
+                              ? 'answer-picked'
+                              : 'answer'
+                        ],
+                      )}
+                    >
+                      <span className="absolute top-1.5 left-2.5 text-xs font-bold text-ink-muted" aria-hidden>
+                        {i + 1}
+                      </span>
+                      {revealed && isAns && isPicked && (
+                        <img src={art.stars} alt="" className="g-ring absolute top-1/2 left-1/2 -mt-20 -ml-20 h-40 w-40 max-w-none" />
+                      )}
+                      {revealed && isAns && (
+                        <img src={art.check} alt="" className="g-bounce-in absolute top-1 right-1 h-9 w-9 object-contain" />
+                      )}
+                      {revealed && isPicked && !isAns && (
+                        <img src={art.cross} alt="" className="g-bounce-in absolute top-1 right-1 h-8 w-8 object-contain" />
+                      )}
+                      {toZh ? (
+                        <>
+                          <span className="font-kai text-3xl leading-tight font-bold">{o.hanzi}</span>
+                          <span className="text-sm text-ink-soft italic">{o.pinyin}</span>
+                          {revealed && !isAns && <span className="mt-0.5 text-xs font-bold text-ink-soft">{o.meaningVi}</span>}
+                        </>
+                      ) : (
+                        <>
+                          <span className="line-clamp-3 text-base leading-snug font-semibold" title={o.meaningVi}>
+                            {o.meaningVi}
                           </span>
-                        )}
-                      </>
-                    )}
-                  </button>
-                )
-              })}
-            </div>
-
-            {/* Đồng hồ hoặc thanh kết quả */}
-            {!revealed ? (
-              <div className="mt-5 flex items-center gap-3">
-                <Clock size={16} className="shrink-0 text-ink-soft" />
-                <div className="h-3 flex-1 overflow-hidden rounded-full border-2 border-ink bg-card">
-                  <span className="block h-full bg-brick transition-[width] duration-100" style={{ width: `${(left / totalMs) * 100}%` }} />
-                </div>
-                <span className="w-6 text-right font-extrabold tabular-nums" aria-live="polite">
-                  {Math.max(1, Math.ceil(left / 1000))}
-                </span>
-              </div>
-            ) : (
-              <div className="g-fade-up mt-5 rounded-2xl border-2 border-ink bg-card p-2.5 shadow-block-sm">
-                <div className="flex items-center gap-2">
-                  <span role="status" className={clsx('min-w-0 flex-1 pl-1 text-base font-extrabold sm:text-lg', q.result !== 'right' && 'text-brick')}>
-                    {t(`game.quiz.${q.result}`)}
-                  </span>
-                  {supported && (
-                    <button type="button" onClick={() => speak(q.word.hanzi)} className="btn p-2" aria-label={t('game.quiz.listen', { w: q.word.hanzi })}>
-                      <Volume2 size={16} />
+                          {revealed && (
+                            <span className="mt-0.5 text-xs text-ink-soft">
+                              <span className="font-kai text-sm font-bold text-ink">{o.hanzi}</span> · {o.pinyin}
+                            </span>
+                          )}
+                        </>
+                      )}
                     </button>
-                  )}
-                  <button type="button" autoFocus onClick={next} className="btn btn-accent px-4 py-2 text-sm">
-                    {s.index + 1 >= s.qs.length ? t('game.quiz.finish') : t('game.quiz.next')}
-                    <ArrowRight size={16} />
-                  </button>
-                </div>
-                <div className="mt-2.5 h-1.5 overflow-hidden rounded-full bg-line">
-                  <span className="block h-full bg-ink-soft" style={{ width: `${(left / totalMs) * 100}%` }} />
-                </div>
+                  )
+                })}
               </div>
-            )}
-          </>
-        )}
 
-        {paused && !confirmExit && (
-          <div className="absolute inset-0 z-40 flex flex-col items-center justify-center gap-4 rounded-3xl bg-card/85 backdrop-blur-sm">
-            <p className="text-xl font-extrabold">{t('game.paused')}</p>
-            <button type="button" autoFocus onClick={togglePause} className="btn btn-accent px-6 py-3 text-lg">
-              <Play size={20} />
-              {t('game.resume')}
-            </button>
-          </div>
-        )}
-      </div>
+              {/* Đồng hồ hoặc thanh kết quả */}
+              {!revealed ? (
+                <div className="mt-5 flex items-center gap-3">
+                  {/* đồng hồ vẽ tay, số giây ở giữa; còn ≤ 3 giây thì rung */}
+                  <span className="relative shrink-0">
+                    {left <= 3000 && <img src={art.ringing} alt="" className="g-glow absolute top-1/4 -right-3 h-6" />}
+                    <span
+                      className={clsx(
+                        'flex h-14 w-14 items-center justify-center text-lg font-extrabold tabular-nums',
+                        left <= 3000 && !paused && 'g-ringing text-brick',
+                      )}
+                      style={fill(art.clock)}
+                      aria-live="polite"
+                    >
+                      {Math.max(1, Math.ceil(left / 1000))}
+                    </span>
+                  </span>
+                  <div className="relative h-6 flex-1" style={fill(art.bar)}>
+                    <span
+                      className="absolute inset-0 transition-[clip-path] duration-100"
+                      style={{ ...fill(art['bar-fill']), clipPath: `inset(0 ${100 - (left / totalMs) * 100}% 0 0)` }}
+                    />
+                  </div>
+                </div>
+              ) : (
+                <div className="g-fade-up mt-5 rounded-2xl border-2 border-ink bg-card p-2.5 shadow-block-sm">
+                  <div className="flex items-center gap-2">
+                    <span
+                      role="status"
+                      className={clsx('min-w-0 flex-1 pl-1 text-base font-extrabold sm:text-lg', q.result !== 'right' && 'text-brick')}
+                    >
+                      {t(`game.quiz.${q.result}`)}
+                    </span>
+                    {supported && (
+                      <button
+                        type="button"
+                        onClick={() => speak(q.word.hanzi)}
+                        className="btn p-2"
+                        aria-label={t('game.quiz.listen', { w: q.word.hanzi })}
+                      >
+                        <Volume2 size={16} />
+                      </button>
+                    )}
+                    <button type="button" autoFocus onClick={next} className="btn btn-accent px-4 py-2 text-sm">
+                      {s.index + 1 >= s.qs.length ? t('game.quiz.finish') : t('game.quiz.next')}
+                      <ArrowRight size={16} />
+                    </button>
+                  </div>
+                  <div className="mt-2.5 h-1.5 overflow-hidden rounded-full bg-line">
+                    <span className="block h-full bg-ink-soft" style={{ width: `${(left / totalMs) * 100}%` }} />
+                  </div>
+                </div>
+              )}
+            </>
+          )}
+
+          {paused && !confirmExit && (
+            <div className="absolute inset-0 z-40 flex flex-col items-center justify-center gap-4 rounded-3xl bg-card/85 backdrop-blur-sm">
+              <p className="text-xl font-extrabold">{t('game.paused')}</p>
+              <button type="button" autoFocus onClick={togglePause} className="btn btn-accent px-6 py-3 text-lg">
+                <Play size={20} />
+                {t('game.resume')}
+              </button>
+            </div>
+          )}
+        </div>
+      </Scene>
 
       {confirmExit && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4" role="dialog" aria-modal="true" aria-labelledby="quiz-exit-title">
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="quiz-exit-title"
+        >
           <div className="box w-full max-w-sm p-5 text-center">
             <p id="quiz-exit-title" className="text-lg font-extrabold">
               {t('game.quiz.confirm_title')}

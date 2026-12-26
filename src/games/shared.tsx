@@ -1,5 +1,5 @@
 import clsx from 'clsx'
-import { Gamepad2, Heart, Maximize2, Minimize2, Play, RotateCcw, Settings2, Volume2, X } from 'lucide-react'
+import { Gamepad2, Maximize2, Minimize2, Play, RotateCcw, Settings2, Volume2, X } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
@@ -10,6 +10,7 @@ import { shuffle } from './util'
 import { useSavedWordSource, useWordPool, WordSourcePanel } from './WordSource'
 import { useSpeech } from '../hooks/useSpeech'
 import type { Word } from '../types'
+import { cover, shared as art } from './art'
 import type { GameKey } from './registry'
 import './games.css'
 import { gameSfx } from './gameSfx'
@@ -89,7 +90,12 @@ export function GameSetup({
             <SfxToggle className="rounded-2xl border-2 border-line px-3 py-2" />
           </div>
         </SettingsSection>
-        <button type="button" onClick={() => onStart(shuffle(data.pool))} disabled={!data.pool.length} className="btn btn-accent w-full py-3">
+        <button
+          type="button"
+          onClick={() => onStart(shuffle(data.pool))}
+          disabled={!data.pool.length}
+          className="btn btn-accent w-full py-3"
+        >
           <Play size={18} />
           {data.loading ? t('common.loading') : `${t('practice.start')} · ${data.label}`}
         </button>
@@ -211,17 +217,51 @@ export const Stat = ({ children, className, label }: { children: ReactNode; clas
   </span>
 )
 
-/** Số mạng còn lại, vẽ bằng trái tim. */
+/** Biểu tượng nhỏ vẽ watercolor (sao, lửa…) trong thanh chỉ số. */
+export const ArtIcon = ({ name, size = 18, className }: { name: string; size?: number; className?: string }) => (
+  <img
+    src={art[name]}
+    alt=""
+    width={size}
+    height={size}
+    draggable={false}
+    className={clsx('inline-block shrink-0 object-contain', className)}
+    style={{ width: size, height: size }}
+  />
+)
+
+/** Số mạng còn lại, vẽ bằng trái tim; tim vừa mất nứt đôi rồi mới rỗng. */
 export function Lives({ left, total }: { left: number; total: number }) {
   const { t } = useTranslation()
+  const prev = useRef(left)
+  const [broken, setBroken] = useState<number | null>(null)
+  useEffect(() => {
+    const lost = left < prev.current
+    prev.current = left
+    if (!lost) return
+    setBroken(left)
+    const id = setTimeout(() => setBroken(null), 700)
+    return () => clearTimeout(id)
+  }, [left])
   return (
     <Stat className="text-brick" label={t('game.lives', { n: left })}>
-      {Array.from({ length: total }, (_, i) => (
-        <Heart key={i} size={14} fill={i < left ? 'currentColor' : 'none'} className={i < left ? '' : 'opacity-40'} />
-      ))}
+      {Array.from({ length: total }, (_, i) =>
+        broken === i ? (
+          <ArtIcon key={`b${i}`} name="heart-broken" size={18} className="g-bounce-in" />
+        ) : (
+          <ArtIcon key={i} name={i < left ? 'heart' : 'heart-empty'} size={18} />
+        ),
+      )}
     </Stat>
   )
 }
+
+/** Khung cảnh watercolor bao quanh phần chơi (các trò không có sân riêng). */
+export const Scene = ({ bg, className, children }: { bg: string; className?: string; children: ReactNode }) => (
+  <div className={clsx('relative overflow-hidden rounded-3xl border-2 border-ink p-3 shadow-block sm:p-6', className)} style={cover(bg)}>
+    {children}
+  </div>
+)
 
 /** Màn kết thúc: thắng / thua, các chỉ số, danh sách từ vừa gặp. */
 export function GameOver({
@@ -262,7 +302,7 @@ export function GameOver({
       <h1 className="text-xl font-bold">{t(`game.${game}.name`)}</h1>
       <div className="box relative mt-5 overflow-hidden p-6 text-center">
         {win && <Confetti />}
-        <p className="g-bounce-in text-4xl">{win ? '🎉' : '💪'}</p>
+        <img src={art[win ? 'trophy' : 'plant']} alt="" className="g-bounce-in mx-auto h-28 w-auto" />
         <p className="mt-2 text-2xl font-extrabold">{win ? t('game.win') : (loseText ?? t('game.lose'))}</p>
         <dl className="mx-auto mt-4 grid max-w-md grid-cols-2 gap-2 text-sm sm:grid-cols-3">
           {lines.map((l, i) => (
@@ -323,34 +363,32 @@ export function GameOver({
 /** Phase chung: cài đặt → chơi → kết thúc. */
 export type Phase = 'setup' | 'play' | 'over'
 
-const CONFETTI_COLORS = ['#ff8fab', '#ffd166', '#8fd3c6', '#a59cf5', '#ffb38a', '#7ec4ff']
+const CONFETTI = Array.from({ length: 8 }, (_, i) => art[`confetti-${i + 1}`])
 
-/** Pháo giấy rơi (màn thắng). Vị trí, màu, góc xoay ngẫu nhiên, tạo một lần khi hiện. */
-export function Confetti({ count = 46 }: { count?: number }) {
+/** Pháo giấy rơi (màn thắng): mảnh giấy và cánh hoa vẽ tay. Vị trí, góc xoay ngẫu nhiên, tạo một lần khi hiện. */
+export function Confetti({ count = 46, images = CONFETTI }: { count?: number; images?: string[] }) {
   const [pieces] = useState(() =>
     Array.from({ length: count }, (_, i) => ({
       left: Math.random() * 100,
       x: `${(Math.random() - 0.5) * 160}px`,
       r: `${(Math.random() - 0.5) * 900}deg`,
       d: `${Math.random() * 0.5}s`,
-      w: 6 + Math.random() * 6,
-      color: CONFETTI_COLORS[i % CONFETTI_COLORS.length],
-      round: Math.random() < 0.3,
+      w: 13 + Math.random() * 10,
+      src: images[i % images.length],
     })),
   )
   return (
     <div className="pointer-events-none absolute inset-0 z-10" aria-hidden>
       {pieces.map((p, i) => (
-        <span
+        <img
           key={i}
+          src={p.src}
+          alt=""
           className="g-confetti absolute top-0"
           style={
             {
               left: `${p.left}%`,
               width: p.w,
-              height: p.round ? p.w : p.w * 1.6,
-              background: p.color,
-              borderRadius: p.round ? '50%' : 2,
               '--x': p.x,
               '--r': p.r,
               '--d': p.d,
@@ -362,21 +400,23 @@ export function Confetti({ count = 46 }: { count?: number }) {
   )
 }
 
-/** Hiệu ứng nổ nhỏ: vòng sáng + tia lấp lánh, đặt trong một khung position: relative. */
-export function Burst({ color = '#ffd166', size = 64 }: { color?: string; size?: number }) {
+/** Hiệu ứng nổ nhỏ: vòng màu loang ra + tia lấp lánh, đặt trong một khung position: relative. `ring` đổi hình vòng. */
+export function Burst({ ring = art.ring, size = 64 }: { ring?: string; size?: number }) {
   const sparks = 8
   return (
     <span className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center" aria-hidden>
-      <span className="g-ring absolute rounded-full border-4" style={{ width: size, height: size, borderColor: color }} />
+      <img src={ring} alt="" className="g-ring absolute max-w-none" style={{ width: size * 1.2, height: size * 1.2 }} />
       {Array.from({ length: sparks }, (_, i) => {
         const a = (i / sparks) * Math.PI * 2
         return (
-          <span
+          <img
             key={i}
-            className="g-spark absolute h-2 w-2 rounded-full"
+            src={art.sparkle}
+            alt=""
+            className="g-spark absolute"
             style={
               {
-                background: i % 2 ? color : '#ffffff',
+                width: i % 2 ? 12 : 18,
                 '--dx': `${Math.cos(a) * size * 0.75}px`,
                 '--dy': `${Math.sin(a) * size * 0.75}px`,
               } as React.CSSProperties
