@@ -1,9 +1,21 @@
 /** Các mảnh giao diện nhỏ của trò Luyện viết chữ Hán (dùng lớp chung của app: box, btn, tag…). */
 import clsx from 'clsx'
-import { Star, Volume2 } from 'lucide-react'
+import { Volume2 } from 'lucide-react'
+import { fill } from '../art'
+import { art } from './art'
 
 /** Thẻ đề bài: nghĩa tiếng Việt to, dòng "viết bằng chữ Hán · pinyin", nút nghe lại. */
-export function PromptCard({ meaning, pinyin, showPinyin, onListen }: { meaning: string; pinyin: string; showPinyin: boolean; onListen: () => void }) {
+export function PromptCard({
+  meaning,
+  pinyin,
+  showPinyin,
+  onListen,
+}: {
+  meaning: string
+  pinyin: string
+  showPinyin: boolean
+  onListen: () => void
+}) {
   return (
     <div className="box px-4 py-4 text-center">
       <p className="text-3xl leading-tight font-extrabold text-brick sm:text-4xl">{meaning}</p>
@@ -27,7 +39,17 @@ export function PromptCard({ meaning, pinyin, showPinyin, onListen }: { meaning:
 }
 
 /** Dải ô tiến trình: mỗi chữ của từ một ô ("?" chưa viết, ô vàng đang viết, chữ thật khi xong). */
-export function CharProgress({ chars, current, revealFrom, done }: { chars: string[]; current: number; revealFrom: number | null; done: boolean }) {
+export function CharProgress({
+  chars,
+  current,
+  revealFrom,
+  done,
+}: {
+  chars: string[]
+  current: number
+  revealFrom: number | null
+  done: boolean
+}) {
   return (
     <div className="flex justify-center gap-2" aria-label="Tiến trình chữ">
       {chars.map((c, i) => {
@@ -38,16 +60,12 @@ export function CharProgress({ chars, current, revealFrom, done }: { chars: stri
           <span
             key={i}
             className={clsx(
-              'flex h-11 w-11 items-center justify-center rounded-xl border-2 font-kai text-2xl font-bold transition-colors',
+              'flex h-12 w-12 items-center justify-center font-kai text-2xl font-bold',
               finished && 'hw-flip',
-              missed
-                ? 'border-ink bg-brick-soft text-brick'
-                : finished
-                  ? 'border-ink bg-sage text-ink'
-                  : active
-                    ? 'border-ink bg-sand text-ink shadow-block-sm'
-                    : 'border-line bg-card text-ink-muted',
+              active && 'hw-pop',
+              missed ? 'text-brick' : finished || active ? 'text-ink' : 'text-ink-muted',
             )}
+            style={fill(active ? art['cell-active'] : art.cell)}
           >
             {finished ? c : '?'}
           </span>
@@ -59,18 +77,24 @@ export function CharProgress({ chars, current, revealFrom, done }: { chars: stri
 
 /** Đồng hồ đếm ngược tròn; tắt đếm ngược thì hiện ∞. */
 export function CountdownRing({ left, total, enabled, paused }: { left: number; total: number; enabled: boolean; paused: boolean }) {
-  const r = 24
+  const r = 26.5
   const c = 2 * Math.PI * r
   const frac = enabled && total ? left / total : 1
   const danger = enabled && left <= 5
   return (
     <div
-      className={clsx('relative h-[60px] w-[60px] shrink-0', danger && !paused && 'hw-shake')}
+      className={clsx('relative h-16 w-16 shrink-0 sm:h-[72px] sm:w-[72px]', danger && !paused && 'hw-shake')}
       role="timer"
       aria-label={enabled ? `Còn ${Math.ceil(left)} giây` : 'Không giới hạn thời gian'}
     >
-      <svg width="60" height="60" viewBox="0 0 60 60">
-        <circle cx="30" cy="30" r={r} fill="var(--color-card)" stroke="var(--color-ink)" strokeWidth="2.5" />
+      <img src={art.clock} alt="" draggable={false} className="absolute inset-0 h-full w-full" />
+      {danger && !paused && (
+        <>
+          <img src={art['shake-l']} alt="" className="absolute top-3 -left-3 h-12" />
+          <img src={art['shake-r']} alt="" className="absolute top-3 -right-3 h-12" />
+        </>
+      )}
+      <svg className="absolute inset-0 h-full w-full" viewBox="0 0 60 60" aria-hidden>
         {enabled && (
           <circle
             cx="30"
@@ -78,7 +102,7 @@ export function CountdownRing({ left, total, enabled, paused }: { left: number; 
             r={r}
             fill="none"
             stroke={danger ? 'var(--color-brick)' : '#7fc8a0'}
-            strokeWidth="5"
+            strokeWidth="4"
             strokeDasharray={c}
             strokeDashoffset={c * (1 - frac)}
             strokeLinecap="round"
@@ -104,7 +128,15 @@ export function CountdownRing({ left, total, enabled, paused }: { left: number; 
 export const Stars = ({ n, of = 3, size = 16 }: { n: number; of?: number; size?: number }) => (
   <span className="inline-flex gap-0.5" aria-label={`${n}/${of} sao`}>
     {Array.from({ length: of }, (_, i) => (
-      <Star key={i} size={size} className={i < n ? 'text-[#f2b705]' : 'text-line'} fill="currentColor" />
+      <img
+        key={i}
+        src={i < n ? art.star : art['star-empty']}
+        alt=""
+        width={size}
+        height={size}
+        className={clsx('object-contain', i < n && 'g-bounce-in')}
+        style={{ width: size, height: size, animationDelay: `${i * 120}ms` }}
+      />
     ))}
   </span>
 )

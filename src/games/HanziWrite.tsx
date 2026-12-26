@@ -1,12 +1,14 @@
 import clsx from 'clsx'
-import { Flame, Lightbulb, ListChecks, Maximize2, Minimize2, Pause, Play, SkipForward, Star, Undo2, Volume2, VolumeX } from 'lucide-react'
+import { Lightbulb, ListChecks, Maximize2, Minimize2, Pause, Play, SkipForward, Undo2, Volume2, VolumeX } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useSpeech } from '../hooks/useSpeech'
 import { playWrong } from '../lib/sfx'
 import type { Word } from '../types'
+import { fill, usePreloadArt } from './art'
 import { gameSfx } from './gameSfx'
-import { Burst, GameFrame, GameOver, Stat } from './shared'
+import { ArtIcon, Burst, GameFrame, GameOver, Scene, Stat } from './shared'
 import { onlyHanText } from './util'
+import { art } from './hanzi-write/art'
 import { CharProgress, CountdownRing, PromptCard, Stars } from './hanzi-write/parts'
 import SetupCard from './hanzi-write/SetupCard'
 import { loadConfig, loadMuted, loadStreak, loadXp, saveConfig, saveMuted, type Config } from './hanzi-write/storage'
@@ -16,7 +18,7 @@ import './hanzi-write/hanzi-write.css'
 
 /** Cạnh ô viết theo bề rộng màn hình (mobile: gần hết chiều ngang). */
 function useBoardSize() {
-  const calc = () => Math.max(220, Math.min(340, (typeof window === 'undefined' ? 400 : window.innerWidth) - 60))
+  const calc = () => Math.max(220, Math.min(340, (typeof window === 'undefined' ? 400 : window.innerWidth) - 76))
   const [size, setSize] = useState(calc)
   useEffect(() => {
     const on = () => setSize(calc())
@@ -35,10 +37,12 @@ export default function HanziWrite() {
   const [sourceLabel, setSourceLabel] = useState('')
   const [error, setError] = useState('')
   const [hintKey, setHintKey] = useState(0)
+  const [halo, setHalo] = useState(0)
   const [full, setFull] = useState(false)
   const rootRef = useRef<HTMLDivElement>(null)
   const { speak } = useSpeech()
   const size = useBoardSize()
+  usePreloadArt(art)
   const g = useGame({ countdown: config.countdown, muted })
 
   const setConfig = (c: Config) => {
@@ -167,18 +171,30 @@ export default function HanziWrite() {
             </Stat>
             <Stat label="Tổng sao" className="bg-sand">
               <span key={g.results.length} className={clsx('inline-flex items-center gap-1', g.results.length > 0 && 'hw-pop')}>
-                <Star size={14} fill="currentColor" />
+                <ArtIcon name="star" size={18} />
                 {g.totalStars}
               </span>
             </Stat>
             <Stat label="Chuỗi ngày">
-              <Flame size={14} />
+              <ArtIcon name="flame" size={18} />
               {streak}
             </Stat>
-            <button type="button" onClick={() => (paused ? g.resume() : g.pause())} className="btn p-1.5" aria-label={paused ? 'Tiếp tục' : 'Tạm dừng (Esc)'} title={paused ? 'Tiếp tục' : 'Tạm dừng (Esc)'}>
+            <button
+              type="button"
+              onClick={() => (paused ? g.resume() : g.pause())}
+              className="btn p-1.5"
+              aria-label={paused ? 'Tiếp tục' : 'Tạm dừng (Esc)'}
+              title={paused ? 'Tiếp tục' : 'Tạm dừng (Esc)'}
+            >
               {paused ? <Play size={16} /> : <Pause size={16} />}
             </button>
-            <button type="button" onClick={() => setMuted(!muted)} className="btn p-1.5" aria-label={muted ? 'Bật tiếng' : 'Tắt tiếng'} title={muted ? 'Bật tiếng' : 'Tắt tiếng'}>
+            <button
+              type="button"
+              onClick={() => setMuted(!muted)}
+              className="btn p-1.5"
+              aria-label={muted ? 'Bật tiếng' : 'Tắt tiếng'}
+              title={muted ? 'Bật tiếng' : 'Tắt tiếng'}
+            >
               {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
             </button>
             <button type="button" onClick={toggleFull} className="btn p-1.5" aria-label="Toàn màn hình" title="Toàn màn hình">
@@ -187,72 +203,101 @@ export default function HanziWrite() {
           </>
         }
       >
-        <div className="mx-auto max-w-xl space-y-3">
-          <div className="flex justify-center">
-            <span className="tag px-3 py-0.5 text-xs font-bold">{sourceLabel}</span>
-          </div>
-          <PromptCard meaning={item.word.meaning_vi} pinyin={item.word.pinyin} showPinyin={config.pinyin} onListen={() => say(item.word.hanzi)} />
-          <CharProgress chars={item.chars} current={g.charIdx} revealFrom={g.revealFrom} done={g.status === 'word-result'} />
-
-          <div className="relative mx-auto" style={{ width: size + 4 }}>
-            <div className="overflow-hidden rounded-2xl border-2 border-ink bg-card shadow-block">
-              <WritingBoard
-                key={`${g.index}-${g.charIdx}-${g.revealing ? 'r' : 'q'}`}
-                char={item.chars[g.charIdx]}
-                data={item.data[g.charIdx]}
-                size={size}
-                difficulty={config.difficulty}
-                mode={g.revealing ? 'reveal' : 'quiz'}
-                hintKey={hintKey}
-                onStroke={() => sfx(() => gameSfx.pick())}
-                onMistake={() => {
-                  g.onMistake()
-                  sfx(() => playWrong())
-                }}
-                onComplete={() => {
-                  sfx(() => gameSfx.slot())
-                  g.onCharComplete()
-                }}
-                onRevealDone={g.onRevealDone}
-              />
+        <Scene bg={art.bg}>
+          <div className="mx-auto max-w-xl space-y-3">
+            <div className="flex justify-center">
+              <span className="tag px-3 py-0.5 text-xs font-bold">{sourceLabel}</span>
             </div>
-            {paused && (
-              <div className="absolute inset-0 z-20 flex flex-col items-center justify-center rounded-2xl bg-card/80 p-4 text-center backdrop-blur-md">
-                <p className="text-lg font-extrabold">Đang tạm dừng</p>
-                <button type="button" onClick={g.resume} className="btn btn-accent mt-3 px-5 py-2" autoFocus>
-                  <Play size={16} />
-                  Tiếp tục
-                </button>
-              </div>
-            )}
-            {g.status === 'word-result' && lastResult && (
-              <div className="hw-in absolute inset-0 z-20 flex flex-col items-center justify-center rounded-2xl bg-card/90 p-4 text-center backdrop-blur-sm">
-                {lastResult.stars > 0 && <Burst size={110} />}
-                <p className={clsx('text-3xl font-extrabold', lastResult.missed ? 'text-brick' : 'text-[#3f9d6b]')}>{lastResult.missed ? '✕' : '✓'}</p>
-                <p className="font-kai text-5xl font-bold">{onlyHanText(lastResult.word.hanzi) || lastResult.word.hanzi}</p>
-                <p className="mt-1 text-ink-soft italic">{lastResult.word.pinyin}</p>
-                <p className="text-sm font-bold">{lastResult.word.meaning_vi}</p>
-                <div className="mt-2">
-                  <Stars n={lastResult.stars} size={22} />
-                </div>
-                {lastResult.stars > 0 && <span className="hw-fly absolute top-[18%] right-[14%] text-xl font-extrabold text-[#e0a400]">+{lastResult.stars}★</span>}
-              </div>
-            )}
-          </div>
+            <PromptCard
+              meaning={item.word.meaning_vi}
+              pinyin={item.word.pinyin}
+              showPinyin={config.pinyin}
+              onListen={() => say(item.word.hanzi)}
+            />
+            <CharProgress chars={item.chars} current={g.charIdx} revealFrom={g.revealFrom} done={g.status === 'word-result'} />
 
-          <div className="flex items-center justify-between gap-2 pt-1">
-            <button type="button" onClick={hint} disabled={g.status !== 'playing' || g.revealing} className="btn px-3 py-2 text-sm">
-              <Lightbulb size={16} />
-              Gợi ý nét (−1★)
-            </button>
-            <CountdownRing left={g.timeLeft} total={g.timeLimit} enabled={config.countdown} paused={g.status !== 'playing'} />
-            <button type="button" onClick={g.reveal} disabled={g.status !== 'playing' || g.revealing} className="btn px-3 py-2 text-sm">
-              Bỏ qua
-              <SkipForward size={16} />
-            </button>
+            <div className="relative mx-auto" style={{ width: size }}>
+              {halo > 0 && (
+                <img
+                  key={halo}
+                  src={art.halo}
+                  alt=""
+                  className="hw-halo pointer-events-none absolute top-1/2 left-1/2 max-w-none"
+                  style={{ width: size * 1.62, height: size * 1.62 }}
+                />
+              )}
+              <div className="relative drop-shadow-[0_4px_5px_rgba(87,69,89,.3)]">
+                <WritingBoard
+                  key={`${g.index}-${g.charIdx}-${g.revealing ? 'r' : 'q'}`}
+                  char={item.chars[g.charIdx]}
+                  data={item.data[g.charIdx]}
+                  size={size}
+                  difficulty={config.difficulty}
+                  mode={g.revealing ? 'reveal' : 'quiz'}
+                  hintKey={hintKey}
+                  onStroke={() => sfx(() => gameSfx.pick())}
+                  onMistake={() => {
+                    g.onMistake()
+                    sfx(() => playWrong())
+                  }}
+                  onComplete={() => {
+                    sfx(() => gameSfx.slot())
+                    setHalo((n) => n + 1)
+                    g.onCharComplete()
+                  }}
+                  onRevealDone={g.onRevealDone}
+                />
+              </div>
+              {paused && (
+                <div className="absolute inset-0 z-20 flex flex-col items-center justify-center rounded-2xl bg-card/80 p-4 text-center backdrop-blur-md">
+                  <p className="text-lg font-extrabold">Đang tạm dừng</p>
+                  <button type="button" onClick={g.resume} className="btn btn-accent mt-3 px-5 py-2" autoFocus>
+                    <Play size={16} />
+                    Tiếp tục
+                  </button>
+                </div>
+              )}
+              {g.status === 'word-result' && lastResult && (
+                <div
+                  className="hw-in absolute inset-0 z-20 flex flex-col items-center justify-center p-4 text-center"
+                  style={fill(art.cell)}
+                >
+                  {lastResult.stars > 0 && <Burst size={110} />}
+                  <img
+                    src={lastResult.missed ? art.cloud : art.check}
+                    alt={lastResult.missed ? 'Chưa viết được' : 'Đúng'}
+                    className="g-bounce-in h-12 object-contain"
+                  />
+                  <p className="font-kai text-5xl font-bold">{onlyHanText(lastResult.word.hanzi) || lastResult.word.hanzi}</p>
+                  <p className="mt-1 text-ink-soft italic">{lastResult.word.pinyin}</p>
+                  <p className="text-sm font-bold">{lastResult.word.meaning_vi}</p>
+                  <div className="mt-2">
+                    <Stars n={lastResult.stars} size={22} />
+                  </div>
+                  {lastResult.stars > 0 && <img src={art.stars} alt="" className="hw-fly absolute top-[14%] left-[8%] w-20" />}
+                  {lastResult.stars > 0 && (
+                    <span className="hw-fly absolute top-[18%] right-[14%] text-xl font-extrabold text-[#e0a400]">
+                      +{lastResult.stars}★
+                    </span>
+                  )}
+                </div>
+              )}
+            </div>
+
+            <div className="flex items-center justify-between gap-1 pt-1 sm:gap-2">
+              <button type="button" onClick={hint} disabled={g.status !== 'playing' || g.revealing} className="btn px-2.5 py-2 text-xs whitespace-nowrap sm:px-3 sm:text-sm">
+                <Lightbulb size={16} />
+                Gợi ý nét (−1★)
+              </button>
+              <CountdownRing left={g.timeLeft} total={g.timeLimit} enabled={config.countdown} paused={g.status !== 'playing'} />
+              <button type="button" onClick={g.reveal} disabled={g.status !== 'playing' || g.revealing} className="btn px-2.5 py-2 text-xs whitespace-nowrap sm:px-3 sm:text-sm">
+                Bỏ qua
+                <SkipForward size={16} />
+              </button>
+            </div>
+            {g.hints > 0 && <p className="text-center text-xs font-bold text-ink">Đã dùng {g.hints} gợi ý cho từ này</p>}
           </div>
-          {g.hints > 0 && <p className="text-center text-xs text-ink-soft">Đã dùng {g.hints} gợi ý cho từ này</p>}
-        </div>
+        </Scene>
       </GameFrame>
     </div>
   )

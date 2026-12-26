@@ -13,6 +13,10 @@ Thêm ngày 2026-12-25. Hình gốc do Mạnh tạo từ bộ prompt, để ở 
 
 Ghi đè file webp cùng tên, giữ nền trong suốt và tỉ lệ gần như cũ. Không cần sửa code.
 
-## Chưa làm
+## Luyện viết chữ Hán
 
-"Luyện viết chữ Hán" (`HanziWrite.tsx`) mới có ảnh bìa. Bên trong trò vẫn là giao diện cũ, chờ hình.
+Thêm ngày 2026-12-26, hình ở `src/games/art/hanzi-write`, khai báo trong `src/games/hanzi-write/art.ts`. Hiệu ứng trong `hanzi-write.css`:
+
+- Bút lông đi theo con trỏ hoặc ngón tay; nét đúng thì mực loang, nét sai thì vệt hồng nhoè (`WritingBoard.tsx`).
+- Xong một chữ: quầng vàng quanh tờ giấy. Xong một từ: dấu tích và sao bay.
+- Bỏ qua / hết giờ: mảng nước xám. Đồng hồ còn 5 giây trở xuống thì rung.

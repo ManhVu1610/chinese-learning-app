@@ -23,12 +23,43 @@
   100% { opacity: 0; }
 }
 
-/* Xong một chữ: ô sáng lên */
-.hw-glow { animation: hw-glow 0.8s ease-out forwards; }
-@keyframes hw-glow {
-  0% { box-shadow: inset 0 0 0 0 rgba(255, 209, 102, 0.8); }
-  50% { box-shadow: inset 0 0 40px 10px rgba(255, 209, 102, 0.6); }
-  100% { box-shadow: inset 0 0 0 0 rgba(255, 209, 102, 0); }
+/* Bút lông theo con trỏ: ngòi ở góc dưới trái của hình */
+.hw-brush { transform: translate(-1%, -99%); transform-origin: 0 100%; }
+.hw-brush[data-down='1'] { transform: translate(-1%, -99%) rotate(-6deg); }
+
+/* Nét đúng: giọt mực loang qua ba bước rồi tan */
+.hw-ink { width: 52px; translate: -50% -50%; opacity: 0; animation: hw-ink 0.35s ease-out both; }
+.hw-ink-1 { width: 14px; }
+.hw-ink-2 { width: 36px; animation-delay: 0.08s; }
+.hw-ink-3 { width: 58px; animation-delay: 0.18s; animation-duration: 0.7s; }
+@keyframes hw-ink {
+  0% { opacity: 0; transform: scale(0.5); }
+  35% { opacity: 0.55; }
+  100% { opacity: 0; transform: scale(1.15); }
+}
+
+/* Nét sai: vệt hồng nhoè rồi khô đi */
+.hw-smear { translate: -50% -50%; animation: hw-smear 0.8s ease-out both; }
+@keyframes hw-smear {
+  0% { opacity: 0; clip-path: inset(0 100% 0 0); }
+  30% { opacity: 1; clip-path: inset(0); }
+  100% { opacity: 0; clip-path: inset(0); }
+}
+
+/* Bỏ qua / hết giờ: mảng nước xám loang trên giấy trước khi viết mẫu */
+.hw-wash { animation: hw-wash 1.6s ease-out both; }
+@keyframes hw-wash {
+  0% { opacity: 0; transform: scale(0.7); }
+  35% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1.08); }
+}
+
+/* Xong một chữ: quầng vàng loang quanh tờ giấy */
+.hw-halo { animation: hw-halo 1s ease-out both; }
+@keyframes hw-halo {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.85); }
+  35% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.06); }
 }
 
 /* Ô tiến trình lật thành chữ thật */
@@ -66,4 +97,5 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hw-shake, .hw-flip { animation: none; }
+  .hw-ink, .hw-smear, .hw-wash, .hw-halo { display: none; }
 }

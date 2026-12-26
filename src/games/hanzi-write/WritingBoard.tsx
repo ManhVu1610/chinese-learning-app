@@ -1,5 +1,8 @@
+import clsx from 'clsx'
 import { useEffect, useRef, useState } from 'react'
 import type { StrokeData } from '../../lib/strokes'
+import { fill } from '../art'
+import { art } from './art'
 import type { Difficulty } from './storage'
 
 type Writer = import('hanzi-writer').default
@@ -48,7 +51,30 @@ export default function WritingBoard({
   const cb = useRef({ onStroke, onMistake, onComplete, onRevealDone })
   cb.current = { onStroke, onMistake, onComplete, onRevealDone }
   const [badge, setBadge] = useState<{ n: number; x: number; y: number; key: number } | null>(null)
-  const [flash, setFlash] = useState(0)
+  /** Vết mực loang (nét đúng) / vệt hồng nhoè (nét sai) ở chỗ vừa nhấc bút. */
+  const [marks, setMarks] = useState<{ id: number; ok: boolean; x: number; y: number }[]>([])
+  const last = useRef({ x: 0, y: 0 })
+  const markId = useRef(0)
+  const brushRef = useRef<HTMLImageElement>(null)
+  const mark = (ok: boolean) => {
+    const m = { id: ++markId.current, ok, ...last.current }
+    setMarks((l) => [...l.slice(-4), m])
+  }
+  /** Bút lông đi theo con trỏ / ngón tay, ngòi đúng điểm đang viết. */
+  const track = (e: React.PointerEvent) => {
+    const r = e.currentTarget.getBoundingClientRect()
+    last.current = { x: e.clientX - r.left, y: e.clientY - r.top }
+    const b = brushRef.current
+    if (!b) return
+    b.style.left = `${last.current.x}px`
+    b.style.top = `${last.current.y}px`
+    b.style.opacity = mode === 'quiz' ? '1' : '0'
+    b.dataset.down = e.buttons ? '1' : ''
+  }
+  const hideBrush = (e: React.PointerEvent) => {
+    if (e.type === 'pointerup' && e.pointerType === 'mouse') return
+    if (brushRef.current) brushRef.current.style.opacity = '0'
+  }
 
   useEffect(() => {
     const box = boxRef.current
@@ -92,11 +118,14 @@ export default function WritingBoard({
         onCorrectStroke: (d: { strokeNum: number }) => {
           nextStroke.current = d.strokeNum + 1
           setBadge(null)
+          mark(true)
           cb.current.onStroke()
         },
-        onMistake: () => cb.current.onMistake(),
+        onMistake: () => {
+          mark(false)
+          cb.current.onMistake()
+        },
         onComplete: () => {
-          setFlash((f) => f + 1)
           cb.current.onComplete()
         },
       })
@@ -126,16 +155,24 @@ export default function WritingBoard({
   }, [hintKey])
 
   return (
-    <div className="hw-board relative" style={{ width: size, height: size }}>
-      {/* Lưới điền tự cách: chữ thập */}
-      <svg className="pointer-events-none absolute inset-0" viewBox="0 0 100 100" aria-hidden>
-        <line x1="50" y1="0" x2="50" y2="100" stroke="var(--color-line)" strokeDasharray="3 2.5" strokeWidth="0.7" />
-        <line x1="0" y1="50" x2="100" y2="50" stroke="var(--color-line)" strokeDasharray="3 2.5" strokeWidth="0.7" />
-      </svg>
+    <div
+      className={clsx('hw-board relative', mode === 'quiz' && 'cursor-none')}
+      style={{ width: size, height: size, ...fill(art.sheet) }}
+      onPointerDownCapture={track}
+      onPointerMoveCapture={track}
+      onPointerUpCapture={hideBrush}
+      onPointerCancel={hideBrush}
+      onPointerLeave={hideBrush}
+    >
+      {mode === 'reveal' && (
+        <img src={art.cloud} alt="" className="hw-wash pointer-events-none absolute top-[18%] left-[4%] w-[92%] max-w-none" />
+      )}
       <div ref={boxRef} className="relative" style={{ touchAction: 'none' }} aria-label={`Ô viết chữ ${mode === 'reveal' ? char : ''}`} />
       {badge && data.strokes[badge.n - 1] && (
         <svg key={`s${badge.key}`} className="hw-hint-stroke pointer-events-none absolute inset-0" width={size} height={size} aria-hidden>
-          <g transform={`translate(${Math.round(size * 0.07)} ${Math.round(size * 0.07) + 900 * ((size - Math.round(size * 0.07) * 2) / 1024)}) scale(${(size - Math.round(size * 0.07) * 2) / 1024} ${-(size - Math.round(size * 0.07) * 2) / 1024})`}>
+          <g
+            transform={`translate(${Math.round(size * 0.07)} ${Math.round(size * 0.07) + 900 * ((size - Math.round(size * 0.07) * 2) / 1024)}) scale(${(size - Math.round(size * 0.07) * 2) / 1024} ${-(size - Math.round(size * 0.07) * 2) / 1024})`}
+          >
             <path d={data.strokes[badge.n - 1]} fill="var(--color-brick)" />
           </g>
         </svg>
@@ -143,13 +180,33 @@ export default function WritingBoard({
       {badge && (
         <span
           key={badge.key}
-          className="hw-badge pointer-events-none absolute z-10 flex h-7 w-7 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-ink bg-brick text-sm font-extrabold text-white"
-          style={{ left: badge.x, top: badge.y }}
+          className="hw-badge pointer-events-none absolute z-10 flex h-8 w-8 -translate-x-1/2 -translate-y-1/2 items-center justify-center text-sm font-extrabold text-ink"
+          style={{ left: badge.x, top: badge.y, ...fill(art.badge) }}
         >
           {badge.n}
         </span>
       )}
-      {flash > 0 && <span key={flash} className="hw-glow pointer-events-none absolute inset-0" aria-hidden />}
+      {marks.map((m) => (
+        <span key={m.id} className="pointer-events-none absolute" style={{ left: m.x, top: m.y }} aria-hidden>
+          {m.ok ? (
+            <>
+              {[1, 2, 3].map((n) => (
+                <img key={n} src={art[`ink-${n}`]} alt="" className={`hw-ink hw-ink-${n} absolute max-w-none`} />
+              ))}
+              <img src={art.splatter} alt="" className="hw-ink hw-ink-3 absolute max-w-none" />
+            </>
+          ) : (
+            <img src={art.smear} alt="" className="hw-smear absolute w-32 max-w-none" />
+          )}
+        </span>
+      ))}
+      <img
+        ref={brushRef}
+        src={art.brush}
+        alt=""
+        draggable={false}
+        className="hw-brush pointer-events-none absolute z-10 w-20 max-w-none opacity-0"
+      />
     </div>
   )
 }
