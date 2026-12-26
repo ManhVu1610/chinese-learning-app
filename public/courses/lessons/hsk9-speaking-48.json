@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-48",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 48,
+ "title": "Phân tích số liệu phức tạp",
+ "desc": "Luyện dạng đề nhìn biểu đồ phức tạp (nhiều đường, nhiều nhóm) và phân tích: xu hướng, so sánh, nguyên nhân, dự báo. Luyện: 呈……趋势, 相比之下, 值得注意的是.",
+ "grammar": "数据分析",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "这张图显示了二〇一五到二〇二五年中越两国电商用户的增长情况。请你分析。",
+   "pinyin": "Zhè zhāng tú xiǎnshì le èr líng yī wǔ dào èr líng èr wǔ nián Zhōng-Yuè liǎng guó diànshāng yònghù de zēngzhǎng qíngkuàng. Qǐng nǐ fēnxī.",
+   "vi": "Biểu đồ này thể hiện tình hình tăng trưởng người dùng thương mại điện tử của Trung Quốc và Việt Nam từ 2015 đến 2025. Mời cậu phân tích."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "总体来看，两国电商用户都呈上升趋势。中国用户从四亿增长到九亿多，增长了一倍多。",
+   "pinyin": "Zǒngtǐ lái kàn, liǎng guó diànshāng yònghù dōu chéng shàngshēng qūshì. Zhōngguó yònghù cóng sì yì zēngzhǎng dào jiǔ yì duō, zēngzhǎng le yí bèi duō.",
+   "vi": "Nhìn tổng thể, người dùng thương mại điện tử của hai nước đều có xu hướng tăng. Người dùng Trung Quốc từ 400 triệu tăng lên hơn 900 triệu, tăng hơn gấp đôi."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "越南呢？",
+   "pinyin": "Yuènán ne?",
+   "vi": "Còn Việt Nam?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "相比之下，越南的基数小，但增速更快，从一千万增长到六千万，翻了两番还多。",
+   "pinyin": "Xiāngbǐ zhī xià, Yuènán de jīshù xiǎo, dàn zēngsù gèng kuài, cóng yìqiān wàn zēngzhǎng dào liùqiān wàn, fān le liǎng fān hái duō.",
+   "vi": "So sánh thì Việt Nam có cơ số nhỏ, nhưng tốc độ tăng nhanh hơn, từ 10 triệu tăng lên 60 triệu, hơn gấp bốn lần."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "有什么特别的变化吗？",
+   "pinyin": "Yǒu shénme tèbié de biànhuà ma?",
+   "vi": "Có thay đổi gì đặc biệt không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "值得注意的是，二〇二〇年两国曲线都出现了明显的跳升，这主要与疫情期间线上消费激增有关。",
+   "pinyin": "Zhídé zhùyì de shì, èr líng èr líng nián liǎng guó qūxiàn dōu chūxiàn le míngxiǎn de tiàoshēng, zhè zhǔyào yǔ yìqíng qījiān xiànshàng xiāofèi jīzēng yǒuguān.",
+   "vi": "Điều đáng chú ý là, năm 2020 đường biểu diễn của cả hai nước đều tăng vọt rõ rệt, chủ yếu liên quan đến việc tiêu dùng trực tuyến tăng mạnh trong đại dịch."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "最后预测一下未来。",
+   "pinyin": "Zuìhòu yùcè yíxià wèilái.",
+   "vi": "Cuối cùng dự báo tương lai."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "中国市场已接近饱和，增速将放缓；越南人口年轻，互联网普及率还在提高，预计仍将保持较快增长。",
+   "pinyin": "Zhōngguó shìchǎng yǐ jiējìn bǎohé, zēngsù jiāng fànghuǎn; Yuènán rénkǒu niánqīng, hùliánwǎng pǔjí lǜ hái zài tígāo, yùjì réng jiāng bǎochí jiào kuài zēngzhǎng.",
+   "vi": "Thị trường Trung Quốc đã gần bão hòa, tốc độ tăng sẽ chậm lại; dân số Việt Nam trẻ, tỷ lệ phổ cập Internet vẫn đang tăng, dự kiến vẫn duy trì tăng trưởng khá nhanh."
+  }
+ ],
+ "lecture": [
+  "Trình tự: tổng thể (总体来看) → từng nhóm → so sánh (相比之下) → điểm đặc biệt → dự báo.",
+  "Phân biệt 基数 (cơ số) và 增速 (tốc độ tăng).",
+  "Giải thích bất thường: 值得注意的是……，这主要与……有关.",
+  "Dự báo: 饱和, 放缓, 预计仍将……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có xu hướng",
+   "formula": "呈 + 上升/下降/平稳 + 趋势",
+   "examples": [
+    {
+     "hanzi": "出生率呈逐年下降趋势。",
+     "pinyin": "Chūshēng lǜ chéng zhúnián xiàjiàng qūshì.",
+     "vi": "Tỷ lệ sinh có xu hướng giảm qua từng năm."
+    },
+    {
+     "hanzi": "房价近两年呈平稳趋势。",
+     "pinyin": "Fángjià jìn liǎng nián chéng píngwěn qūshì.",
+     "vi": "Giá nhà hai năm gần đây có xu hướng ổn định."
+    }
+   ]
+  },
+  {
+   "title": "Liên quan đến",
+   "formula": "A + 与/和 + B + 有关",
+   "examples": [
+    {
+     "hanzi": "失眠往往与压力有关。",
+     "pinyin": "Shīmián wǎngwǎng yǔ yālì yǒuguān.",
+     "vi": "Mất ngủ thường liên quan đến áp lực."
+    },
+    {
+     "hanzi": "这次事故与操作失误有关。",
+     "pinyin": "Zhè cì shìgù yǔ cāozuò shīwù yǒuguān.",
+     "vi": "Sự cố lần này liên quan đến lỗi thao tác."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "基数 = cơ số (con số gốc); 增速 = tốc độ tăng; 饱和 = bão hòa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "趋势",
+   "pinyin": "qūshì",
+   "hanViet": "xu thế",
+   "pos": "Danh từ",
+   "vi": "xu hướng",
+   "example": {
+    "hanzi": "发展趋势",
+    "pinyin": "fāzhǎn qūshì",
+    "vi": "xu hướng phát triển"
+   }
+  },
+  {
+   "hanzi": "基数",
+   "pinyin": "jīshù",
+   "hanViet": "cơ số",
+   "pos": "Danh từ",
+   "vi": "cơ số, con số gốc",
+   "example": {
+    "hanzi": "基数大",
+    "pinyin": "jīshù dà",
+    "vi": "cơ số lớn"
+   }
+  },
+  {
+   "hanzi": "增速",
+   "pinyin": "zēngsù",
+   "hanViet": "tăng tốc",
+   "pos": "Danh từ",
+   "vi": "tốc độ tăng",
+   "example": {
+    "hanzi": "增速放缓",
+    "pinyin": "zēngsù fànghuǎn",
+    "vi": "tốc độ tăng chậm lại"
+   }
+  },
+  {
+   "hanzi": "曲线",
+   "pinyin": "qūxiàn",
+   "hanViet": "khúc tuyến",
+   "pos": "Danh từ",
+   "vi": "đường cong, đường biểu diễn",
+   "example": {
+    "hanzi": "增长曲线",
+    "pinyin": "zēngzhǎng qūxiàn",
+    "vi": "đường tăng trưởng"
+   }
+  },
+  {
+   "hanzi": "激增",
+   "pinyin": "jīzēng",
+   "hanViet": "kích tăng",
+   "pos": "Động từ",
+   "vi": "tăng vọt",
+   "example": {
+    "hanzi": "需求激增",
+    "pinyin": "xūqiú jīzēng",
+    "vi": "nhu cầu tăng vọt"
+   }
+  },
+  {
+   "hanzi": "饱和",
+   "pinyin": "bǎohé",
+   "hanViet": "bão hòa",
+   "pos": "Tính từ",
+   "vi": "bão hòa",
+   "example": {
+    "hanzi": "市场饱和",
+    "pinyin": "shìchǎng bǎohé",
+    "vi": "thị trường bão hòa"
+   }
+  },
+  {
+   "hanzi": "放缓",
+   "pinyin": "fànghuǎn",
+   "hanViet": "phóng hoãn",
+   "pos": "Động từ",
+   "vi": "chậm lại",
+   "example": {
+    "hanzi": "经济放缓",
+    "pinyin": "jīngjì fànghuǎn",
+    "vi": "kinh tế chậm lại"
+   }
+  },
+  {
+   "hanzi": "普及率",
+   "pinyin": "pǔjí lǜ",
+   "hanViet": "phổ cập suất",
+   "pos": "Danh từ",
+   "vi": "tỷ lệ phổ cập",
+   "example": {
+    "hanzi": "手机普及率",
+    "pinyin": "shǒujī pǔjí lǜ",
+    "vi": "tỷ lệ phổ cập điện thoại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Người dùng Việt Nam tăng từ bao nhiêu lên bao nhiêu?",
+   "audio": "越南从一千万增长到六千万，翻了两番还多。",
+   "options": [
+    "Từ 10 triệu lên 60 triệu",
+    "Từ 1 triệu lên 6 triệu",
+    "Từ 100 triệu lên 600 triệu"
+   ],
+   "answer": 0,
+   "explain": "从一千万增长到六千万."
+  },
+  {
+   "type": "choice",
+   "prompt": "增速 nghĩa là gì?",
+   "options": [
+    "tăng vọt",
+    "chậm lại",
+    "tỷ lệ phổ cập",
+    "tốc độ tăng"
+   ],
+   "answer": 3,
+   "explain": "增速 (zēngsù): tốc độ tăng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Năm 2020 đường biểu diễn tăng vọt chủ yếu do:",
+   "options": [
+    "Tiêu dùng trực tuyến tăng mạnh trong đại dịch",
+    "Giá điện thoại giảm",
+    "Chính sách thuế mới"
+   ],
+   "answer": 0,
+   "explain": "疫情期间线上消费激增."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Có xu hướng giảm qua từng năm\" là:",
+   "options": [
+    "呈逐年下降趋势",
+    "翻了两番",
+    "接近饱和"
+   ],
+   "answer": 0,
+   "explain": "呈……趋势."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "增速",
+     "tốc độ tăng"
+    ],
+    [
+     "基数",
+     "cơ số"
+    ],
+    [
+     "放缓",
+     "chậm lại"
+    ],
+    [
+     "激增",
+     "tăng vọt"
+    ]
+   ],
+   "explain": "增速 tốc độ tăng · 基数 cơ số · 放缓 chậm lại · 激增 tăng vọt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "失眠",
+    "往往与压力",
+    "有关"
+   ],
+   "vi": "Mất ngủ thường liên quan đến áp lực.",
+   "explain": "与……有关."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "曲线",
+   "answer": "qūxiàn",
+   "vi": "đường cong",
+   "explain": "曲线 đọc là qūxiàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "总体来看，两国电商用户都呈上升趋势。中国用户从四亿增长到九亿多，增长了一倍多。",
+   "pinyin": "Zǒngtǐ lái kàn, liǎng guó diànshāng yònghù dōu chéng shàngshēng qūshì. Zhōngguó yònghù cóng sì yì zēngzhǎng dào jiǔ yì duō, zēngzhǎng le yí bèi duō.",
+   "vi": "Nhìn tổng thể, người dùng thương mại điện tử của hai nước đều có xu hướng tăng. Người dùng Trung Quốc từ 400 triệu tăng lên hơn 900 triệu, tăng hơn gấp đôi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "值得注意的是，二〇二〇年两国曲线都出现了明显的跳升，这主要与疫情期间线上消费激增有关。",
+   "pinyin": "Zhídé zhùyì de shì, èr líng èr líng nián liǎng guó qūxiàn dōu chūxiàn le míngxiǎn de tiàoshēng, zhè zhǔyào yǔ yìqíng qījiān xiànshàng xiāofèi jīzēng yǒuguān.",
+   "vi": "Điều đáng chú ý là, năm 2020 đường biểu diễn của cả hai nước đều tăng vọt rõ rệt, chủ yếu liên quan đến việc tiêu dùng trực tuyến tăng mạnh trong đại dịch."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "中国市场已接近饱和，增速将放缓；越南人口年轻，互联网普及率还在提高，预计仍将保持较快增长。",
+   "pinyin": "Zhōngguó shìchǎng yǐ jiējìn bǎohé, zēngsù jiāng fànghuǎn; Yuènán rénkǒu niánqīng, hùliánwǎng pǔjí lǜ hái zài tígāo, yùjì réng jiāng bǎochí jiào kuài zēngzhǎng.",
+   "vi": "Thị trường Trung Quốc đã gần bão hòa, tốc độ tăng sẽ chậm lại; dân số Việt Nam trẻ, tỷ lệ phổ cập Internet vẫn đang tăng, dự kiến vẫn duy trì tăng trưởng khá nhanh."
+  }
+ ]
+}

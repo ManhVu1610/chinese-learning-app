@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-30",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 30,
+ "title": "Ôn: văn bản ứng dụng HSK 9",
+ "desc": "Ôn tập năm loại văn bản ứng dụng HSK 9 (thư ngỏ, kiến nghị chính sách, diễn văn, báo cáo phân tích, thông cáo báo chí): đối tượng, cấu trúc và giọng điệu.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这一单元学了五种应用文。写应用文之前，第一件要想清楚的事是什么？",
+   "pinyin": "Zhè yì dānyuán xué le wǔ zhǒng yìngyòngwén. Xiě yìngyòngwén zhīqián, dì-yī jiàn yào xiǎng qīngchu de shì shì shénme?",
+   "vi": "Đơn vị này đã học năm loại văn bản ứng dụng. Trước khi viết, việc đầu tiên phải nghĩ rõ là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "读者是谁、目的是什么。公开信面向公众，建议书面向决策者，新闻稿面向媒体和大众。",
+   "pinyin": "Dúzhě shì shéi, mùdì shì shénme. Gōngkāixìn miànxiàng gōngzhòng, jiànyìshū miànxiàng juécèzhě, xīnwéngǎo miànxiàng méitǐ hé dàzhòng.",
+   "vi": "Người đọc là ai, mục đích là gì. Thư ngỏ hướng tới công chúng, kiến nghị hướng tới người ra quyết định, thông cáo hướng tới truyền thông và đại chúng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对象不同，语气就不同。致辞要庄重而有温度，分析报告要客观冷静。",
+   "pinyin": "Duìxiàng bùtóng, yǔqì jiù bùtóng. Zhìcí yào zhuāngzhòng ér yǒu wēndù, fēnxī bàogào yào kèguān lěngjìng.",
+   "vi": "Đối tượng khác thì giọng khác. Diễn văn phải trang trọng mà có hơi ấm, báo cáo phân tích phải khách quan điềm tĩnh."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "结构上也各有特点：新闻稿是倒金字塔，报告是摘要在前，建议书要分条排序。",
+   "pinyin": "Jiégòu shang yě gè yǒu tèdiǎn: xīnwéngǎo shì dào jīnzìtǎ, bàogào shì zhāiyào zài qián, jiànyìshū yào fēn tiáo páixù.",
+   "vi": "Về cấu trúc cũng mỗi loại một đặc điểm: thông cáo là kim tự tháp ngược, báo cáo đặt tóm tắt trước, kiến nghị phải liệt kê từng điều có thứ tự."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "总结得很好。考试时看清题目要求的文体，格式一旦出错，内容再好也会被扣分。",
+   "pinyin": "Zǒngjié de hěn hǎo. Kǎoshì shí kànqīng tímù yāoqiú de wéntǐ, géshì yídàn chūcuò, nèiróng zài hǎo yě huì bèi kòufēn.",
+   "vi": "Tổng kết rất tốt. Khi thi phải nhìn rõ thể loại đề yêu cầu, một khi sai định dạng thì nội dung hay đến đâu cũng bị trừ điểm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会在动笔前先写下：读者、目的、文体、语气，四个关键词。",
+   "pinyin": "Wǒ huì zài dòngbǐ qián xiān xiěxià: dúzhě, mùdì, wéntǐ, yǔqì, sì gè guānjiàncí.",
+   "vi": "Em sẽ viết ra trước khi đặt bút bốn từ khóa: người đọc, mục đích, thể loại, giọng điệu."
+  }
+ ],
+ "lecture": [
+  "Câu hỏi đầu tiên: người đọc là ai, mục đích là gì.",
+  "Giọng: diễn văn trang trọng có hơi ấm; báo cáo khách quan điềm tĩnh.",
+  "Cấu trúc: thông cáo — kim tự tháp ngược; báo cáo — tóm tắt trước; kiến nghị — từng điều.",
+  "Sai định dạng → bị trừ điểm; bốn từ khóa trước khi viết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hướng tới",
+   "formula": "面向 + N",
+   "examples": [
+    {
+     "hanzi": "这门课程面向初学者。",
+     "pinyin": "Zhè mén kèchéng miànxiàng chūxuézhě.",
+     "vi": "Khóa học này hướng tới người mới học."
+    }
+   ]
+  },
+  {
+   "title": "Một khi… thì…",
+   "formula": "一旦……，……",
+   "examples": [
+    {
+     "hanzi": "信任一旦失去，就很难恢复。",
+     "pinyin": "Xìnrèn yídàn shīqù, jiù hěn nán huīfù.",
+     "vi": "Lòng tin một khi đã mất thì rất khó khôi phục."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "应用文 = văn bản ứng dụng; 面向 = hướng tới; 文体 = thể loại; 扣分 = trừ điểm; 动笔 = đặt bút."
+ ],
+ "vocab": [
+  {
+   "hanzi": "应用文",
+   "pinyin": "yìngyòngwén",
+   "hanViet": "ứng dụng văn",
+   "pos": "Danh từ",
+   "vi": "văn bản ứng dụng",
+   "example": {
+    "hanzi": "写应用文",
+    "pinyin": "xiě yìngyòngwén",
+    "vi": "viết văn bản ứng dụng"
+   }
+  },
+  {
+   "hanzi": "面向",
+   "pinyin": "miànxiàng",
+   "hanViet": "diện hướng",
+   "pos": "Động từ",
+   "vi": "hướng tới",
+   "example": {
+    "hanzi": "面向未来",
+    "pinyin": "miànxiàng wèilái",
+    "vi": "hướng tới tương lai"
+   }
+  },
+  {
+   "hanzi": "媒体",
+   "pinyin": "méitǐ",
+   "hanViet": "môi thể",
+   "pos": "Danh từ",
+   "vi": "truyền thông",
+   "example": {
+    "hanzi": "新闻媒体",
+    "pinyin": "xīnwén méitǐ",
+    "vi": "báo chí truyền thông"
+   }
+  },
+  {
+   "hanzi": "冷静",
+   "pinyin": "lěngjìng",
+   "hanViet": "lãnh tĩnh",
+   "pos": "Tính từ",
+   "vi": "điềm tĩnh",
+   "example": {
+    "hanzi": "保持冷静",
+    "pinyin": "bǎochí lěngjìng",
+    "vi": "giữ bình tĩnh"
+   }
+  },
+  {
+   "hanzi": "文体",
+   "pinyin": "wéntǐ",
+   "hanViet": "văn thể",
+   "pos": "Danh từ",
+   "vi": "thể loại văn",
+   "example": {
+    "hanzi": "文体特点",
+    "pinyin": "wéntǐ tèdiǎn",
+    "vi": "đặc điểm thể loại"
+   }
+  },
+  {
+   "hanzi": "一旦",
+   "pinyin": "yídàn",
+   "hanViet": "nhất đán",
+   "pos": "Phó từ",
+   "vi": "một khi",
+   "example": {
+    "hanzi": "一旦决定",
+    "pinyin": "yídàn juédìng",
+    "vi": "một khi đã quyết"
+   }
+  },
+  {
+   "hanzi": "扣分",
+   "pinyin": "kòufēn",
+   "hanViet": "khấu phân",
+   "pos": "Động từ",
+   "vi": "trừ điểm",
+   "example": {
+    "hanzi": "被扣分",
+    "pinyin": "bèi kòufēn",
+    "vi": "bị trừ điểm"
+   }
+  },
+  {
+   "hanzi": "动笔",
+   "pinyin": "dòngbǐ",
+   "hanViet": "động bút",
+   "pos": "Động từ",
+   "vi": "đặt bút viết",
+   "example": {
+    "hanzi": "动笔之前",
+    "pinyin": "dòngbǐ zhīqián",
+    "vi": "trước khi đặt bút"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "扣分 nghĩa là gì?",
+   "options": [
+    "đặt bút viết",
+    "thể loại văn",
+    "một khi",
+    "trừ điểm"
+   ],
+   "answer": 3,
+   "explain": "扣分 (kòufēn): trừ điểm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trước khi viết văn bản ứng dụng cần nghĩ rõ điều gì đầu tiên?",
+   "options": [
+    "Người đọc và mục đích",
+    "Số chữ",
+    "Thành ngữ cần dùng"
+   ],
+   "answer": 0,
+   "explain": "读者是谁、目的是什么."
+  },
+  {
+   "type": "choice",
+   "prompt": "Văn bản nào hướng tới người ra quyết định?",
+   "options": [
+    "Kiến nghị chính sách",
+    "Thư ngỏ",
+    "Thông cáo báo chí"
+   ],
+   "answer": 0,
+   "explain": "建议书面向决策者."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "媒体",
+     "truyền thông"
+    ],
+    [
+     "动笔",
+     "đặt bút viết"
+    ],
+    [
+     "文体",
+     "thể loại văn"
+    ],
+    [
+     "扣分",
+     "trừ điểm"
+    ]
+   ],
+   "explain": "媒体 truyền thông · 动笔 đặt bút viết · 文体 thể loại văn · 扣分 trừ điểm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nếu sai định dạng thể loại thì sao?",
+   "options": [
+    "Nội dung hay đến đâu cũng bị trừ điểm",
+    "Không ảnh hưởng",
+    "Được cộng điểm sáng tạo"
+   ],
+   "answer": 0,
+   "explain": "格式一旦出错，内容再好也会被扣分."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这门课程",
+   "after": "初学者。",
+   "options": [
+    "面向",
+    "面对",
+    "面临"
+   ],
+   "answer": 0,
+   "vi": "Khóa học này hướng tới người mới học.",
+   "explain": "面向 + đối tượng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "信任一旦失去",
+    "就很难",
+    "恢复"
+   ],
+   "vi": "Lòng tin một khi đã mất thì rất khó khôi phục.",
+   "explain": "一旦……，就……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "媒体",
+   "answer": "méitǐ",
+   "vi": "truyền thông",
+   "explain": "媒体 đọc là méitǐ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "动笔",
+   "answer": "dòngbǐ",
+   "vi": "đặt bút viết",
+   "explain": "动笔 đọc là dòngbǐ."
+  }
+ ]
+}

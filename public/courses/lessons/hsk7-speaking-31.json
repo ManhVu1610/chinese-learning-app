@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-31",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 31,
+ "title": "Phiên dịch: kỹ năng cơ bản",
+ "desc": "Nhập môn phiên dịch nói: phân biệt dịch đuổi và dịch song song, nguyên tắc \"trung thành – lưu loát – đúng lúc\", dịch ý chứ không dịch từng chữ.",
+ "grammar": "口译基础",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，你想当中越翻译，先说说你理解的口译是什么。",
+   "pinyin": "Měilíng, nǐ xiǎng dāng Zhōng Yuè fānyì, xiān shuōshuo nǐ lǐjiě de kǒuyì shì shénme.",
+   "vi": "Mỹ Linh, cậu muốn làm phiên dịch Trung – Việt, trước hết nói xem cậu hiểu phiên dịch nói là gì."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "就是把一种语言说的话，马上用另一种语言说出来。",
+   "pinyin": "Jiùshì bǎ yì zhǒng yǔyán shuō de huà, mǎshàng yòng lìng yì zhǒng yǔyán shuō chūlái.",
+   "vi": "Là đem lời nói bằng một ngôn ngữ, lập tức nói ra bằng ngôn ngữ khác."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "对。口译主要分交替传译和同声传译。交传是说话人停下来，你再翻；同传是边听边翻。",
+   "pinyin": "Duì. Kǒuyì zhǔyào fēn jiāotì chuányì hé tóngshēng chuányì. Jiāochuán shì shuōhuàrén tíng xiàlái, nǐ zài fān; tóngchuán shì biān tīng biān fān.",
+   "vi": "Đúng. Phiên dịch nói chủ yếu chia dịch đuổi và dịch song song. Dịch đuổi là người nói dừng lại rồi bạn dịch; dịch song song là vừa nghe vừa dịch."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们先从交传开始吧。最重要的原则是什么？",
+   "pinyin": "Wǒmen xiān cóng jiāochuán kāishǐ ba. Zuì zhòngyào de yuánzé shì shénme?",
+   "vi": "Mình bắt đầu từ dịch đuổi nhé. Nguyên tắc quan trọng nhất là gì?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "忠实、流畅、及时。忠实是指意思不能错，不能随便添加或删减。",
+   "pinyin": "Zhōngshí, liúchàng, jíshí. Zhōngshí shì zhǐ yìsi bù néng cuò, bù néng suíbiàn tiānjiā huò shānjiǎn.",
+   "vi": "Trung thành, lưu loát, kịp thời. Trung thành nghĩa là ý không được sai, không được tùy tiện thêm bớt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"流畅\"是不是要一个字一个字地对应？",
+   "pinyin": "Nà \"liúchàng\" shì bu shì yào yí ge zì yí ge zì de duìyìng?",
+   "vi": "Thế \"lưu loát\" có phải là đối ứng từng chữ không?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "恰恰相反。要翻译意思，而不是字面。比如\"辛苦了\"，越南语不一定说\"vất vả rồi\"，可以根据场合说\"cảm ơn anh chị\"。",
+   "pinyin": "Qiàqià xiāngfǎn. Yào fānyì yìsi, ér bú shì zìmiàn. Bǐrú \"xīnkǔ le\", Yuènányǔ bù yídìng shuō \"vất vả rồi\", kěyǐ gēnjù chǎnghé shuō \"cảm ơn anh chị\".",
+   "vi": "Hoàn toàn ngược lại. Phải dịch ý, không phải dịch mặt chữ. Ví dụ \"辛苦了\", tiếng Việt không nhất thiết nói \"vất vả rồi\", có thể tùy dịp nói \"cảm ơn anh chị\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了，口译是在两种文化之间搭桥。",
+   "pinyin": "Míngbai le, kǒuyì shì zài liǎng zhǒng wénhuà zhījiān dā qiáo.",
+   "vi": "Hiểu rồi, phiên dịch là bắc cầu giữa hai nền văn hóa."
+  }
+ ],
+ "lecture": [
+  "Hai loại chính: 交替传译 / 交传 (dịch đuổi), 同声传译 / 同传 (dịch song song, cabin).",
+  "Nguyên tắc: 忠实 (trung thành – không thêm bớt), 流畅 (lưu loát – tự nhiên), 及时 (kịp thời).",
+  "Dịch ý không dịch chữ: 翻译意思，而不是字面; chú ý cách nói tương đương trong văn hóa đích.",
+  "Vai trò: 在两种文化之间搭桥 – người phiên dịch là cầu nối văn hóa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hoàn toàn ngược lại",
+   "formula": "恰恰相反，+ mệnh đề",
+   "examples": [
+    {
+     "hanzi": "他看起来很冷淡，恰恰相反，他非常热心。",
+     "pinyin": "Tā kàn qǐlái hěn lěngdàn, qiàqià xiāngfǎn, tā fēicháng rèxīn.",
+     "vi": "Anh ấy trông lạnh lùng, hoàn toàn ngược lại, anh ấy rất nhiệt tình."
+    },
+    {
+     "hanzi": "这不是浪费时间，恰恰相反，这是在投资未来。",
+     "pinyin": "Zhè bú shì làngfèi shíjiān, qiàqià xiāngfǎn, zhè shì zài tóuzī wèilái.",
+     "vi": "Đây không phải phí thời gian, ngược lại là đầu tư cho tương lai."
+    }
+   ]
+  },
+  {
+   "title": "Có nghĩa là",
+   "formula": "A + 是指 + B",
+   "examples": [
+    {
+     "hanzi": "\"忠实\"是指不改变原意。",
+     "pinyin": "\"Zhōngshí\" shì zhǐ bù gǎibiàn yuányì.",
+     "vi": "\"Trung thành\" nghĩa là không thay đổi ý gốc."
+    },
+    {
+     "hanzi": "这里的\"绿色\"是指环保。",
+     "pinyin": "Zhèli de \"lǜsè\" shì zhǐ huánbǎo.",
+     "vi": "\"Xanh\" ở đây chỉ bảo vệ môi trường."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "交替传译 = dịch đuổi; 同声传译 = dịch song song; 字面 = mặt chữ; 搭桥 = bắc cầu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "交替传译",
+   "pinyin": "jiāotì chuányì",
+   "hanViet": "giao thế truyền dịch",
+   "pos": "Danh từ",
+   "vi": "dịch đuổi",
+   "example": {
+    "hanzi": "做交替传译",
+    "pinyin": "zuò jiāotì chuányì",
+    "vi": "làm dịch đuổi"
+   }
+  },
+  {
+   "hanzi": "同声传译",
+   "pinyin": "tóngshēng chuányì",
+   "hanViet": "đồng thanh truyền dịch",
+   "pos": "Danh từ",
+   "vi": "dịch song song",
+   "example": {
+    "hanzi": "同声传译员",
+    "pinyin": "tóngshēng chuányìyuán",
+    "vi": "phiên dịch cabin"
+   }
+  },
+  {
+   "hanzi": "忠实",
+   "pinyin": "zhōngshí",
+   "hanViet": "trung thực",
+   "pos": "Tính từ",
+   "vi": "trung thành",
+   "example": {
+    "hanzi": "忠实原文",
+    "pinyin": "zhōngshí yuánwén",
+    "vi": "trung thành với bản gốc"
+   }
+  },
+  {
+   "hanzi": "流畅",
+   "pinyin": "liúchàng",
+   "hanViet": "lưu sướng",
+   "pos": "Tính từ",
+   "vi": "lưu loát",
+   "example": {
+    "hanzi": "表达流畅",
+    "pinyin": "biǎodá liúchàng",
+    "vi": "diễn đạt trôi chảy"
+   }
+  },
+  {
+   "hanzi": "删减",
+   "pinyin": "shānjiǎn",
+   "hanViet": "san giảm",
+   "pos": "Động từ",
+   "vi": "cắt bớt",
+   "example": {
+    "hanzi": "随意删减",
+    "pinyin": "suíyì shānjiǎn",
+    "vi": "tùy tiện cắt bớt"
+   }
+  },
+  {
+   "hanzi": "字面",
+   "pinyin": "zìmiàn",
+   "hanViet": "tự diện",
+   "pos": "Danh từ",
+   "vi": "mặt chữ",
+   "example": {
+    "hanzi": "字面意思",
+    "pinyin": "zìmiàn yìsi",
+    "vi": "nghĩa đen"
+   }
+  },
+  {
+   "hanzi": "恰恰",
+   "pinyin": "qiàqià",
+   "hanViet": "kháp kháp",
+   "pos": "Phó từ",
+   "vi": "đúng là, vừa đúng",
+   "example": {
+    "hanzi": "恰恰相反",
+    "pinyin": "qiàqià xiāngfǎn",
+    "vi": "hoàn toàn ngược lại"
+   }
+  },
+  {
+   "hanzi": "搭桥",
+   "pinyin": "dā qiáo",
+   "hanViet": "đáp kiều",
+   "pos": "Động từ",
+   "vi": "bắc cầu",
+   "example": {
+    "hanzi": "为双方搭桥",
+    "pinyin": "wèi shuāngfāng dā qiáo",
+    "vi": "làm cầu nối hai bên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Dịch đuổi là gì?",
+   "audio": "交传是说话人停下来，你再翻。",
+   "options": [
+    "Vừa nghe vừa dịch",
+    "Người nói dừng lại rồi mới dịch",
+    "Dịch văn bản viết"
+   ],
+   "answer": 1,
+   "explain": "交传：说话人停下来再翻."
+  },
+  {
+   "type": "choice",
+   "prompt": "恰恰 nghĩa là gì?",
+   "options": [
+    "đúng là",
+    "dịch đuổi",
+    "dịch song song",
+    "trung thành"
+   ],
+   "answer": 0,
+   "explain": "恰恰 (qiàqià): đúng là, vừa đúng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Khách nói \"辛苦了\" với tài xế, bạn nên dịch theo hướng nào?",
+   "options": [
+    "Dịch ý phù hợp hoàn cảnh, như lời cảm ơn",
+    "Dịch sát từng chữ bất kể ngữ cảnh",
+    "Bỏ qua không dịch"
+   ],
+   "answer": 0,
+   "explain": "翻译意思，而不是字面."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"忠实\" trong phiên dịch có nghĩa gì?",
+   "options": [
+    "Không sai ý, không tùy tiện thêm bớt",
+    "Nói thật nhanh",
+    "Dịch từng chữ"
+   ],
+   "answer": 0,
+   "explain": "意思不能错，不能随便添加或删减."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "删减",
+     "cắt bớt"
+    ],
+    [
+     "恰恰",
+     "đúng là"
+    ],
+    [
+     "同声传译",
+     "dịch song song"
+    ],
+    [
+     "字面",
+     "mặt chữ"
+    ]
+   ],
+   "explain": "删减 cắt bớt · 恰恰 đúng là · 同声传译 dịch song song · 字面 mặt chữ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "口译",
+    "是在",
+    "两种文化之间",
+    "搭桥"
+   ],
+   "vi": "Phiên dịch là bắc cầu giữa hai nền văn hóa.",
+   "explain": "在……之间搭桥."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "流畅",
+   "answer": "liúchàng",
+   "vi": "lưu loát",
+   "explain": "流畅 đọc là liúchàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对。口译主要分交替传译和同声传译。交传是说话人停下来，你再翻；同传是边听边翻。",
+   "pinyin": "Duì. Kǒuyì zhǔyào fēn jiāotì chuányì hé tóngshēng chuányì. Jiāochuán shì shuōhuàrén tíng xiàlái, nǐ zài fān; tóngchuán shì biān tīng biān fān.",
+   "vi": "Đúng. Phiên dịch nói chủ yếu chia dịch đuổi và dịch song song. Dịch đuổi là người nói dừng lại rồi bạn dịch; dịch song song là vừa nghe vừa dịch."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "忠实、流畅、及时。忠实是指意思不能错，不能随便添加或删减。",
+   "pinyin": "Zhōngshí, liúchàng, jíshí. Zhōngshí shì zhǐ yìsi bù néng cuò, bù néng suíbiàn tiānjiā huò shānjiǎn.",
+   "vi": "Trung thành, lưu loát, kịp thời. Trung thành nghĩa là ý không được sai, không được tùy tiện thêm bớt."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "恰恰相反。要翻译意思，而不是字面。比如\"辛苦了\"，越南语不一定说\"vất vả rồi\"，可以根据场合说\"cảm ơn anh chị\"。",
+   "pinyin": "Qiàqià xiāngfǎn. Yào fānyì yìsi, ér bú shì zìmiàn. Bǐrú \"xīnkǔ le\", Yuènányǔ bù yídìng shuō \"vất vả rồi\", kěyǐ gēnjù chǎnghé shuō \"cảm ơn anh chị\".",
+   "vi": "Hoàn toàn ngược lại. Phải dịch ý, không phải dịch mặt chữ. Ví dụ \"辛苦了\", tiếng Việt không nhất thiết nói \"vất vả rồi\", có thể tùy dịp nói \"cảm ơn anh chị\"."
+  }
+ ]
+}

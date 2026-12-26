@@ -1,9 +1,11 @@
 import clsx from 'clsx'
-import { BookOpen, ClipboardCheck, GraduationCap, Home, Languages, Layers, LogIn, type LucideIcon } from 'lucide-react'
+import { BookOpen, ClipboardCheck, GraduationCap, Home, Languages, Layers, LogIn, Moon, Sun, type LucideIcon } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 import { setLanguage } from '../lib/i18n'
+import { useTheme } from '../lib/theme'
+import QuickSearch from './QuickSearch'
 import ToolsMenu from './ToolsMenu'
 import UserMenu from './UserMenu'
 
@@ -20,7 +22,7 @@ const links: { to: string; key: string; icon: LucideIcon; desktopOnly?: boolean 
 export function MobileTabBar() {
   const { t } = useTranslation()
   return (
-    <nav className="box fixed inset-x-3 bottom-3 z-50 grid h-16 grid-cols-5 gap-1 p-1.5 md:hidden">
+    <nav className="box fixed inset-x-3 bottom-3 z-50 grid h-16 grid-cols-5 gap-1 p-1.5 lg:hidden">
       {links.filter((l) => !l.desktopOnly).map(({ to, key, icon: Icon }) => (
         <NavLink
           key={to}
@@ -47,6 +49,7 @@ export default function Navbar() {
   const { user, loading, logout } = useAuth()
   const navigate = useNavigate()
   const toggleLang = () => void setLanguage(i18n.language === 'vi' ? 'en' : 'vi')
+  const { theme, toggle: toggleTheme } = useTheme()
 
   const handleLogout = async () => {
     await logout()
@@ -58,13 +61,13 @@ export default function Navbar() {
       <nav className="box mx-auto flex h-16 max-w-6xl items-center gap-3 rounded-full px-3 md:px-4">
         <Link to="/" className="group flex shrink-0 items-center gap-2 font-extrabold">
           <span className="sticker -rotate-6 rounded-full bg-brick px-2.5 py-1 text-lg leading-none text-white">汉字</span>
-          <span className="hidden text-ink lg:inline">
-            ChienHSK <span aria-hidden="true">🐼</span>
-          </span>
+          {/* Tên web chỉ hiện trên màn rộng; màn 768–1279px không đủ chỗ cho cả tên lẫn nút Đăng nhập. */}
+          <span className="hidden text-ink xl:inline">ChienHSK</span>
         </Link>
 
-        <div className="flex-1 md:hidden" />
-        <div className="hidden flex-1 items-center gap-1 py-1 md:flex">
+        {/* Thanh liên kết đầy đủ từ 1024px; máy tính bảng dùng thanh tab dưới đáy như điện thoại (tránh tràn). */}
+        <div className="flex-1 lg:hidden" />
+        <div className="hidden flex-1 items-center gap-1 py-1 lg:flex">
           {links.map(({ to, key }) => (
             <NavLink
               key={to}
@@ -72,7 +75,8 @@ export default function Navbar() {
               end={to === '/'}
               className={({ isActive }) =>
                 clsx(
-                  'whitespace-nowrap rounded-full border-2 px-3.5 py-1.5 text-sm font-bold transition-colors',
+                  // Màn 1024–1279px chật: thu khoảng đệm để nút Đăng nhập không bị tràn.
+                  'whitespace-nowrap rounded-full border-2 px-2.5 py-1.5 text-sm font-bold transition-colors xl:px-3.5',
                   isActive
                     ? 'border-ink bg-coral text-ink shadow-block-sm'
                     : 'border-transparent text-ink-soft hover:bg-brick-soft hover:text-ink',
@@ -84,6 +88,18 @@ export default function Navbar() {
           ))}
           <ToolsMenu variant="navbar" />
         </div>
+
+        <QuickSearch />
+
+        <button
+          type="button"
+          onClick={toggleTheme}
+          title={theme === 'dark' ? t('common.theme_light') : t('common.theme_dark')}
+          aria-label={theme === 'dark' ? t('common.theme_light') : t('common.theme_dark')}
+          className="btn px-2.5 py-1.5 text-sm"
+        >
+          {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+        </button>
 
         <button type="button" onClick={toggleLang} title={t('common.toggle_lang')} className="btn px-2.5 py-1.5 text-sm">
           <Languages size={16} />

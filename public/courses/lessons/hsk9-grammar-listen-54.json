@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-54",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 54,
+ "title": "Ngôn ngữ báo chí, thời sự",
+ "desc": "Văn phong tin tức: câu ngắn gọn, dày thông tin, nhiều từ trang trọng: 据……报道, 日前, 截至, 同比增长, 有关负责人表示, 引发关注.",
+ "grammar": "新闻语体",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cf",
+   "hanzi": "苏雯，我们来练习听新闻吧，你念，我抓要点。",
+   "pinyin": "Sū Wén, wǒmen lái liànxí tīng xīnwén ba, nǐ niàn, wǒ zhuā yàodiǎn.",
+   "vi": "Tô Văn, mình luyện nghe tin nhé, cậu đọc, mình nắm ý chính."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "好。\"据新华社报道，截至本月底，全国新能源汽车保有量已突破三千万辆。\"",
+   "pinyin": "Hǎo. \"Jù Xīnhuáshè bàodào, jiézhì běn yuè dǐ, quánguó xīn néngyuán qìchē bǎoyǒuliàng yǐ tūpò sānqiān wàn liàng.\"",
+   "vi": "Được. \"Theo Tân Hoa Xã đưa tin, tính đến cuối tháng này, số xe năng lượng mới trên toàn quốc đã vượt ba mươi triệu chiếc.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "要点：来源是新华社，时间截至月底，数字三千万辆。",
+   "pinyin": "Yàodiǎn: láiyuán shì Xīnhuáshè, shíjiān jiézhì yuèdǐ, shùzì sānqiān wàn liàng.",
+   "vi": "Ý chính: nguồn là Tân Hoa Xã, thời gian tính đến cuối tháng, con số ba mươi triệu chiếc."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "继续。\"其中，纯电动汽车销量同比增长百分之三十五。\"",
+   "pinyin": "Jìxù. \"Qízhōng, chún diàndòng qìchē xiāoliàng tóngbǐ zēngzhǎng bǎi fēn zhī sānshíwǔ.\"",
+   "vi": "Tiếp. \"Trong đó, doanh số xe thuần điện tăng 35% so với cùng kỳ.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "\"同比\"是和去年同期相比，对吧？",
+   "pinyin": "\"Tóngbǐ\" shì hé qùnián tóngqī xiāngbǐ, duì ba?",
+   "vi": "\"同比\" là so với cùng kỳ năm ngoái, phải không?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "对，\"环比\"才是和上个月比。再听：\"有关负责人表示，将进一步完善充电基础设施。\"",
+   "pinyin": "Duì, \"huánbǐ\" cái shì hé shàng gè yuè bǐ. Zài tīng: \"Yǒuguān fùzérén biǎoshì, jiāng jìn yí bù wánshàn chōngdiàn jīchǔ shèshī.\"",
+   "vi": "Đúng, \"环比\" mới là so với tháng trước. Nghe tiếp: \"Người phụ trách liên quan cho biết sẽ tiếp tục hoàn thiện cơ sở hạ tầng sạc điện.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "\"将\"表示将来，说明这是计划，还没完成。",
+   "pinyin": "\"Jiāng\" biǎoshì jiānglái, shuōmíng zhè shì jìhuà, hái méi wánchéng.",
+   "vi": "\"将\" chỉ tương lai, cho thấy đây là kế hoạch, chưa hoàn thành."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "很好！听新闻就是要抓住来源、时间、数字和态度这几个关键点。",
+   "pinyin": "Hěn hǎo! Tīng xīnwén jiù shì yào zhuāzhù láiyuán, shíjiān, shùzì hé tàidù zhè jǐ gè guānjiàn diǎn.",
+   "vi": "Rất tốt! Nghe tin là phải nắm mấy điểm then chốt: nguồn, thời gian, con số và thái độ."
+  }
+ ],
+ "lecture": [
+  "据……报道/消息: theo… đưa tin (nguồn tin). 日前 = mấy hôm trước; 截至 = tính đến.",
+  "同比 = so với cùng kỳ năm trước; 环比 = so với kỳ liền trước (tháng/quý trước).",
+  "有关负责人表示 = người phụ trách liên quan cho biết; 将 = sẽ (kế hoạch).",
+  "Khi nghe tin: nắm nguồn – thời gian – con số – xu hướng – thái độ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nguồn tin và mốc thời gian",
+   "formula": "据……报道，截至……，……",
+   "examples": [
+    {
+     "hanzi": "据本台记者报道，截至昨天，已有十万人报名。",
+     "pinyin": "Jù běn tái jìzhě bàodào, jiézhì zuótiān, yǐ yǒu shí wàn rén bàomíng.",
+     "vi": "Theo phóng viên đài ta đưa tin, tính đến hôm qua đã có một trăm nghìn người đăng ký."
+    },
+    {
+     "hanzi": "据统计，截至去年底，该市人口超过八百万。",
+     "pinyin": "Jù tǒngjì, jiézhì qùnián dǐ, gāi shì rénkǒu chāoguò bābǎi wàn.",
+     "vi": "Theo thống kê, tính đến cuối năm ngoái, dân số thành phố này vượt tám triệu."
+    }
+   ]
+  },
+  {
+   "title": "Số liệu so sánh",
+   "formula": "……同比/环比 + 增长/下降 + %",
+   "examples": [
+    {
+     "hanzi": "一季度出口额同比增长百分之八。",
+     "pinyin": "Yī jìdù chūkǒu é tóngbǐ zēngzhǎng bǎi fēn zhī bā.",
+     "vi": "Kim ngạch xuất khẩu quý một tăng 8% so với cùng kỳ."
+    },
+    {
+     "hanzi": "本月房价环比下降了百分之零点五。",
+     "pinyin": "Běn yuè fángjià huánbǐ xiàjiàng le bǎi fēn zhī líng diǎn wǔ.",
+     "vi": "Giá nhà tháng này giảm 0,5% so với tháng trước."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "保有量 = số lượng đang sở hữu; 同比/环比 = so cùng kỳ/so kỳ trước; 基础设施 = cơ sở hạ tầng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "报道",
+   "pinyin": "bàodào",
+   "hanViet": "báo đạo",
+   "pos": "Động từ",
+   "vi": "đưa tin",
+   "example": {
+    "hanzi": "据报道",
+    "pinyin": "jù bàodào",
+    "vi": "theo tin"
+   }
+  },
+  {
+   "hanzi": "截至",
+   "pinyin": "jiézhì",
+   "hanViet": "tiệt chí",
+   "pos": "Động từ",
+   "vi": "tính đến",
+   "example": {
+    "hanzi": "截至目前",
+    "pinyin": "jiézhì mùqián",
+    "vi": "tính đến nay"
+   }
+  },
+  {
+   "hanzi": "保有量",
+   "pinyin": "bǎoyǒuliàng",
+   "hanViet": "bảo hữu lượng",
+   "pos": "Danh từ",
+   "vi": "số lượng sở hữu",
+   "example": {
+    "hanzi": "汽车保有量",
+    "pinyin": "qìchē bǎoyǒuliàng",
+    "vi": "số lượng ô tô"
+   }
+  },
+  {
+   "hanzi": "突破",
+   "pinyin": "tūpò",
+   "hanViet": "đột phá",
+   "pos": "Động từ",
+   "vi": "vượt qua (mốc)",
+   "example": {
+    "hanzi": "突破纪录",
+    "pinyin": "tūpò jìlù",
+    "vi": "phá kỷ lục"
+   }
+  },
+  {
+   "hanzi": "销量",
+   "pinyin": "xiāoliàng",
+   "hanViet": "tiêu lượng",
+   "pos": "Danh từ",
+   "vi": "doanh số",
+   "example": {
+    "hanzi": "销量第一",
+    "pinyin": "xiāoliàng dì yī",
+    "vi": "doanh số số một"
+   }
+  },
+  {
+   "hanzi": "同比",
+   "pinyin": "tóngbǐ",
+   "hanViet": "đồng tỷ",
+   "pos": "Động từ",
+   "vi": "so với cùng kỳ",
+   "example": {
+    "hanzi": "同比增长",
+    "pinyin": "tóngbǐ zēngzhǎng",
+    "vi": "tăng so với cùng kỳ"
+   }
+  },
+  {
+   "hanzi": "环比",
+   "pinyin": "huánbǐ",
+   "hanViet": "hoàn tỷ",
+   "pos": "Động từ",
+   "vi": "so với kỳ trước",
+   "example": {
+    "hanzi": "环比下降",
+    "pinyin": "huánbǐ xiàjiàng",
+    "vi": "giảm so với kỳ trước"
+   }
+  },
+  {
+   "hanzi": "负责人",
+   "pinyin": "fùzérén",
+   "hanViet": "phụ trách nhân",
+   "pos": "Danh từ",
+   "vi": "người phụ trách",
+   "example": {
+    "hanzi": "项目负责人",
+    "pinyin": "xiàngmù fùzérén",
+    "vi": "người phụ trách dự án"
+   }
+  },
+  {
+   "hanzi": "基础设施",
+   "pinyin": "jīchǔ shèshī",
+   "hanViet": "cơ sở thiết thi",
+   "pos": "Danh từ",
+   "vi": "cơ sở hạ tầng",
+   "example": {
+    "hanzi": "完善基础设施",
+    "pinyin": "wánshàn jīchǔ shèshī",
+    "vi": "hoàn thiện hạ tầng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Doanh số xe thuần điện thay đổi thế nào?",
+   "audio": "继续。\"其中，纯电动汽车销量同比增长百分之三十五。\"",
+   "options": [
+    "Tăng 35% so với cùng kỳ",
+    "Giảm 35% so với tháng trước",
+    "Tăng 3,5%"
+   ],
+   "answer": 0,
+   "explain": "同比增长百分之三十五."
+  },
+  {
+   "type": "choice",
+   "prompt": "截至 nghĩa là gì?",
+   "options": [
+    "tính đến",
+    "cơ sở hạ tầng",
+    "người phụ trách",
+    "đưa tin"
+   ],
+   "answer": 0,
+   "explain": "截至 (jiézhì): tính đến."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "据统计，",
+   "after": "去年底，该市人口超过八百万。",
+   "options": [
+    "截至",
+    "同比",
+    "距今"
+   ],
+   "answer": 0,
+   "vi": "Theo thống kê, tính đến cuối năm ngoái, dân số thành phố này vượt tám triệu.",
+   "explain": "截至 = tính đến."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一季度出口额",
+    "同比增长",
+    "百分之八"
+   ],
+   "vi": "Kim ngạch xuất khẩu quý một tăng 8% so với cùng kỳ.",
+   "explain": "同比增长."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "报道",
+     "đưa tin"
+    ],
+    [
+     "突破",
+     "vượt qua (mốc)"
+    ],
+    [
+     "同比",
+     "so với cùng kỳ"
+    ],
+    [
+     "截至",
+     "tính đến"
+    ]
+   ],
+   "explain": "报道 đưa tin · 突破 vượt qua (mốc) · 同比 so với cùng kỳ · 截至 tính đến."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"环比\" nghĩa là gì?",
+   "options": [
+    "So với kỳ liền trước",
+    "So với cùng kỳ năm trước",
+    "So với kế hoạch"
+   ],
+   "answer": 0,
+   "explain": "环比 = so với kỳ trước."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "环比",
+   "answer": "huánbǐ",
+   "vi": "so với kỳ trước",
+   "explain": "环比 đọc là huánbǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，\"环比\"才是和上个月比。再听：\"有关负责人表示，将进一步完善充电基础设施。\"",
+   "pinyin": "Duì, \"huánbǐ\" cái shì hé shàng gè yuè bǐ. Zài tīng: \"Yǒuguān fùzérén biǎoshì, jiāng jìn yí bù wánshàn chōngdiàn jīchǔ shèshī.\"",
+   "vi": "Đúng, \"环比\" mới là so với tháng trước. Nghe tiếp: \"Người phụ trách liên quan cho biết sẽ tiếp tục hoàn thiện cơ sở hạ tầng sạc điện.\""
+  }
+ ]
+}

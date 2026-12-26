@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-04",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 4,
+ "title": "Văn phong học thuật: câu bị động và câu vô chủ",
+ "desc": "Học dùng câu bị động văn viết (被, 受, 为……所) và câu vô chủ (应, 需, 有必要) để bài viết khách quan hơn.",
+ "grammar": "被动与无主句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "议论文追求客观，所以常常要淡化\"我\"的存在。你知道有哪些方法吗？",
+   "pinyin": "Yìlùnwén zhuīqiú kèguān, suǒyǐ chángcháng yào dànhuà \"wǒ\" de cúnzài. Nǐ zhīdào yǒu nǎxiē fāngfǎ ma?",
+   "vi": "Văn nghị luận hướng đến khách quan, nên thường phải làm mờ sự hiện diện của \"tôi\". Em biết có những cách nào không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一种是用被动句，比如\"这一观点已被越来越多的人所接受\"。",
+   "pinyin": "Yì zhǒng shì yòng bèidòngjù, bǐrú \"zhè yí guāndiǎn yǐ bèi yuè lái yuè duō de rén suǒ jiēshòu\".",
+   "vi": "Một cách là dùng câu bị động, ví dụ \"Quan điểm này đã được ngày càng nhiều người chấp nhận\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。书面语还常用\"受到\"\"遭到\"和\"为……所\"。注意\"遭到\"多用于不好的事，如\"遭到破坏\"\"遭到批评\"。",
+   "pinyin": "Duì. Shūmiànyǔ hái chángyòng \"shòudào\" \"zāodào\" hé \"wéi... suǒ\". Zhùyì \"zāodào\" duō yòng yú bù hǎo de shì, rú \"zāodào pòhuài\" \"zāodào pīpíng\".",
+   "vi": "Đúng. Văn viết còn hay dùng \"受到\", \"遭到\" và \"为……所\". Chú ý \"遭到\" thường dùng cho việc không tốt, như \"bị phá hoại\", \"bị phê bình\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "另一种是不是无主句？比如\"应当加强监管\"，不说是谁来加强。",
+   "pinyin": "Lìng yì zhǒng shì bu shì wúzhǔjù? Bǐrú \"yīngdāng jiāqiáng jiānguǎn\", bù shuō shì shéi lái jiāqiáng.",
+   "vi": "Cách khác có phải câu vô chủ không ạ? Ví dụ \"Cần tăng cường giám sát\", không nói ai tăng cường."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没错。\"有必要……\"\"需……\"\"应……\"开头的无主句，在提出建议时特别常用，显得简洁有力。",
+   "pinyin": "Méi cuò. \"Yǒu bìyào...\" \"xū...\" \"yīng...\" kāitóu de wúzhǔjù, zài tíchū jiànyì shí tèbié chángyòng, xiǎnde jiǎnjié yǒulì.",
+   "vi": "Đúng vậy. Câu vô chủ mở đầu bằng \"有必要…\", \"需…\", \"应…\" đặc biệt hay dùng khi đưa đề xuất, tỏ ra ngắn gọn mạnh mẽ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我就把\"我觉得大家应该少用塑料袋\"改成\"有必要减少塑料袋的使用\"。",
+   "pinyin": "Nà wǒ jiù bǎ \"wǒ juéde dàjiā yīnggāi shǎo yòng sùliàodài\" gǎi chéng \"yǒu bìyào jiǎnshǎo sùliàodài de shǐyòng\".",
+   "vi": "Vậy em sẽ sửa \"Em thấy mọi người nên dùng ít túi ni lông\" thành \"Cần thiết giảm việc sử dụng túi ni lông\"."
+  }
+ ],
+ "lecture": [
+  "Làm mờ \"tôi\" để tăng tính khách quan (淡化主观).",
+  "Bị động văn viết: 被……所 + V, 受到 + N/V, 遭到 (việc xấu), 为……所 + V.",
+  "Câu vô chủ: 应(当)……, 需……, 有必要…… dùng khi đề xuất.",
+  "Đổi \"我觉得大家应该\" → \"有必要……\"."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Được/bị … (văn viết)",
+   "formula": "被/为 + A + 所 + V",
+   "examples": [
+    {
+     "hanzi": "这一发现为学术界所重视。",
+     "pinyin": "Zhè yì fāxiàn wéi xuéshùjiè suǒ zhòngshì.",
+     "vi": "Phát hiện này được giới học thuật coi trọng."
+    }
+   ]
+  },
+  {
+   "title": "Cần thiết phải",
+   "formula": "有必要 + V",
+   "examples": [
+    {
+     "hanzi": "有必要重新评估这一政策。",
+     "pinyin": "Yǒu bìyào chóngxīn pínggū zhè yì zhèngcè.",
+     "vi": "Cần thiết phải đánh giá lại chính sách này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "被动句 = câu bị động; 无主句 = câu vô chủ; 淡化 = làm mờ; 遭到 dùng cho việc xấu; 受到 trung tính hoặc tốt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "淡化",
+   "pinyin": "dànhuà",
+   "hanViet": "đạm hóa",
+   "pos": "Động từ",
+   "vi": "làm mờ, giảm nhẹ",
+   "example": {
+    "hanzi": "淡化矛盾",
+    "pinyin": "dànhuà máodùn",
+    "vi": "làm dịu mâu thuẫn"
+   }
+  },
+  {
+   "hanzi": "被动",
+   "pinyin": "bèidòng",
+   "hanViet": "bị động",
+   "pos": "Tính từ",
+   "vi": "bị động",
+   "example": {
+    "hanzi": "被动句",
+    "pinyin": "bèidòngjù",
+    "vi": "câu bị động"
+   }
+  },
+  {
+   "hanzi": "遭到",
+   "pinyin": "zāodào",
+   "hanViet": "tao đáo",
+   "pos": "Động từ",
+   "vi": "bị (việc xấu)",
+   "example": {
+    "hanzi": "遭到拒绝",
+    "pinyin": "zāodào jùjué",
+    "vi": "bị từ chối"
+   }
+  },
+  {
+   "hanzi": "受到",
+   "pinyin": "shòudào",
+   "hanViet": "thụ đáo",
+   "pos": "Động từ",
+   "vi": "nhận được, bị",
+   "example": {
+    "hanzi": "受到欢迎",
+    "pinyin": "shòudào huānyíng",
+    "vi": "được hoan nghênh"
+   }
+  },
+  {
+   "hanzi": "监管",
+   "pinyin": "jiānguǎn",
+   "hanViet": "giám quản",
+   "pos": "Động từ",
+   "vi": "giám sát quản lý",
+   "example": {
+    "hanzi": "加强监管",
+    "pinyin": "jiāqiáng jiānguǎn",
+    "vi": "tăng cường giám sát"
+   }
+  },
+  {
+   "hanzi": "简洁",
+   "pinyin": "jiǎnjié",
+   "hanViet": "giản khiết",
+   "pos": "Tính từ",
+   "vi": "ngắn gọn",
+   "example": {
+    "hanzi": "语言简洁",
+    "pinyin": "yǔyán jiǎnjié",
+    "vi": "ngôn ngữ ngắn gọn"
+   }
+  },
+  {
+   "hanzi": "评估",
+   "pinyin": "pínggū",
+   "hanViet": "bình cổ",
+   "pos": "Động từ",
+   "vi": "đánh giá",
+   "example": {
+    "hanzi": "风险评估",
+    "pinyin": "fēngxiǎn pínggū",
+    "vi": "đánh giá rủi ro"
+   }
+  },
+  {
+   "hanzi": "塑料袋",
+   "pinyin": "sùliàodài",
+   "hanViet": "tố liệu đại",
+   "pos": "Danh từ",
+   "vi": "túi ni lông",
+   "example": {
+    "hanzi": "少用塑料袋",
+    "pinyin": "shǎo yòng sùliàodài",
+    "vi": "dùng ít túi ni lông"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "评估 nghĩa là gì?",
+   "options": [
+    "nhận được",
+    "giám sát quản lý",
+    "đánh giá",
+    "bị (việc xấu)"
+   ],
+   "answer": 2,
+   "explain": "评估 (pínggū): đánh giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao văn nghị luận thường làm mờ \"tôi\"?",
+   "options": [
+    "Để tăng tính khách quan",
+    "Để viết dài hơn",
+    "Để tránh sai ngữ pháp"
+   ],
+   "answer": 0,
+   "explain": "议论文追求客观."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"遭到\" thường dùng cho việc gì?",
+   "options": [
+    "Việc không tốt",
+    "Việc tốt",
+    "Mọi việc như nhau"
+   ],
+   "answer": 0,
+   "explain": "遭到多用于不好的事."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "淡化",
+     "làm mờ"
+    ],
+    [
+     "被动",
+     "bị động"
+    ],
+    [
+     "塑料袋",
+     "túi ni lông"
+    ],
+    [
+     "简洁",
+     "ngắn gọn"
+    ]
+   ],
+   "explain": "淡化 làm mờ · 被动 bị động · 塑料袋 túi ni lông · 简洁 ngắn gọn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào là câu vô chủ dùng để đề xuất?",
+   "options": [
+    "有必要减少塑料袋的使用",
+    "我觉得大家应该少用塑料袋",
+    "塑料袋很多"
+   ],
+   "answer": 0,
+   "explain": "有必要…… mở đầu, không có chủ ngữ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这一发现为学术界",
+   "after": "重视。",
+   "options": [
+    "所",
+    "被",
+    "让"
+   ],
+   "answer": 0,
+   "vi": "Phát hiện này được giới học thuật coi trọng.",
+   "explain": "为……所 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "有必要",
+    "重新评估",
+    "这一政策"
+   ],
+   "vi": "Cần thiết phải đánh giá lại chính sách này.",
+   "explain": "有必要 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "被动",
+   "answer": "bèidòng",
+   "vi": "bị động",
+   "explain": "被动 đọc là bèidòng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "遭到",
+   "answer": "zāodào",
+   "vi": "bị (việc xấu)",
+   "explain": "遭到 đọc là zāodào."
+  }
+ ]
+}

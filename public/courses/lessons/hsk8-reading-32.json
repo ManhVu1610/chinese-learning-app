@@ -1,0 +1,308 @@
+{
+ "id": "hsk8-reading-32",
+ "course": "hsk8",
+ "module": "reading",
+ "number": 32,
+ "title": "Văn ngôn: ngụ ngôn cổ",
+ "desc": "Đọc ngụ ngôn cổ \"Thủ chu đãi thố\" (ôm cây đợi thỏ) bằng văn ngôn kèm dịch hiện đại, học hư từ 而, 因, 复.",
+ "grammar": "寓言",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "宋人有耕者，田中有株。",
+   "pinyin": "Sòng rén yǒu gēng zhě, tián zhōng yǒu zhū.",
+   "vi": "Người nước Tống có kẻ cày ruộng, trong ruộng có một gốc cây."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "兔走触株，折颈而死。",
+   "pinyin": "Tù zǒu chù zhū, zhé jǐng ér sǐ.",
+   "vi": "Có con thỏ chạy va vào gốc cây, gãy cổ mà chết."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "因释其耒而守株，冀复得兔。",
+   "pinyin": "Yīn shì qí lěi ér shǒu zhū, jì fù dé tù.",
+   "vi": "Người ấy bèn bỏ cày mà canh gốc cây, mong lại được thỏ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "兔不可复得，而身为宋国笑。",
+   "pinyin": "Tù bù kě fù dé, ér shēn wéi Sòng guó xiào.",
+   "vi": "Thỏ không thể có lại được, còn bản thân thì bị cả nước Tống chê cười."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "用现代汉语来说：一个宋国农民偶然捡到一只撞死的兔子，从此不再种地，天天守在树桩旁。",
+   "pinyin": "Yòng xiàndài Hànyǔ lái shuō: yí gè Sòng guó nóngmín ǒurán jiǎn dào yì zhī zhuàng sǐ de tùzi, cóngcǐ bú zài zhòng dì, tiāntiān shǒu zài shùzhuāng páng.",
+   "vi": "Nói bằng tiếng Hán hiện đại: một nông dân nước Tống tình cờ nhặt được con thỏ đâm chết, từ đó không trồng trọt nữa, ngày ngày canh bên gốc cây."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "这个寓言出自《韩非子》，原本是讽刺那些死守旧法、不知变通的统治者。",
+   "pinyin": "Zhège yùyán chūzì \"Hánfēizǐ\", yuánběn shì fěngcì nàxiē sǐ shǒu jiù fǎ, bù zhī biàntōng de tǒngzhìzhě.",
+   "vi": "Ngụ ngôn này xuất xứ từ sách \"Hàn Phi Tử\", vốn để châm biếm những kẻ cai trị khư khư giữ phép cũ, không biết biến thông."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "今天，“守株待兔”多用来比喻不主动努力，而心存侥幸、希望不劳而获的人。",
+   "pinyin": "Jīntiān, \"shǒu zhū dài tù\" duō yòng lái bǐyù bù zhǔdòng nǔlì, ér xīn cún jiǎoxìng, xīwàng bù láo ér huò de rén.",
+   "vi": "Ngày nay, \"ôm cây đợi thỏ\" thường dùng để ví người không chủ động cố gắng, mà mong cầu may, muốn không làm mà hưởng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "可见，同一个成语，其含义也会随着时代而发生变化。",
+   "pinyin": "Kějiàn, tóng yí gè chéngyǔ, qí hányì yě huì suízhe shídài ér fāshēng biànhuà.",
+   "vi": "Có thể thấy, cùng một thành ngữ, hàm ý của nó cũng thay đổi theo thời đại."
+  }
+ ],
+ "lecture": [
+  "Câu 1–4: nguyên văn văn ngôn, rất cô đọng; mỗi chữ thường là một từ.",
+  "Hư từ: 而 nối hai động tác (折颈而死, 释其耒而守株); 因 = bèn, nhân đó; 复 = lại; 为……笑 = bị … cười (bị động).",
+  "Câu 5: dịch sang hiện đại (用现代汉语来说).",
+  "Câu 6–8: xuất xứ, nghĩa gốc (讽刺) và nghĩa ngày nay (比喻), kết luận nghĩa thành ngữ biến đổi."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bị … (văn ngôn)",
+   "formula": "为 + A + 所/∅ + V",
+   "examples": [
+    {
+     "hanzi": "身为宋国笑。",
+     "pinyin": "Shēn wéi Sòng guó xiào.",
+     "vi": "Bản thân bị nước Tống chê cười."
+    },
+    {
+     "hanzi": "不为外物所动。",
+     "pinyin": "Bù wéi wài wù suǒ dòng.",
+     "vi": "Không bị ngoại vật lay động."
+    }
+   ]
+  },
+  {
+   "title": "Ví với",
+   "formula": "……用来比喻……",
+   "examples": [
+    {
+     "hanzi": "“画蛇添足”用来比喻多此一举。",
+     "pinyin": "\"Huà shé tiān zú\" yòng lái bǐyù duō cǐ yì jǔ.",
+     "vi": "\"Vẽ rắn thêm chân\" dùng để ví việc làm thừa."
+    },
+    {
+     "hanzi": "“井底之蛙”用来比喻见识短浅的人。",
+     "pinyin": "\"Jǐng dǐ zhī wā\" yòng lái bǐyù jiànshi duǎnqiǎn de rén.",
+     "vi": "\"Ếch ngồi đáy giếng\" dùng để ví người hiểu biết nông cạn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "株 = gốc cây; 耒 = cái cày; 冀 = mong; 复 = lại; 为……笑 = bị … cười. Văn ngôn ngắn nhưng hàm súc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "寓言",
+   "pinyin": "yùyán",
+   "hanViet": "ngụ ngôn",
+   "pos": "Danh từ",
+   "vi": "ngụ ngôn",
+   "example": {
+    "hanzi": "寓言故事",
+    "pinyin": "yùyán gùshi",
+    "vi": "truyện ngụ ngôn"
+   }
+  },
+  {
+   "hanzi": "耕",
+   "pinyin": "gēng",
+   "hanViet": "canh",
+   "pos": "Động từ",
+   "vi": "cày ruộng",
+   "example": {
+    "hanzi": "耕田",
+    "pinyin": "gēng tián",
+    "vi": "cày ruộng"
+   }
+  },
+  {
+   "hanzi": "冀",
+   "pinyin": "jì",
+   "hanViet": "ký",
+   "pos": "Động từ",
+   "vi": "mong (văn ngôn)",
+   "example": {
+    "hanzi": "冀复得兔",
+    "pinyin": "jì fù dé tù",
+    "vi": "mong lại được thỏ"
+   }
+  },
+  {
+   "hanzi": "讽刺",
+   "pinyin": "fěngcì",
+   "hanViet": "phúng thích",
+   "pos": "Động từ",
+   "vi": "châm biếm",
+   "example": {
+    "hanzi": "讽刺社会现象",
+    "pinyin": "fěngcì shèhuì xiànxiàng",
+    "vi": "châm biếm hiện tượng xã hội"
+   }
+  },
+  {
+   "hanzi": "变通",
+   "pinyin": "biàntōng",
+   "hanViet": "biến thông",
+   "pos": "Động từ",
+   "vi": "linh hoạt, biến báo",
+   "example": {
+    "hanzi": "不知变通",
+    "pinyin": "bù zhī biàntōng",
+    "vi": "không biết linh hoạt"
+   }
+  },
+  {
+   "hanzi": "侥幸",
+   "pinyin": "jiǎoxìng",
+   "hanViet": "kiểu hạnh",
+   "pos": "Tính từ",
+   "vi": "may mắn, cầu may",
+   "example": {
+    "hanzi": "心存侥幸",
+    "pinyin": "xīn cún jiǎoxìng",
+    "vi": "mang tâm lý cầu may"
+   }
+  },
+  {
+   "hanzi": "不劳而获",
+   "pinyin": "bù láo ér huò",
+   "hanViet": "bất lao nhi hoạch",
+   "pos": "Thành ngữ",
+   "vi": "không làm mà hưởng",
+   "example": {
+    "hanzi": "想不劳而获",
+    "pinyin": "xiǎng bù láo ér huò",
+    "vi": "muốn không làm mà hưởng"
+   }
+  },
+  {
+   "hanzi": "比喻",
+   "pinyin": "bǐyù",
+   "hanViet": "tỷ dụ",
+   "pos": "Động từ",
+   "vi": "ví von",
+   "example": {
+    "hanzi": "打个比喻",
+    "pinyin": "dǎ gè bǐyù",
+    "vi": "lấy một ví dụ so sánh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "耕 nghĩa là gì?",
+   "options": [
+    "may mắn",
+    "mong (văn ngôn)",
+    "ngụ ngôn",
+    "cày ruộng"
+   ],
+   "answer": 3,
+   "explain": "耕 (gēng): cày ruộng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong \"因释其耒而守株\", người nông dân làm gì?",
+   "options": [
+    "Bỏ cày mà canh gốc cây",
+    "Cày ruộng chăm hơn",
+    "Bán con thỏ"
+   ],
+   "answer": 0,
+   "explain": "释其耒 = bỏ cày; 守株 = canh gốc cây."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày nay \"守株待兔\" ví với ai?",
+   "options": [
+    "Người cầu may, muốn không làm mà hưởng",
+    "Người rất chăm chỉ",
+    "Người giỏi săn bắn"
+   ],
+   "answer": 0,
+   "explain": "心存侥幸、希望不劳而获的人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "冀",
+     "mong (văn ngôn)"
+    ],
+    [
+     "比喻",
+     "ví von"
+    ],
+    [
+     "寓言",
+     "ngụ ngôn"
+    ],
+    [
+     "不劳而获",
+     "không làm mà hưởng"
+    ]
+   ],
+   "explain": "冀 mong (văn ngôn) · 比喻 ví von · 寓言 ngụ ngôn · 不劳而获 không làm mà hưởng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "“井底之蛙”用来",
+   "after": "见识短浅的人。",
+   "options": [
+    "比喻",
+    "讽刺",
+    "变通"
+   ],
+   "answer": 0,
+   "vi": "\"Ếch ngồi đáy giếng\" dùng để ví người hiểu biết nông cạn.",
+   "explain": "用来比喻."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "成语的含义",
+    "会随着时代",
+    "而发生变化"
+   ],
+   "vi": "Hàm ý thành ngữ thay đổi theo thời đại.",
+   "explain": "随着……而……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "讽刺",
+   "answer": "fěngcì",
+   "vi": "châm biếm",
+   "explain": "讽刺 đọc là fěngcì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "用现代汉语来说：一个宋国农民偶然捡到一只撞死的兔子，从此不再种地，天天守在树桩旁。",
+   "pinyin": "Yòng xiàndài Hànyǔ lái shuō: yí gè Sòng guó nóngmín ǒurán jiǎn dào yì zhī zhuàng sǐ de tùzi, cóngcǐ bú zài zhòng dì, tiāntiān shǒu zài shùzhuāng páng.",
+   "vi": "Nói bằng tiếng Hán hiện đại: một nông dân nước Tống tình cờ nhặt được con thỏ đâm chết, từ đó không trồng trọt nữa, ngày ngày canh bên gốc cây."
+  }
+ ]
+}

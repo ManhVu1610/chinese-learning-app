@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-54",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 54,
+ "title": "Ôn tập tổng hợp (2)",
+ "desc": "Ôn tổng hợp nửa sau khóa: chủ đề chuyên sâu, phiên dịch chuyên ngành, diễn thuyết, thành ngữ – văn ngôn, các dạng đề nói HSK 8.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "后半部分内容很多，我们用“一句话总结”来复习。专题讨论的关键是什么？",
+   "pinyin": "Hòu bàn bùfen nèiróng hěn duō, wǒmen yòng \"yí jù huà zǒngjié\" lái fùxí. Zhuāntí tǎolùn de guānjiàn shì shénme?",
+   "vi": "Nửa sau nội dung rất nhiều, mình ôn bằng \"tổng kết một câu\". Mấu chốt của thảo luận chuyên đề là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "观点要平衡，既看到机遇也看到挑战，比如“人工智能是助手而不是对手”。",
+   "pinyin": "Guāndiǎn yào pínghéng, jì kàndào jīyù yě kàndào tiǎozhàn, bǐrú \"réngōng zhìnéng shì zhùshǒu ér bú shì duìshǒu\".",
+   "vi": "Quan điểm phải cân bằng, vừa thấy cơ hội vừa thấy thách thức, như \"AI là trợ thủ chứ không phải đối thủ\"."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "口译呢？",
+   "pinyin": "Kǒuyì ne?",
+   "vi": "Phiên dịch thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "忠实、准确、流畅；数字要换算，术语要提前准备，长句要化整为零。",
+   "pinyin": "Zhōngshí, zhǔnquè, liúchàng; shùzì yào huànsuàn, shùyǔ yào tíqián zhǔnbèi, chángjù yào huà zhěng wéi líng.",
+   "vi": "Trung thành, chính xác, trôi chảy; số phải quy đổi, thuật ngữ chuẩn bị trước, câu dài phải chia nhỏ."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "演讲呢？",
+   "pinyin": "Yǎnjiǎng ne?",
+   "vi": "Diễn thuyết thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "故事开场，论据支撑，排比收尾；遇到意外，临危不乱，幽默化解。",
+   "pinyin": "Gùshi kāichǎng, lùnjù zhīchēng, páibǐ shōuwěi; yùdào yìwài, lín wēi bú luàn, yōumò huàjiě.",
+   "vi": "Mở bằng câu chuyện, luận cứ chống đỡ, kết bằng câu điệp; gặp sự cố thì gặp nguy không loạn, hóa giải bằng hài hước."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "最后，考试的四种题型？",
+   "pinyin": "Zuìhòu, kǎoshì de sì zhǒng tíxíng?",
+   "vi": "Cuối cùng, bốn dạng đề thi?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "复述讲座、读后评论、图表分析和论辩题，再加上口译题。万变不离其宗：结构清晰，观点明确，表达得体。",
+   "pinyin": "Fùshù jiǎngzuò, dú hòu pínglùn, túbiǎo fēnxī hé lùnbiàn tí, zài jiā shàng kǒuyì tí. Wàn biàn bù lí qí zōng: jiégòu qīngxī, guāndiǎn míngquè, biǎodá détǐ.",
+   "vi": "Thuật lại bài giảng, bình luận sau khi đọc, phân tích biểu đồ và câu tranh luận, thêm câu phiên dịch. Thiên biến vạn hóa không rời gốc: cấu trúc rõ, quan điểm rõ, diễn đạt phù hợp."
+  }
+ ],
+ "lecture": [
+  "Chủ đề chuyên sâu: 观点平衡 / 既看到机遇也看到挑战 / 不在于……而在于.",
+  "Phiên dịch: 忠实、准确、流畅 / 换算数字 / 准备术语 / 化整为零.",
+  "Diễn thuyết: 故事开场 → 论据支撑 → 排比收尾 / 临危不乱，幽默化解.",
+  "Đề thi: 复述、读后评论、图表分析、论辩、口译 – 万变不离其宗."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vừa thấy… vừa thấy…",
+   "formula": "既 + V + A，也 + V + B",
+   "examples": [
+    {
+     "hanzi": "我们既要看到成绩，也要看到不足。",
+     "pinyin": "Wǒmen jì yào kàndào chéngjì, yě yào kàndào bùzú.",
+     "vi": "Chúng ta vừa phải thấy thành tích, vừa phải thấy thiếu sót."
+    },
+    {
+     "hanzi": "他既懂技术，也懂管理。",
+     "pinyin": "Tā jì dǒng jìshù, yě dǒng guǎnlǐ.",
+     "vi": "Anh ấy vừa hiểu kỹ thuật, vừa hiểu quản lý."
+    }
+   ]
+  },
+  {
+   "title": "Thiên biến vạn hóa không rời gốc",
+   "formula": "万变不离其宗",
+   "examples": [
+    {
+     "hanzi": "题型再多，万变不离其宗。",
+     "pinyin": "Tíxíng zài duō, wàn biàn bù lí qí zōng.",
+     "vi": "Dạng đề nhiều mấy, thiên biến vạn hóa vẫn không rời gốc."
+    },
+    {
+     "hanzi": "时尚千变万化，但万变不离其宗。",
+     "pinyin": "Shíshàng qiān biàn wàn huà, dàn wàn biàn bù lí qí zōng.",
+     "vi": "Thời trang biến hóa muôn vẻ, nhưng không rời gốc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "平衡 = cân bằng; 支撑 = chống đỡ; 化解 = hóa giải; 万变不离其宗 = thiên biến vạn hóa không rời gốc; 得体 = phù hợp."
+ ],
+ "vocab": [
+  {
+   "hanzi": "机遇",
+   "pinyin": "jīyù",
+   "hanViet": "cơ ngộ",
+   "pos": "Danh từ",
+   "vi": "cơ hội",
+   "example": {
+    "hanzi": "抓住机遇",
+    "pinyin": "zhuāzhù jīyù",
+    "vi": "nắm bắt cơ hội"
+   }
+  },
+  {
+   "hanzi": "挑战",
+   "pinyin": "tiǎozhàn",
+   "hanViet": "khiêu chiến",
+   "pos": "Danh từ",
+   "vi": "thách thức",
+   "example": {
+    "hanzi": "迎接挑战",
+    "pinyin": "yíngjiē tiǎozhàn",
+    "vi": "đón nhận thách thức"
+   }
+  },
+  {
+   "hanzi": "支撑",
+   "pinyin": "zhīchēng",
+   "hanViet": "chi xanh",
+   "pos": "Động từ",
+   "vi": "chống đỡ, hỗ trợ",
+   "example": {
+    "hanzi": "数据支撑",
+    "pinyin": "shùjù zhīchēng",
+    "vi": "số liệu hỗ trợ"
+   }
+  },
+  {
+   "hanzi": "意外",
+   "pinyin": "yìwài",
+   "hanViet": "ý ngoại",
+   "pos": "Danh từ",
+   "vi": "sự cố bất ngờ",
+   "example": {
+    "hanzi": "发生意外",
+    "pinyin": "fāshēng yìwài",
+    "vi": "xảy ra sự cố"
+   }
+  },
+  {
+   "hanzi": "化解",
+   "pinyin": "huàjiě",
+   "hanViet": "hóa giải",
+   "pos": "Động từ",
+   "vi": "hóa giải",
+   "example": {
+    "hanzi": "化解矛盾",
+    "pinyin": "huàjiě máodùn",
+    "vi": "hóa giải mâu thuẫn"
+   }
+  },
+  {
+   "hanzi": "题型",
+   "pinyin": "tíxíng",
+   "hanViet": "đề hình",
+   "pos": "Danh từ",
+   "vi": "dạng đề",
+   "example": {
+    "hanzi": "常见题型",
+    "pinyin": "chángjiàn tíxíng",
+    "vi": "dạng đề thường gặp"
+   }
+  },
+  {
+   "hanzi": "万变不离其宗",
+   "pinyin": "wàn biàn bù lí qí zōng",
+   "hanViet": "vạn biến bất ly kỳ tông",
+   "pos": "Thành ngữ",
+   "vi": "thiên biến vạn hóa không rời gốc",
+   "example": {
+    "hanzi": "方法万变不离其宗",
+    "pinyin": "fāngfǎ wàn biàn bù lí qí zōng",
+    "vi": "phương pháp biến hóa vẫn không rời gốc"
+   }
+  },
+  {
+   "hanzi": "明确",
+   "pinyin": "míngquè",
+   "hanViet": "minh xác",
+   "pos": "Tính từ",
+   "vi": "rõ ràng",
+   "example": {
+    "hanzi": "目标明确",
+    "pinyin": "mùbiāo míngquè",
+    "vi": "mục tiêu rõ ràng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Theo Mỹ Linh, mấu chốt của thảo luận chuyên đề là gì?",
+   "audio": "观点要平衡，既看到机遇也看到挑战，比如“人工智能是助手而不是对手”。",
+   "options": [
+    "Quan điểm cân bằng",
+    "Nói càng dài càng tốt",
+    "Chỉ nói mặt tích cực"
+   ],
+   "answer": 0,
+   "explain": "观点要平衡."
+  },
+  {
+   "type": "choice",
+   "prompt": "挑战 nghĩa là gì?",
+   "options": [
+    "thách thức",
+    "dạng đề",
+    "rõ ràng",
+    "cơ hội"
+   ],
+   "answer": 0,
+   "explain": "挑战 (tiǎozhàn): thách thức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn nói dù nhiều dạng đề nhưng nguyên tắc vẫn vậy, bạn nói:",
+   "options": [
+    "万变不离其宗。",
+    "题型太多了，没办法。",
+    "我不知道。"
+   ],
+   "answer": 0,
+   "explain": "万变不离其宗."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài diễn thuyết nên kết thúc bằng gì?",
+   "options": [
+    "Câu điệp (排比)",
+    "Một câu xin lỗi",
+    "Im lặng"
+   ],
+   "answer": 0,
+   "explain": "排比收尾."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "机遇",
+     "cơ hội"
+    ],
+    [
+     "挑战",
+     "thách thức"
+    ],
+    [
+     "题型",
+     "dạng đề"
+    ],
+    [
+     "万变不离其宗",
+     "thiên biến vạn hóa không rời gốc"
+    ]
+   ],
+   "explain": "机遇 cơ hội · 挑战 thách thức · 题型 dạng đề · 万变不离其宗 thiên biến vạn hóa không rời gốc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们既要看到成绩",
+    "也要看到",
+    "不足"
+   ],
+   "vi": "Chúng ta vừa phải thấy thành tích, vừa phải thấy thiếu sót.",
+   "explain": "既……也……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "万变不离其宗",
+   "answer": "wàn biàn bù lí qí zōng",
+   "vi": "thiên biến vạn hóa không rời gốc",
+   "explain": "万变不离其宗 đọc là wàn biàn bù lí qí zōng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "后半部分内容很多，我们用“一句话总结”来复习。专题讨论的关键是什么？",
+   "pinyin": "Hòu bàn bùfen nèiróng hěn duō, wǒmen yòng \"yí jù huà zǒngjié\" lái fùxí. Zhuāntí tǎolùn de guānjiàn shì shénme?",
+   "vi": "Nửa sau nội dung rất nhiều, mình ôn bằng \"tổng kết một câu\". Mấu chốt của thảo luận chuyên đề là gì?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "观点要平衡，既看到机遇也看到挑战，比如“人工智能是助手而不是对手”。",
+   "pinyin": "Guāndiǎn yào pínghéng, jì kàndào jīyù yě kàndào tiǎozhàn, bǐrú \"réngōng zhìnéng shì zhùshǒu ér bú shì duìshǒu\".",
+   "vi": "Quan điểm phải cân bằng, vừa thấy cơ hội vừa thấy thách thức, như \"AI là trợ thủ chứ không phải đối thủ\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "复述讲座、读后评论、图表分析和论辩题，再加上口译题。万变不离其宗：结构清晰，观点明确，表达得体。",
+   "pinyin": "Fùshù jiǎngzuò, dú hòu pínglùn, túbiǎo fēnxī hé lùnbiàn tí, zài jiā shàng kǒuyì tí. Wàn biàn bù lí qí zōng: jiégòu qīngxī, guāndiǎn míngquè, biǎodá détǐ.",
+   "vi": "Thuật lại bài giảng, bình luận sau khi đọc, phân tích biểu đồ và câu tranh luận, thêm câu phiên dịch. Thiên biến vạn hóa không rời gốc: cấu trúc rõ, quan điểm rõ, diễn đạt phù hợp."
+  }
+ ]
+}

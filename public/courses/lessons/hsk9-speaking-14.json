@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-14",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 14,
+ "title": "Phỏng vấn tuyển dụng cấp cao",
+ "desc": "Trả lời phỏng vấn vị trí quản lý: tầm nhìn, thành tích bằng số liệu, xử lý câu hỏi khó về thất bại và mức lương. Luyện: 带领, 实现……增长, 吸取教训.",
+ "grammar": "高管面试",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "阮女士，您应聘的是东南亚区域总监。请谈谈您最有代表性的业绩。",
+   "pinyin": "Ruǎn nǚshì, nín yìngpìn de shì Dōngnányà qūyù zǒngjiān. Qǐng tántan nín zuì yǒu dàibiǎoxìng de yèjì.",
+   "vi": "Chị Nguyễn, chị ứng tuyển vị trí giám đốc khu vực Đông Nam Á. Xin nói về thành tích tiêu biểu nhất của chị."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "过去三年，我带领十二人的团队开拓越南市场，实现了年均百分之四十的销售增长。",
+   "pinyin": "Guòqù sān nián, wǒ dàilǐng shí'èr rén de tuánduì kāituò Yuènán shìchǎng, shíxiàn le niánjūn bǎi fēn zhī sìshí de xiāoshòu zēngzhǎng.",
+   "vi": "Ba năm qua, tôi dẫn dắt đội 12 người mở rộng thị trường Việt Nam, đạt mức tăng trưởng doanh số bình quân 40% mỗi năm."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "那您经历过最大的失败是什么？",
+   "pinyin": "Nà nín jīnglì guo zuì dà de shībài shì shénme?",
+   "vi": "Vậy thất bại lớn nhất chị từng trải qua là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一次新品上市，我低估了本地口味差异，结果销量远低于预期。",
+   "pinyin": "Yí cì xīnpǐn shàngshì, wǒ dīgū le běndì kǒuwèi chāyì, jiéguǒ xiāoliàng yuǎn dī yú yùqī.",
+   "vi": "Một lần ra mắt sản phẩm mới, tôi đánh giá thấp khác biệt khẩu vị địa phương, kết quả doanh số thấp hơn nhiều so với kỳ vọng."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "您从中学到了什么？",
+   "pinyin": "Nín cóng zhōng xué dào le shénme?",
+   "vi": "Chị học được gì từ đó?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我吸取了教训：任何决策都要以调研数据为依据。后来我们建立了试点机制，成功率明显提高。",
+   "pinyin": "Wǒ xīqǔ le jiàoxùn: rènhé juécè dōu yào yǐ diàoyán shùjù wéi yījù. Hòulái wǒmen jiànlì le shìdiǎn jīzhì, chénggōng lǜ míngxiǎn tígāo.",
+   "vi": "Tôi đã rút ra bài học: mọi quyết sách đều phải lấy số liệu khảo sát làm căn cứ. Sau đó chúng tôi lập cơ chế thí điểm, tỷ lệ thành công tăng rõ rệt."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "最后，您对薪酬有什么期望？",
+   "pinyin": "Zuìhòu, nín duì xīnchóu yǒu shénme qīwàng?",
+   "vi": "Cuối cùng, chị có kỳ vọng gì về lương thưởng?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我更看重发展空间。薪酬方面，我相信贵公司会根据岗位职责和行业水平给出合理方案。",
+   "pinyin": "Wǒ gèng kànzhòng fāzhǎn kōngjiān. Xīnchóu fāngmiàn, wǒ xiāngxìn guì gōngsī huì gēnjù gǎngwèi zhízé hé hángyè shuǐpíng gěi chū hélǐ fāng'àn.",
+   "vi": "Tôi coi trọng không gian phát triển hơn. Về lương thưởng, tôi tin quý công ty sẽ đưa ra phương án hợp lý dựa trên trách nhiệm vị trí và mặt bằng ngành."
+  }
+ ],
+ "lecture": [
+  "Nói thành tích theo công thức: hành động (带领……) + kết quả có số liệu (实现……增长).",
+  "Nói về thất bại: nêu thật → nguyên nhân → bài học → thay đổi cụ thể.",
+  "Lương: nói khéo, ưu tiên 发展空间, dựa vào 行业水平.",
+  "贵公司 = quý công ty (lịch sự khi nói về công ty đối phương)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đạt được tăng trưởng",
+   "formula": "实现 + (số liệu) + 的 + 增长",
+   "examples": [
+    {
+     "hanzi": "公司去年实现了百分之二十的利润增长。",
+     "pinyin": "Gōngsī qùnián shíxiàn le bǎi fēn zhī èrshí de lìrùn zēngzhǎng.",
+     "vi": "Năm ngoái công ty đạt mức tăng trưởng lợi nhuận 20%."
+    },
+    {
+     "hanzi": "出口额实现了两位数增长。",
+     "pinyin": "Chūkǒu é shíxiàn le liǎng wèi shù zēngzhǎng.",
+     "vi": "Kim ngạch xuất khẩu đạt tăng trưởng hai con số."
+    }
+   ]
+  },
+  {
+   "title": "Lấy… làm căn cứ",
+   "formula": "以 + A + 为 + 依据/基础/核心",
+   "examples": [
+    {
+     "hanzi": "判决必须以事实为依据。",
+     "pinyin": "Pànjué bìxū yǐ shìshí wéi yījù.",
+     "vi": "Phán quyết phải lấy sự thật làm căn cứ."
+    },
+    {
+     "hanzi": "我们以客户需求为核心设计产品。",
+     "pinyin": "Wǒmen yǐ kèhù xūqiú wéi héxīn shèjì chǎnpǐn.",
+     "vi": "Chúng tôi thiết kế sản phẩm lấy nhu cầu khách hàng làm cốt lõi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "总监 = giám đốc (bộ phận/khu vực); 试点 = thí điểm; 薪酬 = lương thưởng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "总监",
+   "pinyin": "zǒngjiān",
+   "hanViet": "tổng giám",
+   "pos": "Danh từ",
+   "vi": "giám đốc (khu vực, bộ phận)",
+   "example": {
+    "hanzi": "市场总监",
+    "pinyin": "shìchǎng zǒngjiān",
+    "vi": "giám đốc marketing"
+   }
+  },
+  {
+   "hanzi": "业绩",
+   "pinyin": "yèjì",
+   "hanViet": "nghiệp tích",
+   "pos": "Danh từ",
+   "vi": "thành tích",
+   "example": {
+    "hanzi": "业绩突出",
+    "pinyin": "yèjì tūchū",
+    "vi": "thành tích nổi bật"
+   }
+  },
+  {
+   "hanzi": "带领",
+   "pinyin": "dàilǐng",
+   "hanViet": "đới lĩnh",
+   "pos": "Động từ",
+   "vi": "dẫn dắt",
+   "example": {
+    "hanzi": "带领团队",
+    "pinyin": "dàilǐng tuánduì",
+    "vi": "dẫn dắt đội ngũ"
+   }
+  },
+  {
+   "hanzi": "开拓",
+   "pinyin": "kāituò",
+   "hanViet": "khai thác",
+   "pos": "Động từ",
+   "vi": "mở rộng, khai phá",
+   "example": {
+    "hanzi": "开拓市场",
+    "pinyin": "kāituò shìchǎng",
+    "vi": "mở rộng thị trường"
+   }
+  },
+  {
+   "hanzi": "低估",
+   "pinyin": "dīgū",
+   "hanViet": "đê cổ",
+   "pos": "Động từ",
+   "vi": "đánh giá thấp",
+   "example": {
+    "hanzi": "低估对手",
+    "pinyin": "dīgū duìshǒu",
+    "vi": "đánh giá thấp đối thủ"
+   }
+  },
+  {
+   "hanzi": "吸取",
+   "pinyin": "xīqǔ",
+   "hanViet": "hấp thủ",
+   "pos": "Động từ",
+   "vi": "rút ra (bài học)",
+   "example": {
+    "hanzi": "吸取教训",
+    "pinyin": "xīqǔ jiàoxùn",
+    "vi": "rút ra bài học"
+   }
+  },
+  {
+   "hanzi": "试点",
+   "pinyin": "shìdiǎn",
+   "hanViet": "thí điểm",
+   "pos": "Danh từ",
+   "vi": "thí điểm",
+   "example": {
+    "hanzi": "试点项目",
+    "pinyin": "shìdiǎn xiàngmù",
+    "vi": "dự án thí điểm"
+   }
+  },
+  {
+   "hanzi": "薪酬",
+   "pinyin": "xīnchóu",
+   "hanViet": "tân thù",
+   "pos": "Danh từ",
+   "vi": "lương thưởng",
+   "example": {
+    "hanzi": "薪酬待遇",
+    "pinyin": "xīnchóu dàiyù",
+    "vi": "chế độ lương thưởng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mức tăng trưởng doanh số bình quân là bao nhiêu?",
+   "audio": "我带领十二人的团队开拓越南市场，实现了年均百分之四十的销售增长。",
+   "options": [
+    "40% mỗi năm",
+    "12% mỗi năm",
+    "14% mỗi năm"
+   ],
+   "answer": 0,
+   "explain": "年均百分之四十."
+  },
+  {
+   "type": "choice",
+   "prompt": "薪酬 nghĩa là gì?",
+   "options": [
+    "lương thưởng",
+    "dẫn dắt",
+    "thành tích",
+    "đánh giá thấp"
+   ],
+   "answer": 0,
+   "explain": "薪酬 (xīnchóu): lương thưởng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi được hỏi về thất bại, nên trả lời theo trình tự:",
+   "options": [
+    "Sự thật, nguyên nhân, bài học, thay đổi",
+    "Né tránh câu hỏi",
+    "Đổ lỗi cho đồng nghiệp"
+   ],
+   "answer": 0,
+   "explain": "吸取教训 + thay đổi cụ thể."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh trả lời câu hỏi lương thế nào?",
+   "options": [
+    "Ưu tiên phát triển, tin công ty trả hợp lý",
+    "Đòi mức lương cao nhất",
+    "Nói không cần lương"
+   ],
+   "answer": 0,
+   "explain": "更看重发展空间."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "带领",
+     "dẫn dắt"
+    ],
+    [
+     "业绩",
+     "thành tích"
+    ],
+    [
+     "吸取",
+     "rút ra (bài học)"
+    ],
+    [
+     "总监",
+     "giám đốc (khu vực"
+    ]
+   ],
+   "explain": "带领 dẫn dắt · 业绩 thành tích · 吸取 rút ra (bài học) · 总监 giám đốc (khu vực."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "判决",
+    "必须以事实",
+    "为依据"
+   ],
+   "vi": "Phán quyết phải lấy sự thật làm căn cứ.",
+   "explain": "以……为依据."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "开拓",
+   "answer": "kāituò",
+   "vi": "mở rộng",
+   "explain": "开拓 đọc là kāituò."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "过去三年，我带领十二人的团队开拓越南市场，实现了年均百分之四十的销售增长。",
+   "pinyin": "Guòqù sān nián, wǒ dàilǐng shí'èr rén de tuánduì kāituò Yuènán shìchǎng, shíxiàn le niánjūn bǎi fēn zhī sìshí de xiāoshòu zēngzhǎng.",
+   "vi": "Ba năm qua, tôi dẫn dắt đội 12 người mở rộng thị trường Việt Nam, đạt mức tăng trưởng doanh số bình quân 40% mỗi năm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我吸取了教训：任何决策都要以调研数据为依据。后来我们建立了试点机制，成功率明显提高。",
+   "pinyin": "Wǒ xīqǔ le jiàoxùn: rènhé juécè dōu yào yǐ diàoyán shùjù wéi yījù. Hòulái wǒmen jiànlì le shìdiǎn jīzhì, chénggōng lǜ míngxiǎn tígāo.",
+   "vi": "Tôi đã rút ra bài học: mọi quyết sách đều phải lấy số liệu khảo sát làm căn cứ. Sau đó chúng tôi lập cơ chế thí điểm, tỷ lệ thành công tăng rõ rệt."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我更看重发展空间。薪酬方面，我相信贵公司会根据岗位职责和行业水平给出合理方案。",
+   "pinyin": "Wǒ gèng kànzhòng fāzhǎn kōngjiān. Xīnchóu fāngmiàn, wǒ xiāngxìn guì gōngsī huì gēnjù gǎngwèi zhízé hé hángyè shuǐpíng gěi chū hélǐ fāng'àn.",
+   "vi": "Tôi coi trọng không gian phát triển hơn. Về lương thưởng, tôi tin quý công ty sẽ đưa ra phương án hợp lý dựa trên trách nhiệm vị trí và mặt bằng ngành."
+  }
+ ]
+}

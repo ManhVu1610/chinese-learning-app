@@ -1,0 +1,303 @@
+{
+ "id": "hsk7-writing-41",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 41,
+ "title": "Dịch: thành ngữ và tục ngữ",
+ "desc": "Luyện dịch thành ngữ, tục ngữ tiếng Việt sang tiếng Trung: tìm thành ngữ tương đương, dịch nghĩa khi không có tương đương, tránh dịch từng chữ.",
+ "grammar": "成语俗语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "翻译俗语有三种办法：找对应的成语、意译、直译加解释。你先试试\"Có công mài sắt, có ngày nên kim\"。",
+   "pinyin": "Fānyì súyǔ yǒu sān zhǒng bànfǎ: zhǎo duìyìng de chéngyǔ, yìyì, zhíyì jiā jiěshì. Nǐ xiān shìshi \"Có công mài sắt, có ngày nên kim\".",
+   "vi": "Dịch tục ngữ có ba cách: tìm thành ngữ tương ứng, dịch ý, dịch sát kèm giải thích. Em thử trước câu \"Có công mài sắt, có ngày nên kim\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这个简单，中文正好有\"只要功夫深，铁杵磨成针\"，意思和形象几乎一样。",
+   "pinyin": "Zhège jiǎndān, Zhōngwén zhènghǎo yǒu \"zhǐyào gōngfu shēn, tiěchǔ mó chéng zhēn\", yìsi hé xíngxiàng jīhū yíyàng.",
+   "vi": "Câu này dễ, tiếng Trung vừa hay có \"只要功夫深，铁杵磨成针\", ý nghĩa và hình ảnh gần như giống hệt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。那\"Ăn quả nhớ kẻ trồng cây\"呢？",
+   "pinyin": "Hěn hǎo. Nà \"Ăn quả nhớ kẻ trồng cây\" ne?",
+   "vi": "Rất tốt. Thế còn \"Ăn quả nhớ kẻ trồng cây\"?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "中文有\"饮水思源\"，形象不同，一个是水，一个是果子，但意思都是不忘本、懂感恩。",
+   "pinyin": "Zhōngwén yǒu \"yǐn shuǐ sī yuán\", xíngxiàng bù tóng, yí gè shì shuǐ, yí gè shì guǒzi, dàn yìsi dōu shì bú wàng běn, dǒng gǎn'ēn.",
+   "vi": "Tiếng Trung có \"饮水思源\", hình ảnh khác, một là nước, một là quả, nhưng ý đều là không quên gốc, biết ơn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，意思对等比形象对等更重要。如果实在找不到，就用意译，比如\"Nước đến chân mới nhảy\"译成\"事到临头才着急\"。",
+   "pinyin": "Duì, yìsi duìděng bǐ xíngxiàng duìděng gèng zhòngyào. Rúguǒ shízài zhǎo bú dào, jiù yòng yìyì, bǐrú \"Nước đến chân mới nhảy\" yì chéng \"shì dào líntóu cái zháojí\".",
+   "vi": "Đúng, tương đương về ý quan trọng hơn tương đương về hình ảnh. Nếu thật sự không tìm được thì dịch ý, ví dụ \"Nước đến chân mới nhảy\" dịch là \"事到临头才着急\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "其实中文也有\"临时抱佛脚\"，意思很接近。看来平时要多积累中越成语的对照。",
+   "pinyin": "Qíshí Zhōngwén yě yǒu \"línshí bào fójiǎo\", yìsi hěn jiējìn. Kànlái píngshí yào duō jīlěi Zhōng-Yuè chéngyǔ de duìzhào.",
+   "vi": "Thật ra tiếng Trung cũng có \"临时抱佛脚\", ý rất gần. Xem ra bình thường phải tích lũy nhiều cặp thành ngữ Trung – Việt đối chiếu."
+  }
+ ],
+ "lecture": [
+  "Ba cách: tìm thành ngữ tương ứng → dịch ý → dịch sát kèm giải thích.",
+  "Tương đương về ý quan trọng hơn tương đương về hình ảnh.",
+  "Ví dụ: Có công mài sắt… = 铁杵磨成针; Ăn quả nhớ kẻ trồng cây ≈ 饮水思源.",
+  "Nước đến chân mới nhảy ≈ 临时抱佛脚 / 事到临头才着急."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chỉ cần… thì…",
+   "formula": "只要……，就……",
+   "examples": [
+    {
+     "hanzi": "只要坚持下去，就一定能成功。",
+     "pinyin": "Zhǐyào jiānchí xiàqù, jiù yídìng néng chénggōng.",
+     "vi": "Chỉ cần kiên trì thì nhất định thành công."
+    }
+   ]
+  },
+  {
+   "title": "Đến lúc việc tới nơi mới…",
+   "formula": "事到临头才……",
+   "examples": [
+    {
+     "hanzi": "他总是事到临头才开始准备。",
+     "pinyin": "Tā zǒngshì shì dào líntóu cái kāishǐ zhǔnbèi.",
+     "vi": "Anh ấy luôn việc đến nơi mới bắt đầu chuẩn bị."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "俗语 = tục ngữ; 饮水思源 = uống nước nhớ nguồn; 临时抱佛脚 = nước đến chân mới nhảy; 对等 = tương đương."
+ ],
+ "vocab": [
+  {
+   "hanzi": "俗语",
+   "pinyin": "súyǔ",
+   "hanViet": "tục ngữ",
+   "pos": "Danh từ",
+   "vi": "tục ngữ",
+   "example": {
+    "hanzi": "民间俗语",
+    "pinyin": "mínjiān súyǔ",
+    "vi": "tục ngữ dân gian"
+   }
+  },
+  {
+   "hanzi": "成语",
+   "pinyin": "chéngyǔ",
+   "hanViet": "thành ngữ",
+   "pos": "Danh từ",
+   "vi": "thành ngữ",
+   "example": {
+    "hanzi": "四字成语",
+    "pinyin": "sì zì chéngyǔ",
+    "vi": "thành ngữ bốn chữ"
+   }
+  },
+  {
+   "hanzi": "饮水思源",
+   "pinyin": "yǐn shuǐ sī yuán",
+   "hanViet": "ẩm thủy tư nguyên",
+   "pos": "Thành ngữ",
+   "vi": "uống nước nhớ nguồn",
+   "example": {
+    "hanzi": "做人要饮水思源",
+    "pinyin": "zuòrén yào yǐn shuǐ sī yuán",
+    "vi": "làm người phải uống nước nhớ nguồn"
+   }
+  },
+  {
+   "hanzi": "形象",
+   "pinyin": "xíngxiàng",
+   "hanViet": "hình tượng",
+   "pos": "Danh từ",
+   "vi": "hình ảnh",
+   "example": {
+    "hanzi": "形象生动",
+    "pinyin": "xíngxiàng shēngdòng",
+    "vi": "hình ảnh sinh động"
+   }
+  },
+  {
+   "hanzi": "对等",
+   "pinyin": "duìděng",
+   "hanViet": "đối đẳng",
+   "pos": "Tính từ",
+   "vi": "tương đương",
+   "example": {
+    "hanzi": "意思对等",
+    "pinyin": "yìsi duìděng",
+    "vi": "tương đương về nghĩa"
+   }
+  },
+  {
+   "hanzi": "感恩",
+   "pinyin": "gǎn'ēn",
+   "hanViet": "cảm ân",
+   "pos": "Động từ",
+   "vi": "biết ơn",
+   "example": {
+    "hanzi": "学会感恩",
+    "pinyin": "xuéhuì gǎn'ēn",
+    "vi": "học cách biết ơn"
+   }
+  },
+  {
+   "hanzi": "积累",
+   "pinyin": "jīlěi",
+   "hanViet": "tích lũy",
+   "pos": "Động từ",
+   "vi": "tích lũy",
+   "example": {
+    "hanzi": "积累经验",
+    "pinyin": "jīlěi jīngyàn",
+    "vi": "tích lũy kinh nghiệm"
+   }
+  },
+  {
+   "hanzi": "对照",
+   "pinyin": "duìzhào",
+   "hanViet": "đối chiếu",
+   "pos": "Động từ",
+   "vi": "đối chiếu",
+   "example": {
+    "hanzi": "中越对照",
+    "pinyin": "Zhōng-Yuè duìzhào",
+    "vi": "đối chiếu Trung – Việt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "感恩 nghĩa là gì?",
+   "options": [
+    "biết ơn",
+    "tích lũy",
+    "uống nước nhớ nguồn",
+    "tương đương"
+   ],
+   "answer": 0,
+   "explain": "感恩 (gǎn'ēn): biết ơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Có công mài sắt, có ngày nên kim\" tương ứng với câu nào?",
+   "options": [
+    "只要功夫深，铁杵磨成针",
+    "饮水思源",
+    "临时抱佛脚"
+   ],
+   "answer": 0,
+   "explain": "Ý và hình ảnh gần như giống hệt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi dịch thành ngữ, điều gì quan trọng hơn?",
+   "options": [
+    "Tương đương về ý",
+    "Tương đương về hình ảnh",
+    "Số chữ bằng nhau"
+   ],
+   "answer": 0,
+   "explain": "意思对等比形象对等更重要."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "感恩",
+     "biết ơn"
+    ],
+    [
+     "积累",
+     "tích lũy"
+    ],
+    [
+     "成语",
+     "thành ngữ"
+    ],
+    [
+     "对照",
+     "đối chiếu"
+    ]
+   ],
+   "explain": "感恩 biết ơn · 积累 tích lũy · 成语 thành ngữ · 对照 đối chiếu."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Ăn quả nhớ kẻ trồng cây\" gần nghĩa với thành ngữ nào?",
+   "options": [
+    "饮水思源",
+    "画蛇添足",
+    "对牛弹琴"
+   ],
+   "answer": 0,
+   "explain": "Đều nói về lòng biết ơn, không quên gốc."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他总是事到",
+   "after": "才开始准备。",
+   "options": [
+    "临头",
+    "开头",
+    "回头"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy luôn việc đến nơi mới bắt đầu chuẩn bị.",
+   "explain": "事到临头."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "只要坚持下去",
+    "就一定",
+    "能成功"
+   ],
+   "vi": "Chỉ cần kiên trì thì nhất định thành công.",
+   "explain": "只要……，就……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "积累",
+   "answer": "jīlěi",
+   "vi": "tích lũy",
+   "explain": "积累 đọc là jīlěi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "成语",
+   "answer": "chéngyǔ",
+   "vi": "thành ngữ",
+   "explain": "成语 đọc là chéngyǔ."
+  }
+ ]
+}

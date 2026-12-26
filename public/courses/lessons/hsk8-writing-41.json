@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-41",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 41,
+ "title": "Viết bình luận sách và phim",
+ "desc": "Học viết bình luận sách và phim (书评影评): giới thiệu ngắn, không kể hết nội dung, đánh giá có tiêu chí, nêu cả ưu và nhược điểm.",
+ "grammar": "书评影评",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，我想给虚构电影《雨季的渡口》写一篇影评，可我总是不知不觉就把剧情全讲完了。",
+   "pinyin": "Lǎoshī, wǒ xiǎng gěi xūgòu diànyǐng \"Yǔjì de Dùkǒu\" xiě yì piān yǐngpíng, kě wǒ zǒngshì bù zhī bù jué jiù bǎ jùqíng quán jiǎng wán le.",
+   "vi": "Cô ơi, em muốn viết bài bình luận phim hư cấu \"Bến đò mùa mưa\", nhưng em cứ bất giác kể hết cả cốt truyện."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "这是最常见的毛病。影评不是剧情复述，介绍部分两三句就够了，重点是\"评\"。",
+   "pinyin": "Zhè shì zuì chángjiàn de máobìng. Yǐngpíng bú shì jùqíng fùshù, jièshào bùfen liǎng sān jù jiù gòu le, zhòngdiǎn shì \"píng\".",
+   "vi": "Đây là lỗi thường gặp nhất. Bình luận phim không phải kể lại cốt truyện, phần giới thiệu hai ba câu là đủ, trọng tâm là \"bình\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"评\"可以从哪些方面入手？",
+   "pinyin": "Nà \"píng\" kěyǐ cóng nǎxiē fāngmiàn rùshǒu?",
+   "vi": "Vậy \"bình\" có thể bắt đầu từ những mặt nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "电影可以看叙事结构、人物塑造、镜头语言和主题深度；书可以看语言风格、人物和思想内涵。",
+   "pinyin": "Diànyǐng kěyǐ kàn xùshì jiégòu, rénwù sùzào, jìngtóu yǔyán hé zhǔtí shēndù; shū kěyǐ kàn yǔyán fēnggé, rénwù hé sīxiǎng nèihán.",
+   "vi": "Phim có thể xem kết cấu kể chuyện, xây dựng nhân vật, ngôn ngữ ống kính và chiều sâu chủ đề; sách có thể xem phong cách ngôn ngữ, nhân vật và nội hàm tư tưởng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我觉得这部片子的长镜头很美，但后半部分节奏拖沓。可以两方面都写吗？",
+   "pinyin": "Wǒ juéde zhè bù piānzi de cháng jìngtóu hěn měi, dàn hòu bàn bùfen jiézòu tuōtà. Kěyǐ liǎng fāngmiàn dōu xiě ma?",
+   "vi": "Em thấy những cảnh quay dài của phim này rất đẹp, nhưng nửa sau nhịp phim lê thê. Có thể viết cả hai mặt không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "当然。有褒有贬，评论才可信。可以写\"瑕不掩瑜\"：缺点存在，但掩盖不了它的光彩。",
+   "pinyin": "Dāngrán. Yǒu bāo yǒu biǎn, pínglùn cái kěxìn. Kěyǐ xiě \"xiá bù yǎn yú\": quēdiǎn cúnzài, dàn yǎngài bù liǎo tā de guāngcǎi.",
+   "vi": "Tất nhiên. Có khen có chê, bình luận mới đáng tin. Có thể viết \"vết nhỏ không che được ngọc\": khuyết điểm có tồn tại, nhưng không che lấp được ánh sáng của nó."
+  }
+ ],
+ "lecture": [
+  "Bình luận không phải 复述剧情; giới thiệu 2–3 câu, trọng tâm là \"评\".",
+  "Tiêu chí phim: 叙事结构, 人物塑造, 镜头语言, 主题深度.",
+  "Tiêu chí sách: 语言风格, 人物, 思想内涵.",
+  "Có khen có chê (有褒有贬); 瑕不掩瑜 khi ưu điểm nổi trội."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bất giác",
+   "formula": "不知不觉(地) + V",
+   "examples": [
+    {
+     "hanzi": "不知不觉，一年就过去了。",
+     "pinyin": "Bù zhī bù jué, yì nián jiù guòqù le.",
+     "vi": "Bất giác một năm đã trôi qua."
+    }
+   ]
+  },
+  {
+   "title": "Vết nhỏ không che được ngọc",
+   "formula": "……瑕不掩瑜",
+   "examples": [
+    {
+     "hanzi": "这部作品虽有不足，但瑕不掩瑜。",
+     "pinyin": "Zhè bù zuòpǐn suī yǒu bùzú, dàn xiá bù yǎn yú.",
+     "vi": "Tác phẩm này tuy có thiếu sót, nhưng vết nhỏ không che được ngọc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "影评 = bình luận phim; 书评 = bình luận sách; 复述 = kể lại; 镜头语言 = ngôn ngữ ống kính; 拖沓 = lê thê; 瑕不掩瑜 = vết nhỏ không che được ngọc. Tên phim là hư cấu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "影评",
+   "pinyin": "yǐngpíng",
+   "hanViet": "ảnh bình",
+   "pos": "Danh từ",
+   "vi": "bình luận phim",
+   "example": {
+    "hanzi": "写影评",
+    "pinyin": "xiě yǐngpíng",
+    "vi": "viết bình luận phim"
+   }
+  },
+  {
+   "hanzi": "剧情",
+   "pinyin": "jùqíng",
+   "hanViet": "kịch tình",
+   "pos": "Danh từ",
+   "vi": "cốt truyện",
+   "example": {
+    "hanzi": "剧情简介",
+    "pinyin": "jùqíng jiǎnjiè",
+    "vi": "tóm tắt cốt truyện"
+   }
+  },
+  {
+   "hanzi": "复述",
+   "pinyin": "fùshù",
+   "hanViet": "phục thuật",
+   "pos": "Động từ",
+   "vi": "kể lại",
+   "example": {
+    "hanzi": "复述课文",
+    "pinyin": "fùshù kèwén",
+    "vi": "kể lại bài khóa"
+   }
+  },
+  {
+   "hanzi": "入手",
+   "pinyin": "rùshǒu",
+   "hanViet": "nhập thủ",
+   "pos": "Động từ",
+   "vi": "bắt tay vào, bắt đầu từ",
+   "example": {
+    "hanzi": "从细节入手",
+    "pinyin": "cóng xìjié rùshǒu",
+    "vi": "bắt đầu từ chi tiết"
+   }
+  },
+  {
+   "hanzi": "镜头",
+   "pinyin": "jìngtóu",
+   "hanViet": "kính đầu",
+   "pos": "Danh từ",
+   "vi": "ống kính, cảnh quay",
+   "example": {
+    "hanzi": "长镜头",
+    "pinyin": "cháng jìngtóu",
+    "vi": "cảnh quay dài"
+   }
+  },
+  {
+   "hanzi": "内涵",
+   "pinyin": "nèihán",
+   "hanViet": "nội hàm",
+   "pos": "Danh từ",
+   "vi": "nội hàm",
+   "example": {
+    "hanzi": "思想内涵",
+    "pinyin": "sīxiǎng nèihán",
+    "vi": "nội hàm tư tưởng"
+   }
+  },
+  {
+   "hanzi": "拖沓",
+   "pinyin": "tuōtà",
+   "hanViet": "tha đạp",
+   "pos": "Tính từ",
+   "vi": "lê thê, rề rà",
+   "example": {
+    "hanzi": "节奏拖沓",
+    "pinyin": "jiézòu tuōtà",
+    "vi": "nhịp lê thê"
+   }
+  },
+  {
+   "hanzi": "瑕不掩瑜",
+   "pinyin": "xiá bù yǎn yú",
+   "hanViet": "hà bất yểm du",
+   "pos": "Thành ngữ",
+   "vi": "vết nhỏ không che được ngọc",
+   "example": {
+    "hanzi": "此书瑕不掩瑜",
+    "pinyin": "cǐ shū xiá bù yǎn yú",
+    "vi": "cuốn sách này tì vết nhỏ không che được giá trị"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "内涵 nghĩa là gì?",
+   "options": [
+    "nội hàm",
+    "lê thê",
+    "kể lại",
+    "ống kính"
+   ],
+   "answer": 0,
+   "explain": "内涵 (nèihán): nội hàm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lỗi thường gặp nhất khi viết bình luận phim là gì?",
+   "options": [
+    "Kể lại hết cốt truyện",
+    "Viết quá ngắn",
+    "Không có tên phim"
+   ],
+   "answer": 0,
+   "explain": "影评不是剧情复述."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tiêu chí nào dùng để bình phim?",
+   "options": [
+    "Ngôn ngữ ống kính",
+    "Giá vé",
+    "Số rạp chiếu"
+   ],
+   "answer": 0,
+   "explain": "叙事结构、人物塑造、镜头语言和主题深度."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "内涵",
+     "nội hàm"
+    ],
+    [
+     "拖沓",
+     "lê thê"
+    ],
+    [
+     "剧情",
+     "cốt truyện"
+    ],
+    [
+     "瑕不掩瑜",
+     "vết nhỏ không che được ngọc"
+    ]
+   ],
+   "explain": "内涵 nội hàm · 拖沓 lê thê · 剧情 cốt truyện · 瑕不掩瑜 vết nhỏ không che được ngọc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao nên có khen có chê?",
+   "options": [
+    "Bình luận mới đáng tin",
+    "Để bài dài hơn",
+    "Vì giám khảo thích chê"
+   ],
+   "answer": 0,
+   "explain": "有褒有贬，评论才可信."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这部作品虽有不足，但",
+   "after": "。",
+   "options": [
+    "瑕不掩瑜",
+    "不知不觉",
+    "节奏拖沓"
+   ],
+   "answer": 0,
+   "vi": "Tác phẩm tuy có thiếu sót nhưng vết nhỏ không che được ngọc.",
+   "explain": "瑕不掩瑜."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这部片子的",
+    "后半部分",
+    "节奏拖沓"
+   ],
+   "vi": "Nửa sau của bộ phim nhịp lê thê.",
+   "explain": "拖沓."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "拖沓",
+   "answer": "tuōtà",
+   "vi": "lê thê",
+   "explain": "拖沓 đọc là tuōtà."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "剧情",
+   "answer": "jùqíng",
+   "vi": "cốt truyện",
+   "explain": "剧情 đọc là jùqíng."
+  }
+ ]
+}

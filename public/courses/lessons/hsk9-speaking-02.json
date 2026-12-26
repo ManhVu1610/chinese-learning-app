@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-02",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 2,
+ "title": "Phát biểu chính sách công",
+ "desc": "Trình bày một chính sách công: bối cảnh, mục tiêu, biện pháp, hiệu quả dự kiến. Luyện các mẫu: 旨在, 着力, 力争, 预计.",
+ "grammar": "政策发言",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "美玲，假设你是市政府发言人，要介绍一项新的养老政策，你会怎么开头？",
+   "pinyin": "Měilíng, jiǎshè nǐ shì shì zhèngfǔ fāyánrén, yào jièshào yí xiàng xīn de yǎnglǎo zhèngcè, nǐ huì zěnme kāitóu?",
+   "vi": "Mỹ Linh, giả sử cậu là người phát ngôn của chính quyền thành phố, phải giới thiệu một chính sách dưỡng lão mới, cậu sẽ mở đầu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"随着人口老龄化加剧，居家养老的需求日益突出。为此，市政府出台了《社区养老服务实施方案》。\"",
+   "pinyin": "\"Suízhe rénkǒu lǎolínghuà jiājù, jūjiā yǎnglǎo de xūqiú rìyì tūchū. Wèi cǐ, shì zhèngfǔ chūtái le 'Shèqū Yǎnglǎo Fúwù Shíshī Fāng'àn'.\"",
+   "vi": "\"Cùng với già hóa dân số ngày càng sâu, nhu cầu dưỡng lão tại nhà ngày càng nổi bật. Vì vậy, chính quyền thành phố đã ban hành 'Phương án triển khai dịch vụ dưỡng lão cộng đồng'.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "先讲背景，很好。目标呢？",
+   "pinyin": "Xiān jiǎng bèijǐng, hěn hǎo. Mùbiāo ne?",
+   "vi": "Nói bối cảnh trước, rất tốt. Còn mục tiêu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"该方案旨在让老年人在家门口就能享受到便捷的照护服务。\"",
+   "pinyin": "\"Gāi fāng'àn zhǐ zài ràng lǎoniánrén zài jiā ménkǒu jiù néng xiǎngshòu dào biànjié de zhàohù fúwù.\"",
+   "vi": "\"Phương án này nhằm giúp người cao tuổi ngay trước cửa nhà đã được hưởng dịch vụ chăm sóc tiện lợi.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "具体措施要分条说。",
+   "pinyin": "Jùtǐ cuòshī yào fēn tiáo shuō.",
+   "vi": "Biện pháp cụ thể phải nói theo từng điều."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"我们将着力做好三件事：第一，建设社区养老服务中心；第二，培训专业护理人员；第三，推广智能呼叫设备。\"",
+   "pinyin": "\"Wǒmen jiāng zhuólì zuò hǎo sān jiàn shì: dì yī, jiànshè shèqū yǎnglǎo fúwù zhōngxīn; dì èr, péixùn zhuānyè hùlǐ rényuán; dì sān, tuīguǎng zhìnéng hūjiào shèbèi.\"",
+   "vi": "\"Chúng tôi sẽ dồn sức làm tốt ba việc: thứ nhất, xây trung tâm dịch vụ dưỡng lão cộng đồng; thứ hai, đào tạo nhân viên chăm sóc chuyên nghiệp; thứ ba, phổ biến thiết bị gọi khẩn cấp thông minh.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "最后说预期效果。",
+   "pinyin": "Zuìhòu shuō yùqī xiàoguǒ.",
+   "vi": "Cuối cùng nói hiệu quả dự kiến."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"预计到明年底，全市社区养老服务覆盖率将达到百分之九十，力争让每位老人老有所依。\"",
+   "pinyin": "\"Yùjì dào míngnián dǐ, quán shì shèqū yǎnglǎo fúwù fùgàilǜ jiāng dádào bǎi fēn zhī jiǔshí, lìzhēng ràng měi wèi lǎorén lǎo yǒu suǒ yī.\"",
+   "vi": "\"Dự kiến đến cuối năm sau, tỷ lệ bao phủ dịch vụ dưỡng lão cộng đồng toàn thành phố sẽ đạt 90%, phấn đấu để mỗi người già đều có chỗ dựa khi về già.\""
+  }
+ ],
+ "lecture": [
+  "Cấu trúc phát biểu chính sách: bối cảnh (随着……) → mục tiêu (旨在……) → biện pháp (第一、第二、第三) → hiệu quả (预计……).",
+  "着力 + động từ = dồn sức làm; 力争 = phấn đấu đạt được.",
+  "为此 = vì vậy, để làm điều đó (nối bối cảnh và hành động).",
+  "老有所依 = người già có chỗ dựa — cụm hay dùng trong văn bản chính sách."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dồn sức / phấn đấu",
+   "formula": "着力 + động từ；力争 + mục tiêu",
+   "examples": [
+    {
+     "hanzi": "我们将着力解决群众最关心的问题。",
+     "pinyin": "Wǒmen jiāng zhuólì jiějué qúnzhòng zuì guānxīn de wèntí.",
+     "vi": "Chúng tôi sẽ dồn sức giải quyết vấn đề người dân quan tâm nhất."
+    },
+    {
+     "hanzi": "力争在三年内实现全面覆盖。",
+     "pinyin": "Lìzhēng zài sān nián nèi shíxiàn quánmiàn fùgài.",
+     "vi": "Phấn đấu trong ba năm bao phủ toàn diện."
+    }
+   ]
+  },
+  {
+   "title": "Dự kiến",
+   "formula": "预计 + thời gian + 将……",
+   "examples": [
+    {
+     "hanzi": "预计明年将有十万人受益。",
+     "pinyin": "Yùjì míngnián jiāng yǒu shí wàn rén shòuyì.",
+     "vi": "Dự kiến năm sau sẽ có một trăm nghìn người hưởng lợi."
+    },
+    {
+     "hanzi": "预计工程将于年底完工。",
+     "pinyin": "Yùjì gōngchéng jiāng yú niándǐ wángōng.",
+     "vi": "Dự kiến công trình sẽ hoàn thành vào cuối năm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "居家养老 = dưỡng lão tại nhà; 覆盖率 = tỷ lệ bao phủ; 老有所依 = già có chỗ dựa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "养老",
+   "pinyin": "yǎnglǎo",
+   "hanViet": "dưỡng lão",
+   "pos": "Động từ",
+   "vi": "dưỡng lão",
+   "example": {
+    "hanzi": "养老服务",
+    "pinyin": "yǎnglǎo fúwù",
+    "vi": "dịch vụ dưỡng lão"
+   }
+  },
+  {
+   "hanzi": "加剧",
+   "pinyin": "jiājù",
+   "hanViet": "gia kịch",
+   "pos": "Động từ",
+   "vi": "tăng thêm, trầm trọng hơn",
+   "example": {
+    "hanzi": "矛盾加剧",
+    "pinyin": "máodùn jiājù",
+    "vi": "mâu thuẫn gay gắt hơn"
+   }
+  },
+  {
+   "hanzi": "为此",
+   "pinyin": "wèi cǐ",
+   "hanViet": "vị thử",
+   "pos": "Liên từ",
+   "vi": "vì vậy, vì điều đó",
+   "example": {
+    "hanzi": "为此我们决定",
+    "pinyin": "wèi cǐ wǒmen juédìng",
+    "vi": "vì vậy chúng tôi quyết định"
+   }
+  },
+  {
+   "hanzi": "照护",
+   "pinyin": "zhàohù",
+   "hanViet": "chiếu hộ",
+   "pos": "Động từ",
+   "vi": "chăm sóc",
+   "example": {
+    "hanzi": "照护老人",
+    "pinyin": "zhàohù lǎorén",
+    "vi": "chăm sóc người già"
+   }
+  },
+  {
+   "hanzi": "着力",
+   "pinyin": "zhuólì",
+   "hanViet": "trước lực",
+   "pos": "Động từ",
+   "vi": "dồn sức",
+   "example": {
+    "hanzi": "着力推进",
+    "pinyin": "zhuólì tuījìn",
+    "vi": "dồn sức thúc đẩy"
+   }
+  },
+  {
+   "hanzi": "护理",
+   "pinyin": "hùlǐ",
+   "hanViet": "hộ lý",
+   "pos": "Động từ",
+   "vi": "chăm sóc, điều dưỡng",
+   "example": {
+    "hanzi": "护理人员",
+    "pinyin": "hùlǐ rényuán",
+    "vi": "nhân viên điều dưỡng"
+   }
+  },
+  {
+   "hanzi": "覆盖率",
+   "pinyin": "fùgàilǜ",
+   "hanViet": "phúc cái suất",
+   "pos": "Danh từ",
+   "vi": "tỷ lệ bao phủ",
+   "example": {
+    "hanzi": "网络覆盖率",
+    "pinyin": "wǎngluò fùgàilǜ",
+    "vi": "tỷ lệ phủ sóng mạng"
+   }
+  },
+  {
+   "hanzi": "力争",
+   "pinyin": "lìzhēng",
+   "hanViet": "lực tranh",
+   "pos": "Động từ",
+   "vi": "phấn đấu",
+   "example": {
+    "hanzi": "力争上游",
+    "pinyin": "lìzhēng shàngyóu",
+    "vi": "phấn đấu vươn lên"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Dự kiến đến cuối năm sau tỷ lệ bao phủ đạt bao nhiêu?",
+   "audio": "\"预计到明年底，全市社区养老服务覆盖率将达到百分之九十，力争让每位老人老有所依。\"",
+   "options": [
+    "90%",
+    "19%",
+    "50%"
+   ],
+   "answer": 0,
+   "explain": "将达到百分之九十."
+  },
+  {
+   "type": "choice",
+   "prompt": "为此 nghĩa là gì?",
+   "options": [
+    "vì vậy",
+    "phấn đấu",
+    "chăm sóc",
+    "tỷ lệ bao phủ"
+   ],
+   "answer": 0,
+   "explain": "为此 (wèi cǐ): vì vậy, vì điều đó."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn nói \"chúng tôi sẽ dồn sức giải quyết…\", bạn dùng:",
+   "options": [
+    "我们将着力解决……",
+    "我们将贸然解决……",
+    "我们将偶尔解决……"
+   ],
+   "answer": 0,
+   "explain": "着力 = dồn sức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thứ tự trình bày chính sách mà Mỹ Linh dùng là gì?",
+   "options": [
+    "Bối cảnh, mục tiêu, biện pháp, hiệu quả",
+    "Hiệu quả, bối cảnh, mục tiêu",
+    "Biện pháp, kết luận, bối cảnh"
+   ],
+   "answer": 0,
+   "explain": "背景 → 目标 → 措施 → 效果."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "护理",
+     "chăm sóc"
+    ],
+    [
+     "为此",
+     "vì vậy"
+    ],
+    [
+     "加剧",
+     "tăng thêm"
+    ],
+    [
+     "力争",
+     "phấn đấu"
+    ]
+   ],
+   "explain": "护理 chăm sóc · 为此 vì vậy · 加剧 tăng thêm · 力争 phấn đấu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "预计工程",
+    "将于年底",
+    "完工"
+   ],
+   "vi": "Dự kiến công trình sẽ hoàn thành vào cuối năm.",
+   "explain": "预计……将……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "养老",
+   "answer": "yǎnglǎo",
+   "vi": "dưỡng lão",
+   "explain": "养老 đọc là yǎnglǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"随着人口老龄化加剧，居家养老的需求日益突出。为此，市政府出台了《社区养老服务实施方案》。\"",
+   "pinyin": "\"Suízhe rénkǒu lǎolínghuà jiājù, jūjiā yǎnglǎo de xūqiú rìyì tūchū. Wèi cǐ, shì zhèngfǔ chūtái le 'Shèqū Yǎnglǎo Fúwù Shíshī Fāng'àn'.\"",
+   "vi": "\"Cùng với già hóa dân số ngày càng sâu, nhu cầu dưỡng lão tại nhà ngày càng nổi bật. Vì vậy, chính quyền thành phố đã ban hành 'Phương án triển khai dịch vụ dưỡng lão cộng đồng'.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"我们将着力做好三件事：第一，建设社区养老服务中心；第二，培训专业护理人员；第三，推广智能呼叫设备。\"",
+   "pinyin": "\"Wǒmen jiāng zhuólì zuò hǎo sān jiàn shì: dì yī, jiànshè shèqū yǎnglǎo fúwù zhōngxīn; dì èr, péixùn zhuānyè hùlǐ rényuán; dì sān, tuīguǎng zhìnéng hūjiào shèbèi.\"",
+   "vi": "\"Chúng tôi sẽ dồn sức làm tốt ba việc: thứ nhất, xây trung tâm dịch vụ dưỡng lão cộng đồng; thứ hai, đào tạo nhân viên chăm sóc chuyên nghiệp; thứ ba, phổ biến thiết bị gọi khẩn cấp thông minh.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"预计到明年底，全市社区养老服务覆盖率将达到百分之九十，力争让每位老人老有所依。\"",
+   "pinyin": "\"Yùjì dào míngnián dǐ, quán shì shèqū yǎnglǎo fúwù fùgàilǜ jiāng dádào bǎi fēn zhī jiǔshí, lìzhēng ràng měi wèi lǎorén lǎo yǒu suǒ yī.\"",
+   "vi": "\"Dự kiến đến cuối năm sau, tỷ lệ bao phủ dịch vụ dưỡng lão cộng đồng toàn thành phố sẽ đạt 90%, phấn đấu để mỗi người già đều có chỗ dựa khi về già.\""
+  }
+ ]
+}

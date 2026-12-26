@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-53",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 53,
+ "title": "Ôn tập tổng hợp (1)",
+ "desc": "Ôn tổng hợp nửa đầu khóa: hội nghị (khai mạc, chủ trì, bình luận, bế mạc), lập luận (giả thuyết, nguyên nhân, so sánh, đề xuất), đàm phán và thuyết phục.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "我们用一个情景串联前半部分：你代表公司去一个国际论坛，既要发言，又要和合作方谈判。",
+   "pinyin": "Wǒmen yòng yí gè qíngjǐng chuànlián qián bàn bùfen: nǐ dàibiǎo gōngsī qù yí gè guójì lùntán, jì yào fāyán, yòu yào hé hézuòfāng tánpàn.",
+   "vi": "Mình dùng một tình huống xâu chuỗi nửa đầu: cậu thay mặt công ty dự một diễn đàn quốc tế, vừa phải phát biểu, vừa phải đàm phán với đối tác."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "发言部分：“值此论坛召开之际，我谨代表公司表示祝贺。当前，绿色能源已成为全球共识。”",
+   "pinyin": "Fāyán bùfen: \"Zhí cǐ lùntán zhàokāi zhī jì, wǒ jǐn dàibiǎo gōngsī biǎoshì zhùhè. Dāngqián, lǜsè néngyuán yǐ chéngwéi quánqiú gòngshí.\"",
+   "vi": "Phần phát biểu: \"Nhân dịp diễn đàn khai mạc, tôi xin thay mặt công ty gửi lời chúc mừng. Hiện nay, năng lượng xanh đã trở thành đồng thuận toàn cầu.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "分析原因呢？",
+   "pinyin": "Fēnxī yuányīn ne?",
+   "vi": "Phân tích nguyên nhân thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“表面上看是环保压力，归根结底是能源安全和经济转型的需要。”",
+   "pinyin": "\"Biǎomiàn shàng kàn shì huánbǎo yālì, guīgēn jiédǐ shì néngyuán ānquán hé jīngjì zhuǎnxíng de xūyào.\"",
+   "vi": "\"Nhìn bề ngoài là áp lực môi trường, suy cho cùng là nhu cầu an ninh năng lượng và chuyển đổi kinh tế.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "谈判时对方报价太高。",
+   "pinyin": "Tánpàn shí duìfāng bàojià tài gāo.",
+   "vi": "Khi đàm phán đối phương báo giá quá cao."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“贵方的技术我们很认可，但这个价格超出了预算。如果我们签五年合同，贵方能否下调百分之十？”",
+   "pinyin": "\"Guìfāng de jìshù wǒmen hěn rènkě, dàn zhège jiàgé chāochū le yùsuàn. Rúguǒ wǒmen qiān wǔ nián hétong, guìfāng néngfǒu xiàtiáo bǎi fēn zhī shí?\"",
+   "vi": "\"Công nghệ của quý bên chúng tôi rất công nhận, nhưng giá này vượt ngân sách. Nếu chúng tôi ký hợp đồng năm năm, quý bên có thể giảm 10% không?\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "如果谈不拢呢？",
+   "pinyin": "Rúguǒ tán bu lǒng ne?",
+   "vi": "Nếu bàn không xuôi thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“我们是不是先休息一下？其实我们在技术标准上已经达成一致，不如换个角度，考虑分期付款。”",
+   "pinyin": "\"Wǒmen shì bu shì xiān xiūxi yíxià? Qíshí wǒmen zài jìshù biāozhǔn shàng yǐjīng dáchéng yízhì, bùrú huàn gè jiǎodù, kǎolǜ fēnqī fùkuǎn.\"",
+   "vi": "\"Chúng ta có nên nghỉ một chút không? Thực ra chúng ta đã thống nhất về tiêu chuẩn kỹ thuật, hay là đổi góc nhìn, xem xét trả góp.\""
+  }
+ ],
+ "lecture": [
+  "Phát biểu: 值此……之际，我谨代表…… / 当前…… / 旨在…….",
+  "Phân tích: 表面上看……，归根结底…… / 由此可见 / 相比之下.",
+  "Đàm phán: 我们很认可……，但…… / 如果我们……，贵方能否……？",
+  "Phá bế tắc: 先休息一下 / 已经达成一致 / 不如换个角度."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bàn không xuôi",
+   "formula": "V + 不拢 / 得拢",
+   "examples": [
+    {
+     "hanzi": "双方意见谈不拢。",
+     "pinyin": "Shuāngfāng yìjiàn tán bu lǒng.",
+     "vi": "Ý kiến hai bên bàn không xuôi."
+    },
+    {
+     "hanzi": "价格谈得拢就签约。",
+     "pinyin": "Jiàgé tán de lǒng jiù qiānyuē.",
+     "vi": "Giá cả bàn xuôi thì ký hợp đồng."
+    }
+   ]
+  },
+  {
+   "title": "Đã trở thành",
+   "formula": "……已(经)成为 + N",
+   "examples": [
+    {
+     "hanzi": "绿色能源已成为全球共识。",
+     "pinyin": "Lǜsè néngyuán yǐ chéngwéi quánqiú gòngshí.",
+     "vi": "Năng lượng xanh đã trở thành đồng thuận toàn cầu."
+    },
+    {
+     "hanzi": "手机支付已经成为生活的一部分。",
+     "pinyin": "Shǒujī zhīfù yǐjīng chéngwéi shēnghuó de yí bùfen.",
+     "vi": "Thanh toán di động đã trở thành một phần cuộc sống."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "串联 = xâu chuỗi; 召开 = khai mạc, triệu tập; 能源 = năng lượng; 谈不拢 = bàn không xuôi; 分期付款 = trả góp."
+ ],
+ "vocab": [
+  {
+   "hanzi": "串联",
+   "pinyin": "chuànlián",
+   "hanViet": "xuyến liên",
+   "pos": "Động từ",
+   "vi": "xâu chuỗi, kết nối",
+   "example": {
+    "hanzi": "串联起来",
+    "pinyin": "chuànlián qǐlái",
+    "vi": "xâu chuỗi lại"
+   }
+  },
+  {
+   "hanzi": "召开",
+   "pinyin": "zhàokāi",
+   "hanViet": "triệu khai",
+   "pos": "Động từ",
+   "vi": "tổ chức (hội nghị)",
+   "example": {
+    "hanzi": "召开会议",
+    "pinyin": "zhàokāi huìyì",
+    "vi": "tổ chức hội nghị"
+   }
+  },
+  {
+   "hanzi": "祝贺",
+   "pinyin": "zhùhè",
+   "hanViet": "chúc hạ",
+   "pos": "Động từ",
+   "vi": "chúc mừng",
+   "example": {
+    "hanzi": "表示祝贺",
+    "pinyin": "biǎoshì zhùhè",
+    "vi": "bày tỏ chúc mừng"
+   }
+  },
+  {
+   "hanzi": "能源",
+   "pinyin": "néngyuán",
+   "hanViet": "năng nguyên",
+   "pos": "Danh từ",
+   "vi": "năng lượng",
+   "example": {
+    "hanzi": "绿色能源",
+    "pinyin": "lǜsè néngyuán",
+    "vi": "năng lượng xanh"
+   }
+  },
+  {
+   "hanzi": "转型",
+   "pinyin": "zhuǎnxíng",
+   "hanViet": "chuyển hình",
+   "pos": "Động từ",
+   "vi": "chuyển đổi",
+   "example": {
+    "hanzi": "经济转型",
+    "pinyin": "jīngjì zhuǎnxíng",
+    "vi": "chuyển đổi kinh tế"
+   }
+  },
+  {
+   "hanzi": "下调",
+   "pinyin": "xiàtiáo",
+   "hanViet": "hạ điều",
+   "pos": "Động từ",
+   "vi": "điều chỉnh giảm",
+   "example": {
+    "hanzi": "下调价格",
+    "pinyin": "xiàtiáo jiàgé",
+    "vi": "giảm giá"
+   }
+  },
+  {
+   "hanzi": "谈不拢",
+   "pinyin": "tán bu lǒng",
+   "hanViet": "đàm bất lũng",
+   "pos": "Cụm động từ",
+   "vi": "bàn không xuôi",
+   "example": {
+    "hanzi": "条件谈不拢",
+    "pinyin": "tiáojiàn tán bu lǒng",
+    "vi": "điều kiện bàn không xuôi"
+   }
+  },
+  {
+   "hanzi": "分期",
+   "pinyin": "fēnqī",
+   "hanViet": "phân kỳ",
+   "pos": "Động từ",
+   "vi": "chia kỳ, trả góp",
+   "example": {
+    "hanzi": "分期付款",
+    "pinyin": "fēnqī fùkuǎn",
+    "vi": "trả góp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Theo Mỹ Linh, nguyên nhân sâu xa của năng lượng xanh là gì?",
+   "audio": "表面上看是环保压力，归根结底是能源安全和经济转型的需要。",
+   "options": [
+    "An ninh năng lượng và chuyển đổi kinh tế",
+    "Chỉ vì áp lực môi trường",
+    "Vì giá dầu giảm"
+   ],
+   "answer": 0,
+   "explain": "归根结底是能源安全和经济转型."
+  },
+  {
+   "type": "choice",
+   "prompt": "分期 nghĩa là gì?",
+   "options": [
+    "chúc mừng",
+    "xâu chuỗi",
+    "tổ chức (hội nghị)",
+    "chia kỳ"
+   ],
+   "answer": 3,
+   "explain": "分期 (fēnqī): chia kỳ, trả góp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Đàm phán bế tắc, muốn đổi hướng, bạn nói:",
+   "options": [
+    "不如换个角度，考虑分期付款。",
+    "不谈了。",
+    "你们必须降价。"
+   ],
+   "answer": 0,
+   "explain": "不如换个角度."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh đề nghị điều kiện gì để đối phương giảm giá 10%?",
+   "options": [
+    "Ký hợp đồng năm năm",
+    "Trả tiền mặt ngay",
+    "Mua thêm sản phẩm khác"
+   ],
+   "answer": 0,
+   "explain": "如果我们签五年合同."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "祝贺",
+     "chúc mừng"
+    ],
+    [
+     "转型",
+     "chuyển đổi"
+    ],
+    [
+     "召开",
+     "tổ chức (hội nghị)"
+    ],
+    [
+     "谈不拢",
+     "bàn không xuôi"
+    ]
+   ],
+   "explain": "祝贺 chúc mừng · 转型 chuyển đổi · 召开 tổ chức (hội nghị) · 谈不拢 bàn không xuôi."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "手机支付",
+    "已经成为",
+    "生活的一部分"
+   ],
+   "vi": "Thanh toán di động đã trở thành một phần cuộc sống.",
+   "explain": "已经成为."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "下调",
+   "answer": "xiàtiáo",
+   "vi": "điều chỉnh giảm",
+   "explain": "下调 đọc là xiàtiáo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "发言部分：“值此论坛召开之际，我谨代表公司表示祝贺。当前，绿色能源已成为全球共识。”",
+   "pinyin": "Fāyán bùfen: \"Zhí cǐ lùntán zhàokāi zhī jì, wǒ jǐn dàibiǎo gōngsī biǎoshì zhùhè. Dāngqián, lǜsè néngyuán yǐ chéngwéi quánqiú gòngshí.\"",
+   "vi": "Phần phát biểu: \"Nhân dịp diễn đàn khai mạc, tôi xin thay mặt công ty gửi lời chúc mừng. Hiện nay, năng lượng xanh đã trở thành đồng thuận toàn cầu.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“贵方的技术我们很认可，但这个价格超出了预算。如果我们签五年合同，贵方能否下调百分之十？”",
+   "pinyin": "\"Guìfāng de jìshù wǒmen hěn rènkě, dàn zhège jiàgé chāochū le yùsuàn. Rúguǒ wǒmen qiān wǔ nián hétong, guìfāng néngfǒu xiàtiáo bǎi fēn zhī shí?\"",
+   "vi": "\"Công nghệ của quý bên chúng tôi rất công nhận, nhưng giá này vượt ngân sách. Nếu chúng tôi ký hợp đồng năm năm, quý bên có thể giảm 10% không?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“我们是不是先休息一下？其实我们在技术标准上已经达成一致，不如换个角度，考虑分期付款。”",
+   "pinyin": "\"Wǒmen shì bu shì xiān xiūxi yíxià? Qíshí wǒmen zài jìshù biāozhǔn shàng yǐjīng dáchéng yízhì, bùrú huàn gè jiǎodù, kǎolǜ fēnqī fùkuǎn.\"",
+   "vi": "\"Chúng ta có nên nghỉ một chút không? Thực ra chúng ta đã thống nhất về tiêu chuẩn kỹ thuật, hay là đổi góc nhìn, xem xét trả góp.\""
+  }
+ ]
+}

@@ -24,7 +24,9 @@
     "stories": "Truyện ngắn",
     "shadowing": "Shadowing",
     "notes": "Ghi chú học tập",
-    "strokes": "Nét bút thuận"
+    "strokes": "Nét bút thuận",
+    "progress": "Tiến độ của tôi",
+    "placement": "Kiểm tra xếp lớp"
   },
   "editor": {
     "valid_count": "{{count}} từ hợp lệ",
@@ -376,7 +378,7 @@
     "hello": "Xin chào!",
     "hello_name": "Xin chào, {{name}}!",
     "title": "Học Tiếng Trung mỗi ngày",
-    "subtitle": "Từ vựng và ngữ pháp HSK 1–6, flashcard, tra cứu Hán tự và phiếu luyện viết, tất cả ở một nơi.",
+    "subtitle": "Lộ trình HSK 1–9 với hơn 2.300 bài học, flashcard, ngữ pháp, tra chữ Hán và phiếu luyện viết, tất cả ở một nơi.",
     "start": "Học từ vựng",
     "review": "Ôn flashcard",
     "today": "Hôm nay",
@@ -395,19 +397,13 @@
     },
     "group": {
       "learn": "Học",
-      "learn_hint": "Học bài mới và ôn tập có hệ thống",
-      "lookup": "Tra cứu",
-      "lookup_hint": "Hiểu sâu từng chữ, từng âm",
-      "practice": "Luyện viết",
-      "practice_hint": "Tạo phiếu luyện viết và tập viết đúng thứ tự nét",
+      "learn_hint": "Khoá học, từ vựng, flashcard và ngữ pháp",
+      "lookup": "Tra cứu & viết",
+      "lookup_hint": "Tra chữ, phân tích, in phiếu và tập thứ tự nét",
       "drill": "Luyện tập",
-      "drill_hint": "Rèn nghe, nói và gõ với từ HSK hoặc sổ tay của bạn",
-      "personal": "Cá nhân hóa",
-      "personal_hint": "Sổ tay từ vựng và ghi chú của riêng bạn",
-      "challenge": "Thử thách",
-      "challenge_hint": "Nói nhại theo mẫu và tự kiểm tra trình độ",
-      "fun": "Giải trí",
-      "fun_hint": "Vừa chơi vừa học với trò chơi và truyện"
+      "drill_hint": "Nghe, nói, gõ, shadowing và thi thử HSK",
+      "personal": "Sổ tay & giải trí",
+      "personal_hint": "Sổ từ, ghi chú, trò chơi và truyện"
     },
     "desc": {
       "courses": "Lộ trình HSK 1–9: bài học 12 phút gồm hội thoại, ngữ pháp, từ vựng và luyện tập.",
@@ -430,10 +426,33 @@
       "shadowing": "Nghe và nói đuổi theo đoạn hội thoại để luyện ngữ điệu.",
       "notes": "Ghi lại mẹo, cấu trúc, lỗi hay gặp; tự lưu, tìm và ghim.",
       "strokes": "Xem từng nét theo đúng thứ tự và tập viết lại từng nét.",
-      "mixed": "Nghe, nói và gõ xen kẽ trong một lượt luyện."
+      "mixed": "Nghe, nói và gõ xen kẽ trong một lượt luyện.",
+      "progress": "Chuỗi ngày học, XP, bài đã xong, thẻ đã thuộc và biểu đồ 30 ngày.",
+      "placement": "Vài phút trả lời nghĩa từ HSK 1–9 để biết nên bắt đầu từ khoá nào."
     },
     "tools_title": "Công cụ học tập",
-    "quick_search": "Tra nhanh: chữ Hán, pinyin hoặc nghĩa…"
+    "quick_search": "Tra nhanh: chữ Hán, pinyin hoặc nghĩa…",
+    "start_course": "Bắt đầu khoá học",
+    "continue_course": "Tiếp tục khoá học",
+    "review_due": "Ôn {{count}} thẻ",
+    "next_title": "Bài tiếp theo",
+    "next_none": "Chọn khoá học phù hợp để bắt đầu",
+    "next_start": "Bắt đầu với HSK 1",
+    "next_done_all": "Bạn đã học xong bài này. Mở lộ trình để chọn bài mới.",
+    "streak": "Chuỗi ngày học",
+    "streak_days": "{{count}} ngày",
+    "streak_hint_none": "Học một bài hoặc ôn vài thẻ để bắt đầu chuỗi.",
+    "streak_hint_today": "Hôm nay đã học, giữ vững nhé!",
+    "streak_hint_keep": "Học hôm nay để giữ chuỗi.",
+    "goal": "Mục tiêu hôm nay",
+    "goal_points": "{{done}}/{{goal}} điểm",
+    "goal_rule": "1 bài học = 10 điểm, 1 lượt ôn thẻ = 1 điểm",
+    "goal_reached": "Đã đạt mục tiêu!",
+    "goal_choose": "Mục tiêu mỗi ngày",
+    "goal_option": "{{count}} điểm",
+    "week": "7 ngày qua",
+    "see_progress": "Xem tiến độ",
+    "placement_cta": "Chưa biết học từ đâu? Làm bài xếp lớp 3 phút →"
   },
   "vocab": {
     "search_placeholder": "Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt...",
@@ -563,7 +582,9 @@
     "firebase_missing": "Chưa cấu hình Firebase. Hãy điền các biến trong .env.local để bật đăng nhập.",
     "credits_strokes": "Dữ liệu nét bút:",
     "credits_fonts": "Font chữ: Playpen Sans (SIL OFL), AR PL UKai (Arphic Public License)",
-    "breadcrumb": "Đường dẫn"
+    "breadcrumb": "Đường dẫn",
+    "theme_dark": "Bật chế độ tối",
+    "theme_light": "Bật chế độ sáng"
   },
   "stroke": {
     "button": "Xem nét bút",
@@ -880,5 +901,58 @@
     "marked_read": "Đã đọc xong",
     "prev": "Truyện trước",
     "next": "Truyện sau"
+  },
+  "search": {
+    "open": "Tìm nhanh",
+    "placeholder": "Tìm trang, khoá học hoặc gõ chữ Hán, pinyin, nghĩa…",
+    "pages": "Trang",
+    "courses": "Khoá học",
+    "dict": "Tra “{{q}}” trong từ điển",
+    "empty": "Không thấy trang nào. Nhấn Enter để tra trong từ điển.",
+    "hint": "↑↓ để chọn · Enter để mở · Esc để đóng"
+  },
+  "progress": {
+    "local_note": "Chuỗi ngày học, khoá học và kết quả xếp lớp lưu trên trình duyệt này. Thẻ flashcard đồng bộ khi bạn đăng nhập.",
+    "streak": "Chuỗi hiện tại",
+    "best_streak": "Chuỗi dài nhất",
+    "active_days": "Số ngày đã học",
+    "xp": "Tổng XP",
+    "lessons_done": "Bài đã xong",
+    "words_known": "Từ đã thuộc",
+    "last30": "30 ngày qua",
+    "goal_line": "mục tiêu {{goal}} điểm/ngày",
+    "points": "điểm",
+    "today": "Hôm nay",
+    "courses": "Khoá học",
+    "placement": "Bài xếp lớp gợi ý bắt đầu từ HSK {{level}}.",
+    "placement_retake": "Làm lại",
+    "cards": "Flashcard từ vựng",
+    "no_cards": "Chưa có thẻ nào. Học xong một bài, từ mới sẽ tự vào đây.",
+    "stage": {
+      "new": "Mới",
+      "learning": "Đang học",
+      "young": "Đã nhớ",
+      "mature": "Thuộc lâu"
+    },
+    "reviews": "{{count}} lượt ôn",
+    "accuracy": "nhớ đúng {{pct}}%",
+    "other": "Khác",
+    "exams": "Lần thi thử HSK"
+  },
+  "placement": {
+    "intro": "Mỗi cấp có {{per}} từ, bạn chọn nghĩa đúng. Đúng từ {{pass}} câu thì lên cấp tiếp theo; dừng ở cấp đầu tiên chưa đạt.",
+    "intro_hint": "Không biết thì bấm \"Không biết\", đừng đoán, để kết quả sát với trình độ thật.",
+    "last": "Lần trước ({{date}}): nên bắt đầu từ HSK {{level}}.",
+    "start": "Bắt đầu",
+    "retake": "Làm lại",
+    "error": "Không tải được từ vựng. Kiểm tra mạng rồi thử lại.",
+    "retry": "Thử lại",
+    "question": "Câu {{n}}/{{total}}",
+    "ask": "Từ này nghĩa là gì?",
+    "dont_know": "Không biết",
+    "next": "Tiếp",
+    "result": "Bạn nên bắt đầu từ HSK {{level}}",
+    "result_hint": "Kết quả dựa trên vốn từ. Bạn vẫn có thể chọn khoá khác bất cứ lúc nào.",
+    "open_course": "Mở khoá HSK {{level}}"
   }
 }

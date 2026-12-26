@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-10",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 10,
+ "title": "Biểu đồ: so sánh nhiều chiều",
+ "desc": "Học so sánh số liệu theo nhiều chiều (theo năm, theo nhóm, theo vùng), dùng các cấu trúc so sánh văn viết.",
+ "grammar": "多维对比",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张表比较了城乡两类居民在二〇一五年和二〇二五年的人均阅读量，有两个维度：时间和地区。",
+   "pinyin": "Zhè zhāng biǎo bǐjiào le chéngxiāng liǎng lèi jūmín zài èr líng yī wǔ nián hé èr líng èr wǔ nián de rénjūn yuèdúliàng, yǒu liǎng gè wéidù: shíjiān hé dìqū.",
+   "vi": "Bảng này so sánh lượng đọc bình quân đầu người của cư dân thành thị và nông thôn năm 2015 và 2025, có hai chiều: thời gian và khu vực."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "城市从六本增至八本，农村从两本增至五本。",
+   "pinyin": "Chéngshì cóng liù běn zēng zhì bā běn, nóngcūn cóng liǎng běn zēng zhì wǔ běn.",
+   "vi": "Thành thị tăng từ 6 lên 8 cuốn, nông thôn tăng từ 2 lên 5 cuốn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "只列数字还不够。要比较：农村增幅高达百分之一百五十，远超城市的百分之三十三，城乡差距由四本缩小至三本。",
+   "pinyin": "Zhǐ liè shùzì hái bú gòu. Yào bǐjiào: nóngcūn zēngfú gāo dá bǎi fēn zhī yìbǎi wǔshí, yuǎn chāo chéngshì de bǎi fēn zhī sānshísān, chéngxiāng chājù yóu sì běn suōxiǎo zhì sān běn.",
+   "vi": "Chỉ liệt kê số là chưa đủ. Phải so sánh: mức tăng nông thôn lên tới 150%, vượt xa 33% của thành thị, khoảng cách thành thị – nông thôn thu hẹp từ 4 xuống 3 cuốn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以可以写\"农村增速明显快于城市\"，以及\"城乡差距有所缩小\"。",
+   "pinyin": "Suǒyǐ kěyǐ xiě \"nóngcūn zēngsù míngxiǎn kuài yú chéngshì\", yǐjí \"chéngxiāng chājù yǒu suǒ suōxiǎo\".",
+   "vi": "Vậy có thể viết \"tốc độ tăng của nông thôn rõ ràng nhanh hơn thành thị\", và \"khoảng cách thành thị – nông thôn có phần thu hẹp\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。\"A快于B\"\"与……相比\"\"前者……后者……\"都是书面比较句。注意区分绝对数和增幅。",
+   "pinyin": "Hěn hǎo. \"A kuài yú B\" \"yǔ... xiāngbǐ\" \"qiánzhě... hòuzhě...\" dōu shì shūmiàn bǐjiàojù. Zhùyì qūfēn juéduìshù hé zēngfú.",
+   "vi": "Rất tốt. \"A快于B\", \"与……相比\", \"前者……后者……\" đều là câu so sánh văn viết. Chú ý phân biệt số tuyệt đối và mức tăng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "城市的绝对数仍然更高，但农村的增幅更大，这两点都要写出来。",
+   "pinyin": "Chéngshì de juéduìshù réngrán gèng gāo, dàn nóngcūn de zēngfú gèng dà, zhè liǎng diǎn dōu yào xiě chūlái.",
+   "vi": "Số tuyệt đối của thành thị vẫn cao hơn, nhưng mức tăng của nông thôn lớn hơn, hai điểm này đều phải viết ra."
+  }
+ ],
+ "lecture": [
+  "Xác định các chiều so sánh (维度): thời gian, nhóm, khu vực.",
+  "Không chỉ liệt kê: tính mức tăng (增幅) và khoảng cách (差距).",
+  "Câu so sánh văn viết: A快于/高于B; 与……相比; 前者……后者…….",
+  "Phân biệt số tuyệt đối (绝对数) và mức tăng; cả hai đều nên nêu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhanh hơn (văn viết)",
+   "formula": "A + Adj + 于 + B",
+   "examples": [
+    {
+     "hanzi": "今年的增速高于去年。",
+     "pinyin": "Jīnnián de zēngsù gāo yú qùnián.",
+     "vi": "Tốc độ tăng năm nay cao hơn năm ngoái."
+    }
+   ]
+  },
+  {
+   "title": "Người trước … người sau",
+   "formula": "前者……，后者……",
+   "examples": [
+    {
+     "hanzi": "前者注重效率，后者注重公平。",
+     "pinyin": "Qiánzhě zhùzhòng xiàolǜ, hòuzhě zhùzhòng gōngpíng.",
+     "vi": "Cái trước chú trọng hiệu suất, cái sau chú trọng công bằng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "维度 = chiều; 人均 = bình quân đầu người; 增幅 = mức tăng; 差距 = khoảng cách; 绝对数 = số tuyệt đối."
+ ],
+ "vocab": [
+  {
+   "hanzi": "维度",
+   "pinyin": "wéidù",
+   "hanViet": "duy độ",
+   "pos": "Danh từ",
+   "vi": "chiều, khía cạnh",
+   "example": {
+    "hanzi": "多个维度",
+    "pinyin": "duō gè wéidù",
+    "vi": "nhiều chiều"
+   }
+  },
+  {
+   "hanzi": "人均",
+   "pinyin": "rénjūn",
+   "hanViet": "nhân quân",
+   "pos": "Danh từ",
+   "vi": "bình quân đầu người",
+   "example": {
+    "hanzi": "人均收入",
+    "pinyin": "rénjūn shōurù",
+    "vi": "thu nhập bình quân"
+   }
+  },
+  {
+   "hanzi": "增幅",
+   "pinyin": "zēngfú",
+   "hanViet": "tăng bức",
+   "pos": "Danh từ",
+   "vi": "mức tăng",
+   "example": {
+    "hanzi": "增幅较大",
+    "pinyin": "zēngfú jiào dà",
+    "vi": "mức tăng khá lớn"
+   }
+  },
+  {
+   "hanzi": "远超",
+   "pinyin": "yuǎn chāo",
+   "hanViet": "viễn siêu",
+   "pos": "Động từ",
+   "vi": "vượt xa",
+   "example": {
+    "hanzi": "远超预期",
+    "pinyin": "yuǎn chāo yùqī",
+    "vi": "vượt xa dự kiến"
+   }
+  },
+  {
+   "hanzi": "差距",
+   "pinyin": "chājù",
+   "hanViet": "sai cự",
+   "pos": "Danh từ",
+   "vi": "khoảng cách",
+   "example": {
+    "hanzi": "缩小差距",
+    "pinyin": "suōxiǎo chājù",
+    "vi": "thu hẹp khoảng cách"
+   }
+  },
+  {
+   "hanzi": "缩小",
+   "pinyin": "suōxiǎo",
+   "hanViet": "súc tiểu",
+   "pos": "Động từ",
+   "vi": "thu hẹp",
+   "example": {
+    "hanzi": "范围缩小",
+    "pinyin": "fànwéi suōxiǎo",
+    "vi": "phạm vi thu hẹp"
+   }
+  },
+  {
+   "hanzi": "前者",
+   "pinyin": "qiánzhě",
+   "hanViet": "tiền giả",
+   "pos": "Đại từ",
+   "vi": "cái trước, người trước",
+   "example": {
+    "hanzi": "前者更好",
+    "pinyin": "qiánzhě gèng hǎo",
+    "vi": "cái trước tốt hơn"
+   }
+  },
+  {
+   "hanzi": "绝对",
+   "pinyin": "juéduì",
+   "hanViet": "tuyệt đối",
+   "pos": "Tính từ",
+   "vi": "tuyệt đối",
+   "example": {
+    "hanzi": "绝对数量",
+    "pinyin": "juéduì shùliàng",
+    "vi": "số lượng tuyệt đối"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "绝对 nghĩa là gì?",
+   "options": [
+    "bình quân đầu người",
+    "tuyệt đối",
+    "cái trước",
+    "vượt xa"
+   ],
+   "answer": 1,
+   "explain": "绝对 (juéduì): tuyệt đối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bảng số liệu này có mấy chiều so sánh?",
+   "options": [
+    "Hai: thời gian và khu vực",
+    "Một: thời gian",
+    "Ba: thời gian, khu vực, giới tính"
+   ],
+   "answer": 0,
+   "explain": "有两个维度：时间和地区."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mức tăng của nông thôn là bao nhiêu?",
+   "options": [
+    "150%",
+    "33%",
+    "50%"
+   ],
+   "answer": 0,
+   "explain": "农村增幅高达百分之一百五十."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "差距",
+     "khoảng cách"
+    ],
+    [
+     "增幅",
+     "mức tăng"
+    ],
+    [
+     "维度",
+     "chiều"
+    ],
+    [
+     "远超",
+     "vượt xa"
+    ]
+   ],
+   "explain": "差距 khoảng cách · 增幅 mức tăng · 维度 chiều · 远超 vượt xa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo cô Lưu, cần chú ý phân biệt gì?",
+   "options": [
+    "Số tuyệt đối và mức tăng",
+    "Chữ phồn thể và giản thể",
+    "Biểu đồ cột và tròn"
+   ],
+   "answer": 0,
+   "explain": "注意区分绝对数和增幅."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "今年的增速高",
+   "after": "去年。",
+   "options": [
+    "于",
+    "从",
+    "对"
+   ],
+   "answer": 0,
+   "vi": "Tốc độ tăng năm nay cao hơn năm ngoái.",
+   "explain": "A高于B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "农村增速",
+    "明显快于",
+    "城市"
+   ],
+   "vi": "Tốc độ tăng nông thôn rõ ràng nhanh hơn thành thị.",
+   "explain": "A快于B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "维度",
+   "answer": "wéidù",
+   "vi": "chiều",
+   "explain": "维度 đọc là wéidù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "差距",
+   "answer": "chājù",
+   "vi": "khoảng cách",
+   "explain": "差距 đọc là chājù."
+  }
+ ]
+}

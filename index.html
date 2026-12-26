@@ -12,6 +12,15 @@
     <!-- Chỉ preload mảnh chữ Hán thông dụng nhất (~54 KB); các mảnh khác tải theo unicode-range khi cần. -->
     <link rel="preload" href="/fonts/k2-01.2c7626f4.woff2" as="font" type="font/woff2" crossorigin />
     <title>ChienHSK</title>
+    <!-- Bật chế độ tối trước khi vẽ trang (tránh nháy trắng). Người dùng tự bật; lưu ở localStorage 'theme' = 'dark'. -->
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'dark') {
+          document.documentElement.classList.add('dark')
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#1d1820')
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

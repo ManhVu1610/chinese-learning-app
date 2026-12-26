@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-12",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 12,
+ "title": "Biểu đồ đường: xu hướng",
+ "desc": "Học cách viết về biểu đồ đường: mô tả xu hướng tăng, giảm, dao động, đạt đỉnh, chạm đáy, ổn định theo thời gian, với số liệu giả định về khách du lịch.",
+ "grammar": "折线图",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张折线图显示了某海滨城市二〇一五至二〇二四年的游客人数变化。你先说说整体趋势。",
+   "pinyin": "Zhè zhāng zhéxiàntú xiǎnshì le mǒu hǎibīn chéngshì èr líng yī wǔ zhì èr líng èr sì nián de yóukè rénshù biànhuà. Nǐ xiān shuōshuo zhěngtǐ qūshì.",
+   "vi": "Biểu đồ đường này cho thấy thay đổi lượng khách của một thành phố biển từ 2015 đến 2024. Em nói xu hướng tổng thể trước đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "总体呈上升趋势，但中间有一段明显的下降。",
+   "pinyin": "Zǒngtǐ chéng shàngshēng qūshì, dàn zhōngjiān yǒu yí duàn míngxiǎn de xiàjiàng.",
+   "vi": "Tổng thể có xu hướng tăng, nhưng giữa chừng có một đoạn giảm rõ rệt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。可以这样写：\"二〇一五至二〇一九年，游客人数稳步增长，于二〇一九年达到峰值五百万人次。\"",
+   "pinyin": "Duì. Kěyǐ zhèyàng xiě: \"Èr líng yī wǔ zhì èr líng yī jiǔ nián, yóukè rénshù wěnbù zēngzhǎng, yú èr líng yī jiǔ nián dádào fēngzhí wǔbǎi wàn rén cì.\"",
+   "vi": "Đúng. Có thể viết: \"Từ 2015 đến 2019, lượng khách tăng đều đặn, đạt đỉnh 5 triệu lượt vào năm 2019.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"随后，受疫情影响，人数急剧下降，二〇二〇年跌至谷底，仅为八十万人次。\"",
+   "pinyin": "\"Suíhòu, shòu yìqíng yǐngxiǎng, rénshù jíjù xiàjiàng, èr líng èr líng nián diē zhì gǔdǐ, jǐn wéi bāshí wàn rén cì.\"",
+   "vi": "\"Sau đó, do ảnh hưởng dịch bệnh, lượng khách giảm mạnh, năm 2020 rơi xuống đáy, chỉ còn 800 nghìn lượt.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "写得好！最后一段是\"二〇二一年后逐步回升，二〇二四年已基本恢复至疫情前水平\"。动词的选择要准确：稳步、急剧、小幅、逐步。",
+   "pinyin": "Xiě de hǎo! Zuìhòu yí duàn shì \"èr líng èr yī nián hòu zhúbù huíshēng, èr líng èr sì nián yǐ jīběn huīfù zhì yìqíng qián shuǐpíng\". Dòngcí de xuǎnzé yào zhǔnquè: wěnbù, jíjù, xiǎofú, zhúbù.",
+   "vi": "Viết hay! Đoạn cuối là \"sau 2021 dần phục hồi, năm 2024 đã cơ bản về mức trước dịch\". Chọn từ phải chính xác: đều đặn, đột ngột, nhẹ, dần dần."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会把描述变化幅度的词分成\"大\"\"中\"\"小\"三类来记。",
+   "pinyin": "Wǒ huì bǎ miáoshù biànhuà fúdù de cí fēn chéng \"dà\" \"zhōng\" \"xiǎo\" sān lèi lái jì.",
+   "vi": "Em sẽ chia các từ mô tả biên độ thay đổi thành ba loại \"lớn\", \"vừa\", \"nhỏ\" để nhớ."
+  }
+ ],
+ "lecture": [
+  "Xu hướng tổng thể: 总体呈上升 / 下降 / 波动趋势.",
+  "Đỉnh: 达到峰值 / 达到最高点; đáy: 跌至谷底 / 降到最低点.",
+  "Mức độ: 急剧 / 大幅 (mạnh), 稳步 / 逐步 (đều, dần), 小幅 / 略有 (nhẹ).",
+  "Ổn định: 保持平稳 / 基本持平; phục hồi: 回升 / 恢复至……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có xu hướng",
+   "formula": "呈 + 上升/下降 + 趋势",
+   "examples": [
+    {
+     "hanzi": "出生率呈下降趋势。",
+     "pinyin": "Chūshēnglǜ chéng xiàjiàng qūshì.",
+     "vi": "Tỷ lệ sinh có xu hướng giảm."
+    }
+   ]
+  },
+  {
+   "title": "Rơi xuống đến",
+   "formula": "跌至……",
+   "examples": [
+    {
+     "hanzi": "气温跌至零下五度。",
+     "pinyin": "Qìwēn diē zhì líng xià wǔ dù.",
+     "vi": "Nhiệt độ rơi xuống âm năm độ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "折线图 = biểu đồ đường; 峰值 = giá trị đỉnh; 谷底 = đáy; 人次 = lượt người."
+ ],
+ "vocab": [
+  {
+   "hanzi": "折线图",
+   "pinyin": "zhéxiàntú",
+   "hanViet": "chiết tuyến đồ",
+   "pos": "Danh từ",
+   "vi": "biểu đồ đường",
+   "example": {
+    "hanzi": "分析折线图",
+    "pinyin": "fēnxī zhéxiàntú",
+    "vi": "phân tích biểu đồ đường"
+   }
+  },
+  {
+   "hanzi": "呈",
+   "pinyin": "chéng",
+   "hanViet": "trình",
+   "pos": "Động từ",
+   "vi": "có, thể hiện (trạng thái)",
+   "example": {
+    "hanzi": "呈上升趋势",
+    "pinyin": "chéng shàngshēng qūshì",
+    "vi": "có xu hướng tăng"
+   }
+  },
+  {
+   "hanzi": "稳步",
+   "pinyin": "wěnbù",
+   "hanViet": "ổn bộ",
+   "pos": "Phó từ",
+   "vi": "đều đặn",
+   "example": {
+    "hanzi": "稳步发展",
+    "pinyin": "wěnbù fāzhǎn",
+    "vi": "phát triển đều đặn"
+   }
+  },
+  {
+   "hanzi": "峰值",
+   "pinyin": "fēngzhí",
+   "hanViet": "phong trị",
+   "pos": "Danh từ",
+   "vi": "giá trị đỉnh",
+   "example": {
+    "hanzi": "达到峰值",
+    "pinyin": "dádào fēngzhí",
+    "vi": "đạt đỉnh"
+   }
+  },
+  {
+   "hanzi": "急剧",
+   "pinyin": "jíjù",
+   "hanViet": "cấp kịch",
+   "pos": "Phó từ",
+   "vi": "đột ngột, mạnh",
+   "example": {
+    "hanzi": "急剧变化",
+    "pinyin": "jíjù biànhuà",
+    "vi": "thay đổi đột ngột"
+   }
+  },
+  {
+   "hanzi": "谷底",
+   "pinyin": "gǔdǐ",
+   "hanViet": "cốc để",
+   "pos": "Danh từ",
+   "vi": "đáy",
+   "example": {
+    "hanzi": "跌入谷底",
+    "pinyin": "diē rù gǔdǐ",
+    "vi": "rơi xuống đáy"
+   }
+  },
+  {
+   "hanzi": "回升",
+   "pinyin": "huíshēng",
+   "hanViet": "hồi thăng",
+   "pos": "Động từ",
+   "vi": "tăng trở lại",
+   "example": {
+    "hanzi": "价格回升",
+    "pinyin": "jiàgé huíshēng",
+    "vi": "giá tăng trở lại"
+   }
+  },
+  {
+   "hanzi": "幅度",
+   "pinyin": "fúdù",
+   "hanViet": "phúc độ",
+   "pos": "Danh từ",
+   "vi": "biên độ",
+   "example": {
+    "hanzi": "变化幅度",
+    "pinyin": "biànhuà fúdù",
+    "vi": "biên độ thay đổi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "呈 nghĩa là gì?",
+   "options": [
+    "đáy",
+    "tăng trở lại",
+    "có",
+    "đột ngột"
+   ],
+   "answer": 2,
+   "explain": "呈 (chéng): có, thể hiện (trạng thái)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng khách đạt đỉnh vào năm nào?",
+   "options": [
+    "2015",
+    "2019",
+    "2020"
+   ],
+   "answer": 1,
+   "explain": "于二〇一九年达到峰值."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ nào mô tả thay đổi mạnh và đột ngột?",
+   "options": [
+    "稳步",
+    "急剧",
+    "小幅"
+   ],
+   "answer": 1,
+   "explain": "急剧 = đột ngột, mạnh."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "急剧",
+     "đột ngột"
+    ],
+    [
+     "折线图",
+     "biểu đồ đường"
+    ],
+    [
+     "稳步",
+     "đều đặn"
+    ],
+    [
+     "峰值",
+     "giá trị đỉnh"
+    ]
+   ],
+   "explain": "急剧 đột ngột · 折线图 biểu đồ đường · 稳步 đều đặn · 峰值 giá trị đỉnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"跌至谷底\" có nghĩa là gì?",
+   "options": [
+    "Rơi xuống đáy",
+    "Đạt đỉnh",
+    "Giữ ổn định"
+   ],
+   "answer": 0,
+   "explain": "谷底 = đáy."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "出生率",
+   "after": "下降趋势。",
+   "options": [
+    "呈",
+    "成",
+    "是"
+   ],
+   "answer": 0,
+   "vi": "Tỷ lệ sinh có xu hướng giảm.",
+   "explain": "呈……趋势."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "游客人数",
+    "于二〇一九年",
+    "达到",
+    "峰值"
+   ],
+   "vi": "Lượng khách đạt đỉnh vào năm 2019.",
+   "explain": "达到峰值."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "急剧",
+   "answer": "jíjù",
+   "vi": "đột ngột",
+   "explain": "急剧 đọc là jíjù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "幅度",
+   "answer": "fúdù",
+   "vi": "biên độ",
+   "explain": "幅度 đọc là fúdù."
+  }
+ ]
+}

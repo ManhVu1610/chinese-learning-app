@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-41",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 41,
+ "title": "Câu đảo ngữ",
+ "desc": "Câu đảo ngữ (倒装句) trong khẩu ngữ và văn viết: đảo vị ngữ lên trước để nhấn cảm xúc (多美啊，这里的风景！), đảo tân ngữ lên đầu (这本书我看过), đảo trạng ngữ ra sau (你去哪儿了，昨天？).",
+ "grammar": "倒装句",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yq",
+   "hanzi": "你听这段广播剧，主人公说：\"真美啊，这下龙湾的日落！\"",
+   "pinyin": "Nǐ tīng zhè duàn guǎngbōjù, zhǔréngōng shuō: \"Zhēn měi a, zhè Xiàlóngwān de rìluò!\"",
+   "vi": "Cậu nghe đoạn kịch truyền thanh này, nhân vật chính nói: \"Đẹp quá, hoàng hôn vịnh Hạ Long này!\""
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "这是倒装句吧？正常顺序是\"这下龙湾的日落真美啊\"。",
+   "pinyin": "Zhè shì dàozhuāngjù ba? Zhèngcháng shùnxù shì \"zhè Xiàlóngwān de rìluò zhēn měi a\".",
+   "vi": "Đây là câu đảo ngữ phải không? Thứ tự bình thường là \"Hoàng hôn vịnh Hạ Long này đẹp quá\"."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "对。把谓语放在前面，感情更强烈，口语里很常见。",
+   "pinyin": "Duì. Bǎ wèiyǔ fàng zài qiánmiàn, gǎnqíng gèng qiángliè, kǒuyǔ lǐ hěn chángjiàn.",
+   "vi": "Đúng. Đặt vị ngữ lên trước thì cảm xúc mạnh hơn, trong khẩu ngữ rất thường gặp."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "接下来他的朋友问：\"你去哪儿了，刚才？\"这也是吧？",
+   "pinyin": "Jiē xiàlái tā de péngyou wèn: \"Nǐ qù nǎr le, gāngcái?\" Zhè yě shì ba?",
+   "vi": "Tiếp theo bạn anh ấy hỏi: \"Cậu đi đâu vậy, lúc nãy?\" Cái này cũng vậy phải không?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "是的，状语\"刚才\"放到后面，是补充说明，说话时想起来才加上去的。",
+   "pinyin": "Shì de, zhuàngyǔ \"gāngcái\" fàng dào hòumiàn, shì bǔchōng shuōmíng, shuōhuà shí xiǎng qǐlái cái jiā shàngqù de.",
+   "vi": "Đúng, trạng ngữ \"刚才\" đặt ra sau là để bổ sung, khi nói nhớ ra mới thêm vào."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "那\"这部电影我看过三遍\"呢？",
+   "pinyin": "Nà \"zhè bù diànyǐng wǒ kàn guo sān biàn\" ne?",
+   "vi": "Thế \"Bộ phim này tôi xem ba lần rồi\" thì sao?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "那是宾语提前，强调话题\"这部电影\"。中文里非常自然。",
+   "pinyin": "Nà shì bīnyǔ tíqián, qiángdiào huàtí \"zhè bù diànyǐng\". Zhōngwén lǐ fēicháng zìrán.",
+   "vi": "Đó là tân ngữ đưa lên trước, nhấn mạnh chủ đề \"bộ phim này\". Trong tiếng Trung rất tự nhiên."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "明白了。听力里遇到这种句子，要先抓住主干。",
+   "pinyin": "Míngbai le. Tīnglì lǐ yùdào zhè zhǒng jùzi, yào xiān zhuāzhù zhǔgàn.",
+   "vi": "Hiểu rồi. Gặp câu kiểu này trong bài nghe phải nắm phần chính trước."
+  }
+ ],
+ "lecture": [
+  "Vị ngữ đảo lên trước: 真美啊，这里的风景！(nhấn cảm xúc, khẩu ngữ).",
+  "Trạng ngữ đảo ra sau: 你去哪儿了，刚才？(bổ sung khi nói).",
+  "Tân ngữ đưa lên đầu làm chủ đề: 这本书我看过.",
+  "Văn viết/thơ cũng dùng đảo ngữ để tạo nhịp điệu, nhấn mạnh."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đảo vị ngữ (cảm thán)",
+   "formula": "Adj + 啊，+ chủ ngữ！",
+   "examples": [
+    {
+     "hanzi": "太好吃了，这碗河粉！",
+     "pinyin": "Tài hǎochī le, zhè wǎn héfěn!",
+     "vi": "Ngon quá, bát phở này!"
+    },
+    {
+     "hanzi": "多可爱啊，这些孩子！",
+     "pinyin": "Duō kě'ài a, zhèxiē háizi!",
+     "vi": "Đáng yêu quá, mấy đứa trẻ này!"
+    }
+   ]
+  },
+  {
+   "title": "Tân ngữ làm chủ đề",
+   "formula": "Tân ngữ + chủ ngữ + V",
+   "examples": [
+    {
+     "hanzi": "这个问题我们明天再讨论。",
+     "pinyin": "Zhège wèntí wǒmen míngtiān zài tǎolùn.",
+     "vi": "Vấn đề này mai chúng ta bàn tiếp."
+    },
+    {
+     "hanzi": "那家餐厅我去过好几次。",
+     "pinyin": "Nà jiā cāntīng wǒ qù guo hǎo jǐ cì.",
+     "vi": "Nhà hàng đó tôi đến mấy lần rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "倒装句 = câu đảo ngữ; 广播剧 = kịch truyền thanh; 谓语 = vị ngữ; 宾语 = tân ngữ; 主干 = thành phần chính."
+ ],
+ "vocab": [
+  {
+   "hanzi": "倒装",
+   "pinyin": "dàozhuāng",
+   "hanViet": "đảo trang",
+   "pos": "Động từ",
+   "vi": "đảo ngữ",
+   "example": {
+    "hanzi": "倒装句",
+    "pinyin": "dàozhuāngjù",
+    "vi": "câu đảo ngữ"
+   }
+  },
+  {
+   "hanzi": "广播剧",
+   "pinyin": "guǎngbōjù",
+   "hanViet": "quảng bá kịch",
+   "pos": "Danh từ",
+   "vi": "kịch truyền thanh",
+   "example": {
+    "hanzi": "听广播剧",
+    "pinyin": "tīng guǎngbōjù",
+    "vi": "nghe kịch truyền thanh"
+   }
+  },
+  {
+   "hanzi": "主人公",
+   "pinyin": "zhǔréngōng",
+   "hanViet": "chủ nhân công",
+   "pos": "Danh từ",
+   "vi": "nhân vật chính",
+   "example": {
+    "hanzi": "小说主人公",
+    "pinyin": "xiǎoshuō zhǔréngōng",
+    "vi": "nhân vật chính tiểu thuyết"
+   }
+  },
+  {
+   "hanzi": "日落",
+   "pinyin": "rìluò",
+   "hanViet": "nhật lạc",
+   "pos": "Danh từ",
+   "vi": "hoàng hôn",
+   "example": {
+    "hanzi": "看日落",
+    "pinyin": "kàn rìluò",
+    "vi": "ngắm hoàng hôn"
+   }
+  },
+  {
+   "hanzi": "谓语",
+   "pinyin": "wèiyǔ",
+   "hanViet": "vị ngữ",
+   "pos": "Danh từ",
+   "vi": "vị ngữ",
+   "example": {
+    "hanzi": "谓语动词",
+    "pinyin": "wèiyǔ dòngcí",
+    "vi": "động từ vị ngữ"
+   }
+  },
+  {
+   "hanzi": "强烈",
+   "pinyin": "qiángliè",
+   "hanViet": "cường liệt",
+   "pos": "Tính từ",
+   "vi": "mạnh mẽ",
+   "example": {
+    "hanzi": "感情强烈",
+    "pinyin": "gǎnqíng qiángliè",
+    "vi": "cảm xúc mạnh mẽ"
+   }
+  },
+  {
+   "hanzi": "宾语",
+   "pinyin": "bīnyǔ",
+   "hanViet": "tân ngữ",
+   "pos": "Danh từ",
+   "vi": "tân ngữ",
+   "example": {
+    "hanzi": "宾语提前",
+    "pinyin": "bīnyǔ tíqián",
+    "vi": "tân ngữ đưa lên trước"
+   }
+  },
+  {
+   "hanzi": "话题",
+   "pinyin": "huàtí",
+   "hanViet": "thoại đề",
+   "pos": "Danh từ",
+   "vi": "chủ đề",
+   "example": {
+    "hanzi": "热门话题",
+    "pinyin": "rèmén huàtí",
+    "vi": "chủ đề nóng"
+   }
+  },
+  {
+   "hanzi": "主干",
+   "pinyin": "zhǔgàn",
+   "hanViet": "chủ cán",
+   "pos": "Danh từ",
+   "vi": "phần chính, nòng cốt",
+   "example": {
+    "hanzi": "句子主干",
+    "pinyin": "jùzi zhǔgàn",
+    "vi": "thành phần chính của câu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trong câu đảo ngữ, trạng ngữ nào được đặt ra sau?",
+   "audio": "接下来他的朋友问：\"你去哪儿了，刚才？\"这也是吧？",
+   "options": [
+    "刚才",
+    "哪儿",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "刚才 bị đảo ra sau."
+  },
+  {
+   "type": "choice",
+   "prompt": "主干 nghĩa là gì?",
+   "options": [
+    "phần chính",
+    "vị ngữ",
+    "mạnh mẽ",
+    "chủ đề"
+   ],
+   "answer": 0,
+   "explain": "主干 (zhǔgàn): phần chính, nòng cốt."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "太好吃了，",
+   "after": "碗河粉！",
+   "options": [
+    "这",
+    "那么",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Ngon quá, bát phở này!",
+   "explain": "Đảo vị ngữ lên trước."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "那家餐厅",
+    "我",
+    "去过好几次"
+   ],
+   "vi": "Nhà hàng đó tôi đến mấy lần rồi.",
+   "explain": "Tân ngữ làm chủ đề."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主干",
+     "phần chính"
+    ],
+    [
+     "强烈",
+     "mạnh mẽ"
+    ],
+    [
+     "宾语",
+     "tân ngữ"
+    ],
+    [
+     "广播剧",
+     "kịch truyền thanh"
+    ]
+   ],
+   "explain": "主干 phần chính · 强烈 mạnh mẽ · 宾语 tân ngữ · 广播剧 kịch truyền thanh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao người nói đảo vị ngữ lên trước?",
+   "options": [
+    "Để nhấn mạnh cảm xúc",
+    "Vì sai ngữ pháp",
+    "Để hỏi"
+   ],
+   "answer": 0,
+   "explain": "感情更强烈."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "宾语",
+   "answer": "bīnyǔ",
+   "vi": "tân ngữ",
+   "explain": "宾语 đọc là bīnyǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是的，状语\"刚才\"放到后面，是补充说明，说话时想起来才加上去的。",
+   "pinyin": "Shì de, zhuàngyǔ \"gāngcái\" fàng dào hòumiàn, shì bǔchōng shuōmíng, shuōhuà shí xiǎng qǐlái cái jiā shàngqù de.",
+   "vi": "Đúng, trạng ngữ \"刚才\" đặt ra sau là để bổ sung, khi nói nhớ ra mới thêm vào."
+  }
+ ]
+}

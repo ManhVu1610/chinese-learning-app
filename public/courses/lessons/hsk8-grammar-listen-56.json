@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-56",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 56,
+ "title": "Đối ngữ và điệp ngữ",
+ "desc": "Phép đối (对偶: hai vế cân đối về số chữ và cấu trúc) và phép điệp/liệt kê song song (排比: ba vế trở lên cùng cấu trúc) trong diễn văn, khẩu hiệu, câu đối Tết.",
+ "grammar": "对偶 · 排比",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hc",
+   "hanzi": "快过春节了，我想在门口贴一副中文春联。",
+   "pinyin": "Kuài guò Chūnjié le, wǒ xiǎng zài ménkǒu tiē yí fù Zhōngwén chūnlián.",
+   "vi": "Sắp Tết rồi, mình muốn dán một đôi câu đối Tết tiếng Trung ở cửa."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "好主意！比如\"春回大地千山秀，福满人间万户欢\"。",
+   "pinyin": "Hǎo zhǔyi! Bǐrú \"chūn huí dàdì qiān shān xiù, fú mǎn rénjiān wàn hù huān\".",
+   "vi": "Ý hay! Ví dụ \"Xuân về mặt đất nghìn non đẹp, phúc khắp nhân gian vạn nhà vui\"."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "两句字数一样，\"春\"对\"福\"，\"千山\"对\"万户\"，这就是对偶吧？",
+   "pinyin": "Liǎng jù zìshù yíyàng, \"chūn\" duì \"fú\", \"qiān shān\" duì \"wàn hù\", zhè jiù shì duì'ǒu ba?",
+   "vi": "Hai câu số chữ bằng nhau, \"春\" đối \"福\", \"千山\" đối \"万户\", đây là phép đối phải không?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "对。演讲里还常用排比，比如校长的毕业致辞。",
+   "pinyin": "Duì. Yǎnjiǎng lǐ hái chángyòng páibǐ, bǐrú xiàozhǎng de bìyè zhìcí.",
+   "vi": "Đúng. Trong diễn văn còn hay dùng phép liệt kê song song, ví dụ diễn văn tốt nghiệp của hiệu trưởng."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "我记得他说：\"青春是用来奋斗的，青春是用来梦想的，青春是用来改变世界的！\"",
+   "pinyin": "Wǒ jìde tā shuō: \"Qīngchūn shì yòng lái fèndòu de, qīngchūn shì yòng lái mèngxiǎng de, qīngchūn shì yòng lái gǎibiàn shìjiè de!\"",
+   "vi": "Mình nhớ thầy nói: \"Tuổi trẻ là để phấn đấu, tuổi trẻ là để mơ ước, tuổi trẻ là để thay đổi thế giới!\""
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "三个句子结构相同，语气越来越强，这就是排比的效果。",
+   "pinyin": "Sān gè jùzi jiégòu xiāngtóng, yǔqì yuè lái yuè qiáng, zhè jiù shì páibǐ de xiàoguǒ.",
+   "vi": "Ba câu cùng cấu trúc, giọng ngày càng mạnh, đó là hiệu quả của phép liệt kê."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "越南的春联也讲究对偶，以前用汉字写，现在多用国语字。",
+   "pinyin": "Yuènán de chūnlián yě jiǎngjiu duì'ǒu, yǐqián yòng Hànzì xiě, xiànzài duō yòng guóyǔzì.",
+   "vi": "Câu đối Tết Việt Nam cũng chú trọng phép đối, trước viết bằng chữ Hán, giờ hay dùng chữ Quốc ngữ."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "是啊，\"thịt mỡ dưa hành câu đối đỏ\"，春联是过年少不了的。",
+   "pinyin": "Shì a, \"thịt mỡ dưa hành câu đối đỏ\", chūnlián shì guònián shǎo bù liǎo de.",
+   "vi": "Đúng vậy, \"thịt mỡ dưa hành câu đối đỏ\", câu đối là thứ không thể thiếu ngày Tết."
+  }
+ ],
+ "lecture": [
+  "对偶: hai vế bằng số chữ, cấu trúc giống, từ loại đối nhau (春联, khẩu hiệu).",
+  "排比: ba vế trở lên cùng cấu trúc, tăng khí thế (diễn văn, nghị luận).",
+  "Nghe diễn văn: phép 排比 thường báo hiệu ý chính được nhấn mạnh.",
+  "Câu đối Tết (春联) gồm 上联, 下联 và 横批."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Liệt kê song song",
+   "formula": "A 是……，A 是……，A 是……",
+   "examples": [
+    {
+     "hanzi": "读书使人明智，读书使人进步，读书使人快乐。",
+     "pinyin": "Dúshū shǐ rén míngzhì, dúshū shǐ rén jìnbù, dúshū shǐ rén kuàilè.",
+     "vi": "Đọc sách khiến người ta sáng suốt, đọc sách khiến người ta tiến bộ, đọc sách khiến người ta vui vẻ."
+    },
+    {
+     "hanzi": "我们要爱护地球，爱护家园，爱护彼此。",
+     "pinyin": "Wǒmen yào àihù dìqiú, àihù jiāyuán, àihù bǐcǐ.",
+     "vi": "Chúng ta phải yêu quý trái đất, yêu quý quê hương, yêu quý lẫn nhau."
+    }
+   ]
+  },
+  {
+   "title": "Đối xứng",
+   "formula": "上联……，下联……",
+   "examples": [
+    {
+     "hanzi": "海阔凭鱼跃，天高任鸟飞。",
+     "pinyin": "Hǎi kuò píng yú yuè, tiān gāo rèn niǎo fēi.",
+     "vi": "Biển rộng mặc cá nhảy, trời cao mặc chim bay."
+    },
+    {
+     "hanzi": "书山有路勤为径，学海无涯苦作舟。",
+     "pinyin": "Shū shān yǒu lù qín wéi jìng, xué hǎi wú yá kǔ zuò zhōu.",
+     "vi": "Núi sách có đường, cần cù là lối; biển học vô bờ, chịu khổ làm thuyền."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "春联 = câu đối Tết; 对偶 = phép đối; 排比 = phép liệt kê song song; 横批 = hoành phi (dòng ngang)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "春联",
+   "pinyin": "chūnlián",
+   "hanViet": "xuân liên",
+   "pos": "Danh từ",
+   "vi": "câu đối Tết",
+   "example": {
+    "hanzi": "贴春联",
+    "pinyin": "tiē chūnlián",
+    "vi": "dán câu đối Tết"
+   }
+  },
+  {
+   "hanzi": "对偶",
+   "pinyin": "duì'ǒu",
+   "hanViet": "đối ngẫu",
+   "pos": "Danh từ",
+   "vi": "phép đối",
+   "example": {
+    "hanzi": "对偶句",
+    "pinyin": "duì'ǒujù",
+    "vi": "câu đối xứng"
+   }
+  },
+  {
+   "hanzi": "排比",
+   "pinyin": "páibǐ",
+   "hanViet": "bài tỷ",
+   "pos": "Danh từ",
+   "vi": "phép liệt kê song song",
+   "example": {
+    "hanzi": "排比句",
+    "pinyin": "páibǐjù",
+    "vi": "câu liệt kê"
+   }
+  },
+  {
+   "hanzi": "致辞",
+   "pinyin": "zhìcí",
+   "hanViet": "trí từ",
+   "pos": "Danh từ",
+   "vi": "lời phát biểu",
+   "example": {
+    "hanzi": "毕业致辞",
+    "pinyin": "bìyè zhìcí",
+    "vi": "diễn văn tốt nghiệp"
+   }
+  },
+  {
+   "hanzi": "青春",
+   "pinyin": "qīngchūn",
+   "hanViet": "thanh xuân",
+   "pos": "Danh từ",
+   "vi": "tuổi trẻ",
+   "example": {
+    "hanzi": "青春年华",
+    "pinyin": "qīngchūn niánhuá",
+    "vi": "tuổi thanh xuân"
+   }
+  },
+  {
+   "hanzi": "奋斗",
+   "pinyin": "fèndòu",
+   "hanViet": "phấn đấu",
+   "pos": "Động từ",
+   "vi": "phấn đấu",
+   "example": {
+    "hanzi": "努力奋斗",
+    "pinyin": "nǔlì fèndòu",
+    "vi": "nỗ lực phấn đấu"
+   }
+  },
+  {
+   "hanzi": "结构",
+   "pinyin": "jiégòu",
+   "hanViet": "kết cấu",
+   "pos": "Danh từ",
+   "vi": "cấu trúc",
+   "example": {
+    "hanzi": "句子结构",
+    "pinyin": "jùzi jiégòu",
+    "vi": "cấu trúc câu"
+   }
+  },
+  {
+   "hanzi": "讲究",
+   "pinyin": "jiǎngjiu",
+   "hanViet": "giảng cứu",
+   "pos": "Động từ",
+   "vi": "chú trọng",
+   "example": {
+    "hanzi": "讲究格式",
+    "pinyin": "jiǎngjiu géshì",
+    "vi": "chú trọng hình thức"
+   }
+  },
+  {
+   "hanzi": "爱护",
+   "pinyin": "àihù",
+   "hanViet": "ái hộ",
+   "pos": "Động từ",
+   "vi": "yêu quý, giữ gìn",
+   "example": {
+    "hanzi": "爱护环境",
+    "pinyin": "àihù huánjìng",
+    "vi": "giữ gìn môi trường"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hiệu trưởng nói tuổi trẻ dùng để làm gì?",
+   "audio": "我记得他说：\"青春是用来奋斗的，青春是用来梦想的，青春是用来改变世界的！\"",
+   "options": [
+    "Phấn đấu, mơ ước, thay đổi thế giới",
+    "Nghỉ ngơi, vui chơi",
+    "Kiếm tiền"
+   ],
+   "answer": 0,
+   "explain": "奋斗、梦想、改变世界."
+  },
+  {
+   "type": "choice",
+   "prompt": "对偶 nghĩa là gì?",
+   "options": [
+    "yêu quý",
+    "câu đối Tết",
+    "cấu trúc",
+    "phép đối"
+   ],
+   "answer": 3,
+   "explain": "对偶 (duì'ǒu): phép đối."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "海阔凭鱼跃，天高任鸟",
+   "after": "。",
+   "options": [
+    "飞",
+    "跑",
+    "游"
+   ],
+   "answer": 0,
+   "vi": "Biển rộng mặc cá nhảy, trời cao mặc chim bay.",
+   "explain": "Phép đối: 鱼跃 – 鸟飞."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们要爱护地球",
+    "爱护家园",
+    "爱护彼此"
+   ],
+   "vi": "Chúng ta phải yêu quý trái đất, quê hương và lẫn nhau.",
+   "explain": "排比."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "讲究",
+     "chú trọng"
+    ],
+    [
+     "春联",
+     "câu đối Tết"
+    ],
+    [
+     "结构",
+     "cấu trúc"
+    ],
+    [
+     "爱护",
+     "yêu quý"
+    ]
+   ],
+   "explain": "讲究 chú trọng · 春联 câu đối Tết · 结构 cấu trúc · 爱护 yêu quý."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phép 排比 cần ít nhất bao nhiêu vế cùng cấu trúc?",
+   "options": [
+    "Ba vế",
+    "Hai vế",
+    "Một vế"
+   ],
+   "answer": 0,
+   "explain": "排比: ba vế trở lên."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爱护",
+   "answer": "àihù",
+   "vi": "yêu quý",
+   "explain": "爱护 đọc là àihù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是啊，\"thịt mỡ dưa hành câu đối đỏ\"，春联是过年少不了的。",
+   "pinyin": "Shì a, \"thịt mỡ dưa hành câu đối đỏ\", chūnlián shì guònián shǎo bù liǎo de.",
+   "vi": "Đúng vậy, \"thịt mỡ dưa hành câu đối đỏ\", câu đối là thứ không thể thiếu ngày Tết."
+  }
+ ]
+}

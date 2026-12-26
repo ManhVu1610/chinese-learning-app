@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-13",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 13,
+ "title": "Biểu đồ tròn: tỷ lệ",
+ "desc": "Học cách viết về biểu đồ tròn: mô tả tỷ lệ các phần trong tổng thể, nhóm lớn – nhóm nhỏ, cách nói \"chiếm\", \"chưa đến\", \"gần một nửa\", với số liệu giả định về chi tiêu sinh viên.",
+ "grammar": "饼状图",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张饼状图是某大学学生每月支出的构成：饮食百分之四十八，住宿百分之二十，学习用品百分之十二，娱乐百分之十，交通百分之六，其他百分之四。",
+   "pinyin": "Zhè zhāng bǐngzhuàngtú shì mǒu dàxué xuésheng měi yuè zhīchū de gòuchéng: yǐnshí bǎi fēn zhī sìshíbā, zhùsù bǎi fēn zhī èrshí, xuéxí yòngpǐn bǎi fēn zhī shí'èr, yúlè bǎi fēn zhī shí, jiāotōng bǎi fēn zhī liù, qítā bǎi fēn zhī sì.",
+   "vi": "Biểu đồ tròn này là cơ cấu chi tiêu hằng tháng của sinh viên một trường: ăn uống 48%, chỗ ở 20%, đồ dùng học tập 12%, giải trí 10%, đi lại 6%, khác 4%."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "饮食占了将近一半，是最大的一块。",
+   "pinyin": "Yǐnshí zhàn le jiāngjìn yíbàn, shì zuì dà de yí kuài.",
+   "vi": "Ăn uống chiếm gần một nửa, là phần lớn nhất."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，可以写：\"饮食支出所占比重最大，接近总支出的一半。\"再把住宿合起来看呢？",
+   "pinyin": "Duì, kěyǐ xiě: \"Yǐnshí zhīchū suǒ zhàn bǐzhòng zuì dà, jiējìn zǒng zhīchū de yíbàn.\" Zài bǎ zhùsù hé qǐlái kàn ne?",
+   "vi": "Đúng, có thể viết: \"Chi ăn uống chiếm tỷ trọng lớn nhất, gần một nửa tổng chi.\" Gộp thêm chỗ ở thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"饮食和住宿两项合计占百分之六十八，超过三分之二，可见基本生活开支是学生的主要负担。\"",
+   "pinyin": "\"Yǐnshí hé zhùsù liǎng xiàng héjì zhàn bǎi fēn zhī liùshíbā, chāoguò sān fēn zhī èr, kějiàn jīběn shēnghuó kāizhī shì xuésheng de zhǔyào fùdān.\"",
+   "vi": "\"Ăn uống và chỗ ở cộng lại chiếm 68%, hơn hai phần ba, có thể thấy chi tiêu sinh hoạt cơ bản là gánh nặng chính của sinh viên.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "非常好，你学会了\"合并分析\"。小项目可以一起带过：\"交通及其他支出比例较小，合计不足百分之十。\"",
+   "pinyin": "Fēicháng hǎo, nǐ xuéhuì le \"hébìng fēnxī\". Xiǎo xiàngmù kěyǐ yìqǐ dài guò: \"Jiāotōng jí qítā zhīchū bǐlì jiào xiǎo, héjì bù zú bǎi fēn zhī shí.\"",
+   "vi": "Rất tốt, em đã biết \"phân tích gộp\". Các mục nhỏ có thể lướt qua cùng nhau: \"Chi đi lại và khác tỷ lệ khá nhỏ, cộng lại chưa đến 10%.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "原来饼状图重点是\"部分和整体\"的关系，不用每一块都详细写。",
+   "pinyin": "Yuánlái bǐngzhuàngtú zhòngdiǎn shì \"bùfen hé zhěngtǐ\" de guānxi, búyòng měi yí kuài dōu xiángxì xiě.",
+   "vi": "Hóa ra biểu đồ tròn trọng tâm là quan hệ \"bộ phận và tổng thể\", không cần viết chi tiết từng phần."
+  }
+ ],
+ "lecture": [
+  "Biểu đồ tròn: quan hệ bộ phận – tổng thể (构成, 比重).",
+  "Phần lớn nhất: 所占比重最大, 接近一半, 超过三分之二.",
+  "Gộp mục: A 和 B 两项合计占…….",
+  "Mục nhỏ: 比例较小, 合计不足……, lướt qua cùng nhau."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cộng lại chiếm",
+   "formula": "合计占……",
+   "examples": [
+    {
+     "hanzi": "两项合计占百分之六十。",
+     "pinyin": "Liǎng xiàng héjì zhàn bǎi fēn zhī liùshí.",
+     "vi": "Hai mục cộng lại chiếm 60%."
+    }
+   ]
+  },
+  {
+   "title": "Chưa đến (văn viết)",
+   "formula": "不足 + số",
+   "examples": [
+    {
+     "hanzi": "参加人数不足一百。",
+     "pinyin": "Cānjiā rénshù bù zú yìbǎi.",
+     "vi": "Số người tham gia chưa đến một trăm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "饼状图 = biểu đồ tròn; 构成 = cơ cấu; 合计 = cộng lại, tổng cộng; 开支 = chi tiêu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饼状图",
+   "pinyin": "bǐngzhuàngtú",
+   "hanViet": "bính trạng đồ",
+   "pos": "Danh từ",
+   "vi": "biểu đồ tròn",
+   "example": {
+    "hanzi": "观察饼状图",
+    "pinyin": "guānchá bǐngzhuàngtú",
+    "vi": "quan sát biểu đồ tròn"
+   }
+  },
+  {
+   "hanzi": "支出",
+   "pinyin": "zhīchū",
+   "hanViet": "chi xuất",
+   "pos": "Danh từ",
+   "vi": "chi tiêu",
+   "example": {
+    "hanzi": "每月支出",
+    "pinyin": "měi yuè zhīchū",
+    "vi": "chi tiêu hằng tháng"
+   }
+  },
+  {
+   "hanzi": "构成",
+   "pinyin": "gòuchéng",
+   "hanViet": "cấu thành",
+   "pos": "Danh từ",
+   "vi": "cơ cấu",
+   "example": {
+    "hanzi": "人口构成",
+    "pinyin": "rénkǒu gòuchéng",
+    "vi": "cơ cấu dân số"
+   }
+  },
+  {
+   "hanzi": "住宿",
+   "pinyin": "zhùsù",
+   "hanViet": "trú túc",
+   "pos": "Danh từ",
+   "vi": "chỗ ở",
+   "example": {
+    "hanzi": "住宿费",
+    "pinyin": "zhùsùfèi",
+    "vi": "tiền chỗ ở"
+   }
+  },
+  {
+   "hanzi": "将近",
+   "pinyin": "jiāngjìn",
+   "hanViet": "tương cận",
+   "pos": "Phó từ",
+   "vi": "gần",
+   "example": {
+    "hanzi": "将近一半",
+    "pinyin": "jiāngjìn yíbàn",
+    "vi": "gần một nửa"
+   }
+  },
+  {
+   "hanzi": "合计",
+   "pinyin": "héjì",
+   "hanViet": "hợp kế",
+   "pos": "Động từ",
+   "vi": "cộng lại",
+   "example": {
+    "hanzi": "合计金额",
+    "pinyin": "héjì jīn'é",
+    "vi": "tổng số tiền"
+   }
+  },
+  {
+   "hanzi": "开支",
+   "pinyin": "kāizhī",
+   "hanViet": "khai chi",
+   "pos": "Danh từ",
+   "vi": "chi tiêu, khoản chi",
+   "example": {
+    "hanzi": "减少开支",
+    "pinyin": "jiǎnshǎo kāizhī",
+    "vi": "giảm chi tiêu"
+   }
+  },
+  {
+   "hanzi": "不足",
+   "pinyin": "bù zú",
+   "hanViet": "bất túc",
+   "pos": "Động từ",
+   "vi": "chưa đủ, chưa đến",
+   "example": {
+    "hanzi": "不足一半",
+    "pinyin": "bù zú yíbàn",
+    "vi": "chưa đến một nửa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "将近 nghĩa là gì?",
+   "options": [
+    "gần",
+    "biểu đồ tròn",
+    "chưa đủ",
+    "chỗ ở"
+   ],
+   "answer": 0,
+   "explain": "将近 (jiāngjìn): gần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khoản chi nào chiếm tỷ trọng lớn nhất?",
+   "options": [
+    "Ăn uống",
+    "Chỗ ở",
+    "Giải trí"
+   ],
+   "answer": 0,
+   "explain": "饮食百分之四十八."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ăn uống và chỗ ở cộng lại chiếm bao nhiêu?",
+   "options": [
+    "48%",
+    "68%",
+    "80%"
+   ],
+   "answer": 1,
+   "explain": "两项合计占百分之六十八."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "住宿",
+     "chỗ ở"
+    ],
+    [
+     "不足",
+     "chưa đủ"
+    ],
+    [
+     "支出",
+     "chi tiêu"
+    ],
+    [
+     "合计",
+     "cộng lại"
+    ]
+   ],
+   "explain": "住宿 chỗ ở · 不足 chưa đủ · 支出 chi tiêu · 合计 cộng lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trọng tâm của biểu đồ tròn là gì?",
+   "options": [
+    "Quan hệ bộ phận – tổng thể",
+    "Xu hướng theo thời gian",
+    "So sánh hai năm"
+   ],
+   "answer": 0,
+   "explain": "饼状图重点是\"部分和整体\"的关系."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "参加人数",
+   "after": "一百。",
+   "options": [
+    "不足",
+    "不够了",
+    "不止"
+   ],
+   "answer": 0,
+   "vi": "Số người tham gia chưa đến một trăm.",
+   "explain": "不足 + số = chưa đến."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "两项",
+    "合计",
+    "占",
+    "百分之六十"
+   ],
+   "vi": "Hai mục cộng lại chiếm 60%.",
+   "explain": "合计占……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "将近",
+   "answer": "jiāngjìn",
+   "vi": "gần",
+   "explain": "将近 đọc là jiāngjìn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "饼状图",
+   "answer": "bǐngzhuàngtú",
+   "vi": "biểu đồ tròn",
+   "explain": "饼状图 đọc là bǐngzhuàngtú."
+  }
+ ]
+}

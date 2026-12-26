@@ -1,0 +1,309 @@
+{
+ "id": "hsk8-reading-01",
+ "course": "hsk8",
+ "module": "reading",
+ "number": 1,
+ "title": "Ôn tập: đọc hiểu HSK 7",
+ "desc": "Đọc bài nghị luận về \"học tập suốt đời\", ôn cách tìm luận điểm, luận cứ, từ chuyển ý và kết luận đã học ở HSK 7.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "过去，人们普遍认为，学习是人生某一阶段的任务，走出校门便意味着学业的终结。",
+   "pinyin": "Guòqù, rénmen pǔbiàn rènwéi, xuéxí shì rénshēng mǒu yì jiēduàn de rènwu, zǒuchū xiàomén biàn yìwèizhe xuéyè de zhōngjié.",
+   "vi": "Trước đây, người ta phổ biến cho rằng học tập là nhiệm vụ của một giai đoạn đời người, bước ra khỏi cổng trường là kết thúc việc học."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "然而，在知识更新速度日益加快的今天，这种观念早已不合时宜。",
+   "pinyin": "Rán'ér, zài zhīshi gēngxīn sùdù rìyì jiākuài de jīntiān, zhè zhǒng guānniàn zǎo yǐ bù hé shíyí.",
+   "vi": "Tuy nhiên, ngày nay khi tốc độ cập nhật tri thức ngày càng nhanh, quan niệm này từ lâu đã không hợp thời."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "有研究指出，一名工程师大学所学的专业知识，约有一半在五年内便会过时。",
+   "pinyin": "Yǒu yánjiū zhǐchū, yì míng gōngchéngshī dàxué suǒ xué de zhuānyè zhīshi, yuē yǒu yíbàn zài wǔ nián nèi biàn huì guòshí.",
+   "vi": "Có nghiên cứu chỉ ra, kiến thức chuyên ngành một kỹ sư học ở đại học, khoảng một nửa sẽ lỗi thời trong vòng năm năm."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "换言之，倘若停止学习，再扎实的基础也会逐渐被时代淘汰。",
+   "pinyin": "Huàn yán zhī, tǎngruò tíngzhǐ xuéxí, zài zhāshi de jīchǔ yě huì zhújiàn bèi shídài táotài.",
+   "vi": "Nói cách khác, nếu ngừng học, nền tảng vững mấy cũng sẽ dần bị thời đại đào thải."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "当然，终身学习并不等同于不断考取证书，更不是盲目追逐热门技能。",
+   "pinyin": "Dāngrán, zhōngshēn xuéxí bìng bù děngtóng yú búduàn kǎoqǔ zhèngshū, gèng bú shì mángmù zhuīzhú rèmén jìnéng.",
+   "vi": "Tất nhiên, học tập suốt đời không đồng nghĩa với liên tục thi lấy chứng chỉ, càng không phải mù quáng chạy theo kỹ năng thịnh hành."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "它的核心在于保持好奇心，以及独立思考、主动探索的能力。",
+   "pinyin": "Tā de héxīn zàiyú bǎochí hàoqíxīn, yǐjí dúlì sīkǎo, zhǔdòng tànsuǒ de nénglì.",
+   "vi": "Cốt lõi của nó nằm ở việc giữ sự tò mò, cùng năng lực tư duy độc lập, chủ động khám phá."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "一位年过七旬的退休教师开始学习编程，她说：“学习让我觉得自己从未老去。”",
+   "pinyin": "Yí wèi nián guò qī xún de tuìxiū jiàoshī kāishǐ xuéxí biānchéng, tā shuō: \"Xuéxí ràng wǒ juéde zìjǐ cóng wèi lǎo qù.\"",
+   "vi": "Một giáo viên nghỉ hưu ngoài bảy mươi bắt đầu học lập trình, bà nói: \"Học tập khiến tôi thấy mình chưa từng già đi.\""
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "由此可见，学习不仅是谋生的手段，更是一种积极的生活方式。",
+   "pinyin": "Yóu cǐ kějiàn, xuéxí bùjǐn shì móushēng de shǒuduàn, gèng shì yì zhǒng jījí de shēnghuó fāngshì.",
+   "vi": "Từ đó có thể thấy, học tập không chỉ là phương tiện mưu sinh, mà còn là một lối sống tích cực."
+  }
+ ],
+ "lecture": [
+  "Câu 1 nêu quan niệm cũ; 然而 (câu 2) chuyển sang luận điểm: quan niệm đó không còn hợp thời.",
+  "Câu 3 dùng số liệu làm luận cứ; 换言之 giải thích lại bằng cách khác.",
+  "Câu 5 dùng 并不等同于……更不是…… để loại trừ hiểu lầm; câu 6 nêu cốt lõi.",
+  "Câu 7 là ví dụ cụ thể; 由此可见 + 不仅……更…… đưa ra kết luận."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói cách khác",
+   "formula": "换言之，……",
+   "examples": [
+    {
+     "hanzi": "他从不迟到，换言之，他是个守时的人。",
+     "pinyin": "Tā cóng bù chídào, huàn yán zhī, tā shì gè shǒushí de rén.",
+     "vi": "Anh ấy không bao giờ đến muộn, nói cách khác, anh ấy là người đúng giờ."
+    },
+    {
+     "hanzi": "价格上涨了一倍，换言之，购买力下降了一半。",
+     "pinyin": "Jiàgé shàngzhǎng le yí bèi, huàn yán zhī, gòumǎilì xiàjiàng le yíbàn.",
+     "vi": "Giá tăng gấp đôi, nói cách khác, sức mua giảm một nửa."
+    }
+   ]
+  },
+  {
+   "title": "Nếu (văn viết)",
+   "formula": "倘若……，(就/也)……",
+   "examples": [
+    {
+     "hanzi": "倘若明天下雨，比赛将推迟。",
+     "pinyin": "Tǎngruò míngtiān xià yǔ, bǐsài jiāng tuīchí.",
+     "vi": "Nếu mai trời mưa, cuộc thi sẽ hoãn."
+    },
+    {
+     "hanzi": "倘若没有大家的帮助，我不可能成功。",
+     "pinyin": "Tǎngruò méiyǒu dàjiā de bāngzhù, wǒ bù kěnéng chénggōng.",
+     "vi": "Nếu không có sự giúp đỡ của mọi người, tôi không thể thành công."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "不合时宜 = không hợp thời; 七旬 = bảy mươi tuổi (旬 = mười năm); 谋生 = mưu sinh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "终结",
+   "pinyin": "zhōngjié",
+   "hanViet": "chung kết",
+   "pos": "Động từ",
+   "vi": "kết thúc",
+   "example": {
+    "hanzi": "走向终结",
+    "pinyin": "zǒuxiàng zhōngjié",
+    "vi": "đi đến kết thúc"
+   }
+  },
+  {
+   "hanzi": "不合时宜",
+   "pinyin": "bù hé shíyí",
+   "hanViet": "bất hợp thời nghi",
+   "pos": "Thành ngữ",
+   "vi": "không hợp thời",
+   "example": {
+    "hanzi": "观念不合时宜",
+    "pinyin": "guānniàn bù hé shíyí",
+    "vi": "quan niệm không hợp thời"
+   }
+  },
+  {
+   "hanzi": "过时",
+   "pinyin": "guòshí",
+   "hanViet": "quá thời",
+   "pos": "Tính từ",
+   "vi": "lỗi thời",
+   "example": {
+    "hanzi": "知识过时",
+    "pinyin": "zhīshi guòshí",
+    "vi": "kiến thức lỗi thời"
+   }
+  },
+  {
+   "hanzi": "倘若",
+   "pinyin": "tǎngruò",
+   "hanViet": "thảng nhược",
+   "pos": "Liên từ",
+   "vi": "nếu, giả như",
+   "example": {
+    "hanzi": "倘若如此",
+    "pinyin": "tǎngruò rúcǐ",
+    "vi": "nếu như vậy"
+   }
+  },
+  {
+   "hanzi": "淘汰",
+   "pinyin": "táotài",
+   "hanViet": "đào thải",
+   "pos": "Động từ",
+   "vi": "đào thải",
+   "example": {
+    "hanzi": "被市场淘汰",
+    "pinyin": "bèi shìchǎng táotài",
+    "vi": "bị thị trường đào thải"
+   }
+  },
+  {
+   "hanzi": "盲目",
+   "pinyin": "mángmù",
+   "hanViet": "manh mục",
+   "pos": "Tính từ",
+   "vi": "mù quáng",
+   "example": {
+    "hanzi": "盲目跟风",
+    "pinyin": "mángmù gēnfēng",
+    "vi": "mù quáng chạy theo"
+   }
+  },
+  {
+   "hanzi": "探索",
+   "pinyin": "tànsuǒ",
+   "hanViet": "thám sách",
+   "pos": "Động từ",
+   "vi": "khám phá",
+   "example": {
+    "hanzi": "探索未知",
+    "pinyin": "tànsuǒ wèizhī",
+    "vi": "khám phá điều chưa biết"
+   }
+  },
+  {
+   "hanzi": "谋生",
+   "pinyin": "móushēng",
+   "hanViet": "mưu sinh",
+   "pos": "Động từ",
+   "vi": "mưu sinh",
+   "example": {
+    "hanzi": "谋生手段",
+    "pinyin": "móushēng shǒuduàn",
+    "vi": "phương tiện mưu sinh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "谋生 nghĩa là gì?",
+   "options": [
+    "lỗi thời",
+    "nếu",
+    "không hợp thời",
+    "mưu sinh"
+   ],
+   "answer": 3,
+   "explain": "谋生 (móushēng): mưu sinh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Luận điểm chính của bài là gì?",
+   "options": [
+    "Học tập là việc cả đời",
+    "Chỉ nên học ở trường",
+    "Nên thi thật nhiều chứng chỉ"
+   ],
+   "answer": 0,
+   "explain": "学习不仅是谋生的手段，更是一种积极的生活方式."
+  },
+  {
+   "type": "choice",
+   "prompt": "Số liệu về kỹ sư được dùng để chứng minh điều gì?",
+   "options": [
+    "Kiến thức lỗi thời rất nhanh",
+    "Kỹ sư lương cao",
+    "Đại học quá dài"
+   ],
+   "answer": 0,
+   "explain": "约有一半在五年内便会过时."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "盲目",
+     "mù quáng"
+    ],
+    [
+     "倘若",
+     "nếu"
+    ],
+    [
+     "谋生",
+     "mưu sinh"
+    ],
+    [
+     "淘汰",
+     "đào thải"
+    ]
+   ],
+   "explain": "盲目 mù quáng · 倘若 nếu · 谋生 mưu sinh · 淘汰 đào thải."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他从不迟到，",
+   "after": "他是个守时的人。",
+   "options": [
+    "换言之",
+    "总而言之",
+    "反之"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy không bao giờ đến muộn, nói cách khác, anh ấy là người đúng giờ.",
+   "explain": "换言之 = nói cách khác."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "学习",
+    "让我觉得",
+    "自己",
+    "从未老去"
+   ],
+   "vi": "Học tập khiến tôi thấy mình chưa từng già đi.",
+   "explain": "从未 = chưa từng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "盲目",
+   "answer": "mángmù",
+   "vi": "mù quáng",
+   "explain": "盲目 đọc là mángmù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "过去，人们普遍认为，学习是人生某一阶段的任务，走出校门便意味着学业的终结。",
+   "pinyin": "Guòqù, rénmen pǔbiàn rènwéi, xuéxí shì rénshēng mǒu yì jiēduàn de rènwu, zǒuchū xiàomén biàn yìwèizhe xuéyè de zhōngjié.",
+   "vi": "Trước đây, người ta phổ biến cho rằng học tập là nhiệm vụ của một giai đoạn đời người, bước ra khỏi cổng trường là kết thúc việc học."
+  }
+ ]
+}

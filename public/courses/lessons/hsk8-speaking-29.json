@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-29",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 29,
+ "title": "Phiên dịch: hội nghị",
+ "desc": "Kỹ năng phiên dịch hội nghị: chuẩn bị thuật ngữ, dịch đuổi theo đoạn, xử lý câu dài, giữ giọng trung lập; dịch Trung – Việt và Việt – Trung.",
+ "grammar": "会议口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "美玲，下个月的中越经贸合作会议需要口译，你愿意试试吗？",
+   "pinyin": "Měilíng, xià gè yuè de Zhōng Yuè jīngmào hézuò huìyì xūyào kǒuyì, nǐ yuànyì shìshi ma?",
+   "vi": "Mỹ Linh, hội nghị hợp tác kinh tế thương mại Trung – Việt tháng sau cần phiên dịch, cậu muốn thử không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "愿意。会前我应该做哪些准备？",
+   "pinyin": "Yuànyì. Huì qián wǒ yīnggāi zuò nǎxiē zhǔnbèi?",
+   "vi": "Muốn chứ. Trước hội nghị mình nên chuẩn bị gì?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "先拿到议程和发言稿，把专业术语整理成中越对照表。",
+   "pinyin": "Xiān ná dào yìchéng hé fāyángǎo, bǎ zhuānyè shùyǔ zhěnglǐ chéng Zhōng Yuè duìzhào biǎo.",
+   "vi": "Trước tiên lấy chương trình và bài phát biểu, sắp xếp thuật ngữ chuyên ngành thành bảng đối chiếu Trung – Việt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我先试译一句：“双方同意进一步扩大农产品贸易规模。”",
+   "pinyin": "Nà wǒ xiān shìyì yí jù: \"Shuāngfāng tóngyì jìn yí bù kuòdà nóngchǎnpǐn màoyì guīmó.\"",
+   "vi": "Vậy mình thử dịch một câu: \"Hai bên đồng ý mở rộng hơn nữa quy mô thương mại nông sản.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很准确。遇到很长的句子怎么办？",
+   "pinyin": "Hěn zhǔnquè. Yùdào hěn cháng de jùzi zěnme bàn?",
+   "vi": "Rất chính xác. Gặp câu rất dài thì làm sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会按意群切分，先译主干，再补充修饰成分，不必拘泥于原文语序。",
+   "pinyin": "Wǒ huì àn yìqún qiēfēn, xiān yì zhǔgàn, zài bǔchōng xiūshì chéngfèn, bú bì jūnì yú yuánwén yǔxù.",
+   "vi": "Mình sẽ cắt theo cụm ý, dịch phần chính trước, rồi bổ sung thành phần bổ nghĩa, không cần câu nệ trật tự từ của nguyên văn."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很专业。还要记住，译员是桥梁，不能加入自己的观点。",
+   "pinyin": "Hěn zhuānyè. Hái yào jìzhù, yìyuán shì qiáoliáng, bù néng jiārù zìjǐ de guāndiǎn.",
+   "vi": "Rất chuyên nghiệp. Còn phải nhớ, phiên dịch viên là cầu nối, không được thêm quan điểm của mình."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白，忠实、准确、流畅，这是口译的基本要求。",
+   "pinyin": "Míngbai, zhōngshí, zhǔnquè, liúchàng, zhè shì kǒuyì de jīběn yāoqiú.",
+   "vi": "Hiểu rồi, trung thành, chính xác, trôi chảy, đó là yêu cầu cơ bản của phiên dịch."
+  }
+ ],
+ "lecture": [
+  "Chuẩn bị: 议程 (chương trình), 发言稿 (bài phát biểu), 术语对照表 (bảng thuật ngữ).",
+  "Câu dài: 按意群切分 (cắt theo cụm ý), 先译主干，再补充修饰成分.",
+  "Linh hoạt: 不必拘泥于原文语序 (không câu nệ trật tự nguyên văn).",
+  "Đạo đức nghề: 译员是桥梁 / 忠实、准确、流畅 / 不加入个人观点."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không cần câu nệ",
+   "formula": "不必拘泥于 + N",
+   "examples": [
+    {
+     "hanzi": "翻译时不必拘泥于字面意思。",
+     "pinyin": "Fānyì shí bú bì jūnì yú zìmiàn yìsi.",
+     "vi": "Khi dịch không cần câu nệ nghĩa đen."
+    },
+    {
+     "hanzi": "写作不必拘泥于固定格式。",
+     "pinyin": "Xiězuò bú bì jūnì yú gùdìng géshi.",
+     "vi": "Viết văn không cần câu nệ khuôn mẫu cố định."
+    }
+   ]
+  },
+  {
+   "title": "Sắp xếp thành",
+   "formula": "把 + N + 整理成 + N",
+   "examples": [
+    {
+     "hanzi": "请把会议内容整理成纪要。",
+     "pinyin": "Qǐng bǎ huìyì nèiróng zhěnglǐ chéng jìyào.",
+     "vi": "Xin sắp xếp nội dung cuộc họp thành biên bản."
+    },
+    {
+     "hanzi": "他把笔记整理成了一本书。",
+     "pinyin": "Tā bǎ bǐjì zhěnglǐ chéng le yì běn shū.",
+     "vi": "Anh ấy sắp xếp ghi chép thành một cuốn sách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "经贸 = kinh tế thương mại; 议程 = chương trình nghị sự; 意群 = cụm ý; 拘泥 = câu nệ; 忠实 = trung thành."
+ ],
+ "vocab": [
+  {
+   "hanzi": "经贸",
+   "pinyin": "jīngmào",
+   "hanViet": "kinh mậu",
+   "pos": "Danh từ",
+   "vi": "kinh tế thương mại",
+   "example": {
+    "hanzi": "经贸合作",
+    "pinyin": "jīngmào hézuò",
+    "vi": "hợp tác kinh tế thương mại"
+   }
+  },
+  {
+   "hanzi": "议程",
+   "pinyin": "yìchéng",
+   "hanViet": "nghị trình",
+   "pos": "Danh từ",
+   "vi": "chương trình nghị sự",
+   "example": {
+    "hanzi": "会议议程",
+    "pinyin": "huìyì yìchéng",
+    "vi": "chương trình hội nghị"
+   }
+  },
+  {
+   "hanzi": "术语",
+   "pinyin": "shùyǔ",
+   "hanViet": "thuật ngữ",
+   "pos": "Danh từ",
+   "vi": "thuật ngữ",
+   "example": {
+    "hanzi": "专业术语",
+    "pinyin": "zhuānyè shùyǔ",
+    "vi": "thuật ngữ chuyên ngành"
+   }
+  },
+  {
+   "hanzi": "对照",
+   "pinyin": "duìzhào",
+   "hanViet": "đối chiếu",
+   "pos": "Động từ",
+   "vi": "đối chiếu",
+   "example": {
+    "hanzi": "中越对照",
+    "pinyin": "Zhōng Yuè duìzhào",
+    "vi": "đối chiếu Trung – Việt"
+   }
+  },
+  {
+   "hanzi": "规模",
+   "pinyin": "guīmó",
+   "hanViet": "quy mô",
+   "pos": "Danh từ",
+   "vi": "quy mô",
+   "example": {
+    "hanzi": "扩大规模",
+    "pinyin": "kuòdà guīmó",
+    "vi": "mở rộng quy mô"
+   }
+  },
+  {
+   "hanzi": "拘泥",
+   "pinyin": "jūnì",
+   "hanViet": "câu nệ",
+   "pos": "Động từ",
+   "vi": "câu nệ",
+   "example": {
+    "hanzi": "拘泥形式",
+    "pinyin": "jūnì xíngshì",
+    "vi": "câu nệ hình thức"
+   }
+  },
+  {
+   "hanzi": "桥梁",
+   "pinyin": "qiáoliáng",
+   "hanViet": "kiều lương",
+   "pos": "Danh từ",
+   "vi": "cầu nối",
+   "example": {
+    "hanzi": "友谊的桥梁",
+    "pinyin": "yǒuyì de qiáoliáng",
+    "vi": "cầu nối hữu nghị"
+   }
+  },
+  {
+   "hanzi": "忠实",
+   "pinyin": "zhōngshí",
+   "hanViet": "trung thực",
+   "pos": "Tính từ",
+   "vi": "trung thành, trung thực",
+   "example": {
+    "hanzi": "忠实原文",
+    "pinyin": "zhōngshí yuánwén",
+    "vi": "trung thành với nguyên văn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trước hội nghị, cần sắp xếp thuật ngữ thành gì?",
+   "audio": "先拿到议程和发言稿，把专业术语整理成中越对照表。",
+   "options": [
+    "Bảng đối chiếu Trung – Việt",
+    "Bài phát biểu mới",
+    "Danh sách khách mời"
+   ],
+   "answer": 0,
+   "explain": "中越对照表."
+  },
+  {
+   "type": "choice",
+   "prompt": "规模 nghĩa là gì?",
+   "options": [
+    "cầu nối",
+    "quy mô",
+    "kinh tế thương mại",
+    "thuật ngữ"
+   ],
+   "answer": 1,
+   "explain": "规模 (guīmó): quy mô."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Gặp câu rất dài khi phiên dịch, bạn nên:",
+   "options": [
+    "Cắt theo cụm ý, dịch phần chính trước",
+    "Bỏ qua cả câu",
+    "Dịch từng chữ theo trật tự gốc"
+   ],
+   "answer": 0,
+   "explain": "按意群切分，先译主干."
+  },
+  {
+   "type": "choice",
+   "prompt": "Yêu cầu cơ bản của phiên dịch là gì?",
+   "options": [
+    "Trung thành, chính xác, trôi chảy",
+    "Nhanh, hay, hài hước",
+    "Thêm quan điểm cá nhân"
+   ],
+   "answer": 0,
+   "explain": "忠实、准确、流畅."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "桥梁",
+     "cầu nối"
+    ],
+    [
+     "议程",
+     "chương trình nghị sự"
+    ],
+    [
+     "忠实",
+     "trung thành"
+    ],
+    [
+     "经贸",
+     "kinh tế thương mại"
+    ]
+   ],
+   "explain": "桥梁 cầu nối · 议程 chương trình nghị sự · 忠实 trung thành · 经贸 kinh tế thương mại."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "翻译时",
+    "不必拘泥于",
+    "字面意思"
+   ],
+   "vi": "Khi dịch không cần câu nệ nghĩa đen.",
+   "explain": "不必拘泥于."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "规模",
+   "answer": "guīmó",
+   "vi": "quy mô",
+   "explain": "规模 đọc là guīmó."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "美玲，下个月的中越经贸合作会议需要口译，你愿意试试吗？",
+   "pinyin": "Měilíng, xià gè yuè de Zhōng Yuè jīngmào hézuò huìyì xūyào kǒuyì, nǐ yuànyì shìshi ma?",
+   "vi": "Mỹ Linh, hội nghị hợp tác kinh tế thương mại Trung – Việt tháng sau cần phiên dịch, cậu muốn thử không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那我先试译一句：“双方同意进一步扩大农产品贸易规模。”",
+   "pinyin": "Nà wǒ xiān shìyì yí jù: \"Shuāngfāng tóngyì jìn yí bù kuòdà nóngchǎnpǐn màoyì guīmó.\"",
+   "vi": "Vậy mình thử dịch một câu: \"Hai bên đồng ý mở rộng hơn nữa quy mô thương mại nông sản.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会按意群切分，先译主干，再补充修饰成分，不必拘泥于原文语序。",
+   "pinyin": "Wǒ huì àn yìqún qiēfēn, xiān yì zhǔgàn, zài bǔchōng xiūshì chéngfèn, bú bì jūnì yú yuánwén yǔxù.",
+   "vi": "Mình sẽ cắt theo cụm ý, dịch phần chính trước, rồi bổ sung thành phần bổ nghĩa, không cần câu nệ trật tự từ của nguyên văn."
+  }
+ ]
+}

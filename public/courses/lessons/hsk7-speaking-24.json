@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-24",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 24,
+ "title": "Bàn về giáo dục",
+ "desc": "Thảo luận về giáo dục: học thêm, giáo dục trực tuyến, đánh giá học sinh, vai trò giáo viên trong thời AI. Luyện so sánh và đề xuất cải cách.",
+ "grammar": "教育",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，越南的学生也有很多课外补习吗？",
+   "pinyin": "Měilíng, Yuènán de xuésheng yě yǒu hěn duō kèwài bǔxí ma?",
+   "vi": "Mỹ Linh, học sinh Việt Nam cũng học thêm nhiều à?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "很普遍。很多孩子放学后还要去两三个补习班，压力很大。",
+   "pinyin": "Hěn pǔbiàn. Hěn duō háizi fàngxué hòu hái yào qù liǎng sān ge bǔxíbān, yālì hěn dà.",
+   "vi": "Rất phổ biến. Nhiều đứa tan học còn phải đi hai ba lớp học thêm, áp lực rất lớn."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "这和考试制度有很大关系。只要考试只看分数，补习就很难消失。",
+   "pinyin": "Zhè hé kǎoshì zhìdù yǒu hěn dà guānxi. Zhǐyào kǎoshì zhǐ kàn fēnshù, bǔxí jiù hěn nán xiāoshī.",
+   "vi": "Điều này liên quan lớn đến chế độ thi cử. Chừng nào thi cử chỉ xét điểm, học thêm rất khó biến mất."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以我主张改革评价方式，把课堂表现、项目作业也算进去。",
+   "pinyin": "Suǒyǐ wǒ zhǔzhāng gǎigé píngjià fāngshì, bǎ kètáng biǎoxiàn, xiàngmù zuòyè yě suàn jìnqù.",
+   "vi": "Vì vậy mình chủ trương cải cách cách đánh giá, tính cả biểu hiện trên lớp và bài tập dự án."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "那样会不会不够公平？老师的主观判断可能影响结果。",
+   "pinyin": "Nàyàng huì bu huì bú gòu gōngpíng? Lǎoshī de zhǔguān pànduàn kěnéng yǐngxiǎng jiéguǒ.",
+   "vi": "Như thế có thiếu công bằng không? Phán đoán chủ quan của giáo viên có thể ảnh hưởng kết quả."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这是个合理的担心。可以制定清楚的评分标准，再加上多位老师共同评分。",
+   "pinyin": "Zhè shì ge hélǐ de dānxīn. Kěyǐ zhìdìng qīngchu de píngfēn biāozhǔn, zài jiā shàng duō wèi lǎoshī gòngtóng píngfēn.",
+   "vi": "Đây là lo ngại hợp lý. Có thể xây dựng tiêu chí chấm rõ ràng, thêm nhiều giáo viên cùng chấm."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "你觉得人工智能时代，老师的角色会怎么变？",
+   "pinyin": "Nǐ juéde réngōng zhìnéng shídài, lǎoshī de juésè huì zěnme biàn?",
+   "vi": "Cậu thấy thời AI vai trò giáo viên sẽ thay đổi thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "老师会从\"知识的传授者\"变成\"学习的引导者\"，更多地培养学生提问和思考的能力。",
+   "pinyin": "Lǎoshī huì cóng \"zhīshi de chuánshòuzhě\" biàn chéng \"xuéxí de yǐndǎozhě\", gèng duō de péiyǎng xuésheng tíwèn hé sīkǎo de nénglì.",
+   "vi": "Giáo viên sẽ từ \"người truyền thụ kiến thức\" thành \"người dẫn dắt việc học\", bồi dưỡng nhiều hơn năng lực đặt câu hỏi và tư duy của học sinh."
+  }
+ ],
+ "lecture": [
+  "Phân tích nguyên nhân gốc: 这和……有很大关系 / 只要……，……就很难…….",
+  "Đề xuất cải cách: 我主张…… / 把……也算进去.",
+  "Đón nhận phản biện: 这是个合理的担心 → giải pháp cụ thể.",
+  "Nói về thay đổi vai trò: 从 A 变成 B."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chừng nào… thì khó",
+   "formula": "只要 + điều kiện，A + 就很难 + V",
+   "examples": [
+    {
+     "hanzi": "只要需求存在，市场就很难消失。",
+     "pinyin": "Zhǐyào xūqiú cúnzài, shìchǎng jiù hěn nán xiāoshī.",
+     "vi": "Chừng nào nhu cầu còn, thị trường rất khó biến mất."
+    },
+    {
+     "hanzi": "只要不改变习惯，体重就很难降下来。",
+     "pinyin": "Zhǐyào bù gǎibiàn xíguàn, tǐzhòng jiù hěn nán jiàng xiàlái.",
+     "vi": "Chừng nào không đổi thói quen, cân nặng rất khó giảm."
+    }
+   ]
+  },
+  {
+   "title": "Từ A thành B",
+   "formula": "从 + A + 变成 + B",
+   "examples": [
+    {
+     "hanzi": "这座小渔村从默默无闻变成了旅游胜地。",
+     "pinyin": "Zhè zuò xiǎo yúcūn cóng mòmò-wúwén biàn chéng le lǚyóu shèngdì.",
+     "vi": "Làng chài nhỏ này từ vô danh trở thành điểm du lịch nổi tiếng."
+    },
+    {
+     "hanzi": "他从一个害羞的学生变成了优秀的演讲者。",
+     "pinyin": "Tā cóng yí ge hàixiū de xuésheng biàn chéng le yōuxiù de yǎnjiǎngzhě.",
+     "vi": "Anh ấy từ một học sinh nhút nhát trở thành diễn giả xuất sắc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "补习 = học thêm; 评价 = đánh giá; 主观 = chủ quan; 引导者 = người dẫn dắt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "补习",
+   "pinyin": "bǔxí",
+   "hanViet": "bổ tập",
+   "pos": "Động từ",
+   "vi": "học thêm",
+   "example": {
+    "hanzi": "课外补习",
+    "pinyin": "kèwài bǔxí",
+    "vi": "học thêm ngoài giờ"
+   }
+  },
+  {
+   "hanzi": "普遍",
+   "pinyin": "pǔbiàn",
+   "hanViet": "phổ biến",
+   "pos": "Tính từ",
+   "vi": "phổ biến",
+   "example": {
+    "hanzi": "普遍现象",
+    "pinyin": "pǔbiàn xiànxiàng",
+    "vi": "hiện tượng phổ biến"
+   }
+  },
+  {
+   "hanzi": "制度",
+   "pinyin": "zhìdù",
+   "hanViet": "chế độ",
+   "pos": "Danh từ",
+   "vi": "chế độ",
+   "example": {
+    "hanzi": "考试制度",
+    "pinyin": "kǎoshì zhìdù",
+    "vi": "chế độ thi cử"
+   }
+  },
+  {
+   "hanzi": "评价",
+   "pinyin": "píngjià",
+   "hanViet": "bình giá",
+   "pos": "Danh từ",
+   "vi": "đánh giá",
+   "example": {
+    "hanzi": "评价方式",
+    "pinyin": "píngjià fāngshì",
+    "vi": "cách đánh giá"
+   }
+  },
+  {
+   "hanzi": "主观",
+   "pinyin": "zhǔguān",
+   "hanViet": "chủ quan",
+   "pos": "Tính từ",
+   "vi": "chủ quan",
+   "example": {
+    "hanzi": "主观判断",
+    "pinyin": "zhǔguān pànduàn",
+    "vi": "phán đoán chủ quan"
+   }
+  },
+  {
+   "hanzi": "合理",
+   "pinyin": "hélǐ",
+   "hanViet": "hợp lý",
+   "pos": "Tính từ",
+   "vi": "hợp lý",
+   "example": {
+    "hanzi": "合理的担心",
+    "pinyin": "hélǐ de dānxīn",
+    "vi": "lo ngại hợp lý"
+   }
+  },
+  {
+   "hanzi": "角色",
+   "pinyin": "juésè",
+   "hanViet": "giác sắc",
+   "pos": "Danh từ",
+   "vi": "vai trò",
+   "example": {
+    "hanzi": "转变角色",
+    "pinyin": "zhuǎnbiàn juésè",
+    "vi": "chuyển đổi vai trò"
+   }
+  },
+  {
+   "hanzi": "引导",
+   "pinyin": "yǐndǎo",
+   "hanViet": "dẫn đạo",
+   "pos": "Động từ",
+   "vi": "dẫn dắt",
+   "example": {
+    "hanzi": "正确引导",
+    "pinyin": "zhèngquè yǐndǎo",
+    "vi": "dẫn dắt đúng đắn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh chủ trương cải cách gì?",
+   "audio": "我主张改革评价方式，把课堂表现、项目作业也算进去。",
+   "options": [
+    "Bỏ hết kỳ thi",
+    "Cải cách cách đánh giá",
+    "Tăng giờ học thêm"
+   ],
+   "answer": 1,
+   "explain": "改革评价方式."
+  },
+  {
+   "type": "choice",
+   "prompt": "评价 nghĩa là gì?",
+   "options": [
+    "phổ biến",
+    "học thêm",
+    "đánh giá",
+    "dẫn dắt"
+   ],
+   "answer": 2,
+   "explain": "评价 (píngjià): đánh giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người khác nêu lo ngại có lý, bạn đáp:",
+   "options": [
+    "这是个合理的担心。我们可以……",
+    "你想太多了。",
+    "这不可能发生。"
+   ],
+   "answer": 0,
+   "explain": "Ghi nhận rồi đưa giải pháp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thời AI, giáo viên sẽ thành gì theo Mỹ Linh?",
+   "options": [
+    "Người dẫn dắt việc học",
+    "Người chấm điểm máy móc",
+    "Không cần nữa"
+   ],
+   "answer": 0,
+   "explain": "学习的引导者."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主观",
+     "chủ quan"
+    ],
+    [
+     "普遍",
+     "phổ biến"
+    ],
+    [
+     "补习",
+     "học thêm"
+    ],
+    [
+     "制度",
+     "chế độ"
+    ]
+   ],
+   "explain": "主观 chủ quan · 普遍 phổ biến · 补习 học thêm · 制度 chế độ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "从一个害羞的学生",
+    "变成了",
+    "优秀的演讲者"
+   ],
+   "vi": "Anh ấy từ học sinh nhút nhát thành diễn giả xuất sắc.",
+   "explain": "从 A 变成 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "合理",
+   "answer": "hélǐ",
+   "vi": "hợp lý",
+   "explain": "合理 đọc là hélǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这和考试制度有很大关系。只要考试只看分数，补习就很难消失。",
+   "pinyin": "Zhè hé kǎoshì zhìdù yǒu hěn dà guānxi. Zhǐyào kǎoshì zhǐ kàn fēnshù, bǔxí jiù hěn nán xiāoshī.",
+   "vi": "Điều này liên quan lớn đến chế độ thi cử. Chừng nào thi cử chỉ xét điểm, học thêm rất khó biến mất."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这是个合理的担心。可以制定清楚的评分标准，再加上多位老师共同评分。",
+   "pinyin": "Zhè shì ge hélǐ de dānxīn. Kěyǐ zhìdìng qīngchu de píngfēn biāozhǔn, zài jiā shàng duō wèi lǎoshī gòngtóng píngfēn.",
+   "vi": "Đây là lo ngại hợp lý. Có thể xây dựng tiêu chí chấm rõ ràng, thêm nhiều giáo viên cùng chấm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "老师会从\"知识的传授者\"变成\"学习的引导者\"，更多地培养学生提问和思考的能力。",
+   "pinyin": "Lǎoshī huì cóng \"zhīshi de chuánshòuzhě\" biàn chéng \"xuéxí de yǐndǎozhě\", gèng duō de péiyǎng xuésheng tíwèn hé sīkǎo de nénglì.",
+   "vi": "Giáo viên sẽ từ \"người truyền thụ kiến thức\" thành \"người dẫn dắt việc học\", bồi dưỡng nhiều hơn năng lực đặt câu hỏi và tư duy của học sinh."
+  }
+ ]
+}

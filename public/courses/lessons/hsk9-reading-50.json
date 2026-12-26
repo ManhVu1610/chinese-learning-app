@@ -1,0 +1,308 @@
+{
+ "id": "hsk9-reading-50",
+ "course": "hsk9",
+ "module": "reading",
+ "number": 50,
+ "title": "Dạng đề: tìm câu sai",
+ "desc": "Luyện dạng đề tìm câu sai (病句辨析): các lỗi thường gặp như thiếu thành phần, phối hợp sai, trật tự sai, thừa từ, mâu thuẫn logic.",
+ "grammar": "病句辨析",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "病句辨析题要求考生从四个句子中找出有语病的一句，考查的是对汉语语法和逻辑的敏感度。",
+   "pinyin": "Bìngjù biànxī tí yāoqiú kǎoshēng cóng sì gè jùzi zhōng zhǎochū yǒu yǔbìng de yí jù, kǎochá de shì duì Hànyǔ yǔfǎ hé luóji de mǐngǎndù.",
+   "vi": "Dạng đề tìm câu sai yêu cầu thí sinh tìm ra câu có lỗi trong bốn câu, kiểm tra độ nhạy với ngữ pháp và logic tiếng Hán."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "最常见的是成分残缺。例如\"通过这次活动，使我们增长了见识\"，介词结构占据了主语位置，句子缺少主语。",
+   "pinyin": "Zuì chángjiàn de shì chéngfèn cánquē. Lìrú \"tōngguò zhè cì huódòng, shǐ wǒmen zēngzhǎng le jiànshi\", jiècí jiégòu zhànjù le zhǔyǔ wèizhì, jùzi quēshǎo zhǔyǔ.",
+   "vi": "Thường gặp nhất là thiếu thành phần. Ví dụ \"Thông qua hoạt động này, khiến chúng tôi mở mang kiến thức\", cụm giới từ chiếm vị trí chủ ngữ, câu thiếu chủ ngữ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "其次是搭配不当，如\"提高了人民的生活水平和生活条件\"，\"条件\"只能\"改善\"，不能\"提高\"。",
+   "pinyin": "Qícì shì dāpèi búdàng, rú \"tígāo le rénmín de shēnghuó shuǐpíng hé shēnghuó tiáojiàn\", \"tiáojiàn\" zhǐ néng \"gǎishàn\", bù néng \"tígāo\".",
+   "vi": "Thứ hai là phối hợp không thỏa đáng, như \"nâng cao mức sống và điều kiện sống của nhân dân\", \"điều kiện\" chỉ có thể \"cải thiện\", không thể \"nâng cao\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "再如语序不当：\"我们要认真研究和学习这份文件\"，按照逻辑应先\"学习\"后\"研究\"。",
+   "pinyin": "Zài rú yǔxù búdàng: \"Wǒmen yào rènzhēn yánjiū hé xuéxí zhè fèn wénjiàn\", ànzhào luóji yīng xiān \"xuéxí\" hòu \"yánjiū\".",
+   "vi": "Lại như trật tự từ không thỏa đáng: \"Chúng ta phải nghiêm túc nghiên cứu và học tập văn kiện này\", theo logic phải \"học tập\" trước rồi \"nghiên cứu\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "还有成分赘余，如\"大约有五十人左右\"，\"大约\"和\"左右\"语义重复，应删去其一。",
+   "pinyin": "Hái yǒu chéngfèn zhuìyú, rú \"dàyuē yǒu wǔshí rén zuǒyòu\", \"dàyuē\" hé \"zuǒyòu\" yǔyì chóngfù, yīng shānqù qí yī.",
+   "vi": "Còn có thành phần thừa, như \"khoảng chừng năm mươi người hơn kém\", \"大约\" và \"左右\" trùng nghĩa, nên xóa một trong hai."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "最隐蔽的是逻辑矛盾，如\"他是我们班最高的同学之一，比其他人都高\"，\"之一\"与\"比其他人都高\"自相矛盾。",
+   "pinyin": "Zuì yǐnbì de shì luóji máodùn, rú \"tā shì wǒmen bān zuì gāo de tóngxué zhī yī, bǐ qítā rén dōu gāo\", \"zhī yī\" yǔ \"bǐ qítā rén dōu gāo\" zì xiāng máodùn.",
+   "vi": "Khó nhận ra nhất là mâu thuẫn logic, như \"cậu ấy là một trong những bạn cao nhất lớp, cao hơn tất cả người khác\", \"một trong những\" và \"cao hơn tất cả\" tự mâu thuẫn."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "做题时，可以先压缩句子，提取主干，看主谓宾是否齐全、搭配是否合理。",
+   "pinyin": "Zuò tí shí, kěyǐ xiān yāsuō jùzi, tíqǔ zhǔgàn, kàn zhǔ wèi bīn shìfǒu qíquán, dāpèi shìfǒu hélǐ.",
+   "vi": "Khi làm bài, có thể rút gọn câu trước, trích lấy thân câu, xem chủ – vị – tân có đủ không, phối hợp có hợp lý không."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "如果主干没有问题，再检查修饰语的位置和含义，往往就能发现隐藏的毛病。",
+   "pinyin": "Rúguǒ zhǔgàn méiyǒu wèntí, zài jiǎnchá xiūshìyǔ de wèizhì hé hányì, wǎngwǎng jiù néng fāxiàn yǐncáng de máobìng.",
+   "vi": "Nếu thân câu không có vấn đề, lại kiểm tra vị trí và hàm nghĩa của thành phần bổ nghĩa, thường sẽ phát hiện lỗi ẩn."
+  }
+ ],
+ "lecture": [
+  "Thiếu thành phần: 通过……使…… → mất chủ ngữ.",
+  "Phối hợp sai: 提高条件 ✗ → 改善条件 ✓; trật tự sai: 学习 trước 研究.",
+  "Thừa: 大约……左右; mâu thuẫn: 之一 + 比其他人都.",
+  "Cách làm: rút gọn câu, tìm thân câu, rồi xét bổ ngữ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lược bỏ một trong hai",
+   "formula": "应删去其一",
+   "examples": [
+    {
+     "hanzi": "\"凯旋\"已含\"归来\"之意，\"凯旋归来\"应删去其一。",
+     "pinyin": "\"Kǎixuán\" yǐ hán \"guīlái\" zhī yì, \"kǎixuán guīlái\" yīng shānqù qí yī.",
+     "vi": "\"凯旋\" đã có nghĩa \"trở về\", \"凯旋归来\" nên bỏ một."
+    },
+    {
+     "hanzi": "两个同义副词连用时，通常应删去其一。",
+     "pinyin": "Liǎng gè tóngyì fùcí liányòng shí, tōngcháng yīng shānqù qí yī.",
+     "vi": "Khi hai phó từ đồng nghĩa dùng liền nhau, thường nên bỏ một."
+    }
+   ]
+  },
+  {
+   "title": "Tự mâu thuẫn",
+   "formula": "A与B自相矛盾",
+   "examples": [
+    {
+     "hanzi": "他的前后说法自相矛盾。",
+     "pinyin": "Tā de qiánhòu shuōfǎ zì xiāng máodùn.",
+     "vi": "Lời nói trước sau của anh ta tự mâu thuẫn."
+    },
+    {
+     "hanzi": "这两个数据自相矛盾，必有一错。",
+     "pinyin": "Zhè liǎng gè shùjù zì xiāng máodùn, bì yǒu yì cuò.",
+     "vi": "Hai số liệu này tự mâu thuẫn, ắt có một cái sai."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "病句 = câu sai; 成分残缺 = thiếu thành phần; 搭配不当 = phối hợp sai; 赘余 = thừa; 主干 = thân câu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "语病",
+   "pinyin": "yǔbìng",
+   "hanViet": "ngữ bệnh",
+   "pos": "Danh từ",
+   "vi": "lỗi câu",
+   "example": {
+    "hanzi": "修改语病",
+    "pinyin": "xiūgǎi yǔbìng",
+    "vi": "sửa lỗi câu"
+   }
+  },
+  {
+   "hanzi": "残缺",
+   "pinyin": "cánquē",
+   "hanViet": "tàn khuyết",
+   "pos": "Tính từ",
+   "vi": "thiếu sót, không đầy đủ",
+   "example": {
+    "hanzi": "成分残缺",
+    "pinyin": "chéngfèn cánquē",
+    "vi": "thiếu thành phần"
+   }
+  },
+  {
+   "hanzi": "搭配",
+   "pinyin": "dāpèi",
+   "hanViet": "đáp phối",
+   "pos": "Động từ",
+   "vi": "phối hợp, kết hợp",
+   "example": {
+    "hanzi": "词语搭配",
+    "pinyin": "cíyǔ dāpèi",
+    "vi": "kết hợp từ"
+   }
+  },
+  {
+   "hanzi": "赘余",
+   "pinyin": "zhuìyú",
+   "hanViet": "chuế dư",
+   "pos": "Tính từ",
+   "vi": "thừa",
+   "example": {
+    "hanzi": "内容赘余",
+    "pinyin": "nèiróng zhuìyú",
+    "vi": "nội dung thừa"
+   }
+  },
+  {
+   "hanzi": "隐蔽",
+   "pinyin": "yǐnbì",
+   "hanViet": "ẩn tế",
+   "pos": "Tính từ",
+   "vi": "kín, khó thấy",
+   "example": {
+    "hanzi": "隐蔽的错误",
+    "pinyin": "yǐnbì de cuòwù",
+    "vi": "lỗi khó thấy"
+   }
+  },
+  {
+   "hanzi": "自相矛盾",
+   "pinyin": "zì xiāng máodùn",
+   "hanViet": "tự tương mâu thuẫn",
+   "pos": "Thành ngữ",
+   "vi": "tự mâu thuẫn",
+   "example": {
+    "hanzi": "说法自相矛盾",
+    "pinyin": "shuōfǎ zì xiāng máodùn",
+    "vi": "lời nói tự mâu thuẫn"
+   }
+  },
+  {
+   "hanzi": "压缩",
+   "pinyin": "yāsuō",
+   "hanViet": "áp súc",
+   "pos": "Động từ",
+   "vi": "nén, rút gọn",
+   "example": {
+    "hanzi": "压缩句子",
+    "pinyin": "yāsuō jùzi",
+    "vi": "rút gọn câu"
+   }
+  },
+  {
+   "hanzi": "主干",
+   "pinyin": "zhǔgàn",
+   "hanViet": "chủ cán",
+   "pos": "Danh từ",
+   "vi": "thân chính",
+   "example": {
+    "hanzi": "句子主干",
+    "pinyin": "jùzi zhǔgàn",
+    "vi": "thân câu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "语病 nghĩa là gì?",
+   "options": [
+    "lỗi câu",
+    "nén",
+    "phối hợp",
+    "kín"
+   ],
+   "answer": 0,
+   "explain": "语病 (yǔbìng): lỗi câu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"通过这次活动，使我们增长了见识\" sai ở đâu?",
+   "options": [
+    "Thiếu chủ ngữ",
+    "Thừa từ",
+    "Trật tự sai"
+   ],
+   "answer": 0,
+   "explain": "介词结构占据了主语位置，句子缺少主语."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào KHÔNG có lỗi?",
+   "options": [
+    "大约有五十人。",
+    "大约有五十人左右。",
+    "提高了生活条件。"
+   ],
+   "answer": 0,
+   "explain": "\"大约……左右\"语义重复；\"条件\"只能\"改善\"."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "残缺",
+     "thiếu sót"
+    ],
+    [
+     "压缩",
+     "nén"
+    ],
+    [
+     "自相矛盾",
+     "tự mâu thuẫn"
+    ],
+    [
+     "语病",
+     "lỗi câu"
+    ]
+   ],
+   "explain": "残缺 thiếu sót · 压缩 nén · 自相矛盾 tự mâu thuẫn · 语病 lỗi câu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "政府采取措施，",
+   "after": "了人民的生活条件。",
+   "options": [
+    "改善",
+    "提高",
+    "增加"
+   ],
+   "answer": 0,
+   "vi": "Chính phủ có biện pháp cải thiện điều kiện sống của nhân dân.",
+   "explain": "条件 phối hợp với 改善."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他的前后说法",
+    "自相",
+    "矛盾"
+   ],
+   "vi": "Lời nói trước sau của anh ta tự mâu thuẫn.",
+   "explain": "A自相矛盾."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "搭配",
+   "answer": "dāpèi",
+   "vi": "phối hợp",
+   "explain": "搭配 đọc là dāpèi."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最隐蔽的是逻辑矛盾，如\"他是我们班最高的同学之一，比其他人都高\"，\"之一\"与\"比其他人都高\"自相矛盾。",
+   "pinyin": "Zuì yǐnbì de shì luóji máodùn, rú \"tā shì wǒmen bān zuì gāo de tóngxué zhī yī, bǐ qítā rén dōu gāo\", \"zhī yī\" yǔ \"bǐ qítā rén dōu gāo\" zì xiāng máodùn.",
+   "vi": "Khó nhận ra nhất là mâu thuẫn logic, như \"cậu ấy là một trong những bạn cao nhất lớp, cao hơn tất cả người khác\", \"một trong những\" và \"cao hơn tất cả\" tự mâu thuẫn."
+  }
+ ]
+}

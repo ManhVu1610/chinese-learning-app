@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-14",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 14,
+ "title": "Bảng số liệu",
+ "desc": "Học cách viết về bảng số liệu nhiều cột: chọn thông tin nổi bật, so sánh theo hàng và cột, không chép lại toàn bộ bảng, với số liệu giả định về học ngoại ngữ.",
+ "grammar": "表格",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "表格类题目数据最多，比如这个表格列出了二〇二〇和二〇二四年，某市学习英语、汉语、日语、韩语的人数。",
+   "pinyin": "Biǎogé lèi tímù shùjù zuì duō, bǐrú zhège biǎogé liè chū le èr líng èr líng hé èr líng èr sì nián, mǒu shì xuéxí Yīngyǔ, Hànyǔ, Rìyǔ, Hányǔ de rénshù.",
+   "vi": "Dạng bảng có nhiều số liệu nhất, ví dụ bảng này liệt kê số người học tiếng Anh, Trung, Nhật, Hàn của một thành phố năm 2020 và 2024."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "数字这么多，我不知道从哪里写起。",
+   "pinyin": "Shùzì zhème duō, wǒ bù zhīdào cóng nǎlǐ xiě qǐ.",
+   "vi": "Nhiều số thế này, em không biết bắt đầu viết từ đâu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "先找\"最\"和\"变化最大\"的。你看，英语人数一直最多，但汉语的增长幅度最大，从两万增至五万，增长了一点五倍。",
+   "pinyin": "Xiān zhǎo \"zuì\" hé \"biànhuà zuì dà\" de. Nǐ kàn, Yīngyǔ rénshù yìzhí zuì duō, dàn Hànyǔ de zēngzhǎng fúdù zuì dà, cóng liǎng wàn zēng zhì wǔ wàn, zēngzhǎng le yì diǎn wǔ bèi.",
+   "vi": "Trước tìm cái \"nhất\" và \"thay đổi lớn nhất\". Em xem, tiếng Anh luôn đông nhất, nhưng tiếng Trung tăng mạnh nhất, từ 20 nghìn lên 50 nghìn, tăng 1,5 lần."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那日语和韩语呢？",
+   "pinyin": "Nà Rìyǔ hé Hányǔ ne?",
+   "vi": "Còn tiếng Nhật và tiếng Hàn ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "日语基本持平，韩语略有上升，可以合在一起简要说明。表格作文最忌讳的就是把表格从头到尾抄一遍。",
+   "pinyin": "Rìyǔ jīběn chípíng, Hányǔ lüè yǒu shàngshēng, kěyǐ hé zài yìqǐ jiǎnyào shuōmíng. Biǎogé zuòwén zuì jìhuì de jiù shì bǎ biǎogé cóng tóu dào wěi chāo yí biàn.",
+   "vi": "Tiếng Nhật cơ bản giữ nguyên, tiếng Hàn tăng nhẹ, có thể gộp lại nói ngắn gọn. Điều tối kỵ của bài viết bảng là chép bảng từ đầu đến cuối."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我明白了：抓最大、抓最快、其他的概括，这样两百字就够用了。",
+   "pinyin": "Wǒ míngbai le: zhuā zuì dà, zhuā zuì kuài, qítā de gàikuò, zhèyàng liǎngbǎi zì jiù gòu yòng le.",
+   "vi": "Em hiểu rồi: nắm cái lớn nhất, nắm cái nhanh nhất, còn lại khái quát, như vậy 200 chữ là đủ."
+  }
+ ],
+ "lecture": [
+  "Bước 1: tìm giá trị lớn nhất / nhỏ nhất (最多, 最少).",
+  "Bước 2: tìm thay đổi lớn nhất (增长幅度最大, 降幅最大).",
+  "Bước 3: gộp các mục ít thay đổi (基本持平, 略有上升).",
+  "Tối kỵ: chép lại toàn bộ bảng."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tăng đến",
+   "formula": "增至 / 降至 + số",
+   "examples": [
+    {
+     "hanzi": "人数从两万增至五万。",
+     "pinyin": "Rénshù cóng liǎng wàn zēng zhì wǔ wàn.",
+     "vi": "Số người tăng từ 20 nghìn lên 50 nghìn."
+    }
+   ]
+  },
+  {
+   "title": "Điều tối kỵ là",
+   "formula": "最忌讳的是……",
+   "examples": [
+    {
+     "hanzi": "写作最忌讳的是照抄原文。",
+     "pinyin": "Xiězuò zuì jìhuì de shì zhàochāo yuánwén.",
+     "vi": "Điều tối kỵ khi viết là chép nguyên văn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "表格 = bảng; 持平 = ngang bằng, giữ nguyên; 略有 = hơi có; 忌讳 = kiêng kỵ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "表格",
+   "pinyin": "biǎogé",
+   "hanViet": "biểu cách",
+   "pos": "Danh từ",
+   "vi": "bảng biểu",
+   "example": {
+    "hanzi": "填写表格",
+    "pinyin": "tiánxiě biǎogé",
+    "vi": "điền bảng"
+   }
+  },
+  {
+   "hanzi": "列出",
+   "pinyin": "liè chū",
+   "hanViet": "liệt xuất",
+   "pos": "Động từ",
+   "vi": "liệt kê ra",
+   "example": {
+    "hanzi": "列出清单",
+    "pinyin": "liè chū qīngdān",
+    "vi": "liệt kê danh sách"
+   }
+  },
+  {
+   "hanzi": "增至",
+   "pinyin": "zēng zhì",
+   "hanViet": "tăng chí",
+   "pos": "Động từ",
+   "vi": "tăng đến",
+   "example": {
+    "hanzi": "增至十万",
+    "pinyin": "zēng zhì shí wàn",
+    "vi": "tăng đến 100 nghìn"
+   }
+  },
+  {
+   "hanzi": "持平",
+   "pinyin": "chípíng",
+   "hanViet": "trì bình",
+   "pos": "Động từ",
+   "vi": "giữ ngang bằng",
+   "example": {
+    "hanzi": "与去年持平",
+    "pinyin": "yǔ qùnián chípíng",
+    "vi": "ngang năm ngoái"
+   }
+  },
+  {
+   "hanzi": "略",
+   "pinyin": "lüè",
+   "hanViet": "lược",
+   "pos": "Phó từ",
+   "vi": "hơi",
+   "example": {
+    "hanzi": "略有增加",
+    "pinyin": "lüè yǒu zēngjiā",
+    "vi": "hơi tăng"
+   }
+  },
+  {
+   "hanzi": "简要",
+   "pinyin": "jiǎnyào",
+   "hanViet": "giản yếu",
+   "pos": "Tính từ",
+   "vi": "ngắn gọn",
+   "example": {
+    "hanzi": "简要说明",
+    "pinyin": "jiǎnyào shuōmíng",
+    "vi": "nói ngắn gọn"
+   }
+  },
+  {
+   "hanzi": "忌讳",
+   "pinyin": "jìhuì",
+   "hanViet": "kỵ húy",
+   "pos": "Động từ",
+   "vi": "kiêng kỵ",
+   "example": {
+    "hanzi": "最忌讳",
+    "pinyin": "zuì jìhuì",
+    "vi": "kỵ nhất"
+   }
+  },
+  {
+   "hanzi": "够用",
+   "pinyin": "gòu yòng",
+   "hanViet": "cấu dụng",
+   "pos": "Động từ",
+   "vi": "đủ dùng",
+   "example": {
+    "hanzi": "时间够用",
+    "pinyin": "shíjiān gòu yòng",
+    "vi": "đủ thời gian"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "够用 nghĩa là gì?",
+   "options": [
+    "đủ dùng",
+    "tăng đến",
+    "liệt kê ra",
+    "hơi"
+   ],
+   "answer": 0,
+   "explain": "够用 (gòu yòng): đủ dùng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngôn ngữ nào có mức tăng lớn nhất?",
+   "options": [
+    "Tiếng Anh",
+    "Tiếng Trung",
+    "Tiếng Nhật"
+   ],
+   "answer": 1,
+   "explain": "汉语的增长幅度最大."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều tối kỵ khi viết bài về bảng là gì?",
+   "options": [
+    "Chép lại toàn bộ bảng",
+    "So sánh số liệu",
+    "Viết ngắn gọn"
+   ],
+   "answer": 0,
+   "explain": "最忌讳的就是把表格从头到尾抄一遍."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "增至",
+     "tăng đến"
+    ],
+    [
+     "列出",
+     "liệt kê ra"
+    ],
+    [
+     "简要",
+     "ngắn gọn"
+    ],
+    [
+     "表格",
+     "bảng biểu"
+    ]
+   ],
+   "explain": "增至 tăng đến · 列出 liệt kê ra · 简要 ngắn gọn · 表格 bảng biểu."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"基本持平\" có nghĩa là gì?",
+   "options": [
+    "Cơ bản giữ nguyên",
+    "Tăng mạnh",
+    "Giảm mạnh"
+   ],
+   "answer": 0,
+   "explain": "持平 = ngang bằng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "人数从两万",
+   "after": "五万。",
+   "options": [
+    "增至",
+    "增加了到",
+    "至于"
+   ],
+   "answer": 0,
+   "vi": "Số người tăng từ 20 nghìn lên 50 nghìn.",
+   "explain": "增至 + số."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "写作",
+    "最忌讳的是",
+    "照抄",
+    "原文"
+   ],
+   "vi": "Điều tối kỵ khi viết là chép nguyên văn.",
+   "explain": "最忌讳的是……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "列出",
+   "answer": "liè chū",
+   "vi": "liệt kê ra",
+   "explain": "列出 đọc là liè chū."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "增至",
+   "answer": "zēng zhì",
+   "vi": "tăng đến",
+   "explain": "增至 đọc là zēng zhì."
+  }
+ ]
+}

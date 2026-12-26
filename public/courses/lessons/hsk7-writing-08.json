@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-08",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 8,
+ "title": "Lỗi câu thường gặp",
+ "desc": "Nhận diện và sửa các lỗi câu thường gặp ở trình độ cao: thiếu chủ ngữ, kết hợp từ sai, lặp ý, trật tự sai, mâu thuẫn trước sau.",
+ "grammar": "常见病句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "你看这句：\"通过这次活动，使我认识到了环保的重要性。\"有什么问题？",
+   "pinyin": "Nǐ kàn zhè jù: \"Tōngguò zhè cì huódòng, shǐ wǒ rènshi dào le huánbǎo de zhòngyàoxìng.\" Yǒu shénme wèntí?",
+   "vi": "Em xem câu này: \"通过这次活动，使我认识到了环保的重要性。\" Có vấn đề gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好像缺主语？\"通过……使……\"连在一起，就没有主语了。",
+   "pinyin": "Hǎoxiàng quē zhǔyǔ? \"Tōngguò…… shǐ……\" lián zài yìqǐ, jiù méiyǒu zhǔyǔ le.",
+   "vi": "Hình như thiếu chủ ngữ ạ? \"通过……使……\" đi liền nhau thì không có chủ ngữ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，去掉\"通过\"或者\"使\"就行了：\"这次活动使我认识到……\"。再看：\"他的写作水平有了很大的提高和改善。\"",
+   "pinyin": "Duì, qù diào \"tōngguò\" huòzhě \"shǐ\" jiù xíng le: \"Zhè cì huódòng shǐ wǒ rènshi dào……\". Zài kàn: \"Tā de xiězuò shuǐpíng yǒu le hěn dà de tígāo hé gǎishàn.\"",
+   "vi": "Đúng, bỏ \"通过\" hoặc \"使\" là được: \"这次活动使我认识到…\". Lại xem: \"他的写作水平有了很大的提高和改善。\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"水平\"可以\"提高\"，但不能说\"改善\"，这是搭配不当。",
+   "pinyin": "\"Shuǐpíng\" kěyǐ \"tígāo\", dàn bù néng shuō \"gǎishàn\", zhè shì dāpèi búdàng.",
+   "vi": "\"水平\" có thể \"提高\", nhưng không nói \"改善\", đây là kết hợp từ không đúng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "完全正确。还有一种常见错误是前后矛盾，比如\"他大约有二十岁左右\"，\"大约\"和\"左右\"意思重复了。",
+   "pinyin": "Wánquán zhèngquè. Hái yǒu yì zhǒng chángjiàn cuòwù shì qiánhòu máodùn, bǐrú \"tā dàyuē yǒu èrshí suì zuǒyòu\", \"dàyuē\" hé \"zuǒyòu\" yìsi chóngfù le.",
+   "vi": "Hoàn toàn đúng. Còn một lỗi thường gặp là trước sau thừa ý, ví dụ \"他大约有二十岁左右\", \"大约\" và \"左右\" trùng ý."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "看来写完以后一定要逐句检查，特别是长句子。",
+   "pinyin": "Kàn lái xiě wán yǐhòu yídìng yào zhú jù jiǎnchá, tèbié shì cháng jùzi.",
+   "vi": "Xem ra viết xong nhất định phải kiểm tra từng câu, nhất là câu dài."
+  }
+ ],
+ "lecture": [
+  "Thiếu chủ ngữ: 通过……使…… / 经过……让…… đi liền nhau.",
+  "Kết hợp từ sai: 水平 + 提高 (đúng), 水平 + 改善 (sai).",
+  "Thừa ý: 大约……左右, 凯旋而归, 过分溺爱.",
+  "Viết xong cần kiểm tra từng câu, nhất là câu dài."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từng câu một",
+   "formula": "逐 + lượng từ + V",
+   "examples": [
+    {
+     "hanzi": "写完后要逐句检查。",
+     "pinyin": "Xiě wán hòu yào zhú jù jiǎnchá.",
+     "vi": "Viết xong phải kiểm tra từng câu."
+    }
+   ]
+  },
+  {
+   "title": "Bỏ đi",
+   "formula": "V + 掉",
+   "examples": [
+    {
+     "hanzi": "去掉多余的词。",
+     "pinyin": "Qù diào duōyú de cí.",
+     "vi": "Bỏ đi những từ thừa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "病句 = câu sai; 搭配不当 = kết hợp từ không đúng; 成分残缺 = thiếu thành phần; 语意重复 = trùng ý."
+ ],
+ "vocab": [
+  {
+   "hanzi": "病句",
+   "pinyin": "bìngjù",
+   "hanViet": "bệnh cú",
+   "pos": "Danh từ",
+   "vi": "câu sai",
+   "example": {
+    "hanzi": "修改病句",
+    "pinyin": "xiūgǎi bìngjù",
+    "vi": "sửa câu sai"
+   }
+  },
+  {
+   "hanzi": "主语",
+   "pinyin": "zhǔyǔ",
+   "hanViet": "chủ ngữ",
+   "pos": "Danh từ",
+   "vi": "chủ ngữ",
+   "example": {
+    "hanzi": "缺少主语",
+    "pinyin": "quēshǎo zhǔyǔ",
+    "vi": "thiếu chủ ngữ"
+   }
+  },
+  {
+   "hanzi": "搭配",
+   "pinyin": "dāpèi",
+   "hanViet": "đáp phối",
+   "pos": "Động từ",
+   "vi": "kết hợp",
+   "example": {
+    "hanzi": "搭配不当",
+    "pinyin": "dāpèi búdàng",
+    "vi": "kết hợp không đúng"
+   }
+  },
+  {
+   "hanzi": "改善",
+   "pinyin": "gǎishàn",
+   "hanViet": "cải thiện",
+   "pos": "Động từ",
+   "vi": "cải thiện",
+   "example": {
+    "hanzi": "改善条件",
+    "pinyin": "gǎishàn tiáojiàn",
+    "vi": "cải thiện điều kiện"
+   }
+  },
+  {
+   "hanzi": "重复",
+   "pinyin": "chóngfù",
+   "hanViet": "trùng phục",
+   "pos": "Động từ",
+   "vi": "lặp lại",
+   "example": {
+    "hanzi": "内容重复",
+    "pinyin": "nèiróng chóngfù",
+    "vi": "nội dung lặp"
+   }
+  },
+  {
+   "hanzi": "矛盾",
+   "pinyin": "máodùn",
+   "hanViet": "mâu thuẫn",
+   "pos": "Tính từ",
+   "vi": "mâu thuẫn",
+   "example": {
+    "hanzi": "前后矛盾",
+    "pinyin": "qiánhòu máodùn",
+    "vi": "trước sau mâu thuẫn"
+   }
+  },
+  {
+   "hanzi": "逐",
+   "pinyin": "zhú",
+   "hanViet": "trục",
+   "pos": "Phó từ",
+   "vi": "lần lượt từng",
+   "example": {
+    "hanzi": "逐个检查",
+    "pinyin": "zhúgè jiǎnchá",
+    "vi": "kiểm tra từng cái"
+   }
+  },
+  {
+   "hanzi": "多余",
+   "pinyin": "duōyú",
+   "hanViet": "đa dư",
+   "pos": "Tính từ",
+   "vi": "thừa",
+   "example": {
+    "hanzi": "多余的话",
+    "pinyin": "duōyú de huà",
+    "vi": "lời thừa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "逐 nghĩa là gì?",
+   "options": [
+    "mâu thuẫn",
+    "lặp lại",
+    "thừa",
+    "lần lượt từng"
+   ],
+   "answer": 3,
+   "explain": "逐 (zhú): lần lượt từng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"通过这次活动，使我认识到……\" sai ở đâu?",
+   "options": [
+    "Thiếu chủ ngữ",
+    "Thiếu tân ngữ",
+    "Sai thì"
+   ],
+   "answer": 0,
+   "explain": "\"通过……使……\"连在一起，就没有主语了."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"他的写作水平有了很大的提高和改善\" sai vì sao?",
+   "options": [
+    "水平 không kết hợp với 改善",
+    "Thiếu động từ",
+    "Câu quá ngắn"
+   ],
+   "answer": 0,
+   "explain": "\"水平\"可以\"提高\"，但不能说\"改善\"."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主语",
+     "chủ ngữ"
+    ],
+    [
+     "重复",
+     "lặp lại"
+    ],
+    [
+     "搭配",
+     "kết hợp"
+    ],
+    [
+     "病句",
+     "câu sai"
+    ]
+   ],
+   "explain": "主语 chủ ngữ · 重复 lặp lại · 搭配 kết hợp · 病句 câu sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"他大约有二十岁左右\" mắc lỗi gì?",
+   "options": [
+    "Trùng ý",
+    "Thiếu chủ ngữ",
+    "Sai trật tự"
+   ],
+   "answer": 0,
+   "explain": "\"大约\"和\"左右\"意思重复了."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "写完后要",
+   "after": "句检查。",
+   "options": [
+    "逐",
+    "逐渐",
+    "追"
+   ],
+   "answer": 0,
+   "vi": "Viết xong phải kiểm tra từng câu.",
+   "explain": "逐 + lượng từ = từng…."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这次活动",
+    "使我",
+    "认识到了",
+    "环保的重要性"
+   ],
+   "vi": "Hoạt động này giúp tôi nhận ra tầm quan trọng của bảo vệ môi trường.",
+   "explain": "Câu đã sửa, có chủ ngữ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "改善",
+   "answer": "gǎishàn",
+   "vi": "cải thiện",
+   "explain": "改善 đọc là gǎishàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "矛盾",
+   "answer": "máodùn",
+   "vi": "mâu thuẫn",
+   "explain": "矛盾 đọc là máodùn."
+  }
+ ]
+}

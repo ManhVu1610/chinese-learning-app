@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-08",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 8,
+ "title": "Trình bày biểu đồ, số liệu",
+ "desc": "Cách mô tả biểu đồ khi nói: giới thiệu biểu đồ, nêu xu hướng chính, so sánh, điểm đặc biệt, kết luận. Dùng từ tăng giảm chính xác.",
+ "grammar": "图表描述",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，这张图是越南近十年的游客数量，你试着描述一下。",
+   "pinyin": "Měilíng, zhè zhāng tú shì Yuènán jìn shí nián de yóukè shùliàng, nǐ shìzhe miáoshù yíxià.",
+   "vi": "Mỹ Linh, biểu đồ này là lượng du khách Việt Nam mười năm gần đây, cậu thử mô tả xem."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"这张折线图显示了二〇一五年到二〇二四年越南国际游客的变化情况。\"",
+   "pinyin": "\"Zhè zhāng zhéxiàntú xiǎnshì le èr líng yī wǔ nián dào èr líng èr sì nián Yuènán guójì yóukè de biànhuà qíngkuàng.\"",
+   "vi": "\"Biểu đồ đường này thể hiện tình hình biến động khách quốc tế đến Việt Nam từ 2015 đến 2024.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "开头很好。接着说总体趋势。",
+   "pinyin": "Kāitóu hěn hǎo. Jiēzhe shuō zǒngtǐ qūshì.",
+   "vi": "Mở đầu rất tốt. Tiếp theo nói xu hướng chung."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"总体来看，游客数量呈上升趋势，从约八百万增长到一千七百多万。\"",
+   "pinyin": "\"Zǒngtǐ lái kàn, yóukè shùliàng chéng shàngshēng qūshì, cóng yuē bābǎi wàn zēngzhǎng dào yìqiān qībǎi duō wàn.\"",
+   "vi": "\"Nhìn chung, lượng du khách có xu hướng tăng, từ khoảng 8 triệu lên hơn 17 triệu.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "中间有没有特别的变化？",
+   "pinyin": "Zhōngjiān yǒu méiyǒu tèbié de biànhuà?",
+   "vi": "Ở giữa có thay đổi gì đặc biệt không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"值得注意的是，二〇二〇年游客数量急剧下降，主要是受疫情影响，此后逐步恢复。\"",
+   "pinyin": "\"Zhíde zhùyì de shì, èr líng èr líng nián yóukè shùliàng jíjù xiàjiàng, zhǔyào shì shòu yìqíng yǐngxiǎng, cǐhòu zhúbù huīfù.\"",
+   "vi": "\"Đáng chú ý là năm 2020 lượng du khách giảm mạnh, chủ yếu do ảnh hưởng dịch bệnh, sau đó dần phục hồi.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "最后加一句结论或预测。",
+   "pinyin": "Zuìhòu jiā yí jù jiélùn huò yùcè.",
+   "vi": "Cuối cùng thêm một câu kết luận hoặc dự báo."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"由此可见，越南旅游业恢复能力很强，预计未来几年仍将保持增长。\"",
+   "pinyin": "\"Yóucǐ kějiàn, Yuènán lǚyóuyè huīfù nénglì hěn qiáng, yùjì wèilái jǐ nián réng jiāng bǎochí zēngzhǎng.\"",
+   "vi": "\"Từ đó có thể thấy ngành du lịch Việt Nam có khả năng phục hồi mạnh, dự kiến vài năm tới vẫn duy trì tăng trưởng.\""
+  }
+ ],
+ "lecture": [
+  "Giới thiệu: 这张折线图 / 柱状图 / 饼图 + 显示了 / 反映了 + nội dung.",
+  "Xu hướng: 总体来看，……呈上升 / 下降 / 波动趋势; 从 A 增长到 B.",
+  "Mức độ thay đổi: 急剧 (đột ngột, mạnh), 大幅 (mạnh), 小幅 (nhẹ), 逐步 (dần dần), 保持平稳 (ổn định).",
+  "Điểm đặc biệt – kết luận: 值得注意的是…… / 由此可见…… / 预计……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có xu hướng",
+   "formula": "N + 呈 + 上升 / 下降 / 波动 + 趋势",
+   "examples": [
+    {
+     "hanzi": "近年来，出生率呈下降趋势。",
+     "pinyin": "Jìnniánlái, chūshēnglǜ chéng xiàjiàng qūshì.",
+     "vi": "Những năm gần đây, tỉ lệ sinh có xu hướng giảm."
+    },
+    {
+     "hanzi": "房价呈波动上升的趋势。",
+     "pinyin": "Fángjià chéng bōdòng shàngshēng de qūshì.",
+     "vi": "Giá nhà có xu hướng tăng dao động."
+    }
+   ]
+  },
+  {
+   "title": "Đáng chú ý là",
+   "formula": "值得注意的是，+ mệnh đề",
+   "examples": [
+    {
+     "hanzi": "值得注意的是，女性用户的比例明显增加。",
+     "pinyin": "Zhíde zhùyì de shì, nǚxìng yònghù de bǐlì míngxiǎn zēngjiā.",
+     "vi": "Đáng chú ý là tỉ lệ người dùng nữ tăng rõ rệt."
+    },
+    {
+     "hanzi": "值得注意的是，七月份销量突然下降。",
+     "pinyin": "Zhíde zhùyì de shì, qī yuèfèn xiāoliàng tūrán xiàjiàng.",
+     "vi": "Đáng chú ý là doanh số tháng 7 đột ngột giảm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "折线图 = biểu đồ đường; 柱状图 = biểu đồ cột; 饼图 = biểu đồ tròn; 疫情 = dịch bệnh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "折线图",
+   "pinyin": "zhéxiàntú",
+   "hanViet": "chiết tuyến đồ",
+   "pos": "Danh từ",
+   "vi": "biểu đồ đường",
+   "example": {
+    "hanzi": "画折线图",
+    "pinyin": "huà zhéxiàntú",
+    "vi": "vẽ biểu đồ đường"
+   }
+  },
+  {
+   "hanzi": "显示",
+   "pinyin": "xiǎnshì",
+   "hanViet": "hiển thị",
+   "pos": "Động từ",
+   "vi": "cho thấy",
+   "example": {
+    "hanzi": "数据显示",
+    "pinyin": "shùjù xiǎnshì",
+    "vi": "số liệu cho thấy"
+   }
+  },
+  {
+   "hanzi": "趋势",
+   "pinyin": "qūshì",
+   "hanViet": "xu thế",
+   "pos": "Danh từ",
+   "vi": "xu hướng",
+   "example": {
+    "hanzi": "发展趋势",
+    "pinyin": "fāzhǎn qūshì",
+    "vi": "xu hướng phát triển"
+   }
+  },
+  {
+   "hanzi": "呈",
+   "pinyin": "chéng",
+   "hanViet": "trình",
+   "pos": "Động từ",
+   "vi": "có (dạng), thể hiện",
+   "example": {
+    "hanzi": "呈上升趋势",
+    "pinyin": "chéng shàngshēng qūshì",
+    "vi": "có xu hướng tăng"
+   }
+  },
+  {
+   "hanzi": "急剧",
+   "pinyin": "jíjù",
+   "hanViet": "cấp kịch",
+   "pos": "Phó từ",
+   "vi": "đột ngột, mạnh",
+   "example": {
+    "hanzi": "急剧变化",
+    "pinyin": "jíjù biànhuà",
+    "vi": "thay đổi đột ngột"
+   }
+  },
+  {
+   "hanzi": "逐步",
+   "pinyin": "zhúbù",
+   "hanViet": "trục bộ",
+   "pos": "Phó từ",
+   "vi": "từng bước",
+   "example": {
+    "hanzi": "逐步恢复",
+    "pinyin": "zhúbù huīfù",
+    "vi": "dần phục hồi"
+   }
+  },
+  {
+   "hanzi": "由此可见",
+   "pinyin": "yóucǐ kějiàn",
+   "hanViet": "do thử khả kiến",
+   "pos": "Cụm từ",
+   "vi": "từ đó có thể thấy",
+   "example": {
+    "hanzi": "由此可见，……",
+    "pinyin": "yóucǐ kějiàn, ……",
+    "vi": "từ đó có thể thấy…"
+   }
+  },
+  {
+   "hanzi": "预计",
+   "pinyin": "yùjì",
+   "hanViet": "dự kế",
+   "pos": "Động từ",
+   "vi": "dự kiến",
+   "example": {
+    "hanzi": "预计增长",
+    "pinyin": "yùjì zēngzhǎng",
+    "vi": "dự kiến tăng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Năm nào lượng du khách giảm mạnh?",
+   "audio": "二〇二〇年游客数量急剧下降，主要是受疫情影响。",
+   "options": [
+    "2015",
+    "2020",
+    "2024"
+   ],
+   "answer": 1,
+   "explain": "二〇二〇年急剧下降."
+  },
+  {
+   "type": "choice",
+   "prompt": "由此可见 nghĩa là gì?",
+   "options": [
+    "từng bước",
+    "đột ngột",
+    "dự kiến",
+    "từ đó có thể thấy"
+   ],
+   "answer": 3,
+   "explain": "由此可见 (yóucǐ kějiàn): từ đó có thể thấy."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Mở đầu mô tả một biểu đồ cột, bạn nói:",
+   "options": [
+    "这张柱状图显示了……的变化情况。",
+    "我看到很多柱子。",
+    "这张图很好看。"
+   ],
+   "answer": 0,
+   "explain": "这张……图显示了……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lượng du khách tăng từ khoảng bao nhiêu lên bao nhiêu?",
+   "options": [
+    "8 triệu lên hơn 17 triệu",
+    "80 triệu lên 170 triệu",
+    "8 nghìn lên 17 nghìn"
+   ],
+   "answer": 0,
+   "explain": "八百万 → 一千七百多万."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "显示",
+     "cho thấy"
+    ],
+    [
+     "急剧",
+     "đột ngột"
+    ],
+    [
+     "趋势",
+     "xu hướng"
+    ],
+    [
+     "折线图",
+     "biểu đồ đường"
+    ]
+   ],
+   "explain": "显示 cho thấy · 急剧 đột ngột · 趋势 xu hướng · 折线图 biểu đồ đường."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "近年来",
+    "出生率",
+    "呈",
+    "下降趋势"
+   ],
+   "vi": "Những năm gần đây, tỉ lệ sinh có xu hướng giảm.",
+   "explain": "呈 + 趋势."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "急剧",
+   "answer": "jíjù",
+   "vi": "đột ngột",
+   "explain": "急剧 đọc là jíjù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"这张折线图显示了二〇一五年到二〇二四年越南国际游客的变化情况。\"",
+   "pinyin": "\"Zhè zhāng zhéxiàntú xiǎnshì le èr líng yī wǔ nián dào èr líng èr sì nián Yuènán guójì yóukè de biànhuà qíngkuàng.\"",
+   "vi": "\"Biểu đồ đường này thể hiện tình hình biến động khách quốc tế đến Việt Nam từ 2015 đến 2024.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"总体来看，游客数量呈上升趋势，从约八百万增长到一千七百多万。\"",
+   "pinyin": "\"Zǒngtǐ lái kàn, yóukè shùliàng chéng shàngshēng qūshì, cóng yuē bābǎi wàn zēngzhǎng dào yìqiān qībǎi duō wàn.\"",
+   "vi": "\"Nhìn chung, lượng du khách có xu hướng tăng, từ khoảng 8 triệu lên hơn 17 triệu.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"值得注意的是，二〇二〇年游客数量急剧下降，主要是受疫情影响，此后逐步恢复。\"",
+   "pinyin": "\"Zhíde zhùyì de shì, èr líng èr líng nián yóukè shùliàng jíjù xiàjiàng, zhǔyào shì shòu yìqíng yǐngxiǎng, cǐhòu zhúbù huīfù.\"",
+   "vi": "\"Đáng chú ý là năm 2020 lượng du khách giảm mạnh, chủ yếu do ảnh hưởng dịch bệnh, sau đó dần phục hồi.\""
+  }
+ ]
+}

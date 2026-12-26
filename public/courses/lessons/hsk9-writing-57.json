@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-57",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 57,
+ "title": "Tổng kết khóa học",
+ "desc": "Tổng kết khóa Viết HSK 9: nhìn lại hành trình từ ngôn ngữ văn viết, biểu đồ, nghị luận, ứng dụng, dịch đến phong cách cá nhân, và lời khuyên viết suốt đời.",
+ "grammar": "总结",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，九级写作课程到这里就全部结束了。回顾这一路，你最大的收获是什么？",
+   "pinyin": "Měilíng, jiǔ jí xiězuò kèchéng dào zhèlǐ jiù quánbù jiéshù le. Huígù zhè yí lù, nǐ zuì dà de shōuhuò shì shénme?",
+   "vi": "Mỹ Linh, khóa viết cấp 9 đến đây là kết thúc trọn vẹn. Nhìn lại chặng đường này, thu hoạch lớn nhất của em là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "以前我觉得写作就是把中文写对，现在明白了，写作是在用中文思考，表达只有我才能说出的东西。",
+   "pinyin": "Yǐqián wǒ juéde xiězuò jiù shì bǎ Zhōngwén xiě duì, xiànzài míngbai le, xiězuò shì zài yòng Zhōngwén sīkǎo, biǎodá zhǐyǒu wǒ cái néng shuō chū de dōngxi.",
+   "vi": "Trước đây em nghĩ viết là viết tiếng Trung cho đúng, giờ em hiểu viết là suy nghĩ bằng tiếng Trung, diễn đạt điều chỉ mình mới nói ra được."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "说得真好。从书面语、长句、用典，到图表、议论、应用文、翻译，再到风格和节奏，你都一一走过来了。",
+   "pinyin": "Shuō de zhēn hǎo. Cóng shūmiànyǔ, chángjù, yòngdiǎn, dào túbiǎo, yìlùn, yìngyòngwén, fānyì, zài dào fēnggé hé jiézòu, nǐ dōu yīyī zǒu guòlái le.",
+   "vi": "Nói hay thật. Từ văn viết, câu dài, điển cố, đến biểu đồ, nghị luận, văn bản ứng dụng, dịch, rồi đến phong cách và nhịp điệu, em đều lần lượt đi qua cả."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "谢谢刘老师一路的指导。考试结束以后，我还想继续写下去，比如用中文写写越南的故事。",
+   "pinyin": "Xièxie Liú lǎoshī yí lù de zhǐdǎo. Kǎoshì jiéshù yǐhòu, wǒ hái xiǎng jìxù xiě xiàqù, bǐrú yòng Zhōngwén xiěxie Yuènán de gùshi.",
+   "vi": "Cảm ơn cô Lưu đã chỉ dẫn suốt chặng đường. Sau kỳ thi, em vẫn muốn tiếp tục viết, ví dụ dùng tiếng Trung viết những câu chuyện Việt Nam."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "这正是最好的方向。你可以成为两种语言、两种文化之间的桥梁。记住：每天写一点，比偶尔写很多更有用。",
+   "pinyin": "Zhè zhèng shì zuì hǎo de fāngxiàng. Nǐ kěyǐ chéngwéi liǎng zhǒng yǔyán, liǎng zhǒng wénhuà zhī jiān de qiáoliáng. Jìzhu: měi tiān xiě yìdiǎn, bǐ ǒu'ěr xiě hěn duō gèng yǒuyòng.",
+   "vi": "Đó chính là hướng tốt nhất. Em có thể trở thành cây cầu giữa hai ngôn ngữ, hai nền văn hóa. Hãy nhớ: mỗi ngày viết một chút có ích hơn thỉnh thoảng viết thật nhiều."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会记住的。写作这条路没有终点，但每一步都算数。",
+   "pinyin": "Wǒ huì jìzhu de. Xiězuò zhè tiáo lù méiyǒu zhōngdiǎn, dàn měi yí bù dōu suàn shù.",
+   "vi": "Em sẽ nhớ. Con đường viết không có điểm cuối, nhưng mỗi bước đều có ý nghĩa."
+  }
+ ],
+ "lecture": [
+  "Thu hoạch: viết = suy nghĩ bằng tiếng Trung, nói điều chỉ mình nói được.",
+  "Hành trình: văn viết → biểu đồ, nghị luận, ứng dụng, dịch → phong cách, nhịp điệu.",
+  "Hướng tiếp: viết chuyện Việt Nam bằng tiếng Trung, làm cầu nối văn hóa.",
+  "Lời khuyên: mỗi ngày viết một chút; con đường không có điểm cuối."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lần lượt từng cái",
+   "formula": "一一 + V",
+   "examples": [
+    {
+     "hanzi": "他把问题一一解决了。",
+     "pinyin": "Tā bǎ wèntí yīyī jiějué le.",
+     "vi": "Anh ấy lần lượt giải quyết từng vấn đề."
+    }
+   ]
+  },
+  {
+   "title": "A có ích hơn B",
+   "formula": "A比B更有用",
+   "examples": [
+    {
+     "hanzi": "实践比空谈更有用。",
+     "pinyin": "Shíjiàn bǐ kōngtán gèng yǒuyòng.",
+     "vi": "Thực hành có ích hơn bàn suông."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "收获 = thu hoạch; 指导 = chỉ dẫn; 桥梁 = cầu nối; 偶尔 = thỉnh thoảng; 算数 = có giá trị, được tính."
+ ],
+ "vocab": [
+  {
+   "hanzi": "收获",
+   "pinyin": "shōuhuò",
+   "hanViet": "thu hoạch",
+   "pos": "Danh từ",
+   "vi": "thu hoạch, thành quả",
+   "example": {
+    "hanzi": "最大的收获",
+    "pinyin": "zuì dà de shōuhuò",
+    "vi": "thu hoạch lớn nhất"
+   }
+  },
+  {
+   "hanzi": "思考",
+   "pinyin": "sīkǎo",
+   "hanViet": "tư khảo",
+   "pos": "Động từ",
+   "vi": "suy nghĩ",
+   "example": {
+    "hanzi": "独立思考",
+    "pinyin": "dúlì sīkǎo",
+    "vi": "suy nghĩ độc lập"
+   }
+  },
+  {
+   "hanzi": "一一",
+   "pinyin": "yīyī",
+   "hanViet": "nhất nhất",
+   "pos": "Phó từ",
+   "vi": "lần lượt từng cái",
+   "example": {
+    "hanzi": "一一说明",
+    "pinyin": "yīyī shuōmíng",
+    "vi": "giải thích từng điều"
+   }
+  },
+  {
+   "hanzi": "指导",
+   "pinyin": "zhǐdǎo",
+   "hanViet": "chỉ đạo",
+   "pos": "Động từ",
+   "vi": "chỉ dẫn",
+   "example": {
+    "hanzi": "耐心指导",
+    "pinyin": "nàixīn zhǐdǎo",
+    "vi": "chỉ dẫn kiên nhẫn"
+   }
+  },
+  {
+   "hanzi": "桥梁",
+   "pinyin": "qiáoliáng",
+   "hanViet": "kiều lương",
+   "pos": "Danh từ",
+   "vi": "cầu nối",
+   "example": {
+    "hanzi": "友谊的桥梁",
+    "pinyin": "yǒuyì de qiáoliáng",
+    "vi": "cầu nối hữu nghị"
+   }
+  },
+  {
+   "hanzi": "偶尔",
+   "pinyin": "ǒu'ěr",
+   "hanViet": "ngẫu nhĩ",
+   "pos": "Phó từ",
+   "vi": "thỉnh thoảng",
+   "example": {
+    "hanzi": "偶尔见面",
+    "pinyin": "ǒu'ěr jiànmiàn",
+    "vi": "thỉnh thoảng gặp"
+   }
+  },
+  {
+   "hanzi": "终点",
+   "pinyin": "zhōngdiǎn",
+   "hanViet": "chung điểm",
+   "pos": "Danh từ",
+   "vi": "điểm cuối",
+   "example": {
+    "hanzi": "到达终点",
+    "pinyin": "dàodá zhōngdiǎn",
+    "vi": "đến đích"
+   }
+  },
+  {
+   "hanzi": "算数",
+   "pinyin": "suàn shù",
+   "hanViet": "toán số",
+   "pos": "Động từ",
+   "vi": "có giá trị, được tính",
+   "example": {
+    "hanzi": "说话算数",
+    "pinyin": "shuōhuà suàn shù",
+    "vi": "nói lời giữ lời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "桥梁 nghĩa là gì?",
+   "options": [
+    "điểm cuối",
+    "chỉ dẫn",
+    "suy nghĩ",
+    "cầu nối"
+   ],
+   "answer": 3,
+   "explain": "桥梁 (qiáoliáng): cầu nối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thu hoạch lớn nhất của Mỹ Linh là gì?",
+   "options": [
+    "Hiểu viết là suy nghĩ bằng tiếng Trung",
+    "Biết nhiều thành ngữ hơn",
+    "Viết nhanh hơn"
+   ],
+   "answer": 0,
+   "explain": "写作是在用中文思考，表达只有我才能说出的东西."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh muốn làm gì sau kỳ thi?",
+   "options": [
+    "Dùng tiếng Trung viết chuyện Việt Nam",
+    "Ngừng viết",
+    "Chỉ học nói"
+   ],
+   "answer": 0,
+   "explain": "用中文写写越南的故事."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "终点",
+     "điểm cuối"
+    ],
+    [
+     "算数",
+     "có giá trị"
+    ],
+    [
+     "偶尔",
+     "thỉnh thoảng"
+    ],
+    [
+     "指导",
+     "chỉ dẫn"
+    ]
+   ],
+   "explain": "终点 điểm cuối · 算数 có giá trị · 偶尔 thỉnh thoảng · 指导 chỉ dẫn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lời khuyên cuối của cô Lưu là:",
+   "options": [
+    "Mỗi ngày viết một chút",
+    "Thỉnh thoảng viết thật nhiều",
+    "Chỉ viết khi có đề thi"
+   ],
+   "answer": 0,
+   "explain": "每天写一点，比偶尔写很多更有用."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他把问题",
+   "after": "解决了。",
+   "options": [
+    "一一",
+    "一边",
+    "一起"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy lần lượt giải quyết từng vấn đề.",
+   "explain": "一一 + V = lần lượt từng cái."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "实践",
+    "比空谈",
+    "更有用"
+   ],
+   "vi": "Thực hành có ích hơn bàn suông.",
+   "explain": "A比B更有用."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "思考",
+   "answer": "sīkǎo",
+   "vi": "suy nghĩ",
+   "explain": "思考 đọc là sīkǎo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "指导",
+   "answer": "zhǐdǎo",
+   "vi": "chỉ dẫn",
+   "explain": "指导 đọc là zhǐdǎo."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-03",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 3,
+ "title": "Phản biện trong hội thảo",
+ "desc": "Cách phản biện lịch sự trong hội thảo: ghi nhận, nêu điểm chưa đồng ý, đưa căn cứ, đề xuất hướng khác.",
+ "grammar": "学术讨论",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "刚才那位教授说，学外语越早越好。你同意吗？",
+   "pinyin": "Gāngcái nà wèi jiàoshòu shuō, xué wàiyǔ yuè zǎo yuè hǎo. Nǐ tóngyì ma?",
+   "vi": "Vừa nãy vị giáo sư kia nói học ngoại ngữ càng sớm càng tốt. Cậu đồng ý không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我有不同看法，但不知道怎么说才礼貌。",
+   "pinyin": "Wǒ yǒu bùtóng kànfǎ, dàn bù zhīdào zěnme shuō cái lǐmào.",
+   "vi": "Mình có ý kiến khác, nhưng không biết nói sao cho lịch sự."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "可以先肯定对方：\"感谢王教授精彩的报告，您的观点给了我很大启发。\"",
+   "pinyin": "Kěyǐ xiān kěndìng duìfāng: \"Gǎnxiè Wáng jiàoshòu jīngcǎi de bàogào, nín de guāndiǎn gěi le wǒ hěn dà qǐfā.\"",
+   "vi": "Có thể ghi nhận đối phương trước: \"Cảm ơn giáo sư Vương về bài báo cáo xuất sắc, quan điểm của thầy cho tôi nhiều gợi mở.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "然后呢？",
+   "pinyin": "Ránhòu ne?",
+   "vi": "Sau đó thì sao?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "再委婉地提出疑问：\"不过，关于'越早越好'这一点，我想补充一个不同的角度。\"",
+   "pinyin": "Zài wěiwǎn de tíchū yíwèn: \"Búguò, guānyú 'yuè zǎo yuè hǎo' zhè yì diǎn, wǒ xiǎng bǔchōng yí ge bùtóng de jiǎodù.\"",
+   "vi": "Rồi khéo léo nêu thắc mắc: \"Tuy nhiên, về điểm 'càng sớm càng tốt', tôi muốn bổ sung một góc nhìn khác.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我可以举我自己的例子：我十八岁才开始学中文，现在也能用中文做研究。",
+   "pinyin": "Wǒ kěyǐ jǔ wǒ zìjǐ de lìzi: wǒ shíbā suì cái kāishǐ xué Zhōngwén, xiànzài yě néng yòng Zhōngwén zuò yánjiū.",
+   "vi": "Mình có thể lấy ví dụ bản thân: 18 tuổi mình mới bắt đầu học tiếng Trung, giờ cũng dùng tiếng Trung làm nghiên cứu được."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "个人例子说服力有限，最好再加上研究结果，比如\"有研究表明，成人在语法学习上反而更有优势\"。",
+   "pinyin": "Gèrén lìzi shuōfúlì yǒuxiàn, zuìhǎo zài jiā shàng yánjiū jiéguǒ, bǐrú \"yǒu yánjiū biǎomíng, chéngrén zài yǔfǎ xuéxí shang fǎn'ér gèng yǒu yōushì\".",
+   "vi": "Ví dụ cá nhân sức thuyết phục có hạn, tốt nhất thêm kết quả nghiên cứu, ví dụ \"có nghiên cứu cho thấy người lớn lại có ưu thế hơn khi học ngữ pháp\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后我可以说：\"因此，或许'方法比年龄更重要'也值得探讨。\"",
+   "pinyin": "Zuìhòu wǒ kěyǐ shuō: \"Yīncǐ, huòxǔ 'fāngfǎ bǐ niánlíng gèng zhòngyào' yě zhíde tàntǎo.\"",
+   "vi": "Cuối cùng mình có thể nói: \"Vì vậy, có lẽ 'phương pháp quan trọng hơn tuổi tác' cũng đáng để bàn.\""
+  }
+ ],
+ "lecture": [
+  "Bước 1 – ghi nhận: 感谢……精彩的报告 / 您的观点给了我很大启发.",
+  "Bước 2 – nêu điểm khác: 不过，关于……这一点，我想补充一个不同的角度 / 我有一点疑问.",
+  "Bước 3 – căn cứ: 有研究表明…… (ví dụ cá nhân chỉ để bổ trợ).",
+  "Bước 4 – đề xuất: 或许……也值得探讨 (có lẽ… cũng đáng bàn) – mềm mỏng, mở."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bổ sung góc nhìn",
+   "formula": "关于 + A + 这一点，我想 + 补充 / 提出 + ……",
+   "examples": [
+    {
+     "hanzi": "关于成本这一点，我想补充一些数据。",
+     "pinyin": "Guānyú chéngběn zhè yì diǎn, wǒ xiǎng bǔchōng yìxiē shùjù.",
+     "vi": "Về điểm chi phí, tôi muốn bổ sung một số số liệu."
+    },
+    {
+     "hanzi": "关于样本选择这一点，我想提出一个问题。",
+     "pinyin": "Guānyú yàngběn xuǎnzé zhè yì diǎn, wǒ xiǎng tíchū yí ge wèntí.",
+     "vi": "Về điểm chọn mẫu, tôi muốn nêu một câu hỏi."
+    }
+   ]
+  },
+  {
+   "title": "Có lẽ… cũng đáng bàn",
+   "formula": "或许 + A + 也值得 + 探讨 / 考虑",
+   "examples": [
+    {
+     "hanzi": "或许换一个角度也值得考虑。",
+     "pinyin": "Huòxǔ huàn yí ge jiǎodù yě zhíde kǎolǜ.",
+     "vi": "Có lẽ đổi một góc nhìn cũng đáng cân nhắc."
+    },
+    {
+     "hanzi": "或许文化因素也值得深入探讨。",
+     "pinyin": "Huòxǔ wénhuà yīnsù yě zhíde shēnrù tàntǎo.",
+     "vi": "Có lẽ yếu tố văn hóa cũng đáng bàn sâu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "启发 = gợi mở; 委婉 = khéo léo, uyển chuyển; 探讨 = bàn luận, nghiên cứu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "肯定",
+   "pinyin": "kěndìng",
+   "hanViet": "khẳng định",
+   "pos": "Động từ",
+   "vi": "ghi nhận, khẳng định",
+   "example": {
+    "hanzi": "肯定成绩",
+    "pinyin": "kěndìng chéngjì",
+    "vi": "ghi nhận thành tích"
+   }
+  },
+  {
+   "hanzi": "精彩",
+   "pinyin": "jīngcǎi",
+   "hanViet": "tinh thải",
+   "pos": "Tính từ",
+   "vi": "xuất sắc, đặc sắc",
+   "example": {
+    "hanzi": "精彩的报告",
+    "pinyin": "jīngcǎi de bàogào",
+    "vi": "bài báo cáo xuất sắc"
+   }
+  },
+  {
+   "hanzi": "启发",
+   "pinyin": "qǐfā",
+   "hanViet": "khải phát",
+   "pos": "Danh từ",
+   "vi": "gợi mở",
+   "example": {
+    "hanzi": "很大启发",
+    "pinyin": "hěn dà qǐfā",
+    "vi": "gợi mở lớn"
+   }
+  },
+  {
+   "hanzi": "委婉",
+   "pinyin": "wěiwǎn",
+   "hanViet": "ủy uyển",
+   "pos": "Tính từ",
+   "vi": "uyển chuyển, khéo léo",
+   "example": {
+    "hanzi": "委婉地拒绝",
+    "pinyin": "wěiwǎn de jùjué",
+    "vi": "khéo léo từ chối"
+   }
+  },
+  {
+   "hanzi": "疑问",
+   "pinyin": "yíwèn",
+   "hanViet": "nghi vấn",
+   "pos": "Danh từ",
+   "vi": "thắc mắc",
+   "example": {
+    "hanzi": "提出疑问",
+    "pinyin": "tíchū yíwèn",
+    "vi": "nêu thắc mắc"
+   }
+  },
+  {
+   "hanzi": "角度",
+   "pinyin": "jiǎodù",
+   "hanViet": "giác độ",
+   "pos": "Danh từ",
+   "vi": "góc nhìn",
+   "example": {
+    "hanzi": "换个角度",
+    "pinyin": "huàn ge jiǎodù",
+    "vi": "đổi góc nhìn"
+   }
+  },
+  {
+   "hanzi": "表明",
+   "pinyin": "biǎomíng",
+   "hanViet": "biểu minh",
+   "pos": "Động từ",
+   "vi": "cho thấy",
+   "example": {
+    "hanzi": "研究表明",
+    "pinyin": "yánjiū biǎomíng",
+    "vi": "nghiên cứu cho thấy"
+   }
+  },
+  {
+   "hanzi": "探讨",
+   "pinyin": "tàntǎo",
+   "hanViet": "thám thảo",
+   "pos": "Động từ",
+   "vi": "bàn luận",
+   "example": {
+    "hanzi": "值得探讨",
+    "pinyin": "zhíde tàntǎo",
+    "vi": "đáng bàn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh bắt đầu học tiếng Trung năm bao nhiêu tuổi?",
+   "audio": "我十八岁才开始学中文。",
+   "options": [
+    "8 tuổi",
+    "18 tuổi",
+    "28 tuổi"
+   ],
+   "answer": 1,
+   "explain": "十八岁 = 18 tuổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "探讨 nghĩa là gì?",
+   "options": [
+    "bàn luận",
+    "thắc mắc",
+    "cho thấy",
+    "xuất sắc"
+   ],
+   "answer": 0,
+   "explain": "探讨 (tàntǎo): bàn luận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn phản biện giáo sư trong hội thảo, câu mở đầu nào phù hợp?",
+   "options": [
+    "感谢您精彩的报告，您的观点给了我很大启发。",
+    "您错了。",
+    "这个观点没意思。"
+   ],
+   "answer": 0,
+   "explain": "Ghi nhận trước rồi mới nêu ý khác."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Vương Đào khuyên thêm kết quả nghiên cứu?",
+   "options": [
+    "Ví dụ cá nhân sức thuyết phục có hạn",
+    "Để nói dài hơn",
+    "Vì giáo sư thích số liệu"
+   ],
+   "answer": 0,
+   "explain": "个人例子说服力有限."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "精彩",
+     "xuất sắc"
+    ],
+    [
+     "疑问",
+     "thắc mắc"
+    ],
+    [
+     "肯定",
+     "ghi nhận"
+    ],
+    [
+     "探讨",
+     "bàn luận"
+    ]
+   ],
+   "explain": "精彩 xuất sắc · 疑问 thắc mắc · 肯定 ghi nhận · 探讨 bàn luận."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "或许",
+    "换一个角度",
+    "也值得",
+    "考虑"
+   ],
+   "vi": "Có lẽ đổi một góc nhìn cũng đáng cân nhắc.",
+   "explain": "或许……也值得……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "委婉",
+   "answer": "wěiwǎn",
+   "vi": "uyển chuyển",
+   "explain": "委婉 đọc là wěiwǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以先肯定对方：\"感谢王教授精彩的报告，您的观点给了我很大启发。\"",
+   "pinyin": "Kěyǐ xiān kěndìng duìfāng: \"Gǎnxiè Wáng jiàoshòu jīngcǎi de bàogào, nín de guāndiǎn gěi le wǒ hěn dà qǐfā.\"",
+   "vi": "Có thể ghi nhận đối phương trước: \"Cảm ơn giáo sư Vương về bài báo cáo xuất sắc, quan điểm của thầy cho tôi nhiều gợi mở.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "再委婉地提出疑问：\"不过，关于'越早越好'这一点，我想补充一个不同的角度。\"",
+   "pinyin": "Zài wěiwǎn de tíchū yíwèn: \"Búguò, guānyú 'yuè zǎo yuè hǎo' zhè yì diǎn, wǒ xiǎng bǔchōng yí ge bùtóng de jiǎodù.\"",
+   "vi": "Rồi khéo léo nêu thắc mắc: \"Tuy nhiên, về điểm 'càng sớm càng tốt', tôi muốn bổ sung một góc nhìn khác.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "个人例子说服力有限，最好再加上研究结果，比如\"有研究表明，成人在语法学习上反而更有优势\"。",
+   "pinyin": "Gèrén lìzi shuōfúlì yǒuxiàn, zuìhǎo zài jiā shàng yánjiū jiéguǒ, bǐrú \"yǒu yánjiū biǎomíng, chéngrén zài yǔfǎ xuéxí shang fǎn'ér gèng yǒu yōushì\".",
+   "vi": "Ví dụ cá nhân sức thuyết phục có hạn, tốt nhất thêm kết quả nghiên cứu, ví dụ \"có nghiên cứu cho thấy người lớn lại có ưu thế hơn khi học ngữ pháp\"."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-12",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 12,
+ "title": "Biểu đồ: viết súc tích 200 chữ",
+ "desc": "Luyện viết bài biểu đồ đúng khoảng 200 chữ: chọn số liệu tiêu biểu, gộp ý, cắt câu thừa mà vẫn đủ mô tả, phân tích và kết luận.",
+ "grammar": "精炼写作",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "刘老师，我的图表作文常常写到三百多字，超出了要求。",
+   "pinyin": "Liú lǎoshī, wǒ de túbiǎo zuòwén chángcháng xiě dào sānbǎi duō zì, chāochū le yāoqiú.",
+   "vi": "Cô Lưu, bài biểu đồ của em thường viết đến hơn ba trăm chữ, vượt yêu cầu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "问题通常出在罗列数据上。图中有十个数字，你不必一一列出，只需挑选最具代表性的两三个。",
+   "pinyin": "Wèntí tōngcháng chū zài luóliè shùjù shang. Tú zhōng yǒu shí gè shùzì, nǐ búbì yīyī lièchū, zhǐ xū tiāoxuǎn zuì jù dàibiǎoxìng de liǎng sān gè.",
+   "vi": "Vấn đề thường nằm ở việc liệt kê số liệu. Biểu đồ có mười con số, em không cần liệt kê hết, chỉ cần chọn hai ba số tiêu biểu nhất."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如最高值、最低值和变化最大的那一段？",
+   "pinyin": "Bǐrú zuì gāo zhí, zuì dī zhí hé biànhuà zuì dà de nà yí duàn?",
+   "vi": "Ví dụ giá trị cao nhất, thấp nhất và đoạn thay đổi lớn nhất ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。其次要学会合并句子。\"甲增加了，乙也增加了\"可以写成\"甲乙双双增长\"。",
+   "pinyin": "Duì. Qícì yào xuéhuì hébìng jùzi. \"Jiǎ zēngjiā le, yǐ yě zēngjiā le\" kěyǐ xiěchéng \"jiǎ yǐ shuāngshuāng zēngzhǎng\".",
+   "vi": "Đúng. Thứ hai phải biết gộp câu. \"A tăng, B cũng tăng\" có thể viết \"A và B cùng tăng\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "还有开头那句\"如图所示，这是一张关于……的图表\"，是不是也可以删？",
+   "pinyin": "Hái yǒu kāitóu nà jù \"rú tú suǒ shì, zhè shì yì zhāng guānyú……de túbiǎo\", shì bu shì yě kěyǐ shān?",
+   "vi": "Còn câu mở đầu \"Như hình cho thấy, đây là một biểu đồ về…\" có phải cũng có thể xóa không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以压缩成\"该图反映了……\"，一句话直入主题。精炼不是写得少，而是每个字都有用。",
+   "pinyin": "Kěyǐ yāsuō chéng \"gāi tú fǎnyìng le……\", yí jù huà zhí rù zhǔtí. Jīngliàn bú shì xiě de shǎo, ér shì měi gè zì dōu yǒu yòng.",
+   "vi": "Có thể rút gọn thành \"Biểu đồ này phản ánh…\", một câu đi thẳng vào chủ đề. Súc tích không phải viết ít, mà là mỗi chữ đều có ích."
+  }
+ ],
+ "lecture": [
+  "Không liệt kê hết số liệu; chọn 2–3 số tiêu biểu (cao nhất, thấp nhất, biến động lớn nhất).",
+  "Gộp câu: 甲乙双双增长.",
+  "Mở bài gọn: 该图反映了…….",
+  "Súc tích = mỗi chữ đều có ích."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cả hai cùng",
+   "formula": "A和B双双 + V",
+   "examples": [
+    {
+     "hanzi": "两家公司的利润双双下滑。",
+     "pinyin": "Liǎng jiā gōngsī de lìrùn shuāngshuāng xiàhuá.",
+     "vi": "Lợi nhuận của hai công ty cùng giảm."
+    }
+   ]
+  },
+  {
+   "title": "Không phải A mà là B",
+   "formula": "……不是……，而是……",
+   "examples": [
+    {
+     "hanzi": "精炼不是写得少，而是每个字都有用。",
+     "pinyin": "Jīngliàn bú shì xiě de shǎo, ér shì měi gè zì dōu yǒu yòng.",
+     "vi": "Súc tích không phải viết ít, mà là mỗi chữ đều có ích."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "罗列 = liệt kê; 代表性 = tính tiêu biểu; 合并 = gộp; 双双 = cả hai cùng; 直入主题 = đi thẳng vào chủ đề."
+ ],
+ "vocab": [
+  {
+   "hanzi": "罗列",
+   "pinyin": "luóliè",
+   "hanViet": "la liệt",
+   "pos": "Động từ",
+   "vi": "liệt kê",
+   "example": {
+    "hanzi": "罗列数据",
+    "pinyin": "luóliè shùjù",
+    "vi": "liệt kê số liệu"
+   }
+  },
+  {
+   "hanzi": "代表性",
+   "pinyin": "dàibiǎoxìng",
+   "hanViet": "đại biểu tính",
+   "pos": "Danh từ",
+   "vi": "tính tiêu biểu",
+   "example": {
+    "hanzi": "具有代表性",
+    "pinyin": "jùyǒu dàibiǎoxìng",
+    "vi": "có tính tiêu biểu"
+   }
+  },
+  {
+   "hanzi": "挑选",
+   "pinyin": "tiāoxuǎn",
+   "hanViet": "khiêu tuyển",
+   "pos": "Động từ",
+   "vi": "chọn lựa",
+   "example": {
+    "hanzi": "挑选样本",
+    "pinyin": "tiāoxuǎn yàngběn",
+    "vi": "chọn mẫu"
+   }
+  },
+  {
+   "hanzi": "合并",
+   "pinyin": "hébìng",
+   "hanViet": "hợp tịnh",
+   "pos": "Động từ",
+   "vi": "gộp",
+   "example": {
+    "hanzi": "合并句子",
+    "pinyin": "hébìng jùzi",
+    "vi": "gộp câu"
+   }
+  },
+  {
+   "hanzi": "双双",
+   "pinyin": "shuāngshuāng",
+   "hanViet": "song song",
+   "pos": "Phó từ",
+   "vi": "cả hai cùng",
+   "example": {
+    "hanzi": "双双获奖",
+    "pinyin": "shuāngshuāng huòjiǎng",
+    "vi": "cả hai cùng đoạt giải"
+   }
+  },
+  {
+   "hanzi": "压缩",
+   "pinyin": "yāsuō",
+   "hanViet": "áp súc",
+   "pos": "Động từ",
+   "vi": "rút gọn",
+   "example": {
+    "hanzi": "压缩篇幅",
+    "pinyin": "yāsuō piānfú",
+    "vi": "rút gọn độ dài"
+   }
+  },
+  {
+   "hanzi": "反映",
+   "pinyin": "fǎnyìng",
+   "hanViet": "phản ánh",
+   "pos": "Động từ",
+   "vi": "phản ánh",
+   "example": {
+    "hanzi": "反映问题",
+    "pinyin": "fǎnyìng wèntí",
+    "vi": "phản ánh vấn đề"
+   }
+  },
+  {
+   "hanzi": "精炼",
+   "pinyin": "jīngliàn",
+   "hanViet": "tinh luyện",
+   "pos": "Tính từ",
+   "vi": "súc tích",
+   "example": {
+    "hanzi": "文字精炼",
+    "pinyin": "wénzì jīngliàn",
+    "vi": "văn súc tích"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "代表性 nghĩa là gì?",
+   "options": [
+    "rút gọn",
+    "phản ánh",
+    "tính tiêu biểu",
+    "cả hai cùng"
+   ],
+   "answer": 2,
+   "explain": "代表性 (dàibiǎoxìng): tính tiêu biểu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao bài biểu đồ của Mỹ Linh hay quá dài?",
+   "options": [
+    "Liệt kê quá nhiều số liệu",
+    "Phân tích quá sâu",
+    "Dùng nhiều điển cố"
+   ],
+   "answer": 0,
+   "explain": "问题通常出在罗列数据上."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nên chọn những số liệu nào?",
+   "options": [
+    "Cao nhất, thấp nhất, biến động lớn nhất",
+    "Tất cả số liệu",
+    "Chỉ số liệu đầu tiên"
+   ],
+   "answer": 0,
+   "explain": "挑选最具代表性的两三个."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "双双",
+     "cả hai cùng"
+    ],
+    [
+     "罗列",
+     "liệt kê"
+    ],
+    [
+     "挑选",
+     "chọn lựa"
+    ],
+    [
+     "合并",
+     "gộp"
+    ]
+   ],
+   "explain": "双双 cả hai cùng · 罗列 liệt kê · 挑选 chọn lựa · 合并 gộp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo cô Lưu, súc tích là gì?",
+   "options": [
+    "Mỗi chữ đều có ích",
+    "Viết càng ít càng tốt",
+    "Bỏ hết số liệu"
+   ],
+   "answer": 0,
+   "explain": "精炼不是写得少，而是每个字都有用."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "两家公司的利润",
+   "after": "下滑。",
+   "options": [
+    "双双",
+    "纷纷",
+    "分别"
+   ],
+   "answer": 0,
+   "vi": "Lợi nhuận của hai công ty cùng giảm.",
+   "explain": "双双 = cả hai cùng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "该图",
+    "反映了",
+    "近十年的变化"
+   ],
+   "vi": "Biểu đồ này phản ánh sự thay đổi mười năm gần đây.",
+   "explain": "该图反映了……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "反映",
+   "answer": "fǎnyìng",
+   "vi": "phản ánh",
+   "explain": "反映 đọc là fǎnyìng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "合并",
+   "answer": "hébìng",
+   "vi": "gộp",
+   "explain": "合并 đọc là hébìng."
+  }
+ ]
+}

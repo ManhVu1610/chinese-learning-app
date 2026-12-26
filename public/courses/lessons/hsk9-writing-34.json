@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-34",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 34,
+ "title": "Dịch: văn hóa và lịch sử Việt Nam",
+ "desc": "Luyện dịch văn bản giới thiệu văn hóa, lịch sử Việt Nam sang tiếng Trung: tên riêng, địa danh, lễ hội, khái niệm văn hóa đặc thù và cách chú thích.",
+ "grammar": "文化翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "刘老师，翻译越南文化的文章时，很多概念中文里没有，比如\"áo bà ba\"\"đờn ca tài tử\"，该怎么办？",
+   "pinyin": "Liú lǎoshī, fānyì Yuènán wénhuà de wénzhāng shí, hěn duō gàiniàn Zhōngwén li méiyǒu, bǐrú \"áo bà ba\" \"đờn ca tài tử\", gāi zěnme bàn?",
+   "vi": "Cô Lưu, khi dịch bài về văn hóa Việt Nam, nhiều khái niệm tiếng Trung không có, như \"áo bà ba\", \"đờn ca tài tử\", nên làm thế nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "常用的方法是\"音译加注释\"或\"意译加说明\"。比如\"đờn ca tài tử\"可以译成\"才子弹唱\"，再简单说明这是南部的民间音乐，已被列入人类非物质文化遗产名录。",
+   "pinyin": "Chángyòng de fāngfǎ shì \"yīnyì jiā zhùshì\" huò \"yìyì jiā shuōmíng\". Bǐrú \"đờn ca tài tử\" kěyǐ yìchéng \"cáizǐ tánchàng\", zài jiǎndān shuōmíng zhè shì nánbù de mínjiān yīnyuè, yǐ bèi lièrù rénlèi fēi wùzhì wénhuà yíchǎn mínglù.",
+   "vi": "Cách thường dùng là \"phiên âm kèm chú thích\" hoặc \"dịch nghĩa kèm giải thích\". Ví dụ \"đờn ca tài tử\" có thể dịch \"才子弹唱\", rồi giải thích ngắn đây là âm nhạc dân gian miền Nam, đã được đưa vào danh sách di sản văn hóa phi vật thể của nhân loại."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那历史人物和地名呢？比如\"Hai Bà Trưng\"。",
+   "pinyin": "Nà lìshǐ rénwù hé dìmíng ne? Bǐrú \"Hai Bà Trưng\".",
+   "vi": "Vậy nhân vật lịch sử và địa danh thì sao ạ? Ví dụ \"Hai Bà Trưng\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "越南很多人名地名本来有汉字写法，要还原成规范的汉字，\"Hai Bà Trưng\"就是\"征氏姐妹\"，\"Huế\"是\"顺化\"。",
+   "pinyin": "Yuènán hěn duō rénmíng dìmíng běnlái yǒu Hànzì xiěfǎ, yào huányuán chéng guīfàn de Hànzì, \"Hai Bà Trưng\" jiù shì \"Zhēngshì jiěmèi\", \"Huế\" shì \"Shùnhuà\".",
+   "vi": "Nhiều tên người, địa danh Việt Nam vốn có cách viết chữ Hán, phải khôi phục thành chữ Hán chuẩn, \"Hai Bà Trưng\" là \"征氏姐妹\", \"Huế\" là \"顺化\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。不能凭读音随便找字，要查证正确的汉字。",
+   "pinyin": "Míngbai le. Bù néng píng dúyīn suíbiàn zhǎo zì, yào cházhèng zhèngquè de Hànzì.",
+   "vi": "Em hiểu rồi. Không được dựa vào âm đọc mà tùy tiện chọn chữ, phải tra chứng chữ Hán đúng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。文化翻译的目标是让外国读者既看得懂，又感受到这种文化的独特魅力。",
+   "pinyin": "Duì. Wénhuà fānyì de mùbiāo shì ràng wàiguó dúzhě jì kàn de dǒng, yòu gǎnshòu dào zhè zhǒng wénhuà de dútè mèilì.",
+   "vi": "Đúng. Mục tiêu dịch văn hóa là để người đọc nước ngoài vừa hiểu được, vừa cảm nhận được sức hấp dẫn riêng của nền văn hóa ấy."
+  }
+ ],
+ "lecture": [
+  "Khái niệm đặc thù: 音译加注释 hoặc 意译加说明.",
+  "đờn ca tài tử = 才子弹唱 + giải thích.",
+  "Tên riêng có gốc Hán: khôi phục chữ Hán chuẩn (征氏姐妹, 顺化).",
+  "Không chọn chữ theo âm tùy tiện; mục tiêu: hiểu được và cảm nhận được."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Được đưa vào",
+   "formula": "被列入 + N",
+   "examples": [
+    {
+     "hanzi": "这座古城被列入世界遗产名录。",
+     "pinyin": "Zhè zuò gǔchéng bèi lièrù shìjiè yíchǎn mínglù.",
+     "vi": "Cổ thành này được đưa vào danh sách di sản thế giới."
+    }
+   ]
+  },
+  {
+   "title": "Dựa vào… mà tùy tiện",
+   "formula": "凭……随便 + V",
+   "examples": [
+    {
+     "hanzi": "不能凭感觉随便判断。",
+     "pinyin": "Bù néng píng gǎnjué suíbiàn pànduàn.",
+     "vi": "Không thể dựa vào cảm giác mà tùy tiện phán đoán."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "音译 = phiên âm; 注释 = chú thích; 名录 = danh sách; 还原 = khôi phục; 查证 = tra chứng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "音译",
+   "pinyin": "yīnyì",
+   "hanViet": "âm dịch",
+   "pos": "Động từ",
+   "vi": "phiên âm",
+   "example": {
+    "hanzi": "音译词",
+    "pinyin": "yīnyì cí",
+    "vi": "từ phiên âm"
+   }
+  },
+  {
+   "hanzi": "注释",
+   "pinyin": "zhùshì",
+   "hanViet": "chú thích",
+   "pos": "Danh từ",
+   "vi": "chú thích",
+   "example": {
+    "hanzi": "加注释",
+    "pinyin": "jiā zhùshì",
+    "vi": "thêm chú thích"
+   }
+  },
+  {
+   "hanzi": "名录",
+   "pinyin": "mínglù",
+   "hanViet": "danh lục",
+   "pos": "Danh từ",
+   "vi": "danh sách",
+   "example": {
+    "hanzi": "遗产名录",
+    "pinyin": "yíchǎn mínglù",
+    "vi": "danh sách di sản"
+   }
+  },
+  {
+   "hanzi": "列入",
+   "pinyin": "lièrù",
+   "hanViet": "liệt nhập",
+   "pos": "Động từ",
+   "vi": "đưa vào (danh sách)",
+   "example": {
+    "hanzi": "列入计划",
+    "pinyin": "lièrù jìhuà",
+    "vi": "đưa vào kế hoạch"
+   }
+  },
+  {
+   "hanzi": "还原",
+   "pinyin": "huányuán",
+   "hanViet": "hoàn nguyên",
+   "pos": "Động từ",
+   "vi": "khôi phục",
+   "example": {
+    "hanzi": "还原真相",
+    "pinyin": "huányuán zhēnxiàng",
+    "vi": "khôi phục sự thật"
+   }
+  },
+  {
+   "hanzi": "查证",
+   "pinyin": "cházhèng",
+   "hanViet": "tra chứng",
+   "pos": "Động từ",
+   "vi": "tra cứu xác minh",
+   "example": {
+    "hanzi": "查证资料",
+    "pinyin": "cházhèng zīliào",
+    "vi": "tra cứu tài liệu"
+   }
+  },
+  {
+   "hanzi": "魅力",
+   "pinyin": "mèilì",
+   "hanViet": "mị lực",
+   "pos": "Danh từ",
+   "vi": "sức hấp dẫn",
+   "example": {
+    "hanzi": "独特魅力",
+    "pinyin": "dútè mèilì",
+    "vi": "sức hấp dẫn riêng"
+   }
+  },
+  {
+   "hanzi": "民间",
+   "pinyin": "mínjiān",
+   "hanViet": "dân gian",
+   "pos": "Danh từ",
+   "vi": "dân gian",
+   "example": {
+    "hanzi": "民间艺术",
+    "pinyin": "mínjiān yìshù",
+    "vi": "nghệ thuật dân gian"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "查证 nghĩa là gì?",
+   "options": [
+    "tra cứu xác minh",
+    "khôi phục",
+    "dân gian",
+    "sức hấp dẫn"
+   ],
+   "answer": 0,
+   "explain": "查证 (cházhèng): tra cứu xác minh."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Huế\" viết bằng chữ Hán chuẩn là:",
+   "options": [
+    "顺化",
+    "会安",
+    "河内"
+   ],
+   "answer": 0,
+   "explain": "\"Huế\"是\"顺化\"."
+  },
+  {
+   "type": "choice",
+   "prompt": "Với khái niệm văn hóa không có trong tiếng Trung nên làm gì?",
+   "options": [
+    "Phiên âm hoặc dịch nghĩa kèm chú thích",
+    "Bỏ qua",
+    "Dịch bằng từ gần nhất mà không giải thích"
+   ],
+   "answer": 0,
+   "explain": "常用的方法是\"音译加注释\"或\"意译加说明\"."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "注释",
+     "chú thích"
+    ],
+    [
+     "民间",
+     "dân gian"
+    ],
+    [
+     "查证",
+     "tra cứu xác minh"
+    ],
+    [
+     "名录",
+     "danh sách"
+    ]
+   ],
+   "explain": "注释 chú thích · 民间 dân gian · 查证 tra cứu xác minh · 名录 danh sách."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mục tiêu của dịch văn hóa là gì?",
+   "options": [
+    "Vừa hiểu được vừa cảm nhận được nét riêng",
+    "Chỉ cần hiểu đại khái",
+    "Giữ nguyên tiếng Việt"
+   ],
+   "answer": 0,
+   "explain": "既看得懂，又感受到这种文化的独特魅力."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这座古城被",
+   "after": "世界遗产名录。",
+   "options": [
+    "列入",
+    "加入",
+    "投入"
+   ],
+   "answer": 0,
+   "vi": "Cổ thành này được đưa vào danh sách di sản thế giới.",
+   "explain": "被列入 + danh sách."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "不能凭感觉",
+    "随便",
+    "判断"
+   ],
+   "vi": "Không thể dựa vào cảm giác mà tùy tiện phán đoán.",
+   "explain": "凭……随便 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "名录",
+   "answer": "mínglù",
+   "vi": "danh sách",
+   "explain": "名录 đọc là mínglù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "魅力",
+   "answer": "mèilì",
+   "vi": "sức hấp dẫn",
+   "explain": "魅力 đọc là mèilì."
+  }
+ ]
+}

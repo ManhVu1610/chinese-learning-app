@@ -35,6 +35,8 @@ const StoryReader = lazy(() => import('./pages/StoryReader'))
 const Courses = lazy(() => import('./pages/Courses'))
 const CourseDetail = lazy(() => import('./pages/CourseDetail'))
 const Lesson = lazy(() => import('./pages/Lesson'))
+const Progress = lazy(() => import('./pages/Progress'))
+const Placement = lazy(() => import('./pages/Placement'))
 const ComingSoon = lazy(() => import('./components/ComingSoon'))
 const Terms = lazy(() => import('./pages/legal/Terms'))
 const Privacy = lazy(() => import('./pages/legal/Privacy'))
@@ -57,6 +59,8 @@ export default function App() {
               <Route path="courses" element={<Courses />} />
               <Route path="courses/:courseId" element={<CourseDetail />} />
               <Route path="courses/:courseId/:lessonId" element={<Lesson />} />
+              <Route path="progress" element={<Progress />} />
+              <Route path="placement" element={<Placement />} />
               <Route path="vocabulary" element={<Vocabulary />} />
               <Route path="flashcard" element={<Flashcard />} />
               <Route path="test/*" element={<Test />} />

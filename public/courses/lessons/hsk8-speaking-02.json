@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-02",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 2,
+ "title": "Phát biểu khai mạc hội nghị",
+ "desc": "Cấu trúc lời khai mạc: chào mừng, giới thiệu bối cảnh, ý nghĩa, mục tiêu, lời chúc. Luyện giọng điệu trang trọng.",
+ "grammar": "开幕致辞",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "美玲，下周的“东亚语言教育研讨会”由你致开幕词，准备好了吗？",
+   "pinyin": "Měilíng, xià zhōu de \"Dōng Yà yǔyán jiàoyù yántǎohuì\" yóu nǐ zhì kāimùcí, zhǔnbèi hǎo le ma?",
+   "vi": "Mỹ Linh, \"Hội thảo giáo dục ngôn ngữ Đông Á\" tuần sau do cậu đọc diễn văn khai mạc, chuẩn bị xong chưa?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "写了个初稿，你帮我听听：“尊敬的各位来宾，女士们、先生们，大家上午好！”",
+   "pinyin": "Xiě le gè chūgǎo, nǐ bāng wǒ tīngting: \"Zūnjìng de gè wèi láibīn, nǚshìmen, xiānshengmen, dàjiā shàngwǔ hǎo!\"",
+   "vi": "Mình viết bản nháp rồi, cậu nghe giúp nhé: \"Kính thưa quý vị đại biểu, thưa quý bà, quý ông, xin chào buổi sáng!\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "称呼很得体。接下来呢？",
+   "pinyin": "Chēnghu hěn détǐ. Jiē xiàlái ne?",
+   "vi": "Cách xưng hô rất phù hợp. Tiếp theo thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“值此金秋时节，我谨代表主办方，向远道而来的各位专家表示热烈的欢迎。”",
+   "pinyin": "\"Zhí cǐ jīnqiū shíjié, wǒ jǐn dàibiǎo zhǔbànfāng, xiàng yuǎndào ér lái de gè wèi zhuānjiā biǎoshì rèliè de huānyíng.\"",
+   "vi": "\"Nhân dịp thu vàng này, tôi xin thay mặt ban tổ chức, nhiệt liệt chào mừng các chuyên gia từ xa đến.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "“值此……之际”“谨代表”都是典型的致辞用语。然后要讲会议的背景和意义。",
+   "pinyin": "\"Zhí cǐ……zhī jì\" \"jǐn dàibiǎo\" dōu shì diǎnxíng de zhìcí yòngyǔ. Ránhòu yào jiǎng huìyì de bèijǐng hé yìyì.",
+   "vi": "\"值此……之际\", \"谨代表\" đều là từ ngữ diễn văn điển hình. Sau đó phải nói bối cảnh và ý nghĩa hội nghị."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“当前，人工智能正深刻改变着语言教学的方式。本次会议旨在搭建一个交流平台，共同探讨未来的发展方向。”",
+   "pinyin": "\"Dāngqián, réngōng zhìnéng zhèng shēnkè gǎibiàn zhe yǔyán jiàoxué de fāngshì. Běn cì huìyì zhǐzài dājiàn yí gè jiāoliú píngtái, gòngtóng tàntǎo wèilái de fāzhǎn fāngxiàng.\"",
+   "vi": "\"Hiện nay, trí tuệ nhân tạo đang thay đổi sâu sắc cách dạy ngôn ngữ. Hội nghị lần này nhằm xây dựng một diễn đàn giao lưu, cùng bàn về hướng phát triển tương lai.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很好，最后别忘了祝愿。",
+   "pinyin": "Hěn hǎo, zuìhòu bié wàng le zhùyuàn.",
+   "vi": "Rất tốt, cuối cùng đừng quên lời chúc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“最后，预祝本次研讨会圆满成功！谢谢大家！”",
+   "pinyin": "\"Zuìhòu, yùzhù běn cì yántǎohuì yuánmǎn chénggōng! Xièxie dàjiā!\"",
+   "vi": "\"Cuối cùng, xin chúc hội thảo lần này thành công tốt đẹp! Xin cảm ơn quý vị!\""
+  }
+ ],
+ "lecture": [
+  "Xưng hô: 尊敬的各位来宾 / 女士们、先生们 / 各位专家、各位同仁.",
+  "Chào mừng: 值此……之际，我谨代表……，向……表示热烈的欢迎.",
+  "Bối cảnh – mục tiêu: 当前……；本次会议旨在…… (nhằm), 搭建平台, 共同探讨.",
+  "Kết thúc: 预祝……圆满成功！(xin chúc… thành công tốt đẹp)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhân dịp",
+   "formula": "值此 + thời điểm/sự kiện + 之际",
+   "examples": [
+    {
+     "hanzi": "值此新春佳节之际，向大家致以诚挚的问候。",
+     "pinyin": "Zhí cǐ xīnchūn jiājié zhī jì, xiàng dàjiā zhìyǐ chéngzhì de wènhòu.",
+     "vi": "Nhân dịp Tết đến xuân về, xin gửi lời hỏi thăm chân thành tới mọi người."
+    },
+    {
+     "hanzi": "值此建校五十周年之际，我们举办了校友会。",
+     "pinyin": "Zhí cǐ jiàn xiào wǔshí zhōunián zhī jì, wǒmen jǔbàn le xiàoyǒuhuì.",
+     "vi": "Nhân dịp kỷ niệm 50 năm thành lập trường, chúng tôi tổ chức họp cựu sinh viên."
+    }
+   ]
+  },
+  {
+   "title": "Nhằm mục đích",
+   "formula": "旨在 + V",
+   "examples": [
+    {
+     "hanzi": "本次活动旨在提高公众的环保意识。",
+     "pinyin": "Běn cì huódòng zhǐzài tígāo gōngzhòng de huánbǎo yìshí.",
+     "vi": "Hoạt động lần này nhằm nâng cao ý thức bảo vệ môi trường của công chúng."
+    },
+    {
+     "hanzi": "这项政策旨在帮助中小企业。",
+     "pinyin": "Zhè xiàng zhèngcè zhǐzài bāngzhù zhōng xiǎo qǐyè.",
+     "vi": "Chính sách này nhằm hỗ trợ doanh nghiệp vừa và nhỏ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "致辞 = đọc diễn văn; 谨 = kính cẩn (khiêm tốn); 旨在 = nhằm; 预祝 = chúc trước."
+ ],
+ "vocab": [
+  {
+   "hanzi": "致辞",
+   "pinyin": "zhìcí",
+   "hanViet": "trí từ",
+   "pos": "Động từ",
+   "vi": "đọc diễn văn",
+   "example": {
+    "hanzi": "开幕致辞",
+    "pinyin": "kāimù zhìcí",
+    "vi": "diễn văn khai mạc"
+   }
+  },
+  {
+   "hanzi": "来宾",
+   "pinyin": "láibīn",
+   "hanViet": "lai tân",
+   "pos": "Danh từ",
+   "vi": "khách mời, đại biểu",
+   "example": {
+    "hanzi": "欢迎来宾",
+    "pinyin": "huānyíng láibīn",
+    "vi": "chào đón khách mời"
+   }
+  },
+  {
+   "hanzi": "得体",
+   "pinyin": "détǐ",
+   "hanViet": "đắc thể",
+   "pos": "Tính từ",
+   "vi": "phù hợp, đúng mực",
+   "example": {
+    "hanzi": "说话得体",
+    "pinyin": "shuōhuà détǐ",
+    "vi": "nói năng đúng mực"
+   }
+  },
+  {
+   "hanzi": "谨",
+   "pinyin": "jǐn",
+   "hanViet": "cẩn",
+   "pos": "Phó từ",
+   "vi": "kính cẩn, xin",
+   "example": {
+    "hanzi": "谨表谢意",
+    "pinyin": "jǐn biǎo xièyì",
+    "vi": "xin bày tỏ lòng cảm ơn"
+   }
+  },
+  {
+   "hanzi": "主办方",
+   "pinyin": "zhǔbànfāng",
+   "hanViet": "chủ biện phương",
+   "pos": "Danh từ",
+   "vi": "ban tổ chức",
+   "example": {
+    "hanzi": "会议主办方",
+    "pinyin": "huìyì zhǔbànfāng",
+    "vi": "ban tổ chức hội nghị"
+   }
+  },
+  {
+   "hanzi": "旨在",
+   "pinyin": "zhǐzài",
+   "hanViet": "chỉ tại",
+   "pos": "Động từ",
+   "vi": "nhằm",
+   "example": {
+    "hanzi": "旨在推动合作",
+    "pinyin": "zhǐzài tuīdòng hézuò",
+    "vi": "nhằm thúc đẩy hợp tác"
+   }
+  },
+  {
+   "hanzi": "搭建",
+   "pinyin": "dājiàn",
+   "hanViet": "đáp kiến",
+   "pos": "Động từ",
+   "vi": "dựng, xây dựng",
+   "example": {
+    "hanzi": "搭建平台",
+    "pinyin": "dājiàn píngtái",
+    "vi": "xây dựng nền tảng"
+   }
+  },
+  {
+   "hanzi": "圆满",
+   "pinyin": "yuánmǎn",
+   "hanViet": "viên mãn",
+   "pos": "Tính từ",
+   "vi": "tốt đẹp, trọn vẹn",
+   "example": {
+    "hanzi": "圆满结束",
+    "pinyin": "yuánmǎn jiéshù",
+    "vi": "kết thúc tốt đẹp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hội nghị lần này nhằm mục đích gì?",
+   "audio": "本次会议旨在搭建一个交流平台，共同探讨未来的发展方向。",
+   "options": [
+    "Xây dựng diễn đàn giao lưu",
+    "Bầu ban lãnh đạo mới",
+    "Ký hợp đồng thương mại"
+   ],
+   "answer": 0,
+   "explain": "旨在搭建一个交流平台."
+  },
+  {
+   "type": "choice",
+   "prompt": "得体 nghĩa là gì?",
+   "options": [
+    "phù hợp",
+    "tốt đẹp",
+    "nhằm",
+    "dựng"
+   ],
+   "answer": 0,
+   "explain": "得体 (détǐ): phù hợp, đúng mực."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Kết thúc diễn văn khai mạc, bạn nói:",
+   "options": [
+    "预祝本次会议圆满成功！",
+    "会议到此为止，大家走吧。",
+    "我说完了。"
+   ],
+   "answer": 0,
+   "explain": "预祝……圆满成功 là câu kết chuẩn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"我谨代表主办方\" trong đó \"谨\" thể hiện điều gì?",
+   "options": [
+    "Sự khiêm tốn, kính cẩn",
+    "Sự vội vàng",
+    "Sự nghi ngờ"
+   ],
+   "answer": 0,
+   "explain": "谨 = kính cẩn."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "旨在",
+     "nhằm"
+    ],
+    [
+     "得体",
+     "phù hợp"
+    ],
+    [
+     "谨",
+     "kính cẩn"
+    ],
+    [
+     "来宾",
+     "khách mời"
+    ]
+   ],
+   "explain": "旨在 nhằm · 得体 phù hợp · 谨 kính cẩn · 来宾 khách mời."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "本次活动",
+    "旨在",
+    "提高公众的环保意识"
+   ],
+   "vi": "Hoạt động lần này nhằm nâng cao ý thức bảo vệ môi trường của công chúng.",
+   "explain": "旨在 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "圆满",
+   "answer": "yuánmǎn",
+   "vi": "tốt đẹp",
+   "explain": "圆满 đọc là yuánmǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "写了个初稿，你帮我听听：“尊敬的各位来宾，女士们、先生们，大家上午好！”",
+   "pinyin": "Xiě le gè chūgǎo, nǐ bāng wǒ tīngting: \"Zūnjìng de gè wèi láibīn, nǚshìmen, xiānshengmen, dàjiā shàngwǔ hǎo!\"",
+   "vi": "Mình viết bản nháp rồi, cậu nghe giúp nhé: \"Kính thưa quý vị đại biểu, thưa quý bà, quý ông, xin chào buổi sáng!\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“值此……之际”“谨代表”都是典型的致辞用语。然后要讲会议的背景和意义。",
+   "pinyin": "\"Zhí cǐ……zhī jì\" \"jǐn dàibiǎo\" dōu shì diǎnxíng de zhìcí yòngyǔ. Ránhòu yào jiǎng huìyì de bèijǐng hé yìyì.",
+   "vi": "\"值此……之际\", \"谨代表\" đều là từ ngữ diễn văn điển hình. Sau đó phải nói bối cảnh và ý nghĩa hội nghị."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“当前，人工智能正深刻改变着语言教学的方式。本次会议旨在搭建一个交流平台，共同探讨未来的发展方向。”",
+   "pinyin": "\"Dāngqián, réngōng zhìnéng zhèng shēnkè gǎibiàn zhe yǔyán jiàoxué de fāngshì. Běn cì huìyì zhǐzài dājiàn yí gè jiāoliú píngtái, gòngtóng tàntǎo wèilái de fāzhǎn fāngxiàng.\"",
+   "vi": "\"Hiện nay, trí tuệ nhân tạo đang thay đổi sâu sắc cách dạy ngôn ngữ. Hội nghị lần này nhằm xây dựng một diễn đàn giao lưu, cùng bàn về hướng phát triển tương lai.\""
+  }
+ ]
+}

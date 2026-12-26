@@ -1,0 +1,303 @@
+{
+ "id": "hsk7-writing-42",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 42,
+ "title": "Dịch: văn bản tin tức",
+ "desc": "Luyện dịch tin tức Việt – Trung: cấu trúc tin, từ vựng báo chí (据报道, 日前, 同比), giữ văn phong khách quan và ngắn gọn.",
+ "grammar": "新闻翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "新闻翻译讲究准确和简洁。先看原文：\"Theo báo cáo, lượng khách quốc tế đến Đà Nẵng năm nay tăng 30% so với cùng kỳ năm ngoái.\"",
+   "pinyin": "Xīnwén fānyì jiǎngjiu zhǔnquè hé jiǎnjié. Xiān kàn yuánwén: \"Theo báo cáo, lượng khách quốc tế đến Đà Nẵng năm nay tăng 30% so với cùng kỳ năm ngoái.\"",
+   "vi": "Dịch tin tức chú trọng chính xác và ngắn gọn. Xem nguyên văn trước: \"Theo báo cáo, lượng khách quốc tế đến Đà Nẵng năm nay tăng 30% so với cùng kỳ năm ngoái.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"据报道，今年岘港接待国际游客人数同比增长百分之三十。\"\"同比\"就是\"so với cùng kỳ\"。",
+   "pinyin": "\"Jù bàodào, jīnnián Xiàngǎng jiēdài guójì yóukè rénshù tóngbǐ zēngzhǎng bǎi fēn zhī sānshí.\" \"Tóngbǐ\" jiù shì \"so với cùng kỳ\".",
+   "vi": "\"据报道，今年岘港接待国际游客人数同比增长百分之三十.\" \"同比\" chính là \"so với cùng kỳ\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "非常地道。新闻里常见的还有\"日前\"（mấy hôm trước）、\"近日\"、\"据悉\"、\"有关部门\"。",
+   "pinyin": "Fēicháng dìdao. Xīnwén lǐ chángjiàn de hái yǒu \"rìqián\" (mấy hôm trước), \"jìnrì\", \"jùxī\", \"yǒuguān bùmén\".",
+   "vi": "Rất chuẩn. Trong tin tức thường gặp còn có \"日前\" (mấy hôm trước), \"近日\", \"据悉\", \"有关部门\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "下一句：\"Mấy hôm trước, chính quyền thành phố đã công bố kế hoạch xây dựng tuyến đường sắt đô thị đầu tiên.\"",
+   "pinyin": "Xià yí jù: \"Mấy hôm trước, chính quyền thành phố đã công bố kế hoạch xây dựng tuyến đường sắt đô thị đầu tiên.\"",
+   "vi": "Câu tiếp: \"Mấy hôm trước, chính quyền thành phố đã công bố kế hoạch xây dựng tuyến đường sắt đô thị đầu tiên.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "你译译看，注意\"đầu tiên\"要放在哪里。",
+   "pinyin": "Nǐ yìyi kàn, zhùyì \"đầu tiên\" yào fàng zài nǎlǐ.",
+   "vi": "Em dịch thử xem, chú ý \"đầu tiên\" phải đặt ở đâu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"日前，市政府公布了建设首条城市轨道交通线路的计划。\"\"首条\"放在名词前，用书面语更像新闻。",
+   "pinyin": "\"Rìqián, shì zhèngfǔ gōngbù le jiànshè shǒu tiáo chéngshì guǐdào jiāotōng xiànlù de jìhuà.\" \"Shǒu tiáo\" fàng zài míngcí qián, yòng shūmiànyǔ gèng xiàng xīnwén.",
+   "vi": "\"日前，市政府公布了建设首条城市轨道交通线路的计划.\" \"首条\" đặt trước danh từ, dùng văn viết giống tin tức hơn."
+  }
+ ],
+ "lecture": [
+  "Tin tức: chính xác, ngắn gọn, khách quan; không thêm cảm xúc.",
+  "Từ báo chí: 据报道, 据悉, 日前, 近日, 有关部门, 同比, 环比.",
+  "\"đầu tiên\" → 首 + lượng từ (首条, 首届, 首次) đặt trước danh từ.",
+  "Số liệu dịch chính xác: 增长百分之三十, 达到……人次."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Theo đưa tin",
+   "formula": "据报道/据悉，……",
+   "examples": [
+    {
+     "hanzi": "据悉，该项目将于明年完工。",
+     "pinyin": "Jùxī, gāi xiàngmù jiāng yú míngnián wángōng.",
+     "vi": "Được biết, dự án này sẽ hoàn thành vào năm sau."
+    }
+   ]
+  },
+  {
+   "title": "So với cùng kỳ tăng",
+   "formula": "同比增长……",
+   "examples": [
+    {
+     "hanzi": "出口额同比增长百分之十二。",
+     "pinyin": "Chūkǒu'é tóngbǐ zēngzhǎng bǎi fēn zhī shí'èr.",
+     "vi": "Kim ngạch xuất khẩu tăng 12% so với cùng kỳ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "同比 = so với cùng kỳ năm trước; 环比 = so với kỳ liền trước; 日前 = mấy hôm trước; 轨道交通 = đường sắt đô thị."
+ ],
+ "vocab": [
+  {
+   "hanzi": "报道",
+   "pinyin": "bàodào",
+   "hanViet": "báo đạo",
+   "pos": "Động từ",
+   "vi": "đưa tin",
+   "example": {
+    "hanzi": "据报道",
+    "pinyin": "jù bàodào",
+    "vi": "theo đưa tin"
+   }
+  },
+  {
+   "hanzi": "据悉",
+   "pinyin": "jùxī",
+   "hanViet": "cứ tất",
+   "pos": "Động từ",
+   "vi": "được biết",
+   "example": {
+    "hanzi": "据悉，……",
+    "pinyin": "jùxī",
+    "vi": "được biết…"
+   }
+  },
+  {
+   "hanzi": "同比",
+   "pinyin": "tóngbǐ",
+   "hanViet": "đồng tỷ",
+   "pos": "Phó từ",
+   "vi": "so với cùng kỳ",
+   "example": {
+    "hanzi": "同比下降",
+    "pinyin": "tóngbǐ xiàjiàng",
+    "vi": "giảm so với cùng kỳ"
+   }
+  },
+  {
+   "hanzi": "日前",
+   "pinyin": "rìqián",
+   "hanViet": "nhật tiền",
+   "pos": "Danh từ",
+   "vi": "mấy hôm trước",
+   "example": {
+    "hanzi": "日前发布",
+    "pinyin": "rìqián fābù",
+    "vi": "công bố mấy hôm trước"
+   }
+  },
+  {
+   "hanzi": "公布",
+   "pinyin": "gōngbù",
+   "hanViet": "công bố",
+   "pos": "Động từ",
+   "vi": "công bố",
+   "example": {
+    "hanzi": "公布结果",
+    "pinyin": "gōngbù jiéguǒ",
+    "vi": "công bố kết quả"
+   }
+  },
+  {
+   "hanzi": "首",
+   "pinyin": "shǒu",
+   "hanViet": "thủ",
+   "pos": "Số từ",
+   "vi": "đầu tiên",
+   "example": {
+    "hanzi": "首届比赛",
+    "pinyin": "shǒu jiè bǐsài",
+    "vi": "cuộc thi lần đầu"
+   }
+  },
+  {
+   "hanzi": "轨道",
+   "pinyin": "guǐdào",
+   "hanViet": "quỹ đạo",
+   "pos": "Danh từ",
+   "vi": "đường ray, quỹ đạo",
+   "example": {
+    "hanzi": "轨道交通",
+    "pinyin": "guǐdào jiāotōng",
+    "vi": "giao thông đường sắt"
+   }
+  },
+  {
+   "hanzi": "有关部门",
+   "pinyin": "yǒuguān bùmén",
+   "hanViet": "hữu quan bộ môn",
+   "pos": "Cụm từ",
+   "vi": "cơ quan hữu quan",
+   "example": {
+    "hanzi": "有关部门表示",
+    "pinyin": "yǒuguān bùmén biǎoshì",
+    "vi": "cơ quan hữu quan cho biết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "公布 nghĩa là gì?",
+   "options": [
+    "công bố",
+    "cơ quan hữu quan",
+    "đường ray",
+    "mấy hôm trước"
+   ],
+   "answer": 0,
+   "explain": "公布 (gōngbù): công bố."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"so với cùng kỳ năm ngoái\" dịch là gì?",
+   "options": [
+    "同比",
+    "环比",
+    "对比"
+   ],
+   "answer": 0,
+   "explain": "同比 = so với cùng kỳ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dịch tin tức chú trọng điều gì?",
+   "options": [
+    "Chính xác và ngắn gọn",
+    "Thêm cảm xúc",
+    "Dùng khẩu ngữ"
+   ],
+   "answer": 0,
+   "explain": "准确和简洁."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "据悉",
+     "được biết"
+    ],
+    [
+     "轨道",
+     "đường ray"
+    ],
+    [
+     "公布",
+     "công bố"
+    ],
+    [
+     "日前",
+     "mấy hôm trước"
+    ]
+   ],
+   "explain": "据悉 được biết · 轨道 đường ray · 公布 công bố · 日前 mấy hôm trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"tuyến đường sắt đô thị đầu tiên\" dịch đúng là gì?",
+   "options": [
+    "首条城市轨道交通线路",
+    "城市轨道交通线路首条",
+    "线路首条城市"
+   ],
+   "answer": 0,
+   "explain": "首条 đặt trước danh từ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "出口额",
+   "after": "增长百分之十二。",
+   "options": [
+    "同比",
+    "同时",
+    "同样"
+   ],
+   "answer": 0,
+   "vi": "Kim ngạch xuất khẩu tăng 12% so với cùng kỳ.",
+   "explain": "同比增长."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "据悉",
+    "该项目",
+    "将于明年完工"
+   ],
+   "vi": "Được biết, dự án này sẽ hoàn thành vào năm sau.",
+   "explain": "据悉，……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "公布",
+   "answer": "gōngbù",
+   "vi": "công bố",
+   "explain": "公布 đọc là gōngbù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "有关部门",
+   "answer": "yǒuguān bùmén",
+   "vi": "cơ quan hữu quan",
+   "explain": "有关部门 đọc là yǒuguān bùmén."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-08",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 8,
+ "title": "Đề xuất chính sách",
+ "desc": "Cách trình bày một đề xuất chính sách: nêu vấn đề, mục tiêu, biện pháp cụ thể, dự kiến hiệu quả và cách đánh giá.",
+ "grammar": "政策建议",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "市政府在征集市民对“减少塑料垃圾”的建议，我想去发言。",
+   "pinyin": "Shì zhèngfǔ zài zhēngjí shìmín duì \"jiǎnshǎo sùliào lājī\" de jiànyì, wǒ xiǎng qù fāyán.",
+   "vi": "Chính quyền thành phố đang thu thập ý kiến người dân về \"giảm rác thải nhựa\", mình muốn đi phát biểu."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好啊。政策建议要具体，不能只喊口号。你先说问题吧。",
+   "pinyin": "Hǎo a. Zhèngcè jiànyì yào jùtǐ, bù néng zhǐ hǎn kǒuhào. Nǐ xiān shuō wèntí ba.",
+   "vi": "Được đấy. Đề xuất chính sách phải cụ thể, không thể chỉ hô khẩu hiệu. Cậu nói vấn đề trước đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“据统计，本市每天产生的塑料垃圾超过八百吨，其中回收率不足百分之十五。”",
+   "pinyin": "\"Jù tǒngjì, běn shì měi tiān chǎnshēng de sùliào lājī chāoguò bābǎi dūn, qízhōng huíshōulǜ bùzú bǎi fēn zhī shíwǔ.\"",
+   "vi": "\"Theo thống kê, mỗi ngày thành phố thải ra hơn 800 tấn rác nhựa, trong đó tỷ lệ tái chế chưa đến 15%.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "数据很有冲击力。那你的措施呢？",
+   "pinyin": "Shùjù hěn yǒu chōngjīlì. Nà nǐ de cuòshī ne?",
+   "vi": "Số liệu rất có sức tác động. Thế biện pháp của cậu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“我建议分三步走：第一，超市塑料袋实行收费；第二，对使用可降解包装的商家给予补贴；第三，在社区设立回收点。”",
+   "pinyin": "\"Wǒ jiànyì fēn sān bù zǒu: dì yī, chāoshì sùliàodài shíxíng shōufèi; dì èr, duì shǐyòng kě jiàngjiě bāozhuāng de shāngjiā jǐyǔ bǔtiē; dì sān, zài shèqū shèlì huíshōudiǎn.\"",
+   "vi": "\"Tôi đề nghị chia ba bước: một, thu phí túi nilon ở siêu thị; hai, trợ cấp cho cửa hàng dùng bao bì phân hủy sinh học; ba, đặt điểm thu gom tái chế ở khu dân cư.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很清楚。最好再说说预期效果。",
+   "pinyin": "Hěn qīngchu. Zuìhǎo zài shuōshuo yùqī xiàoguǒ.",
+   "vi": "Rất rõ ràng. Tốt nhất nói thêm hiệu quả dự kiến."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“力争在三年内把回收率提高到百分之四十，并通过季度报告接受公众监督。”",
+   "pinyin": "\"Lìzhēng zài sān nián nèi bǎ huíshōulǜ tígāo dào bǎi fēn zhī sìshí, bìng tōngguò jìdù bàogào jiēshòu gōngzhòng jiāndū.\"",
+   "vi": "\"Phấn đấu trong ba năm nâng tỷ lệ tái chế lên 40%, và chịu sự giám sát của công chúng qua báo cáo hàng quý.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "问题、措施、目标、监督，一环扣一环，非常有说服力。",
+   "pinyin": "Wèntí, cuòshī, mùbiāo, jiāndū, yì huán kòu yì huán, fēicháng yǒu shuōfúlì.",
+   "vi": "Vấn đề, biện pháp, mục tiêu, giám sát, khâu nọ nối khâu kia, rất thuyết phục."
+  }
+ ],
+ "lecture": [
+  "Nêu vấn đề: 据统计…… / 目前存在的主要问题是…….",
+  "Biện pháp: 我建议分三步走：第一……第二……第三…… / 实行, 给予补贴, 设立.",
+  "Mục tiêu: 力争在……内把……提高到…… (phấn đấu trong… nâng… lên…).",
+  "Giám sát: 接受公众监督, 定期评估 (đánh giá định kỳ)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phấn đấu",
+   "formula": "力争 + mục tiêu",
+   "examples": [
+    {
+     "hanzi": "我们力争年底前完成任务。",
+     "pinyin": "Wǒmen lìzhēng niándǐ qián wánchéng rènwu.",
+     "vi": "Chúng tôi phấn đấu hoàn thành nhiệm vụ trước cuối năm."
+    },
+    {
+     "hanzi": "力争把成本降低百分之十。",
+     "pinyin": "Lìzhēng bǎ chéngběn jiàngdī bǎi fēn zhī shí.",
+     "vi": "Phấn đấu giảm chi phí 10%."
+    }
+   ]
+  },
+  {
+   "title": "Dành cho, cấp cho (trang trọng)",
+   "formula": "对 + N + 给予 + 支持/补贴/奖励",
+   "examples": [
+    {
+     "hanzi": "政府对农民给予补贴。",
+     "pinyin": "Zhèngfǔ duì nóngmín jǐyǔ bǔtiē.",
+     "vi": "Chính phủ trợ cấp cho nông dân."
+    },
+    {
+     "hanzi": "学校对优秀学生给予奖励。",
+     "pinyin": "Xuéxiào duì yōuxiù xuésheng jǐyǔ jiǎnglì.",
+     "vi": "Nhà trường khen thưởng học sinh xuất sắc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "征集 = thu thập (ý kiến); 可降解 = phân hủy được; 补贴 = trợ cấp; 力争 = phấn đấu; 监督 = giám sát."
+ ],
+ "vocab": [
+  {
+   "hanzi": "征集",
+   "pinyin": "zhēngjí",
+   "hanViet": "trưng tập",
+   "pos": "Động từ",
+   "vi": "thu thập, trưng cầu",
+   "example": {
+    "hanzi": "征集意见",
+    "pinyin": "zhēngjí yìjiàn",
+    "vi": "thu thập ý kiến"
+   }
+  },
+  {
+   "hanzi": "口号",
+   "pinyin": "kǒuhào",
+   "hanViet": "khẩu hiệu",
+   "pos": "Danh từ",
+   "vi": "khẩu hiệu",
+   "example": {
+    "hanzi": "喊口号",
+    "pinyin": "hǎn kǒuhào",
+    "vi": "hô khẩu hiệu"
+   }
+  },
+  {
+   "hanzi": "冲击力",
+   "pinyin": "chōngjīlì",
+   "hanViet": "xung kích lực",
+   "pos": "Danh từ",
+   "vi": "sức tác động",
+   "example": {
+    "hanzi": "视觉冲击力",
+    "pinyin": "shìjué chōngjīlì",
+    "vi": "sức tác động thị giác"
+   }
+  },
+  {
+   "hanzi": "实行",
+   "pinyin": "shíxíng",
+   "hanViet": "thực hành",
+   "pos": "Động từ",
+   "vi": "thực hiện, áp dụng",
+   "example": {
+    "hanzi": "实行新政策",
+    "pinyin": "shíxíng xīn zhèngcè",
+    "vi": "áp dụng chính sách mới"
+   }
+  },
+  {
+   "hanzi": "降解",
+   "pinyin": "jiàngjiě",
+   "hanViet": "giáng giải",
+   "pos": "Động từ",
+   "vi": "phân hủy",
+   "example": {
+    "hanzi": "可降解材料",
+    "pinyin": "kě jiàngjiě cáiliào",
+    "vi": "vật liệu phân hủy được"
+   }
+  },
+  {
+   "hanzi": "给予",
+   "pinyin": "jǐyǔ",
+   "hanViet": "cấp dữ",
+   "pos": "Động từ",
+   "vi": "cấp cho, dành cho",
+   "example": {
+    "hanzi": "给予帮助",
+    "pinyin": "jǐyǔ bāngzhù",
+    "vi": "giúp đỡ"
+   }
+  },
+  {
+   "hanzi": "力争",
+   "pinyin": "lìzhēng",
+   "hanViet": "lực tranh",
+   "pos": "Động từ",
+   "vi": "phấn đấu",
+   "example": {
+    "hanzi": "力争上游",
+    "pinyin": "lìzhēng shàngyóu",
+    "vi": "phấn đấu vươn lên"
+   }
+  },
+  {
+   "hanzi": "监督",
+   "pinyin": "jiāndū",
+   "hanViet": "giám đốc",
+   "pos": "Động từ",
+   "vi": "giám sát",
+   "example": {
+    "hanzi": "舆论监督",
+    "pinyin": "yúlùn jiāndū",
+    "vi": "giám sát của dư luận"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỗi ngày thành phố thải ra bao nhiêu rác nhựa?",
+   "audio": "据统计，本市每天产生的塑料垃圾超过八百吨，其中回收率不足百分之十五。",
+   "options": [
+    "Hơn 800 tấn",
+    "Hơn 80 tấn",
+    "Hơn 1.500 tấn"
+   ],
+   "answer": 0,
+   "explain": "超过八百吨."
+  },
+  {
+   "type": "choice",
+   "prompt": "力争 nghĩa là gì?",
+   "options": [
+    "cấp cho",
+    "phân hủy",
+    "giám sát",
+    "phấn đấu"
+   ],
+   "answer": 3,
+   "explain": "力争 (lìzhēng): phấn đấu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn nêu mục tiêu phấn đấu, bạn nói:",
+   "options": [
+    "力争在三年内把回收率提高到百分之四十。",
+    "也许以后会好一点吧。",
+    "我不知道能不能做到。"
+   ],
+   "answer": 0,
+   "explain": "力争 + mục tiêu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Biện pháp thứ hai của Mỹ Linh là gì?",
+   "options": [
+    "Trợ cấp cửa hàng dùng bao bì phân hủy được",
+    "Cấm hoàn toàn đồ nhựa",
+    "Tăng thuế người dân"
+   ],
+   "answer": 0,
+   "explain": "对使用可降解包装的商家给予补贴."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "口号",
+     "khẩu hiệu"
+    ],
+    [
+     "降解",
+     "phân hủy"
+    ],
+    [
+     "冲击力",
+     "sức tác động"
+    ],
+    [
+     "征集",
+     "thu thập"
+    ]
+   ],
+   "explain": "口号 khẩu hiệu · 降解 phân hủy · 冲击力 sức tác động · 征集 thu thập."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "学校",
+    "对优秀学生",
+    "给予奖励"
+   ],
+   "vi": "Nhà trường khen thưởng học sinh xuất sắc.",
+   "explain": "对……给予……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "监督",
+   "answer": "jiāndū",
+   "vi": "giám sát",
+   "explain": "监督 đọc là jiāndū."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“据统计，本市每天产生的塑料垃圾超过八百吨，其中回收率不足百分之十五。”",
+   "pinyin": "\"Jù tǒngjì, běn shì měi tiān chǎnshēng de sùliào lājī chāoguò bābǎi dūn, qízhōng huíshōulǜ bùzú bǎi fēn zhī shíwǔ.\"",
+   "vi": "\"Theo thống kê, mỗi ngày thành phố thải ra hơn 800 tấn rác nhựa, trong đó tỷ lệ tái chế chưa đến 15%.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“我建议分三步走：第一，超市塑料袋实行收费；第二，对使用可降解包装的商家给予补贴；第三，在社区设立回收点。”",
+   "pinyin": "\"Wǒ jiànyì fēn sān bù zǒu: dì yī, chāoshì sùliàodài shíxíng shōufèi; dì èr, duì shǐyòng kě jiàngjiě bāozhuāng de shāngjiā jǐyǔ bǔtiē; dì sān, zài shèqū shèlì huíshōudiǎn.\"",
+   "vi": "\"Tôi đề nghị chia ba bước: một, thu phí túi nilon ở siêu thị; hai, trợ cấp cho cửa hàng dùng bao bì phân hủy sinh học; ba, đặt điểm thu gom tái chế ở khu dân cư.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“力争在三年内把回收率提高到百分之四十，并通过季度报告接受公众监督。”",
+   "pinyin": "\"Lìzhēng zài sān nián nèi bǎ huíshōulǜ tígāo dào bǎi fēn zhī sìshí, bìng tōngguò jìdù bàogào jiēshòu gōngzhòng jiāndū.\"",
+   "vi": "\"Phấn đấu trong ba năm nâng tỷ lệ tái chế lên 40%, và chịu sự giám sát của công chúng qua báo cáo hàng quý.\""
+  }
+ ]
+}

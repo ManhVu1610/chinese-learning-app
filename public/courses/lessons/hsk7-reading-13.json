@@ -1,0 +1,310 @@
+{
+ "id": "hsk7-reading-13",
+ "course": "hsk7",
+ "module": "reading",
+ "number": 13,
+ "title": "Ôn: văn bản học thuật",
+ "desc": "Đọc một đoạn tổng quan nghiên cứu (文献综述) về làm việc từ xa, ôn cách đọc mục đích, phương pháp, kết quả và hạn chế trong văn bản học thuật.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "关于远程办公的效果，学界目前尚无定论。",
+   "pinyin": "Guānyú yuǎnchéng bàngōng de xiàoguǒ, xuéjiè mùqián shàng wú dìnglùn.",
+   "vi": "Về hiệu quả làm việc từ xa, giới học thuật hiện vẫn chưa có kết luận chắc chắn."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "一部分研究发现，远程办公减少了通勤时间，员工满意度明显提升。",
+   "pinyin": "Yí bùfen yánjiū fāxiàn, yuǎnchéng bàngōng jiǎnshǎo le tōngqín shíjiān, yuángōng mǎnyìdù míngxiǎn tíshēng.",
+   "vi": "Một phần nghiên cứu phát hiện làm từ xa giảm thời gian đi lại, mức hài lòng của nhân viên tăng rõ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "另一部分研究则指出，长期远程办公可能削弱团队凝聚力，不利于新员工成长。",
+   "pinyin": "Lìng yí bùfen yánjiū zé zhǐchū, chángqī yuǎnchéng bàngōng kěnéng xuēruò tuánduì níngjùlì, búlì yú xīn yuángōng chéngzhǎng.",
+   "vi": "Một phần khác chỉ ra làm từ xa lâu dài có thể làm yếu sự gắn kết nhóm, bất lợi cho nhân viên mới phát triển."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "造成结论分歧的原因之一，是各研究所采用的衡量指标不同。",
+   "pinyin": "Zàochéng jiélùn fēnqí de yuányīn zhī yī, shì gè yánjiū suǒ cǎiyòng de héngliáng zhǐbiāo bùtóng.",
+   "vi": "Một trong những nguyên nhân gây khác biệt kết luận là chỉ số đo lường mỗi nghiên cứu dùng khác nhau."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "有的关注个人产出，有的关注团队创新，有的则关注员工心理健康。",
+   "pinyin": "Yǒu de guānzhù gèrén chǎnchū, yǒu de guānzhù tuánduì chuàngxīn, yǒu de zé guānzhù yuángōng xīnlǐ jiànkāng.",
+   "vi": "Có nghiên cứu chú ý năng suất cá nhân, có nghiên cứu chú ý đổi mới nhóm, có nghiên cứu lại chú ý sức khỏe tinh thần."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "此外，行业差异也不容忽视：软件开发与制造业的情况显然无法相提并论。",
+   "pinyin": "Cǐwài, hángyè chāyì yě bùróng hūshì: ruǎnjiàn kāifā yǔ zhìzàoyè de qíngkuàng xiǎnrán wúfǎ xiāngtí-bìnglùn.",
+   "vi": "Ngoài ra, khác biệt ngành cũng không thể bỏ qua: tình hình phát triển phần mềm và sản xuất rõ ràng không thể đánh đồng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "综合现有文献，混合办公模式或许是兼顾效率与协作的折中方案。",
+   "pinyin": "Zōnghé xiànyǒu wénxiàn, hùnhé bàngōng móshì huòxǔ shì jiāngù xiàolǜ yǔ xiézuò de zhézhōng fāng'àn.",
+   "vi": "Tổng hợp tài liệu hiện có, mô hình làm việc kết hợp có lẽ là phương án dung hòa cả hiệu suất lẫn hợp tác."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "未来的研究有必要统一指标，并区分不同行业进行比较。",
+   "pinyin": "Wèilái de yánjiū yǒu bìyào tǒngyī zhǐbiāo, bìng qūfēn bùtóng hángyè jìnxíng bǐjiào.",
+   "vi": "Nghiên cứu sau cần thống nhất chỉ số và phân biệt các ngành để so sánh."
+  }
+ ],
+ "lecture": [
+  "文献综述 tổng hợp nhiều nghiên cứu, không trình bày một thí nghiệm riêng.",
+  "一部分研究…… / 另一部分研究则…… trình bày các kết quả trái chiều.",
+  "Câu 4–6 giải thích nguyên nhân khác biệt (指标, 行业).",
+  "Câu 7–8: nhận định tổng hợp và hướng nghiên cứu tương lai."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không thể (văn viết)",
+   "formula": "不容 + V",
+   "examples": [
+    {
+     "hanzi": "这个问题不容忽视。",
+     "pinyin": "Zhège wèntí bùróng hūshì.",
+     "vi": "Vấn đề này không thể xem nhẹ."
+    },
+    {
+     "hanzi": "事实不容否认。",
+     "pinyin": "Shìshí bùróng fǒurèn.",
+     "vi": "Sự thật không thể phủ nhận."
+    }
+   ]
+  },
+  {
+   "title": "Dung hòa cả hai",
+   "formula": "兼顾 A 与 B",
+   "examples": [
+    {
+     "hanzi": "我们要兼顾工作与家庭。",
+     "pinyin": "Wǒmen yào jiāngù gōngzuò yǔ jiātíng.",
+     "vi": "Chúng ta phải cân bằng cả công việc và gia đình."
+    },
+    {
+     "hanzi": "这个设计兼顾了美观与实用。",
+     "pinyin": "Zhège shèjì jiāngù le měiguān yǔ shíyòng.",
+     "vi": "Thiết kế này dung hòa cả đẹp và tiện dụng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "尚无定论 = chưa có kết luận; 相提并论 = đánh đồng, đặt ngang hàng; 折中 = dung hòa, trung gian."
+ ],
+ "vocab": [
+  {
+   "hanzi": "定论",
+   "pinyin": "dìnglùn",
+   "hanViet": "định luận",
+   "pos": "Danh từ",
+   "vi": "kết luận chắc chắn",
+   "example": {
+    "hanzi": "尚无定论",
+    "pinyin": "shàng wú dìnglùn",
+    "vi": "chưa có kết luận"
+   }
+  },
+  {
+   "hanzi": "削弱",
+   "pinyin": "xuēruò",
+   "hanViet": "tước nhược",
+   "pos": "Động từ",
+   "vi": "làm yếu đi",
+   "example": {
+    "hanzi": "削弱力量",
+    "pinyin": "xuēruò lìliang",
+    "vi": "làm yếu sức mạnh"
+   }
+  },
+  {
+   "hanzi": "凝聚力",
+   "pinyin": "níngjùlì",
+   "hanViet": "ngưng tụ lực",
+   "pos": "Danh từ",
+   "vi": "sức gắn kết",
+   "example": {
+    "hanzi": "团队凝聚力",
+    "pinyin": "tuánduì níngjùlì",
+    "vi": "sức gắn kết nhóm"
+   }
+  },
+  {
+   "hanzi": "分歧",
+   "pinyin": "fēnqí",
+   "hanViet": "phân kỳ",
+   "pos": "Danh từ",
+   "vi": "bất đồng, khác biệt",
+   "example": {
+    "hanzi": "意见分歧",
+    "pinyin": "yìjiàn fēnqí",
+    "vi": "bất đồng ý kiến"
+   }
+  },
+  {
+   "hanzi": "指标",
+   "pinyin": "zhǐbiāo",
+   "hanViet": "chỉ tiêu",
+   "pos": "Danh từ",
+   "vi": "chỉ số, chỉ tiêu",
+   "example": {
+    "hanzi": "经济指标",
+    "pinyin": "jīngjì zhǐbiāo",
+    "vi": "chỉ số kinh tế"
+   }
+  },
+  {
+   "hanzi": "相提并论",
+   "pinyin": "xiāngtí-bìnglùn",
+   "hanViet": "tương đề tịnh luận",
+   "pos": "Thành ngữ",
+   "vi": "đánh đồng",
+   "example": {
+    "hanzi": "不能相提并论",
+    "pinyin": "bù néng xiāngtí-bìnglùn",
+    "vi": "không thể đánh đồng"
+   }
+  },
+  {
+   "hanzi": "兼顾",
+   "pinyin": "jiāngù",
+   "hanViet": "kiêm cố",
+   "pos": "Động từ",
+   "vi": "lo cả hai mặt",
+   "example": {
+    "hanzi": "兼顾两者",
+    "pinyin": "jiāngù liǎngzhě",
+    "vi": "lo cả hai"
+   }
+  },
+  {
+   "hanzi": "折中",
+   "pinyin": "zhézhōng",
+   "hanViet": "chiết trung",
+   "pos": "Tính từ",
+   "vi": "dung hòa",
+   "example": {
+    "hanzi": "折中方案",
+    "pinyin": "zhézhōng fāng'àn",
+    "vi": "phương án dung hòa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "指标 nghĩa là gì?",
+   "options": [
+    "chỉ số",
+    "kết luận chắc chắn",
+    "dung hòa",
+    "bất đồng"
+   ],
+   "answer": 0,
+   "explain": "指标 (zhǐbiāo): chỉ số, chỉ tiêu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Một nguyên nhân khiến kết luận các nghiên cứu khác nhau là gì?",
+   "options": [
+    "Chỉ số đo lường khác nhau",
+    "Nhà nghiên cứu lười",
+    "Không có dữ liệu"
+   ],
+   "answer": 0,
+   "explain": "各研究所采用的衡量指标不同."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tác giả gợi ý mô hình nào là phương án dung hòa?",
+   "options": [
+    "Làm hoàn toàn tại công ty",
+    "Làm việc kết hợp",
+    "Làm hoàn toàn tại nhà"
+   ],
+   "answer": 1,
+   "explain": "混合办公模式或许是……折中方案."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "分歧",
+     "bất đồng"
+    ],
+    [
+     "折中",
+     "dung hòa"
+    ],
+    [
+     "削弱",
+     "làm yếu đi"
+    ],
+    [
+     "兼顾",
+     "lo cả hai mặt"
+    ]
+   ],
+   "explain": "分歧 bất đồng · 折中 dung hòa · 削弱 làm yếu đi · 兼顾 lo cả hai mặt."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这个问题",
+   "after": "忽视。",
+   "options": [
+    "不容",
+    "不用",
+    "不必"
+   ],
+   "answer": 0,
+   "vi": "Vấn đề này không thể xem nhẹ.",
+   "explain": "不容 + động từ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我们",
+    "要",
+    "兼顾",
+    "工作",
+    "与家庭"
+   ],
+   "vi": "Chúng ta phải cân bằng công việc và gia đình.",
+   "explain": "兼顾A与B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "指标",
+   "answer": "zhǐbiāo",
+   "vi": "chỉ số",
+   "explain": "指标 đọc là zhǐbiāo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "另一部分研究则指出，长期远程办公可能削弱团队凝聚力，不利于新员工成长。",
+   "pinyin": "Lìng yí bùfen yánjiū zé zhǐchū, chángqī yuǎnchéng bàngōng kěnéng xuēruò tuánduì níngjùlì, búlì yú xīn yuángōng chéngzhǎng.",
+   "vi": "Một phần khác chỉ ra làm từ xa lâu dài có thể làm yếu sự gắn kết nhóm, bất lợi cho nhân viên mới phát triển."
+  }
+ ]
+}

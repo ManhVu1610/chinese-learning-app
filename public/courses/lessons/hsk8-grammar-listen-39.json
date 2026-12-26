@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-39",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 39,
+ "title": "Câu hỏi tu từ",
+ "desc": "Câu hỏi tu từ (反问句) để khẳng định mạnh: 难道……吗? (lẽ nào…?), 岂 (văn ngôn: 岂能, 岂不是), 何必 (hà tất), 不是……吗? (chẳng phải… sao?).",
+ "grammar": "难道……吗 · 岂",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yq",
+   "hanzi": "我们小组的方案又被经理否决了，真想放弃。",
+   "pinyin": "Wǒmen xiǎozǔ de fāng'àn yòu bèi jīnglǐ fǒujué le, zhēn xiǎng fàngqì.",
+   "vi": "Phương án của nhóm mình lại bị giám đốc bác bỏ, thật muốn bỏ cuộc."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "难道因为一次失败就放弃吗？你们花了那么多心血。",
+   "pinyin": "Nándào yīnwèi yí cì shībài jiù fàngqì ma? Nǐmen huā le nàme duō xīnxuè.",
+   "vi": "Lẽ nào vì một lần thất bại mà bỏ cuộc sao? Các cậu bỏ ra bao nhiêu tâm huyết."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "可是已经改了三次了。",
+   "pinyin": "Kěshì yǐjīng gǎi le sān cì le.",
+   "vi": "Nhưng đã sửa ba lần rồi."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "三次又怎么样？经理不是说过方向是对的吗？只是细节需要调整。",
+   "pinyin": "Sān cì yòu zěnmeyàng? Jīnglǐ bú shì shuō guo fāngxiàng shì duì de ma? Zhǐshì xìjié xūyào tiáozhěng.",
+   "vi": "Ba lần thì sao? Chẳng phải giám đốc đã nói hướng đi là đúng sao? Chỉ là chi tiết cần điều chỉnh."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "你说得对。如果现在放弃，岂不是前功尽弃？",
+   "pinyin": "Nǐ shuō de duì. Rúguǒ xiànzài fàngqì, qǐ bú shì qián gōng jìn qì?",
+   "vi": "Cậu nói đúng. Nếu giờ bỏ cuộc chẳng phải công sức trước đây đổ sông đổ biển sao?"
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "就是嘛。何必为这点挫折灰心呢？",
+   "pinyin": "Jiù shì ma. Hébì wèi zhè diǎn cuòzhé huīxīn ne?",
+   "vi": "Đúng vậy. Hà tất vì chút trắc trở này mà nản lòng?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "好，我们今晚再开个会，把经理的意见一条条落实。",
+   "pinyin": "Hǎo, wǒmen jīnwǎn zài kāi gè huì, bǎ jīnglǐ de yìjiàn yì tiáo tiáo luòshí.",
+   "vi": "Được, tối nay bọn mình họp lại, thực hiện từng ý kiến của giám đốc."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "这才对嘛！我相信第四次一定能通过。",
+   "pinyin": "Zhè cái duì ma! Wǒ xiāngxìn dì sì cì yídìng néng tōngguò.",
+   "vi": "Thế mới đúng chứ! Mình tin lần thứ tư nhất định sẽ được duyệt."
+  }
+ ],
+ "lecture": [
+  "难道……吗?: lẽ nào… sao? (ý: không nên/không thể).",
+  "不是……吗?: chẳng phải… sao? (ý: đúng là…).",
+  "岂 (văn ngôn): 岂不是 (chẳng phải là), 岂能 (sao có thể), 岂有此理 (lẽ nào lại thế).",
+  "何必……呢?: hà tất… (ý: không cần thiết)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chẳng phải… sao?",
+   "formula": "岂不是 / 不是……吗?",
+   "examples": [
+    {
+     "hanzi": "这样做岂不是浪费时间？",
+     "pinyin": "Zhèyàng zuò qǐ bú shì làngfèi shíjiān?",
+     "vi": "Làm thế này chẳng phải phí thời gian sao?"
+    },
+    {
+     "hanzi": "你不是答应过我吗？",
+     "pinyin": "Nǐ bú shì dāying guo wǒ ma?",
+     "vi": "Chẳng phải bạn đã hứa với tôi sao?"
+    }
+   ]
+  },
+  {
+   "title": "Hà tất",
+   "formula": "何必 + V + 呢?",
+   "examples": [
+    {
+     "hanzi": "都是小事，何必生气呢？",
+     "pinyin": "Dōu shì xiǎoshì, hébì shēngqì ne?",
+     "vi": "Đều là chuyện nhỏ, hà tất phải tức giận?"
+    },
+    {
+     "hanzi": "走路十分钟就到，何必打车呢？",
+     "pinyin": "Zǒulù shí fēnzhōng jiù dào, hébì dǎchē ne?",
+     "vi": "Đi bộ mười phút là tới, hà tất phải gọi taxi?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "否决 = bác bỏ; 心血 = tâm huyết; 前功尽弃 = công sức đổ sông đổ biển; 挫折 = trắc trở; 落实 = thực hiện cụ thể."
+ ],
+ "vocab": [
+  {
+   "hanzi": "否决",
+   "pinyin": "fǒujué",
+   "hanViet": "phủ quyết",
+   "pos": "Động từ",
+   "vi": "bác bỏ",
+   "example": {
+    "hanzi": "被否决",
+    "pinyin": "bèi fǒujué",
+    "vi": "bị bác bỏ"
+   }
+  },
+  {
+   "hanzi": "难道",
+   "pinyin": "nándào",
+   "hanViet": "nan đạo",
+   "pos": "Phó từ",
+   "vi": "lẽ nào",
+   "example": {
+    "hanzi": "难道不是吗",
+    "pinyin": "nándào bú shì ma",
+    "vi": "lẽ nào không phải sao"
+   }
+  },
+  {
+   "hanzi": "心血",
+   "pinyin": "xīnxuè",
+   "hanViet": "tâm huyết",
+   "pos": "Danh từ",
+   "vi": "tâm huyết",
+   "example": {
+    "hanzi": "付出心血",
+    "pinyin": "fùchū xīnxuè",
+    "vi": "bỏ ra tâm huyết"
+   }
+  },
+  {
+   "hanzi": "调整",
+   "pinyin": "tiáozhěng",
+   "hanViet": "điều chỉnh",
+   "pos": "Động từ",
+   "vi": "điều chỉnh",
+   "example": {
+    "hanzi": "调整计划",
+    "pinyin": "tiáozhěng jìhuà",
+    "vi": "điều chỉnh kế hoạch"
+   }
+  },
+  {
+   "hanzi": "岂",
+   "pinyin": "qǐ",
+   "hanViet": "khởi",
+   "pos": "Phó từ",
+   "vi": "lẽ nào, sao lại",
+   "example": {
+    "hanzi": "岂有此理",
+    "pinyin": "qǐ yǒu cǐ lǐ",
+    "vi": "lẽ nào lại thế"
+   }
+  },
+  {
+   "hanzi": "前功尽弃",
+   "pinyin": "qián gōng jìn qì",
+   "hanViet": "tiền công tận khí",
+   "pos": "Thành ngữ",
+   "vi": "công sức đổ sông đổ biển",
+   "example": {
+    "hanzi": "半途而废，前功尽弃",
+    "pinyin": "bàntú ér fèi, qián gōng jìn qì",
+    "vi": "bỏ dở thì công cốc"
+   }
+  },
+  {
+   "hanzi": "何必",
+   "pinyin": "hébì",
+   "hanViet": "hà tất",
+   "pos": "Phó từ",
+   "vi": "hà tất",
+   "example": {
+    "hanzi": "何必客气",
+    "pinyin": "hébì kèqi",
+    "vi": "hà tất khách sáo"
+   }
+  },
+  {
+   "hanzi": "挫折",
+   "pinyin": "cuòzhé",
+   "hanViet": "tỏa chiết",
+   "pos": "Danh từ",
+   "vi": "trắc trở",
+   "example": {
+    "hanzi": "遭受挫折",
+    "pinyin": "zāoshòu cuòzhé",
+    "vi": "gặp trắc trở"
+   }
+  },
+  {
+   "hanzi": "落实",
+   "pinyin": "luòshí",
+   "hanViet": "lạc thực",
+   "pos": "Động từ",
+   "vi": "thực hiện cụ thể",
+   "example": {
+    "hanzi": "落实政策",
+    "pinyin": "luòshí zhèngcè",
+    "vi": "thực thi chính sách"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Giám đốc đã nói gì về phương án?",
+   "audio": "三次又怎么样？经理不是说过方向是对的吗？只是细节需要调整。",
+   "options": [
+    "Hướng đúng, chỉ cần điều chỉnh chi tiết",
+    "Hoàn toàn sai",
+    "Phải làm lại từ đầu"
+   ],
+   "answer": 0,
+   "explain": "方向是对的……细节需要调整."
+  },
+  {
+   "type": "choice",
+   "prompt": "何必 nghĩa là gì?",
+   "options": [
+    "điều chỉnh",
+    "lẽ nào",
+    "hà tất",
+    "công sức đổ sông đổ biển"
+   ],
+   "answer": 2,
+   "explain": "何必 (hébì): hà tất."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "都是小事，",
+   "after": "生气呢？",
+   "options": [
+    "何必",
+    "难免",
+    "不妨"
+   ],
+   "answer": 0,
+   "vi": "Đều là chuyện nhỏ, hà tất phải tức giận?",
+   "explain": "何必……呢."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这样做",
+    "岂不是",
+    "浪费时间"
+   ],
+   "vi": "Làm thế này chẳng phải phí thời gian sao?",
+   "explain": "岂不是 = chẳng phải là."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "调整",
+     "điều chỉnh"
+    ],
+    [
+     "难道",
+     "lẽ nào"
+    ],
+    [
+     "前功尽弃",
+     "công sức đổ sông đổ biển"
+    ],
+    [
+     "挫折",
+     "trắc trở"
+    ]
+   ],
+   "explain": "调整 điều chỉnh · 难道 lẽ nào · 前功尽弃 công sức đổ sông đổ biển · 挫折 trắc trở."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"难道因为一次失败就放弃吗？\" có ý gì?",
+   "options": [
+    "Không nên bỏ cuộc vì một lần thất bại",
+    "Nên bỏ cuộc",
+    "Hỏi thông tin thật"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi tu từ phủ định."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "落实",
+   "answer": "luòshí",
+   "vi": "thực hiện cụ thể",
+   "explain": "落实 đọc là luòshí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "三次又怎么样？经理不是说过方向是对的吗？只是细节需要调整。",
+   "pinyin": "Sān cì yòu zěnmeyàng? Jīnglǐ bú shì shuō guo fāngxiàng shì duì de ma? Zhǐshì xìjié xūyào tiáozhěng.",
+   "vi": "Ba lần thì sao? Chẳng phải giám đốc đã nói hướng đi là đúng sao? Chỉ là chi tiết cần điều chỉnh."
+  }
+ ]
+}

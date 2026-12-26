@@ -1,0 +1,303 @@
+{
+ "id": "hsk7-writing-50",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 50,
+ "title": "Tự kiểm tra và sửa bài",
+ "desc": "Học quy trình tự kiểm tra bài viết: lỗi chữ, ngữ pháp, dấu câu, logic; các thao tác sửa nhanh để nâng điểm trong vài phút cuối.",
+ "grammar": "修改润色",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "最后五分钟检查，很多同学只是随便看一眼。其实应该有顺序地查。",
+   "pinyin": "Zuìhòu wǔ fēnzhōng jiǎnchá, hěn duō tóngxué zhǐshì suíbiàn kàn yì yǎn. Qíshí yīnggāi yǒu shùnxù de chá.",
+   "vi": "Năm phút cuối kiểm tra, nhiều bạn chỉ liếc qua đại khái. Thật ra nên kiểm tra có thứ tự."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那顺序是什么呢？我常常看了半天也找不到错误。",
+   "pinyin": "Nà shùnxù shì shénme ne? Wǒ chángcháng kàn le bàntiān yě zhǎo bú dào cuòwù.",
+   "vi": "Vậy thứ tự là gì ạ? Em thường nhìn mãi cũng không tìm ra lỗi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "先查错别字，比如\"在\"和\"再\"、\"的地得\"；再查语法，比如搭配和成分残缺；最后看标点和逻辑连接。",
+   "pinyin": "Xiān chá cuòbiézì, bǐrú \"zài\" hé \"zài\", \"de de de\"; zài chá yǔfǎ, bǐrú dāpèi hé chéngfèn cánquē; zuìhòu kàn biāodiǎn hé luójí liánjiē.",
+   "vi": "Trước tiên tìm lỗi chính tả, ví dụ \"在\" và \"再\", \"的地得\"; rồi kiểm tra ngữ pháp, như kết hợp từ và câu thiếu thành phần; cuối cùng xem dấu câu và liên kết logic."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我检查了这句：\"通过这次活动，使我认识到合作的重要。\"好像有问题？",
+   "pinyin": "Wǒ jiǎnchá le zhè jù: \"Tōngguò zhè cì huódòng, shǐ wǒ rènshi dào hézuò de zhòngyào.\" Hǎoxiàng yǒu wèntí?",
+   "vi": "Em kiểm tra câu này: \"通过这次活动，使我认识到合作的重要.\" Hình như có vấn đề ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，\"通过……使……\"造成主语残缺。删掉\"使\"，改成\"通过这次活动，我认识到了合作的重要性\"。",
+   "pinyin": "Duì, \"tōngguò…shǐ…\" zàochéng zhǔyǔ cánquē. Shāndiào \"shǐ\", gǎi chéng \"tōngguò zhè cì huódòng, wǒ rènshi dào le hézuò de zhòngyàoxìng\".",
+   "vi": "Đúng, \"通过……使……\" gây ra thiếu chủ ngữ. Bỏ \"使\", sửa thành \"通过这次活动，我认识到了合作的重要性\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "原来如此！修改时最好用简单的符号，不要大面积涂改，卷面也很重要。",
+   "pinyin": "Yuánlái rúcǐ! Xiūgǎi shí zuìhǎo yòng jiǎndān de fúhào, búyào dà miànjī túgǎi, juànmiàn yě hěn zhòngyào.",
+   "vi": "Ra là vậy! Khi sửa tốt nhất dùng ký hiệu đơn giản, đừng gạch xóa diện rộng, bề mặt bài thi cũng rất quan trọng."
+  }
+ ],
+ "lecture": [
+  "Thứ tự kiểm tra: 错别字 → 语法 (搭配, 成分残缺) → 标点 → 逻辑连接.",
+  "Lỗi chữ hay gặp: 在/再, 的/地/得, 做/作.",
+  "Lỗi kinh điển: 通过……使…… làm câu mất chủ ngữ → bỏ 使.",
+  "Sửa bằng ký hiệu gọn, giữ bài sạch (卷面整洁)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Gây ra, dẫn đến",
+   "formula": "造成……",
+   "examples": [
+    {
+     "hanzi": "粗心造成了很多不必要的错误。",
+     "pinyin": "Cūxīn zàochéng le hěn duō bú bìyào de cuòwù.",
+     "vi": "Cẩu thả gây ra nhiều lỗi không đáng có."
+    }
+   ]
+  },
+  {
+   "title": "Ra là vậy",
+   "formula": "原来如此",
+   "examples": [
+    {
+     "hanzi": "原来如此，我终于明白了。",
+     "pinyin": "Yuánlái rúcǐ, wǒ zhōngyú míngbai le.",
+     "vi": "Ra là vậy, cuối cùng tôi cũng hiểu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "错别字 = chữ sai, chữ viết nhầm; 残缺 = thiếu khuyết; 涂改 = tẩy xóa; 卷面 = bề mặt bài thi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "错别字",
+   "pinyin": "cuòbiézì",
+   "hanViet": "thác biệt tự",
+   "pos": "Danh từ",
+   "vi": "chữ viết sai",
+   "example": {
+    "hanzi": "改错别字",
+    "pinyin": "gǎi cuòbiézì",
+    "vi": "sửa chữ sai"
+   }
+  },
+  {
+   "hanzi": "搭配",
+   "pinyin": "dāpèi",
+   "hanViet": "đáp phối",
+   "pos": "Danh từ",
+   "vi": "sự kết hợp từ",
+   "example": {
+    "hanzi": "搭配不当",
+    "pinyin": "dāpèi bú dàng",
+    "vi": "kết hợp không phù hợp"
+   }
+  },
+  {
+   "hanzi": "残缺",
+   "pinyin": "cánquē",
+   "hanViet": "tàn khuyết",
+   "pos": "Tính từ",
+   "vi": "thiếu khuyết",
+   "example": {
+    "hanzi": "成分残缺",
+    "pinyin": "chéngfèn cánquē",
+    "vi": "thiếu thành phần"
+   }
+  },
+  {
+   "hanzi": "标点",
+   "pinyin": "biāodiǎn",
+   "hanViet": "tiêu điểm",
+   "pos": "Danh từ",
+   "vi": "dấu câu",
+   "example": {
+    "hanzi": "标点符号",
+    "pinyin": "biāodiǎn fúhào",
+    "vi": "dấu chấm câu"
+   }
+  },
+  {
+   "hanzi": "删",
+   "pinyin": "shān",
+   "hanViet": "san",
+   "pos": "Động từ",
+   "vi": "xóa, bỏ",
+   "example": {
+    "hanzi": "删掉多余的字",
+    "pinyin": "shāndiào duōyú de zì",
+    "vi": "xóa chữ thừa"
+   }
+  },
+  {
+   "hanzi": "修改",
+   "pinyin": "xiūgǎi",
+   "hanViet": "tu cải",
+   "pos": "Động từ",
+   "vi": "sửa chữa",
+   "example": {
+    "hanzi": "修改文章",
+    "pinyin": "xiūgǎi wénzhāng",
+    "vi": "sửa bài viết"
+   }
+  },
+  {
+   "hanzi": "涂改",
+   "pinyin": "túgǎi",
+   "hanViet": "đồ cải",
+   "pos": "Động từ",
+   "vi": "tẩy xóa",
+   "example": {
+    "hanzi": "不要涂改",
+    "pinyin": "búyào túgǎi",
+    "vi": "đừng tẩy xóa"
+   }
+  },
+  {
+   "hanzi": "卷面",
+   "pinyin": "juànmiàn",
+   "hanViet": "quyển diện",
+   "pos": "Danh từ",
+   "vi": "bề mặt bài thi",
+   "example": {
+    "hanzi": "卷面整洁",
+    "pinyin": "juànmiàn zhěngjié",
+    "vi": "bài thi sạch sẽ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "错别字 nghĩa là gì?",
+   "options": [
+    "chữ viết sai",
+    "tẩy xóa",
+    "thiếu khuyết",
+    "xóa"
+   ],
+   "answer": 0,
+   "explain": "错别字 (cuòbiézì): chữ viết sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước kiểm tra đầu tiên theo cô Lưu là gì?",
+   "options": [
+    "Tìm lỗi chính tả",
+    "Xem dấu câu",
+    "Đếm số chữ"
+   ],
+   "answer": 0,
+   "explain": "先查错别字."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"通过这次活动，使我认识到……\" sai ở đâu?",
+   "options": [
+    "Thiếu chủ ngữ do dùng 通过……使……",
+    "Thiếu động từ",
+    "Sai dấu câu"
+   ],
+   "answer": 0,
+   "explain": "删掉\"使\"即可."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "搭配",
+     "sự kết hợp từ"
+    ],
+    [
+     "涂改",
+     "tẩy xóa"
+    ],
+    [
+     "修改",
+     "sửa chữa"
+    ],
+    [
+     "错别字",
+     "chữ viết sai"
+    ]
+   ],
+   "explain": "搭配 sự kết hợp từ · 涂改 tẩy xóa · 修改 sửa chữa · 错别字 chữ viết sai."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi sửa bài nên làm gì?",
+   "options": [
+    "Dùng ký hiệu gọn, giữ bài sạch",
+    "Gạch xóa diện rộng",
+    "Viết lại toàn bộ"
+   ],
+   "answer": 0,
+   "explain": "不要大面积涂改，卷面也很重要."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "粗心",
+   "after": "了很多不必要的错误。",
+   "options": [
+    "造成",
+    "造型",
+    "制造"
+   ],
+   "answer": 0,
+   "vi": "Cẩu thả gây ra nhiều lỗi không đáng có.",
+   "explain": "造成 = gây ra."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "通过这次活动",
+    "我认识到了",
+    "合作的重要性"
+   ],
+   "vi": "Qua hoạt động này, tôi nhận ra tầm quan trọng của hợp tác.",
+   "explain": "Câu đã sửa, có chủ ngữ 我."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "搭配",
+   "answer": "dāpèi",
+   "vi": "sự kết hợp từ",
+   "explain": "搭配 đọc là dāpèi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "涂改",
+   "answer": "túgǎi",
+   "vi": "tẩy xóa",
+   "explain": "涂改 đọc là túgǎi."
+  }
+ ]
+}

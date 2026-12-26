@@ -1,0 +1,310 @@
+{
+ "id": "hsk7-reading-15",
+ "course": "hsk7",
+ "module": "reading",
+ "number": 15,
+ "title": "Xã luận: trí tuệ nhân tạo và việc làm",
+ "desc": "Đọc xã luận về AI và việc làm, phân biệt nỗi lo và cơ hội, học cách tòa soạn đưa ra lập trường cân bằng.",
+ "grammar": "人工智能与就业",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "社论",
+   "hanViet": "Xã luận",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "人工智能会不会抢走我们的饭碗？这是近来公众最关心的问题之一。",
+   "pinyin": "Réngōng zhìnéng huì bu huì qiǎng zǒu wǒmen de fànwǎn? Zhè shì jìnlái gōngzhòng zuì guānxīn de wèntí zhī yī.",
+   "vi": "Trí tuệ nhân tạo có cướp mất chén cơm của chúng ta không? Đây là một trong những câu hỏi công chúng quan tâm nhất gần đây."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "不可否认，重复性强、规则明确的岗位正在被机器逐步取代。",
+   "pinyin": "Bùkě fǒurèn, chóngfùxìng qiáng, guīzé míngquè de gǎngwèi zhèngzài bèi jīqì zhúbù qǔdài.",
+   "vi": "Không thể phủ nhận, các vị trí lặp lại nhiều, quy tắc rõ ràng đang dần bị máy móc thay thế."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "从客服到翻译，从数据录入到初级设计，变化的速度超出了许多人的预料。",
+   "pinyin": "Cóng kèfú dào fānyì, cóng shùjù lùrù dào chūjí shèjì, biànhuà de sùdù chāochū le xǔduō rén de yùliào.",
+   "vi": "Từ chăm sóc khách hàng đến dịch thuật, từ nhập liệu đến thiết kế sơ cấp, tốc độ thay đổi vượt ngoài dự liệu của nhiều người."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "但历史经验告诉我们，每一次技术革命在淘汰旧岗位的同时，也会创造新岗位。",
+   "pinyin": "Dàn lìshǐ jīngyàn gàosu wǒmen, měi yí cì jìshù gémìng zài táotài jiù gǎngwèi de tóngshí, yě huì chuàngzào xīn gǎngwèi.",
+   "vi": "Nhưng kinh nghiệm lịch sử cho biết, mỗi cuộc cách mạng công nghệ khi đào thải vị trí cũ cũng tạo ra vị trí mới."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "问题的关键不在于岗位总量，而在于劳动者能否顺利完成转型。",
+   "pinyin": "Wèntí de guānjiàn bú zàiyú gǎngwèi zǒngliàng, ér zàiyú láodòngzhě néngfǒu shùnlì wánchéng zhuǎnxíng.",
+   "vi": "Mấu chốt vấn đề không nằm ở tổng số vị trí mà ở việc người lao động có chuyển đổi suôn sẻ được không."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "对此，政府应加大职业培训投入，企业应承担起再培训的社会责任。",
+   "pinyin": "Duì cǐ, zhèngfǔ yīng jiā dà zhíyè péixùn tóurù, qǐyè yīng chéngdān qǐ zài péixùn de shèhuì zérèn.",
+   "vi": "Về điều này, chính phủ nên tăng đầu tư đào tạo nghề, doanh nghiệp nên gánh trách nhiệm xã hội về đào tạo lại."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "个人也要摆脱\"一技傍身用一生\"的旧观念，主动学习机器难以替代的能力，比如创造力、同理心和复杂判断。",
+   "pinyin": "Gèrén yě yào bǎituō \"yí jì bàngshēn yòng yìshēng\" de jiù guānniàn, zhǔdòng xuéxí jīqì nányǐ tìdài de nénglì, bǐrú chuàngzàolì, tónglǐxīn hé fùzá pànduàn.",
+   "vi": "Cá nhân cũng phải thoát khỏi quan niệm cũ \"một nghề dùng cả đời\", chủ động học những năng lực máy khó thay, như sáng tạo, thấu cảm và phán đoán phức tạp."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "与其恐慌，不如行动。人工智能不是对手，而应成为我们的工具。",
+   "pinyin": "Yǔqí kǒnghuāng, bùrú xíngdòng. Réngōng zhìnéng bú shì duìshǒu, ér yīng chéngwéi wǒmen de gōngjù.",
+   "vi": "Thay vì hoảng sợ, hãy hành động. Trí tuệ nhân tạo không phải đối thủ mà nên trở thành công cụ của chúng ta."
+  }
+ ],
+ "lecture": [
+  "Câu 1 mở bằng câu hỏi tu từ để nêu vấn đề.",
+  "不可否认 thừa nhận nỗi lo; 但 chuyển sang dẫn chứng lịch sử.",
+  "Câu 6–7 đề xuất cho ba chủ thể: chính phủ, doanh nghiệp, cá nhân.",
+  "与其……不如…… nêu lập trường kết luận."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thay vì… chi bằng",
+   "formula": "与其 A，不如 B",
+   "examples": [
+    {
+     "hanzi": "与其抱怨，不如改变。",
+     "pinyin": "Yǔqí bàoyuàn, bùrú gǎibiàn.",
+     "vi": "Thay vì phàn nàn, chi bằng thay đổi."
+    },
+    {
+     "hanzi": "与其等车，不如走路去。",
+     "pinyin": "Yǔqí děng chē, bùrú zǒulù qù.",
+     "vi": "Thay vì chờ xe, chi bằng đi bộ."
+    }
+   ]
+  },
+  {
+   "title": "Đồng thời khi",
+   "formula": "在 + V + 的同时，也……",
+   "examples": [
+    {
+     "hanzi": "在发展经济的同时，也要保护环境。",
+     "pinyin": "Zài fāzhǎn jīngjì de tóngshí, yě yào bǎohù huánjìng.",
+     "vi": "Khi phát triển kinh tế đồng thời cũng phải bảo vệ môi trường."
+    },
+    {
+     "hanzi": "在工作的同时，他也在读研究生。",
+     "pinyin": "Zài gōngzuò de tóngshí, tā yě zài dú yánjiūshēng.",
+     "vi": "Vừa đi làm, anh ấy đồng thời học cao học."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "饭碗 = chén cơm (nghĩa bóng: công việc); 转型 = chuyển đổi; 同理心 = sự thấu cảm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饭碗",
+   "pinyin": "fànwǎn",
+   "hanViet": "phạn uyển",
+   "pos": "Danh từ",
+   "vi": "chén cơm, việc làm",
+   "example": {
+    "hanzi": "丢了饭碗",
+    "pinyin": "diū le fànwǎn",
+    "vi": "mất việc"
+   }
+  },
+  {
+   "hanzi": "岗位",
+   "pinyin": "gǎngwèi",
+   "hanViet": "cương vị",
+   "pos": "Danh từ",
+   "vi": "vị trí công việc",
+   "example": {
+    "hanzi": "工作岗位",
+    "pinyin": "gōngzuò gǎngwèi",
+    "vi": "vị trí công tác"
+   }
+  },
+  {
+   "hanzi": "预料",
+   "pinyin": "yùliào",
+   "hanViet": "dự liệu",
+   "pos": "Động từ",
+   "vi": "dự đoán",
+   "example": {
+    "hanzi": "出乎预料",
+    "pinyin": "chūhū yùliào",
+    "vi": "ngoài dự đoán"
+   }
+  },
+  {
+   "hanzi": "革命",
+   "pinyin": "gémìng",
+   "hanViet": "cách mạng",
+   "pos": "Danh từ",
+   "vi": "cách mạng",
+   "example": {
+    "hanzi": "技术革命",
+    "pinyin": "jìshù gémìng",
+    "vi": "cách mạng công nghệ"
+   }
+  },
+  {
+   "hanzi": "转型",
+   "pinyin": "zhuǎnxíng",
+   "hanViet": "chuyển hình",
+   "pos": "Động từ",
+   "vi": "chuyển đổi",
+   "example": {
+    "hanzi": "企业转型",
+    "pinyin": "qǐyè zhuǎnxíng",
+    "vi": "doanh nghiệp chuyển đổi"
+   }
+  },
+  {
+   "hanzi": "投入",
+   "pinyin": "tóurù",
+   "hanViet": "đầu nhập",
+   "pos": "Danh từ",
+   "vi": "đầu tư, vốn bỏ ra",
+   "example": {
+    "hanzi": "加大投入",
+    "pinyin": "jiā dà tóurù",
+    "vi": "tăng đầu tư"
+   }
+  },
+  {
+   "hanzi": "摆脱",
+   "pinyin": "bǎituō",
+   "hanViet": "bãi thoát",
+   "pos": "Động từ",
+   "vi": "thoát khỏi",
+   "example": {
+    "hanzi": "摆脱贫困",
+    "pinyin": "bǎituō pínkùn",
+    "vi": "thoát nghèo"
+   }
+  },
+  {
+   "hanzi": "恐慌",
+   "pinyin": "kǒnghuāng",
+   "hanViet": "khủng hoảng",
+   "pos": "Tính từ",
+   "vi": "hoảng sợ",
+   "example": {
+    "hanzi": "引起恐慌",
+    "pinyin": "yǐnqǐ kǒnghuāng",
+    "vi": "gây hoảng loạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "革命 nghĩa là gì?",
+   "options": [
+    "cách mạng",
+    "hoảng sợ",
+    "thoát khỏi",
+    "chén cơm"
+   ],
+   "answer": 0,
+   "explain": "革命 (gémìng): cách mạng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo xã luận, mấu chốt của vấn đề AI và việc làm là gì?",
+   "options": [
+    "Tổng số vị trí",
+    "Người lao động có chuyển đổi được không",
+    "Giá máy móc"
+   ],
+   "answer": 1,
+   "explain": "关键不在于岗位总量，而在于劳动者能否顺利完成转型."
+  },
+  {
+   "type": "choice",
+   "prompt": "Năng lực nào được nêu là máy khó thay thế?",
+   "options": [
+    "Nhập liệu",
+    "Sáng tạo và thấu cảm",
+    "Ghi nhớ quy tắc"
+   ],
+   "answer": 1,
+   "explain": "创造力、同理心和复杂判断."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "摆脱",
+     "thoát khỏi"
+    ],
+    [
+     "预料",
+     "dự đoán"
+    ],
+    [
+     "投入",
+     "đầu tư"
+    ],
+    [
+     "饭碗",
+     "chén cơm"
+    ]
+   ],
+   "explain": "摆脱 thoát khỏi · 预料 dự đoán · 投入 đầu tư · 饭碗 chén cơm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "与其抱怨，",
+   "after": "改变。",
+   "options": [
+    "不如",
+    "不但",
+    "不管"
+   ],
+   "answer": 0,
+   "vi": "Thay vì phàn nàn, chi bằng thay đổi.",
+   "explain": "与其……不如……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "人工智能",
+    "不是",
+    "对手",
+    "而是",
+    "工具"
+   ],
+   "vi": "Trí tuệ nhân tạo không phải đối thủ mà là công cụ.",
+   "explain": "不是……而是……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "转型",
+   "answer": "zhuǎnxíng",
+   "vi": "chuyển đổi",
+   "explain": "转型 đọc là zhuǎnxíng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "个人也要摆脱\"一技傍身用一生\"的旧观念，主动学习机器难以替代的能力，比如创造力、同理心和复杂判断。",
+   "pinyin": "Gèrén yě yào bǎituō \"yí jì bàngshēn yòng yìshēng\" de jiù guānniàn, zhǔdòng xuéxí jīqì nányǐ tìdài de nénglì, bǐrú chuàngzàolì, tónglǐxīn hé fùzá pànduàn.",
+   "vi": "Cá nhân cũng phải thoát khỏi quan niệm cũ \"một nghề dùng cả đời\", chủ động học những năng lực máy khó thay, như sáng tạo, thấu cảm và phán đoán phức tạp."
+  }
+ ]
+}

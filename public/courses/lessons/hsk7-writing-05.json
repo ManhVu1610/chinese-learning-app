@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-05",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 5,
+ "title": "Câu dài và câu phức",
+ "desc": "Học cách kết hợp câu đơn thành câu dài, câu phức nhiều tầng (nguyên nhân – kết quả – điều kiện – nhượng bộ) mà vẫn rõ ràng, mạch lạc.",
+ "grammar": "长句复句",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "你的句子都很短，像\"城市发展快。污染严重了。政府很重视。\"读起来像在列清单。",
+   "pinyin": "Nǐ de jùzi dōu hěn duǎn, xiàng \"chéngshì fāzhǎn kuài. Wūrǎn yánzhòng le. Zhèngfǔ hěn zhòngshì.\" dú qǐlái xiàng zài liè qīngdān.",
+   "vi": "Câu của em đều rất ngắn, như \"Thành phố phát triển nhanh. Ô nhiễm nghiêm trọng. Chính phủ rất coi trọng.\" đọc như đang liệt kê."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那应该怎么连起来呢？",
+   "pinyin": "Nà yīnggāi zěnme lián qǐlái ne?",
+   "vi": "Vậy nên nối lại thế nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以写成：\"随着城市的快速发展，污染问题日益严重，这引起了政府的高度重视。\"",
+   "pinyin": "Kěyǐ xiě chéng: \"Suízhe chéngshì de kuàisù fāzhǎn, wūrǎn wèntí rìyì yánzhòng, zhè yǐnqǐ le zhèngfǔ de gāodù zhòngshì.\"",
+   "vi": "Có thể viết thành: \"Cùng với sự phát triển nhanh của thành phố, vấn đề ô nhiễm ngày càng nghiêm trọng, điều này đã khiến chính phủ hết sức coi trọng.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "用\"随着\"表示背景，\"这\"指代前面的内容，句子一下子连贯了。",
+   "pinyin": "Yòng \"suízhe\" biǎoshì bèijǐng, \"zhè\" zhǐdài qiánmiàn de nèiróng, jùzi yíxiàzi liánguàn le.",
+   "vi": "Dùng \"随着\" thể hiện bối cảnh, \"这\" chỉ nội dung phía trước, câu bỗng liền mạch hẳn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没错。但要注意，长句不是越长越好，一般一句话最好不超过两三层意思，否则读者容易迷失。",
+   "pinyin": "Méi cuò. Dàn yào zhùyì, chángjù bú shì yuè cháng yuè hǎo, yìbān yí jù huà zuìhǎo bù chāoguò liǎng sān céng yìsi, fǒuzé dúzhě róngyì míshī.",
+   "vi": "Đúng vậy. Nhưng chú ý, câu dài không phải càng dài càng tốt, thường mỗi câu không nên quá hai ba tầng ý, nếu không người đọc dễ lạc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白，长短结合，才能既有气势又清楚易懂。",
+   "pinyin": "Míngbai, cháng duǎn jiéhé, cái néng jì yǒu qìshì yòu qīngchu yìdǒng.",
+   "vi": "Em hiểu, kết hợp câu dài câu ngắn mới vừa có khí thế vừa rõ ràng dễ hiểu."
+  }
+ ],
+ "lecture": [
+  "Câu quá ngắn liên tiếp đọc như liệt kê, thiếu mạch lạc.",
+  "随着…… nêu bối cảnh; 这 / 此 chỉ lại ý trước để nối câu.",
+  "Mỗi câu dài nên chỉ hai ba tầng ý.",
+  "Kết hợp câu dài – câu ngắn để vừa có khí thế vừa dễ hiểu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng với",
+   "formula": "随着……，……",
+   "examples": [
+    {
+     "hanzi": "随着科技的进步，生活越来越方便。",
+     "pinyin": "Suízhe kējì de jìnbù, shēnghuó yuèláiyuè fāngbiàn.",
+     "vi": "Cùng với tiến bộ khoa học, cuộc sống ngày càng tiện lợi."
+    }
+   ]
+  },
+  {
+   "title": "Nếu không thì",
+   "formula": "……，否则……",
+   "examples": [
+    {
+     "hanzi": "要提前出发，否则会迟到。",
+     "pinyin": "Yào tíqián chūfā, fǒuzé huì chídào.",
+     "vi": "Phải xuất phát sớm, nếu không sẽ muộn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "复句 = câu phức; 连贯 = liền mạch; 迷失 = lạc (hướng); 气势 = khí thế."
+ ],
+ "vocab": [
+  {
+   "hanzi": "清单",
+   "pinyin": "qīngdān",
+   "hanViet": "thanh đơn",
+   "pos": "Danh từ",
+   "vi": "danh sách",
+   "example": {
+    "hanzi": "购物清单",
+    "pinyin": "gòuwù qīngdān",
+    "vi": "danh sách mua sắm"
+   }
+  },
+  {
+   "hanzi": "日益",
+   "pinyin": "rìyì",
+   "hanViet": "nhật ích",
+   "pos": "Phó từ",
+   "vi": "ngày càng",
+   "example": {
+    "hanzi": "日益严重",
+    "pinyin": "rìyì yánzhòng",
+    "vi": "ngày càng nghiêm trọng"
+   }
+  },
+  {
+   "hanzi": "高度",
+   "pinyin": "gāodù",
+   "hanViet": "cao độ",
+   "pos": "Tính từ",
+   "vi": "hết sức, cao độ",
+   "example": {
+    "hanzi": "高度重视",
+    "pinyin": "gāodù zhòngshì",
+    "vi": "hết sức coi trọng"
+   }
+  },
+  {
+   "hanzi": "背景",
+   "pinyin": "bèijǐng",
+   "hanViet": "bối cảnh",
+   "pos": "Danh từ",
+   "vi": "bối cảnh",
+   "example": {
+    "hanzi": "时代背景",
+    "pinyin": "shídài bèijǐng",
+    "vi": "bối cảnh thời đại"
+   }
+  },
+  {
+   "hanzi": "连贯",
+   "pinyin": "liánguàn",
+   "hanViet": "liên quán",
+   "pos": "Tính từ",
+   "vi": "liền mạch",
+   "example": {
+    "hanzi": "语意连贯",
+    "pinyin": "yǔyì liánguàn",
+    "vi": "ý liền mạch"
+   }
+  },
+  {
+   "hanzi": "否则",
+   "pinyin": "fǒuzé",
+   "hanViet": "phủ tắc",
+   "pos": "Liên từ",
+   "vi": "nếu không",
+   "example": {
+    "hanzi": "否则后果严重",
+    "pinyin": "fǒuzé hòuguǒ yánzhòng",
+    "vi": "nếu không hậu quả nghiêm trọng"
+   }
+  },
+  {
+   "hanzi": "迷失",
+   "pinyin": "míshī",
+   "hanViet": "mê thất",
+   "pos": "Động từ",
+   "vi": "lạc",
+   "example": {
+    "hanzi": "迷失方向",
+    "pinyin": "míshī fāngxiàng",
+    "vi": "lạc hướng"
+   }
+  },
+  {
+   "hanzi": "气势",
+   "pinyin": "qìshì",
+   "hanViet": "khí thế",
+   "pos": "Danh từ",
+   "vi": "khí thế",
+   "example": {
+    "hanzi": "气势磅礴",
+    "pinyin": "qìshì pángbó",
+    "vi": "khí thế hùng vĩ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "连贯 nghĩa là gì?",
+   "options": [
+    "liền mạch",
+    "hết sức",
+    "bối cảnh",
+    "ngày càng"
+   ],
+   "answer": 0,
+   "explain": "连贯 (liánguàn): liền mạch."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vấn đề của các câu quá ngắn liên tiếp là gì?",
+   "options": [
+    "Đọc như liệt kê, thiếu mạch lạc",
+    "Quá trang trọng",
+    "Quá khó hiểu"
+   ],
+   "answer": 0,
+   "explain": "读起来像在列清单."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỗi câu dài nên có khoảng mấy tầng ý?",
+   "options": [
+    "Một",
+    "Hai ba",
+    "Năm sáu"
+   ],
+   "answer": 1,
+   "explain": "最好不超过两三层意思."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "背景",
+     "bối cảnh"
+    ],
+    [
+     "否则",
+     "nếu không"
+    ],
+    [
+     "气势",
+     "khí thế"
+    ],
+    [
+     "迷失",
+     "lạc"
+    ]
+   ],
+   "explain": "背景 bối cảnh · 否则 nếu không · 气势 khí thế · 迷失 lạc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong câu mẫu, \"这\" có tác dụng gì?",
+   "options": [
+    "Chỉ lại nội dung phía trước",
+    "Chỉ thời gian",
+    "Chỉ địa điểm"
+   ],
+   "answer": 0,
+   "explain": "\"这\"指代前面的内容."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "要提前出发，",
+   "after": "会迟到。",
+   "options": [
+    "否则",
+    "然后",
+    "而且"
+   ],
+   "answer": 0,
+   "vi": "Phải xuất phát sớm, nếu không sẽ muộn.",
+   "explain": "否则 = nếu không."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "随着",
+    "科技的进步",
+    "生活",
+    "越来越方便"
+   ],
+   "vi": "Cùng với tiến bộ khoa học, cuộc sống ngày càng tiện lợi.",
+   "explain": "随着…… nêu bối cảnh."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "连贯",
+   "answer": "liánguàn",
+   "vi": "liền mạch",
+   "explain": "连贯 đọc là liánguàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "气势",
+   "answer": "qìshì",
+   "vi": "khí thế",
+   "explain": "气势 đọc là qìshì."
+  }
+ ]
+}

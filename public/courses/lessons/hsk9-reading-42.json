@@ -1,0 +1,308 @@
+{
+ "id": "hsk9-reading-42",
+ "course": "hsk9",
+ "module": "reading",
+ "number": 42,
+ "title": "Kỹ năng: đánh giá luận cứ",
+ "desc": "Đọc bài hướng dẫn đánh giá luận cứ: xem luận cứ có liên quan, đủ và đáng tin không; nhận ra các lỗi lập luận thường gặp.",
+ "grammar": "评价论据",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "议论文由论点、论据和论证三部分构成，其中论据是否可靠，直接决定文章的说服力。",
+   "pinyin": "Yìlùnwén yóu lùndiǎn, lùnjù hé lùnzhèng sān bùfen gòuchéng, qízhōng lùnjù shìfǒu kěkào, zhíjiē juédìng wénzhāng de shuōfúlì.",
+   "vi": "Văn nghị luận gồm ba phần: luận điểm, luận cứ và lập luận; trong đó luận cứ có đáng tin hay không trực tiếp quyết định sức thuyết phục của bài."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "评价论据，可以从三个角度入手：相关性、充分性和可信度。",
+   "pinyin": "Píngjià lùnjù, kěyǐ cóng sān gè jiǎodù rùshǒu: xiāngguānxìng, chōngfènxìng hé kěxìndù.",
+   "vi": "Đánh giá luận cứ có thể bắt đầu từ ba góc độ: tính liên quan, tính đầy đủ và độ tin cậy."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "所谓相关性，是指论据能否真正支持论点。用某位明星喜欢读书来证明\"读书使人成功\"，就显得牵强。",
+   "pinyin": "Suǒwèi xiāngguānxìng, shì zhǐ lùnjù néng fǒu zhēnzhèng zhīchí lùndiǎn. Yòng mǒu wèi míngxīng xǐhuan dúshū lái zhèngmíng \"dúshū shǐ rén chénggōng\", jiù xiǎnde qiānqiǎng.",
+   "vi": "Cái gọi là tính liên quan, là chỉ luận cứ có thực sự ủng hộ luận điểm hay không. Dùng việc một ngôi sao thích đọc sách để chứng minh \"đọc sách khiến người ta thành công\" thì có vẻ gượng ép."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "所谓充分性，是指证据的数量和代表性是否足够。仅凭一两个个案就得出普遍结论，属于以偏概全。",
+   "pinyin": "Suǒwèi chōngfènxìng, shì zhǐ zhèngjù de shùliàng hé dàibiǎoxìng shìfǒu zúgòu. Jǐn píng yì liǎng gè gè'àn jiù déchū pǔbiàn jiélùn, shǔyú yǐ piān gài quán.",
+   "vi": "Cái gọi là tính đầy đủ, là chỉ số lượng và tính đại diện của bằng chứng có đủ không. Chỉ dựa vào một hai trường hợp đã rút ra kết luận chung là lấy bộ phận khái quát toàn thể."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "所谓可信度，则要看数据来源是否权威、是否过时，引用的专家是否属于相关领域。",
+   "pinyin": "Suǒwèi kěxìndù, zé yào kàn shùjù láiyuán shìfǒu quánwēi, shìfǒu guòshí, yǐnyòng de zhuānjiā shìfǒu shǔyú xiāngguān lǐngyù.",
+   "vi": "Còn độ tin cậy thì phải xem nguồn số liệu có uy tín không, có lỗi thời không, chuyên gia được trích dẫn có thuộc lĩnh vực liên quan không."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "此外，还要警惕常见的逻辑谬误，如因果倒置、偷换概念和诉诸情感。",
+   "pinyin": "Cǐwài, hái yào jǐngtì chángjiàn de luóji miùwù, rú yīnguǒ dàozhì, tōuhuàn gàiniàn hé sùzhū qínggǎn.",
+   "vi": "Ngoài ra, còn phải cảnh giác các ngụy biện logic thường gặp, như đảo ngược nhân quả, đánh tráo khái niệm và đánh vào cảm xúc."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "例如\"冰淇淋销量越高，溺水事故越多，所以冰淇淋导致溺水\"，忽略了二者共同的原因——炎热的夏天。",
+   "pinyin": "Lìrú \"bīngqílín xiāoliàng yuè gāo, nìshuǐ shìgù yuè duō, suǒyǐ bīngqílín dǎozhì nìshuǐ\", hūlüè le èr zhě gòngtóng de yuányīn — yánrè de xiàtiān.",
+   "vi": "Ví dụ \"doanh số kem càng cao, tai nạn đuối nước càng nhiều, nên kem gây đuối nước\" đã bỏ qua nguyên nhân chung của cả hai — mùa hè nóng bức."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "学会评价论据，不仅有助于应对考试，也能让我们在信息泛滥的时代保持清醒的判断。",
+   "pinyin": "Xuéhuì píngjià lùnjù, bùjǐn yǒuzhù yú yìngduì kǎoshì, yě néng ràng wǒmen zài xìnxī fànlàn de shídài bǎochí qīngxǐng de pànduàn.",
+   "vi": "Biết đánh giá luận cứ không chỉ giúp đối phó với kỳ thi, mà còn giúp ta giữ phán đoán tỉnh táo trong thời đại thông tin tràn lan."
+  }
+ ],
+ "lecture": [
+  "Ba tiêu chí: liên quan (相关性), đầy đủ (充分性), tin cậy (可信度).",
+  "以偏概全: dùng vài trường hợp để kết luận chung.",
+  "Ngụy biện: 因果倒置, 偷换概念, 诉诸情感.",
+  "Tương quan ≠ nhân quả (ví dụ kem và đuối nước)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cái gọi là… là chỉ…",
+   "formula": "所谓A，是指B",
+   "examples": [
+    {
+     "hanzi": "所谓\"内卷\"，是指过度的无效竞争。",
+     "pinyin": "Suǒwèi \"nèijuǎn\", shì zhǐ guòdù de wúxiào jìngzhēng.",
+     "vi": "Cái gọi là \"nội quyển\" là chỉ sự cạnh tranh quá mức vô hiệu."
+    },
+    {
+     "hanzi": "所谓素养，是指长期积累的能力和品格。",
+     "pinyin": "Suǒwèi sùyǎng, shì zhǐ chángqī jīlěi de nénglì hé pǐngé.",
+     "vi": "Cái gọi là tố chất là chỉ năng lực và phẩm cách tích lũy lâu dài."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ dựa vào… đã…",
+   "formula": "仅凭……就……",
+   "examples": [
+    {
+     "hanzi": "仅凭一张照片就下结论，太草率了。",
+     "pinyin": "Jǐn píng yì zhāng zhàopiàn jiù xià jiélùn, tài cǎoshuài le.",
+     "vi": "Chỉ dựa vào một tấm ảnh đã kết luận thì quá cẩu thả."
+    },
+    {
+     "hanzi": "仅凭热情就想创业，是远远不够的。",
+     "pinyin": "Jǐn píng rèqíng jiù xiǎng chuàngyè, shì yuǎnyuǎn bú gòu de.",
+     "vi": "Chỉ dựa vào nhiệt huyết đã muốn khởi nghiệp thì còn xa mới đủ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "论点 = luận điểm; 论据 = luận cứ; 论证 = lập luận; 以偏概全 = lấy bộ phận khái quát toàn thể; 谬误 = ngụy biện, sai lầm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "论据",
+   "pinyin": "lùnjù",
+   "hanViet": "luận cứ",
+   "pos": "Danh từ",
+   "vi": "luận cứ",
+   "example": {
+    "hanzi": "充分的论据",
+    "pinyin": "chōngfèn de lùnjù",
+    "vi": "luận cứ đầy đủ"
+   }
+  },
+  {
+   "hanzi": "说服力",
+   "pinyin": "shuōfúlì",
+   "hanViet": "thuyết phục lực",
+   "pos": "Danh từ",
+   "vi": "sức thuyết phục",
+   "example": {
+    "hanzi": "缺乏说服力",
+    "pinyin": "quēfá shuōfúlì",
+    "vi": "thiếu sức thuyết phục"
+   }
+  },
+  {
+   "hanzi": "牵强",
+   "pinyin": "qiānqiǎng",
+   "hanViet": "khiên cưỡng",
+   "pos": "Tính từ",
+   "vi": "gượng ép",
+   "example": {
+    "hanzi": "解释很牵强",
+    "pinyin": "jiěshì hěn qiānqiǎng",
+    "vi": "giải thích rất gượng ép"
+   }
+  },
+  {
+   "hanzi": "以偏概全",
+   "pinyin": "yǐ piān gài quán",
+   "hanViet": "dĩ thiên khái toàn",
+   "pos": "Thành ngữ",
+   "vi": "lấy bộ phận khái quát toàn thể",
+   "example": {
+    "hanzi": "避免以偏概全",
+    "pinyin": "bìmiǎn yǐ piān gài quán",
+    "vi": "tránh vơ đũa cả nắm"
+   }
+  },
+  {
+   "hanzi": "权威",
+   "pinyin": "quánwēi",
+   "hanViet": "quyền uy",
+   "pos": "Tính từ",
+   "vi": "có uy tín, quyền uy",
+   "example": {
+    "hanzi": "权威机构",
+    "pinyin": "quánwēi jīgòu",
+    "vi": "cơ quan uy tín"
+   }
+  },
+  {
+   "hanzi": "谬误",
+   "pinyin": "miùwù",
+   "hanViet": "mậu ngộ",
+   "pos": "Danh từ",
+   "vi": "sai lầm, ngụy biện",
+   "example": {
+    "hanzi": "逻辑谬误",
+    "pinyin": "luóji miùwù",
+    "vi": "ngụy biện logic"
+   }
+  },
+  {
+   "hanzi": "偷换概念",
+   "pinyin": "tōuhuàn gàiniàn",
+   "hanViet": "thâu hoán khái niệm",
+   "pos": "Thành ngữ",
+   "vi": "đánh tráo khái niệm",
+   "example": {
+    "hanzi": "这是在偷换概念",
+    "pinyin": "zhè shì zài tōuhuàn gàiniàn",
+    "vi": "đây là đánh tráo khái niệm"
+   }
+  },
+  {
+   "hanzi": "泛滥",
+   "pinyin": "fànlàn",
+   "hanViet": "phiếm lạm",
+   "pos": "Động từ",
+   "vi": "tràn lan",
+   "example": {
+    "hanzi": "信息泛滥",
+    "pinyin": "xìnxī fànlàn",
+    "vi": "thông tin tràn lan"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "权威 nghĩa là gì?",
+   "options": [
+    "có uy tín",
+    "tràn lan",
+    "đánh tráo khái niệm",
+    "lấy bộ phận khái quát toàn thể"
+   ],
+   "answer": 0,
+   "explain": "权威 (quánwēi): có uy tín, quyền uy."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Kem gây đuối nước\" mắc lỗi gì?",
+   "options": [
+    "Bỏ qua nguyên nhân chung, nhầm tương quan với nhân quả",
+    "Đánh vào cảm xúc",
+    "Dẫn chuyên gia sai lĩnh vực"
+   ],
+   "answer": 0,
+   "explain": "忽略了二者共同的原因——炎热的夏天."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dùng việc ngôi sao thích đọc sách để chứng minh \"đọc sách khiến thành công\" thiếu tiêu chí nào?",
+   "options": [
+    "Tính liên quan",
+    "Độ tin cậy của số liệu",
+    "Số lượng trang"
+   ],
+   "answer": 0,
+   "explain": "相关性：论据能否真正支持论点，这样显得牵强."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "说服力",
+     "sức thuyết phục"
+    ],
+    [
+     "偷换概念",
+     "đánh tráo khái niệm"
+    ],
+    [
+     "权威",
+     "có uy tín"
+    ],
+    [
+     "以偏概全",
+     "lấy bộ phận khái quát toàn thể"
+    ]
+   ],
+   "explain": "说服力 sức thuyết phục · 偷换概念 đánh tráo khái niệm · 权威 có uy tín · 以偏概全 lấy bộ phận khái quát toàn thể."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "仅凭一两个个案就得出普遍结论，属于",
+   "after": "。",
+   "options": [
+    "以偏概全",
+    "全力以赴",
+    "一举两得"
+   ],
+   "answer": 0,
+   "vi": "Chỉ dựa vào một hai trường hợp đã kết luận chung là lấy bộ phận khái quát toàn thể.",
+   "explain": "以偏概全 = vơ đũa cả nắm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "仅凭一张照片",
+    "就下结论",
+    "太草率了"
+   ],
+   "vi": "Chỉ dựa vào một tấm ảnh đã kết luận thì quá cẩu thả.",
+   "explain": "仅凭……就……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "以偏概全",
+   "answer": "yǐ piān gài quán",
+   "vi": "lấy bộ phận khái quát toàn thể",
+   "explain": "以偏概全 đọc là yǐ piān gài quán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "例如\"冰淇淋销量越高，溺水事故越多，所以冰淇淋导致溺水\"，忽略了二者共同的原因——炎热的夏天。",
+   "pinyin": "Lìrú \"bīngqílín xiāoliàng yuè gāo, nìshuǐ shìgù yuè duō, suǒyǐ bīngqílín dǎozhì nìshuǐ\", hūlüè le èr zhě gòngtóng de yuányīn — yánrè de xiàtiān.",
+   "vi": "Ví dụ \"doanh số kem càng cao, tai nạn đuối nước càng nhiều, nên kem gây đuối nước\" đã bỏ qua nguyên nhân chung của cả hai — mùa hè nóng bức."
+  }
+ ]
+}

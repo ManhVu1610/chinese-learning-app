@@ -1,0 +1,308 @@
+{
+ "id": "hsk8-reading-12",
+ "course": "hsk8",
+ "module": "reading",
+ "number": 12,
+ "title": "Văn bản pháp quy và chính sách",
+ "desc": "Đọc trích đoạn văn bản chính sách về \"bảo vệ dữ liệu cá nhân\": cấu trúc điều khoản, từ ngữ quy phạm (应当, 不得, 依法), phạm vi áp dụng.",
+ "grammar": "政策法规",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "为保护个人信息权益，规范个人信息处理活动，制定本办法。",
+   "pinyin": "Wèi bǎohù gèrén xìnxī quányì, guīfàn gèrén xìnxī chǔlǐ huódòng, zhìdìng běn bànfǎ.",
+   "vi": "Nhằm bảo vệ quyền lợi thông tin cá nhân, quy phạm hoạt động xử lý thông tin cá nhân, ban hành quy định này."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "本办法所称个人信息，是指以电子或者其他方式记录的与已识别或者可识别的自然人有关的各种信息。",
+   "pinyin": "Běn bànfǎ suǒ chēng gèrén xìnxī, shì zhǐ yǐ diànzǐ huòzhě qítā fāngshì jìlù de yǔ yǐ shíbié huòzhě kě shíbié de zìránrén yǒuguān de gè zhǒng xìnxī.",
+   "vi": "Thông tin cá nhân nói trong quy định này là chỉ các loại thông tin được ghi lại bằng điện tử hoặc cách khác, liên quan đến thể nhân đã được hoặc có thể được nhận diện."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "处理个人信息应当遵循合法、正当、必要的原则，不得过度收集。",
+   "pinyin": "Chǔlǐ gèrén xìnxī yīngdāng zūnxún héfǎ, zhèngdàng, bìyào de yuánzé, bùdé guòdù shōují.",
+   "vi": "Xử lý thông tin cá nhân phải tuân theo nguyên tắc hợp pháp, chính đáng, cần thiết, không được thu thập quá mức."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "收集个人信息前，处理者应当以显著方式告知个人处理目的和方式，并取得个人同意。",
+   "pinyin": "Shōují gèrén xìnxī qián, chǔlǐzhě yīngdāng yǐ xiǎnzhù fāngshì gàozhī gèrén chǔlǐ mùdì hé fāngshì, bìng qǔdé gèrén tóngyì.",
+   "vi": "Trước khi thu thập thông tin cá nhân, bên xử lý phải thông báo rõ ràng cho cá nhân mục đích và cách thức xử lý, và có được sự đồng ý của cá nhân."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "个人有权查阅、复制其个人信息；发现信息不准确的，有权请求更正。",
+   "pinyin": "Gèrén yǒuquán cháyuè, fùzhì qí gèrén xìnxī; fāxiàn xìnxī bù zhǔnquè de, yǒuquán qǐngqiú gēngzhèng.",
+   "vi": "Cá nhân có quyền tra cứu, sao chép thông tin cá nhân của mình; phát hiện thông tin không chính xác thì có quyền yêu cầu sửa."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "处理不满十四周岁未成年人个人信息的，应当取得其父母或者其他监护人的同意。",
+   "pinyin": "Chǔlǐ bù mǎn shísì zhōusuì wèichéngniánrén gèrén xìnxī de, yīngdāng qǔdé qí fùmǔ huòzhě qítā jiānhùrén de tóngyì.",
+   "vi": "Xử lý thông tin cá nhân của người chưa thành niên chưa đủ 14 tuổi thì phải có sự đồng ý của cha mẹ hoặc người giám hộ khác."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "违反本办法规定的，由有关部门责令改正，给予警告；情节严重的，依法追究法律责任。",
+   "pinyin": "Wéifǎn běn bànfǎ guīdìng de, yóu yǒuguān bùmén zélìng gǎizhèng, jǐyǔ jǐnggào; qíngjié yánzhòng de, yīfǎ zhuījiū fǎlǜ zérèn.",
+   "vi": "Vi phạm quy định này thì do cơ quan liên quan yêu cầu sửa đổi, cảnh cáo; tình tiết nghiêm trọng thì truy cứu trách nhiệm pháp lý theo luật."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "本办法自发布之日起施行。",
+   "pinyin": "Běn bànfǎ zì fābù zhī rì qǐ shīxíng.",
+   "vi": "Quy định này có hiệu lực kể từ ngày ban hành."
+  }
+ ],
+ "lecture": [
+  "Mục đích: 为……，制定本办法 (câu mở đầu điển hình của văn bản pháp quy).",
+  "Định nghĩa: 本办法所称……，是指…….",
+  "Quy phạm: 应当 (phải), 不得 (không được), 有权 (có quyền), ……的 (trường hợp…).",
+  "Chế tài – hiệu lực: 责令改正 / 依法追究法律责任 / 自……之日起施行."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trường hợp… thì…",
+   "formula": "V/……的，(由……)应当/有权……",
+   "examples": [
+    {
+     "hanzi": "发现问题的，应当及时报告。",
+     "pinyin": "Fāxiàn wèntí de, yīngdāng jíshí bàogào.",
+     "vi": "Trường hợp phát hiện vấn đề thì phải báo cáo kịp thời."
+    },
+    {
+     "hanzi": "逾期不还的，按日收取违约金。",
+     "pinyin": "Yúqī bù huán de, àn rì shōuqǔ wéiyuējīn.",
+     "vi": "Trường hợp quá hạn không trả thì thu tiền phạt theo ngày."
+    }
+   ]
+  },
+  {
+   "title": "Theo luật",
+   "formula": "依法 + V",
+   "examples": [
+    {
+     "hanzi": "公民应当依法纳税。",
+     "pinyin": "Gōngmín yīngdāng yīfǎ nàshuì.",
+     "vi": "Công dân phải nộp thuế theo luật."
+    },
+    {
+     "hanzi": "对违法行为依法处理。",
+     "pinyin": "Duì wéifǎ xíngwéi yīfǎ chǔlǐ.",
+     "vi": "Xử lý hành vi vi phạm theo luật."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "办法 = quy định (văn bản); 自然人 = thể nhân; 监护人 = người giám hộ; 责令 = yêu cầu (bắt buộc); 施行 = có hiệu lực, thi hành."
+ ],
+ "vocab": [
+  {
+   "hanzi": "权益",
+   "pinyin": "quányì",
+   "hanViet": "quyền ích",
+   "pos": "Danh từ",
+   "vi": "quyền lợi",
+   "example": {
+    "hanzi": "保护权益",
+    "pinyin": "bǎohù quányì",
+    "vi": "bảo vệ quyền lợi"
+   }
+  },
+  {
+   "hanzi": "规范",
+   "pinyin": "guīfàn",
+   "hanViet": "quy phạm",
+   "pos": "Động từ",
+   "vi": "quy phạm hóa",
+   "example": {
+    "hanzi": "规范管理",
+    "pinyin": "guīfàn guǎnlǐ",
+    "vi": "quản lý theo quy chuẩn"
+   }
+  },
+  {
+   "hanzi": "遵循",
+   "pinyin": "zūnxún",
+   "hanViet": "tuân tuần",
+   "pos": "Động từ",
+   "vi": "tuân theo",
+   "example": {
+    "hanzi": "遵循原则",
+    "pinyin": "zūnxún yuánzé",
+    "vi": "tuân theo nguyên tắc"
+   }
+  },
+  {
+   "hanzi": "告知",
+   "pinyin": "gàozhī",
+   "hanViet": "cáo tri",
+   "pos": "Động từ",
+   "vi": "thông báo cho biết",
+   "example": {
+    "hanzi": "事先告知",
+    "pinyin": "shìxiān gàozhī",
+    "vi": "thông báo trước"
+   }
+  },
+  {
+   "hanzi": "更正",
+   "pinyin": "gēngzhèng",
+   "hanViet": "canh chính",
+   "pos": "Động từ",
+   "vi": "sửa chữa, đính chính",
+   "example": {
+    "hanzi": "更正错误",
+    "pinyin": "gēngzhèng cuòwù",
+    "vi": "sửa lỗi"
+   }
+  },
+  {
+   "hanzi": "监护人",
+   "pinyin": "jiānhùrén",
+   "hanViet": "giám hộ nhân",
+   "pos": "Danh từ",
+   "vi": "người giám hộ",
+   "example": {
+    "hanzi": "法定监护人",
+    "pinyin": "fǎdìng jiānhùrén",
+    "vi": "người giám hộ hợp pháp"
+   }
+  },
+  {
+   "hanzi": "责令",
+   "pinyin": "zélìng",
+   "hanViet": "trách lệnh",
+   "pos": "Động từ",
+   "vi": "yêu cầu, ra lệnh",
+   "example": {
+    "hanzi": "责令整改",
+    "pinyin": "zélìng zhěnggǎi",
+    "vi": "yêu cầu chấn chỉnh"
+   }
+  },
+  {
+   "hanzi": "施行",
+   "pinyin": "shīxíng",
+   "hanViet": "thi hành",
+   "pos": "Động từ",
+   "vi": "có hiệu lực, thi hành",
+   "example": {
+    "hanzi": "正式施行",
+    "pinyin": "zhèngshì shīxíng",
+    "vi": "chính thức có hiệu lực"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "规范 nghĩa là gì?",
+   "options": [
+    "người giám hộ",
+    "yêu cầu",
+    "quy phạm hóa",
+    "sửa chữa"
+   ],
+   "answer": 2,
+   "explain": "规范 (guīfàn): quy phạm hóa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo văn bản, xử lý thông tin của trẻ dưới 14 tuổi cần gì?",
+   "options": [
+    "Sự đồng ý của cha mẹ hoặc người giám hộ",
+    "Chỉ cần trẻ đồng ý",
+    "Không cần ai đồng ý"
+   ],
+   "answer": 0,
+   "explain": "应当取得其父母或者其他监护人的同意."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cá nhân có quyền gì với thông tin của mình?",
+   "options": [
+    "Tra cứu, sao chép, yêu cầu sửa",
+    "Bán cho người khác",
+    "Không có quyền gì"
+   ],
+   "answer": 0,
+   "explain": "有权查阅、复制……有权请求更正."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "更正",
+     "sửa chữa"
+    ],
+    [
+     "权益",
+     "quyền lợi"
+    ],
+    [
+     "遵循",
+     "tuân theo"
+    ],
+    [
+     "告知",
+     "thông báo cho biết"
+    ]
+   ],
+   "explain": "更正 sửa chữa · 权益 quyền lợi · 遵循 tuân theo · 告知 thông báo cho biết."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "公民应当",
+   "after": "纳税。",
+   "options": [
+    "依法",
+    "依然",
+    "依靠着"
+   ],
+   "answer": 0,
+   "vi": "Công dân phải nộp thuế theo luật.",
+   "explain": "依法 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "本办法",
+    "自发布之日起",
+    "施行"
+   ],
+   "vi": "Quy định này có hiệu lực kể từ ngày ban hành.",
+   "explain": "自……之日起施行."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "责令",
+   "answer": "zélìng",
+   "vi": "yêu cầu",
+   "explain": "责令 đọc là zélìng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "本办法所称个人信息，是指以电子或者其他方式记录的与已识别或者可识别的自然人有关的各种信息。",
+   "pinyin": "Běn bànfǎ suǒ chēng gèrén xìnxī, shì zhǐ yǐ diànzǐ huòzhě qítā fāngshì jìlù de yǔ yǐ shíbié huòzhě kě shíbié de zìránrén yǒuguān de gè zhǒng xìnxī.",
+   "vi": "Thông tin cá nhân nói trong quy định này là chỉ các loại thông tin được ghi lại bằng điện tử hoặc cách khác, liên quan đến thể nhân đã được hoặc có thể được nhận diện."
+  }
+ ]
+}

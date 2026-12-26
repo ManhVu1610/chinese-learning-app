@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-26",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 26,
+ "title": "Văn bản ứng dụng: kiến nghị chính sách",
+ "desc": "Luyện viết văn bản kiến nghị chính sách: nêu hiện trạng, phân tích vấn đề, đề xuất biện pháp có thứ tự ưu tiên và đánh giá tính khả thi.",
+ "grammar": "政策建议",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "刘老师，政策建议书和议论文有什么区别？",
+   "pinyin": "Liú lǎoshī, zhèngcè jiànyìshū hé yìlùnwén yǒu shénme qūbié?",
+   "vi": "Cô Lưu, văn bản kiến nghị chính sách khác văn nghị luận ở đâu ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "议论文重在说服读者接受观点，建议书则重在提出可操作的方案，读者往往是决策者。",
+   "pinyin": "Yìlùnwén zhòng zài shuōfú dúzhě jiēshòu guāndiǎn, jiànyìshū zé zhòng zài tíchū kě cāozuò de fāng'àn, dúzhě wǎngwǎng shì juécèzhě.",
+   "vi": "Văn nghị luận chú trọng thuyết phục người đọc chấp nhận quan điểm, còn văn bản kiến nghị chú trọng đưa ra phương án khả thi, người đọc thường là người ra quyết định."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那结构应该是\"现状—问题—建议\"吧？",
+   "pinyin": "Nà jiégòu yīnggāi shì \"xiànzhuàng — wèntí — jiànyì\" ba?",
+   "vi": "Vậy cấu trúc nên là \"hiện trạng – vấn đề – kiến nghị\" nhỉ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。以\"缓解老城区停车难\"为例：现状用数据说明，问题分析供需失衡的原因，建议要分条列出，并按轻重缓急排序。",
+   "pinyin": "Duì. Yǐ \"huǎnjiě lǎo chéngqū tíngchē nán\" wéi lì: xiànzhuàng yòng shùjù shuōmíng, wèntí fēnxī gōng xū shīhéng de yuányīn, jiànyì yào fēn tiáo lièchū, bìng àn qīng zhòng huǎn jí páixù.",
+   "vi": "Đúng. Lấy \"giảm khó khăn đỗ xe ở khu phố cũ\" làm ví dụ: hiện trạng dùng số liệu, vấn đề phân tích nguyên nhân mất cân bằng cung cầu, kiến nghị phải liệt kê từng điều, xếp theo mức độ quan trọng và cấp bách."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如：一、近期利用夜间闲置的机关停车场错时共享；二、中期建设立体停车库；三、长期优化公共交通。",
+   "pinyin": "Bǐrú: yī, jìnqī lìyòng yèjiān xiánzhì de jīguān tíngchēchǎng cuòshí gòngxiǎng; èr, zhōngqī jiànshè lìtǐ tíngchēkù; sān, chángqī yōuhuà gōnggòng jiāotōng.",
+   "vi": "Ví dụ: một, ngắn hạn tận dụng bãi đỗ xe cơ quan bỏ trống ban đêm để chia sẻ lệch giờ; hai, trung hạn xây bãi đỗ xe nhiều tầng; ba, dài hạn tối ưu giao thông công cộng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "层次分明！最好再简单说明每条建议的成本和预期效果，让决策者心中有数。",
+   "pinyin": "Céngcì fēnmíng! Zuìhǎo zài jiǎndān shuōmíng měi tiáo jiànyì de chéngběn hé yùqī xiàoguǒ, ràng juécèzhě xīn zhōng yǒu shù.",
+   "vi": "Tầng lớp rõ ràng! Tốt nhất nói thêm ngắn gọn chi phí và hiệu quả dự kiến của từng kiến nghị, để người quyết định nắm được trong lòng."
+  }
+ ],
+ "lecture": [
+  "Kiến nghị chính sách: đưa phương án khả thi cho người ra quyết định.",
+  "Cấu trúc: 现状 (số liệu) → 问题 (nguyên nhân) → 建议 (từng điều).",
+  "Sắp xếp theo 轻重缓急; chia ngắn hạn, trung hạn, dài hạn.",
+  "Nêu chi phí và hiệu quả dự kiến."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chú trọng ở",
+   "formula": "重在 + V/N",
+   "examples": [
+    {
+     "hanzi": "这次比赛重在参与。",
+     "pinyin": "Zhè cì bǐsài zhòng zài cānyù.",
+     "vi": "Cuộc thi này chú trọng ở sự tham gia."
+    }
+   ]
+  },
+  {
+   "title": "Nắm chắc trong lòng",
+   "formula": "心中有数",
+   "examples": [
+    {
+     "hanzi": "提前了解情况，才能心中有数。",
+     "pinyin": "Tíqián liǎojiě qíngkuàng, cái néng xīn zhōng yǒu shù.",
+     "vi": "Tìm hiểu tình hình trước mới có thể nắm chắc trong lòng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "建议书 = văn bản kiến nghị; 可操作 = khả thi; 供需失衡 = mất cân bằng cung cầu; 轻重缓急 = nặng nhẹ gấp hoãn; 错时 = lệch giờ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "决策者",
+   "pinyin": "juécèzhě",
+   "hanViet": "quyết sách giả",
+   "pos": "Danh từ",
+   "vi": "người ra quyết định",
+   "example": {
+    "hanzi": "为决策者提供参考",
+    "pinyin": "wèi juécèzhě tígōng cānkǎo",
+    "vi": "cung cấp tham khảo cho người quyết định"
+   }
+  },
+  {
+   "hanzi": "可操作",
+   "pinyin": "kě cāozuò",
+   "hanViet": "khả thao tác",
+   "pos": "Tính từ",
+   "vi": "khả thi",
+   "example": {
+    "hanzi": "可操作的方案",
+    "pinyin": "kě cāozuò de fāng'àn",
+    "vi": "phương án khả thi"
+   }
+  },
+  {
+   "hanzi": "缓解",
+   "pinyin": "huǎnjiě",
+   "hanViet": "hoãn giải",
+   "pos": "Động từ",
+   "vi": "giảm bớt",
+   "example": {
+    "hanzi": "缓解压力",
+    "pinyin": "huǎnjiě yālì",
+    "vi": "giảm áp lực"
+   }
+  },
+  {
+   "hanzi": "失衡",
+   "pinyin": "shīhéng",
+   "hanViet": "thất hành",
+   "pos": "Động từ",
+   "vi": "mất cân bằng",
+   "example": {
+    "hanzi": "供需失衡",
+    "pinyin": "gōng xū shīhéng",
+    "vi": "mất cân bằng cung cầu"
+   }
+  },
+  {
+   "hanzi": "轻重缓急",
+   "pinyin": "qīng zhòng huǎn jí",
+   "hanViet": "khinh trọng hoãn cấp",
+   "pos": "Thành ngữ",
+   "vi": "nặng nhẹ gấp hoãn",
+   "example": {
+    "hanzi": "分清轻重缓急",
+    "pinyin": "fēnqīng qīng zhòng huǎn jí",
+    "vi": "phân rõ việc nào gấp"
+   }
+  },
+  {
+   "hanzi": "闲置",
+   "pinyin": "xiánzhì",
+   "hanViet": "nhàn trí",
+   "pos": "Động từ",
+   "vi": "bỏ không",
+   "example": {
+    "hanzi": "闲置资源",
+    "pinyin": "xiánzhì zīyuán",
+    "vi": "nguồn lực bỏ không"
+   }
+  },
+  {
+   "hanzi": "立体",
+   "pinyin": "lìtǐ",
+   "hanViet": "lập thể",
+   "pos": "Tính từ",
+   "vi": "nhiều tầng, lập thể",
+   "example": {
+    "hanzi": "立体停车库",
+    "pinyin": "lìtǐ tíngchēkù",
+    "vi": "bãi đỗ xe nhiều tầng"
+   }
+  },
+  {
+   "hanzi": "预期",
+   "pinyin": "yùqī",
+   "hanViet": "dự kỳ",
+   "pos": "Tính từ",
+   "vi": "dự kiến",
+   "example": {
+    "hanzi": "预期效果",
+    "pinyin": "yùqī xiàoguǒ",
+    "vi": "hiệu quả dự kiến"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "闲置 nghĩa là gì?",
+   "options": [
+    "nhiều tầng",
+    "người ra quyết định",
+    "bỏ không",
+    "nặng nhẹ gấp hoãn"
+   ],
+   "answer": 2,
+   "explain": "闲置 (xiánzhì): bỏ không."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người đọc của văn bản kiến nghị chính sách thường là ai?",
+   "options": [
+    "Người ra quyết định",
+    "Học sinh",
+    "Du khách"
+   ],
+   "answer": 0,
+   "explain": "读者往往是决策者."
+  },
+  {
+   "type": "choice",
+   "prompt": "Các kiến nghị nên được sắp xếp thế nào?",
+   "options": [
+    "Theo mức độ quan trọng và cấp bách",
+    "Theo độ dài",
+    "Ngẫu nhiên"
+   ],
+   "answer": 0,
+   "explain": "按轻重缓急排序."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可操作",
+     "khả thi"
+    ],
+    [
+     "预期",
+     "dự kiến"
+    ],
+    [
+     "决策者",
+     "người ra quyết định"
+    ],
+    [
+     "缓解",
+     "giảm bớt"
+    ]
+   ],
+   "explain": "可操作 khả thi · 预期 dự kiến · 决策者 người ra quyết định · 缓解 giảm bớt."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"利用夜间闲置的机关停车场\" là biện pháp loại nào?",
+   "options": [
+    "Ngắn hạn",
+    "Trung hạn",
+    "Dài hạn"
+   ],
+   "answer": 0,
+   "explain": "一、近期利用夜间闲置的机关停车场."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这次比赛重在",
+   "after": "。",
+   "options": [
+    "参与",
+    "参观",
+    "参考"
+   ],
+   "answer": 0,
+   "vi": "Cuộc thi này chú trọng ở sự tham gia.",
+   "explain": "重在 + V/N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "提前了解情况",
+    "才能",
+    "心中有数"
+   ],
+   "vi": "Tìm hiểu tình hình trước mới có thể nắm chắc trong lòng.",
+   "explain": "心中有数."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "预期",
+   "answer": "yùqī",
+   "vi": "dự kiến",
+   "explain": "预期 đọc là yùqī."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "立体",
+   "answer": "lìtǐ",
+   "vi": "nhiều tầng",
+   "explain": "立体 đọc là lìtǐ."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 import clsx from 'clsx'
-import { ChevronRight, Clock, FileText, Headphones, History, Play, Trash2, VolumeX } from 'lucide-react'
+import { ChevronRight, Clock, FileText, History, Play, Trash2, VolumeX } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, Navigate, Route, Routes, useNavigate, useParams } from 'react-router-dom'
@@ -117,15 +117,6 @@ function PaperList() {
       )}
 
       <div className="mb-4 flex flex-wrap gap-2" role="tablist">
-        <button
-          type="button"
-          role="tab"
-          aria-selected={level === 0}
-          onClick={() => pickLevel(0)}
-          className={clsx('btn px-4 py-1.5 text-sm', level === 0 && 'bg-sand')}
-        >
-          {t('exam.extra')}
-        </button>
         {levels.map((lv) => (
           <button
             key={lv}
@@ -139,38 +130,54 @@ function PaperList() {
             <span className="text-xs font-semibold text-ink-soft">{list.filter((m) => m.level === lv).length}</span>
           </button>
         ))}
+        {/* Tab phụ (chưa có nội dung) để cuối, sau các cấp HSK. */}
+        <button
+          type="button"
+          role="tab"
+          aria-selected={level === 0}
+          onClick={() => pickLevel(0)}
+          className={clsx('btn px-4 py-1.5 text-sm', level === 0 && 'bg-sand')}
+        >
+          {t('exam.extra')}
+        </button>
       </div>
       {level === 0 ? (
         <p className="box mb-8 p-6 text-center text-ink-soft">{t('exam.extra_empty')}</p>
       ) : (
         <p className="mb-3 text-sm text-ink-soft">{t('exam.level_hint', { level, count: items.length, pass: passMark(level), max: level <= 2 ? 200 : 300 })}</p>
       )}
-      <ul className="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {/* Thẻ đề gọn: cấp đã chọn ở tab nên không nhắc lại; chỉ báo khi đề KHÔNG có tệp nghe hoặc đã có điểm. */}
+      <ul className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {items.map((m) => {
           const b = best.get(m.id)
           return (
             <li key={m.id}>
-              <Link to={`/test/${m.id}`} className="group box flex h-full items-start gap-3 p-4 transition-transform hover:-translate-y-0.5">
-                <span className="sticker shrink-0 bg-sky p-2.5">
-                  <FileText size={22} />
+              <Link to={`/test/${m.id}`} className="group box flex h-full items-center gap-3 px-4 py-3 transition-transform hover:-translate-y-0.5">
+                <span className="sticker shrink-0 bg-sky p-2">
+                  <FileText size={20} />
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-xs font-bold text-ink-soft">HSK {m.level}</span>
-                  <span className="block text-lg font-extrabold group-hover:text-brick">{t('exam.paper_no', { n: m.no })}</span>
-                  <span className="mt-1 block text-sm text-ink-soft">
+                  <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                    <span className="text-lg leading-tight font-extrabold group-hover:text-brick">{t('exam.paper_no', { n: m.no })}</span>
+                    {b !== undefined && (
+                      <span className={clsx('tag px-1.5 text-[11px]', b >= passMark(m.level) ? 'bg-sage' : 'bg-coral')}>
+                        {t('exam.best', { score: b })}
+                      </span>
+                    )}
+                    {!m.audio && (
+                      <span className="tag bg-coral px-1.5 text-[11px]" title={t('exam.audio_none')}>
+                        <VolumeX size={11} />
+                        {t('exam.audio_none')}
+                      </span>
+                    )}
+                  </span>
+                  <span className="mt-0.5 block text-xs text-ink-soft">
                     {m.counts.writing
                       ? t('exam.counts', { l: m.counts.listening, r: m.counts.reading, w: m.counts.writing })
                       : t('exam.counts2', { l: m.counts.listening, r: m.counts.reading })}
                   </span>
-                  <span className="mt-2 flex flex-wrap gap-1.5">
-                    <span className={clsx('tag', !m.audio && 'bg-coral')}>
-                      {m.audio ? <Headphones size={11} /> : <VolumeX size={11} />}
-                      {m.audio ? t('exam.audio_file') : t('exam.audio_none')}
-                    </span>
-                    {b !== undefined && <span className={clsx('tag', b >= passMark(m.level) ? 'bg-sage' : 'bg-coral')}>{t('exam.best', { score: b })}</span>}
-                  </span>
                 </span>
-                <ChevronRight size={18} className="mt-1 shrink-0 text-ink-muted" />
+                <ChevronRight size={18} className="shrink-0 text-ink-muted transition-transform group-hover:translate-x-0.5" />
               </Link>
             </li>
           )

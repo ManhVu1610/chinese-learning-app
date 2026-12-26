@@ -1,0 +1,310 @@
+{
+ "id": "hsk7-reading-23",
+ "course": "hsk7",
+ "module": "reading",
+ "number": 23,
+ "title": "Tản văn: mùa mưa",
+ "desc": "Đọc tản văn về mùa mưa ở miền Nam Việt Nam, cảm nhận phép tu từ (so sánh, nhân hóa) và nhịp câu trong văn miêu tả.",
+ "grammar": "雨季",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "散文",
+   "hanViet": "Tản văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "南方的雨季，是不打招呼就来的。",
+   "pinyin": "Nánfāng de yǔjì, shì bù dǎ zhāohu jiù lái de.",
+   "vi": "Mùa mưa phương Nam đến mà chẳng chào hỏi."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "午后还是烈日当空，转眼间乌云便从天边涌来，像一群赶路的黑马。",
+   "pinyin": "Wǔhòu hái shì lièrì dāngkōng, zhuǎnyǎn jiān wūyún biàn cóng tiānbiān yǒng lái, xiàng yì qún gǎnlù de hēimǎ.",
+   "vi": "Đầu chiều còn nắng gắt giữa trời, chớp mắt mây đen đã từ chân trời ùa tới, như một bầy ngựa đen vội vã."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "雨点先是试探着敲打屋顶，接着便噼里啪啦地倾泻下来。",
+   "pinyin": "Yǔdiǎn xiān shì shìtàn zhe qiāodǎ wūdǐng, jiēzhe biàn pīlipālā de qīngxiè xiàlái.",
+   "vi": "Hạt mưa đầu tiên dè dặt gõ lên mái nhà, rồi lộp độp trút xuống."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "街上的人们早已习以为常，不慌不忙地穿上雨衣，摩托车照样川流不息。",
+   "pinyin": "Jiē shang de rénmen zǎo yǐ xíyǐwéicháng, bù huāng bù máng de chuān shang yǔyī, mótuōchē zhàoyàng chuānliú-bùxī.",
+   "vi": "Người trên phố đã quen từ lâu, thong thả mặc áo mưa, xe máy vẫn nối nhau không dứt."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "路边小摊的老板娘把塑料布一拉，照旧煮着她的米粉。",
+   "pinyin": "Lùbiān xiǎotān de lǎobǎnniáng bǎ sùliàobù yì lā, zhàojiù zhǔ zhe tā de mǐfěn.",
+   "vi": "Bà chủ sạp ven đường kéo tấm bạt nhựa, vẫn nấu bún như thường."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "半个小时后，雨说停就停，天空像被洗过一样干净。",
+   "pinyin": "Bàn ge xiǎoshí hòu, yǔ shuō tíng jiù tíng, tiānkōng xiàng bèi xǐ guo yíyàng gānjìng.",
+   "vi": "Nửa tiếng sau, mưa nói tạnh là tạnh, bầu trời sạch như vừa được rửa."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "空气里满是泥土和青草的味道，连路边的鸡蛋花都显得格外精神。",
+   "pinyin": "Kōngqì li mǎn shì nítǔ hé qīngcǎo de wèidào, lián lùbiān de jīdànhuā dōu xiǎnde géwài jīngshen.",
+   "vi": "Không khí đầy mùi đất và cỏ xanh, đến hoa sứ ven đường cũng trông tươi tỉnh lạ thường."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "我喜欢这样的雨，来得痛快，去得干脆，从不拖泥带水。",
+   "pinyin": "Wǒ xǐhuan zhèyàng de yǔ, lái de tòngkuài, qù de gāncuì, cóng bù tuōní-dàishuǐ.",
+   "vi": "Tôi thích kiểu mưa này, đến dứt khoát, đi gọn gàng, chẳng bao giờ dây dưa."
+  }
+ ],
+ "lecture": [
+  "Nhân hóa: mưa \"không chào hỏi\" (câu 1), hạt mưa \"dè dặt gõ\" (câu 3).",
+  "So sánh: mây đen 像一群赶路的黑马; trời 像被洗过一样.",
+  "Từ tượng thanh 噼里啪啦 tạo âm thanh sống động.",
+  "Câu cuối: cảm nhận của tác giả, dùng cặp câu đối xứng (来得痛快，去得干脆)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói… là…",
+   "formula": "说 V 就 V",
+   "examples": [
+    {
+     "hanzi": "他说走就走。",
+     "pinyin": "Tā shuō zǒu jiù zǒu.",
+     "vi": "Anh ấy nói đi là đi."
+    },
+    {
+     "hanzi": "天气说变就变。",
+     "pinyin": "Tiānqì shuō biàn jiù biàn.",
+     "vi": "Thời tiết nói đổi là đổi."
+    }
+   ]
+  },
+  {
+   "title": "Vẫn như cũ",
+   "formula": "照样 / 照旧 + V",
+   "examples": [
+    {
+     "hanzi": "下雨了，比赛照样进行。",
+     "pinyin": "Xià yǔ le, bǐsài zhàoyàng jìnxíng.",
+     "vi": "Trời mưa, trận đấu vẫn diễn ra."
+    },
+    {
+     "hanzi": "放假了，他照旧早起。",
+     "pinyin": "Fàngjià le, tā zhàojiù zǎoqǐ.",
+     "vi": "Được nghỉ, anh ấy vẫn dậy sớm như cũ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "习以为常 = quen như thường; 川流不息 = nối nhau không dứt; 拖泥带水 = dây dưa, lề mề."
+ ],
+ "vocab": [
+  {
+   "hanzi": "烈日",
+   "pinyin": "lièrì",
+   "hanViet": "liệt nhật",
+   "pos": "Danh từ",
+   "vi": "nắng gắt",
+   "example": {
+    "hanzi": "烈日当空",
+    "pinyin": "lièrì dāngkōng",
+    "vi": "nắng gắt giữa trời"
+   }
+  },
+  {
+   "hanzi": "转眼",
+   "pinyin": "zhuǎnyǎn",
+   "hanViet": "chuyển nhãn",
+   "pos": "Danh từ",
+   "vi": "chớp mắt",
+   "example": {
+    "hanzi": "转眼之间",
+    "pinyin": "zhuǎnyǎn zhī jiān",
+    "vi": "trong chớp mắt"
+   }
+  },
+  {
+   "hanzi": "试探",
+   "pinyin": "shìtàn",
+   "hanViet": "thí thám",
+   "pos": "Động từ",
+   "vi": "dò xét, thăm dò",
+   "example": {
+    "hanzi": "试探对方",
+    "pinyin": "shìtàn duìfāng",
+    "vi": "thăm dò đối phương"
+   }
+  },
+  {
+   "hanzi": "倾泻",
+   "pinyin": "qīngxiè",
+   "hanViet": "khuynh tả",
+   "pos": "Động từ",
+   "vi": "trút xuống",
+   "example": {
+    "hanzi": "大雨倾泻",
+    "pinyin": "dàyǔ qīngxiè",
+    "vi": "mưa lớn trút xuống"
+   }
+  },
+  {
+   "hanzi": "习以为常",
+   "pinyin": "xíyǐwéicháng",
+   "hanViet": "tập dĩ vi thường",
+   "pos": "Thành ngữ",
+   "vi": "quen như thường",
+   "example": {
+    "hanzi": "早已习以为常",
+    "pinyin": "zǎo yǐ xíyǐwéicháng",
+    "vi": "đã quen từ lâu"
+   }
+  },
+  {
+   "hanzi": "川流不息",
+   "pinyin": "chuānliú-bùxī",
+   "hanViet": "xuyên lưu bất tức",
+   "pos": "Thành ngữ",
+   "vi": "nối nhau không dứt",
+   "example": {
+    "hanzi": "车辆川流不息",
+    "pinyin": "chēliàng chuānliú-bùxī",
+    "vi": "xe cộ nối nhau không dứt"
+   }
+  },
+  {
+   "hanzi": "格外",
+   "pinyin": "géwài",
+   "hanViet": "cách ngoại",
+   "pos": "Phó từ",
+   "vi": "đặc biệt, lạ thường",
+   "example": {
+    "hanzi": "格外美丽",
+    "pinyin": "géwài měilì",
+    "vi": "đẹp lạ thường"
+   }
+  },
+  {
+   "hanzi": "干脆",
+   "pinyin": "gāncuì",
+   "hanViet": "can thúy",
+   "pos": "Tính từ",
+   "vi": "dứt khoát",
+   "example": {
+    "hanzi": "说话干脆",
+    "pinyin": "shuōhuà gāncuì",
+    "vi": "nói dứt khoát"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "川流不息 nghĩa là gì?",
+   "options": [
+    "đặc biệt",
+    "trút xuống",
+    "quen như thường",
+    "nối nhau không dứt"
+   ],
+   "answer": 3,
+   "explain": "川流不息 (chuānliú-bùxī): nối nhau không dứt."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"像一群赶路的黑马\" là phép tu từ gì?",
+   "options": [
+    "So sánh",
+    "Nhân hóa",
+    "Điệp ngữ"
+   ],
+   "answer": 0,
+   "explain": "像…… là phép so sánh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Người dân phản ứng thế nào khi mưa đến?",
+   "options": [
+    "Hoảng hốt chạy",
+    "Thong thả, quen rồi",
+    "Ở nhà không đi"
+   ],
+   "answer": 1,
+   "explain": "早已习以为常，不慌不忙."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "倾泻",
+     "trút xuống"
+    ],
+    [
+     "试探",
+     "dò xét"
+    ],
+    [
+     "干脆",
+     "dứt khoát"
+    ],
+    [
+     "习以为常",
+     "quen như thường"
+    ]
+   ],
+   "explain": "倾泻 trút xuống · 试探 dò xét · 干脆 dứt khoát · 习以为常 quen như thường."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "下雨了，比赛",
+   "after": "进行。",
+   "options": [
+    "照样",
+    "样子",
+    "一样"
+   ],
+   "answer": 0,
+   "vi": "Trời mưa, trận đấu vẫn diễn ra.",
+   "explain": "照样 = vẫn như cũ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "雨",
+    "说",
+    "停",
+    "就",
+    "停"
+   ],
+   "vi": "Mưa nói tạnh là tạnh.",
+   "explain": "说V就V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "干脆",
+   "answer": "gāncuì",
+   "vi": "dứt khoát",
+   "explain": "干脆 đọc là gāncuì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "街上的人们早已习以为常，不慌不忙地穿上雨衣，摩托车照样川流不息。",
+   "pinyin": "Jiē shang de rénmen zǎo yǐ xíyǐwéicháng, bù huāng bù máng de chuān shang yǔyī, mótuōchē zhàoyàng chuānliú-bùxī.",
+   "vi": "Người trên phố đã quen từ lâu, thong thả mặc áo mưa, xe máy vẫn nối nhau không dứt."
+  }
+ ]
+}

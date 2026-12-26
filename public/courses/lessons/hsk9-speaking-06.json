@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-06",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 6,
+ "title": "Bảo vệ luận văn, phản biện",
+ "desc": "Trả lời câu hỏi của hội đồng phản biện: cảm ơn câu hỏi, thừa nhận hạn chế, giải thích lựa chọn, nêu hướng cải thiện. Luyện: 感谢老师的提问, 这确实是本研究的不足之处, 之所以……是考虑到…….",
+ "grammar": "学术答辩",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "美玲，下周论文答辩，我来当答辩委员提几个问题。",
+   "pinyin": "Měilíng, xià zhōu lùnwén dábiàn, wǒ lái dāng dábiàn wěiyuán tí jǐ gè wèntí.",
+   "vi": "Mỹ Linh, tuần sau bảo vệ luận văn, mình làm ủy viên hội đồng đặt vài câu hỏi nhé."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好的，请老师提问。",
+   "pinyin": "Hǎo de, qǐng lǎoshī tíwèn.",
+   "vi": "Vâng, mời thầy đặt câu hỏi."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "你的样本只有一百二十人，结论是否具有代表性？",
+   "pinyin": "Nǐ de yàngběn zhǐyǒu yìbǎi èrshí rén, jiélùn shìfǒu jùyǒu dàibiǎoxìng?",
+   "vi": "Mẫu của em chỉ có một trăm hai mươi người, kết luận có mang tính đại diện không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "感谢老师的提问。这确实是本研究的不足之处，今后我会扩大样本范围。",
+   "pinyin": "Gǎnxiè lǎoshī de tíwèn. Zhè quèshí shì běn yánjiū de bùzú zhī chù, jīnhòu wǒ huì kuòdà yàngběn fànwéi.",
+   "vi": "Cảm ơn câu hỏi của thầy. Đây quả thực là chỗ thiếu sót của nghiên cứu này, sau này em sẽ mở rộng phạm vi mẫu."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "为什么只选择了大学生，没有包括中学生？",
+   "pinyin": "Wèishénme zhǐ xuǎnzé le dàxuéshēng, méiyǒu bāokuò zhōngxuéshēng?",
+   "vi": "Vì sao chỉ chọn sinh viên đại học, không bao gồm học sinh trung học?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "之所以选择大学生，是考虑到他们的学习时间和水平比较统一，便于控制变量。",
+   "pinyin": "Zhī suǒyǐ xuǎnzé dàxuéshēng, shì kǎolǜ dào tāmen de xuéxí shíjiān hé shuǐpíng bǐjiào tǒngyī, biànyú kòngzhì biànliàng.",
+   "vi": "Sở dĩ chọn sinh viên đại học là xét đến việc thời gian học và trình độ của họ khá đồng đều, thuận tiện kiểm soát biến số."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "回答得很有条理。有没有你不同意的评审意见？",
+   "pinyin": "Huídá de hěn yǒu tiáolǐ. Yǒu méiyǒu nǐ bù tóngyì de píngshěn yìjiàn?",
+   "vi": "Trả lời rất mạch lạc. Có ý kiến thẩm định nào em không đồng ý không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果有不同看法，我会先肯定老师的意见，再用数据说明自己的理由，态度要谦虚而坚定。",
+   "pinyin": "Rúguǒ yǒu bù tóng kànfǎ, wǒ huì xiān kěndìng lǎoshī de yìjiàn, zài yòng shùjù shuōmíng zìjǐ de lǐyóu, tàidù yào qiānxū ér jiāndìng.",
+   "vi": "Nếu có quan điểm khác, em sẽ ghi nhận ý kiến của thầy trước, rồi dùng số liệu nói rõ lý do của mình, thái độ phải khiêm tốn mà kiên định."
+  }
+ ],
+ "lecture": [
+  "Mở đầu trả lời: 感谢老师的提问.",
+  "Thừa nhận hạn chế: 这确实是本研究的不足之处，今后我会…….",
+  "Giải thích lựa chọn: 之所以……，是考虑到……，便于…….",
+  "Khi bất đồng: khẳng định ý kiến trước, dùng số liệu sau; thái độ 谦虚而坚定."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sở dĩ… là xét đến…",
+   "formula": "之所以……，是考虑到……",
+   "examples": [
+    {
+     "hanzi": "之所以选在周末，是考虑到大家工作日都很忙。",
+     "pinyin": "Zhī suǒyǐ xuǎn zài zhōumò, shì kǎolǜ dào dàjiā gōngzuòrì dōu hěn máng.",
+     "vi": "Sở dĩ chọn cuối tuần là xét đến việc ngày thường mọi người đều bận."
+    },
+    {
+     "hanzi": "之所以没采用这个方案，是考虑到成本问题。",
+     "pinyin": "Zhī suǒyǐ méi cǎiyòng zhège fāng'àn, shì kǎolǜ dào chéngběn wèntí.",
+     "vi": "Sở dĩ không áp dụng phương án này là xét đến vấn đề chi phí."
+    }
+   ]
+  },
+  {
+   "title": "Thừa nhận thiếu sót",
+   "formula": "这确实是……的不足之处，今后……",
+   "examples": [
+    {
+     "hanzi": "这确实是我们工作的不足之处，今后一定改进。",
+     "pinyin": "Zhè quèshí shì wǒmen gōngzuò de bùzú zhī chù, jīnhòu yídìng gǎijìn.",
+     "vi": "Đây quả thực là thiếu sót trong công việc của chúng tôi, sau này nhất định cải tiến."
+    },
+    {
+     "hanzi": "这确实是方案的不足之处，我们会进一步完善。",
+     "pinyin": "Zhè quèshí shì fāng'àn de bùzú zhī chù, wǒmen huì jìn yí bù wánshàn.",
+     "vi": "Đây quả thực là thiếu sót của phương án, chúng tôi sẽ hoàn thiện thêm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "答辩 = bảo vệ (luận văn); 变量 = biến số; 谦虚而坚定 = khiêm tốn mà kiên định."
+ ],
+ "vocab": [
+  {
+   "hanzi": "论文",
+   "pinyin": "lùnwén",
+   "hanViet": "luận văn",
+   "pos": "Danh từ",
+   "vi": "luận văn",
+   "example": {
+    "hanzi": "毕业论文",
+    "pinyin": "bìyè lùnwén",
+    "vi": "luận văn tốt nghiệp"
+   }
+  },
+  {
+   "hanzi": "答辩",
+   "pinyin": "dábiàn",
+   "hanViet": "đáp biện",
+   "pos": "Động từ",
+   "vi": "bảo vệ (luận văn)",
+   "example": {
+    "hanzi": "论文答辩",
+    "pinyin": "lùnwén dábiàn",
+    "vi": "bảo vệ luận văn"
+   }
+  },
+  {
+   "hanzi": "委员",
+   "pinyin": "wěiyuán",
+   "hanViet": "ủy viên",
+   "pos": "Danh từ",
+   "vi": "ủy viên",
+   "example": {
+    "hanzi": "答辩委员",
+    "pinyin": "dábiàn wěiyuán",
+    "vi": "ủy viên hội đồng"
+   }
+  },
+  {
+   "hanzi": "代表性",
+   "pinyin": "dàibiǎoxìng",
+   "hanViet": "đại biểu tính",
+   "pos": "Danh từ",
+   "vi": "tính đại diện",
+   "example": {
+    "hanzi": "具有代表性",
+    "pinyin": "jùyǒu dàibiǎoxìng",
+    "vi": "mang tính đại diện"
+   }
+  },
+  {
+   "hanzi": "不足之处",
+   "pinyin": "bùzú zhī chù",
+   "hanViet": "bất túc chi xứ",
+   "pos": "Danh từ",
+   "vi": "chỗ thiếu sót",
+   "example": {
+    "hanzi": "存在不足之处",
+    "pinyin": "cúnzài bùzú zhī chù",
+    "vi": "còn chỗ thiếu sót"
+   }
+  },
+  {
+   "hanzi": "变量",
+   "pinyin": "biànliàng",
+   "hanViet": "biến lượng",
+   "pos": "Danh từ",
+   "vi": "biến số",
+   "example": {
+    "hanzi": "控制变量",
+    "pinyin": "kòngzhì biànliàng",
+    "vi": "kiểm soát biến số"
+   }
+  },
+  {
+   "hanzi": "条理",
+   "pinyin": "tiáolǐ",
+   "hanViet": "điều lý",
+   "pos": "Danh từ",
+   "vi": "mạch lạc",
+   "example": {
+    "hanzi": "很有条理",
+    "pinyin": "hěn yǒu tiáolǐ",
+    "vi": "rất mạch lạc"
+   }
+  },
+  {
+   "hanzi": "谦虚",
+   "pinyin": "qiānxū",
+   "hanViet": "khiêm hư",
+   "pos": "Tính từ",
+   "vi": "khiêm tốn",
+   "example": {
+    "hanzi": "谦虚好学",
+    "pinyin": "qiānxū hàoxué",
+    "vi": "khiêm tốn ham học"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Mỹ Linh chỉ chọn sinh viên đại học?",
+   "audio": "之所以选择大学生，是考虑到他们的学习时间和水平比较统一，便于控制变量。",
+   "options": [
+    "Thời gian học và trình độ đồng đều, dễ kiểm soát biến số",
+    "Sinh viên dễ liên lạc hơn",
+    "Học sinh trung học không đồng ý"
+   ],
+   "answer": 0,
+   "explain": "学习时间和水平比较统一."
+  },
+  {
+   "type": "choice",
+   "prompt": "代表性 nghĩa là gì?",
+   "options": [
+    "bảo vệ (luận văn)",
+    "tính đại diện",
+    "biến số",
+    "khiêm tốn"
+   ],
+   "answer": 1,
+   "explain": "代表性 (dàibiǎoxìng): tính đại diện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Hội đồng chỉ ra hạn chế của nghiên cứu, bạn đáp:",
+   "options": [
+    "感谢老师的提问，这确实是本研究的不足之处",
+    "老师说得不对",
+    "这个问题不重要"
+   ],
+   "answer": 0,
+   "explain": "Thừa nhận và cảm ơn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi không đồng ý với ý kiến hội đồng, Mỹ Linh làm thế nào?",
+   "options": [
+    "Ghi nhận ý kiến trước rồi dùng số liệu giải thích",
+    "Phản bác ngay lập tức",
+    "Im lặng không nói"
+   ],
+   "answer": 0,
+   "explain": "先肯定，再用数据说明."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "答辩",
+     "bảo vệ (luận văn)"
+    ],
+    [
+     "委员",
+     "ủy viên"
+    ],
+    [
+     "条理",
+     "mạch lạc"
+    ],
+    [
+     "变量",
+     "biến số"
+    ]
+   ],
+   "explain": "答辩 bảo vệ (luận văn) · 委员 ủy viên · 条理 mạch lạc · 变量 biến số."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "之所以选在周末",
+    "是考虑到",
+    "大家工作日都很忙"
+   ],
+   "vi": "Sở dĩ chọn cuối tuần là xét đến việc ngày thường mọi người đều bận.",
+   "explain": "之所以……是考虑到……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不足之处",
+   "answer": "bùzú zhī chù",
+   "vi": "chỗ thiếu sót",
+   "explain": "不足之处 đọc là bùzú zhī chù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "感谢老师的提问。这确实是本研究的不足之处，今后我会扩大样本范围。",
+   "pinyin": "Gǎnxiè lǎoshī de tíwèn. Zhè quèshí shì běn yánjiū de bùzú zhī chù, jīnhòu wǒ huì kuòdà yàngběn fànwéi.",
+   "vi": "Cảm ơn câu hỏi của thầy. Đây quả thực là chỗ thiếu sót của nghiên cứu này, sau này em sẽ mở rộng phạm vi mẫu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "之所以选择大学生，是考虑到他们的学习时间和水平比较统一，便于控制变量。",
+   "pinyin": "Zhī suǒyǐ xuǎnzé dàxuéshēng, shì kǎolǜ dào tāmen de xuéxí shíjiān hé shuǐpíng bǐjiào tǒngyī, biànyú kòngzhì biànliàng.",
+   "vi": "Sở dĩ chọn sinh viên đại học là xét đến việc thời gian học và trình độ của họ khá đồng đều, thuận tiện kiểm soát biến số."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "如果有不同看法，我会先肯定老师的意见，再用数据说明自己的理由，态度要谦虚而坚定。",
+   "pinyin": "Rúguǒ yǒu bù tóng kànfǎ, wǒ huì xiān kěndìng lǎoshī de yìjiàn, zài yòng shùjù shuōmíng zìjǐ de lǐyóu, tàidù yào qiānxū ér jiāndìng.",
+   "vi": "Nếu có quan điểm khác, em sẽ ghi nhận ý kiến của thầy trước, rồi dùng số liệu nói rõ lý do của mình, thái độ phải khiêm tốn mà kiên định."
+  }
+ ]
+}

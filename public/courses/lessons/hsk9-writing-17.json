@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-17",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 17,
+ "title": "Nghị luận: chủ đề trí tuệ nhân tạo",
+ "desc": "Luyện lập dàn ý và viết đoạn nghị luận về trí tuệ nhân tạo: cơ hội, rủi ro, trách nhiệm con người, với từ vựng và cách nói chuyên đề.",
+ "grammar": "人工智能",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "题目：\"人工智能会让人类变得更聪明还是更懒惰？\"你的立论是什么？",
+   "pinyin": "Tímù: \"Réngōng zhìnéng huì ràng rénlèi biànde gèng cōngming háishi gèng lǎnduò?\" Nǐ de lìlùn shì shénme?",
+   "vi": "Đề: \"Trí tuệ nhân tạo sẽ khiến loài người thông minh hơn hay lười hơn?\" Luận điểm của em là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我认为关键不在技术本身，而在使用方式：把它当拐杖会变懒，把它当阶梯则会更聪明。",
+   "pinyin": "Wǒ rènwéi guānjiàn bú zài jìshù běnshēn, ér zài shǐyòng fāngshì: bǎ tā dàng guǎizhàng huì biàn lǎn, bǎ tā dàng jiētī zé huì gèng cōngming.",
+   "vi": "Em cho rằng mấu chốt không ở bản thân công nghệ mà ở cách dùng: coi nó là cây nạng thì sẽ lười đi, coi nó là bậc thang thì sẽ thông minh hơn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"拐杖\"和\"阶梯\"这组比喻很精彩。接下来用什么论据？",
+   "pinyin": "\"Guǎizhàng\" hé \"jiētī\" zhè zǔ bǐyù hěn jīngcǎi. Jiē xiàlái yòng shénme lùnjù?",
+   "vi": "Cặp ẩn dụ \"cây nạng\" và \"bậc thang\" rất xuất sắc. Tiếp theo dùng luận cứ gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一方面，导航软件让很多人丧失了认路能力；另一方面，研究人员借助人工智能，在短时间内破解了困扰学界多年的难题。",
+   "pinyin": "Yì fāngmiàn, dǎoháng ruǎnjiàn ràng hěn duō rén sàngshī le rèn lù nénglì; lìng yì fāngmiàn, yánjiū rényuán jièzhù réngōng zhìnéng, zài duǎn shíjiān nèi pòjiě le kùnrǎo xuéjiè duō nián de nántí.",
+   "vi": "Một mặt, phần mềm dẫn đường khiến nhiều người mất khả năng nhận đường; mặt khác, các nhà nghiên cứu nhờ trí tuệ nhân tạo đã giải được trong thời gian ngắn bài toán làm khó giới học thuật nhiều năm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "正反对照，很有说服力。结尾可以落到人的责任上：工具没有立场，选择权始终在人手中。",
+   "pinyin": "Zhèng fǎn duìzhào, hěn yǒu shuōfúlì. Jiéwěi kěyǐ luòdào rén de zérèn shang: gōngjù méiyǒu lìchǎng, xuǎnzéquán shǐzhōng zài rén shǒu zhōng.",
+   "vi": "Đối chiếu thuận nghịch, rất thuyết phục. Kết bài có thể đặt vào trách nhiệm con người: công cụ không có lập trường, quyền lựa chọn luôn nằm trong tay con người."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会写：\"技术越强大，人越需要保持独立思考的清醒。\"",
+   "pinyin": "Wǒ huì xiě: \"Jìshù yuè qiángdà, rén yuè xūyào bǎochí dúlì sīkǎo de qīngxǐng.\"",
+   "vi": "Em sẽ viết: \"Công nghệ càng mạnh, con người càng cần giữ sự tỉnh táo của tư duy độc lập.\""
+  }
+ ],
+ "lecture": [
+  "Luận điểm: mấu chốt ở cách dùng — 拐杖 (nạng) hay 阶梯 (bậc thang).",
+  "Luận cứ phản: phần mềm dẫn đường → mất khả năng nhận đường.",
+  "Luận cứ thuận: AI giúp giải bài toán khó nhiều năm.",
+  "Kết: công cụ không có lập trường; giữ tư duy độc lập."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Coi A là B",
+   "formula": "把A当B",
+   "examples": [
+    {
+     "hanzi": "不要把手机当保姆。",
+     "pinyin": "Búyào bǎ shǒujī dàng bǎomǔ.",
+     "vi": "Đừng coi điện thoại là người trông trẻ."
+    }
+   ]
+  },
+  {
+   "title": "Luôn luôn",
+   "formula": "始终 + V/Adj",
+   "examples": [
+    {
+     "hanzi": "他始终相信自己的选择。",
+     "pinyin": "Tā shǐzhōng xiāngxìn zìjǐ de xuǎnzé.",
+     "vi": "Anh ấy luôn tin vào lựa chọn của mình."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "拐杖 = cây nạng; 阶梯 = bậc thang; 丧失 = đánh mất; 破解 = giải mã; 困扰 = làm khó, quấy nhiễu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "懒惰",
+   "pinyin": "lǎnduò",
+   "hanViet": "lại đọa",
+   "pos": "Tính từ",
+   "vi": "lười biếng",
+   "example": {
+    "hanzi": "变得懒惰",
+    "pinyin": "biànde lǎnduò",
+    "vi": "trở nên lười"
+   }
+  },
+  {
+   "hanzi": "拐杖",
+   "pinyin": "guǎizhàng",
+   "hanViet": "quải trượng",
+   "pos": "Danh từ",
+   "vi": "cây nạng, gậy chống",
+   "example": {
+    "hanzi": "拄拐杖",
+    "pinyin": "zhǔ guǎizhàng",
+    "vi": "chống gậy"
+   }
+  },
+  {
+   "hanzi": "阶梯",
+   "pinyin": "jiētī",
+   "hanViet": "giai thê",
+   "pos": "Danh từ",
+   "vi": "bậc thang",
+   "example": {
+    "hanzi": "进步的阶梯",
+    "pinyin": "jìnbù de jiētī",
+    "vi": "bậc thang tiến bộ"
+   }
+  },
+  {
+   "hanzi": "导航",
+   "pinyin": "dǎoháng",
+   "hanViet": "đạo hàng",
+   "pos": "Động từ",
+   "vi": "dẫn đường",
+   "example": {
+    "hanzi": "导航软件",
+    "pinyin": "dǎoháng ruǎnjiàn",
+    "vi": "phần mềm dẫn đường"
+   }
+  },
+  {
+   "hanzi": "丧失",
+   "pinyin": "sàngshī",
+   "hanViet": "tang thất",
+   "pos": "Động từ",
+   "vi": "đánh mất",
+   "example": {
+    "hanzi": "丧失信心",
+    "pinyin": "sàngshī xìnxīn",
+    "vi": "mất niềm tin"
+   }
+  },
+  {
+   "hanzi": "破解",
+   "pinyin": "pòjiě",
+   "hanViet": "phá giải",
+   "pos": "Động từ",
+   "vi": "giải mã, giải được",
+   "example": {
+    "hanzi": "破解难题",
+    "pinyin": "pòjiě nántí",
+    "vi": "giải bài toán khó"
+   }
+  },
+  {
+   "hanzi": "困扰",
+   "pinyin": "kùnrǎo",
+   "hanViet": "khốn nhiễu",
+   "pos": "Động từ",
+   "vi": "làm khó, quấy nhiễu",
+   "example": {
+    "hanzi": "困扰多年",
+    "pinyin": "kùnrǎo duō nián",
+    "vi": "làm khổ nhiều năm"
+   }
+  },
+  {
+   "hanzi": "始终",
+   "pinyin": "shǐzhōng",
+   "hanViet": "thủy chung",
+   "pos": "Phó từ",
+   "vi": "luôn luôn",
+   "example": {
+    "hanzi": "始终如一",
+    "pinyin": "shǐzhōng rúyī",
+    "vi": "trước sau như một"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "拐杖 nghĩa là gì?",
+   "options": [
+    "dẫn đường",
+    "bậc thang",
+    "cây nạng",
+    "làm khó"
+   ],
+   "answer": 2,
+   "explain": "拐杖 (guǎizhàng): cây nạng, gậy chống."
+  },
+  {
+   "type": "choice",
+   "prompt": "Luận điểm của Mỹ Linh là gì?",
+   "options": [
+    "Mấu chốt ở cách dùng công nghệ",
+    "AI chắc chắn làm người lười",
+    "AI chắc chắn làm người thông minh"
+   ],
+   "answer": 0,
+   "explain": "关键不在技术本身，而在使用方式."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ví dụ phần mềm dẫn đường minh họa điều gì?",
+   "options": [
+    "Dựa dẫm công nghệ làm mất năng lực",
+    "AI giải bài toán khó",
+    "Công nghệ luôn có ích"
+   ],
+   "answer": 0,
+   "explain": "导航软件让很多人丧失了认路能力."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "导航",
+     "dẫn đường"
+    ],
+    [
+     "丧失",
+     "đánh mất"
+    ],
+    [
+     "拐杖",
+     "cây nạng"
+    ],
+    [
+     "懒惰",
+     "lười biếng"
+    ]
+   ],
+   "explain": "导航 dẫn đường · 丧失 đánh mất · 拐杖 cây nạng · 懒惰 lười biếng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kết bài nhấn mạnh điều gì?",
+   "options": [
+    "Trách nhiệm và tư duy độc lập của con người",
+    "Nên cấm AI",
+    "AI có lập trường riêng"
+   ],
+   "answer": 0,
+   "explain": "工具没有立场，选择权始终在人手中."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他",
+   "after": "相信自己的选择。",
+   "options": [
+    "始终",
+    "最终",
+    "终于"
+   ],
+   "answer": 0,
+   "vi": "Anh ấy luôn tin vào lựa chọn của mình.",
+   "explain": "始终 = luôn luôn; 终于 = cuối cùng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "技术越强大",
+    "人越需要",
+    "保持清醒"
+   ],
+   "vi": "Công nghệ càng mạnh, con người càng cần giữ tỉnh táo.",
+   "explain": "A越……，B越……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "始终",
+   "answer": "shǐzhōng",
+   "vi": "luôn luôn",
+   "explain": "始终 đọc là shǐzhōng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "导航",
+   "answer": "dǎoháng",
+   "vi": "dẫn đường",
+   "explain": "导航 đọc là dǎoháng."
+  }
+ ]
+}

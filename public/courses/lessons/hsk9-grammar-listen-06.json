@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-06",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 6,
+ "title": "Liên tiếp, dồn dập",
+ "desc": "纷纷 = lần lượt, tới tấp (nhiều chủ thể cùng làm); 接连 = liên tiếp (một chủ thể, việc xảy ra nối nhau), hay đi với số lượng: 接连三天.",
+ "grammar": "纷纷 · 接连",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sw",
+   "hanzi": "你看新闻了吗？南方接连下了一个星期的暴雨。",
+   "pinyin": "Nǐ kàn xīnwén le ma? Nánfāng jiēlián xià le yí gè xīngqī de bàoyǔ.",
+   "vi": "Cậu xem tin chưa? Miền Nam mưa lớn liên tiếp suốt một tuần."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "看了，好几个城市接连发布了洪水预警。",
+   "pinyin": "Kàn le, hǎo jǐ gè chéngshì jiēlián fābù le hóngshuǐ yùjǐng.",
+   "vi": "Xem rồi, mấy thành phố liên tiếp phát cảnh báo lũ."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "网上很多人纷纷表示愿意捐款捐物。",
+   "pinyin": "Wǎngshàng hěn duō rén fēnfēn biǎoshì yuànyì juānkuǎn juān wù.",
+   "vi": "Trên mạng nhiều người tới tấp bày tỏ muốn quyên góp tiền và đồ."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "一些企业也纷纷派出救援队和物资车。",
+   "pinyin": "Yìxiē qǐyè yě fēnfēn pàichū jiùyuán duì hé wùzī chē.",
+   "vi": "Một số doanh nghiệp cũng lần lượt cử đội cứu hộ và xe vật tư."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "我们公司昨天接连开了两次会，讨论怎么帮忙。",
+   "pinyin": "Wǒmen gōngsī zuótiān jiēlián kāi le liǎng cì huì, tǎolùn zěnme bāngmáng.",
+   "vi": "Công ty mình hôm qua họp liên tiếp hai lần, bàn cách giúp đỡ."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "最后决定怎么做？",
+   "pinyin": "Zuìhòu juédìng zěnme zuò?",
+   "vi": "Cuối cùng quyết định làm thế nào?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "员工们纷纷报名当志愿者，公司负责运送饮用水。",
+   "pinyin": "Yuángōngmen fēnfēn bàomíng dāng zhìyuànzhě, gōngsī fùzé yùnsòng yǐnyòng shuǐ.",
+   "vi": "Nhân viên lần lượt đăng ký làm tình nguyện viên, công ty phụ trách vận chuyển nước uống."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "一方有难，八方支援，这就是团结的力量。",
+   "pinyin": "Yì fāng yǒu nàn, bā fāng zhīyuán, zhè jiù shì tuánjié de lìliàng.",
+   "vi": "Một nơi gặp nạn, tám phương chi viện, đó chính là sức mạnh đoàn kết."
+  }
+ ],
+ "lecture": [
+  "纷纷: chủ ngữ là số nhiều, mỗi người một lượt — 大家纷纷鼓掌, 企业纷纷响应.",
+  "接连: một chủ thể, sự việc lặp lại nối nhau — 接连三天, 接连发生, 接连获奖.",
+  "纷纷 còn là tính từ: 议论纷纷 (bàn tán xôn xao), 落叶纷纷 (lá rơi lả tả).",
+  "Hay gặp trong tin tức: 纷纷表示, 纷纷响应, 接连发布, 接连发生."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhiều người lần lượt…",
+   "formula": "chủ ngữ số nhiều + 纷纷 + động từ",
+   "examples": [
+    {
+     "hanzi": "演出结束后，观众纷纷站起来鼓掌。",
+     "pinyin": "Yǎnchū jiéshù hòu, guānzhòng fēnfēn zhàn qǐlái gǔzhǎng.",
+     "vi": "Buổi diễn kết thúc, khán giả lần lượt đứng dậy vỗ tay."
+    },
+    {
+     "hanzi": "新政策出台后，各地纷纷响应。",
+     "pinyin": "Xīn zhèngcè chūtái hòu, gè dì fēnfēn xiǎngyìng.",
+     "vi": "Chính sách mới ban hành, các nơi tới tấp hưởng ứng."
+    }
+   ]
+  },
+  {
+   "title": "Liên tiếp…",
+   "formula": "接连 + (số lượng) + động từ",
+   "examples": [
+    {
+     "hanzi": "这位作家接连获得三个文学奖。",
+     "pinyin": "Zhè wèi zuòjiā jiēlián huòdé sān gè wénxué jiǎng.",
+     "vi": "Nhà văn này liên tiếp giành ba giải thưởng văn học."
+    },
+    {
+     "hanzi": "最近这一带接连发生了几起交通事故。",
+     "pinyin": "Zuìjìn zhè yí dài jiēlián fāshēng le jǐ qǐ jiāotōng shìgù.",
+     "vi": "Gần đây khu này liên tiếp xảy ra mấy vụ tai nạn giao thông."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "预警 = cảnh báo sớm; 物资 = vật tư; 一方有难，八方支援 = một nơi gặp nạn, khắp nơi giúp đỡ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "暴雨",
+   "pinyin": "bàoyǔ",
+   "hanViet": "bạo vũ",
+   "pos": "Danh từ",
+   "vi": "mưa lớn, mưa bão",
+   "example": {
+    "hanzi": "暴雨预警",
+    "pinyin": "bàoyǔ yùjǐng",
+    "vi": "cảnh báo mưa lớn"
+   }
+  },
+  {
+   "hanzi": "发布",
+   "pinyin": "fābù",
+   "hanViet": "phát bố",
+   "pos": "Động từ",
+   "vi": "công bố, phát đi",
+   "example": {
+    "hanzi": "发布消息",
+    "pinyin": "fābù xiāoxi",
+    "vi": "công bố tin tức"
+   }
+  },
+  {
+   "hanzi": "预警",
+   "pinyin": "yùjǐng",
+   "hanViet": "dự cảnh",
+   "pos": "Danh từ",
+   "vi": "cảnh báo sớm",
+   "example": {
+    "hanzi": "洪水预警",
+    "pinyin": "hóngshuǐ yùjǐng",
+    "vi": "cảnh báo lũ"
+   }
+  },
+  {
+   "hanzi": "捐款",
+   "pinyin": "juānkuǎn",
+   "hanViet": "quyên khoản",
+   "pos": "Động từ",
+   "vi": "quyên góp tiền",
+   "example": {
+    "hanzi": "捐款救灾",
+    "pinyin": "juānkuǎn jiùzāi",
+    "vi": "quyên tiền cứu trợ"
+   }
+  },
+  {
+   "hanzi": "救援",
+   "pinyin": "jiùyuán",
+   "hanViet": "cứu viện",
+   "pos": "Động từ",
+   "vi": "cứu hộ",
+   "example": {
+    "hanzi": "救援队",
+    "pinyin": "jiùyuán duì",
+    "vi": "đội cứu hộ"
+   }
+  },
+  {
+   "hanzi": "物资",
+   "pinyin": "wùzī",
+   "hanViet": "vật tư",
+   "pos": "Danh từ",
+   "vi": "vật tư, hàng hóa",
+   "example": {
+    "hanzi": "救灾物资",
+    "pinyin": "jiùzāi wùzī",
+    "vi": "hàng cứu trợ"
+   }
+  },
+  {
+   "hanzi": "志愿者",
+   "pinyin": "zhìyuànzhě",
+   "hanViet": "chí nguyện giả",
+   "pos": "Danh từ",
+   "vi": "tình nguyện viên",
+   "example": {
+    "hanzi": "报名当志愿者",
+    "pinyin": "bàomíng dāng zhìyuànzhě",
+    "vi": "đăng ký làm tình nguyện viên"
+   }
+  },
+  {
+   "hanzi": "响应",
+   "pinyin": "xiǎngyìng",
+   "hanViet": "hưởng ứng",
+   "pos": "Động từ",
+   "vi": "hưởng ứng",
+   "example": {
+    "hanzi": "积极响应",
+    "pinyin": "jījí xiǎngyìng",
+    "vi": "tích cực hưởng ứng"
+   }
+  },
+  {
+   "hanzi": "团结",
+   "pinyin": "tuánjié",
+   "hanViet": "đoàn kết",
+   "pos": "Động từ",
+   "vi": "đoàn kết",
+   "example": {
+    "hanzi": "团结一致",
+    "pinyin": "tuánjié yízhì",
+    "vi": "đoàn kết một lòng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mưa lớn ở miền Nam kéo dài bao lâu?",
+   "audio": "你看新闻了吗？南方接连下了一个星期的暴雨。",
+   "options": [
+    "Một tuần",
+    "Ba ngày",
+    "Một tháng"
+   ],
+   "answer": 0,
+   "explain": "接连下了一个星期."
+  },
+  {
+   "type": "choice",
+   "prompt": "捐款 nghĩa là gì?",
+   "options": [
+    "cảnh báo sớm",
+    "quyên góp tiền",
+    "vật tư",
+    "công bố"
+   ],
+   "answer": 1,
+   "explain": "捐款 (juānkuǎn): quyên góp tiền."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "演出结束后，观众",
+   "after": "站起来鼓掌。",
+   "options": [
+    "纷纷",
+    "接连",
+    "贸然"
+   ],
+   "answer": 0,
+   "vi": "Buổi diễn kết thúc, khán giả lần lượt đứng dậy vỗ tay.",
+   "explain": "Chủ ngữ số nhiều + 纷纷."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这位作家",
+    "接连获得",
+    "三个文学奖"
+   ],
+   "vi": "Nhà văn này liên tiếp giành ba giải thưởng văn học.",
+   "explain": "接连 + số lượng."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "发布",
+     "công bố"
+    ],
+    [
+     "物资",
+     "vật tư"
+    ],
+    [
+     "预警",
+     "cảnh báo sớm"
+    ],
+    [
+     "志愿者",
+     "tình nguyện viên"
+    ]
+   ],
+   "explain": "发布 công bố · 物资 vật tư · 预警 cảnh báo sớm · 志愿者 tình nguyện viên."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"议论纷纷\" nghĩa là gì?",
+   "options": [
+    "Bàn tán xôn xao",
+    "Im lặng không nói",
+    "Tranh luận gay gắt hai người"
+   ],
+   "answer": 0,
+   "explain": "纷纷 = tới tấp, xôn xao."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "救援",
+   "answer": "jiùyuán",
+   "vi": "cứu hộ",
+   "explain": "救援 đọc là jiùyuán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "员工们纷纷报名当志愿者，公司负责运送饮用水。",
+   "pinyin": "Yuángōngmen fēnfēn bàomíng dāng zhìyuànzhě, gōngsī fùzé yùnsòng yǐnyòng shuǐ.",
+   "vi": "Nhân viên lần lượt đăng ký làm tình nguyện viên, công ty phụ trách vận chuyển nước uống."
+  }
+ ]
+}

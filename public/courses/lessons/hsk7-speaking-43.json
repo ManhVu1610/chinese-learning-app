@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-43",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 43,
+ "title": "Diễn thuyết theo chủ đề",
+ "desc": "Xây dựng bài diễn thuyết theo chủ đề: chọn thông điệp trung tâm, bố cục ba phần, dùng câu hỏi tu từ, phép điệp và lời kêu gọi cuối bài.",
+ "grammar": "主题演讲",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，这次演讲的主题是\"青年与责任\"，你想传达的核心信息是什么？",
+   "pinyin": "Měilíng, zhè cì yǎnjiǎng de zhǔtí shì \"qīngnián yǔ zérèn\", nǐ xiǎng chuándá de héxīn xìnxī shì shénme?",
+   "vi": "Mỹ Linh, chủ đề diễn thuyết lần này là \"Thanh niên và trách nhiệm\", thông điệp cốt lõi cậu muốn truyền tải là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "责任不是遥远的口号，而是从身边的小事做起。",
+   "pinyin": "Zérèn bú shì yáoyuǎn de kǒuhào, ér shì cóng shēnbiān de xiǎo shì zuò qǐ.",
+   "vi": "Trách nhiệm không phải khẩu hiệu xa vời, mà bắt đầu từ việc nhỏ quanh mình."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "很好，一句话就能说清楚。开头你打算怎么吸引听众？",
+   "pinyin": "Hěn hǎo, yí jù huà jiù néng shuō qīngchu. Kāitóu nǐ dǎsuàn zěnme xīyǐn tīngzhòng?",
+   "vi": "Rất tốt, một câu đã nói rõ. Mở đầu cậu định thu hút người nghe thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "用一个问题：\"朋友们，你们上一次为别人做一件小事，是什么时候？\"",
+   "pinyin": "Yòng yí ge wèntí: \"Péngyoumen, nǐmen shàng yí cì wèi biérén zuò yí jiàn xiǎo shì, shì shénme shíhou?\"",
+   "vi": "Dùng một câu hỏi: \"Các bạn ơi, lần cuối các bạn làm một việc nhỏ cho người khác là khi nào?\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "主体部分可以用排比句，增强气势。",
+   "pinyin": "Zhǔtǐ bùfen kěyǐ yòng páibǐjù, zēngqiáng qìshì.",
+   "vi": "Phần thân có thể dùng câu điệp, tăng khí thế."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"责任是把垃圾扔进垃圾桶的举手之劳，责任是给老人让座的一个微笑，责任是在困难面前不退缩的勇气。\"",
+   "pinyin": "\"Zérèn shì bǎ lājī rēng jìn lājītǒng de jǔshǒu zhī láo, zérèn shì gěi lǎorén ràngzuò de yí ge wēixiào, zérèn shì zài kùnnan miànqián bú tuìsuō de yǒngqì.\"",
+   "vi": "\"Trách nhiệm là cái nhấc tay bỏ rác vào thùng, trách nhiệm là nụ cười khi nhường ghế cho người già, trách nhiệm là lòng dũng cảm không lùi bước trước khó khăn.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "太有感染力了！结尾呢？",
+   "pinyin": "Tài yǒu gǎnrǎnlì le! Jiéwěi ne?",
+   "vi": "Truyền cảm quá! Còn phần kết?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"青年兴则国家兴。让我们从今天开始，从自己开始，做一个有担当的人！谢谢大家！\"",
+   "pinyin": "\"Qīngnián xīng zé guójiā xīng. Ràng wǒmen cóng jīntiān kāishǐ, cóng zìjǐ kāishǐ, zuò yí ge yǒu dāndāng de rén! Xièxie dàjiā!\"",
+   "vi": "\"Thanh niên hưng thịnh thì đất nước hưng thịnh. Hãy để chúng ta bắt đầu từ hôm nay, từ chính mình, làm một người có trách nhiệm! Cảm ơn mọi người!\""
+  }
+ ],
+ "lecture": [
+  "Thông điệp trung tâm: tóm được trong một câu (……不是……，而是……).",
+  "Mở đầu: câu hỏi hướng tới người nghe (朋友们，你们……？).",
+  "Thân bài: 排比句 (câu điệp/song hành) – lặp cấu trúc \"A 是……，A 是……，A 是……\" để tăng khí thế.",
+  "Kết: câu nâng tầm (……兴则……兴) + lời kêu gọi (让我们从……开始，……！)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Câu điệp",
+   "formula": "A 是……，A 是……，A 是……",
+   "examples": [
+    {
+     "hanzi": "坚持是清晨的闹钟，坚持是深夜的灯光，坚持是一次又一次的重来。",
+     "pinyin": "Jiānchí shì qīngchén de nàozhōng, jiānchí shì shēnyè de dēngguāng, jiānchí shì yí cì yòu yí cì de chónglái.",
+     "vi": "Kiên trì là chiếc đồng hồ báo thức buổi sớm, kiên trì là ánh đèn đêm khuya, kiên trì là bắt đầu lại hết lần này đến lần khác."
+    },
+    {
+     "hanzi": "母爱是一碗热汤，是一句叮嘱，是一个永远等你的家。",
+     "pinyin": "Mǔ'ài shì yì wǎn rè tāng, shì yí jù dīngzhǔ, shì yí ge yǒngyuǎn děng nǐ de jiā.",
+     "vi": "Tình mẹ là bát canh nóng, là lời dặn dò, là mái nhà mãi đợi con."
+    }
+   ]
+  },
+  {
+   "title": "Hãy để chúng ta bắt đầu từ",
+   "formula": "让我们从 + A + 开始，……",
+   "examples": [
+    {
+     "hanzi": "让我们从节约一张纸开始，保护地球。",
+     "pinyin": "Ràng wǒmen cóng jiéyuē yì zhāng zhǐ kāishǐ, bǎohù dìqiú.",
+     "vi": "Hãy bắt đầu từ việc tiết kiệm một tờ giấy để bảo vệ trái đất."
+    },
+    {
+     "hanzi": "让我们从现在开始，珍惜每一天。",
+     "pinyin": "Ràng wǒmen cóng xiànzài kāishǐ, zhēnxī měi yì tiān.",
+     "vi": "Hãy bắt đầu từ bây giờ, trân trọng mỗi ngày."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "排比句 = câu điệp (song hành); 举手之劳 = việc dễ như nhấc tay; 担当 = trách nhiệm, dám gánh vác."
+ ],
+ "vocab": [
+  {
+   "hanzi": "传达",
+   "pinyin": "chuándá",
+   "hanViet": "truyền đạt",
+   "pos": "Động từ",
+   "vi": "truyền tải",
+   "example": {
+    "hanzi": "传达信息",
+    "pinyin": "chuándá xìnxī",
+    "vi": "truyền tải thông tin"
+   }
+  },
+  {
+   "hanzi": "口号",
+   "pinyin": "kǒuhào",
+   "hanViet": "khẩu hiệu",
+   "pos": "Danh từ",
+   "vi": "khẩu hiệu",
+   "example": {
+    "hanzi": "喊口号",
+    "pinyin": "hǎn kǒuhào",
+    "vi": "hô khẩu hiệu"
+   }
+  },
+  {
+   "hanzi": "排比",
+   "pinyin": "páibǐ",
+   "hanViet": "bài tỉ",
+   "pos": "Danh từ",
+   "vi": "phép điệp (song hành)",
+   "example": {
+    "hanzi": "排比句",
+    "pinyin": "páibǐjù",
+    "vi": "câu điệp"
+   }
+  },
+  {
+   "hanzi": "气势",
+   "pinyin": "qìshì",
+   "hanViet": "khí thế",
+   "pos": "Danh từ",
+   "vi": "khí thế",
+   "example": {
+    "hanzi": "气势磅礴",
+    "pinyin": "qìshì pángbó",
+    "vi": "khí thế hùng tráng"
+   }
+  },
+  {
+   "hanzi": "举手之劳",
+   "pinyin": "jǔshǒu zhī láo",
+   "hanViet": "cử thủ chi lao",
+   "pos": "Thành ngữ",
+   "vi": "việc dễ như trở bàn tay",
+   "example": {
+    "hanzi": "只是举手之劳",
+    "pinyin": "zhǐ shì jǔshǒu zhī láo",
+    "vi": "chỉ là việc nhỏ"
+   }
+  },
+  {
+   "hanzi": "退缩",
+   "pinyin": "tuìsuō",
+   "hanViet": "thoái súc",
+   "pos": "Động từ",
+   "vi": "lùi bước",
+   "example": {
+    "hanzi": "不退缩",
+    "pinyin": "bú tuìsuō",
+    "vi": "không lùi bước"
+   }
+  },
+  {
+   "hanzi": "感染力",
+   "pinyin": "gǎnrǎnlì",
+   "hanViet": "cảm nhiễm lực",
+   "pos": "Danh từ",
+   "vi": "sức truyền cảm",
+   "example": {
+    "hanzi": "很有感染力",
+    "pinyin": "hěn yǒu gǎnrǎnlì",
+    "vi": "rất truyền cảm"
+   }
+  },
+  {
+   "hanzi": "担当",
+   "pinyin": "dāndāng",
+   "hanViet": "đảm đương",
+   "pos": "Danh từ",
+   "vi": "tinh thần trách nhiệm",
+   "example": {
+    "hanzi": "有担当",
+    "pinyin": "yǒu dāndāng",
+    "vi": "có trách nhiệm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thông điệp cốt lõi của Mỹ Linh là gì?",
+   "audio": "责任不是遥远的口号，而是从身边的小事做起。",
+   "options": [
+    "Trách nhiệm là khẩu hiệu lớn",
+    "Trách nhiệm bắt đầu từ việc nhỏ quanh mình",
+    "Trách nhiệm là của người lớn"
+   ],
+   "answer": 1,
+   "explain": "从身边的小事做起."
+  },
+  {
+   "type": "choice",
+   "prompt": "口号 nghĩa là gì?",
+   "options": [
+    "tinh thần trách nhiệm",
+    "khẩu hiệu",
+    "phép điệp (song hành)",
+    "lùi bước"
+   ],
+   "answer": 1,
+   "explain": "口号 (kǒuhào): khẩu hiệu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn tăng khí thế ở phần thân bài, bạn dùng:",
+   "options": [
+    "Câu điệp lặp cấu trúc",
+    "Đọc thật nhiều số liệu",
+    "Kể chuyện cười"
+   ],
+   "answer": 0,
+   "explain": "排比句增强气势."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kết bài của Mỹ Linh gồm gì?",
+   "options": [
+    "Câu nâng tầm và lời kêu gọi",
+    "Chỉ cảm ơn",
+    "Câu hỏi khó cho khán giả"
+   ],
+   "answer": 0,
+   "explain": "青年兴则国家兴 + 让我们……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "排比",
+     "phép điệp (song hành)"
+    ],
+    [
+     "口号",
+     "khẩu hiệu"
+    ],
+    [
+     "感染力",
+     "sức truyền cảm"
+    ],
+    [
+     "举手之劳",
+     "việc dễ như trở bàn tay"
+    ]
+   ],
+   "explain": "排比 phép điệp (song hành) · 口号 khẩu hiệu · 感染力 sức truyền cảm · 举手之劳 việc dễ như trở bàn tay."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "让我们",
+    "从现在开始",
+    "珍惜",
+    "每一天"
+   ],
+   "vi": "Hãy bắt đầu từ bây giờ, trân trọng mỗi ngày.",
+   "explain": "让我们从……开始."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "退缩",
+   "answer": "tuìsuō",
+   "vi": "lùi bước",
+   "explain": "退缩 đọc là tuìsuō."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "美玲，这次演讲的主题是\"青年与责任\"，你想传达的核心信息是什么？",
+   "pinyin": "Měilíng, zhè cì yǎnjiǎng de zhǔtí shì \"qīngnián yǔ zérèn\", nǐ xiǎng chuándá de héxīn xìnxī shì shénme?",
+   "vi": "Mỹ Linh, chủ đề diễn thuyết lần này là \"Thanh niên và trách nhiệm\", thông điệp cốt lõi cậu muốn truyền tải là gì?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"责任是把垃圾扔进垃圾桶的举手之劳，责任是给老人让座的一个微笑，责任是在困难面前不退缩的勇气。\"",
+   "pinyin": "\"Zérèn shì bǎ lājī rēng jìn lājītǒng de jǔshǒu zhī láo, zérèn shì gěi lǎorén ràngzuò de yí ge wēixiào, zérèn shì zài kùnnan miànqián bú tuìsuō de yǒngqì.\"",
+   "vi": "\"Trách nhiệm là cái nhấc tay bỏ rác vào thùng, trách nhiệm là nụ cười khi nhường ghế cho người già, trách nhiệm là lòng dũng cảm không lùi bước trước khó khăn.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"青年兴则国家兴。让我们从今天开始，从自己开始，做一个有担当的人！谢谢大家！\"",
+   "pinyin": "\"Qīngnián xīng zé guójiā xīng. Ràng wǒmen cóng jīntiān kāishǐ, cóng zìjǐ kāishǐ, zuò yí ge yǒu dāndāng de rén! Xièxie dàjiā!\"",
+   "vi": "\"Thanh niên hưng thịnh thì đất nước hưng thịnh. Hãy để chúng ta bắt đầu từ hôm nay, từ chính mình, làm một người có trách nhiệm! Cảm ơn mọi người!\""
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-33",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 33,
+ "title": "Dịch: thành ngữ và tục ngữ Việt",
+ "desc": "Luyện dịch thành ngữ, tục ngữ tiếng Việt sang tiếng Trung: tìm thành ngữ tương đương, dịch nghĩa khi không có tương đương, tránh dịch từng chữ.",
+ "grammar": "熟语翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "越南俗语翻译成中文，最常见的错误是什么？",
+   "pinyin": "Yuènán súyǔ fānyì chéng Zhōngwén, zuì chángjiàn de cuòwù shì shénme?",
+   "vi": "Dịch tục ngữ Việt sang tiếng Trung, lỗi thường gặp nhất là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "逐字直译。比如\"uống nước nhớ nguồn\"，直译成\"喝水记得水源\"，中国读者虽然能懂，但不够地道。",
+   "pinyin": "Zhú zì zhíyì. Bǐrú \"uống nước nhớ nguồn\", zhíyì chéng \"hē shuǐ jìde shuǐyuán\", Zhōngguó dúzhě suīrán néng dǒng, dàn búgòu dìdao.",
+   "vi": "Dịch từng chữ. Ví dụ \"uống nước nhớ nguồn\" dịch thẳng thành \"喝水记得水源\", người đọc Trung Quốc tuy hiểu nhưng chưa đủ tự nhiên."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，中文里有现成的说法\"饮水思源\"，意思和形式都很接近，这叫\"对应译法\"。",
+   "pinyin": "Duì, Zhōngwén li yǒu xiànchéng de shuōfǎ \"yǐn shuǐ sī yuán\", yìsi hé xíngshì dōu hěn jiējìn, zhè jiào \"duìyìng yìfǎ\".",
+   "vi": "Đúng, tiếng Trung có sẵn cách nói \"饮水思源\", nghĩa và hình thức đều rất gần, đây gọi là \"cách dịch tương ứng\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"ăn quả nhớ kẻ trồng cây\"也可以译成\"饮水思源\"吗？\"có công mài sắt, có ngày nên kim\"呢？",
+   "pinyin": "Nà \"ăn quả nhớ kẻ trồng cây\" yě kěyǐ yìchéng \"yǐn shuǐ sī yuán\" ma? \"Có công mài sắt, có ngày nên kim\" ne?",
+   "vi": "Vậy \"ăn quả nhớ kẻ trồng cây\" cũng có thể dịch \"饮水思源\" không ạ? Còn \"có công mài sắt, có ngày nên kim\" thì sao?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "前者可以，后者正好对应\"只要功夫深，铁杵磨成针\"。如果找不到对应的，就用意译，把意思说清楚即可。",
+   "pinyin": "Qiánzhě kěyǐ, hòuzhě zhènghǎo duìyìng \"zhǐyào gōngfu shēn, tiěchǔ mó chéng zhēn\". Rúguǒ zhǎo bu dào duìyìng de, jiù yòng yìyì, bǎ yìsi shuō qīngchu jí kě.",
+   "vi": "Câu trước được, câu sau vừa hay tương ứng \"只要功夫深，铁杵磨成针\". Nếu không tìm được câu tương ứng thì dịch nghĩa, nói rõ ý là được."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "还要小心\"假朋友\"：形式相似但意思不同的熟语，不能想当然地对应。",
+   "pinyin": "Hái yào xiǎoxīn \"jiǎ péngyou\": xíngshì xiāngsì dàn yìsi bùtóng de shúyǔ, bù néng xiǎngdāngrán de duìyìng.",
+   "vi": "Còn phải cẩn thận \"bạn giả\": những thành ngữ hình thức giống nhưng nghĩa khác, không được đương nhiên coi là tương ứng."
+  }
+ ],
+ "lecture": [
+  "Lỗi thường gặp: dịch từng chữ (逐字直译) → không tự nhiên.",
+  "对应译法: uống nước nhớ nguồn = 饮水思源.",
+  "có công mài sắt, có ngày nên kim = 只要功夫深，铁杵磨成针.",
+  "Không có tương đương → 意译; cẩn thận \"bạn giả\" (假朋友)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đương nhiên cho rằng",
+   "formula": "想当然地 + V",
+   "examples": [
+    {
+     "hanzi": "不要想当然地下结论。",
+     "pinyin": "Búyào xiǎngdāngrán de xià jiélùn.",
+     "vi": "Đừng đương nhiên mà kết luận."
+    }
+   ]
+  },
+  {
+   "title": "Vừa hay tương ứng",
+   "formula": "正好对应 + N",
+   "examples": [
+    {
+     "hanzi": "这个词正好对应中文的\"缘分\"。",
+     "pinyin": "Zhège cí zhènghǎo duìyìng Zhōngwén de \"yuánfèn\".",
+     "vi": "Từ này vừa hay tương ứng với \"duyên phận\" trong tiếng Trung."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "俗语 = tục ngữ; 熟语 = thục ngữ (thành ngữ, tục ngữ); 直译 = dịch thẳng; 意译 = dịch nghĩa; 地道 = tự nhiên, chuẩn bản ngữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "俗语",
+   "pinyin": "súyǔ",
+   "hanViet": "tục ngữ",
+   "pos": "Danh từ",
+   "vi": "tục ngữ",
+   "example": {
+    "hanzi": "民间俗语",
+    "pinyin": "mínjiān súyǔ",
+    "vi": "tục ngữ dân gian"
+   }
+  },
+  {
+   "hanzi": "直译",
+   "pinyin": "zhíyì",
+   "hanViet": "trực dịch",
+   "pos": "Động từ",
+   "vi": "dịch thẳng",
+   "example": {
+    "hanzi": "逐字直译",
+    "pinyin": "zhú zì zhíyì",
+    "vi": "dịch từng chữ"
+   }
+  },
+  {
+   "hanzi": "意译",
+   "pinyin": "yìyì",
+   "hanViet": "ý dịch",
+   "pos": "Động từ",
+   "vi": "dịch nghĩa",
+   "example": {
+    "hanzi": "采用意译",
+    "pinyin": "cǎiyòng yìyì",
+    "vi": "dùng cách dịch nghĩa"
+   }
+  },
+  {
+   "hanzi": "地道",
+   "pinyin": "dìdao",
+   "hanViet": "địa đạo",
+   "pos": "Tính từ",
+   "vi": "chuẩn, tự nhiên",
+   "example": {
+    "hanzi": "地道的中文",
+    "pinyin": "dìdao de Zhōngwén",
+    "vi": "tiếng Trung chuẩn"
+   }
+  },
+  {
+   "hanzi": "现成",
+   "pinyin": "xiànchéng",
+   "hanViet": "hiện thành",
+   "pos": "Tính từ",
+   "vi": "có sẵn",
+   "example": {
+    "hanzi": "现成的说法",
+    "pinyin": "xiànchéng de shuōfǎ",
+    "vi": "cách nói có sẵn"
+   }
+  },
+  {
+   "hanzi": "饮水思源",
+   "pinyin": "yǐn shuǐ sī yuán",
+   "hanViet": "ẩm thủy tư nguyên",
+   "pos": "Thành ngữ",
+   "vi": "uống nước nhớ nguồn",
+   "example": {
+    "hanzi": "做人要饮水思源",
+    "pinyin": "zuòrén yào yǐn shuǐ sī yuán",
+    "vi": "làm người phải uống nước nhớ nguồn"
+   }
+  },
+  {
+   "hanzi": "相似",
+   "pinyin": "xiāngsì",
+   "hanViet": "tương tự",
+   "pos": "Tính từ",
+   "vi": "giống nhau",
+   "example": {
+    "hanzi": "形式相似",
+    "pinyin": "xíngshì xiāngsì",
+    "vi": "hình thức giống nhau"
+   }
+  },
+  {
+   "hanzi": "想当然",
+   "pinyin": "xiǎngdāngrán",
+   "hanViet": "tưởng đương nhiên",
+   "pos": "Động từ",
+   "vi": "đương nhiên cho rằng",
+   "example": {
+    "hanzi": "想当然地认为",
+    "pinyin": "xiǎngdāngrán de rènwéi",
+    "vi": "đương nhiên cho rằng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "相似 nghĩa là gì?",
+   "options": [
+    "dịch thẳng",
+    "giống nhau",
+    "chuẩn",
+    "đương nhiên cho rằng"
+   ],
+   "answer": 1,
+   "explain": "相似 (xiāngsì): giống nhau."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Uống nước nhớ nguồn\" dịch tự nhiên nhất là:",
+   "options": [
+    "饮水思源",
+    "喝水记得水源",
+    "水源很重要"
+   ],
+   "answer": 0,
+   "explain": "中文里有现成的说法\"饮水思源\"."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi không tìm được thành ngữ tương ứng thì làm gì?",
+   "options": [
+    "Dịch nghĩa, nói rõ ý",
+    "Bỏ không dịch",
+    "Dịch từng chữ"
+   ],
+   "answer": 0,
+   "explain": "找不到对应的，就用意译."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "地道",
+     "chuẩn"
+    ],
+    [
+     "直译",
+     "dịch thẳng"
+    ],
+    [
+     "相似",
+     "giống nhau"
+    ],
+    [
+     "意译",
+     "dịch nghĩa"
+    ]
+   ],
+   "explain": "地道 chuẩn · 直译 dịch thẳng · 相似 giống nhau · 意译 dịch nghĩa."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Có công mài sắt, có ngày nên kim\" tương ứng với:",
+   "options": [
+    "只要功夫深，铁杵磨成针",
+    "饮水思源",
+    "画蛇添足"
+   ],
+   "answer": 0,
+   "explain": "正好对应\"只要功夫深，铁杵磨成针\"."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "不要",
+   "after": "地下结论。",
+   "options": [
+    "想当然",
+    "理所当然",
+    "自然而然"
+   ],
+   "answer": 0,
+   "vi": "Đừng đương nhiên mà kết luận.",
+   "explain": "想当然地 + V."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个词",
+    "正好对应",
+    "中文的缘分"
+   ],
+   "vi": "Từ này vừa hay tương ứng với \"duyên phận\" trong tiếng Trung.",
+   "explain": "正好对应 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "现成",
+   "answer": "xiànchéng",
+   "vi": "có sẵn",
+   "explain": "现成 đọc là xiànchéng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "想当然",
+   "answer": "xiǎngdāngrán",
+   "vi": "đương nhiên cho rằng",
+   "explain": "想当然 đọc là xiǎngdāngrán."
+  }
+ ]
+}

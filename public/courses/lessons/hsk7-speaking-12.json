@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-12",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 12,
+ "title": "Tranh biện: chất vấn",
+ "desc": "Phần chất vấn (质询) trong tranh biện: đặt câu hỏi ngắn, chỉ ra mâu thuẫn, yêu cầu trả lời có/không, giữ lịch sự và kiểm soát thời gian.",
+ "grammar": "辩论 · 质询",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "现在是质询环节。我是反方，我来问你。\"请问对方辩友，学生真的都知道自己需要什么吗？\"",
+   "pinyin": "Xiànzài shì zhìxún huánjié. Wǒ shì fǎnfāng, wǒ lái wèn nǐ. \"Qǐngwèn duìfāng biànyǒu, xuésheng zhēn de dōu zhīdào zìjǐ xūyào shénme ma?\"",
+   "vi": "Giờ là phần chất vấn. Mình là phe phản đối, mình hỏi cậu. \"Xin hỏi bạn tranh biện phe bên kia, sinh viên có thật sự đều biết mình cần gì không?\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"不一定都知道，但大学的意义正是帮助他们探索。\"",
+   "pinyin": "\"Bù yídìng dōu zhīdào, dàn dàxué de yìyì zhèng shì bāngzhù tāmen tànsuǒ.\"",
+   "vi": "\"Không nhất thiết đều biết, nhưng ý nghĩa của đại học chính là giúp họ khám phá.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "\"好，您承认学生不一定知道。那如果没有必修课，他们靠什么打好基础？\"",
+   "pinyin": "\"Hǎo, nín chéngrèn xuésheng bù yídìng zhīdào. Nà rúguǒ méiyǒu bìxiūkè, tāmen kào shénme dǎ hǎo jīchǔ?\"",
+   "vi": "\"Được, bạn thừa nhận sinh viên chưa chắc biết. Vậy nếu không có môn bắt buộc, họ dựa vào đâu để xây nền tảng?\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "哎呀，我被你绕进去了。",
+   "pinyin": "Āiyā, wǒ bèi nǐ rào jìnqù le.",
+   "vi": "Ối, mình bị cậu dắt vào bẫy rồi."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "这就是质询的技巧：先让对方承认一个小前提，再指出矛盾。",
+   "pinyin": "Zhè jiùshì zhìxún de jìqiǎo: xiān ràng duìfāng chéngrèn yí ge xiǎo qiántí, zài zhǐchū máodùn.",
+   "vi": "Đó là kỹ thuật chất vấn: cho đối phương thừa nhận một tiền đề nhỏ trước, rồi chỉ ra mâu thuẫn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那被问的时候怎么办？",
+   "pinyin": "Nà bèi wèn de shíhou zěnme bàn?",
+   "vi": "Thế khi bị hỏi thì làm sao?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "不要被对方的问题框住，可以说\"这个问题的前提本身值得商榷\"。",
+   "pinyin": "Búyào bèi duìfāng de wèntí kuàng zhù, kěyǐ shuō \"zhège wèntí de qiántí běnshēn zhíde shāngquè\".",
+   "vi": "Đừng để câu hỏi của đối phương đóng khung mình, có thể nói \"bản thân tiền đề của câu hỏi này còn đáng bàn\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。问的时候要简短，答的时候要跳出陷阱。",
+   "pinyin": "Míngbai le. Wèn de shíhou yào jiǎnduǎn, dá de shíhou yào tiàochū xiànjǐng.",
+   "vi": "Hiểu rồi. Khi hỏi phải ngắn gọn, khi trả lời phải thoát khỏi bẫy."
+  }
+ ],
+ "lecture": [
+  "Mở đầu câu hỏi: 请问对方辩友……; yêu cầu trả lời ngắn: 请您用\"是\"或\"不是\"回答.",
+  "Kỹ thuật: cho đối phương thừa nhận tiền đề nhỏ (您承认……) → chỉ ra mâu thuẫn (那……怎么解释？).",
+  "Khi bị chất vấn: 这个问题的前提本身值得商榷 / 您的问题混淆了两个概念 (câu hỏi của bạn nhập nhằng hai khái niệm).",
+  "Lịch sự: dùng 您, 对方辩友; không ngắt lời quá thô; giữ câu hỏi ngắn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bạn đã thừa nhận… vậy",
+   "formula": "您承认 + A。那 + câu hỏi chỉ ra mâu thuẫn？",
+   "examples": [
+    {
+     "hanzi": "您承认网络有风险。那为什么还要让孩子随意上网？",
+     "pinyin": "Nín chéngrèn wǎngluò yǒu fēngxiǎn. Nà wèishénme hái yào ràng háizi suíyì shàngwǎng?",
+     "vi": "Bạn thừa nhận mạng có rủi ro. Vậy sao còn để trẻ tùy ý lên mạng?"
+    },
+    {
+     "hanzi": "您承认成本很高。那这个方案怎么推广？",
+     "pinyin": "Nín chéngrèn chéngběn hěn gāo. Nà zhège fāng'àn zěnme tuīguǎng?",
+     "vi": "Bạn thừa nhận chi phí cao. Vậy phương án này phổ biến thế nào?"
+    }
+   ]
+  },
+  {
+   "title": "Còn đáng bàn",
+   "formula": "A + 本身 + 值得商榷",
+   "examples": [
+    {
+     "hanzi": "这个结论本身值得商榷。",
+     "pinyin": "Zhège jiélùn běnshēn zhíde shāngquè.",
+     "vi": "Bản thân kết luận này còn đáng bàn."
+    },
+    {
+     "hanzi": "对方的数据来源值得商榷。",
+     "pinyin": "Duìfāng de shùjù láiyuán zhíde shāngquè.",
+     "vi": "Nguồn số liệu của phe bạn còn đáng bàn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "质询 = chất vấn; 辩友 = bạn tranh biện; 商榷 = bàn bạc, đáng xem xét lại; 陷阱 = cái bẫy."
+ ],
+ "vocab": [
+  {
+   "hanzi": "质询",
+   "pinyin": "zhìxún",
+   "hanViet": "chất tuân",
+   "pos": "Động từ",
+   "vi": "chất vấn",
+   "example": {
+    "hanzi": "质询环节",
+    "pinyin": "zhìxún huánjié",
+    "vi": "phần chất vấn"
+   }
+  },
+  {
+   "hanzi": "反方",
+   "pinyin": "fǎnfāng",
+   "hanViet": "phản phương",
+   "pos": "Danh từ",
+   "vi": "phe phản đối",
+   "example": {
+    "hanzi": "反方观点",
+    "pinyin": "fǎnfāng guāndiǎn",
+    "vi": "quan điểm phe phản đối"
+   }
+  },
+  {
+   "hanzi": "辩友",
+   "pinyin": "biànyǒu",
+   "hanViet": "biện hữu",
+   "pos": "Danh từ",
+   "vi": "bạn tranh biện",
+   "example": {
+    "hanzi": "对方辩友",
+    "pinyin": "duìfāng biànyǒu",
+    "vi": "bạn tranh biện phe bên kia"
+   }
+  },
+  {
+   "hanzi": "探索",
+   "pinyin": "tànsuǒ",
+   "hanViet": "thám sách",
+   "pos": "Động từ",
+   "vi": "khám phá",
+   "example": {
+    "hanzi": "探索未知",
+    "pinyin": "tànsuǒ wèizhī",
+    "vi": "khám phá điều chưa biết"
+   }
+  },
+  {
+   "hanzi": "前提",
+   "pinyin": "qiántí",
+   "hanViet": "tiền đề",
+   "pos": "Danh từ",
+   "vi": "tiền đề",
+   "example": {
+    "hanzi": "基本前提",
+    "pinyin": "jīběn qiántí",
+    "vi": "tiền đề cơ bản"
+   }
+  },
+  {
+   "hanzi": "商榷",
+   "pinyin": "shāngquè",
+   "hanViet": "thương xác",
+   "pos": "Động từ",
+   "vi": "bàn bạc thêm",
+   "example": {
+    "hanzi": "值得商榷",
+    "pinyin": "zhíde shāngquè",
+    "vi": "còn đáng bàn"
+   }
+  },
+  {
+   "hanzi": "陷阱",
+   "pinyin": "xiànjǐng",
+   "hanViet": "hãm tỉnh",
+   "pos": "Danh từ",
+   "vi": "cái bẫy",
+   "example": {
+    "hanzi": "语言陷阱",
+    "pinyin": "yǔyán xiànjǐng",
+    "vi": "bẫy ngôn từ"
+   }
+  },
+  {
+   "hanzi": "简短",
+   "pinyin": "jiǎnduǎn",
+   "hanViet": "giản đoản",
+   "pos": "Tính từ",
+   "vi": "ngắn gọn",
+   "example": {
+    "hanzi": "简短发言",
+    "pinyin": "jiǎnduǎn fāyán",
+    "vi": "phát biểu ngắn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Kỹ thuật chất vấn theo Vương Đào là gì?",
+   "audio": "先让对方承认一个小前提，再指出矛盾。",
+   "options": [
+    "Nói thật to",
+    "Cho đối phương thừa nhận tiền đề nhỏ rồi chỉ ra mâu thuẫn",
+    "Hỏi thật nhiều câu"
+   ],
+   "answer": 1,
+   "explain": "先承认小前提，再指出矛盾."
+  },
+  {
+   "type": "choice",
+   "prompt": "反方 nghĩa là gì?",
+   "options": [
+    "bàn bạc thêm",
+    "cái bẫy",
+    "phe phản đối",
+    "tiền đề"
+   ],
+   "answer": 2,
+   "explain": "反方 (fǎnfāng): phe phản đối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Bị hỏi một câu có tiền đề sai, bạn đáp:",
+   "options": [
+    "这个问题的前提本身值得商榷。",
+    "是的，您说得对。",
+    "我不回答。"
+   ],
+   "answer": 0,
+   "explain": "Thoát khỏi khung của câu hỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi chất vấn, câu hỏi nên thế nào?",
+   "options": [
+    "Ngắn gọn",
+    "Dài và chi tiết",
+    "Càng khó hiểu càng tốt"
+   ],
+   "answer": 0,
+   "explain": "问的时候要简短."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "前提",
+     "tiền đề"
+    ],
+    [
+     "质询",
+     "chất vấn"
+    ],
+    [
+     "辩友",
+     "bạn tranh biện"
+    ],
+    [
+     "探索",
+     "khám phá"
+    ]
+   ],
+   "explain": "前提 tiền đề · 质询 chất vấn · 辩友 bạn tranh biện · 探索 khám phá."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "对方的",
+    "数据来源",
+    "值得",
+    "商榷"
+   ],
+   "vi": "Nguồn số liệu của phe bạn còn đáng bàn.",
+   "explain": "值得商榷."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "陷阱",
+   "answer": "xiànjǐng",
+   "vi": "cái bẫy",
+   "explain": "陷阱 đọc là xiànjǐng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "现在是质询环节。我是反方，我来问你。\"请问对方辩友，学生真的都知道自己需要什么吗？\"",
+   "pinyin": "Xiànzài shì zhìxún huánjié. Wǒ shì fǎnfāng, wǒ lái wèn nǐ. \"Qǐngwèn duìfāng biànyǒu, xuésheng zhēn de dōu zhīdào zìjǐ xūyào shénme ma?\"",
+   "vi": "Giờ là phần chất vấn. Mình là phe phản đối, mình hỏi cậu. \"Xin hỏi bạn tranh biện phe bên kia, sinh viên có thật sự đều biết mình cần gì không?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"好，您承认学生不一定知道。那如果没有必修课，他们靠什么打好基础？\"",
+   "pinyin": "\"Hǎo, nín chéngrèn xuésheng bù yídìng zhīdào. Nà rúguǒ méiyǒu bìxiūkè, tāmen kào shénme dǎ hǎo jīchǔ?\"",
+   "vi": "\"Được, bạn thừa nhận sinh viên chưa chắc biết. Vậy nếu không có môn bắt buộc, họ dựa vào đâu để xây nền tảng?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不要被对方的问题框住，可以说\"这个问题的前提本身值得商榷\"。",
+   "pinyin": "Búyào bèi duìfāng de wèntí kuàng zhù, kěyǐ shuō \"zhège wèntí de qiántí běnshēn zhíde shāngquè\".",
+   "vi": "Đừng để câu hỏi của đối phương đóng khung mình, có thể nói \"bản thân tiền đề của câu hỏi này còn đáng bàn\"."
+  }
+ ]
+}

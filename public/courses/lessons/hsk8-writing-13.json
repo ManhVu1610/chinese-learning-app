@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-13",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 13,
+ "title": "Ôn: viết về biểu đồ",
+ "desc": "Ôn tổng hợp viết biểu đồ HSK 8: phân tích một đề hai biểu đồ, lập dàn ý ba phần và viết câu mở, câu xu hướng, câu liên hệ, câu dự đoán.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "综合练习：图一是某市二〇二〇年至二〇二五年外卖订单量，图二是同期塑料垃圾产生量。你先列提纲。",
+   "pinyin": "Zōnghé liànxí: tú yī shì mǒu shì èr líng èr líng nián zhì èr líng èr wǔ nián wàimài dìngdān liàng, tú èr shì tóngqī sùliào lājī chǎnshēng liàng. Nǐ xiān liè tígāng.",
+   "vi": "Bài tổng hợp: biểu đồ 1 là lượng đơn đồ ăn giao tận nơi của một thành phố từ 2020 đến 2025, biểu đồ 2 là lượng rác nhựa phát sinh cùng kỳ. Em lập dàn ý trước."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "第一段概括：\"两图分别反映了该市外卖订单量与塑料垃圾产生量的变化情况。\"",
+   "pinyin": "Dì yī duàn gàikuò: \"Liǎng tú fēnbié fǎnyìng le gāi shì wàimài dìngdān liàng yǔ sùliào lājī chǎnshēng liàng de biànhuà qíngkuàng.\"",
+   "vi": "Đoạn một khái quát: \"Hai biểu đồ lần lượt phản ánh sự thay đổi lượng đơn giao đồ ăn và lượng rác nhựa phát sinh của thành phố.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好。第二段写趋势和关联。",
+   "pinyin": "Hǎo. Dì èr duàn xiě qūshì hé guānlián.",
+   "vi": "Tốt. Đoạn hai viết xu hướng và mối liên hệ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"订单量五年间增长近两倍，塑料垃圾同步攀升，二者呈明显正相关，这在一定程度上说明外卖包装是塑料垃圾的重要来源。\"",
+   "pinyin": "\"Dìngdān liàng wǔ nián jiān zēngzhǎng jìn liǎng bèi, sùliào lājī tóngbù pānshēng, èr zhě chéng míngxiǎn zhèng xiāngguān, zhè zài yídìng chéngdù shang shuōmíng wàimài bāozhuāng shì sùliào lājī de zhòngyào láiyuán.\"",
+   "vi": "\"Lượng đơn trong năm năm tăng gần hai lần, rác nhựa đồng thời tăng vọt, hai bên tương quan thuận rõ rệt, điều này ở mức độ nhất định cho thấy bao bì đồ ăn giao là nguồn rác nhựa quan trọng.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "非常好，措辞也很谨慎。最后一段呢？",
+   "pinyin": "Fēicháng hǎo, cuòcí yě hěn jǐnshèn. Zuìhòu yí duàn ne?",
+   "vi": "Rất tốt, dùng từ cũng thận trọng. Còn đoạn cuối?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"若不加以控制，塑料污染或将进一步加剧。针对这一问题，平台可推广可降解餐盒，消费者亦应减少一次性餐具的使用。\"",
+   "pinyin": "\"Ruò bù jiāyǐ kòngzhì, sùliào wūrǎn huò jiāng jìn yí bù jiājù. Zhēnduì zhè yí wèntí, píngtái kě tuīguǎng kě jiàngjiě cānhé, xiāofèizhě yì yīng jiǎnshǎo yícìxìng cānjù de shǐyòng.\"",
+   "vi": "\"Nếu không kiểm soát, ô nhiễm nhựa có thể sẽ trầm trọng thêm. Nhắm vào vấn đề này, nền tảng có thể phổ biến hộp ăn phân hủy được, người tiêu dùng cũng nên giảm dùng dụng cụ ăn một lần.\""
+  }
+ ],
+ "lecture": [
+  "Đoạn 1: khái quát chủ đề hai biểu đồ (两图分别反映了……).",
+  "Đoạn 2: xu hướng + liên hệ thận trọng (同步攀升, 呈正相关, 在一定程度上说明).",
+  "Đoạn 3: dự đoán (若……或将……) + đề xuất (针对……可/应……).",
+  "Tổng khoảng 200 chữ; số liệu chính xác, từ ngữ văn viết."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lần lượt phản ánh",
+   "formula": "A和B分别反映了……",
+   "examples": [
+    {
+     "hanzi": "两组数据分别反映了男女的消费习惯。",
+     "pinyin": "Liǎng zǔ shùjù fēnbié fǎnyìng le nán nǚ de xiāofèi xíguàn.",
+     "vi": "Hai nhóm số liệu lần lượt phản ánh thói quen tiêu dùng của nam và nữ."
+    }
+   ]
+  },
+  {
+   "title": "Cũng (văn viết)",
+   "formula": "……亦 + V",
+   "examples": [
+    {
+     "hanzi": "此方法亦适用于其他领域。",
+     "pinyin": "Cǐ fāngfǎ yì shìyòng yú qítā lǐngyù.",
+     "vi": "Phương pháp này cũng áp dụng cho lĩnh vực khác."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Dàn ý biểu đồ HSK 8: 概括 → 趋势与关联 → 预测与建议. 亦 = cũng (văn viết); 可降解 = phân hủy được; 一次性 = dùng một lần."
+ ],
+ "vocab": [
+  {
+   "hanzi": "外卖",
+   "pinyin": "wàimài",
+   "hanViet": "ngoại mại",
+   "pos": "Danh từ",
+   "vi": "đồ ăn giao tận nơi",
+   "example": {
+    "hanzi": "点外卖",
+    "pinyin": "diǎn wàimài",
+    "vi": "gọi đồ ăn"
+   }
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "hanViet": "đính đơn",
+   "pos": "Danh từ",
+   "vi": "đơn hàng",
+   "example": {
+    "hanzi": "订单量",
+    "pinyin": "dìngdān liàng",
+    "vi": "lượng đơn"
+   }
+  },
+  {
+   "hanzi": "同期",
+   "pinyin": "tóngqī",
+   "hanViet": "đồng kỳ",
+   "pos": "Danh từ",
+   "vi": "cùng kỳ",
+   "example": {
+    "hanzi": "与去年同期相比",
+    "pinyin": "yǔ qùnián tóngqī xiāngbǐ",
+    "vi": "so với cùng kỳ năm ngoái"
+   }
+  },
+  {
+   "hanzi": "分别",
+   "pinyin": "fēnbié",
+   "hanViet": "phân biệt",
+   "pos": "Phó từ",
+   "vi": "lần lượt, riêng rẽ",
+   "example": {
+    "hanzi": "分别说明",
+    "pinyin": "fēnbié shuōmíng",
+    "vi": "lần lượt giải thích"
+   }
+  },
+  {
+   "hanzi": "来源",
+   "pinyin": "láiyuán",
+   "hanViet": "lai nguyên",
+   "pos": "Danh từ",
+   "vi": "nguồn",
+   "example": {
+    "hanzi": "主要来源",
+    "pinyin": "zhǔyào láiyuán",
+    "vi": "nguồn chính"
+   }
+  },
+  {
+   "hanzi": "降解",
+   "pinyin": "jiàngjiě",
+   "hanViet": "giáng giải",
+   "pos": "Động từ",
+   "vi": "phân hủy",
+   "example": {
+    "hanzi": "可降解材料",
+    "pinyin": "kě jiàngjiě cáiliào",
+    "vi": "vật liệu phân hủy được"
+   }
+  },
+  {
+   "hanzi": "一次性",
+   "pinyin": "yícìxìng",
+   "hanViet": "nhất thứ tính",
+   "pos": "Tính từ",
+   "vi": "dùng một lần",
+   "example": {
+    "hanzi": "一次性筷子",
+    "pinyin": "yícìxìng kuàizi",
+    "vi": "đũa dùng một lần"
+   }
+  },
+  {
+   "hanzi": "亦",
+   "pinyin": "yì",
+   "hanViet": "diệc",
+   "pos": "Phó từ",
+   "vi": "cũng (văn viết)",
+   "example": {
+    "hanzi": "亦是如此",
+    "pinyin": "yì shì rúcǐ",
+    "vi": "cũng như vậy"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "来源 nghĩa là gì?",
+   "options": [
+    "nguồn",
+    "đồ ăn giao tận nơi",
+    "cũng (văn viết)",
+    "lần lượt"
+   ],
+   "answer": 0,
+   "explain": "来源 (láiyuán): nguồn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đoạn một của bài biểu đồ viết gì?",
+   "options": [
+    "Khái quát chủ đề hai biểu đồ",
+    "Đề xuất giải pháp",
+    "Dự đoán tương lai"
+   ],
+   "answer": 0,
+   "explain": "第一段概括."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"这在一定程度上说明……\" thể hiện điều gì?",
+   "options": [
+    "Dùng từ thận trọng",
+    "Kết luận tuyệt đối",
+    "Liệt kê số liệu"
+   ],
+   "answer": 0,
+   "explain": "措辞也很谨慎."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "分别",
+     "lần lượt"
+    ],
+    [
+     "亦",
+     "cũng (văn viết)"
+    ],
+    [
+     "订单",
+     "đơn hàng"
+    ],
+    [
+     "一次性",
+     "dùng một lần"
+    ]
+   ],
+   "explain": "分别 lần lượt · 亦 cũng (văn viết) · 订单 đơn hàng · 一次性 dùng một lần."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đoạn cuối gồm những gì?",
+   "options": [
+    "Dự đoán và đề xuất",
+    "Chỉ số liệu",
+    "Chỉ mở bài"
+   ],
+   "answer": 0,
+   "explain": "若……或将……；针对……可……"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "此方法",
+   "after": "适用于其他领域。",
+   "options": [
+    "亦",
+    "即",
+    "则"
+   ],
+   "answer": 0,
+   "vi": "Phương pháp này cũng áp dụng cho lĩnh vực khác.",
+   "explain": "亦 = cũng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "两图",
+    "分别反映了",
+    "该市的变化情况"
+   ],
+   "vi": "Hai biểu đồ lần lượt phản ánh sự thay đổi của thành phố.",
+   "explain": "分别反映了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "同期",
+   "answer": "tóngqī",
+   "vi": "cùng kỳ",
+   "explain": "同期 đọc là tóngqī."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "外卖",
+   "answer": "wàimài",
+   "vi": "đồ ăn giao tận nơi",
+   "explain": "外卖 đọc là wàimài."
+  }
+ ]
+}

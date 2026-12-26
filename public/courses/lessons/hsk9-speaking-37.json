@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-37",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 37,
+ "title": "Diễn thuyết phổ biến khoa học",
+ "desc": "Diễn thuyết khoa học cho công chúng: biến khái niệm khó thành dễ hiểu bằng so sánh, ví dụ đời thường và câu hỏi gợi tò mò. Luyện: 打个比方, 换句话说, 说白了.",
+ "grammar": "科普演讲",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "科普演讲最难的是什么？",
+   "pinyin": "Kēpǔ yǎnjiǎng zuì nán de shì shénme?",
+   "vi": "Diễn thuyết phổ biến khoa học khó nhất là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "是把专业知识讲得通俗易懂，又不失准确。比如要给中学生讲\"量子纠缠\"。",
+   "pinyin": "Shì bǎ zhuānyè zhīshi jiǎng de tōngsú yì dǒng, yòu bù shī zhǔnquè. Bǐrú yào gěi zhōngxuéshēng jiǎng \"liàngzǐ jiūchán\".",
+   "vi": "Là nói kiến thức chuyên môn cho dễ hiểu mà vẫn không mất chính xác. Ví dụ phải giảng \"rối lượng tử\" cho học sinh trung học."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "你会怎么开头？",
+   "pinyin": "Nǐ huì zěnme kāitóu?",
+   "vi": "Cậu sẽ mở đầu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先抛出一个问题：\"如果你和朋友相隔万里，却能同时知道对方手里拿的是什么，这可能吗？\"",
+   "pinyin": "Xiān pāo chū yí gè wèntí: \"Rúguǒ nǐ hé péngyou xiānggé wàn lǐ, què néng tóngshí zhīdào duìfāng shǒu lǐ ná de shì shénme, zhè kěnéng ma?\"",
+   "vi": "Trước tiên đưa ra một câu hỏi: \"Nếu bạn và bạn mình cách nhau vạn dặm mà vẫn có thể cùng lúc biết người kia cầm gì trong tay, điều đó có thể không?\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "然后怎么解释？",
+   "pinyin": "Ránhòu zěnme jiěshì?",
+   "vi": "Rồi giải thích thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "打个比方：有一双手套，分别装进两个盒子寄到河内和北京。打开一个看到左手，就立刻知道另一个是右手。",
+   "pinyin": "Dǎ gè bǐfang: yǒu yì shuāng shǒutào, fēnbié zhuāng jìn liǎng gè hézi jì dào Hénèi hé Běijīng. Dǎkāi yí gè kàndào zuǒshǒu, jiù lìkè zhīdào lìng yí gè shì yòushǒu.",
+   "vi": "Lấy ví dụ: có một đôi găng tay, cho riêng vào hai hộp gửi đến Hà Nội và Bắc Kinh. Mở một hộp thấy tay trái, lập tức biết hộp kia là tay phải."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "这个比喻准确吗？",
+   "pinyin": "Zhège bǐyù zhǔnquè ma?",
+   "vi": "Phép so sánh này chính xác không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不完全准确，所以我会说明：\"说白了，量子世界比手套更奇妙，在打开之前，结果还没有确定。\"比喻要用，但也要指出它的局限。",
+   "pinyin": "Bù wánquán zhǔnquè, suǒyǐ wǒ huì shuōmíng: \"Shuō bái le, liàngzǐ shìjiè bǐ shǒutào gèng qímiào, zài dǎkāi zhīqián, jiéguǒ hái méiyǒu quèdìng.\" Bǐyù yào yòng, dàn yě yào zhǐchū tā de júxiàn.",
+   "vi": "Không hoàn toàn chính xác, nên mình sẽ nói rõ: \"Nói trắng ra, thế giới lượng tử kỳ diệu hơn găng tay, trước khi mở ra, kết quả còn chưa xác định.\" Phép so sánh nên dùng, nhưng cũng phải chỉ ra giới hạn của nó."
+  }
+ ],
+ "lecture": [
+  "Mục tiêu: 通俗易懂 mà 不失准确.",
+  "Mở đầu bằng câu hỏi gợi tò mò.",
+  "Giải thích bằng ví dụ đời thường: 打个比方.",
+  "Trung thực với giới hạn của phép so sánh: 说白了……"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy ví dụ",
+   "formula": "打个比方，……",
+   "examples": [
+    {
+     "hanzi": "打个比方，大脑就像一台电脑。",
+     "pinyin": "Dǎ gè bǐfang, dànǎo jiù xiàng yì tái diànnǎo.",
+     "vi": "Lấy ví dụ, não bộ giống như một chiếc máy tính."
+    },
+    {
+     "hanzi": "打个比方，经济就像一个人的身体。",
+     "pinyin": "Dǎ gè bǐfang, jīngjì jiù xiàng yí gè rén de shēntǐ.",
+     "vi": "Lấy ví dụ, nền kinh tế giống như cơ thể một con người."
+    }
+   ]
+  },
+  {
+   "title": "Mà vẫn không mất",
+   "formula": "……，又不失 + N",
+   "examples": [
+    {
+     "hanzi": "他的演讲幽默，又不失深度。",
+     "pinyin": "Tā de yǎnjiǎng yōumò, yòu bù shī shēndù.",
+     "vi": "Bài diễn thuyết của anh ấy hài hước mà vẫn không mất chiều sâu."
+    },
+    {
+     "hanzi": "这件衣服简单，又不失优雅。",
+     "pinyin": "Zhè jiàn yīfu jiǎndān, yòu bù shī yōuyǎ.",
+     "vi": "Bộ quần áo này đơn giản mà vẫn không mất vẻ thanh lịch."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "科普 = phổ biến khoa học; 量子纠缠 = rối lượng tử; 说白了 = nói trắng ra."
+ ],
+ "vocab": [
+  {
+   "hanzi": "科普",
+   "pinyin": "kēpǔ",
+   "hanViet": "khoa phổ",
+   "pos": "Danh từ",
+   "vi": "phổ biến khoa học",
+   "example": {
+    "hanzi": "科普读物",
+    "pinyin": "kēpǔ dúwù",
+    "vi": "sách phổ biến khoa học"
+   }
+  },
+  {
+   "hanzi": "通俗易懂",
+   "pinyin": "tōngsú yì dǒng",
+   "hanViet": "thông tục dị đổng",
+   "pos": "Thành ngữ",
+   "vi": "dễ hiểu",
+   "example": {
+    "hanzi": "讲得通俗易懂",
+    "pinyin": "jiǎng de tōngsú yì dǒng",
+    "vi": "giảng dễ hiểu"
+   }
+  },
+  {
+   "hanzi": "量子",
+   "pinyin": "liàngzǐ",
+   "hanViet": "lượng tử",
+   "pos": "Danh từ",
+   "vi": "lượng tử",
+   "example": {
+    "hanzi": "量子计算",
+    "pinyin": "liàngzǐ jìsuàn",
+    "vi": "điện toán lượng tử"
+   }
+  },
+  {
+   "hanzi": "相隔",
+   "pinyin": "xiānggé",
+   "hanViet": "tương cách",
+   "pos": "Động từ",
+   "vi": "cách nhau",
+   "example": {
+    "hanzi": "相隔千里",
+    "pinyin": "xiānggé qiān lǐ",
+    "vi": "cách nhau nghìn dặm"
+   }
+  },
+  {
+   "hanzi": "比喻",
+   "pinyin": "bǐyù",
+   "hanViet": "tỷ dụ",
+   "pos": "Danh từ",
+   "vi": "phép so sánh, ẩn dụ",
+   "example": {
+    "hanzi": "生动的比喻",
+    "pinyin": "shēngdòng de bǐyù",
+    "vi": "phép so sánh sinh động"
+   }
+  },
+  {
+   "hanzi": "奇妙",
+   "pinyin": "qímiào",
+   "hanViet": "kỳ diệu",
+   "pos": "Tính từ",
+   "vi": "kỳ diệu",
+   "example": {
+    "hanzi": "奇妙的世界",
+    "pinyin": "qímiào de shìjiè",
+    "vi": "thế giới kỳ diệu"
+   }
+  },
+  {
+   "hanzi": "局限",
+   "pinyin": "júxiàn",
+   "hanViet": "cục hạn",
+   "pos": "Danh từ",
+   "vi": "giới hạn",
+   "example": {
+    "hanzi": "有局限性",
+    "pinyin": "yǒu júxiàn xìng",
+    "vi": "có tính giới hạn"
+   }
+  },
+  {
+   "hanzi": "说白了",
+   "pinyin": "shuō bái le",
+   "hanViet": "thuyết bạch liễu",
+   "pos": "Cụm từ",
+   "vi": "nói trắng ra",
+   "example": {
+    "hanzi": "说白了就是没钱",
+    "pinyin": "shuō bái le jiù shì méi qián",
+    "vi": "nói trắng ra là không có tiền"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh dùng vật gì để so sánh?",
+   "audio": "打个比方：有一双手套，分别装进两个盒子寄到河内和北京。",
+   "options": [
+    "Một đôi găng tay",
+    "Một đôi giày",
+    "Hai đồng xu"
+   ],
+   "answer": 0,
+   "explain": "一双手套."
+  },
+  {
+   "type": "choice",
+   "prompt": "相隔 nghĩa là gì?",
+   "options": [
+    "phổ biến khoa học",
+    "dễ hiểu",
+    "kỳ diệu",
+    "cách nhau"
+   ],
+   "answer": 3,
+   "explain": "相隔 (xiānggé): cách nhau."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn đưa ra ví dụ so sánh, mở đầu bằng:",
+   "options": [
+    "打个比方",
+    "恕我直言",
+    "据统计"
+   ],
+   "answer": 0,
+   "explain": "打个比方."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Mỹ Linh, khi dùng phép so sánh cần:",
+   "options": [
+    "Chỉ ra giới hạn của nó",
+    "Không bao giờ dùng",
+    "Nói đó là chính xác tuyệt đối"
+   ],
+   "answer": 0,
+   "explain": "也要指出它的局限."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "通俗易懂",
+     "dễ hiểu"
+    ],
+    [
+     "局限",
+     "giới hạn"
+    ],
+    [
+     "说白了",
+     "nói trắng ra"
+    ],
+    [
+     "科普",
+     "phổ biến khoa học"
+    ]
+   ],
+   "explain": "通俗易懂 dễ hiểu · 局限 giới hạn · 说白了 nói trắng ra · 科普 phổ biến khoa học."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他的演讲幽默",
+    "又不失",
+    "深度"
+   ],
+   "vi": "Bài diễn thuyết của anh ấy hài hước mà vẫn không mất chiều sâu.",
+   "explain": "又不失."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "科普",
+   "answer": "kēpǔ",
+   "vi": "phổ biến khoa học",
+   "explain": "科普 đọc là kēpǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "先抛出一个问题：\"如果你和朋友相隔万里，却能同时知道对方手里拿的是什么，这可能吗？\"",
+   "pinyin": "Xiān pāo chū yí gè wèntí: \"Rúguǒ nǐ hé péngyou xiānggé wàn lǐ, què néng tóngshí zhīdào duìfāng shǒu lǐ ná de shì shénme, zhè kěnéng ma?\"",
+   "vi": "Trước tiên đưa ra một câu hỏi: \"Nếu bạn và bạn mình cách nhau vạn dặm mà vẫn có thể cùng lúc biết người kia cầm gì trong tay, điều đó có thể không?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "打个比方：有一双手套，分别装进两个盒子寄到河内和北京。打开一个看到左手，就立刻知道另一个是右手。",
+   "pinyin": "Dǎ gè bǐfang: yǒu yì shuāng shǒutào, fēnbié zhuāng jìn liǎng gè hézi jì dào Hénèi hé Běijīng. Dǎkāi yí gè kàndào zuǒshǒu, jiù lìkè zhīdào lìng yí gè shì yòushǒu.",
+   "vi": "Lấy ví dụ: có một đôi găng tay, cho riêng vào hai hộp gửi đến Hà Nội và Bắc Kinh. Mở một hộp thấy tay trái, lập tức biết hộp kia là tay phải."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不完全准确，所以我会说明：\"说白了，量子世界比手套更奇妙，在打开之前，结果还没有确定。\"比喻要用，但也要指出它的局限。",
+   "pinyin": "Bù wánquán zhǔnquè, suǒyǐ wǒ huì shuōmíng: \"Shuō bái le, liàngzǐ shìjiè bǐ shǒutào gèng qímiào, zài dǎkāi zhīqián, jiéguǒ hái méiyǒu quèdìng.\" Bǐyù yào yòng, dàn yě yào zhǐchū tā de júxiàn.",
+   "vi": "Không hoàn toàn chính xác, nên mình sẽ nói rõ: \"Nói trắng ra, thế giới lượng tử kỳ diệu hơn găng tay, trước khi mở ra, kết quả còn chưa xác định.\" Phép so sánh nên dùng, nhưng cũng phải chỉ ra giới hạn của nó."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-39",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 39,
+ "title": "Diễn thuyết thuyết phục",
+ "desc": "Bài nói thuyết phục: nêu vấn đề gây chú ý, luận điểm – luận cứ, bác bỏ phản đề, lời kêu gọi hành động cụ thể.",
+ "grammar": "说服演讲",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "我要参加一个演讲比赛，题目是“大学生应不应该做志愿者”，我选正方。",
+   "pinyin": "Wǒ yào cānjiā yí gè yǎnjiǎng bǐsài, tímù shì \"dàxuéshēng yīng bu yīnggāi zuò zhìyuànzhě\", wǒ xuǎn zhèngfāng.",
+   "vi": "Mình sắp thi hùng biện, đề là \"Sinh viên có nên làm tình nguyện viên không\", mình chọn phe ủng hộ."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "说服演讲要先抓住听众。你打算怎么开头？",
+   "pinyin": "Shuōfú yǎnjiǎng yào xiān zhuāzhù tīngzhòng. Nǐ dǎsuàn zěnme kāitóu?",
+   "vi": "Bài nói thuyết phục phải thu hút người nghe trước. Cậu định mở đầu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "用一个问题：“在座的各位，有谁在过去一年里，为陌生人做过一件事，而且没有任何回报？”",
+   "pinyin": "Yòng yí gè wèntí: \"Zàizuò de gè wèi, yǒu shéi zài guòqù yì nián lǐ, wèi mòshēngrén zuò guò yí jiàn shì, érqiě méiyǒu rènhé huíbào?\"",
+   "vi": "Dùng một câu hỏi: \"Thưa các bạn đang ngồi đây, có ai trong một năm qua làm một việc cho người lạ mà không nhận bất kỳ đền đáp nào?\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "互动式开场，很好。论据呢？",
+   "pinyin": "Hùdòngshì kāichǎng, hěn hǎo. Lùnjù ne?",
+   "vi": "Mở đầu tương tác, rất tốt. Luận cứ thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "三个论据：做志愿者能培养责任感、积累社会经验、扩大人脉。每个论据我都配一个真实例子。",
+   "pinyin": "Sān gè lùnjù: zuò zhìyuànzhě néng péiyǎng zérèngǎn, jīlěi shèhuì jīngyàn, kuòdà rénmài. Měi gè lùnjù wǒ dōu pèi yí gè zhēnshí lìzi.",
+   "vi": "Ba luận cứ: làm tình nguyện viên giúp rèn trách nhiệm, tích lũy kinh nghiệm xã hội, mở rộng quan hệ. Mỗi luận cứ mình đều kèm một ví dụ thật."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "对方可能会说“会耽误学习”，你怎么回应？",
+   "pinyin": "Duìfāng kěnéng huì shuō \"huì dānwu xuéxí\", nǐ zěnme huíyìng?",
+   "vi": "Đối phương có thể nói \"sẽ ảnh hưởng học tập\", cậu đáp thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“诚然，时间有限，但志愿服务并不等于牺牲学习，关键在于合理安排。很多志愿者的成绩反而更好。”",
+   "pinyin": "\"Chéngrán, shíjiān yǒuxiàn, dàn zhìyuàn fúwù bìng bù děngyú xīshēng xuéxí, guānjiàn zàiyú hélǐ ānpái. Hěn duō zhìyuànzhě de chéngjì fǎn'ér gèng hǎo.\"",
+   "vi": "\"Quả thực, thời gian có hạn, nhưng phục vụ tình nguyện không có nghĩa là hy sinh học tập, mấu chốt là sắp xếp hợp lý. Nhiều tình nguyện viên thành tích còn tốt hơn.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "最后一定要有行动号召。",
+   "pinyin": "Zuìhòu yídìng yào yǒu xíngdòng hàozhào.",
+   "vi": "Cuối cùng nhất định phải có lời kêu gọi hành động."
+  }
+ ],
+ "lecture": [
+  "Mở đầu thu hút: câu hỏi tương tác – 在座的各位，有谁……？",
+  "Luận cứ: 三个论据 + mỗi luận cứ một 真实例子.",
+  "Bác bỏ phản đề: 诚然……，但……并不等于……，关键在于…….",
+  "Kêu gọi: 行动号召 – 从今天开始，让我们……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không đồng nghĩa với",
+   "formula": "A + 并不等于 + B",
+   "examples": [
+    {
+     "hanzi": "有钱并不等于幸福。",
+     "pinyin": "Yǒu qián bìng bù děngyú xìngfú.",
+     "vi": "Có tiền không đồng nghĩa với hạnh phúc."
+    },
+    {
+     "hanzi": "读书多并不等于有智慧。",
+     "pinyin": "Dú shū duō bìng bù děngyú yǒu zhìhuì.",
+     "vi": "Đọc nhiều sách không đồng nghĩa với có trí tuệ."
+    }
+   ]
+  },
+  {
+   "title": "Quả thực…, nhưng…",
+   "formula": "诚然，……，但……",
+   "examples": [
+    {
+     "hanzi": "诚然，这个方法有缺点，但利大于弊。",
+     "pinyin": "Chéngrán, zhège fāngfǎ yǒu quēdiǎn, dàn lì dà yú bì.",
+     "vi": "Quả thực, cách này có nhược điểm, nhưng lợi nhiều hơn hại."
+    },
+    {
+     "hanzi": "诚然，他很年轻，但经验很丰富。",
+     "pinyin": "Chéngrán, tā hěn niánqīng, dàn jīngyàn hěn fēngfù.",
+     "vi": "Quả thực anh ấy còn trẻ, nhưng kinh nghiệm rất phong phú."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "正方 = phe ủng hộ; 论据 = luận cứ; 人脉 = quan hệ, mạng lưới; 诚然 = quả thực; 号召 = kêu gọi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "正方",
+   "pinyin": "zhèngfāng",
+   "hanViet": "chính phương",
+   "pos": "Danh từ",
+   "vi": "phe ủng hộ (tranh biện)",
+   "example": {
+    "hanzi": "正方辩手",
+    "pinyin": "zhèngfāng biànshǒu",
+    "vi": "tranh biện viên phe ủng hộ"
+   }
+  },
+  {
+   "hanzi": "听众",
+   "pinyin": "tīngzhòng",
+   "hanViet": "thính chúng",
+   "pos": "Danh từ",
+   "vi": "người nghe, khán giả",
+   "example": {
+    "hanzi": "吸引听众",
+    "pinyin": "xīyǐn tīngzhòng",
+    "vi": "thu hút người nghe"
+   }
+  },
+  {
+   "hanzi": "在座",
+   "pinyin": "zàizuò",
+   "hanViet": "tại tọa",
+   "pos": "Động từ",
+   "vi": "có mặt, đang ngồi đây",
+   "example": {
+    "hanzi": "在座的各位",
+    "pinyin": "zàizuò de gè wèi",
+    "vi": "các vị đang ngồi đây"
+   }
+  },
+  {
+   "hanzi": "论据",
+   "pinyin": "lùnjù",
+   "hanViet": "luận cứ",
+   "pos": "Danh từ",
+   "vi": "luận cứ",
+   "example": {
+    "hanzi": "充分的论据",
+    "pinyin": "chōngfèn de lùnjù",
+    "vi": "luận cứ đầy đủ"
+   }
+  },
+  {
+   "hanzi": "人脉",
+   "pinyin": "rénmài",
+   "hanViet": "nhân mạch",
+   "pos": "Danh từ",
+   "vi": "mạng lưới quan hệ",
+   "example": {
+    "hanzi": "积累人脉",
+    "pinyin": "jīlěi rénmài",
+    "vi": "tích lũy quan hệ"
+   }
+  },
+  {
+   "hanzi": "耽误",
+   "pinyin": "dānwu",
+   "hanViet": "đam ngộ",
+   "pos": "Động từ",
+   "vi": "làm lỡ, ảnh hưởng",
+   "example": {
+    "hanzi": "耽误时间",
+    "pinyin": "dānwu shíjiān",
+    "vi": "lỡ thời gian"
+   }
+  },
+  {
+   "hanzi": "诚然",
+   "pinyin": "chéngrán",
+   "hanViet": "thành nhiên",
+   "pos": "Liên từ",
+   "vi": "quả thực",
+   "example": {
+    "hanzi": "诚然如此",
+    "pinyin": "chéngrán rúcǐ",
+    "vi": "quả là như vậy"
+   }
+  },
+  {
+   "hanzi": "号召",
+   "pinyin": "hàozhào",
+   "hanViet": "hiệu triệu",
+   "pos": "Động từ",
+   "vi": "kêu gọi",
+   "example": {
+    "hanzi": "响应号召",
+    "pinyin": "xiǎngyìng hàozhào",
+    "vi": "hưởng ứng lời kêu gọi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đề thi hùng biện của Mỹ Linh là gì?",
+   "audio": "我要参加一个演讲比赛，题目是“大学生应不应该做志愿者”，我选正方。",
+   "options": [
+    "Sinh viên có nên làm tình nguyện viên không",
+    "Sinh viên có nên đi làm thêm không",
+    "Có nên học online không"
+   ],
+   "answer": 0,
+   "explain": "大学生应不应该做志愿者."
+  },
+  {
+   "type": "choice",
+   "prompt": "诚然 nghĩa là gì?",
+   "options": [
+    "luận cứ",
+    "có mặt",
+    "quả thực",
+    "làm lỡ"
+   ],
+   "answer": 2,
+   "explain": "诚然 (chéngrán): quả thực."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn bác bỏ phản đề một cách khéo, bạn mở đầu:",
+   "options": [
+    "诚然，……，但……",
+    "你们说的都是错的。",
+    "我不同意，就这样。"
+   ],
+   "answer": 0,
+   "explain": "诚然……但……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh đưa ra mấy luận cứ?",
+   "options": [
+    "3 luận cứ, mỗi luận cứ một ví dụ thật",
+    "1 luận cứ",
+    "5 luận cứ không có ví dụ"
+   ],
+   "answer": 0,
+   "explain": "三个论据，配真实例子."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "论据",
+     "luận cứ"
+    ],
+    [
+     "正方",
+     "phe ủng hộ (tranh biện)"
+    ],
+    [
+     "耽误",
+     "làm lỡ"
+    ],
+    [
+     "听众",
+     "người nghe"
+    ]
+   ],
+   "explain": "论据 luận cứ · 正方 phe ủng hộ (tranh biện) · 耽误 làm lỡ · 听众 người nghe."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "有钱",
+    "并不等于",
+    "幸福"
+   ],
+   "vi": "Có tiền không đồng nghĩa với hạnh phúc.",
+   "explain": "并不等于."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "诚然",
+   "answer": "chéngrán",
+   "vi": "quả thực",
+   "explain": "诚然 đọc là chéngrán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "用一个问题：“在座的各位，有谁在过去一年里，为陌生人做过一件事，而且没有任何回报？”",
+   "pinyin": "Yòng yí gè wèntí: \"Zàizuò de gè wèi, yǒu shéi zài guòqù yì nián lǐ, wèi mòshēngrén zuò guò yí jiàn shì, érqiě méiyǒu rènhé huíbào?\"",
+   "vi": "Dùng một câu hỏi: \"Thưa các bạn đang ngồi đây, có ai trong một năm qua làm một việc cho người lạ mà không nhận bất kỳ đền đáp nào?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "三个论据：做志愿者能培养责任感、积累社会经验、扩大人脉。每个论据我都配一个真实例子。",
+   "pinyin": "Sān gè lùnjù: zuò zhìyuànzhě néng péiyǎng zérèngǎn, jīlěi shèhuì jīngyàn, kuòdà rénmài. Měi gè lùnjù wǒ dōu pèi yí gè zhēnshí lìzi.",
+   "vi": "Ba luận cứ: làm tình nguyện viên giúp rèn trách nhiệm, tích lũy kinh nghiệm xã hội, mở rộng quan hệ. Mỗi luận cứ mình đều kèm một ví dụ thật."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“诚然，时间有限，但志愿服务并不等于牺牲学习，关键在于合理安排。很多志愿者的成绩反而更好。”",
+   "pinyin": "\"Chéngrán, shíjiān yǒuxiàn, dàn zhìyuàn fúwù bìng bù děngyú xīshēng xuéxí, guānjiàn zàiyú hélǐ ānpái. Hěn duō zhìyuànzhě de chéngjì fǎn'ér gèng hǎo.\"",
+   "vi": "\"Quả thực, thời gian có hạn, nhưng phục vụ tình nguyện không có nghĩa là hy sinh học tập, mấu chốt là sắp xếp hợp lý. Nhiều tình nguyện viên thành tích còn tốt hơn.\""
+  }
+ ]
+}

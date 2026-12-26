@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-31",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 31,
+ "title": "Dịch Việt – Trung: câu dài nhiều mệnh đề",
+ "desc": "Học dịch câu tiếng Việt dài nhiều mệnh đề sang tiếng Trung: tách câu, xác định quan hệ logic, sắp xếp lại trật tự và thêm từ nối phù hợp.",
+ "grammar": "长句翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "越南语长句常常一个逗号接一个逗号，直接逐字翻译成中文会显得很乱。",
+   "pinyin": "Yuènányǔ chángjù chángcháng yí gè dòuhào jiē yí gè dòuhào, zhíjiē zhú zì fānyì chéng Zhōngwén huì xiǎnde hěn luàn.",
+   "vi": "Câu dài tiếng Việt thường hết dấu phẩy này đến dấu phẩy khác, dịch thẳng từng chữ sang tiếng Trung sẽ rất rối."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那第一步是不是先理清句子之间的逻辑关系？",
+   "pinyin": "Nà dì yī bù shì bu shì xiān lǐqīng jùzi zhī jiān de luójí guānxì?",
+   "vi": "Vậy bước một có phải trước tiên làm rõ quan hệ logic giữa các câu không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。比如一个越南语长句讲的是：政府投资基础设施，交通更便利，游客增多，当地居民收入提高。这四个分句是什么关系？",
+   "pinyin": "Duì. Bǐrú yí gè Yuènányǔ chángjù jiǎng de shì: zhèngfǔ tóuzī jīchǔ shèshī, jiāotōng gèng biànlì, yóukè zēngduō, dāngdì jūmín shōurù tígāo. Zhè sì gè fēnjù shì shénme guānxì?",
+   "vi": "Đúng. Ví dụ một câu dài tiếng Việt nói: chính phủ đầu tư hạ tầng, giao thông thuận tiện hơn, du khách tăng, thu nhập người dân địa phương nâng cao. Bốn vế câu này có quan hệ gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "是一环扣一环的因果链。我会译成：\"由于政府加大了对基础设施的投资，交通日益便利，游客随之增多，当地居民的收入也因此得到了提高。\"",
+   "pinyin": "Shì yì huán kòu yì huán de yīnguǒ liàn. Wǒ huì yì chéng: \"Yóuyú zhèngfǔ jiā dà le duì jīchǔ shèshī de tóuzī, jiāotōng rìyì biànlì, yóukè suí zhī zēngduō, dāngdì jūmín de shōurù yě yīncǐ dédào le tígāo.\"",
+   "vi": "Là chuỗi nhân quả móc nối nhau. Em sẽ dịch là: \"Do chính phủ tăng đầu tư vào hạ tầng, giao thông ngày càng thuận tiện, du khách theo đó tăng lên, thu nhập người dân địa phương cũng nhờ đó được nâng cao.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "非常好！你加了\"由于\"\"随之\"\"因此\"，逻辑一下子就清楚了。这就是\"显化逻辑\"。",
+   "pinyin": "Fēicháng hǎo! Nǐ jiā le \"yóuyú\" \"suí zhī\" \"yīncǐ\", luójí yíxiàzi jiù qīngchu le. Zhè jiù shì \"xiǎnhuà luójí\".",
+   "vi": "Rất tốt! Em thêm \"由于\", \"随之\", \"因此\", logic lập tức rõ ràng. Đây chính là \"hiển hóa logic\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果句子实在太长，也可以拆成两句，用\"这\"来衔接。",
+   "pinyin": "Rúguǒ jùzi shízài tài cháng, yě kěyǐ chāi chéng liǎng jù, yòng \"zhè\" lái xiánjiē.",
+   "vi": "Nếu câu thật sự quá dài, cũng có thể tách thành hai câu, dùng \"这\" để nối."
+  }
+ ],
+ "lecture": [
+  "Không dịch từng chữ câu dài; trước tiên 理清逻辑 (làm rõ logic).",
+  "Xác định quan hệ: nhân quả, song song, chuyển ý, điều kiện…",
+  "显化逻辑: thêm từ nối 由于, 随之, 因此 mà tiếng Việt ngầm hiểu.",
+  "Câu quá dài thì tách (拆句), dùng 这/此 để nối."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Theo đó",
+   "formula": "……，B随之 + V",
+   "examples": [
+    {
+     "hanzi": "收入增加了，消费随之上升。",
+     "pinyin": "Shōurù zēngjiā le, xiāofèi suí zhī shàngshēng.",
+     "vi": "Thu nhập tăng, tiêu dùng theo đó tăng lên."
+    }
+   ]
+  },
+  {
+   "title": "Nhờ đó được",
+   "formula": "……因此得到了 + V hai âm tiết",
+   "examples": [
+    {
+     "hanzi": "环境因此得到了改善。",
+     "pinyin": "Huánjìng yīncǐ dédào le gǎishàn.",
+     "vi": "Môi trường nhờ đó được cải thiện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "长句 = câu dài; 分句 = vế câu; 理清 = làm rõ; 显化 = làm hiện rõ; 拆句 = tách câu; 一环扣一环 = móc nối nhau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "逗号",
+   "pinyin": "dòuhào",
+   "hanViet": "đậu hiệu",
+   "pos": "Danh từ",
+   "vi": "dấu phẩy",
+   "example": {
+    "hanzi": "加逗号",
+    "pinyin": "jiā dòuhào",
+    "vi": "thêm dấu phẩy"
+   }
+  },
+  {
+   "hanzi": "理清",
+   "pinyin": "lǐqīng",
+   "hanViet": "lý thanh",
+   "pos": "Động từ",
+   "vi": "làm rõ, gỡ rối",
+   "example": {
+    "hanzi": "理清思路",
+    "pinyin": "lǐqīng sīlù",
+    "vi": "làm rõ mạch ý"
+   }
+  },
+  {
+   "hanzi": "基础设施",
+   "pinyin": "jīchǔ shèshī",
+   "hanViet": "cơ sở thiết thi",
+   "pos": "Danh từ",
+   "vi": "cơ sở hạ tầng",
+   "example": {
+    "hanzi": "完善基础设施",
+    "pinyin": "wánshàn jīchǔ shèshī",
+    "vi": "hoàn thiện hạ tầng"
+   }
+  },
+  {
+   "hanzi": "分句",
+   "pinyin": "fēnjù",
+   "hanViet": "phân cú",
+   "pos": "Danh từ",
+   "vi": "vế câu",
+   "example": {
+    "hanzi": "两个分句",
+    "pinyin": "liǎng gè fēnjù",
+    "vi": "hai vế câu"
+   }
+  },
+  {
+   "hanzi": "一环扣一环",
+   "pinyin": "yì huán kòu yì huán",
+   "hanViet": "nhất hoàn khấu nhất hoàn",
+   "pos": "Thành ngữ",
+   "vi": "móc nối nhau",
+   "example": {
+    "hanzi": "情节一环扣一环",
+    "pinyin": "qíngjié yì huán kòu yì huán",
+    "vi": "tình tiết móc nối nhau"
+   }
+  },
+  {
+   "hanzi": "随之",
+   "pinyin": "suí zhī",
+   "hanViet": "tùy chi",
+   "pos": "Phó từ",
+   "vi": "theo đó",
+   "example": {
+    "hanzi": "问题随之而来",
+    "pinyin": "wèntí suí zhī ér lái",
+    "vi": "vấn đề theo đó kéo đến"
+   }
+  },
+  {
+   "hanzi": "显化",
+   "pinyin": "xiǎnhuà",
+   "hanViet": "hiển hóa",
+   "pos": "Động từ",
+   "vi": "làm hiện rõ",
+   "example": {
+    "hanzi": "显化逻辑",
+    "pinyin": "xiǎnhuà luójí",
+    "vi": "hiển hóa logic"
+   }
+  },
+  {
+   "hanzi": "拆",
+   "pinyin": "chāi",
+   "hanViet": "sách",
+   "pos": "Động từ",
+   "vi": "tách, dỡ",
+   "example": {
+    "hanzi": "拆成两句",
+    "pinyin": "chāi chéng liǎng jù",
+    "vi": "tách thành hai câu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "显化 nghĩa là gì?",
+   "options": [
+    "làm hiện rõ",
+    "dấu phẩy",
+    "làm rõ",
+    "cơ sở hạ tầng"
+   ],
+   "answer": 0,
+   "explain": "显化 (xiǎnhuà): làm hiện rõ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước đầu tiên khi dịch câu dài là gì?",
+   "options": [
+    "Làm rõ quan hệ logic giữa các vế",
+    "Dịch từng chữ",
+    "Bỏ bớt vế"
+   ],
+   "answer": 0,
+   "explain": "先理清句子之间的逻辑关系."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bốn vế câu trong ví dụ có quan hệ gì?",
+   "options": [
+    "Chuỗi nhân quả móc nối",
+    "Song song độc lập",
+    "Chuyển ý"
+   ],
+   "answer": 0,
+   "explain": "一环扣一环的因果链."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "一环扣一环",
+     "móc nối nhau"
+    ],
+    [
+     "显化",
+     "làm hiện rõ"
+    ],
+    [
+     "理清",
+     "làm rõ"
+    ],
+    [
+     "随之",
+     "theo đó"
+    ]
+   ],
+   "explain": "一环扣一环 móc nối nhau · 显化 làm hiện rõ · 理清 làm rõ · 随之 theo đó."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"显化逻辑\" là gì?",
+   "options": [
+    "Thêm từ nối mà tiếng Việt ngầm hiểu",
+    "Bỏ hết từ nối",
+    "Đảo ngược câu"
+   ],
+   "answer": 0,
+   "explain": "加了“由于”“随之”“因此”."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "收入增加了，消费",
+   "after": "上升。",
+   "options": [
+    "随之",
+    "由于",
+    "拆成"
+   ],
+   "answer": 0,
+   "vi": "Thu nhập tăng, tiêu dùng theo đó tăng lên.",
+   "explain": "随之 = theo đó."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "当地居民的收入",
+    "也因此",
+    "得到了提高"
+   ],
+   "vi": "Thu nhập người dân địa phương cũng nhờ đó được nâng cao.",
+   "explain": "因此得到了."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "显化",
+   "answer": "xiǎnhuà",
+   "vi": "làm hiện rõ",
+   "explain": "显化 đọc là xiǎnhuà."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "理清",
+   "answer": "lǐqīng",
+   "vi": "làm rõ",
+   "explain": "理清 đọc là lǐqīng."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-14",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 14,
+ "title": "Thuyết phục cấp trên",
+ "desc": "Cách thuyết phục lãnh đạo: chọn thời điểm, đặt vấn đề từ góc độ lợi ích tổ chức, dùng số liệu, lường trước phản bác, đề xuất thử nghiệm.",
+ "grammar": "说服上级",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "我想说服经理让我们部门试行弹性工作制，但他比较保守。",
+   "pinyin": "Wǒ xiǎng shuōfú jīnglǐ ràng wǒmen bùmén shìxíng tánxìng gōngzuòzhì, dàn tā bǐjiào bǎoshǒu.",
+   "vi": "Mình muốn thuyết phục giám đốc cho phòng mình thử chế độ làm việc linh hoạt, nhưng ông ấy khá bảo thủ."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "说服上级，不能只讲员工想要什么，要讲对公司有什么好处。",
+   "pinyin": "Shuōfú shàngjí, bù néng zhǐ jiǎng yuángōng xiǎng yào shénme, yào jiǎng duì gōngsī yǒu shénme hǎochu.",
+   "vi": "Thuyết phục cấp trên, không thể chỉ nói nhân viên muốn gì, phải nói có lợi gì cho công ty."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我这样说：“经理，据我了解，同行业实行弹性工作制的公司，员工离职率平均下降了百分之二十。”",
+   "pinyin": "Nà wǒ zhèyàng shuō: \"Jīnglǐ, jù wǒ liǎojiě, tóng hángyè shíxíng tánxìng gōngzuòzhì de gōngsī, yuángōng lízhílǜ píngjūn xiàjiàng le bǎi fēn zhī èrshí.\"",
+   "vi": "Vậy mình nói thế này: \"Thưa giám đốc, theo tôi được biết, các công ty cùng ngành áp dụng làm việc linh hoạt, tỷ lệ nghỉ việc giảm trung bình 20%.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很好，用数据说话。不过他可能会担心管理困难。",
+   "pinyin": "Hěn hǎo, yòng shùjù shuōhuà. Búguò tā kěnéng huì dānxīn guǎnlǐ kùnnan.",
+   "vi": "Rất tốt, dùng số liệu để nói. Nhưng ông ấy có thể lo khó quản lý."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我可以先打消他的顾虑：“您可能会担心考勤问题，我们可以用项目进度来考核，而不是看坐班时间。”",
+   "pinyin": "Wǒ kěyǐ xiān dǎxiāo tā de gùlǜ: \"Nín kěnéng huì dānxīn kǎoqín wèntí, wǒmen kěyǐ yòng xiàngmù jìndù lái kǎohé, ér bú shì kàn zuòbān shíjiān.\"",
+   "vi": "Mình có thể xóa tan lo ngại trước: \"Có thể ông lo vấn đề chấm công, chúng ta có thể đánh giá theo tiến độ dự án, thay vì xem giờ ngồi văn phòng.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "先把对方的反对意见说出来，再给出解决办法，这招很高明。",
+   "pinyin": "Xiān bǎ duìfāng de fǎnduì yìjiàn shuō chūlái, zài gěi chū jiějué bànfǎ, zhè zhāo hěn gāomíng.",
+   "vi": "Nói ra ý kiến phản đối của đối phương trước, rồi đưa ra cách giải quyết, chiêu này rất cao tay."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后我会降低门槛：“要不我们先在本部门试行三个月，效果不好随时可以叫停。”",
+   "pinyin": "Zuìhòu wǒ huì jiàngdī ménkǎn: \"Yàobù wǒmen xiān zài běn bùmén shìxíng sān gè yuè, xiàoguǒ bù hǎo suíshí kěyǐ jiàotíng.\"",
+   "vi": "Cuối cùng mình sẽ hạ thấp rào cản: \"Hay là chúng ta thử ở phòng mình ba tháng trước, hiệu quả không tốt thì có thể dừng bất cứ lúc nào.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "试行的风险小，领导就更容易点头了。",
+   "pinyin": "Shìxíng de fēngxiǎn xiǎo, lǐngdǎo jiù gèng róngyì diǎntóu le.",
+   "vi": "Thử nghiệm rủi ro thấp, lãnh đạo sẽ dễ gật đầu hơn."
+  }
+ ],
+ "lecture": [
+  "Góc độ lợi ích: 对公司有什么好处 / 有利于提高…… / 能为公司节省…….",
+  "Dùng số liệu: 据我了解 / 同行业……平均下降了…….",
+  "Lường trước phản bác: 您可能会担心……，我们可以…… (打消顾虑).",
+  "Hạ rào cản: 要不我们先试行……，效果不好随时可以叫停."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có thể ông lo…, chúng ta có thể…",
+   "formula": "您可能会担心……，我们可以……",
+   "examples": [
+    {
+     "hanzi": "您可能会担心成本，我们可以分期投入。",
+     "pinyin": "Nín kěnéng huì dānxīn chéngběn, wǒmen kěyǐ fēnqī tóurù.",
+     "vi": "Có thể ông lo về chi phí, chúng ta có thể đầu tư theo từng giai đoạn."
+    },
+    {
+     "hanzi": "您可能会担心效率，我们可以每周汇报进度。",
+     "pinyin": "Nín kěnéng huì dānxīn xiàolǜ, wǒmen kěyǐ měi zhōu huìbào jìndù.",
+     "vi": "Có thể ông lo về hiệu suất, chúng ta có thể báo cáo tiến độ hằng tuần."
+    }
+   ]
+  },
+  {
+   "title": "Hay là (đề nghị nhẹ nhàng)",
+   "formula": "要不 + 我们 + V",
+   "examples": [
+    {
+     "hanzi": "要不我们先试一试？",
+     "pinyin": "Yàobù wǒmen xiān shì yi shì?",
+     "vi": "Hay là chúng ta thử trước?"
+    },
+    {
+     "hanzi": "要不我们改天再谈吧。",
+     "pinyin": "Yàobù wǒmen gǎitiān zài tán ba.",
+     "vi": "Hay là hôm khác chúng ta bàn tiếp nhé."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "弹性工作制 = chế độ làm việc linh hoạt; 离职率 = tỷ lệ nghỉ việc; 顾虑 = lo ngại; 考勤 = chấm công; 门槛 = ngưỡng, rào cản."
+ ],
+ "vocab": [
+  {
+   "hanzi": "说服",
+   "pinyin": "shuōfú",
+   "hanViet": "thuyết phục",
+   "pos": "Động từ",
+   "vi": "thuyết phục",
+   "example": {
+    "hanzi": "说服别人",
+    "pinyin": "shuōfú biérén",
+    "vi": "thuyết phục người khác"
+   }
+  },
+  {
+   "hanzi": "保守",
+   "pinyin": "bǎoshǒu",
+   "hanViet": "bảo thủ",
+   "pos": "Tính từ",
+   "vi": "bảo thủ",
+   "example": {
+    "hanzi": "思想保守",
+    "pinyin": "sīxiǎng bǎoshǒu",
+    "vi": "tư tưởng bảo thủ"
+   }
+  },
+  {
+   "hanzi": "弹性",
+   "pinyin": "tánxìng",
+   "hanViet": "đàn tính",
+   "pos": "Danh từ",
+   "vi": "tính linh hoạt, đàn hồi",
+   "example": {
+    "hanzi": "弹性工作",
+    "pinyin": "tánxìng gōngzuò",
+    "vi": "làm việc linh hoạt"
+   }
+  },
+  {
+   "hanzi": "离职",
+   "pinyin": "lízhí",
+   "hanViet": "ly chức",
+   "pos": "Động từ",
+   "vi": "nghỉ việc",
+   "example": {
+    "hanzi": "离职率",
+    "pinyin": "lízhílǜ",
+    "vi": "tỷ lệ nghỉ việc"
+   }
+  },
+  {
+   "hanzi": "打消",
+   "pinyin": "dǎxiāo",
+   "hanViet": "đả tiêu",
+   "pos": "Động từ",
+   "vi": "xóa bỏ (lo lắng, ý định)",
+   "example": {
+    "hanzi": "打消念头",
+    "pinyin": "dǎxiāo niàntou",
+    "vi": "từ bỏ ý định"
+   }
+  },
+  {
+   "hanzi": "顾虑",
+   "pinyin": "gùlǜ",
+   "hanViet": "cố lự",
+   "pos": "Danh từ",
+   "vi": "lo ngại, băn khoăn",
+   "example": {
+    "hanzi": "消除顾虑",
+    "pinyin": "xiāochú gùlǜ",
+    "vi": "xóa tan lo ngại"
+   }
+  },
+  {
+   "hanzi": "考核",
+   "pinyin": "kǎohé",
+   "hanViet": "khảo hạch",
+   "pos": "Động từ",
+   "vi": "đánh giá, sát hạch",
+   "example": {
+    "hanzi": "绩效考核",
+    "pinyin": "jìxiào kǎohé",
+    "vi": "đánh giá hiệu suất"
+   }
+  },
+  {
+   "hanzi": "门槛",
+   "pinyin": "ménkǎn",
+   "hanViet": "môn hạm",
+   "pos": "Danh từ",
+   "vi": "ngưỡng, rào cản",
+   "example": {
+    "hanzi": "降低门槛",
+    "pinyin": "jiàngdī ménkǎn",
+    "vi": "hạ thấp rào cản"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Các công ty áp dụng làm việc linh hoạt giảm tỷ lệ nghỉ việc bao nhiêu?",
+   "audio": "经理，据我了解，同行业实行弹性工作制的公司，员工离职率平均下降了百分之二十。",
+   "options": [
+    "Trung bình 20%",
+    "Trung bình 2%",
+    "Trung bình 12%"
+   ],
+   "answer": 0,
+   "explain": "平均下降了百分之二十."
+  },
+  {
+   "type": "choice",
+   "prompt": "门槛 nghĩa là gì?",
+   "options": [
+    "ngưỡng",
+    "tính linh hoạt",
+    "bảo thủ",
+    "xóa bỏ (lo lắng"
+   ],
+   "answer": 0,
+   "explain": "门槛 (ménkǎn): ngưỡng, rào cản."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn đề nghị thử nghiệm để lãnh đạo dễ đồng ý, bạn nói:",
+   "options": [
+    "要不我们先试行三个月？",
+    "你必须马上同意。",
+    "别的公司都这样，我们也要。"
+   ],
+   "answer": 0,
+   "explain": "要不我们先试行……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Trịnh Hạo, khi thuyết phục cấp trên nên nhấn mạnh điều gì?",
+   "options": [
+    "Lợi ích cho công ty",
+    "Mong muốn của nhân viên",
+    "Ý kiến cá nhân"
+   ],
+   "answer": 0,
+   "explain": "要讲对公司有什么好处."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "弹性",
+     "tính linh hoạt"
+    ],
+    [
+     "保守",
+     "bảo thủ"
+    ],
+    [
+     "顾虑",
+     "lo ngại"
+    ],
+    [
+     "说服",
+     "thuyết phục"
+    ]
+   ],
+   "explain": "弹性 tính linh hoạt · 保守 bảo thủ · 顾虑 lo ngại · 说服 thuyết phục."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "要不",
+    "我们",
+    "改天再谈吧"
+   ],
+   "vi": "Hay là hôm khác chúng ta bàn tiếp nhé.",
+   "explain": "要不 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "离职",
+   "answer": "lízhí",
+   "vi": "nghỉ việc",
+   "explain": "离职 đọc là lízhí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那我这样说：“经理，据我了解，同行业实行弹性工作制的公司，员工离职率平均下降了百分之二十。”",
+   "pinyin": "Nà wǒ zhèyàng shuō: \"Jīnglǐ, jù wǒ liǎojiě, tóng hángyè shíxíng tánxìng gōngzuòzhì de gōngsī, yuángōng lízhílǜ píngjūn xiàjiàng le bǎi fēn zhī èrshí.\"",
+   "vi": "Vậy mình nói thế này: \"Thưa giám đốc, theo tôi được biết, các công ty cùng ngành áp dụng làm việc linh hoạt, tỷ lệ nghỉ việc giảm trung bình 20%.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我可以先打消他的顾虑：“您可能会担心考勤问题，我们可以用项目进度来考核，而不是看坐班时间。”",
+   "pinyin": "Wǒ kěyǐ xiān dǎxiāo tā de gùlǜ: \"Nín kěnéng huì dānxīn kǎoqín wèntí, wǒmen kěyǐ yòng xiàngmù jìndù lái kǎohé, ér bú shì kàn zuòbān shíjiān.\"",
+   "vi": "Mình có thể xóa tan lo ngại trước: \"Có thể ông lo vấn đề chấm công, chúng ta có thể đánh giá theo tiến độ dự án, thay vì xem giờ ngồi văn phòng.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最后我会降低门槛：“要不我们先在本部门试行三个月，效果不好随时可以叫停。”",
+   "pinyin": "Zuìhòu wǒ huì jiàngdī ménkǎn: \"Yàobù wǒmen xiān zài běn bùmén shìxíng sān gè yuè, xiàoguǒ bù hǎo suíshí kěyǐ jiàotíng.\"",
+   "vi": "Cuối cùng mình sẽ hạ thấp rào cản: \"Hay là chúng ta thử ở phòng mình ba tháng trước, hiệu quả không tốt thì có thể dừng bất cứ lúc nào.\""
+  }
+ ]
+}

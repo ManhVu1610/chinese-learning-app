@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-09",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 9,
+ "title": "Phát biểu bế mạc, tổng kết hội nghị",
+ "desc": "Cấu trúc lời bế mạc: điểm lại kết quả, ghi nhận đóng góp, cảm ơn, nêu hướng tiếp theo, tuyên bố bế mạc.",
+ "grammar": "闭幕总结",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "研讨会快结束了，闭幕词由你来讲。和开幕词有什么不同？",
+   "pinyin": "Yántǎohuì kuài jiéshù le, bìmùcí yóu nǐ lái jiǎng. Hé kāimùcí yǒu shénme bù tóng?",
+   "vi": "Hội thảo sắp kết thúc, diễn văn bế mạc do cậu nói. Khác gì so với diễn văn khai mạc?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "开幕词重在介绍背景，闭幕词重在总结成果。",
+   "pinyin": "Kāimùcí zhòng zài jièshào bèijǐng, bìmùcí zhòng zài zǒngjié chéngguǒ.",
+   "vi": "Diễn văn khai mạc chú trọng giới thiệu bối cảnh, diễn văn bế mạc chú trọng tổng kết thành quả."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "那你怎么开头？",
+   "pinyin": "Nà nǐ zěnme kāitóu?",
+   "vi": "Vậy cậu mở đầu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“为期两天的研讨会即将落下帷幕。两天来，与会代表围绕三大议题进行了深入交流。”",
+   "pinyin": "\"Wéiqī liǎng tiān de yántǎohuì jíjiāng luò xià wéimù. Liǎng tiān lái, yùhuì dàibiǎo wéirào sān dà yìtí jìnxíng le shēnrù jiāoliú.\"",
+   "vi": "\"Hội thảo kéo dài hai ngày sắp khép lại. Trong hai ngày qua, các đại biểu đã trao đổi sâu về ba chủ đề lớn.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "“落下帷幕”这个说法很形象。接着呢？",
+   "pinyin": "\"Luò xià wéimù\" zhège shuōfǎ hěn xíngxiàng. Jiēzhe ne?",
+   "vi": "Cách nói \"hạ màn\" rất hình ảnh. Tiếp theo?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“本次会议共收到论文六十余篇，达成了多项共识。在此，我谨向各位专家和工作人员致以衷心的感谢。”",
+   "pinyin": "\"Běn cì huìyì gòng shōudào lùnwén liùshí yú piān, dáchéng le duō xiàng gòngshí. Zài cǐ, wǒ jǐn xiàng gè wèi zhuānjiā hé gōngzuò rényuán zhìyǐ zhōngxīn de gǎnxiè.\"",
+   "vi": "\"Hội nghị lần này nhận được hơn 60 bài tham luận, đạt được nhiều đồng thuận. Nhân đây, tôi xin gửi lời cảm ơn chân thành tới các chuyên gia và nhân viên.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "最后要展望未来，再宣布闭幕。",
+   "pinyin": "Zuìhòu yào zhǎnwàng wèilái, zài xuānbù bìmù.",
+   "vi": "Cuối cùng phải nhìn về tương lai, rồi tuyên bố bế mạc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“期待明年在胡志明市与大家再次相聚。现在我宣布，本次研讨会圆满闭幕！”",
+   "pinyin": "\"Qīdài míngnián zài Húzhìmíng Shì yǔ dàjiā zàicì xiāngjù. Xiànzài wǒ xuānbù, běn cì yántǎohuì yuánmǎn bìmù!\"",
+   "vi": "\"Mong sang năm được gặp lại mọi người ở TP. Hồ Chí Minh. Bây giờ tôi tuyên bố, hội thảo lần này bế mạc tốt đẹp!\""
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 为期……的……即将落下帷幕 (kéo dài… sắp hạ màn).",
+  "Điểm lại kết quả: ……来，与会代表围绕……进行了深入交流 / 共收到…… / 达成了共识.",
+  "Cảm ơn: 在此，我谨向……致以衷心的感谢.",
+  "Kết thúc: 期待……再次相聚 / 现在我宣布，……圆满闭幕！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kéo dài (thời gian)",
+   "formula": "为期 + thời gian + 的 + N",
+   "examples": [
+    {
+     "hanzi": "为期一周的培训结束了。",
+     "pinyin": "Wéiqī yì zhōu de péixùn jiéshù le.",
+     "vi": "Khóa đào tạo kéo dài một tuần đã kết thúc."
+    },
+    {
+     "hanzi": "这是一次为期三个月的交流项目。",
+     "pinyin": "Zhè shì yí cì wéiqī sān gè yuè de jiāoliú xiàngmù.",
+     "vi": "Đây là dự án giao lưu kéo dài ba tháng."
+    }
+   ]
+  },
+  {
+   "title": "Xin gửi tới",
+   "formula": "向 + N + 致以 + 感谢/问候/敬意",
+   "examples": [
+    {
+     "hanzi": "向全体员工致以诚挚的问候。",
+     "pinyin": "Xiàng quántǐ yuángōng zhìyǐ chéngzhì de wènhòu.",
+     "vi": "Xin gửi lời hỏi thăm chân thành tới toàn thể nhân viên."
+    },
+    {
+     "hanzi": "向各位志愿者致以崇高的敬意。",
+     "pinyin": "Xiàng gè wèi zhìyuànzhě zhìyǐ chónggāo de jìngyì.",
+     "vi": "Xin gửi lòng kính trọng sâu sắc tới các tình nguyện viên."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "闭幕 = bế mạc; 帷幕 = tấm màn; 与会 = dự hội nghị; 共识 = đồng thuận; 致以 = gửi tới."
+ ],
+ "vocab": [
+  {
+   "hanzi": "闭幕",
+   "pinyin": "bìmù",
+   "hanViet": "bế mạc",
+   "pos": "Động từ",
+   "vi": "bế mạc",
+   "example": {
+    "hanzi": "闭幕式",
+    "pinyin": "bìmùshì",
+    "vi": "lễ bế mạc"
+   }
+  },
+  {
+   "hanzi": "为期",
+   "pinyin": "wéiqī",
+   "hanViet": "vi kỳ",
+   "pos": "Động từ",
+   "vi": "kéo dài (trong)",
+   "example": {
+    "hanzi": "为期两天",
+    "pinyin": "wéiqī liǎng tiān",
+    "vi": "kéo dài hai ngày"
+   }
+  },
+  {
+   "hanzi": "帷幕",
+   "pinyin": "wéimù",
+   "hanViet": "duy mạc",
+   "pos": "Danh từ",
+   "vi": "tấm màn",
+   "example": {
+    "hanzi": "拉开帷幕",
+    "pinyin": "lā kāi wéimù",
+    "vi": "mở màn"
+   }
+  },
+  {
+   "hanzi": "与会",
+   "pinyin": "yùhuì",
+   "hanViet": "dự hội",
+   "pos": "Động từ",
+   "vi": "tham dự hội nghị",
+   "example": {
+    "hanzi": "与会代表",
+    "pinyin": "yùhuì dàibiǎo",
+    "vi": "đại biểu dự hội nghị"
+   }
+  },
+  {
+   "hanzi": "议题",
+   "pinyin": "yìtí",
+   "hanViet": "nghị đề",
+   "pos": "Danh từ",
+   "vi": "chủ đề thảo luận",
+   "example": {
+    "hanzi": "主要议题",
+    "pinyin": "zhǔyào yìtí",
+    "vi": "chủ đề chính"
+   }
+  },
+  {
+   "hanzi": "共识",
+   "pinyin": "gòngshí",
+   "hanViet": "cộng thức",
+   "pos": "Danh từ",
+   "vi": "sự đồng thuận",
+   "example": {
+    "hanzi": "达成共识",
+    "pinyin": "dáchéng gòngshí",
+    "vi": "đạt đồng thuận"
+   }
+  },
+  {
+   "hanzi": "衷心",
+   "pinyin": "zhōngxīn",
+   "hanViet": "trung tâm",
+   "pos": "Tính từ",
+   "vi": "chân thành, từ đáy lòng",
+   "example": {
+    "hanzi": "衷心感谢",
+    "pinyin": "zhōngxīn gǎnxiè",
+    "vi": "chân thành cảm ơn"
+   }
+  },
+  {
+   "hanzi": "展望",
+   "pinyin": "zhǎnwàng",
+   "hanViet": "triển vọng",
+   "pos": "Động từ",
+   "vi": "nhìn về tương lai",
+   "example": {
+    "hanzi": "展望未来",
+    "pinyin": "zhǎnwàng wèilái",
+    "vi": "nhìn về tương lai"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hội nghị nhận được bao nhiêu bài tham luận?",
+   "audio": "本次会议共收到论文六十余篇，达成了多项共识。",
+   "options": [
+    "Hơn 60 bài",
+    "Hơn 16 bài",
+    "Hơn 600 bài"
+   ],
+   "answer": 0,
+   "explain": "六十余篇."
+  },
+  {
+   "type": "choice",
+   "prompt": "共识 nghĩa là gì?",
+   "options": [
+    "tấm màn",
+    "bế mạc",
+    "sự đồng thuận",
+    "kéo dài (trong)"
+   ],
+   "answer": 2,
+   "explain": "共识 (gòngshí): sự đồng thuận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Tuyên bố kết thúc hội nghị, bạn nói:",
+   "options": [
+    "现在我宣布，本次会议圆满闭幕！",
+    "会开完了，再见。",
+    "今天就到这儿吧。"
+   ],
+   "answer": 0,
+   "explain": "宣布……圆满闭幕."
+  },
+  {
+   "type": "choice",
+   "prompt": "Diễn văn bế mạc chú trọng điều gì?",
+   "options": [
+    "Tổng kết thành quả",
+    "Giới thiệu bối cảnh",
+    "Giới thiệu khách mời"
+   ],
+   "answer": 0,
+   "explain": "闭幕词重在总结成果."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "展望",
+     "nhìn về tương lai"
+    ],
+    [
+     "与会",
+     "tham dự hội nghị"
+    ],
+    [
+     "衷心",
+     "chân thành"
+    ],
+    [
+     "帷幕",
+     "tấm màn"
+    ]
+   ],
+   "explain": "展望 nhìn về tương lai · 与会 tham dự hội nghị · 衷心 chân thành · 帷幕 tấm màn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "为期一周的",
+    "培训",
+    "结束了"
+   ],
+   "vi": "Khóa đào tạo kéo dài một tuần đã kết thúc.",
+   "explain": "为期 + thời gian."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "展望",
+   "answer": "zhǎnwàng",
+   "vi": "nhìn về tương lai",
+   "explain": "展望 đọc là zhǎnwàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“为期两天的研讨会即将落下帷幕。两天来，与会代表围绕三大议题进行了深入交流。”",
+   "pinyin": "\"Wéiqī liǎng tiān de yántǎohuì jíjiāng luò xià wéimù. Liǎng tiān lái, yùhuì dàibiǎo wéirào sān dà yìtí jìnxíng le shēnrù jiāoliú.\"",
+   "vi": "\"Hội thảo kéo dài hai ngày sắp khép lại. Trong hai ngày qua, các đại biểu đã trao đổi sâu về ba chủ đề lớn.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“本次会议共收到论文六十余篇，达成了多项共识。在此，我谨向各位专家和工作人员致以衷心的感谢。”",
+   "pinyin": "\"Běn cì huìyì gòng shōudào lùnwén liùshí yú piān, dáchéng le duō xiàng gòngshí. Zài cǐ, wǒ jǐn xiàng gè wèi zhuānjiā hé gōngzuò rényuán zhìyǐ zhōngxīn de gǎnxiè.\"",
+   "vi": "\"Hội nghị lần này nhận được hơn 60 bài tham luận, đạt được nhiều đồng thuận. Nhân đây, tôi xin gửi lời cảm ơn chân thành tới các chuyên gia và nhân viên.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“期待明年在胡志明市与大家再次相聚。现在我宣布，本次研讨会圆满闭幕！”",
+   "pinyin": "\"Qīdài míngnián zài Húzhìmíng Shì yǔ dàjiā zàicì xiāngjù. Xiànzài wǒ xuānbù, běn cì yántǎohuì yuánmǎn bìmù!\"",
+   "vi": "\"Mong sang năm được gặp lại mọi người ở TP. Hồ Chí Minh. Bây giờ tôi tuyên bố, hội thảo lần này bế mạc tốt đẹp!\""
+  }
+ ]
+}

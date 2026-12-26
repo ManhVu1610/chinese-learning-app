@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-13",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 13,
+ "title": "Chủ trì cuộc họp khó",
+ "desc": "Chủ trì cuộc họp có tranh cãi: giữ trật tự, ngắt lời khéo léo, kéo cuộc thảo luận về trọng tâm và chốt kết luận. Luyện: 回到正题, 暂且, 归纳一下.",
+ "grammar": "主持难题会议",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "销售部和技术部在会上吵起来了，都说是对方的问题。你是主持人，怎么办？",
+   "pinyin": "Xiāoshòu bù hé jìshù bù zài huì shang chǎo qǐlái le, dōu shuō shì duìfāng de wèntí. Nǐ shì zhǔchírén, zěnme bàn?",
+   "vi": "Phòng kinh doanh và phòng kỹ thuật cãi nhau trong cuộc họp, đều nói là lỗi bên kia. Cậu là người chủ trì, làm sao đây?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"两位的心情我都理解。我们暂且把责任问题放一放，先回到正题：客户的投诉怎么解决。\"",
+   "pinyin": "\"Liǎng wèi de xīnqíng wǒ dōu lǐjiě. Wǒmen zànqiě bǎ zérèn wèntí fàng yí fàng, xiān huí dào zhèngtí: kèhù de tóusù zěnme jiějué.\"",
+   "vi": "\"Tâm trạng của hai vị tôi đều hiểu. Chúng ta tạm gác chuyện trách nhiệm lại, trước hết quay về vấn đề chính: giải quyết khiếu nại của khách hàng thế nào.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "如果有人一直抢话，不让别人说呢？",
+   "pinyin": "Rúguǒ yǒu rén yìzhí qiǎng huà, bú ràng biérén shuō ne?",
+   "vi": "Nếu có người cứ giành lời, không cho người khác nói thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"王经理，您的意见很重要，我已经记下来了。我们也听听技术部的想法，好吗？\"",
+   "pinyin": "\"Wáng jīnglǐ, nín de yìjiàn hěn zhòngyào, wǒ yǐjīng jì xiàlái le. Wǒmen yě tīngting jìshù bù de xiǎngfǎ, hǎo ma?\"",
+   "vi": "\"Giám đốc Vương, ý kiến của anh rất quan trọng, tôi đã ghi lại rồi. Chúng ta cũng nghe ý kiến phòng kỹ thuật nhé?\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "时间快到了，讨论还没结果。",
+   "pinyin": "Shíjiān kuài dào le, tǎolùn hái méi jiéguǒ.",
+   "vi": "Sắp hết giờ rồi mà thảo luận vẫn chưa có kết quả."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"我来归纳一下：大家一致同意三天内给客户答复，分歧在于由谁负责修复。\"",
+   "pinyin": "\"Wǒ lái guīnà yíxià: dàjiā yízhì tóngyì sān tiān nèi gěi kèhù dáfù, fēnqí zàiyú yóu shéi fùzé xiūfù.\"",
+   "vi": "\"Tôi xin tóm lại: mọi người nhất trí trả lời khách trong ba ngày, bất đồng nằm ở việc ai phụ trách khắc phục.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "分歧怎么处理？",
+   "pinyin": "Fēnqí zěnme chǔlǐ?",
+   "vi": "Bất đồng xử lý thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"会后请两位负责人单独沟通，明天上午十点前把方案报给我。今天的会就到这里。\"",
+   "pinyin": "\"Huì hòu qǐng liǎng wèi fùzérén dāndú gōutōng, míngtiān shàngwǔ shí diǎn qián bǎ fāng'àn bào gěi wǒ. Jīntiān de huì jiù dào zhèlǐ.\"",
+   "vi": "\"Sau họp mời hai vị phụ trách trao đổi riêng, trước 10 giờ sáng mai gửi phương án cho tôi. Cuộc họp hôm nay đến đây.\""
+  }
+ ],
+ "lecture": [
+  "Hạ nhiệt: thừa nhận cảm xúc trước (心情我都理解).",
+  "Kéo về trọng tâm: 暂且把……放一放，先回到正题.",
+  "Ngắt lời khéo: ghi nhận ý kiến rồi chuyển lượt cho người khác.",
+  "Chốt: 归纳一下 + giao việc có thời hạn cụ thể."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tạm thời",
+   "formula": "暂且 + V",
+   "examples": [
+    {
+     "hanzi": "这个问题我们暂且不谈。",
+     "pinyin": "Zhège wèntí wǒmen zànqiě bù tán.",
+     "vi": "Vấn đề này chúng ta tạm không bàn."
+    },
+    {
+     "hanzi": "你暂且住在这里，等找到房子再说。",
+     "pinyin": "Nǐ zànqiě zhù zài zhèlǐ, děng zhǎodào fángzi zài shuō.",
+     "vi": "Cậu tạm ở đây, đợi tìm được nhà rồi tính."
+    }
+   ]
+  },
+  {
+   "title": "Điểm mấu chốt nằm ở",
+   "formula": "分歧/问题/关键 + 在于 + ……",
+   "examples": [
+    {
+     "hanzi": "问题的关键在于资金不足。",
+     "pinyin": "Wèntí de guānjiàn zàiyú zījīn bùzú.",
+     "vi": "Mấu chốt vấn đề nằm ở việc thiếu vốn."
+    },
+    {
+     "hanzi": "双方的分歧在于价格。",
+     "pinyin": "Shuāngfāng de fēnqí zàiyú jiàgé.",
+     "vi": "Bất đồng của hai bên nằm ở giá cả."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "正题 = vấn đề chính; 抢话 = giành lời; 归纳 = tóm lại, quy nạp."
+ ],
+ "vocab": [
+  {
+   "hanzi": "主持人",
+   "pinyin": "zhǔchírén",
+   "hanViet": "chủ trì nhân",
+   "pos": "Danh từ",
+   "vi": "người chủ trì",
+   "example": {
+    "hanzi": "会议主持人",
+    "pinyin": "huìyì zhǔchírén",
+    "vi": "người chủ trì hội nghị"
+   }
+  },
+  {
+   "hanzi": "暂且",
+   "pinyin": "zànqiě",
+   "hanViet": "tạm thả",
+   "pos": "Phó từ",
+   "vi": "tạm thời",
+   "example": {
+    "hanzi": "暂且不提",
+    "pinyin": "zànqiě bù tí",
+    "vi": "tạm không nhắc"
+   }
+  },
+  {
+   "hanzi": "正题",
+   "pinyin": "zhèngtí",
+   "hanViet": "chính đề",
+   "pos": "Danh từ",
+   "vi": "vấn đề chính",
+   "example": {
+    "hanzi": "言归正题",
+    "pinyin": "yán guī zhèngtí",
+    "vi": "quay lại vấn đề chính"
+   }
+  },
+  {
+   "hanzi": "投诉",
+   "pinyin": "tóusù",
+   "hanViet": "đầu tố",
+   "pos": "Động từ",
+   "vi": "khiếu nại",
+   "example": {
+    "hanzi": "客户投诉",
+    "pinyin": "kèhù tóusù",
+    "vi": "khách hàng khiếu nại"
+   }
+  },
+  {
+   "hanzi": "抢话",
+   "pinyin": "qiǎng huà",
+   "hanViet": "thương thoại",
+   "pos": "Động từ",
+   "vi": "giành lời",
+   "example": {
+    "hanzi": "别抢话",
+    "pinyin": "bié qiǎng huà",
+    "vi": "đừng giành lời"
+   }
+  },
+  {
+   "hanzi": "归纳",
+   "pinyin": "guīnà",
+   "hanViet": "quy nạp",
+   "pos": "Động từ",
+   "vi": "tóm lại, quy nạp",
+   "example": {
+    "hanzi": "归纳要点",
+    "pinyin": "guīnà yàodiǎn",
+    "vi": "tóm tắt ý chính"
+   }
+  },
+  {
+   "hanzi": "在于",
+   "pinyin": "zàiyú",
+   "hanViet": "tại ư",
+   "pos": "Động từ",
+   "vi": "nằm ở",
+   "example": {
+    "hanzi": "关键在于",
+    "pinyin": "guānjiàn zàiyú",
+    "vi": "mấu chốt nằm ở"
+   }
+  },
+  {
+   "hanzi": "答复",
+   "pinyin": "dáfù",
+   "hanViet": "đáp phục",
+   "pos": "Động từ",
+   "vi": "trả lời chính thức",
+   "example": {
+    "hanzi": "书面答复",
+    "pinyin": "shūmiàn dáfù",
+    "vi": "trả lời bằng văn bản"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mọi người nhất trí điều gì?",
+   "audio": "大家一致同意三天内给客户答复，分歧在于由谁负责修复。",
+   "options": [
+    "Trả lời khách trong ba ngày",
+    "Ai phụ trách khắc phục",
+    "Hủy hợp đồng với khách"
+   ],
+   "answer": 0,
+   "explain": "三天内给客户答复."
+  },
+  {
+   "type": "choice",
+   "prompt": "抢话 nghĩa là gì?",
+   "options": [
+    "giành lời",
+    "người chủ trì",
+    "trả lời chính thức",
+    "khiếu nại"
+   ],
+   "answer": 0,
+   "explain": "抢话 (qiǎng huà): giành lời."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn kéo cuộc họp về vấn đề chính, nói:",
+   "options": [
+    "我们先回到正题",
+    "你们别吵了",
+    "这个会没意义"
+   ],
+   "answer": 0,
+   "explain": "回到正题."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cách xử lý người cứ giành lời:",
+   "options": [
+    "Ghi nhận ý kiến rồi mời bên khác nói",
+    "Bảo họ im lặng",
+    "Bỏ qua và kết thúc họp"
+   ],
+   "answer": 0,
+   "explain": "先肯定，再转给别人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "投诉",
+     "khiếu nại"
+    ],
+    [
+     "答复",
+     "trả lời chính thức"
+    ],
+    [
+     "暂且",
+     "tạm thời"
+    ],
+    [
+     "在于",
+     "nằm ở"
+    ]
+   ],
+   "explain": "投诉 khiếu nại · 答复 trả lời chính thức · 暂且 tạm thời · 在于 nằm ở."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "问题的关键",
+    "在于",
+    "资金不足"
+   ],
+   "vi": "Mấu chốt vấn đề nằm ở việc thiếu vốn.",
+   "explain": "……在于……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "抢话",
+   "answer": "qiǎng huà",
+   "vi": "giành lời",
+   "explain": "抢话 đọc là qiǎng huà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"两位的心情我都理解。我们暂且把责任问题放一放，先回到正题：客户的投诉怎么解决。\"",
+   "pinyin": "\"Liǎng wèi de xīnqíng wǒ dōu lǐjiě. Wǒmen zànqiě bǎ zérèn wèntí fàng yí fàng, xiān huí dào zhèngtí: kèhù de tóusù zěnme jiějué.\"",
+   "vi": "\"Tâm trạng của hai vị tôi đều hiểu. Chúng ta tạm gác chuyện trách nhiệm lại, trước hết quay về vấn đề chính: giải quyết khiếu nại của khách hàng thế nào.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"王经理，您的意见很重要，我已经记下来了。我们也听听技术部的想法，好吗？\"",
+   "pinyin": "\"Wáng jīnglǐ, nín de yìjiàn hěn zhòngyào, wǒ yǐjīng jì xiàlái le. Wǒmen yě tīngting jìshù bù de xiǎngfǎ, hǎo ma?\"",
+   "vi": "\"Giám đốc Vương, ý kiến của anh rất quan trọng, tôi đã ghi lại rồi. Chúng ta cũng nghe ý kiến phòng kỹ thuật nhé?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"会后请两位负责人单独沟通，明天上午十点前把方案报给我。今天的会就到这里。\"",
+   "pinyin": "\"Huì hòu qǐng liǎng wèi fùzérén dāndú gōutōng, míngtiān shàngwǔ shí diǎn qián bǎ fāng'àn bào gěi wǒ. Jīntiān de huì jiù dào zhèlǐ.\"",
+   "vi": "\"Sau họp mời hai vị phụ trách trao đổi riêng, trước 10 giờ sáng mai gửi phương án cho tôi. Cuộc họp hôm nay đến đây.\""
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-42",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 42,
+ "title": "Dẫn chương trình sự kiện",
+ "desc": "Vai trò MC: mở màn, giới thiệu tiết mục và khách mời, lời chuyển tiếp, xử lý sự cố, khép lại chương trình.",
+ "grammar": "主持活动",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "中越文化交流晚会由我们俩主持，我们先对一下串词吧。",
+   "pinyin": "Zhōng Yuè wénhuà jiāoliú wǎnhuì yóu wǒmen liǎ zhǔchí, wǒmen xiān duì yíxià chuàncí ba.",
+   "vi": "Đêm giao lưu văn hóa Trung – Việt do hai chúng ta dẫn, mình duyệt lời dẫn trước nhé."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "好。开场我说：“尊敬的各位来宾，亲爱的朋友们，晚上好！欢迎来到中越文化交流晚会！”",
+   "pinyin": "Hǎo. Kāichǎng wǒ shuō: \"Zūnjìng de gè wèi láibīn, qīn'ài de péngyoumen, wǎnshang hǎo! Huānyíng lái dào Zhōng Yuè wénhuà jiāoliú wǎnhuì!\"",
+   "vi": "Được. Mở màn mình nói: \"Kính thưa quý vị khách quý, các bạn thân mến, chào buổi tối! Chào mừng đến với đêm giao lưu văn hóa Trung – Việt!\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "我接：“今晚，两国青年将用歌声和舞蹈，共同讲述一段跨越山海的友谊。”",
+   "pinyin": "Wǒ jiē: \"Jīnwǎn, liǎng guó qīngnián jiāng yòng gēshēng hé wǔdǎo, gòngtóng jiǎngshù yí duàn kuàyuè shānhǎi de yǒuyì.\"",
+   "vi": "Mình tiếp: \"Tối nay, thanh niên hai nước sẽ dùng lời ca và điệu múa, cùng kể câu chuyện tình hữu nghị vượt núi vượt biển.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "节目之间的串词要自然。比如：“刚才的越南民歌让我们感受到了湄公河的温柔，接下来，让我们一起走进黄土高原，欣赏一段热情的腰鼓表演。”",
+   "pinyin": "Jiémù zhījiān de chuàncí yào zìrán. Bǐrú: \"Gāngcái de Yuènán míngē ràng wǒmen gǎnshòu dào le Méigōng Hé de wēnróu, jiē xiàlái, ràng wǒmen yìqǐ zǒu jìn Huángtǔ Gāoyuán, xīnshǎng yí duàn rèqíng de yāogǔ biǎoyǎn.\"",
+   "vi": "Lời chuyển giữa tiết mục phải tự nhiên. Ví dụ: \"Bài dân ca Việt Nam vừa rồi cho ta cảm nhận sự dịu dàng của sông Mê Kông, tiếp theo, mời mọi người cùng đến cao nguyên Hoàng Thổ thưởng thức màn trống eo sôi động.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "承上启下，很漂亮。万一话筒突然没声音了怎么办？",
+   "pinyin": "Chéng shàng qǐ xià, hěn piàoliang. Wànyī huàtǒng tūrán méi shēngyīn le zěnme bàn?",
+   "vi": "Nối trước mở sau, rất đẹp. Lỡ micro đột nhiên mất tiếng thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "保持微笑，换一个话筒，再幽默地说一句：“看来话筒也被刚才的表演感动得说不出话了。”",
+   "pinyin": "Bǎochí wēixiào, huàn yí gè huàtǒng, zài yōumò de shuō yí jù: \"Kànlái huàtǒng yě bèi gāngcái de biǎoyǎn gǎndòng de shuō bu chū huà le.\"",
+   "vi": "Giữ nụ cười, đổi micro khác, rồi hài hước nói một câu: \"Xem ra micro cũng xúc động vì tiết mục vừa rồi đến nỗi không nói nên lời.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "哈哈，化尴尬为笑声。结尾呢？",
+   "pinyin": "Hāha, huà gāngà wéi xiàoshēng. Jiéwěi ne?",
+   "vi": "Haha, biến ngượng ngùng thành tiếng cười. Kết thúc thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“相聚总是短暂，友谊地久天长。今晚的晚会到此结束，祝大家晚安，我们明年再见！”",
+   "pinyin": "\"Xiāngjù zǒng shì duǎnzàn, yǒuyì dì jiǔ tiān cháng. Jīnwǎn de wǎnhuì dào cǐ jiéshù, zhù dàjiā wǎn'ān, wǒmen míngnián zàijiàn!\"",
+   "vi": "\"Gặp gỡ luôn ngắn ngủi, tình bạn mãi dài lâu. Đêm hội tối nay xin khép lại tại đây, chúc mọi người ngủ ngon, hẹn gặp lại năm sau!\""
+  }
+ ],
+ "lecture": [
+  "Mở màn: 尊敬的各位来宾，亲爱的朋友们，晚上好！欢迎来到…….",
+  "Lời chuyển (串词): 刚才……让我们感受到了……，接下来，让我们……欣赏…….",
+  "Xử lý sự cố: 保持微笑 + câu hài hước – 化尴尬为笑声.",
+  "Kết: 相聚总是短暂，友谊地久天长 / ……到此结束 / 我们……再见！"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Biến A thành B (văn viết)",
+   "formula": "化 + A + 为 + B",
+   "examples": [
+    {
+     "hanzi": "化压力为动力。",
+     "pinyin": "Huà yālì wéi dònglì.",
+     "vi": "Biến áp lực thành động lực."
+    },
+    {
+     "hanzi": "化危机为机遇。",
+     "pinyin": "Huà wēijī wéi jīyù.",
+     "vi": "Biến khủng hoảng thành cơ hội."
+    }
+   ]
+  },
+  {
+   "title": "Lỡ như",
+   "formula": "万一 + tình huống，(S) + 怎么办/就……",
+   "examples": [
+    {
+     "hanzi": "万一下雨，活动就改到室内。",
+     "pinyin": "Wànyī xià yǔ, huódòng jiù gǎi dào shìnèi.",
+     "vi": "Lỡ trời mưa thì hoạt động chuyển vào trong nhà."
+    },
+    {
+     "hanzi": "万一他不来，我们怎么办？",
+     "pinyin": "Wànyī tā bù lái, wǒmen zěnme bàn?",
+     "vi": "Lỡ anh ấy không đến, chúng ta làm sao?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "串词 = lời dẫn chuyển; 晚会 = đêm hội; 腰鼓 = trống eo; 尴尬 = ngượng ngùng; 地久天长 = dài lâu mãi mãi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "串词",
+   "pinyin": "chuàncí",
+   "hanViet": "xuyến từ",
+   "pos": "Danh từ",
+   "vi": "lời dẫn chuyển (MC)",
+   "example": {
+    "hanzi": "主持串词",
+    "pinyin": "zhǔchí chuàncí",
+    "vi": "lời dẫn MC"
+   }
+  },
+  {
+   "hanzi": "晚会",
+   "pinyin": "wǎnhuì",
+   "hanViet": "vãn hội",
+   "pos": "Danh từ",
+   "vi": "đêm hội, dạ hội",
+   "example": {
+    "hanzi": "文艺晚会",
+    "pinyin": "wényì wǎnhuì",
+    "vi": "đêm văn nghệ"
+   }
+  },
+  {
+   "hanzi": "讲述",
+   "pinyin": "jiǎngshù",
+   "hanViet": "giảng thuật",
+   "pos": "Động từ",
+   "vi": "kể lại",
+   "example": {
+    "hanzi": "讲述故事",
+    "pinyin": "jiǎngshù gùshi",
+    "vi": "kể chuyện"
+   }
+  },
+  {
+   "hanzi": "跨越",
+   "pinyin": "kuàyuè",
+   "hanViet": "khóa việt",
+   "pos": "Động từ",
+   "vi": "vượt qua",
+   "example": {
+    "hanzi": "跨越时空",
+    "pinyin": "kuàyuè shíkōng",
+    "vi": "vượt không gian thời gian"
+   }
+  },
+  {
+   "hanzi": "欣赏",
+   "pinyin": "xīnshǎng",
+   "hanViet": "hân thưởng",
+   "pos": "Động từ",
+   "vi": "thưởng thức",
+   "example": {
+    "hanzi": "欣赏表演",
+    "pinyin": "xīnshǎng biǎoyǎn",
+    "vi": "thưởng thức tiết mục"
+   }
+  },
+  {
+   "hanzi": "话筒",
+   "pinyin": "huàtǒng",
+   "hanViet": "thoại đồng",
+   "pos": "Danh từ",
+   "vi": "micro",
+   "example": {
+    "hanzi": "拿起话筒",
+    "pinyin": "ná qǐ huàtǒng",
+    "vi": "cầm micro lên"
+   }
+  },
+  {
+   "hanzi": "尴尬",
+   "pinyin": "gāngà",
+   "hanViet": "giam giới",
+   "pos": "Tính từ",
+   "vi": "ngượng ngùng",
+   "example": {
+    "hanzi": "气氛尴尬",
+    "pinyin": "qìfēn gāngà",
+    "vi": "không khí ngượng ngùng"
+   }
+  },
+  {
+   "hanzi": "短暂",
+   "pinyin": "duǎnzàn",
+   "hanViet": "đoản tạm",
+   "pos": "Tính từ",
+   "vi": "ngắn ngủi",
+   "example": {
+    "hanzi": "短暂的相聚",
+    "pinyin": "duǎnzàn de xiāngjù",
+    "vi": "cuộc gặp ngắn ngủi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Micro mất tiếng, Mỹ Linh xử lý thế nào?",
+   "audio": "保持微笑，换一个话筒，再幽默地说一句。",
+   "options": [
+    "Giữ nụ cười, đổi micro, nói câu hài hước",
+    "Dừng chương trình",
+    "Xin lỗi rồi rời sân khấu"
+   ],
+   "answer": 0,
+   "explain": "保持微笑，换话筒，幽默."
+  },
+  {
+   "type": "choice",
+   "prompt": "欣赏 nghĩa là gì?",
+   "options": [
+    "thưởng thức",
+    "ngắn ngủi",
+    "ngượng ngùng",
+    "vượt qua"
+   ],
+   "answer": 0,
+   "explain": "欣赏 (xīnshǎng): thưởng thức."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Chuyển từ tiết mục Việt sang tiết mục Trung, MC nói:",
+   "options": [
+    "刚才的……让我们感受到了……，接下来，让我们欣赏……",
+    "下一个。",
+    "现在换节目了。"
+   ],
+   "answer": 0,
+   "explain": "串词 tự nhiên, nối trước mở sau."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"化尴尬为笑声\" nghĩa là gì?",
+   "options": [
+    "Biến ngượng ngùng thành tiếng cười",
+    "Làm mọi người ngượng",
+    "Không cười nữa"
+   ],
+   "answer": 0,
+   "explain": "化 A 为 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "晚会",
+     "đêm hội"
+    ],
+    [
+     "尴尬",
+     "ngượng ngùng"
+    ],
+    [
+     "欣赏",
+     "thưởng thức"
+    ],
+    [
+     "跨越",
+     "vượt qua"
+    ]
+   ],
+   "explain": "晚会 đêm hội · 尴尬 ngượng ngùng · 欣赏 thưởng thức · 跨越 vượt qua."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "万一下雨",
+    "活动就",
+    "改到室内"
+   ],
+   "vi": "Lỡ trời mưa thì hoạt động chuyển vào trong nhà.",
+   "explain": "万一……就……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "跨越",
+   "answer": "kuàyuè",
+   "vi": "vượt qua",
+   "explain": "跨越 đọc là kuàyuè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。开场我说：“尊敬的各位来宾，亲爱的朋友们，晚上好！欢迎来到中越文化交流晚会！”",
+   "pinyin": "Hǎo. Kāichǎng wǒ shuō: \"Zūnjìng de gè wèi láibīn, qīn'ài de péngyoumen, wǎnshang hǎo! Huānyíng lái dào Zhōng Yuè wénhuà jiāoliú wǎnhuì!\"",
+   "vi": "Được. Mở màn mình nói: \"Kính thưa quý vị khách quý, các bạn thân mến, chào buổi tối! Chào mừng đến với đêm giao lưu văn hóa Trung – Việt!\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "节目之间的串词要自然。比如：“刚才的越南民歌让我们感受到了湄公河的温柔，接下来，让我们一起走进黄土高原，欣赏一段热情的腰鼓表演。”",
+   "pinyin": "Jiémù zhījiān de chuàncí yào zìrán. Bǐrú: \"Gāngcái de Yuènán míngē ràng wǒmen gǎnshòu dào le Méigōng Hé de wēnróu, jiē xiàlái, ràng wǒmen yìqǐ zǒu jìn Huángtǔ Gāoyuán, xīnshǎng yí duàn rèqíng de yāogǔ biǎoyǎn.\"",
+   "vi": "Lời chuyển giữa tiết mục phải tự nhiên. Ví dụ: \"Bài dân ca Việt Nam vừa rồi cho ta cảm nhận sự dịu dàng của sông Mê Kông, tiếp theo, mời mọi người cùng đến cao nguyên Hoàng Thổ thưởng thức màn trống eo sôi động.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "保持微笑，换一个话筒，再幽默地说一句：“看来话筒也被刚才的表演感动得说不出话了。”",
+   "pinyin": "Bǎochí wēixiào, huàn yí gè huàtǒng, zài yōumò de shuō yí jù: \"Kànlái huàtǒng yě bèi gāngcái de biǎoyǎn gǎndòng de shuō bu chū huà le.\"",
+   "vi": "Giữ nụ cười, đổi micro khác, rồi hài hước nói một câu: \"Xem ra micro cũng xúc động vì tiết mục vừa rồi đến nỗi không nói nên lời.\""
+  }
+ ]
+}

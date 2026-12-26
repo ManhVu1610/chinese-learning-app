@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-36",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 36,
+ "title": "Phiên dịch: câu dài và câu phức",
+ "desc": "Kỹ thuật dịch câu dài: cắt câu, đảo trật tự, gộp ý, chuyển định ngữ dài thành mệnh đề riêng; luyện với câu văn bản chính thức.",
+ "grammar": "长句口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "汉语的定语经常放在名词前面，而且很长，越南语正好相反，这是长句翻译的最大障碍。",
+   "pinyin": "Hànyǔ de dìngyǔ jīngcháng fàng zài míngcí qiánmian, érqiě hěn cháng, Yuènányǔ zhènghǎo xiāngfǎn, zhè shì chángjù fānyì de zuì dà zhàng'ài.",
+   "vi": "Định ngữ tiếng Trung thường đặt trước danh từ và rất dài, tiếng Việt thì ngược lại, đây là trở ngại lớn nhất khi dịch câu dài."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如：“这是一个由中越两国青年共同发起的、旨在保护湄公河生态环境的公益项目。”",
+   "pinyin": "Bǐrú: \"Zhè shì yí gè yóu Zhōng Yuè liǎng guó qīngnián gòngtóng fāqǐ de, zhǐzài bǎohù Méigōng Hé shēngtài huánjìng de gōngyì xiàngmù.\"",
+   "vi": "Ví dụ: \"Đây là một dự án công ích do thanh niên hai nước Trung – Việt cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "你怎么处理？",
+   "pinyin": "Nǐ zěnme chǔlǐ?",
+   "vi": "Cậu xử lý thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先说中心词，再把定语拆开：“Đây là một dự án công ích, do thanh niên hai nước cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.”",
+   "pinyin": "Xiān shuō zhōngxīncí, zài bǎ dìngyǔ chāi kāi: \"Đây là một dự án công ích, do thanh niên hai nước cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.\"",
+   "vi": "Nói từ trung tâm trước, rồi tách định ngữ ra: \"Đây là một dự án công ích, do thanh niên hai nước cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很好，这叫“顺句驱动”，尽量按听到的顺序切分，减少记忆负担。",
+   "pinyin": "Hěn hǎo, zhè jiào \"shùn jù qūdòng\", jǐnliàng àn tīngdào de shùnxù qiēfēn, jiǎnshǎo jìyì fùdān.",
+   "vi": "Rất tốt, đây gọi là \"dịch theo trình tự câu\", cố gắng cắt theo thứ tự nghe được, giảm gánh nặng trí nhớ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那多个分句的长句呢？比如“虽然……但是……，因此……，同时……”。",
+   "pinyin": "Nà duō gè fēnjù de chángjù ne? Bǐrú \"suīrán……dànshì……, yīncǐ……, tóngshí……\".",
+   "vi": "Còn câu dài nhiều phân câu? Như \"tuy… nhưng…, vì vậy…, đồng thời…\"."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "抓住关联词，理清逻辑层次，必要时可以拆成两三个短句来译。",
+   "pinyin": "Zhuāzhù guānliáncí, lǐqīng luójí céngcì, bìyào shí kěyǐ chāi chéng liǎng sān gè duǎnjù lái yì.",
+   "vi": "Nắm từ nối, làm rõ tầng logic, khi cần có thể tách thành hai ba câu ngắn để dịch."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "总之，长句不可怕，化整为零就行了。",
+   "pinyin": "Zǒngzhī, chángjù bù kěpà, huà zhěng wéi líng jiù xíng le.",
+   "vi": "Tóm lại, câu dài không đáng sợ, chia nhỏ ra là được."
+  }
+ ],
+ "lecture": [
+  "Khác biệt: định ngữ tiếng Trung đứng trước danh từ, tiếng Việt đứng sau.",
+  "Kỹ thuật: 先说中心词，再拆定语 / 顺句驱动 (dịch theo trình tự câu).",
+  "Câu nhiều phân câu: 抓住关联词 (từ nối), 理清逻辑层次, 拆成短句.",
+  "Nguyên tắc: 化整为零 (chia nhỏ cái lớn), 减少记忆负担."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Do… cùng khởi xướng",
+   "formula": "由 + N + 共同 + 发起/举办/完成",
+   "examples": [
+    {
+     "hanzi": "这次活动由三所大学共同举办。",
+     "pinyin": "Zhè cì huódòng yóu sān suǒ dàxué gòngtóng jǔbàn.",
+     "vi": "Hoạt động lần này do ba trường đại học cùng tổ chức."
+    },
+    {
+     "hanzi": "这个项目由两国专家共同完成。",
+     "pinyin": "Zhège xiàngmù yóu liǎng guó zhuānjiā gòngtóng wánchéng.",
+     "vi": "Dự án này do chuyên gia hai nước cùng hoàn thành."
+    }
+   ]
+  },
+  {
+   "title": "Tách thành",
+   "formula": "把 + N + 拆成 + số lượng + N",
+   "examples": [
+    {
+     "hanzi": "可以把长句拆成两个短句。",
+     "pinyin": "Kěyǐ bǎ chángjù chāi chéng liǎng gè duǎnjù.",
+     "vi": "Có thể tách câu dài thành hai câu ngắn."
+    },
+    {
+     "hanzi": "把大任务拆成几个小任务。",
+     "pinyin": "Bǎ dà rènwu chāi chéng jǐ gè xiǎo rènwu.",
+     "vi": "Chia nhiệm vụ lớn thành mấy nhiệm vụ nhỏ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "定语 = định ngữ; 中心词 = từ trung tâm; 顺句驱动 = dịch theo trình tự câu; 关联词 = từ nối; 化整为零 = chia nhỏ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "长定语",
+    "pinyin": "cháng dìngyǔ",
+    "vi": "định ngữ dài"
+   }
+  },
+  {
+   "hanzi": "障碍",
+   "pinyin": "zhàng'ài",
+   "hanViet": "chướng ngại",
+   "pos": "Danh từ",
+   "vi": "trở ngại",
+   "example": {
+    "hanzi": "语言障碍",
+    "pinyin": "yǔyán zhàng'ài",
+    "vi": "rào cản ngôn ngữ"
+   }
+  },
+  {
+   "hanzi": "发起",
+   "pinyin": "fāqǐ",
+   "hanViet": "phát khởi",
+   "pos": "Động từ",
+   "vi": "khởi xướng",
+   "example": {
+    "hanzi": "发起活动",
+    "pinyin": "fāqǐ huódòng",
+    "vi": "khởi xướng hoạt động"
+   }
+  },
+  {
+   "hanzi": "公益",
+   "pinyin": "gōngyì",
+   "hanViet": "công ích",
+   "pos": "Danh từ",
+   "vi": "công ích",
+   "example": {
+    "hanzi": "公益项目",
+    "pinyin": "gōngyì xiàngmù",
+    "vi": "dự án công ích"
+   }
+  },
+  {
+   "hanzi": "驱动",
+   "pinyin": "qūdòng",
+   "hanViet": "khu động",
+   "pos": "Động từ",
+   "vi": "thúc đẩy, dẫn dắt",
+   "example": {
+    "hanzi": "创新驱动",
+    "pinyin": "chuàngxīn qūdòng",
+    "vi": "sáng tạo dẫn dắt"
+   }
+  },
+  {
+   "hanzi": "切分",
+   "pinyin": "qiēfēn",
+   "hanViet": "thiết phân",
+   "pos": "Động từ",
+   "vi": "cắt, chia",
+   "example": {
+    "hanzi": "切分句子",
+    "pinyin": "qiēfēn jùzi",
+    "vi": "cắt câu"
+   }
+  },
+  {
+   "hanzi": "关联词",
+   "pinyin": "guānliáncí",
+   "hanViet": "quan liên từ",
+   "pos": "Danh từ",
+   "vi": "từ nối",
+   "example": {
+    "hanzi": "使用关联词",
+    "pinyin": "shǐyòng guānliáncí",
+    "vi": "dùng từ nối"
+   }
+  },
+  {
+   "hanzi": "层次",
+   "pinyin": "céngcì",
+   "hanViet": "tầng thứ",
+   "pos": "Danh từ",
+   "vi": "tầng lớp, thứ bậc",
+   "example": {
+    "hanzi": "层次分明",
+    "pinyin": "céngcì fēnmíng",
+    "vi": "tầng lớp rõ ràng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Dự án này do ai khởi xướng?",
+   "audio": "这是一个由中越两国青年共同发起的、旨在保护湄公河生态环境的公益项目。",
+   "options": [
+    "Thanh niên hai nước Trung – Việt",
+    "Chính phủ hai nước",
+    "Một công ty đa quốc gia"
+   ],
+   "answer": 0,
+   "explain": "由中越两国青年共同发起."
+  },
+  {
+   "type": "choice",
+   "prompt": "障碍 nghĩa là gì?",
+   "options": [
+    "thúc đẩy",
+    "cắt",
+    "trở ngại",
+    "từ nối"
+   ],
+   "answer": 2,
+   "explain": "障碍 (zhàng'ài): trở ngại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Gặp câu tiếng Trung có định ngữ rất dài, bạn nên:",
+   "options": [
+    "Nói từ trung tâm trước rồi tách định ngữ",
+    "Dịch từng chữ theo thứ tự",
+    "Bỏ định ngữ đi"
+   ],
+   "answer": 0,
+   "explain": "先说中心词，再把定语拆开."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"化整为零\" nghĩa là gì?",
+   "options": [
+    "Chia nhỏ cái lớn",
+    "Gộp nhiều thành một",
+    "Bỏ hết đi"
+   ],
+   "answer": 0,
+   "explain": "化整为零 = chia nhỏ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "层次",
+     "tầng lớp"
+    ],
+    [
+     "定语",
+     "định ngữ"
+    ],
+    [
+     "障碍",
+     "trở ngại"
+    ],
+    [
+     "关联词",
+     "từ nối"
+    ]
+   ],
+   "explain": "层次 tầng lớp · 定语 định ngữ · 障碍 trở ngại · 关联词 từ nối."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这次活动",
+    "由三所大学",
+    "共同举办"
+   ],
+   "vi": "Hoạt động lần này do ba trường đại học cùng tổ chức.",
+   "explain": "由……共同……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "关联词",
+   "answer": "guānliáncí",
+   "vi": "từ nối",
+   "explain": "关联词 đọc là guānliáncí."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "汉语的定语经常放在名词前面，而且很长，越南语正好相反，这是长句翻译的最大障碍。",
+   "pinyin": "Hànyǔ de dìngyǔ jīngcháng fàng zài míngcí qiánmian, érqiě hěn cháng, Yuènányǔ zhènghǎo xiāngfǎn, zhè shì chángjù fānyì de zuì dà zhàng'ài.",
+   "vi": "Định ngữ tiếng Trung thường đặt trước danh từ và rất dài, tiếng Việt thì ngược lại, đây là trở ngại lớn nhất khi dịch câu dài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "比如：“这是一个由中越两国青年共同发起的、旨在保护湄公河生态环境的公益项目。”",
+   "pinyin": "Bǐrú: \"Zhè shì yí gè yóu Zhōng Yuè liǎng guó qīngnián gòngtóng fāqǐ de, zhǐzài bǎohù Méigōng Hé shēngtài huánjìng de gōngyì xiàngmù.\"",
+   "vi": "Ví dụ: \"Đây là một dự án công ích do thanh niên hai nước Trung – Việt cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "先说中心词，再把定语拆开：“Đây là một dự án công ích, do thanh niên hai nước cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.”",
+   "pinyin": "Xiān shuō zhōngxīncí, zài bǎ dìngyǔ chāi kāi: \"Đây là một dự án công ích, do thanh niên hai nước cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.\"",
+   "vi": "Nói từ trung tâm trước, rồi tách định ngữ ra: \"Đây là một dự án công ích, do thanh niên hai nước cùng khởi xướng, nhằm bảo vệ môi trường sinh thái sông Mê Kông.\""
+  }
+ ]
+}

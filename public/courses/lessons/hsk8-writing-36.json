@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-36",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 36,
+ "title": "Dịch: từ Hán Việt dễ nhầm",
+ "desc": "Học nhận diện \"bẫy từ Hán Việt\" khi dịch Việt – Trung: từ cùng gốc nhưng khác nghĩa, khác sắc thái hoặc khác cách kết hợp.",
+ "grammar": "汉越词陷阱",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "汉越词对越南学习者是优势，也是陷阱。比如越南语说一个人很\"lịch sự\"，你会译成\"历史\"吗？",
+   "pinyin": "Hàn-Yuè cí duì Yuènán xuéxízhě shì yōushì, yě shì xiànjǐng. Bǐrú Yuènányǔ shuō yí gè rén hěn \"lịch sự\", nǐ huì yì chéng \"lìshǐ\" ma?",
+   "vi": "Từ Hán Việt với người học Việt Nam vừa là lợi thế vừa là bẫy. Ví dụ tiếng Việt nói một người rất \"lịch sự\", em có dịch là \"历史\" không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "当然不会，那是\"有礼貌\"。不过有些词更隐蔽，比如越南语的\"bồi dưỡng\"，我以前直接写\"培养\"。",
+   "pinyin": "Dāngrán bú huì, nà shì \"yǒu lǐmào\". Búguò yǒuxiē cí gèng yǐnbì, bǐrú Yuènányǔ de \"bồi dưỡng\", wǒ yǐqián zhíjiē xiě \"péiyǎng\".",
+   "vi": "Tất nhiên không, đó là \"有礼貌\". Nhưng có những từ kín hơn, ví dụ \"bồi dưỡng\" tiếng Việt, trước đây em viết thẳng \"培养\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"bồi dưỡng\"有时对应\"培养\"，有时是\"进修\"，指补充营养时又是\"滋补\"。要根据语境判断。",
+   "pinyin": "\"Bồi dưỡng\" yǒushí duìyìng \"péiyǎng\", yǒushí shì \"jìnxiū\", zhǐ bǔchōng yíngyǎng shí yòu shì \"zībǔ\". Yào gēnjù yǔjìng pànduàn.",
+   "vi": "\"bồi dưỡng\" có khi ứng với \"培养\", có khi là \"进修\", khi chỉ bổ sung dinh dưỡng lại là \"滋补\". Phải dựa vào ngữ cảnh mà phán đoán."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "还有\"phương tiện\"，越南语指交通工具，可中文的\"方便\"完全是另一个意思。",
+   "pinyin": "Hái yǒu \"phương tiện\", Yuènányǔ zhǐ jiāotōng gōngjù, kě Zhōngwén de \"fāngbiàn\" wánquán shì lìng yí gè yìsi.",
+   "vi": "Còn có \"phương tiện\", tiếng Việt chỉ phương tiện giao thông, nhưng \"方便\" tiếng Trung hoàn toàn là nghĩa khác."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。还有感情色彩的差异：越南语的\"tham vọng\"有时是中性的\"抱负\"，中文的\"野心\"却多为贬义。",
+   "pinyin": "Duì. Hái yǒu gǎnqíng sècǎi de chāyì: Yuènányǔ de \"tham vọng\" yǒushí shì zhōngxìng de \"bàofù\", Zhōngwén de \"yěxīn\" què duō wéi biǎnyì.",
+   "vi": "Đúng. Còn có khác biệt sắc thái: \"tham vọng\" tiếng Việt có khi là \"抱负\" trung tính, còn \"野心\" tiếng Trung lại phần nhiều nghĩa xấu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "看来遇到汉越词要多查一步，不能想当然。",
+   "pinyin": "Kànlái yùdào Hàn-Yuè cí yào duō chá yí bù, bù néng xiǎngdāngrán.",
+   "vi": "Xem ra gặp từ Hán Việt phải tra thêm một bước, không được đoán bừa."
+  }
+ ],
+ "lecture": [
+  "Bẫy 1, khác nghĩa hoàn toàn: lịch sự → 有礼貌 (không phải 历史); phương tiện → 交通工具 (không phải 方便).",
+  "Bẫy 2, một từ nhiều cách dịch: bồi dưỡng → 培养/进修/滋补 tùy ngữ cảnh.",
+  "Bẫy 3, khác sắc thái: tham vọng → 抱负 (trung tính) hay 野心 (xấu).",
+  "Nguyên tắc: 根据语境判断, 不能想当然."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có khi … có khi …",
+   "formula": "A有时(是)B，有时(是)C",
+   "examples": [
+    {
+     "hanzi": "他有时坐公交，有时骑车。",
+     "pinyin": "Tā yǒushí zuò gōngjiāo, yǒushí qí chē.",
+     "vi": "Anh ấy có khi đi xe buýt, có khi đạp xe."
+    }
+   ]
+  },
+  {
+   "title": "Không được đoán bừa",
+   "formula": "不能想当然",
+   "examples": [
+    {
+     "hanzi": "做研究不能想当然，要有证据。",
+     "pinyin": "Zuò yánjiū bù néng xiǎngdāngrán, yào yǒu zhèngjù.",
+     "vi": "Làm nghiên cứu không được đoán bừa, phải có bằng chứng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "汉越词 = từ Hán Việt; 隐蔽 = kín đáo, khó thấy; 进修 = bồi dưỡng nghiệp vụ; 滋补 = bồi bổ; 抱负 = hoài bão; 想当然 = đoán bừa."
+ ],
+ "vocab": [
+  {
+   "hanzi": "汉越词",
+   "pinyin": "Hàn-Yuè cí",
+   "hanViet": "Hán Việt từ",
+   "pos": "Danh từ",
+   "vi": "từ Hán Việt",
+   "example": {
+    "hanzi": "学习汉越词",
+    "pinyin": "xuéxí Hàn-Yuè cí",
+    "vi": "học từ Hán Việt"
+   }
+  },
+  {
+   "hanzi": "隐蔽",
+   "pinyin": "yǐnbì",
+   "hanViet": "ẩn tế",
+   "pos": "Tính từ",
+   "vi": "kín đáo, khó nhận ra",
+   "example": {
+    "hanzi": "十分隐蔽",
+    "pinyin": "shífēn yǐnbì",
+    "vi": "rất kín đáo"
+   }
+  },
+  {
+   "hanzi": "进修",
+   "pinyin": "jìnxiū",
+   "hanViet": "tiến tu",
+   "pos": "Động từ",
+   "vi": "bồi dưỡng nghiệp vụ",
+   "example": {
+    "hanzi": "出国进修",
+    "pinyin": "chūguó jìnxiū",
+    "vi": "ra nước ngoài tu nghiệp"
+   }
+  },
+  {
+   "hanzi": "滋补",
+   "pinyin": "zībǔ",
+   "hanViet": "tư bổ",
+   "pos": "Động từ",
+   "vi": "bồi bổ",
+   "example": {
+    "hanzi": "滋补身体",
+    "pinyin": "zībǔ shēntǐ",
+    "vi": "bồi bổ cơ thể"
+   }
+  },
+  {
+   "hanzi": "交通工具",
+   "pinyin": "jiāotōng gōngjù",
+   "hanViet": "giao thông công cụ",
+   "pos": "Danh từ",
+   "vi": "phương tiện giao thông",
+   "example": {
+    "hanzi": "公共交通工具",
+    "pinyin": "gōnggòng jiāotōng gōngjù",
+    "vi": "phương tiện công cộng"
+   }
+  },
+  {
+   "hanzi": "抱负",
+   "pinyin": "bàofù",
+   "hanViet": "bão phụ",
+   "pos": "Danh từ",
+   "vi": "hoài bão",
+   "example": {
+    "hanzi": "远大的抱负",
+    "pinyin": "yuǎndà de bàofù",
+    "vi": "hoài bão lớn"
+   }
+  },
+  {
+   "hanzi": "野心",
+   "pinyin": "yěxīn",
+   "hanViet": "dã tâm",
+   "pos": "Danh từ",
+   "vi": "dã tâm, tham vọng (xấu)",
+   "example": {
+    "hanzi": "野心勃勃",
+    "pinyin": "yěxīn bóbó",
+    "vi": "đầy dã tâm"
+   }
+  },
+  {
+   "hanzi": "想当然",
+   "pinyin": "xiǎngdāngrán",
+   "hanViet": "tưởng đương nhiên",
+   "pos": "Động từ",
+   "vi": "đoán bừa, cho là đương nhiên",
+   "example": {
+    "hanzi": "不能想当然",
+    "pinyin": "bù néng xiǎngdāngrán",
+    "vi": "không được đoán bừa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "隐蔽 nghĩa là gì?",
+   "options": [
+    "phương tiện giao thông",
+    "hoài bão",
+    "kín đáo",
+    "dã tâm"
+   ],
+   "answer": 2,
+   "explain": "隐蔽 (yǐnbì): kín đáo, khó nhận ra."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"lịch sự\" dịch sang tiếng Trung là gì?",
+   "options": [
+    "有礼貌",
+    "历史",
+    "礼物"
+   ],
+   "answer": 0,
+   "explain": "那是“有礼貌”."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"phương tiện\" (giao thông) dịch là gì?",
+   "options": [
+    "交通工具",
+    "方便",
+    "方面"
+   ],
+   "answer": 0,
+   "explain": "越南语指交通工具."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "想当然",
+     "đoán bừa"
+    ],
+    [
+     "汉越词",
+     "từ Hán Việt"
+    ],
+    [
+     "隐蔽",
+     "kín đáo"
+    ],
+    [
+     "野心",
+     "dã tâm"
+    ]
+   ],
+   "explain": "想当然 đoán bừa · 汉越词 từ Hán Việt · 隐蔽 kín đáo · 野心 dã tâm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao \"tham vọng\" không phải lúc nào cũng dịch là \"野心\"?",
+   "options": [
+    "\"野心\" phần nhiều nghĩa xấu, có khi cần \"抱负\" trung tính",
+    "\"野心\" quá dài",
+    "\"野心\" là khẩu ngữ"
+   ],
+   "answer": 0,
+   "explain": "中文的“野心”却多为贬义."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "做研究不能",
+   "after": "，要有证据。",
+   "options": [
+    "想当然",
+    "有礼貌",
+    "滋补"
+   ],
+   "answer": 0,
+   "vi": "Làm nghiên cứu không được đoán bừa, phải có bằng chứng.",
+   "explain": "想当然."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "遇到汉越词",
+    "要多查一步",
+    "不能想当然"
+   ],
+   "vi": "Gặp từ Hán Việt phải tra thêm, không được đoán bừa.",
+   "explain": "不能想当然."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "野心",
+   "answer": "yěxīn",
+   "vi": "dã tâm",
+   "explain": "野心 đọc là yěxīn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "滋补",
+   "answer": "zībǔ",
+   "vi": "bồi bổ",
+   "explain": "滋补 đọc là zībǔ."
+  }
+ ]
+}

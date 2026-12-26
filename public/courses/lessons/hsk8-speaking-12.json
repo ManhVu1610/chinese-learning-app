@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-12",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 12,
+ "title": "Đàm phán: mặc cả và nhượng bộ",
+ "desc": "Kỹ năng mặc cả: đưa ra đề nghị, phản đề nghị, nhượng bộ có điều kiện, trao đổi lợi ích.",
+ "grammar": "谈判 · 让步",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "对方报价每立方米六百美元，比我们的预算高了百分之十五。",
+   "pinyin": "Duìfāng bàojià měi lìfāngmǐ liùbǎi měiyuán, bǐ wǒmen de yùsuàn gāo le bǎi fēn zhī shíwǔ.",
+   "vi": "Đối phương báo giá 600 USD mỗi mét khối, cao hơn ngân sách của ta 15%."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们可以先表示理解，再提出还价：“贵方的质量我们很认可，但这个价格超出了我们的承受范围。”",
+   "pinyin": "Wǒmen kěyǐ xiān biǎoshì lǐjiě, zài tíchū huánjià: \"Guìfāng de zhìliàng wǒmen hěn rènkě, dàn zhège jiàgé chāochū le wǒmen de chéngshòu fànwéi.\"",
+   "vi": "Ta có thể bày tỏ thông cảm trước, rồi trả giá: \"Chất lượng của quý bên chúng tôi rất công nhận, nhưng mức giá này vượt quá khả năng của chúng tôi.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "然后呢？直接砍价？",
+   "pinyin": "Ránhòu ne? Zhíjiē kǎnjià?",
+   "vi": "Sau đó? Mặc cả thẳng?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不，要有条件地让步：“如果我们把订单量增加到每年五千立方米，贵方能否把价格降到五百三十美元？”",
+   "pinyin": "Bù, yào yǒu tiáojiàn de ràngbù: \"Rúguǒ wǒmen bǎ dìngdānliàng zēngjiā dào měi nián wǔqiān lìfāngmǐ, guìfāng néngfǒu bǎ jiàgé jiàng dào wǔbǎi sānshí měiyuán?\"",
+   "vi": "Không, phải nhượng bộ có điều kiện: \"Nếu chúng tôi tăng lượng đặt hàng lên 5.000 mét khối mỗi năm, quý bên có thể hạ giá xuống 530 USD không?\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "以量换价，很聪明。假如他们只肯降到五百六十呢？",
+   "pinyin": "Yǐ liàng huàn jià, hěn cōngming. Jiǎrú tāmen zhǐ kěn jiàng dào wǔbǎi liùshí ne?",
+   "vi": "Lấy số lượng đổi giá, rất thông minh. Nếu họ chỉ chịu hạ đến 560 thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我们可以在别的方面争取利益，比如延长付款期限，或者由对方承担运费。",
+   "pinyin": "Nà wǒmen kěyǐ zài bié de fāngmiàn zhēngqǔ lìyì, bǐrú yáncháng fùkuǎn qīxiàn, huòzhě yóu duìfāng chéngdān yùnfèi.",
+   "vi": "Vậy ta có thể tranh thủ lợi ích ở mặt khác, như kéo dài thời hạn thanh toán, hoặc để đối phương chịu phí vận chuyển."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "对，每一次让步都要换回点什么，不能白白让。",
+   "pinyin": "Duì, měi yí cì ràngbù dōu yào huàn huí diǎn shénme, bù néng báibái ràng.",
+   "vi": "Đúng, mỗi lần nhượng bộ đều phải đổi lại được gì đó, không thể nhượng không."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样双方都有台阶下，才能实现双赢。",
+   "pinyin": "Zhèyàng shuāngfāng dōu yǒu táijiē xià, cái néng shíxiàn shuāngyíng.",
+   "vi": "Như vậy hai bên đều có lối thoát êm đẹp, mới đạt được đôi bên cùng thắng."
+  }
+ ],
+ "lecture": [
+  "Trả giá lịch sự: 我们很认可……，但……超出了我们的承受范围.",
+  "Nhượng bộ có điều kiện: 如果我们……，贵方能否……？ / 以量换价 (lấy lượng đổi giá).",
+  "Trao đổi lợi ích: 延长付款期限, 承担运费, 提供售后服务.",
+  "Nguyên tắc: 每次让步都要换回点什么 / 给对方台阶下 / 双赢."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nếu chúng tôi…, quý bên có thể…?",
+   "formula": "如果我们 + V，贵方能否 + V？",
+   "examples": [
+    {
+     "hanzi": "如果我们提前付款，贵方能否给些折扣？",
+     "pinyin": "Rúguǒ wǒmen tíqián fùkuǎn, guìfāng néngfǒu gěi xiē zhékòu?",
+     "vi": "Nếu chúng tôi thanh toán trước, quý bên có thể giảm giá chút không?"
+    },
+    {
+     "hanzi": "如果我们签三年合同，贵方能否保证价格不变？",
+     "pinyin": "Rúguǒ wǒmen qiān sān nián hétong, guìfāng néngfǒu bǎozhèng jiàgé bú biàn?",
+     "vi": "Nếu chúng tôi ký hợp đồng ba năm, quý bên có đảm bảo giá không đổi không?"
+    }
+   ]
+  },
+  {
+   "title": "Do ai chịu",
+   "formula": "由 + N + 承担/负责 + N",
+   "examples": [
+    {
+     "hanzi": "运费由买方承担。",
+     "pinyin": "Yùnfèi yóu mǎifāng chéngdān.",
+     "vi": "Phí vận chuyển do bên mua chịu."
+    },
+    {
+     "hanzi": "安装由我们公司负责。",
+     "pinyin": "Ānzhuāng yóu wǒmen gōngsī fùzé.",
+     "vi": "Việc lắp đặt do công ty chúng tôi phụ trách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "还价 = trả giá; 砍价 = mặc cả; 以量换价 = lấy lượng đổi giá; 台阶 = bậc thang (lối thoát êm đẹp); 双赢 = đôi bên cùng thắng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "预算",
+   "pinyin": "yùsuàn",
+   "hanViet": "dự toán",
+   "pos": "Danh từ",
+   "vi": "ngân sách",
+   "example": {
+    "hanzi": "超出预算",
+    "pinyin": "chāochū yùsuàn",
+    "vi": "vượt ngân sách"
+   }
+  },
+  {
+   "hanzi": "认可",
+   "pinyin": "rènkě",
+   "hanViet": "nhận khả",
+   "pos": "Động từ",
+   "vi": "công nhận, tán thành",
+   "example": {
+    "hanzi": "得到认可",
+    "pinyin": "dédào rènkě",
+    "vi": "được công nhận"
+   }
+  },
+  {
+   "hanzi": "承受",
+   "pinyin": "chéngshòu",
+   "hanViet": "thừa thụ",
+   "pos": "Động từ",
+   "vi": "chịu đựng, gánh nổi",
+   "example": {
+    "hanzi": "承受压力",
+    "pinyin": "chéngshòu yālì",
+    "vi": "chịu áp lực"
+   }
+  },
+  {
+   "hanzi": "让步",
+   "pinyin": "ràngbù",
+   "hanViet": "nhượng bộ",
+   "pos": "Động từ",
+   "vi": "nhượng bộ",
+   "example": {
+    "hanzi": "互相让步",
+    "pinyin": "hùxiāng ràngbù",
+    "vi": "nhượng bộ lẫn nhau"
+   }
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "hanViet": "đính đơn",
+   "pos": "Danh từ",
+   "vi": "đơn đặt hàng",
+   "example": {
+    "hanzi": "大额订单",
+    "pinyin": "dà'é dìngdān",
+    "vi": "đơn hàng lớn"
+   }
+  },
+  {
+   "hanzi": "期限",
+   "pinyin": "qīxiàn",
+   "hanViet": "kỳ hạn",
+   "pos": "Danh từ",
+   "vi": "thời hạn",
+   "example": {
+    "hanzi": "付款期限",
+    "pinyin": "fùkuǎn qīxiàn",
+    "vi": "thời hạn thanh toán"
+   }
+  },
+  {
+   "hanzi": "承担",
+   "pinyin": "chéngdān",
+   "hanViet": "thừa đảm",
+   "pos": "Động từ",
+   "vi": "gánh chịu, đảm nhận",
+   "example": {
+    "hanzi": "承担责任",
+    "pinyin": "chéngdān zérèn",
+    "vi": "chịu trách nhiệm"
+   }
+  },
+  {
+   "hanzi": "双赢",
+   "pinyin": "shuāngyíng",
+   "hanViet": "song doanh",
+   "pos": "Động từ",
+   "vi": "đôi bên cùng thắng",
+   "example": {
+    "hanzi": "实现双赢",
+    "pinyin": "shíxiàn shuāngyíng",
+    "vi": "đạt đôi bên cùng thắng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Báo giá của đối phương cao hơn ngân sách bao nhiêu?",
+   "audio": "对方报价每立方米六百美元，比我们的预算高了百分之十五。",
+   "options": [
+    "15%",
+    "50%",
+    "5%"
+   ],
+   "answer": 0,
+   "explain": "高了百分之十五."
+  },
+  {
+   "type": "choice",
+   "prompt": "认可 nghĩa là gì?",
+   "options": [
+    "thời hạn",
+    "gánh chịu",
+    "công nhận",
+    "đơn đặt hàng"
+   ],
+   "answer": 2,
+   "explain": "认可 (rènkě): công nhận, tán thành."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn nhượng bộ có điều kiện, bạn nói:",
+   "options": [
+    "如果我们增加订单量，贵方能否降低价格？",
+    "好吧，就按你们的价格。",
+    "太贵了，我们不买了。"
+   ],
+   "answer": 0,
+   "explain": "如果我们……贵方能否……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nếu không hạ được giá như mong muốn, Mỹ Linh đề xuất gì?",
+   "options": [
+    "Tranh thủ lợi ích ở mặt khác",
+    "Hủy đàm phán ngay",
+    "Chấp nhận mọi điều kiện"
+   ],
+   "answer": 0,
+   "explain": "在别的方面争取利益."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "订单",
+     "đơn đặt hàng"
+    ],
+    [
+     "预算",
+     "ngân sách"
+    ],
+    [
+     "承受",
+     "chịu đựng"
+    ],
+    [
+     "让步",
+     "nhượng bộ"
+    ]
+   ],
+   "explain": "订单 đơn đặt hàng · 预算 ngân sách · 承受 chịu đựng · 让步 nhượng bộ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "运费",
+    "由买方",
+    "承担"
+   ],
+   "vi": "Phí vận chuyển do bên mua chịu.",
+   "explain": "由……承担."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "承担",
+   "answer": "chéngdān",
+   "vi": "gánh chịu",
+   "explain": "承担 đọc là chéngdān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们可以先表示理解，再提出还价：“贵方的质量我们很认可，但这个价格超出了我们的承受范围。”",
+   "pinyin": "Wǒmen kěyǐ xiān biǎoshì lǐjiě, zài tíchū huánjià: \"Guìfāng de zhìliàng wǒmen hěn rènkě, dàn zhège jiàgé chāochū le wǒmen de chéngshòu fànwéi.\"",
+   "vi": "Ta có thể bày tỏ thông cảm trước, rồi trả giá: \"Chất lượng của quý bên chúng tôi rất công nhận, nhưng mức giá này vượt quá khả năng của chúng tôi.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不，要有条件地让步：“如果我们把订单量增加到每年五千立方米，贵方能否把价格降到五百三十美元？”",
+   "pinyin": "Bù, yào yǒu tiáojiàn de ràngbù: \"Rúguǒ wǒmen bǎ dìngdānliàng zēngjiā dào měi nián wǔqiān lìfāngmǐ, guìfāng néngfǒu bǎ jiàgé jiàng dào wǔbǎi sānshí měiyuán?\"",
+   "vi": "Không, phải nhượng bộ có điều kiện: \"Nếu chúng tôi tăng lượng đặt hàng lên 5.000 mét khối mỗi năm, quý bên có thể hạ giá xuống 530 USD không?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "那我们可以在别的方面争取利益，比如延长付款期限，或者由对方承担运费。",
+   "pinyin": "Nà wǒmen kěyǐ zài bié de fāngmiàn zhēngqǔ lìyì, bǐrú yáncháng fùkuǎn qīxiàn, huòzhě yóu duìfāng chéngdān yùnfèi.",
+   "vi": "Vậy ta có thể tranh thủ lợi ích ở mặt khác, như kéo dài thời hạn thanh toán, hoặc để đối phương chịu phí vận chuyển."
+  }
+ ]
+}

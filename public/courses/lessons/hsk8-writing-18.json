@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-18",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 18,
+ "title": "Nghị luận: lập luận loại suy",
+ "desc": "Học lập luận loại suy (类比论证): dùng một sự việc quen thuộc để soi sáng vấn đề trừu tượng, và biết giới hạn của phép loại suy.",
+ "grammar": "类比论证",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "有些道理很抽象，直接说读者不容易接受，这时可以用类比。比如论\"终身学习\"，你会打什么比方？",
+   "pinyin": "Yǒuxiē dàolǐ hěn chōuxiàng, zhíjiē shuō dúzhě bù róngyì jiēshòu, zhè shí kěyǐ yòng lèibǐ. Bǐrú lùn \"zhōngshēn xuéxí\", nǐ huì dǎ shénme bǐfang?",
+   "vi": "Có những đạo lý rất trừu tượng, nói thẳng người đọc khó tiếp nhận, lúc này có thể dùng loại suy. Ví dụ bàn \"học tập suốt đời\", em sẽ so sánh với gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"学习如逆水行舟，不进则退。\"可以吗？",
+   "pinyin": "\"Xuéxí rú nì shuǐ xíng zhōu, bú jìn zé tuì.\" Kěyǐ ma?",
+   "vi": "\"Học như chèo thuyền ngược nước, không tiến ắt lùi.\" Được không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以，但也是常见的。试试更有时代感的：\"知识就像手机系统，不定期更新，再好的硬件也会被淘汰。\"",
+   "pinyin": "Kěyǐ, dàn yě shì chángjiàn de. Shìshi gèng yǒu shídàigǎn de: \"Zhīshi jiù xiàng shǒujī xìtǒng, bú dìngqī gēngxīn, zài hǎo de yìngjiàn yě huì bèi táotài.\"",
+   "vi": "Được, nhưng cũng quen thuộc. Thử cái có tính thời đại hơn: \"Tri thức như hệ điều hành điện thoại, không cập nhật định kỳ thì phần cứng tốt mấy cũng bị đào thải.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这个比喻很新鲜！两者的相似点是：都需要不断更新，否则就会落后。",
+   "pinyin": "Zhège bǐyù hěn xīnxiān! Liǎng zhě de xiāngsìdiǎn shì: dōu xūyào búduàn gēngxīn, fǒuzé jiù huì luòhòu.",
+   "vi": "So sánh này mới quá! Điểm giống của hai bên là: đều cần liên tục cập nhật, nếu không sẽ tụt hậu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，类比要抓住本质上的相似。但要记住，类比只能帮助说明，不能代替证明，后面最好再加事实论据。",
+   "pinyin": "Duì, lèibǐ yào zhuā zhù běnzhì shang de xiāngsì. Dàn yào jìzhù, lèibǐ zhǐ néng bāngzhù shuōmíng, bù néng dàitì zhèngmíng, hòumiàn zuìhǎo zài jiā shìshí lùnjù.",
+   "vi": "Đúng, loại suy phải nắm được sự giống nhau về bản chất. Nhưng nhớ rằng loại suy chỉ giúp minh họa, không thay được chứng minh, phía sau tốt nhất thêm luận cứ sự thật."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白，就像调味料，能让菜更好吃，但不能当主菜。",
+   "pinyin": "Míngbai, jiù xiàng tiáowèiliào, néng ràng cài gèng hǎochī, dàn bù néng dàng zhǔcài.",
+   "vi": "Em hiểu, giống như gia vị, làm món ăn ngon hơn, nhưng không thể làm món chính."
+  }
+ ],
+ "lecture": [
+  "Loại suy dùng khi đạo lý trừu tượng, khó tiếp nhận trực tiếp.",
+  "Chọn so sánh mới, có tính thời đại; tránh ví von quá quen.",
+  "Phải nắm điểm giống về bản chất (本质上的相似).",
+  "Loại suy chỉ minh họa, không thay chứng minh; nên thêm luận cứ sự thật."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không tiến ắt lùi",
+   "formula": "不A则B",
+   "examples": [
+    {
+     "hanzi": "不学则退。",
+     "pinyin": "Bù xué zé tuì.",
+     "vi": "Không học ắt lùi."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ giúp …, không thay được",
+   "formula": "A只能……，不能代替……",
+   "examples": [
+    {
+     "hanzi": "药物只能缓解症状，不能代替锻炼。",
+     "pinyin": "Yàowù zhǐ néng huǎnjiě zhèngzhuàng, bù néng dàitì duànliàn.",
+     "vi": "Thuốc chỉ làm dịu triệu chứng, không thay được tập luyện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "类比 = loại suy; 打比方 = lấy ví dụ so sánh; 逆水行舟 = chèo thuyền ngược nước; 淘汰 = đào thải; 本质 = bản chất."
+ ],
+ "vocab": [
+  {
+   "hanzi": "抽象",
+   "pinyin": "chōuxiàng",
+   "hanViet": "trừu tượng",
+   "pos": "Tính từ",
+   "vi": "trừu tượng",
+   "example": {
+    "hanzi": "抽象的道理",
+    "pinyin": "chōuxiàng de dàolǐ",
+    "vi": "đạo lý trừu tượng"
+   }
+  },
+  {
+   "hanzi": "打比方",
+   "pinyin": "dǎ bǐfang",
+   "hanViet": "đả tỷ phương",
+   "pos": "Cụm từ",
+   "vi": "lấy ví dụ so sánh",
+   "example": {
+    "hanzi": "打个比方",
+    "pinyin": "dǎ gè bǐfang",
+    "vi": "lấy một ví dụ"
+   }
+  },
+  {
+   "hanzi": "逆水行舟",
+   "pinyin": "nì shuǐ xíng zhōu",
+   "hanViet": "nghịch thủy hành chu",
+   "pos": "Thành ngữ",
+   "vi": "chèo thuyền ngược nước",
+   "example": {
+    "hanzi": "学如逆水行舟",
+    "pinyin": "xué rú nì shuǐ xíng zhōu",
+    "vi": "học như chèo thuyền ngược nước"
+   }
+  },
+  {
+   "hanzi": "硬件",
+   "pinyin": "yìngjiàn",
+   "hanViet": "ngạnh kiện",
+   "pos": "Danh từ",
+   "vi": "phần cứng",
+   "example": {
+    "hanzi": "硬件设施",
+    "pinyin": "yìngjiàn shèshī",
+    "vi": "cơ sở vật chất"
+   }
+  },
+  {
+   "hanzi": "淘汰",
+   "pinyin": "táotài",
+   "hanViet": "đào thải",
+   "pos": "Động từ",
+   "vi": "đào thải",
+   "example": {
+    "hanzi": "被市场淘汰",
+    "pinyin": "bèi shìchǎng táotài",
+    "vi": "bị thị trường đào thải"
+   }
+  },
+  {
+   "hanzi": "本质",
+   "pinyin": "běnzhì",
+   "hanViet": "bản chất",
+   "pos": "Danh từ",
+   "vi": "bản chất",
+   "example": {
+    "hanzi": "问题的本质",
+    "pinyin": "wèntí de běnzhì",
+    "vi": "bản chất vấn đề"
+   }
+  },
+  {
+   "hanzi": "证明",
+   "pinyin": "zhèngmíng",
+   "hanViet": "chứng minh",
+   "pos": "Động từ",
+   "vi": "chứng minh",
+   "example": {
+    "hanzi": "事实证明",
+    "pinyin": "shìshí zhèngmíng",
+    "vi": "sự thật chứng minh"
+   }
+  },
+  {
+   "hanzi": "调味料",
+   "pinyin": "tiáowèiliào",
+   "hanViet": "điều vị liệu",
+   "pos": "Danh từ",
+   "vi": "gia vị",
+   "example": {
+    "hanzi": "加调味料",
+    "pinyin": "jiā tiáowèiliào",
+    "vi": "thêm gia vị"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "证明 nghĩa là gì?",
+   "options": [
+    "trừu tượng",
+    "chứng minh",
+    "đào thải",
+    "gia vị"
+   ],
+   "answer": 1,
+   "explain": "证明 (zhèngmíng): chứng minh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi nào nên dùng loại suy?",
+   "options": [
+    "Khi đạo lý trừu tượng, khó tiếp nhận trực tiếp",
+    "Khi có nhiều số liệu",
+    "Khi viết biểu đồ"
+   ],
+   "answer": 0,
+   "explain": "有些道理很抽象……这时可以用类比."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điểm giống về bản chất giữa tri thức và hệ điều hành là gì?",
+   "options": [
+    "Đều cần liên tục cập nhật",
+    "Đều rất đắt",
+    "Đều làm bằng kim loại"
+   ],
+   "answer": 0,
+   "explain": "都需要不断更新，否则就会落后."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "调味料",
+     "gia vị"
+    ],
+    [
+     "硬件",
+     "phần cứng"
+    ],
+    [
+     "证明",
+     "chứng minh"
+    ],
+    [
+     "逆水行舟",
+     "chèo thuyền ngược nước"
+    ]
+   ],
+   "explain": "调味料 gia vị · 硬件 phần cứng · 证明 chứng minh · 逆水行舟 chèo thuyền ngược nước."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hạn chế của loại suy là gì?",
+   "options": [
+    "Chỉ minh họa, không thay được chứng minh",
+    "Quá khó hiểu",
+    "Không được dùng trong thi"
+   ],
+   "answer": 0,
+   "explain": "类比只能帮助说明，不能代替证明."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "不学",
+   "after": "退。",
+   "options": [
+    "则",
+    "而",
+    "又"
+   ],
+   "answer": 0,
+   "vi": "Không học ắt lùi.",
+   "explain": "不A则B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "类比只能帮助说明",
+    "不能",
+    "代替证明"
+   ],
+   "vi": "Loại suy chỉ giúp minh họa, không thay được chứng minh.",
+   "explain": "只能……不能代替……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "硬件",
+   "answer": "yìngjiàn",
+   "vi": "phần cứng",
+   "explain": "硬件 đọc là yìngjiàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "逆水行舟",
+   "answer": "nì shuǐ xíng zhōu",
+   "vi": "chèo thuyền ngược nước",
+   "explain": "逆水行舟 đọc là nì shuǐ xíng zhōu."
+  }
+ ]
+}

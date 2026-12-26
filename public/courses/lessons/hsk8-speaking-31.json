@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-31",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 31,
+ "title": "Phiên dịch: kinh tế, tài chính",
+ "desc": "Phiên dịch nội dung kinh tế – tài chính: số liệu lớn, tỷ lệ tăng giảm, thuật ngữ ngân hàng, chứng khoán, đầu tư.",
+ "grammar": "经济口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "经济口译最难的是数字。你试译：“去年越南国内生产总值增长百分之六点五，达到四千三百亿美元。”",
+   "pinyin": "Jīngjì kǒuyì zuì nán de shì shùzì. Nǐ shìyì: \"Qùnián Yuènán guónèi shēngchǎn zǒngzhí zēngzhǎng bǎi fēn zhī liù diǎn wǔ, dádào sìqiān sānbǎi yì měiyuán.\"",
+   "vi": "Phiên dịch kinh tế khó nhất là con số. Cậu thử dịch: \"Năm ngoái GDP Việt Nam tăng 6,5%, đạt 430 tỷ USD.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会译成：“Năm ngoái, GDP của Việt Nam tăng 6,5%, đạt 430 tỷ đô la Mỹ.”中文的“亿”和越南语的“tỷ”换算要特别小心。",
+   "pinyin": "Wǒ huì yì chéng: \"Năm ngoái, GDP của Việt Nam tăng 6,5%, đạt 430 tỷ đô la Mỹ.\" Zhōngwén de \"yì\" hé Yuènányǔ de \"tỷ\" huànsuàn yào tèbié xiǎoxīn.",
+   "vi": "Mình sẽ dịch: \"Năm ngoái, GDP Việt Nam tăng 6,5%, đạt 430 tỷ USD.\" Quy đổi \"亿\" tiếng Trung và \"tỷ\" tiếng Việt phải đặc biệt cẩn thận."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "对，一亿是一百 triệu，十亿才是一 tỷ。你有什么记数字的诀窍？",
+   "pinyin": "Duì, yí yì shì yìbǎi triệu, shí yì cái shì yí tỷ. Nǐ yǒu shénme jì shùzì de juéqiào?",
+   "vi": "Đúng, 1 亿 là 100 triệu, 10 亿 mới là 1 tỷ. Cậu có mẹo gì ghi nhớ số không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我用阿拉伯数字加单位记笔记，比如“4300亿”，翻译时再按四位一节换算成越南语的三位一节。",
+   "pinyin": "Wǒ yòng Ālābó shùzì jiā dānwèi jì bǐjì, bǐrú \"4300 yì\", fānyì shí zài àn sì wèi yì jié huànsuàn chéng Yuènányǔ de sān wèi yì jié.",
+   "vi": "Mình ghi chú bằng chữ số Ả Rập kèm đơn vị, như \"4300亿\", khi dịch thì đổi từ nhóm 4 chữ số sang nhóm 3 chữ số của tiếng Việt."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好方法。再试一句：“央行将存款准备金率下调零点五个百分点，释放长期资金约一万亿元。”",
+   "pinyin": "Hǎo fāngfǎ. Zài shì yí jù: \"Yāngháng jiāng cúnkuǎn zhǔnbèijīnlǜ xiàtiáo líng diǎn wǔ gè bǎifēndiǎn, shìfàng chángqī zījīn yuē yí wàn yì yuán.\"",
+   "vi": "Cách hay. Thử thêm câu: \"Ngân hàng trung ương hạ tỷ lệ dự trữ bắt buộc 0,5 điểm phần trăm, giải phóng khoảng 1.000 tỷ nhân dân tệ vốn dài hạn.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“一万亿”就是一千 tỷ，也就是一 nghìn tỷ。“个百分点”要译成“điểm phần trăm”，不能译成“phần trăm”。",
+   "pinyin": "\"Yí wàn yì\" jiù shì yìqiān tỷ, yě jiù shì yì nghìn tỷ. \"Gè bǎifēndiǎn\" yào yì chéng \"điểm phần trăm\", bù néng yì chéng \"phần trăm\".",
+   "vi": "\"一万亿\" là 1.000 tỷ, tức một nghìn tỷ. \"个百分点\" phải dịch là \"điểm phần trăm\", không được dịch là \"phần trăm\"."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "非常准确。经济口译，差之毫厘，谬以千里。",
+   "pinyin": "Fēicháng zhǔnquè. Jīngjì kǒuyì, chā zhī háolí, miù yǐ qiānlǐ.",
+   "vi": "Rất chính xác. Phiên dịch kinh tế, sai một li đi một dặm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以术语和数字必须提前反复练习，形成条件反射。",
+   "pinyin": "Suǒyǐ shùyǔ hé shùzì bìxū tíqián fǎnfù liànxí, xíngchéng tiáojiàn fǎnshè.",
+   "vi": "Vì vậy thuật ngữ và con số phải luyện đi luyện lại trước, hình thành phản xạ có điều kiện."
+  }
+ ],
+ "lecture": [
+  "Quy đổi số: 万 = 10 nghìn; 亿 = 100 triệu; 十亿 = 1 tỷ; 万亿 = 1 nghìn tỷ.",
+  "Mẹo ghi chú: viết chữ số Ả Rập + đơn vị (4300亿), đổi nhóm 4 chữ số ↔ nhóm 3 chữ số.",
+  "Thuật ngữ: 国内生产总值 = GDP; 存款准备金率 = tỷ lệ dự trữ bắt buộc; 释放资金 = giải phóng vốn.",
+  "Phân biệt: 个百分点 = điểm phần trăm; 百分之 = phần trăm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Sai một li đi một dặm",
+   "formula": "差之毫厘，谬以千里",
+   "examples": [
+    {
+     "hanzi": "数据翻译差之毫厘，谬以千里。",
+     "pinyin": "Shùjù fānyì chā zhī háolí, miù yǐ qiānlǐ.",
+     "vi": "Dịch số liệu sai một li đi một dặm."
+    },
+    {
+     "hanzi": "做实验要精确，差之毫厘，谬以千里。",
+     "pinyin": "Zuò shíyàn yào jīngquè, chā zhī háolí, miù yǐ qiānlǐ.",
+     "vi": "Làm thí nghiệm phải chính xác, sai một li đi một dặm."
+    }
+   ]
+  },
+  {
+   "title": "Đổi thành",
+   "formula": "把 + A + 换算成 + B",
+   "examples": [
+    {
+     "hanzi": "请把人民币换算成越南盾。",
+     "pinyin": "Qǐng bǎ rénmínbì huànsuàn chéng Yuènándùn.",
+     "vi": "Xin quy đổi nhân dân tệ sang đồng Việt Nam."
+    },
+    {
+     "hanzi": "把公里换算成英里。",
+     "pinyin": "Bǎ gōnglǐ huànsuàn chéng yīnglǐ.",
+     "vi": "Đổi kilômét sang dặm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "国内生产总值 = GDP; 换算 = quy đổi; 诀窍 = bí quyết; 条件反射 = phản xạ có điều kiện."
+ ],
+ "vocab": [
+  {
+   "hanzi": "国内生产总值",
+   "pinyin": "guónèi shēngchǎn zǒngzhí",
+   "hanViet": "quốc nội sinh sản tổng trị",
+   "pos": "Danh từ",
+   "vi": "tổng sản phẩm quốc nội (GDP)",
+   "example": {
+    "hanzi": "人均国内生产总值",
+    "pinyin": "rénjūn guónèi shēngchǎn zǒngzhí",
+    "vi": "GDP bình quân đầu người"
+   }
+  },
+  {
+   "hanzi": "换算",
+   "pinyin": "huànsuàn",
+   "hanViet": "hoán toán",
+   "pos": "Động từ",
+   "vi": "quy đổi",
+   "example": {
+    "hanzi": "单位换算",
+    "pinyin": "dānwèi huànsuàn",
+    "vi": "quy đổi đơn vị"
+   }
+  },
+  {
+   "hanzi": "诀窍",
+   "pinyin": "juéqiào",
+   "hanViet": "quyết khiếu",
+   "pos": "Danh từ",
+   "vi": "bí quyết, mẹo",
+   "example": {
+    "hanzi": "学习诀窍",
+    "pinyin": "xuéxí juéqiào",
+    "vi": "bí quyết học tập"
+   }
+  },
+  {
+   "hanzi": "准备金",
+   "pinyin": "zhǔnbèijīn",
+   "hanViet": "chuẩn bị kim",
+   "pos": "Danh từ",
+   "vi": "tiền dự trữ",
+   "example": {
+    "hanzi": "存款准备金",
+    "pinyin": "cúnkuǎn zhǔnbèijīn",
+    "vi": "dự trữ bắt buộc"
+   }
+  },
+  {
+   "hanzi": "释放",
+   "pinyin": "shìfàng",
+   "hanViet": "thích phóng",
+   "pos": "Động từ",
+   "vi": "giải phóng, phóng thích",
+   "example": {
+    "hanzi": "释放资金",
+    "pinyin": "shìfàng zījīn",
+    "vi": "giải phóng vốn"
+   }
+  },
+  {
+   "hanzi": "毫厘",
+   "pinyin": "háolí",
+   "hanViet": "hào li",
+   "pos": "Danh từ",
+   "vi": "mảy may, li",
+   "example": {
+    "hanzi": "差之毫厘",
+    "pinyin": "chā zhī háolí",
+    "vi": "sai một li"
+   }
+  },
+  {
+   "hanzi": "反复",
+   "pinyin": "fǎnfù",
+   "hanViet": "phản phục",
+   "pos": "Phó từ",
+   "vi": "lặp đi lặp lại",
+   "example": {
+    "hanzi": "反复练习",
+    "pinyin": "fǎnfù liànxí",
+    "vi": "luyện đi luyện lại"
+   }
+  },
+  {
+   "hanzi": "反射",
+   "pinyin": "fǎnshè",
+   "hanViet": "phản xạ",
+   "pos": "Danh từ",
+   "vi": "phản xạ",
+   "example": {
+    "hanzi": "条件反射",
+    "pinyin": "tiáojiàn fǎnshè",
+    "vi": "phản xạ có điều kiện"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: GDP Việt Nam năm ngoái tăng bao nhiêu?",
+   "audio": "经济口译最难的是数字。你试译：“去年越南国内生产总值增长百分之六点五，达到四千三百亿美元。”",
+   "options": [
+    "6,5%",
+    "5,6%",
+    "4,3%"
+   ],
+   "answer": 0,
+   "explain": "增长百分之六点五."
+  },
+  {
+   "type": "choice",
+   "prompt": "反复 nghĩa là gì?",
+   "options": [
+    "lặp đi lặp lại",
+    "tổng sản phẩm quốc nội (GDP)",
+    "quy đổi",
+    "bí quyết"
+   ],
+   "answer": 0,
+   "explain": "反复 (fǎnfù): lặp đi lặp lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"一亿\" tương đương bao nhiêu trong tiếng Việt?",
+   "options": [
+    "100 triệu",
+    "1 tỷ",
+    "10 triệu"
+   ],
+   "answer": 0,
+   "explain": "一亿 = 100 triệu."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"下调零点五个百分点\" dịch đúng là gì?",
+   "options": [
+    "Hạ 0,5 điểm phần trăm",
+    "Hạ 0,5%",
+    "Hạ 5%"
+   ],
+   "answer": 0,
+   "explain": "个百分点 = điểm phần trăm."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "释放",
+     "giải phóng"
+    ],
+    [
+     "反复",
+     "lặp đi lặp lại"
+    ],
+    [
+     "换算",
+     "quy đổi"
+    ],
+    [
+     "毫厘",
+     "mảy may"
+    ]
+   ],
+   "explain": "释放 giải phóng · 反复 lặp đi lặp lại · 换算 quy đổi · 毫厘 mảy may."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请把人民币",
+    "换算成",
+    "越南盾"
+   ],
+   "vi": "Xin quy đổi nhân dân tệ sang đồng Việt Nam.",
+   "explain": "把 A 换算成 B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "准备金",
+   "answer": "zhǔnbèijīn",
+   "vi": "tiền dự trữ",
+   "explain": "准备金 đọc là zhǔnbèijīn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "经济口译最难的是数字。你试译：“去年越南国内生产总值增长百分之六点五，达到四千三百亿美元。”",
+   "pinyin": "Jīngjì kǒuyì zuì nán de shì shùzì. Nǐ shìyì: \"Qùnián Yuènán guónèi shēngchǎn zǒngzhí zēngzhǎng bǎi fēn zhī liù diǎn wǔ, dádào sìqiān sānbǎi yì měiyuán.\"",
+   "vi": "Phiên dịch kinh tế khó nhất là con số. Cậu thử dịch: \"Năm ngoái GDP Việt Nam tăng 6,5%, đạt 430 tỷ USD.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会译成：“Năm ngoái, GDP của Việt Nam tăng 6,5%, đạt 430 tỷ đô la Mỹ.”中文的“亿”和越南语的“tỷ”换算要特别小心。",
+   "pinyin": "Wǒ huì yì chéng: \"Năm ngoái, GDP của Việt Nam tăng 6,5%, đạt 430 tỷ đô la Mỹ.\" Zhōngwén de \"yì\" hé Yuènányǔ de \"tỷ\" huànsuàn yào tèbié xiǎoxīn.",
+   "vi": "Mình sẽ dịch: \"Năm ngoái, GDP Việt Nam tăng 6,5%, đạt 430 tỷ USD.\" Quy đổi \"亿\" tiếng Trung và \"tỷ\" tiếng Việt phải đặc biệt cẩn thận."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“一万亿”就是一千 tỷ，也就是一 nghìn tỷ。“个百分点”要译成“điểm phần trăm”，不能译成“phần trăm”。",
+   "pinyin": "\"Yí wàn yì\" jiù shì yìqiān tỷ, yě jiù shì yì nghìn tỷ. \"Gè bǎifēndiǎn\" yào yì chéng \"điểm phần trăm\", bù néng yì chéng \"phần trăm\".",
+   "vi": "\"一万亿\" là 1.000 tỷ, tức một nghìn tỷ. \"个百分点\" phải dịch là \"điểm phần trăm\", không được dịch là \"phần trăm\"."
+  }
+ ]
+}

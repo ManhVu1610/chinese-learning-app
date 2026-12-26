@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-38",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 38,
+ "title": "Viết tóm tắt học thuật",
+ "desc": "Học viết tóm tắt học thuật (学术摘要): mục đích, phương pháp, kết quả, kết luận trong khoảng 150–200 chữ, ngôn ngữ khách quan, không đánh giá.",
+ "grammar": "学术摘要",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "学术摘要是论文的\"门面\"，很多人只看摘要就决定读不读全文。一个好的摘要包括哪几部分？",
+   "pinyin": "Xuéshù zhāiyào shì lùnwén de \"ménmiàn\", hěn duō rén zhǐ kàn zhāiyào jiù juédìng dú bu dú quánwén. Yí gè hǎo de zhāiyào bāokuò nǎ jǐ bùfen?",
+   "vi": "Tóm tắt học thuật là \"bộ mặt\" của bài báo, nhiều người chỉ xem tóm tắt là quyết định có đọc toàn bài không. Một bản tóm tắt tốt gồm những phần nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "研究目的、研究方法、主要结果和结论。",
+   "pinyin": "Yánjiū mùdì, yánjiū fāngfǎ, zhǔyào jiéguǒ hé jiélùn.",
+   "vi": "Mục đích nghiên cứu, phương pháp nghiên cứu, kết quả chính và kết luận."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。常用句式有：\"本文旨在探讨……\"\"本研究采用……方法\"\"结果表明……\"\"研究认为……\"。",
+   "pinyin": "Duì. Chángyòng jùshì yǒu: \"Běnwén zhǐzài tàntǎo...\" \"běn yánjiū cǎiyòng... fāngfǎ\" \"jiéguǒ biǎomíng...\" \"yánjiū rènwéi...\".",
+   "vi": "Đúng. Mẫu câu thường dùng: \"Bài viết này nhằm tìm hiểu…\", \"Nghiên cứu này dùng phương pháp…\", \"Kết quả cho thấy…\", \"Nghiên cứu cho rằng…\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我写一个试试：\"本文旨在探讨短视频对越南大学生汉语学习的影响。本研究采用问卷调查与访谈相结合的方法，共调查了三百名学生。\"",
+   "pinyin": "Wǒ xiě yí gè shìshi: \"Běnwén zhǐzài tàntǎo duǎn shìpín duì Yuènán dàxuéshēng Hànyǔ xuéxí de yǐngxiǎng. Běn yánjiū cǎiyòng wènjuàn diàochá yǔ fǎngtán xiāng jiéhé de fāngfǎ, gòng diàochá le sānbǎi míng xuésheng.\"",
+   "vi": "Em viết thử: \"Bài viết này nhằm tìm hiểu ảnh hưởng của video ngắn đến việc học tiếng Trung của sinh viên Việt Nam. Nghiên cứu dùng phương pháp kết hợp bảng hỏi và phỏng vấn, khảo sát tổng cộng 300 sinh viên.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很规范。接着写结果和结论，注意摘要里不要写\"我觉得\"\"非常有意思\"这种主观评价。",
+   "pinyin": "Hěn guīfàn. Jiēzhe xiě jiéguǒ hé jiélùn, zhùyì zhāiyào lǐ búyào xiě \"wǒ juéde\" \"fēicháng yǒu yìsi\" zhè zhǒng zhǔguān píngjià.",
+   "vi": "Rất đúng chuẩn. Tiếp theo viết kết quả và kết luận, chú ý trong tóm tắt đừng viết đánh giá chủ quan như \"tôi thấy\", \"rất thú vị\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"结果表明，适度使用短视频有助于提高听力与学习兴趣，但过度使用会影响系统性学习。\"",
+   "pinyin": "\"Jiéguǒ biǎomíng, shìdù shǐyòng duǎn shìpín yǒu zhù yú tígāo tīnglì yǔ xuéxí xìngqù, dàn guòdù shǐyòng huì yǐngxiǎng xìtǒngxìng xuéxí.\"",
+   "vi": "\"Kết quả cho thấy, dùng video ngắn vừa phải giúp nâng cao khả năng nghe và hứng thú học, nhưng dùng quá mức ảnh hưởng việc học có hệ thống.\""
+  }
+ ],
+ "lecture": [
+  "Bốn phần: 目的 → 方法 → 结果 → 结论.",
+  "Mẫu câu: 本文旨在探讨……; 本研究采用……方法; 结果表明……; 研究认为…….",
+  "Khách quan, không đánh giá chủ quan (我觉得, 非常有意思).",
+  "Ngắn gọn khoảng 150–200 chữ; nêu số liệu mẫu (共调查了……名)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bài viết này nhằm",
+   "formula": "本文旨在 + V",
+   "examples": [
+    {
+     "hanzi": "本文旨在分析城市化的影响。",
+     "pinyin": "Běnwén zhǐzài fēnxī chéngshìhuà de yǐngxiǎng.",
+     "vi": "Bài viết này nhằm phân tích ảnh hưởng của đô thị hóa."
+    }
+   ]
+  },
+  {
+   "title": "Kết hợp A với B",
+   "formula": "采用A与B相结合的方法",
+   "examples": [
+    {
+     "hanzi": "本研究采用定量与定性相结合的方法。",
+     "pinyin": "Běn yánjiū cǎiyòng dìngliàng yǔ dìngxìng xiāng jiéhé de fāngfǎ.",
+     "vi": "Nghiên cứu này dùng phương pháp kết hợp định lượng và định tính."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "摘要 = tóm tắt; 门面 = bộ mặt; 探讨 = tìm hiểu, thảo luận; 访谈 = phỏng vấn; 主观评价 = đánh giá chủ quan; 系统性 = tính hệ thống."
+ ],
+ "vocab": [
+  {
+   "hanzi": "摘要",
+   "pinyin": "zhāiyào",
+   "hanViet": "trích yếu",
+   "pos": "Danh từ",
+   "vi": "tóm tắt",
+   "example": {
+    "hanzi": "论文摘要",
+    "pinyin": "lùnwén zhāiyào",
+    "vi": "tóm tắt luận văn"
+   }
+  },
+  {
+   "hanzi": "门面",
+   "pinyin": "ménmiàn",
+   "hanViet": "môn diện",
+   "pos": "Danh từ",
+   "vi": "bộ mặt",
+   "example": {
+    "hanzi": "公司的门面",
+    "pinyin": "gōngsī de ménmiàn",
+    "vi": "bộ mặt công ty"
+   }
+  },
+  {
+   "hanzi": "论文",
+   "pinyin": "lùnwén",
+   "hanViet": "luận văn",
+   "pos": "Danh từ",
+   "vi": "bài báo, luận văn",
+   "example": {
+    "hanzi": "毕业论文",
+    "pinyin": "bìyè lùnwén",
+    "vi": "luận văn tốt nghiệp"
+   }
+  },
+  {
+   "hanzi": "探讨",
+   "pinyin": "tàntǎo",
+   "hanViet": "thám thảo",
+   "pos": "Động từ",
+   "vi": "tìm hiểu, thảo luận",
+   "example": {
+    "hanzi": "深入探讨",
+    "pinyin": "shēnrù tàntǎo",
+    "vi": "tìm hiểu sâu"
+   }
+  },
+  {
+   "hanzi": "访谈",
+   "pinyin": "fǎngtán",
+   "hanViet": "phỏng đàm",
+   "pos": "Động từ",
+   "vi": "phỏng vấn",
+   "example": {
+    "hanzi": "深度访谈",
+    "pinyin": "shēndù fǎngtán",
+    "vi": "phỏng vấn sâu"
+   }
+  },
+  {
+   "hanzi": "主观",
+   "pinyin": "zhǔguān",
+   "hanViet": "chủ quan",
+   "pos": "Tính từ",
+   "vi": "chủ quan",
+   "example": {
+    "hanzi": "主观判断",
+    "pinyin": "zhǔguān pànduàn",
+    "vi": "phán đoán chủ quan"
+   }
+  },
+  {
+   "hanzi": "适度",
+   "pinyin": "shìdù",
+   "hanViet": "thích độ",
+   "pos": "Tính từ",
+   "vi": "vừa phải",
+   "example": {
+    "hanzi": "适度运动",
+    "pinyin": "shìdù yùndòng",
+    "vi": "vận động vừa phải"
+   }
+  },
+  {
+   "hanzi": "系统性",
+   "pinyin": "xìtǒngxìng",
+   "hanViet": "hệ thống tính",
+   "pos": "Danh từ",
+   "vi": "tính hệ thống",
+   "example": {
+    "hanzi": "缺乏系统性",
+    "pinyin": "quēfá xìtǒngxìng",
+    "vi": "thiếu tính hệ thống"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "适度 nghĩa là gì?",
+   "options": [
+    "tính hệ thống",
+    "tìm hiểu",
+    "vừa phải",
+    "chủ quan"
+   ],
+   "answer": 2,
+   "explain": "适度 (shìdù): vừa phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tóm tắt học thuật gồm những phần nào?",
+   "options": [
+    "Mục đích, phương pháp, kết quả, kết luận",
+    "Mở bài, thân bài, kết bài cảm xúc",
+    "Chỉ có kết luận"
+   ],
+   "answer": 0,
+   "explain": "研究目的、研究方法、主要结果和结论."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều gì KHÔNG nên viết trong tóm tắt?",
+   "options": [
+    "Đánh giá chủ quan như \"rất thú vị\"",
+    "Phương pháp nghiên cứu",
+    "Kết quả chính"
+   ],
+   "answer": 0,
+   "explain": "不要写“我觉得”“非常有意思”."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主观",
+     "chủ quan"
+    ],
+    [
+     "门面",
+     "bộ mặt"
+    ],
+    [
+     "访谈",
+     "phỏng vấn"
+    ],
+    [
+     "适度",
+     "vừa phải"
+    ]
+   ],
+   "explain": "主观 chủ quan · 门面 bộ mặt · 访谈 phỏng vấn · 适度 vừa phải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mẫu câu nào dùng để nêu kết quả?",
+   "options": [
+    "结果表明……",
+    "本文旨在……",
+    "本研究采用……"
+   ],
+   "answer": 0,
+   "explain": "结果表明."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "本文",
+   "after": "分析城市化的影响。",
+   "options": [
+    "旨在",
+    "采用",
+    "表明"
+   ],
+   "answer": 0,
+   "vi": "Bài viết này nhằm phân tích ảnh hưởng của đô thị hóa.",
+   "explain": "本文旨在."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "本研究采用",
+    "问卷与访谈",
+    "相结合的方法"
+   ],
+   "vi": "Nghiên cứu dùng phương pháp kết hợp bảng hỏi và phỏng vấn.",
+   "explain": "相结合."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "摘要",
+   "answer": "zhāiyào",
+   "vi": "tóm tắt",
+   "explain": "摘要 đọc là zhāiyào."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "主观",
+   "answer": "zhǔguān",
+   "vi": "chủ quan",
+   "explain": "主观 đọc là zhǔguān."
+  }
+ ]
+}

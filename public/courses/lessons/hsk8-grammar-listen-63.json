@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-63",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 63,
+ "title": "Nghe chuyên đề: biến đổi khí hậu",
+ "desc": "Nghe bài giảng về biến đổi khí hậu: nước biển dâng, thời tiết cực đoan, giảm phát thải, năng lượng tái tạo; ảnh hưởng tới đồng bằng sông Cửu Long.",
+ "grammar": "气候变化",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yq",
+   "hanzi": "今天环境科学讲座的主题是气候变化，教授讲得很详细。",
+   "pinyin": "Jīntiān huánjìng kēxué jiǎngzuò de zhǔtí shì qìhòu biànhuà, jiàoshòu jiǎng de hěn xiángxì.",
+   "vi": "Chủ đề bài giảng khoa học môi trường hôm nay là biến đổi khí hậu, giáo sư giảng rất chi tiết."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "她提到越南是受气候变化影响最严重的国家之一吧？",
+   "pinyin": "Tā tídào Yuènán shì shòu qìhòu biànhuà yǐngxiǎng zuì yánzhòng de guójiā zhī yī ba?",
+   "vi": "Bà ấy có nhắc Việt Nam là một trong những nước chịu ảnh hưởng biến đổi khí hậu nặng nhất không?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "对。据预测，到本世纪末，海平面可能上升一米，湄公河三角洲将有大片土地被淹没。",
+   "pinyin": "Duì. Jù yùcè, dào běn shìjì mò, hǎipíngmiàn kěnéng shàngshēng yì mǐ, Méigōnghé sānjiǎozhōu jiāng yǒu dà piàn tǔdì bèi yānmò.",
+   "vi": "Đúng. Theo dự báo, đến cuối thế kỷ này, mực nước biển có thể dâng một mét, đồng bằng sông Cửu Long sẽ có nhiều đất bị nhấn chìm."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "太可怕了。极端天气也越来越频繁，台风、干旱、洪水交替出现。",
+   "pinyin": "Tài kěpà le. Jíduān tiānqì yě yuè lái yuè pínfán, táifēng, gānhàn, hóngshuǐ jiāotì chūxiàn.",
+   "vi": "Đáng sợ quá. Thời tiết cực đoan cũng ngày càng thường xuyên, bão, hạn hán, lũ lụt thay nhau xuất hiện."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "教授认为，应对的关键是减少碳排放，大力发展可再生能源。",
+   "pinyin": "Jiàoshòu rènwéi, yìngduì de guānjiàn shì jiǎnshǎo tàn páifàng, dàlì fāzhǎn kě zàishēng néngyuán.",
+   "vi": "Giáo sư cho rằng, mấu chốt ứng phó là giảm phát thải carbon, phát triển mạnh năng lượng tái tạo."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "越南中南部的风能和太阳能发展得很快，宁顺省就有很多太阳能电站。",
+   "pinyin": "Yuènán zhōng nánbù de fēngnéng hé tàiyángnéng fāzhǎn de hěn kuài, Níngshùn shěng jiù yǒu hěn duō tàiyángnéng diànzhàn.",
+   "vi": "Điện gió và điện mặt trời ở Nam Trung Bộ Việt Nam phát triển rất nhanh, tỉnh Ninh Thuận có rất nhiều nhà máy điện mặt trời."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "她还说，个人也能出一份力，比如少开车、节约用电、减少一次性塑料。",
+   "pinyin": "Tā hái shuō, gèrén yě néng chū yí fèn lì, bǐrú shǎo kāichē, jiéyuē yòngdiàn, jiǎnshǎo yícìxìng sùliào.",
+   "vi": "Bà còn nói, cá nhân cũng có thể góp một phần sức, như ít lái xe, tiết kiệm điện, giảm nhựa dùng một lần."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "对，保护地球人人有责。",
+   "pinyin": "Duì, bǎohù dìqiú rénrén yǒu zé.",
+   "vi": "Đúng, bảo vệ trái đất là trách nhiệm của mọi người."
+  }
+ ],
+ "lecture": [
+  "Hiện tượng: 全球变暖, 海平面上升, 极端天气, 干旱, 洪水, 盐碱化.",
+  "Nguyên nhân: 温室气体, 碳排放 (phát thải carbon), 砍伐森林.",
+  "Giải pháp: 减排 (giảm phát thải), 可再生能源 (năng lượng tái tạo), 风能, 太阳能, 碳中和.",
+  "Bài giảng: chú ý số liệu dự báo (据预测, 到……年) và quan điểm (认为, 指出)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Theo dự báo",
+   "formula": "据预测，到 + thời gian，……",
+   "examples": [
+    {
+     "hanzi": "据预测，到2050年，城市人口将占百分之七十。",
+     "pinyin": "Jù yùcè, dào èr líng wǔ líng nián, chéngshì rénkǒu jiāng zhàn bǎi fēn zhī qīshí.",
+     "vi": "Theo dự báo, đến năm 2050, dân số đô thị sẽ chiếm 70%."
+    },
+    {
+     "hanzi": "据预测，明年气温将继续升高。",
+     "pinyin": "Jù yùcè, míngnián qìwēn jiāng jìxù shēnggāo.",
+     "vi": "Theo dự báo, năm sau nhiệt độ sẽ tiếp tục tăng."
+    }
+   ]
+  },
+  {
+   "title": "Thay nhau xuất hiện",
+   "formula": "A、B、C 交替出现",
+   "examples": [
+    {
+     "hanzi": "晴天和雨天交替出现。",
+     "pinyin": "Qíngtiān hé yǔtiān jiāotì chūxiàn.",
+     "vi": "Ngày nắng và ngày mưa thay nhau xuất hiện."
+    },
+    {
+     "hanzi": "希望和失望交替出现在他心里。",
+     "pinyin": "Xīwàng hé shīwàng jiāotì chūxiàn zài tā xīn lǐ.",
+     "vi": "Hy vọng và thất vọng thay nhau xuất hiện trong lòng anh ấy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "海平面 = mực nước biển; 淹没 = nhấn chìm; 极端 = cực đoan; 碳排放 = phát thải carbon; 可再生能源 = năng lượng tái tạo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "气候变化",
+   "pinyin": "qìhòu biànhuà",
+   "hanViet": "khí hậu biến hóa",
+   "pos": "Danh từ",
+   "vi": "biến đổi khí hậu",
+   "example": {
+    "hanzi": "应对气候变化",
+    "pinyin": "yìngduì qìhòu biànhuà",
+    "vi": "ứng phó biến đổi khí hậu"
+   }
+  },
+  {
+   "hanzi": "预测",
+   "pinyin": "yùcè",
+   "hanViet": "dự trắc",
+   "pos": "Động từ",
+   "vi": "dự báo",
+   "example": {
+    "hanzi": "据预测",
+    "pinyin": "jù yùcè",
+    "vi": "theo dự báo"
+   }
+  },
+  {
+   "hanzi": "海平面",
+   "pinyin": "hǎipíngmiàn",
+   "hanViet": "hải bình diện",
+   "pos": "Danh từ",
+   "vi": "mực nước biển",
+   "example": {
+    "hanzi": "海平面上升",
+    "pinyin": "hǎipíngmiàn shàngshēng",
+    "vi": "nước biển dâng"
+   }
+  },
+  {
+   "hanzi": "淹没",
+   "pinyin": "yānmò",
+   "hanViet": "yêm một",
+   "pos": "Động từ",
+   "vi": "nhấn chìm, ngập",
+   "example": {
+    "hanzi": "被洪水淹没",
+    "pinyin": "bèi hóngshuǐ yānmò",
+    "vi": "bị lũ nhấn chìm"
+   }
+  },
+  {
+   "hanzi": "极端",
+   "pinyin": "jíduān",
+   "hanViet": "cực đoan",
+   "pos": "Tính từ",
+   "vi": "cực đoan",
+   "example": {
+    "hanzi": "极端天气",
+    "pinyin": "jíduān tiānqì",
+    "vi": "thời tiết cực đoan"
+   }
+  },
+  {
+   "hanzi": "频繁",
+   "pinyin": "pínfán",
+   "hanViet": "tần phồn",
+   "pos": "Tính từ",
+   "vi": "thường xuyên",
+   "example": {
+    "hanzi": "频繁发生",
+    "pinyin": "pínfán fāshēng",
+    "vi": "xảy ra thường xuyên"
+   }
+  },
+  {
+   "hanzi": "干旱",
+   "pinyin": "gānhàn",
+   "hanViet": "can hạn",
+   "pos": "Danh từ",
+   "vi": "hạn hán",
+   "example": {
+    "hanzi": "严重干旱",
+    "pinyin": "yánzhòng gānhàn",
+    "vi": "hạn hán nghiêm trọng"
+   }
+  },
+  {
+   "hanzi": "排放",
+   "pinyin": "páifàng",
+   "hanViet": "bài phóng",
+   "pos": "Động từ",
+   "vi": "thải ra",
+   "example": {
+    "hanzi": "碳排放",
+    "pinyin": "tàn páifàng",
+    "vi": "phát thải carbon"
+   }
+  },
+  {
+   "hanzi": "可再生能源",
+   "pinyin": "kě zàishēng néngyuán",
+   "hanViet": "khả tái sinh năng nguyên",
+   "pos": "Danh từ",
+   "vi": "năng lượng tái tạo",
+   "example": {
+    "hanzi": "发展可再生能源",
+    "pinyin": "fāzhǎn kě zàishēng néngyuán",
+    "vi": "phát triển năng lượng tái tạo"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đến cuối thế kỷ, mực nước biển có thể dâng bao nhiêu?",
+   "audio": "对。据预测，到本世纪末，海平面可能上升一米，湄公河三角洲将有大片土地被淹没。",
+   "options": [
+    "Một mét",
+    "Mười mét",
+    "Mười centimet"
+   ],
+   "answer": 0,
+   "explain": "海平面可能上升一米."
+  },
+  {
+   "type": "choice",
+   "prompt": "极端 nghĩa là gì?",
+   "options": [
+    "mực nước biển",
+    "cực đoan",
+    "dự báo",
+    "hạn hán"
+   ],
+   "answer": 1,
+   "explain": "极端 (jíduān): cực đoan."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "晴天和雨天",
+   "after": "出现。",
+   "options": [
+    "交替",
+    "交流",
+    "交换"
+   ],
+   "answer": 0,
+   "vi": "Ngày nắng và ngày mưa thay nhau xuất hiện.",
+   "explain": "交替出现."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "据预测",
+    "明年气温",
+    "将继续升高"
+   ],
+   "vi": "Theo dự báo, năm sau nhiệt độ sẽ tiếp tục tăng.",
+   "explain": "据预测……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可再生能源",
+     "năng lượng tái tạo"
+    ],
+    [
+     "气候变化",
+     "biến đổi khí hậu"
+    ],
+    [
+     "预测",
+     "dự báo"
+    ],
+    [
+     "频繁",
+     "thường xuyên"
+    ]
+   ],
+   "explain": "可再生能源 năng lượng tái tạo · 气候变化 biến đổi khí hậu · 预测 dự báo · 频繁 thường xuyên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo giáo sư, mấu chốt ứng phó biến đổi khí hậu là gì?",
+   "options": [
+    "Giảm phát thải, phát triển năng lượng tái tạo",
+    "Xây thêm nhà máy than",
+    "Di dân ra nước ngoài"
+   ],
+   "answer": 0,
+   "explain": "减少碳排放，发展可再生能源."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "排放",
+   "answer": "páifàng",
+   "vi": "thải ra",
+   "explain": "排放 đọc là páifàng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对。据预测，到本世纪末，海平面可能上升一米，湄公河三角洲将有大片土地被淹没。",
+   "pinyin": "Duì. Jù yùcè, dào běn shìjì mò, hǎipíngmiàn kěnéng shàngshēng yì mǐ, Méigōnghé sānjiǎozhōu jiāng yǒu dà piàn tǔdì bèi yānmò.",
+   "vi": "Đúng. Theo dự báo, đến cuối thế kỷ này, mực nước biển có thể dâng một mét, đồng bằng sông Cửu Long sẽ có nhiều đất bị nhấn chìm."
+  }
+ ]
+}

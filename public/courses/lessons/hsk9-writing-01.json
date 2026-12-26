@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-01",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 1,
+ "title": "Ôn tập: viết HSK 8",
+ "desc": "Ôn lại những gì đã học ở phần viết HSK 8 và xác định đích đến của HSK 9: tư tưởng sâu, phong cách riêng, ngôn ngữ tinh luyện.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，八级写作你已经顺利通过了。九级是最高等级，你觉得它和八级最大的区别会是什么？",
+   "pinyin": "Měilíng, bā jí xiězuò nǐ yǐjīng shùnlì tōngguò le. Jiǔ jí shì zuì gāo děngjí, nǐ juéde tā hé bā jí zuì dà de qūbié huì shì shénme?",
+   "vi": "Mỹ Linh, em đã qua phần viết cấp 8 suôn sẻ. Cấp 9 là cấp cao nhất, em nghĩ khác biệt lớn nhất với cấp 8 là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我猜不是题型，而是深度。八级要求论证严密，九级大概要求有独到的思想。",
+   "pinyin": "Wǒ cāi bú shì tíxíng, ér shì shēndù. Bā jí yāoqiú lùnzhèng yánmì, jiǔ jí dàgài yāoqiú yǒu dúdào de sīxiǎng.",
+   "vi": "Em đoán không phải dạng đề mà là độ sâu. Cấp 8 yêu cầu lập luận chặt chẽ, cấp 9 chắc yêu cầu có tư tưởng độc đáo."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "说得很准。九级的文章要能让读者眼前一亮，既有思想的锋芒，又有语言的分寸。",
+   "pinyin": "Shuō de hěn zhǔn. Jiǔ jí de wénzhāng yào néng ràng dúzhě yǎnqián yí liàng, jì yǒu sīxiǎng de fēngmáng, yòu yǒu yǔyán de fēncun.",
+   "vi": "Em nói rất đúng. Bài viết cấp 9 phải khiến người đọc sáng mắt, vừa có sự sắc bén của tư tưởng, vừa có chừng mực của ngôn ngữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "回顾八级，我学会了组合图表、层进论证和各种应用文，翻译也练了不少。",
+   "pinyin": "Huígù bā jí, wǒ xuéhuì le zǔhé túbiǎo, céngjìn lùnzhèng hé gè zhǒng yìngyòngwén, fānyì yě liàn le bù shǎo.",
+   "vi": "Nhìn lại cấp 8, em đã học biểu đồ kết hợp, lập luận nhiều tầng và các loại văn bản ứng dụng, dịch cũng luyện khá nhiều."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "这些都是基础。九级要在此基础上形成个人风格，写出别人写不出的东西。",
+   "pinyin": "Zhèxiē dōu shì jīchǔ. Jiǔ jí yào zài cǐ jīchǔ shang xíngchéng gèrén fēnggé, xiěchū biérén xiě bu chū de dōngxi.",
+   "vi": "Đó đều là nền tảng. Cấp 9 phải trên nền đó hình thành phong cách cá nhân, viết ra điều người khác không viết được."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "听起来很难，但也很让人期待。我会一步一个脚印地练。",
+   "pinyin": "Tīng qǐlái hěn nán, dàn yě hěn ràng rén qīdài. Wǒ huì yí bù yí gè jiǎoyìn de liàn.",
+   "vi": "Nghe thì khó, nhưng cũng rất đáng mong đợi. Em sẽ luyện từng bước vững chắc."
+  }
+ ],
+ "lecture": [
+  "HSK 9 giữ dạng đề (biểu đồ, nghị luận/ứng dụng, dịch) nhưng đòi độ sâu cao nhất.",
+  "Tiêu chí: tư tưởng độc đáo (独到), sắc bén (锋芒), ngôn ngữ có chừng mực (分寸).",
+  "Nền tảng HSK 8: biểu đồ kết hợp, lập luận nhiều tầng, văn bản ứng dụng, dịch.",
+  "Mục tiêu HSK 9: hình thành phong cách cá nhân."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Khiến sáng mắt",
+   "formula": "让人眼前一亮",
+   "examples": [
+    {
+     "hanzi": "这个设计让人眼前一亮。",
+     "pinyin": "Zhège shèjì ràng rén yǎnqián yí liàng.",
+     "vi": "Thiết kế này khiến người ta sáng mắt."
+    }
+   ]
+  },
+  {
+   "title": "Từng bước vững chắc",
+   "formula": "一步一个脚印地 + V",
+   "examples": [
+    {
+     "hanzi": "他一步一个脚印地走到了今天。",
+     "pinyin": "Tā yí bù yí gè jiǎoyìn de zǒudào le jīntiān.",
+     "vi": "Anh ấy từng bước vững chắc đi đến ngày hôm nay."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "独到 = độc đáo; 锋芒 = sắc bén, mũi nhọn; 分寸 = chừng mực; 一步一个脚印 = từng bước chắc chắn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "独到",
+   "pinyin": "dúdào",
+   "hanViet": "độc đáo",
+   "pos": "Tính từ",
+   "vi": "độc đáo, riêng",
+   "example": {
+    "hanzi": "独到的见解",
+    "pinyin": "dúdào de jiànjiě",
+    "vi": "kiến giải độc đáo"
+   }
+  },
+  {
+   "hanzi": "锋芒",
+   "pinyin": "fēngmáng",
+   "hanViet": "phong mang",
+   "pos": "Danh từ",
+   "vi": "mũi nhọn, sự sắc bén",
+   "example": {
+    "hanzi": "思想的锋芒",
+    "pinyin": "sīxiǎng de fēngmáng",
+    "vi": "sự sắc bén của tư tưởng"
+   }
+  },
+  {
+   "hanzi": "分寸",
+   "pinyin": "fēncun",
+   "hanViet": "phân thốn",
+   "pos": "Danh từ",
+   "vi": "chừng mực",
+   "example": {
+    "hanzi": "说话有分寸",
+    "pinyin": "shuōhuà yǒu fēncun",
+    "vi": "nói năng có chừng mực"
+   }
+  },
+  {
+   "hanzi": "严密",
+   "pinyin": "yánmì",
+   "hanViet": "nghiêm mật",
+   "pos": "Tính từ",
+   "vi": "chặt chẽ",
+   "example": {
+    "hanzi": "逻辑严密",
+    "pinyin": "luóji yánmì",
+    "vi": "logic chặt chẽ"
+   }
+  },
+  {
+   "hanzi": "风格",
+   "pinyin": "fēnggé",
+   "hanViet": "phong cách",
+   "pos": "Danh từ",
+   "vi": "phong cách",
+   "example": {
+    "hanzi": "个人风格",
+    "pinyin": "gèrén fēnggé",
+    "vi": "phong cách cá nhân"
+   }
+  },
+  {
+   "hanzi": "期待",
+   "pinyin": "qīdài",
+   "hanViet": "kỳ đãi",
+   "pos": "Động từ",
+   "vi": "mong đợi",
+   "example": {
+    "hanzi": "充满期待",
+    "pinyin": "chōngmǎn qīdài",
+    "vi": "đầy mong đợi"
+   }
+  },
+  {
+   "hanzi": "回顾",
+   "pinyin": "huígù",
+   "hanViet": "hồi cố",
+   "pos": "Động từ",
+   "vi": "nhìn lại",
+   "example": {
+    "hanzi": "回顾过去",
+    "pinyin": "huígù guòqù",
+    "vi": "nhìn lại quá khứ"
+   }
+  },
+  {
+   "hanzi": "基础",
+   "pinyin": "jīchǔ",
+   "hanViet": "cơ sở",
+   "pos": "Danh từ",
+   "vi": "nền tảng",
+   "example": {
+    "hanzi": "打好基础",
+    "pinyin": "dǎhǎo jīchǔ",
+    "vi": "xây nền vững"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "基础 nghĩa là gì?",
+   "options": [
+    "chừng mực",
+    "chặt chẽ",
+    "mũi nhọn",
+    "nền tảng"
+   ],
+   "answer": 3,
+   "explain": "基础 (jīchǔ): nền tảng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Mỹ Linh, khác biệt lớn nhất của HSK 9 là gì?",
+   "options": [
+    "Độ sâu tư tưởng",
+    "Dạng đề mới",
+    "Số chữ ít hơn"
+   ],
+   "answer": 0,
+   "explain": "不是题型，而是深度."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài viết cấp 9 cần có những gì?",
+   "options": [
+    "Tư tưởng sắc bén và ngôn ngữ chừng mực",
+    "Nhiều thành ngữ nhất có thể",
+    "Câu càng dài càng tốt"
+   ],
+   "answer": 0,
+   "explain": "既有思想的锋芒，又有语言的分寸."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "期待",
+     "mong đợi"
+    ],
+    [
+     "严密",
+     "chặt chẽ"
+    ],
+    [
+     "基础",
+     "nền tảng"
+    ],
+    [
+     "风格",
+     "phong cách"
+    ]
+   ],
+   "explain": "期待 mong đợi · 严密 chặt chẽ · 基础 nền tảng · 风格 phong cách."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mục tiêu cấp 9 trên nền tảng cấp 8 là:",
+   "options": [
+    "Hình thành phong cách cá nhân",
+    "Học thêm dạng đề",
+    "Viết nhanh hơn"
+   ],
+   "answer": 0,
+   "explain": "九级要在此基础上形成个人风格."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这个设计让人眼前一",
+   "after": "。",
+   "options": [
+    "亮",
+    "明",
+    "光"
+   ],
+   "answer": 0,
+   "vi": "Thiết kế này khiến người ta sáng mắt.",
+   "explain": "让人眼前一亮."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "一步一个脚印地",
+    "走到了今天"
+   ],
+   "vi": "Anh ấy từng bước vững chắc đi đến hôm nay.",
+   "explain": "一步一个脚印地 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "期待",
+   "answer": "qīdài",
+   "vi": "mong đợi",
+   "explain": "期待 đọc là qīdài."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "风格",
+   "answer": "fēnggé",
+   "vi": "phong cách",
+   "explain": "风格 đọc là fēnggé."
+  }
+ ]
+}

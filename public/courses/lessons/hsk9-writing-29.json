@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-29",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 29,
+ "title": "Văn bản ứng dụng: thông cáo báo chí",
+ "desc": "Luyện viết thông cáo báo chí (新闻稿): tiêu đề, đoạn dẫn trả lời 5W1H, thân bài theo kim tự tháp ngược, trích dẫn và thông tin liên hệ.",
+ "grammar": "新闻稿",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "刘老师，新闻稿的结构和普通文章不一样吧？",
+   "pinyin": "Liú lǎoshī, xīnwéngǎo de jiégòu hé pǔtōng wénzhāng bù yíyàng ba?",
+   "vi": "Cô Lưu, cấu trúc thông cáo báo chí khác bài viết thường đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，新闻稿采用\"倒金字塔\"结构：最重要的信息放在最前面，越往后越次要。",
+   "pinyin": "Duì, xīnwéngǎo cǎiyòng \"dào jīnzìtǎ\" jiégòu: zuì zhòngyào de xìnxī fàng zài zuì qiánmiàn, yuè wǎng hòu yuè cìyào.",
+   "vi": "Đúng, thông cáo báo chí dùng cấu trúc \"kim tự tháp ngược\": thông tin quan trọng nhất đặt đầu tiên, càng về sau càng thứ yếu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那导语就要回答\"何时、何地、何人、何事、为何、如何\"这几个问题。",
+   "pinyin": "Nà dǎoyǔ jiù yào huídá \"hé shí, hé dì, hé rén, hé shì, wèihé, rúhé\" zhè jǐ gè wèntí.",
+   "vi": "Vậy đoạn dẫn phải trả lời các câu hỏi \"khi nào, ở đâu, ai, việc gì, vì sao, thế nào\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没错。例如：\"十二月十八日，河内某大学举办首届中越翻译论坛，来自两国的两百余名学者参会，共同探讨人工智能时代的翻译教育。\"",
+   "pinyin": "Méi cuò. Lìrú: \"Shí'èr yuè shíbā rì, Hénèi mǒu dàxué jǔbàn shǒu jiè Zhōng-Yuè fānyì lùntán, láizì liǎng guó de liǎngbǎi yú míng xuézhě cānhuì, gòngtóng tàntǎo réngōng zhìnéng shídài de fānyì jiàoyù.\"",
+   "vi": "Đúng vậy. Ví dụ: \"Ngày 18 tháng 12, một trường đại học ở Hà Nội tổ chức diễn đàn dịch thuật Trung – Việt lần thứ nhất, hơn 200 học giả hai nước tham dự, cùng thảo luận giáo dục dịch thuật thời trí tuệ nhân tạo.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一句话就把要素都交代清楚了。正文可以引用嘉宾的发言，增加现场感。",
+   "pinyin": "Yí jù huà jiù bǎ yàosù dōu jiāodài qīngchu le. Zhèngwén kěyǐ yǐnyòng jiābīn de fāyán, zēngjiā xiànchǎng gǎn.",
+   "vi": "Một câu đã nói rõ đủ các yếu tố. Thân bài có thể trích lời phát biểu của khách quý, tăng cảm giác hiện trường."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。新闻稿要客观，不加个人评论，形容词也要少用，让事实本身说话。",
+   "pinyin": "Duì. Xīnwéngǎo yào kèguān, bù jiā gèrén pínglùn, xíngróngcí yě yào shǎo yòng, ràng shìshí běnshēn shuōhuà.",
+   "vi": "Đúng. Thông cáo phải khách quan, không thêm bình luận cá nhân, cũng nên ít dùng tính từ, để sự thật tự nói."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc kim tự tháp ngược (倒金字塔): quan trọng trước, thứ yếu sau.",
+  "Đoạn dẫn (导语) trả lời 何时、何地、何人、何事、为何、如何.",
+  "Thân bài: trích lời phát biểu để tăng 现场感.",
+  "Khách quan, ít tính từ, để sự thật tự nói."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nói rõ, trình bày rõ",
+   "formula": "把……交代清楚",
+   "examples": [
+    {
+     "hanzi": "请把事情的经过交代清楚。",
+     "pinyin": "Qǐng bǎ shìqing de jīngguò jiāodài qīngchu.",
+     "vi": "Hãy trình bày rõ diễn biến sự việc."
+    }
+   ]
+  },
+  {
+   "title": "Để sự thật tự nói",
+   "formula": "让事实本身说话",
+   "examples": [
+    {
+     "hanzi": "与其争论，不如让事实本身说话。",
+     "pinyin": "Yǔqí zhēnglùn, bùrú ràng shìshí běnshēn shuōhuà.",
+     "vi": "Thay vì tranh cãi, chi bằng để sự thật tự nói."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "新闻稿 = thông cáo báo chí; 倒金字塔 = kim tự tháp ngược; 导语 = đoạn dẫn; 要素 = yếu tố; 现场感 = cảm giác hiện trường."
+ ],
+ "vocab": [
+  {
+   "hanzi": "新闻稿",
+   "pinyin": "xīnwéngǎo",
+   "hanViet": "tân văn cảo",
+   "pos": "Danh từ",
+   "vi": "thông cáo báo chí",
+   "example": {
+    "hanzi": "发布新闻稿",
+    "pinyin": "fābù xīnwéngǎo",
+    "vi": "phát hành thông cáo"
+   }
+  },
+  {
+   "hanzi": "金字塔",
+   "pinyin": "jīnzìtǎ",
+   "hanViet": "kim tự tháp",
+   "pos": "Danh từ",
+   "vi": "kim tự tháp",
+   "example": {
+    "hanzi": "倒金字塔结构",
+    "pinyin": "dào jīnzìtǎ jiégòu",
+    "vi": "cấu trúc kim tự tháp ngược"
+   }
+  },
+  {
+   "hanzi": "导语",
+   "pinyin": "dǎoyǔ",
+   "hanViet": "đạo ngữ",
+   "pos": "Danh từ",
+   "vi": "đoạn dẫn",
+   "example": {
+    "hanzi": "新闻导语",
+    "pinyin": "xīnwén dǎoyǔ",
+    "vi": "đoạn dẫn tin tức"
+   }
+  },
+  {
+   "hanzi": "论坛",
+   "pinyin": "lùntán",
+   "hanViet": "luận đàn",
+   "pos": "Danh từ",
+   "vi": "diễn đàn",
+   "example": {
+    "hanzi": "国际论坛",
+    "pinyin": "guójì lùntán",
+    "vi": "diễn đàn quốc tế"
+   }
+  },
+  {
+   "hanzi": "探讨",
+   "pinyin": "tàntǎo",
+   "hanViet": "thám thảo",
+   "pos": "Động từ",
+   "vi": "thảo luận, tìm hiểu",
+   "example": {
+    "hanzi": "深入探讨",
+    "pinyin": "shēnrù tàntǎo",
+    "vi": "thảo luận sâu"
+   }
+  },
+  {
+   "hanzi": "要素",
+   "pinyin": "yàosù",
+   "hanViet": "yếu tố",
+   "pos": "Danh từ",
+   "vi": "yếu tố",
+   "example": {
+    "hanzi": "新闻要素",
+    "pinyin": "xīnwén yàosù",
+    "vi": "yếu tố tin tức"
+   }
+  },
+  {
+   "hanzi": "交代",
+   "pinyin": "jiāodài",
+   "hanViet": "giao đại",
+   "pos": "Động từ",
+   "vi": "trình bày rõ",
+   "example": {
+    "hanzi": "交代清楚",
+    "pinyin": "jiāodài qīngchu",
+    "vi": "trình bày rõ ràng"
+   }
+  },
+  {
+   "hanzi": "现场",
+   "pinyin": "xiànchǎng",
+   "hanViet": "hiện trường",
+   "pos": "Danh từ",
+   "vi": "hiện trường",
+   "example": {
+    "hanzi": "现场报道",
+    "pinyin": "xiànchǎng bàodào",
+    "vi": "tường thuật hiện trường"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "探讨 nghĩa là gì?",
+   "options": [
+    "trình bày rõ",
+    "thảo luận",
+    "thông cáo báo chí",
+    "đoạn dẫn"
+   ],
+   "answer": 1,
+   "explain": "探讨 (tàntǎo): thảo luận, tìm hiểu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cấu trúc \"kim tự tháp ngược\" nghĩa là:",
+   "options": [
+    "Thông tin quan trọng nhất đặt đầu tiên",
+    "Kết luận đặt cuối",
+    "Thông tin xếp ngẫu nhiên"
+   ],
+   "answer": 0,
+   "explain": "最重要的信息放在最前面，越往后越次要."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đoạn dẫn cần trả lời những câu hỏi nào?",
+   "options": [
+    "Khi nào, ở đâu, ai, việc gì, vì sao, thế nào",
+    "Chỉ cần ai",
+    "Chỉ cần vì sao"
+   ],
+   "answer": 0,
+   "explain": "何时、何地、何人、何事、为何、如何."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "交代",
+     "trình bày rõ"
+    ],
+    [
+     "金字塔",
+     "kim tự tháp"
+    ],
+    [
+     "现场",
+     "hiện trường"
+    ],
+    [
+     "新闻稿",
+     "thông cáo báo chí"
+    ]
+   ],
+   "explain": "交代 trình bày rõ · 金字塔 kim tự tháp · 现场 hiện trường · 新闻稿 thông cáo báo chí."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngôn ngữ thông cáo báo chí nên thế nào?",
+   "options": [
+    "Khách quan, ít tính từ",
+    "Nhiều cảm xúc cá nhân",
+    "Dùng nhiều thành ngữ"
+   ],
+   "answer": 0,
+   "explain": "要客观，不加个人评论，形容词也要少用."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "请把事情的经过",
+   "after": "清楚。",
+   "options": [
+    "交代",
+    "交流",
+    "交换"
+   ],
+   "answer": 0,
+   "vi": "Hãy trình bày rõ diễn biến sự việc.",
+   "explain": "把……交代清楚."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "与其争论",
+    "不如",
+    "让事实本身说话"
+   ],
+   "vi": "Thay vì tranh cãi, chi bằng để sự thật tự nói.",
+   "explain": "与其A，不如B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "探讨",
+   "answer": "tàntǎo",
+   "vi": "thảo luận",
+   "explain": "探讨 đọc là tàntǎo."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "金字塔",
+   "answer": "jīnzìtǎ",
+   "vi": "kim tự tháp",
+   "explain": "金字塔 đọc là jīnzìtǎ."
+  }
+ ]
+}

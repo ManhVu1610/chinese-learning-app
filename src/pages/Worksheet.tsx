@@ -408,7 +408,7 @@ function WorksheetEditor({ template }: { template: Template }) {
             <div
               ref={viewRef}
               onScroll={onScroll}
-              className="worksheet-preview overflow-y-auto overscroll-contain [scrollbar-width:thin]"
+              className="worksheet-preview theme-light overflow-y-auto overscroll-contain [scrollbar-width:thin]"
               style={{
                 height: A4_PX * scale + 2,
                 width: SHEET_PX * scale + SCROLLBAR_PX,

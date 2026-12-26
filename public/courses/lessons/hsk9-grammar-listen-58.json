@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-58",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 58,
+ "title": "Hàm ý và ngụ ý",
+ "desc": "Hiểu 言外之意: người nói không nói thẳng mà ám chỉ. Dấu hiệu: câu hỏi tu từ, nói giảm, nói tránh, khen mà thật ra chê, đổi chủ đề.",
+ "grammar": "言外之意",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sw",
+   "hanzi": "楚凡，听力题里最难的就是判断言外之意，你有什么技巧？",
+   "pinyin": "Chǔ Fán, tīnglì tí lǐ zuì nán de jiù shì pànduàn yán wài zhī yì, nǐ yǒu shénme jìqiǎo?",
+   "vi": "Sở Phàm, khó nhất trong bài nghe là đoán hàm ý, cậu có mẹo gì không?"
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "我们来做个练习。如果老板说\"你这份报告写得真'有创意'，数据全是你想象的吧？\"",
+   "pinyin": "Wǒmen lái zuò gè liànxí. Rúguǒ lǎobǎn shuō \"nǐ zhè fèn bàogào xiě de zhēn 'yǒu chuàngyì', shùjù quán shì nǐ xiǎngxiàng de ba?\"",
+   "vi": "Mình làm bài tập nhé. Nếu sếp nói \"Báo cáo này cậu viết thật 'sáng tạo', số liệu toàn do cậu tưởng tượng phải không?\""
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "表面是表扬，其实是批评数据不可靠。",
+   "pinyin": "Biǎomiàn shì biǎoyáng, qíshí shì pīpíng shùjù bù kěkào.",
+   "vi": "Bề ngoài là khen, thật ra là chê số liệu không đáng tin."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "对。再听一个：同事问\"晚上一起吃饭吗？\"，你回答\"我还有一堆材料没看完呢\"。",
+   "pinyin": "Duì. Zài tīng yí gè: tóngshì wèn \"wǎnshang yìqǐ chī fàn ma?\", nǐ huídá \"wǒ hái yǒu yì duī cáiliào méi kàn wán ne\".",
+   "vi": "Đúng. Nghe thêm một câu: đồng nghiệp hỏi \"Tối nay đi ăn cùng không?\", cậu trả lời \"Mình còn một đống tài liệu chưa đọc xong\"."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "这是委婉地拒绝。",
+   "pinyin": "Zhè shì wěiwǎn de jùjué.",
+   "vi": "Đây là từ chối khéo."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "还有：\"这件衣服你穿着挺好，不过要是颜色再浅一点就更好了。\"",
+   "pinyin": "Hái yǒu: \"Zhè jiàn yīfu nǐ chuānzhe tǐng hǎo, búguò yàoshi yánsè zài qiǎn yìdiǎn jiù gèng hǎo le.\"",
+   "vi": "Còn câu này: \"Áo này cậu mặc khá đẹp, nhưng nếu màu nhạt hơn chút thì càng đẹp.\""
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "重点在\"不过\"后面，意思是不太喜欢这个颜色。",
+   "pinyin": "Zhòngdiǎn zài \"búguò\" hòumiàn, yìsi shì bú tài xǐhuan zhège yánsè.",
+   "vi": "Trọng điểm nằm sau \"不过\", ý là không thích màu này lắm."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "总结：注意语气、转折词和答非所问，言外之意往往藏在那里。",
+   "pinyin": "Zǒngjié: zhùyì yǔqì, zhuǎnzhé cí hé dá fēi suǒ wèn, yán wài zhī yì wǎngwǎng cáng zài nàlǐ.",
+   "vi": "Tóm lại: chú ý giọng điệu, từ chuyển ý và trả lời không đúng câu hỏi, hàm ý thường ẩn ở đó."
+  }
+ ],
+ "lecture": [
+  "Khen mỉa (反语): dùng từ khen với giọng mỉa, ngoặc kép ngữ điệu — thật ra là chê.",
+  "Từ chối khéo: không nói \"不\", mà nêu lý do (我还有事, 改天吧).",
+  "Trọng điểm sau từ chuyển ý: 不过, 但是, 只是, 就是…….",
+  "答非所问: trả lời lạc đề thường ngụ ý không muốn trả lời hoặc không đồng ý."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trọng điểm sau chuyển ý",
+   "formula": "……挺好，不过/只是……",
+   "examples": [
+    {
+     "hanzi": "这个方案挺好，只是成本有点儿高。",
+     "pinyin": "Zhège fāng'àn tǐng hǎo, zhǐshì chéngběn yǒudiǎnr gāo.",
+     "vi": "Phương án này khá tốt, chỉ là chi phí hơi cao."
+    },
+    {
+     "hanzi": "你的想法不错，不过还需要再考虑考虑。",
+     "pinyin": "Nǐ de xiǎngfǎ búcuò, búguò hái xūyào zài kǎolǜ kǎolǜ.",
+     "vi": "Ý tưởng của bạn không tồi, nhưng còn cần cân nhắc thêm."
+    }
+   ]
+  },
+  {
+   "title": "Từ chối khéo",
+   "formula": "我还……呢 / 改天吧",
+   "examples": [
+    {
+     "hanzi": "这周我手头的工作太多了，改天吧。",
+     "pinyin": "Zhè zhōu wǒ shǒutóu de gōngzuò tài duō le, gǎitiān ba.",
+     "vi": "Tuần này việc trong tay mình nhiều quá, để hôm khác nhé."
+    },
+    {
+     "hanzi": "这个价格嘛，我得回去跟家人商量商量。",
+     "pinyin": "Zhège jiàgé ma, wǒ děi huíqù gēn jiārén shāngliang shāngliang.",
+     "vi": "Giá này thì, tôi phải về bàn với gia đình đã."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "反语 = nói mỉa; 委婉 = khéo léo, uyển chuyển; 答非所问 = hỏi một đằng trả lời một nẻo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "判断",
+   "pinyin": "pànduàn",
+   "hanViet": "phán đoán",
+   "pos": "Động từ",
+   "vi": "phán đoán",
+   "example": {
+    "hanzi": "准确判断",
+    "pinyin": "zhǔnquè pànduàn",
+    "vi": "phán đoán chính xác"
+   }
+  },
+  {
+   "hanzi": "技巧",
+   "pinyin": "jìqiǎo",
+   "hanViet": "kỹ xảo",
+   "pos": "Danh từ",
+   "vi": "kỹ năng, mẹo",
+   "example": {
+    "hanzi": "沟通技巧",
+    "pinyin": "gōutōng jìqiǎo",
+    "vi": "kỹ năng giao tiếp"
+   }
+  },
+  {
+   "hanzi": "表面",
+   "pinyin": "biǎomiàn",
+   "hanViet": "biểu diện",
+   "pos": "Danh từ",
+   "vi": "bề ngoài",
+   "example": {
+    "hanzi": "表面现象",
+    "pinyin": "biǎomiàn xiànxiàng",
+    "vi": "hiện tượng bề ngoài"
+   }
+  },
+  {
+   "hanzi": "可靠",
+   "pinyin": "kěkào",
+   "hanViet": "khả kháo",
+   "pos": "Tính từ",
+   "vi": "đáng tin cậy",
+   "example": {
+    "hanzi": "数据可靠",
+    "pinyin": "shùjù kěkào",
+    "vi": "số liệu đáng tin"
+   }
+  },
+  {
+   "hanzi": "委婉",
+   "pinyin": "wěiwǎn",
+   "hanViet": "ủy uyển",
+   "pos": "Tính từ",
+   "vi": "khéo léo, uyển chuyển",
+   "example": {
+    "hanzi": "委婉拒绝",
+    "pinyin": "wěiwǎn jùjué",
+    "vi": "từ chối khéo"
+   }
+  },
+  {
+   "hanzi": "浅",
+   "pinyin": "qiǎn",
+   "hanViet": "thiển",
+   "pos": "Tính từ",
+   "vi": "nhạt (màu); nông",
+   "example": {
+    "hanzi": "浅蓝色",
+    "pinyin": "qiǎn lánsè",
+    "vi": "xanh nhạt"
+   }
+  },
+  {
+   "hanzi": "转折",
+   "pinyin": "zhuǎnzhé",
+   "hanViet": "chuyển chiết",
+   "pos": "Động từ",
+   "vi": "chuyển ý",
+   "example": {
+    "hanzi": "转折关系",
+    "pinyin": "zhuǎnzhé guānxì",
+    "vi": "quan hệ chuyển ý"
+   }
+  },
+  {
+   "hanzi": "答非所问",
+   "pinyin": "dá fēi suǒ wèn",
+   "hanViet": "đáp phi sở vấn",
+   "pos": "Thành ngữ",
+   "vi": "hỏi một đằng trả lời một nẻo",
+   "example": {
+    "hanzi": "回答答非所问",
+    "pinyin": "huídá dá fēi suǒ wèn",
+    "vi": "trả lời lạc đề"
+   }
+  },
+  {
+   "hanzi": "手头",
+   "pinyin": "shǒutóu",
+   "hanViet": "thủ đầu",
+   "pos": "Danh từ",
+   "vi": "trong tay, hiện có",
+   "example": {
+    "hanzi": "手头的工作",
+    "pinyin": "shǒutóu de gōngzuò",
+    "vi": "việc trong tay"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Câu \"我还有一堆材料没看完呢\" có hàm ý gì?",
+   "audio": "对。再听一个：同事问\"晚上一起吃饭吗？\"，你回答\"我还有一堆材料没看完呢\"。",
+   "options": [
+    "Từ chối khéo",
+    "Đồng ý đi ăn",
+    "Nhờ đồng nghiệp giúp"
+   ],
+   "answer": 0,
+   "explain": "委婉地拒绝."
+  },
+  {
+   "type": "choice",
+   "prompt": "表面 nghĩa là gì?",
+   "options": [
+    "trong tay",
+    "bề ngoài",
+    "chuyển ý",
+    "nhạt (màu)"
+   ],
+   "answer": 1,
+   "explain": "表面 (biǎomiàn): bề ngoài."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这个方案挺好，",
+   "after": "成本有点儿高。",
+   "options": [
+    "只是",
+    "而且",
+    "从而"
+   ],
+   "answer": 0,
+   "vi": "Phương án này khá tốt, chỉ là chi phí hơi cao.",
+   "explain": "Trọng điểm sau 只是."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这周我手头的工作",
+    "太多了",
+    "改天吧"
+   ],
+   "vi": "Tuần này việc trong tay mình nhiều quá, để hôm khác nhé.",
+   "explain": "Từ chối khéo."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "委婉",
+     "khéo léo"
+    ],
+    [
+     "可靠",
+     "đáng tin cậy"
+    ],
+    [
+     "浅",
+     "nhạt (màu)"
+    ],
+    [
+     "转折",
+     "chuyển ý"
+    ]
+   ],
+   "explain": "委婉 khéo léo · 可靠 đáng tin cậy · 浅 nhạt (màu) · 转折 chuyển ý."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi nghe \"挺好，不过……\", trọng điểm thường nằm ở đâu?",
+   "options": [
+    "Sau 不过",
+    "Trước 挺好",
+    "Ở 挺好"
+   ],
+   "answer": 0,
+   "explain": "Trọng điểm sau từ chuyển ý."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "手头",
+   "answer": "shǒutóu",
+   "vi": "trong tay",
+   "explain": "手头 đọc là shǒutóu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们来做个练习。如果老板说\"你这份报告写得真'有创意'，数据全是你想象的吧？\"",
+   "pinyin": "Wǒmen lái zuò gè liànxí. Rúguǒ lǎobǎn shuō \"nǐ zhè fèn bàogào xiě de zhēn 'yǒu chuàngyì', shùjù quán shì nǐ xiǎngxiàng de ba?\"",
+   "vi": "Mình làm bài tập nhé. Nếu sếp nói \"Báo cáo này cậu viết thật 'sáng tạo', số liệu toàn do cậu tưởng tượng phải không?\""
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-09",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 9,
+ "title": "Thuyết trình kết quả nghiên cứu",
+ "desc": "Cấu trúc thuyết trình nghiên cứu: bối cảnh, câu hỏi nghiên cứu, phương pháp, kết quả, ý nghĩa. Luyện từ nối giữa các phần.",
+ "grammar": "研究汇报",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，你的毕业论文汇报只有十分钟，结构要特别清楚。",
+   "pinyin": "Měilíng, nǐ de bìyè lùnwén huìbào zhǐ yǒu shí fēnzhōng, jiégòu yào tèbié qīngchu.",
+   "vi": "Mỹ Linh, phần báo cáo luận văn tốt nghiệp của cậu chỉ có 10 phút, cấu trúc phải thật rõ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我准备分五部分：研究背景、研究问题、研究方法、主要发现和研究意义。",
+   "pinyin": "Wǒ zhǔnbèi fēn wǔ bùfen: yánjiū bèijǐng, yánjiū wèntí, yánjiū fāngfǎ, zhǔyào fāxiàn hé yánjiū yìyì.",
+   "vi": "Mình định chia năm phần: bối cảnh, câu hỏi nghiên cứu, phương pháp, phát hiện chính và ý nghĩa nghiên cứu."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "好。背景部分怎么开头？",
+   "pinyin": "Hǎo. Bèijǐng bùfen zěnme kāitóu?",
+   "vi": "Tốt. Phần bối cảnh mở đầu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"随着中越经贸往来日益密切，越南学习汉语的人数逐年增加。然而，关于学习动机的研究还比较少。\"",
+   "pinyin": "\"Suízhe Zhōng Yuè jīngmào wǎnglái rìyì mìqiè, Yuènán xuéxí Hànyǔ de rénshù zhúnián zēngjiā. Rán'ér, guānyú xuéxí dòngjī de yánjiū hái bǐjiào shǎo.\"",
+   "vi": "\"Cùng với giao thương kinh tế Trung – Việt ngày càng mật thiết, số người học tiếng Trung ở Việt Nam tăng dần theo năm. Tuy nhiên, nghiên cứu về động cơ học còn khá ít.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "很好，用\"然而\"引出研究空白。方法部分呢？",
+   "pinyin": "Hěn hǎo, yòng \"rán'ér\" yǐnchū yánjiū kòngbái. Fāngfǎ bùfen ne?",
+   "vi": "Rất tốt, dùng \"然而\" dẫn ra khoảng trống nghiên cứu. Còn phần phương pháp?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"本研究采用问卷调查和访谈相结合的方法，共调查了三百名大学生。\"",
+   "pinyin": "\"Běn yánjiū cǎiyòng wènjuàn diàochá hé fǎngtán xiāng jiéhé de fāngfǎ, gòng diàochá le sānbǎi míng dàxuéshēng.\"",
+   "vi": "\"Nghiên cứu này kết hợp khảo sát bảng hỏi và phỏng vấn, tổng cộng khảo sát 300 sinh viên.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "发现部分要突出最重要的一点，别把所有数据都念一遍。",
+   "pinyin": "Fāxiàn bùfen yào tūchū zuì zhòngyào de yì diǎn, bié bǎ suǒyǒu shùjù dōu niàn yí biàn.",
+   "vi": "Phần phát hiện phải làm nổi bật điểm quan trọng nhất, đừng đọc hết mọi số liệu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"研究发现，职业发展是最主要的动机，占百分之六十二。\"然后再说意义。",
+   "pinyin": "\"Yánjiū fāxiàn, zhíyè fāzhǎn shì zuì zhǔyào de dòngjī, zhàn bǎi fēn zhī liùshí'èr.\" Ránhòu zài shuō yìyì.",
+   "vi": "\"Nghiên cứu phát hiện phát triển nghề nghiệp là động cơ chủ yếu nhất, chiếm 62%.\" Sau đó mới nói ý nghĩa."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc: 研究背景 → 研究问题 → 研究方法 → 主要发现 → 研究意义.",
+  "Bối cảnh: 随着……，……; dẫn khoảng trống: 然而，关于……的研究还比较少.",
+  "Phương pháp: 本研究采用……的方法，共调查了…….",
+  "Phát hiện: 研究发现…… – chỉ nêu điểm quan trọng nhất; ý nghĩa: 本研究对……具有一定的参考价值."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng với",
+   "formula": "随着 + N + 的 + V，……",
+   "examples": [
+    {
+     "hanzi": "随着科技的发展，人们的生活方式发生了巨大变化。",
+     "pinyin": "Suízhe kējì de fāzhǎn, rénmen de shēnghuó fāngshì fāshēng le jùdà biànhuà.",
+     "vi": "Cùng với sự phát triển công nghệ, lối sống con người thay đổi lớn."
+    },
+    {
+     "hanzi": "随着年龄的增长，他越来越成熟了。",
+     "pinyin": "Suízhe niánlíng de zēngzhǎng, tā yuèláiyuè chéngshú le.",
+     "vi": "Cùng với tuổi tác tăng lên, anh ấy ngày càng chín chắn."
+    }
+   ]
+  },
+  {
+   "title": "Áp dụng phương pháp",
+   "formula": "本研究采用 + A + 的方法",
+   "examples": [
+    {
+     "hanzi": "本研究采用实验法和观察法。",
+     "pinyin": "Běn yánjiū cǎiyòng shíyànfǎ hé guāncháfǎ.",
+     "vi": "Nghiên cứu này áp dụng phương pháp thực nghiệm và quan sát."
+    },
+    {
+     "hanzi": "本研究采用定量与定性相结合的方法。",
+     "pinyin": "Běn yánjiū cǎiyòng dìngliàng yǔ dìngxìng xiāng jiéhé de fāngfǎ.",
+     "vi": "Nghiên cứu này kết hợp phương pháp định lượng và định tính."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "汇报 = báo cáo; 空白 = khoảng trống; 动机 = động cơ; 访谈 = phỏng vấn sâu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "汇报",
+   "pinyin": "huìbào",
+   "hanViet": "hối báo",
+   "pos": "Động từ",
+   "vi": "báo cáo",
+   "example": {
+    "hanzi": "工作汇报",
+    "pinyin": "gōngzuò huìbào",
+    "vi": "báo cáo công việc"
+   }
+  },
+  {
+   "hanzi": "背景",
+   "pinyin": "bèijǐng",
+   "hanViet": "bối cảnh",
+   "pos": "Danh từ",
+   "vi": "bối cảnh",
+   "example": {
+    "hanzi": "研究背景",
+    "pinyin": "yánjiū bèijǐng",
+    "vi": "bối cảnh nghiên cứu"
+   }
+  },
+  {
+   "hanzi": "日益",
+   "pinyin": "rìyì",
+   "hanViet": "nhật ích",
+   "pos": "Phó từ",
+   "vi": "ngày càng",
+   "example": {
+    "hanzi": "日益密切",
+    "pinyin": "rìyì mìqiè",
+    "vi": "ngày càng mật thiết"
+   }
+  },
+  {
+   "hanzi": "动机",
+   "pinyin": "dòngjī",
+   "hanViet": "động cơ",
+   "pos": "Danh từ",
+   "vi": "động cơ",
+   "example": {
+    "hanzi": "学习动机",
+    "pinyin": "xuéxí dòngjī",
+    "vi": "động cơ học tập"
+   }
+  },
+  {
+   "hanzi": "空白",
+   "pinyin": "kòngbái",
+   "hanViet": "không bạch",
+   "pos": "Danh từ",
+   "vi": "khoảng trống",
+   "example": {
+    "hanzi": "填补空白",
+    "pinyin": "tiánbǔ kòngbái",
+    "vi": "lấp khoảng trống"
+   }
+  },
+  {
+   "hanzi": "采用",
+   "pinyin": "cǎiyòng",
+   "hanViet": "thái dụng",
+   "pos": "Động từ",
+   "vi": "áp dụng",
+   "example": {
+    "hanzi": "采用新方法",
+    "pinyin": "cǎiyòng xīn fāngfǎ",
+    "vi": "áp dụng phương pháp mới"
+   }
+  },
+  {
+   "hanzi": "访谈",
+   "pinyin": "fǎngtán",
+   "hanViet": "phỏng đàm",
+   "pos": "Động từ",
+   "vi": "phỏng vấn",
+   "example": {
+    "hanzi": "深度访谈",
+    "pinyin": "shēndù fǎngtán",
+    "vi": "phỏng vấn sâu"
+   }
+  },
+  {
+   "hanzi": "突出",
+   "pinyin": "tūchū",
+   "hanViet": "đột xuất",
+   "pos": "Động từ",
+   "vi": "làm nổi bật",
+   "example": {
+    "hanzi": "突出重点",
+    "pinyin": "tūchū zhòngdiǎn",
+    "vi": "làm nổi bật trọng tâm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nghiên cứu khảo sát bao nhiêu sinh viên?",
+   "audio": "共调查了三百名大学生。",
+   "options": [
+    "30",
+    "300",
+    "3000"
+   ],
+   "answer": 1,
+   "explain": "三百名 = 300."
+  },
+  {
+   "type": "choice",
+   "prompt": "采用 nghĩa là gì?",
+   "options": [
+    "ngày càng",
+    "báo cáo",
+    "áp dụng",
+    "bối cảnh"
+   ],
+   "answer": 2,
+   "explain": "采用 (cǎiyòng): áp dụng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn dẫn ra khoảng trống nghiên cứu, bạn nói:",
+   "options": [
+    "然而，关于……的研究还比较少。",
+    "所以我们很成功。",
+    "大家都知道这个问题。"
+   ],
+   "answer": 0,
+   "explain": "然而 dẫn ra khoảng trống nghiên cứu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Vương Đào, phần phát hiện nên thế nào?",
+   "options": [
+    "Nêu nổi bật điểm quan trọng nhất",
+    "Đọc hết mọi số liệu",
+    "Bỏ qua"
+   ],
+   "answer": 0,
+   "explain": "突出最重要的一点."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "突出",
+     "làm nổi bật"
+    ],
+    [
+     "动机",
+     "động cơ"
+    ],
+    [
+     "访谈",
+     "phỏng vấn"
+    ],
+    [
+     "日益",
+     "ngày càng"
+    ]
+   ],
+   "explain": "突出 làm nổi bật · 动机 động cơ · 访谈 phỏng vấn · 日益 ngày càng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "本研究",
+    "采用",
+    "实验法和",
+    "观察法"
+   ],
+   "vi": "Nghiên cứu này áp dụng phương pháp thực nghiệm và quan sát.",
+   "explain": "本研究采用 + phương pháp."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "突出",
+   "answer": "tūchū",
+   "vi": "làm nổi bật",
+   "explain": "突出 đọc là tūchū."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我准备分五部分：研究背景、研究问题、研究方法、主要发现和研究意义。",
+   "pinyin": "Wǒ zhǔnbèi fēn wǔ bùfen: yánjiū bèijǐng, yánjiū wèntí, yánjiū fāngfǎ, zhǔyào fāxiàn hé yánjiū yìyì.",
+   "vi": "Mình định chia năm phần: bối cảnh, câu hỏi nghiên cứu, phương pháp, phát hiện chính và ý nghĩa nghiên cứu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"随着中越经贸往来日益密切，越南学习汉语的人数逐年增加。然而，关于学习动机的研究还比较少。\"",
+   "pinyin": "\"Suízhe Zhōng Yuè jīngmào wǎnglái rìyì mìqiè, Yuènán xuéxí Hànyǔ de rénshù zhúnián zēngjiā. Rán'ér, guānyú xuéxí dòngjī de yánjiū hái bǐjiào shǎo.\"",
+   "vi": "\"Cùng với giao thương kinh tế Trung – Việt ngày càng mật thiết, số người học tiếng Trung ở Việt Nam tăng dần theo năm. Tuy nhiên, nghiên cứu về động cơ học còn khá ít.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"研究发现，职业发展是最主要的动机，占百分之六十二。\"然后再说意义。",
+   "pinyin": "\"Yánjiū fāxiàn, zhíyè fāzhǎn shì zuì zhǔyào de dòngjī, zhàn bǎi fēn zhī liùshí'èr.\" Ránhòu zài shuō yìyì.",
+   "vi": "\"Nghiên cứu phát hiện phát triển nghề nghiệp là động cơ chủ yếu nhất, chiếm 62%.\" Sau đó mới nói ý nghĩa."
+  }
+ ]
+}

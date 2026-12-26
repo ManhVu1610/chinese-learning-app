@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-32",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 32,
+ "title": "Phiên dịch: ghi chú",
+ "desc": "Kỹ năng ghi chú khi dịch đuổi: ghi ý không ghi chữ, dùng ký hiệu và viết tắt, bố cục dọc, chú ý từ nối logic và con số.",
+ "grammar": "口译笔记",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "王涛，讲话人一说就是两三分钟，我根本记不住。",
+   "pinyin": "Wáng Tāo, jiǎnghuàrén yì shuō jiùshì liǎng sān fēnzhōng, wǒ gēnběn jì bú zhù.",
+   "vi": "Vương Đào, người nói hễ nói là hai ba phút, mình hoàn toàn không nhớ nổi."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "所以要做口译笔记。但记住，笔记是帮助记忆的，不是速记，不要每个字都写。",
+   "pinyin": "Suǒyǐ yào zuò kǒuyì bǐjì. Dàn jìzhù, bǐjì shì bāngzhù jìyì de, bú shì sùjì, búyào měi ge zì dōu xiě.",
+   "vi": "Vì vậy phải ghi chú phiên dịch. Nhưng nhớ, ghi chú để hỗ trợ trí nhớ, không phải tốc ký, đừng viết từng chữ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那记什么呢？",
+   "pinyin": "Nà jì shénme ne?",
+   "vi": "Thế ghi cái gì?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "记关键词、数字、专有名词和逻辑关系。比如\"因为\"可以画一个\"∵\"，\"增长\"画一个向上的箭头。",
+   "pinyin": "Jì guānjiàncí, shùzì, zhuānyǒu míngcí hé luójí guānxi. Bǐrú \"yīnwèi\" kěyǐ huà yí ge \"∵\", \"zēngzhǎng\" huà yí ge xiàngshàng de jiàntóu.",
+   "vi": "Ghi từ khóa, con số, danh từ riêng và quan hệ logic. Ví dụ \"vì\" có thể vẽ \"∵\", \"tăng\" vẽ một mũi tên đi lên."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "用中文记还是越南语记？",
+   "pinyin": "Yòng Zhōngwén jì háishi Yuènányǔ jì?",
+   "vi": "Ghi bằng tiếng Trung hay tiếng Việt?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "哪种快就用哪种，最好用目标语言，这样翻的时候更顺。",
+   "pinyin": "Nǎ zhǒng kuài jiù yòng nǎ zhǒng, zuìhǎo yòng mùbiāo yǔyán, zhèyàng fān de shíhou gèng shùn.",
+   "vi": "Cái nào nhanh thì dùng cái đó, tốt nhất dùng ngôn ngữ đích, như vậy lúc dịch trôi hơn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "格式上有什么要求吗？",
+   "pinyin": "Géshì shang yǒu shénme yāoqiú ma?",
+   "vi": "Về hình thức có yêu cầu gì không?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "竖着记，一行一个意群，每一段结束画一条横线。数字一定要当场确认，千万别凭印象。",
+   "pinyin": "Shùzhe jì, yì háng yí ge yìqún, měi yí duàn jiéshù huà yì tiáo héngxiàn. Shùzì yídìng yào dāngchǎng quèrèn, qiānwàn bié píng yìnxiàng.",
+   "vi": "Ghi theo chiều dọc, mỗi dòng một cụm ý, hết mỗi đoạn kẻ một đường ngang. Con số nhất định phải xác nhận tại chỗ, tuyệt đối đừng dựa vào ấn tượng."
+  }
+ ],
+ "lecture": [
+  "Nguyên tắc: 笔记是帮助记忆的，不是速记 – ghi ý, không ghi chữ.",
+  "Ghi gì: 关键词, 数字, 专有名词 (danh từ riêng), 逻辑关系 (因为、但是、所以).",
+  "Ký hiệu: ↑ tăng, ↓ giảm, → dẫn đến, ∵ vì, ∴ vì vậy, ≠ khác, ✓ đồng ý.",
+  "Bố cục: 竖着记 (ghi dọc), 一行一个意群 (mỗi dòng một cụm ý), 段落之间画横线; con số phải chính xác."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cái nào… thì dùng cái đó",
+   "formula": "哪 + 量 + Adj，就 + V + 哪 + 量",
+   "examples": [
+    {
+     "hanzi": "哪种方便就用哪种。",
+     "pinyin": "Nǎ zhǒng fāngbiàn jiù yòng nǎ zhǒng.",
+     "vi": "Loại nào tiện thì dùng loại đó."
+    },
+    {
+     "hanzi": "哪天有空就哪天去。",
+     "pinyin": "Nǎ tiān yǒu kòng jiù nǎ tiān qù.",
+     "vi": "Hôm nào rảnh thì hôm đó đi."
+    }
+   ]
+  },
+  {
+   "title": "Đừng dựa vào",
+   "formula": "千万别 + 凭 + 印象 / 感觉 + V",
+   "examples": [
+    {
+     "hanzi": "做决定千万别凭感觉。",
+     "pinyin": "Zuò juédìng qiānwàn bié píng gǎnjué.",
+     "vi": "Ra quyết định tuyệt đối đừng dựa vào cảm giác."
+    },
+    {
+     "hanzi": "写报告不能凭印象，要查数据。",
+     "pinyin": "Xiě bàogào bù néng píng yìnxiàng, yào chá shùjù.",
+     "vi": "Viết báo cáo không thể dựa vào ấn tượng, phải tra số liệu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "速记 = tốc ký; 专有名词 = danh từ riêng; 意群 = cụm ý; 目标语言 = ngôn ngữ đích."
+ ],
+ "vocab": [
+  {
+   "hanzi": "笔记",
+   "pinyin": "bǐjì",
+   "hanViet": "bút ký",
+   "pos": "Danh từ",
+   "vi": "ghi chú",
+   "example": {
+    "hanzi": "口译笔记",
+    "pinyin": "kǒuyì bǐjì",
+    "vi": "ghi chú phiên dịch"
+   }
+  },
+  {
+   "hanzi": "速记",
+   "pinyin": "sùjì",
+   "hanViet": "tốc ký",
+   "pos": "Danh từ",
+   "vi": "tốc ký",
+   "example": {
+    "hanzi": "学速记",
+    "pinyin": "xué sùjì",
+    "vi": "học tốc ký"
+   }
+  },
+  {
+   "hanzi": "专有名词",
+   "pinyin": "zhuānyǒu míngcí",
+   "hanViet": "chuyên hữu danh từ",
+   "pos": "Danh từ",
+   "vi": "danh từ riêng",
+   "example": {
+    "hanzi": "记专有名词",
+    "pinyin": "jì zhuānyǒu míngcí",
+    "vi": "ghi danh từ riêng"
+   }
+  },
+  {
+   "hanzi": "箭头",
+   "pinyin": "jiàntóu",
+   "hanViet": "tiễn đầu",
+   "pos": "Danh từ",
+   "vi": "mũi tên",
+   "example": {
+    "hanzi": "向上的箭头",
+    "pinyin": "xiàngshàng de jiàntóu",
+    "vi": "mũi tên đi lên"
+   }
+  },
+  {
+   "hanzi": "目标语言",
+   "pinyin": "mùbiāo yǔyán",
+   "hanViet": "mục tiêu ngữ ngôn",
+   "pos": "Danh từ",
+   "vi": "ngôn ngữ đích",
+   "example": {
+    "hanzi": "翻成目标语言",
+    "pinyin": "fān chéng mùbiāo yǔyán",
+    "vi": "dịch sang ngôn ngữ đích"
+   }
+  },
+  {
+   "hanzi": "意群",
+   "pinyin": "yìqún",
+   "hanViet": "ý quần",
+   "pos": "Danh từ",
+   "vi": "cụm ý",
+   "example": {
+    "hanzi": "划分意群",
+    "pinyin": "huàfēn yìqún",
+    "vi": "phân chia cụm ý"
+   }
+  },
+  {
+   "hanzi": "当场",
+   "pinyin": "dāngchǎng",
+   "hanViet": "đương trường",
+   "pos": "Phó từ",
+   "vi": "tại chỗ",
+   "example": {
+    "hanzi": "当场确认",
+    "pinyin": "dāngchǎng quèrèn",
+    "vi": "xác nhận tại chỗ"
+   }
+  },
+  {
+   "hanzi": "印象",
+   "pinyin": "yìnxiàng",
+   "hanViet": "ấn tượng",
+   "pos": "Danh từ",
+   "vi": "ấn tượng",
+   "example": {
+    "hanzi": "凭印象",
+    "pinyin": "píng yìnxiàng",
+    "vi": "dựa vào ấn tượng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ghi chú phiên dịch nên ghi những gì?",
+   "audio": "记关键词、数字、专有名词和逻辑关系。",
+   "options": [
+    "Ghi từng chữ",
+    "Từ khóa, con số, danh từ riêng, quan hệ logic",
+    "Chỉ ghi tên người"
+   ],
+   "answer": 1,
+   "explain": "关键词、数字、专有名词和逻辑关系."
+  },
+  {
+   "type": "choice",
+   "prompt": "速记 nghĩa là gì?",
+   "options": [
+    "cụm ý",
+    "danh từ riêng",
+    "ghi chú",
+    "tốc ký"
+   ],
+   "answer": 3,
+   "explain": "速记 (sùjì): tốc ký."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người nói đọc nhanh một con số, bạn không chắc. Nên làm gì?",
+   "options": [
+    "Xác nhận lại tại chỗ",
+    "Đoán theo ấn tượng",
+    "Bỏ qua con số"
+   ],
+   "answer": 0,
+   "explain": "数字一定要当场确认."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Vương Đào, ghi chú tốt nhất bằng ngôn ngữ nào?",
+   "options": [
+    "Ngôn ngữ đích",
+    "Tiếng Anh",
+    "Chỉ bằng hình vẽ"
+   ],
+   "answer": 0,
+   "explain": "最好用目标语言."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "专有名词",
+     "danh từ riêng"
+    ],
+    [
+     "印象",
+     "ấn tượng"
+    ],
+    [
+     "笔记",
+     "ghi chú"
+    ],
+    [
+     "当场",
+     "tại chỗ"
+    ]
+   ],
+   "explain": "专有名词 danh từ riêng · 印象 ấn tượng · 笔记 ghi chú · 当场 tại chỗ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "做决定",
+    "千万别",
+    "凭",
+    "感觉"
+   ],
+   "vi": "Ra quyết định tuyệt đối đừng dựa vào cảm giác.",
+   "explain": "千万别凭……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "箭头",
+   "answer": "jiàntóu",
+   "vi": "mũi tên",
+   "explain": "箭头 đọc là jiàntóu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "所以要做口译笔记。但记住，笔记是帮助记忆的，不是速记，不要每个字都写。",
+   "pinyin": "Suǒyǐ yào zuò kǒuyì bǐjì. Dàn jìzhù, bǐjì shì bāngzhù jìyì de, bú shì sùjì, búyào měi ge zì dōu xiě.",
+   "vi": "Vì vậy phải ghi chú phiên dịch. Nhưng nhớ, ghi chú để hỗ trợ trí nhớ, không phải tốc ký, đừng viết từng chữ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "记关键词、数字、专有名词和逻辑关系。比如\"因为\"可以画一个\"∵\"，\"增长\"画一个向上的箭头。",
+   "pinyin": "Jì guānjiàncí, shùzì, zhuānyǒu míngcí hé luójí guānxi. Bǐrú \"yīnwèi\" kěyǐ huà yí ge \"∵\", \"zēngzhǎng\" huà yí ge xiàngshàng de jiàntóu.",
+   "vi": "Ghi từ khóa, con số, danh từ riêng và quan hệ logic. Ví dụ \"vì\" có thể vẽ \"∵\", \"tăng\" vẽ một mũi tên đi lên."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "竖着记，一行一个意群，每一段结束画一条横线。数字一定要当场确认，千万别凭印象。",
+   "pinyin": "Shùzhe jì, yì háng yí ge yìqún, měi yí duàn jiéshù huà yì tiáo héngxiàn. Shùzì yídìng yào dāngchǎng quèrèn, qiānwàn bié píng yìnxiàng.",
+   "vi": "Ghi theo chiều dọc, mỗi dòng một cụm ý, hết mỗi đoạn kẻ một đường ngang. Con số nhất định phải xác nhận tại chỗ, tuyệt đối đừng dựa vào ấn tượng."
+  }
+ ]
+}

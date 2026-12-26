@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-32",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 32,
+ "title": "Văn bản ứng dụng: thư khiếu nại",
+ "desc": "Học cách viết thư khiếu nại (投诉信) chuyên nghiệp: nêu sự việc khách quan, bằng chứng, yêu cầu cụ thể, giọng kiên quyết nhưng lịch sự.",
+ "grammar": "投诉信",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，我上个月在网上买的空调坏了，客服一直不处理，我想写一封投诉信。",
+   "pinyin": "Lǎoshī, wǒ shàng ge yuè zài wǎng shang mǎi de kōngtiáo huài le, kèfú yìzhí bù chǔlǐ, wǒ xiǎng xiě yì fēng tóusùxìn.",
+   "vi": "Cô ơi, máy lạnh em mua online tháng trước bị hỏng, chăm sóc khách hàng mãi không xử lý, em muốn viết thư khiếu nại."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "投诉信最重要的是客观冷静。先写清楚事实：什么时间、在哪里买的、订单号、出现了什么问题。",
+   "pinyin": "Tóusùxìn zuì zhòngyào de shì kèguān lěngjìng. Xiān xiě qīngchu shìshí: shénme shíjiān, zài nǎlǐ mǎi de, dìngdānhào, chūxiàn le shénme wèntí.",
+   "vi": "Thư khiếu nại quan trọng nhất là khách quan bình tĩnh. Trước viết rõ sự thật: thời gian nào, mua ở đâu, mã đơn hàng, xảy ra vấn đề gì."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"本人于十一月五日在贵公司官网购买空调一台，订单号为……。使用不到两周，机器便出现异常噪音，无法正常制冷。\"",
+   "pinyin": "\"Běnrén yú shíyī yuè wǔ rì zài guì gōngsī guānwǎng gòumǎi kōngtiáo yì tái, dìngdānhào wéi……. Shǐyòng bú dào liǎng zhōu, jīqì biàn chūxiàn yìcháng zàoyīn, wúfǎ zhèngcháng zhìlěng.\"",
+   "vi": "\"Tôi vào ngày 5/11 đã mua một máy lạnh trên trang chính thức của quý công ty, mã đơn hàng là…. Dùng chưa đến hai tuần, máy đã phát tiếng ồn bất thường, không làm lạnh bình thường được.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很规范。接着说明你已经做过的努力，比如\"曾三次联系客服，均未得到有效答复\"，最后提出明确的要求。",
+   "pinyin": "Hěn guīfàn. Jiēzhe shuōmíng nǐ yǐjīng zuò guo de nǔlì, bǐrú \"céng sān cì liánxì kèfú, jūn wèi dédào yǒuxiào dáfù\", zuìhòu tíchū míngquè de yāoqiú.",
+   "vi": "Rất chuẩn. Tiếp theo nói rõ những gì em đã làm, ví dụ \"đã ba lần liên hệ chăm sóc khách hàng, đều không nhận được phản hồi hiệu quả\", cuối cùng nêu yêu cầu rõ ràng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"恳请贵公司在七个工作日内予以更换或退款。若仍未解决，本人将向消费者协会反映。\"",
+   "pinyin": "\"Kěnqǐng guì gōngsī zài qī ge gōngzuòrì nèi yǔyǐ gēnghuàn huò tuìkuǎn. Ruò réng wèi jiějué, běnrén jiāng xiàng xiāofèizhě xiéhuì fǎnyìng.\"",
+   "vi": "\"Kính đề nghị quý công ty trong bảy ngày làm việc đổi máy hoặc hoàn tiền. Nếu vẫn chưa giải quyết, tôi sẽ phản ánh lên hội bảo vệ người tiêu dùng.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "写得很好，既坚定又不失礼貌。投诉信切忌情绪化的语言，比如骂人或夸大其词。",
+   "pinyin": "Xiě de hěn hǎo, jì jiāndìng yòu bù shī lǐmào. Tóusùxìn qièjì qíngxùhuà de yǔyán, bǐrú mà rén huò kuādà-qící.",
+   "vi": "Viết rất tốt, vừa kiên quyết vừa không mất lịch sự. Thư khiếu nại tối kỵ ngôn ngữ cảm tính, như chửi bới hay phóng đại."
+  }
+ ],
+ "lecture": [
+  "Sự việc khách quan: thời gian, địa điểm, mã đơn, vấn đề cụ thể.",
+  "Nêu những nỗ lực đã làm (曾……均未……).",
+  "Yêu cầu rõ ràng, có thời hạn (在……内予以更换或退款).",
+  "Giọng kiên quyết nhưng lịch sự; tránh cảm tính, phóng đại."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từng… đều chưa",
+   "formula": "曾……，均未……",
+   "examples": [
+    {
+     "hanzi": "曾多次申请，均未获批。",
+     "pinyin": "Céng duō cì shēnqǐng, jūn wèi huò pī.",
+     "vi": "Đã nhiều lần xin, đều chưa được duyệt."
+    }
+   ]
+  },
+  {
+   "title": "Nếu vẫn chưa",
+   "formula": "若仍未……，……",
+   "examples": [
+    {
+     "hanzi": "若仍未收到货，请与我们联系。",
+     "pinyin": "Ruò réng wèi shōu dào huò, qǐng yǔ wǒmen liánxì.",
+     "vi": "Nếu vẫn chưa nhận được hàng, vui lòng liên hệ chúng tôi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "投诉信 = thư khiếu nại; 本人 = tôi (văn viết); 贵公司 = quý công ty; 切忌 = tối kỵ; 夸大其词 = nói quá sự thật."
+ ],
+ "vocab": [
+  {
+   "hanzi": "投诉",
+   "pinyin": "tóusù",
+   "hanViet": "đầu tố",
+   "pos": "Động từ",
+   "vi": "khiếu nại",
+   "example": {
+    "hanzi": "投诉服务",
+    "pinyin": "tóusù fúwù",
+    "vi": "khiếu nại dịch vụ"
+   }
+  },
+  {
+   "hanzi": "客服",
+   "pinyin": "kèfú",
+   "hanViet": "khách phục",
+   "pos": "Danh từ",
+   "vi": "chăm sóc khách hàng",
+   "example": {
+    "hanzi": "联系客服",
+    "pinyin": "liánxì kèfú",
+    "vi": "liên hệ CSKH"
+   }
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "hanViet": "đính đơn",
+   "pos": "Danh từ",
+   "vi": "đơn hàng",
+   "example": {
+    "hanzi": "订单号",
+    "pinyin": "dìngdānhào",
+    "vi": "mã đơn hàng"
+   }
+  },
+  {
+   "hanzi": "异常",
+   "pinyin": "yìcháng",
+   "hanViet": "dị thường",
+   "pos": "Tính từ",
+   "vi": "bất thường",
+   "example": {
+    "hanzi": "情况异常",
+    "pinyin": "qíngkuàng yìcháng",
+    "vi": "tình hình bất thường"
+   }
+  },
+  {
+   "hanzi": "规范",
+   "pinyin": "guīfàn",
+   "hanViet": "quy phạm",
+   "pos": "Tính từ",
+   "vi": "chuẩn mực",
+   "example": {
+    "hanzi": "格式规范",
+    "pinyin": "géshì guīfàn",
+    "vi": "thể thức chuẩn"
+   }
+  },
+  {
+   "hanzi": "退款",
+   "pinyin": "tuìkuǎn",
+   "hanViet": "thoái khoản",
+   "pos": "Động từ",
+   "vi": "hoàn tiền",
+   "example": {
+    "hanzi": "申请退款",
+    "pinyin": "shēnqǐng tuìkuǎn",
+    "vi": "yêu cầu hoàn tiền"
+   }
+  },
+  {
+   "hanzi": "切忌",
+   "pinyin": "qièjì",
+   "hanViet": "thiết kỵ",
+   "pos": "Động từ",
+   "vi": "tối kỵ",
+   "example": {
+    "hanzi": "切忌急躁",
+    "pinyin": "qièjì jízào",
+    "vi": "tối kỵ nóng vội"
+   }
+  },
+  {
+   "hanzi": "情绪化",
+   "pinyin": "qíngxùhuà",
+   "hanViet": "tình tự hóa",
+   "pos": "Tính từ",
+   "vi": "cảm tính",
+   "example": {
+    "hanzi": "情绪化的语言",
+    "pinyin": "qíngxùhuà de yǔyán",
+    "vi": "ngôn ngữ cảm tính"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "客服 nghĩa là gì?",
+   "options": [
+    "hoàn tiền",
+    "đơn hàng",
+    "khiếu nại",
+    "chăm sóc khách hàng"
+   ],
+   "answer": 3,
+   "explain": "客服 (kèfú): chăm sóc khách hàng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều quan trọng nhất của thư khiếu nại là gì?",
+   "options": [
+    "Khách quan bình tĩnh",
+    "Thật dài",
+    "Dùng lời lẽ gay gắt"
+   ],
+   "answer": 0,
+   "explain": "投诉信最重要的是客观冷静."
+  },
+  {
+   "type": "choice",
+   "prompt": "Yêu cầu trong thư nên thế nào?",
+   "options": [
+    "Rõ ràng và có thời hạn",
+    "Mơ hồ",
+    "Không cần yêu cầu"
+   ],
+   "answer": 0,
+   "explain": "在七个工作日内予以更换或退款."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "订单",
+     "đơn hàng"
+    ],
+    [
+     "情绪化",
+     "cảm tính"
+    ],
+    [
+     "投诉",
+     "khiếu nại"
+    ],
+    [
+     "切忌",
+     "tối kỵ"
+    ]
+   ],
+   "explain": "订单 đơn hàng · 情绪化 cảm tính · 投诉 khiếu nại · 切忌 tối kỵ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thư khiếu nại tối kỵ điều gì?",
+   "options": [
+    "Ngôn ngữ cảm tính, chửi bới, phóng đại",
+    "Nêu mã đơn hàng",
+    "Nêu thời gian mua"
+   ],
+   "answer": 0,
+   "explain": "切忌情绪化的语言."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "曾多次申请，均",
+   "after": "获批。",
+   "options": [
+    "未",
+    "没有了",
+    "不"
+   ],
+   "answer": 0,
+   "vi": "Đã nhiều lần xin, đều chưa được duyệt.",
+   "explain": "曾……均未……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "若",
+    "仍未收到货",
+    "请",
+    "与我们联系"
+   ],
+   "vi": "Nếu vẫn chưa nhận được hàng, vui lòng liên hệ chúng tôi.",
+   "explain": "若仍未……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "异常",
+   "answer": "yìcháng",
+   "vi": "bất thường",
+   "explain": "异常 đọc là yìcháng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "切忌",
+   "answer": "qièjì",
+   "vi": "tối kỵ",
+   "explain": "切忌 đọc là qièjì."
+  }
+ ]
+}

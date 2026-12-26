@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-23",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 23,
+ "title": "Bàn về y tế công cộng",
+ "desc": "Thảo luận y tế công cộng: phòng dịch, già hóa và chăm sóc sức khỏe ban đầu, phân bổ nguồn lực y tế. Luyện: 重……轻……, 关口前移, 有限的资源.",
+ "grammar": "公共卫生",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "疫情过后，大家对公共卫生的认识有什么变化？",
+   "pinyin": "Yìqíng guòhòu, dàjiā duì gōnggòng wèishēng de rènshi yǒu shénme biànhuà?",
+   "vi": "Sau đại dịch, nhận thức của mọi người về y tế công cộng có thay đổi gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "大家开始意识到，公共卫生不只是医院的事，而是关系到每个人的系统工程。",
+   "pinyin": "Dàjiā kāishǐ yìshí dào, gōnggòng wèishēng bù zhǐ shì yīyuàn de shì, ér shì guānxì dào měi gè rén de xìtǒng gōngchéng.",
+   "vi": "Mọi người bắt đầu nhận ra, y tế công cộng không chỉ là việc của bệnh viện, mà là một công trình hệ thống liên quan đến mỗi người."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "现在很多国家的医疗体系有什么问题？",
+   "pinyin": "Xiànzài hěn duō guójiā de yīliáo tǐxì yǒu shénme wèntí?",
+   "vi": "Hiện nay hệ thống y tế nhiều nước có vấn đề gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "普遍重治疗、轻预防。大医院人满为患，基层诊所却没人去。",
+   "pinyin": "Pǔbiàn zhòng zhìliáo, qīng yùfáng. Dà yīyuàn rén mǎn wéi huàn, jīcéng zhěnsuǒ què méi rén qù.",
+   "vi": "Phổ biến là trọng điều trị, xem nhẹ phòng ngừa. Bệnh viện lớn quá tải, phòng khám cơ sở lại không ai đến."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "那该怎么改进？",
+   "pinyin": "Nà gāi zěnme gǎijìn?",
+   "vi": "Vậy nên cải thiện thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "要把健康管理的关口前移，加强社区医生队伍，让小病在家门口就能看。",
+   "pinyin": "Yào bǎ jiànkāng guǎnlǐ de guānkǒu qián yí, jiāqiáng shèqū yīshēng duìwu, ràng xiǎo bìng zài jiā ménkǒu jiù néng kàn.",
+   "vi": "Phải đưa cửa ải quản lý sức khỏe lên phía trước, tăng cường đội ngũ bác sĩ cộng đồng, để bệnh nhẹ ngay trước cửa nhà đã khám được."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "可是资金和人才都有限。",
+   "pinyin": "Kěshì zījīn hé réncái dōu yǒuxiàn.",
+   "vi": "Nhưng tiền và nhân lực đều có hạn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "正因为资源有限，才更要把有限的资源用在刀刃上。预防投入一块钱，能省下好几块钱的治疗费。",
+   "pinyin": "Zhèng yīnwèi zīyuán yǒuxiàn, cái gèng yào bǎ yǒuxiàn de zīyuán yòng zài dāorèn shang. Yùfáng tóurù yí kuài qián, néng shěng xià hǎo jǐ kuài qián de zhìliáo fèi.",
+   "vi": "Chính vì nguồn lực có hạn nên càng phải dùng nguồn lực có hạn vào đúng chỗ. Đầu tư một đồng cho phòng ngừa có thể tiết kiệm mấy đồng tiền điều trị."
+  }
+ ],
+ "lecture": [
+  "Đổi nhận thức: 不只是……，而是…….",
+  "Chỉ ra lệch lạc: 重A轻B.",
+  "Đề xuất: 关口前移 (đưa phòng ngừa lên trước), y tế cơ sở.",
+  "Phản biện \"thiếu nguồn lực\": 正因为……，才更要……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trọng A nhẹ B",
+   "formula": "重 + A + 、轻 + B",
+   "examples": [
+    {
+     "hanzi": "很多学校重分数、轻能力。",
+     "pinyin": "Hěn duō xuéxiào zhòng fēnshù, qīng nénglì.",
+     "vi": "Nhiều trường trọng điểm số, nhẹ năng lực."
+    },
+    {
+     "hanzi": "这家公司重营销、轻研发。",
+     "pinyin": "Zhè jiā gōngsī zhòng yíngxiāo, qīng yánfā.",
+     "vi": "Công ty này trọng marketing, nhẹ nghiên cứu phát triển."
+    }
+   ]
+  },
+  {
+   "title": "Chính vì… nên càng…",
+   "formula": "正因为A，才更要B",
+   "examples": [
+    {
+     "hanzi": "正因为时间紧，才更要合理安排。",
+     "pinyin": "Zhèng yīnwèi shíjiān jǐn, cái gèng yào hélǐ ānpái.",
+     "vi": "Chính vì thời gian gấp nên càng phải sắp xếp hợp lý."
+    },
+    {
+     "hanzi": "正因为困难多，才更需要团结。",
+     "pinyin": "Zhèng yīnwèi kùnnan duō, cái gèng xūyào tuánjié.",
+     "vi": "Chính vì khó khăn nhiều nên càng cần đoàn kết."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "人满为患 = đông đến mức quá tải; 关口前移 = đưa cửa ải lên trước (phòng ngừa sớm); 用在刀刃上 = dùng đúng chỗ cần nhất."
+ ],
+ "vocab": [
+  {
+   "hanzi": "公共卫生",
+   "pinyin": "gōnggòng wèishēng",
+   "hanViet": "công cộng vệ sinh",
+   "pos": "Danh từ",
+   "vi": "y tế công cộng",
+   "example": {
+    "hanzi": "公共卫生事件",
+    "pinyin": "gōnggòng wèishēng shìjiàn",
+    "vi": "sự kiện y tế công cộng"
+   }
+  },
+  {
+   "hanzi": "意识",
+   "pinyin": "yìshí",
+   "hanViet": "ý thức",
+   "pos": "Động từ",
+   "vi": "nhận ra",
+   "example": {
+    "hanzi": "意识到问题",
+    "pinyin": "yìshí dào wèntí",
+    "vi": "nhận ra vấn đề"
+   }
+  },
+  {
+   "hanzi": "预防",
+   "pinyin": "yùfáng",
+   "hanViet": "dự phòng",
+   "pos": "Động từ",
+   "vi": "phòng ngừa",
+   "example": {
+    "hanzi": "预防疾病",
+    "pinyin": "yùfáng jíbìng",
+    "vi": "phòng bệnh"
+   }
+  },
+  {
+   "hanzi": "人满为患",
+   "pinyin": "rén mǎn wéi huàn",
+   "hanViet": "nhân mãn vi hoạn",
+   "pos": "Thành ngữ",
+   "vi": "đông quá tải",
+   "example": {
+    "hanzi": "医院人满为患",
+    "pinyin": "yīyuàn rén mǎn wéi huàn",
+    "vi": "bệnh viện quá tải"
+   }
+  },
+  {
+   "hanzi": "基层",
+   "pinyin": "jīcéng",
+   "hanViet": "cơ tầng",
+   "pos": "Danh từ",
+   "vi": "cơ sở",
+   "example": {
+    "hanzi": "基层医疗",
+    "pinyin": "jīcéng yīliáo",
+    "vi": "y tế cơ sở"
+   }
+  },
+  {
+   "hanzi": "诊所",
+   "pinyin": "zhěnsuǒ",
+   "hanViet": "chẩn sở",
+   "pos": "Danh từ",
+   "vi": "phòng khám",
+   "example": {
+    "hanzi": "私人诊所",
+    "pinyin": "sīrén zhěnsuǒ",
+    "vi": "phòng khám tư"
+   }
+  },
+  {
+   "hanzi": "关口",
+   "pinyin": "guānkǒu",
+   "hanViet": "quan khẩu",
+   "pos": "Danh từ",
+   "vi": "cửa ải, khâu then chốt",
+   "example": {
+    "hanzi": "关口前移",
+    "pinyin": "guānkǒu qián yí",
+    "vi": "đưa cửa ải lên trước"
+   }
+  },
+  {
+   "hanzi": "刀刃",
+   "pinyin": "dāorèn",
+   "hanViet": "đao nhận",
+   "pos": "Danh từ",
+   "vi": "lưỡi dao; chỗ cần nhất",
+   "example": {
+    "hanzi": "好钢用在刀刃上",
+    "pinyin": "hǎo gāng yòng zài dāorèn shang",
+    "vi": "thép tốt dùng ở lưỡi dao"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vấn đề phổ biến của hệ thống y tế là gì?",
+   "audio": "普遍重治疗、轻预防。大医院人满为患，基层诊所却没人去。",
+   "options": [
+    "Trọng điều trị, nhẹ phòng ngừa",
+    "Thiếu bệnh viện lớn",
+    "Thuốc quá rẻ"
+   ],
+   "answer": 0,
+   "explain": "重治疗、轻预防."
+  },
+  {
+   "type": "choice",
+   "prompt": "诊所 nghĩa là gì?",
+   "options": [
+    "cửa ải",
+    "đông quá tải",
+    "cơ sở",
+    "phòng khám"
+   ],
+   "answer": 3,
+   "explain": "诊所 (zhěnsuǒ): phòng khám."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Dùng nguồn lực đúng chỗ cần nhất\" là:",
+   "options": [
+    "用在刀刃上",
+    "人满为患",
+    "关口前移"
+   ],
+   "answer": 0,
+   "explain": "用在刀刃上."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh nói đầu tư một đồng cho phòng ngừa thì:",
+   "options": [
+    "Tiết kiệm mấy đồng tiền điều trị",
+    "Lỗ một đồng",
+    "Không có tác dụng"
+   ],
+   "answer": 0,
+   "explain": "能省下好几块钱的治疗费."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "人满为患",
+     "đông quá tải"
+    ],
+    [
+     "预防",
+     "phòng ngừa"
+    ],
+    [
+     "刀刃",
+     "lưỡi dao"
+    ],
+    [
+     "基层",
+     "cơ sở"
+    ]
+   ],
+   "explain": "人满为患 đông quá tải · 预防 phòng ngừa · 刀刃 lưỡi dao · 基层 cơ sở."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "正因为时间紧",
+    "才更要",
+    "合理安排"
+   ],
+   "vi": "Chính vì thời gian gấp nên càng phải sắp xếp hợp lý.",
+   "explain": "正因为……才更要……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "刀刃",
+   "answer": "dāorèn",
+   "vi": "lưỡi dao",
+   "explain": "刀刃 đọc là dāorèn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "大家开始意识到，公共卫生不只是医院的事，而是关系到每个人的系统工程。",
+   "pinyin": "Dàjiā kāishǐ yìshí dào, gōnggòng wèishēng bù zhǐ shì yīyuàn de shì, ér shì guānxì dào měi gè rén de xìtǒng gōngchéng.",
+   "vi": "Mọi người bắt đầu nhận ra, y tế công cộng không chỉ là việc của bệnh viện, mà là một công trình hệ thống liên quan đến mỗi người."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "要把健康管理的关口前移，加强社区医生队伍，让小病在家门口就能看。",
+   "pinyin": "Yào bǎ jiànkāng guǎnlǐ de guānkǒu qián yí, jiāqiáng shèqū yīshēng duìwu, ràng xiǎo bìng zài jiā ménkǒu jiù néng kàn.",
+   "vi": "Phải đưa cửa ải quản lý sức khỏe lên phía trước, tăng cường đội ngũ bác sĩ cộng đồng, để bệnh nhẹ ngay trước cửa nhà đã khám được."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "正因为资源有限，才更要把有限的资源用在刀刃上。预防投入一块钱，能省下好几块钱的治疗费。",
+   "pinyin": "Zhèng yīnwèi zīyuán yǒuxiàn, cái gèng yào bǎ yǒuxiàn de zīyuán yòng zài dāorèn shang. Yùfáng tóurù yí kuài qián, néng shěng xià hǎo jǐ kuài qián de zhìliáo fèi.",
+   "vi": "Chính vì nguồn lực có hạn nên càng phải dùng nguồn lực có hạn vào đúng chỗ. Đầu tư một đồng cho phòng ngừa có thể tiết kiệm mấy đồng tiền điều trị."
+  }
+ ]
+}

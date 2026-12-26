@@ -123,7 +123,7 @@ export default function Footer() {
   const status = useSiteStatus()
   return (
     <footer className="mt-10 border-t-2 border-ink bg-paper bg-[radial-gradient(var(--color-line)_1.6px,transparent_1.6px)] bg-[size:24px_24px] text-[15px] text-ink print:hidden">
-      <div className="mx-auto max-w-[1280px] px-5 pt-10 pb-28 sm:px-9 md:pb-6">
+      <div className="mx-auto max-w-[1280px] px-5 pt-10 pb-28 sm:px-9 lg:pb-6">
         {/* Tầng trên */}
         <div className="grid gap-10 lg:grid-cols-[1fr_3fr]">
           {/* Thương hiệu */}

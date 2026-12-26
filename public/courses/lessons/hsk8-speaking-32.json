@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-32",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 32,
+ "title": "Phiên dịch: khoa học kỹ thuật",
+ "desc": "Phiên dịch hội thảo công nghệ: thuật ngữ mới, từ viết tắt, mô tả quy trình kỹ thuật; cách xử lý từ chưa có bản dịch chuẩn.",
+ "grammar": "科技口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "科技口译的难点是新词层出不穷，比如“大模型”“算力”“边缘计算”。",
+   "pinyin": "Kējì kǒuyì de nándiǎn shì xīncí céng chū bù qióng, bǐrú \"dà móxíng\" \"suànlì\" \"biānyuán jìsuàn\".",
+   "vi": "Điểm khó của phiên dịch công nghệ là từ mới xuất hiện liên tục, như \"mô hình lớn\", \"năng lực tính toán\", \"điện toán biên\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这些词越南语里很多直接用英语，比如“mô hình ngôn ngữ lớn”或者干脆说“LLM”。",
+   "pinyin": "Zhèxiē cí Yuènányǔ lǐ hěn duō zhíjiē yòng Yīngyǔ, bǐrú \"mô hình ngôn ngữ lớn\" huòzhě gāncuì shuō \"LLM\".",
+   "vi": "Những từ này trong tiếng Việt nhiều khi dùng thẳng tiếng Anh, như \"mô hình ngôn ngữ lớn\" hoặc nói luôn \"LLM\"."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "如果遇到完全不认识的术语呢？",
+   "pinyin": "Rúguǒ yùdào wánquán bú rènshi de shùyǔ ne?",
+   "vi": "Nếu gặp thuật ngữ hoàn toàn không biết thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可以先用解释性的说法，比如把“芯片封装”译成“công đoạn đóng gói, bảo vệ con chip”，意思到位就行。",
+   "pinyin": "Kěyǐ xiān yòng jiěshìxìng de shuōfǎ, bǐrú bǎ \"xīnpiàn fēngzhuāng\" yì chéng \"công đoạn đóng gói, bảo vệ con chip\", yìsi dàowèi jiù xíng.",
+   "vi": "Có thể dùng cách nói giải thích trước, như dịch \"芯片封装\" là \"công đoạn đóng gói, bảo vệ con chip\", miễn đủ ý là được."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "来试试描述流程：“首先采集数据，然后对数据进行清洗和标注，最后用于模型训练。”",
+   "pinyin": "Lái shìshi miáoshù liúchéng: \"Shǒuxiān cǎijí shùjù, ránhòu duì shùjù jìnxíng qīngxǐ hé biāozhù, zuìhòu yòng yú móxíng xùnliàn.\"",
+   "vi": "Thử mô tả quy trình: \"Đầu tiên thu thập dữ liệu, sau đó làm sạch và gán nhãn dữ liệu, cuối cùng dùng để huấn luyện mô hình.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会译成：“Đầu tiên thu thập dữ liệu, sau đó làm sạch và gán nhãn, cuối cùng đưa vào huấn luyện mô hình.”流程类的句子要抓住“首先、然后、最后”这些标志词。",
+   "pinyin": "Wǒ huì yì chéng: \"Đầu tiên thu thập dữ liệu, sau đó làm sạch và gán nhãn, cuối cùng đưa vào huấn luyện mô hình.\" Liúchéng lèi de jùzi yào zhuāzhù \"shǒuxiān, ránhòu, zuìhòu\" zhèxiē biāozhìcí.",
+   "vi": "Mình sẽ dịch: \"Đầu tiên thu thập dữ liệu, sau đó làm sạch và gán nhãn, cuối cùng đưa vào huấn luyện mô hình.\" Câu dạng quy trình phải nắm các từ đánh dấu \"trước tiên, sau đó, cuối cùng\"."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很好。科技领域更新太快，译员得活到老学到老。",
+   "pinyin": "Hěn hǎo. Kējì lǐngyù gēngxīn tài kuài, yìyuán děi huó dào lǎo xué dào lǎo.",
+   "vi": "Rất tốt. Lĩnh vực công nghệ cập nhật quá nhanh, phiên dịch viên phải học đến già."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我打算建一个自己的科技术语库，随时更新。",
+   "pinyin": "Wǒ dǎsuàn jiàn yí gè zìjǐ de kējì shùyǔkù, suíshí gēngxīn.",
+   "vi": "Mình định xây kho thuật ngữ công nghệ riêng, cập nhật thường xuyên."
+  }
+ ],
+ "lecture": [
+  "Từ mới: 大模型 (mô hình lớn), 算力 (năng lực tính toán), 边缘计算 (điện toán biên), 芯片 (chip).",
+  "Xử lý từ lạ: 解释性译法 (dịch giải thích) – 意思到位就行.",
+  "Quy trình: nắm từ đánh dấu 首先、然后、最后 / 第一步、第二步.",
+  "Thói quen nghề: 建术语库 (xây kho thuật ngữ), 活到老学到老."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xuất hiện liên tục",
+   "formula": "……层出不穷",
+   "examples": [
+    {
+     "hanzi": "新技术层出不穷。",
+     "pinyin": "Xīn jìshù céng chū bù qióng.",
+     "vi": "Công nghệ mới xuất hiện liên tục."
+    },
+    {
+     "hanzi": "网络诈骗手段层出不穷。",
+     "pinyin": "Wǎngluò zhàpiàn shǒuduàn céng chū bù qióng.",
+     "vi": "Thủ đoạn lừa đảo qua mạng xuất hiện liên tục."
+    }
+   ]
+  },
+  {
+   "title": "Dùng vào",
+   "formula": "用于 + N/V",
+   "examples": [
+    {
+     "hanzi": "这笔钱用于建设学校。",
+     "pinyin": "Zhè bǐ qián yòng yú jiànshè xuéxiào.",
+     "vi": "Khoản tiền này dùng để xây trường học."
+    },
+    {
+     "hanzi": "这种材料广泛用于建筑业。",
+     "pinyin": "Zhè zhǒng cáiliào guǎngfàn yòng yú jiànzhùyè.",
+     "vi": "Loại vật liệu này được dùng rộng rãi trong ngành xây dựng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "层出不穷 = xuất hiện liên tục; 算力 = năng lực tính toán; 封装 = đóng gói (chip); 标注 = gán nhãn; 术语库 = kho thuật ngữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "层出不穷",
+   "pinyin": "céng chū bù qióng",
+   "hanViet": "tằng xuất bất cùng",
+   "pos": "Thành ngữ",
+   "vi": "xuất hiện liên tục",
+   "example": {
+    "hanzi": "问题层出不穷",
+    "pinyin": "wèntí céng chū bù qióng",
+    "vi": "vấn đề nảy sinh liên tục"
+   }
+  },
+  {
+   "hanzi": "模型",
+   "pinyin": "móxíng",
+   "hanViet": "mô hình",
+   "pos": "Danh từ",
+   "vi": "mô hình",
+   "example": {
+    "hanzi": "训练模型",
+    "pinyin": "xùnliàn móxíng",
+    "vi": "huấn luyện mô hình"
+   }
+  },
+  {
+   "hanzi": "芯片",
+   "pinyin": "xīnpiàn",
+   "hanViet": "tâm phiến",
+   "pos": "Danh từ",
+   "vi": "chip",
+   "example": {
+    "hanzi": "芯片产业",
+    "pinyin": "xīnpiàn chǎnyè",
+    "vi": "ngành chip"
+   }
+  },
+  {
+   "hanzi": "封装",
+   "pinyin": "fēngzhuāng",
+   "hanViet": "phong trang",
+   "pos": "Động từ",
+   "vi": "đóng gói",
+   "example": {
+    "hanzi": "芯片封装",
+    "pinyin": "xīnpiàn fēngzhuāng",
+    "vi": "đóng gói chip"
+   }
+  },
+  {
+   "hanzi": "采集",
+   "pinyin": "cǎijí",
+   "hanViet": "thái tập",
+   "pos": "Động từ",
+   "vi": "thu thập",
+   "example": {
+    "hanzi": "采集数据",
+    "pinyin": "cǎijí shùjù",
+    "vi": "thu thập dữ liệu"
+   }
+  },
+  {
+   "hanzi": "标注",
+   "pinyin": "biāozhù",
+   "hanViet": "tiêu chú",
+   "pos": "Động từ",
+   "vi": "gán nhãn, chú thích",
+   "example": {
+    "hanzi": "数据标注",
+    "pinyin": "shùjù biāozhù",
+    "vi": "gán nhãn dữ liệu"
+   }
+  },
+  {
+   "hanzi": "训练",
+   "pinyin": "xùnliàn",
+   "hanViet": "huấn luyện",
+   "pos": "Động từ",
+   "vi": "huấn luyện",
+   "example": {
+    "hanzi": "模型训练",
+    "pinyin": "móxíng xùnliàn",
+    "vi": "huấn luyện mô hình"
+   }
+  },
+  {
+   "hanzi": "领域",
+   "pinyin": "lǐngyù",
+   "hanViet": "lĩnh vực",
+   "pos": "Danh từ",
+   "vi": "lĩnh vực",
+   "example": {
+    "hanzi": "科技领域",
+    "pinyin": "kējì lǐngyù",
+    "vi": "lĩnh vực công nghệ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bước cuối của quy trình là gì?",
+   "audio": "首先采集数据，然后对数据进行清洗和标注，最后用于模型训练。",
+   "options": [
+    "Huấn luyện mô hình",
+    "Thu thập dữ liệu",
+    "Làm sạch dữ liệu"
+   ],
+   "answer": 0,
+   "explain": "最后用于模型训练."
+  },
+  {
+   "type": "choice",
+   "prompt": "模型 nghĩa là gì?",
+   "options": [
+    "gán nhãn",
+    "chip",
+    "xuất hiện liên tục",
+    "mô hình"
+   ],
+   "answer": 3,
+   "explain": "模型 (móxíng): mô hình."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Gặp thuật ngữ chưa có bản dịch chuẩn, bạn nên:",
+   "options": [
+    "Dùng cách nói giải thích cho đủ ý",
+    "Bỏ qua không dịch",
+    "Tự bịa một từ mới"
+   ],
+   "answer": 0,
+   "explain": "解释性的说法."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh định làm gì để theo kịp công nghệ?",
+   "options": [
+    "Xây kho thuật ngữ riêng",
+    "Bỏ nghề phiên dịch",
+    "Chỉ dịch văn học"
+   ],
+   "answer": 0,
+   "explain": "建一个自己的科技术语库."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "芯片",
+     "chip"
+    ],
+    [
+     "领域",
+     "lĩnh vực"
+    ],
+    [
+     "层出不穷",
+     "xuất hiện liên tục"
+    ],
+    [
+     "训练",
+     "huấn luyện"
+    ]
+   ],
+   "explain": "芯片 chip · 领域 lĩnh vực · 层出不穷 xuất hiện liên tục · 训练 huấn luyện."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这种材料",
+    "广泛用于",
+    "建筑业"
+   ],
+   "vi": "Loại vật liệu này được dùng rộng rãi trong ngành xây dựng.",
+   "explain": "用于."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "封装",
+   "answer": "fēngzhuāng",
+   "vi": "đóng gói",
+   "explain": "封装 đọc là fēngzhuāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这些词越南语里很多直接用英语，比如“mô hình ngôn ngữ lớn”或者干脆说“LLM”。",
+   "pinyin": "Zhèxiē cí Yuènányǔ lǐ hěn duō zhíjiē yòng Yīngyǔ, bǐrú \"mô hình ngôn ngữ lớn\" huòzhě gāncuì shuō \"LLM\".",
+   "vi": "Những từ này trong tiếng Việt nhiều khi dùng thẳng tiếng Anh, như \"mô hình ngôn ngữ lớn\" hoặc nói luôn \"LLM\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以先用解释性的说法，比如把“芯片封装”译成“công đoạn đóng gói, bảo vệ con chip”，意思到位就行。",
+   "pinyin": "Kěyǐ xiān yòng jiěshìxìng de shuōfǎ, bǐrú bǎ \"xīnpiàn fēngzhuāng\" yì chéng \"công đoạn đóng gói, bảo vệ con chip\", yìsi dàowèi jiù xíng.",
+   "vi": "Có thể dùng cách nói giải thích trước, như dịch \"芯片封装\" là \"công đoạn đóng gói, bảo vệ con chip\", miễn đủ ý là được."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会译成：“Đầu tiên thu thập dữ liệu, sau đó làm sạch và gán nhãn, cuối cùng đưa vào huấn luyện mô hình.”流程类的句子要抓住“首先、然后、最后”这些标志词。",
+   "pinyin": "Wǒ huì yì chéng: \"Đầu tiên thu thập dữ liệu, sau đó làm sạch và gán nhãn, cuối cùng đưa vào huấn luyện mô hình.\" Liúchéng lèi de jùzi yào zhuāzhù \"shǒuxiān, ránhòu, zuìhòu\" zhèxiē biāozhìcí.",
+   "vi": "Mình sẽ dịch: \"Đầu tiên thu thập dữ liệu, sau đó làm sạch và gán nhãn, cuối cùng đưa vào huấn luyện mô hình.\" Câu dạng quy trình phải nắm các từ đánh dấu \"trước tiên, sau đó, cuối cùng\"."
+  }
+ ]
+}

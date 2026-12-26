@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-50",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 50,
+ "title": "Nhuận sắc bài viết theo tiêu chí chấm",
+ "desc": "Luyện tự nhuận sắc bài viết theo bốn tiêu chí chấm (nội dung, kết cấu, ngôn ngữ, chữ viết): danh sách tự kiểm tra và sửa một đoạn mẫu.",
+ "grammar": "修改润色",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "好文章是改出来的。考完以后复盘也好，平时练习也好，你会按什么顺序修改？",
+   "pinyin": "Hǎo wénzhāng shì gǎi chūlái de. Kǎo wán yǐhòu fùpán yě hǎo, píngshí liànxí yě hǎo, nǐ huì àn shénme shùnxù xiūgǎi?",
+   "vi": "Bài văn hay là sửa mà thành. Dù là xem lại sau khi thi hay luyện tập ngày thường, em sẽ sửa theo thứ tự nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会从大到小：先看内容是否切题、论点是否清楚，再看结构，最后才是字词和标点。",
+   "pinyin": "Wǒ huì cóng dà dào xiǎo: xiān kàn nèiróng shìfǒu qiètí, lùndiǎn shìfǒu qīngchu, zài kàn jiégòu, zuìhòu cái shì zìcí hé biāodiǎn.",
+   "vi": "Em sẽ đi từ lớn đến nhỏ: trước xem nội dung có đúng đề, luận điểm có rõ không, rồi xem cấu trúc, cuối cùng mới là chữ nghĩa và dấu câu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很对。如果论点有问题，字词改得再漂亮也没用。我们来看这段：\"科技发展很快，它给我们带来很多好处，也带来很多坏处。\"",
+   "pinyin": "Hěn duì. Rúguǒ lùndiǎn yǒu wèntí, zìcí gǎi de zài piàoliang yě méi yòng. Wǒmen lái kàn zhè duàn: \"Kējì fāzhǎn hěn kuài, tā gěi wǒmen dàilái hěn duō hǎochù, yě dàilái hěn duō huàichù.\"",
+   "vi": "Rất đúng. Nếu luận điểm có vấn đề, chữ nghĩa sửa đẹp đến mấy cũng vô ích. Ta xem đoạn này: \"Khoa học công nghệ phát triển rất nhanh, nó mang lại cho chúng ta nhiều lợi ích, cũng mang lại nhiều tác hại.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "论点太笼统，没有立场。可以改成：\"科技是一把双刃剑，关键在于我们能否为它划定伦理的边界。\"",
+   "pinyin": "Lùndiǎn tài lǒngtǒng, méiyǒu lìchǎng. Kěyǐ gǎichéng: \"Kējì shì yì bǎ shuāngrènjiàn, guānjiàn zàiyú wǒmen néng fǒu wèi tā huàdìng lúnlǐ de biānjiè.\"",
+   "vi": "Luận điểm quá chung chung, không có lập trường. Có thể sửa thành: \"Khoa học công nghệ là con dao hai lưỡi, mấu chốt nằm ở việc chúng ta có vạch được ranh giới đạo đức cho nó hay không.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "改得好！立场清楚，语言也更书面化了。修改时可以对照评分标准，逐项打勾。",
+   "pinyin": "Gǎi de hǎo! Lìchǎng qīngchu, yǔyán yě gèng shūmiànhuà le. Xiūgǎi shí kěyǐ duìzhào píngfēn biāozhǔn, zhú xiàng dǎ gōu.",
+   "vi": "Sửa hay! Lập trường rõ, ngôn ngữ cũng văn viết hơn. Khi sửa có thể đối chiếu tiêu chí chấm, đánh dấu từng mục."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会做一张自查清单：切题吗？论点鲜明吗？论据具体吗？结构完整吗？有错别字吗？",
+   "pinyin": "Wǒ huì zuò yì zhāng zìchá qīngdān: qiètí ma? Lùndiǎn xiānmíng ma? Lùnjù jùtǐ ma? Jiégòu wánzhěng ma? Yǒu cuòbiézì ma?",
+   "vi": "Em sẽ làm một danh sách tự kiểm: đúng đề không? Luận điểm rõ không? Luận cứ cụ thể không? Cấu trúc hoàn chỉnh không? Có chữ sai không?"
+  }
+ ],
+ "lecture": [
+  "Thứ tự sửa: từ lớn đến nhỏ — nội dung → cấu trúc → chữ nghĩa, dấu câu.",
+  "Luận điểm sai thì chữ đẹp cũng vô ích.",
+  "Sửa mẫu: câu chung chung → 科技是一把双刃剑，关键在于…….",
+  "Đối chiếu tiêu chí chấm, lập 自查清单."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dù… hay…",
+   "formula": "A也好，B也好",
+   "examples": [
+    {
+     "hanzi": "成功也好，失败也好，都是经历。",
+     "pinyin": "Chénggōng yě hǎo, shībài yě hǎo, dōu shì jīnglì.",
+     "vi": "Thành công cũng được, thất bại cũng được, đều là trải nghiệm."
+    }
+   ]
+  },
+  {
+   "title": "Con dao hai lưỡi",
+   "formula": "……是一把双刃剑",
+   "examples": [
+    {
+     "hanzi": "网络是一把双刃剑。",
+     "pinyin": "Wǎngluò shì yì bǎ shuāngrènjiàn.",
+     "vi": "Internet là con dao hai lưỡi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "复盘 = xem lại, tổng kết; 切题 = đúng đề; 笼统 = chung chung; 双刃剑 = con dao hai lưỡi; 自查清单 = danh sách tự kiểm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "复盘",
+   "pinyin": "fùpán",
+   "hanViet": "phục bàn",
+   "pos": "Động từ",
+   "vi": "xem lại, tổng kết",
+   "example": {
+    "hanzi": "考后复盘",
+    "pinyin": "kǎo hòu fùpán",
+    "vi": "xem lại sau thi"
+   }
+  },
+  {
+   "hanzi": "切题",
+   "pinyin": "qiètí",
+   "hanViet": "thiết đề",
+   "pos": "Tính từ",
+   "vi": "đúng đề",
+   "example": {
+    "hanzi": "内容切题",
+    "pinyin": "nèiróng qiètí",
+    "vi": "nội dung đúng đề"
+   }
+  },
+  {
+   "hanzi": "笼统",
+   "pinyin": "lǒngtǒng",
+   "hanViet": "lung thống",
+   "pos": "Tính từ",
+   "vi": "chung chung",
+   "example": {
+    "hanzi": "说法笼统",
+    "pinyin": "shuōfǎ lǒngtǒng",
+    "vi": "cách nói chung chung"
+   }
+  },
+  {
+   "hanzi": "双刃剑",
+   "pinyin": "shuāngrènjiàn",
+   "hanViet": "song nhận kiếm",
+   "pos": "Danh từ",
+   "vi": "con dao hai lưỡi",
+   "example": {
+    "hanzi": "一把双刃剑",
+    "pinyin": "yì bǎ shuāngrènjiàn",
+    "vi": "một con dao hai lưỡi"
+   }
+  },
+  {
+   "hanzi": "划定",
+   "pinyin": "huàdìng",
+   "hanViet": "hoạch định",
+   "pos": "Động từ",
+   "vi": "vạch ra",
+   "example": {
+    "hanzi": "划定界限",
+    "pinyin": "huàdìng jièxiàn",
+    "vi": "vạch ranh giới"
+   }
+  },
+  {
+   "hanzi": "伦理",
+   "pinyin": "lúnlǐ",
+   "hanViet": "luân lý",
+   "pos": "Danh từ",
+   "vi": "đạo đức, luân lý",
+   "example": {
+    "hanzi": "科技伦理",
+    "pinyin": "kējì lúnlǐ",
+    "vi": "đạo đức công nghệ"
+   }
+  },
+  {
+   "hanzi": "对照",
+   "pinyin": "duìzhào",
+   "hanViet": "đối chiếu",
+   "pos": "Động từ",
+   "vi": "đối chiếu",
+   "example": {
+    "hanzi": "对照标准",
+    "pinyin": "duìzhào biāozhǔn",
+    "vi": "đối chiếu tiêu chuẩn"
+   }
+  },
+  {
+   "hanzi": "清单",
+   "pinyin": "qīngdān",
+   "hanViet": "thanh đơn",
+   "pos": "Danh từ",
+   "vi": "danh sách",
+   "example": {
+    "hanzi": "列清单",
+    "pinyin": "liè qīngdān",
+    "vi": "lập danh sách"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "复盘 nghĩa là gì?",
+   "options": [
+    "xem lại",
+    "đối chiếu",
+    "chung chung",
+    "vạch ra"
+   ],
+   "answer": 0,
+   "explain": "复盘 (fùpán): xem lại, tổng kết."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thứ tự sửa bài hợp lý là:",
+   "options": [
+    "Nội dung → cấu trúc → chữ nghĩa",
+    "Chữ nghĩa → cấu trúc → nội dung",
+    "Chỉ sửa chữ sai"
+   ],
+   "answer": 0,
+   "explain": "先看内容……再看结构，最后才是字词和标点."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vấn đề của câu \"科技……带来很多好处，也带来很多坏处\" là gì?",
+   "options": [
+    "Quá chung chung, không có lập trường",
+    "Sai ngữ pháp",
+    "Quá dài"
+   ],
+   "answer": 0,
+   "explain": "论点太笼统，没有立场."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "切题",
+     "đúng đề"
+    ],
+    [
+     "对照",
+     "đối chiếu"
+    ],
+    [
+     "伦理",
+     "đạo đức"
+    ],
+    [
+     "复盘",
+     "xem lại"
+    ]
+   ],
+   "explain": "切题 đúng đề · 对照 đối chiếu · 伦理 đạo đức · 复盘 xem lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Danh sách tự kiểm của Mỹ Linh KHÔNG có mục nào?",
+   "options": [
+    "Số thành ngữ đã dùng",
+    "Đúng đề không",
+    "Có chữ sai không"
+   ],
+   "answer": 0,
+   "explain": "切题吗？论点鲜明吗？论据具体吗？结构完整吗？有错别字吗？"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "网络是一把",
+   "after": "。",
+   "options": [
+    "双刃剑",
+    "双人床",
+    "两面派"
+   ],
+   "answer": 0,
+   "vi": "Internet là con dao hai lưỡi.",
+   "explain": "……是一把双刃剑."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "成功也好",
+    "失败也好",
+    "都是经历"
+   ],
+   "vi": "Thành công hay thất bại đều là trải nghiệm.",
+   "explain": "A也好，B也好."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "笼统",
+   "answer": "lǒngtǒng",
+   "vi": "chung chung",
+   "explain": "笼统 đọc là lǒngtǒng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "伦理",
+   "answer": "lúnlǐ",
+   "vi": "đạo đức",
+   "explain": "伦理 đọc là lúnlǐ."
+  }
+ ]
+}

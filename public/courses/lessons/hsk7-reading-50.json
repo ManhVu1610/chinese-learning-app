@@ -1,0 +1,309 @@
+{
+ "id": "hsk7-reading-50",
+ "course": "hsk7",
+ "module": "reading",
+ "number": 50,
+ "title": "Giới thiệu đề đọc HSK 7–9",
+ "desc": "Đọc bài giới thiệu cấu trúc phần đọc của kỳ thi HSK 7–9: số câu, dạng câu hỏi, thời gian và chiến lược phân bổ thời gian.",
+ "grammar": "题型介绍",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "HSK七至九级考试采用\"一卷三级\"的形式，即同一张试卷，根据成绩划分为七级、八级或九级。",
+   "pinyin": "HSK qī zhì jiǔ jí kǎoshì cǎiyòng \"yí juàn sān jí\" de xíngshì, jí tóng yì zhāng shìjuàn, gēnjù chéngjì huàfēn wéi qī jí, bā jí huò jiǔ jí.",
+   "vi": "Kỳ thi HSK 7–9 dùng hình thức \"một đề ba cấp\", tức cùng một đề, dựa vào điểm chia thành cấp 7, 8 hoặc 9."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "阅读部分是考试的重点之一，文章题材广泛，涵盖社会、科技、文化、经济等领域。",
+   "pinyin": "Yuèdú bùfen shì kǎoshì de zhòngdiǎn zhī yī, wénzhāng tícái guǎngfàn, hángài shèhuì, kējì, wénhuà, jīngjì děng lǐngyù.",
+   "vi": "Phần đọc là một trọng điểm của kỳ thi, đề tài bài đọc rộng, bao gồm xã hội, khoa học, văn hóa, kinh tế…."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "常见题型包括：选择正确答案、给段落排序、根据文章回答问题等。",
+   "pinyin": "Chángjiàn tíxíng bāokuò: xuǎnzé zhèngquè dá'àn, gěi duànluò páixù, gēnjù wénzhāng huídá wèntí děng.",
+   "vi": "Dạng đề thường gặp gồm: chọn đáp án đúng, sắp xếp đoạn văn, trả lời câu hỏi theo bài…."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "与低级别考试相比，文章更长，生词更多，对推理和概括能力的要求明显提高。",
+   "pinyin": "Yǔ dī jíbié kǎoshì xiāngbǐ, wénzhāng gèng cháng, shēngcí gèng duō, duì tuīlǐ hé gàikuò nénglì de yāoqiú míngxiǎn tígāo.",
+   "vi": "So với các cấp thấp, bài dài hơn, từ mới nhiều hơn, yêu cầu về khả năng suy luận và khái quát tăng rõ rệt."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "由于时间紧张，合理分配时间至关重要。",
+   "pinyin": "Yóuyú shíjiān jǐnzhāng, hélǐ fēnpèi shíjiān zhìguān zhòngyào.",
+   "vi": "Vì thời gian gấp, phân bổ thời gian hợp lý là cực kỳ quan trọng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "建议考生先浏览所有题目，从自己最擅长的题型入手，遇到难题不要恋战。",
+   "pinyin": "Jiànyì kǎoshēng xiān liúlǎn suǒyǒu tímù, cóng zìjǐ zuì shàncháng de tíxíng rùshǒu, yù dào nántí búyào liànzhàn.",
+   "vi": "Khuyên thí sinh trước tiên xem lướt tất cả câu hỏi, bắt đầu từ dạng đề mình giỏi nhất, gặp câu khó đừng sa đà."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "平时备考时，可以多读报刊社论和学术摘要，积累书面语表达。",
+   "pinyin": "Píngshí bèikǎo shí, kěyǐ duō dú bàokān shèlùn hé xuéshù zhāiyào, jīlěi shūmiànyǔ biǎodá.",
+   "vi": "Khi ôn thi thường ngày, có thể đọc nhiều xã luận báo chí và tóm tắt học thuật, tích lũy cách diễn đạt văn viết."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "只要方法得当、持之以恒，取得理想的成绩并非遥不可及。",
+   "pinyin": "Zhǐyào fāngfǎ dédàng, chízhī-yǐhéng, qǔdé lǐxiǎng de chéngjì bìngfēi yáo bù kě jí.",
+   "vi": "Chỉ cần phương pháp đúng, kiên trì bền bỉ, đạt kết quả lý tưởng không phải là xa vời."
+  }
+ ],
+ "lecture": [
+  "一卷三级: một đề, ba cấp, phân cấp theo điểm.",
+  "Dạng đề chính: 选择, 排序, 简答.",
+  "Khó hơn cấp thấp ở độ dài bài, từ mới, suy luận và khái quát.",
+  "Chiến lược: xem lướt câu hỏi, làm dạng sở trường trước, không sa đà câu khó."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cực kỳ quan trọng",
+   "formula": "至关重要",
+   "examples": [
+    {
+     "hanzi": "第一印象至关重要。",
+     "pinyin": "Dì yī yìnxiàng zhìguān zhòngyào.",
+     "vi": "Ấn tượng đầu tiên cực kỳ quan trọng."
+    },
+    {
+     "hanzi": "睡眠对健康至关重要。",
+     "pinyin": "Shuìmián duì jiànkāng zhìguān zhòngyào.",
+     "vi": "Giấc ngủ cực kỳ quan trọng với sức khỏe."
+    }
+   ]
+  },
+  {
+   "title": "Bắt đầu từ",
+   "formula": "从……入手",
+   "examples": [
+    {
+     "hanzi": "解决问题要从根源入手。",
+     "pinyin": "Jiějué wèntí yào cóng gēnyuán rùshǒu.",
+     "vi": "Giải quyết vấn đề phải bắt đầu từ gốc rễ."
+    },
+    {
+     "hanzi": "学语言可以从听力入手。",
+     "pinyin": "Xué yǔyán kěyǐ cóng tīnglì rùshǒu.",
+     "vi": "Học ngôn ngữ có thể bắt đầu từ nghe."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "一卷三级 = một đề ba cấp; 恋战 = ham đánh (sa đà); 持之以恒 = kiên trì bền bỉ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "划分",
+   "pinyin": "huàfēn",
+   "hanViet": "hoạch phân",
+   "pos": "Động từ",
+   "vi": "phân chia",
+   "example": {
+    "hanzi": "划分等级",
+    "pinyin": "huàfēn děngjí",
+    "vi": "phân chia cấp bậc"
+   }
+  },
+  {
+   "hanzi": "题材",
+   "pinyin": "tícái",
+   "hanViet": "đề tài",
+   "pos": "Danh từ",
+   "vi": "đề tài",
+   "example": {
+    "hanzi": "题材广泛",
+    "pinyin": "tícái guǎngfàn",
+    "vi": "đề tài rộng"
+   }
+  },
+  {
+   "hanzi": "涵盖",
+   "pinyin": "hángài",
+   "hanViet": "hàm cái",
+   "pos": "Động từ",
+   "vi": "bao gồm",
+   "example": {
+    "hanzi": "涵盖各个领域",
+    "pinyin": "hángài gège lǐngyù",
+    "vi": "bao gồm các lĩnh vực"
+   }
+  },
+  {
+   "hanzi": "推理",
+   "pinyin": "tuīlǐ",
+   "hanViet": "suy lý",
+   "pos": "Danh từ",
+   "vi": "suy luận",
+   "example": {
+    "hanzi": "逻辑推理",
+    "pinyin": "luójí tuīlǐ",
+    "vi": "suy luận logic"
+   }
+  },
+  {
+   "hanzi": "至关重要",
+   "pinyin": "zhìguān zhòngyào",
+   "hanViet": "chí quan trọng yếu",
+   "pos": "Thành ngữ",
+   "vi": "cực kỳ quan trọng",
+   "example": {
+    "hanzi": "至关重要的一步",
+    "pinyin": "zhìguān zhòngyào de yí bù",
+    "vi": "bước cực kỳ quan trọng"
+   }
+  },
+  {
+   "hanzi": "擅长",
+   "pinyin": "shàncháng",
+   "hanViet": "thiện trường",
+   "pos": "Động từ",
+   "vi": "giỏi về",
+   "example": {
+    "hanzi": "擅长写作",
+    "pinyin": "shàncháng xiězuò",
+    "vi": "giỏi viết"
+   }
+  },
+  {
+   "hanzi": "入手",
+   "pinyin": "rùshǒu",
+   "hanViet": "nhập thủ",
+   "pos": "Động từ",
+   "vi": "bắt tay vào",
+   "example": {
+    "hanzi": "从小事入手",
+    "pinyin": "cóng xiǎoshì rùshǒu",
+    "vi": "bắt đầu từ việc nhỏ"
+   }
+  },
+  {
+   "hanzi": "持之以恒",
+   "pinyin": "chízhī-yǐhéng",
+   "hanViet": "trì chi dĩ hằng",
+   "pos": "Thành ngữ",
+   "vi": "kiên trì bền bỉ",
+   "example": {
+    "hanzi": "学习要持之以恒",
+    "pinyin": "xuéxí yào chízhī-yǐhéng",
+    "vi": "học phải kiên trì"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "划分 nghĩa là gì?",
+   "options": [
+    "phân chia",
+    "bắt tay vào",
+    "bao gồm",
+    "cực kỳ quan trọng"
+   ],
+   "answer": 0,
+   "explain": "划分 (huàfēn): phân chia."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"一卷三级\" có nghĩa là gì?",
+   "options": [
+    "Một đề, chia cấp 7–9 theo điểm",
+    "Ba đề cho ba cấp",
+    "Thi ba lần"
+   ],
+   "answer": 0,
+   "explain": "同一张试卷，根据成绩划分为七级、八级或九级."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi gặp câu khó, bài khuyên gì?",
+   "options": [
+    "Làm cho xong mới chuyển",
+    "Đừng sa đà",
+    "Bỏ thi"
+   ],
+   "answer": 1,
+   "explain": "遇到难题不要恋战."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "题材",
+     "đề tài"
+    ],
+    [
+     "入手",
+     "bắt tay vào"
+    ],
+    [
+     "擅长",
+     "giỏi về"
+    ],
+    [
+     "划分",
+     "phân chia"
+    ]
+   ],
+   "explain": "题材 đề tài · 入手 bắt tay vào · 擅长 giỏi về · 划分 phân chia."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "第一印象",
+   "after": "重要。",
+   "options": [
+    "至关",
+    "有关",
+    "相关"
+   ],
+   "answer": 0,
+   "vi": "Ấn tượng đầu tiên cực kỳ quan trọng.",
+   "explain": "至关重要."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "学语言",
+    "可以",
+    "从听力",
+    "入手"
+   ],
+   "vi": "Học ngôn ngữ có thể bắt đầu từ nghe.",
+   "explain": "从……入手."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "涵盖",
+   "answer": "hángài",
+   "vi": "bao gồm",
+   "explain": "涵盖 đọc là hángài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "HSK七至九级考试采用\"一卷三级\"的形式，即同一张试卷，根据成绩划分为七级、八级或九级。",
+   "pinyin": "HSK qī zhì jiǔ jí kǎoshì cǎiyòng \"yí juàn sān jí\" de xíngshì, jí tóng yì zhāng shìjuàn, gēnjù chéngjì huàfēn wéi qī jí, bā jí huò jiǔ jí.",
+   "vi": "Kỳ thi HSK 7–9 dùng hình thức \"một đề ba cấp\", tức cùng một đề, dựa vào điểm chia thành cấp 7, 8 hoặc 9."
+  }
+ ]
+}

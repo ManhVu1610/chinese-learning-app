@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-17",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 17,
+ "title": "Nghị luận: dẫn chứng và trích dẫn",
+ "desc": "Học dẫn chứng (引证) bằng danh ngôn, số liệu, sự kiện; trích dẫn đúng cách, ngắn gọn và luôn phân tích sau khi dẫn.",
+ "grammar": "引证",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，我喜欢在作文里引用名言，比如\"知识就是力量\"，这样好不好？",
+   "pinyin": "Lǎoshī, wǒ xǐhuan zài zuòwén lǐ yǐnyòng míngyán, bǐrú \"zhīshi jiù shì lìliang\", zhèyàng hǎo bu hǎo?",
+   "vi": "Cô ơi, em thích trích danh ngôn trong bài viết, ví dụ \"tri thức là sức mạnh\", như vậy có tốt không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "引用本身没问题，但这句太常见了。而且很多同学引完就结束，没有分析，名言就成了装饰品。",
+   "pinyin": "Yǐnyòng běnshēn méi wèntí, dàn zhè jù tài chángjiàn le. Érqiě hěn duō tóngxué yǐn wán jiù jiéshù, méiyǒu fēnxī, míngyán jiù chéng le zhuāngshìpǐn.",
+   "vi": "Bản thân việc trích không có vấn đề, nhưng câu này quá quen. Hơn nữa nhiều bạn trích xong là hết, không phân tích, danh ngôn thành đồ trang trí."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那引用之后应该怎么写？",
+   "pinyin": "Nà yǐnyòng zhīhòu yīnggāi zěnme xiě?",
+   "vi": "Vậy sau khi trích nên viết thế nào ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "要用一两句话把名言和你的论点连起来。比如引用\"学而不思则罔\"后，接着说\"这提醒我们，在信息爆炸的时代，比获取信息更重要的，是独立思考的能力\"。",
+   "pinyin": "Yào yòng yì liǎng jù huà bǎ míngyán hé nǐ de lùndiǎn lián qǐlái. Bǐrú yǐnyòng \"xué ér bù sī zé wǎng\" hòu, jiēzhe shuō \"zhè tíxǐng wǒmen, zài xìnxī bàozhà de shídài, bǐ huòqǔ xìnxī gèng zhòngyào de, shì dúlì sīkǎo de nénglì\".",
+   "vi": "Phải dùng một hai câu nối danh ngôn với luận điểm của em. Ví dụ trích \"học mà không nghĩ thì mờ mịt\" rồi nói tiếp \"Điều này nhắc ta rằng trong thời đại bùng nổ thông tin, quan trọng hơn việc thu nhận thông tin là năng lực tư duy độc lập\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "除了名言，数据和事实也能作为论据吧？",
+   "pinyin": "Chúle míngyán, shùjù hé shìshí yě néng zuòwéi lùnjù ba?",
+   "vi": "Ngoài danh ngôn, số liệu và sự thật cũng có thể làm luận cứ đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，而且往往更有说服力。但数据要可信，不能随意编造。考试时可以用\"有调查显示\"\"据统计\"等说法，数字宁可概括也不要胡编。",
+   "pinyin": "Duì, érqiě wǎngwǎng gèng yǒu shuōfúlì. Dàn shùjù yào kěxìn, bù néng suíyì biānzào. Kǎoshì shí kěyǐ yòng \"yǒu diàochá xiǎnshì\" \"jù tǒngjì\" děng shuōfǎ, shùzì nìngkě gàikuò yě búyào húbiān.",
+   "vi": "Đúng, và thường còn thuyết phục hơn. Nhưng số liệu phải đáng tin, không được tùy tiện bịa. Khi thi có thể dùng \"có khảo sát cho thấy\", \"theo thống kê\", con số thà nói khái quát cũng đừng bịa bừa."
+  }
+ ],
+ "lecture": [
+  "Ba loại dẫn chứng: danh ngôn (名言), số liệu (数据), sự kiện (事实).",
+  "Tránh danh ngôn quá quen; không trích xong bỏ đó (装饰品).",
+  "Sau khi dẫn: 这提醒我们/这说明…… để nối với luận điểm.",
+  "Số liệu phải đáng tin: 有调查显示, 据统计; thà khái quát chứ không bịa."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Điều này nhắc ta",
+   "formula": "这提醒我们，……",
+   "examples": [
+    {
+     "hanzi": "这提醒我们，健康比财富更重要。",
+     "pinyin": "Zhè tíxǐng wǒmen, jiànkāng bǐ cáifù gèng zhòngyào.",
+     "vi": "Điều này nhắc ta rằng sức khỏe quan trọng hơn của cải."
+    }
+   ]
+  },
+  {
+   "title": "Theo thống kê",
+   "formula": "据统计，……",
+   "examples": [
+    {
+     "hanzi": "据统计，全国有超过一亿人参加了这项活动。",
+     "pinyin": "Jù tǒngjì, quánguó yǒu chāoguò yí yì rén cānjiā le zhè xiàng huódòng.",
+     "vi": "Theo thống kê, cả nước có hơn một trăm triệu người tham gia hoạt động này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "引证 = dẫn chứng; 名言 = danh ngôn; 装饰品 = đồ trang trí; 学而不思则罔 = học mà không nghĩ thì mờ mịt (Luận ngữ); 编造 = bịa đặt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "引用",
+   "pinyin": "yǐnyòng",
+   "hanViet": "dẫn dụng",
+   "pos": "Động từ",
+   "vi": "trích dẫn",
+   "example": {
+    "hanzi": "引用名言",
+    "pinyin": "yǐnyòng míngyán",
+    "vi": "trích danh ngôn"
+   }
+  },
+  {
+   "hanzi": "名言",
+   "pinyin": "míngyán",
+   "hanViet": "danh ngôn",
+   "pos": "Danh từ",
+   "vi": "danh ngôn",
+   "example": {
+    "hanzi": "名人名言",
+    "pinyin": "míngrén míngyán",
+    "vi": "danh ngôn người nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "装饰品",
+   "pinyin": "zhuāngshìpǐn",
+   "hanViet": "trang sức phẩm",
+   "pos": "Danh từ",
+   "vi": "đồ trang trí",
+   "example": {
+    "hanzi": "圣诞装饰品",
+    "pinyin": "Shèngdàn zhuāngshìpǐn",
+    "vi": "đồ trang trí Giáng sinh"
+   }
+  },
+  {
+   "hanzi": "爆炸",
+   "pinyin": "bàozhà",
+   "hanViet": "bạo tạc",
+   "pos": "Động từ",
+   "vi": "bùng nổ",
+   "example": {
+    "hanzi": "信息爆炸",
+    "pinyin": "xìnxī bàozhà",
+    "vi": "bùng nổ thông tin"
+   }
+  },
+  {
+   "hanzi": "获取",
+   "pinyin": "huòqǔ",
+   "hanViet": "hoạch thủ",
+   "pos": "Động từ",
+   "vi": "thu nhận",
+   "example": {
+    "hanzi": "获取信息",
+    "pinyin": "huòqǔ xìnxī",
+    "vi": "thu nhận thông tin"
+   }
+  },
+  {
+   "hanzi": "可信",
+   "pinyin": "kěxìn",
+   "hanViet": "khả tín",
+   "pos": "Tính từ",
+   "vi": "đáng tin",
+   "example": {
+    "hanzi": "数据可信",
+    "pinyin": "shùjù kěxìn",
+    "vi": "số liệu đáng tin"
+   }
+  },
+  {
+   "hanzi": "编造",
+   "pinyin": "biānzào",
+   "hanViet": "biên tạo",
+   "pos": "Động từ",
+   "vi": "bịa đặt",
+   "example": {
+    "hanzi": "编造谎言",
+    "pinyin": "biānzào huǎngyán",
+    "vi": "bịa chuyện dối"
+   }
+  },
+  {
+   "hanzi": "统计",
+   "pinyin": "tǒngjì",
+   "hanViet": "thống kê",
+   "pos": "Động từ",
+   "vi": "thống kê",
+   "example": {
+    "hanzi": "据统计",
+    "pinyin": "jù tǒngjì",
+    "vi": "theo thống kê"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "名言 nghĩa là gì?",
+   "options": [
+    "bùng nổ",
+    "đồ trang trí",
+    "danh ngôn",
+    "bịa đặt"
+   ],
+   "answer": 2,
+   "explain": "名言 (míngyán): danh ngôn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lỗi thường gặp khi trích danh ngôn là gì?",
+   "options": [
+    "Trích xong không phân tích",
+    "Trích quá ngắn",
+    "Trích bằng tiếng Việt"
+   ],
+   "answer": 0,
+   "explain": "引完就结束，没有分析."
+  },
+  {
+   "type": "choice",
+   "prompt": "Sau khi trích \"学而不思则罔\", cô Lưu nối với luận điểm nào?",
+   "options": [
+    "Năng lực tư duy độc lập quan trọng hơn thu nhận thông tin",
+    "Phải học thuộc nhiều",
+    "Không cần đọc sách"
+   ],
+   "answer": 0,
+   "explain": "比获取信息更重要的，是独立思考的能力."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "爆炸",
+     "bùng nổ"
+    ],
+    [
+     "获取",
+     "thu nhận"
+    ],
+    [
+     "名言",
+     "danh ngôn"
+    ],
+    [
+     "引用",
+     "trích dẫn"
+    ]
+   ],
+   "explain": "爆炸 bùng nổ · 获取 thu nhận · 名言 danh ngôn · 引用 trích dẫn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi thi, nên xử lý con số thế nào?",
+   "options": [
+    "Thà nói khái quát chứ không bịa",
+    "Bịa con số cho cụ thể",
+    "Không bao giờ dùng số"
+   ],
+   "answer": 0,
+   "explain": "数字宁可概括也不要胡编."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "统计，全国有超过一亿人参加。",
+   "options": [
+    "据",
+    "按",
+    "凭"
+   ],
+   "answer": 0,
+   "vi": "Theo thống kê, cả nước có hơn một trăm triệu người tham gia.",
+   "explain": "据统计."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这提醒我们",
+    "健康",
+    "比财富更重要"
+   ],
+   "vi": "Điều này nhắc ta rằng sức khỏe quan trọng hơn của cải.",
+   "explain": "这提醒我们."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "统计",
+   "answer": "tǒngjì",
+   "vi": "thống kê",
+   "explain": "统计 đọc là tǒngjì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "爆炸",
+   "answer": "bàozhà",
+   "vi": "bùng nổ",
+   "explain": "爆炸 đọc là bàozhà."
+  }
+ ]
+}

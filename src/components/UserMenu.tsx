@@ -24,7 +24,7 @@ export default function UserMenu({ user, onLogout }: { user: User; onLogout: () 
   }, [open])
 
   return (
-    <div ref={ref} className="relative">
+    <div ref={ref} className="relative shrink-0">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -40,7 +40,9 @@ export default function UserMenu({ user, onLogout }: { user: User; onLogout: () 
             <UserIcon size={16} />
           </span>
         )}
-        <span className="hidden max-w-36 truncate text-sm font-semibold xl:inline">{name}</span>
+        {/* Chỉ ảnh đại diện: thanh menu rộng tối đa 1152px ở mọi màn hình nên không có chỗ cho tên.
+            Tên đầy đủ và email nằm trong menu khi bấm vào; tên cũng hiện khi rê chuột (title). */}
+        <span className="sr-only">{name}</span>
         <ChevronDown size={14} className={clsx('transition-transform', open && 'rotate-180')} />
       </button>
 

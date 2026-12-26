@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-28",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 28,
+ "title": "Văn bản ứng dụng: báo cáo phân tích",
+ "desc": "Luyện viết báo cáo phân tích (分析报告): tóm tắt kết quả, phương pháp, phân tích dữ liệu, kết luận và khuyến nghị, với ngôn ngữ khách quan.",
+ "grammar": "分析报告",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "分析报告的读者通常很忙，所以最重要的内容要放在哪里？",
+   "pinyin": "Fēnxī bàogào de dúzhě tōngcháng hěn máng, suǒyǐ zuì zhòngyào de nèiróng yào fàng zài nǎlǐ?",
+   "vi": "Người đọc báo cáo phân tích thường rất bận, nên nội dung quan trọng nhất phải đặt ở đâu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "放在最前面，用一段\"摘要\"概括主要发现和建议，让读者一眼就能抓住重点。",
+   "pinyin": "Fàng zài zuì qiánmiàn, yòng yí duàn \"zhāiyào\" gàikuò zhǔyào fāxiàn hé jiànyì, ràng dúzhě yì yǎn jiù néng zhuāzhù zhòngdiǎn.",
+   "vi": "Đặt ở đầu tiên, dùng một đoạn \"tóm tắt\" khái quát phát hiện chính và khuyến nghị, để người đọc nhìn qua là nắm trọng điểm."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。接着说明数据来源和分析方法，比如\"本报告基于对五百名用户的问卷调查\"。",
+   "pinyin": "Duì. Jiēzhe shuōmíng shùjù láiyuán hé fēnxī fāngfǎ, bǐrú \"běn bàogào jīyú duì wǔbǎi míng yònghù de wènjuàn diàochá\".",
+   "vi": "Đúng. Tiếp theo nói rõ nguồn số liệu và phương pháp phân tích, như \"Báo cáo này dựa trên khảo sát bằng bảng hỏi với 500 người dùng\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "分析部分要注意语言客观，不能写\"我觉得\"\"显然大家都\"，而要写\"数据表明\"\"调查显示\"。",
+   "pinyin": "Fēnxī bùfen yào zhùyì yǔyán kèguān, bù néng xiě \"wǒ juéde\" \"xiǎnrán dàjiā dōu\", ér yào xiě \"shùjù biǎomíng\" \"diàochá xiǎnshì\".",
+   "vi": "Phần phân tích phải chú ý ngôn ngữ khách quan, không viết \"tôi thấy\", \"rõ ràng ai cũng\", mà phải viết \"số liệu cho thấy\", \"khảo sát cho thấy\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。另外要说明研究的局限性，比如样本主要来自城市，这反而会增加报告的可信度。",
+   "pinyin": "Hěn hǎo. Lìngwài yào shuōmíng yánjiū de júxiànxìng, bǐrú yàngběn zhǔyào láizì chéngshì, zhè fǎn'ér huì zēngjiā bàogào de kěxìndù.",
+   "vi": "Rất tốt. Ngoài ra phải nói rõ hạn chế của nghiên cứu, như mẫu chủ yếu đến từ thành phố; điều này ngược lại sẽ tăng độ tin cậy của báo cáo."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "承认不足反而更可信，这一点我以前没想到。",
+   "pinyin": "Chéngrèn bùzú fǎn'ér gèng kěxìn, zhè yì diǎn wǒ yǐqián méi xiǎngdào.",
+   "vi": "Thừa nhận thiếu sót lại đáng tin hơn, điểm này trước đây em chưa nghĩ tới."
+  }
+ ],
+ "lecture": [
+  "Tóm tắt (摘要) đặt đầu: phát hiện chính + khuyến nghị.",
+  "Nêu nguồn số liệu và phương pháp: 本报告基于…….",
+  "Ngôn ngữ khách quan: 数据表明, 调查显示 (không 我觉得).",
+  "Nêu hạn chế (局限性) → tăng độ tin cậy."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dựa trên",
+   "formula": "基于 + N",
+   "examples": [
+    {
+     "hanzi": "这一结论基于大量实验数据。",
+     "pinyin": "Zhè yì jiélùn jīyú dàliàng shíyàn shùjù.",
+     "vi": "Kết luận này dựa trên lượng lớn dữ liệu thí nghiệm."
+    }
+   ]
+  },
+  {
+   "title": "Số liệu cho thấy",
+   "formula": "数据表明，……",
+   "examples": [
+    {
+     "hanzi": "数据表明，网购用户逐年增加。",
+     "pinyin": "Shùjù biǎomíng, wǎnggòu yònghù zhúnián zēngjiā.",
+     "vi": "Số liệu cho thấy người dùng mua sắm trực tuyến tăng qua từng năm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "分析报告 = báo cáo phân tích; 摘要 = tóm tắt; 问卷 = bảng hỏi; 客观 = khách quan; 局限性 = tính hạn chế."
+ ],
+ "vocab": [
+  {
+   "hanzi": "摘要",
+   "pinyin": "zhāiyào",
+   "hanViet": "trích yếu",
+   "pos": "Danh từ",
+   "vi": "tóm tắt",
+   "example": {
+    "hanzi": "报告摘要",
+    "pinyin": "bàogào zhāiyào",
+    "vi": "tóm tắt báo cáo"
+   }
+  },
+  {
+   "hanzi": "问卷",
+   "pinyin": "wènjuàn",
+   "hanViet": "vấn quyển",
+   "pos": "Danh từ",
+   "vi": "bảng hỏi",
+   "example": {
+    "hanzi": "问卷调查",
+    "pinyin": "wènjuàn diàochá",
+    "vi": "khảo sát bảng hỏi"
+   }
+  },
+  {
+   "hanzi": "基于",
+   "pinyin": "jīyú",
+   "hanViet": "cơ ư",
+   "pos": "Giới từ",
+   "vi": "dựa trên",
+   "example": {
+    "hanzi": "基于事实",
+    "pinyin": "jīyú shìshí",
+    "vi": "dựa trên sự thật"
+   }
+  },
+  {
+   "hanzi": "客观",
+   "pinyin": "kèguān",
+   "hanViet": "khách quan",
+   "pos": "Tính từ",
+   "vi": "khách quan",
+   "example": {
+    "hanzi": "客观评价",
+    "pinyin": "kèguān píngjià",
+    "vi": "đánh giá khách quan"
+   }
+  },
+  {
+   "hanzi": "表明",
+   "pinyin": "biǎomíng",
+   "hanViet": "biểu minh",
+   "pos": "Động từ",
+   "vi": "cho thấy",
+   "example": {
+    "hanzi": "研究表明",
+    "pinyin": "yánjiū biǎomíng",
+    "vi": "nghiên cứu cho thấy"
+   }
+  },
+  {
+   "hanzi": "局限性",
+   "pinyin": "júxiànxìng",
+   "hanViet": "cục hạn tính",
+   "pos": "Danh từ",
+   "vi": "tính hạn chế",
+   "example": {
+    "hanzi": "研究的局限性",
+    "pinyin": "yánjiū de júxiànxìng",
+    "vi": "hạn chế của nghiên cứu"
+   }
+  },
+  {
+   "hanzi": "可信度",
+   "pinyin": "kěxìndù",
+   "hanViet": "khả tín độ",
+   "pos": "Danh từ",
+   "vi": "độ tin cậy",
+   "example": {
+    "hanzi": "提高可信度",
+    "pinyin": "tígāo kěxìndù",
+    "vi": "nâng độ tin cậy"
+   }
+  },
+  {
+   "hanzi": "承认",
+   "pinyin": "chéngrèn",
+   "hanViet": "thừa nhận",
+   "pos": "Động từ",
+   "vi": "thừa nhận",
+   "example": {
+    "hanzi": "承认错误",
+    "pinyin": "chéngrèn cuòwù",
+    "vi": "thừa nhận sai lầm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "问卷 nghĩa là gì?",
+   "options": [
+    "bảng hỏi",
+    "tóm tắt",
+    "độ tin cậy",
+    "dựa trên"
+   ],
+   "answer": 0,
+   "explain": "问卷 (wènjuàn): bảng hỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nội dung quan trọng nhất của báo cáo nên đặt ở đâu?",
+   "options": [
+    "Đầu báo cáo, trong phần tóm tắt",
+    "Cuối báo cáo",
+    "Phần phụ lục"
+   ],
+   "answer": 0,
+   "explain": "放在最前面，用一段\"摘要\"概括."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cách nói nào phù hợp trong phần phân tích?",
+   "options": [
+    "数据表明",
+    "我觉得",
+    "显然大家都"
+   ],
+   "answer": 0,
+   "explain": "要写\"数据表明\"\"调查显示\"."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "可信度",
+     "độ tin cậy"
+    ],
+    [
+     "基于",
+     "dựa trên"
+    ],
+    [
+     "局限性",
+     "tính hạn chế"
+    ],
+    [
+     "客观",
+     "khách quan"
+    ]
+   ],
+   "explain": "可信度 độ tin cậy · 基于 dựa trên · 局限性 tính hạn chế · 客观 khách quan."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao nên nêu hạn chế của nghiên cứu?",
+   "options": [
+    "Tăng độ tin cậy của báo cáo",
+    "Để báo cáo dài hơn",
+    "Vì bắt buộc phải xin lỗi"
+   ],
+   "answer": 0,
+   "explain": "这反而会增加报告的可信度."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这一结论",
+   "after": "大量实验数据。",
+   "options": [
+    "基于",
+    "由于",
+    "对于"
+   ],
+   "answer": 0,
+   "vi": "Kết luận này dựa trên lượng lớn dữ liệu thí nghiệm.",
+   "explain": "基于 = dựa trên."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "数据表明",
+    "网购用户",
+    "逐年增加"
+   ],
+   "vi": "Số liệu cho thấy người dùng mua sắm trực tuyến tăng qua từng năm.",
+   "explain": "数据表明，……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "问卷",
+   "answer": "wènjuàn",
+   "vi": "bảng hỏi",
+   "explain": "问卷 đọc là wènjuàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "表明",
+   "answer": "biǎomíng",
+   "vi": "cho thấy",
+   "explain": "表明 đọc là biǎomíng."
+  }
+ ]
+}

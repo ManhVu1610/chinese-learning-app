@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-27",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 27,
+ "title": "Văn bản ứng dụng: diễn văn trang trọng",
+ "desc": "Luyện viết diễn văn trang trọng (致辞) cho lễ khai mạc, lễ tốt nghiệp: mở đầu chào mừng, nội dung chính, lời chúc; giọng trang trọng mà có cảm xúc.",
+ "grammar": "致辞",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "美玲，假设你要在中越青年文化交流活动的开幕式上致辞，你会怎么开头？",
+   "pinyin": "Měilíng, jiǎshè nǐ yào zài Zhōng-Yuè qīngnián wénhuà jiāoliú huódòng de kāimùshì shang zhìcí, nǐ huì zěnme kāitóu?",
+   "vi": "Mỹ Linh, giả sử em phát biểu tại lễ khai mạc hoạt động giao lưu văn hóa thanh niên Trung – Việt, em sẽ mở đầu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"尊敬的各位嘉宾、亲爱的朋友们：大家上午好！金秋时节，我们相聚于此，共襄盛举。\"",
+   "pinyin": "\"Zūnjìng de gè wèi jiābīn, qīn'ài de péngyoumen: dàjiā shàngwǔ hǎo! Jīnqiū shíjié, wǒmen xiāngjù yú cǐ, gòng xiāng shèngjǔ.\"",
+   "vi": "\"Kính thưa quý vị khách quý, các bạn thân mến: chào buổi sáng! Vào tiết thu vàng, chúng ta tụ hội nơi đây, cùng góp phần vào sự kiện trọng đại.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很得体。称呼要按身份由高到低，开场白要简洁，点明场合和时间。",
+   "pinyin": "Hěn détǐ. Chēnghu yào àn shēnfèn yóu gāo dào dī, kāichǎngbái yào jiǎnjié, diǎnmíng chǎnghé hé shíjiān.",
+   "vi": "Rất đúng mực. Xưng hô phải theo thân phận từ cao đến thấp, lời mở đầu phải ngắn gọn, nêu rõ dịp và thời gian."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "正文我想讲两国青年交流的意义，再分享一个我在中国留学时的小故事，让致辞更有温度。",
+   "pinyin": "Zhèngwén wǒ xiǎng jiǎng liǎng guó qīngnián jiāoliú de yìyì, zài fēnxiǎng yí gè wǒ zài Zhōngguó liúxué shí de xiǎo gùshi, ràng zhìcí gèng yǒu wēndù.",
+   "vi": "Phần chính em muốn nói ý nghĩa của giao lưu thanh niên hai nước, rồi chia sẻ một câu chuyện nhỏ khi du học ở Trung Quốc, để bài phát biểu có hơi ấm hơn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好主意。致辞忌讳长篇大论，三到五分钟为宜。结尾用祝愿收束，比如\"预祝本次活动圆满成功\"。",
+   "pinyin": "Hǎo zhǔyi. Zhìcí jìhuì chángpiān dàlùn, sān dào wǔ fēnzhōng wéi yí. Jiéwěi yòng zhùyuàn shōushù, bǐrú \"yùzhù běn cì huódòng yuánmǎn chénggōng\".",
+   "vi": "Ý hay. Phát biểu kiêng dài dòng, ba đến năm phút là vừa. Kết thúc bằng lời chúc, như \"chúc hoạt động lần này thành công tốt đẹp\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后加一句\"谢谢大家\"，礼貌又自然。",
+   "pinyin": "Zuìhòu jiā yí jù \"xièxie dàjiā\", lǐmào yòu zìrán.",
+   "vi": "Cuối cùng thêm câu \"cảm ơn mọi người\", lịch sự mà tự nhiên."
+  }
+ ],
+ "lecture": [
+  "Xưng hô theo thân phận từ cao xuống thấp: 尊敬的各位嘉宾、亲爱的朋友们.",
+  "Mở đầu ngắn: nêu dịp, thời gian (金秋时节，相聚于此).",
+  "Thân bài: ý nghĩa + câu chuyện nhỏ để có \"hơi ấm\".",
+  "Ngắn (3–5 phút); kết bằng lời chúc: 预祝……圆满成功."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chúc trước",
+   "formula": "预祝 + N + V",
+   "examples": [
+    {
+     "hanzi": "预祝大会圆满成功！",
+     "pinyin": "Yùzhù dàhuì yuánmǎn chénggōng!",
+     "vi": "Chúc đại hội thành công tốt đẹp!"
+    }
+   ]
+  },
+  {
+   "title": "… là vừa",
+   "formula": "……为宜",
+   "examples": [
+    {
+     "hanzi": "每次锻炼以半小时为宜。",
+     "pinyin": "Měi cì duànliàn yǐ bàn xiǎoshí wéi yí.",
+     "vi": "Mỗi lần tập luyện nửa tiếng là vừa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "致辞 = phát biểu, diễn văn; 嘉宾 = khách quý; 共襄盛举 = cùng góp vào sự kiện lớn; 得体 = đúng mực; 长篇大论 = dài dòng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "致辞",
+   "pinyin": "zhìcí",
+   "hanViet": "trí từ",
+   "pos": "Động từ",
+   "vi": "phát biểu",
+   "example": {
+    "hanzi": "开幕致辞",
+    "pinyin": "kāimù zhìcí",
+    "vi": "phát biểu khai mạc"
+   }
+  },
+  {
+   "hanzi": "嘉宾",
+   "pinyin": "jiābīn",
+   "hanViet": "gia tân",
+   "pos": "Danh từ",
+   "vi": "khách quý",
+   "example": {
+    "hanzi": "特邀嘉宾",
+    "pinyin": "tèyāo jiābīn",
+    "vi": "khách mời đặc biệt"
+   }
+  },
+  {
+   "hanzi": "共襄盛举",
+   "pinyin": "gòng xiāng shèngjǔ",
+   "hanViet": "cộng tương thịnh cử",
+   "pos": "Thành ngữ",
+   "vi": "cùng góp vào sự kiện lớn",
+   "example": {
+    "hanzi": "欢迎共襄盛举",
+    "pinyin": "huānyíng gòng xiāng shèngjǔ",
+    "vi": "hoan nghênh cùng góp mặt"
+   }
+  },
+  {
+   "hanzi": "得体",
+   "pinyin": "détǐ",
+   "hanViet": "đắc thể",
+   "pos": "Tính từ",
+   "vi": "đúng mực",
+   "example": {
+    "hanzi": "言行得体",
+    "pinyin": "yánxíng détǐ",
+    "vi": "lời nói việc làm đúng mực"
+   }
+  },
+  {
+   "hanzi": "开场白",
+   "pinyin": "kāichǎngbái",
+   "hanViet": "khai trường bạch",
+   "pos": "Danh từ",
+   "vi": "lời mở đầu",
+   "example": {
+    "hanzi": "精彩的开场白",
+    "pinyin": "jīngcǎi de kāichǎngbái",
+    "vi": "lời mở đầu hay"
+   }
+  },
+  {
+   "hanzi": "忌讳",
+   "pinyin": "jìhuì",
+   "hanViet": "kỵ húy",
+   "pos": "Động từ",
+   "vi": "kiêng kỵ",
+   "example": {
+    "hanzi": "忌讳说谎",
+    "pinyin": "jìhuì shuōhuǎng",
+    "vi": "kiêng nói dối"
+   }
+  },
+  {
+   "hanzi": "长篇大论",
+   "pinyin": "chángpiān dàlùn",
+   "hanViet": "trường thiên đại luận",
+   "pos": "Thành ngữ",
+   "vi": "dài dòng",
+   "example": {
+    "hanzi": "不要长篇大论",
+    "pinyin": "búyào chángpiān dàlùn",
+    "vi": "đừng dài dòng"
+   }
+  },
+  {
+   "hanzi": "圆满",
+   "pinyin": "yuánmǎn",
+   "hanViet": "viên mãn",
+   "pos": "Tính từ",
+   "vi": "tốt đẹp, trọn vẹn",
+   "example": {
+    "hanzi": "圆满结束",
+    "pinyin": "yuánmǎn jiéshù",
+    "vi": "kết thúc tốt đẹp"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "嘉宾 nghĩa là gì?",
+   "options": [
+    "khách quý",
+    "lời mở đầu",
+    "kiêng kỵ",
+    "dài dòng"
+   ],
+   "answer": 0,
+   "explain": "嘉宾 (jiābīn): khách quý."
+  },
+  {
+   "type": "choice",
+   "prompt": "Xưng hô trong diễn văn nên sắp xếp thế nào?",
+   "options": [
+    "Theo thân phận từ cao đến thấp",
+    "Theo tuổi từ nhỏ đến lớn",
+    "Ngẫu nhiên"
+   ],
+   "answer": 0,
+   "explain": "称呼要按身份由高到低."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Mỹ Linh muốn kể một câu chuyện nhỏ?",
+   "options": [
+    "Để bài phát biểu có hơi ấm",
+    "Để kéo dài thời gian",
+    "Để thay lời chúc"
+   ],
+   "answer": 0,
+   "explain": "让致辞更有温度."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "嘉宾",
+     "khách quý"
+    ],
+    [
+     "共襄盛举",
+     "cùng góp vào sự kiện lớn"
+    ],
+    [
+     "圆满",
+     "tốt đẹp"
+    ],
+    [
+     "忌讳",
+     "kiêng kỵ"
+    ]
+   ],
+   "explain": "嘉宾 khách quý · 共襄盛举 cùng góp vào sự kiện lớn · 圆满 tốt đẹp · 忌讳 kiêng kỵ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Độ dài phù hợp của một bài phát biểu là:",
+   "options": [
+    "Ba đến năm phút",
+    "Nửa tiếng",
+    "Một tiếng"
+   ],
+   "answer": 0,
+   "explain": "三到五分钟为宜."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "大会圆满成功！",
+   "options": [
+    "预祝",
+    "预计",
+    "预报"
+   ],
+   "answer": 0,
+   "vi": "Chúc đại hội thành công tốt đẹp!",
+   "explain": "预祝 = chúc trước."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "每次锻炼",
+    "以半小时",
+    "为宜"
+   ],
+   "vi": "Mỗi lần tập luyện nửa tiếng là vừa.",
+   "explain": "以……为宜."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "致辞",
+   "answer": "zhìcí",
+   "vi": "phát biểu",
+   "explain": "致辞 đọc là zhìcí."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "忌讳",
+   "answer": "jìhuì",
+   "vi": "kiêng kỵ",
+   "explain": "忌讳 đọc là jìhuì."
+  }
+ ]
+}

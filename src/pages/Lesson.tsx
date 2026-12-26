@@ -13,6 +13,7 @@ import VocabStep from '../courses/lesson/VocabStep'
 import { useCourseProgress } from '../courses/progress'
 import { stopSpeech } from '../courses/speech'
 import { useDictIndex, type WordInfo } from '../courses/ui'
+import { recordLesson } from '../lib/studyLog'
 
 const STEPS: { id: string; name: string; icon: LucideIcon }[] = [
   { id: 'dialogue', name: 'Hội thoại', icon: MessagesSquare },
@@ -89,8 +90,11 @@ export default function Lesson() {
   const finish = (r: PracticeResult) => {
     const pct = r.total ? Math.round((r.correct / r.total) * 100) : 100
     // Ôn lại chỗ sai không tính là học lại cả bài.
-    if (!retry) setXpGained(complete(lesson!.id, pct, lesson!.xp))
-    else setXpGained(false)
+    if (!retry) {
+      setXpGained(complete(lesson!.id, pct, lesson!.xp))
+      // Chuỗi ngày học / mục tiêu hôm nay: chỉ tính khi làm xong cả bài.
+      recordLesson(lesson!.id)
+    } else setXpGained(false)
     setResult(r)
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }

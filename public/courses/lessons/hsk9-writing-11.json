@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-11",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 11,
+ "title": "Biểu đồ: liên hệ chính sách",
+ "desc": "Luyện nối số liệu biểu đồ với chính sách: nhận định tác động của một chính sách qua số liệu trước và sau, và đề xuất điều chỉnh.",
+ "grammar": "政策关联",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张图比较了某市实施垃圾分类政策前后的回收率：政策实施前为百分之十五，三年后达到百分之四十五。",
+   "pinyin": "Zhè zhāng tú bǐjiào le mǒu shì shíshī lājī fēnlèi zhèngcè qiánhòu de huíshōulǜ: zhèngcè shíshī qián wéi bǎi fēn zhī shíwǔ, sān nián hòu dádào bǎi fēn zhī sìshíwǔ.",
+   "vi": "Biểu đồ này so sánh tỉ lệ tái chế của một thành phố trước và sau khi thực hiện chính sách phân loại rác: trước là 15%, ba năm sau đạt 45%."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "回收率提高到原来的三倍，可以说政策成效显著。",
+   "pinyin": "Huíshōulǜ tígāo dào yuánlái de sān bèi, kěyǐ shuō zhèngcè chéngxiào xiǎnzhù.",
+   "vi": "Tỉ lệ tái chế tăng lên gấp ba, có thể nói chính sách có hiệu quả rõ rệt."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以这么说，但要谨慎。增长也可能有其他因素，比如居民环保意识本来就在提高。",
+   "pinyin": "Kěyǐ zhème shuō, dàn yào jǐnshèn. Zēngzhǎng yě kěnéng yǒu qítā yīnsù, bǐrú jūmín huánbǎo yìshí běnlái jiù zài tígāo.",
+   "vi": "Có thể nói vậy, nhưng phải thận trọng. Mức tăng cũng có thể có yếu tố khác, như ý thức môi trường của cư dân vốn đang nâng lên."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那我可以写\"政策的推行在很大程度上促成了回收率的跃升\"，用\"很大程度上\"留有余地。",
+   "pinyin": "Nà wǒ kěyǐ xiě \"zhèngcè de tuīxíng zài hěn dà chéngdù shang cùchéng le huíshōulǜ de yuèshēng\", yòng \"hěn dà chéngdù shang\" liú yǒu yúdì.",
+   "vi": "Vậy em có thể viết \"việc thực thi chính sách ở mức độ lớn đã thúc đẩy tỉ lệ tái chế tăng vọt\", dùng \"ở mức độ lớn\" để chừa đường lui."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "非常好。另外图中显示第三年增速放缓，你可以据此提出建议，比如加强对小区的监督与激励。",
+   "pinyin": "Fēicháng hǎo. Lìngwài tú zhōng xiǎnshì dì-sān nián zēngsù fànghuǎn, nǐ kěyǐ jù cǐ tíchū jiànyì, bǐrú jiāqiáng duì xiǎoqū de jiāndū yǔ jīlì.",
+   "vi": "Rất tốt. Ngoài ra biểu đồ cho thấy năm thứ ba tốc độ tăng chậm lại, em có thể dựa vào đó đưa ra đề xuất, như tăng cường giám sát và khuyến khích các khu dân cư."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样文章就从\"描述\"走到了\"评估\"和\"建议\"，更有价值。",
+   "pinyin": "Zhèyàng wénzhāng jiù cóng \"miáoshù\" zǒudào le \"pínggū\" hé \"jiànyì\", gèng yǒu jiàzhí.",
+   "vi": "Như vậy bài viết đã đi từ \"mô tả\" đến \"đánh giá\" và \"đề xuất\", có giá trị hơn."
+  }
+ ],
+ "lecture": [
+  "So sánh trước – sau chính sách: 15% → 45% (gấp ba).",
+  "Đánh giá thận trọng: 在很大程度上促成了 — chừa đường lui.",
+  "Chú ý chi tiết: năm thứ ba tăng chậm → đề xuất.",
+  "Cấu trúc: mô tả → đánh giá → đề xuất."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ở mức độ lớn",
+   "formula": "在很大程度上 + V",
+   "examples": [
+    {
+     "hanzi": "他的成功在很大程度上靠的是坚持。",
+     "pinyin": "Tā de chénggōng zài hěn dà chéngdù shang kào de shì jiānchí.",
+     "vi": "Thành công của anh ấy ở mức độ lớn là nhờ kiên trì."
+    }
+   ]
+  },
+  {
+   "title": "Dựa vào đó",
+   "formula": "据此 + V",
+   "examples": [
+    {
+     "hanzi": "委员会据此作出了最终决定。",
+     "pinyin": "Wěiyuánhuì jù cǐ zuòchū le zuìzhōng juédìng.",
+     "vi": "Ủy ban dựa vào đó đưa ra quyết định cuối cùng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "垃圾分类 = phân loại rác; 回收率 = tỉ lệ tái chế; 成效 = hiệu quả; 留有余地 = chừa đường lui; 激励 = khuyến khích."
+ ],
+ "vocab": [
+  {
+   "hanzi": "回收",
+   "pinyin": "huíshōu",
+   "hanViet": "hồi thu",
+   "pos": "Động từ",
+   "vi": "thu hồi, tái chế",
+   "example": {
+    "hanzi": "回收利用",
+    "pinyin": "huíshōu lìyòng",
+    "vi": "tái chế sử dụng"
+   }
+  },
+  {
+   "hanzi": "成效",
+   "pinyin": "chéngxiào",
+   "hanViet": "thành hiệu",
+   "pos": "Danh từ",
+   "vi": "hiệu quả",
+   "example": {
+    "hanzi": "成效显著",
+    "pinyin": "chéngxiào xiǎnzhù",
+    "vi": "hiệu quả rõ rệt"
+   }
+  },
+  {
+   "hanzi": "谨慎",
+   "pinyin": "jǐnshèn",
+   "hanViet": "cẩn thận",
+   "pos": "Tính từ",
+   "vi": "thận trọng",
+   "example": {
+    "hanzi": "谨慎判断",
+    "pinyin": "jǐnshèn pànduàn",
+    "vi": "phán đoán thận trọng"
+   }
+  },
+  {
+   "hanzi": "促成",
+   "pinyin": "cùchéng",
+   "hanViet": "xúc thành",
+   "pos": "Động từ",
+   "vi": "thúc đẩy thành",
+   "example": {
+    "hanzi": "促成合作",
+    "pinyin": "cùchéng hézuò",
+    "vi": "thúc đẩy hợp tác"
+   }
+  },
+  {
+   "hanzi": "跃升",
+   "pinyin": "yuèshēng",
+   "hanViet": "dược thăng",
+   "pos": "Động từ",
+   "vi": "tăng vọt",
+   "example": {
+    "hanzi": "排名跃升",
+    "pinyin": "páimíng yuèshēng",
+    "vi": "thứ hạng tăng vọt"
+   }
+  },
+  {
+   "hanzi": "余地",
+   "pinyin": "yúdì",
+   "hanViet": "dư địa",
+   "pos": "Danh từ",
+   "vi": "chỗ trống, đường lui",
+   "example": {
+    "hanzi": "留有余地",
+    "pinyin": "liú yǒu yúdì",
+    "vi": "chừa đường lui"
+   }
+  },
+  {
+   "hanzi": "放缓",
+   "pinyin": "fànghuǎn",
+   "hanViet": "phóng hoãn",
+   "pos": "Động từ",
+   "vi": "chậm lại",
+   "example": {
+    "hanzi": "增速放缓",
+    "pinyin": "zēngsù fànghuǎn",
+    "vi": "tốc độ tăng chậm lại"
+   }
+  },
+  {
+   "hanzi": "激励",
+   "pinyin": "jīlì",
+   "hanViet": "kích lệ",
+   "pos": "Động từ",
+   "vi": "khuyến khích",
+   "example": {
+    "hanzi": "激励机制",
+    "pinyin": "jīlì jīzhì",
+    "vi": "cơ chế khuyến khích"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "放缓 nghĩa là gì?",
+   "options": [
+    "thu hồi",
+    "hiệu quả",
+    "chậm lại",
+    "thúc đẩy thành"
+   ],
+   "answer": 2,
+   "explain": "放缓 (fànghuǎn): chậm lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao cô Lưu nhắc phải thận trọng khi kết luận chính sách hiệu quả?",
+   "options": [
+    "Có thể có yếu tố khác góp phần",
+    "Số liệu sai",
+    "Chính sách thất bại"
+   ],
+   "answer": 0,
+   "explain": "增长也可能有其他因素."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cụm \"在很大程度上\" có tác dụng gì?",
+   "options": [
+    "Chừa đường lui, tránh tuyệt đối",
+    "Nhấn mạnh tuyệt đối",
+    "Nêu số liệu"
+   ],
+   "answer": 0,
+   "explain": "用\"很大程度上\"留有余地."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "激励",
+     "khuyến khích"
+    ],
+    [
+     "跃升",
+     "tăng vọt"
+    ],
+    [
+     "成效",
+     "hiệu quả"
+    ],
+    [
+     "促成",
+     "thúc đẩy thành"
+    ]
+   ],
+   "explain": "激励 khuyến khích · 跃升 tăng vọt · 成效 hiệu quả · 促成 thúc đẩy thành."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đề xuất trong bài dựa vào chi tiết nào?",
+   "options": [
+    "Năm thứ ba tốc độ tăng chậm lại",
+    "Tỉ lệ ban đầu 15%",
+    "Dân số thành phố"
+   ],
+   "answer": 0,
+   "explain": "第三年增速放缓，你可以据此提出建议."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "委员会",
+   "after": "作出了最终决定。",
+   "options": [
+    "据此",
+    "因此",
+    "从此"
+   ],
+   "answer": 0,
+   "vi": "Ủy ban dựa vào đó đưa ra quyết định cuối cùng.",
+   "explain": "据此 = dựa vào đó."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他的成功",
+    "在很大程度上",
+    "靠的是坚持"
+   ],
+   "vi": "Thành công của anh ấy ở mức độ lớn là nhờ kiên trì.",
+   "explain": "在很大程度上 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "促成",
+   "answer": "cùchéng",
+   "vi": "thúc đẩy thành",
+   "explain": "促成 đọc là cùchéng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "回收",
+   "answer": "huíshōu",
+   "vi": "thu hồi",
+   "explain": "回收 đọc là huíshōu."
+  }
+ ]
+}

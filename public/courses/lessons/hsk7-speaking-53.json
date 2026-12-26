@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-53",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 53,
+ "title": "Phiên dịch trong đề thi",
+ "desc": "Chiến lược làm phần phiên dịch trong đề thi: đọc lướt toàn đoạn, xác định câu khó, dịch theo cụm ý, xử lý từ không biết, giữ nhịp đều.",
+ "grammar": "口译题",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，口译题一般给你一段文字，有短暂的准备时间，然后口头翻译。你会先做什么？",
+   "pinyin": "Měilíng, kǒuyì tí yìbān gěi nǐ yí duàn wénzì, yǒu duǎnzàn de zhǔnbèi shíjiān, ránhòu kǒutóu fānyì. Nǐ huì xiān zuò shénme?",
+   "vi": "Mỹ Linh, đề phiên dịch thường cho một đoạn văn, có thời gian chuẩn bị ngắn, rồi dịch miệng. Cậu sẽ làm gì trước?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先快速通读一遍，抓住大意，再把难句标出来。",
+   "pinyin": "Xiān kuàisù tōngdú yí biàn, zhuāzhù dàyì, zài bǎ nánjù biāo chūlái.",
+   "vi": "Trước hết đọc lướt một lượt, nắm đại ý, rồi đánh dấu câu khó."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "对。我们练一句：\"随着电子支付的普及，越来越多的街边小摊也贴上了二维码。\"",
+   "pinyin": "Duì. Wǒmen liàn yí jù: \"Suízhe diànzǐ zhīfù de pǔjí, yuèláiyuè duō de jiēbiān xiǎotān yě tiē shàng le èrwéimǎ.\"",
+   "vi": "Đúng. Mình luyện một câu: \"Cùng với sự phổ biến của thanh toán điện tử, ngày càng nhiều sạp hàng ven đường cũng dán mã QR.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"Cùng với sự phổ biến của thanh toán điện tử, ngày càng nhiều quầy hàng ven đường cũng đã dán mã QR.\" \"二维码\"越南语习惯说\"mã QR\"。",
+   "pinyin": "\"Èrwéimǎ\" Yuènányǔ xíguàn shuō \"mã QR\".",
+   "vi": "\"Cùng với sự phổ biến của thanh toán điện tử, ngày càng nhiều quầy hàng ven đường cũng đã dán mã QR.\" \"二维码\" tiếng Việt quen nói \"mã QR\"."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "很好。考试时遇到不会的词怎么办？",
+   "pinyin": "Hěn hǎo. Kǎoshì shí yùdào bú huì de cí zěnme bàn?",
+   "vi": "Rất tốt. Khi thi gặp từ không biết thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "根据上下文猜意思，或者用解释性的说法绕过去，千万不能停住不说。",
+   "pinyin": "Gēnjù shàngxiàwén cāi yìsi, huòzhě yòng jiěshìxìng de shuōfǎ rào guòqù, qiānwàn bù néng tíng zhù bù shuō.",
+   "vi": "Đoán nghĩa theo ngữ cảnh, hoặc dùng cách nói giải thích để vòng qua, tuyệt đối không được dừng lại im lặng."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "对。还要注意语速均匀，宁可稍慢一点儿，也不要忽快忽慢。",
+   "pinyin": "Duì. Hái yào zhùyì yǔsù jūnyún, nìngkě shāo màn yìdiǎnr, yě búyào hū kuài hū màn.",
+   "vi": "Đúng. Còn phải chú ý tốc độ đều, thà chậm một chút còn hơn lúc nhanh lúc chậm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白：通读、标难点、按意群翻、遇难绕行、节奏均匀。",
+   "pinyin": "Míngbai: tōngdú, biāo nándiǎn, àn yìqún fān, yù nán ràoxíng, jiézòu jūnyún.",
+   "vi": "Hiểu rồi: đọc lướt, đánh dấu chỗ khó, dịch theo cụm ý, gặp khó thì vòng qua, nhịp đều."
+  }
+ ],
+ "lecture": [
+  "Quy trình: 通读 (đọc lướt cả đoạn) → 标难句 (đánh dấu câu khó) → 按意群翻 (dịch theo cụm ý).",
+  "Từ không biết: 根据上下文猜 / 用解释性说法绕过去; không được im lặng.",
+  "Nhịp: 语速均匀; 宁可稍慢，也不要忽快忽慢.",
+  "Từ hiện đại có cách nói quen: 二维码 → mã QR; 电子支付 → thanh toán điện tử; 网购 → mua sắm trực tuyến."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lúc… lúc…",
+   "formula": "忽 + A + 忽 + B",
+   "examples": [
+    {
+     "hanzi": "天气忽冷忽热，要注意身体。",
+     "pinyin": "Tiānqì hū lěng hū rè, yào zhùyì shēntǐ.",
+     "vi": "Thời tiết lúc lạnh lúc nóng, phải giữ sức khỏe."
+    },
+    {
+     "hanzi": "他的成绩忽高忽低。",
+     "pinyin": "Tā de chéngjì hū gāo hū dī.",
+     "vi": "Điểm của anh ấy lúc cao lúc thấp."
+    }
+   ]
+  },
+  {
+   "title": "Căn cứ ngữ cảnh",
+   "formula": "根据上下文 + V",
+   "examples": [
+    {
+     "hanzi": "根据上下文可以猜出这个词的意思。",
+     "pinyin": "Gēnjù shàngxiàwén kěyǐ cāi chū zhège cí de yìsi.",
+     "vi": "Căn cứ ngữ cảnh có thể đoán ra nghĩa của từ này."
+    },
+    {
+     "hanzi": "这个词的意思要根据上下文判断。",
+     "pinyin": "Zhège cí de yìsi yào gēnjù shàngxiàwén pànduàn.",
+     "vi": "Nghĩa của từ này phải dựa vào ngữ cảnh để phán đoán."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "通读 = đọc lướt toàn bộ; 二维码 = mã QR; 上下文 = ngữ cảnh; 绕 = vòng qua."
+ ],
+ "vocab": [
+  {
+   "hanzi": "短暂",
+   "pinyin": "duǎnzàn",
+   "hanViet": "đoản tạm",
+   "pos": "Tính từ",
+   "vi": "ngắn ngủi",
+   "example": {
+    "hanzi": "短暂的准备",
+    "pinyin": "duǎnzàn de zhǔnbèi",
+    "vi": "chuẩn bị ngắn"
+   }
+  },
+  {
+   "hanzi": "通读",
+   "pinyin": "tōngdú",
+   "hanViet": "thông độc",
+   "pos": "Động từ",
+   "vi": "đọc lướt toàn bộ",
+   "example": {
+    "hanzi": "通读全文",
+    "pinyin": "tōngdú quánwén",
+    "vi": "đọc lướt toàn bài"
+   }
+  },
+  {
+   "hanzi": "普及",
+   "pinyin": "pǔjí",
+   "hanViet": "phổ cập",
+   "pos": "Động từ",
+   "vi": "phổ biến",
+   "example": {
+    "hanzi": "普及教育",
+    "pinyin": "pǔjí jiàoyù",
+    "vi": "phổ cập giáo dục"
+   }
+  },
+  {
+   "hanzi": "二维码",
+   "pinyin": "èrwéimǎ",
+   "hanViet": "nhị duy mã",
+   "pos": "Danh từ",
+   "vi": "mã QR",
+   "example": {
+    "hanzi": "扫二维码",
+    "pinyin": "sǎo èrwéimǎ",
+    "vi": "quét mã QR"
+   }
+  },
+  {
+   "hanzi": "上下文",
+   "pinyin": "shàngxiàwén",
+   "hanViet": "thượng hạ văn",
+   "pos": "Danh từ",
+   "vi": "ngữ cảnh",
+   "example": {
+    "hanzi": "结合上下文",
+    "pinyin": "jiéhé shàngxiàwén",
+    "vi": "kết hợp ngữ cảnh"
+   }
+  },
+  {
+   "hanzi": "绕",
+   "pinyin": "rào",
+   "hanViet": "nhiễu",
+   "pos": "Động từ",
+   "vi": "vòng qua",
+   "example": {
+    "hanzi": "绕过去",
+    "pinyin": "rào guòqù",
+    "vi": "vòng qua"
+   }
+  },
+  {
+   "hanzi": "均匀",
+   "pinyin": "jūnyún",
+   "hanViet": "quân quân",
+   "pos": "Tính từ",
+   "vi": "đều đặn",
+   "example": {
+    "hanzi": "语速均匀",
+    "pinyin": "yǔsù jūnyún",
+    "vi": "tốc độ đều"
+   }
+  },
+  {
+   "hanzi": "节奏",
+   "pinyin": "jiézòu",
+   "hanViet": "tiết tấu",
+   "pos": "Danh từ",
+   "vi": "nhịp điệu",
+   "example": {
+    "hanzi": "节奏均匀",
+    "pinyin": "jiézòu jūnyún",
+    "vi": "nhịp đều"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Gặp từ không biết khi thi, tuyệt đối không được làm gì?",
+   "audio": "千万不能停住不说。",
+   "options": [
+    "Đoán theo ngữ cảnh",
+    "Dừng lại im lặng",
+    "Dùng cách nói giải thích"
+   ],
+   "answer": 1,
+   "explain": "千万不能停住不说."
+  },
+  {
+   "type": "choice",
+   "prompt": "节奏 nghĩa là gì?",
+   "options": [
+    "phổ biến",
+    "ngắn ngủi",
+    "đọc lướt toàn bộ",
+    "nhịp điệu"
+   ],
+   "answer": 3,
+   "explain": "节奏 (jiézòu): nhịp điệu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Dịch \"二维码\" sang tiếng Việt, cách tự nhiên nhất là:",
+   "options": [
+    "mã QR",
+    "mã hai chiều",
+    "nhị duy mã"
+   ],
+   "answer": 0,
+   "explain": "Dùng cách nói quen thuộc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Về tốc độ nói khi dịch, Vương Đào khuyên gì?",
+   "options": [
+    "Đều đặn, thà chậm một chút",
+    "Càng nhanh càng tốt",
+    "Lúc nhanh lúc chậm"
+   ],
+   "answer": 0,
+   "explain": "语速均匀."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "普及",
+     "phổ biến"
+    ],
+    [
+     "上下文",
+     "ngữ cảnh"
+    ],
+    [
+     "通读",
+     "đọc lướt toàn bộ"
+    ],
+    [
+     "均匀",
+     "đều đặn"
+    ]
+   ],
+   "explain": "普及 phổ biến · 上下文 ngữ cảnh · 通读 đọc lướt toàn bộ · 均匀 đều đặn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "根据上下文",
+    "可以",
+    "猜出",
+    "这个词的意思"
+   ],
+   "vi": "Căn cứ ngữ cảnh có thể đoán ra nghĩa của từ này.",
+   "explain": "根据上下文 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "节奏",
+   "answer": "jiézòu",
+   "vi": "nhịp điệu",
+   "explain": "节奏 đọc là jiézòu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "美玲，口译题一般给你一段文字，有短暂的准备时间，然后口头翻译。你会先做什么？",
+   "pinyin": "Měilíng, kǒuyì tí yìbān gěi nǐ yí duàn wénzì, yǒu duǎnzàn de zhǔnbèi shíjiān, ránhòu kǒutóu fānyì. Nǐ huì xiān zuò shénme?",
+   "vi": "Mỹ Linh, đề phiên dịch thường cho một đoạn văn, có thời gian chuẩn bị ngắn, rồi dịch miệng. Cậu sẽ làm gì trước?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对。我们练一句：\"随着电子支付的普及，越来越多的街边小摊也贴上了二维码。\"",
+   "pinyin": "Duì. Wǒmen liàn yí jù: \"Suízhe diànzǐ zhīfù de pǔjí, yuèláiyuè duō de jiēbiān xiǎotān yě tiē shàng le èrwéimǎ.\"",
+   "vi": "Đúng. Mình luyện một câu: \"Cùng với sự phổ biến của thanh toán điện tử, ngày càng nhiều sạp hàng ven đường cũng dán mã QR.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"Cùng với sự phổ biến của thanh toán điện tử, ngày càng nhiều quầy hàng ven đường cũng đã dán mã QR.\" \"二维码\"越南语习惯说\"mã QR\"。",
+   "pinyin": "\"Èrwéimǎ\" Yuènányǔ xíguàn shuō \"mã QR\".",
+   "vi": "\"Cùng với sự phổ biến của thanh toán điện tử, ngày càng nhiều quầy hàng ven đường cũng đã dán mã QR.\" \"二维码\" tiếng Việt quen nói \"mã QR\"."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-22",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 22,
+ "title": "Nghị luận: chủ đề đạo đức công nghệ",
+ "desc": "Luyện viết nghị luận về đạo đức công nghệ: trí tuệ nhân tạo, quyền riêng tư dữ liệu, trách nhiệm; học cách nêu vấn đề hai mặt sâu sắc.",
+ "grammar": "科技伦理",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "题目：《人脸识别：便利与隐私如何兼得》。这类题目的关键词是\"平衡\"。",
+   "pinyin": "Tímù: \"Rénliǎn shíbié: biànlì yǔ yǐnsī rúhé jiān dé\". Zhè lèi tímù de guānjiàncí shì \"pínghéng\".",
+   "vi": "Đề: \"Nhận diện khuôn mặt: làm sao có cả tiện lợi và riêng tư\". Từ khóa của loại đề này là \"cân bằng\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "人脸识别让刷脸支付、刷脸进门变得很方便，但个人信息一旦泄露，后果不堪设想。",
+   "pinyin": "Rénliǎn shíbié ràng shuā liǎn zhīfù, shuā liǎn jìn mén biàn de hěn fāngbiàn, dàn gèrén xìnxī yídàn xièlòu, hòuguǒ bù kān shèxiǎng.",
+   "vi": "Nhận diện khuôn mặt khiến thanh toán bằng mặt, vào cửa bằng mặt rất tiện, nhưng thông tin cá nhân một khi bị lộ, hậu quả khôn lường."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。可以进一步指出：密码泄露了可以更换，但人脸是无法更换的。这一点让问题更深刻。",
+   "pinyin": "Duì. Kěyǐ jìn yí bù zhǐchū: mìmǎ xièlòu le kěyǐ gēnghuàn, dàn rénliǎn shì wúfǎ gēnghuàn de. Zhè yì diǎn ràng wèntí gèng shēnkè.",
+   "vi": "Đúng. Có thể chỉ ra thêm: mật khẩu lộ thì đổi được, nhưng khuôn mặt thì không thể đổi. Điểm này làm vấn đề sâu sắc hơn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那解决办法可以从技术、法律和个人意识三个方面来谈。",
+   "pinyin": "Nà jiějué bànfǎ kěyǐ cóng jìshù, fǎlǜ hé gèrén yìshí sān gè fāngmiàn lái tán.",
+   "vi": "Vậy giải pháp có thể bàn từ ba mặt: kỹ thuật, pháp luật và ý thức cá nhân."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。尤其要强调\"知情同意\"原则：收集信息前，必须明确告知用途，并征得本人同意。",
+   "pinyin": "Hěn hǎo. Yóuqí yào qiángdiào \"zhīqíng tóngyì\" yuánzé: shōují xìnxī qián, bìxū míngquè gàozhī yòngtú, bìng zhēngdé běnrén tóngyì.",
+   "vi": "Rất tốt. Đặc biệt phải nhấn mạnh nguyên tắc \"đồng ý sau khi được thông tin\": trước khi thu thập thông tin phải nói rõ mục đích và được chính người đó đồng ý."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "结尾可以写：\"技术本身并无善恶，关键在于使用技术的人是否守住了底线。\"",
+   "pinyin": "Jiéwěi kěyǐ xiě: \"Jìshù běnshēn bìng wú shàn'è, guānjiàn zàiyú shǐyòng jìshù de rén shìfǒu shǒu zhù le dǐxiàn.\"",
+   "vi": "Kết bài có thể viết: \"Bản thân công nghệ không có thiện ác, mấu chốt là người dùng công nghệ có giữ được giới hạn hay không.\""
+  }
+ ],
+ "lecture": [
+  "Từ khóa đề đạo đức công nghệ: 平衡 (cân bằng), 兼得 (có cả hai).",
+  "Đào sâu vấn đề: mật khẩu đổi được, khuôn mặt thì không → rủi ro lớn hơn.",
+  "Giải pháp ba mặt: kỹ thuật, pháp luật, ý thức cá nhân; nguyên tắc 知情同意.",
+  "Kết bài triết lý: 技术本身并无善恶，关键在于人."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hậu quả khôn lường",
+   "formula": "……，后果不堪设想",
+   "examples": [
+    {
+     "hanzi": "酒后驾车，后果不堪设想。",
+     "pinyin": "Jiǔ hòu jià chē, hòuguǒ bù kān shèxiǎng.",
+     "vi": "Lái xe sau khi uống rượu, hậu quả khôn lường."
+    }
+   ]
+  },
+  {
+   "title": "Được sự đồng ý",
+   "formula": "征得 + người + 同意",
+   "examples": [
+    {
+     "hanzi": "使用照片前应征得本人同意。",
+     "pinyin": "Shǐyòng zhàopiàn qián yīng zhēngdé běnrén tóngyì.",
+     "vi": "Trước khi dùng ảnh nên được chính người đó đồng ý."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "人脸识别 = nhận diện khuôn mặt; 隐私 = riêng tư; 泄露 = rò rỉ; 知情同意 = đồng ý sau khi được thông tin; 底线 = giới hạn cuối."
+ ],
+ "vocab": [
+  {
+   "hanzi": "识别",
+   "pinyin": "shíbié",
+   "hanViet": "thức biệt",
+   "pos": "Động từ",
+   "vi": "nhận diện",
+   "example": {
+    "hanzi": "人脸识别",
+    "pinyin": "rénliǎn shíbié",
+    "vi": "nhận diện khuôn mặt"
+   }
+  },
+  {
+   "hanzi": "隐私",
+   "pinyin": "yǐnsī",
+   "hanViet": "ẩn tư",
+   "pos": "Danh từ",
+   "vi": "riêng tư",
+   "example": {
+    "hanzi": "保护隐私",
+    "pinyin": "bǎohù yǐnsī",
+    "vi": "bảo vệ riêng tư"
+   }
+  },
+  {
+   "hanzi": "泄露",
+   "pinyin": "xièlòu",
+   "hanViet": "tiết lộ",
+   "pos": "Động từ",
+   "vi": "rò rỉ, lộ",
+   "example": {
+    "hanzi": "信息泄露",
+    "pinyin": "xìnxī xièlòu",
+    "vi": "lộ thông tin"
+   }
+  },
+  {
+   "hanzi": "不堪设想",
+   "pinyin": "bù kān shèxiǎng",
+   "hanViet": "bất kham thiết tưởng",
+   "pos": "Thành ngữ",
+   "vi": "khôn lường",
+   "example": {
+    "hanzi": "后果不堪设想",
+    "pinyin": "hòuguǒ bù kān shèxiǎng",
+    "vi": "hậu quả khôn lường"
+   }
+  },
+  {
+   "hanzi": "更换",
+   "pinyin": "gēnghuàn",
+   "hanViet": "canh hoán",
+   "pos": "Động từ",
+   "vi": "thay đổi, thay mới",
+   "example": {
+    "hanzi": "更换密码",
+    "pinyin": "gēnghuàn mìmǎ",
+    "vi": "đổi mật khẩu"
+   }
+  },
+  {
+   "hanzi": "征得",
+   "pinyin": "zhēngdé",
+   "hanViet": "trưng đắc",
+   "pos": "Động từ",
+   "vi": "được (sự đồng ý)",
+   "example": {
+    "hanzi": "征得同意",
+    "pinyin": "zhēngdé tóngyì",
+    "vi": "được đồng ý"
+   }
+  },
+  {
+   "hanzi": "善恶",
+   "pinyin": "shàn'è",
+   "hanViet": "thiện ác",
+   "pos": "Danh từ",
+   "vi": "thiện ác",
+   "example": {
+    "hanzi": "分辨善恶",
+    "pinyin": "fēnbiàn shàn'è",
+    "vi": "phân biệt thiện ác"
+   }
+  },
+  {
+   "hanzi": "底线",
+   "pinyin": "dǐxiàn",
+   "hanViet": "để tuyến",
+   "pos": "Danh từ",
+   "vi": "giới hạn cuối",
+   "example": {
+    "hanzi": "守住底线",
+    "pinyin": "shǒu zhù dǐxiàn",
+    "vi": "giữ vững giới hạn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "隐私 nghĩa là gì?",
+   "options": [
+    "riêng tư",
+    "khôn lường",
+    "nhận diện",
+    "giới hạn cuối"
+   ],
+   "answer": 0,
+   "explain": "隐私 (yǐnsī): riêng tư."
+  },
+  {
+   "type": "choice",
+   "prompt": "Từ khóa của loại đề đạo đức công nghệ là gì?",
+   "options": [
+    "Cân bằng",
+    "Tốc độ",
+    "Lợi nhuận"
+   ],
+   "answer": 0,
+   "explain": "这类题目的关键词是“平衡”."
+  },
+  {
+   "type": "choice",
+   "prompt": "Điểm nào khiến vấn đề nhận diện khuôn mặt sâu sắc hơn?",
+   "options": [
+    "Mật khẩu đổi được, khuôn mặt thì không",
+    "Khuôn mặt rất đẹp",
+    "Camera rất đắt"
+   ],
+   "answer": 0,
+   "explain": "人脸是无法更换的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "征得",
+     "được (sự đồng ý)"
+    ],
+    [
+     "不堪设想",
+     "khôn lường"
+    ],
+    [
+     "识别",
+     "nhận diện"
+    ],
+    [
+     "隐私",
+     "riêng tư"
+    ]
+   ],
+   "explain": "征得 được (sự đồng ý) · 不堪设想 khôn lường · 识别 nhận diện · 隐私 riêng tư."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nguyên tắc \"知情同意\" yêu cầu gì?",
+   "options": [
+    "Nói rõ mục đích và được người đó đồng ý trước khi thu thập",
+    "Thu thập rồi mới báo",
+    "Không cần báo"
+   ],
+   "answer": 0,
+   "explain": "必须明确告知用途，并征得本人同意."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "酒后驾车，后果不堪",
+   "after": "。",
+   "options": [
+    "设想",
+    "更换",
+    "泄露"
+   ],
+   "answer": 0,
+   "vi": "Lái xe sau khi uống rượu, hậu quả khôn lường.",
+   "explain": "不堪设想."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "技术本身",
+    "并无",
+    "善恶"
+   ],
+   "vi": "Bản thân công nghệ không có thiện ác.",
+   "explain": "并无 = không hề có."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "征得",
+   "answer": "zhēngdé",
+   "vi": "được (sự đồng ý)",
+   "explain": "征得 đọc là zhēngdé."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "更换",
+   "answer": "gēnghuàn",
+   "vi": "thay đổi",
+   "explain": "更换 đọc là gēnghuàn."
+  }
+ ]
+}

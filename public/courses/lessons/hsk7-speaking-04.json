@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-04",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 4,
+ "title": "Đặt câu hỏi sau bài thuyết trình",
+ "desc": "Cách đặt câu hỏi rõ ràng, lịch sự sau bài thuyết trình: giới thiệu bản thân, cảm ơn, nêu một câu hỏi cụ thể, không hỏi quá dài.",
+ "grammar": "提问",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "王涛，报告结束后有提问环节，我想问问题，可是有点紧张。",
+   "pinyin": "Wáng Tāo, bàogào jiéshù hòu yǒu tíwèn huánjié, wǒ xiǎng wèn wèntí, kěshì yǒudiǎn jǐnzhāng.",
+   "vi": "Vương Đào, sau báo cáo có phần đặt câu hỏi, mình muốn hỏi nhưng hơi run."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "别紧张。先简单介绍自己：\"您好，我是河内大学的研究生阮美玲。\"",
+   "pinyin": "Bié jǐnzhāng. Xiān jiǎndān jièshào zìjǐ: \"Nín hǎo, wǒ shì Hénèi Dàxué de yánjiūshēng Ruǎn Měilíng.\"",
+   "vi": "Đừng run. Trước tiên giới thiệu ngắn: \"Chào thầy, tôi là Nguyễn Mỹ Linh, học viên cao học Đại học Hà Nội.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "然后直接问吗？",
+   "pinyin": "Ránhòu zhíjiē wèn ma?",
+   "vi": "Sau đó hỏi luôn à?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "最好先说一句感谢，再说明你问的是哪一部分，比如\"您刚才提到的第二个实验\"。",
+   "pinyin": "Zuìhǎo xiān shuō yí jù gǎnxiè, zài shuōmíng nǐ wèn de shì nǎ yí bùfen, bǐrú \"nín gāngcái tídào de dì èr ge shíyàn\".",
+   "vi": "Tốt nhất nói một câu cảm ơn, rồi nói rõ bạn hỏi phần nào, ví dụ \"thí nghiệm thứ hai thầy vừa nhắc\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我的问题是：实验对象都是大学生，结论能推广到中学生吗？",
+   "pinyin": "Wǒ de wèntí shì: shíyàn duìxiàng dōu shì dàxuéshēng, jiélùn néng tuīguǎng dào zhōngxuéshēng ma?",
+   "vi": "Câu hỏi của mình là: đối tượng thí nghiệm đều là sinh viên, kết luận có mở rộng được cho học sinh trung học không?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "问题很好，很具体。注意一次只问一个问题，别一口气问三四个。",
+   "pinyin": "Wèntí hěn hǎo, hěn jùtǐ. Zhùyì yí cì zhǐ wèn yí ge wèntí, bié yìkǒuqì wèn sān sì ge.",
+   "vi": "Câu hỏi hay, rất cụ thể. Chú ý mỗi lần chỉ hỏi một câu, đừng hỏi một hơi ba bốn câu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果教授的回答我没完全听懂呢？",
+   "pinyin": "Rúguǒ jiàoshòu de huídá wǒ méi wánquán tīng dǒng ne?",
+   "vi": "Nếu câu trả lời của giáo sư mình không hiểu hết thì sao?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "可以说：\"不好意思，您的意思是不是……？\"用自己的话确认一下。",
+   "pinyin": "Kěyǐ shuō: \"Bù hǎoyìsi, nín de yìsi shì bu shì……?\" Yòng zìjǐ de huà quèrèn yíxià.",
+   "vi": "Có thể nói: \"Xin lỗi, ý thầy có phải là…?\" Dùng lời mình xác nhận lại."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc đặt câu hỏi: tự giới thiệu → cảm ơn → nói rõ phần hỏi → một câu hỏi cụ thể.",
+  "Mẫu: 您刚才提到……，我想请教一下…… (Thầy vừa nhắc…, tôi muốn thỉnh giáo…).",
+  "Câu hỏi tốt: cụ thể, ngắn, chỉ một câu; tránh biến câu hỏi thành bài phát biểu.",
+  "Xác nhận lại: 您的意思是不是……？ / 我可以这样理解吗：……？"
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thỉnh giáo",
+   "formula": "您刚才提到 + A，我想请教一下 + câu hỏi",
+   "examples": [
+    {
+     "hanzi": "您刚才提到样本问题，我想请教一下怎么解决。",
+     "pinyin": "Nín gāngcái tídào yàngběn wèntí, wǒ xiǎng qǐngjiào yíxià zěnme jiějué.",
+     "vi": "Thầy vừa nhắc vấn đề mẫu, tôi muốn thỉnh giáo cách giải quyết."
+    },
+    {
+     "hanzi": "您刚才提到未来趋势，我想请教一下依据是什么。",
+     "pinyin": "Nín gāngcái tídào wèilái qūshì, wǒ xiǎng qǐngjiào yíxià yījù shì shénme.",
+     "vi": "Thầy vừa nhắc xu hướng tương lai, tôi muốn hỏi căn cứ là gì."
+    }
+   ]
+  },
+  {
+   "title": "Có thể mở rộng sang",
+   "formula": "A + 能 / 可以 + 推广到 + B + 吗",
+   "examples": [
+    {
+     "hanzi": "这个方法能推广到其他城市吗？",
+     "pinyin": "Zhège fāngfǎ néng tuīguǎng dào qítā chéngshì ma?",
+     "vi": "Phương pháp này có thể mở rộng sang các thành phố khác không?"
+    },
+    {
+     "hanzi": "这种模式可以推广到农村地区。",
+     "pinyin": "Zhè zhǒng móshì kěyǐ tuīguǎng dào nóngcūn dìqū.",
+     "vi": "Mô hình này có thể mở rộng đến vùng nông thôn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "环节 = phần, khâu; 研究生 = học viên cao học; 一口气 = một hơi, liền một mạch."
+ ],
+ "vocab": [
+  {
+   "hanzi": "环节",
+   "pinyin": "huánjié",
+   "hanViet": "hoàn tiết",
+   "pos": "Danh từ",
+   "vi": "khâu, phần",
+   "example": {
+    "hanzi": "提问环节",
+    "pinyin": "tíwèn huánjié",
+    "vi": "phần đặt câu hỏi"
+   }
+  },
+  {
+   "hanzi": "研究生",
+   "pinyin": "yánjiūshēng",
+   "hanViet": "nghiên cứu sinh",
+   "pos": "Danh từ",
+   "vi": "học viên sau đại học",
+   "example": {
+    "hanzi": "读研究生",
+    "pinyin": "dú yánjiūshēng",
+    "vi": "học cao học"
+   }
+  },
+  {
+   "hanzi": "请教",
+   "pinyin": "qǐngjiào",
+   "hanViet": "thỉnh giáo",
+   "pos": "Động từ",
+   "vi": "xin chỉ giáo",
+   "example": {
+    "hanzi": "向老师请教",
+    "pinyin": "xiàng lǎoshī qǐngjiào",
+    "vi": "hỏi thầy"
+   }
+  },
+  {
+   "hanzi": "对象",
+   "pinyin": "duìxiàng",
+   "hanViet": "đối tượng",
+   "pos": "Danh từ",
+   "vi": "đối tượng",
+   "example": {
+    "hanzi": "研究对象",
+    "pinyin": "yánjiū duìxiàng",
+    "vi": "đối tượng nghiên cứu"
+   }
+  },
+  {
+   "hanzi": "推广",
+   "pinyin": "tuīguǎng",
+   "hanViet": "thôi quảng",
+   "pos": "Động từ",
+   "vi": "mở rộng, phổ biến",
+   "example": {
+    "hanzi": "推广经验",
+    "pinyin": "tuīguǎng jīngyàn",
+    "vi": "phổ biến kinh nghiệm"
+   }
+  },
+  {
+   "hanzi": "具体",
+   "pinyin": "jùtǐ",
+   "hanViet": "cụ thể",
+   "pos": "Tính từ",
+   "vi": "cụ thể",
+   "example": {
+    "hanzi": "具体问题",
+    "pinyin": "jùtǐ wèntí",
+    "vi": "vấn đề cụ thể"
+   }
+  },
+  {
+   "hanzi": "一口气",
+   "pinyin": "yìkǒuqì",
+   "hanViet": "nhất khẩu khí",
+   "pos": "Phó từ",
+   "vi": "một hơi",
+   "example": {
+    "hanzi": "一口气说完",
+    "pinyin": "yìkǒuqì shuō wán",
+    "vi": "nói một hơi"
+   }
+  },
+  {
+   "hanzi": "确认",
+   "pinyin": "quèrèn",
+   "hanViet": "xác nhận",
+   "pos": "Động từ",
+   "vi": "xác nhận",
+   "example": {
+    "hanzi": "确认信息",
+    "pinyin": "quèrèn xìnxī",
+    "vi": "xác nhận thông tin"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đối tượng thí nghiệm là ai?",
+   "audio": "实验对象都是大学生。",
+   "options": [
+    "Học sinh trung học",
+    "Sinh viên đại học",
+    "Người đi làm"
+   ],
+   "answer": 1,
+   "explain": "实验对象都是大学生."
+  },
+  {
+   "type": "choice",
+   "prompt": "一口气 nghĩa là gì?",
+   "options": [
+    "đối tượng",
+    "mở rộng",
+    "một hơi",
+    "xin chỉ giáo"
+   ],
+   "answer": 2,
+   "explain": "一口气 (yìkǒuqì): một hơi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Không hiểu hết câu trả lời của giáo sư, bạn nói:",
+   "options": [
+    "不好意思，您的意思是不是……？",
+    "我听不懂，算了。",
+    "请再说三遍。"
+   ],
+   "answer": 0,
+   "explain": "Dùng lời mình xác nhận lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vương Đào lưu ý điều gì khi đặt câu hỏi?",
+   "options": [
+    "Mỗi lần chỉ hỏi một câu",
+    "Hỏi càng nhiều càng tốt",
+    "Không cần giới thiệu bản thân"
+   ],
+   "answer": 0,
+   "explain": "一次只问一个问题."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "环节",
+     "khâu"
+    ],
+    [
+     "研究生",
+     "học viên sau đại học"
+    ],
+    [
+     "确认",
+     "xác nhận"
+    ],
+    [
+     "具体",
+     "cụ thể"
+    ]
+   ],
+   "explain": "环节 khâu · 研究生 học viên sau đại học · 确认 xác nhận · 具体 cụ thể."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个方法",
+    "能",
+    "推广到",
+    "其他城市吗"
+   ],
+   "vi": "Phương pháp này có thể mở rộng sang các thành phố khác không?",
+   "explain": "推广到 + nơi chốn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "研究生",
+   "answer": "yánjiūshēng",
+   "vi": "học viên sau đại học",
+   "explain": "研究生 đọc là yánjiūshēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "别紧张。先简单介绍自己：\"您好，我是河内大学的研究生阮美玲。\"",
+   "pinyin": "Bié jǐnzhāng. Xiān jiǎndān jièshào zìjǐ: \"Nín hǎo, wǒ shì Hénèi Dàxué de yánjiūshēng Ruǎn Měilíng.\"",
+   "vi": "Đừng run. Trước tiên giới thiệu ngắn: \"Chào thầy, tôi là Nguyễn Mỹ Linh, học viên cao học Đại học Hà Nội.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最好先说一句感谢，再说明你问的是哪一部分，比如\"您刚才提到的第二个实验\"。",
+   "pinyin": "Zuìhǎo xiān shuō yí jù gǎnxiè, zài shuōmíng nǐ wèn de shì nǎ yí bùfen, bǐrú \"nín gāngcái tídào de dì èr ge shíyàn\".",
+   "vi": "Tốt nhất nói một câu cảm ơn, rồi nói rõ bạn hỏi phần nào, ví dụ \"thí nghiệm thứ hai thầy vừa nhắc\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "可以说：\"不好意思，您的意思是不是……？\"用自己的话确认一下。",
+   "pinyin": "Kěyǐ shuō: \"Bù hǎoyìsi, nín de yìsi shì bu shì……?\" Yòng zìjǐ de huà quèrèn yíxià.",
+   "vi": "Có thể nói: \"Xin lỗi, ý thầy có phải là…?\" Dùng lời mình xác nhận lại."
+  }
+ ]
+}

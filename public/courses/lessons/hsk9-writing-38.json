@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-38",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 38,
+ "title": "Viết luận văn học thuật ngắn",
+ "desc": "Luyện viết bài học thuật ngắn: đặt vấn đề nghiên cứu, tổng quan ngắn, lập luận dựa trên dữ liệu, trích dẫn đúng cách và giọng văn khách quan dè dặt.",
+ "grammar": "学术短文",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "刘老师，学术短文和议论文好像很像，区别在哪里？",
+   "pinyin": "Liú lǎoshī, xuéshù duǎnwén hé yìlùnwén hǎoxiàng hěn xiàng, qūbié zài nǎlǐ?",
+   "vi": "Cô Lưu, bài học thuật ngắn có vẻ rất giống văn nghị luận, khác nhau ở đâu ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "议论文可以有鲜明的个人立场和感染力，学术文章则更强调证据、方法和审慎的措辞。",
+   "pinyin": "Yìlùnwén kěyǐ yǒu xiānmíng de gèrén lìchǎng hé gǎnrǎnlì, xuéshù wénzhāng zé gèng qiángdiào zhèngjù, fāngfǎ hé shěnshèn de cuòcí.",
+   "vi": "Văn nghị luận có thể có lập trường cá nhân rõ và sức lay động, còn bài học thuật nhấn mạnh hơn bằng chứng, phương pháp và cách dùng từ dè dặt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如不说\"这证明了\"，而说\"这在一定程度上说明了\"？",
+   "pinyin": "Bǐrú bù shuō \"zhè zhèngmíng le\", ér shuō \"zhè zài yídìng chéngdù shang shuōmíng le\"?",
+   "vi": "Ví dụ không nói \"điều này chứng minh\", mà nói \"điều này ở mức độ nhất định cho thấy\"?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。还要说明你的研究问题从何而来，比如\"现有研究多关注城市青年，对农村青年的关注相对不足\"。",
+   "pinyin": "Duì. Hái yào shuōmíng nǐ de yánjiū wèntí cóng hé ér lái, bǐrú \"xiànyǒu yánjiū duō guānzhù chéngshì qīngnián, duì nóngcūn qīngnián de guānzhù xiāngduì bùzú\".",
+   "vi": "Đúng. Còn phải nói rõ vấn đề nghiên cứu từ đâu ra, như \"các nghiên cứu hiện có chủ yếu quan tâm thanh niên thành thị, sự quan tâm đến thanh niên nông thôn tương đối chưa đủ\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样就找到了研究空白，说明自己的研究有价值。",
+   "pinyin": "Zhèyàng jiù zhǎodào le yánjiū kòngbái, shuōmíng zìjǐ de yánjiū yǒu jiàzhí.",
+   "vi": "Như vậy là tìm được khoảng trống nghiên cứu, cho thấy nghiên cứu của mình có giá trị."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "没错。引用他人观点时要注明出处，如\"王明（2020）指出……\"，这是学术诚信的基本要求。",
+   "pinyin": "Méi cuò. Yǐnyòng tārén guāndiǎn shí yào zhùmíng chūchù, rú \"Wáng Míng (èr líng èr líng) zhǐchū……\", zhè shì xuéshù chéngxìn de jīběn yāoqiú.",
+   "vi": "Đúng vậy. Khi trích dẫn quan điểm người khác phải ghi rõ nguồn, như \"Vương Minh (2020) chỉ ra…\", đây là yêu cầu cơ bản của liêm chính học thuật."
+  }
+ ],
+ "lecture": [
+  "Học thuật vs nghị luận: nhấn mạnh bằng chứng, phương pháp, dùng từ dè dặt.",
+  "Dè dặt: 在一定程度上说明了 thay vì 证明了.",
+  "Đặt vấn đề: tìm khoảng trống nghiên cứu (现有研究多……，对……相对不足).",
+  "Trích dẫn ghi nguồn: 某某（年份）指出 — liêm chính học thuật."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ở mức độ nhất định",
+   "formula": "在一定程度上 + V",
+   "examples": [
+    {
+     "hanzi": "这项政策在一定程度上缓解了矛盾。",
+     "pinyin": "Zhè xiàng zhèngcè zài yídìng chéngdù shang huǎnjiě le máodùn.",
+     "vi": "Chính sách này ở mức độ nhất định đã làm dịu mâu thuẫn."
+    }
+   ]
+  },
+  {
+   "title": "Từ đâu mà đến",
+   "formula": "从何而来",
+   "examples": [
+    {
+     "hanzi": "他的自信从何而来？",
+     "pinyin": "Tā de zìxìn cóng hé ér lái?",
+     "vi": "Sự tự tin của anh ấy từ đâu mà có?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "学术 = học thuật; 感染力 = sức lay động; 研究空白 = khoảng trống nghiên cứu; 出处 = nguồn; 学术诚信 = liêm chính học thuật."
+ ],
+ "vocab": [
+  {
+   "hanzi": "学术",
+   "pinyin": "xuéshù",
+   "hanViet": "học thuật",
+   "pos": "Danh từ",
+   "vi": "học thuật",
+   "example": {
+    "hanzi": "学术论文",
+    "pinyin": "xuéshù lùnwén",
+    "vi": "luận văn học thuật"
+   }
+  },
+  {
+   "hanzi": "感染力",
+   "pinyin": "gǎnrǎnlì",
+   "hanViet": "cảm nhiễm lực",
+   "pos": "Danh từ",
+   "vi": "sức lay động",
+   "example": {
+    "hanzi": "很有感染力",
+    "pinyin": "hěn yǒu gǎnrǎnlì",
+    "vi": "rất có sức lay động"
+   }
+  },
+  {
+   "hanzi": "证据",
+   "pinyin": "zhèngjù",
+   "hanViet": "chứng cứ",
+   "pos": "Danh từ",
+   "vi": "bằng chứng",
+   "example": {
+    "hanzi": "充分的证据",
+    "pinyin": "chōngfèn de zhèngjù",
+    "vi": "bằng chứng đầy đủ"
+   }
+  },
+  {
+   "hanzi": "现有",
+   "pinyin": "xiànyǒu",
+   "hanViet": "hiện hữu",
+   "pos": "Tính từ",
+   "vi": "hiện có",
+   "example": {
+    "hanzi": "现有研究",
+    "pinyin": "xiànyǒu yánjiū",
+    "vi": "nghiên cứu hiện có"
+   }
+  },
+  {
+   "hanzi": "空白",
+   "pinyin": "kòngbái",
+   "hanViet": "không bạch",
+   "pos": "Danh từ",
+   "vi": "khoảng trống",
+   "example": {
+    "hanzi": "填补空白",
+    "pinyin": "tiánbǔ kòngbái",
+    "vi": "lấp khoảng trống"
+   }
+  },
+  {
+   "hanzi": "注明",
+   "pinyin": "zhùmíng",
+   "hanViet": "chú minh",
+   "pos": "Động từ",
+   "vi": "ghi rõ",
+   "example": {
+    "hanzi": "注明出处",
+    "pinyin": "zhùmíng chūchù",
+    "vi": "ghi rõ nguồn"
+   }
+  },
+  {
+   "hanzi": "出处",
+   "pinyin": "chūchù",
+   "hanViet": "xuất xứ",
+   "pos": "Danh từ",
+   "vi": "nguồn, xuất xứ",
+   "example": {
+    "hanzi": "引文出处",
+    "pinyin": "yǐnwén chūchù",
+    "vi": "nguồn trích dẫn"
+   }
+  },
+  {
+   "hanzi": "诚信",
+   "pinyin": "chéngxìn",
+   "hanViet": "thành tín",
+   "pos": "Danh từ",
+   "vi": "sự trung thực, uy tín",
+   "example": {
+    "hanzi": "学术诚信",
+    "pinyin": "xuéshù chéngxìn",
+    "vi": "liêm chính học thuật"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "出处 nghĩa là gì?",
+   "options": [
+    "sự trung thực",
+    "hiện có",
+    "nguồn",
+    "ghi rõ"
+   ],
+   "answer": 2,
+   "explain": "出处 (chūchù): nguồn, xuất xứ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài học thuật khác nghị luận chủ yếu ở điểm nào?",
+   "options": [
+    "Nhấn mạnh bằng chứng, phương pháp, dùng từ dè dặt",
+    "Có nhiều cảm xúc hơn",
+    "Không cần dẫn chứng"
+   ],
+   "answer": 0,
+   "explain": "学术文章则更强调证据、方法和审慎的措辞."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"现有研究多关注城市青年……\" có tác dụng gì?",
+   "options": [
+    "Chỉ ra khoảng trống nghiên cứu",
+    "Kết luận bài",
+    "Nêu số liệu"
+   ],
+   "answer": 0,
+   "explain": "这样就找到了研究空白."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "注明",
+     "ghi rõ"
+    ],
+    [
+     "感染力",
+     "sức lay động"
+    ],
+    [
+     "空白",
+     "khoảng trống"
+    ],
+    [
+     "出处",
+     "nguồn"
+    ]
+   ],
+   "explain": "注明 ghi rõ · 感染力 sức lay động · 空白 khoảng trống · 出处 nguồn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi trích dẫn quan điểm người khác phải:",
+   "options": [
+    "Ghi rõ nguồn",
+    "Viết như ý mình",
+    "Không cần ghi tên"
+   ],
+   "answer": 0,
+   "explain": "引用他人观点时要注明出处."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这项政策在一定",
+   "after": "上缓解了矛盾。",
+   "options": [
+    "程度",
+    "程序",
+    "过程"
+   ],
+   "answer": 0,
+   "vi": "Chính sách này ở mức độ nhất định đã làm dịu mâu thuẫn.",
+   "explain": "在一定程度上."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他的",
+    "自信",
+    "从何而来"
+   ],
+   "vi": "Sự tự tin của anh ấy từ đâu mà có?",
+   "explain": "从何而来."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "学术",
+   "answer": "xuéshù",
+   "vi": "học thuật",
+   "explain": "学术 đọc là xuéshù."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "注明",
+   "answer": "zhùmíng",
+   "vi": "ghi rõ",
+   "explain": "注明 đọc là zhùmíng."
+  }
+ ]
+}

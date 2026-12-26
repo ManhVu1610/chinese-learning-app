@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-47",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 47,
+ "title": "Ôn: kỹ thuật viết",
+ "desc": "Ôn tổng hợp kỹ thuật viết: sửa một bài văn ngắn có mở bài sáo, thiếu chuyển tiếp, câu lặp nghĩa và kết bài yếu.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这篇短文有四个问题，你来诊断一下。开头是：\"随着社会的发展，科技越来越发达。\"",
+   "pinyin": "Zhè piān duǎnwén yǒu sì gè wèntí, nǐ lái zhěnduàn yíxià. Kāitóu shì: \"Suízhe shèhuì de fāzhǎn, kējì yuè lái yuè fādá.\"",
+   "vi": "Bài văn ngắn này có bốn vấn đề, em chẩn đoán xem. Mở bài là: \"Cùng với sự phát triển của xã hội, khoa học công nghệ ngày càng phát triển.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "问题一：开头太套路。可以改成一个场景：\"凌晨两点，屏幕的光还映在一张疲惫的脸上。\"",
+   "pinyin": "Wèntí yī: kāitóu tài tàolù. Kěyǐ gǎi chéng yí gè chǎngjǐng: \"Língchén liǎng diǎn, píngmù de guāng hái yìng zài yì zhāng píbèi de liǎn shang.\"",
+   "vi": "Vấn đề một: mở bài quá rập khuôn. Có thể sửa thành một cảnh: \"Hai giờ sáng, ánh màn hình vẫn hắt lên một gương mặt mệt mỏi.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很生动。第二、第三段之间直接从\"个人健康\"跳到\"社会影响\"，怎么办？",
+   "pinyin": "Hěn shēngdòng. Dì èr, dì sān duàn zhī jiān zhíjiē cóng \"gèrén jiànkāng\" tiào dào \"shèhuì yǐngxiǎng\", zěnme bàn?",
+   "vi": "Rất sinh động. Giữa đoạn hai và ba nhảy thẳng từ \"sức khỏe cá nhân\" sang \"ảnh hưởng xã hội\", làm sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "问题二：缺过渡。加一句\"如果说熬夜损害的只是个人健康，那么它对家庭与社会的影响则更加隐蔽\"。",
+   "pinyin": "Wèntí èr: quē guòdù. Jiā yí jù \"rúguǒ shuō áoyè sǔnhài de zhǐ shì gèrén jiànkāng, nàme tā duì jiātíng yǔ shèhuì de yǐngxiǎng zé gèngjiā yǐnbì\".",
+   "vi": "Vấn đề hai: thiếu chuyển tiếp. Thêm một câu \"Nếu nói thức khuya chỉ hại sức khỏe cá nhân, thì ảnh hưởng của nó đến gia đình và xã hội lại kín đáo hơn\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。问题三是句子里有\"非常十分严重\"这类重复，问题四是结尾\"总之熬夜不好\"。",
+   "pinyin": "Hěn hǎo. Wèntí sān shì jùzi lǐ yǒu \"fēicháng shífēn yánzhòng\" zhè lèi chóngfù, wèntí sì shì jiéwěi \"zǒngzhī áoyè bù hǎo\".",
+   "vi": "Rất tốt. Vấn đề ba là trong câu có lặp kiểu \"vô cùng hết sức nghiêm trọng\", vấn đề bốn là kết bài \"tóm lại thức khuya không tốt\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "删掉\"非常\"；结尾和开头呼应：\"愿那块屏幕，早一点暗下来，让那张脸，早一点睡去。\"",
+   "pinyin": "Shān diào \"fēicháng\"; jiéwěi hé kāitóu hūyìng: \"Yuàn nà kuài píngmù, zǎo yìdiǎn àn xiàlái, ràng nà zhāng liǎn, zǎo yìdiǎn shuì qù.\"",
+   "vi": "Xóa \"非常\"; kết bài hô ứng mở bài: \"Mong màn hình ấy sớm tối lại, để gương mặt ấy sớm chìm vào giấc ngủ.\""
+  }
+ ],
+ "lecture": [
+  "Vấn đề 1, mở bài rập khuôn → mở bằng cảnh (凌晨两点，屏幕的光……).",
+  "Vấn đề 2, thiếu chuyển tiếp → câu 如果说……那么……则…….",
+  "Vấn đề 3, lặp nghĩa (非常十分) → xóa một từ.",
+  "Vấn đề 4, kết yếu → hô ứng mở bài bằng hình ảnh (屏幕, 脸)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mong rằng",
+   "formula": "愿 + mệnh đề",
+   "examples": [
+    {
+     "hanzi": "愿你前程似锦。",
+     "pinyin": "Yuàn nǐ qiánchéng sì jǐn.",
+     "vi": "Mong bạn tiền đồ rực rỡ."
+    }
+   ]
+  },
+  {
+   "title": "Quá rập khuôn",
+   "formula": "……太套路了",
+   "examples": [
+    {
+     "hanzi": "这部电影的结局太套路了。",
+     "pinyin": "Zhè bù diànyǐng de jiéjú tài tàolù le.",
+     "vi": "Kết phim này rập khuôn quá."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "诊断 = chẩn đoán; 套路 = rập khuôn, bài bản cũ; 熬夜 = thức khuya; 隐蔽 = kín đáo; 呼应 = hô ứng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "诊断",
+   "pinyin": "zhěnduàn",
+   "hanViet": "chẩn đoán",
+   "pos": "Động từ",
+   "vi": "chẩn đoán",
+   "example": {
+    "hanzi": "诊断问题",
+    "pinyin": "zhěnduàn wèntí",
+    "vi": "chẩn đoán vấn đề"
+   }
+  },
+  {
+   "hanzi": "套路",
+   "pinyin": "tàolù",
+   "hanViet": "sáo lộ",
+   "pos": "Danh từ",
+   "vi": "lối mòn, rập khuôn",
+   "example": {
+    "hanzi": "老套路",
+    "pinyin": "lǎo tàolù",
+    "vi": "lối mòn cũ"
+   }
+  },
+  {
+   "hanzi": "凌晨",
+   "pinyin": "língchén",
+   "hanViet": "lăng thần",
+   "pos": "Danh từ",
+   "vi": "rạng sáng",
+   "example": {
+    "hanzi": "凌晨三点",
+    "pinyin": "língchén sān diǎn",
+    "vi": "ba giờ sáng"
+   }
+  },
+  {
+   "hanzi": "疲惫",
+   "pinyin": "píbèi",
+   "hanViet": "bì bại",
+   "pos": "Tính từ",
+   "vi": "mệt mỏi",
+   "example": {
+    "hanzi": "疲惫不堪",
+    "pinyin": "píbèi bù kān",
+    "vi": "mệt rã rời"
+   }
+  },
+  {
+   "hanzi": "生动",
+   "pinyin": "shēngdòng",
+   "hanViet": "sinh động",
+   "pos": "Tính từ",
+   "vi": "sinh động",
+   "example": {
+    "hanzi": "描写生动",
+    "pinyin": "miáoxiě shēngdòng",
+    "vi": "miêu tả sinh động"
+   }
+  },
+  {
+   "hanzi": "熬夜",
+   "pinyin": "áoyè",
+   "hanViet": "ngao dạ",
+   "pos": "Động từ",
+   "vi": "thức khuya",
+   "example": {
+    "hanzi": "经常熬夜",
+    "pinyin": "jīngcháng áoyè",
+    "vi": "hay thức khuya"
+   }
+  },
+  {
+   "hanzi": "损害",
+   "pinyin": "sǔnhài",
+   "hanViet": "tổn hại",
+   "pos": "Động từ",
+   "vi": "làm hại",
+   "example": {
+    "hanzi": "损害健康",
+    "pinyin": "sǔnhài jiànkāng",
+    "vi": "hại sức khỏe"
+   }
+  },
+  {
+   "hanzi": "暗",
+   "pinyin": "àn",
+   "hanViet": "ám",
+   "pos": "Tính từ",
+   "vi": "tối",
+   "example": {
+    "hanzi": "灯暗了",
+    "pinyin": "dēng àn le",
+    "vi": "đèn tối đi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "暗 nghĩa là gì?",
+   "options": [
+    "tối",
+    "làm hại",
+    "rạng sáng",
+    "sinh động"
+   ],
+   "answer": 0,
+   "explain": "暗 (àn): tối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mở bài \"随着社会的发展……\" được sửa thế nào?",
+   "options": [
+    "Mở bằng một cảnh cụ thể",
+    "Thêm danh ngôn",
+    "Bỏ mở bài"
+   ],
+   "answer": 0,
+   "explain": "改成一个场景."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vấn đề giữa đoạn hai và ba là gì?",
+   "options": [
+    "Thiếu chuyển tiếp",
+    "Quá nhiều ví dụ",
+    "Sai chữ"
+   ],
+   "answer": 0,
+   "explain": "问题二：缺过渡."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "暗",
+     "tối"
+    ],
+    [
+     "诊断",
+     "chẩn đoán"
+    ],
+    [
+     "套路",
+     "lối mòn"
+    ],
+    [
+     "疲惫",
+     "mệt mỏi"
+    ]
+   ],
+   "explain": "暗 tối · 诊断 chẩn đoán · 套路 lối mòn · 疲惫 mệt mỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kết bài mới của Mỹ Linh dùng kỹ thuật gì?",
+   "options": [
+    "Hô ứng mở bài bằng hình ảnh",
+    "Lặp lại luận điểm",
+    "Liệt kê số liệu"
+   ],
+   "answer": 0,
+   "explain": "结尾和开头呼应."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这部电影的结局太",
+   "after": "了。",
+   "options": [
+    "套路",
+    "生动",
+    "疲惫"
+   ],
+   "answer": 0,
+   "vi": "Kết phim này rập khuôn quá.",
+   "explain": "太套路了."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "愿那块屏幕",
+    "早一点",
+    "暗下来"
+   ],
+   "vi": "Mong màn hình ấy sớm tối lại.",
+   "explain": "愿……"
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "熬夜",
+   "answer": "áoyè",
+   "vi": "thức khuya",
+   "explain": "熬夜 đọc là áoyè."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "生动",
+   "answer": "shēngdòng",
+   "vi": "sinh động",
+   "explain": "生动 đọc là shēngdòng."
+  }
+ ]
+}

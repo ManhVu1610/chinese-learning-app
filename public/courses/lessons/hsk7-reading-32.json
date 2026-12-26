@@ -1,0 +1,309 @@
+{
+ "id": "hsk7-reading-32",
+ "course": "hsk7",
+ "module": "reading",
+ "number": 32,
+ "title": "Văn ngôn: nhập môn",
+ "desc": "Làm quen văn ngôn (文言文): đặc điểm ngắn gọn, từ đơn âm, cách đọc hiểu một câu văn ngôn đơn giản qua bản dịch hiện đại.",
+ "grammar": "文言入门",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "文言文是中国古代的书面语，以简洁凝练著称。",
+   "pinyin": "Wényánwén shì Zhōngguó gǔdài de shūmiànyǔ, yǐ jiǎnjié níngliàn zhùchēng.",
+   "vi": "Văn ngôn là ngôn ngữ viết thời cổ của Trung Quốc, nổi tiếng ngắn gọn súc tích."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "越南古代的许多典籍也用汉字文言写成，所以越南人学文言常常会有亲切感。",
+   "pinyin": "Yuènán gǔdài de xǔduō diǎnjí yě yòng Hànzì wényán xiě chéng, suǒyǐ Yuènánrén xué wényán chángcháng huì yǒu qīnqiègǎn.",
+   "vi": "Nhiều điển tịch cổ của Việt Nam cũng viết bằng văn ngôn chữ Hán, nên người Việt học văn ngôn thường thấy gần gũi."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "文言文最大的特点是以单音节词为主，一个字往往就是一个词。",
+   "pinyin": "Wényánwén zuì dà de tèdiǎn shì yǐ dān yīnjié cí wéi zhǔ, yí ge zì wǎngwǎng jiù shì yí ge cí.",
+   "vi": "Đặc điểm lớn nhất của văn ngôn là chủ yếu dùng từ đơn âm, một chữ thường là một từ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "例如，古文中的\"学\"相当于现代汉语的\"学习\"，\"知\"相当于\"知道\"。",
+   "pinyin": "Lìrú, gǔwén zhōng de \"xué\" xiāngdāng yú xiàndài Hànyǔ de \"xuéxí\", \"zhī\" xiāngdāng yú \"zhīdào\".",
+   "vi": "Ví dụ, \"学\" trong cổ văn tương đương \"学习\" hiện đại, \"知\" tương đương \"知道\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "请看一句古语：\"学而不思则罔，思而不学则殆。\"",
+   "pinyin": "Qǐng kàn yí jù gǔyǔ: \"Xué ér bù sī zé wǎng, sī ér bù xué zé dài.\"",
+   "vi": "Hãy xem một câu cổ ngữ: \"Học mà không nghĩ thì mờ mịt, nghĩ mà không học thì nguy.\""
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "翻译成现代汉语就是：只学习不思考，就会迷惑；只思考不学习，就会危险。",
+   "pinyin": "Fānyì chéng xiàndài Hànyǔ jiù shì: zhǐ xuéxí bù sīkǎo, jiù huì míhuo; zhǐ sīkǎo bù xuéxí, jiù huì wēixiǎn.",
+   "vi": "Dịch sang tiếng Hán hiện đại là: chỉ học không suy nghĩ sẽ mê muội; chỉ suy nghĩ không học sẽ nguy hiểm."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "可以看出，十二个字的原文，翻译后需要二十多个字。",
+   "pinyin": "Kěyǐ kàn chū, shí'èr ge zì de yuánwén, fānyì hòu xūyào èrshí duō ge zì.",
+   "vi": "Có thể thấy, nguyên văn mười hai chữ, sau khi dịch cần hơn hai mươi chữ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "学习文言文时，不必逐字死译，而要结合上下文，理解句子的整体意思。",
+   "pinyin": "Xuéxí wényánwén shí, búbì zhú zì sǐ yì, ér yào jiéhé shàngxiàwén, lǐjiě jùzi de zhěngtǐ yìsi.",
+   "vi": "Khi học văn ngôn, không cần dịch cứng từng chữ, mà phải kết hợp ngữ cảnh để hiểu ý tổng thể của câu."
+  }
+ ],
+ "lecture": [
+  "Văn ngôn: ngắn gọn, chủ yếu từ đơn âm (学 = 学习, 知 = 知道).",
+  "而 nối hai động từ (学而不思); 则 = 就 (thì).",
+  "Người Việt có lợi thế: nhiều từ Hán Việt giữ nghĩa văn ngôn (học, tư, nguy).",
+  "Cách học: không dịch cứng từng chữ, dựa vào ngữ cảnh."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nổi tiếng nhờ",
+   "formula": "以……著称",
+   "examples": [
+    {
+     "hanzi": "杭州以西湖著称。",
+     "pinyin": "Hángzhōu yǐ Xī Hú zhùchēng.",
+     "vi": "Hàng Châu nổi tiếng nhờ Tây Hồ."
+    },
+    {
+     "hanzi": "这家店以服务周到著称。",
+     "pinyin": "Zhè jiā diàn yǐ fúwù zhōudào zhùchēng.",
+     "vi": "Tiệm này nổi tiếng nhờ phục vụ chu đáo."
+    }
+   ]
+  },
+  {
+   "title": "Thì (văn ngôn)",
+   "formula": "A 则 B",
+   "examples": [
+    {
+     "hanzi": "欲速则不达。",
+     "pinyin": "Yù sù zé bù dá.",
+     "vi": "Muốn nhanh thì không đạt."
+    },
+    {
+     "hanzi": "物极必反，盛极则衰。",
+     "pinyin": "Wù jí bì fǎn, shèng jí zé shuāi.",
+     "vi": "Vật cực tất phản, thịnh cực thì suy."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "罔 (wǎng) = mờ mịt, mê muội; 殆 (dài) = nguy; 逐字死译 = dịch cứng từng chữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "文言文",
+   "pinyin": "wényánwén",
+   "hanViet": "văn ngôn văn",
+   "pos": "Danh từ",
+   "vi": "văn ngôn",
+   "example": {
+    "hanzi": "学习文言文",
+    "pinyin": "xuéxí wényánwén",
+    "vi": "học văn ngôn"
+   }
+  },
+  {
+   "hanzi": "简洁",
+   "pinyin": "jiǎnjié",
+   "hanViet": "giản khiết",
+   "pos": "Tính từ",
+   "vi": "ngắn gọn",
+   "example": {
+    "hanzi": "语言简洁",
+    "pinyin": "yǔyán jiǎnjié",
+    "vi": "ngôn ngữ ngắn gọn"
+   }
+  },
+  {
+   "hanzi": "凝练",
+   "pinyin": "níngliàn",
+   "hanViet": "ngưng luyện",
+   "pos": "Tính từ",
+   "vi": "súc tích",
+   "example": {
+    "hanzi": "文字凝练",
+    "pinyin": "wénzì níngliàn",
+    "vi": "câu chữ súc tích"
+   }
+  },
+  {
+   "hanzi": "著称",
+   "pinyin": "zhùchēng",
+   "hanViet": "trứ xưng",
+   "pos": "Động từ",
+   "vi": "nổi tiếng",
+   "example": {
+    "hanzi": "以美食著称",
+    "pinyin": "yǐ měishí zhùchēng",
+    "vi": "nổi tiếng về ẩm thực"
+   }
+  },
+  {
+   "hanzi": "典籍",
+   "pinyin": "diǎnjí",
+   "hanViet": "điển tịch",
+   "pos": "Danh từ",
+   "vi": "sách cổ, điển tịch",
+   "example": {
+    "hanzi": "古代典籍",
+    "pinyin": "gǔdài diǎnjí",
+    "vi": "điển tịch cổ"
+   }
+  },
+  {
+   "hanzi": "相当于",
+   "pinyin": "xiāngdāng yú",
+   "hanViet": "tương đương ư",
+   "pos": "Động từ",
+   "vi": "tương đương với",
+   "example": {
+    "hanzi": "相当于两倍",
+    "pinyin": "xiāngdāng yú liǎng bèi",
+    "vi": "tương đương gấp đôi"
+   }
+  },
+  {
+   "hanzi": "迷惑",
+   "pinyin": "míhuo",
+   "hanViet": "mê hoặc",
+   "pos": "Tính từ",
+   "vi": "mơ hồ, mê muội",
+   "example": {
+    "hanzi": "感到迷惑",
+    "pinyin": "gǎndào míhuo",
+    "vi": "thấy mơ hồ"
+   }
+  },
+  {
+   "hanzi": "上下文",
+   "pinyin": "shàngxiàwén",
+   "hanViet": "thượng hạ văn",
+   "pos": "Danh từ",
+   "vi": "ngữ cảnh",
+   "example": {
+    "hanzi": "结合上下文",
+    "pinyin": "jiéhé shàngxiàwén",
+    "vi": "kết hợp ngữ cảnh"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "简洁 nghĩa là gì?",
+   "options": [
+    "tương đương với",
+    "súc tích",
+    "văn ngôn",
+    "ngắn gọn"
+   ],
+   "answer": 3,
+   "explain": "简洁 (jiǎnjié): ngắn gọn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đặc điểm lớn nhất của văn ngôn theo bài là gì?",
+   "options": [
+    "Chủ yếu dùng từ đơn âm",
+    "Câu rất dài",
+    "Không dùng chữ Hán"
+   ],
+   "answer": 0,
+   "explain": "以单音节词为主."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"学而不思则罔\" có nghĩa là gì?",
+   "options": [
+    "Học mà không nghĩ thì mê muội",
+    "Học nhiều thì mệt",
+    "Nghĩ nhiều thì giỏi"
+   ],
+   "answer": 0,
+   "explain": "只学习不思考，就会迷惑."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "凝练",
+     "súc tích"
+    ],
+    [
+     "上下文",
+     "ngữ cảnh"
+    ],
+    [
+     "文言文",
+     "văn ngôn"
+    ],
+    [
+     "迷惑",
+     "mơ hồ"
+    ]
+   ],
+   "explain": "凝练 súc tích · 上下文 ngữ cảnh · 文言文 văn ngôn · 迷惑 mơ hồ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "欲速",
+   "after": "不达。",
+   "options": [
+    "则",
+    "而",
+    "之"
+   ],
+   "answer": 0,
+   "vi": "Muốn nhanh thì không đạt.",
+   "explain": "则 = thì (văn ngôn)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "杭州",
+    "以",
+    "西湖",
+    "著称"
+   ],
+   "vi": "Hàng Châu nổi tiếng nhờ Tây Hồ.",
+   "explain": "以……著称."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "著称",
+   "answer": "zhùchēng",
+   "vi": "nổi tiếng",
+   "explain": "著称 đọc là zhùchēng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "越南古代的许多典籍也用汉字文言写成，所以越南人学文言常常会有亲切感。",
+   "pinyin": "Yuènán gǔdài de xǔduō diǎnjí yě yòng Hànzì wényán xiě chéng, suǒyǐ Yuènánrén xué wényán chángcháng huì yǒu qīnqiègǎn.",
+   "vi": "Nhiều điển tịch cổ của Việt Nam cũng viết bằng văn ngôn chữ Hán, nên người Việt học văn ngôn thường thấy gần gũi."
+  }
+ ]
+}

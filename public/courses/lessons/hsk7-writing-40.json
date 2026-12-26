@@ -1,0 +1,303 @@
+{
+ "id": "hsk7-writing-40",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 40,
+ "title": "Dịch: định ngữ dài",
+ "desc": "Luyện dịch câu có định ngữ dài từ tiếng Việt sang tiếng Trung: sắp xếp nhiều tầng định ngữ, tách câu khi định ngữ quá dài.",
+ "grammar": "长定语",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "越南语的定语可以一层一层往后加，中文却都要堆在名词前面。太长了怎么办？",
+   "pinyin": "Yuènányǔ de dìngyǔ kěyǐ yì céng yì céng wǎng hòu jiā, Zhōngwén què dōu yào duī zài míngcí qiánmiàn. Tài cháng le zěnme bàn?",
+   "vi": "Định ngữ tiếng Việt có thể thêm từng tầng về sau, tiếng Trung lại đều phải dồn trước danh từ. Quá dài thì làm sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先试试原句：\"Hội An là một thành phố cổ nằm bên bờ sông Thu Bồn được UNESCO công nhận là di sản thế giới.\"",
+   "pinyin": "Xiān shìshi yuánjù: \"Hội An là một thành phố cổ nằm bên bờ sông Thu Bồn được UNESCO công nhận là di sản thế giới.\"",
+   "vi": "Thử câu gốc trước đã: \"Hội An là một thành phố cổ nằm bên bờ sông Thu Bồn được UNESCO công nhận là di sản thế giới.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "如果全放前面：\"会安是一座位于秋盆河畔的、被联合国教科文组织列为世界遗产的古城。\"能看懂，但有点长。",
+   "pinyin": "Rúguǒ quán fàng qiánmiàn: \"Huì'ān shì yí zuò wèiyú Qiūpén hé pàn de, bèi Liánhéguó Jiàokēwén Zǔzhī liè wéi shìjiè yíchǎn de gǔchéng.\" Néng kàndǒng, dàn yǒudiǎn cháng.",
+   "vi": "Nếu đặt hết ra trước: \"会安是一座位于秋盆河畔的、被联合国教科文组织列为世界遗产的古城.\" Hiểu được, nhưng hơi dài."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可以拆成两句：\"会安是一座位于秋盆河畔的古城，已被联合国教科文组织列为世界遗产。\"读起来更清楚。",
+   "pinyin": "Kěyǐ chāi chéng liǎng jù: \"Huì'ān shì yí zuò wèiyú Qiūpén hé pàn de gǔchéng, yǐ bèi Liánhéguó Jiàokēwén Zǔzhī liè wéi shìjiè yíchǎn.\" Dú qǐlái gèng qīngchu.",
+   "vi": "Có thể tách thành hai vế: \"会安是一座位于秋盆河畔的古城，已被联合国教科文组织列为世界遗产.\" Đọc rõ hơn."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，这叫\"拆分长定语\"。多层定语的顺序一般是：领属、数量、描写、性质，再加名词。",
+   "pinyin": "Duì, zhè jiào \"chāifēn cháng dìngyǔ\". Duō céng dìngyǔ de shùnxù yìbān shì: lǐngshǔ, shùliàng, miáoxiě, xìngzhì, zài jiā míngcí.",
+   "vi": "Đúng, đây gọi là \"tách định ngữ dài\". Thứ tự định ngữ nhiều tầng thường là: sở hữu, số lượng, miêu tả, tính chất, rồi danh từ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如\"我们学校那两位非常有经验的中文老师\"：领属\"我们学校\"、数量\"那两位\"、描写\"非常有经验的\"、性质\"中文\"。",
+   "pinyin": "Bǐrú \"wǒmen xuéxiào nà liǎng wèi fēicháng yǒu jīngyàn de Zhōngwén lǎoshī\": lǐngshǔ \"wǒmen xuéxiào\", shùliàng \"nà liǎng wèi\", miáoxiě \"fēicháng yǒu jīngyàn de\", xìngzhì \"Zhōngwén\".",
+   "vi": "Ví dụ \"hai thầy cô tiếng Trung rất có kinh nghiệm của trường chúng tôi\": sở hữu \"我们学校\", số lượng \"那两位\", miêu tả \"非常有经验的\", tính chất \"中文\"."
+  }
+ ],
+ "lecture": [
+  "Định ngữ dài tiếng Việt (sau danh từ) → dồn lên trước danh từ trong tiếng Trung.",
+  "Khi quá dài: tách câu (拆分), một phần chuyển thành vế sau.",
+  "Thứ tự nhiều tầng: 领属 → 数量 → 描写 → 性质 → 名词.",
+  "Tránh quá nhiều chữ 的 liên tiếp; giữ 的 ở tầng miêu tả chính."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nằm ở…",
+   "formula": "位于……",
+   "examples": [
+    {
+     "hanzi": "岘港位于越南中部。",
+     "pinyin": "Xiàngǎng wèiyú Yuènán zhōngbù.",
+     "vi": "Đà Nẵng nằm ở miền Trung Việt Nam."
+    }
+   ]
+  },
+  {
+   "title": "Được xếp vào…",
+   "formula": "被列为……",
+   "examples": [
+    {
+     "hanzi": "这座古城被列为世界文化遗产。",
+     "pinyin": "Zhè zuò gǔchéng bèi liè wéi shìjiè wénhuà yíchǎn.",
+     "vi": "Cổ thành này được xếp vào di sản văn hóa thế giới."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "领属 = sở hữu; 拆分 = tách ra; 河畔 = bờ sông; 遗产 = di sản."
+ ],
+ "vocab": [
+  {
+   "hanzi": "位于",
+   "pinyin": "wèiyú",
+   "hanViet": "vị ư",
+   "pos": "Động từ",
+   "vi": "nằm ở",
+   "example": {
+    "hanzi": "位于市中心",
+    "pinyin": "wèiyú shì zhōngxīn",
+    "vi": "nằm ở trung tâm thành phố"
+   }
+  },
+  {
+   "hanzi": "河畔",
+   "pinyin": "hépàn",
+   "hanViet": "hà bạn",
+   "pos": "Danh từ",
+   "vi": "bờ sông",
+   "example": {
+    "hanzi": "秋盆河畔",
+    "pinyin": "Qiūpén hé pàn",
+    "vi": "bờ sông Thu Bồn"
+   }
+  },
+  {
+   "hanzi": "遗产",
+   "pinyin": "yíchǎn",
+   "hanViet": "di sản",
+   "pos": "Danh từ",
+   "vi": "di sản",
+   "example": {
+    "hanzi": "世界遗产",
+    "pinyin": "shìjiè yíchǎn",
+    "vi": "di sản thế giới"
+   }
+  },
+  {
+   "hanzi": "列为",
+   "pinyin": "liè wéi",
+   "hanViet": "liệt vi",
+   "pos": "Động từ",
+   "vi": "xếp vào, liệt vào",
+   "example": {
+    "hanzi": "列为重点",
+    "pinyin": "liè wéi zhòngdiǎn",
+    "vi": "xếp vào trọng điểm"
+   }
+  },
+  {
+   "hanzi": "拆分",
+   "pinyin": "chāifēn",
+   "hanViet": "sách phân",
+   "pos": "Động từ",
+   "vi": "tách ra",
+   "example": {
+    "hanzi": "拆分句子",
+    "pinyin": "chāifēn jùzi",
+    "vi": "tách câu"
+   }
+  },
+  {
+   "hanzi": "层",
+   "pinyin": "céng",
+   "hanViet": "tầng",
+   "pos": "Lượng từ",
+   "vi": "tầng, lớp",
+   "example": {
+    "hanzi": "多层定语",
+    "pinyin": "duō céng dìngyǔ",
+    "vi": "định ngữ nhiều tầng"
+   }
+  },
+  {
+   "hanzi": "领属",
+   "pinyin": "lǐngshǔ",
+   "hanViet": "lĩnh thuộc",
+   "pos": "Danh từ",
+   "vi": "quan hệ sở hữu",
+   "example": {
+    "hanzi": "领属关系",
+    "pinyin": "lǐngshǔ guānxi",
+    "vi": "quan hệ sở hữu"
+   }
+  },
+  {
+   "hanzi": "古城",
+   "pinyin": "gǔchéng",
+   "hanViet": "cổ thành",
+   "pos": "Danh từ",
+   "vi": "phố cổ, cổ thành",
+   "example": {
+    "hanzi": "会安古城",
+    "pinyin": "Huì'ān gǔchéng",
+    "vi": "phố cổ Hội An"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "河畔 nghĩa là gì?",
+   "options": [
+    "tách ra",
+    "phố cổ",
+    "bờ sông",
+    "nằm ở"
+   ],
+   "answer": 2,
+   "explain": "河畔 (hépàn): bờ sông."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi định ngữ quá dài, có thể xử lý thế nào?",
+   "options": [
+    "Tách thành hai vế",
+    "Bỏ hết định ngữ",
+    "Đặt định ngữ cuối câu"
+   ],
+   "answer": 0,
+   "explain": "拆分长定语."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thứ tự định ngữ nhiều tầng thường là gì?",
+   "options": [
+    "Sở hữu, số lượng, miêu tả, tính chất",
+    "Tính chất, sở hữu, số lượng",
+    "Số lượng, tính chất, sở hữu"
+   ],
+   "answer": 0,
+   "explain": "领属 → 数量 → 描写 → 性质."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "层",
+     "tầng"
+    ],
+    [
+     "古城",
+     "phố cổ"
+    ],
+    [
+     "领属",
+     "quan hệ sở hữu"
+    ],
+    [
+     "列为",
+     "xếp vào"
+    ]
+   ],
+   "explain": "层 tầng · 古城 phố cổ · 领属 quan hệ sở hữu · 列为 xếp vào."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cụm nào đúng thứ tự?",
+   "options": [
+    "我们学校那两位非常有经验的中文老师",
+    "那两位中文我们学校老师",
+    "中文那两位我们学校的老师"
+   ],
+   "answer": 0,
+   "explain": "Sở hữu – số lượng – miêu tả – tính chất."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "岘港",
+   "after": "越南中部。",
+   "options": [
+    "位于",
+    "对于",
+    "属于"
+   ],
+   "answer": 0,
+   "vi": "Đà Nẵng nằm ở miền Trung Việt Nam.",
+   "explain": "位于 = nằm ở."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这座古城",
+    "被列为",
+    "世界文化遗产"
+   ],
+   "vi": "Cổ thành này được xếp vào di sản văn hóa thế giới.",
+   "explain": "被列为……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "河畔",
+   "answer": "hépàn",
+   "vi": "bờ sông",
+   "explain": "河畔 đọc là hépàn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "列为",
+   "answer": "liè wéi",
+   "vi": "xếp vào",
+   "explain": "列为 đọc là liè wéi."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-36",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 36,
+ "title": "Diễn thuyết về vấn đề xã hội",
+ "desc": "Diễn thuyết về một vấn đề xã hội: mở đầu gây chú ý, nêu vấn đề bằng câu chuyện và số liệu, kêu gọi hành động. Luyện: 试想一下, 我们不禁要问, 让我们一起.",
+ "grammar": "社会演讲",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "你要在青年论坛上做一个关于\"老人数字鸿沟\"的演讲，先说说开头。",
+   "pinyin": "Nǐ yào zài qīngnián lùntán shang zuò yí gè guānyú \"lǎorén shùzì hónggōu\" de yǎnjiǎng, xiān shuōshuo kāitóu.",
+   "vi": "Cậu sắp diễn thuyết ở diễn đàn thanh niên về \"khoảng cách số của người già\", trước hết nói phần mở đầu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"试想一下：你走进医院，却发现只能扫码挂号；你想坐车，却叫不到出租车。这就是很多老人每天面对的现实。\"",
+   "pinyin": "\"Shìxiǎng yíxià: nǐ zǒujìn yīyuàn, què fāxiàn zhǐ néng sǎomǎ guàhào; nǐ xiǎng zuò chē, què jiào bú dào chūzūchē. Zhè jiù shì hěn duō lǎorén měitiān miànduì de xiànshí.\"",
+   "vi": "\"Thử tưởng tượng: bạn bước vào bệnh viện nhưng phát hiện chỉ có thể quét mã để đăng ký khám; bạn muốn đi xe nhưng không gọi được taxi. Đó chính là hiện thực nhiều người già đối mặt mỗi ngày.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "开头很有画面感。接着用数据吗？",
+   "pinyin": "Kāitóu hěn yǒu huàmiàn gǎn. Jiēzhe yòng shùjù ma?",
+   "vi": "Mở đầu rất có hình ảnh. Tiếp theo dùng số liệu à?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对。\"据统计，我国六十岁以上的老人中，仍有近一亿人不会上网。\"数据让问题更有说服力。",
+   "pinyin": "Duì. \"Jù tǒngjì, wǒguó liùshí suì yǐshàng de lǎorén zhōng, réng yǒu jìn yí yì rén bú huì shàngwǎng.\" Shùjù ràng wèntí gèng yǒu shuōfúlì.",
+   "vi": "Đúng. \"Theo thống kê, trong số người trên 60 tuổi ở nước ta, vẫn còn gần 100 triệu người không biết lên mạng.\" Số liệu khiến vấn đề thuyết phục hơn."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "然后怎么引向深层思考？",
+   "pinyin": "Ránhòu zěnme yǐn xiàng shēncéng sīkǎo?",
+   "vi": "Rồi dẫn đến suy nghĩ sâu hơn thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"我们不禁要问：技术进步的意义，难道是把一部分人抛在身后吗？\"用反问引发共鸣。",
+   "pinyin": "\"Wǒmen bùjīn yào wèn: jìshù jìnbù de yìyì, nándào shì bǎ yí bùfen rén pāo zài shēn hòu ma?\" Yòng fǎnwèn yǐnfā gòngmíng.",
+   "vi": "\"Chúng ta không khỏi tự hỏi: ý nghĩa của tiến bộ công nghệ lẽ nào là bỏ một bộ phận người lại phía sau?\" Dùng câu hỏi tu từ để khơi gợi đồng cảm."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "结尾呢？",
+   "pinyin": "Jiéwěi ne?",
+   "vi": "Phần kết thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"今天回家，请教你的父母用一次手机支付。让我们一起，不让任何一个人掉队！\"",
+   "pinyin": "\"Jīntiān huí jiā, qǐng jiāo nǐ de fùmǔ yòng yí cì shǒujī zhīfù. Ràng wǒmen yìqǐ, bú ràng rènhé yí gè rén diàoduì!\"",
+   "vi": "\"Hôm nay về nhà, hãy dạy bố mẹ bạn dùng thanh toán điện thoại một lần. Hãy cùng nhau, không để bất kỳ ai bị bỏ lại phía sau!\""
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 试想一下 + tình huống cụ thể tạo hình ảnh.",
+  "Thân bài: số liệu (据统计) tăng sức thuyết phục.",
+  "Đẩy sâu: 我们不禁要问 + câu hỏi tu từ 难道……吗？",
+  "Kết: lời kêu gọi cụ thể + 让我们一起……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không khỏi",
+   "formula": "不禁 + V",
+   "examples": [
+    {
+     "hanzi": "看到这一幕，我不禁流下了眼泪。",
+     "pinyin": "Kàndào zhè yí mù, wǒ bùjīn liú xià le yǎnlèi.",
+     "vi": "Nhìn thấy cảnh này, tôi không khỏi rơi nước mắt."
+    },
+    {
+     "hanzi": "听了他的故事，大家不禁陷入沉思。",
+     "pinyin": "Tīng le tā de gùshi, dàjiā bùjīn xiànrù chénsī.",
+     "vi": "Nghe câu chuyện của anh ấy, mọi người không khỏi chìm vào suy tư."
+    }
+   ]
+  },
+  {
+   "title": "Lẽ nào…?",
+   "formula": "难道 + ……吗？",
+   "examples": [
+    {
+     "hanzi": "难道我们只能眼睁睁地看着吗？",
+     "pinyin": "Nándào wǒmen zhǐ néng yǎnzhēngzhēng de kànzhe ma?",
+     "vi": "Lẽ nào chúng ta chỉ có thể trơ mắt nhìn sao?"
+    },
+    {
+     "hanzi": "难道成功只属于少数人吗？",
+     "pinyin": "Nándào chénggōng zhǐ shǔyú shǎoshù rén ma?",
+     "vi": "Lẽ nào thành công chỉ thuộc về số ít người?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "数字鸿沟 = khoảng cách số; 掉队 = tụt lại khỏi đoàn; 共鸣 = sự đồng cảm, cộng hưởng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "论坛",
+   "pinyin": "lùntán",
+   "hanViet": "luận đàn",
+   "pos": "Danh từ",
+   "vi": "diễn đàn",
+   "example": {
+    "hanzi": "青年论坛",
+    "pinyin": "qīngnián lùntán",
+    "vi": "diễn đàn thanh niên"
+   }
+  },
+  {
+   "hanzi": "鸿沟",
+   "pinyin": "hónggōu",
+   "hanViet": "hồng câu",
+   "pos": "Danh từ",
+   "vi": "hố sâu, khoảng cách",
+   "example": {
+    "hanzi": "数字鸿沟",
+    "pinyin": "shùzì hónggōu",
+    "vi": "khoảng cách số"
+   }
+  },
+  {
+   "hanzi": "试想",
+   "pinyin": "shìxiǎng",
+   "hanViet": "thí tưởng",
+   "pos": "Động từ",
+   "vi": "thử nghĩ",
+   "example": {
+    "hanzi": "试想一下",
+    "pinyin": "shìxiǎng yíxià",
+    "vi": "thử tưởng tượng xem"
+   }
+  },
+  {
+   "hanzi": "画面感",
+   "pinyin": "huàmiàn gǎn",
+   "hanViet": "họa diện cảm",
+   "pos": "Danh từ",
+   "vi": "tính hình ảnh",
+   "example": {
+    "hanzi": "很有画面感",
+    "pinyin": "hěn yǒu huàmiàn gǎn",
+    "vi": "rất có hình ảnh"
+   }
+  },
+  {
+   "hanzi": "说服力",
+   "pinyin": "shuōfúlì",
+   "hanViet": "thuyết phục lực",
+   "pos": "Danh từ",
+   "vi": "sức thuyết phục",
+   "example": {
+    "hanzi": "有说服力",
+    "pinyin": "yǒu shuōfúlì",
+    "vi": "có sức thuyết phục"
+   }
+  },
+  {
+   "hanzi": "不禁",
+   "pinyin": "bùjīn",
+   "hanViet": "bất cấm",
+   "pos": "Phó từ",
+   "vi": "không khỏi",
+   "example": {
+    "hanzi": "不禁感叹",
+    "pinyin": "bùjīn gǎntàn",
+    "vi": "không khỏi cảm thán"
+   }
+  },
+  {
+   "hanzi": "共鸣",
+   "pinyin": "gòngmíng",
+   "hanViet": "cộng minh",
+   "pos": "Danh từ",
+   "vi": "sự đồng cảm",
+   "example": {
+    "hanzi": "引起共鸣",
+    "pinyin": "yǐnqǐ gòngmíng",
+    "vi": "gây đồng cảm"
+   }
+  },
+  {
+   "hanzi": "掉队",
+   "pinyin": "diàoduì",
+   "hanViet": "điệu đội",
+   "pos": "Động từ",
+   "vi": "tụt lại phía sau",
+   "example": {
+    "hanzi": "不让一个人掉队",
+    "pinyin": "bú ràng yí gè rén diàoduì",
+    "vi": "không để ai tụt lại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Có bao nhiêu người già chưa biết lên mạng?",
+   "audio": "据统计，我国六十岁以上的老人中，仍有近一亿人不会上网。",
+   "options": [
+    "Gần 100 triệu người",
+    "Gần 10 triệu người",
+    "Gần 1 tỷ người"
+   ],
+   "answer": 0,
+   "explain": "近一亿 = gần 100 triệu."
+  },
+  {
+   "type": "choice",
+   "prompt": "鸿沟 nghĩa là gì?",
+   "options": [
+    "sức thuyết phục",
+    "không khỏi",
+    "hố sâu",
+    "sự đồng cảm"
+   ],
+   "answer": 2,
+   "explain": "鸿沟 (hónggōu): hố sâu, khoảng cách."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn mở đầu bằng tình huống tưởng tượng, nói:",
+   "options": [
+    "试想一下",
+    "总而言之",
+    "综上所述"
+   ],
+   "answer": 0,
+   "explain": "试想一下."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lời kêu gọi kết bài của Mỹ Linh là:",
+   "options": [
+    "Về nhà dạy bố mẹ dùng thanh toán điện thoại",
+    "Mua điện thoại mới cho bố mẹ",
+    "Cấm dùng mã QR"
+   ],
+   "answer": 0,
+   "explain": "请教你的父母用一次手机支付."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "掉队",
+     "tụt lại phía sau"
+    ],
+    [
+     "论坛",
+     "diễn đàn"
+    ],
+    [
+     "鸿沟",
+     "hố sâu"
+    ],
+    [
+     "共鸣",
+     "sự đồng cảm"
+    ]
+   ],
+   "explain": "掉队 tụt lại phía sau · 论坛 diễn đàn · 鸿沟 hố sâu · 共鸣 sự đồng cảm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "看到这一幕",
+    "我不禁",
+    "流下了眼泪"
+   ],
+   "vi": "Nhìn thấy cảnh này, tôi không khỏi rơi nước mắt.",
+   "explain": "不禁 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "共鸣",
+   "answer": "gòngmíng",
+   "vi": "sự đồng cảm",
+   "explain": "共鸣 đọc là gòngmíng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"试想一下：你走进医院，却发现只能扫码挂号；你想坐车，却叫不到出租车。这就是很多老人每天面对的现实。\"",
+   "pinyin": "\"Shìxiǎng yíxià: nǐ zǒujìn yīyuàn, què fāxiàn zhǐ néng sǎomǎ guàhào; nǐ xiǎng zuò chē, què jiào bú dào chūzūchē. Zhè jiù shì hěn duō lǎorén měitiān miànduì de xiànshí.\"",
+   "vi": "\"Thử tưởng tượng: bạn bước vào bệnh viện nhưng phát hiện chỉ có thể quét mã để đăng ký khám; bạn muốn đi xe nhưng không gọi được taxi. Đó chính là hiện thực nhiều người già đối mặt mỗi ngày.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对。\"据统计，我国六十岁以上的老人中，仍有近一亿人不会上网。\"数据让问题更有说服力。",
+   "pinyin": "Duì. \"Jù tǒngjì, wǒguó liùshí suì yǐshàng de lǎorén zhōng, réng yǒu jìn yí yì rén bú huì shàngwǎng.\" Shùjù ràng wèntí gèng yǒu shuōfúlì.",
+   "vi": "Đúng. \"Theo thống kê, trong số người trên 60 tuổi ở nước ta, vẫn còn gần 100 triệu người không biết lên mạng.\" Số liệu khiến vấn đề thuyết phục hơn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"我们不禁要问：技术进步的意义，难道是把一部分人抛在身后吗？\"用反问引发共鸣。",
+   "pinyin": "\"Wǒmen bùjīn yào wèn: jìshù jìnbù de yìyì, nándào shì bǎ yí bùfen rén pāo zài shēn hòu ma?\" Yòng fǎnwèn yǐnfā gòngmíng.",
+   "vi": "\"Chúng ta không khỏi tự hỏi: ý nghĩa của tiến bộ công nghệ lẽ nào là bỏ một bộ phận người lại phía sau?\" Dùng câu hỏi tu từ để khơi gợi đồng cảm."
+  }
+ ]
+}

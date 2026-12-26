@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-51",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 51,
+ "title": "Ôn tập tổng hợp (1)",
+ "desc": "Ôn tập tổng hợp phần biểu đồ và dịch: viết nhanh một bài biểu đồ 200 chữ về du lịch nội địa và dịch một đoạn giới thiệu Văn Miếu sang tiếng Trung.",
+ "grammar": "综合复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天做个综合练习。图表显示，某国国内游客人数五年内从三千万增至八千万，但人均消费却从两千元降到一千五百元。",
+   "pinyin": "Jīntiān zuò ge zōnghé liànxí. Túbiǎo xiǎnshì, mǒu guó guónèi yóukè rénshù wǔ nián nèi cóng sānqiān wàn zēng zhì bāqiān wàn, dàn rénjūn xiāofèi què cóng liǎngqiān yuán jiàng dào yìqiān wǔbǎi yuán.",
+   "vi": "Hôm nay làm bài tập tổng hợp. Biểu đồ cho thấy số du khách nội địa của một nước trong năm năm tăng từ 30 triệu lên 80 triệu, nhưng chi tiêu bình quân lại giảm từ 2000 tệ xuống 1500 tệ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这又是一组看似矛盾的数据。我会先点出反差：\"游客规模大幅扩张的同时，人均消费不升反降。\"",
+   "pinyin": "Zhè yòu shì yì zǔ kànsì máodùn de shùjù. Wǒ huì xiān diǎnchū fǎnchā: \"Yóukè guīmó dàfú kuòzhāng de tóngshí, rénjūn xiāofèi bù shēng fǎn jiàng.\"",
+   "vi": "Đây lại là một nhóm số liệu tưởng như mâu thuẫn. Em sẽ chỉ ra tương phản trước: \"Quy mô du khách mở rộng mạnh, đồng thời chi tiêu bình quân không tăng mà giảm.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "原因呢？",
+   "pinyin": "Yuányīn ne?",
+   "vi": "Còn nguyên nhân?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "或许与短途游、周末游的兴起有关，大量中低收入群体加入旅游行列，拉低了平均值。",
+   "pinyin": "Huòxǔ yǔ duǎntú yóu, zhōumò yóu de xīngqǐ yǒuguān, dàliàng zhōng dī shōurù qúntǐ jiārù lǚyóu hángliè, lādī le píngjūnzhí.",
+   "vi": "Có lẽ liên quan đến sự nổi lên của du lịch ngắn ngày, du lịch cuối tuần; đông đảo nhóm thu nhập trung bình thấp tham gia du lịch đã kéo thấp giá trị bình quân."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "分析合理。接着做翻译：文庙建于一〇七〇年，是越南第一所大学\"国子监\"的所在地。",
+   "pinyin": "Fēnxī hélǐ. Jiēzhe zuò fānyì: Wénmiào jiàn yú yī líng qī líng nián, shì Yuènán dì-yī suǒ dàxué \"Guózǐjiān\" de suǒzàidì.",
+   "vi": "Phân tích hợp lý. Tiếp theo làm dịch: Văn Miếu xây năm 1070, là nơi đặt trường đại học đầu tiên của Việt Nam \"Quốc Tử Giám\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对，\"Văn Miếu – Quốc Tử Giám\"要还原成\"文庙—国子监\"，这正是文化翻译中人名地名要用规范汉字的原则。",
+   "pinyin": "Duì, \"Văn Miếu – Quốc Tử Giám\" yào huányuán chéng \"Wénmiào — Guózǐjiān\", zhè zhèng shì wénhuà fānyì zhōng rénmíng dìmíng yào yòng guīfàn Hànzì de yuánzé.",
+   "vi": "Đúng, \"Văn Miếu – Quốc Tử Giám\" phải khôi phục thành \"文庙—国子监\", đó chính là nguyên tắc dùng chữ Hán chuẩn cho tên riêng trong dịch văn hóa."
+  }
+ ],
+ "lecture": [
+  "Biểu đồ mâu thuẫn: số khách tăng, chi tiêu bình quân giảm → 不升反降.",
+  "Nguyên nhân suy đoán: du lịch ngắn ngày, nhóm thu nhập thấp kéo bình quân xuống.",
+  "Dịch văn hóa: Văn Miếu – Quốc Tử Giám = 文庙—国子监.",
+  "Ôn: chỉ ra tương phản, dùng từ suy đoán, khôi phục chữ Hán chuẩn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không tăng mà giảm",
+   "formula": "不升反降",
+   "examples": [
+    {
+     "hanzi": "今年的利润不升反降。",
+     "pinyin": "Jīnnián de lìrùn bù shēng fǎn jiàng.",
+     "vi": "Lợi nhuận năm nay không tăng mà giảm."
+    }
+   ]
+  },
+  {
+   "title": "Gia nhập hàng ngũ",
+   "formula": "加入……行列",
+   "examples": [
+    {
+     "hanzi": "越来越多的人加入志愿者行列。",
+     "pinyin": "Yuè lái yuè duō de rén jiārù zhìyuànzhě hángliè.",
+     "vi": "Ngày càng nhiều người gia nhập hàng ngũ tình nguyện viên."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "规模 = quy mô; 扩张 = mở rộng; 短途游 = du lịch ngắn ngày; 行列 = hàng ngũ; 国子监 = Quốc Tử Giám."
+ ],
+ "vocab": [
+  {
+   "hanzi": "规模",
+   "pinyin": "guīmó",
+   "hanViet": "quy mô",
+   "pos": "Danh từ",
+   "vi": "quy mô",
+   "example": {
+    "hanzi": "扩大规模",
+    "pinyin": "kuòdà guīmó",
+    "vi": "mở rộng quy mô"
+   }
+  },
+  {
+   "hanzi": "扩张",
+   "pinyin": "kuòzhāng",
+   "hanViet": "khuếch trương",
+   "pos": "Động từ",
+   "vi": "mở rộng",
+   "example": {
+    "hanzi": "快速扩张",
+    "pinyin": "kuàisù kuòzhāng",
+    "vi": "mở rộng nhanh"
+   }
+  },
+  {
+   "hanzi": "短途",
+   "pinyin": "duǎntú",
+   "hanViet": "đoản đồ",
+   "pos": "Tính từ",
+   "vi": "đường ngắn",
+   "example": {
+    "hanzi": "短途旅行",
+    "pinyin": "duǎntú lǚxíng",
+    "vi": "du lịch ngắn ngày"
+   }
+  },
+  {
+   "hanzi": "群体",
+   "pinyin": "qúntǐ",
+   "hanViet": "quần thể",
+   "pos": "Danh từ",
+   "vi": "nhóm người",
+   "example": {
+    "hanzi": "弱势群体",
+    "pinyin": "ruòshì qúntǐ",
+    "vi": "nhóm yếu thế"
+   }
+  },
+  {
+   "hanzi": "行列",
+   "pinyin": "hángliè",
+   "hanViet": "hàng liệt",
+   "pos": "Danh từ",
+   "vi": "hàng ngũ",
+   "example": {
+    "hanzi": "加入行列",
+    "pinyin": "jiārù hángliè",
+    "vi": "gia nhập hàng ngũ"
+   }
+  },
+  {
+   "hanzi": "平均值",
+   "pinyin": "píngjūnzhí",
+   "hanViet": "bình quân trị",
+   "pos": "Danh từ",
+   "vi": "giá trị trung bình",
+   "example": {
+    "hanzi": "拉低平均值",
+    "pinyin": "lādī píngjūnzhí",
+    "vi": "kéo thấp bình quân"
+   }
+  },
+  {
+   "hanzi": "所在地",
+   "pinyin": "suǒzàidì",
+   "hanViet": "sở tại địa",
+   "pos": "Danh từ",
+   "vi": "nơi đặt, địa điểm",
+   "example": {
+    "hanzi": "政府所在地",
+    "pinyin": "zhèngfǔ suǒzàidì",
+    "vi": "nơi đặt chính quyền"
+   }
+  },
+  {
+   "hanzi": "国子监",
+   "pinyin": "Guózǐjiān",
+   "hanViet": "Quốc Tử Giám",
+   "pos": "Danh từ",
+   "vi": "Quốc Tử Giám",
+   "example": {
+    "hanzi": "文庙国子监",
+    "pinyin": "Wénmiào Guózǐjiān",
+    "vi": "Văn Miếu Quốc Tử Giám"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "扩张 nghĩa là gì?",
+   "options": [
+    "quy mô",
+    "hàng ngũ",
+    "mở rộng",
+    "đường ngắn"
+   ],
+   "answer": 2,
+   "explain": "扩张 (kuòzhāng): mở rộng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Số liệu mâu thuẫn trong biểu đồ là gì?",
+   "options": [
+    "Số khách tăng, chi tiêu bình quân giảm",
+    "Cả hai đều giảm",
+    "Cả hai đều tăng"
+   ],
+   "answer": 0,
+   "explain": "游客规模大幅扩张的同时，人均消费不升反降."
+  },
+  {
+   "type": "choice",
+   "prompt": "Nguyên nhân Mỹ Linh suy đoán là gì?",
+   "options": [
+    "Nhóm thu nhập thấp tham gia nhiều kéo bình quân xuống",
+    "Giá vé tăng",
+    "Du khách nước ngoài giảm"
+   ],
+   "answer": 0,
+   "explain": "大量中低收入群体加入旅游行列，拉低了平均值."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "所在地",
+     "nơi đặt"
+    ],
+    [
+     "规模",
+     "quy mô"
+    ],
+    [
+     "行列",
+     "hàng ngũ"
+    ],
+    [
+     "平均值",
+     "giá trị trung bình"
+    ]
+   ],
+   "explain": "所在地 nơi đặt · 规模 quy mô · 行列 hàng ngũ · 平均值 giá trị trung bình."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Quốc Tử Giám\" viết bằng chữ Hán là:",
+   "options": [
+    "国子监",
+    "国子馆",
+    "国学院"
+   ],
+   "answer": 0,
+   "explain": "要还原成\"文庙—国子监\"."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "今年的利润不升反",
+   "after": "。",
+   "options": [
+    "降",
+    "升",
+    "涨"
+   ],
+   "answer": 0,
+   "vi": "Lợi nhuận năm nay không tăng mà giảm.",
+   "explain": "不升反降."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "越来越多的人",
+    "加入",
+    "志愿者行列"
+   ],
+   "vi": "Ngày càng nhiều người gia nhập hàng ngũ tình nguyện viên.",
+   "explain": "加入……行列."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "国子监",
+   "answer": "Guózǐjiān",
+   "vi": "Quốc Tử Giám",
+   "explain": "国子监 đọc là Guózǐjiān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "规模",
+   "answer": "guīmó",
+   "vi": "quy mô",
+   "explain": "规模 đọc là guīmó."
+  }
+ ]
+}

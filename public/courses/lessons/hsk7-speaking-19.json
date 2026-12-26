@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-19",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 19,
+ "title": "Hướng dẫn, đào tạo",
+ "desc": "Ngôn ngữ đào tạo và hướng dẫn: giới thiệu mục tiêu buổi học, giải thích từng bước, kiểm tra người học đã hiểu, tóm tắt và giao nhiệm vụ.",
+ "grammar": "培训讲解",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "各位新同事，大家好！今天的培训目标是让大家学会使用公司的客户管理系统。",
+   "pinyin": "Gèwèi xīn tóngshì, dàjiā hǎo! Jīntiān de péixùn mùbiāo shì ràng dàjiā xuéhuì shǐyòng gōngsī de kèhù guǎnlǐ xìtǒng.",
+   "vi": "Chào các đồng nghiệp mới! Mục tiêu buổi đào tạo hôm nay là giúp mọi người biết dùng hệ thống quản lý khách hàng của công ty."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "整个操作分三步。第一步，登录系统，输入工号和初始密码。",
+   "pinyin": "Zhěnggè cāozuò fēn sān bù. Dì yī bù, dēnglù xìtǒng, shūrù gōnghào hé chūshǐ mìmǎ.",
+   "vi": "Toàn bộ thao tác chia ba bước. Bước một, đăng nhập hệ thống, nhập mã nhân viên và mật khẩu ban đầu."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "初始密码第一次登录后需要修改吗？",
+   "pinyin": "Chūshǐ mìmǎ dì yī cì dēnglù hòu xūyào xiūgǎi ma?",
+   "vi": "Mật khẩu ban đầu có cần đổi sau lần đăng nhập đầu không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "问得好！必须修改，否则系统会自动锁定。第二步，点击\"新建客户\"，填写基本信息。",
+   "pinyin": "Wèn de hǎo! Bìxū xiūgǎi, fǒuzé xìtǒng huì zìdòng suǒdìng. Dì èr bù, diǎnjī \"xīnjiàn kèhù\", tiánxiě jīběn xìnxī.",
+   "vi": "Hỏi hay lắm! Bắt buộc đổi, nếu không hệ thống sẽ tự khóa. Bước hai, nhấn \"Tạo khách hàng mới\", điền thông tin cơ bản."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "第三步，每次和客户沟通后，记得在\"跟进记录\"里写一句总结。",
+   "pinyin": "Dì sān bù, měi cì hé kèhù gōutōng hòu, jìde zài \"gēnjìn jìlù\" li xiě yí jù zǒngjié.",
+   "vi": "Bước ba, mỗi lần trao đổi với khách xong, nhớ viết một câu tóm tắt trong \"Nhật ký theo dõi\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "到这里，大家有没有不清楚的地方？王涛，你能简单复述一下三个步骤吗？",
+   "pinyin": "Dào zhèli, dàjiā yǒu méiyǒu bù qīngchu de dìfang? Wáng Tāo, nǐ néng jiǎndān fùshù yíxià sān ge bùzhòu ma?",
+   "vi": "Đến đây mọi người có chỗ nào chưa rõ không? Vương Đào, anh có thể nhắc lại ngắn gọn ba bước không?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "登录并改密码，新建客户，写跟进记录。",
+   "pinyin": "Dēnglù bìng gǎi mìmǎ, xīnjiàn kèhù, xiě gēnjìn jìlù.",
+   "vi": "Đăng nhập và đổi mật khẩu, tạo khách hàng mới, viết nhật ký theo dõi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "完全正确！课后请大家每人录入三个测试客户，明天上午十点前完成。",
+   "pinyin": "Wánquán zhèngquè! Kè hòu qǐng dàjiā měi rén lùrù sān ge cèshì kèhù, míngtiān shàngwǔ shí diǎn qián wánchéng.",
+   "vi": "Hoàn toàn chính xác! Sau buổi học mỗi người nhập ba khách hàng thử, hoàn thành trước 10 giờ sáng mai."
+  }
+ ],
+ "lecture": [
+  "Mở đầu đào tạo: 今天的培训目标是让大家学会…….",
+  "Giải thích từng bước: 整个操作分……步。第一步……第二步……第三步…….",
+  "Kiểm tra hiểu: 有没有不清楚的地方？/ 你能复述一下……吗？/ 问得好！",
+  "Giao nhiệm vụ: 课后请大家……，……前完成."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chia thành mấy bước",
+   "formula": "整个 + N + 分 + số + 步 / 部分",
+   "examples": [
+    {
+     "hanzi": "整个流程分四步，我们一步一步来。",
+     "pinyin": "Zhěnggè liúchéng fēn sì bù, wǒmen yí bù yí bù lái.",
+     "vi": "Toàn bộ quy trình chia bốn bước, chúng ta làm từng bước."
+    },
+    {
+     "hanzi": "整个课程分两个部分：理论和实践。",
+     "pinyin": "Zhěnggè kèchéng fēn liǎng ge bùfen: lǐlùn hé shíjiàn.",
+     "vi": "Toàn bộ khóa học chia hai phần: lý thuyết và thực hành."
+    }
+   ]
+  },
+  {
+   "title": "Nếu không thì",
+   "formula": "必须 + V，否则 + hậu quả",
+   "examples": [
+    {
+     "hanzi": "必须按时提交，否则会影响评分。",
+     "pinyin": "Bìxū ànshí tíjiāo, fǒuzé huì yǐngxiǎng píngfēn.",
+     "vi": "Phải nộp đúng hạn, nếu không sẽ ảnh hưởng điểm."
+    },
+    {
+     "hanzi": "必须先保存文件，否则数据会丢失。",
+     "pinyin": "Bìxū xiān bǎocún wénjiàn, fǒuzé shùjù huì diūshī.",
+     "vi": "Phải lưu file trước, nếu không dữ liệu sẽ mất."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "工号 = mã nhân viên; 初始密码 = mật khẩu ban đầu; 跟进 = theo dõi tiếp; 录入 = nhập (dữ liệu)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "培训",
+   "pinyin": "péixùn",
+   "hanViet": "bồi huấn",
+   "pos": "Động từ",
+   "vi": "đào tạo",
+   "example": {
+    "hanzi": "岗前培训",
+    "pinyin": "gǎngqián péixùn",
+    "vi": "đào tạo trước khi nhận việc"
+   }
+  },
+  {
+   "hanzi": "系统",
+   "pinyin": "xìtǒng",
+   "hanViet": "hệ thống",
+   "pos": "Danh từ",
+   "vi": "hệ thống",
+   "example": {
+    "hanzi": "管理系统",
+    "pinyin": "guǎnlǐ xìtǒng",
+    "vi": "hệ thống quản lý"
+   }
+  },
+  {
+   "hanzi": "登录",
+   "pinyin": "dēnglù",
+   "hanViet": "đăng lục",
+   "pos": "Động từ",
+   "vi": "đăng nhập",
+   "example": {
+    "hanzi": "登录账号",
+    "pinyin": "dēnglù zhànghào",
+    "vi": "đăng nhập tài khoản"
+   }
+  },
+  {
+   "hanzi": "锁定",
+   "pinyin": "suǒdìng",
+   "hanViet": "tỏa định",
+   "pos": "Động từ",
+   "vi": "khóa",
+   "example": {
+    "hanzi": "账号被锁定",
+    "pinyin": "zhànghào bèi suǒdìng",
+    "vi": "tài khoản bị khóa"
+   }
+  },
+  {
+   "hanzi": "跟进",
+   "pinyin": "gēnjìn",
+   "hanViet": "cân tiến",
+   "pos": "Động từ",
+   "vi": "theo dõi tiếp",
+   "example": {
+    "hanzi": "跟进客户",
+    "pinyin": "gēnjìn kèhù",
+    "vi": "theo dõi khách hàng"
+   }
+  },
+  {
+   "hanzi": "复述",
+   "pinyin": "fùshù",
+   "hanViet": "phục thuật",
+   "pos": "Động từ",
+   "vi": "nhắc lại, thuật lại",
+   "example": {
+    "hanzi": "复述内容",
+    "pinyin": "fùshù nèiróng",
+    "vi": "thuật lại nội dung"
+   }
+  },
+  {
+   "hanzi": "录入",
+   "pinyin": "lùrù",
+   "hanViet": "lục nhập",
+   "pos": "Động từ",
+   "vi": "nhập dữ liệu",
+   "example": {
+    "hanzi": "录入信息",
+    "pinyin": "lùrù xìnxī",
+    "vi": "nhập thông tin"
+   }
+  },
+  {
+   "hanzi": "否则",
+   "pinyin": "fǒuzé",
+   "hanViet": "phủ tắc",
+   "pos": "Liên từ",
+   "vi": "nếu không thì",
+   "example": {
+    "hanzi": "否则后果严重",
+    "pinyin": "fǒuzé hòuguǒ yánzhòng",
+    "vi": "nếu không hậu quả nghiêm trọng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nếu không đổi mật khẩu ban đầu thì sao?",
+   "audio": "必须修改，否则系统会自动锁定。",
+   "options": [
+    "Không sao cả",
+    "Hệ thống tự khóa",
+    "Bị trừ lương"
+   ],
+   "answer": 1,
+   "explain": "否则系统会自动锁定."
+  },
+  {
+   "type": "choice",
+   "prompt": "复述 nghĩa là gì?",
+   "options": [
+    "nếu không thì",
+    "nhập dữ liệu",
+    "nhắc lại",
+    "đào tạo"
+   ],
+   "answer": 2,
+   "explain": "复述 (fùshù): nhắc lại, thuật lại."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Người đào tạo muốn kiểm tra học viên đã hiểu, nên nói:",
+   "options": [
+    "你能简单复述一下这几个步骤吗？",
+    "听懂了吧？好，下课。",
+    "不懂就算了。"
+   ],
+   "answer": 0,
+   "explain": "Yêu cầu thuật lại để kiểm tra."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài tập sau buổi học là gì?",
+   "options": [
+    "Mỗi người nhập ba khách hàng thử",
+    "Viết báo cáo 10 trang",
+    "Đổi mật khẩu ba lần"
+   ],
+   "answer": 0,
+   "explain": "每人录入三个测试客户."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "否则",
+     "nếu không thì"
+    ],
+    [
+     "锁定",
+     "khóa"
+    ],
+    [
+     "复述",
+     "nhắc lại"
+    ],
+    [
+     "跟进",
+     "theo dõi tiếp"
+    ]
+   ],
+   "explain": "否则 nếu không thì · 锁定 khóa · 复述 nhắc lại · 跟进 theo dõi tiếp."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "必须",
+    "先保存文件",
+    "否则",
+    "数据会丢失"
+   ],
+   "vi": "Phải lưu file trước, nếu không dữ liệu sẽ mất.",
+   "explain": "必须……否则……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "录入",
+   "answer": "lùrù",
+   "vi": "nhập dữ liệu",
+   "explain": "录入 đọc là lùrù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "各位新同事，大家好！今天的培训目标是让大家学会使用公司的客户管理系统。",
+   "pinyin": "Gèwèi xīn tóngshì, dàjiā hǎo! Jīntiān de péixùn mùbiāo shì ràng dàjiā xuéhuì shǐyòng gōngsī de kèhù guǎnlǐ xìtǒng.",
+   "vi": "Chào các đồng nghiệp mới! Mục tiêu buổi đào tạo hôm nay là giúp mọi người biết dùng hệ thống quản lý khách hàng của công ty."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "问得好！必须修改，否则系统会自动锁定。第二步，点击\"新建客户\"，填写基本信息。",
+   "pinyin": "Wèn de hǎo! Bìxū xiūgǎi, fǒuzé xìtǒng huì zìdòng suǒdìng. Dì èr bù, diǎnjī \"xīnjiàn kèhù\", tiánxiě jīběn xìnxī.",
+   "vi": "Hỏi hay lắm! Bắt buộc đổi, nếu không hệ thống sẽ tự khóa. Bước hai, nhấn \"Tạo khách hàng mới\", điền thông tin cơ bản."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "到这里，大家有没有不清楚的地方？王涛，你能简单复述一下三个步骤吗？",
+   "pinyin": "Dào zhèli, dàjiā yǒu méiyǒu bù qīngchu de dìfang? Wáng Tāo, nǐ néng jiǎndān fùshù yíxià sān ge bùzhòu ma?",
+   "vi": "Đến đây mọi người có chỗ nào chưa rõ không? Vương Đào, anh có thể nhắc lại ngắn gọn ba bước không?"
+  }
+ ]
+}

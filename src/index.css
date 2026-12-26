@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* dark: theo class "dark" trên <html> (người dùng bật bằng nút), không theo cài đặt máy. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /*
  * Giao diện "cute": màu pastel ngọt (hồng, bơ, bạc hà, xanh sữa, tím oải hương),
  * bo tròn nhiều, viền nâu tím mềm, bóng đổ chỉ rơi xuống dưới như nhãn dán phồng.
@@ -53,6 +56,54 @@
       transform: translateY(-8px);
     }
   }
+}
+
+/*
+ * Chế độ tối: cùng tên token, chỉ đổi giá trị (src/lib/theme.ts thêm class "dark" vào <html>).
+ * Màu nền pastel thành tông trầm cùng sắc, chữ/viền "ink" thành sáng.
+ * Chỉ áp dụng trên màn hình: bản in (phiếu luyện viết) luôn dùng màu sáng.
+ */
+@media screen {
+html.dark {
+  color-scheme: dark;
+  --color-paper: #1d1820;
+  --color-card: #29222e;
+  --color-ink: #f2e4ef;
+  --color-ink-soft: #cdb9cb;
+  --color-ink-muted: #95829a;
+  --color-line: #3b3142;
+
+  --color-brick: #f07aa0;
+  --color-brick-soft: #4a2737;
+  --color-sand: #4f4424;
+  --color-sage: #22453a;
+  --color-sky: #233b58;
+  --color-coral: #5a2f40;
+  --color-apricot: #523a2b;
+  --color-lilac: #3b3159;
+}
+/*
+ * Vùng giữ màu sáng cả khi bật chế độ tối: bàn chơi trò chơi (nhiều màu vẽ cố định),
+ * bản xem trước phiếu in và trang đề thi scan. Giá trị = bảng màu sáng ở @theme.
+ */
+html.dark .theme-light {
+  color-scheme: light;
+  --color-paper: #fff5f8;
+  --color-card: #fffefc;
+  --color-ink: #574559;
+  --color-ink-soft: #7d6a80;
+  --color-ink-muted: #a593a7;
+  --color-line: #f1dbe5;
+  --color-brick: #d6587f;
+  --color-brick-soft: #ffe1eb;
+  --color-sand: #ffeaa6;
+  --color-sage: #c9efd6;
+  --color-sky: #cfe5ff;
+  --color-coral: #ffd0dc;
+  --color-apricot: #ffdcc4;
+  --color-lilac: #e6dcff;
+  color: var(--color-ink);
+}
 }
 
 @layer base {

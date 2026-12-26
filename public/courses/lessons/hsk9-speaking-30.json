@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-30",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 30,
+ "title": "Phiên dịch: hội thảo học thuật",
+ "desc": "Luyện phiên dịch hội thảo: tóm tắt báo cáo, thuật ngữ chuyên ngành, câu dài nhiều tầng; kỹ thuật ghi chép và cắt câu. Luyện: 顺句驱动, 拆分长句, 笔记符号.",
+ "grammar": "学术口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "下周有个\"湄公河流域水资源\"国际研讨会，请你做交替传译。你打算怎么准备？",
+   "pinyin": "Xià zhōu yǒu gè \"Méigōng Hé liúyù shuǐ zīyuán\" guójì yántǎohuì, qǐng nǐ zuò jiāotì chuányì. Nǐ dǎsuàn zěnme zhǔnbèi?",
+   "vi": "Tuần sau có hội thảo quốc tế \"Tài nguyên nước lưu vực sông Mê Kông\", mời cậu làm dịch đuổi. Cậu định chuẩn bị thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "首先要提前拿到发言稿和幻灯片，整理一份中越对照的术语表，比如\"径流量\"\"盐碱化\"。",
+   "pinyin": "Shǒuxiān yào tíqián ná dào fāyán gǎo hé huàndēngpiàn, zhěnglǐ yí fèn Zhōng-Yuè duìzhào de shùyǔ biǎo, bǐrú \"jìngliú liàng\" \"yánjiǎnhuà\".",
+   "vi": "Trước hết phải lấy trước bản phát biểu và slide, soạn một bảng thuật ngữ đối chiếu Trung – Việt, ví dụ \"lưu lượng dòng chảy\", \"nhiễm mặn\"."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "学术报告句子很长，比如\"本研究基于过去二十年的卫星遥感数据和实地调查结果，分析了上游水电开发对下游三角洲生态的影响\"。怎么译？",
+   "pinyin": "Xuéshù bàogào jùzi hěn cháng, bǐrú \"běn yánjiū jīyú guòqù èrshí nián de wèixīng yáogǎn shùjù hé shídì diàochá jiéguǒ, fēnxī le shàngyóu shuǐdiàn kāifā duì xiàyóu sānjiǎozhōu shēngtài de yǐngxiǎng\". Zěnme yì?",
+   "vi": "Báo cáo học thuật câu rất dài, ví dụ \"nghiên cứu này dựa trên dữ liệu viễn thám vệ tinh 20 năm qua và kết quả khảo sát thực địa, phân tích ảnh hưởng của phát triển thủy điện thượng nguồn đến sinh thái đồng bằng hạ lưu\". Dịch thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会拆分长句，顺句驱动：先说\"nghiên cứu này dựa trên hai nguồn\"，再列出数据，最后说\"từ đó phân tích ảnh hưởng\"。",
+   "pinyin": "Wǒ huì chāifēn cháng jù, shùn jù qūdòng: xiān shuō \"nghiên cứu này dựa trên hai nguồn\", zài liè chū shùjù, zuìhòu shuō \"từ đó phân tích ảnh hưởng\".",
+   "vi": "Mình sẽ cắt câu dài, dịch thuận theo câu: trước nói \"nghiên cứu này dựa trên hai nguồn\", rồi liệt kê dữ liệu, cuối cùng nói \"từ đó phân tích ảnh hưởng\"."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "记笔记有什么技巧？",
+   "pinyin": "Jì bǐjì yǒu shénme jìqiǎo?",
+   "vi": "Ghi chép có kỹ thuật gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "用符号代替文字：箭头表示上升下降，圆圈表示国家，重点是记逻辑关系，而不是记每个字。",
+   "pinyin": "Yòng fúhào dàitì wénzì: jiàntóu biǎoshì shàngshēng xiàjiàng, yuánquān biǎoshì guójiā, zhòngdiǎn shì jì luójí guānxì, ér bú shì jì měi gè zì.",
+   "vi": "Dùng ký hiệu thay chữ: mũi tên biểu thị tăng giảm, vòng tròn biểu thị quốc gia, trọng tâm là ghi quan hệ logic chứ không phải ghi từng chữ."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "如果遇到完全不懂的专业概念呢？",
+   "pinyin": "Rúguǒ yùdào wánquán bù dǒng de zhuānyè gàiniàn ne?",
+   "vi": "Nếu gặp khái niệm chuyên môn hoàn toàn không hiểu thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先根据上下文作解释性翻译，会后再向专家请教。学术口译需要终身学习。",
+   "pinyin": "Xiān gēnjù shàngxiàwén zuò jiěshìxìng fānyì, huì hòu zài xiàng zhuānjiā qǐngjiào. Xuéshù kǒuyì xūyào zhōngshēn xuéxí.",
+   "vi": "Trước tiên dựa vào ngữ cảnh mà dịch giải thích, sau hội thảo mới thỉnh giáo chuyên gia. Phiên dịch học thuật cần học suốt đời."
+  }
+ ],
+ "lecture": [
+  "Chuẩn bị: bản phát biểu, slide, bảng thuật ngữ đối chiếu.",
+  "Câu dài: 拆分长句 + 顺句驱动 (dịch theo thứ tự câu gốc).",
+  "Ghi chép: ký hiệu, ghi logic, không ghi từng chữ.",
+  "Khái niệm lạ: 解释性翻译, sau đó 请教专家."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dựa trên",
+   "formula": "基于 + N，……",
+   "examples": [
+    {
+     "hanzi": "基于以上分析，我们提出三点建议。",
+     "pinyin": "Jīyú yǐshàng fēnxī, wǒmen tíchū sān diǎn jiànyì.",
+     "vi": "Dựa trên phân tích trên, chúng tôi đưa ra ba đề xuất."
+    },
+    {
+     "hanzi": "这个结论是基于大量实验得出的。",
+     "pinyin": "Zhège jiélùn shì jīyú dàliàng shíyàn dé chū de.",
+     "vi": "Kết luận này được rút ra dựa trên nhiều thí nghiệm."
+    }
+   ]
+  },
+  {
+   "title": "Thay thế",
+   "formula": "用 + A + 代替 + B",
+   "examples": [
+    {
+     "hanzi": "用符号代替文字可以节省时间。",
+     "pinyin": "Yòng fúhào dàitì wénzì kěyǐ jiéshěng shíjiān.",
+     "vi": "Dùng ký hiệu thay chữ có thể tiết kiệm thời gian."
+    },
+    {
+     "hanzi": "很多工厂用机器人代替人工。",
+     "pinyin": "Hěn duō gōngchǎng yòng jīqìrén dàitì réngōng.",
+     "vi": "Nhiều nhà máy dùng robot thay sức người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "交替传译 = dịch đuổi (dịch nối tiếp); 顺句驱动 = dịch thuận theo trật tự câu; 遥感 = viễn thám."
+ ],
+ "vocab": [
+  {
+   "hanzi": "研讨会",
+   "pinyin": "yántǎohuì",
+   "hanViet": "nghiên thảo hội",
+   "pos": "Danh từ",
+   "vi": "hội thảo",
+   "example": {
+    "hanzi": "国际研讨会",
+    "pinyin": "guójì yántǎohuì",
+    "vi": "hội thảo quốc tế"
+   }
+  },
+  {
+   "hanzi": "交替传译",
+   "pinyin": "jiāotì chuányì",
+   "hanViet": "giao thế truyền dịch",
+   "pos": "Danh từ",
+   "vi": "dịch đuổi",
+   "example": {
+    "hanzi": "做交替传译",
+    "pinyin": "zuò jiāotì chuányì",
+    "vi": "làm dịch đuổi"
+   }
+  },
+  {
+   "hanzi": "术语",
+   "pinyin": "shùyǔ",
+   "hanViet": "thuật ngữ",
+   "pos": "Danh từ",
+   "vi": "thuật ngữ",
+   "example": {
+    "hanzi": "专业术语",
+    "pinyin": "zhuānyè shùyǔ",
+    "vi": "thuật ngữ chuyên ngành"
+   }
+  },
+  {
+   "hanzi": "遥感",
+   "pinyin": "yáogǎn",
+   "hanViet": "dao cảm",
+   "pos": "Danh từ",
+   "vi": "viễn thám",
+   "example": {
+    "hanzi": "卫星遥感",
+    "pinyin": "wèixīng yáogǎn",
+    "vi": "viễn thám vệ tinh"
+   }
+  },
+  {
+   "hanzi": "三角洲",
+   "pinyin": "sānjiǎozhōu",
+   "hanViet": "tam giác châu",
+   "pos": "Danh từ",
+   "vi": "đồng bằng châu thổ",
+   "example": {
+    "hanzi": "湄公河三角洲",
+    "pinyin": "Méigōng Hé sānjiǎozhōu",
+    "vi": "đồng bằng sông Cửu Long"
+   }
+  },
+  {
+   "hanzi": "拆分",
+   "pinyin": "chāifēn",
+   "hanViet": "sách phân",
+   "pos": "Động từ",
+   "vi": "tách ra",
+   "example": {
+    "hanzi": "拆分长句",
+    "pinyin": "chāifēn cháng jù",
+    "vi": "tách câu dài"
+   }
+  },
+  {
+   "hanzi": "符号",
+   "pinyin": "fúhào",
+   "hanViet": "phù hiệu",
+   "pos": "Danh từ",
+   "vi": "ký hiệu",
+   "example": {
+    "hanzi": "笔记符号",
+    "pinyin": "bǐjì fúhào",
+    "vi": "ký hiệu ghi chép"
+   }
+  },
+  {
+   "hanzi": "请教",
+   "pinyin": "qǐngjiào",
+   "hanViet": "thỉnh giáo",
+   "pos": "Động từ",
+   "vi": "xin chỉ giáo",
+   "example": {
+    "hanzi": "向专家请教",
+    "pinyin": "xiàng zhuānjiā qǐngjiào",
+    "vi": "thỉnh giáo chuyên gia"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Trọng tâm khi ghi chép là gì?",
+   "audio": "用符号代替文字，重点是记逻辑关系，而不是记每个字。",
+   "options": [
+    "Ghi quan hệ logic",
+    "Ghi từng chữ",
+    "Ghi tên người nói"
+   ],
+   "answer": 0,
+   "explain": "重点是记逻辑关系."
+  },
+  {
+   "type": "choice",
+   "prompt": "符号 nghĩa là gì?",
+   "options": [
+    "xin chỉ giáo",
+    "đồng bằng châu thổ",
+    "tách ra",
+    "ký hiệu"
+   ],
+   "answer": 3,
+   "explain": "符号 (fúhào): ký hiệu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kỹ thuật dịch theo trật tự câu gốc gọi là:",
+   "options": [
+    "顺句驱动",
+    "求同存异",
+    "防患于未然"
+   ],
+   "answer": 0,
+   "explain": "顺句驱动."
+  },
+  {
+   "type": "choice",
+   "prompt": "Gặp khái niệm hoàn toàn lạ, Mỹ Linh làm gì?",
+   "options": [
+    "Dịch giải thích theo ngữ cảnh, sau đó hỏi chuyên gia",
+    "Dừng hội thảo lại",
+    "Bỏ qua phần đó"
+   ],
+   "answer": 0,
+   "explain": "解释性翻译，会后请教."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "术语",
+     "thuật ngữ"
+    ],
+    [
+     "请教",
+     "xin chỉ giáo"
+    ],
+    [
+     "三角洲",
+     "đồng bằng châu thổ"
+    ],
+    [
+     "符号",
+     "ký hiệu"
+    ]
+   ],
+   "explain": "术语 thuật ngữ · 请教 xin chỉ giáo · 三角洲 đồng bằng châu thổ · 符号 ký hiệu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "基于以上分析",
+    "我们提出",
+    "三点建议"
+   ],
+   "vi": "Dựa trên phân tích trên, chúng tôi đưa ra ba đề xuất.",
+   "explain": "基于……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "术语",
+   "answer": "shùyǔ",
+   "vi": "thuật ngữ",
+   "explain": "术语 đọc là shùyǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "首先要提前拿到发言稿和幻灯片，整理一份中越对照的术语表，比如\"径流量\"\"盐碱化\"。",
+   "pinyin": "Shǒuxiān yào tíqián ná dào fāyán gǎo hé huàndēngpiàn, zhěnglǐ yí fèn Zhōng-Yuè duìzhào de shùyǔ biǎo, bǐrú \"jìngliú liàng\" \"yánjiǎnhuà\".",
+   "vi": "Trước hết phải lấy trước bản phát biểu và slide, soạn một bảng thuật ngữ đối chiếu Trung – Việt, ví dụ \"lưu lượng dòng chảy\", \"nhiễm mặn\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "学术报告句子很长，比如\"本研究基于过去二十年的卫星遥感数据和实地调查结果，分析了上游水电开发对下游三角洲生态的影响\"。怎么译？",
+   "pinyin": "Xuéshù bàogào jùzi hěn cháng, bǐrú \"běn yánjiū jīyú guòqù èrshí nián de wèixīng yáogǎn shùjù hé shídì diàochá jiéguǒ, fēnxī le shàngyóu shuǐdiàn kāifā duì xiàyóu sānjiǎozhōu shēngtài de yǐngxiǎng\". Zěnme yì?",
+   "vi": "Báo cáo học thuật câu rất dài, ví dụ \"nghiên cứu này dựa trên dữ liệu viễn thám vệ tinh 20 năm qua và kết quả khảo sát thực địa, phân tích ảnh hưởng của phát triển thủy điện thượng nguồn đến sinh thái đồng bằng hạ lưu\". Dịch thế nào?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会拆分长句，顺句驱动：先说\"nghiên cứu này dựa trên hai nguồn\"，再列出数据，最后说\"từ đó phân tích ảnh hưởng\"。",
+   "pinyin": "Wǒ huì chāifēn cháng jù, shùn jù qūdòng: xiān shuō \"nghiên cứu này dựa trên hai nguồn\", zài liè chū shùjù, zuìhòu shuō \"từ đó phân tích ảnh hưởng\".",
+   "vi": "Mình sẽ cắt câu dài, dịch thuận theo câu: trước nói \"nghiên cứu này dựa trên hai nguồn\", rồi liệt kê dữ liệu, cuối cùng nói \"từ đó phân tích ảnh hưởng\"."
+  }
+ ]
+}

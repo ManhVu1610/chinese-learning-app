@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-09",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 9,
+ "title": "Biểu đồ kết hợp: nhiều nguồn số liệu",
+ "desc": "Học viết về đề có hai biểu đồ kết hợp (cột và đường), tìm mối liên hệ giữa hai nguồn số liệu thay vì mô tả riêng lẻ.",
+ "grammar": "组合图表",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "八级图表题常常给出两张图，比如柱状图显示某市新能源汽车销量，折线图显示充电桩数量。",
+   "pinyin": "Bā jí túbiǎo tí chángcháng gěi chū liǎng zhāng tú, bǐrú zhùzhuàngtú xiǎnshì mǒu shì xīn néngyuán qìchē xiāoliàng, zhéxiàntú xiǎnshì chōngdiànzhuāng shùliàng.",
+   "vi": "Đề biểu đồ cấp 8 thường cho hai biểu đồ, ví dụ biểu đồ cột thể hiện doanh số ô tô năng lượng mới của một thành phố, biểu đồ đường thể hiện số trạm sạc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会先描述第一张图，再描述第二张图。",
+   "pinyin": "Wǒ huì xiān miáoshù dì yī zhāng tú, zài miáoshù dì èr zhāng tú.",
+   "vi": "Em sẽ mô tả biểu đồ thứ nhất trước, rồi mô tả biểu đồ thứ hai."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "这样只是\"各说各话\"。八级的关键是找出两组数据之间的关系，比如\"随着充电桩的普及，新能源汽车销量同步攀升\"。",
+   "pinyin": "Zhèyàng zhǐ shì \"gè shuō gè huà\". Bā jí de guānjiàn shì zhǎo chū liǎng zǔ shùjù zhī jiān de guānxì, bǐrú \"suízhe chōngdiànzhuāng de pǔjí, xīn néngyuán qìchē xiāoliàng tóngbù pānshēng\".",
+   "vi": "Như thế chỉ là \"mỗi bên nói một kiểu\". Mấu chốt cấp 8 là tìm ra quan hệ giữa hai nhóm số liệu, ví dụ \"cùng với sự phổ cập trạm sạc, doanh số ô tô năng lượng mới đồng thời tăng vọt\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可是两者同时增长，不一定是因果关系吧？",
+   "pinyin": "Kěshì liǎng zhě tóngshí zēngzhǎng, bù yídìng shì yīnguǒ guānxì ba?",
+   "vi": "Nhưng hai cái cùng tăng chưa chắc là quan hệ nhân quả ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "说得好。所以措辞要谨慎，可以说\"二者呈正相关\"\"这在一定程度上说明……\"，而不要武断地说\"导致\"。",
+   "pinyin": "Shuō de hǎo. Suǒyǐ cuòcí yào jǐnshèn, kěyǐ shuō \"èr zhě chéng zhèng xiāngguān\" \"zhè zài yídìng chéngdù shang shuōmíng...\", ér búyào wǔduàn de shuō \"dǎozhì\".",
+   "vi": "Nói hay lắm. Nên dùng từ phải thận trọng, có thể nói \"hai bên tương quan thuận\", \"điều này ở mức độ nhất định cho thấy…\", chứ đừng nói võ đoán là \"dẫn đến\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了：先概括两图主题，再写各自趋势，最后点明关联。",
+   "pinyin": "Míngbai le: xiān gàikuò liǎng tú zhǔtí, zài xiě gèzì qūshì, zuìhòu diǎnmíng guānlián.",
+   "vi": "Em hiểu rồi: trước khái quát chủ đề hai biểu đồ, rồi viết xu hướng từng cái, cuối cùng nêu rõ mối liên hệ."
+  }
+ ],
+ "lecture": [
+  "Đề hai biểu đồ: đừng \"各说各话\" (mô tả rời rạc).",
+  "Kết cấu: khái quát chủ đề hai biểu đồ → xu hướng từng cái → mối liên hệ.",
+  "Mô tả liên hệ: 随着A，B同步……; 二者呈正/负相关.",
+  "Thận trọng: 在一定程度上说明, tránh võ đoán \"导致\" (tương quan khác nhân quả)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cùng với … thì đồng thời",
+   "formula": "随着A，B同步 + V",
+   "examples": [
+    {
+     "hanzi": "随着收入增加，消费同步增长。",
+     "pinyin": "Suízhe shōurù zēngjiā, xiāofèi tóngbù zēngzhǎng.",
+     "vi": "Cùng với thu nhập tăng, tiêu dùng đồng thời tăng."
+    }
+   ]
+  },
+  {
+   "title": "Thể hiện tương quan",
+   "formula": "A与B呈正/负相关",
+   "examples": [
+    {
+     "hanzi": "学习时间与成绩呈正相关。",
+     "pinyin": "Xuéxí shíjiān yǔ chéngjì chéng zhèng xiāngguān.",
+     "vi": "Thời gian học và thành tích tương quan thuận."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "柱状图 = biểu đồ cột; 折线图 = biểu đồ đường; 正相关 = tương quan thuận; 负相关 = tương quan nghịch; 武断 = võ đoán."
+ ],
+ "vocab": [
+  {
+   "hanzi": "充电桩",
+   "pinyin": "chōngdiànzhuāng",
+   "hanViet": "sung điện thung",
+   "pos": "Danh từ",
+   "vi": "trạm sạc",
+   "example": {
+    "hanzi": "建设充电桩",
+    "pinyin": "jiànshè chōngdiànzhuāng",
+    "vi": "xây trạm sạc"
+   }
+  },
+  {
+   "hanzi": "销量",
+   "pinyin": "xiāoliàng",
+   "hanViet": "tiêu lượng",
+   "pos": "Danh từ",
+   "vi": "doanh số",
+   "example": {
+    "hanzi": "销量上升",
+    "pinyin": "xiāoliàng shàngshēng",
+    "vi": "doanh số tăng"
+   }
+  },
+  {
+   "hanzi": "攀升",
+   "pinyin": "pānshēng",
+   "hanViet": "phan thăng",
+   "pos": "Động từ",
+   "vi": "tăng vọt",
+   "example": {
+    "hanzi": "价格攀升",
+    "pinyin": "jiàgé pānshēng",
+    "vi": "giá tăng vọt"
+   }
+  },
+  {
+   "hanzi": "同步",
+   "pinyin": "tóngbù",
+   "hanViet": "đồng bộ",
+   "pos": "Phó từ",
+   "vi": "đồng thời, đồng bộ",
+   "example": {
+    "hanzi": "同步发展",
+    "pinyin": "tóngbù fāzhǎn",
+    "vi": "phát triển đồng bộ"
+   }
+  },
+  {
+   "hanzi": "措辞",
+   "pinyin": "cuòcí",
+   "hanViet": "thố từ",
+   "pos": "Danh từ",
+   "vi": "cách dùng từ",
+   "example": {
+    "hanzi": "措辞谨慎",
+    "pinyin": "cuòcí jǐnshèn",
+    "vi": "dùng từ thận trọng"
+   }
+  },
+  {
+   "hanzi": "谨慎",
+   "pinyin": "jǐnshèn",
+   "hanViet": "cẩn thận",
+   "pos": "Tính từ",
+   "vi": "thận trọng",
+   "example": {
+    "hanzi": "谨慎判断",
+    "pinyin": "jǐnshèn pànduàn",
+    "vi": "phán đoán thận trọng"
+   }
+  },
+  {
+   "hanzi": "武断",
+   "pinyin": "wǔduàn",
+   "hanViet": "võ đoán",
+   "pos": "Tính từ",
+   "vi": "võ đoán",
+   "example": {
+    "hanzi": "结论武断",
+    "pinyin": "jiélùn wǔduàn",
+    "vi": "kết luận võ đoán"
+   }
+  },
+  {
+   "hanzi": "关联",
+   "pinyin": "guānlián",
+   "hanViet": "quan liên",
+   "pos": "Danh từ",
+   "vi": "mối liên hệ",
+   "example": {
+    "hanzi": "密切关联",
+    "pinyin": "mìqiè guānlián",
+    "vi": "liên hệ mật thiết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "谨慎 nghĩa là gì?",
+   "options": [
+    "tăng vọt",
+    "trạm sạc",
+    "thận trọng",
+    "doanh số"
+   ],
+   "answer": 2,
+   "explain": "谨慎 (jǐnshèn): thận trọng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Viết về hai biểu đồ, mấu chốt ở cấp 8 là gì?",
+   "options": [
+    "Tìm quan hệ giữa hai nhóm số liệu",
+    "Mô tả từng biểu đồ thật dài",
+    "Chỉ viết biểu đồ đầu"
+   ],
+   "answer": 0,
+   "explain": "关键是找出两组数据之间的关系."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao không nên viết \"导致\"?",
+   "options": [
+    "Cùng tăng chưa chắc là nhân quả",
+    "Từ này quá khó",
+    "Từ này là khẩu ngữ"
+   ],
+   "answer": 0,
+   "explain": "两者同时增长，不一定是因果关系."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "关联",
+     "mối liên hệ"
+    ],
+    [
+     "同步",
+     "đồng thời"
+    ],
+    [
+     "武断",
+     "võ đoán"
+    ],
+    [
+     "攀升",
+     "tăng vọt"
+    ]
+   ],
+   "explain": "关联 mối liên hệ · 同步 đồng thời · 武断 võ đoán · 攀升 tăng vọt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cách diễn đạt nào thận trọng?",
+   "options": [
+    "这在一定程度上说明……",
+    "这肯定导致……",
+    "这百分之百证明……"
+   ],
+   "answer": 0,
+   "explain": "措辞要谨慎."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "学习时间与成绩",
+   "after": "正相关。",
+   "options": [
+    "呈",
+    "成",
+    "称"
+   ],
+   "answer": 0,
+   "vi": "Thời gian học và thành tích tương quan thuận.",
+   "explain": "呈正相关."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "随着充电桩的普及",
+    "新能源汽车销量",
+    "同步攀升"
+   ],
+   "vi": "Cùng với sự phổ cập trạm sạc, doanh số ô tô năng lượng mới đồng thời tăng.",
+   "explain": "随着……同步……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "关联",
+   "answer": "guānlián",
+   "vi": "mối liên hệ",
+   "explain": "关联 đọc là guānlián."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "谨慎",
+   "answer": "jǐnshèn",
+   "vi": "thận trọng",
+   "explain": "谨慎 đọc là jǐnshèn."
+  }
+ ]
+}

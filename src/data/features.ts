@@ -3,6 +3,8 @@ import {
   Brush,
   BookOpen,
   ClipboardCheck,
+  Compass,
+  TrendingUp,
   AudioLines,
   BookHeart,
   FileText,
@@ -28,7 +30,7 @@ import {
  * Thêm tính năng mới: thêm một dòng ở đây (kèm route trong App.tsx và nhãn trong locales),
  * trang chủ và menu sẽ tự hiện.
  */
-export type FeatureGroup = 'learn' | 'personal' | 'drill' | 'challenge' | 'fun' | 'lookup' | 'practice'
+export type FeatureGroup = 'learn' | 'drill' | 'lookup' | 'personal'
 
 export interface Feature {
   key: string
@@ -43,9 +45,12 @@ export interface Feature {
   desc: string
   /** Đang phát triển: hiện nhãn "Sắp có" */
   soon?: boolean
+  /** Ẩn khỏi trang chủ, menu Công cụ và ô tìm nhanh (trang vẫn mở được bằng đường dẫn) */
+  hidden?: boolean
 }
 
-export const featureGroups: FeatureGroup[] = ['learn', 'personal', 'drill', 'challenge', 'fun', 'lookup', 'practice']
+/** 4 nhóm: Học · Luyện tập · Tra cứu & viết · Sổ tay & giải trí */
+export const featureGroups: FeatureGroup[] = ['learn', 'drill', 'lookup', 'personal']
 
 export const features: Feature[] = [
   // Học
@@ -87,6 +92,15 @@ export const features: Feature[] = [
     desc: 'home.desc.notebook',
   },
   { key: 'notes', to: '/notes', icon: NotebookPen, color: 'bg-apricot', group: 'personal', label: 'tools.notes', desc: 'home.desc.notes' },
+  {
+    key: 'progress',
+    to: '/progress',
+    icon: TrendingUp,
+    color: 'bg-sky',
+    group: 'learn',
+    label: 'tools.progress',
+    desc: 'home.desc.progress',
+  },
   { key: 'radicals', to: '/radicals', icon: Puzzle, color: 'bg-sand', group: 'learn', label: 'tools.radicals', desc: 'home.desc.radicals' },
   {
     key: 'pinyin',
@@ -97,6 +111,7 @@ export const features: Feature[] = [
     label: 'tools.pinyin',
     desc: 'home.desc.pinyin',
     soon: true,
+    hidden: true,
   },
   // Luyện tập
   {
@@ -132,7 +147,7 @@ export const features: Feature[] = [
     to: '/shadowing',
     icon: AudioLines,
     color: 'bg-sage',
-    group: 'challenge',
+    group: 'drill',
     label: 'tools.shadowing',
     desc: 'home.desc.shadowing',
   },
@@ -141,7 +156,7 @@ export const features: Feature[] = [
     to: '/games',
     icon: Gamepad2,
     color: 'bg-sand',
-    group: 'fun',
+    group: 'personal',
     label: 'tools.games',
     desc: 'home.desc.games',
   },
@@ -150,16 +165,25 @@ export const features: Feature[] = [
     to: '/stories',
     icon: BookHeart,
     color: 'bg-brick-soft',
-    group: 'fun',
+    group: 'personal',
     label: 'tools.stories',
     desc: 'home.desc.stories',
+  },
+  {
+    key: 'placement',
+    to: '/placement',
+    icon: Compass,
+    color: 'bg-lilac',
+    group: 'drill',
+    label: 'tools.placement',
+    desc: 'home.desc.placement',
   },
   {
     key: 'test',
     to: '/test',
     icon: ClipboardCheck,
     color: 'bg-coral',
-    group: 'challenge',
+    group: 'drill',
     label: 'nav.test',
     desc: 'home.desc.test',
   },
@@ -189,11 +213,14 @@ export const features: Feature[] = [
     to: '/worksheet',
     icon: PenTool,
     color: 'bg-sage',
-    group: 'practice',
+    group: 'lookup',
     label: 'tools.worksheet',
     desc: 'home.desc.worksheet',
   },
-  { key: 'strokes', to: '/strokes', icon: Brush, color: 'bg-coral', group: 'practice', label: 'tools.strokes', desc: 'home.desc.strokes' },
+  { key: 'strokes', to: '/strokes', icon: Brush, color: 'bg-coral', group: 'lookup', label: 'tools.strokes', desc: 'home.desc.strokes' },
 ]
+
+/** Các tính năng hiện trên trang chủ, menu và ô tìm nhanh (bỏ mục bị ẩn). */
+export const visibleFeatures = features.filter((f) => !f.hidden)
 
 export const featureByKey = (key: string) => features.find((f) => f.key === key)

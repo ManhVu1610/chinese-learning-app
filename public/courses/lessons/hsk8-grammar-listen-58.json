@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-58",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 58,
+ "title": "Ngôn ngữ đàm phán",
+ "desc": "Ngôn ngữ đàm phán thương mại (谈判用语): đề xuất 我方建议……, nhượng bộ có điều kiện 如果贵方……，我方可以……, từ chối khéo 这个条件我们很难接受, chốt 那就这么定了.",
+ "grammar": "谈判用语",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hc",
+   "hanzi": "关于这批腰果的价格，我方建议每吨下调百分之五。",
+   "pinyin": "Guānyú zhè pī yāoguǒ de jiàgé, wǒ fāng jiànyì měi dūn xiàtiáo bǎi fēn zhī wǔ.",
+   "vi": "Về giá lô hạt điều này, phía chúng tôi đề nghị mỗi tấn giảm 5%."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "百分之五的降幅我们很难接受，原材料成本今年上涨了不少。",
+   "pinyin": "Bǎi fēn zhī wǔ de jiàngfú wǒmen hěn nán jiēshòu, yuáncáiliào chéngběn jīnnián shàngzhǎng le bù shǎo.",
+   "vi": "Mức giảm 5% chúng tôi rất khó chấp nhận, chi phí nguyên liệu năm nay tăng không ít."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "我们理解贵方的难处。如果贵方能把交货期提前两周，我方可以接受百分之三。",
+   "pinyin": "Wǒmen lǐjiě guì fāng de nánchù. Rúguǒ guì fāng néng bǎ jiāohuòqī tíqián liǎng zhōu, wǒ fāng kěyǐ jiēshòu bǎi fēn zhī sān.",
+   "vi": "Chúng tôi hiểu khó khăn của quý bên. Nếu quý bên có thể giao hàng sớm hai tuần, chúng tôi có thể chấp nhận 3%."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "提前两周有一定困难，但可以考虑提前十天。另外，付款方式能不能改成预付百分之三十？",
+   "pinyin": "Tíqián liǎng zhōu yǒu yídìng kùnnan, dàn kěyǐ kǎolǜ tíqián shí tiān. Lìngwài, fùkuǎn fāngshì néng bu néng gǎi chéng yùfù bǎi fēn zhī sānshí?",
+   "vi": "Sớm hai tuần có chút khó khăn, nhưng có thể cân nhắc sớm mười ngày. Ngoài ra, phương thức thanh toán có thể đổi thành trả trước 30% không?"
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "预付百分之三十没问题。那我们各让一步：降价百分之三，提前十天交货。",
+   "pinyin": "Yùfù bǎi fēn zhī sānshí méi wèntí. Nà wǒmen gè ràng yí bù: jiàngjià bǎi fēn zhī sān, tíqián shí tiān jiāohuò.",
+   "vi": "Trả trước 30% không vấn đề. Vậy chúng ta mỗi bên nhường một bước: giảm giá 3%, giao hàng sớm mười ngày."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "好，那就这么定了。我们回去起草合同，下周签字。",
+   "pinyin": "Hǎo, nà jiù zhème dìng le. Wǒmen huíqù qǐcǎo hétong, xià zhōu qiānzì.",
+   "vi": "Được, vậy cứ quyết như thế. Chúng tôi về soạn thảo hợp đồng, tuần sau ký."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "合作愉快！希望这是我们长期合作的开始。",
+   "pinyin": "Hézuò yúkuài! Xīwàng zhè shì wǒmen chángqī hézuò de kāishǐ.",
+   "vi": "Hợp tác vui vẻ! Hy vọng đây là khởi đầu cho sự hợp tác lâu dài."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "一定会的。期待下次合作。",
+   "pinyin": "Yídìng huì de. Qīdài xià cì hézuò.",
+   "vi": "Nhất định rồi. Mong lần hợp tác tới."
+  }
+ ],
+ "lecture": [
+  "Xưng hô trang trọng: 我方 (phía chúng tôi), 贵方 (quý bên).",
+  "Đề xuất: 我方建议……; nhượng bộ có điều kiện: 如果贵方……，我方可以…….",
+  "Từ chối khéo: ……我们很难接受, ……有一定困难, 但可以考虑…….",
+  "Chốt: 各让一步, 那就这么定了, 合作愉快."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nếu quý bên…, chúng tôi có thể…",
+   "formula": "如果贵方……，我方可以……",
+   "examples": [
+    {
+     "hanzi": "如果贵方增加订单，我方可以提供优惠。",
+     "pinyin": "Rúguǒ guì fāng zēngjiā dìngdān, wǒ fāng kěyǐ tígōng yōuhuì.",
+     "vi": "Nếu quý bên tăng đơn hàng, phía chúng tôi có thể ưu đãi."
+    },
+    {
+     "hanzi": "如果贵方同意长期合作，我方可以免运费。",
+     "pinyin": "Rúguǒ guì fāng tóngyì chángqī hézuò, wǒ fāng kěyǐ miǎn yùnfèi.",
+     "vi": "Nếu quý bên đồng ý hợp tác lâu dài, chúng tôi có thể miễn phí vận chuyển."
+    }
+   ]
+  },
+  {
+   "title": "Mỗi bên nhường một bước",
+   "formula": "各让一步",
+   "examples": [
+    {
+     "hanzi": "双方各让一步，终于达成了协议。",
+     "pinyin": "Shuāngfāng gè ràng yí bù, zhōngyú dáchéng le xiéyì.",
+     "vi": "Hai bên mỗi bên nhường một bước, cuối cùng đạt được thỏa thuận."
+    },
+    {
+     "hanzi": "不如我们各让一步，价格定在中间。",
+     "pinyin": "Bùrú wǒmen gè ràng yí bù, jiàgé dìng zài zhōngjiān.",
+     "vi": "Chi bằng chúng ta mỗi bên nhường một bước, giá chốt ở giữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "腰果 = hạt điều; 降幅 = mức giảm; 交货期 = thời hạn giao hàng; 预付 = trả trước; 起草 = soạn thảo."
+ ],
+ "vocab": [
+  {
+   "hanzi": "腰果",
+   "pinyin": "yāoguǒ",
+   "hanViet": "yêu quả",
+   "pos": "Danh từ",
+   "vi": "hạt điều",
+   "example": {
+    "hanzi": "出口腰果",
+    "pinyin": "chūkǒu yāoguǒ",
+    "vi": "xuất khẩu hạt điều"
+   }
+  },
+  {
+   "hanzi": "下调",
+   "pinyin": "xiàtiáo",
+   "hanViet": "hạ điều",
+   "pos": "Động từ",
+   "vi": "điều chỉnh giảm",
+   "example": {
+    "hanzi": "下调价格",
+    "pinyin": "xiàtiáo jiàgé",
+    "vi": "hạ giá"
+   }
+  },
+  {
+   "hanzi": "降幅",
+   "pinyin": "jiàngfú",
+   "hanViet": "giáng phúc",
+   "pos": "Danh từ",
+   "vi": "mức giảm",
+   "example": {
+    "hanzi": "降幅较大",
+    "pinyin": "jiàngfú jiào dà",
+    "vi": "mức giảm khá lớn"
+   }
+  },
+  {
+   "hanzi": "成本",
+   "pinyin": "chéngběn",
+   "hanViet": "thành bản",
+   "pos": "Danh từ",
+   "vi": "chi phí, giá thành",
+   "example": {
+    "hanzi": "降低成本",
+    "pinyin": "jiàngdī chéngběn",
+    "vi": "giảm chi phí"
+   }
+  },
+  {
+   "hanzi": "贵方",
+   "pinyin": "guì fāng",
+   "hanViet": "quý phương",
+   "pos": "Đại từ",
+   "vi": "quý bên",
+   "example": {
+    "hanzi": "贵方的要求",
+    "pinyin": "guì fāng de yāoqiú",
+    "vi": "yêu cầu của quý bên"
+   }
+  },
+  {
+   "hanzi": "交货",
+   "pinyin": "jiāohuò",
+   "hanViet": "giao hóa",
+   "pos": "Động từ",
+   "vi": "giao hàng",
+   "example": {
+    "hanzi": "按时交货",
+    "pinyin": "ànshí jiāohuò",
+    "vi": "giao hàng đúng hạn"
+   }
+  },
+  {
+   "hanzi": "预付",
+   "pinyin": "yùfù",
+   "hanViet": "dự phó",
+   "pos": "Động từ",
+   "vi": "trả trước",
+   "example": {
+    "hanzi": "预付定金",
+    "pinyin": "yùfù dìngjīn",
+    "vi": "trả trước tiền cọc"
+   }
+  },
+  {
+   "hanzi": "起草",
+   "pinyin": "qǐcǎo",
+   "hanViet": "khởi thảo",
+   "pos": "Động từ",
+   "vi": "soạn thảo",
+   "example": {
+    "hanzi": "起草文件",
+    "pinyin": "qǐcǎo wénjiàn",
+    "vi": "soạn thảo văn bản"
+   }
+  },
+  {
+   "hanzi": "协议",
+   "pinyin": "xiéyì",
+   "hanViet": "hiệp nghị",
+   "pos": "Danh từ",
+   "vi": "thỏa thuận",
+   "example": {
+    "hanzi": "达成协议",
+    "pinyin": "dáchéng xiéyì",
+    "vi": "đạt thỏa thuận"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Cuối cùng hai bên thống nhất giảm giá bao nhiêu?",
+   "audio": "预付百分之三十没问题。那我们各让一步：降价百分之三，提前十天交货。",
+   "options": [
+    "3%",
+    "5%",
+    "30%"
+   ],
+   "answer": 0,
+   "explain": "降价百分之三."
+  },
+  {
+   "type": "choice",
+   "prompt": "降幅 nghĩa là gì?",
+   "options": [
+    "thỏa thuận",
+    "mức giảm",
+    "trả trước",
+    "giao hàng"
+   ],
+   "answer": 1,
+   "explain": "降幅 (jiàngfú): mức giảm."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "双方各让一",
+   "after": "，终于达成了协议。",
+   "options": [
+    "步",
+    "次",
+    "点"
+   ],
+   "answer": 0,
+   "vi": "Hai bên mỗi bên nhường một bước, cuối cùng đạt được thỏa thuận.",
+   "explain": "各让一步."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "如果贵方增加订单",
+    "我方可以",
+    "提供优惠"
+   ],
+   "vi": "Nếu quý bên tăng đơn hàng, phía chúng tôi có thể ưu đãi.",
+   "explain": "如果贵方……，我方可以……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "贵方",
+     "quý bên"
+    ],
+    [
+     "成本",
+     "chi phí"
+    ],
+    [
+     "交货",
+     "giao hàng"
+    ],
+    [
+     "预付",
+     "trả trước"
+    ]
+   ],
+   "explain": "贵方 quý bên · 成本 chi phí · 交货 giao hàng · 预付 trả trước."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"贵方\" dùng để chỉ ai?",
+   "options": [
+    "Phía đối tác (quý bên)",
+    "Phía mình",
+    "Bên thứ ba"
+   ],
+   "answer": 0,
+   "explain": "贵方 = quý bên."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "起草",
+   "answer": "qǐcǎo",
+   "vi": "soạn thảo",
+   "explain": "起草 đọc là qǐcǎo."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "提前两周有一定困难，但可以考虑提前十天。另外，付款方式能不能改成预付百分之三十？",
+   "pinyin": "Tíqián liǎng zhōu yǒu yídìng kùnnan, dàn kěyǐ kǎolǜ tíqián shí tiān. Lìngwài, fùkuǎn fāngshì néng bu néng gǎi chéng yùfù bǎi fēn zhī sānshí?",
+   "vi": "Sớm hai tuần có chút khó khăn, nhưng có thể cân nhắc sớm mười ngày. Ngoài ra, phương thức thanh toán có thể đổi thành trả trước 30% không?"
+  }
+ ]
+}

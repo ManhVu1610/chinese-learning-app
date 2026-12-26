@@ -113,9 +113,13 @@ export function useAddToReview() {
   const fc = useFlashcard()
   const index = useDictIndex()
   const idsOf = (hanzi: string[]) => hanzi.map((h) => index?.get(h)?.id).filter((x): x is string => Boolean(x))
+  // Chờ cả bộ thẻ nạp xong (nhất là khi đăng nhập, thẻ tải từ Firestore):
+  // nếu thêm sớm (hoặc khi tải thẻ bị lỗi), thẻ đã có sẽ bị coi là mới và mất lịch ôn.
+  const ready = Boolean(index) && !fc.loading && !fc.syncError
   return {
-    ready: Boolean(index),
-    add: (hanzi: string[]) => fc.addIds(idsOf(hanzi)),
+    ready,
+    /** Trả về số thẻ mới được thêm (0 nếu bộ thẻ chưa nạp xong). */
+    add: (hanzi: string[]) => (ready ? fc.addIds(idsOf(hanzi)) : 0),
     has: (h: string) => {
       const id = index?.get(h)?.id
       return id ? fc.hasCard(id) : false
@@ -283,7 +287,7 @@ export function WordPanel({ info, onClose }: { info: WordInfo; onClose: () => vo
         <button
           type="button"
           className={clsx('btn min-h-11 px-3 py-1.5 text-sm', (added || inDeck) && 'bg-sage')}
-          disabled={inDeck && !added}
+          disabled={!review.ready || (inDeck && !added)}
           onClick={() => {
             review.add([info.hanzi])
             setAdded(true)

@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-08",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 8,
+ "title": "Tọa đàm truyền hình",
+ "desc": "Tham gia một chương trình tọa đàm: trả lời người dẫn, tiếp lời khách mời khác, giữ quan điểm lịch sự. Luyện: 恕我直言, 补充一点, 换个角度.",
+ "grammar": "电视访谈",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "欢迎收看《对话》节目。今天我们请到了跨境电商专家阮美玲女士。美玲，您好！",
+   "pinyin": "Huānyíng shōukàn \"Duìhuà\" jiémù. Jīntiān wǒmen qǐng dào le kuàjìng diànshāng zhuānjiā Ruǎn Měilíng nǚshì. Měilíng, nín hǎo!",
+   "vi": "Chào mừng đến với chương trình \"Đối thoại\". Hôm nay chúng tôi mời chuyên gia thương mại điện tử xuyên biên giới, bà Nguyễn Mỹ Linh. Chào chị Mỹ Linh!"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "主持人好，各位观众好，很荣幸做客节目。",
+   "pinyin": "Zhǔchírén hǎo, gèwèi guānzhòng hǎo, hěn róngxìng zuòkè jiémù.",
+   "vi": "Chào người dẫn, chào quý khán giả, rất vinh dự được làm khách chương trình."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "刚才另一位嘉宾认为，直播带货已经走到了尽头。您同意吗？",
+   "pinyin": "Gāngcái lìng yí wèi jiābīn rènwéi, zhíbō dài huò yǐjīng zǒu dào le jìntóu. Nín tóngyì ma?",
+   "vi": "Vừa rồi một vị khách mời khác cho rằng livestream bán hàng đã đi đến hồi kết. Chị có đồng ý không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "恕我直言，我的看法有所不同。行业不是走到尽头，而是进入了洗牌期。",
+   "pinyin": "Shù wǒ zhíyán, wǒ de kànfǎ yǒu suǒ bùtóng. Hángyè bú shì zǒu dào jìntóu, ér shì jìnrù le xǐpái qī.",
+   "vi": "Thứ lỗi tôi nói thẳng, quan điểm của tôi có phần khác. Ngành không phải đi đến hồi kết mà là bước vào giai đoạn sàng lọc."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "\"洗牌期\"怎么理解？",
+   "pinyin": "\"Xǐpái qī\" zěnme lǐjiě?",
+   "vi": "\"Giai đoạn sàng lọc\" nên hiểu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "靠低价和噱头的主播会被淘汰，而真正懂产品、讲诚信的会留下来。",
+   "pinyin": "Kào dījià hé xuétóu de zhǔbō huì bèi táotài, ér zhēnzhèng dǒng chǎnpǐn, jiǎng chéngxìn de huì liú xiàlái.",
+   "vi": "Người livestream dựa vào giá rẻ và chiêu trò sẽ bị đào thải, còn người thực sự hiểu sản phẩm, giữ chữ tín sẽ ở lại."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "那么对越南市场来说呢？",
+   "pinyin": "Nàme duì Yuènán shìchǎng lái shuō ne?",
+   "vi": "Vậy đối với thị trường Việt Nam thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想补充一点：换个角度看，越南的农产品正好可以借助直播走向中国消费者。",
+   "pinyin": "Wǒ xiǎng bǔchōng yì diǎn: huàn gè jiǎodù kàn, Yuènán de nóngchǎnpǐn zhènghǎo kěyǐ jièzhù zhíbō zǒu xiàng Zhōngguó xiāofèizhě.",
+   "vi": "Tôi muốn bổ sung một điểm: nhìn từ góc độ khác, nông sản Việt Nam vừa hay có thể nhờ livestream đến với người tiêu dùng Trung Quốc."
+  }
+ ],
+ "lecture": [
+  "Mở đầu khi làm khách: 很荣幸做客节目.",
+  "Phản bác lịch sự: 恕我直言，我的看法有所不同.",
+  "Dùng 不是……而是…… để chỉnh lại cách nhìn của người khác.",
+  "Tiếp lời: 我想补充一点 / 换个角度看."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thứ lỗi nói thẳng",
+   "formula": "恕我直言，……",
+   "examples": [
+    {
+     "hanzi": "恕我直言，这个方案风险太大。",
+     "pinyin": "Shù wǒ zhíyán, zhège fāng'àn fēngxiǎn tài dà.",
+     "vi": "Thứ lỗi tôi nói thẳng, phương án này rủi ro quá lớn."
+    },
+    {
+     "hanzi": "恕我直言，数据并不支持这个结论。",
+     "pinyin": "Shù wǒ zhíyán, shùjù bìng bù zhīchí zhège jiélùn.",
+     "vi": "Thứ lỗi nói thẳng, số liệu không hề ủng hộ kết luận này."
+    }
+   ]
+  },
+  {
+   "title": "Không phải… mà là…",
+   "formula": "不是A，而是B",
+   "examples": [
+    {
+     "hanzi": "问题不是缺钱，而是缺人才。",
+     "pinyin": "Wèntí bú shì quē qián, ér shì quē réncái.",
+     "vi": "Vấn đề không phải thiếu tiền mà là thiếu nhân tài."
+    },
+    {
+     "hanzi": "这不是结束，而是新的开始。",
+     "pinyin": "Zhè bú shì jiéshù, ér shì xīn de kāishǐ.",
+     "vi": "Đây không phải kết thúc mà là khởi đầu mới."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "做客 = làm khách (chương trình); 洗牌 = xáo bài, ẩn dụ sàng lọc lại thị trường; 噱头 = chiêu trò."
+ ],
+ "vocab": [
+  {
+   "hanzi": "嘉宾",
+   "pinyin": "jiābīn",
+   "hanViet": "gia tân",
+   "pos": "Danh từ",
+   "vi": "khách mời",
+   "example": {
+    "hanzi": "特邀嘉宾",
+    "pinyin": "tèyāo jiābīn",
+    "vi": "khách mời đặc biệt"
+   }
+  },
+  {
+   "hanzi": "做客",
+   "pinyin": "zuòkè",
+   "hanViet": "tố khách",
+   "pos": "Động từ",
+   "vi": "làm khách",
+   "example": {
+    "hanzi": "做客直播间",
+    "pinyin": "zuòkè zhíbōjiān",
+    "vi": "làm khách phòng livestream"
+   }
+  },
+  {
+   "hanzi": "恕我直言",
+   "pinyin": "shù wǒ zhíyán",
+   "hanViet": "thứ ngã trực ngôn",
+   "pos": "Thành ngữ",
+   "vi": "thứ lỗi tôi nói thẳng",
+   "example": {
+    "hanzi": "恕我直言，我不同意",
+    "pinyin": "shù wǒ zhíyán, wǒ bù tóngyì",
+    "vi": "thứ lỗi nói thẳng, tôi không đồng ý"
+   }
+  },
+  {
+   "hanzi": "尽头",
+   "pinyin": "jìntóu",
+   "hanViet": "tận đầu",
+   "pos": "Danh từ",
+   "vi": "tận cùng, hồi kết",
+   "example": {
+    "hanzi": "路的尽头",
+    "pinyin": "lù de jìntóu",
+    "vi": "cuối con đường"
+   }
+  },
+  {
+   "hanzi": "洗牌",
+   "pinyin": "xǐpái",
+   "hanViet": "tẩy bài",
+   "pos": "Động từ",
+   "vi": "xáo bài; sàng lọc lại",
+   "example": {
+    "hanzi": "行业洗牌",
+    "pinyin": "hángyè xǐpái",
+    "vi": "ngành sàng lọc lại"
+   }
+  },
+  {
+   "hanzi": "噱头",
+   "pinyin": "xuétóu",
+   "hanViet": "cược đầu",
+   "pos": "Danh từ",
+   "vi": "chiêu trò",
+   "example": {
+    "hanzi": "制造噱头",
+    "pinyin": "zhìzào xuétóu",
+    "vi": "tạo chiêu trò"
+   }
+  },
+  {
+   "hanzi": "淘汰",
+   "pinyin": "táotài",
+   "hanViet": "đào thải",
+   "pos": "Động từ",
+   "vi": "đào thải",
+   "example": {
+    "hanzi": "被市场淘汰",
+    "pinyin": "bèi shìchǎng táotài",
+    "vi": "bị thị trường đào thải"
+   }
+  },
+  {
+   "hanzi": "借助",
+   "pinyin": "jièzhù",
+   "hanViet": "tá trợ",
+   "pos": "Động từ",
+   "vi": "nhờ vào",
+   "example": {
+    "hanzi": "借助技术",
+    "pinyin": "jièzhù jìshù",
+    "vi": "nhờ vào công nghệ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ai sẽ ở lại trong giai đoạn sàng lọc?",
+   "audio": "靠低价和噱头的主播会被淘汰，而真正懂产品、讲诚信的会留下来。",
+   "options": [
+    "Người hiểu sản phẩm, giữ chữ tín",
+    "Người bán giá rẻ nhất",
+    "Người có nhiều chiêu trò"
+   ],
+   "answer": 0,
+   "explain": "真正懂产品、讲诚信的会留下来."
+  },
+  {
+   "type": "choice",
+   "prompt": "淘汰 nghĩa là gì?",
+   "options": [
+    "chiêu trò",
+    "xáo bài",
+    "nhờ vào",
+    "đào thải"
+   ],
+   "answer": 3,
+   "explain": "淘汰 (táotài): đào thải."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn phản bác khách mời khác một cách lịch sự, nói:",
+   "options": [
+    "恕我直言，我的看法有所不同",
+    "你说得完全不对",
+    "这个问题太简单了"
+   ],
+   "answer": 0,
+   "explain": "Cách phản bác lịch sự."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh xem ngành livestream hiện nay là:",
+   "options": [
+    "Giai đoạn sàng lọc",
+    "Đã đi đến hồi kết",
+    "Đang tăng trưởng không giới hạn"
+   ],
+   "answer": 0,
+   "explain": "进入了洗牌期."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "做客",
+     "làm khách"
+    ],
+    [
+     "洗牌",
+     "xáo bài"
+    ],
+    [
+     "恕我直言",
+     "thứ lỗi tôi nói thẳng"
+    ],
+    [
+     "嘉宾",
+     "khách mời"
+    ]
+   ],
+   "explain": "做客 làm khách · 洗牌 xáo bài · 恕我直言 thứ lỗi tôi nói thẳng · 嘉宾 khách mời."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这不是结束",
+    "而是",
+    "新的开始"
+   ],
+   "vi": "Đây không phải kết thúc mà là khởi đầu mới.",
+   "explain": "不是……而是……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "借助",
+   "answer": "jièzhù",
+   "vi": "nhờ vào",
+   "explain": "借助 đọc là jièzhù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "欢迎收看《对话》节目。今天我们请到了跨境电商专家阮美玲女士。美玲，您好！",
+   "pinyin": "Huānyíng shōukàn \"Duìhuà\" jiémù. Jīntiān wǒmen qǐng dào le kuàjìng diànshāng zhuānjiā Ruǎn Měilíng nǚshì. Měilíng, nín hǎo!",
+   "vi": "Chào mừng đến với chương trình \"Đối thoại\". Hôm nay chúng tôi mời chuyên gia thương mại điện tử xuyên biên giới, bà Nguyễn Mỹ Linh. Chào chị Mỹ Linh!"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "恕我直言，我的看法有所不同。行业不是走到尽头，而是进入了洗牌期。",
+   "pinyin": "Shù wǒ zhíyán, wǒ de kànfǎ yǒu suǒ bùtóng. Hángyè bú shì zǒu dào jìntóu, ér shì jìnrù le xǐpái qī.",
+   "vi": "Thứ lỗi tôi nói thẳng, quan điểm của tôi có phần khác. Ngành không phải đi đến hồi kết mà là bước vào giai đoạn sàng lọc."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我想补充一点：换个角度看，越南的农产品正好可以借助直播走向中国消费者。",
+   "pinyin": "Wǒ xiǎng bǔchōng yì diǎn: huàn gè jiǎodù kàn, Yuènán de nóngchǎnpǐn zhènghǎo kěyǐ jièzhù zhíbō zǒu xiàng Zhōngguó xiāofèizhě.",
+   "vi": "Tôi muốn bổ sung một điểm: nhìn từ góc độ khác, nông sản Việt Nam vừa hay có thể nhờ livestream đến với người tiêu dùng Trung Quốc."
+  }
+ ]
+}

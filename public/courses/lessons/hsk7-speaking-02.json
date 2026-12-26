@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-02",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 2,
+ "title": "Trình bày quan điểm học thuật",
+ "desc": "Cách nêu quan điểm học thuật khi nói: mở đầu, nêu luận điểm, dẫn căn cứ, giới hạn phạm vi. Tránh khẳng định tuyệt đối.",
+ "grammar": "学术观点",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，下周的研讨会你要发言，题目定了吗？",
+   "pinyin": "Měilíng, xià zhōu de yántǎohuì nǐ yào fāyán, tímù dìng le ma?",
+   "vi": "Mỹ Linh, hội thảo tuần sau cậu phát biểu, chốt đề tài chưa?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "定了，是\"社交媒体对青少年语言的影响\"。",
+   "pinyin": "Dìng le, shì \"shèjiāo méitǐ duì qīngshàonián yǔyán de yǐngxiǎng\".",
+   "vi": "Chốt rồi, là \"Ảnh hưởng của mạng xã hội đến ngôn ngữ thanh thiếu niên\"."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "你打算怎么提出你的观点？",
+   "pinyin": "Nǐ dǎsuàn zěnme tíchū nǐ de guāndiǎn?",
+   "vi": "Cậu định nêu quan điểm thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想说：\"社交媒体破坏了年轻人的语言能力。\"",
+   "pinyin": "Wǒ xiǎng shuō: \"Shèjiāo méitǐ pòhuài le niánqīngrén de yǔyán nénglì.\"",
+   "vi": "Mình định nói: \"Mạng xã hội phá hoại năng lực ngôn ngữ của người trẻ.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "学术场合最好别说得太绝对。可以说\"在一定程度上影响了……\"。",
+   "pinyin": "Xuéshù chǎnghé zuìhǎo bié shuō de tài juéduì. Kěyǐ shuō \"zài yídìng chéngdù shang yǐngxiǎng le……\".",
+   "vi": "Ở dịp học thuật tốt nhất đừng nói quá tuyệt đối. Có thể nói \"ở mức độ nhất định đã ảnh hưởng…\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。那我改成：\"本研究认为，社交媒体在一定程度上改变了青少年的表达习惯。\"",
+   "pinyin": "Míngbai le. Nà wǒ gǎi chéng: \"Běn yánjiū rènwéi, shèjiāo méitǐ zài yídìng chéngdù shang gǎibiàn le qīngshàonián de biǎodá xíguàn.\"",
+   "vi": "Hiểu rồi. Vậy mình sửa thành: \"Nghiên cứu này cho rằng mạng xã hội ở mức độ nhất định đã thay đổi thói quen diễn đạt của thanh thiếu niên.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "很好。接着要说明依据，比如你分析了多少条网络评论。",
+   "pinyin": "Hěn hǎo. Jiēzhe yào shuōmíng yījù, bǐrú nǐ fēnxī le duōshao tiáo wǎngluò pínglùn.",
+   "vi": "Rất tốt. Tiếp theo phải nói căn cứ, ví dụ cậu phân tích bao nhiêu bình luận trên mạng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我收集了两千条评论。需要注意的是，样本只来自两个平台。",
+   "pinyin": "Wǒ shōují le liǎngqiān tiáo pínglùn. Xūyào zhùyì de shì, yàngběn zhǐ láizì liǎng ge píngtái.",
+   "vi": "Mình thu thập 2000 bình luận. Cần lưu ý là mẫu chỉ lấy từ hai nền tảng."
+  }
+ ],
+ "lecture": [
+  "Mở đầu: 本研究认为 / 我的观点是 / 本文想探讨的是…….",
+  "Tránh tuyệt đối: 在一定程度上 (ở mức độ nhất định), 可能, 往往, 大多; tránh 完全、一定、所有.",
+  "Nêu căn cứ: 根据……的数据 / 通过分析……，我们发现…….",
+  "Giới hạn phạm vi: 需要注意的是…… / 本研究的局限在于…… (hạn chế của nghiên cứu nằm ở…)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Ở mức độ nhất định",
+   "formula": "A + 在一定程度上 + V + B",
+   "examples": [
+    {
+     "hanzi": "网络在一定程度上改变了人们的阅读习惯。",
+     "pinyin": "Wǎngluò zài yídìng chéngdù shang gǎibiàn le rénmen de yuèdú xíguàn.",
+     "vi": "Internet ở mức độ nhất định đã thay đổi thói quen đọc của con người."
+    },
+    {
+     "hanzi": "这项政策在一定程度上缓解了交通压力。",
+     "pinyin": "Zhè xiàng zhèngcè zài yídìng chéngdù shang huǎnjiě le jiāotōng yālì.",
+     "vi": "Chính sách này ở mức độ nhất định đã giảm áp lực giao thông."
+    }
+   ]
+  },
+  {
+   "title": "Cần lưu ý là",
+   "formula": "需要注意的是，+ mệnh đề",
+   "examples": [
+    {
+     "hanzi": "需要注意的是，这些数据只代表城市地区。",
+     "pinyin": "Xūyào zhùyì de shì, zhèxiē shùjù zhǐ dàibiǎo chéngshì dìqū.",
+     "vi": "Cần lưu ý là các số liệu này chỉ đại diện cho khu vực thành thị."
+    },
+    {
+     "hanzi": "需要注意的是，样本数量还比较少。",
+     "pinyin": "Xūyào zhùyì de shì, yàngběn shùliàng hái bǐjiào shǎo.",
+     "vi": "Cần lưu ý là số lượng mẫu còn khá ít."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "研讨会 = hội thảo; 样本 = mẫu (nghiên cứu); 局限 = hạn chế."
+ ],
+ "vocab": [
+  {
+   "hanzi": "研讨会",
+   "pinyin": "yántǎohuì",
+   "hanViet": "nghiên thảo hội",
+   "pos": "Danh từ",
+   "vi": "hội thảo",
+   "example": {
+    "hanzi": "学术研讨会",
+    "pinyin": "xuéshù yántǎohuì",
+    "vi": "hội thảo học thuật"
+   }
+  },
+  {
+   "hanzi": "发言",
+   "pinyin": "fāyán",
+   "hanViet": "phát ngôn",
+   "pos": "Động từ",
+   "vi": "phát biểu",
+   "example": {
+    "hanzi": "上台发言",
+    "pinyin": "shàngtái fāyán",
+    "vi": "lên phát biểu"
+   }
+  },
+  {
+   "hanzi": "社交媒体",
+   "pinyin": "shèjiāo méitǐ",
+   "hanViet": "xã giao môi thể",
+   "pos": "Danh từ",
+   "vi": "mạng xã hội",
+   "example": {
+    "hanzi": "使用社交媒体",
+    "pinyin": "shǐyòng shèjiāo méitǐ",
+    "vi": "dùng mạng xã hội"
+   }
+  },
+  {
+   "hanzi": "绝对",
+   "pinyin": "juéduì",
+   "hanViet": "tuyệt đối",
+   "pos": "Tính từ",
+   "vi": "tuyệt đối",
+   "example": {
+    "hanzi": "说得太绝对",
+    "pinyin": "shuō de tài juéduì",
+    "vi": "nói quá tuyệt đối"
+   }
+  },
+  {
+   "hanzi": "程度",
+   "pinyin": "chéngdù",
+   "hanViet": "trình độ",
+   "pos": "Danh từ",
+   "vi": "mức độ",
+   "example": {
+    "hanzi": "一定程度",
+    "pinyin": "yídìng chéngdù",
+    "vi": "mức độ nhất định"
+   }
+  },
+  {
+   "hanzi": "依据",
+   "pinyin": "yījù",
+   "hanViet": "y cứ",
+   "pos": "Danh từ",
+   "vi": "căn cứ",
+   "example": {
+    "hanzi": "科学依据",
+    "pinyin": "kēxué yījù",
+    "vi": "căn cứ khoa học"
+   }
+  },
+  {
+   "hanzi": "样本",
+   "pinyin": "yàngběn",
+   "hanViet": "dạng bản",
+   "pos": "Danh từ",
+   "vi": "mẫu",
+   "example": {
+    "hanzi": "样本数量",
+    "pinyin": "yàngběn shùliàng",
+    "vi": "số lượng mẫu"
+   }
+  },
+  {
+   "hanzi": "局限",
+   "pinyin": "júxiàn",
+   "hanViet": "cục hạn",
+   "pos": "Danh từ",
+   "vi": "hạn chế",
+   "example": {
+    "hanzi": "研究局限",
+    "pinyin": "yánjiū júxiàn",
+    "vi": "hạn chế nghiên cứu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh thu thập bao nhiêu bình luận?",
+   "audio": "我收集了两千条评论。",
+   "options": [
+    "200",
+    "2000",
+    "20000"
+   ],
+   "answer": 1,
+   "explain": "两千条 = 2000."
+  },
+  {
+   "type": "choice",
+   "prompt": "社交媒体 nghĩa là gì?",
+   "options": [
+    "mạng xã hội",
+    "hạn chế",
+    "căn cứ",
+    "mẫu"
+   ],
+   "answer": 0,
+   "explain": "社交媒体 (shèjiāo méitǐ): mạng xã hội."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào phù hợp ngữ cảnh học thuật hơn?",
+   "options": [
+    "社交媒体在一定程度上改变了表达习惯。",
+    "社交媒体完全毁了年轻人。",
+    "大家都知道社交媒体不好。"
+   ],
+   "answer": 0,
+   "explain": "Tránh khẳng định tuyệt đối."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Vương Đào, sau khi nêu quan điểm cần làm gì?",
+   "options": [
+    "Nói căn cứ",
+    "Kể chuyện cười",
+    "Kết thúc ngay"
+   ],
+   "answer": 0,
+   "explain": "接着要说明依据."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "依据",
+     "căn cứ"
+    ],
+    [
+     "社交媒体",
+     "mạng xã hội"
+    ],
+    [
+     "绝对",
+     "tuyệt đối"
+    ],
+    [
+     "发言",
+     "phát biểu"
+    ]
+   ],
+   "explain": "依据 căn cứ · 社交媒体 mạng xã hội · 绝对 tuyệt đối · 发言 phát biểu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "需要注意的是",
+    "样本",
+    "只来自",
+    "两个平台"
+   ],
+   "vi": "Cần lưu ý là mẫu chỉ lấy từ hai nền tảng.",
+   "explain": "需要注意的是 + mệnh đề."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "研讨会",
+   "answer": "yántǎohuì",
+   "vi": "hội thảo",
+   "explain": "研讨会 đọc là yántǎohuì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "学术场合最好别说得太绝对。可以说\"在一定程度上影响了……\"。",
+   "pinyin": "Xuéshù chǎnghé zuìhǎo bié shuō de tài juéduì. Kěyǐ shuō \"zài yídìng chéngdù shang yǐngxiǎng le……\".",
+   "vi": "Ở dịp học thuật tốt nhất đừng nói quá tuyệt đối. Có thể nói \"ở mức độ nhất định đã ảnh hưởng…\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "明白了。那我改成：\"本研究认为，社交媒体在一定程度上改变了青少年的表达习惯。\"",
+   "pinyin": "Míngbai le. Nà wǒ gǎi chéng: \"Běn yánjiū rènwéi, shèjiāo méitǐ zài yídìng chéngdù shang gǎibiàn le qīngshàonián de biǎodá xíguàn.\"",
+   "vi": "Hiểu rồi. Vậy mình sửa thành: \"Nghiên cứu này cho rằng mạng xã hội ở mức độ nhất định đã thay đổi thói quen diễn đạt của thanh thiếu niên.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我收集了两千条评论。需要注意的是，样本只来自两个平台。",
+   "pinyin": "Wǒ shōují le liǎngqiān tiáo pínglùn. Xūyào zhùyì de shì, yàngběn zhǐ láizì liǎng ge píngtái.",
+   "vi": "Mình thu thập 2000 bình luận. Cần lưu ý là mẫu chỉ lấy từ hai nền tảng."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-14",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 14,
+ "title": "Nghị luận: đề tài biện chứng",
+ "desc": "Luyện viết nghị luận cho đề biện chứng (như \"cạnh tranh và hợp tác\"): không chọn một bên tuyệt đối, mà phân tích mối quan hệ hai mặt và điều kiện.",
+ "grammar": "辩证立论",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这次的题目是\"竞争与合作\"。很多考生一上来就写\"竞争比合作更重要\"或者反过来。",
+   "pinyin": "Zhè cì de tímù shì \"jìngzhēng yǔ hézuò\". Hěn duō kǎoshēng yí shànglái jiù xiě \"jìngzhēng bǐ hézuò gèng zhòngyào\" huòzhě fǎn guòlái.",
+   "vi": "Đề lần này là \"Cạnh tranh và hợp tác\". Nhiều thí sinh vừa vào đã viết \"cạnh tranh quan trọng hơn hợp tác\" hoặc ngược lại."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样写有什么问题吗？立场不是很鲜明吗？",
+   "pinyin": "Zhèyàng xiě yǒu shénme wèntí ma? Lìchǎng bú shì hěn xiānmíng ma?",
+   "vi": "Viết như vậy có vấn đề gì ạ? Lập trường chẳng phải rất rõ sao?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "鲜明但片面。这类题目本身就暗含辩证关系，九级考生应该看到二者相互依存、相互转化。",
+   "pinyin": "Xiānmíng dàn piànmiàn. Zhè lèi tímù běnshēn jiù ànhán biànzhèng guānxì, jiǔ jí kǎoshēng yīnggāi kàndào èr zhě xiānghù yīcún, xiānghù zhuǎnhuà.",
+   "vi": "Rõ nhưng phiến diện. Loại đề này bản thân đã ngầm chứa quan hệ biện chứng, thí sinh cấp 9 nên thấy hai mặt nương tựa nhau, chuyển hóa lẫn nhau."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我可以这样立论：\"竞争激发活力，合作汇聚力量；良性的竞争离不开合作的规则，有效的合作也需要竞争的动力。\"",
+   "pinyin": "Wǒ kěyǐ zhèyàng lìlùn: \"Jìngzhēng jīfā huólì, hézuò huìjù lìliàng; liángxìng de jìngzhēng lí bu kāi hézuò de guīzé, yǒuxiào de hézuò yě xūyào jìngzhēng de dònglì.\"",
+   "vi": "Em có thể lập luận thế này: \"Cạnh tranh khơi dậy sức sống, hợp tác hội tụ sức mạnh; cạnh tranh lành mạnh không thể thiếu luật chơi của hợp tác, hợp tác hiệu quả cũng cần động lực của cạnh tranh.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很有层次！但辩证不等于和稀泥，最后仍要落到一个明确的主张上，比如\"在竞争中合作，在合作中竞争\"。",
+   "pinyin": "Hěn yǒu céngcì! Dàn biànzhèng bù děngyú huò xīní, zuìhòu réng yào luòdào yí gè míngquè de zhǔzhāng shang, bǐrú \"zài jìngzhēng zhōng hézuò, zài hézuò zhōng jìngzhēng\".",
+   "vi": "Rất có tầng lớp! Nhưng biện chứng không bằng ba phải, cuối cùng vẫn phải đi đến một chủ trương rõ ràng, như \"hợp tác trong cạnh tranh, cạnh tranh trong hợp tác\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了，既要全面，又要有态度。",
+   "pinyin": "Míngbai le, jì yào quánmiàn, yòu yào yǒu tàidu.",
+   "vi": "Em hiểu rồi, vừa phải toàn diện, vừa phải có thái độ."
+  }
+ ],
+ "lecture": [
+  "Đề biện chứng (A与B): tránh chọn một bên tuyệt đối → phiến diện.",
+  "Thấy hai mặt nương tựa (依存) và chuyển hóa (转化).",
+  "Biện chứng ≠ ba phải (和稀泥): vẫn cần chủ trương rõ.",
+  "Mẫu kết: 在竞争中合作，在合作中竞争."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không thể thiếu",
+   "formula": "离不开 + N",
+   "examples": [
+    {
+     "hanzi": "经济发展离不开科技创新。",
+     "pinyin": "Jīngjì fāzhǎn lí bu kāi kējì chuàngxīn.",
+     "vi": "Phát triển kinh tế không thể thiếu đổi mới khoa học công nghệ."
+    }
+   ]
+  },
+  {
+   "title": "A trong B, B trong A",
+   "formula": "在A中B，在B中A",
+   "examples": [
+    {
+     "hanzi": "在学习中实践，在实践中学习。",
+     "pinyin": "Zài xuéxí zhōng shíjiàn, zài shíjiàn zhōng xuéxí.",
+     "vi": "Thực hành trong học tập, học tập trong thực hành."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "辩证 = biện chứng; 片面 = phiến diện; 依存 = nương tựa; 和稀泥 = ba phải, hòa cả làng; 良性 = lành mạnh."
+ ],
+ "vocab": [
+  {
+   "hanzi": "辩证",
+   "pinyin": "biànzhèng",
+   "hanViet": "biện chứng",
+   "pos": "Tính từ",
+   "vi": "biện chứng",
+   "example": {
+    "hanzi": "辩证地看问题",
+    "pinyin": "biànzhèng de kàn wèntí",
+    "vi": "nhìn vấn đề biện chứng"
+   }
+  },
+  {
+   "hanzi": "片面",
+   "pinyin": "piànmiàn",
+   "hanViet": "phiến diện",
+   "pos": "Tính từ",
+   "vi": "phiến diện",
+   "example": {
+    "hanzi": "观点片面",
+    "pinyin": "guāndiǎn piànmiàn",
+    "vi": "quan điểm phiến diện"
+   }
+  },
+  {
+   "hanzi": "暗含",
+   "pinyin": "ànhán",
+   "hanViet": "ám hàm",
+   "pos": "Động từ",
+   "vi": "ngầm chứa",
+   "example": {
+    "hanzi": "暗含讽刺",
+    "pinyin": "ànhán fěngcì",
+    "vi": "ngầm chứa châm biếm"
+   }
+  },
+  {
+   "hanzi": "依存",
+   "pinyin": "yīcún",
+   "hanViet": "y tồn",
+   "pos": "Động từ",
+   "vi": "nương tựa nhau",
+   "example": {
+    "hanzi": "相互依存",
+    "pinyin": "xiānghù yīcún",
+    "vi": "phụ thuộc lẫn nhau"
+   }
+  },
+  {
+   "hanzi": "激发",
+   "pinyin": "jīfā",
+   "hanViet": "kích phát",
+   "pos": "Động từ",
+   "vi": "khơi dậy",
+   "example": {
+    "hanzi": "激发潜能",
+    "pinyin": "jīfā qiánnéng",
+    "vi": "khơi dậy tiềm năng"
+   }
+  },
+  {
+   "hanzi": "汇聚",
+   "pinyin": "huìjù",
+   "hanViet": "hối tụ",
+   "pos": "Động từ",
+   "vi": "hội tụ",
+   "example": {
+    "hanzi": "汇聚人才",
+    "pinyin": "huìjù réncái",
+    "vi": "hội tụ nhân tài"
+   }
+  },
+  {
+   "hanzi": "良性",
+   "pinyin": "liángxìng",
+   "hanViet": "lương tính",
+   "pos": "Tính từ",
+   "vi": "lành mạnh, tích cực",
+   "example": {
+    "hanzi": "良性竞争",
+    "pinyin": "liángxìng jìngzhēng",
+    "vi": "cạnh tranh lành mạnh"
+   }
+  },
+  {
+   "hanzi": "和稀泥",
+   "pinyin": "huò xīní",
+   "hanViet": "hòa hy nê",
+   "pos": "Thành ngữ",
+   "vi": "ba phải, hòa cả làng",
+   "example": {
+    "hanzi": "不要和稀泥",
+    "pinyin": "búyào huò xīní",
+    "vi": "đừng ba phải"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "和稀泥 nghĩa là gì?",
+   "options": [
+    "ba phải",
+    "ngầm chứa",
+    "phiến diện",
+    "khơi dậy"
+   ],
+   "answer": 0,
+   "explain": "和稀泥 (huò xīní): ba phải, hòa cả làng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao viết \"cạnh tranh quan trọng hơn hợp tác\" bị cho là chưa tốt?",
+   "options": [
+    "Rõ nhưng phiến diện",
+    "Sai đề",
+    "Quá dài"
+   ],
+   "answer": 0,
+   "explain": "鲜明但片面."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Biện chứng không bằng ba phải\" nghĩa là:",
+   "options": [
+    "Vẫn phải có chủ trương rõ ràng",
+    "Không được nêu quan điểm",
+    "Phải chọn một bên"
+   ],
+   "answer": 0,
+   "explain": "最后仍要落到一个明确的主张上."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "暗含",
+     "ngầm chứa"
+    ],
+    [
+     "片面",
+     "phiến diện"
+    ],
+    [
+     "汇聚",
+     "hội tụ"
+    ],
+    [
+     "辩证",
+     "biện chứng"
+    ]
+   ],
+   "explain": "暗含 ngầm chứa · 片面 phiến diện · 汇聚 hội tụ · 辩证 biện chứng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Quan hệ giữa cạnh tranh và hợp tác trong bài là:",
+   "options": [
+    "Nương tựa và chuyển hóa lẫn nhau",
+    "Hoàn toàn đối lập",
+    "Không liên quan"
+   ],
+   "answer": 0,
+   "explain": "二者相互依存、相互转化."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "经济发展",
+   "after": "科技创新。",
+   "options": [
+    "离不开",
+    "分不清",
+    "看不起"
+   ],
+   "answer": 0,
+   "vi": "Phát triển kinh tế không thể thiếu đổi mới khoa học công nghệ.",
+   "explain": "离不开 = không thể thiếu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "在学习中实践",
+    "在实践中",
+    "学习"
+   ],
+   "vi": "Thực hành trong học tập, học tập trong thực hành.",
+   "explain": "在A中B，在B中A."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "依存",
+   "answer": "yīcún",
+   "vi": "nương tựa nhau",
+   "explain": "依存 đọc là yīcún."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "暗含",
+   "answer": "ànhán",
+   "vi": "ngầm chứa",
+   "explain": "暗含 đọc là ànhán."
+  }
+ ]
+}

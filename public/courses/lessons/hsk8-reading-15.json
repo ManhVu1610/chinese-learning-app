@@ -1,0 +1,309 @@
+{
+ "id": "hsk8-reading-15",
+ "course": "hsk8",
+ "module": "reading",
+ "number": 15,
+ "title": "Chuyên đề: y học và sức khỏe cộng đồng",
+ "desc": "Đọc bài chuyên đề về bệnh mạn tính và y tế dự phòng: số liệu, nguyên nhân lối sống, vai trò cộng đồng, chính sách.",
+ "grammar": "公共卫生",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "随着生活水平的提高，高血压、糖尿病等慢性病正成为威胁居民健康的“头号杀手”。",
+   "pinyin": "Suízhe shēnghuó shuǐpíng de tígāo, gāoxuèyā, tángniàobìng děng mànxìngbìng zhèng chéngwéi wēixié jūmín jiànkāng de \"tóuhào shāshǒu\".",
+   "vi": "Cùng với mức sống nâng cao, các bệnh mạn tính như cao huyết áp, tiểu đường đang trở thành \"sát thủ số một\" đe dọa sức khỏe cư dân."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "据卫生部门统计，慢性病导致的死亡已占总死亡人数的八成以上。",
+   "pinyin": "Jù wèishēng bùmén tǒngjì, mànxìngbìng dǎozhì de sǐwáng yǐ zhàn zǒng sǐwáng rénshù de bā chéng yǐshàng.",
+   "vi": "Theo thống kê của ngành y tế, tử vong do bệnh mạn tính đã chiếm hơn 80% tổng số ca tử vong."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "医学研究普遍认为，不合理的饮食、缺乏运动和吸烟饮酒是主要诱因。",
+   "pinyin": "Yīxué yánjiū pǔbiàn rènwéi, bù hélǐ de yǐnshí, quēfá yùndòng hé xīyān yǐnjiǔ shì zhǔyào yòuyīn.",
+   "vi": "Nghiên cứu y học phổ biến cho rằng, ăn uống không hợp lý, thiếu vận động và hút thuốc uống rượu là nguyên nhân dẫn phát chính."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "与急性传染病不同，慢性病起病隐匿，往往在发现时已错过最佳治疗时机。",
+   "pinyin": "Yǔ jíxìng chuánrǎnbìng bù tóng, mànxìngbìng qǐ bìng yǐnnì, wǎngwǎng zài fāxiàn shí yǐ cuòguò zuìjiā zhìliáo shíjī.",
+   "vi": "Khác với bệnh truyền nhiễm cấp tính, bệnh mạn tính khởi phát âm thầm, thường khi phát hiện đã lỡ thời cơ điều trị tốt nhất."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "因此，公共卫生的重心正从“以治病为中心”向“以健康为中心”转变。",
+   "pinyin": "Yīncǐ, gōnggòng wèishēng de zhòngxīn zhèng cóng \"yǐ zhì bìng wéi zhōngxīn\" xiàng \"yǐ jiànkāng wéi zhōngxīn\" zhuǎnbiàn.",
+   "vi": "Vì vậy, trọng tâm y tế công cộng đang chuyển từ \"lấy chữa bệnh làm trung tâm\" sang \"lấy sức khỏe làm trung tâm\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "社区卫生服务站定期为居民免费测量血压、建立健康档案，在早筛早诊中发挥了重要作用。",
+   "pinyin": "Shèqū wèishēng fúwùzhàn dìngqī wèi jūmín miǎnfèi cèliáng xuèyā, jiànlì jiànkāng dàng'àn, zài zǎo shāi zǎo zhěn zhōng fāhuī le zhòngyào zuòyòng.",
+   "vi": "Trạm y tế cộng đồng định kỳ đo huyết áp miễn phí cho dân, lập hồ sơ sức khỏe, phát huy vai trò quan trọng trong sàng lọc và chẩn đoán sớm."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "俗话说“上医治未病”，预防的成本远低于治疗的成本。",
+   "pinyin": "Súhuà shuō \"shàng yī zhì wèi bìng\", yùfáng de chéngběn yuǎn dī yú zhìliáo de chéngběn.",
+   "vi": "Tục ngữ nói \"thầy thuốc giỏi chữa bệnh khi chưa phát\", chi phí phòng ngừa thấp hơn nhiều so với điều trị."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "每个人都是自己健康的第一责任人，养成良好的生活习惯，才是最好的“良药”。",
+   "pinyin": "Měi gè rén dōu shì zìjǐ jiànkāng de dì yī zérènrén, yǎngchéng liánghǎo de shēnghuó xíguàn, cái shì zuì hǎo de \"liángyào\".",
+   "vi": "Mỗi người là người chịu trách nhiệm đầu tiên cho sức khỏe của mình, tạo thói quen sinh hoạt tốt mới là \"liều thuốc quý\" nhất."
+  }
+ ],
+ "lecture": [
+  "Vấn đề – số liệu: 正成为……的“头号杀手” / 已占……的八成以上.",
+  "Nguyên nhân: 普遍认为……是主要诱因.",
+  "So sánh – chuyển hướng: 与……不同 / 从“以……为中心”向“以……为中心”转变.",
+  "Giải pháp – kết: vai trò cộng đồng; dẫn tục ngữ 上医治未病; 每个人都是……的第一责任人."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chuyển từ… sang…",
+   "formula": "从 + A + 向 + B + 转变",
+   "examples": [
+    {
+     "hanzi": "经济正从高速增长向高质量发展转变。",
+     "pinyin": "Jīngjì zhèng cóng gāosù zēngzhǎng xiàng gāo zhìliàng fāzhǎn zhuǎnbiàn.",
+     "vi": "Kinh tế đang chuyển từ tăng trưởng tốc độ cao sang phát triển chất lượng cao."
+    },
+    {
+     "hanzi": "教育从应试向素质转变。",
+     "pinyin": "Jiàoyù cóng yìngshì xiàng sùzhì zhuǎnbiàn.",
+     "vi": "Giáo dục chuyển từ học để thi sang phát triển năng lực."
+    }
+   ]
+  },
+  {
+   "title": "Phát huy vai trò",
+   "formula": "在 + lĩnh vực + 中发挥(了)……作用",
+   "examples": [
+    {
+     "hanzi": "志愿者在救灾中发挥了重要作用。",
+     "pinyin": "Zhìyuànzhě zài jiùzāi zhōng fāhuī le zhòngyào zuòyòng.",
+     "vi": "Tình nguyện viên phát huy vai trò quan trọng trong cứu trợ thiên tai."
+    },
+    {
+     "hanzi": "媒体在监督中发挥着积极作用。",
+     "pinyin": "Méitǐ zài jiāndū zhōng fāhuī zhe jījí zuòyòng.",
+     "vi": "Truyền thông phát huy vai trò tích cực trong giám sát."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "慢性病 = bệnh mạn tính; 诱因 = nguyên nhân dẫn phát; 隐匿 = âm thầm; 早筛早诊 = sàng lọc và chẩn đoán sớm; 上医治未病 = thầy thuốc giỏi chữa bệnh khi chưa phát."
+ ],
+ "vocab": [
+  {
+   "hanzi": "慢性病",
+   "pinyin": "mànxìngbìng",
+   "hanViet": "mạn tính bệnh",
+   "pos": "Danh từ",
+   "vi": "bệnh mạn tính",
+   "example": {
+    "hanzi": "预防慢性病",
+    "pinyin": "yùfáng mànxìngbìng",
+    "vi": "phòng bệnh mạn tính"
+   }
+  },
+  {
+   "hanzi": "威胁",
+   "pinyin": "wēixié",
+   "hanViet": "uy hiếp",
+   "pos": "Động từ",
+   "vi": "đe dọa",
+   "example": {
+    "hanzi": "威胁健康",
+    "pinyin": "wēixié jiànkāng",
+    "vi": "đe dọa sức khỏe"
+   }
+  },
+  {
+   "hanzi": "诱因",
+   "pinyin": "yòuyīn",
+   "hanViet": "dụ nhân",
+   "pos": "Danh từ",
+   "vi": "nguyên nhân dẫn phát",
+   "example": {
+    "hanzi": "主要诱因",
+    "pinyin": "zhǔyào yòuyīn",
+    "vi": "nguyên nhân dẫn phát chính"
+   }
+  },
+  {
+   "hanzi": "隐匿",
+   "pinyin": "yǐnnì",
+   "hanViet": "ẩn nặc",
+   "pos": "Tính từ",
+   "vi": "âm thầm, ẩn giấu",
+   "example": {
+    "hanzi": "症状隐匿",
+    "pinyin": "zhèngzhuàng yǐnnì",
+    "vi": "triệu chứng âm thầm"
+   }
+  },
+  {
+   "hanzi": "时机",
+   "pinyin": "shíjī",
+   "hanViet": "thời cơ",
+   "pos": "Danh từ",
+   "vi": "thời cơ",
+   "example": {
+    "hanzi": "错过时机",
+    "pinyin": "cuòguò shíjī",
+    "vi": "lỡ thời cơ"
+   }
+  },
+  {
+   "hanzi": "重心",
+   "pinyin": "zhòngxīn",
+   "hanViet": "trọng tâm",
+   "pos": "Danh từ",
+   "vi": "trọng tâm",
+   "example": {
+    "hanzi": "工作重心",
+    "pinyin": "gōngzuò zhòngxīn",
+    "vi": "trọng tâm công việc"
+   }
+  },
+  {
+   "hanzi": "档案",
+   "pinyin": "dàng'àn",
+   "hanViet": "đáng án",
+   "pos": "Danh từ",
+   "vi": "hồ sơ",
+   "example": {
+    "hanzi": "健康档案",
+    "pinyin": "jiànkāng dàng'àn",
+    "vi": "hồ sơ sức khỏe"
+   }
+  },
+  {
+   "hanzi": "良药",
+   "pinyin": "liángyào",
+   "hanViet": "lương dược",
+   "pos": "Danh từ",
+   "vi": "thuốc quý",
+   "example": {
+    "hanzi": "良药苦口",
+    "pinyin": "liángyào kǔ kǒu",
+    "vi": "thuốc đắng dã tật"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "隐匿 nghĩa là gì?",
+   "options": [
+    "âm thầm",
+    "thuốc quý",
+    "hồ sơ",
+    "bệnh mạn tính"
+   ],
+   "answer": 0,
+   "explain": "隐匿 (yǐnnì): âm thầm, ẩn giấu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tử vong do bệnh mạn tính chiếm bao nhiêu?",
+   "options": [
+    "Hơn 80%",
+    "Khoảng 30%",
+    "Khoảng 50%"
+   ],
+   "answer": 0,
+   "explain": "已占总死亡人数的八成以上."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"上医治未病\" muốn nói điều gì?",
+   "options": [
+    "Phòng bệnh quan trọng hơn chữa bệnh",
+    "Bác sĩ giỏi chỉ chữa bệnh nặng",
+    "Không cần đi khám"
+   ],
+   "answer": 0,
+   "explain": "预防的成本远低于治疗的成本."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "档案",
+     "hồ sơ"
+    ],
+    [
+     "诱因",
+     "nguyên nhân dẫn phát"
+    ],
+    [
+     "重心",
+     "trọng tâm"
+    ],
+    [
+     "慢性病",
+     "bệnh mạn tính"
+    ]
+   ],
+   "explain": "档案 hồ sơ · 诱因 nguyên nhân dẫn phát · 重心 trọng tâm · 慢性病 bệnh mạn tính."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "志愿者在救灾中",
+   "after": "了重要作用。",
+   "options": [
+    "发挥",
+    "发展",
+    "发现"
+   ],
+   "answer": 0,
+   "vi": "Tình nguyện viên phát huy vai trò quan trọng trong cứu trợ thiên tai.",
+   "explain": "发挥作用."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "预防的成本",
+    "远低于",
+    "治疗的",
+    "成本"
+   ],
+   "vi": "Chi phí phòng ngừa thấp hơn nhiều so với điều trị.",
+   "explain": "远低于."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "时机",
+   "answer": "shíjī",
+   "vi": "thời cơ",
+   "explain": "时机 đọc là shíjī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "社区卫生服务站定期为居民免费测量血压、建立健康档案，在早筛早诊中发挥了重要作用。",
+   "pinyin": "Shèqū wèishēng fúwùzhàn dìngqī wèi jūmín miǎnfèi cèliáng xuèyā, jiànlì jiànkāng dàng'àn, zài zǎo shāi zǎo zhěn zhōng fāhuī le zhòngyào zuòyòng.",
+   "vi": "Trạm y tế cộng đồng định kỳ đo huyết áp miễn phí cho dân, lập hồ sơ sức khỏe, phát huy vai trò quan trọng trong sàng lọc và chẩn đoán sớm."
+  }
+ ]
+}

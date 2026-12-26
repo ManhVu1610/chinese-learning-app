@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-05",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 5,
+ "title": "Câu dài và câu phức tầng",
+ "desc": "Luyện viết câu dài nhiều tầng ý mà vẫn rõ ràng: dùng định ngữ dài, cụm giới từ và liên từ để gói nhiều thông tin, tránh câu rối.",
+ "grammar": "复杂句式",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "九级作文需要一定数量的长句，来表达复杂的逻辑关系。但长句最怕的是什么？",
+   "pinyin": "Jiǔ jí zuòwén xūyào yídìng shùliàng de chángjù, lái biǎodá fùzá de luóji guānxì. Dàn chángjù zuì pà de shì shénme?",
+   "vi": "Bài viết cấp 9 cần một số câu dài để diễn đạt quan hệ logic phức tạp. Nhưng câu dài sợ nhất là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最怕读者读到一半就迷路了，不知道主语是谁、重点在哪儿。",
+   "pinyin": "Zuì pà dúzhě dú dào yíbàn jiù mílù le, bù zhīdào zhǔyǔ shì shéi, zhòngdiǎn zài nǎr.",
+   "vi": "Sợ nhất là người đọc đọc đến giữa chừng thì lạc, không biết chủ ngữ là ai, trọng điểm ở đâu."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。所以写长句要先搭好主干，再一层层添加修饰。比如主干是\"政府出台了政策\"。",
+   "pinyin": "Duì. Suǒyǐ xiě chángjù yào xiān dāhǎo zhǔgàn, zài yì céngcéng tiānjiā xiūshì. Bǐrú zhǔgàn shì \"zhèngfǔ chūtái le zhèngcè\".",
+   "vi": "Đúng. Nên viết câu dài phải dựng thân câu trước, rồi thêm bổ nghĩa từng lớp. Ví dụ thân câu là \"chính phủ ban hành chính sách\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "加上背景和内容，可以写成\"为应对日益严峻的人口老龄化问题，政府于去年出台了一项鼓励生育的综合性政策\"。",
+   "pinyin": "Jiā shàng bèijǐng hé nèiróng, kěyǐ xiěchéng \"wèi yìngduì rìyì yánjùn de rénkǒu lǎolínghuà wèntí, zhèngfǔ yú qùnián chūtái le yí xiàng gǔlì shēngyù de zōnghéxìng zhèngcè\".",
+   "vi": "Thêm bối cảnh và nội dung, có thể viết \"Để ứng phó vấn đề già hóa dân số ngày càng nghiêm trọng, năm ngoái chính phủ đã ban hành một chính sách tổng hợp khuyến khích sinh đẻ\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "写得好！背景放在句首，定语放在宾语前，主干清清楚楚。",
+   "pinyin": "Xiě de hǎo! Bèijǐng fàng zài jù shǒu, dìngyǔ fàng zài bīnyǔ qián, zhǔgàn qīngqīngchǔchǔ.",
+   "vi": "Viết hay lắm! Bối cảnh đặt đầu câu, định ngữ đặt trước tân ngữ, thân câu rõ ràng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "不过我也会注意长短句搭配，一段里不能全是长句，否则读者会累。",
+   "pinyin": "Búguò wǒ yě huì zhùyì chángduǎnjù dāpèi, yí duàn li bù néng quán shì chángjù, fǒuzé dúzhě huì lèi.",
+   "vi": "Nhưng em cũng sẽ chú ý phối hợp câu dài ngắn, một đoạn không thể toàn câu dài, nếu không người đọc sẽ mệt."
+  }
+ ],
+ "lecture": [
+  "Câu dài: dựng thân câu (主干) trước, thêm bổ nghĩa từng lớp.",
+  "Bối cảnh, mục đích (为……) đặt đầu câu.",
+  "Định ngữ dài đặt trước tân ngữ: 一项鼓励生育的综合性政策.",
+  "Xen câu dài và câu ngắn để giữ nhịp."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Để ứng phó",
+   "formula": "为应对 + N，……",
+   "examples": [
+    {
+     "hanzi": "为应对气候变化，各国加强了合作。",
+     "pinyin": "Wèi yìngduì qìhòu biànhuà, gè guó jiāqiáng le hézuò.",
+     "vi": "Để ứng phó biến đổi khí hậu, các nước tăng cường hợp tác."
+    }
+   ]
+  },
+  {
+   "title": "Vào (thời gian) – văn viết",
+   "formula": "于 + thời gian + V",
+   "examples": [
+    {
+     "hanzi": "该项目于二〇二五年正式启动。",
+     "pinyin": "Gāi xiàngmù yú èr líng èr wǔ nián zhèngshì qǐdòng.",
+     "vi": "Dự án này chính thức khởi động vào năm 2025."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "长句 = câu dài; 主干 = thân câu; 修饰 = bổ nghĩa; 定语 = định ngữ; 长短句搭配 = phối hợp câu dài ngắn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "迷路",
+   "pinyin": "mílù",
+   "hanViet": "mê lộ",
+   "pos": "Động từ",
+   "vi": "lạc đường",
+   "example": {
+    "hanzi": "读者迷路",
+    "pinyin": "dúzhě mílù",
+    "vi": "người đọc bị lạc"
+   }
+  },
+  {
+   "hanzi": "主干",
+   "pinyin": "zhǔgàn",
+   "hanViet": "chủ cán",
+   "pos": "Danh từ",
+   "vi": "thân chính",
+   "example": {
+    "hanzi": "搭好主干",
+    "pinyin": "dāhǎo zhǔgàn",
+    "vi": "dựng thân câu"
+   }
+  },
+  {
+   "hanzi": "修饰",
+   "pinyin": "xiūshì",
+   "hanViet": "tu sức",
+   "pos": "Động từ",
+   "vi": "bổ nghĩa, tô điểm",
+   "example": {
+    "hanzi": "修饰成分",
+    "pinyin": "xiūshì chéngfèn",
+    "vi": "thành phần bổ nghĩa"
+   }
+  },
+  {
+   "hanzi": "出台",
+   "pinyin": "chūtái",
+   "hanViet": "xuất đài",
+   "pos": "Động từ",
+   "vi": "ban hành",
+   "example": {
+    "hanzi": "出台政策",
+    "pinyin": "chūtái zhèngcè",
+    "vi": "ban hành chính sách"
+   }
+  },
+  {
+   "hanzi": "严峻",
+   "pinyin": "yánjùn",
+   "hanViet": "nghiêm tuấn",
+   "pos": "Tính từ",
+   "vi": "nghiêm trọng, gay gắt",
+   "example": {
+    "hanzi": "形势严峻",
+    "pinyin": "xíngshì yánjùn",
+    "vi": "tình hình nghiêm trọng"
+   }
+  },
+  {
+   "hanzi": "老龄化",
+   "pinyin": "lǎolínghuà",
+   "hanViet": "lão linh hóa",
+   "pos": "Danh từ",
+   "vi": "già hóa",
+   "example": {
+    "hanzi": "人口老龄化",
+    "pinyin": "rénkǒu lǎolínghuà",
+    "vi": "già hóa dân số"
+   }
+  },
+  {
+   "hanzi": "综合性",
+   "pinyin": "zōnghéxìng",
+   "hanViet": "tổng hợp tính",
+   "pos": "Danh từ",
+   "vi": "tính tổng hợp",
+   "example": {
+    "hanzi": "综合性政策",
+    "pinyin": "zōnghéxìng zhèngcè",
+    "vi": "chính sách tổng hợp"
+   }
+  },
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "长定语",
+    "pinyin": "cháng dìngyǔ",
+    "vi": "định ngữ dài"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "严峻 nghĩa là gì?",
+   "options": [
+    "nghiêm trọng",
+    "bổ nghĩa",
+    "ban hành",
+    "thân chính"
+   ],
+   "answer": 0,
+   "explain": "严峻 (yánjùn): nghiêm trọng, gay gắt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Viết câu dài nên bắt đầu từ đâu?",
+   "options": [
+    "Dựng thân câu trước",
+    "Viết bổ nghĩa trước",
+    "Viết kết luận trước"
+   ],
+   "answer": 0,
+   "explain": "写长句要先搭好主干，再一层层添加修饰."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong câu mẫu, bối cảnh \"为应对……老龄化问题\" được đặt ở đâu?",
+   "options": [
+    "Đầu câu",
+    "Cuối câu",
+    "Giữa tân ngữ"
+   ],
+   "answer": 0,
+   "explain": "背景放在句首."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "出台",
+     "ban hành"
+    ],
+    [
+     "老龄化",
+     "già hóa"
+    ],
+    [
+     "定语",
+     "định ngữ"
+    ],
+    [
+     "综合性",
+     "tính tổng hợp"
+    ]
+   ],
+   "explain": "出台 ban hành · 老龄化 già hóa · 定语 định ngữ · 综合性 tính tổng hợp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao không nên viết cả đoạn toàn câu dài?",
+   "options": [
+    "Người đọc sẽ mệt",
+    "Sai ngữ pháp",
+    "Không đủ chữ"
+   ],
+   "answer": 0,
+   "explain": "一段里不能全是长句，否则读者会累."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "该项目",
+   "after": "二〇二五年正式启动。",
+   "options": [
+    "于",
+    "对",
+    "给"
+   ],
+   "answer": 0,
+   "vi": "Dự án chính thức khởi động vào năm 2025.",
+   "explain": "于 + thời gian (văn viết)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "为应对气候变化",
+    "各国",
+    "加强了合作"
+   ],
+   "vi": "Để ứng phó biến đổi khí hậu, các nước tăng cường hợp tác.",
+   "explain": "为应对……，……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "严峻",
+   "answer": "yánjùn",
+   "vi": "nghiêm trọng",
+   "explain": "严峻 đọc là yánjùn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "定语",
+   "answer": "dìngyǔ",
+   "vi": "định ngữ",
+   "explain": "定语 đọc là dìngyǔ."
+  }
+ ]
+}

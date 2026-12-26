@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-34",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 34,
+ "title": "Phiên dịch: làm quen dịch song song",
+ "desc": "Làm quen với dịch song song (cabin): nghe và nói cùng lúc, độ trễ, dự đoán, cắt câu, xử lý khi bị tụt lại. Luyện: 边听边说, 预测, 化整为零.",
+ "grammar": "同声传译入门",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "美玲，第一次进同传箱是什么感觉？",
+   "pinyin": "Měilíng, dì yī cì jìn tóngchuán xiāng shì shénme gǎnjué?",
+   "vi": "Mỹ Linh, lần đầu vào cabin dịch song song cảm giác thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "手忙脚乱。要边听边说，耳朵还在听下一句，嘴里已经在译上一句了。",
+   "pinyin": "Shǒu máng jiǎo luàn. Yào biān tīng biān shuō, ěrduo hái zài tīng xià yí jù, zuǐ lǐ yǐjīng zài yì shàng yí jù le.",
+   "vi": "Luống cuống tay chân. Phải vừa nghe vừa nói, tai còn đang nghe câu sau, miệng đã đang dịch câu trước."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "中文的修饰语常常很长，放在名词前面，同传怎么处理？",
+   "pinyin": "Zhōngwén de xiūshìyǔ chángcháng hěn cháng, fàng zài míngcí qiánmiàn, tóngchuán zěnme chǔlǐ?",
+   "vi": "Định ngữ tiếng Trung thường rất dài, đặt trước danh từ, dịch song song xử lý thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "化整为零。比如\"由二十多个国家共同参与的这个项目\"，我会先说\"dự án này\"，再补充\"có hơn hai mươi nước cùng tham gia\"。",
+   "pinyin": "Huà zhěng wéi líng. Bǐrú \"yóu èrshí duō gè guójiā gòngtóng cānyù de zhège xiàngmù\", wǒ huì xiān shuō \"dự án này\", zài bǔchōng \"có hơn hai mươi nước cùng tham gia\".",
+   "vi": "Chia nhỏ ra. Ví dụ \"dự án do hơn hai mươi nước cùng tham gia này\", mình sẽ nói \"dự án này\" trước, rồi bổ sung \"có hơn hai mươi nước cùng tham gia\"."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "要等多久才开口？",
+   "pinyin": "Yào děng duōjiǔ cái kāikǒu?",
+   "vi": "Phải đợi bao lâu mới mở miệng?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一般落后两三秒。太早容易译错，太晚就跟不上。同时要根据上下文预测发言人下面要说什么。",
+   "pinyin": "Yìbān luòhòu liǎng sān miǎo. Tài zǎo róngyì yì cuò, tài wǎn jiù gēn bú shàng. Tóngshí yào gēnjù shàngxiàwén yùcè fāyánrén xiàmiàn yào shuō shénme.",
+   "vi": "Thường chậm hai ba giây. Quá sớm dễ dịch sai, quá muộn thì không theo kịp. Đồng thời phải dựa vào ngữ cảnh dự đoán người phát biểu sắp nói gì."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "万一跟丢了呢？",
+   "pinyin": "Wànyī gēn diū le ne?",
+   "vi": "Lỡ bị tụt mất thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "千万别停下来。先概括大意，抓住下一句重新跟上。同传讲究的是整体传达，而不是一字不漏。",
+   "pinyin": "Qiānwàn bié tíng xiàlái. Xiān gàikuò dàyì, zhuā zhù xià yí jù chóngxīn gēn shàng. Tóngchuán jiǎngjiu de shì zhěngtǐ chuándá, ér bú shì yí zì bú lòu.",
+   "vi": "Tuyệt đối đừng dừng lại. Trước khái quát ý chính, nắm lấy câu sau để theo kịp lại. Dịch song song chú trọng truyền đạt tổng thể chứ không phải không sót một chữ."
+  }
+ ],
+ "lecture": [
+  "Dịch song song = vừa nghe vừa nói (边听边说).",
+  "Định ngữ dài: 化整为零, nói danh từ chính trước rồi bổ sung.",
+  "Độ trễ hợp lý 2–3 giây + dự đoán theo ngữ cảnh.",
+  "Bị tụt: không dừng, khái quát ý, bắt lại câu sau."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Vừa… vừa…",
+   "formula": "边 + V1 + 边 + V2",
+   "examples": [
+    {
+     "hanzi": "他边开车边打电话，很危险。",
+     "pinyin": "Tā biān kāichē biān dǎ diànhuà, hěn wēixiǎn.",
+     "vi": "Anh ấy vừa lái xe vừa gọi điện, rất nguy hiểm."
+    },
+    {
+     "hanzi": "我们边走边聊吧。",
+     "pinyin": "Wǒmen biān zǒu biān liáo ba.",
+     "vi": "Chúng ta vừa đi vừa nói chuyện nhé."
+    }
+   ]
+  },
+  {
+   "title": "Lỡ như",
+   "formula": "万一 + ……，(就) ……",
+   "examples": [
+    {
+     "hanzi": "万一下雨，活动就改到室内。",
+     "pinyin": "Wànyī xià yǔ, huódòng jiù gǎi dào shìnèi.",
+     "vi": "Lỡ trời mưa thì hoạt động chuyển vào trong nhà."
+    },
+    {
+     "hanzi": "多带点儿钱，万一用得着呢。",
+     "pinyin": "Duō dài diǎnr qián, wànyī yòng de zháo ne.",
+     "vi": "Mang thêm ít tiền, lỡ cần dùng thì sao."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "同传 = dịch song song (同声传译); 同传箱 = cabin dịch; 化整为零 = chia cái lớn thành phần nhỏ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "同声传译",
+   "pinyin": "tóngshēng chuányì",
+   "hanViet": "đồng thanh truyền dịch",
+   "pos": "Danh từ",
+   "vi": "dịch song song",
+   "example": {
+    "hanzi": "同声传译设备",
+    "pinyin": "tóngshēng chuányì shèbèi",
+    "vi": "thiết bị dịch song song"
+   }
+  },
+  {
+   "hanzi": "手忙脚乱",
+   "pinyin": "shǒu máng jiǎo luàn",
+   "hanViet": "thủ mang cước loạn",
+   "pos": "Thành ngữ",
+   "vi": "luống cuống tay chân",
+   "example": {
+    "hanzi": "忙得手忙脚乱",
+    "pinyin": "máng de shǒu máng jiǎo luàn",
+    "vi": "bận đến luống cuống"
+   }
+  },
+  {
+   "hanzi": "修饰语",
+   "pinyin": "xiūshìyǔ",
+   "hanViet": "tu sức ngữ",
+   "pos": "Danh từ",
+   "vi": "thành phần bổ nghĩa",
+   "example": {
+    "hanzi": "长修饰语",
+    "pinyin": "cháng xiūshìyǔ",
+    "vi": "định ngữ dài"
+   }
+  },
+  {
+   "hanzi": "化整为零",
+   "pinyin": "huà zhěng wéi líng",
+   "hanViet": "hóa chỉnh vi linh",
+   "pos": "Thành ngữ",
+   "vi": "chia nhỏ ra",
+   "example": {
+    "hanzi": "把任务化整为零",
+    "pinyin": "bǎ rènwu huà zhěng wéi líng",
+    "vi": "chia nhỏ nhiệm vụ"
+   }
+  },
+  {
+   "hanzi": "落后",
+   "pinyin": "luòhòu",
+   "hanViet": "lạc hậu",
+   "pos": "Động từ",
+   "vi": "chậm sau, tụt lại",
+   "example": {
+    "hanzi": "落后两秒",
+    "pinyin": "luòhòu liǎng miǎo",
+    "vi": "chậm hai giây"
+   }
+  },
+  {
+   "hanzi": "预测",
+   "pinyin": "yùcè",
+   "hanViet": "dự trắc",
+   "pos": "Động từ",
+   "vi": "dự đoán",
+   "example": {
+    "hanzi": "预测结果",
+    "pinyin": "yùcè jiéguǒ",
+    "vi": "dự đoán kết quả"
+   }
+  },
+  {
+   "hanzi": "概括",
+   "pinyin": "gàikuò",
+   "hanViet": "khái quát",
+   "pos": "Động từ",
+   "vi": "khái quát",
+   "example": {
+    "hanzi": "概括大意",
+    "pinyin": "gàikuò dàyì",
+    "vi": "khái quát ý chính"
+   }
+  },
+  {
+   "hanzi": "传达",
+   "pinyin": "chuándá",
+   "hanViet": "truyền đạt",
+   "pos": "Động từ",
+   "vi": "truyền đạt",
+   "example": {
+    "hanzi": "传达信息",
+    "pinyin": "chuándá xìnxī",
+    "vi": "truyền đạt thông tin"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Độ trễ thường là bao lâu?",
+   "audio": "一般落后两三秒。太早容易译错，太晚就跟不上。",
+   "options": [
+    "Hai ba giây",
+    "Mười giây",
+    "Không có độ trễ"
+   ],
+   "answer": 0,
+   "explain": "一般落后两三秒."
+  },
+  {
+   "type": "choice",
+   "prompt": "预测 nghĩa là gì?",
+   "options": [
+    "dự đoán",
+    "chậm sau",
+    "truyền đạt",
+    "khái quát"
+   ],
+   "answer": 0,
+   "explain": "预测 (yùcè): dự đoán."
+  },
+  {
+   "type": "choice",
+   "prompt": "Gặp định ngữ dài, kỹ thuật phù hợp là:",
+   "options": [
+    "化整为零",
+    "因噎废食",
+    "以讹传讹"
+   ],
+   "answer": 0,
+   "explain": "化整为零."
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi bị tụt lại, nên:",
+   "options": [
+    "Không dừng, khái quát ý, bắt câu sau",
+    "Dừng lại xin lỗi",
+    "Bỏ hẳn đoạn đó và im lặng"
+   ],
+   "answer": 0,
+   "explain": "千万别停下来."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "手忙脚乱",
+     "luống cuống tay chân"
+    ],
+    [
+     "传达",
+     "truyền đạt"
+    ],
+    [
+     "预测",
+     "dự đoán"
+    ],
+    [
+     "修饰语",
+     "thành phần bổ nghĩa"
+    ]
+   ],
+   "explain": "手忙脚乱 luống cuống tay chân · 传达 truyền đạt · 预测 dự đoán · 修饰语 thành phần bổ nghĩa."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "万一下雨",
+    "活动就改到",
+    "室内"
+   ],
+   "vi": "Lỡ trời mưa thì hoạt động chuyển vào trong nhà.",
+   "explain": "万一……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "修饰语",
+   "answer": "xiūshìyǔ",
+   "vi": "thành phần bổ nghĩa",
+   "explain": "修饰语 đọc là xiūshìyǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "化整为零。比如\"由二十多个国家共同参与的这个项目\"，我会先说\"dự án này\"，再补充\"có hơn hai mươi nước cùng tham gia\"。",
+   "pinyin": "Huà zhěng wéi líng. Bǐrú \"yóu èrshí duō gè guójiā gòngtóng cānyù de zhège xiàngmù\", wǒ huì xiān shuō \"dự án này\", zài bǔchōng \"có hơn hai mươi nước cùng tham gia\".",
+   "vi": "Chia nhỏ ra. Ví dụ \"dự án do hơn hai mươi nước cùng tham gia này\", mình sẽ nói \"dự án này\" trước, rồi bổ sung \"có hơn hai mươi nước cùng tham gia\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一般落后两三秒。太早容易译错，太晚就跟不上。同时要根据上下文预测发言人下面要说什么。",
+   "pinyin": "Yìbān luòhòu liǎng sān miǎo. Tài zǎo róngyì yì cuò, tài wǎn jiù gēn bú shàng. Tóngshí yào gēnjù shàngxiàwén yùcè fāyánrén xiàmiàn yào shuō shénme.",
+   "vi": "Thường chậm hai ba giây. Quá sớm dễ dịch sai, quá muộn thì không theo kịp. Đồng thời phải dựa vào ngữ cảnh dự đoán người phát biểu sắp nói gì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "千万别停下来。先概括大意，抓住下一句重新跟上。同传讲究的是整体传达，而不是一字不漏。",
+   "pinyin": "Qiānwàn bié tíng xiàlái. Xiān gàikuò dàyì, zhuā zhù xià yí jù chóngxīn gēn shàng. Tóngchuán jiǎngjiu de shì zhěngtǐ chuándá, ér bú shì yí zì bú lòu.",
+   "vi": "Tuyệt đối đừng dừng lại. Trước khái quát ý chính, nắm lấy câu sau để theo kịp lại. Dịch song song chú trọng truyền đạt tổng thể chứ không phải không sót một chữ."
+  }
+ ]
+}

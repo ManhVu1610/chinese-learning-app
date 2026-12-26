@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-38",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 38,
+ "title": "Phủ định kép",
+ "desc": "Phủ định kép văn viết: 非……不可 (nhất định phải, không… không được), 不无 + N (không phải không có, có ít nhiều), 没有……不…… (không… nào không…).",
+ "grammar": "非……不可 · 不无",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hc",
+   "hanzi": "这个合同有几处问题，我看非得找律师看看不可。",
+   "pinyin": "Zhège hétong yǒu jǐ chù wèntí, wǒ kàn fēiděi zhǎo lǜshī kànkan bùkě.",
+   "vi": "Hợp đồng này có mấy chỗ có vấn đề, mình thấy nhất định phải nhờ luật sư xem."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "有那么严重吗？对方是老客户了。",
+   "pinyin": "Yǒu nàme yánzhòng ma? Duìfāng shì lǎo kèhù le.",
+   "vi": "Nghiêm trọng vậy sao? Bên kia là khách quen rồi."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "你的担心不无道理，但付款条款写得很模糊，将来容易产生纠纷。",
+   "pinyin": "Nǐ de dānxīn bù wú dàolǐ, dàn fùkuǎn tiáokuǎn xiě de hěn móhu, jiānglái róngyì chǎnshēng jiūfēn.",
+   "vi": "Mối băn khoăn của cậu không phải không có lý, nhưng điều khoản thanh toán viết rất mơ hồ, sau này dễ nảy sinh tranh chấp."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "那确实要小心。上次另一家公司就因为条款不清吃了亏。",
+   "pinyin": "Nà quèshí yào xiǎoxīn. Shàng cì lìng yì jiā gōngsī jiù yīnwèi tiáokuǎn bù qīng chī le kuī.",
+   "vi": "Vậy đúng là phải cẩn thận. Lần trước một công ty khác chính vì điều khoản không rõ mà chịu thiệt."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "没有哪个经验丰富的经理不重视合同细节的。",
+   "pinyin": "Méiyǒu nǎge jīngyàn fēngfù de jīnglǐ bú zhòngshì hétong xìjié de.",
+   "vi": "Không có giám đốc giàu kinh nghiệm nào không coi trọng chi tiết hợp đồng."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "好，那这件事非你亲自跟进不可，我放心。",
+   "pinyin": "Hǎo, nà zhè jiàn shì fēi nǐ qīnzì gēnjìn bùkě, wǒ fàngxīn.",
+   "vi": "Được, vậy việc này nhất định phải để cậu tự mình theo sát, mình mới yên tâm."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "没问题，我明天就联系律师。",
+   "pinyin": "Méi wèntí, wǒ míngtiān jiù liánxì lǜshī.",
+   "vi": "Không vấn đề, mai mình liên hệ luật sư."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "另外，对方的建议也不无可取之处，可以参考一下。",
+   "pinyin": "Lìngwài, duìfāng de jiànyì yě bù wú kěqǔ zhī chù, kěyǐ cānkǎo yíxià.",
+   "vi": "Ngoài ra, đề xuất của bên kia cũng không phải không có chỗ đáng lấy, có thể tham khảo."
+  }
+ ],
+ "lecture": [
+  "非 + V/N + 不可: nhất định phải (khẩu ngữ: 非得……不可).",
+  "不无 + N (song âm tiết): không phải không có = có ít nhiều (不无道理, 不无关系).",
+  "没有 + N + 不 + V: không ai/cái gì không… = đều….",
+  "Phủ định kép khiến câu mạnh hơn hoặc uyển chuyển hơn tùy mẫu."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhất định phải",
+   "formula": "非 + A + 不可",
+   "examples": [
+    {
+     "hanzi": "这个手术非他做不可。",
+     "pinyin": "Zhège shǒushù fēi tā zuò bùkě.",
+     "vi": "Ca mổ này nhất định phải do ông ấy làm."
+    },
+    {
+     "hanzi": "要学好外语，非下苦功夫不可。",
+     "pinyin": "Yào xué hǎo wàiyǔ, fēi xià kǔ gōngfu bùkě.",
+     "vi": "Muốn học giỏi ngoại ngữ thì nhất định phải bỏ công khổ luyện."
+    }
+   ]
+  },
+  {
+   "title": "Không phải không có",
+   "formula": "不无 + N",
+   "examples": [
+    {
+     "hanzi": "他的话不无道理。",
+     "pinyin": "Tā de huà bù wú dàolǐ.",
+     "vi": "Lời anh ấy không phải không có lý."
+    },
+    {
+     "hanzi": "这次失败与准备不足不无关系。",
+     "pinyin": "Zhè cì shībài yǔ zhǔnbèi bùzú bù wú guānxi.",
+     "vi": "Thất bại lần này không phải không liên quan đến việc chuẩn bị chưa đủ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "条款 = điều khoản; 模糊 = mơ hồ; 纠纷 = tranh chấp; 吃亏 = chịu thiệt; 可取之处 = chỗ đáng học hỏi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "合同",
+   "pinyin": "hétong",
+   "hanViet": "hợp đồng",
+   "pos": "Danh từ",
+   "vi": "hợp đồng",
+   "example": {
+    "hanzi": "签合同",
+    "pinyin": "qiān hétong",
+    "vi": "ký hợp đồng"
+   }
+  },
+  {
+   "hanzi": "律师",
+   "pinyin": "lǜshī",
+   "hanViet": "luật sư",
+   "pos": "Danh từ",
+   "vi": "luật sư",
+   "example": {
+    "hanzi": "咨询律师",
+    "pinyin": "zīxún lǜshī",
+    "vi": "hỏi ý kiến luật sư"
+   }
+  },
+  {
+   "hanzi": "条款",
+   "pinyin": "tiáokuǎn",
+   "hanViet": "điều khoản",
+   "pos": "Danh từ",
+   "vi": "điều khoản",
+   "example": {
+    "hanzi": "合同条款",
+    "pinyin": "hétong tiáokuǎn",
+    "vi": "điều khoản hợp đồng"
+   }
+  },
+  {
+   "hanzi": "模糊",
+   "pinyin": "móhu",
+   "hanViet": "mô hồ",
+   "pos": "Tính từ",
+   "vi": "mơ hồ",
+   "example": {
+    "hanzi": "印象模糊",
+    "pinyin": "yìnxiàng móhu",
+    "vi": "ấn tượng mơ hồ"
+   }
+  },
+  {
+   "hanzi": "纠纷",
+   "pinyin": "jiūfēn",
+   "hanViet": "củ phân",
+   "pos": "Danh từ",
+   "vi": "tranh chấp",
+   "example": {
+    "hanzi": "经济纠纷",
+    "pinyin": "jīngjì jiūfēn",
+    "vi": "tranh chấp kinh tế"
+   }
+  },
+  {
+   "hanzi": "吃亏",
+   "pinyin": "chīkuī",
+   "hanViet": "cật khuy",
+   "pos": "Động từ",
+   "vi": "chịu thiệt",
+   "example": {
+    "hanzi": "吃了大亏",
+    "pinyin": "chī le dà kuī",
+    "vi": "chịu thiệt lớn"
+   }
+  },
+  {
+   "hanzi": "不无",
+   "pinyin": "bù wú",
+   "hanViet": "bất vô",
+   "pos": "Động từ",
+   "vi": "không phải không có",
+   "example": {
+    "hanzi": "不无可能",
+    "pinyin": "bù wú kěnéng",
+    "vi": "không phải không thể"
+   }
+  },
+  {
+   "hanzi": "跟进",
+   "pinyin": "gēnjìn",
+   "hanViet": "cân tiến",
+   "pos": "Động từ",
+   "vi": "theo sát",
+   "example": {
+    "hanzi": "跟进项目",
+    "pinyin": "gēnjìn xiàngmù",
+    "vi": "theo sát dự án"
+   }
+  },
+  {
+   "hanzi": "可取",
+   "pinyin": "kěqǔ",
+   "hanViet": "khả thủ",
+   "pos": "Tính từ",
+   "vi": "đáng lấy, có thể chấp nhận",
+   "example": {
+    "hanzi": "可取之处",
+    "pinyin": "kěqǔ zhī chù",
+    "vi": "chỗ đáng học hỏi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao Hàn Xung muốn nhờ luật sư?",
+   "audio": "你的担心不无道理，但付款条款写得很模糊，将来容易产生纠纷。",
+   "options": [
+    "Điều khoản thanh toán mơ hồ",
+    "Khách hàng mới",
+    "Giá quá cao"
+   ],
+   "answer": 0,
+   "explain": "付款条款写得很模糊."
+  },
+  {
+   "type": "choice",
+   "prompt": "不无 nghĩa là gì?",
+   "options": [
+    "theo sát",
+    "đáng lấy",
+    "chịu thiệt",
+    "không phải không có"
+   ],
+   "answer": 3,
+   "explain": "不无 (bù wú): không phải không có."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "他的话",
+   "after": "道理。",
+   "options": [
+    "不无",
+    "无不",
+    "不免"
+   ],
+   "answer": 0,
+   "vi": "Lời anh ấy không phải không có lý.",
+   "explain": "不无 + N."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个手术",
+    "非他做",
+    "不可"
+   ],
+   "vi": "Ca mổ này nhất định phải do ông ấy làm.",
+   "explain": "非……不可."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "吃亏",
+     "chịu thiệt"
+    ],
+    [
+     "条款",
+     "điều khoản"
+    ],
+    [
+     "纠纷",
+     "tranh chấp"
+    ],
+    [
+     "律师",
+     "luật sư"
+    ]
+   ],
+   "explain": "吃亏 chịu thiệt · 条款 điều khoản · 纠纷 tranh chấp · 律师 luật sư."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"非……不可\" nghĩa là gì?",
+   "options": [
+    "Nhất định phải",
+    "Không được phép",
+    "Không cần"
+   ],
+   "answer": 0,
+   "explain": "非……不可 = nhất định phải."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "律师",
+   "answer": "lǜshī",
+   "vi": "luật sư",
+   "explain": "律师 đọc là lǜshī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你的担心不无道理，但付款条款写得很模糊，将来容易产生纠纷。",
+   "pinyin": "Nǐ de dānxīn bù wú dàolǐ, dàn fùkuǎn tiáokuǎn xiě de hěn móhu, jiānglái róngyì chǎnshēng jiūfēn.",
+   "vi": "Mối băn khoăn của cậu không phải không có lý, nhưng điều khoản thanh toán viết rất mơ hồ, sau này dễ nảy sinh tranh chấp."
+  }
+ ]
+}

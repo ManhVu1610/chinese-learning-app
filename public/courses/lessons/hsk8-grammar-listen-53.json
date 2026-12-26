@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-53",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 53,
+ "title": "Tục ngữ và yết hậu ngữ",
+ "desc": "Tục ngữ (俗语) và yết hậu ngữ (歇后语 — câu nói hai vế, vế sau là lời giải chơi chữ): 竹篮打水——一场空, 外甥打灯笼——照旧, 哑巴吃黄连——有苦说不出.",
+ "grammar": "俗语 · 歇后语",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hc",
+   "hanzi": "昨天看中国电视剧，听到一句\"竹篮打水——一场空\"，什么意思？",
+   "pinyin": "Zuótiān kàn Zhōngguó diànshìjù, tīngdào yí jù \"zhú lán dǎ shuǐ — yì chǎng kōng\", shénme yìsi?",
+   "vi": "Hôm qua xem phim truyền hình Trung Quốc, nghe câu \"竹篮打水——一场空\", nghĩa là gì?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "这是歇后语。用竹篮子打水，水都漏光了，最后什么都没有，比喻白费力气。",
+   "pinyin": "Zhè shì xiēhòuyǔ. Yòng zhú lánzi dǎ shuǐ, shuǐ dōu lòu guāng le, zuìhòu shénme dōu méiyǒu, bǐyù báifèi lìqi.",
+   "vi": "Đây là yết hậu ngữ. Dùng giỏ tre múc nước, nước rỉ hết, cuối cùng chẳng còn gì, ví với công cốc."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "有意思！前半句是比喻，后半句是解释。",
+   "pinyin": "Yǒuyìsi! Qián bàn jù shì bǐyù, hòu bàn jù shì jiěshì.",
+   "vi": "Thú vị! Nửa đầu là ẩn dụ, nửa sau là giải thích."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "对。很多时候只说前半句，听的人自己就懂了，所以叫\"歇后\"。",
+   "pinyin": "Duì. Hěn duō shíhou zhǐ shuō qián bàn jù, tīng de rén zìjǐ jiù dǒng le, suǒyǐ jiào \"xiēhòu\".",
+   "vi": "Đúng. Nhiều khi chỉ nói nửa đầu, người nghe tự hiểu, nên gọi là \"歇后\" (nghỉ vế sau)."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "还有一句我听不懂：\"外甥打灯笼——照旧\"。",
+   "pinyin": "Hái yǒu yí jù wǒ tīng bù dǒng: \"wàisheng dǎ dēnglong — zhào jiù\".",
+   "vi": "Còn một câu mình không hiểu: \"外甥打灯笼——照旧\"."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "这是谐音。外甥给舅舅打灯笼，就是\"照舅\"，和\"照旧\"同音，意思是跟以前一样。",
+   "pinyin": "Zhè shì xiéyīn. Wàisheng gěi jiùjiu dǎ dēnglong, jiù shì \"zhào jiù\", hé \"zhàojiù\" tóngyīn, yìsi shì gēn yǐqián yíyàng.",
+   "vi": "Đây là chơi chữ đồng âm. Cháu cầm đèn lồng soi cho cậu, tức \"chiếu cậu\" (照舅), đồng âm với \"照旧\", nghĩa là vẫn như cũ."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "太巧妙了！越南语也有\"ăn cháo đá bát\"这类俗语。",
+   "pinyin": "Tài qiǎomiào le! Yuènányǔ yě yǒu \"ăn cháo đá bát\" zhè lèi súyǔ.",
+   "vi": "Khéo quá! Tiếng Việt cũng có tục ngữ kiểu \"ăn cháo đá bát\"."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "是啊，每种语言的俗语都反映了民族的智慧。",
+   "pinyin": "Shì a, měi zhǒng yǔyán de súyǔ dōu fǎnyìng le mínzú de zhìhuì.",
+   "vi": "Đúng vậy, tục ngữ của mỗi ngôn ngữ đều phản ánh trí tuệ dân tộc."
+  }
+ ],
+ "lecture": [
+  "歇后语: hai vế, vế đầu là hình ảnh, vế sau là lời giải; thường chỉ nói vế đầu.",
+  "Loại ẩn dụ: 竹篮打水——一场空 (công cốc); 哑巴吃黄连——有苦说不出 (khổ mà không nói được).",
+  "Loại đồng âm (谐音): 外甥打灯笼——照旧 (照舅 = 照旧, vẫn như cũ).",
+  "俗语: câu nói dân gian ngắn gọn: 远亲不如近邻 (bán anh em xa mua láng giềng gần)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Công cốc",
+   "formula": "竹篮打水——一场空",
+   "examples": [
+    {
+     "hanzi": "不努力只空想，最后只能是竹篮打水一场空。",
+     "pinyin": "Bù nǔlì zhǐ kōngxiǎng, zuìhòu zhǐ néng shì zhú lán dǎ shuǐ yì chǎng kōng.",
+     "vi": "Không cố gắng chỉ mơ mộng, cuối cùng chỉ là công cốc."
+    },
+    {
+     "hanzi": "投资失败，几年的心血竹篮打水一场空。",
+     "pinyin": "Tóuzī shībài, jǐ nián de xīnxuè zhú lán dǎ shuǐ yì chǎng kōng.",
+     "vi": "Đầu tư thất bại, tâm huyết mấy năm thành công cốc."
+    }
+   ]
+  },
+  {
+   "title": "Khổ mà không nói được",
+   "formula": "哑巴吃黄连——有苦说不出",
+   "examples": [
+    {
+     "hanzi": "他被冤枉了，真是哑巴吃黄连，有苦说不出。",
+     "pinyin": "Tā bèi yuānwang le, zhēn shì yǎba chī huánglián, yǒu kǔ shuō bù chū.",
+     "vi": "Anh ấy bị oan, đúng là ngậm bồ hòn làm ngọt, khổ mà không nói được."
+    },
+    {
+     "hanzi": "签了不公平的合同，现在有苦说不出。",
+     "pinyin": "Qiān le bù gōngpíng de hétong, xiànzài yǒu kǔ shuō bù chū.",
+     "vi": "Ký hợp đồng bất công, giờ khổ mà không nói ra được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "歇后语 = yết hậu ngữ; 谐音 = đồng âm, chơi chữ; 黄连 = hoàng liên (vị đắng); 远亲不如近邻 = bán anh em xa mua láng giềng gần."
+ ],
+ "vocab": [
+  {
+   "hanzi": "歇后语",
+   "pinyin": "xiēhòuyǔ",
+   "hanViet": "yết hậu ngữ",
+   "pos": "Danh từ",
+   "vi": "yết hậu ngữ",
+   "example": {
+    "hanzi": "学歇后语",
+    "pinyin": "xué xiēhòuyǔ",
+    "vi": "học yết hậu ngữ"
+   }
+  },
+  {
+   "hanzi": "竹篮",
+   "pinyin": "zhúlán",
+   "hanViet": "trúc lam",
+   "pos": "Danh từ",
+   "vi": "giỏ tre",
+   "example": {
+    "hanzi": "编竹篮",
+    "pinyin": "biān zhúlán",
+    "vi": "đan giỏ tre"
+   }
+  },
+  {
+   "hanzi": "漏",
+   "pinyin": "lòu",
+   "hanViet": "lậu",
+   "pos": "Động từ",
+   "vi": "rỉ, rò",
+   "example": {
+    "hanzi": "水管漏水",
+    "pinyin": "shuǐguǎn lòu shuǐ",
+    "vi": "ống nước rò"
+   }
+  },
+  {
+   "hanzi": "比喻",
+   "pinyin": "bǐyù",
+   "hanViet": "tỷ dụ",
+   "pos": "Động từ",
+   "vi": "ví von, ẩn dụ",
+   "example": {
+    "hanzi": "打比喻",
+    "pinyin": "dǎ bǐyù",
+    "vi": "đưa ra ví dụ so sánh"
+   }
+  },
+  {
+   "hanzi": "白费",
+   "pinyin": "báifèi",
+   "hanViet": "bạch phí",
+   "pos": "Động từ",
+   "vi": "uổng phí",
+   "example": {
+    "hanzi": "白费力气",
+    "pinyin": "báifèi lìqi",
+    "vi": "uổng công"
+   }
+  },
+  {
+   "hanzi": "谐音",
+   "pinyin": "xiéyīn",
+   "hanViet": "hài âm",
+   "pos": "Danh từ",
+   "vi": "đồng âm",
+   "example": {
+    "hanzi": "谐音字",
+    "pinyin": "xiéyīnzì",
+    "vi": "chữ đồng âm"
+   }
+  },
+  {
+   "hanzi": "照旧",
+   "pinyin": "zhàojiù",
+   "hanViet": "chiếu cựu",
+   "pos": "Động từ",
+   "vi": "vẫn như cũ",
+   "example": {
+    "hanzi": "一切照旧",
+    "pinyin": "yíqiè zhàojiù",
+    "vi": "mọi thứ như cũ"
+   }
+  },
+  {
+   "hanzi": "巧妙",
+   "pinyin": "qiǎomiào",
+   "hanViet": "xảo diệu",
+   "pos": "Tính từ",
+   "vi": "khéo léo",
+   "example": {
+    "hanzi": "设计巧妙",
+    "pinyin": "shèjì qiǎomiào",
+    "vi": "thiết kế khéo léo"
+   }
+  },
+  {
+   "hanzi": "冤枉",
+   "pinyin": "yuānwang",
+   "hanViet": "oan uổng",
+   "pos": "Động từ",
+   "vi": "làm oan",
+   "example": {
+    "hanzi": "被人冤枉",
+    "pinyin": "bèi rén yuānwang",
+    "vi": "bị người ta làm oan"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: \"外甥打灯笼——照旧\" thuộc loại yết hậu ngữ nào?",
+   "audio": "这是谐音。外甥给舅舅打灯笼，就是\"照舅\"，和\"照旧\"同音，意思是跟以前一样。",
+   "options": [
+    "Đồng âm (谐音)",
+    "Ẩn dụ thuần túy",
+    "Thành ngữ bốn chữ"
+   ],
+   "answer": 0,
+   "explain": "照舅 đồng âm với 照旧."
+  },
+  {
+   "type": "choice",
+   "prompt": "巧妙 nghĩa là gì?",
+   "options": [
+    "đồng âm",
+    "yết hậu ngữ",
+    "giỏ tre",
+    "khéo léo"
+   ],
+   "answer": 3,
+   "explain": "巧妙 (qiǎomiào): khéo léo."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "几年的心血竹篮打水一场",
+   "after": "。",
+   "options": [
+    "空",
+    "完",
+    "光"
+   ],
+   "answer": 0,
+   "vi": "Tâm huyết mấy năm thành công cốc.",
+   "explain": "竹篮打水——一场空."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他被冤枉了",
+    "真是哑巴吃黄连",
+    "有苦说不出"
+   ],
+   "vi": "Anh ấy bị oan, đúng là khổ mà không nói được.",
+   "explain": "哑巴吃黄连——有苦说不出."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "漏",
+     "rỉ"
+    ],
+    [
+     "比喻",
+     "ví von"
+    ],
+    [
+     "白费",
+     "uổng phí"
+    ],
+    [
+     "冤枉",
+     "làm oan"
+    ]
+   ],
+   "explain": "漏 rỉ · 比喻 ví von · 白费 uổng phí · 冤枉 làm oan."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao gọi là \"歇后语\"?",
+   "options": [
+    "Vì thường chỉ nói vế đầu, vế sau người nghe tự hiểu",
+    "Vì rất dài",
+    "Vì dùng sau bữa ăn"
+   ],
+   "answer": 0,
+   "explain": "歇后 = nghỉ (bỏ) vế sau."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "巧妙",
+   "answer": "qiǎomiào",
+   "vi": "khéo léo",
+   "explain": "巧妙 đọc là qiǎomiào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这是谐音。外甥给舅舅打灯笼，就是\"照舅\"，和\"照旧\"同音，意思是跟以前一样。",
+   "pinyin": "Zhè shì xiéyīn. Wàisheng gěi jiùjiu dǎ dēnglong, jiù shì \"zhào jiù\", hé \"zhàojiù\" tóngyīn, yìsi shì gēn yǐqián yíyàng.",
+   "vi": "Đây là chơi chữ đồng âm. Cháu cầm đèn lồng soi cho cậu, tức \"chiếu cậu\" (照舅), đồng âm với \"照旧\", nghĩa là vẫn như cũ."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-41",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 41,
+ "title": "Tranh biện chuyên nghiệp",
+ "desc": "Tranh biện theo thể thức chính quy: lập luận, phản bác, chất vấn và tổng kết; chỉ ra lỗi logic của đối phương. Luyện: 偷换概念, 以偏概全, 对方辩友.",
+ "grammar": "专业辩论",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "今天的辩题是\"城市应该限制私家车\"。你是反方，我是正方。我先说：私家车造成拥堵和污染，必须限制。",
+   "pinyin": "Jīntiān de biàntí shì \"chéngshì yīnggāi xiànzhì sījiāchē\". Nǐ shì fǎnfāng, wǒ shì zhèngfāng. Wǒ xiān shuō: sījiāchē zàochéng yōngdǔ hé wūrǎn, bìxū xiànzhì.",
+   "vi": "Đề tranh biện hôm nay là \"thành phố nên hạn chế xe riêng\". Cậu là phe phản đối, mình là phe ủng hộ. Mình nói trước: xe riêng gây ùn tắc và ô nhiễm, phải hạn chế."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "谢谢主席，对方辩友好。拥堵和污染的原因很多，对方把它们全部归咎于私家车，有以偏概全之嫌。",
+   "pinyin": "Xièxie zhǔxí, duìfāng biànyǒu hǎo. Yōngdǔ hé wūrǎn de yuányīn hěn duō, duìfāng bǎ tāmen quánbù guījiù yú sījiāchē, yǒu yǐ piān gài quán zhī xián.",
+   "vi": "Cảm ơn chủ tọa, chào bạn tranh biện phía đối diện. Nguyên nhân ùn tắc và ô nhiễm rất nhiều, đối phương quy hết cho xe riêng, có ngờ là lấy phiến diện khái quát toàn bộ."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "可是数据显示，私家车占道路车辆的百分之七十。",
+   "pinyin": "Kěshì shùjù xiǎnshì, sījiāchē zhàn dàolù chēliàng de bǎi fēn zhī qīshí.",
+   "vi": "Nhưng số liệu cho thấy xe riêng chiếm 70% xe trên đường."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "请问对方辩友：占比高，就等于是主要原因吗？如果公共交通不够方便，限制私家车只会让市民出行更难。",
+   "pinyin": "Qǐngwèn duìfāng biànyǒu: zhànbǐ gāo, jiù děngyú shì zhǔyào yuányīn ma? Rúguǒ gōnggòng jiāotōng bú gòu fāngbiàn, xiànzhì sījiāchē zhǐ huì ràng shìmín chūxíng gèng nán.",
+   "vi": "Xin hỏi bạn tranh biện: tỷ lệ cao thì có đồng nghĩa là nguyên nhân chính không? Nếu giao thông công cộng chưa đủ tiện lợi, hạn chế xe riêng chỉ khiến người dân đi lại khó hơn."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "我们说的是限制，不是禁止。",
+   "pinyin": "Wǒmen shuō de shì xiànzhì, bú shì jìnzhǐ.",
+   "vi": "Chúng tôi nói là hạn chế, không phải cấm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "但对方刚才说\"必须限制\"，现在又改成\"适度限制\"，这是在偷换概念。",
+   "pinyin": "Dàn duìfāng gāngcái shuō \"bìxū xiànzhì\", xiànzài yòu gǎi chéng \"shìdù xiànzhì\", zhè shì zài tōuhuàn gàiniàn.",
+   "vi": "Nhưng đối phương vừa nói \"phải hạn chế\", giờ lại đổi thành \"hạn chế vừa phải\", đây là đánh tráo khái niệm."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "请总结你方观点。",
+   "pinyin": "Qǐng zǒngjié nǐ fāng guāndiǎn.",
+   "vi": "Xin tổng kết quan điểm phe cậu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "综上所述，我方认为，与其限制私家车，不如优先发展公共交通，让市民自愿选择更绿色的出行方式。",
+   "pinyin": "Zōng shàng suǒ shù, wǒ fāng rènwéi, yǔqí xiànzhì sījiāchē, bùrú yōuxiān fāzhǎn gōnggòng jiāotōng, ràng shìmín zìyuàn xuǎnzé gèng lǜsè de chūxíng fāngshì.",
+   "vi": "Tóm lại, phe chúng tôi cho rằng, thay vì hạn chế xe riêng, chi bằng ưu tiên phát triển giao thông công cộng, để người dân tự nguyện chọn cách đi lại xanh hơn."
+  }
+ ],
+ "lecture": [
+  "Nghi thức: 谢谢主席，对方辩友好.",
+  "Chỉ lỗi logic: 以偏概全 (khái quát vội vàng), 偷换概念 (đánh tráo khái niệm).",
+  "Chất vấn: 请问对方辩友：……就等于……吗？",
+  "Tổng kết: 综上所述，我方认为……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có ngờ là",
+   "formula": "有 + ……之嫌",
+   "examples": [
+    {
+     "hanzi": "这篇文章有抄袭之嫌。",
+     "pinyin": "Zhè piān wénzhāng yǒu chāoxí zhī xián.",
+     "vi": "Bài viết này có nghi vấn đạo văn."
+    },
+    {
+     "hanzi": "他的说法有夸大之嫌。",
+     "pinyin": "Tā de shuōfǎ yǒu kuādà zhī xián.",
+     "vi": "Cách nói của anh ấy có ngờ là phóng đại."
+    }
+   ]
+  },
+  {
+   "title": "Tóm lại",
+   "formula": "综上所述，……",
+   "examples": [
+    {
+     "hanzi": "综上所述，这个方案是可行的。",
+     "pinyin": "Zōng shàng suǒ shù, zhège fāng'àn shì kěxíng de.",
+     "vi": "Tóm lại, phương án này là khả thi."
+    },
+    {
+     "hanzi": "综上所述，我们反对这项提议。",
+     "pinyin": "Zōng shàng suǒ shù, wǒmen fǎnduì zhè xiàng tíyì.",
+     "vi": "Tóm lại, chúng tôi phản đối đề xuất này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "正方 / 反方 = phe ủng hộ / phe phản đối; 对方辩友 = bạn tranh biện phía đối diện; 之嫌 = có nghi vấn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "辩题",
+   "pinyin": "biàntí",
+   "hanViet": "biện đề",
+   "pos": "Danh từ",
+   "vi": "đề tranh biện",
+   "example": {
+    "hanzi": "确定辩题",
+    "pinyin": "quèdìng biàntí",
+    "vi": "xác định đề tranh biện"
+   }
+  },
+  {
+   "hanzi": "正方",
+   "pinyin": "zhèngfāng",
+   "hanViet": "chính phương",
+   "pos": "Danh từ",
+   "vi": "phe ủng hộ",
+   "example": {
+    "hanzi": "正方一辩",
+    "pinyin": "zhèngfāng yī biàn",
+    "vi": "người nói thứ nhất phe ủng hộ"
+   }
+  },
+  {
+   "hanzi": "反方",
+   "pinyin": "fǎnfāng",
+   "hanViet": "phản phương",
+   "pos": "Danh từ",
+   "vi": "phe phản đối",
+   "example": {
+    "hanzi": "反方观点",
+    "pinyin": "fǎnfāng guāndiǎn",
+    "vi": "quan điểm phe phản đối"
+   }
+  },
+  {
+   "hanzi": "以偏概全",
+   "pinyin": "yǐ piān gài quán",
+   "hanViet": "dĩ thiên khái toàn",
+   "pos": "Thành ngữ",
+   "vi": "lấy phiến diện khái quát toàn bộ",
+   "example": {
+    "hanzi": "不能以偏概全",
+    "pinyin": "bù néng yǐ piān gài quán",
+    "vi": "không được khái quát phiến diện"
+   }
+  },
+  {
+   "hanzi": "偷换概念",
+   "pinyin": "tōuhuàn gàiniàn",
+   "hanViet": "thâu hoán khái niệm",
+   "pos": "Cụm từ",
+   "vi": "đánh tráo khái niệm",
+   "example": {
+    "hanzi": "对方偷换概念",
+    "pinyin": "duìfāng tōuhuàn gàiniàn",
+    "vi": "đối phương đánh tráo khái niệm"
+   }
+  },
+  {
+   "hanzi": "占比",
+   "pinyin": "zhànbǐ",
+   "hanViet": "chiếm tỷ",
+   "pos": "Danh từ",
+   "vi": "tỷ lệ chiếm",
+   "example": {
+    "hanzi": "占比最高",
+    "pinyin": "zhànbǐ zuì gāo",
+    "vi": "tỷ lệ cao nhất"
+   }
+  },
+  {
+   "hanzi": "适度",
+   "pinyin": "shìdù",
+   "hanViet": "thích độ",
+   "pos": "Tính từ",
+   "vi": "vừa phải",
+   "example": {
+    "hanzi": "适度运动",
+    "pinyin": "shìdù yùndòng",
+    "vi": "vận động vừa phải"
+   }
+  },
+  {
+   "hanzi": "综上所述",
+   "pinyin": "zōng shàng suǒ shù",
+   "hanViet": "tổng thượng sở thuật",
+   "pos": "Thành ngữ",
+   "vi": "tóm lại",
+   "example": {
+    "hanzi": "综上所述，我方认为",
+    "pinyin": "zōng shàng suǒ shù, wǒ fāng rènwéi",
+    "vi": "tóm lại, phe tôi cho rằng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh chỉ ra lỗi logic nào khi đối phương đổi từ \"phải hạn chế\" sang \"hạn chế vừa phải\"?",
+   "audio": "但对方刚才说\"必须限制\"，现在又改成\"适度限制\"，这是在偷换概念。",
+   "options": [
+    "Đánh tráo khái niệm",
+    "Khái quát phiến diện",
+    "Lạc đề"
+   ],
+   "answer": 0,
+   "explain": "偷换概念."
+  },
+  {
+   "type": "choice",
+   "prompt": "占比 nghĩa là gì?",
+   "options": [
+    "tỷ lệ chiếm",
+    "vừa phải",
+    "phe phản đối",
+    "đánh tráo khái niệm"
+   ],
+   "answer": 0,
+   "explain": "占比 (zhànbǐ): tỷ lệ chiếm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Quy mọi nguyên nhân cho một yếu tố là lỗi:",
+   "options": [
+    "以偏概全",
+    "化整为零",
+    "求同存异"
+   ],
+   "answer": 0,
+   "explain": "以偏概全."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lập trường tổng kết của phe phản đối:",
+   "options": [
+    "Ưu tiên phát triển giao thông công cộng",
+    "Cấm hoàn toàn xe riêng",
+    "Tăng thuế xăng gấp đôi"
+   ],
+   "answer": 0,
+   "explain": "优先发展公共交通."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "占比",
+     "tỷ lệ chiếm"
+    ],
+    [
+     "适度",
+     "vừa phải"
+    ],
+    [
+     "正方",
+     "phe ủng hộ"
+    ],
+    [
+     "综上所述",
+     "tóm lại"
+    ]
+   ],
+   "explain": "占比 tỷ lệ chiếm · 适度 vừa phải · 正方 phe ủng hộ · 综上所述 tóm lại."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "综上所述",
+    "这个方案",
+    "是可行的"
+   ],
+   "vi": "Tóm lại, phương án này là khả thi.",
+   "explain": "综上所述."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "适度",
+   "answer": "shìdù",
+   "vi": "vừa phải",
+   "explain": "适度 đọc là shìdù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天的辩题是\"城市应该限制私家车\"。你是反方，我是正方。我先说：私家车造成拥堵和污染，必须限制。",
+   "pinyin": "Jīntiān de biàntí shì \"chéngshì yīnggāi xiànzhì sījiāchē\". Nǐ shì fǎnfāng, wǒ shì zhèngfāng. Wǒ xiān shuō: sījiāchē zàochéng yōngdǔ hé wūrǎn, bìxū xiànzhì.",
+   "vi": "Đề tranh biện hôm nay là \"thành phố nên hạn chế xe riêng\". Cậu là phe phản đối, mình là phe ủng hộ. Mình nói trước: xe riêng gây ùn tắc và ô nhiễm, phải hạn chế."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "请问对方辩友：占比高，就等于是主要原因吗？如果公共交通不够方便，限制私家车只会让市民出行更难。",
+   "pinyin": "Qǐngwèn duìfāng biànyǒu: zhànbǐ gāo, jiù děngyú shì zhǔyào yuányīn ma? Rúguǒ gōnggòng jiāotōng bú gòu fāngbiàn, xiànzhì sījiāchē zhǐ huì ràng shìmín chūxíng gèng nán.",
+   "vi": "Xin hỏi bạn tranh biện: tỷ lệ cao thì có đồng nghĩa là nguyên nhân chính không? Nếu giao thông công cộng chưa đủ tiện lợi, hạn chế xe riêng chỉ khiến người dân đi lại khó hơn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "综上所述，我方认为，与其限制私家车，不如优先发展公共交通，让市民自愿选择更绿色的出行方式。",
+   "pinyin": "Zōng shàng suǒ shù, wǒ fāng rènwéi, yǔqí xiànzhì sījiāchē, bùrú yōuxiān fāzhǎn gōnggòng jiāotōng, ràng shìmín zìyuàn xuǎnzé gèng lǜsè de chūxíng fāngshì.",
+   "vi": "Tóm lại, phe chúng tôi cho rằng, thay vì hạn chế xe riêng, chi bằng ưu tiên phát triển giao thông công cộng, để người dân tự nguyện chọn cách đi lại xanh hơn."
+  }
+ ]
+}

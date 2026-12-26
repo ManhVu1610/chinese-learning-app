@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-60",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 60,
+ "title": "Ôn: phong cách ngôn ngữ",
+ "desc": "Ôn các phong cách ngôn ngữ: báo chí (据报道, 同比), học thuật (旨在, 结果表明), công văn (兹, 特此, 不得), diễn thuyết (尊敬的, 让我们), cùng cách nghe hàm ý và thái độ.",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sw",
+   "hanzi": "楚凡，我说一句话，你判断它属于哪种语体，好吗？",
+   "pinyin": "Chǔ Fán, wǒ shuō yí jù huà, nǐ pànduàn tā shǔyú nǎ zhǒng yǔtǐ, hǎo ma?",
+   "vi": "Sở Phàm, mình nói một câu, cậu đoán nó thuộc phong cách nào nhé?"
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "没问题，开始吧。",
+   "pinyin": "Méi wèntí, kāishǐ ba.",
+   "vi": "Không vấn đề, bắt đầu đi."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "\"据统计，今年一季度全市旅游收入同比增长百分之十二。\"",
+   "pinyin": "\"Jù tǒngjì, jīnnián yī jìdù quán shì lǚyóu shōurù tóngbǐ zēngzhǎng bǎi fēn zhī shí'èr.\"",
+   "vi": "\"Theo thống kê, quý một năm nay doanh thu du lịch toàn thành phố tăng 12% so với cùng kỳ.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "新闻语体，有\"据统计\"和\"同比\"。",
+   "pinyin": "Xīnwén yǔtǐ, yǒu \"jù tǒngjì\" hé \"tóngbǐ\".",
+   "vi": "Phong cách tin tức, có \"theo thống kê\" và \"so với cùng kỳ\"."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "\"本文旨在探讨传统节日在年轻人中的传承问题。\"",
+   "pinyin": "\"Běn wén zhǐ zài tàntǎo chuántǒng jiérì zài niánqīngrén zhōng de chuánchéng wèntí.\"",
+   "vi": "\"Bài viết này nhằm tìm hiểu vấn đề truyền thừa lễ hội truyền thống trong giới trẻ.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "学术语体。下一句！",
+   "pinyin": "Xuéshù yǔtǐ. Xià yí jù!",
+   "vi": "Phong cách học thuật. Câu tiếp!"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "\"兹定于本月二十日举行年度表彰大会，请各部门准时参加，特此通知。\"",
+   "pinyin": "\"Zī dìng yú běn yuè èrshí rì jǔxíng niándù biǎozhāng dàhuì, qǐng gè bùmén zhǔnshí cānjiā, tècǐ tōngzhī.\"",
+   "vi": "\"Nay định vào ngày 20 tháng này tổ chức đại hội khen thưởng thường niên, đề nghị các bộ phận tham dự đúng giờ, nay thông báo.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "公文语体。最后让我用演讲语体收尾：\"让我们一起努力，把语言学得更好！\"",
+   "pinyin": "Gōngwén yǔtǐ. Zuìhòu ràng wǒ yòng yǎnjiǎng yǔtǐ shōuwěi: \"Ràng wǒmen yìqǐ nǔlì, bǎ yǔyán xué de gèng hǎo!\"",
+   "vi": "Phong cách công văn. Cuối cùng để mình dùng phong cách diễn thuyết kết thúc: \"Hãy để chúng ta cùng cố gắng, học ngôn ngữ tốt hơn nữa!\""
+  }
+ ],
+ "lecture": [
+  "Báo chí: 据……报道/统计, 截至, 同比/环比, 有关负责人表示.",
+  "Học thuật: 本研究旨在, 结果表明, 值得注意的是, 有待进一步研究.",
+  "Công văn: 兹, 特此通知, 不得, 应当, 予以, 自……之日起施行.",
+  "Diễn thuyết: 尊敬的……, 试想一下, 让我们……; hàm ý: 不过, 恐怕, 居然, 难得."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhận diện phong cách",
+   "formula": "据统计…… (tin tức)；本文旨在…… (học thuật)",
+   "examples": [
+    {
+     "hanzi": "据报道，该市将新建十所中小学。",
+     "pinyin": "Jù bàodào, gāi shì jiāng xīnjiàn shí suǒ zhōng xiǎoxué.",
+     "vi": "Theo tin, thành phố này sẽ xây mới mười trường phổ thông."
+    },
+    {
+     "hanzi": "本文旨在比较两种教学方法的效果。",
+     "pinyin": "Běn wén zhǐ zài bǐjiào liǎng zhǒng jiàoxué fāngfǎ de xiàoguǒ.",
+     "vi": "Bài viết này nhằm so sánh hiệu quả của hai phương pháp giảng dạy."
+    }
+   ]
+  },
+  {
+   "title": "Công văn và diễn thuyết",
+   "formula": "兹……，特此通知；让我们……",
+   "examples": [
+    {
+     "hanzi": "兹定于明日上午九时召开会议，特此通知。",
+     "pinyin": "Zī dìng yú míngrì shàngwǔ jiǔ shí zhàokāi huìyì, tècǐ tōngzhī.",
+     "vi": "Nay định vào 9 giờ sáng mai tổ chức họp, nay thông báo."
+    },
+    {
+     "hanzi": "让我们为梦想而奋斗！",
+     "pinyin": "Ràng wǒmen wèi mèngxiǎng ér fèndòu!",
+     "vi": "Hãy để chúng ta phấn đấu vì ước mơ!"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "语体 = phong cách ngôn ngữ; 传承 = truyền thừa; 表彰大会 = đại hội khen thưởng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "语体",
+   "pinyin": "yǔtǐ",
+   "hanViet": "ngữ thể",
+   "pos": "Danh từ",
+   "vi": "phong cách ngôn ngữ",
+   "example": {
+    "hanzi": "书面语体",
+    "pinyin": "shūmiàn yǔtǐ",
+    "vi": "phong cách văn viết"
+   }
+  },
+  {
+   "hanzi": "属于",
+   "pinyin": "shǔyú",
+   "hanViet": "thuộc vu",
+   "pos": "Động từ",
+   "vi": "thuộc về",
+   "example": {
+    "hanzi": "属于我们",
+    "pinyin": "shǔyú wǒmen",
+    "vi": "thuộc về chúng ta"
+   }
+  },
+  {
+   "hanzi": "统计",
+   "pinyin": "tǒngjì",
+   "hanViet": "thống kê",
+   "pos": "Động từ",
+   "vi": "thống kê",
+   "example": {
+    "hanzi": "据统计",
+    "pinyin": "jù tǒngjì",
+    "vi": "theo thống kê"
+   }
+  },
+  {
+   "hanzi": "收入",
+   "pinyin": "shōurù",
+   "hanViet": "thu nhập",
+   "pos": "Danh từ",
+   "vi": "thu nhập, doanh thu",
+   "example": {
+    "hanzi": "旅游收入",
+    "pinyin": "lǚyóu shōurù",
+    "vi": "doanh thu du lịch"
+   }
+  },
+  {
+   "hanzi": "传承",
+   "pinyin": "chuánchéng",
+   "hanViet": "truyền thừa",
+   "pos": "Động từ",
+   "vi": "truyền thừa, kế thừa",
+   "example": {
+    "hanzi": "文化传承",
+    "pinyin": "wénhuà chuánchéng",
+    "vi": "truyền thừa văn hóa"
+   }
+  },
+  {
+   "hanzi": "年度",
+   "pinyin": "niándù",
+   "hanViet": "niên độ",
+   "pos": "Danh từ",
+   "vi": "năm (tài khóa), thường niên",
+   "example": {
+    "hanzi": "年度报告",
+    "pinyin": "niándù bàogào",
+    "vi": "báo cáo thường niên"
+   }
+  },
+  {
+   "hanzi": "表彰",
+   "pinyin": "biǎozhāng",
+   "hanViet": "biểu chương",
+   "pos": "Động từ",
+   "vi": "khen thưởng, biểu dương",
+   "example": {
+    "hanzi": "表彰先进",
+    "pinyin": "biǎozhāng xiānjìn",
+    "vi": "biểu dương tiên tiến"
+   }
+  },
+  {
+   "hanzi": "收尾",
+   "pinyin": "shōuwěi",
+   "hanViet": "thu vĩ",
+   "pos": "Động từ",
+   "vi": "kết thúc, khép lại",
+   "example": {
+    "hanzi": "工程收尾",
+    "pinyin": "gōngchéng shōuwěi",
+    "vi": "công trình hoàn tất"
+   }
+  },
+  {
+   "hanzi": "奋斗",
+   "pinyin": "fèndòu",
+   "hanViet": "phấn đấu",
+   "pos": "Động từ",
+   "vi": "phấn đấu",
+   "example": {
+    "hanzi": "努力奋斗",
+    "pinyin": "nǔlì fèndòu",
+    "vi": "nỗ lực phấn đấu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Đại hội khen thưởng tổ chức vào ngày nào?",
+   "audio": "\"兹定于本月二十日举行年度表彰大会，请各部门准时参加，特此通知。\"",
+   "options": [
+    "Ngày 20 tháng này",
+    "Ngày 12 tháng sau",
+    "Ngày 2 tháng này"
+   ],
+   "answer": 0,
+   "explain": "兹定于本月二十日."
+  },
+  {
+   "type": "choice",
+   "prompt": "奋斗 nghĩa là gì?",
+   "options": [
+    "thống kê",
+    "phấn đấu",
+    "thu nhập",
+    "truyền thừa"
+   ],
+   "answer": 1,
+   "explain": "奋斗 (fèndòu): phấn đấu."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "报道，该市将新建十所中小学。",
+   "options": [
+    "据",
+    "兹",
+    "让"
+   ],
+   "answer": 0,
+   "vi": "Theo tin, thành phố này sẽ xây mới mười trường phổ thông.",
+   "explain": "据报道 = theo tin."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "本文旨在比较",
+    "两种教学方法的",
+    "效果"
+   ],
+   "vi": "Bài viết này nhằm so sánh hiệu quả của hai phương pháp giảng dạy.",
+   "explain": "旨在 = học thuật."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "属于",
+     "thuộc về"
+    ],
+    [
+     "语体",
+     "phong cách ngôn ngữ"
+    ],
+    [
+     "统计",
+     "thống kê"
+    ],
+    [
+     "传承",
+     "truyền thừa"
+    ]
+   ],
+   "explain": "属于 thuộc về · 语体 phong cách ngôn ngữ · 统计 thống kê · 传承 truyền thừa."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"特此通知\" thuộc phong cách nào?",
+   "options": [
+    "Công văn",
+    "Diễn thuyết",
+    "Văn nói hằng ngày"
+   ],
+   "answer": 0,
+   "explain": "特此 = từ công văn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "语体",
+   "answer": "yǔtǐ",
+   "vi": "phong cách ngôn ngữ",
+   "explain": "语体 đọc là yǔtǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "公文语体。最后让我用演讲语体收尾：\"让我们一起努力，把语言学得更好！\"",
+   "pinyin": "Gōngwén yǔtǐ. Zuìhòu ràng wǒ yòng yǎnjiǎng yǔtǐ shōuwěi: \"Ràng wǒmen yìqǐ nǔlì, bǎ yǔyán xué de gèng hǎo!\"",
+   "vi": "Phong cách công văn. Cuối cùng để mình dùng phong cách diễn thuyết kết thúc: \"Hãy để chúng ta cùng cố gắng, học ngôn ngữ tốt hơn nữa!\""
+  }
+ ]
+}

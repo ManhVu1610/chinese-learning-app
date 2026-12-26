@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-14",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 14,
+ "title": "Đàm phán thương mại quốc tế",
+ "desc": "Ngôn ngữ đàm phán: mở đầu thiện chí, nêu điều kiện, nhượng bộ có điều kiện, đề xuất phương án cùng có lợi, chốt thỏa thuận.",
+ "grammar": "商务谈判",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "王总，感谢您专程来到胡志明市。我们非常重视这次合作。",
+   "pinyin": "Wáng zǒng, gǎnxiè nín zhuānchéng lái dào Húzhìmíng Shì. Wǒmen fēicháng zhòngshì zhè cì hézuò.",
+   "vi": "Tổng giám đốc Vương, cảm ơn ông đã đặc biệt đến TP. Hồ Chí Minh. Chúng tôi rất coi trọng lần hợp tác này."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "我们也是。贵公司的咖啡品质很好，不过报价比我们预期的高百分之十五。",
+   "pinyin": "Wǒmen yě shì. Guì gōngsī de kāfēi pǐnzhì hěn hǎo, búguò bàojià bǐ wǒmen yùqī de gāo bǎi fēn zhī shíwǔ.",
+   "vi": "Chúng tôi cũng vậy. Cà phê của quý công ty chất lượng rất tốt, nhưng báo giá cao hơn dự kiến của chúng tôi 15%."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们的豆子是高原手工采摘的，成本确实比较高。",
+   "pinyin": "Wǒmen de dòuzi shì gāoyuán shǒugōng cǎizhāi de, chéngběn quèshí bǐjiào gāo.",
+   "vi": "Hạt của chúng tôi là hái tay ở cao nguyên, chi phí quả thực khá cao."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "理解。但如果价格不能调整，我们很难说服总部。",
+   "pinyin": "Lǐjiě. Dàn rúguǒ jiàgé bù néng tiáozhěng, wǒmen hěn nán shuōfú zǒngbù.",
+   "vi": "Hiểu. Nhưng nếu giá không điều chỉnh được, chúng tôi rất khó thuyết phục trụ sở chính."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样吧，如果贵方把订单量提高到每年五百吨，我们可以降价百分之八。",
+   "pinyin": "Zhèyàng ba, rúguǒ guìfāng bǎ dìngdānliàng tígāo dào měi nián wǔbǎi dūn, wǒmen kěyǐ jiàngjià bǎi fēn zhī bā.",
+   "vi": "Thế này nhé, nếu quý bên nâng lượng đặt hàng lên 500 tấn mỗi năm, chúng tôi có thể giảm giá 8%."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "百分之八还是有差距。能不能再让一步，比如延长付款期限？",
+   "pinyin": "Bǎi fēn zhī bā háishi yǒu chājù. Néng bu néng zài ràng yí bù, bǐrú yáncháng fùkuǎn qīxiàn?",
+   "vi": "8% vẫn còn khoảng cách. Có thể nhượng thêm một bước không, ví dụ kéo dài thời hạn thanh toán?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "付款期限可以从三十天延长到六十天。这是我们最大的诚意了。",
+   "pinyin": "Fùkuǎn qīxiàn kěyǐ cóng sānshí tiān yáncháng dào liùshí tiān. Zhè shì wǒmen zuì dà de chéngyì le.",
+   "vi": "Thời hạn thanh toán có thể kéo dài từ 30 lên 60 ngày. Đây là thiện chí lớn nhất của chúng tôi."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "好，我们原则上同意。细节请双方法务进一步确认，争取下周签约。",
+   "pinyin": "Hǎo, wǒmen yuánzé shang tóngyì. Xìjié qǐng shuāngfāng fǎwù jìnyíbù quèrèn, zhēngqǔ xià zhōu qiānyuē.",
+   "vi": "Được, chúng tôi đồng ý về nguyên tắc. Chi tiết xin pháp chế hai bên xác nhận thêm, cố gắng ký hợp đồng tuần sau."
+  }
+ ],
+ "lecture": [
+  "Mở đầu thiện chí: 感谢您专程来到…… / 我们非常重视这次合作.",
+  "Nêu vướng mắc lịch sự: ……很好，不过…… / 如果……，我们很难…….",
+  "Nhượng bộ có điều kiện: 如果贵方……，我们可以…… (nếu bên quý vị…, chúng tôi có thể…).",
+  "Chốt: 这是我们最大的诚意 / 原则上同意 / 争取……签约."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Nhượng bộ có điều kiện",
+   "formula": "如果贵方 + điều kiện，我们可以 + nhượng bộ",
+   "examples": [
+    {
+     "hanzi": "如果贵方能提前付款，我们可以免费送货。",
+     "pinyin": "Rúguǒ guìfāng néng tíqián fùkuǎn, wǒmen kěyǐ miǎnfèi sònghuò.",
+     "vi": "Nếu quý bên thanh toán trước, chúng tôi có thể giao hàng miễn phí."
+    },
+    {
+     "hanzi": "如果贵方签三年合同，我们可以提供额外折扣。",
+     "pinyin": "Rúguǒ guìfāng qiān sān nián hétong, wǒmen kěyǐ tígōng éwài zhékòu.",
+     "vi": "Nếu quý bên ký hợp đồng ba năm, chúng tôi có thể chiết khấu thêm."
+    }
+   ]
+  },
+  {
+   "title": "Đồng ý về nguyên tắc",
+   "formula": "我们原则上同意，+ chi tiết cần xác nhận",
+   "examples": [
+    {
+     "hanzi": "我们原则上同意这个方案，具体条款再商量。",
+     "pinyin": "Wǒmen yuánzé shang tóngyì zhège fāng'àn, jùtǐ tiáokuǎn zài shāngliang.",
+     "vi": "Chúng tôi đồng ý về nguyên tắc phương án này, điều khoản cụ thể bàn sau."
+    },
+    {
+     "hanzi": "双方原则上达成一致。",
+     "pinyin": "Shuāngfāng yuánzé shang dáchéng yízhì.",
+     "vi": "Hai bên đạt được nhất trí về nguyên tắc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "专程 = đặc biệt đến; 报价 = báo giá; 总部 = trụ sở chính; 法务 = bộ phận pháp chế."
+ ],
+ "vocab": [
+  {
+   "hanzi": "专程",
+   "pinyin": "zhuānchéng",
+   "hanViet": "chuyên trình",
+   "pos": "Phó từ",
+   "vi": "đặc biệt (đến)",
+   "example": {
+    "hanzi": "专程拜访",
+    "pinyin": "zhuānchéng bàifǎng",
+    "vi": "đặc biệt đến thăm"
+   }
+  },
+  {
+   "hanzi": "报价",
+   "pinyin": "bàojià",
+   "hanViet": "báo giá",
+   "pos": "Danh từ",
+   "vi": "báo giá",
+   "example": {
+    "hanzi": "报价单",
+    "pinyin": "bàojiàdān",
+    "vi": "bảng báo giá"
+   }
+  },
+  {
+   "hanzi": "预期",
+   "pinyin": "yùqī",
+   "hanViet": "dự kỳ",
+   "pos": "Danh từ",
+   "vi": "dự kiến",
+   "example": {
+    "hanzi": "超出预期",
+    "pinyin": "chāochū yùqī",
+    "vi": "vượt dự kiến"
+   }
+  },
+  {
+   "hanzi": "总部",
+   "pinyin": "zǒngbù",
+   "hanViet": "tổng bộ",
+   "pos": "Danh từ",
+   "vi": "trụ sở chính",
+   "example": {
+    "hanzi": "公司总部",
+    "pinyin": "gōngsī zǒngbù",
+    "vi": "trụ sở công ty"
+   }
+  },
+  {
+   "hanzi": "订单",
+   "pinyin": "dìngdān",
+   "hanViet": "đính đơn",
+   "pos": "Danh từ",
+   "vi": "đơn đặt hàng",
+   "example": {
+    "hanzi": "大订单",
+    "pinyin": "dà dìngdān",
+    "vi": "đơn hàng lớn"
+   }
+  },
+  {
+   "hanzi": "期限",
+   "pinyin": "qīxiàn",
+   "hanViet": "kỳ hạn",
+   "pos": "Danh từ",
+   "vi": "thời hạn",
+   "example": {
+    "hanzi": "付款期限",
+    "pinyin": "fùkuǎn qīxiàn",
+    "vi": "thời hạn thanh toán"
+   }
+  },
+  {
+   "hanzi": "诚意",
+   "pinyin": "chéngyì",
+   "hanViet": "thành ý",
+   "pos": "Danh từ",
+   "vi": "thiện chí",
+   "example": {
+    "hanzi": "表示诚意",
+    "pinyin": "biǎoshì chéngyì",
+    "vi": "thể hiện thiện chí"
+   }
+  },
+  {
+   "hanzi": "签约",
+   "pinyin": "qiānyuē",
+   "hanViet": "thiêm ước",
+   "pos": "Động từ",
+   "vi": "ký hợp đồng",
+   "example": {
+    "hanzi": "正式签约",
+    "pinyin": "zhèngshì qiānyuē",
+    "vi": "ký chính thức"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nếu đặt 500 tấn mỗi năm, bên Mỹ Linh giảm giá bao nhiêu?",
+   "audio": "如果贵方把订单量提高到每年五百吨，我们可以降价百分之八。",
+   "options": [
+    "5%",
+    "8%",
+    "15%"
+   ],
+   "answer": 1,
+   "explain": "降价百分之八."
+  },
+  {
+   "type": "choice",
+   "prompt": "签约 nghĩa là gì?",
+   "options": [
+    "ký hợp đồng",
+    "dự kiến",
+    "báo giá",
+    "đơn đặt hàng"
+   ],
+   "answer": 0,
+   "explain": "签约 (qiānyuē): ký hợp đồng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn nhượng bộ nhưng kèm điều kiện, bạn nói:",
+   "options": [
+    "如果贵方签三年合同，我们可以提供额外折扣。",
+    "好吧，随便你们。",
+    "不行，一分钱也不降。"
+   ],
+   "answer": 0,
+   "explain": "Nhượng bộ có điều kiện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Thời hạn thanh toán được kéo dài thành bao nhiêu ngày?",
+   "options": [
+    "60 ngày",
+    "30 ngày",
+    "90 ngày"
+   ],
+   "answer": 0,
+   "explain": "从三十天延长到六十天."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "预期",
+     "dự kiến"
+    ],
+    [
+     "报价",
+     "báo giá"
+    ],
+    [
+     "期限",
+     "thời hạn"
+    ],
+    [
+     "专程",
+     "đặc biệt (đến)"
+    ]
+   ],
+   "explain": "预期 dự kiến · 报价 báo giá · 期限 thời hạn · 专程 đặc biệt (đến)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "双方",
+    "原则上",
+    "达成",
+    "一致"
+   ],
+   "vi": "Hai bên đạt được nhất trí về nguyên tắc.",
+   "explain": "原则上 + 达成一致."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "总部",
+   "answer": "zǒngbù",
+   "vi": "trụ sở chính",
+   "explain": "总部 đọc là zǒngbù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们也是。贵公司的咖啡品质很好，不过报价比我们预期的高百分之十五。",
+   "pinyin": "Wǒmen yě shì. Guì gōngsī de kāfēi pǐnzhì hěn hǎo, búguò bàojià bǐ wǒmen yùqī de gāo bǎi fēn zhī shíwǔ.",
+   "vi": "Chúng tôi cũng vậy. Cà phê của quý công ty chất lượng rất tốt, nhưng báo giá cao hơn dự kiến của chúng tôi 15%."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这样吧，如果贵方把订单量提高到每年五百吨，我们可以降价百分之八。",
+   "pinyin": "Zhèyàng ba, rúguǒ guìfāng bǎ dìngdānliàng tígāo dào měi nián wǔbǎi dūn, wǒmen kěyǐ jiàngjià bǎi fēn zhī bā.",
+   "vi": "Thế này nhé, nếu quý bên nâng lượng đặt hàng lên 500 tấn mỗi năm, chúng tôi có thể giảm giá 8%."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好，我们原则上同意。细节请双方法务进一步确认，争取下周签约。",
+   "pinyin": "Hǎo, wǒmen yuánzé shang tóngyì. Xìjié qǐng shuāngfāng fǎwù jìnyíbù quèrèn, zhēngqǔ xià zhōu qiānyuē.",
+   "vi": "Được, chúng tôi đồng ý về nguyên tắc. Chi tiết xin pháp chế hai bên xác nhận thêm, cố gắng ký hợp đồng tuần sau."
+  }
+ ]
+}

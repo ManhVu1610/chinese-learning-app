@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-41",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 41,
+ "title": "Ôn: cấu trúc câu",
+ "desc": "Ôn các cấu trúc câu HSK 9: câu 把 nâng cao, bị động 被/受/遭/为……所, câu vị ngữ chủ vị, chuỗi động từ và kiêm ngữ, tồn hiện, tỉnh lược, câu dài, song song, so sánh văn viết.",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "sw",
+   "hanzi": "楚凡，我们用今天学的句型描述一下这座城市吧。",
+   "pinyin": "Chǔ Fán, wǒmen yòng jīntiān xué de jùxíng miáoshù yíxià zhè zuò chéngshì ba.",
+   "vi": "Sở Phàm, mình dùng các mẫu câu hôm nay học để miêu tả thành phố này nhé."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "好。这座城市历史悠久，文化底蕴深厚。",
+   "pinyin": "Hǎo. Zhè zuò chéngshì lìshǐ yōujiǔ, wénhuà dǐyùn shēnhòu.",
+   "vi": "Được. Thành phố này lịch sử lâu đời, nền tảng văn hóa sâu dày."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "老城区保留着许多明清时期的建筑，河边立着一座古塔。",
+   "pinyin": "Lǎo chéngqū bǎoliúzhe xǔduō Míng Qīng shíqī de jiànzhù, hé biān lìzhe yí zuò gǔ tǎ.",
+   "vi": "Khu phố cũ còn giữ nhiều công trình thời Minh Thanh, bên sông dựng một ngôi tháp cổ."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "近年来，政府把废弃的码头改造成了滨江公园。",
+   "pinyin": "Jìn nián lái, zhèngfǔ bǎ fèiqì de mǎtóu gǎizào chéng le bīn jiāng gōngyuán.",
+   "vi": "Mấy năm gần đây, chính phủ đã cải tạo bến tàu bỏ hoang thành công viên ven sông."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "这一做法受到了市民的普遍好评，公园的人气不亚于老城区。",
+   "pinyin": "Zhè yí zuòfǎ shòudào le shìmín de pǔbiàn hǎopíng, gōngyuán de rénqì bú yà yú lǎo chéngqū.",
+   "vi": "Cách làm này được người dân đánh giá cao rộng rãi, công viên đông khách không kém khu phố cũ."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "政府还鼓励年轻人回乡创业，让老街重新热闹起来。",
+   "pinyin": "Zhèngfǔ hái gǔlì niánqīngrén huíxiāng chuàngyè, ràng lǎo jiē chóngxīn rènao qǐlái.",
+   "vi": "Chính phủ còn khuyến khích thanh niên về quê khởi nghiệp, khiến phố cổ nhộn nhịp trở lại."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "总结一下：这是一座古老的城市，一座年轻的城市，更是一座充满希望的城市。",
+   "pinyin": "Zǒngjié yíxià: zhè shì yí zuò gǔlǎo de chéngshì, yí zuò niánqīng de chéngshì, gèng shì yí zuò chōngmǎn xīwàng de chéngshì.",
+   "vi": "Tóm lại: đây là một thành phố cổ kính, một thành phố trẻ trung, hơn hết là một thành phố tràn đầy hy vọng."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "用了排比句，结尾很有力量！",
+   "pinyin": "Yòng le páibǐ jù, jiéwěi hěn yǒu lìliàng!",
+   "vi": "Dùng câu song song, kết rất có sức nặng!"
+  }
+ ],
+ "lecture": [
+  "Câu vị ngữ chủ vị: 城市历史悠久. Tồn hiện: 河边立着一座古塔.",
+  "Câu 把: 把码头改造成公园. Bị động: 受到好评.",
+  "So sánh văn viết: 不亚于, 胜于, 不及. Kiêm ngữ: 鼓励年轻人回乡, 让老街热闹.",
+  "Song song: 是……，……，更是……; câu dài: nắm nòng cốt trước."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Miêu tả nơi chốn",
+   "formula": "Chủ ngữ + thuộc tính + tính từ；Nơi chốn + V着 + danh từ",
+   "examples": [
+    {
+     "hanzi": "这个小镇环境优美，民风淳朴。",
+     "pinyin": "Zhège xiǎozhèn huánjìng yōuměi, mínfēng chúnpǔ.",
+     "vi": "Thị trấn này môi trường đẹp, phong tục chất phác."
+    },
+    {
+     "hanzi": "山顶上建着一座古老的寺庙。",
+     "pinyin": "Shāndǐng shang jiànzhe yí zuò gǔlǎo de sìmiào.",
+     "vi": "Trên đỉnh núi có một ngôi chùa cổ."
+    }
+   ]
+  },
+  {
+   "title": "Cải tạo và đánh giá",
+   "formula": "把 A 改造成 B；受到……好评",
+   "examples": [
+    {
+     "hanzi": "他们把旧仓库改造成了创意园区。",
+     "pinyin": "Tāmen bǎ jiù cāngkù gǎizào chéng le chuàngyì yuánqū.",
+     "vi": "Họ cải tạo nhà kho cũ thành khu sáng tạo."
+    },
+    {
+     "hanzi": "这部作品受到了评论界的一致好评。",
+     "pinyin": "Zhè bù zuòpǐn shòudào le pínglùnjiè de yízhì hǎopíng.",
+     "vi": "Tác phẩm này được giới phê bình nhất trí đánh giá cao."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "底蕴 = nền tảng, chiều sâu (văn hóa); 码头 = bến tàu; 人气 = mức độ thu hút người."
+ ],
+ "vocab": [
+  {
+   "hanzi": "悠久",
+   "pinyin": "yōujiǔ",
+   "hanViet": "du cửu",
+   "pos": "Tính từ",
+   "vi": "lâu đời",
+   "example": {
+    "hanzi": "历史悠久",
+    "pinyin": "lìshǐ yōujiǔ",
+    "vi": "lịch sử lâu đời"
+   }
+  },
+  {
+   "hanzi": "底蕴",
+   "pinyin": "dǐyùn",
+   "hanViet": "để uẩn",
+   "pos": "Danh từ",
+   "vi": "nền tảng, chiều sâu",
+   "example": {
+    "hanzi": "文化底蕴",
+    "pinyin": "wénhuà dǐyùn",
+    "vi": "nền tảng văn hóa"
+   }
+  },
+  {
+   "hanzi": "废弃",
+   "pinyin": "fèiqì",
+   "hanViet": "phế khí",
+   "pos": "Động từ",
+   "vi": "bỏ hoang",
+   "example": {
+    "hanzi": "废弃工厂",
+    "pinyin": "fèiqì gōngchǎng",
+    "vi": "nhà máy bỏ hoang"
+   }
+  },
+  {
+   "hanzi": "码头",
+   "pinyin": "mǎtóu",
+   "hanViet": "mã đầu",
+   "pos": "Danh từ",
+   "vi": "bến tàu",
+   "example": {
+    "hanzi": "货运码头",
+    "pinyin": "huòyùn mǎtóu",
+    "vi": "bến hàng hóa"
+   }
+  },
+  {
+   "hanzi": "好评",
+   "pinyin": "hǎopíng",
+   "hanViet": "hảo bình",
+   "pos": "Danh từ",
+   "vi": "lời khen, đánh giá tốt",
+   "example": {
+    "hanzi": "广受好评",
+    "pinyin": "guǎng shòu hǎopíng",
+    "vi": "được khen rộng rãi"
+   }
+  },
+  {
+   "hanzi": "人气",
+   "pinyin": "rénqì",
+   "hanViet": "nhân khí",
+   "pos": "Danh từ",
+   "vi": "mức độ được yêu thích",
+   "example": {
+    "hanzi": "人气很旺",
+    "pinyin": "rénqì hěn wàng",
+    "vi": "rất đông khách"
+   }
+  },
+  {
+   "hanzi": "淳朴",
+   "pinyin": "chúnpǔ",
+   "hanViet": "thuần phác",
+   "pos": "Tính từ",
+   "vi": "chất phác",
+   "example": {
+    "hanzi": "民风淳朴",
+    "pinyin": "mínfēng chúnpǔ",
+    "vi": "phong tục chất phác"
+   }
+  },
+  {
+   "hanzi": "寺庙",
+   "pinyin": "sìmiào",
+   "hanViet": "tự miếu",
+   "pos": "Danh từ",
+   "vi": "chùa chiền",
+   "example": {
+    "hanzi": "古老寺庙",
+    "pinyin": "gǔlǎo sìmiào",
+    "vi": "chùa cổ"
+   }
+  },
+  {
+   "hanzi": "园区",
+   "pinyin": "yuánqū",
+   "hanViet": "viên khu",
+   "pos": "Danh từ",
+   "vi": "khu (công nghiệp, sáng tạo)",
+   "example": {
+    "hanzi": "科技园区",
+    "pinyin": "kējì yuánqū",
+    "vi": "khu công nghệ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bến tàu bỏ hoang được cải tạo thành gì?",
+   "audio": "近年来，政府把废弃的码头改造成了滨江公园。",
+   "options": [
+    "Công viên ven sông",
+    "Trung tâm thương mại",
+    "Bảo tàng"
+   ],
+   "answer": 0,
+   "explain": "改造成了滨江公园."
+  },
+  {
+   "type": "choice",
+   "prompt": "园区 nghĩa là gì?",
+   "options": [
+    "khu (công nghiệp",
+    "lời khen",
+    "mức độ được yêu thích",
+    "chùa chiền"
+   ],
+   "answer": 0,
+   "explain": "园区 (yuánqū): khu (công nghiệp, sáng tạo)."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这部作品",
+   "after": "到了评论界的一致好评。",
+   "options": [
+    "受",
+    "遭",
+    "把"
+   ],
+   "answer": 0,
+   "vi": "Tác phẩm này được giới phê bình nhất trí đánh giá cao.",
+   "explain": "受到好评."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他们把旧仓库",
+    "改造成了",
+    "创意园区"
+   ],
+   "vi": "Họ cải tạo nhà kho cũ thành khu sáng tạo.",
+   "explain": "把 A 改造成 B."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "园区",
+     "khu (công nghiệp"
+    ],
+    [
+     "人气",
+     "mức độ được yêu thích"
+    ],
+    [
+     "淳朴",
+     "chất phác"
+    ],
+    [
+     "底蕴",
+     "nền tảng"
+    ]
+   ],
+   "explain": "园区 khu (công nghiệp · 人气 mức độ được yêu thích · 淳朴 chất phác · 底蕴 nền tảng."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"山顶上建着一座寺庙\" là loại câu gì?",
+   "options": [
+    "Câu tồn hiện",
+    "Câu bị động",
+    "Câu so sánh"
+   ],
+   "answer": 0,
+   "explain": "Nơi chốn + V着 + danh từ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "淳朴",
+   "answer": "chúnpǔ",
+   "vi": "chất phác",
+   "explain": "淳朴 đọc là chúnpǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "总结一下：这是一座古老的城市，一座年轻的城市，更是一座充满希望的城市。",
+   "pinyin": "Zǒngjié yíxià: zhè shì yí zuò gǔlǎo de chéngshì, yí zuò niánqīng de chéngshì, gèng shì yí zuò chōngmǎn xīwàng de chéngshì.",
+   "vi": "Tóm lại: đây là một thành phố cổ kính, một thành phố trẻ trung, hơn hết là một thành phố tràn đầy hy vọng."
+  }
+ ]
+}

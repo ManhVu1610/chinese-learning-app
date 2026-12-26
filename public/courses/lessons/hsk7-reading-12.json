@@ -1,0 +1,310 @@
+{
+ "id": "hsk7-reading-12",
+ "course": "hsk7",
+ "module": "reading",
+ "number": 12,
+ "title": "Báo cáo ngành",
+ "desc": "Đọc báo cáo ngành giả định về du lịch nông thôn ở Việt Nam và Trung Quốc, học từ vựng về quy mô thị trường, tăng trưởng, thách thức, triển vọng.",
+ "grammar": "行业报告",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "近年来，乡村旅游已成为旅游业中增长最快的板块之一。",
+   "pinyin": "Jìnnián lái, xiāngcūn lǚyóu yǐ chéngwéi lǚyóuyè zhōng zēngzhǎng zuì kuài de bǎnkuài zhī yī.",
+   "vi": "Những năm gần đây, du lịch nông thôn đã thành một trong những mảng tăng nhanh nhất của ngành du lịch."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "以本报告调查的十个样本村为例，去年接待游客总量同比增长百分之二十五。",
+   "pinyin": "Yǐ běn bàogào diàochá de shí ge yàngběn cūn wéi lì, qùnián jiēdài yóukè zǒngliàng tóngbǐ zēngzhǎng bǎi fēn zhī èrshíwǔ.",
+   "vi": "Lấy mười làng mẫu báo cáo khảo sát làm ví dụ, năm ngoái tổng lượt khách tăng 25% so với cùng kỳ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "推动增长的主要动力包括交通条件改善、城市居民休闲需求上升以及短视频平台的宣传。",
+   "pinyin": "Tuīdòng zēngzhǎng de zhǔyào dònglì bāokuò jiāotōng tiáojiàn gǎishàn, chéngshì jūmín xiūxián xūqiú shàngshēng yǐjí duǎnshìpín píngtái de xuānchuán.",
+   "vi": "Động lực chính thúc đẩy tăng trưởng gồm điều kiện giao thông cải thiện, nhu cầu nghỉ ngơi của dân thành phố tăng và quảng bá trên nền tảng video ngắn."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "在越南，类似的趋势也很明显，例如北部山区的民宿和湄公河三角洲的果园体验广受欢迎。",
+   "pinyin": "Zài Yuènán, lèisì de qūshì yě hěn míngxiǎn, lìrú běibù shānqū de mínsù hé Méigōng Hé sānjiǎozhōu de guǒyuán tǐyàn guǎng shòu huānyíng.",
+   "vi": "Ở Việt Nam, xu hướng tương tự cũng rõ, ví dụ homestay vùng núi phía Bắc và trải nghiệm vườn trái cây ở đồng bằng sông Cửu Long rất được ưa chuộng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "然而，行业也面临不少挑战：同质化严重、服务水平参差不齐、旺季与淡季差异巨大。",
+   "pinyin": "Rán'ér, hángyè yě miànlín bù shǎo tiǎozhàn: tóngzhìhuà yánzhòng, fúwù shuǐpíng cēncī-bùqí, wàngjì yǔ dànjì chāyì jùdà.",
+   "vi": "Tuy nhiên, ngành cũng đối mặt nhiều thách thức: đồng nhất hóa nghiêm trọng, chất lượng dịch vụ không đồng đều, chênh lệch mùa cao – thấp điểm rất lớn."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "部分村庄盲目模仿成功案例，结果千村一面，难以留住回头客。",
+   "pinyin": "Bùfen cūnzhuāng mángmù mófǎng chénggōng ànlì, jiéguǒ qiān cūn yí miàn, nányǐ liú zhù huítóukè.",
+   "vi": "Một số làng mù quáng bắt chước mô hình thành công, kết quả nghìn làng một vẻ, khó giữ khách quay lại."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "展望未来，挖掘本地文化特色、培训当地人才将是行业发展的关键。",
+   "pinyin": "Zhǎnwàng wèilái, wājué běndì wénhuà tèsè, péixùn dāngdì réncái jiāng shì hángyè fāzhǎn de guānjiàn.",
+   "vi": "Nhìn về tương lai, khai thác bản sắc văn hóa địa phương và đào tạo nhân lực tại chỗ sẽ là mấu chốt phát triển ngành."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "预计未来五年，该市场规模将保持年均百分之十五以上的增速。",
+   "pinyin": "Yùjì wèilái wǔ nián, gāi shìchǎng guīmó jiāng bǎochí niánjūn bǎi fēn zhī shíwǔ yǐshàng de zēngsù.",
+   "vi": "Dự kiến năm năm tới, quy mô thị trường này sẽ duy trì tốc độ tăng bình quân năm trên 15%."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc báo cáo ngành: hiện trạng → động lực → so sánh → thách thức → triển vọng.",
+  "同比 = so với cùng kỳ năm trước; 年均 = bình quân năm.",
+  "然而 chuyển sang phần thách thức; dấu hai chấm liệt kê các vấn đề.",
+  "展望未来 và 预计 mở phần dự báo."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Một trong những",
+   "formula": "……之一",
+   "examples": [
+    {
+     "hanzi": "这是世界上最长的河流之一。",
+     "pinyin": "Zhè shì shìjiè shang zuì cháng de héliú zhī yī.",
+     "vi": "Đây là một trong những con sông dài nhất thế giới."
+    },
+    {
+     "hanzi": "他是我最好的朋友之一。",
+     "pinyin": "Tā shì wǒ zuì hǎo de péngyou zhī yī.",
+     "vi": "Anh ấy là một trong những người bạn tốt nhất của tôi."
+    }
+   ]
+  },
+  {
+   "title": "Nhìn về tương lai",
+   "formula": "展望未来，……",
+   "examples": [
+    {
+     "hanzi": "展望未来，我们充满信心。",
+     "pinyin": "Zhǎnwàng wèilái, wǒmen chōngmǎn xìnxīn.",
+     "vi": "Nhìn về tương lai, chúng ta đầy tự tin."
+    },
+    {
+     "hanzi": "展望未来，合作空间很大。",
+     "pinyin": "Zhǎnwàng wèilái, hézuò kōngjiān hěn dà.",
+     "vi": "Nhìn về tương lai, dư địa hợp tác rất lớn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "同质化 = đồng nhất hóa (giống nhau, thiếu khác biệt); 参差不齐 = không đồng đều; 千村一面 = nghìn làng một vẻ; 回头客 = khách quay lại."
+ ],
+ "vocab": [
+  {
+   "hanzi": "板块",
+   "pinyin": "bǎnkuài",
+   "hanViet": "bản khối",
+   "pos": "Danh từ",
+   "vi": "mảng, khu vực (thị trường)",
+   "example": {
+    "hanzi": "核心板块",
+    "pinyin": "héxīn bǎnkuài",
+    "vi": "mảng cốt lõi"
+   }
+  },
+  {
+   "hanzi": "同比",
+   "pinyin": "tóngbǐ",
+   "hanViet": "đồng tỷ",
+   "pos": "Động từ",
+   "vi": "so với cùng kỳ",
+   "example": {
+    "hanzi": "同比增长",
+    "pinyin": "tóngbǐ zēngzhǎng",
+    "vi": "tăng so với cùng kỳ"
+   }
+  },
+  {
+   "hanzi": "动力",
+   "pinyin": "dònglì",
+   "hanViet": "động lực",
+   "pos": "Danh từ",
+   "vi": "động lực",
+   "example": {
+    "hanzi": "发展动力",
+    "pinyin": "fāzhǎn dònglì",
+    "vi": "động lực phát triển"
+   }
+  },
+  {
+   "hanzi": "民宿",
+   "pinyin": "mínsù",
+   "hanViet": "dân túc",
+   "pos": "Danh từ",
+   "vi": "homestay",
+   "example": {
+    "hanzi": "经营民宿",
+    "pinyin": "jīngyíng mínsù",
+    "vi": "kinh doanh homestay"
+   }
+  },
+  {
+   "hanzi": "参差不齐",
+   "pinyin": "cēncī-bùqí",
+   "hanViet": "sâm si bất tề",
+   "pos": "Thành ngữ",
+   "vi": "không đồng đều",
+   "example": {
+    "hanzi": "水平参差不齐",
+    "pinyin": "shuǐpíng cēncī-bùqí",
+    "vi": "trình độ không đồng đều"
+   }
+  },
+  {
+   "hanzi": "模仿",
+   "pinyin": "mófǎng",
+   "hanViet": "mô phỏng",
+   "pos": "Động từ",
+   "vi": "bắt chước",
+   "example": {
+    "hanzi": "盲目模仿",
+    "pinyin": "mángmù mófǎng",
+    "vi": "bắt chước mù quáng"
+   }
+  },
+  {
+   "hanzi": "挖掘",
+   "pinyin": "wājué",
+   "hanViet": "oạt quật",
+   "pos": "Động từ",
+   "vi": "khai thác",
+   "example": {
+    "hanzi": "挖掘潜力",
+    "pinyin": "wājué qiánlì",
+    "vi": "khai thác tiềm năng"
+   }
+  },
+  {
+   "hanzi": "规模",
+   "pinyin": "guīmó",
+   "hanViet": "quy mô",
+   "pos": "Danh từ",
+   "vi": "quy mô",
+   "example": {
+    "hanzi": "市场规模",
+    "pinyin": "shìchǎng guīmó",
+    "vi": "quy mô thị trường"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "同比 nghĩa là gì?",
+   "options": [
+    "bắt chước",
+    "khai thác",
+    "so với cùng kỳ",
+    "không đồng đều"
+   ],
+   "answer": 2,
+   "explain": "同比 (tóngbǐ): so với cùng kỳ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo báo cáo, mấu chốt phát triển ngành trong tương lai là gì?",
+   "options": [
+    "Giảm giá vé",
+    "Khai thác văn hóa địa phương và đào tạo nhân lực",
+    "Xây khách sạn lớn"
+   ],
+   "answer": 1,
+   "explain": "挖掘本地文化特色、培训当地人才将是……关键."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"千村一面\" nói về vấn đề gì?",
+   "options": [
+    "Các làng quá giống nhau",
+    "Làng quá ít",
+    "Làng quá xa"
+   ],
+   "answer": 0,
+   "explain": "盲目模仿……结果千村一面."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "参差不齐",
+     "không đồng đều"
+    ],
+    [
+     "板块",
+     "mảng"
+    ],
+    [
+     "动力",
+     "động lực"
+    ],
+    [
+     "民宿",
+     "homestay"
+    ]
+   ],
+   "explain": "参差不齐 không đồng đều · 板块 mảng · 动力 động lực · 民宿 homestay."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这是世界上最长的河流",
+   "after": "。",
+   "options": [
+    "之一",
+    "一个",
+    "之间"
+   ],
+   "answer": 0,
+   "vi": "Đây là một trong những con sông dài nhất thế giới.",
+   "explain": "……之一 = một trong những."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "去年",
+    "游客",
+    "同比",
+    "增长了",
+    "百分之二十五"
+   ],
+   "vi": "Năm ngoái lượng khách tăng 25% so với cùng kỳ.",
+   "explain": "同比 + 增长."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "挖掘",
+   "answer": "wājué",
+   "vi": "khai thác",
+   "explain": "挖掘 đọc là wājué."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在越南，类似的趋势也很明显，例如北部山区的民宿和湄公河三角洲的果园体验广受欢迎。",
+   "pinyin": "Zài Yuènán, lèisì de qūshì yě hěn míngxiǎn, lìrú běibù shānqū de mínsù hé Méigōng Hé sānjiǎozhōu de guǒyuán tǐyàn guǎng shòu huānyíng.",
+   "vi": "Ở Việt Nam, xu hướng tương tự cũng rõ, ví dụ homestay vùng núi phía Bắc và trải nghiệm vườn trái cây ở đồng bằng sông Cửu Long rất được ưa chuộng."
+  }
+ ]
+}

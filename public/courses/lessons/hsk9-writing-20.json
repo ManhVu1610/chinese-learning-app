@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-20",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 20,
+ "title": "Nghị luận: chủ đề văn hóa truyền thống",
+ "desc": "Luyện viết nghị luận về văn hóa truyền thống: bảo tồn hay đổi mới, \"sống\" trong đời thường thay vì nằm trong bảo tàng, với ví dụ áo dài và Tết.",
+ "grammar": "传统文化",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "题目是\"传统文化应该原汁原味地保留，还是与时俱进地创新？\"你打算怎么写？",
+   "pinyin": "Tímù shì \"chuántǒng wénhuà yīnggāi yuánzhī yuánwèi de bǎoliú, háishi yǔ shí jù jìn de chuàngxīn?\" Nǐ dǎsuàn zěnme xiě?",
+   "vi": "Đề là \"Văn hóa truyền thống nên giữ nguyên vẹn hay đổi mới theo thời đại?\" Em định viết thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想用辩证的思路：核心精神要守住，表现形式可以创新。传统只有活在当下，才有生命力。",
+   "pinyin": "Wǒ xiǎng yòng biànzhèng de sīlù: héxīn jīngshén yào shǒuzhù, biǎoxiàn xíngshì kěyǐ chuàngxīn. Chuántǒng zhǐyǒu huó zài dāngxià, cái yǒu shēngmìnglì.",
+   "vi": "Em muốn dùng hướng biện chứng: tinh thần cốt lõi phải giữ, hình thức thể hiện có thể đổi mới. Truyền thống chỉ khi sống trong hiện tại mới có sức sống."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "有什么具体的例子吗？最好是你熟悉的。",
+   "pinyin": "Yǒu shénme jùtǐ de lìzi ma? Zuìhǎo shì nǐ shúxī de.",
+   "vi": "Có ví dụ cụ thể nào không? Tốt nhất là cái em quen thuộc."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "越南的奥黛就是一个例子。它的款式百年来不断变化，从宫廷服饰变成了日常和职业装，但端庄优雅的气质始终没变。",
+   "pinyin": "Yuènán de àodài jiù shì yí gè lìzi. Tā de kuǎnshì bǎi nián lái búduàn biànhuà, cóng gōngtíng fúshì biànchéng le rìcháng hé zhíyè zhuāng, dàn duānzhuāng yōuyǎ de qìzhì shǐzhōng méi biàn.",
+   "vi": "Áo dài Việt Nam là một ví dụ. Kiểu dáng của nó trăm năm nay không ngừng thay đổi, từ trang phục cung đình thành trang phục thường ngày và công sở, nhưng khí chất đoan trang thanh lịch thì trước sau không đổi."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。反面也要考虑：有些所谓的\"创新\"只是商业包装，掏空了文化内涵。",
+   "pinyin": "Hěn hǎo. Fǎnmiàn yě yào kǎolǜ: yǒuxiē suǒwèi de \"chuàngxīn\" zhǐ shì shāngyè bāozhuāng, tāokōng le wénhuà nèihán.",
+   "vi": "Rất tốt. Mặt trái cũng phải xét: có những cái gọi là \"đổi mới\" chỉ là bao bì thương mại, rút rỗng nội hàm văn hóa."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "所以我的结论是：创新的边界在于是否尊重传统的精神内核，变的是形，不变的是神。",
+   "pinyin": "Suǒyǐ wǒ de jiélùn shì: chuàngxīn de biānjiè zàiyú shìfǒu zūnzhòng chuántǒng de jīngshén nèihé, biàn de shì xíng, bú biàn de shì shén.",
+   "vi": "Vậy kết luận của em là: ranh giới của đổi mới nằm ở việc có tôn trọng hạt nhân tinh thần của truyền thống hay không; đổi là hình, không đổi là thần."
+  }
+ ],
+ "lecture": [
+  "Hướng biện chứng: giữ tinh thần cốt lõi, đổi mới hình thức.",
+  "Ví dụ áo dài: kiểu dáng đổi, khí chất đoan trang không đổi.",
+  "Mặt trái: \"đổi mới\" chỉ là bao bì thương mại, rút rỗng nội hàm.",
+  "Kết: 变的是形，不变的是神."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đổi là… không đổi là…",
+   "formula": "变的是A，不变的是B",
+   "examples": [
+    {
+     "hanzi": "变的是环境，不变的是初心。",
+     "pinyin": "Biàn de shì huánjìng, bú biàn de shì chūxīn.",
+     "vi": "Đổi là hoàn cảnh, không đổi là tâm nguyện ban đầu."
+    }
+   ]
+  },
+  {
+   "title": "Ranh giới nằm ở",
+   "formula": "……的边界在于……",
+   "examples": [
+    {
+     "hanzi": "自由的边界在于不伤害他人。",
+     "pinyin": "Zìyóu de biānjiè zàiyú bù shānghài tārén.",
+     "vi": "Ranh giới của tự do nằm ở việc không làm hại người khác."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "原汁原味 = nguyên vẹn hương vị gốc; 与时俱进 = theo kịp thời đại; 端庄 = đoan trang; 掏空 = rút rỗng; 内核 = hạt nhân."
+ ],
+ "vocab": [
+  {
+   "hanzi": "原汁原味",
+   "pinyin": "yuánzhī yuánwèi",
+   "hanViet": "nguyên trấp nguyên vị",
+   "pos": "Thành ngữ",
+   "vi": "nguyên vẹn bản gốc",
+   "example": {
+    "hanzi": "原汁原味的传统",
+    "pinyin": "yuánzhī yuánwèi de chuántǒng",
+    "vi": "truyền thống nguyên bản"
+   }
+  },
+  {
+   "hanzi": "与时俱进",
+   "pinyin": "yǔ shí jù jìn",
+   "hanViet": "dữ thời câu tiến",
+   "pos": "Thành ngữ",
+   "vi": "theo kịp thời đại",
+   "example": {
+    "hanzi": "理念与时俱进",
+    "pinyin": "lǐniàn yǔ shí jù jìn",
+    "vi": "quan niệm theo kịp thời đại"
+   }
+  },
+  {
+   "hanzi": "款式",
+   "pinyin": "kuǎnshì",
+   "hanViet": "khoản thức",
+   "pos": "Danh từ",
+   "vi": "kiểu dáng",
+   "example": {
+    "hanzi": "款式新颖",
+    "pinyin": "kuǎnshì xīnyǐng",
+    "vi": "kiểu dáng mới lạ"
+   }
+  },
+  {
+   "hanzi": "端庄",
+   "pinyin": "duānzhuāng",
+   "hanViet": "đoan trang",
+   "pos": "Tính từ",
+   "vi": "đoan trang",
+   "example": {
+    "hanzi": "端庄大方",
+    "pinyin": "duānzhuāng dàfang",
+    "vi": "đoan trang đĩnh đạc"
+   }
+  },
+  {
+   "hanzi": "气质",
+   "pinyin": "qìzhì",
+   "hanViet": "khí chất",
+   "pos": "Danh từ",
+   "vi": "khí chất",
+   "example": {
+    "hanzi": "气质优雅",
+    "pinyin": "qìzhì yōuyǎ",
+    "vi": "khí chất thanh lịch"
+   }
+  },
+  {
+   "hanzi": "掏空",
+   "pinyin": "tāokōng",
+   "hanViet": "đào không",
+   "pos": "Động từ",
+   "vi": "rút rỗng",
+   "example": {
+    "hanzi": "掏空内涵",
+    "pinyin": "tāokōng nèihán",
+    "vi": "rút rỗng nội hàm"
+   }
+  },
+  {
+   "hanzi": "边界",
+   "pinyin": "biānjiè",
+   "hanViet": "biên giới",
+   "pos": "Danh từ",
+   "vi": "ranh giới",
+   "example": {
+    "hanzi": "明确边界",
+    "pinyin": "míngquè biānjiè",
+    "vi": "xác định ranh giới"
+   }
+  },
+  {
+   "hanzi": "内核",
+   "pinyin": "nèihé",
+   "hanViet": "nội hạch",
+   "pos": "Danh từ",
+   "vi": "hạt nhân, cốt lõi",
+   "example": {
+    "hanzi": "精神内核",
+    "pinyin": "jīngshén nèihé",
+    "vi": "hạt nhân tinh thần"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "款式 nghĩa là gì?",
+   "options": [
+    "rút rỗng",
+    "kiểu dáng",
+    "khí chất",
+    "ranh giới"
+   ],
+   "answer": 1,
+   "explain": "款式 (kuǎnshì): kiểu dáng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ví dụ áo dài minh họa điều gì?",
+   "options": [
+    "Hình thức đổi, khí chất không đổi",
+    "Truyền thống phải giữ nguyên",
+    "Áo dài đã biến mất"
+   ],
+   "answer": 0,
+   "explain": "款式不断变化……端庄优雅的气质始终没变."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mặt trái của đổi mới mà cô Lưu nêu là gì?",
+   "options": [
+    "Bao bì thương mại rút rỗng nội hàm",
+    "Quá tốn kém",
+    "Không ai quan tâm"
+   ],
+   "answer": 0,
+   "explain": "有些所谓的\"创新\"只是商业包装，掏空了文化内涵."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "掏空",
+     "rút rỗng"
+    ],
+    [
+     "端庄",
+     "đoan trang"
+    ],
+    [
+     "内核",
+     "hạt nhân"
+    ],
+    [
+     "气质",
+     "khí chất"
+    ]
+   ],
+   "explain": "掏空 rút rỗng · 端庄 đoan trang · 内核 hạt nhân · 气质 khí chất."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"变的是形，不变的是神\" nghĩa là:",
+   "options": [
+    "Đổi hình thức, giữ tinh thần",
+    "Đổi tinh thần, giữ hình thức",
+    "Không đổi gì"
+   ],
+   "answer": 0,
+   "explain": "变的是形，不变的是神."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "自由的边界",
+   "after": "不伤害他人。",
+   "options": [
+    "在于",
+    "处于",
+    "位于"
+   ],
+   "answer": 0,
+   "vi": "Ranh giới của tự do nằm ở việc không làm hại người khác.",
+   "explain": "在于 = nằm ở."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "变的是环境",
+    "不变的是",
+    "初心"
+   ],
+   "vi": "Đổi là hoàn cảnh, không đổi là tâm nguyện ban đầu.",
+   "explain": "变的是A，不变的是B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "气质",
+   "answer": "qìzhì",
+   "vi": "khí chất",
+   "explain": "气质 đọc là qìzhì."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "与时俱进",
+   "answer": "yǔ shí jù jìn",
+   "vi": "theo kịp thời đại",
+   "explain": "与时俱进 đọc là yǔ shí jù jìn."
+  }
+ ]
+}

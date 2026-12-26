@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-29",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 29,
+ "title": "Phiên dịch: thương mại quốc tế",
+ "desc": "Luyện phiên dịch thương mại: điều khoản hợp đồng, giá cả, thanh toán, giao hàng; chính xác thuật ngữ và con số. Luyện: 以……为准, 不可抗力, 交货期.",
+ "grammar": "商贸口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "今天模拟一场中越大米贸易谈判，你做口译。中方先说：\"我方报价为每吨五百二十美元，离岸价。\"",
+   "pinyin": "Jīntiān mónǐ yì chǎng Zhōng-Yuè dàmǐ màoyì tánpàn, nǐ zuò kǒuyì. Zhōngfāng xiān shuō: \"Wǒ fāng bàojià wéi měi dūn wǔbǎi èrshí měiyuán, lí'àn jià.\"",
+   "vi": "Hôm nay mô phỏng một cuộc đàm phán thương mại gạo Trung – Việt, cậu làm phiên dịch. Phía Trung Quốc nói trước: \"Bên tôi báo giá 520 USD mỗi tấn, giá FOB.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会译成：\"Bên chúng tôi báo giá 520 đô la Mỹ một tấn, giá FOB.\" \"离岸价\"就是FOB，这类贸易术语最好直接用国际通用说法。",
+   "pinyin": "Wǒ huì yì chéng: \"Bên chúng tôi báo giá 520 đô la Mỹ một tấn, giá FOB.\" \"Lí'àn jià\" jiù shì FOB, zhè lèi màoyì shùyǔ zuìhǎo zhíjiē yòng guójì tōngyòng shuōfǎ.",
+   "vi": "Mình sẽ dịch: \"Bên chúng tôi báo giá 520 USD một tấn, giá FOB.\" \"离岸价\" chính là FOB, loại thuật ngữ thương mại này tốt nhất dùng thẳng cách nói quốc tế."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "越方回应要求降价，并且要分两批交货。中文怎么表达？",
+   "pinyin": "Yuè fāng huíyìng yāoqiú jiàngjià, bìngqiě yào fēn liǎng pī jiāohuò. Zhōngwén zěnme biǎodá?",
+   "vi": "Phía Việt Nam đáp lại yêu cầu giảm giá, và muốn giao hàng làm hai đợt. Tiếng Trung diễn đạt thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"越方希望价格能再优惠一些，并提出分两批交货，交货期分别为三月和五月。\"",
+   "pinyin": "\"Yuè fāng xīwàng jiàgé néng zài yōuhuì yìxiē, bìng tíchū fēn liǎng pī jiāohuò, jiāohuò qī fēnbié wéi sān yuè hé wǔ yuè.\"",
+   "vi": "\"Phía Việt Nam mong giá có thể ưu đãi thêm chút nữa, đồng thời đề xuất giao hàng hai đợt, thời hạn giao lần lượt là tháng 3 và tháng 5.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "合同里写\"因不可抗力导致延误，双方均不承担责任\"，这句要注意什么？",
+   "pinyin": "Hétong lǐ xiě \"yīn bùkěkànglì dǎozhì yánwù, shuāngfāng jūn bù chéngdān zérèn\", zhè jù yào zhùyì shénme?",
+   "vi": "Hợp đồng viết \"do bất khả kháng dẫn đến chậm trễ, hai bên đều không chịu trách nhiệm\", câu này cần chú ý gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"不可抗力\"是固定法律术语，越南语也有对应词，不能意译。\"均\"表示双方都，不能漏掉。",
+   "pinyin": "\"Bùkěkànglì\" shì gùdìng fǎlǜ shùyǔ, Yuènányǔ yě yǒu duìyìng cí, bù néng yìyì. \"Jūn\" biǎoshì shuāngfāng dōu, bù néng lòu diào.",
+   "vi": "\"不可抗力\" là thuật ngữ pháp lý cố định, tiếng Việt cũng có từ tương ứng (\"bất khả kháng\"), không được dịch thoáng. \"均\" nghĩa là cả hai bên, không được bỏ sót."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "最后一句：\"本合同以中文和越南文写成，两种文本具有同等效力。\"",
+   "pinyin": "Zuìhòu yí jù: \"Běn hétong yǐ Zhōngwén hé Yuènánwén xiě chéng, liǎng zhǒng wénběn jùyǒu tóngděng xiàolì.\"",
+   "vi": "Câu cuối: \"Hợp đồng này được lập bằng tiếng Trung và tiếng Việt, hai văn bản có hiệu lực ngang nhau.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这句我会特别提醒双方：如果条款有分歧，要事先约定以哪个文本为准。",
+   "pinyin": "Zhè jù wǒ huì tèbié tíxǐng shuāngfāng: rúguǒ tiáokuǎn yǒu fēnqí, yào shìxiān yuēdìng yǐ nǎge wénběn wéi zhǔn.",
+   "vi": "Câu này mình sẽ đặc biệt nhắc hai bên: nếu điều khoản có khác biệt, phải thỏa thuận trước lấy văn bản nào làm chuẩn."
+  }
+ ],
+ "lecture": [
+  "Thuật ngữ quốc tế (FOB, CIF) dùng nguyên dạng.",
+  "Con số, đơn vị, thời hạn phải chính xác tuyệt đối.",
+  "Thuật ngữ pháp lý (不可抗力) không được dịch thoáng; chú ý từ nhỏ như 均.",
+  "Phiên dịch viên giỏi còn nhắc rủi ro: 以哪个文本为准."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy… làm chuẩn",
+   "formula": "以 + A + 为准",
+   "examples": [
+    {
+     "hanzi": "具体时间以通知为准。",
+     "pinyin": "Jùtǐ shíjiān yǐ tōngzhī wéi zhǔn.",
+     "vi": "Thời gian cụ thể lấy thông báo làm chuẩn."
+    },
+    {
+     "hanzi": "价格以合同签订时为准。",
+     "pinyin": "Jiàgé yǐ hétong qiāndìng shí wéi zhǔn.",
+     "vi": "Giá cả lấy thời điểm ký hợp đồng làm chuẩn."
+    }
+   ]
+  },
+  {
+   "title": "Lần lượt là",
+   "formula": "……分别为/是 + A + 和 + B",
+   "examples": [
+    {
+     "hanzi": "两个项目的预算分别为三百万和五百万。",
+     "pinyin": "Liǎng gè xiàngmù de yùsuàn fēnbié wéi sānbǎi wàn hé wǔbǎi wàn.",
+     "vi": "Ngân sách hai dự án lần lượt là 3 triệu và 5 triệu."
+    },
+    {
+     "hanzi": "冠军和亚军分别是中国队和越南队。",
+     "pinyin": "Guànjūn hé yàjūn fēnbié shì Zhōngguó duì hé Yuènán duì.",
+     "vi": "Vô địch và á quân lần lượt là đội Trung Quốc và đội Việt Nam."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "离岸价 = FOB; 交货期 = thời hạn giao hàng; 不可抗力 = bất khả kháng; 同等效力 = hiệu lực ngang nhau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "报价",
+   "pinyin": "bàojià",
+   "hanViet": "báo giá",
+   "pos": "Động từ",
+   "vi": "báo giá",
+   "example": {
+    "hanzi": "报价单",
+    "pinyin": "bàojià dān",
+    "vi": "bảng báo giá"
+   }
+  },
+  {
+   "hanzi": "离岸价",
+   "pinyin": "lí'àn jià",
+   "hanViet": "ly ngạn giá",
+   "pos": "Danh từ",
+   "vi": "giá FOB",
+   "example": {
+    "hanzi": "按离岸价计算",
+    "pinyin": "àn lí'àn jià jìsuàn",
+    "vi": "tính theo giá FOB"
+   }
+  },
+  {
+   "hanzi": "优惠",
+   "pinyin": "yōuhuì",
+   "hanViet": "ưu huệ",
+   "pos": "Tính từ",
+   "vi": "ưu đãi",
+   "example": {
+    "hanzi": "优惠价格",
+    "pinyin": "yōuhuì jiàgé",
+    "vi": "giá ưu đãi"
+   }
+  },
+  {
+   "hanzi": "交货期",
+   "pinyin": "jiāohuò qī",
+   "hanViet": "giao hóa kỳ",
+   "pos": "Danh từ",
+   "vi": "thời hạn giao hàng",
+   "example": {
+    "hanzi": "延长交货期",
+    "pinyin": "yáncháng jiāohuò qī",
+    "vi": "kéo dài thời hạn giao hàng"
+   }
+  },
+  {
+   "hanzi": "不可抗力",
+   "pinyin": "bùkěkànglì",
+   "hanViet": "bất khả kháng lực",
+   "pos": "Danh từ",
+   "vi": "bất khả kháng",
+   "example": {
+    "hanzi": "不可抗力条款",
+    "pinyin": "bùkěkànglì tiáokuǎn",
+    "vi": "điều khoản bất khả kháng"
+   }
+  },
+  {
+   "hanzi": "延误",
+   "pinyin": "yánwù",
+   "hanViet": "diên ngộ",
+   "pos": "Động từ",
+   "vi": "chậm trễ",
+   "example": {
+    "hanzi": "航班延误",
+    "pinyin": "hángbān yánwù",
+    "vi": "chuyến bay chậm trễ"
+   }
+  },
+  {
+   "hanzi": "效力",
+   "pinyin": "xiàolì",
+   "hanViet": "hiệu lực",
+   "pos": "Danh từ",
+   "vi": "hiệu lực",
+   "example": {
+    "hanzi": "法律效力",
+    "pinyin": "fǎlǜ xiàolì",
+    "vi": "hiệu lực pháp luật"
+   }
+  },
+  {
+   "hanzi": "意译",
+   "pinyin": "yìyì",
+   "hanViet": "ý dịch",
+   "pos": "Động từ",
+   "vi": "dịch thoáng ý",
+   "example": {
+    "hanzi": "直译和意译",
+    "pinyin": "zhíyì hé yìyì",
+    "vi": "dịch sát và dịch ý"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thời hạn giao hàng hai đợt là khi nào?",
+   "audio": "并提出分两批交货，交货期分别为三月和五月。",
+   "options": [
+    "Tháng 3 và tháng 5",
+    "Tháng 2 và tháng 4",
+    "Tháng 5 và tháng 7"
+   ],
+   "answer": 0,
+   "explain": "分别为三月和五月."
+  },
+  {
+   "type": "choice",
+   "prompt": "不可抗力 nghĩa là gì?",
+   "options": [
+    "hiệu lực",
+    "bất khả kháng",
+    "báo giá",
+    "ưu đãi"
+   ],
+   "answer": 1,
+   "explain": "不可抗力 (bùkěkànglì): bất khả kháng."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"离岸价\" tương ứng với thuật ngữ:",
+   "options": [
+    "FOB",
+    "CIF",
+    "VAT"
+   ],
+   "answer": 0,
+   "explain": "离岸价 = FOB."
+  },
+  {
+   "type": "choice",
+   "prompt": "Với thuật ngữ pháp lý như 不可抗力, phiên dịch viên nên:",
+   "options": [
+    "Dùng đúng từ tương ứng cố định",
+    "Dịch thoáng cho dễ hiểu",
+    "Bỏ qua không dịch"
+   ],
+   "answer": 0,
+   "explain": "不能意译."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "效力",
+     "hiệu lực"
+    ],
+    [
+     "离岸价",
+     "giá FOB"
+    ],
+    [
+     "意译",
+     "dịch thoáng ý"
+    ],
+    [
+     "报价",
+     "báo giá"
+    ]
+   ],
+   "explain": "效力 hiệu lực · 离岸价 giá FOB · 意译 dịch thoáng ý · 报价 báo giá."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "具体时间",
+    "以通知",
+    "为准"
+   ],
+   "vi": "Thời gian cụ thể lấy thông báo làm chuẩn.",
+   "explain": "以……为准."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不可抗力",
+   "answer": "bùkěkànglì",
+   "vi": "bất khả kháng",
+   "explain": "不可抗力 đọc là bùkěkànglì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "今天模拟一场中越大米贸易谈判，你做口译。中方先说：\"我方报价为每吨五百二十美元，离岸价。\"",
+   "pinyin": "Jīntiān mónǐ yì chǎng Zhōng-Yuè dàmǐ màoyì tánpàn, nǐ zuò kǒuyì. Zhōngfāng xiān shuō: \"Wǒ fāng bàojià wéi měi dūn wǔbǎi èrshí měiyuán, lí'àn jià.\"",
+   "vi": "Hôm nay mô phỏng một cuộc đàm phán thương mại gạo Trung – Việt, cậu làm phiên dịch. Phía Trung Quốc nói trước: \"Bên tôi báo giá 520 USD mỗi tấn, giá FOB.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会译成：\"Bên chúng tôi báo giá 520 đô la Mỹ một tấn, giá FOB.\" \"离岸价\"就是FOB，这类贸易术语最好直接用国际通用说法。",
+   "pinyin": "Wǒ huì yì chéng: \"Bên chúng tôi báo giá 520 đô la Mỹ một tấn, giá FOB.\" \"Lí'àn jià\" jiù shì FOB, zhè lèi màoyì shùyǔ zuìhǎo zhíjiē yòng guójì tōngyòng shuōfǎ.",
+   "vi": "Mình sẽ dịch: \"Bên chúng tôi báo giá 520 USD một tấn, giá FOB.\" \"离岸价\" chính là FOB, loại thuật ngữ thương mại này tốt nhất dùng thẳng cách nói quốc tế."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"不可抗力\"是固定法律术语，越南语也有对应词，不能意译。\"均\"表示双方都，不能漏掉。",
+   "pinyin": "\"Bùkěkànglì\" shì gùdìng fǎlǜ shùyǔ, Yuènányǔ yě yǒu duìyìng cí, bù néng yìyì. \"Jūn\" biǎoshì shuāngfāng dōu, bù néng lòu diào.",
+   "vi": "\"不可抗力\" là thuật ngữ pháp lý cố định, tiếng Việt cũng có từ tương ứng (\"bất khả kháng\"), không được dịch thoáng. \"均\" nghĩa là cả hai bên, không được bỏ sót."
+  }
+ ]
+}

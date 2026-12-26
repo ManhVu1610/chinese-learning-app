@@ -1,0 +1,303 @@
+{
+ "id": "hsk7-writing-43",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 43,
+ "title": "Dịch: văn bản văn hóa",
+ "desc": "Luyện dịch văn bản văn hóa: món ăn, lễ hội, phong tục Việt Nam; cách xử lý từ riêng không có trong tiếng Trung (phiên âm + giải thích).",
+ "grammar": "文化翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "文化翻译最难的是文化特有词，比如\"áo dài\"\"phở\"\"Tết Trung thu\"。你怎么处理？",
+   "pinyin": "Wénhuà fānyì zuì nán de shì wénhuà tèyǒu cí, bǐrú \"áo dài\" \"phở\" \"Tết Trung thu\". Nǐ zěnme chǔlǐ?",
+   "vi": "Khó nhất trong dịch văn hóa là từ đặc thù văn hóa, ví dụ \"áo dài\", \"phở\", \"Tết Trung thu\". Em xử lý thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"Tết Trung thu\"中文也有，直接译\"中秋节\"。\"phở\"已经有固定译名\"越南河粉\"。\"áo dài\"一般译\"奥黛\"，再加解释。",
+   "pinyin": "\"Tết Trung thu\" Zhōngwén yě yǒu, zhíjiē yì \"Zhōngqiū Jié\". \"Phở\" yǐjīng yǒu gùdìng yìmíng \"Yuènán héfěn\". \"Áo dài\" yìbān yì \"àodài\", zài jiā jiěshì.",
+   "vi": "\"Tết Trung thu\" tiếng Trung cũng có, dịch thẳng \"中秋节\". \"Phở\" đã có tên dịch cố định \"越南河粉\". \"Áo dài\" thường dịch \"奥黛\", rồi thêm giải thích."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，这就是\"音译加注\"。比如：\"奥黛是越南的传统服装，上衣修长，两侧开衩，配以长裤。\"",
+   "pinyin": "Hěn hǎo, zhè jiù shì \"yīnyì jiā zhù\". Bǐrú: \"Àodài shì Yuènán de chuántǒng fúzhuāng, shàngyī xiūcháng, liǎng cè kāichà, pèi yǐ chángkù.\"",
+   "vi": "Rất tốt, đây chính là \"phiên âm kèm chú thích\". Ví dụ: \"奥黛 là trang phục truyền thống Việt Nam, áo dài thướt tha, xẻ hai bên, mặc cùng quần dài.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那\"Tết Nguyên đán\"呢？直接译\"春节\"可以吗？",
+   "pinyin": "Nà \"Tết Nguyên đán\" ne? Zhíjiē yì \"Chūn Jié\" kěyǐ ma?",
+   "vi": "Thế \"Tết Nguyên đán\" thì sao ạ? Dịch thẳng \"春节\" được không?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "可以，但要注意差别。越南人过年吃\"bánh chưng\"，不吃饺子。可以译成\"粽子\"，最好说明是\"方形粽子\"。",
+   "pinyin": "Kěyǐ, dàn yào zhùyì chābié. Yuènánrén guònián chī \"bánh chưng\", bù chī jiǎozi. Kěyǐ yì chéng \"zòngzi\", zuìhǎo shuōmíng shì \"fāngxíng zòngzi\".",
+   "vi": "Được, nhưng phải chú ý khác biệt. Người Việt ăn Tết với \"bánh chưng\", không ăn sủi cảo. Có thể dịch \"粽子\", tốt nhất nói rõ là \"bánh tét/bánh chưng vuông\" (方形粽子)."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了：中文有的直接用，没有的音译加注，相似但不同的要补充说明，避免读者误解。",
+   "pinyin": "Míngbai le: Zhōngwén yǒu de zhíjiē yòng, méiyǒu de yīnyì jiā zhù, xiāngsì dàn bù tóng de yào bǔchōng shuōmíng, bìmiǎn dúzhě wùjiě.",
+   "vi": "Em hiểu rồi: tiếng Trung có thì dùng thẳng, không có thì phiên âm kèm chú thích, giống nhưng khác thì bổ sung giải thích, tránh người đọc hiểu lầm."
+  }
+ ],
+ "lecture": [
+  "Từ đã có trong tiếng Trung: dùng thẳng (中秋节, 春节).",
+  "Từ đã có tên dịch cố định: dùng tên đó (越南河粉).",
+  "Từ không có: phiên âm + chú thích (音译加注), ví dụ 奥黛.",
+  "Giống nhưng khác: bổ sung giải thích (方形粽子) để tránh hiểu lầm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kết hợp với…",
+   "formula": "配以……",
+   "examples": [
+    {
+     "hanzi": "米饭配以各种小菜。",
+     "pinyin": "Mǐfàn pèi yǐ gè zhǒng xiǎocài.",
+     "vi": "Cơm ăn kèm các món ăn nhỏ."
+    }
+   ]
+  },
+  {
+   "title": "Tránh…",
+   "formula": "避免……",
+   "examples": [
+    {
+     "hanzi": "说明清楚，以避免误解。",
+     "pinyin": "Shuōmíng qīngchu, yǐ bìmiǎn wùjiě.",
+     "vi": "Giải thích rõ để tránh hiểu lầm."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "音译 = phiên âm; 加注 = thêm chú thích; 译名 = tên dịch; 开衩 = xẻ tà."
+ ],
+ "vocab": [
+  {
+   "hanzi": "特有",
+   "pinyin": "tèyǒu",
+   "hanViet": "đặc hữu",
+   "pos": "Tính từ",
+   "vi": "đặc thù, riêng có",
+   "example": {
+    "hanzi": "文化特有词",
+    "pinyin": "wénhuà tèyǒu cí",
+    "vi": "từ đặc thù văn hóa"
+   }
+  },
+  {
+   "hanzi": "译名",
+   "pinyin": "yìmíng",
+   "hanViet": "dịch danh",
+   "pos": "Danh từ",
+   "vi": "tên dịch",
+   "example": {
+    "hanzi": "固定译名",
+    "pinyin": "gùdìng yìmíng",
+    "vi": "tên dịch cố định"
+   }
+  },
+  {
+   "hanzi": "音译",
+   "pinyin": "yīnyì",
+   "hanViet": "âm dịch",
+   "pos": "Động từ",
+   "vi": "phiên âm",
+   "example": {
+    "hanzi": "音译词",
+    "pinyin": "yīnyìcí",
+    "vi": "từ phiên âm"
+   }
+  },
+  {
+   "hanzi": "加注",
+   "pinyin": "jiā zhù",
+   "hanViet": "gia chú",
+   "pos": "Động từ",
+   "vi": "thêm chú thích",
+   "example": {
+    "hanzi": "音译加注",
+    "pinyin": "yīnyì jiā zhù",
+    "vi": "phiên âm kèm chú thích"
+   }
+  },
+  {
+   "hanzi": "服装",
+   "pinyin": "fúzhuāng",
+   "hanViet": "phục trang",
+   "pos": "Danh từ",
+   "vi": "trang phục",
+   "example": {
+    "hanzi": "传统服装",
+    "pinyin": "chuántǒng fúzhuāng",
+    "vi": "trang phục truyền thống"
+   }
+  },
+  {
+   "hanzi": "修长",
+   "pinyin": "xiūcháng",
+   "hanViet": "tu trường",
+   "pos": "Tính từ",
+   "vi": "thon dài",
+   "example": {
+    "hanzi": "身材修长",
+    "pinyin": "shēncái xiūcháng",
+    "vi": "dáng người thon dài"
+   }
+  },
+  {
+   "hanzi": "差别",
+   "pinyin": "chābié",
+   "hanViet": "sai biệt",
+   "pos": "Danh từ",
+   "vi": "khác biệt",
+   "example": {
+    "hanzi": "文化差别",
+    "pinyin": "wénhuà chābié",
+    "vi": "khác biệt văn hóa"
+   }
+  },
+  {
+   "hanzi": "误解",
+   "pinyin": "wùjiě",
+   "hanViet": "ngộ giải",
+   "pos": "Danh từ",
+   "vi": "hiểu lầm",
+   "example": {
+    "hanzi": "产生误解",
+    "pinyin": "chǎnshēng wùjiě",
+    "vi": "nảy sinh hiểu lầm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "译名 nghĩa là gì?",
+   "options": [
+    "hiểu lầm",
+    "tên dịch",
+    "phiên âm",
+    "thon dài"
+   ],
+   "answer": 1,
+   "explain": "译名 (yìmíng): tên dịch."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"phở\" nên dịch thế nào?",
+   "options": [
+    "越南河粉 (tên dịch cố định)",
+    "越南面包",
+    "越南米饭"
+   ],
+   "answer": 0,
+   "explain": "Đã có tên dịch cố định."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"音译加注\" nghĩa là gì?",
+   "options": [
+    "Phiên âm kèm chú thích",
+    "Dịch sát từng chữ",
+    "Bỏ qua không dịch"
+   ],
+   "answer": 0,
+   "explain": "Dùng cho từ không có trong tiếng Trung."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "音译",
+     "phiên âm"
+    ],
+    [
+     "译名",
+     "tên dịch"
+    ],
+    [
+     "差别",
+     "khác biệt"
+    ],
+    [
+     "服装",
+     "trang phục"
+    ]
+   ],
+   "explain": "音译 phiên âm · 译名 tên dịch · 差别 khác biệt · 服装 trang phục."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao dịch \"bánh chưng\" nên nói rõ \"方形粽子\"?",
+   "options": [
+    "Để tránh người đọc hiểu lầm vì khác với bánh Trung Quốc",
+    "Vì nghe hay hơn",
+    "Vì ngắn hơn"
+   ],
+   "answer": 0,
+   "explain": "相似但不同的要补充说明."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "说明清楚，以",
+   "after": "误解。",
+   "options": [
+    "避免",
+    "避开",
+    "逃避"
+   ],
+   "answer": 0,
+   "vi": "Giải thích rõ để tránh hiểu lầm.",
+   "explain": "避免误解."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "奥黛是",
+    "越南的",
+    "传统服装"
+   ],
+   "vi": "Áo dài là trang phục truyền thống Việt Nam.",
+   "explain": "Câu giới thiệu từ văn hóa."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "修长",
+   "answer": "xiūcháng",
+   "vi": "thon dài",
+   "explain": "修长 đọc là xiūcháng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "译名",
+   "answer": "yìmíng",
+   "vi": "tên dịch",
+   "explain": "译名 đọc là yìmíng."
+  }
+ ]
+}

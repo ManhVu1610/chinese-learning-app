@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-16",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 16,
+ "title": "Tư vấn chuyên môn",
+ "desc": "Đóng vai chuyên gia tư vấn: hỏi rõ nhu cầu, chẩn đoán vấn đề, đưa nhiều phương án kèm ưu nhược điểm và khuyến nghị. Luyện: 就……而言, 利弊, 建议优先.",
+ "grammar": "专业咨询",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "阮顾问，我们是一家中型家具厂，想进入越南市场，但不知道从哪儿入手。",
+   "pinyin": "Ruǎn gùwèn, wǒmen shì yì jiā zhōngxíng jiājù chǎng, xiǎng jìnrù Yuènán shìchǎng, dàn bù zhīdào cóng nǎr rùshǒu.",
+   "vi": "Cố vấn Nguyễn, chúng tôi là một xưởng nội thất cỡ vừa, muốn vào thị trường Việt Nam nhưng không biết bắt đầu từ đâu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "在给建议之前，我想先了解几个情况：贵厂的预算大概多少？目标客户是谁？",
+   "pinyin": "Zài gěi jiànyì zhīqián, wǒ xiǎng xiān liǎojiě jǐ gè qíngkuàng: guì chǎng de yùsuàn dàgài duōshao? Mùbiāo kèhù shì shéi?",
+   "vi": "Trước khi đưa lời khuyên, tôi muốn tìm hiểu vài tình hình: ngân sách của quý xưởng khoảng bao nhiêu? Khách hàng mục tiêu là ai?"
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "预算有限，主要想做中高端酒店的批量订单。",
+   "pinyin": "Yùsuàn yǒuxiàn, zhǔyào xiǎng zuò zhōng gāoduān jiǔdiàn de pīliàng dìngdān.",
+   "vi": "Ngân sách có hạn, chủ yếu muốn làm đơn hàng số lượng lớn cho khách sạn tầm trung và cao cấp."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了。目前有两条路：一是自建销售团队，二是与当地代理商合作。",
+   "pinyin": "Míngbai le. Mùqián yǒu liǎng tiáo lù: yī shì zìjiàn xiāoshòu tuánduì, èr shì yǔ dāngdì dàilǐshāng hézuò.",
+   "vi": "Tôi hiểu rồi. Hiện có hai con đường: một là tự xây đội bán hàng, hai là hợp tác với đại lý địa phương."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "这两种方式各有什么利弊？",
+   "pinyin": "Zhè liǎng zhǒng fāngshì gè yǒu shénme lìbì?",
+   "vi": "Hai cách này mỗi cách có lợi hại gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "自建团队可控性强，但前期投入大、周期长；代理商熟悉渠道，见效快，但利润要分出一部分。",
+   "pinyin": "Zìjiàn tuánduì kěkòng xìng qiáng, dàn qiánqī tóurù dà, zhōuqī cháng; dàilǐshāng shúxī qúdào, jiànxiào kuài, dàn lìrùn yào fēn chū yí bùfen.",
+   "vi": "Tự xây đội thì kiểm soát tốt, nhưng đầu tư ban đầu lớn, chu kỳ dài; đại lý quen kênh phân phối, nhanh có hiệu quả, nhưng phải chia bớt lợi nhuận."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "那您的建议是？",
+   "pinyin": "Nà nín de jiànyì shì?",
+   "vi": "Vậy lời khuyên của chị là?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "就贵厂的情况而言，我建议优先选择代理模式，等站稳脚跟后再逐步建立自己的团队。",
+   "pinyin": "Jiù guì chǎng de qíngkuàng ér yán, wǒ jiànyì yōuxiān xuǎnzé dàilǐ móshì, děng zhàn wěn jiǎogēn hòu zài zhúbù jiànlì zìjǐ de tuánduì.",
+   "vi": "Xét tình hình của quý xưởng, tôi khuyên ưu tiên chọn mô hình đại lý, đợi đứng vững rồi mới dần dần xây đội ngũ riêng."
+  }
+ ],
+ "lecture": [
+  "Tư vấn tốt bắt đầu bằng câu hỏi: 在给建议之前，我想先了解…….",
+  "Trình bày phương án: 一是……，二是…….",
+  "So sánh bằng 利弊 và cặp 但: ưu… nhưng nhược….",
+  "Khuyến nghị gắn với hoàn cảnh: 就……而言，我建议优先……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xét về mặt",
+   "formula": "就 + A + 而言",
+   "examples": [
+    {
+     "hanzi": "就价格而言，这款更有优势。",
+     "pinyin": "Jiù jiàgé ér yán, zhè kuǎn gèng yǒu yōushì.",
+     "vi": "Xét về giá, mẫu này có lợi thế hơn."
+    },
+    {
+     "hanzi": "就我个人而言，我更喜欢安静的工作环境。",
+     "pinyin": "Jiù wǒ gèrén ér yán, wǒ gèng xǐhuan ānjìng de gōngzuò huánjìng.",
+     "vi": "Riêng cá nhân tôi, tôi thích môi trường làm việc yên tĩnh hơn."
+    }
+   ]
+  },
+  {
+   "title": "Đứng vững rồi mới…",
+   "formula": "等 + A + 后，再 + B",
+   "examples": [
+    {
+     "hanzi": "等市场稳定后再扩大生产。",
+     "pinyin": "Děng shìchǎng wěndìng hòu zài kuòdà shēngchǎn.",
+     "vi": "Đợi thị trường ổn định rồi mới mở rộng sản xuất."
+    },
+    {
+     "hanzi": "等数据出来后再做决定。",
+     "pinyin": "Děng shùjù chūlái hòu zài zuò juédìng.",
+     "vi": "Đợi số liệu ra rồi mới quyết định."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "顾问 = cố vấn; 利弊 = lợi và hại; 站稳脚跟 = đứng vững chân."
+ ],
+ "vocab": [
+  {
+   "hanzi": "顾问",
+   "pinyin": "gùwèn",
+   "hanViet": "cố vấn",
+   "pos": "Danh từ",
+   "vi": "cố vấn",
+   "example": {
+    "hanzi": "法律顾问",
+    "pinyin": "fǎlǜ gùwèn",
+    "vi": "cố vấn pháp lý"
+   }
+  },
+  {
+   "hanzi": "入手",
+   "pinyin": "rùshǒu",
+   "hanViet": "nhập thủ",
+   "pos": "Động từ",
+   "vi": "bắt tay vào",
+   "example": {
+    "hanzi": "从细节入手",
+    "pinyin": "cóng xìjié rùshǒu",
+    "vi": "bắt đầu từ chi tiết"
+   }
+  },
+  {
+   "hanzi": "批量",
+   "pinyin": "pīliàng",
+   "hanViet": "phê lượng",
+   "pos": "Danh từ",
+   "vi": "số lượng lớn",
+   "example": {
+    "hanzi": "批量生产",
+    "pinyin": "pīliàng shēngchǎn",
+    "vi": "sản xuất hàng loạt"
+   }
+  },
+  {
+   "hanzi": "代理商",
+   "pinyin": "dàilǐshāng",
+   "hanViet": "đại lý thương",
+   "pos": "Danh từ",
+   "vi": "đại lý",
+   "example": {
+    "hanzi": "独家代理商",
+    "pinyin": "dújiā dàilǐshāng",
+    "vi": "đại lý độc quyền"
+   }
+  },
+  {
+   "hanzi": "利弊",
+   "pinyin": "lìbì",
+   "hanViet": "lợi tệ",
+   "pos": "Danh từ",
+   "vi": "lợi và hại",
+   "example": {
+    "hanzi": "权衡利弊",
+    "pinyin": "quánhéng lìbì",
+    "vi": "cân nhắc lợi hại"
+   }
+  },
+  {
+   "hanzi": "渠道",
+   "pinyin": "qúdào",
+   "hanViet": "cừ đạo",
+   "pos": "Danh từ",
+   "vi": "kênh",
+   "example": {
+    "hanzi": "销售渠道",
+    "pinyin": "xiāoshòu qúdào",
+    "vi": "kênh bán hàng"
+   }
+  },
+  {
+   "hanzi": "见效",
+   "pinyin": "jiànxiào",
+   "hanViet": "kiến hiệu",
+   "pos": "Động từ",
+   "vi": "có hiệu quả",
+   "example": {
+    "hanzi": "见效快",
+    "pinyin": "jiànxiào kuài",
+    "vi": "nhanh có hiệu quả"
+   }
+  },
+  {
+   "hanzi": "站稳脚跟",
+   "pinyin": "zhàn wěn jiǎogēn",
+   "hanViet": "trạm ổn cước cân",
+   "pos": "Thành ngữ",
+   "vi": "đứng vững chân",
+   "example": {
+    "hanzi": "在市场站稳脚跟",
+    "pinyin": "zài shìchǎng zhàn wěn jiǎogēn",
+    "vi": "đứng vững trên thị trường"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nhược điểm của tự xây đội bán hàng?",
+   "audio": "自建团队可控性强，但前期投入大、周期长。",
+   "options": [
+    "Đầu tư ban đầu lớn, chu kỳ dài",
+    "Không kiểm soát được",
+    "Phải chia lợi nhuận"
+   ],
+   "answer": 0,
+   "explain": "前期投入大、周期长."
+  },
+  {
+   "type": "choice",
+   "prompt": "站稳脚跟 nghĩa là gì?",
+   "options": [
+    "kênh",
+    "đứng vững chân",
+    "bắt tay vào",
+    "số lượng lớn"
+   ],
+   "answer": 1,
+   "explain": "站稳脚跟 (zhàn wěn jiǎogēn): đứng vững chân."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn nói \"xét về giá\", dùng:",
+   "options": [
+    "就价格而言",
+    "对价格来说过",
+    "价格以外"
+   ],
+   "answer": 0,
+   "explain": "就A而言."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh khuyên xưởng nội thất làm gì trước?",
+   "options": [
+    "Hợp tác đại lý, sau mới tự xây đội",
+    "Tự xây đội ngay",
+    "Chờ thêm vài năm"
+   ],
+   "answer": 0,
+   "explain": "优先选择代理模式."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "代理商",
+     "đại lý"
+    ],
+    [
+     "入手",
+     "bắt tay vào"
+    ],
+    [
+     "渠道",
+     "kênh"
+    ],
+    [
+     "批量",
+     "số lượng lớn"
+    ]
+   ],
+   "explain": "代理商 đại lý · 入手 bắt tay vào · 渠道 kênh · 批量 số lượng lớn."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "等数据出来后",
+    "再",
+    "做决定"
+   ],
+   "vi": "Đợi số liệu ra rồi mới quyết định.",
+   "explain": "等……后再……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "顾问",
+   "answer": "gùwèn",
+   "vi": "cố vấn",
+   "explain": "顾问 đọc là gùwèn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在给建议之前，我想先了解几个情况：贵厂的预算大概多少？目标客户是谁？",
+   "pinyin": "Zài gěi jiànyì zhīqián, wǒ xiǎng xiān liǎojiě jǐ gè qíngkuàng: guì chǎng de yùsuàn dàgài duōshao? Mùbiāo kèhù shì shéi?",
+   "vi": "Trước khi đưa lời khuyên, tôi muốn tìm hiểu vài tình hình: ngân sách của quý xưởng khoảng bao nhiêu? Khách hàng mục tiêu là ai?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "自建团队可控性强，但前期投入大、周期长；代理商熟悉渠道，见效快，但利润要分出一部分。",
+   "pinyin": "Zìjiàn tuánduì kěkòng xìng qiáng, dàn qiánqī tóurù dà, zhōuqī cháng; dàilǐshāng shúxī qúdào, jiànxiào kuài, dàn lìrùn yào fēn chū yí bùfen.",
+   "vi": "Tự xây đội thì kiểm soát tốt, nhưng đầu tư ban đầu lớn, chu kỳ dài; đại lý quen kênh phân phối, nhanh có hiệu quả, nhưng phải chia bớt lợi nhuận."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "就贵厂的情况而言，我建议优先选择代理模式，等站稳脚跟后再逐步建立自己的团队。",
+   "pinyin": "Jiù guì chǎng de qíngkuàng ér yán, wǒ jiànyì yōuxiān xuǎnzé dàilǐ móshì, děng zhàn wěn jiǎogēn hòu zài zhúbù jiànlì zìjǐ de tuánduì.",
+   "vi": "Xét tình hình của quý xưởng, tôi khuyên ưu tiên chọn mô hình đại lý, đợi đứng vững rồi mới dần dần xây đội ngũ riêng."
+  }
+ ]
+}

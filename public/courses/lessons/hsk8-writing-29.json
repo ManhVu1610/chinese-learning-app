@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-29",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 29,
+ "title": "Văn bản ứng dụng: biên bản họp",
+ "desc": "Học viết biên bản họp (会议纪要): thông tin cuộc họp, các vấn đề thảo luận, kết luận, phân công và thời hạn, ngôn ngữ khách quan súc tích.",
+ "grammar": "会议纪要",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "会议纪要不是把每个人说的话都记下来，而是提炼要点。你觉得开头要写什么？",
+   "pinyin": "Huìyì jìyào bú shì bǎ měi gè rén shuō de huà dōu jì xiàlái, ér shì tíliàn yàodiǎn. Nǐ juéde kāitóu yào xiě shénme?",
+   "vi": "Biên bản họp không phải ghi lại hết lời mỗi người, mà là chắt lọc ý chính. Em thấy mở đầu phải viết gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "会议的基本信息：时间、地点、主持人、参会人员和会议主题。",
+   "pinyin": "Huìyì de jīběn xìnxī: shíjiān, dìdiǎn, zhǔchírén, cānhuì rényuán hé huìyì zhǔtí.",
+   "vi": "Thông tin cơ bản của cuộc họp: thời gian, địa điểm, người chủ trì, người tham dự và chủ đề cuộc họp."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。主体部分按议题分条写，常用\"会议认为\"\"会议指出\"\"会议决定\"这样的表达。",
+   "pinyin": "Duì. Zhǔtǐ bùfen àn yìtí fēn tiáo xiě, chángyòng \"huìyì rènwéi\" \"huìyì zhǐchū\" \"huìyì juédìng\" zhèyàng de biǎodá.",
+   "vi": "Đúng. Phần thân viết theo từng vấn đề thành mục, hay dùng cách nói \"cuộc họp cho rằng\", \"cuộc họp chỉ ra\", \"cuộc họp quyết định\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "为什么主语是\"会议\"，而不是某个人？",
+   "pinyin": "Wèi shénme zhǔyǔ shì \"huìyì\", ér bú shì mǒu gè rén?",
+   "vi": "Vì sao chủ ngữ là \"cuộc họp\" mà không phải một người nào đó ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "因为纪要代表的是集体意见，显得客观。最重要的是最后的\"分工与时限\"，比如\"由市场部负责，于三月底前完成\"。",
+   "pinyin": "Yīnwèi jìyào dàibiǎo de shì jítǐ yìjiàn, xiǎnde kèguān. Zuì zhòngyào de shì zuìhòu de \"fēngōng yǔ shíxiàn\", bǐrú \"yóu shìchǎngbù fùzé, yú sān yuè dǐ qián wánchéng\".",
+   "vi": "Vì biên bản đại diện cho ý kiến tập thể, tỏ ra khách quan. Quan trọng nhất là phần cuối \"phân công và thời hạn\", ví dụ \"do phòng thị trường phụ trách, hoàn thành trước cuối tháng ba\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "有了分工和时限，会议的决定才能真正落实。",
+   "pinyin": "Yǒu le fēngōng hé shíxiàn, huìyì de juédìng cái néng zhēnzhèng luòshí.",
+   "vi": "Có phân công và thời hạn thì quyết định của cuộc họp mới thực sự được thực hiện."
+  }
+ ],
+ "lecture": [
+  "Biên bản họp: 提炼要点, không ghi nguyên văn từng lời.",
+  "Mở đầu: thời gian, địa điểm, chủ trì, người dự, chủ đề.",
+  "Thân bài theo từng vấn đề: 会议认为/指出/决定 (chủ ngữ tập thể, khách quan).",
+  "Kết: 分工与时限 (由……负责，于……前完成) để 落实."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Do … phụ trách",
+   "formula": "由 + đơn vị + 负责",
+   "examples": [
+    {
+     "hanzi": "此项工作由人事部负责。",
+     "pinyin": "Cǐ xiàng gōngzuò yóu rénshìbù fùzé.",
+     "vi": "Công việc này do phòng nhân sự phụ trách."
+    }
+   ]
+  },
+  {
+   "title": "Trước thời điểm (văn viết)",
+   "formula": "于 + thời gian + 前 + V",
+   "examples": [
+    {
+     "hanzi": "请于本周五前提交报告。",
+     "pinyin": "Qǐng yú běn zhōu wǔ qián tíjiāo bàogào.",
+     "vi": "Xin nộp báo cáo trước thứ sáu tuần này."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "会议纪要 = biên bản họp; 提炼 = chắt lọc; 议题 = vấn đề nghị sự; 分工 = phân công; 时限 = thời hạn; 落实 = thực hiện."
+ ],
+ "vocab": [
+  {
+   "hanzi": "纪要",
+   "pinyin": "jìyào",
+   "hanViet": "kỷ yếu",
+   "pos": "Danh từ",
+   "vi": "biên bản, kỷ yếu",
+   "example": {
+    "hanzi": "会议纪要",
+    "pinyin": "huìyì jìyào",
+    "vi": "biên bản họp"
+   }
+  },
+  {
+   "hanzi": "提炼",
+   "pinyin": "tíliàn",
+   "hanViet": "đề luyện",
+   "pos": "Động từ",
+   "vi": "chắt lọc",
+   "example": {
+    "hanzi": "提炼要点",
+    "pinyin": "tíliàn yàodiǎn",
+    "vi": "chắt lọc ý chính"
+   }
+  },
+  {
+   "hanzi": "主持人",
+   "pinyin": "zhǔchírén",
+   "hanViet": "chủ trì nhân",
+   "pos": "Danh từ",
+   "vi": "người chủ trì",
+   "example": {
+    "hanzi": "会议主持人",
+    "pinyin": "huìyì zhǔchírén",
+    "vi": "người chủ trì cuộc họp"
+   }
+  },
+  {
+   "hanzi": "议题",
+   "pinyin": "yìtí",
+   "hanViet": "nghị đề",
+   "pos": "Danh từ",
+   "vi": "vấn đề nghị sự",
+   "example": {
+    "hanzi": "讨论议题",
+    "pinyin": "tǎolùn yìtí",
+    "vi": "thảo luận vấn đề"
+   }
+  },
+  {
+   "hanzi": "集体",
+   "pinyin": "jítǐ",
+   "hanViet": "tập thể",
+   "pos": "Danh từ",
+   "vi": "tập thể",
+   "example": {
+    "hanzi": "集体意见",
+    "pinyin": "jítǐ yìjiàn",
+    "vi": "ý kiến tập thể"
+   }
+  },
+  {
+   "hanzi": "分工",
+   "pinyin": "fēngōng",
+   "hanViet": "phân công",
+   "pos": "Động từ",
+   "vi": "phân công",
+   "example": {
+    "hanzi": "明确分工",
+    "pinyin": "míngquè fēngōng",
+    "vi": "phân công rõ ràng"
+   }
+  },
+  {
+   "hanzi": "时限",
+   "pinyin": "shíxiàn",
+   "hanViet": "thời hạn",
+   "pos": "Danh từ",
+   "vi": "thời hạn",
+   "example": {
+    "hanzi": "规定时限",
+    "pinyin": "guīdìng shíxiàn",
+    "vi": "thời hạn quy định"
+   }
+  },
+  {
+   "hanzi": "落实",
+   "pinyin": "luòshí",
+   "hanViet": "lạc thực",
+   "pos": "Động từ",
+   "vi": "thực hiện, triển khai",
+   "example": {
+    "hanzi": "落实政策",
+    "pinyin": "luòshí zhèngcè",
+    "vi": "thực hiện chính sách"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "集体 nghĩa là gì?",
+   "options": [
+    "thời hạn",
+    "tập thể",
+    "biên bản",
+    "người chủ trì"
+   ],
+   "answer": 1,
+   "explain": "集体 (jítǐ): tập thể."
+  },
+  {
+   "type": "choice",
+   "prompt": "Biên bản họp khác ghi chép nguyên văn ở điểm nào?",
+   "options": [
+    "Chắt lọc ý chính",
+    "Ghi từng lời",
+    "Không ghi kết luận"
+   ],
+   "answer": 0,
+   "explain": "而是提炼要点."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao dùng \"会议\" làm chủ ngữ?",
+   "options": [
+    "Đại diện ý kiến tập thể, khách quan",
+    "Vì không biết tên người",
+    "Vì ngắn hơn"
+   ],
+   "answer": 0,
+   "explain": "纪要代表的是集体意见，显得客观."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "时限",
+     "thời hạn"
+    ],
+    [
+     "提炼",
+     "chắt lọc"
+    ],
+    [
+     "落实",
+     "thực hiện"
+    ],
+    [
+     "纪要",
+     "biên bản"
+    ]
+   ],
+   "explain": "时限 thời hạn · 提炼 chắt lọc · 落实 thực hiện · 纪要 biên bản."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần quan trọng nhất ở cuối biên bản là gì?",
+   "options": [
+    "Phân công và thời hạn",
+    "Lời cảm ơn",
+    "Danh sách đồ ăn"
+   ],
+   "answer": 0,
+   "explain": "最重要的是最后的“分工与时限”."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "此项工作",
+   "after": "人事部负责。",
+   "options": [
+    "由",
+    "被",
+    "把"
+   ],
+   "answer": 0,
+   "vi": "Công việc này do phòng nhân sự phụ trách.",
+   "explain": "由……负责."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "请于本周五前",
+    "提交",
+    "报告"
+   ],
+   "vi": "Xin nộp báo cáo trước thứ sáu tuần này.",
+   "explain": "于……前."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "集体",
+   "answer": "jítǐ",
+   "vi": "tập thể",
+   "explain": "集体 đọc là jítǐ."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "提炼",
+   "answer": "tíliàn",
+   "vi": "chắt lọc",
+   "explain": "提炼 đọc là tíliàn."
+  }
+ ]
+}

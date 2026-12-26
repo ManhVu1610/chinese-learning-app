@@ -1,0 +1,308 @@
+{
+ "id": "hsk8-reading-30",
+ "course": "hsk8",
+ "module": "reading",
+ "number": 30,
+ "title": "Tiểu thuyết: kết cấu và nhịp điệu",
+ "desc": "Đọc bài phân tích kết cấu một truyện ngắn hư cấu: hồi tưởng, phục bút, cao trào và cách điều chỉnh nhịp kể nhanh chậm.",
+ "grammar": "结构节奏",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "虚构短篇《最后一班渡船》并没有按时间顺序讲故事，而是从结尾写起。",
+   "pinyin": "Xūgòu duǎnpiān \"Zuìhòu Yì Bān Dùchuán\" bìng méiyǒu àn shíjiān shùnxù jiǎng gùshi, ér shì cóng jiéwěi xiě qǐ.",
+   "vi": "Truyện ngắn hư cấu \"Chuyến đò cuối cùng\" không kể theo trình tự thời gian mà bắt đầu viết từ kết thúc."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "开篇只有一句：“那天以后，渡口再也没有人摆渡了。”",
+   "pinyin": "Kāipiān zhǐyǒu yí jù: \"Nà tiān yǐhòu, dùkǒu zài yě méiyǒu rén bǎidù le.\"",
+   "vi": "Mở đầu chỉ một câu: \"Từ hôm ấy, bến đò không còn ai chở đò nữa.\""
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "这种倒叙的写法，一下子就抓住了读者：那天究竟发生了什么？",
+   "pinyin": "Zhè zhǒng dàoxù de xiěfǎ, yíxiàzi jiù zhuā zhù le dúzhě: nà tiān jiūjìng fāshēng le shénme?",
+   "vi": "Lối kể đảo thuật này lập tức cuốn hút người đọc: hôm ấy rốt cuộc đã xảy ra chuyện gì?"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "接着，作者用大量篇幅慢慢描写老船夫平静的日常，节奏舒缓，几乎让人忘了开头的悬念。",
+   "pinyin": "Jiēzhe, zuòzhě yòng dàliàng piānfu mànmàn miáoxiě lǎo chuánfū píngjìng de rìcháng, jiézòu shūhuǎn, jīhū ràng rén wàng le kāitóu de xuánniàn.",
+   "vi": "Tiếp đó, tác giả dùng nhiều trang chậm rãi miêu tả đời thường bình lặng của ông lái đò, nhịp chậm rãi, gần như khiến người ta quên hồi hộp ở đầu truyện."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "其中，“桥墩一天天高起来”这一句看似随意，实际上是一个伏笔。",
+   "pinyin": "Qízhōng, \"qiáodūn yì tiāntiān gāo qǐlái\" zhè yí jù kànsì suíyì, shíjìshang shì yí gè fúbǐ.",
+   "vi": "Trong đó, câu \"chân cầu cao lên từng ngày\" tưởng như tình cờ, thực ra là một phục bút."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "到了高潮部分，句子突然变短：大桥通车。鞭炮响了。人群散了。渡船空了。",
+   "pinyin": "Dào le gāocháo bùfen, jùzi tūrán biàn duǎn: dàqiáo tōngchē. Biānpào xiǎng le. Rénqún sàn le. Dùchuán kōng le.",
+   "vi": "Đến cao trào, câu bỗng ngắn lại: Cầu thông xe. Pháo nổ. Người tản đi. Đò trống không."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "短句接连出现，节奏骤然加快，读者的心也跟着收紧。",
+   "pinyin": "Duǎnjù jiēlián chūxiàn, jiézòu zhòurán jiākuài, dúzhě de xīn yě gēnzhe shōujǐn.",
+   "vi": "Câu ngắn liên tiếp xuất hiện, nhịp đột ngột nhanh lên, lòng người đọc cũng thắt lại theo."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "一缓一急之间，作者让一个时代的告别显得既平静又沉重。",
+   "pinyin": "Yì huǎn yì jí zhī jiān, zuòzhě ràng yí gè shídài de gàobié xiǎnde jì píngjìng yòu chénzhòng.",
+   "vi": "Giữa một chậm một nhanh, tác giả khiến cuộc chia tay của một thời đại vừa bình lặng vừa nặng nề."
+  }
+ ],
+ "lecture": [
+  "Câu 1–3: kết cấu đảo thuật (倒叙): mở bằng kết quả để tạo hồi hộp (悬念).",
+  "Câu 4: nhịp chậm (舒缓): miêu tả dài, nhiều chi tiết đời thường.",
+  "Câu 5: phục bút (伏笔): chi tiết nhỏ báo trước cái kết (cầu xây xong thì đò hết khách).",
+  "Câu 6–8: cao trào dùng câu ngắn liên tiếp làm nhịp nhanh (急); kết luận về sự kết hợp 缓 và 急."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tưởng như A, thực ra B",
+   "formula": "看似A，实际上B",
+   "examples": [
+    {
+     "hanzi": "这道题看似简单，实际上很难。",
+     "pinyin": "Zhè dào tí kànsì jiǎndān, shíjìshang hěn nán.",
+     "vi": "Bài này tưởng đơn giản, thực ra rất khó."
+    },
+    {
+     "hanzi": "他看似冷漠，实际上很热心。",
+     "pinyin": "Tā kànsì lěngmò, shíjìshang hěn rèxīn.",
+     "vi": "Anh ấy tưởng lạnh lùng, thực ra rất nhiệt tình."
+    }
+   ]
+  },
+  {
+   "title": "Vừa … vừa …",
+   "formula": "既A又B",
+   "examples": [
+    {
+     "hanzi": "这个方案既省钱又省时。",
+     "pinyin": "Zhège fāng'àn jì shěng qián yòu shěng shí.",
+     "vi": "Phương án này vừa tiết kiệm tiền vừa tiết kiệm thời gian."
+    },
+    {
+     "hanzi": "她的文章既幽默又深刻。",
+     "pinyin": "Tā de wénzhāng jì yōumò yòu shēnkè.",
+     "vi": "Bài viết của cô ấy vừa hài hước vừa sâu sắc."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "倒叙 = đảo thuật (kể ngược); 伏笔 = phục bút (chi tiết báo trước); 高潮 = cao trào; 悬念 = sự hồi hộp, nút thắt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "倒叙",
+   "pinyin": "dàoxù",
+   "hanViet": "đảo tự",
+   "pos": "Danh từ",
+   "vi": "kể ngược, đảo thuật",
+   "example": {
+    "hanzi": "倒叙手法",
+    "pinyin": "dàoxù shǒufǎ",
+    "vi": "thủ pháp đảo thuật"
+   }
+  },
+  {
+   "hanzi": "摆渡",
+   "pinyin": "bǎidù",
+   "hanViet": "bãi độ",
+   "pos": "Động từ",
+   "vi": "chở đò",
+   "example": {
+    "hanzi": "摆渡过河",
+    "pinyin": "bǎidù guò hé",
+    "vi": "chở đò qua sông"
+   }
+  },
+  {
+   "hanzi": "篇幅",
+   "pinyin": "piānfu",
+   "hanViet": "thiên bức",
+   "pos": "Danh từ",
+   "vi": "độ dài bài viết",
+   "example": {
+    "hanzi": "篇幅有限",
+    "pinyin": "piānfu yǒuxiàn",
+    "vi": "độ dài có hạn"
+   }
+  },
+  {
+   "hanzi": "舒缓",
+   "pinyin": "shūhuǎn",
+   "hanViet": "thư hoãn",
+   "pos": "Tính từ",
+   "vi": "chậm rãi, khoan thai",
+   "example": {
+    "hanzi": "节奏舒缓",
+    "pinyin": "jiézòu shūhuǎn",
+    "vi": "nhịp điệu khoan thai"
+   }
+  },
+  {
+   "hanzi": "悬念",
+   "pinyin": "xuánniàn",
+   "hanViet": "huyền niệm",
+   "pos": "Danh từ",
+   "vi": "sự hồi hộp, nút thắt",
+   "example": {
+    "hanzi": "制造悬念",
+    "pinyin": "zhìzào xuánniàn",
+    "vi": "tạo hồi hộp"
+   }
+  },
+  {
+   "hanzi": "伏笔",
+   "pinyin": "fúbǐ",
+   "hanViet": "phục bút",
+   "pos": "Danh từ",
+   "vi": "chi tiết báo trước",
+   "example": {
+    "hanzi": "埋下伏笔",
+    "pinyin": "mái xià fúbǐ",
+    "vi": "cài phục bút"
+   }
+  },
+  {
+   "hanzi": "高潮",
+   "pinyin": "gāocháo",
+   "hanViet": "cao trào",
+   "pos": "Danh từ",
+   "vi": "cao trào",
+   "example": {
+    "hanzi": "故事的高潮",
+    "pinyin": "gùshi de gāocháo",
+    "vi": "cao trào câu chuyện"
+   }
+  },
+  {
+   "hanzi": "骤然",
+   "pinyin": "zhòurán",
+   "hanViet": "sậu nhiên",
+   "pos": "Phó từ",
+   "vi": "đột ngột",
+   "example": {
+    "hanzi": "气温骤然下降",
+    "pinyin": "qìwēn zhòurán xiàjiàng",
+    "vi": "nhiệt độ đột ngột giảm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "高潮 nghĩa là gì?",
+   "options": [
+    "đột ngột",
+    "sự hồi hộp",
+    "chi tiết báo trước",
+    "cao trào"
+   ],
+   "answer": 3,
+   "explain": "高潮 (gāocháo): cao trào."
+  },
+  {
+   "type": "choice",
+   "prompt": "Truyện bắt đầu bằng thủ pháp nào?",
+   "options": [
+    "Đảo thuật, mở bằng kết thúc",
+    "Kể theo thời gian",
+    "Đối thoại dài"
+   ],
+   "answer": 0,
+   "explain": "从结尾写起，倒叙."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"桥墩一天天高起来\" có vai trò gì?",
+   "options": [
+    "Phục bút báo trước cái kết",
+    "Cao trào",
+    "Mở bài"
+   ],
+   "answer": 0,
+   "explain": "实际上是一个伏笔."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "篇幅",
+     "độ dài bài viết"
+    ],
+    [
+     "骤然",
+     "đột ngột"
+    ],
+    [
+     "悬念",
+     "sự hồi hộp"
+    ],
+    [
+     "高潮",
+     "cao trào"
+    ]
+   ],
+   "explain": "篇幅 độ dài bài viết · 骤然 đột ngột · 悬念 sự hồi hộp · 高潮 cao trào."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这道题",
+   "after": "简单，实际上很难。",
+   "options": [
+    "看似",
+    "骤然",
+    "舒缓"
+   ],
+   "answer": 0,
+   "vi": "Bài này tưởng đơn giản, thực ra rất khó.",
+   "explain": "看似……实际上……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "短句接连出现",
+    "节奏",
+    "骤然加快"
+   ],
+   "vi": "Câu ngắn liên tiếp, nhịp đột ngột nhanh lên.",
+   "explain": "骤然 = đột ngột."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "篇幅",
+   "answer": "piānfu",
+   "vi": "độ dài bài viết",
+   "explain": "篇幅 đọc là piānfu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "接着，作者用大量篇幅慢慢描写老船夫平静的日常，节奏舒缓，几乎让人忘了开头的悬念。",
+   "pinyin": "Jiēzhe, zuòzhě yòng dàliàng piānfu mànmàn miáoxiě lǎo chuánfū píngjìng de rìcháng, jiézòu shūhuǎn, jīhū ràng rén wàng le kāitóu de xuánniàn.",
+   "vi": "Tiếp đó, tác giả dùng nhiều trang chậm rãi miêu tả đời thường bình lặng của ông lái đò, nhịp chậm rãi, gần như khiến người ta quên hồi hộp ở đầu truyện."
+  }
+ ]
+}

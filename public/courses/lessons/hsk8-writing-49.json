@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-49",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 49,
+ "title": "Lỗi thường gặp trong bài viết HSK 8",
+ "desc": "Học nhận diện và sửa các lỗi thường gặp của người học Việt ở bài viết HSK 8: trật tự định ngữ, kết hợp từ sai, câu thiếu thành phần, lạm dụng 的.",
+ "grammar": "常见错误",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "越南学生写中文，最常见的错误之一是语序受母语影响。比如\"我买了一本书很有意思\"。",
+   "pinyin": "Yuènán xuésheng xiě Zhōngwén, zuì chángjiàn de cuòwù zhī yī shì yǔxù shòu mǔyǔ yǐngxiǎng. Bǐrú \"wǒ mǎi le yì běn shū hěn yǒu yìsi\".",
+   "vi": "Học sinh Việt viết tiếng Trung, một trong những lỗi thường gặp nhất là trật tự từ bị tiếng mẹ đẻ ảnh hưởng. Ví dụ \"我买了一本书很有意思\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "因为越南语定语在后面。中文要说\"我买了一本很有意思的书\"。",
+   "pinyin": "Yīnwèi Yuènányǔ dìngyǔ zài hòumiàn. Zhōngwén yào shuō \"wǒ mǎi le yì běn hěn yǒu yìsi de shū\".",
+   "vi": "Vì định ngữ tiếng Việt đứng sau. Tiếng Trung phải nói \"我买了一本很有意思的书\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。第二类是搭配错误，比如\"提高水平\"对，\"提高问题\"就错了，应该是\"解决问题\"。",
+   "pinyin": "Duì. Dì èr lèi shì dāpèi cuòwù, bǐrú \"tígāo shuǐpíng\" duì, \"tígāo wèntí\" jiù cuò le, yīnggāi shì \"jiějué wèntí\".",
+   "vi": "Đúng. Loại thứ hai là lỗi kết hợp từ, ví dụ \"提高水平\" đúng, \"提高问题\" thì sai, phải là \"解决问题\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "还有成分残缺，比如\"通过这次活动，使我明白了很多道理\"，没有主语。",
+   "pinyin": "Hái yǒu chéngfèn cánquē, bǐrú \"tōngguò zhè cì huódòng, shǐ wǒ míngbai le hěn duō dàolǐ\", méiyǒu zhǔyǔ.",
+   "vi": "Còn có thiếu thành phần, ví dụ \"通过这次活动，使我明白了很多道理\", không có chủ ngữ."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很典型！删掉\"通过\"或者删掉\"使\"都可以。最后一类是\"的\"用得太多，比如\"我的妈妈的朋友的女儿\"，读起来很累。",
+   "pinyin": "Hěn diǎnxíng! Shān diào \"tōngguò\" huòzhě shān diào \"shǐ\" dōu kěyǐ. Zuìhòu yí lèi shì \"de\" yòng de tài duō, bǐrú \"wǒ de māma de péngyou de nǚ'ér\", dú qǐlái hěn lèi.",
+   "vi": "Rất điển hình! Xóa \"通过\" hoặc xóa \"使\" đều được. Loại cuối là dùng \"的\" quá nhiều, ví dụ \"我的妈妈的朋友的女儿\", đọc rất mệt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "可以改成\"我妈妈朋友的女儿\"。看来考前要把自己常犯的错误列个清单。",
+   "pinyin": "Kěyǐ gǎi chéng \"wǒ māma péngyou de nǚ'ér\". Kànlái kǎo qián yào bǎ zìjǐ cháng fàn de cuòwù liè gè qīngdān.",
+   "vi": "Có thể sửa thành \"我妈妈朋友的女儿\". Xem ra trước khi thi phải lập danh sách lỗi mình hay mắc."
+  }
+ ],
+ "lecture": [
+  "Lỗi 1, trật tự định ngữ: định ngữ tiếng Trung đứng trước danh từ (一本很有意思的书).",
+  "Lỗi 2, kết hợp từ: 提高水平 ✓, 提高问题 ✗ → 解决问题.",
+  "Lỗi 3, thiếu chủ ngữ: 通过……使…… → xóa 通过 hoặc 使.",
+  "Lỗi 4, lạm dụng 的: 我的妈妈的朋友的女儿 → 我妈妈朋友的女儿."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Một trong những",
+   "formula": "……之一",
+   "examples": [
+    {
+     "hanzi": "这是我最喜欢的城市之一。",
+     "pinyin": "Zhè shì wǒ zuì xǐhuan de chéngshì zhī yī.",
+     "vi": "Đây là một trong những thành phố tôi thích nhất."
+    }
+   ]
+  },
+  {
+   "title": "Bị … ảnh hưởng",
+   "formula": "A受B影响",
+   "examples": [
+    {
+     "hanzi": "他的写作风格受鲁迅影响很深。",
+     "pinyin": "Tā de xiězuò fēnggé shòu Lǔ Xùn yǐngxiǎng hěn shēn.",
+     "vi": "Phong cách viết của ông ấy chịu ảnh hưởng sâu sắc của Lỗ Tấn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "语序 = trật tự từ; 定语 = định ngữ; 搭配 = kết hợp từ; 成分残缺 = thiếu thành phần; 清单 = danh sách."
+ ],
+ "vocab": [
+  {
+   "hanzi": "语序",
+   "pinyin": "yǔxù",
+   "hanViet": "ngữ tự",
+   "pos": "Danh từ",
+   "vi": "trật tự từ",
+   "example": {
+    "hanzi": "调整语序",
+    "pinyin": "tiáozhěng yǔxù",
+    "vi": "điều chỉnh trật tự từ"
+   }
+  },
+  {
+   "hanzi": "母语",
+   "pinyin": "mǔyǔ",
+   "hanViet": "mẫu ngữ",
+   "pos": "Danh từ",
+   "vi": "tiếng mẹ đẻ",
+   "example": {
+    "hanzi": "母语干扰",
+    "pinyin": "mǔyǔ gānrǎo",
+    "vi": "nhiễu từ tiếng mẹ đẻ"
+   }
+  },
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "定语从句",
+    "pinyin": "dìngyǔ cóngjù",
+    "vi": "mệnh đề định ngữ"
+   }
+  },
+  {
+   "hanzi": "搭配",
+   "pinyin": "dāpèi",
+   "hanViet": "đáp phối",
+   "pos": "Động từ",
+   "vi": "kết hợp",
+   "example": {
+    "hanzi": "词语搭配",
+    "pinyin": "cíyǔ dāpèi",
+    "vi": "kết hợp từ"
+   }
+  },
+  {
+   "hanzi": "残缺",
+   "pinyin": "cánquē",
+   "hanViet": "tàn khuyết",
+   "pos": "Tính từ",
+   "vi": "thiếu sót, không đầy đủ",
+   "example": {
+    "hanzi": "成分残缺",
+    "pinyin": "chéngfèn cánquē",
+    "vi": "thiếu thành phần"
+   }
+  },
+  {
+   "hanzi": "典型",
+   "pinyin": "diǎnxíng",
+   "hanViet": "điển hình",
+   "pos": "Tính từ",
+   "vi": "điển hình",
+   "example": {
+    "hanzi": "典型例子",
+    "pinyin": "diǎnxíng lìzi",
+    "vi": "ví dụ điển hình"
+   }
+  },
+  {
+   "hanzi": "清单",
+   "pinyin": "qīngdān",
+   "hanViet": "thanh đơn",
+   "pos": "Danh từ",
+   "vi": "danh sách",
+   "example": {
+    "hanzi": "购物清单",
+    "pinyin": "gòuwù qīngdān",
+    "vi": "danh sách mua sắm"
+   }
+  },
+  {
+   "hanzi": "犯错",
+   "pinyin": "fàn cuò",
+   "hanViet": "phạm thác",
+   "pos": "Động từ",
+   "vi": "mắc lỗi",
+   "example": {
+    "hanzi": "常犯的错误",
+    "pinyin": "cháng fàn de cuòwù",
+    "vi": "lỗi hay mắc"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "母语 nghĩa là gì?",
+   "options": [
+    "kết hợp",
+    "mắc lỗi",
+    "điển hình",
+    "tiếng mẹ đẻ"
+   ],
+   "answer": 3,
+   "explain": "母语 (mǔyǔ): tiếng mẹ đẻ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu nào đúng trật tự định ngữ?",
+   "options": [
+    "我买了一本很有意思的书",
+    "我买了一本书很有意思",
+    "我买了很有意思一本书"
+   ],
+   "answer": 0,
+   "explain": "中文定语在前."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"通过这次活动，使我明白了很多道理\" sai ở đâu?",
+   "options": [
+    "Thiếu chủ ngữ",
+    "Thiếu động từ",
+    "Thừa tân ngữ"
+   ],
+   "answer": 0,
+   "explain": "没有主语."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "母语",
+     "tiếng mẹ đẻ"
+    ],
+    [
+     "搭配",
+     "kết hợp"
+    ],
+    [
+     "语序",
+     "trật tự từ"
+    ],
+    [
+     "犯错",
+     "mắc lỗi"
+    ]
+   ],
+   "explain": "母语 tiếng mẹ đẻ · 搭配 kết hợp · 语序 trật tự từ · 犯错 mắc lỗi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Kết hợp nào đúng?",
+   "options": [
+    "解决问题",
+    "提高问题",
+    "增加问题"
+   ],
+   "answer": 0,
+   "explain": "“提高问题”就错了，应该是“解决问题”."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这是我最喜欢的城市",
+   "after": "。",
+   "options": [
+    "之一",
+    "一个",
+    "一些"
+   ],
+   "answer": 0,
+   "vi": "Đây là một trong những thành phố tôi thích nhất.",
+   "explain": "……之一."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "我买了",
+    "一本很有意思的",
+    "书"
+   ],
+   "vi": "Tôi đã mua một cuốn sách rất thú vị.",
+   "explain": "Định ngữ đứng trước."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "典型",
+   "answer": "diǎnxíng",
+   "vi": "điển hình",
+   "explain": "典型 đọc là diǎnxíng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "清单",
+   "answer": "qīngdān",
+   "vi": "danh sách",
+   "explain": "清单 đọc là qīngdān."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-59",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 59,
+ "title": "Ngôn ngữ phỏng vấn",
+ "desc": "Ngôn ngữ phỏng vấn, tọa đàm (访谈用语): dẫn dắt 能谈谈……吗, 您是怎么看待……的, 据我所知; trả lời 在我看来, 坦率地说, 说到底; kết 感谢您接受我们的采访.",
+ "grammar": "访谈用语",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yq",
+   "hanzi": "欢迎收听《越南之声》中文节目。今天我们请到了青年建筑师韩冲先生。韩先生，您好！",
+   "pinyin": "Huānyíng shōutīng \"Yuènán zhī Shēng\" Zhōngwén jiémù. Jīntiān wǒmen qǐng dào le qīngnián jiànzhùshī Hán Chōng xiānsheng. Hán xiānsheng, nín hǎo!",
+   "vi": "Chào mừng quý vị đến với chương trình tiếng Trung của Đài Tiếng nói Việt Nam. Hôm nay chúng tôi mời được kiến trúc sư trẻ Hàn Xung. Chào anh Hàn!"
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "主持人好，各位听众好！",
+   "pinyin": "Zhǔchírén hǎo, gè wèi tīngzhòng hǎo!",
+   "vi": "Chào người dẫn, chào quý thính giả!"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "据我所知，您设计的竹子咖啡馆获得了国际大奖。能谈谈您的设计理念吗？",
+   "pinyin": "Jù wǒ suǒ zhī, nín shèjì de zhúzi kāfēiguǎn huòdé le guójì dàjiǎng. Néng tántan nín de shèjì lǐniàn ma?",
+   "vi": "Theo tôi được biết, quán cà phê tre do anh thiết kế đã đạt giải thưởng quốc tế. Anh có thể chia sẻ về ý tưởng thiết kế không?"
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "在我看来，建筑应该与自然和谐共处。竹子是越南最普通的材料，但也最环保。",
+   "pinyin": "Zài wǒ kànlái, jiànzhù yīnggāi yǔ zìrán héxié gòngchǔ. Zhúzi shì Yuènán zuì pǔtōng de cáiliào, dàn yě zuì huánbǎo.",
+   "vi": "Theo tôi, kiến trúc nên chung sống hài hòa với thiên nhiên. Tre là vật liệu bình thường nhất ở Việt Nam, nhưng cũng thân thiện môi trường nhất."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "您是怎么看待传统材料在现代建筑中的作用的？",
+   "pinyin": "Nín shì zěnme kàndài chuántǒng cáiliào zài xiàndài jiànzhù zhōng de zuòyòng de?",
+   "vi": "Anh nhìn nhận thế nào về vai trò của vật liệu truyền thống trong kiến trúc hiện đại?"
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "坦率地说，很多人觉得竹子不够结实。但通过新技术处理，它完全可以替代部分钢材。说到底，创新不是抛弃传统，而是让传统焕发新生。",
+   "pinyin": "Tǎnshuài de shuō, hěn duō rén juéde zhúzi bú gòu jiēshi. Dàn tōngguò xīn jìshù chǔlǐ, tā wánquán kěyǐ tìdài bùfen gāngcái. Shuō dàodǐ, chuàngxīn bú shì pāoqì chuántǒng, ér shì ràng chuántǒng huànfā xīnshēng.",
+   "vi": "Nói thẳng thắn, nhiều người thấy tre không đủ chắc. Nhưng qua xử lý bằng công nghệ mới, nó hoàn toàn có thể thay thế một phần thép. Suy cho cùng, đổi mới không phải vứt bỏ truyền thống, mà là làm truyền thống hồi sinh."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "说得太好了！非常感谢韩先生接受我们的采访。",
+   "pinyin": "Shuō de tài hǎo le! Fēicháng gǎnxiè Hán xiānsheng jiēshòu wǒmen de cǎifǎng.",
+   "vi": "Nói hay quá! Xin chân thành cảm ơn anh Hàn đã nhận lời phỏng vấn."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "谢谢主持人，也谢谢各位听众！",
+   "pinyin": "Xièxie zhǔchírén, yě xièxie gè wèi tīngzhòng!",
+   "vi": "Cảm ơn người dẫn, cảm ơn quý thính giả!"
+  }
+ ],
+ "lecture": [
+  "Dẫn dắt: 据我所知 (theo tôi được biết), 能谈谈……吗?, 您是怎么看待……的?",
+  "Trả lời: 在我看来 (theo tôi), 坦率地说 (nói thẳng thắn), 说到底 (suy cho cùng).",
+  "Kết: 感谢您接受我们的采访, 谢谢各位听众.",
+  "Bài nghe HSK 8 phần phỏng vấn: câu hỏi chính thường nằm sau các cụm dẫn dắt."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Theo tôi được biết",
+   "formula": "据我所知，……",
+   "examples": [
+    {
+     "hanzi": "据我所知，这家公司成立于十年前。",
+     "pinyin": "Jù wǒ suǒ zhī, zhè jiā gōngsī chénglì yú shí nián qián.",
+     "vi": "Theo tôi được biết, công ty này thành lập mười năm trước."
+    },
+    {
+     "hanzi": "据我所知，他已经辞职了。",
+     "pinyin": "Jù wǒ suǒ zhī, tā yǐjīng cízhí le.",
+     "vi": "Theo tôi được biết, anh ấy đã nghỉ việc."
+    }
+   ]
+  },
+  {
+   "title": "Nhìn nhận thế nào về…",
+   "formula": "您是怎么看待……的?",
+   "examples": [
+    {
+     "hanzi": "您是怎么看待人工智能的发展的？",
+     "pinyin": "Nín shì zěnme kàndài réngōng zhìnéng de fāzhǎn de?",
+     "vi": "Ông nhìn nhận thế nào về sự phát triển của trí tuệ nhân tạo?"
+    },
+    {
+     "hanzi": "您怎么看待年轻人\"躺平\"的现象？",
+     "pinyin": "Nín zěnme kàndài niánqīngrén \"tǎngpíng\" de xiànxiàng?",
+     "vi": "Bà nhìn nhận thế nào về hiện tượng người trẻ \"nằm im\"?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "收听 = nghe (đài); 理念 = ý tưởng, quan niệm; 坦率 = thẳng thắn; 焕发新生 = hồi sinh, tỏa sức sống mới."
+ ],
+ "vocab": [
+  {
+   "hanzi": "收听",
+   "pinyin": "shōutīng",
+   "hanViet": "thu thính",
+   "pos": "Động từ",
+   "vi": "nghe (đài)",
+   "example": {
+    "hanzi": "收听广播",
+    "pinyin": "shōutīng guǎngbō",
+    "vi": "nghe đài"
+   }
+  },
+  {
+   "hanzi": "建筑师",
+   "pinyin": "jiànzhùshī",
+   "hanViet": "kiến trúc sư",
+   "pos": "Danh từ",
+   "vi": "kiến trúc sư",
+   "example": {
+    "hanzi": "著名建筑师",
+    "pinyin": "zhùmíng jiànzhùshī",
+    "vi": "kiến trúc sư nổi tiếng"
+   }
+  },
+  {
+   "hanzi": "理念",
+   "pinyin": "lǐniàn",
+   "hanViet": "lý niệm",
+   "pos": "Danh từ",
+   "vi": "ý tưởng, quan niệm",
+   "example": {
+    "hanzi": "设计理念",
+    "pinyin": "shèjì lǐniàn",
+    "vi": "ý tưởng thiết kế"
+   }
+  },
+  {
+   "hanzi": "共处",
+   "pinyin": "gòngchǔ",
+   "hanViet": "cộng xử",
+   "pos": "Động từ",
+   "vi": "chung sống",
+   "example": {
+    "hanzi": "和平共处",
+    "pinyin": "hépíng gòngchǔ",
+    "vi": "chung sống hòa bình"
+   }
+  },
+  {
+   "hanzi": "看待",
+   "pinyin": "kàndài",
+   "hanViet": "khán đãi",
+   "pos": "Động từ",
+   "vi": "nhìn nhận",
+   "example": {
+    "hanzi": "正确看待",
+    "pinyin": "zhèngquè kàndài",
+    "vi": "nhìn nhận đúng đắn"
+   }
+  },
+  {
+   "hanzi": "坦率",
+   "pinyin": "tǎnshuài",
+   "hanViet": "thản suất",
+   "pos": "Tính từ",
+   "vi": "thẳng thắn",
+   "example": {
+    "hanzi": "坦率地说",
+    "pinyin": "tǎnshuài de shuō",
+    "vi": "nói thẳng thắn"
+   }
+  },
+  {
+   "hanzi": "替代",
+   "pinyin": "tìdài",
+   "hanViet": "thế đại",
+   "pos": "Động từ",
+   "vi": "thay thế",
+   "example": {
+    "hanzi": "无法替代",
+    "pinyin": "wúfǎ tìdài",
+    "vi": "không thể thay thế"
+   }
+  },
+  {
+   "hanzi": "抛弃",
+   "pinyin": "pāoqì",
+   "hanViet": "phao khí",
+   "pos": "Động từ",
+   "vi": "vứt bỏ",
+   "example": {
+    "hanzi": "抛弃传统",
+    "pinyin": "pāoqì chuántǒng",
+    "vi": "vứt bỏ truyền thống"
+   }
+  },
+  {
+   "hanzi": "采访",
+   "pinyin": "cǎifǎng",
+   "hanViet": "thái phỏng",
+   "pos": "Động từ",
+   "vi": "phỏng vấn",
+   "example": {
+    "hanzi": "接受采访",
+    "pinyin": "jiēshòu cǎifǎng",
+    "vi": "nhận lời phỏng vấn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Theo Hàn Xung, đổi mới là gì?",
+   "audio": "说到底，创新不是抛弃传统，而是让传统焕发新生。",
+   "options": [
+    "Làm truyền thống hồi sinh",
+    "Vứt bỏ truyền thống",
+    "Sao chép nước ngoài"
+   ],
+   "answer": 0,
+   "explain": "让传统焕发新生."
+  },
+  {
+   "type": "choice",
+   "prompt": "看待 nghĩa là gì?",
+   "options": [
+    "nhìn nhận",
+    "nghe (đài)",
+    "vứt bỏ",
+    "kiến trúc sư"
+   ],
+   "answer": 0,
+   "explain": "看待 (kàndài): nhìn nhận."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "据我所",
+   "after": "，这家公司成立于十年前。",
+   "options": [
+    "知",
+    "说",
+    "见"
+   ],
+   "answer": 0,
+   "vi": "Theo tôi được biết, công ty này thành lập mười năm trước.",
+   "explain": "据我所知."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "您是怎么看待",
+    "人工智能的发展",
+    "的"
+   ],
+   "vi": "Ông nhìn nhận thế nào về sự phát triển của trí tuệ nhân tạo?",
+   "explain": "您是怎么看待……的."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "理念",
+     "ý tưởng"
+    ],
+    [
+     "收听",
+     "nghe (đài)"
+    ],
+    [
+     "建筑师",
+     "kiến trúc sư"
+    ],
+    [
+     "抛弃",
+     "vứt bỏ"
+    ]
+   ],
+   "explain": "理念 ý tưởng · 收听 nghe (đài) · 建筑师 kiến trúc sư · 抛弃 vứt bỏ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao Hàn Xung chọn tre làm vật liệu?",
+   "options": [
+    "Phổ biến và thân thiện môi trường",
+    "Đắt tiền",
+    "Nhập khẩu từ nước ngoài"
+   ],
+   "answer": 0,
+   "explain": "最普通的材料，但也最环保."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "采访",
+   "answer": "cǎifǎng",
+   "vi": "phỏng vấn",
+   "explain": "采访 đọc là cǎifǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "坦率地说，很多人觉得竹子不够结实。但通过新技术处理，它完全可以替代部分钢材。说到底，创新不是抛弃传统，而是让传统焕发新生。",
+   "pinyin": "Tǎnshuài de shuō, hěn duō rén juéde zhúzi bú gòu jiēshi. Dàn tōngguò xīn jìshù chǔlǐ, tā wánquán kěyǐ tìdài bùfen gāngcái. Shuō dàodǐ, chuàngxīn bú shì pāoqì chuántǒng, ér shì ràng chuántǒng huànfā xīnshēng.",
+   "vi": "Nói thẳng thắn, nhiều người thấy tre không đủ chắc. Nhưng qua xử lý bằng công nghệ mới, nó hoàn toàn có thể thay thế một phần thép. Suy cho cùng, đổi mới không phải vứt bỏ truyền thống, mà là làm truyền thống hồi sinh."
+  }
+ ]
+}

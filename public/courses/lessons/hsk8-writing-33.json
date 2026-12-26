@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-33",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 33,
+ "title": "Dịch: văn bản khoa học",
+ "desc": "Học dịch văn bản khoa học Việt – Trung: câu khách quan, thuật ngữ thống nhất, câu bị động và cấu trúc định nghĩa, tránh từ cảm xúc.",
+ "grammar": "科技翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "科技文章讲究客观、准确、简洁。翻译时要避免带感情色彩的词，比如\"神奇的\"\"令人惊叹的\"。",
+   "pinyin": "Kējì wénzhāng jiǎngjiu kèguān, zhǔnquè, jiǎnjié. Fānyì shí yào bìmiǎn dài gǎnqíng sècǎi de cí, bǐrú \"shénqí de\" \"lìng rén jīngtàn de\".",
+   "vi": "Văn bản khoa học chú trọng khách quan, chính xác, ngắn gọn. Khi dịch phải tránh từ mang sắc thái cảm xúc như \"thần kỳ\", \"đáng kinh ngạc\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "有一句越南语讲的是：科学家发现了一种能在高温下分解塑料的新细菌。我会译成：\"科学家发现了一种可在高温条件下降解塑料的新型细菌。\"",
+   "pinyin": "Yǒu yí jù Yuènányǔ jiǎng de shì: kēxuéjiā fāxiàn le yì zhǒng néng zài gāowēn xià fēnjiě sùliào de xīn xìjūn. Wǒ huì yì chéng: \"Kēxuéjiā fāxiàn le yì zhǒng kě zài gāowēn tiáojiàn xià jiàngjiě sùliào de xīnxíng xìjūn.\"",
+   "vi": "Có một câu tiếng Việt nói: các nhà khoa học phát hiện một loại vi khuẩn mới có thể phân hủy nhựa ở nhiệt độ cao. Em sẽ dịch: \"科学家发现了一种可在高温条件下降解塑料的新型细菌。\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很专业。\"降解\"比\"分解\"更符合科技语境，\"新型\"比\"新\"更正式。",
+   "pinyin": "Hěn zhuānyè. \"Jiàngjiě\" bǐ \"fēnjiě\" gèng fúhé kējì yǔjìng, \"xīnxíng\" bǐ \"xīn\" gèng zhèngshì.",
+   "vi": "Rất chuyên nghiệp. \"降解\" hợp ngữ cảnh khoa học hơn \"分解\", \"新型\" trang trọng hơn \"新\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "科技文章里定义也很多，比如\"所谓……，是指……\"。",
+   "pinyin": "Kējì wénzhāng lǐ dìngyì yě hěn duō, bǐrú \"suǒwèi..., shì zhǐ...\".",
+   "vi": "Văn bản khoa học cũng có nhiều định nghĩa, ví dụ \"cái gọi là…, là chỉ…\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。还要注意术语前后统一：前面译成\"人工智能\"，后面就不能变成\"智能机器\"，否则读者会以为是两个概念。",
+   "pinyin": "Duì. Hái yào zhùyì shùyǔ qiánhòu tǒngyī: qiánmiàn yì chéng \"réngōng zhìnéng\", hòumiàn jiù bù néng biàn chéng \"zhìnéng jīqì\", fǒuzé dúzhě huì yǐwéi shì liǎng gè gàiniàn.",
+   "vi": "Đúng. Còn phải chú ý thuật ngữ thống nhất trước sau: phía trước dịch \"人工智能\" thì phía sau không được đổi thành \"智能机器\", nếu không người đọc tưởng là hai khái niệm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "文学翻译讲究变化，科技翻译却讲究统一，正好相反。",
+   "pinyin": "Wénxué fānyì jiǎngjiu biànhuà, kējì fānyì què jiǎngjiu tǒngyī, zhènghǎo xiāngfǎn.",
+   "vi": "Dịch văn học chú trọng biến hóa, dịch khoa học lại chú trọng thống nhất, vừa hay ngược nhau."
+  }
+ ],
+ "lecture": [
+  "Văn bản khoa học: 客观, 准确, 简洁; tránh từ cảm xúc (神奇, 令人惊叹).",
+  "Chọn từ chuyên ngành: 降解 (thay 分解), 新型 (thay 新), 条件下.",
+  "Cấu trúc định nghĩa: 所谓……，是指…….",
+  "Thuật ngữ phải thống nhất trước sau (前后统一), khác với dịch văn học."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Cái gọi là … là chỉ",
+   "formula": "所谓A，是指B",
+   "examples": [
+    {
+     "hanzi": "所谓碳中和，是指排放与吸收相抵。",
+     "pinyin": "Suǒwèi tàn zhōnghé, shì zhǐ páifàng yǔ xīshōu xiāngdǐ.",
+     "vi": "Cái gọi là trung hòa carbon là chỉ lượng phát thải và hấp thụ bù trừ nhau."
+    }
+   ]
+  },
+  {
+   "title": "Hợp với",
+   "formula": "A符合B",
+   "examples": [
+    {
+     "hanzi": "这个方案符合实际情况。",
+     "pinyin": "Zhège fāng'àn fúhé shíjì qíngkuàng.",
+     "vi": "Phương án này phù hợp tình hình thực tế."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "科技翻译 = dịch khoa học; 降解 = phân hủy; 新型 = kiểu mới; 语境 = ngữ cảnh; 术语统一 = thống nhất thuật ngữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "降解",
+   "pinyin": "jiàngjiě",
+   "hanViet": "giáng giải",
+   "pos": "Động từ",
+   "vi": "phân hủy",
+   "example": {
+    "hanzi": "生物降解",
+    "pinyin": "shēngwù jiàngjiě",
+    "vi": "phân hủy sinh học"
+   }
+  },
+  {
+   "hanzi": "细菌",
+   "pinyin": "xìjūn",
+   "hanViet": "tế khuẩn",
+   "pos": "Danh từ",
+   "vi": "vi khuẩn",
+   "example": {
+    "hanzi": "有害细菌",
+    "pinyin": "yǒuhài xìjūn",
+    "vi": "vi khuẩn có hại"
+   }
+  },
+  {
+   "hanzi": "新型",
+   "pinyin": "xīnxíng",
+   "hanViet": "tân hình",
+   "pos": "Tính từ",
+   "vi": "kiểu mới",
+   "example": {
+    "hanzi": "新型材料",
+    "pinyin": "xīnxíng cáiliào",
+    "vi": "vật liệu mới"
+   }
+  },
+  {
+   "hanzi": "语境",
+   "pinyin": "yǔjìng",
+   "hanViet": "ngữ cảnh",
+   "pos": "Danh từ",
+   "vi": "ngữ cảnh",
+   "example": {
+    "hanzi": "结合语境",
+    "pinyin": "jiéhé yǔjìng",
+    "vi": "kết hợp ngữ cảnh"
+   }
+  },
+  {
+   "hanzi": "所谓",
+   "pinyin": "suǒwèi",
+   "hanViet": "sở vị",
+   "pos": "Tính từ",
+   "vi": "cái gọi là",
+   "example": {
+    "hanzi": "所谓成功",
+    "pinyin": "suǒwèi chénggōng",
+    "vi": "cái gọi là thành công"
+   }
+  },
+  {
+   "hanzi": "统一",
+   "pinyin": "tǒngyī",
+   "hanViet": "thống nhất",
+   "pos": "Động từ",
+   "vi": "thống nhất",
+   "example": {
+    "hanzi": "统一标准",
+    "pinyin": "tǒngyī biāozhǔn",
+    "vi": "thống nhất tiêu chuẩn"
+   }
+  },
+  {
+   "hanzi": "符合",
+   "pinyin": "fúhé",
+   "hanViet": "phù hợp",
+   "pos": "Động từ",
+   "vi": "phù hợp",
+   "example": {
+    "hanzi": "符合要求",
+    "pinyin": "fúhé yāoqiú",
+    "vi": "phù hợp yêu cầu"
+   }
+  },
+  {
+   "hanzi": "概念",
+   "pinyin": "gàiniàn",
+   "hanViet": "khái niệm",
+   "pos": "Danh từ",
+   "vi": "khái niệm",
+   "example": {
+    "hanzi": "基本概念",
+    "pinyin": "jīběn gàiniàn",
+    "vi": "khái niệm cơ bản"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "符合 nghĩa là gì?",
+   "options": [
+    "vi khuẩn",
+    "phù hợp",
+    "ngữ cảnh",
+    "khái niệm"
+   ],
+   "answer": 1,
+   "explain": "符合 (fúhé): phù hợp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Văn bản khoa học khi dịch nên tránh gì?",
+   "options": [
+    "Từ mang sắc thái cảm xúc",
+    "Thuật ngữ",
+    "Câu định nghĩa"
+   ],
+   "answer": 0,
+   "explain": "避免带感情色彩的词."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao \"降解\" tốt hơn \"分解\" trong câu này?",
+   "options": [
+    "Hợp ngữ cảnh khoa học hơn",
+    "Ngắn hơn",
+    "Dễ viết hơn"
+   ],
+   "answer": 0,
+   "explain": "“降解”比“分解”更符合科技语境."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "语境",
+     "ngữ cảnh"
+    ],
+    [
+     "细菌",
+     "vi khuẩn"
+    ],
+    [
+     "符合",
+     "phù hợp"
+    ],
+    [
+     "新型",
+     "kiểu mới"
+    ]
+   ],
+   "explain": "语境 ngữ cảnh · 细菌 vi khuẩn · 符合 phù hợp · 新型 kiểu mới."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao thuật ngữ phải thống nhất trước sau?",
+   "options": [
+    "Nếu không người đọc tưởng là hai khái niệm",
+    "Để bài ngắn hơn",
+    "Vì giám khảo yêu cầu"
+   ],
+   "answer": 0,
+   "explain": "否则读者会以为是两个概念."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "",
+   "after": "碳中和，是指排放与吸收相抵。",
+   "options": [
+    "所谓",
+    "符合",
+    "统一"
+   ],
+   "answer": 0,
+   "vi": "Cái gọi là trung hòa carbon là chỉ phát thải và hấp thụ bù trừ.",
+   "explain": "所谓……是指……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一种可在高温条件下",
+    "降解塑料的",
+    "新型细菌"
+   ],
+   "vi": "Một loại vi khuẩn mới có thể phân hủy nhựa ở nhiệt độ cao.",
+   "explain": "降解."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "所谓",
+   "answer": "suǒwèi",
+   "vi": "cái gọi là",
+   "explain": "所谓 đọc là suǒwèi."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "概念",
+   "answer": "gàiniàn",
+   "vi": "khái niệm",
+   "explain": "概念 đọc là gàiniàn."
+  }
+ ]
+}

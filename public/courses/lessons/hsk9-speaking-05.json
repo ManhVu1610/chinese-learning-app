@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-05",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 5,
+ "title": "Thuyết trình học thuật",
+ "desc": "Trình bày một báo cáo học thuật: giới thiệu đề tài, phương pháp, kết quả, ý nghĩa. Luyện: 本报告主要分为……部分, 我们采用了……方法, 研究发现, 综上所述.",
+ "grammar": "学术报告",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "美玲，你在国际研讨会上的报告准备好了吗？先讲讲开头。",
+   "pinyin": "Měilíng, nǐ zài guójì yántǎohuì shang de bàogào zhǔnbèi hǎo le ma? Xiān jiǎngjiang kāitóu.",
+   "vi": "Mỹ Linh, bài báo cáo ở hội thảo quốc tế của cậu chuẩn bị xong chưa? Nói phần mở đầu trước đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"各位专家，大家好。我报告的题目是《越南学生汉语声调习得研究》。本报告主要分为三个部分。\"",
+   "pinyin": "\"Gè wèi zhuānjiā, dàjiā hǎo. Wǒ bàogào de tímù shì 'Yuènán Xuésheng Hànyǔ Shēngdiào Xídé Yánjiū'. Běn bàogào zhǔyào fēn wéi sān gè bùfen.\"",
+   "vi": "\"Thưa các chuyên gia, xin chào. Đề tài báo cáo của tôi là 'Nghiên cứu sự thụ đắc thanh điệu tiếng Hán của học sinh Việt Nam'. Báo cáo chủ yếu chia làm ba phần.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "研究方法要说清楚。",
+   "pinyin": "Yánjiū fāngfǎ yào shuō qīngchu.",
+   "vi": "Phương pháp nghiên cứu phải nói rõ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"我们采用了录音分析和问卷调查相结合的方法，共收集了一百二十名学生的语料。\"",
+   "pinyin": "\"Wǒmen cǎiyòng le lùyīn fēnxī hé wènjuàn diàochá xiāng jiéhé de fāngfǎ, gòng shōují le yìbǎi èrshí míng xuésheng de yǔliào.\"",
+   "vi": "\"Chúng tôi áp dụng phương pháp kết hợp phân tích ghi âm và khảo sát bảng hỏi, tổng cộng thu thập ngữ liệu của một trăm hai mươi học sinh.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "有什么主要发现？",
+   "pinyin": "Yǒu shénme zhǔyào fāxiàn?",
+   "vi": "Có phát hiện chính nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"研究发现，第三声的错误率最高，这在一定程度上与越南语声调系统的影响有关。\"",
+   "pinyin": "\"Yánjiū fāxiàn, dì sān shēng de cuòwù lǜ zuì gāo, zhè zài yídìng chéngdù shang yǔ Yuènányǔ shēngdiào xìtǒng de yǐngxiǎng yǒuguān.\"",
+   "vi": "\"Nghiên cứu phát hiện, tỷ lệ lỗi thanh ba cao nhất, điều này ở mức độ nhất định có liên quan đến ảnh hưởng của hệ thống thanh điệu tiếng Việt.\""
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "结论部分怎么收尾？",
+   "pinyin": "Jiélùn bùfen zěnme shōuwěi?",
+   "vi": "Phần kết luận khép lại thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"综上所述，声调教学应当结合学生母语特点，有针对性地设计练习。谢谢大家，欢迎批评指正。\"",
+   "pinyin": "\"Zōng shàng suǒ shù, shēngdiào jiàoxué yīngdāng jiéhé xuésheng mǔyǔ tèdiǎn, yǒu zhēnduìxìng de shèjì liànxí. Xièxie dàjiā, huānyíng pīpíng zhǐzhèng.\"",
+   "vi": "\"Tóm lại, dạy thanh điệu nên kết hợp đặc điểm tiếng mẹ đẻ của học sinh, thiết kế bài tập có trọng tâm. Cảm ơn mọi người, rất mong được góp ý chỉ bảo.\""
+  }
+ ],
+ "lecture": [
+  "Giới thiệu cấu trúc: 本报告主要分为三个部分.",
+  "Phương pháp: 我们采用了……相结合的方法 (kết hợp…); 共收集了…….",
+  "Kết quả: 研究发现……, 在一定程度上…… (thận trọng).",
+  "Kết luận: 综上所述……; lời khiêm tốn: 欢迎批评指正."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phương pháp kết hợp",
+   "formula": "采用（了）A 和 B 相结合的方法",
+   "examples": [
+    {
+     "hanzi": "本研究采用了定量与定性相结合的方法。",
+     "pinyin": "Běn yánjiū cǎiyòng le dìngliàng yǔ dìngxìng xiāng jiéhé de fāngfǎ.",
+     "vi": "Nghiên cứu này áp dụng phương pháp kết hợp định lượng và định tính."
+    },
+    {
+     "hanzi": "课程采用线上和线下相结合的方式。",
+     "pinyin": "Kèchéng cǎiyòng xiànshàng hé xiànxià xiāng jiéhé de fāngshì.",
+     "vi": "Khóa học áp dụng hình thức kết hợp trực tuyến và trực tiếp."
+    }
+   ]
+  },
+  {
+   "title": "Tóm lại",
+   "formula": "综上所述，……",
+   "examples": [
+    {
+     "hanzi": "综上所述，这一方案切实可行。",
+     "pinyin": "Zōng shàng suǒ shù, zhè yì fāng'àn qièshí kěxíng.",
+     "vi": "Tóm lại, phương án này thực sự khả thi."
+    },
+    {
+     "hanzi": "综上所述，我们需要进一步加强合作。",
+     "pinyin": "Zōng shàng suǒ shù, wǒmen xūyào jìn yí bù jiāqiáng hézuò.",
+     "vi": "Tóm lại, chúng ta cần tăng cường hợp tác hơn nữa."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "习得 = thụ đắc (ngôn ngữ); 语料 = ngữ liệu; 批评指正 = góp ý chỉ bảo (lời khiêm tốn)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "研讨会",
+   "pinyin": "yántǎohuì",
+   "hanViet": "nghiên thảo hội",
+   "pos": "Danh từ",
+   "vi": "hội thảo",
+   "example": {
+    "hanzi": "国际研讨会",
+    "pinyin": "guójì yántǎohuì",
+    "vi": "hội thảo quốc tế"
+   }
+  },
+  {
+   "hanzi": "声调",
+   "pinyin": "shēngdiào",
+   "hanViet": "thanh điệu",
+   "pos": "Danh từ",
+   "vi": "thanh điệu",
+   "example": {
+    "hanzi": "四个声调",
+    "pinyin": "sì gè shēngdiào",
+    "vi": "bốn thanh điệu"
+   }
+  },
+  {
+   "hanzi": "习得",
+   "pinyin": "xídé",
+   "hanViet": "tập đắc",
+   "pos": "Động từ",
+   "vi": "thụ đắc (ngôn ngữ)",
+   "example": {
+    "hanzi": "语言习得",
+    "pinyin": "yǔyán xídé",
+    "vi": "thụ đắc ngôn ngữ"
+   }
+  },
+  {
+   "hanzi": "采用",
+   "pinyin": "cǎiyòng",
+   "hanViet": "thái dụng",
+   "pos": "Động từ",
+   "vi": "áp dụng",
+   "example": {
+    "hanzi": "采用新方法",
+    "pinyin": "cǎiyòng xīn fāngfǎ",
+    "vi": "áp dụng phương pháp mới"
+   }
+  },
+  {
+   "hanzi": "问卷",
+   "pinyin": "wènjuàn",
+   "hanViet": "vấn quyển",
+   "pos": "Danh từ",
+   "vi": "bảng hỏi",
+   "example": {
+    "hanzi": "问卷调查",
+    "pinyin": "wènjuàn diàochá",
+    "vi": "khảo sát bảng hỏi"
+   }
+  },
+  {
+   "hanzi": "语料",
+   "pinyin": "yǔliào",
+   "hanViet": "ngữ liệu",
+   "pos": "Danh từ",
+   "vi": "ngữ liệu",
+   "example": {
+    "hanzi": "语料库",
+    "pinyin": "yǔliàokù",
+    "vi": "kho ngữ liệu"
+   }
+  },
+  {
+   "hanzi": "综上所述",
+   "pinyin": "zōng shàng suǒ shù",
+   "hanViet": "tổng thượng sở thuật",
+   "pos": "Thành ngữ",
+   "vi": "tóm lại",
+   "example": {
+    "hanzi": "综上所述，……",
+    "pinyin": "zōng shàng suǒ shù, ……",
+    "vi": "tóm lại, …"
+   }
+  },
+  {
+   "hanzi": "指正",
+   "pinyin": "zhǐzhèng",
+   "hanViet": "chỉ chính",
+   "pos": "Động từ",
+   "vi": "chỉ bảo, góp ý sửa",
+   "example": {
+    "hanzi": "批评指正",
+    "pinyin": "pīpíng zhǐzhèng",
+    "vi": "phê bình chỉ bảo"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nghiên cứu phát hiện thanh nào có tỷ lệ lỗi cao nhất?",
+   "audio": "\"研究发现，第三声的错误率最高，这在一定程度上与越南语声调系统的影响有关。\"",
+   "options": [
+    "Thanh ba",
+    "Thanh một",
+    "Thanh nhẹ"
+   ],
+   "answer": 0,
+   "explain": "第三声的错误率最高."
+  },
+  {
+   "type": "choice",
+   "prompt": "问卷 nghĩa là gì?",
+   "options": [
+    "bảng hỏi",
+    "thụ đắc (ngôn ngữ)",
+    "áp dụng",
+    "thanh điệu"
+   ],
+   "answer": 0,
+   "explain": "问卷 (wènjuàn): bảng hỏi."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Kết thúc báo cáo học thuật một cách khiêm tốn, bạn nói:",
+   "options": [
+    "谢谢大家，欢迎批评指正",
+    "我说完了，没问题吧",
+    "大家都听懂了吧"
+   ],
+   "answer": 0,
+   "explain": "欢迎批评指正."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh dùng phương pháp nghiên cứu nào?",
+   "options": [
+    "Kết hợp phân tích ghi âm và khảo sát bảng hỏi",
+    "Chỉ phỏng vấn giáo viên",
+    "Chỉ đọc tài liệu"
+   ],
+   "answer": 0,
+   "explain": "录音分析和问卷调查相结合."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "采用",
+     "áp dụng"
+    ],
+    [
+     "语料",
+     "ngữ liệu"
+    ],
+    [
+     "指正",
+     "chỉ bảo"
+    ],
+    [
+     "综上所述",
+     "tóm lại"
+    ]
+   ],
+   "explain": "采用 áp dụng · 语料 ngữ liệu · 指正 chỉ bảo · 综上所述 tóm lại."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "综上所述",
+    "这一方案",
+    "切实可行"
+   ],
+   "vi": "Tóm lại, phương án này thực sự khả thi.",
+   "explain": "综上所述."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "问卷",
+   "answer": "wènjuàn",
+   "vi": "bảng hỏi",
+   "explain": "问卷 đọc là wènjuàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"各位专家，大家好。我报告的题目是《越南学生汉语声调习得研究》。本报告主要分为三个部分。\"",
+   "pinyin": "\"Gè wèi zhuānjiā, dàjiā hǎo. Wǒ bàogào de tímù shì 'Yuènán Xuésheng Hànyǔ Shēngdiào Xídé Yánjiū'. Běn bàogào zhǔyào fēn wéi sān gè bùfen.\"",
+   "vi": "\"Thưa các chuyên gia, xin chào. Đề tài báo cáo của tôi là 'Nghiên cứu sự thụ đắc thanh điệu tiếng Hán của học sinh Việt Nam'. Báo cáo chủ yếu chia làm ba phần.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"我们采用了录音分析和问卷调查相结合的方法，共收集了一百二十名学生的语料。\"",
+   "pinyin": "\"Wǒmen cǎiyòng le lùyīn fēnxī hé wènjuàn diàochá xiāng jiéhé de fāngfǎ, gòng shōují le yìbǎi èrshí míng xuésheng de yǔliào.\"",
+   "vi": "\"Chúng tôi áp dụng phương pháp kết hợp phân tích ghi âm và khảo sát bảng hỏi, tổng cộng thu thập ngữ liệu của một trăm hai mươi học sinh.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"综上所述，声调教学应当结合学生母语特点，有针对性地设计练习。谢谢大家，欢迎批评指正。\"",
+   "pinyin": "\"Zōng shàng suǒ shù, shēngdiào jiàoxué yīngdāng jiéhé xuésheng mǔyǔ tèdiǎn, yǒu zhēnduìxìng de shèjì liànxí. Xièxie dàjiā, huānyíng pīpíng zhǐzhèng.\"",
+   "vi": "\"Tóm lại, dạy thanh điệu nên kết hợp đặc điểm tiếng mẹ đẻ của học sinh, thiết kế bài tập có trọng tâm. Cảm ơn mọi người, rất mong được góp ý chỉ bảo.\""
+  }
+ ]
+}

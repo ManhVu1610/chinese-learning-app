@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-10",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 10,
+ "title": "Biểu đồ: số liệu mâu thuẫn",
+ "desc": "Luyện xử lý biểu đồ có số liệu tưởng như mâu thuẫn (thu nhập tăng nhưng mức hạnh phúc giảm): nêu mâu thuẫn, giải thích và rút ra nhận định.",
+ "grammar": "矛盾数据",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这组图有点特别：人均收入十年翻了一番，但居民幸福感调查分数却略有下降。",
+   "pinyin": "Zhè zǔ tú yǒudiǎn tèbié: rénjūn shōurù shí nián fān le yì fān, dàn jūmín xìngfúgǎn diàochá fēnshù què lüè yǒu xiàjiàng.",
+   "vi": "Bộ biểu đồ này hơi đặc biệt: thu nhập bình quân mười năm tăng gấp đôi, nhưng điểm khảo sát cảm giác hạnh phúc của cư dân lại hơi giảm."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这看起来很矛盾。我应该先把这个反差点出来吧？",
+   "pinyin": "Zhè kàn qǐlái hěn máodùn. Wǒ yīnggāi xiān bǎ zhège fǎnchā diǎn chūlái ba?",
+   "vi": "Cái này trông rất mâu thuẫn. Em nên chỉ ra sự tương phản này trước nhỉ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。可以写\"值得玩味的是，收入的增长并未带来幸福感的同步提升，反而出现了小幅回落\"。",
+   "pinyin": "Duì. Kěyǐ xiě \"zhíde wánwèi de shì, shōurù de zēngzhǎng bìng wèi dàilái xìngfúgǎn de tóngbù tíshēng, fǎn'ér chūxiàn le xiǎofú huíluò\".",
+   "vi": "Đúng. Có thể viết \"Điều đáng suy ngẫm là, thu nhập tăng không hề mang lại sự tăng đồng bộ của cảm giác hạnh phúc, ngược lại còn giảm nhẹ\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "然后解释原因，比如房价上涨、工作压力增大、社会比较心理等。",
+   "pinyin": "Ránhòu jiěshì yuányīn, bǐrú fángjià shàngzhǎng, gōngzuò yālì zēngdà, shèhuì bǐjiào xīnlǐ děng.",
+   "vi": "Sau đó giải thích nguyên nhân, như giá nhà tăng, áp lực công việc lớn hơn, tâm lý so sánh xã hội..."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。最后可以上升一层：经济增长是幸福的必要条件，却不是充分条件。",
+   "pinyin": "Hěn hǎo. Zuìhòu kěyǐ shàngshēng yì céng: jīngjì zēngzhǎng shì xìngfú de bìyào tiáojiàn, què bú shì chōngfèn tiáojiàn.",
+   "vi": "Rất tốt. Cuối cùng có thể nâng lên một tầng: tăng trưởng kinh tế là điều kiện cần của hạnh phúc, nhưng không phải điều kiện đủ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "这样短短两百字，就有了现象、原因和思考，层次很清楚。",
+   "pinyin": "Zhèyàng duǎnduǎn liǎngbǎi zì, jiù yǒu le xiànxiàng, yuányīn hé sīkǎo, céngcì hěn qīngchu.",
+   "vi": "Như vậy chỉ hai trăm chữ mà đã có hiện tượng, nguyên nhân và suy ngẫm, tầng lớp rất rõ."
+  }
+ ],
+ "lecture": [
+  "Bước 1: chỉ ra mâu thuẫn (值得玩味的是……并未……反而……).",
+  "Bước 2: giải thích (giá nhà, áp lực, tâm lý so sánh).",
+  "Bước 3: nâng tầng — điều kiện cần nhưng không đủ.",
+  "200 chữ: hiện tượng → nguyên nhân → suy ngẫm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Điều đáng suy ngẫm là",
+   "formula": "值得玩味的是，……",
+   "examples": [
+    {
+     "hanzi": "值得玩味的是，最贵的产品反而卖得最好。",
+     "pinyin": "Zhíde wánwèi de shì, zuì guì de chǎnpǐn fǎn'ér mài de zuì hǎo.",
+     "vi": "Điều đáng suy ngẫm là sản phẩm đắt nhất lại bán chạy nhất."
+    }
+   ]
+  },
+  {
+   "title": "Điều kiện cần nhưng không đủ",
+   "formula": "A是B的必要条件，却不是充分条件",
+   "examples": [
+    {
+     "hanzi": "努力是成功的必要条件，却不是充分条件。",
+     "pinyin": "Nǔlì shì chénggōng de bìyào tiáojiàn, què bú shì chōngfèn tiáojiàn.",
+     "vi": "Nỗ lực là điều kiện cần của thành công nhưng không phải điều kiện đủ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "翻一番 = tăng gấp đôi; 反差 = sự tương phản; 回落 = giảm trở lại; 必要条件 = điều kiện cần; 充分条件 = điều kiện đủ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "翻番",
+   "pinyin": "fānfān",
+   "hanViet": "phiên phiên",
+   "pos": "Động từ",
+   "vi": "tăng gấp đôi",
+   "example": {
+    "hanzi": "产量翻番",
+    "pinyin": "chǎnliàng fānfān",
+    "vi": "sản lượng tăng gấp đôi"
+   }
+  },
+  {
+   "hanzi": "反差",
+   "pinyin": "fǎnchā",
+   "hanViet": "phản sai",
+   "pos": "Danh từ",
+   "vi": "sự tương phản",
+   "example": {
+    "hanzi": "形成反差",
+    "pinyin": "xíngchéng fǎnchā",
+    "vi": "tạo thành tương phản"
+   }
+  },
+  {
+   "hanzi": "玩味",
+   "pinyin": "wánwèi",
+   "hanViet": "ngoạn vị",
+   "pos": "Động từ",
+   "vi": "nghiền ngẫm",
+   "example": {
+    "hanzi": "值得玩味",
+    "pinyin": "zhíde wánwèi",
+    "vi": "đáng nghiền ngẫm"
+   }
+  },
+  {
+   "hanzi": "同步",
+   "pinyin": "tóngbù",
+   "hanViet": "đồng bộ",
+   "pos": "Tính từ",
+   "vi": "đồng bộ",
+   "example": {
+    "hanzi": "同步增长",
+    "pinyin": "tóngbù zēngzhǎng",
+    "vi": "tăng đồng bộ"
+   }
+  },
+  {
+   "hanzi": "回落",
+   "pinyin": "huíluò",
+   "hanViet": "hồi lạc",
+   "pos": "Động từ",
+   "vi": "giảm trở lại",
+   "example": {
+    "hanzi": "价格回落",
+    "pinyin": "jiàgé huíluò",
+    "vi": "giá giảm trở lại"
+   }
+  },
+  {
+   "hanzi": "幸福感",
+   "pinyin": "xìngfúgǎn",
+   "hanViet": "hạnh phúc cảm",
+   "pos": "Danh từ",
+   "vi": "cảm giác hạnh phúc",
+   "example": {
+    "hanzi": "提升幸福感",
+    "pinyin": "tíshēng xìngfúgǎn",
+    "vi": "nâng cao cảm giác hạnh phúc"
+   }
+  },
+  {
+   "hanzi": "必要",
+   "pinyin": "bìyào",
+   "hanViet": "tất yếu",
+   "pos": "Tính từ",
+   "vi": "cần thiết",
+   "example": {
+    "hanzi": "必要条件",
+    "pinyin": "bìyào tiáojiàn",
+    "vi": "điều kiện cần"
+   }
+  },
+  {
+   "hanzi": "充分",
+   "pinyin": "chōngfèn",
+   "hanViet": "sung phân",
+   "pos": "Tính từ",
+   "vi": "đầy đủ",
+   "example": {
+    "hanzi": "充分条件",
+    "pinyin": "chōngfèn tiáojiàn",
+    "vi": "điều kiện đủ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "充分 nghĩa là gì?",
+   "options": [
+    "sự tương phản",
+    "đầy đủ",
+    "cần thiết",
+    "đồng bộ"
+   ],
+   "answer": 1,
+   "explain": "充分 (chōngfèn): đầy đủ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Số liệu mâu thuẫn trong biểu đồ là gì?",
+   "options": [
+    "Thu nhập tăng nhưng hạnh phúc giảm nhẹ",
+    "Thu nhập giảm và hạnh phúc giảm",
+    "Cả hai đều tăng"
+   ],
+   "answer": 0,
+   "explain": "收入翻了一番，但幸福感分数却略有下降."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu kết \"điều kiện cần nhưng không đủ\" có tác dụng gì?",
+   "options": [
+    "Nâng lên tầng suy ngẫm",
+    "Mô tả số liệu",
+    "Nêu bối cảnh"
+   ],
+   "answer": 0,
+   "explain": "最后可以上升一层."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "回落",
+     "giảm trở lại"
+    ],
+    [
+     "玩味",
+     "nghiền ngẫm"
+    ],
+    [
+     "翻番",
+     "tăng gấp đôi"
+    ],
+    [
+     "同步",
+     "đồng bộ"
+    ]
+   ],
+   "explain": "回落 giảm trở lại · 玩味 nghiền ngẫm · 翻番 tăng gấp đôi · 同步 đồng bộ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước đầu tiên khi gặp số liệu mâu thuẫn là:",
+   "options": [
+    "Chỉ ra sự tương phản",
+    "Bỏ qua số liệu lạ",
+    "Kết luận ngay"
+   ],
+   "answer": 0,
+   "explain": "先把这个反差点出来."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "值得",
+   "after": "的是，最贵的产品反而卖得最好。",
+   "options": [
+    "玩味",
+    "玩耍",
+    "品味"
+   ],
+   "answer": 0,
+   "vi": "Điều đáng suy ngẫm là sản phẩm đắt nhất lại bán chạy nhất.",
+   "explain": "值得玩味 = đáng nghiền ngẫm."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "努力是成功的必要条件",
+    "却不是",
+    "充分条件"
+   ],
+   "vi": "Nỗ lực là điều kiện cần của thành công nhưng không phải điều kiện đủ.",
+   "explain": "A是B的必要条件，却不是充分条件."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "翻番",
+   "answer": "fānfān",
+   "vi": "tăng gấp đôi",
+   "explain": "翻番 đọc là fānfān."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "回落",
+   "answer": "huíluò",
+   "vi": "giảm trở lại",
+   "explain": "回落 đọc là huíluò."
+  }
+ ]
+}

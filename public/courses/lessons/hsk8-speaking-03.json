@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-03",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 3,
+ "title": "Chủ trì, điều phối thảo luận",
+ "desc": "Vai trò người chủ trì: giới thiệu diễn giả, phân chia thời gian, mời phát biểu, ngắt lời lịch sự, chuyển chủ đề, tổng kết.",
+ "grammar": "主持",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "郑浩，下午的圆桌讨论由你主持，你一般怎么开场？",
+   "pinyin": "Zhèng Hào, xiàwǔ de yuánzhuō tǎolùn yóu nǐ zhǔchí, nǐ yìbān zěnme kāichǎng?",
+   "vi": "Trịnh Hạo, buổi bàn tròn chiều nay do cậu chủ trì, cậu thường mở đầu thế nào?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "先介绍嘉宾：“今天我们有幸邀请到三位专家，他们分别来自高校、企业和媒体。”",
+   "pinyin": "Xiān jièshào jiābīn: \"Jīntiān wǒmen yǒuxìng yāoqǐng dào sān wèi zhuānjiā, tāmen fēnbié láizì gāoxiào, qǐyè hé méitǐ.\"",
+   "vi": "Trước tiên giới thiệu khách mời: \"Hôm nay chúng tôi vinh dự mời được ba chuyên gia, lần lượt đến từ trường đại học, doanh nghiệp và truyền thông.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "然后说明规则？",
+   "pinyin": "Ránhòu shuōmíng guīzé?",
+   "vi": "Sau đó nói rõ quy tắc?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "对：“每位嘉宾先有五分钟陈述观点，之后进入自由讨论环节。”",
+   "pinyin": "Duì: \"Měi wèi jiābīn xiān yǒu wǔ fēnzhōng chénshù guāndiǎn, zhīhòu jìnrù zìyóu tǎolùn huánjié.\"",
+   "vi": "Đúng: \"Mỗi khách mời có năm phút trình bày quan điểm trước, sau đó bước vào phần thảo luận tự do.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "如果有人讲得太长，超时了怎么办？",
+   "pinyin": "Rúguǒ yǒu rén jiǎng de tài cháng, chāoshí le zěnme bàn?",
+   "vi": "Nếu có người nói quá dài, quá giờ thì làm sao?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "要委婉地打断：“不好意思打断一下，由于时间关系，能否请您用一句话概括？”",
+   "pinyin": "Yào wěiwǎn de dǎduàn: \"Bù hǎoyìsi dǎduàn yíxià, yóuyú shíjiān guānxi, néngfǒu qǐng nín yòng yí jù huà gàikuò?\"",
+   "vi": "Phải ngắt lời khéo: \"Xin lỗi cho tôi ngắt lời một chút, vì thời gian có hạn, xin ông tóm tắt bằng một câu được không?\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那转换话题呢？",
+   "pinyin": "Nà zhuǎnhuàn huàtí ne?",
+   "vi": "Còn chuyển chủ đề thì sao?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "“刚才几位谈的是机遇，下面我们不妨把目光转向挑战。”既承上又启下。",
+   "pinyin": "\"Gāngcái jǐ wèi tán de shì jīyù, xiàmian wǒmen bùfáng bǎ mùguāng zhuǎnxiàng tiǎozhàn.\" Jì chéng shàng yòu qǐ xià.",
+   "vi": "\"Vừa rồi các vị bàn về cơ hội, tiếp theo chúng ta thử hướng sự chú ý sang thách thức.\" Vừa nối ý trước vừa mở ý sau."
+  }
+ ],
+ "lecture": [
+  "Giới thiệu khách mời: 我们有幸邀请到…… / 他们分别来自…….",
+  "Nêu quy tắc: 每位……有……分钟 / 之后进入……环节.",
+  "Ngắt lời lịch sự: 不好意思打断一下 / 由于时间关系 / 能否请您…….",
+  "Chuyển chủ đề: 刚才……，下面我们不妨把目光转向…… (承上启下)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lần lượt (từng người tương ứng)",
+   "formula": "S + 分别 + V + A、B、C",
+   "examples": [
+    {
+     "hanzi": "三位嘉宾分别来自北京、上海和河内。",
+     "pinyin": "Sān wèi jiābīn fēnbié láizì Běijīng, Shànghǎi hé Hénèi.",
+     "vi": "Ba khách mời lần lượt đến từ Bắc Kinh, Thượng Hải và Hà Nội."
+    },
+    {
+     "hanzi": "两个方案分别由小王和小李负责。",
+     "pinyin": "Liǎng gè fāng'àn fēnbié yóu Xiǎo Wáng hé Xiǎo Lǐ fùzé.",
+     "vi": "Hai phương án lần lượt do Tiểu Vương và Tiểu Lý phụ trách."
+    }
+   ]
+  },
+  {
+   "title": "Có thể… không (lịch sự)",
+   "formula": "能否 + V",
+   "examples": [
+    {
+     "hanzi": "能否请您再详细说明一下？",
+     "pinyin": "Néngfǒu qǐng nín zài xiángxì shuōmíng yíxià?",
+     "vi": "Xin ông giải thích chi tiết thêm được không?"
+    },
+    {
+     "hanzi": "能否把会议推迟到下周？",
+     "pinyin": "Néngfǒu bǎ huìyì tuīchí dào xià zhōu?",
+     "vi": "Có thể dời cuộc họp sang tuần sau không?"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "主持 = chủ trì; 环节 = phần, khâu; 打断 = ngắt lời; 承上启下 = nối trước mở sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "主持",
+   "pinyin": "zhǔchí",
+   "hanViet": "chủ trì",
+   "pos": "Động từ",
+   "vi": "chủ trì, dẫn",
+   "example": {
+    "hanzi": "主持会议",
+    "pinyin": "zhǔchí huìyì",
+    "vi": "chủ trì hội nghị"
+   }
+  },
+  {
+   "hanzi": "嘉宾",
+   "pinyin": "jiābīn",
+   "hanViet": "gia tân",
+   "pos": "Danh từ",
+   "vi": "khách mời",
+   "example": {
+    "hanzi": "特邀嘉宾",
+    "pinyin": "tèyāo jiābīn",
+    "vi": "khách mời đặc biệt"
+   }
+  },
+  {
+   "hanzi": "有幸",
+   "pinyin": "yǒuxìng",
+   "hanViet": "hữu hạnh",
+   "pos": "Phó từ",
+   "vi": "có vinh hạnh",
+   "example": {
+    "hanzi": "有幸参加",
+    "pinyin": "yǒuxìng cānjiā",
+    "vi": "có vinh hạnh tham dự"
+   }
+  },
+  {
+   "hanzi": "陈述",
+   "pinyin": "chénshù",
+   "hanViet": "trần thuật",
+   "pos": "Động từ",
+   "vi": "trình bày",
+   "example": {
+    "hanzi": "陈述理由",
+    "pinyin": "chénshù lǐyóu",
+    "vi": "trình bày lý do"
+   }
+  },
+  {
+   "hanzi": "环节",
+   "pinyin": "huánjié",
+   "hanViet": "hoàn tiết",
+   "pos": "Danh từ",
+   "vi": "phần, khâu",
+   "example": {
+    "hanzi": "问答环节",
+    "pinyin": "wèndá huánjié",
+    "vi": "phần hỏi đáp"
+   }
+  },
+  {
+   "hanzi": "打断",
+   "pinyin": "dǎduàn",
+   "hanViet": "đả đoạn",
+   "pos": "Động từ",
+   "vi": "ngắt lời",
+   "example": {
+    "hanzi": "打断别人",
+    "pinyin": "dǎduàn biérén",
+    "vi": "ngắt lời người khác"
+   }
+  },
+  {
+   "hanzi": "能否",
+   "pinyin": "néngfǒu",
+   "hanViet": "năng phủ",
+   "pos": "Phó từ",
+   "vi": "có thể… không",
+   "example": {
+    "hanzi": "能否成功",
+    "pinyin": "néngfǒu chénggōng",
+    "vi": "có thành công hay không"
+   }
+  },
+  {
+   "hanzi": "目光",
+   "pinyin": "mùguāng",
+   "hanViet": "mục quang",
+   "pos": "Danh từ",
+   "vi": "ánh mắt, sự chú ý",
+   "example": {
+    "hanzi": "目光长远",
+    "pinyin": "mùguāng chángyuǎn",
+    "vi": "tầm nhìn xa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỗi khách mời có bao nhiêu phút trình bày?",
+   "audio": "每位嘉宾先有五分钟陈述观点，之后进入自由讨论环节。",
+   "options": [
+    "5 phút",
+    "10 phút",
+    "15 phút"
+   ],
+   "answer": 0,
+   "explain": "五分钟."
+  },
+  {
+   "type": "choice",
+   "prompt": "目光 nghĩa là gì?",
+   "options": [
+    "ánh mắt",
+    "phần",
+    "có thể… không",
+    "khách mời"
+   ],
+   "answer": 0,
+   "explain": "目光 (mùguāng): ánh mắt, sự chú ý."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Diễn giả nói quá giờ, người chủ trì nên nói:",
+   "options": [
+    "不好意思打断一下，由于时间关系，能否请您简单概括？",
+    "你说得太长了，停！",
+    "别说了。"
+   ],
+   "answer": 0,
+   "explain": "Ngắt lời khéo léo, lịch sự."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu chuyển chủ đề của Trịnh Hạo có tác dụng gì?",
+   "options": [
+    "Vừa nối ý trước vừa mở ý sau",
+    "Kết thúc buổi thảo luận",
+    "Phê bình khách mời"
+   ],
+   "answer": 0,
+   "explain": "承上启下."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "嘉宾",
+     "khách mời"
+    ],
+    [
+     "环节",
+     "phần"
+    ],
+    [
+     "主持",
+     "chủ trì"
+    ],
+    [
+     "目光",
+     "ánh mắt"
+    ]
+   ],
+   "explain": "嘉宾 khách mời · 环节 phần · 主持 chủ trì · 目光 ánh mắt."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "三位嘉宾",
+    "分别来自",
+    "北京、上海和河内"
+   ],
+   "vi": "Ba khách mời lần lượt đến từ Bắc Kinh, Thượng Hải và Hà Nội.",
+   "explain": "分别 + V."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "陈述",
+   "answer": "chénshù",
+   "vi": "trình bày",
+   "explain": "陈述 đọc là chénshù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "先介绍嘉宾：“今天我们有幸邀请到三位专家，他们分别来自高校、企业和媒体。”",
+   "pinyin": "Xiān jièshào jiābīn: \"Jīntiān wǒmen yǒuxìng yāoqǐng dào sān wèi zhuānjiā, tāmen fēnbié láizì gāoxiào, qǐyè hé méitǐ.\"",
+   "vi": "Trước tiên giới thiệu khách mời: \"Hôm nay chúng tôi vinh dự mời được ba chuyên gia, lần lượt đến từ trường đại học, doanh nghiệp và truyền thông.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "要委婉地打断：“不好意思打断一下，由于时间关系，能否请您用一句话概括？”",
+   "pinyin": "Yào wěiwǎn de dǎduàn: \"Bù hǎoyìsi dǎduàn yíxià, yóuyú shíjiān guānxi, néngfǒu qǐng nín yòng yí jù huà gàikuò?\"",
+   "vi": "Phải ngắt lời khéo: \"Xin lỗi cho tôi ngắt lời một chút, vì thời gian có hạn, xin ông tóm tắt bằng một câu được không?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“刚才几位谈的是机遇，下面我们不妨把目光转向挑战。”既承上又启下。",
+   "pinyin": "\"Gāngcái jǐ wèi tán de shì jīyù, xiàmian wǒmen bùfáng bǎ mùguāng zhuǎnxiàng tiǎozhàn.\" Jì chéng shàng yòu qǐ xià.",
+   "vi": "\"Vừa rồi các vị bàn về cơ hội, tiếp theo chúng ta thử hướng sự chú ý sang thách thức.\" Vừa nối ý trước vừa mở ý sau."
+  }
+ ]
+}

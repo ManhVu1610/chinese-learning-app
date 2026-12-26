@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-01",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 1,
+ "title": "Ôn tập: giao tiếp HSK 7",
+ "desc": "Ôn lại kỹ năng tranh biện, phiên dịch và diễn thuyết của HSK 7; đặt mục tiêu cho khóa khẩu ngữ HSK 8.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "美玲，好久不见！听说你上个月在中越青年论坛上做了口译？",
+   "pinyin": "Měilíng, hǎojiǔ bú jiàn! Tīngshuō nǐ shàng gè yuè zài Zhōng Yuè qīngnián lùntán shàng zuò le kǒuyì?",
+   "vi": "Mỹ Linh, lâu quá không gặp! Nghe nói tháng trước cậu làm phiên dịch ở diễn đàn thanh niên Trung – Việt?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "是的，不过只是交替传译，而且紧张得手心直冒汗。",
+   "pinyin": "Shì de, búguò zhǐ shì jiāotì chuányì, érqiě jǐnzhāng de shǒuxīn zhí mào hàn.",
+   "vi": "Đúng vậy, nhưng chỉ là dịch đuổi, hơn nữa căng thẳng đến mức lòng bàn tay toát mồ hôi."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "能站上那个舞台已经很了不起了。你觉得自己还有哪些不足？",
+   "pinyin": "Néng zhàn shàng nàge wǔtái yǐjīng hěn liǎobuqǐ le. Nǐ juéde zìjǐ hái yǒu nǎxiē bùzú?",
+   "vi": "Đứng được trên sân khấu đó đã rất giỏi rồi. Cậu thấy mình còn thiếu sót gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一遇到领导人引用古诗词，我就卡住了，只能意译。",
+   "pinyin": "Yí yùdào lǐngdǎorén yǐnyòng gǔ shīcí, wǒ jiù kǎzhù le, zhǐ néng yìyì.",
+   "vi": "Hễ gặp lãnh đạo trích dẫn thơ cổ là mình bị tắc, chỉ có thể dịch ý."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "这正是八级要攻克的难点：文言表达、成语典故，还有正式场合的分寸。",
+   "pinyin": "Zhè zhèng shì bā jí yào gōngkè de nándiǎn: wényán biǎodá, chéngyǔ diǎngù, hái yǒu zhèngshì chǎnghé de fēncun.",
+   "vi": "Đó chính là điểm khó cấp 8 cần chinh phục: cách nói văn ngôn, thành ngữ điển cố, và chừng mực trong dịp trang trọng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "除此之外，我还想学会主持会议和商务谈判。",
+   "pinyin": "Chú cǐ zhī wài, wǒ hái xiǎng xuéhuì zhǔchí huìyì hé shāngwù tánpàn.",
+   "vi": "Ngoài ra, mình còn muốn học cách chủ trì hội nghị và đàm phán thương mại."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好。先热身一下：用“与其……不如……”说说你对练口语的看法。",
+   "pinyin": "Hǎo. Xiān rèshēn yíxià: yòng \"yǔqí……bùrú……\" shuōshuo nǐ duì liàn kǒuyǔ de kànfǎ.",
+   "vi": "Được. Khởi động trước: dùng \"与其……不如……\" nói xem cậu nghĩ gì về việc luyện nói."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "与其背一百篇范文，不如真正上台讲十次。",
+   "pinyin": "Yǔqí bèi yìbǎi piān fànwén, bùrú zhēnzhèng shàngtái jiǎng shí cì.",
+   "vi": "Thay vì học thuộc một trăm bài mẫu, chi bằng thật sự lên sân khấu nói mười lần."
+  }
+ ],
+ "lecture": [
+  "Kể kinh nghiệm: 紧张得手心直冒汗 (căng thẳng toát mồ hôi tay) – bổ ngữ trình độ sinh động.",
+  "Nói điểm yếu: 一遇到……，我就卡住了 (hễ gặp… là bị tắc).",
+  "Mục tiêu HSK 8: văn ngôn, thành ngữ điển cố, chủ trì hội nghị, đàm phán, phiên dịch chuyên ngành.",
+  "Mở rộng ý: 除此之外 (ngoài ra) – dùng khi thêm một mục tiêu, một luận điểm."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Căng thẳng đến mức",
+   "formula": "A + 得 + kết quả sinh động",
+   "examples": [
+    {
+     "hanzi": "他激动得说不出话来。",
+     "pinyin": "Tā jīdòng de shuō bu chū huà lái.",
+     "vi": "Anh ấy xúc động đến mức không nói nên lời."
+    },
+    {
+     "hanzi": "她紧张得手心直冒汗。",
+     "pinyin": "Tā jǐnzhāng de shǒuxīn zhí mào hàn.",
+     "vi": "Cô ấy căng thẳng đến mức lòng bàn tay toát mồ hôi."
+    }
+   ]
+  },
+  {
+   "title": "Ngoài ra",
+   "formula": "除此之外，……",
+   "examples": [
+    {
+     "hanzi": "除此之外，我们还需要考虑成本。",
+     "pinyin": "Chú cǐ zhī wài, wǒmen hái xūyào kǎolǜ chéngběn.",
+     "vi": "Ngoài ra, chúng ta còn cần xem xét chi phí."
+    },
+    {
+     "hanzi": "他会说英语，除此之外还会说日语。",
+     "pinyin": "Tā huì shuō Yīngyǔ, chú cǐ zhī wài hái huì shuō Rìyǔ.",
+     "vi": "Anh ấy nói được tiếng Anh, ngoài ra còn nói được tiếng Nhật."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "交替传译 = dịch đuổi; 意译 = dịch ý; 攻克 = chinh phục; 分寸 = chừng mực."
+ ],
+ "vocab": [
+  {
+   "hanzi": "论坛",
+   "pinyin": "lùntán",
+   "hanViet": "luận đàn",
+   "pos": "Danh từ",
+   "vi": "diễn đàn",
+   "example": {
+    "hanzi": "经济论坛",
+    "pinyin": "jīngjì lùntán",
+    "vi": "diễn đàn kinh tế"
+   }
+  },
+  {
+   "hanzi": "传译",
+   "pinyin": "chuányì",
+   "hanViet": "truyền dịch",
+   "pos": "Động từ",
+   "vi": "phiên dịch",
+   "example": {
+    "hanzi": "同声传译",
+    "pinyin": "tóngshēng chuányì",
+    "vi": "dịch song song"
+   }
+  },
+  {
+   "hanzi": "不足",
+   "pinyin": "bùzú",
+   "hanViet": "bất túc",
+   "pos": "Danh từ",
+   "vi": "thiếu sót",
+   "example": {
+    "hanzi": "弥补不足",
+    "pinyin": "míbǔ bùzú",
+    "vi": "bù đắp thiếu sót"
+   }
+  },
+  {
+   "hanzi": "引用",
+   "pinyin": "yǐnyòng",
+   "hanViet": "dẫn dụng",
+   "pos": "Động từ",
+   "vi": "trích dẫn",
+   "example": {
+    "hanzi": "引用名言",
+    "pinyin": "yǐnyòng míngyán",
+    "vi": "trích dẫn danh ngôn"
+   }
+  },
+  {
+   "hanzi": "意译",
+   "pinyin": "yìyì",
+   "hanViet": "ý dịch",
+   "pos": "Động từ",
+   "vi": "dịch ý",
+   "example": {
+    "hanzi": "直译和意译",
+    "pinyin": "zhíyì hé yìyì",
+    "vi": "dịch sát và dịch ý"
+   }
+  },
+  {
+   "hanzi": "攻克",
+   "pinyin": "gōngkè",
+   "hanViet": "công khắc",
+   "pos": "Động từ",
+   "vi": "chinh phục, vượt qua",
+   "example": {
+    "hanzi": "攻克难关",
+    "pinyin": "gōngkè nánguān",
+    "vi": "vượt qua cửa ải khó"
+   }
+  },
+  {
+   "hanzi": "典故",
+   "pinyin": "diǎngù",
+   "hanViet": "điển cố",
+   "pos": "Danh từ",
+   "vi": "điển cố",
+   "example": {
+    "hanzi": "历史典故",
+    "pinyin": "lìshǐ diǎngù",
+    "vi": "điển cố lịch sử"
+   }
+  },
+  {
+   "hanzi": "范文",
+   "pinyin": "fànwén",
+   "hanViet": "phạm văn",
+   "pos": "Danh từ",
+   "vi": "bài mẫu",
+   "example": {
+    "hanzi": "背范文",
+    "pinyin": "bèi fànwén",
+    "vi": "học thuộc bài mẫu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh bị tắc khi gặp điều gì?",
+   "audio": "一遇到领导人引用古诗词，我就卡住了，只能意译。",
+   "options": [
+    "Lãnh đạo trích dẫn thơ cổ",
+    "Con số lớn",
+    "Tên địa danh"
+   ],
+   "answer": 0,
+   "explain": "引用古诗词就卡住了."
+  },
+  {
+   "type": "choice",
+   "prompt": "范文 nghĩa là gì?",
+   "options": [
+    "thiếu sót",
+    "trích dẫn",
+    "phiên dịch",
+    "bài mẫu"
+   ],
+   "answer": 3,
+   "explain": "范文 (fànwén): bài mẫu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn thêm một ý nữa khi trình bày, bạn mở đầu bằng:",
+   "options": [
+    "除此之外，……",
+    "总而言之，……",
+    "换句话说，……"
+   ],
+   "answer": 0,
+   "explain": "除此之外 = ngoài ra."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh nghĩ cách luyện nói hiệu quả hơn là gì?",
+   "options": [
+    "Lên sân khấu nói thật nhiều lần",
+    "Học thuộc thật nhiều bài mẫu",
+    "Chỉ nghe không nói"
+   ],
+   "answer": 0,
+   "explain": "与其背范文，不如上台讲."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "攻克",
+     "chinh phục"
+    ],
+    [
+     "引用",
+     "trích dẫn"
+    ],
+    [
+     "范文",
+     "bài mẫu"
+    ],
+    [
+     "意译",
+     "dịch ý"
+    ]
+   ],
+   "explain": "攻克 chinh phục · 引用 trích dẫn · 范文 bài mẫu · 意译 dịch ý."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他",
+    "激动得",
+    "说不出话来"
+   ],
+   "vi": "Anh ấy xúc động đến mức không nói nên lời.",
+   "explain": "A 得 + kết quả."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "攻克",
+   "answer": "gōngkè",
+   "vi": "chinh phục",
+   "explain": "攻克 đọc là gōngkè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "美玲，好久不见！听说你上个月在中越青年论坛上做了口译？",
+   "pinyin": "Měilíng, hǎojiǔ bú jiàn! Tīngshuō nǐ shàng gè yuè zài Zhōng Yuè qīngnián lùntán shàng zuò le kǒuyì?",
+   "vi": "Mỹ Linh, lâu quá không gặp! Nghe nói tháng trước cậu làm phiên dịch ở diễn đàn thanh niên Trung – Việt?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这正是八级要攻克的难点：文言表达、成语典故，还有正式场合的分寸。",
+   "pinyin": "Zhè zhèng shì bā jí yào gōngkè de nándiǎn: wényán biǎodá, chéngyǔ diǎngù, hái yǒu zhèngshì chǎnghé de fēncun.",
+   "vi": "Đó chính là điểm khó cấp 8 cần chinh phục: cách nói văn ngôn, thành ngữ điển cố, và chừng mực trong dịp trang trọng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "好。先热身一下：用“与其……不如……”说说你对练口语的看法。",
+   "pinyin": "Hǎo. Xiān rèshēn yíxià: yòng \"yǔqí……bùrú……\" shuōshuo nǐ duì liàn kǒuyǔ de kànfǎ.",
+   "vi": "Được. Khởi động trước: dùng \"与其……不如……\" nói xem cậu nghĩ gì về việc luyện nói."
+  }
+ ]
+}

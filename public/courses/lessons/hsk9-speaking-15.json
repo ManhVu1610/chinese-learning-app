@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-15",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 15,
+ "title": "Gọi vốn và thuyết trình dự án",
+ "desc": "Thuyết trình gọi vốn: vấn đề thị trường, giải pháp, mô hình kinh doanh, số vốn cần và kế hoạch sử dụng. Luyện: 痛点, 盈利模式, 融资.",
+ "grammar": "项目路演",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "各位投资人好，我们的项目叫\"越香\"，专注于把越南小众农产品直接送到中国家庭的餐桌上。",
+   "pinyin": "Gèwèi tóuzīrén hǎo, wǒmen de xiàngmù jiào \"Yuè Xiāng\", zhuānzhù yú bǎ Yuènán xiǎozhòng nóngchǎnpǐn zhíjiē sòng dào Zhōngguó jiātíng de cānzhuō shang.",
+   "vi": "Chào các nhà đầu tư, dự án của chúng tôi tên \"Việt Hương\", tập trung đưa nông sản ngách của Việt Nam thẳng lên bàn ăn gia đình Trung Quốc."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "行业痛点是什么？",
+   "pinyin": "Hángyè tòngdiǎn shì shénme?",
+   "vi": "Điểm nghẽn của ngành là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "中间环节太多，农民赚不到钱，消费者却买得很贵，而且品质难以追溯。",
+   "pinyin": "Zhōngjiān huánjié tài duō, nóngmín zhuàn bú dào qián, xiāofèizhě què mǎi de hěn guì, érqiě pǐnzhì nányǐ zhuīsù.",
+   "vi": "Khâu trung gian quá nhiều, nông dân không kiếm được tiền, người tiêu dùng lại mua rất đắt, hơn nữa chất lượng khó truy xuất nguồn gốc."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "你们的盈利模式呢？",
+   "pinyin": "Nǐmen de yínglì móshì ne?",
+   "vi": "Mô hình sinh lời của các bạn thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们与合作社直接签约，通过会员订阅盈利。目前已有三千名付费会员，复购率达到百分之六十五。",
+   "pinyin": "Wǒmen yǔ hézuòshè zhíjiē qiānyuē, tōngguò huìyuán dìngyuè yínglì. Mùqián yǐ yǒu sānqiān míng fùfèi huìyuán, fùgòu lǜ dádào bǎi fēn zhī liùshíwǔ.",
+   "vi": "Chúng tôi ký hợp đồng trực tiếp với hợp tác xã, sinh lời qua gói thành viên đăng ký. Hiện đã có 3.000 thành viên trả phí, tỷ lệ mua lại đạt 65%."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "这轮打算融资多少？怎么用？",
+   "pinyin": "Zhè lún dǎsuàn róngzī duōshao? Zěnme yòng?",
+   "vi": "Vòng này định gọi bao nhiêu vốn? Dùng thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我们计划融资五百万元，其中百分之五十用于冷链建设，百分之三十用于市场推广，其余用于团队扩充。",
+   "pinyin": "Wǒmen jìhuà róngzī wǔbǎi wàn yuán, qízhōng bǎi fēn zhī wǔshí yòng yú lěngliàn jiànshè, bǎi fēn zhī sānshí yòng yú shìchǎng tuīguǎng, qíyú yòng yú tuánduì kuòchōng.",
+   "vi": "Chúng tôi dự định gọi 5 triệu nhân dân tệ, trong đó 50% dùng xây chuỗi lạnh, 30% cho quảng bá thị trường, phần còn lại để mở rộng đội ngũ."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "如果大平台也做这个，你们的优势在哪儿？",
+   "pinyin": "Rúguǒ dà píngtái yě zuò zhège, nǐmen de yōushì zài nǎr?",
+   "vi": "Nếu nền tảng lớn cũng làm việc này, lợi thế của các bạn ở đâu?"
+  }
+ ],
+ "lecture": [
+  "Khung pitch: vấn đề (痛点) → giải pháp → mô hình sinh lời → số liệu → vốn và cách dùng.",
+  "Dùng số liệu ấn tượng: 付费会员, 复购率.",
+  "Phân bổ vốn rõ ràng bằng 其中……，……，其余…….",
+  "Chuẩn bị câu hỏi về đối thủ lớn: nhấn vào nguồn hàng độc quyền và niềm tin."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Trong đó… phần còn lại…",
+   "formula": "其中A……，B……，其余……",
+   "examples": [
+    {
+     "hanzi": "参会者两百人，其中一半来自海外，其余来自国内。",
+     "pinyin": "Cānhuì zhě liǎngbǎi rén, qízhōng yíbàn láizì hǎiwài, qíyú láizì guónèi.",
+     "vi": "Người dự họp 200 người, trong đó một nửa đến từ nước ngoài, còn lại từ trong nước."
+    },
+    {
+     "hanzi": "预算中百分之六十用于研发，其余用于运营。",
+     "pinyin": "Yùsuàn zhōng bǎi fēn zhī liùshí yòng yú yánfā, qíyú yòng yú yùnyíng.",
+     "vi": "Trong ngân sách 60% dùng cho nghiên cứu, còn lại cho vận hành."
+    }
+   ]
+  },
+  {
+   "title": "Tập trung vào",
+   "formula": "专注于 + N/V",
+   "examples": [
+    {
+     "hanzi": "这家公司专注于新能源电池。",
+     "pinyin": "Zhè jiā gōngsī zhuānzhù yú xīn néngyuán diànchí.",
+     "vi": "Công ty này tập trung vào pin năng lượng mới."
+    },
+    {
+     "hanzi": "他退休后专注于写作。",
+     "pinyin": "Tā tuìxiū hòu zhuānzhù yú xiězuò.",
+     "vi": "Sau khi nghỉ hưu ông ấy tập trung vào viết lách."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "路演 = roadshow, thuyết trình gọi vốn; 痛点 = điểm đau, vấn đề nhức nhối; 复购率 = tỷ lệ mua lại."
+ ],
+ "vocab": [
+  {
+   "hanzi": "投资人",
+   "pinyin": "tóuzīrén",
+   "hanViet": "đầu tư nhân",
+   "pos": "Danh từ",
+   "vi": "nhà đầu tư",
+   "example": {
+    "hanzi": "天使投资人",
+    "pinyin": "tiānshǐ tóuzīrén",
+    "vi": "nhà đầu tư thiên thần"
+   }
+  },
+  {
+   "hanzi": "痛点",
+   "pinyin": "tòngdiǎn",
+   "hanViet": "thống điểm",
+   "pos": "Danh từ",
+   "vi": "điểm đau, vấn đề nhức nhối",
+   "example": {
+    "hanzi": "用户痛点",
+    "pinyin": "yònghù tòngdiǎn",
+    "vi": "vấn đề nhức nhối của người dùng"
+   }
+  },
+  {
+   "hanzi": "追溯",
+   "pinyin": "zhuīsù",
+   "hanViet": "truy tố",
+   "pos": "Động từ",
+   "vi": "truy xuất nguồn gốc",
+   "example": {
+    "hanzi": "追溯来源",
+    "pinyin": "zhuīsù láiyuán",
+    "vi": "truy xuất nguồn"
+   }
+  },
+  {
+   "hanzi": "盈利",
+   "pinyin": "yínglì",
+   "hanViet": "doanh lợi",
+   "pos": "Động từ",
+   "vi": "sinh lời",
+   "example": {
+    "hanzi": "盈利模式",
+    "pinyin": "yínglì móshì",
+    "vi": "mô hình sinh lời"
+   }
+  },
+  {
+   "hanzi": "订阅",
+   "pinyin": "dìngyuè",
+   "hanViet": "đính duyệt",
+   "pos": "Động từ",
+   "vi": "đăng ký (theo dõi, gói)",
+   "example": {
+    "hanzi": "订阅服务",
+    "pinyin": "dìngyuè fúwù",
+    "vi": "dịch vụ đăng ký"
+   }
+  },
+  {
+   "hanzi": "融资",
+   "pinyin": "róngzī",
+   "hanViet": "dung tư",
+   "pos": "Động từ",
+   "vi": "gọi vốn",
+   "example": {
+    "hanzi": "完成融资",
+    "pinyin": "wánchéng róngzī",
+    "vi": "hoàn tất gọi vốn"
+   }
+  },
+  {
+   "hanzi": "冷链",
+   "pinyin": "lěngliàn",
+   "hanViet": "lãnh liên",
+   "pos": "Danh từ",
+   "vi": "chuỗi lạnh",
+   "example": {
+    "hanzi": "冷链物流",
+    "pinyin": "lěngliàn wùliú",
+    "vi": "logistics chuỗi lạnh"
+   }
+  },
+  {
+   "hanzi": "专注",
+   "pinyin": "zhuānzhù",
+   "hanViet": "chuyên chú",
+   "pos": "Động từ",
+   "vi": "tập trung",
+   "example": {
+    "hanzi": "专注于细节",
+    "pinyin": "zhuānzhù yú xìjié",
+    "vi": "tập trung vào chi tiết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vốn gọi được dùng 50% cho việc gì?",
+   "audio": "其中百分之五十用于冷链建设，百分之三十用于市场推广。",
+   "options": [
+    "Xây chuỗi lạnh",
+    "Quảng bá thị trường",
+    "Mở rộng đội ngũ"
+   ],
+   "answer": 0,
+   "explain": "百分之五十用于冷链建设."
+  },
+  {
+   "type": "choice",
+   "prompt": "盈利 nghĩa là gì?",
+   "options": [
+    "sinh lời",
+    "tập trung",
+    "chuỗi lạnh",
+    "nhà đầu tư"
+   ],
+   "answer": 0,
+   "explain": "盈利 (yínglì): sinh lời."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Điểm nghẽn, vấn đề nhức nhối của ngành\" là:",
+   "options": [
+    "痛点",
+    "亮点",
+    "盈利"
+   ],
+   "answer": 0,
+   "explain": "痛点."
+  },
+  {
+   "type": "choice",
+   "prompt": "Dự án sinh lời bằng cách nào?",
+   "options": [
+    "Gói thành viên đăng ký",
+    "Quảng cáo trên ứng dụng",
+    "Bán thiết bị"
+   ],
+   "answer": 0,
+   "explain": "通过会员订阅盈利."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "冷链",
+     "chuỗi lạnh"
+    ],
+    [
+     "追溯",
+     "truy xuất nguồn gốc"
+    ],
+    [
+     "融资",
+     "gọi vốn"
+    ],
+    [
+     "投资人",
+     "nhà đầu tư"
+    ]
+   ],
+   "explain": "冷链 chuỗi lạnh · 追溯 truy xuất nguồn gốc · 融资 gọi vốn · 投资人 nhà đầu tư."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这家公司",
+    "专注于",
+    "新能源电池"
+   ],
+   "vi": "Công ty này tập trung vào pin năng lượng mới.",
+   "explain": "专注于 + N."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "订阅",
+   "answer": "dìngyuè",
+   "vi": "đăng ký (theo dõi",
+   "explain": "订阅 đọc là dìngyuè."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "各位投资人好，我们的项目叫\"越香\"，专注于把越南小众农产品直接送到中国家庭的餐桌上。",
+   "pinyin": "Gèwèi tóuzīrén hǎo, wǒmen de xiàngmù jiào \"Yuè Xiāng\", zhuānzhù yú bǎ Yuènán xiǎozhòng nóngchǎnpǐn zhíjiē sòng dào Zhōngguó jiātíng de cānzhuō shang.",
+   "vi": "Chào các nhà đầu tư, dự án của chúng tôi tên \"Việt Hương\", tập trung đưa nông sản ngách của Việt Nam thẳng lên bàn ăn gia đình Trung Quốc."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们与合作社直接签约，通过会员订阅盈利。目前已有三千名付费会员，复购率达到百分之六十五。",
+   "pinyin": "Wǒmen yǔ hézuòshè zhíjiē qiānyuē, tōngguò huìyuán dìngyuè yínglì. Mùqián yǐ yǒu sānqiān míng fùfèi huìyuán, fùgòu lǜ dádào bǎi fēn zhī liùshíwǔ.",
+   "vi": "Chúng tôi ký hợp đồng trực tiếp với hợp tác xã, sinh lời qua gói thành viên đăng ký. Hiện đã có 3.000 thành viên trả phí, tỷ lệ mua lại đạt 65%."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我们计划融资五百万元，其中百分之五十用于冷链建设，百分之三十用于市场推广，其余用于团队扩充。",
+   "pinyin": "Wǒmen jìhuà róngzī wǔbǎi wàn yuán, qízhōng bǎi fēn zhī wǔshí yòng yú lěngliàn jiànshè, bǎi fēn zhī sānshí yòng yú shìchǎng tuīguǎng, qíyú yòng yú tuánduì kuòchōng.",
+   "vi": "Chúng tôi dự định gọi 5 triệu nhân dân tệ, trong đó 50% dùng xây chuỗi lạnh, 30% cho quảng bá thị trường, phần còn lại để mở rộng đội ngũ."
+  }
+ ]
+}

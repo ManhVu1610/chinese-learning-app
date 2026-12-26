@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-56",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 56,
+ "title": "Ngôn ngữ pháp luật, hành chính",
+ "desc": "Văn phong công văn, pháp luật: chính xác, trang trọng, dùng nhiều từ như 兹, 特此, 予以, 不得, 应当, 依法, 自……之日起.",
+ "grammar": "公文语体",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cf",
+   "hanzi": "苏雯，你在法院实习，常看到的文件是什么风格？",
+   "pinyin": "Sū Wén, nǐ zài fǎyuàn shíxí, cháng kàndào de wénjiàn shì shénme fēnggé?",
+   "vi": "Tô Văn, cậu thực tập ở tòa án, văn bản hay gặp có phong cách gì?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "非常严谨。比如通知会这样开头：\"兹定于下月五日召开全体会议，特此通知。\"",
+   "pinyin": "Fēicháng yánjǐn. Bǐrú tōngzhī huì zhèyàng kāitóu: \"Zī dìng yú xià yuè wǔ rì zhàokāi quántǐ huìyì, tècǐ tōngzhī.\"",
+   "vi": "Rất chặt chẽ. Ví dụ thông báo sẽ mở đầu thế này: \"Nay định vào ngày 5 tháng sau tổ chức hội nghị toàn thể, nay thông báo.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "\"兹\"和\"特此\"是什么意思？",
+   "pinyin": "\"Zī\" hé \"tècǐ\" shì shénme yìsi?",
+   "vi": "\"兹\" và \"特此\" nghĩa là gì?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "\"兹\"相当于\"现在\"，\"特此\"是\"特地在此\"，都是公文的固定用语。",
+   "pinyin": "\"Zī\" xiāngdāng yú \"xiànzài\", \"tècǐ\" shì \"tèdì zài cǐ\", dōu shì gōngwén de gùdìng yòngyǔ.",
+   "vi": "\"兹\" tương đương \"nay\", \"特此\" là \"đặc biệt tại đây\", đều là từ cố định trong công văn."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "法律条文呢？",
+   "pinyin": "Fǎlǜ tiáowén ne?",
+   "vi": "Còn điều luật thì sao?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "常用\"应当\"\"不得\"，比如：\"任何单位和个人不得非法收集他人信息。\"",
+   "pinyin": "Cháng yòng \"yīngdāng\" \"bùdé\", bǐrú: \"Rènhé dānwèi hé gèrén bùdé fēifǎ shōují tārén xìnxī.\"",
+   "vi": "Hay dùng \"phải\" và \"không được\", ví dụ: \"Bất kỳ đơn vị và cá nhân nào không được thu thập trái phép thông tin của người khác.\""
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "还有什么常见的？",
+   "pinyin": "Hái yǒu shénme chángjiàn de?",
+   "vi": "Còn gì hay gặp nữa?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "\"对违反规定者，依法予以处罚。本规定自发布之日起施行。\"这两句几乎每份文件都有。",
+   "pinyin": "\"Duì wéifǎn guīdìng zhě, yīfǎ yǔyǐ chǔfá. Běn guīdìng zì fābù zhī rì qǐ shīxíng.\" Zhè liǎng jù jīhū měi fèn wénjiàn dōu yǒu.",
+   "vi": "\"Đối với người vi phạm quy định, sẽ xử phạt theo pháp luật. Quy định này có hiệu lực kể từ ngày ban hành.\" Hai câu này gần như văn bản nào cũng có."
+  }
+ ],
+ "lecture": [
+  "兹 = nay (mở đầu công văn); 特此通知/特此证明 = nay thông báo/nay chứng nhận (kết công văn).",
+  "应当 = phải (nghĩa vụ); 不得 = không được (cấm).",
+  "予以 + động từ hai âm tiết: 予以处罚, 予以表彰, 予以批准.",
+  "自……之日起施行 = có hiệu lực kể từ ngày…; ……者 = người…."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Mở và kết công văn",
+   "formula": "兹……，特此……",
+   "examples": [
+    {
+     "hanzi": "兹证明张明同志系我单位职工，特此证明。",
+     "pinyin": "Zī zhèngmíng Zhāng Míng tóngzhì xì wǒ dānwèi zhígōng, tècǐ zhèngmíng.",
+     "vi": "Nay chứng nhận đồng chí Trương Minh là nhân viên đơn vị chúng tôi, nay chứng nhận."
+    },
+    {
+     "hanzi": "兹定于本周五进行消防演习，特此通知。",
+     "pinyin": "Zī dìng yú běn zhōuwǔ jìnxíng xiāofáng yǎnxí, tècǐ tōngzhī.",
+     "vi": "Nay định vào thứ sáu tuần này tiến hành diễn tập phòng cháy, nay thông báo."
+    }
+   ]
+  },
+  {
+   "title": "Quy định pháp luật",
+   "formula": "不得……；依法予以……；自……之日起施行",
+   "examples": [
+    {
+     "hanzi": "驾驶机动车时不得使用手机。",
+     "pinyin": "Jiàshǐ jīdòngchē shí bùdé shǐyòng shǒujī.",
+     "vi": "Khi lái xe cơ giới không được sử dụng điện thoại."
+    },
+    {
+     "hanzi": "对表现突出的个人予以表彰。",
+     "pinyin": "Duì biǎoxiàn tūchū de gèrén yǔyǐ biǎozhāng.",
+     "vi": "Khen thưởng các cá nhân có thành tích nổi bật."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "兹 = nay; 特此 = nay (đặc biệt tại đây); 予以 = cho, tiến hành; 施行 = có hiệu lực thi hành."
+ ],
+ "vocab": [
+  {
+   "hanzi": "法院",
+   "pinyin": "fǎyuàn",
+   "hanViet": "pháp viện",
+   "pos": "Danh từ",
+   "vi": "tòa án",
+   "example": {
+    "hanzi": "人民法院",
+    "pinyin": "rénmín fǎyuàn",
+    "vi": "tòa án nhân dân"
+   }
+  },
+  {
+   "hanzi": "实习",
+   "pinyin": "shíxí",
+   "hanViet": "thực tập",
+   "pos": "Động từ",
+   "vi": "thực tập",
+   "example": {
+    "hanzi": "实习生",
+    "pinyin": "shíxíshēng",
+    "vi": "thực tập sinh"
+   }
+  },
+  {
+   "hanzi": "召开",
+   "pinyin": "zhàokāi",
+   "hanViet": "triệu khai",
+   "pos": "Động từ",
+   "vi": "tổ chức (hội nghị)",
+   "example": {
+    "hanzi": "召开会议",
+    "pinyin": "zhàokāi huìyì",
+    "vi": "tổ chức hội nghị"
+   }
+  },
+  {
+   "hanzi": "特此",
+   "pinyin": "tècǐ",
+   "hanViet": "đặc thử",
+   "pos": "Phó từ",
+   "vi": "nay (đặc biệt tại đây)",
+   "example": {
+    "hanzi": "特此通知",
+    "pinyin": "tècǐ tōngzhī",
+    "vi": "nay thông báo"
+   }
+  },
+  {
+   "hanzi": "条文",
+   "pinyin": "tiáowén",
+   "hanViet": "điều văn",
+   "pos": "Danh từ",
+   "vi": "điều khoản",
+   "example": {
+    "hanzi": "法律条文",
+    "pinyin": "fǎlǜ tiáowén",
+    "vi": "điều luật"
+   }
+  },
+  {
+   "hanzi": "不得",
+   "pinyin": "bùdé",
+   "hanViet": "bất đắc",
+   "pos": "Động từ",
+   "vi": "không được",
+   "example": {
+    "hanzi": "不得入内",
+    "pinyin": "bùdé rù nèi",
+    "vi": "không được vào"
+   }
+  },
+  {
+   "hanzi": "非法",
+   "pinyin": "fēifǎ",
+   "hanViet": "phi pháp",
+   "pos": "Tính từ",
+   "vi": "trái phép",
+   "example": {
+    "hanzi": "非法经营",
+    "pinyin": "fēifǎ jīngyíng",
+    "vi": "kinh doanh trái phép"
+   }
+  },
+  {
+   "hanzi": "予以",
+   "pinyin": "yǔyǐ",
+   "hanViet": "dữ dĩ",
+   "pos": "Động từ",
+   "vi": "cho, tiến hành",
+   "example": {
+    "hanzi": "予以批准",
+    "pinyin": "yǔyǐ pīzhǔn",
+    "vi": "cho phê duyệt"
+   }
+  },
+  {
+   "hanzi": "施行",
+   "pinyin": "shīxíng",
+   "hanViet": "thi hành",
+   "pos": "Động từ",
+   "vi": "có hiệu lực, thi hành",
+   "example": {
+    "hanzi": "正式施行",
+    "pinyin": "zhèngshì shīxíng",
+    "vi": "chính thức có hiệu lực"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Quy định có hiệu lực từ khi nào?",
+   "audio": "\"对违反规定者，依法予以处罚。本规定自发布之日起施行。\"这两句几乎每份文件都有。",
+   "options": [
+    "Từ ngày ban hành",
+    "Từ tháng sau",
+    "Từ đầu năm"
+   ],
+   "answer": 0,
+   "explain": "自发布之日起施行."
+  },
+  {
+   "type": "choice",
+   "prompt": "实习 nghĩa là gì?",
+   "options": [
+    "có hiệu lực",
+    "tòa án",
+    "trái phép",
+    "thực tập"
+   ],
+   "answer": 3,
+   "explain": "实习 (shíxí): thực tập."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "驾驶机动车时",
+   "after": "使用手机。",
+   "options": [
+    "不得",
+    "予以",
+    "特此"
+   ],
+   "answer": 0,
+   "vi": "Khi lái xe cơ giới không được sử dụng điện thoại.",
+   "explain": "不得 = không được."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "对表现突出的个人",
+    "予以",
+    "表彰"
+   ],
+   "vi": "Khen thưởng các cá nhân có thành tích nổi bật.",
+   "explain": "予以 + động từ hai âm tiết."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "予以",
+     "cho"
+    ],
+    [
+     "法院",
+     "tòa án"
+    ],
+    [
+     "非法",
+     "trái phép"
+    ],
+    [
+     "施行",
+     "có hiệu lực"
+    ]
+   ],
+   "explain": "予以 cho · 法院 tòa án · 非法 trái phép · 施行 có hiệu lực."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"兹\" trong công văn tương đương từ nào?",
+   "options": [
+    "现在",
+    "这里",
+    "所以"
+   ],
+   "answer": 0,
+   "explain": "兹 = nay."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "施行",
+   "answer": "shīxíng",
+   "vi": "có hiệu lực",
+   "explain": "施行 đọc là shīxíng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"对违反规定者，依法予以处罚。本规定自发布之日起施行。\"这两句几乎每份文件都有。",
+   "pinyin": "\"Duì wéifǎn guīdìng zhě, yīfǎ yǔyǐ chǔfá. Běn guīdìng zì fābù zhī rì qǐ shīxíng.\" Zhè liǎng jù jīhū měi fèn wénjiàn dōu yǒu.",
+   "vi": "\"Đối với người vi phạm quy định, sẽ xử phạt theo pháp luật. Quy định này có hiệu lực kể từ ngày ban hành.\" Hai câu này gần như văn bản nào cũng có."
+  }
+ ]
+}

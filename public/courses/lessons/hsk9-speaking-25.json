@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-25",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 25,
+ "title": "Bàn về nghệ thuật và thẩm mỹ",
+ "desc": "Thảo luận nghệ thuật: thẩm mỹ truyền thống và hiện đại, nghệ thuật đại chúng và tinh hoa, giá trị của cái đẹp. Luyện: 雅俗共赏, 意境, 见仁见智.",
+ "grammar": "艺术审美",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "上周你去看了那场\"水墨与漆画\"联展，感觉怎么样？",
+   "pinyin": "Shàng zhōu nǐ qù kàn le nà chǎng \"shuǐmò yǔ qīhuà\" liánzhǎn, gǎnjué zěnmeyàng?",
+   "vi": "Tuần trước cậu đi xem triển lãm chung \"Thủy mặc và sơn mài\", cảm thấy thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "很震撼。中国水墨讲究留白和意境，越南漆画则色彩浓烈、层次丰富，放在一起相映成趣。",
+   "pinyin": "Hěn zhènhàn. Zhōngguó shuǐmò jiǎngjiu liúbái hé yìjìng, Yuènán qīhuà zé sècǎi nóngliè, céngcì fēngfù, fàng zài yìqǐ xiāng yìng chéng qù.",
+   "vi": "Rất choáng ngợp. Thủy mặc Trung Quốc chú trọng khoảng trống và ý cảnh, còn sơn mài Việt Nam thì màu sắc đậm đà, nhiều tầng lớp, đặt cạnh nhau làm nổi bật cho nhau."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "\"意境\"这个词很难解释，你怎么理解？",
+   "pinyin": "\"Yìjìng\" zhège cí hěn nán jiěshì, nǐ zěnme lǐjiě?",
+   "vi": "Từ \"意境\" rất khó giải thích, cậu hiểu thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我觉得是画面之外让人产生的联想和情感，所谓\"言有尽而意无穷\"。",
+   "pinyin": "Wǒ juéde shì huàmiàn zhī wài ràng rén chǎnshēng de liánxiǎng hé qínggǎn, suǒwèi \"yán yǒu jìn ér yì wú qióng\".",
+   "vi": "Mình nghĩ đó là liên tưởng và cảm xúc nảy sinh ngoài khung tranh, đúng như câu \"lời có hạn mà ý vô cùng\"."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "有人说现在的网红艺术太俗，你同意吗？",
+   "pinyin": "Yǒu rén shuō xiànzài de wǎnghóng yìshù tài sú, nǐ tóngyì ma?",
+   "vi": "Có người nói nghệ thuật \"hot trend\" bây giờ quá tầm thường, cậu đồng ý không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "审美本来就见仁见智。通俗不等于低俗，能让普通人走进美术馆，本身就有价值。",
+   "pinyin": "Shěnměi běnlái jiù jiàn rén jiàn zhì. Tōngsú bù děngyú dīsú, néng ràng pǔtōng rén zǒujìn měishùguǎn, běnshēn jiù yǒu jiàzhí.",
+   "vi": "Thẩm mỹ vốn dĩ mỗi người một ý. Đại chúng không có nghĩa là dung tục, có thể đưa người bình thường vào bảo tàng mỹ thuật, bản thân điều đó đã có giá trị."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "那好的艺术标准是什么？",
+   "pinyin": "Nà hǎo de yìshù biāozhǔn shì shénme?",
+   "vi": "Vậy tiêu chuẩn của nghệ thuật hay là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "在我看来，最好的作品是雅俗共赏的：外行看得懂，内行看得出门道。",
+   "pinyin": "Zài wǒ kàn lái, zuì hǎo de zuòpǐn shì yǎ sú gòng shǎng de: wàiháng kàn de dǒng, nèiháng kàn de chū méndao.",
+   "vi": "Theo mình, tác phẩm hay nhất là tác phẩm cả người sành lẫn người thường đều thưởng thức được: người ngoài nghề xem hiểu, người trong nghề thấy được cái tinh tế."
+  }
+ ],
+ "lecture": [
+  "So sánh hai truyền thống: A讲究……，B则…….",
+  "Giải thích khái niệm trừu tượng bằng câu cổ: 所谓\"言有尽而意无穷\".",
+  "Tôn trọng đa dạng: 审美见仁见智; 通俗不等于低俗.",
+  "Nêu tiêu chuẩn: 雅俗共赏 + 外行……内行……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Còn… thì…",
+   "formula": "A……，B则……",
+   "examples": [
+    {
+     "hanzi": "北方人爱吃面，南方人则爱吃米饭。",
+     "pinyin": "Běifāng rén ài chī miàn, nánfāng rén zé ài chī mǐfàn.",
+     "vi": "Người miền Bắc thích ăn mì, còn người miền Nam thì thích ăn cơm."
+    },
+    {
+     "hanzi": "年轻人追求新潮，老年人则更喜欢传统。",
+     "pinyin": "Niánqīngrén zhuīqiú xīncháo, lǎoniánrén zé gèng xǐhuan chuántǒng.",
+     "vi": "Người trẻ theo đuổi mốt mới, còn người già thì thích truyền thống hơn."
+    }
+   ]
+  },
+  {
+   "title": "Không đồng nghĩa với",
+   "formula": "A + 不等于 + B",
+   "examples": [
+    {
+     "hanzi": "便宜不等于质量差。",
+     "pinyin": "Piányi bù děngyú zhìliàng chà.",
+     "vi": "Rẻ không đồng nghĩa với chất lượng kém."
+    },
+    {
+     "hanzi": "成绩好不等于能力强。",
+     "pinyin": "Chéngjì hǎo bù děngyú nénglì qiáng.",
+     "vi": "Thành tích tốt không đồng nghĩa với năng lực giỏi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "留白 = khoảng trống trong tranh; 雅俗共赏 = người sành người thường đều thích; 门道 = cái tinh tế, bí quyết."
+ ],
+ "vocab": [
+  {
+   "hanzi": "震撼",
+   "pinyin": "zhènhàn",
+   "hanViet": "chấn hám",
+   "pos": "Động từ",
+   "vi": "chấn động, choáng ngợp",
+   "example": {
+    "hanzi": "令人震撼",
+    "pinyin": "lìng rén zhènhàn",
+    "vi": "khiến người ta choáng ngợp"
+   }
+  },
+  {
+   "hanzi": "留白",
+   "pinyin": "liúbái",
+   "hanViet": "lưu bạch",
+   "pos": "Danh từ",
+   "vi": "khoảng trống (nghệ thuật)",
+   "example": {
+    "hanzi": "画面留白",
+    "pinyin": "huàmiàn liúbái",
+    "vi": "khoảng trống trên tranh"
+   }
+  },
+  {
+   "hanzi": "意境",
+   "pinyin": "yìjìng",
+   "hanViet": "ý cảnh",
+   "pos": "Danh từ",
+   "vi": "ý cảnh",
+   "example": {
+    "hanzi": "意境深远",
+    "pinyin": "yìjìng shēnyuǎn",
+    "vi": "ý cảnh sâu xa"
+   }
+  },
+  {
+   "hanzi": "相映成趣",
+   "pinyin": "xiāng yìng chéng qù",
+   "hanViet": "tương ánh thành thú",
+   "pos": "Thành ngữ",
+   "vi": "tôn nhau lên thú vị",
+   "example": {
+    "hanzi": "红花绿叶相映成趣",
+    "pinyin": "hóng huā lǜ yè xiāng yìng chéng qù",
+    "vi": "hoa đỏ lá xanh tôn nhau lên"
+   }
+  },
+  {
+   "hanzi": "见仁见智",
+   "pinyin": "jiàn rén jiàn zhì",
+   "hanViet": "kiến nhân kiến trí",
+   "pos": "Thành ngữ",
+   "vi": "mỗi người một ý",
+   "example": {
+    "hanzi": "这个问题见仁见智",
+    "pinyin": "zhège wèntí jiàn rén jiàn zhì",
+    "vi": "vấn đề này mỗi người một ý"
+   }
+  },
+  {
+   "hanzi": "低俗",
+   "pinyin": "dīsú",
+   "hanViet": "đê tục",
+   "pos": "Tính từ",
+   "vi": "dung tục",
+   "example": {
+    "hanzi": "低俗内容",
+    "pinyin": "dīsú nèiróng",
+    "vi": "nội dung dung tục"
+   }
+  },
+  {
+   "hanzi": "雅俗共赏",
+   "pinyin": "yǎ sú gòng shǎng",
+   "hanViet": "nhã tục cộng thưởng",
+   "pos": "Thành ngữ",
+   "vi": "ai cũng thưởng thức được",
+   "example": {
+    "hanzi": "雅俗共赏的作品",
+    "pinyin": "yǎ sú gòng shǎng de zuòpǐn",
+    "vi": "tác phẩm ai cũng thưởng thức được"
+   }
+  },
+  {
+   "hanzi": "门道",
+   "pinyin": "méndao",
+   "hanViet": "môn đạo",
+   "pos": "Danh từ",
+   "vi": "cái tinh tế, bí quyết",
+   "example": {
+    "hanzi": "内行看门道",
+    "pinyin": "nèiháng kàn méndao",
+    "vi": "người trong nghề nhìn bí quyết"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thủy mặc Trung Quốc chú trọng điều gì?",
+   "audio": "中国水墨讲究留白和意境，越南漆画则色彩浓烈、层次丰富。",
+   "options": [
+    "Khoảng trống và ý cảnh",
+    "Màu sắc đậm đà",
+    "Nhiều tầng lớp"
+   ],
+   "answer": 0,
+   "explain": "水墨讲究留白和意境."
+  },
+  {
+   "type": "choice",
+   "prompt": "意境 nghĩa là gì?",
+   "options": [
+    "dung tục",
+    "tôn nhau lên thú vị",
+    "ý cảnh",
+    "khoảng trống (nghệ thuật)"
+   ],
+   "answer": 2,
+   "explain": "意境 (yìjìng): ý cảnh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn nói \"thẩm mỹ mỗi người một ý\", dùng:",
+   "options": [
+    "见仁见智",
+    "雅俗共赏",
+    "相映成趣"
+   ],
+   "answer": 0,
+   "explain": "见仁见智."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Mỹ Linh, tác phẩm hay nhất là:",
+   "options": [
+    "Người ngoài nghề hiểu, người trong nghề thấy tinh tế",
+    "Chỉ chuyên gia hiểu được",
+    "Càng đắt càng hay"
+   ],
+   "answer": 0,
+   "explain": "雅俗共赏."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "相映成趣",
+     "tôn nhau lên thú vị"
+    ],
+    [
+     "震撼",
+     "chấn động"
+    ],
+    [
+     "雅俗共赏",
+     "ai cũng thưởng thức được"
+    ],
+    [
+     "门道",
+     "cái tinh tế"
+    ]
+   ],
+   "explain": "相映成趣 tôn nhau lên thú vị · 震撼 chấn động · 雅俗共赏 ai cũng thưởng thức được · 门道 cái tinh tế."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "便宜",
+    "不等于",
+    "质量差"
+   ],
+   "vi": "Rẻ không đồng nghĩa với chất lượng kém.",
+   "explain": "A不等于B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "雅俗共赏",
+   "answer": "yǎ sú gòng shǎng",
+   "vi": "ai cũng thưởng thức được",
+   "explain": "雅俗共赏 đọc là yǎ sú gòng shǎng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "很震撼。中国水墨讲究留白和意境，越南漆画则色彩浓烈、层次丰富，放在一起相映成趣。",
+   "pinyin": "Hěn zhènhàn. Zhōngguó shuǐmò jiǎngjiu liúbái hé yìjìng, Yuènán qīhuà zé sècǎi nóngliè, céngcì fēngfù, fàng zài yìqǐ xiāng yìng chéng qù.",
+   "vi": "Rất choáng ngợp. Thủy mặc Trung Quốc chú trọng khoảng trống và ý cảnh, còn sơn mài Việt Nam thì màu sắc đậm đà, nhiều tầng lớp, đặt cạnh nhau làm nổi bật cho nhau."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我觉得是画面之外让人产生的联想和情感，所谓\"言有尽而意无穷\"。",
+   "pinyin": "Wǒ juéde shì huàmiàn zhī wài ràng rén chǎnshēng de liánxiǎng hé qínggǎn, suǒwèi \"yán yǒu jìn ér yì wú qióng\".",
+   "vi": "Mình nghĩ đó là liên tưởng và cảm xúc nảy sinh ngoài khung tranh, đúng như câu \"lời có hạn mà ý vô cùng\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "审美本来就见仁见智。通俗不等于低俗，能让普通人走进美术馆，本身就有价值。",
+   "pinyin": "Shěnměi běnlái jiù jiàn rén jiàn zhì. Tōngsú bù děngyú dīsú, néng ràng pǔtōng rén zǒujìn měishùguǎn, běnshēn jiù yǒu jiàzhí.",
+   "vi": "Thẩm mỹ vốn dĩ mỗi người một ý. Đại chúng không có nghĩa là dung tục, có thể đưa người bình thường vào bảo tàng mỹ thuật, bản thân điều đó đã có giá trị."
+  }
+ ]
+}

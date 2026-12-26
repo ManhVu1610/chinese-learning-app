@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-32",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 32,
+ "title": "Dịch: văn bản pháp luật",
+ "desc": "Luyện dịch Việt – Trung văn bản pháp luật: thuật ngữ (bên A, bên B, điều khoản, nghĩa vụ), cấu trúc \"应当/不得/可以\" và yêu cầu chính xác, không mơ hồ.",
+ "grammar": "法律翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "刘老师，法律文本读起来很拗口，翻译时也要保留这种风格吗？",
+   "pinyin": "Liú lǎoshī, fǎlǜ wénběn dú qǐlái hěn àokǒu, fānyì shí yě yào bǎoliú zhè zhǒng fēnggé ma?",
+   "vi": "Cô Lưu, văn bản pháp luật đọc rất trúc trắc, khi dịch cũng phải giữ phong cách này sao ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "要。法律语言追求的是严谨无歧义，而不是流畅优美。宁可句子长一点，也不能产生两种理解。",
+   "pinyin": "Yào. Fǎlǜ yǔyán zhuīqiú de shì yánjǐn wú qíyì, ér bú shì liúchàng yōuměi. Nìngkě jùzi cháng yìdiǎn, yě bù néng chǎnshēng liǎng zhǒng lǐjiě.",
+   "vi": "Phải. Ngôn ngữ pháp luật theo đuổi sự chặt chẽ không mơ hồ, chứ không phải trôi chảy đẹp đẽ. Thà câu dài một chút cũng không được sinh ra hai cách hiểu."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "合同里的\"bên A\"\"bên B\"，中文是\"甲方\"\"乙方\"吧？",
+   "pinyin": "Hétóng li de \"bên A\" \"bên B\", Zhōngwén shì \"jiǎfāng\" \"yǐfāng\" ba?",
+   "vi": "\"Bên A\", \"bên B\" trong hợp đồng, tiếng Trung là \"甲方\", \"乙方\" đúng không ạ?"
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。还要注意情态词：\"phải\"译成\"应当\"，\"không được\"译成\"不得\"，\"có thể\"译成\"可以\"。这三个词的法律效力完全不同。",
+   "pinyin": "Duì. Hái yào zhùyì qíngtàicí: \"phải\" yìchéng \"yīngdāng\", \"không được\" yìchéng \"bùdé\", \"có thể\" yìchéng \"kěyǐ\". Zhè sān gè cí de fǎlǜ xiàolì wánquán bùtóng.",
+   "vi": "Đúng. Còn phải chú ý từ tình thái: \"phải\" dịch là \"应当\", \"không được\" dịch là \"不得\", \"có thể\" dịch là \"可以\". Hiệu lực pháp lý của ba từ này hoàn toàn khác nhau."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我练一句：\"乙方应当在收到货物之日起七日内付清全部货款，逾期不得以任何理由拒付。\"",
+   "pinyin": "Wǒ liàn yí jù: \"Yǐfāng yīngdāng zài shōudào huòwù zhī rì qǐ qī rì nèi fùqīng quánbù huòkuǎn, yúqī bùdé yǐ rènhé lǐyóu jùfù.\"",
+   "vi": "Em luyện một câu: \"Bên B phải thanh toán toàn bộ tiền hàng trong vòng bảy ngày kể từ ngày nhận hàng, quá hạn không được từ chối thanh toán với bất kỳ lý do nào.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "非常规范！\"之日起\"\"逾期\"\"以任何理由\"都是典型的法律用语。",
+   "pinyin": "Fēicháng guīfàn! \"Zhī rì qǐ\" \"yúqī\" \"yǐ rènhé lǐyóu\" dōu shì diǎnxíng de fǎlǜ yòngyǔ.",
+   "vi": "Rất chuẩn! \"之日起\", \"逾期\", \"以任何理由\" đều là ngôn ngữ pháp luật điển hình."
+  }
+ ],
+ "lecture": [
+  "Pháp luật: chặt chẽ, không mơ hồ (无歧义) quan trọng hơn trôi chảy.",
+  "bên A / bên B = 甲方 / 乙方.",
+  "phải = 应当; không được = 不得; có thể = 可以 (hiệu lực khác nhau).",
+  "Cụm điển hình: 自……之日起, 逾期, 以任何理由."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Thà… cũng không…",
+   "formula": "宁可……，也不……",
+   "examples": [
+    {
+     "hanzi": "宁可多花时间，也不能出错。",
+     "pinyin": "Nìngkě duō huā shíjiān, yě bù néng chūcuò.",
+     "vi": "Thà tốn thêm thời gian cũng không được sai."
+    }
+   ]
+  },
+  {
+   "title": "Kể từ ngày…",
+   "formula": "自/从……之日起",
+   "examples": [
+    {
+     "hanzi": "本合同自签订之日起生效。",
+     "pinyin": "Běn hétóng zì qiāndìng zhī rì qǐ shēngxiào.",
+     "vi": "Hợp đồng này có hiệu lực kể từ ngày ký."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "歧义 = mơ hồ, đa nghĩa; 甲方 = bên A; 乙方 = bên B; 应当 = phải; 不得 = không được; 逾期 = quá hạn."
+ ],
+ "vocab": [
+  {
+   "hanzi": "拗口",
+   "pinyin": "àokǒu",
+   "hanViet": "ảo khẩu",
+   "pos": "Tính từ",
+   "vi": "trúc trắc, khó đọc",
+   "example": {
+    "hanzi": "读起来拗口",
+    "pinyin": "dú qǐlái àokǒu",
+    "vi": "đọc trúc trắc"
+   }
+  },
+  {
+   "hanzi": "歧义",
+   "pinyin": "qíyì",
+   "hanViet": "kỳ nghĩa",
+   "pos": "Danh từ",
+   "vi": "sự mơ hồ, đa nghĩa",
+   "example": {
+    "hanzi": "产生歧义",
+    "pinyin": "chǎnshēng qíyì",
+    "vi": "sinh ra mơ hồ"
+   }
+  },
+  {
+   "hanzi": "甲方",
+   "pinyin": "jiǎfāng",
+   "hanViet": "giáp phương",
+   "pos": "Danh từ",
+   "vi": "bên A",
+   "example": {
+    "hanzi": "甲方责任",
+    "pinyin": "jiǎfāng zérèn",
+    "vi": "trách nhiệm bên A"
+   }
+  },
+  {
+   "hanzi": "应当",
+   "pinyin": "yīngdāng",
+   "hanViet": "ưng đương",
+   "pos": "Động từ",
+   "vi": "phải, nên",
+   "example": {
+    "hanzi": "应当遵守",
+    "pinyin": "yīngdāng zūnshǒu",
+    "vi": "phải tuân thủ"
+   }
+  },
+  {
+   "hanzi": "不得",
+   "pinyin": "bùdé",
+   "hanViet": "bất đắc",
+   "pos": "Động từ",
+   "vi": "không được",
+   "example": {
+    "hanzi": "不得擅自",
+    "pinyin": "bùdé shànzì",
+    "vi": "không được tự ý"
+   }
+  },
+  {
+   "hanzi": "效力",
+   "pinyin": "xiàolì",
+   "hanViet": "hiệu lực",
+   "pos": "Danh từ",
+   "vi": "hiệu lực",
+   "example": {
+    "hanzi": "法律效力",
+    "pinyin": "fǎlǜ xiàolì",
+    "vi": "hiệu lực pháp lý"
+   }
+  },
+  {
+   "hanzi": "逾期",
+   "pinyin": "yúqī",
+   "hanViet": "du kỳ",
+   "pos": "Động từ",
+   "vi": "quá hạn",
+   "example": {
+    "hanzi": "逾期未付",
+    "pinyin": "yúqī wèi fù",
+    "vi": "quá hạn chưa trả"
+   }
+  },
+  {
+   "hanzi": "生效",
+   "pinyin": "shēngxiào",
+   "hanViet": "sinh hiệu",
+   "pos": "Động từ",
+   "vi": "có hiệu lực",
+   "example": {
+    "hanzi": "立即生效",
+    "pinyin": "lìjí shēngxiào",
+    "vi": "có hiệu lực ngay"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "歧义 nghĩa là gì?",
+   "options": [
+    "hiệu lực",
+    "bên A",
+    "trúc trắc",
+    "sự mơ hồ"
+   ],
+   "answer": 3,
+   "explain": "歧义 (qíyì): sự mơ hồ, đa nghĩa."
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngôn ngữ pháp luật ưu tiên điều gì?",
+   "options": [
+    "Chặt chẽ, không mơ hồ",
+    "Trôi chảy đẹp đẽ",
+    "Ngắn gọn bằng mọi giá"
+   ],
+   "answer": 0,
+   "explain": "追求的是严谨无歧义，而不是流畅优美."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Không được\" trong văn bản pháp luật dịch là:",
+   "options": [
+    "不得",
+    "应当",
+    "可以"
+   ],
+   "answer": 0,
+   "explain": "\"không được\"译成\"不得\"."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "甲方",
+     "bên A"
+    ],
+    [
+     "生效",
+     "có hiệu lực"
+    ],
+    [
+     "拗口",
+     "trúc trắc"
+    ],
+    [
+     "逾期",
+     "quá hạn"
+    ]
+   ],
+   "explain": "甲方 bên A · 生效 có hiệu lực · 拗口 trúc trắc · 逾期 quá hạn."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bên B\" trong hợp đồng tiếng Trung là:",
+   "options": [
+    "乙方",
+    "甲方",
+    "对方"
+   ],
+   "answer": 0,
+   "explain": "\"bên A\"\"bên B\"……\"甲方\"\"乙方\"."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "本合同自签订之日起",
+   "after": "。",
+   "options": [
+    "生效",
+    "有效",
+    "效果"
+   ],
+   "answer": 0,
+   "vi": "Hợp đồng này có hiệu lực kể từ ngày ký.",
+   "explain": "自……之日起生效."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "宁可多花时间",
+    "也不能",
+    "出错"
+   ],
+   "vi": "Thà tốn thêm thời gian cũng không được sai.",
+   "explain": "宁可……，也不……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "应当",
+   "answer": "yīngdāng",
+   "vi": "phải",
+   "explain": "应当 đọc là yīngdāng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "逾期",
+   "answer": "yúqī",
+   "vi": "quá hạn",
+   "explain": "逾期 đọc là yúqī."
+  }
+ ]
+}

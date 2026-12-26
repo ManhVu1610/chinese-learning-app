@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-11",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 11,
+ "title": "Biểu đồ cột: so sánh",
+ "desc": "Học cách viết về biểu đồ cột: so sánh các nhóm, nêu cao nhất – thấp nhất, chênh lệch và thứ hạng, với số liệu giả định về phương tiện đi làm.",
+ "grammar": "柱状图",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "这张柱状图显示了某城市居民上班使用的交通工具：摩托车占百分之四十五，公交车百分之二十，地铁百分之十五，汽车百分之十二，自行车百分之八。",
+   "pinyin": "Zhè zhāng zhùzhuàngtú xiǎnshì le mǒu chéngshì jūmín shàngbān shǐyòng de jiāotōng gōngjù: mótuōchē zhàn bǎi fēn zhī sìshíwǔ, gōngjiāochē bǎi fēn zhī èrshí, dìtiě bǎi fēn zhī shíwǔ, qìchē bǎi fēn zhī shí'èr, zìxíngchē bǎi fēn zhī bā.",
+   "vi": "Biểu đồ cột này cho thấy phương tiện đi làm của cư dân một thành phố: xe máy chiếm 45%, xe buýt 20%, tàu điện ngầm 15%, ô tô 12%, xe đạp 8%."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "第一句我可以写：\"由图可知，摩托车是居民上班最主要的交通工具，所占比例高达百分之四十五。\"",
+   "pinyin": "Dì yī jù wǒ kěyǐ xiě: \"Yóu tú kě zhī, mótuōchē shì jūmín shàngbān zuì zhǔyào de jiāotōng gōngjù, suǒ zhàn bǐlì gāo dá bǎi fēn zhī sìshíwǔ.\"",
+   "vi": "Câu đầu em có thể viết: \"Từ biểu đồ có thể thấy, xe máy là phương tiện đi làm chủ yếu nhất của cư dân, tỷ lệ chiếm lên tới 45%.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。接着比较：\"其次是公交车，占百分之二十，不及摩托车的一半。\"这样就体现了差距。",
+   "pinyin": "Hěn hǎo. Jiēzhe bǐjiào: \"Qícì shì gōngjiāochē, zhàn bǎi fēn zhī èrshí, bù jí mótuōchē de yíbàn.\" Zhèyàng jiù tǐxiàn le chājù.",
+   "vi": "Rất tốt. Tiếp theo so sánh: \"Tiếp đến là xe buýt, chiếm 20%, chưa bằng một nửa xe máy.\" Như vậy thể hiện được chênh lệch."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最低的是自行车，可以写\"仅占百分之八，位居末位\"。",
+   "pinyin": "Zuì dī de shì zìxíngchē, kěyǐ xiě \"jǐn zhàn bǎi fēn zhī bā, wèi jū mòwèi\".",
+   "vi": "Thấp nhất là xe đạp, có thể viết \"chỉ chiếm 8%, đứng cuối cùng\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。柱状图的关键是\"比\"：谁最高、谁最低、相差多少，而不是把每个数字都机械地罗列一遍。",
+   "pinyin": "Duì. Zhùzhuàngtú de guānjiàn shì \"bǐ\": shéi zuì gāo, shéi zuì dī, xiāngchà duōshao, ér bú shì bǎ měi ge shùzì dōu jīxiè de luóliè yí biàn.",
+   "vi": "Đúng. Mấu chốt biểu đồ cột là \"so sánh\": ai cao nhất, ai thấp nhất, chênh bao nhiêu, chứ không phải máy móc liệt kê từng con số."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "明白了，突出重点，有比较才有分析。",
+   "pinyin": "Míngbai le, tūchū zhòngdiǎn, yǒu bǐjiào cái yǒu fēnxī.",
+   "vi": "Em hiểu rồi, làm nổi bật trọng điểm, có so sánh mới có phân tích."
+  }
+ ],
+ "lecture": [
+  "Mở: 由图可知 / 从图中可以看出 + nhận định chính.",
+  "Cao nhất: 所占比例最高 / 高达……, 位居首位.",
+  "So sánh: 其次是……, 不及……的一半, 比……高出……个百分点.",
+  "Thấp nhất: 仅占……, 位居末位; tránh liệt kê máy móc."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Từ biểu đồ có thể thấy",
+   "formula": "由图可知，……",
+   "examples": [
+    {
+     "hanzi": "由图可知，女性用户多于男性用户。",
+     "pinyin": "Yóu tú kě zhī, nǚxìng yònghù duō yú nánxìng yònghù.",
+     "vi": "Từ biểu đồ có thể thấy người dùng nữ nhiều hơn nam."
+    }
+   ]
+  },
+  {
+   "title": "Đứng vị trí",
+   "formula": "位居 + 首位/第二/末位",
+   "examples": [
+    {
+     "hanzi": "该品牌销量位居全国首位。",
+     "pinyin": "Gāi pǐnpái xiāoliàng wèi jū quánguó shǒuwèi.",
+     "vi": "Doanh số thương hiệu này đứng đầu cả nước."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "柱状图 = biểu đồ cột; 位居首位 = đứng đầu; 末位 = vị trí cuối; 罗列 = liệt kê."
+ ],
+ "vocab": [
+  {
+   "hanzi": "柱状图",
+   "pinyin": "zhùzhuàngtú",
+   "hanViet": "trụ trạng đồ",
+   "pos": "Danh từ",
+   "vi": "biểu đồ cột",
+   "example": {
+    "hanzi": "绘制柱状图",
+    "pinyin": "huìzhì zhùzhuàngtú",
+    "vi": "vẽ biểu đồ cột"
+   }
+  },
+  {
+   "hanzi": "交通工具",
+   "pinyin": "jiāotōng gōngjù",
+   "hanViet": "giao thông công cụ",
+   "pos": "Danh từ",
+   "vi": "phương tiện giao thông",
+   "example": {
+    "hanzi": "公共交通工具",
+    "pinyin": "gōnggòng jiāotōng gōngjù",
+    "vi": "phương tiện công cộng"
+   }
+  },
+  {
+   "hanzi": "比例",
+   "pinyin": "bǐlì",
+   "hanViet": "tỷ lệ",
+   "pos": "Danh từ",
+   "vi": "tỷ lệ",
+   "example": {
+    "hanzi": "所占比例",
+    "pinyin": "suǒ zhàn bǐlì",
+    "vi": "tỷ lệ chiếm"
+   }
+  },
+  {
+   "hanzi": "高达",
+   "pinyin": "gāo dá",
+   "hanViet": "cao đạt",
+   "pos": "Động từ",
+   "vi": "lên tới",
+   "example": {
+    "hanzi": "高达百万",
+    "pinyin": "gāo dá bǎi wàn",
+    "vi": "lên tới triệu"
+   }
+  },
+  {
+   "hanzi": "位居",
+   "pinyin": "wèi jū",
+   "hanViet": "vị cư",
+   "pos": "Động từ",
+   "vi": "đứng ở vị trí",
+   "example": {
+    "hanzi": "位居第二",
+    "pinyin": "wèi jū dì èr",
+    "vi": "đứng thứ hai"
+   }
+  },
+  {
+   "hanzi": "相差",
+   "pinyin": "xiāngchà",
+   "hanViet": "tương sai",
+   "pos": "Động từ",
+   "vi": "chênh lệch",
+   "example": {
+    "hanzi": "相差很大",
+    "pinyin": "xiāngchà hěn dà",
+    "vi": "chênh lệch lớn"
+   }
+  },
+  {
+   "hanzi": "机械",
+   "pinyin": "jīxiè",
+   "hanViet": "cơ giới",
+   "pos": "Tính từ",
+   "vi": "máy móc",
+   "example": {
+    "hanzi": "机械地重复",
+    "pinyin": "jīxiè de chóngfù",
+    "vi": "lặp lại máy móc"
+   }
+  },
+  {
+   "hanzi": "罗列",
+   "pinyin": "luóliè",
+   "hanViet": "la liệt",
+   "pos": "Động từ",
+   "vi": "liệt kê",
+   "example": {
+    "hanzi": "罗列数据",
+    "pinyin": "luóliè shùjù",
+    "vi": "liệt kê số liệu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "机械 nghĩa là gì?",
+   "options": [
+    "biểu đồ cột",
+    "phương tiện giao thông",
+    "máy móc",
+    "lên tới"
+   ],
+   "answer": 2,
+   "explain": "机械 (jīxiè): máy móc."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phương tiện đi làm chiếm tỷ lệ cao nhất là gì?",
+   "options": [
+    "Xe máy",
+    "Xe buýt",
+    "Xe đạp"
+   ],
+   "answer": 0,
+   "explain": "摩托车占百分之四十五."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mấu chốt khi viết về biểu đồ cột là gì?",
+   "options": [
+    "So sánh cao – thấp – chênh lệch",
+    "Liệt kê mọi con số",
+    "Kể chuyện cá nhân"
+   ],
+   "answer": 0,
+   "explain": "柱状图的关键是\"比\"."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "罗列",
+     "liệt kê"
+    ],
+    [
+     "位居",
+     "đứng ở vị trí"
+    ],
+    [
+     "交通工具",
+     "phương tiện giao thông"
+    ],
+    [
+     "高达",
+     "lên tới"
+    ]
+   ],
+   "explain": "罗列 liệt kê · 位居 đứng ở vị trí · 交通工具 phương tiện giao thông · 高达 lên tới."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"位居末位\" có nghĩa là gì?",
+   "options": [
+    "Đứng cuối cùng",
+    "Đứng đầu",
+    "Đứng giữa"
+   ],
+   "answer": 0,
+   "explain": "末位 = vị trí cuối."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "由图可",
+   "after": "，女性用户多于男性用户。",
+   "options": [
+    "知",
+    "道",
+    "见到"
+   ],
+   "answer": 0,
+   "vi": "Từ biểu đồ có thể thấy người dùng nữ nhiều hơn nam.",
+   "explain": "由图可知."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "该品牌",
+    "销量",
+    "位居",
+    "全国首位"
+   ],
+   "vi": "Doanh số thương hiệu này đứng đầu cả nước.",
+   "explain": "位居首位."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "高达",
+   "answer": "gāo dá",
+   "vi": "lên tới",
+   "explain": "高达 đọc là gāo dá."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "柱状图",
+   "answer": "zhùzhuàngtú",
+   "vi": "biểu đồ cột",
+   "explain": "柱状图 đọc là zhùzhuàngtú."
+  }
+ ]
+}

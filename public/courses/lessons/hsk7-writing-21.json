@@ -1,0 +1,304 @@
+{
+ "id": "hsk7-writing-21",
+ "course": "hsk7",
+ "module": "writing",
+ "number": 21,
+ "title": "Nghị luận: đoạn thân bài",
+ "desc": "Học cách viết đoạn thân bài theo cấu trúc: câu chủ đề – giải thích – luận cứ – câu nối/tiểu kết, giúp mỗi đoạn tập trung một ý.",
+ "grammar": "主体段落",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "每个主体段只讲一个分论点。结构可以记成四步：主题句、解释、论据、小结。",
+   "pinyin": "Měi ge zhǔtǐ duàn zhǐ jiǎng yí ge fēn lùndiǎn. Jiégòu kěyǐ jì chéng sì bù: zhǔtíjù, jiěshì, lùnjù, xiǎojié.",
+   "vi": "Mỗi đoạn thân chỉ bàn một luận điểm phụ. Bố cục có thể nhớ thành bốn bước: câu chủ đề, giải thích, luận cứ, tiểu kết."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我试一段：\"首先，限制私家车能有效缓解交通拥堵。\"这是主题句。",
+   "pinyin": "Wǒ shì yí duàn: \"Shǒuxiān, xiànzhì sījiāchē néng yǒuxiào huǎnjiě jiāotōng yōngdǔ.\" Zhè shì zhǔtíjù.",
+   "vi": "Em thử một đoạn: \"Trước hết, hạn chế ô tô cá nhân có thể giảm tắc đường hiệu quả.\" Đây là câu chủ đề."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "接下来解释原因，再给出论据，最好有具体的数据或例子。",
+   "pinyin": "Jiē xiàlái jiěshì yuányīn, zài gěi chū lùnjù, zuìhǎo yǒu jùtǐ de shùjù huò lìzi.",
+   "vi": "Tiếp theo giải thích nguyên nhân, rồi đưa luận cứ, tốt nhất có số liệu hoặc ví dụ cụ thể."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"道路资源有限，车辆过多必然导致拥堵。据报道，某大城市实行单双号限行后，高峰时段平均车速提高了约百分之二十。\"",
+   "pinyin": "\"Dàolù zīyuán yǒuxiàn, chēliàng guò duō bìrán dǎozhì yōngdǔ. Jù bàodào, mǒu dà chéngshì shíxíng dān shuāng hào xiànxíng hòu, gāofēng shíduàn píngjūn chēsù tígāo le yuē bǎi fēn zhī èrshí.\"",
+   "vi": "\"Tài nguyên đường sá có hạn, xe quá nhiều tất yếu gây tắc. Theo báo cáo, một thành phố lớn sau khi áp dụng hạn chế biển chẵn lẻ, tốc độ xe trung bình giờ cao điểm tăng khoảng 20%.\""
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好。最后用一句小结收束：\"由此可见，适度限制私家车是治理拥堵的有效手段。\"",
+   "pinyin": "Hěn hǎo. Zuìhòu yòng yí jù xiǎojié shōushù: \"Yóucǐ kějiàn, shìdù xiànzhì sījiāchē shì zhìlǐ yōngdǔ de yǒuxiào shǒuduàn.\"",
+   "vi": "Rất tốt. Cuối cùng dùng một câu tiểu kết khép lại: \"Từ đó có thể thấy, hạn chế vừa phải ô tô cá nhân là biện pháp hiệu quả để xử lý tắc đường.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "四步走完，一个段落就既完整又有说服力了。",
+   "pinyin": "Sì bù zǒu wán, yí ge duànluò jiù jì wánzhěng yòu yǒu shuōfúlì le.",
+   "vi": "Đi đủ bốn bước, một đoạn văn vừa hoàn chỉnh vừa có sức thuyết phục."
+  }
+ ],
+ "lecture": [
+  "Mỗi đoạn thân chỉ một luận điểm phụ.",
+  "Bước 1: câu chủ đề (首先 / 其次 + luận điểm).",
+  "Bước 2–3: giải thích nguyên nhân + luận cứ (số liệu, ví dụ, 据报道…).",
+  "Bước 4: tiểu kết (由此可见……) khép đoạn."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Tất yếu dẫn đến",
+   "formula": "必然导致……",
+   "examples": [
+    {
+     "hanzi": "过度开发必然导致环境破坏。",
+     "pinyin": "Guòdù kāifā bìrán dǎozhì huánjìng pòhuài.",
+     "vi": "Khai thác quá mức tất yếu dẫn đến phá hoại môi trường."
+    }
+   ]
+  },
+  {
+   "title": "Theo báo cáo",
+   "formula": "据报道，……",
+   "examples": [
+    {
+     "hanzi": "据报道，今年的游客数量创下新高。",
+     "pinyin": "Jù bàodào, jīnnián de yóukè shùliàng chuàng xià xīn gāo.",
+     "vi": "Theo báo cáo, lượng khách năm nay lập kỷ lục mới."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "主题句 = câu chủ đề; 论据 = luận cứ; 小结 = tiểu kết; 单双号限行 = hạn chế xe biển chẵn lẻ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "主题句",
+   "pinyin": "zhǔtíjù",
+   "hanViet": "chủ đề cú",
+   "pos": "Danh từ",
+   "vi": "câu chủ đề",
+   "example": {
+    "hanzi": "写主题句",
+    "pinyin": "xiě zhǔtíjù",
+    "vi": "viết câu chủ đề"
+   }
+  },
+  {
+   "hanzi": "论据",
+   "pinyin": "lùnjù",
+   "hanViet": "luận cứ",
+   "pos": "Danh từ",
+   "vi": "luận cứ",
+   "example": {
+    "hanzi": "论据充分",
+    "pinyin": "lùnjù chōngfèn",
+    "vi": "luận cứ đầy đủ"
+   }
+  },
+  {
+   "hanzi": "小结",
+   "pinyin": "xiǎojié",
+   "hanViet": "tiểu kết",
+   "pos": "Danh từ",
+   "vi": "tiểu kết",
+   "example": {
+    "hanzi": "段落小结",
+    "pinyin": "duànluò xiǎojié",
+    "vi": "tiểu kết đoạn"
+   }
+  },
+  {
+   "hanzi": "必然",
+   "pinyin": "bìrán",
+   "hanViet": "tất nhiên",
+   "pos": "Phó từ",
+   "vi": "tất yếu",
+   "example": {
+    "hanzi": "必然结果",
+    "pinyin": "bìrán jiéguǒ",
+    "vi": "kết quả tất yếu"
+   }
+  },
+  {
+   "hanzi": "据报道",
+   "pinyin": "jù bàodào",
+   "hanViet": "cứ báo đạo",
+   "pos": "Cụm từ",
+   "vi": "theo báo cáo",
+   "example": {
+    "hanzi": "据报道称",
+    "pinyin": "jù bàodào chēng",
+    "vi": "theo đưa tin"
+   }
+  },
+  {
+   "hanzi": "实行",
+   "pinyin": "shíxíng",
+   "hanViet": "thực hành",
+   "pos": "Động từ",
+   "vi": "thực hiện, áp dụng",
+   "example": {
+    "hanzi": "实行新政策",
+    "pinyin": "shíxíng xīn zhèngcè",
+    "vi": "áp dụng chính sách mới"
+   }
+  },
+  {
+   "hanzi": "收束",
+   "pinyin": "shōushù",
+   "hanViet": "thu thúc",
+   "pos": "Động từ",
+   "vi": "khép lại",
+   "example": {
+    "hanzi": "收束全文",
+    "pinyin": "shōushù quánwén",
+    "vi": "khép lại toàn bài"
+   }
+  },
+  {
+   "hanzi": "治理",
+   "pinyin": "zhìlǐ",
+   "hanViet": "trị lý",
+   "pos": "Động từ",
+   "vi": "xử lý, quản lý",
+   "example": {
+    "hanzi": "治理污染",
+    "pinyin": "zhìlǐ wūrǎn",
+    "vi": "xử lý ô nhiễm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "治理 nghĩa là gì?",
+   "options": [
+    "xử lý",
+    "câu chủ đề",
+    "theo báo cáo",
+    "tất yếu"
+   ],
+   "answer": 0,
+   "explain": "治理 (zhìlǐ): xử lý, quản lý."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỗi đoạn thân bài nên bàn mấy luận điểm phụ?",
+   "options": [
+    "Một",
+    "Hai",
+    "Ba"
+   ],
+   "answer": 0,
+   "explain": "每个主体段只讲一个分论点."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bốn bước của đoạn thân bài là gì?",
+   "options": [
+    "Câu chủ đề – giải thích – luận cứ – tiểu kết",
+    "Mở – thân – kết – tiêu đề",
+    "Hỏi – đáp – kể – tả"
+   ],
+   "answer": 0,
+   "explain": "主题句、解释、论据、小结."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "小结",
+     "tiểu kết"
+    ],
+    [
+     "据报道",
+     "theo báo cáo"
+    ],
+    [
+     "治理",
+     "xử lý"
+    ],
+    [
+     "论据",
+     "luận cứ"
+    ]
+   ],
+   "explain": "小结 tiểu kết · 据报道 theo báo cáo · 治理 xử lý · 论据 luận cứ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Câu \"由此可见……\" thường đóng vai trò gì?",
+   "options": [
+    "Tiểu kết đoạn",
+    "Câu chủ đề",
+    "Luận cứ số liệu"
+   ],
+   "answer": 0,
+   "explain": "最后用一句小结收束."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "过度开发",
+   "after": "导致环境破坏。",
+   "options": [
+    "必然",
+    "突然",
+    "虽然"
+   ],
+   "answer": 0,
+   "vi": "Khai thác quá mức tất yếu dẫn đến phá hoại môi trường.",
+   "explain": "必然 = tất yếu."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "据报道",
+    "今年的",
+    "游客数量",
+    "创下新高"
+   ],
+   "vi": "Theo báo cáo, lượng khách năm nay lập kỷ lục mới.",
+   "explain": "据报道 đứng đầu câu."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "实行",
+   "answer": "shíxíng",
+   "vi": "thực hiện",
+   "explain": "实行 đọc là shíxíng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "收束",
+   "answer": "shōushù",
+   "vi": "khép lại",
+   "explain": "收束 đọc là shōushù."
+  }
+ ]
+}

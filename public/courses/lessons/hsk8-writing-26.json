@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-26",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 26,
+ "title": "Văn bản ứng dụng: báo cáo khảo sát",
+ "desc": "Học viết báo cáo khảo sát (调查报告): mục đích, đối tượng và phương pháp, kết quả có số liệu, phân tích và kiến nghị.",
+ "grammar": "调查报告",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "老师，我们班做了一个关于\"大学生兼职情况\"的问卷，要写成调查报告。",
+   "pinyin": "Lǎoshī, wǒmen bān zuò le yí gè guānyú \"dàxuéshēng jiānzhí qíngkuàng\" de wènjuàn, yào xiě chéng diàochá bàogào.",
+   "vi": "Cô ơi, lớp em làm một bảng hỏi về \"tình hình làm thêm của sinh viên\", phải viết thành báo cáo khảo sát."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "调查报告首先要交代\"调查目的、对象和方法\"，比如\"本次调查采用问卷形式，共发放问卷两百份，回收有效问卷一百八十六份\"。",
+   "pinyin": "Diàochá bàogào shǒuxiān yào jiāodài \"diàochá mùdì, duìxiàng hé fāngfǎ\", bǐrú \"běn cì diàochá cǎiyòng wènjuàn xíngshì, gòng fāfàng wènjuàn liǎngbǎi fèn, huíshōu yǒuxiào wènjuàn yìbǎi bāshíliù fèn\".",
+   "vi": "Báo cáo khảo sát trước hết phải nêu rõ \"mục đích, đối tượng và phương pháp khảo sát\", ví dụ \"Cuộc khảo sát này dùng hình thức bảng hỏi, phát tổng cộng 200 bảng, thu về 186 bảng hợp lệ\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "然后是结果。百分之六十二的受访者有兼职经历，其中家教最多。",
+   "pinyin": "Ránhòu shì jiéguǒ. Bǎi fēn zhī liùshí'èr de shòufǎngzhě yǒu jiānzhí jīnglì, qízhōng jiājiào zuì duō.",
+   "vi": "Sau đó là kết quả. 62% người được hỏi có kinh nghiệm làm thêm, trong đó gia sư nhiều nhất."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好。结果部分只陈述事实，不加评论；分析部分再解释原因，比如\"这可能与家教时间灵活、报酬较高有关\"。",
+   "pinyin": "Hǎo. Jiéguǒ bùfen zhǐ chénshù shìshí, bù jiā pínglùn; fēnxī bùfen zài jiěshì yuányīn, bǐrú \"zhè kěnéng yǔ jiājiào shíjiān línghuó, bàochou jiào gāo yǒuguān\".",
+   "vi": "Tốt. Phần kết quả chỉ trình bày sự thật, không bình luận; phần phân tích mới giải thích nguyên nhân, ví dụ \"điều này có thể liên quan đến việc gia sư thời gian linh hoạt, thù lao khá cao\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后一部分是建议，比如学校可以建立兼职信息平台，保障学生权益。",
+   "pinyin": "Zuìhòu yí bùfen shì jiànyì, bǐrú xuéxiào kěyǐ jiànlì jiānzhí xìnxī píngtái, bǎozhàng xuésheng quányì.",
+   "vi": "Phần cuối là kiến nghị, ví dụ nhà trường có thể lập nền tảng thông tin việc làm thêm, bảo đảm quyền lợi sinh viên."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对。另外要说明调查的局限，比如样本只来自一所学校，结论未必具有普遍性。这体现了严谨的态度。",
+   "pinyin": "Duì. Lìngwài yào shuōmíng diàochá de júxiàn, bǐrú yàngběn zhǐ láizì yì suǒ xuéxiào, jiélùn wèibì jùyǒu pǔbiànxìng. Zhè tǐxiàn le yánjǐn de tàidu.",
+   "vi": "Đúng. Ngoài ra phải nói rõ hạn chế của khảo sát, ví dụ mẫu chỉ từ một trường, kết luận chưa chắc có tính phổ biến. Điều này thể hiện thái độ chặt chẽ."
+  }
+ ],
+ "lecture": [
+  "Kết cấu: 目的/对象/方法 → 结果 → 分析 → 建议 → 局限.",
+  "Phương pháp có số liệu cụ thể: 发放……份，回收有效问卷……份.",
+  "Kết quả chỉ 陈述事实; phân tích mới giải thích (可能与……有关).",
+  "Nêu hạn chế (样本, 普遍性) thể hiện sự chặt chẽ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có thể liên quan đến",
+   "formula": "这可能与……有关",
+   "examples": [
+    {
+     "hanzi": "这可能与气候变化有关。",
+     "pinyin": "Zhè kěnéng yǔ qìhòu biànhuà yǒuguān.",
+     "vi": "Điều này có thể liên quan đến biến đổi khí hậu."
+    }
+   ]
+  },
+  {
+   "title": "Chưa chắc",
+   "formula": "未必 + V/Adj",
+   "examples": [
+    {
+     "hanzi": "贵的东西未必好。",
+     "pinyin": "Guì de dōngxi wèibì hǎo.",
+     "vi": "Đồ đắt chưa chắc đã tốt."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "问卷 = bảng hỏi; 发放 = phát ra; 回收 = thu về; 受访者 = người được hỏi; 样本 = mẫu; 普遍性 = tính phổ biến."
+ ],
+ "vocab": [
+  {
+   "hanzi": "兼职",
+   "pinyin": "jiānzhí",
+   "hanViet": "kiêm chức",
+   "pos": "Danh từ",
+   "vi": "việc làm thêm",
+   "example": {
+    "hanzi": "做兼职",
+    "pinyin": "zuò jiānzhí",
+    "vi": "làm thêm"
+   }
+  },
+  {
+   "hanzi": "问卷",
+   "pinyin": "wènjuàn",
+   "hanViet": "vấn quyển",
+   "pos": "Danh từ",
+   "vi": "bảng hỏi",
+   "example": {
+    "hanzi": "填写问卷",
+    "pinyin": "tiánxiě wènjuàn",
+    "vi": "điền bảng hỏi"
+   }
+  },
+  {
+   "hanzi": "发放",
+   "pinyin": "fāfàng",
+   "hanViet": "phát phóng",
+   "pos": "Động từ",
+   "vi": "phát ra",
+   "example": {
+    "hanzi": "发放补贴",
+    "pinyin": "fāfàng bǔtiē",
+    "vi": "phát trợ cấp"
+   }
+  },
+  {
+   "hanzi": "回收",
+   "pinyin": "huíshōu",
+   "hanViet": "hồi thu",
+   "pos": "Động từ",
+   "vi": "thu hồi",
+   "example": {
+    "hanzi": "回收问卷",
+    "pinyin": "huíshōu wènjuàn",
+    "vi": "thu bảng hỏi"
+   }
+  },
+  {
+   "hanzi": "受访者",
+   "pinyin": "shòufǎngzhě",
+   "hanViet": "thụ phỏng giả",
+   "pos": "Danh từ",
+   "vi": "người được hỏi",
+   "example": {
+    "hanzi": "多数受访者",
+    "pinyin": "duōshù shòufǎngzhě",
+    "vi": "đa số người được hỏi"
+   }
+  },
+  {
+   "hanzi": "陈述",
+   "pinyin": "chénshù",
+   "hanViet": "trần thuật",
+   "pos": "Động từ",
+   "vi": "trình bày",
+   "example": {
+    "hanzi": "陈述事实",
+    "pinyin": "chénshù shìshí",
+    "vi": "trình bày sự thật"
+   }
+  },
+  {
+   "hanzi": "报酬",
+   "pinyin": "bàochou",
+   "hanViet": "báo thù",
+   "pos": "Danh từ",
+   "vi": "thù lao",
+   "example": {
+    "hanzi": "报酬丰厚",
+    "pinyin": "bàochou fēnghòu",
+    "vi": "thù lao hậu hĩnh"
+   }
+  },
+  {
+   "hanzi": "样本",
+   "pinyin": "yàngběn",
+   "hanViet": "dạng bản",
+   "pos": "Danh từ",
+   "vi": "mẫu",
+   "example": {
+    "hanzi": "样本数量",
+    "pinyin": "yàngběn shùliàng",
+    "vi": "số lượng mẫu"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "陈述 nghĩa là gì?",
+   "options": [
+    "thù lao",
+    "việc làm thêm",
+    "trình bày",
+    "người được hỏi"
+   ],
+   "answer": 2,
+   "explain": "陈述 (chénshù): trình bày."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần đầu báo cáo khảo sát cần nêu gì?",
+   "options": [
+    "Mục đích, đối tượng và phương pháp",
+    "Kiến nghị",
+    "Lời cảm ơn"
+   ],
+   "answer": 0,
+   "explain": "首先要交代“调查目的、对象和方法”."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phần kết quả nên viết thế nào?",
+   "options": [
+    "Chỉ trình bày sự thật, không bình luận",
+    "Bình luận thật nhiều",
+    "Chỉ viết kiến nghị"
+   ],
+   "answer": 0,
+   "explain": "结果部分只陈述事实，不加评论."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "问卷",
+     "bảng hỏi"
+    ],
+    [
+     "样本",
+     "mẫu"
+    ],
+    [
+     "兼职",
+     "việc làm thêm"
+    ],
+    [
+     "发放",
+     "phát ra"
+    ]
+   ],
+   "explain": "问卷 bảng hỏi · 样本 mẫu · 兼职 việc làm thêm · 发放 phát ra."
+  },
+  {
+   "type": "choice",
+   "prompt": "Vì sao cần nêu hạn chế của khảo sát?",
+   "options": [
+    "Thể hiện thái độ chặt chẽ",
+    "Để bài dài hơn",
+    "Để phủ nhận kết quả"
+   ],
+   "answer": 0,
+   "explain": "这体现了严谨的态度."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "贵的东西",
+   "after": "好。",
+   "options": [
+    "未必",
+    "逐年",
+    "共"
+   ],
+   "answer": 0,
+   "vi": "Đồ đắt chưa chắc đã tốt.",
+   "explain": "未必 = chưa chắc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这可能",
+    "与报酬较高",
+    "有关"
+   ],
+   "vi": "Điều này có thể liên quan đến thù lao khá cao.",
+   "explain": "与……有关."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "样本",
+   "answer": "yàngběn",
+   "vi": "mẫu",
+   "explain": "样本 đọc là yàngběn."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "报酬",
+   "answer": "bàochou",
+   "vi": "thù lao",
+   "explain": "报酬 đọc là bàochou."
+  }
+ ]
+}

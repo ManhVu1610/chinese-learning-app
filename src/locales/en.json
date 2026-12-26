@@ -24,7 +24,9 @@
     "stories": "Short stories",
     "shadowing": "Shadowing",
     "notes": "Study notes",
-    "strokes": "Stroke order"
+    "strokes": "Stroke order",
+    "progress": "My progress",
+    "placement": "Placement test"
   },
   "editor": {
     "valid_count": "{{count}} valid words",
@@ -376,7 +378,7 @@
     "hello": "Hello!",
     "hello_name": "Hello, {{name}}!",
     "title": "Learn Chinese every day",
-    "subtitle": "HSK 1–6 vocabulary and grammar, flashcards, character lookup and writing sheets, all in one place.",
+    "subtitle": "An HSK 1–9 path with over 2,300 lessons, flashcards, grammar, character lookup and writing sheets, all in one place.",
     "start": "Study vocabulary",
     "review": "Review flashcards",
     "today": "Today",
@@ -395,19 +397,13 @@
     },
     "group": {
       "learn": "Learn",
-      "learn_hint": "New lessons and systematic review",
-      "lookup": "Look up",
-      "lookup_hint": "Understand every character and sound",
-      "practice": "Writing",
-      "practice_hint": "Make writing sheets and practise correct stroke order",
+      "learn_hint": "Courses, vocabulary, flashcards and grammar",
+      "lookup": "Look up & write",
+      "lookup_hint": "Look up characters, print sheets and practise stroke order",
       "drill": "Practice",
-      "drill_hint": "Train listening, speaking and typing with HSK or your own words",
-      "personal": "Personal",
-      "personal_hint": "Your own vocabulary notebook and notes",
-      "challenge": "Challenge",
-      "challenge_hint": "Shadow native audio and test your level",
-      "fun": "Fun",
-      "fun_hint": "Learn while playing with games and stories"
+      "drill_hint": "Listening, speaking, typing, shadowing and HSK tests",
+      "personal": "Notebook & fun",
+      "personal_hint": "Word sets, notes, games and stories"
     },
     "desc": {
       "courses": "HSK 1–9 learning path: 12-minute lessons with dialogue, grammar, vocabulary and practice.",
@@ -430,10 +426,37 @@
       "shadowing": "Listen and speak along with dialogues to train intonation.",
       "notes": "Keep tips, patterns and common mistakes; autosaved, searchable, pinnable.",
       "strokes": "Watch each stroke in order and practise writing it.",
-      "mixed": "Listening, speaking and typing mixed in one session."
+      "mixed": "Listening, speaking and typing mixed in one session.",
+      "progress": "Study streak, XP, finished lessons, known cards and a 30-day chart.",
+      "placement": "A few minutes of HSK 1–9 word meanings to find your starting course."
     },
     "tools_title": "Study tools",
-    "quick_search": "Quick lookup: characters, pinyin or meaning…"
+    "quick_search": "Quick lookup: characters, pinyin or meaning…",
+    "start_course": "Start a course",
+    "continue_course": "Continue course",
+    "review_due": "Review {{count}} cards",
+    "next_title": "Next lesson",
+    "next_none": "Pick a course to get started",
+    "next_start": "Start with HSK 1",
+    "next_done_all": "You finished this lesson. Open the path to pick a new one.",
+    "streak": "Study streak",
+    "streak_days": "{{count}} days",
+    "streak_hint_none": "Finish a lesson or review a few cards to start a streak.",
+    "streak_hint_today": "You studied today, keep it up!",
+    "streak_hint_keep": "Study today to keep your streak.",
+    "goal": "Today's goal",
+    "goal_points": "{{done}}/{{goal}} points",
+    "goal_rule": "1 lesson = 10 points, 1 card review = 1 point",
+    "goal_reached": "Goal reached!",
+    "goal_choose": "Daily goal",
+    "goal_option": "{{count}} points",
+    "week": "Last 7 days",
+    "streak_days_one": "{{count}} day",
+    "streak_days_other": "{{count}} days",
+    "review_due_one": "Review {{count}} card",
+    "review_due_other": "Review {{count}} cards",
+    "see_progress": "See progress",
+    "placement_cta": "Not sure where to start? Take the 3-minute placement test →"
   },
   "vocab": {
     "search_placeholder": "Search by hanzi, pinyin or Vietnamese meaning...",
@@ -563,7 +586,9 @@
     "firebase_missing": "Firebase is not configured. Fill in the variables in .env.local to enable sign-in.",
     "credits_strokes": "Stroke data:",
     "credits_fonts": "Fonts: Playpen Sans (SIL OFL), AR PL UKai (Arphic Public License)",
-    "breadcrumb": "Breadcrumb"
+    "breadcrumb": "Breadcrumb",
+    "theme_dark": "Dark mode",
+    "theme_light": "Light mode"
   },
   "stroke": {
     "button": "Stroke order",
@@ -880,5 +905,58 @@
     "marked_read": "Finished",
     "prev": "Previous",
     "next": "Next"
+  },
+  "search": {
+    "open": "Quick search",
+    "placeholder": "Find a page or course, or type a character, pinyin, meaning…",
+    "pages": "Pages",
+    "courses": "Courses",
+    "dict": "Look up “{{q}}” in the dictionary",
+    "empty": "No page found. Press Enter to search the dictionary.",
+    "hint": "↑↓ to move · Enter to open · Esc to close"
+  },
+  "progress": {
+    "local_note": "Streak, courses and placement are saved in this browser. Flashcards sync when you sign in.",
+    "streak": "Current streak",
+    "best_streak": "Best streak",
+    "active_days": "Days studied",
+    "xp": "Total XP",
+    "lessons_done": "Lessons done",
+    "words_known": "Words known",
+    "last30": "Last 30 days",
+    "goal_line": "goal {{goal}} points/day",
+    "points": "points",
+    "today": "Today",
+    "courses": "Courses",
+    "placement": "Placement suggests starting at HSK {{level}}.",
+    "placement_retake": "Retake",
+    "cards": "Vocabulary flashcards",
+    "no_cards": "No cards yet. Finish a lesson and its new words land here.",
+    "stage": {
+      "new": "New",
+      "learning": "Learning",
+      "young": "Known",
+      "mature": "Mature"
+    },
+    "reviews": "{{count}} reviews",
+    "accuracy": "{{pct}}% recalled",
+    "other": "Other",
+    "exams": "HSK mock tests"
+  },
+  "placement": {
+    "intro": "Each level has {{per}} words; pick the right meaning. Get {{pass}} right to move up; the test stops at the first level you miss.",
+    "intro_hint": "If you don't know, press \"Don't know\" instead of guessing so the result fits your real level.",
+    "last": "Last time ({{date}}): start at HSK {{level}}.",
+    "start": "Start",
+    "retake": "Retake",
+    "error": "Could not load vocabulary. Check your connection and try again.",
+    "retry": "Try again",
+    "question": "Question {{n}}/{{total}}",
+    "ask": "What does this word mean?",
+    "dont_know": "Don't know",
+    "next": "Next",
+    "result": "Start at HSK {{level}}",
+    "result_hint": "Based on vocabulary. You can pick another course any time.",
+    "open_course": "Open HSK {{level}}"
   }
 }

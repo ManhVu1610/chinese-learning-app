@@ -1,0 +1,328 @@
+{
+ "id": "hsk7-grammar-listen-69",
+ "course": "hsk7",
+ "module": "grammar-listen",
+ "number": 69,
+ "title": "Nghe chuyên đề: pháp luật",
+ "desc": "Nghe về pháp luật: quyền lợi người tiêu dùng, hợp đồng, bảo vệ thông tin cá nhân, tranh chấp. Luyện nghe thuật ngữ pháp lý thường gặp.",
+ "grammar": "法律",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "jy": {
+   "name": "江远",
+   "hanViet": "Giang Viễn",
+   "color": "sky"
+  },
+  "xm": {
+   "name": "许曼",
+   "hanViet": "Hứa Mạn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "xm",
+   "hanzi": "江远，我在网上买的电脑有质量问题，商家不给退货，怎么办？",
+   "pinyin": "Jiāng Yuǎn, wǒ zài wǎngshàng mǎi de diànnǎo yǒu zhìliàng wèntí, shāngjiā bù gěi tuìhuò, zěnme bàn?",
+   "vi": "Giang Viễn, máy tính mình mua online bị lỗi chất lượng, người bán không cho trả hàng, làm sao đây?"
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "根据消费者权益保护法，网购商品七天内可以无理由退货。",
+   "pinyin": "Gēnjù xiāofèizhě quányì bǎohù fǎ, wǎnggòu shāngpǐn qī tiān nèi kěyǐ wú lǐyóu tuìhuò.",
+   "vi": "Theo luật bảo vệ quyền lợi người tiêu dùng, hàng mua online được trả không cần lý do trong bảy ngày."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "可是已经过了十天了。",
+   "pinyin": "Kěshì yǐjīng guò le shí tiān le.",
+   "vi": "Nhưng đã qua mười ngày rồi."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "有质量问题的话，商家应当承担维修或者更换的责任。你保留证据了吗？",
+   "pinyin": "Yǒu zhìliàng wèntí dehuà, shāngjiā yīngdāng chéngdān wéixiū huòzhě gēnghuàn de zérèn. Nǐ bǎoliú zhèngjù le ma?",
+   "vi": "Nếu có lỗi chất lượng, người bán phải chịu trách nhiệm sửa hoặc đổi. Cậu giữ bằng chứng chưa?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "有聊天记录和检测报告。",
+   "pinyin": "Yǒu liáotiān jìlù hé jiǎncè bàogào.",
+   "vi": "Có lịch sử chat và báo cáo kiểm định."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "那你可以先向平台投诉，如果还解决不了，再向消费者协会申请调解。",
+   "pinyin": "Nà nǐ kěyǐ xiān xiàng píngtái tóusù, rúguǒ hái jiějué bù liǎo, zài xiàng xiāofèizhě xiéhuì shēnqǐng tiáojiě.",
+   "vi": "Vậy cậu có thể khiếu nại với sàn trước, nếu vẫn không được thì xin hội người tiêu dùng hòa giải."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "好的。对了，那家店还要我的身份证照片，安全吗？",
+   "pinyin": "Hǎo de. Duì le, nà jiā diàn hái yào wǒ de shēnfènzhèng zhàopiàn, ānquán ma?",
+   "vi": "Được. À, cửa hàng đó còn đòi ảnh căn cước của mình, có an toàn không?"
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "千万别给。个人信息保护法规定，收集个人信息必须合法、必要。",
+   "pinyin": "Qiānwàn bié gěi. Gèrén xìnxī bǎohù fǎ guīdìng, shōují gèrén xìnxī bìxū héfǎ, bìyào.",
+   "vi": "Tuyệt đối đừng gửi. Luật bảo vệ thông tin cá nhân quy định thu thập thông tin cá nhân phải hợp pháp, cần thiết."
+  }
+ ],
+ "lecture": [
+  "Thuật ngữ: 权益 (quyền lợi), 承担责任 (chịu trách nhiệm), 证据 (bằng chứng), 投诉 (khiếu nại), 调解 (hòa giải).",
+  "合法 (hợp pháp), 违法 (vi phạm pháp luật), 合同 (hợp đồng), 纠纷 (tranh chấp), 起诉 (khởi kiện).",
+  "Ngôn ngữ luật: 根据……法 (căn cứ luật…), ……规定 (quy định), 应当 (phải – văn bản luật), 不得 (không được).",
+  "Trình tự giải quyết: 协商 (thương lượng) → 投诉 (khiếu nại) → 调解 (hòa giải) → 起诉 (khởi kiện)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Căn cứ luật",
+   "formula": "根据 + 法律 / 规定，S + 应当 / 可以 + V",
+   "examples": [
+    {
+     "hanzi": "根据劳动法，用人单位应当按时支付工资。",
+     "pinyin": "Gēnjù láodòng fǎ, yòngrén dānwèi yīngdāng ànshí zhīfù gōngzī.",
+     "vi": "Theo luật lao động, đơn vị sử dụng lao động phải trả lương đúng hạn."
+    },
+    {
+     "hanzi": "根据合同规定，任何一方不得单方面解约。",
+     "pinyin": "Gēnjù hétong guīdìng, rènhé yì fāng bùdé dānfāngmiàn jiěyuē.",
+     "vi": "Theo quy định hợp đồng, không bên nào được đơn phương hủy hợp đồng."
+    }
+   ]
+  },
+  {
+   "title": "Chịu trách nhiệm",
+   "formula": "S + 承担 + 责任 / 费用 / 后果",
+   "examples": [
+    {
+     "hanzi": "造成损失的一方应当承担赔偿责任。",
+     "pinyin": "Zàochéng sǔnshī de yì fāng yīngdāng chéngdān péicháng zérèn.",
+     "vi": "Bên gây thiệt hại phải chịu trách nhiệm bồi thường."
+    },
+    {
+     "hanzi": "运费由买家承担。",
+     "pinyin": "Yùnfèi yóu mǎijiā chéngdān.",
+     "vi": "Phí vận chuyển do người mua chịu."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "退货 = trả hàng; 消费者协会 = hội bảo vệ người tiêu dùng; 身份证 = căn cước, CMND."
+ ],
+ "vocab": [
+  {
+   "hanzi": "权益",
+   "pinyin": "quányì",
+   "hanViet": "quyền ích",
+   "pos": "Danh từ",
+   "vi": "quyền lợi",
+   "example": {
+    "hanzi": "维护权益",
+    "pinyin": "wéihù quányì",
+    "vi": "bảo vệ quyền lợi"
+   }
+  },
+  {
+   "hanzi": "退货",
+   "pinyin": "tuìhuò",
+   "hanViet": "thoái hóa",
+   "pos": "Động từ",
+   "vi": "trả hàng",
+   "example": {
+    "hanzi": "申请退货",
+    "pinyin": "shēnqǐng tuìhuò",
+    "vi": "yêu cầu trả hàng"
+   }
+  },
+  {
+   "hanzi": "承担",
+   "pinyin": "chéngdān",
+   "hanViet": "thừa đảm",
+   "pos": "Động từ",
+   "vi": "đảm nhận, chịu",
+   "example": {
+    "hanzi": "承担责任",
+    "pinyin": "chéngdān zérèn",
+    "vi": "chịu trách nhiệm"
+   }
+  },
+  {
+   "hanzi": "证据",
+   "pinyin": "zhèngjù",
+   "hanViet": "chứng cứ",
+   "pos": "Danh từ",
+   "vi": "bằng chứng",
+   "example": {
+    "hanzi": "保留证据",
+    "pinyin": "bǎoliú zhèngjù",
+    "vi": "giữ bằng chứng"
+   }
+  },
+  {
+   "hanzi": "投诉",
+   "pinyin": "tóusù",
+   "hanViet": "đầu tố",
+   "pos": "Động từ",
+   "vi": "khiếu nại",
+   "example": {
+    "hanzi": "投诉商家",
+    "pinyin": "tóusù shāngjiā",
+    "vi": "khiếu nại người bán"
+   }
+  },
+  {
+   "hanzi": "调解",
+   "pinyin": "tiáojiě",
+   "hanViet": "điều giải",
+   "pos": "Động từ",
+   "vi": "hòa giải",
+   "example": {
+    "hanzi": "申请调解",
+    "pinyin": "shēnqǐng tiáojiě",
+    "vi": "xin hòa giải"
+   }
+  },
+  {
+   "hanzi": "合法",
+   "pinyin": "héfǎ",
+   "hanViet": "hợp pháp",
+   "pos": "Tính từ",
+   "vi": "hợp pháp",
+   "example": {
+    "hanzi": "合法权益",
+    "pinyin": "héfǎ quányì",
+    "vi": "quyền lợi hợp pháp"
+   }
+  },
+  {
+   "hanzi": "合同",
+   "pinyin": "hétong",
+   "hanViet": "hợp đồng",
+   "pos": "Danh từ",
+   "vi": "hợp đồng",
+   "example": {
+    "hanzi": "签订合同",
+    "pinyin": "qiāndìng hétong",
+    "vi": "ký hợp đồng"
+   }
+  },
+  {
+   "hanzi": "赔偿",
+   "pinyin": "péicháng",
+   "hanViet": "bồi thường",
+   "pos": "Động từ",
+   "vi": "bồi thường",
+   "example": {
+    "hanzi": "赔偿损失",
+    "pinyin": "péicháng sǔnshī",
+    "vi": "bồi thường thiệt hại"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Hàng mua online được trả không cần lý do trong bao lâu?",
+   "audio": "网购商品七天内可以无理由退货。",
+   "options": [
+    "3 ngày",
+    "7 ngày",
+    "10 ngày"
+   ],
+   "answer": 1,
+   "explain": "七天内 = trong bảy ngày."
+  },
+  {
+   "type": "choice",
+   "prompt": "退货 nghĩa là gì?",
+   "options": [
+    "trả hàng",
+    "quyền lợi",
+    "hòa giải",
+    "đảm nhận"
+   ],
+   "answer": 0,
+   "explain": "退货 (tuìhuò): trả hàng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "造成损失的一方应当",
+   "after": "赔偿责任。",
+   "options": [
+    "承担",
+    "投诉",
+    "调解"
+   ],
+   "answer": 0,
+   "vi": "Bên gây thiệt hại phải chịu trách nhiệm bồi thường.",
+   "explain": "承担 + 责任."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "根据劳动法",
+    "用人单位",
+    "应当",
+    "按时",
+    "支付工资"
+   ],
+   "vi": "Theo luật lao động, đơn vị sử dụng lao động phải trả lương đúng hạn.",
+   "explain": "根据……，S 应当 V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "合同",
+     "hợp đồng"
+    ],
+    [
+     "权益",
+     "quyền lợi"
+    ],
+    [
+     "调解",
+     "hòa giải"
+    ],
+    [
+     "赔偿",
+     "bồi thường"
+    ]
+   ],
+   "explain": "合同 hợp đồng · 权益 quyền lợi · 调解 hòa giải · 赔偿 bồi thường."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong văn bản luật, \"không được\" thường viết là gì?",
+   "options": [
+    "不得",
+    "不用",
+    "不必"
+   ],
+   "answer": 0,
+   "explain": "不得 = không được (cấm)."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "合法",
+   "answer": "héfǎ",
+   "vi": "hợp pháp",
+   "explain": "合法 đọc là héfǎ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "有质量问题的话，商家应当承担维修或者更换的责任。你保留证据了吗？",
+   "pinyin": "Yǒu zhìliàng wèntí dehuà, shāngjiā yīngdāng chéngdān wéixiū huòzhě gēnghuàn de zérèn. Nǐ bǎoliú zhèngjù le ma?",
+   "vi": "Nếu có lỗi chất lượng, người bán phải chịu trách nhiệm sửa hoặc đổi. Cậu giữ bằng chứng chưa?"
+  }
+ ]
+}

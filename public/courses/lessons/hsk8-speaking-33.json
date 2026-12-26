@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-33",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 33,
+ "title": "Phiên dịch: pháp lý",
+ "desc": "Phiên dịch nội dung pháp lý: hợp đồng, điều khoản, quyền và nghĩa vụ, tranh chấp; yêu cầu chính xác tuyệt đối.",
+ "grammar": "法律口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "法律口译容不得半点含糊。你试译这个合同条款：“甲方应于收到货物之日起十五日内支付全部货款。”",
+   "pinyin": "Fǎlǜ kǒuyì róng bu dé bàn diǎn hánhu. Nǐ shìyì zhège hétong tiáokuǎn: \"Jiǎfāng yīng yú shōudào huòwù zhī rì qǐ shíwǔ rì nèi zhīfù quánbù huòkuǎn.\"",
+   "vi": "Phiên dịch pháp lý không cho phép mơ hồ chút nào. Cậu thử dịch điều khoản hợp đồng này: \"Bên A phải thanh toán toàn bộ tiền hàng trong vòng 15 ngày kể từ ngày nhận hàng.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会译成：“Bên A phải thanh toán toàn bộ tiền hàng trong vòng mười lăm ngày kể từ ngày nhận được hàng.”",
+   "pinyin": "Wǒ huì yì chéng: \"Bên A phải thanh toán toàn bộ tiền hàng trong vòng mười lăm ngày kể từ ngày nhận được hàng.\"",
+   "vi": "Mình sẽ dịch: \"Bên A phải thanh toán toàn bộ tiền hàng trong vòng 15 ngày kể từ ngày nhận được hàng.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好。“应”要译成“phải”，不能译成“nên”，因为这是义务，不是建议。",
+   "pinyin": "Hǎo. \"Yīng\" yào yì chéng \"phải\", bù néng yì chéng \"nên\", yīnwèi zhè shì yìwù, bú shì jiànyì.",
+   "vi": "Tốt. \"应\" phải dịch là \"phải\", không dịch là \"nên\", vì đây là nghĩa vụ, không phải lời khuyên."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那“可以”和“有权”呢？",
+   "pinyin": "Nà \"kěyǐ\" hé \"yǒuquán\" ne?",
+   "vi": "Thế còn \"可以\" và \"有权\"?"
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "“有权”是“có quyền”，表示权利；“不得”是“không được”，表示禁止。一字之差，法律后果完全不同。",
+   "pinyin": "\"Yǒuquán\" shì \"có quyền\", biǎoshì quánlì; \"bùdé\" shì \"không được\", biǎoshì jìnzhǐ. Yí zì zhī chā, fǎlǜ hòuguǒ wánquán bù tóng.",
+   "vi": "\"有权\" là \"có quyền\", thể hiện quyền lợi; \"不得\" là \"không được\", thể hiện cấm đoán. Khác một chữ, hậu quả pháp lý hoàn toàn khác."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "再试一句：“如因不可抗力导致合同无法履行，双方均不承担违约责任。”",
+   "pinyin": "Zài shì yí jù: \"Rú yīn bùkěkànglì dǎozhì hétong wúfǎ lǚxíng, shuāngfāng jūn bù chéngdān wéiyuē zérèn.\"",
+   "vi": "Thử thêm câu: \"Nếu do bất khả kháng dẫn đến hợp đồng không thể thực hiện, hai bên đều không chịu trách nhiệm vi phạm hợp đồng.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "“不可抗力”是“bất khả kháng”，“违约责任”是“trách nhiệm do vi phạm hợp đồng”。你掌握得很好。",
+   "pinyin": "\"Bùkěkànglì\" shì \"bất khả kháng\", \"wéiyuē zérèn\" shì \"trách nhiệm do vi phạm hợp đồng\". Nǐ zhǎngwò de hěn hǎo.",
+   "vi": "\"不可抗力\" là \"bất khả kháng\", \"违约责任\" là \"trách nhiệm do vi phạm hợp đồng\". Cậu nắm rất tốt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "法律口译宁可慢一点，也不能错一个字。",
+   "pinyin": "Fǎlǜ kǒuyì nìngkě màn yìdiǎn, yě bù néng cuò yí gè zì.",
+   "vi": "Phiên dịch pháp lý thà chậm một chút, cũng không được sai một chữ."
+  }
+ ],
+ "lecture": [
+  "Hợp đồng: 甲方/乙方 (bên A/bên B), 条款 (điều khoản), 货款 (tiền hàng), 履行 (thực hiện).",
+  "Mức độ: 应 = phải (nghĩa vụ); 可以 = có thể; 有权 = có quyền; 不得 = không được (cấm).",
+  "Thuật ngữ: 不可抗力 = bất khả kháng; 违约责任 = trách nhiệm vi phạm hợp đồng.",
+  "Thời hạn: 自……之日起……日内 = trong vòng … ngày kể từ ngày…."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Kể từ ngày… trong vòng…",
+   "formula": "自/于 + sự kiện + 之日起 + thời gian + 内",
+   "examples": [
+    {
+     "hanzi": "自签字之日起三十日内生效。",
+     "pinyin": "Zì qiānzì zhī rì qǐ sānshí rì nèi shēngxiào.",
+     "vi": "Có hiệu lực trong vòng 30 ngày kể từ ngày ký."
+    },
+    {
+     "hanzi": "请于收到通知之日起七日内答复。",
+     "pinyin": "Qǐng yú shōudào tōngzhī zhī rì qǐ qī rì nèi dáfù.",
+     "vi": "Xin trả lời trong vòng 7 ngày kể từ ngày nhận thông báo."
+    }
+   ]
+  },
+  {
+   "title": "Thà… cũng không",
+   "formula": "宁可 + A，也不 + B",
+   "examples": [
+    {
+     "hanzi": "宁可慢一点，也不能出错。",
+     "pinyin": "Nìngkě màn yìdiǎn, yě bù néng chūcuò.",
+     "vi": "Thà chậm một chút, cũng không được sai."
+    },
+    {
+     "hanzi": "他宁可自己吃亏，也不愿意骗人。",
+     "pinyin": "Tā nìngkě zìjǐ chīkuī, yě bú yuànyì piàn rén.",
+     "vi": "Anh ấy thà chịu thiệt, cũng không muốn lừa người."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "条款 = điều khoản; 不可抗力 = bất khả kháng; 履行 = thực hiện; 违约 = vi phạm hợp đồng; 含糊 = mơ hồ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "含糊",
+   "pinyin": "hánhu",
+   "hanViet": "hàm hồ",
+   "pos": "Tính từ",
+   "vi": "mơ hồ, lờ mờ",
+   "example": {
+    "hanzi": "含糊其辞",
+    "pinyin": "hánhu qí cí",
+    "vi": "nói lấp lửng"
+   }
+  },
+  {
+   "hanzi": "条款",
+   "pinyin": "tiáokuǎn",
+   "hanViet": "điều khoản",
+   "pos": "Danh từ",
+   "vi": "điều khoản",
+   "example": {
+    "hanzi": "合同条款",
+    "pinyin": "hétong tiáokuǎn",
+    "vi": "điều khoản hợp đồng"
+   }
+  },
+  {
+   "hanzi": "货款",
+   "pinyin": "huòkuǎn",
+   "hanViet": "hóa khoản",
+   "pos": "Danh từ",
+   "vi": "tiền hàng",
+   "example": {
+    "hanzi": "支付货款",
+    "pinyin": "zhīfù huòkuǎn",
+    "vi": "thanh toán tiền hàng"
+   }
+  },
+  {
+   "hanzi": "义务",
+   "pinyin": "yìwù",
+   "hanViet": "nghĩa vụ",
+   "pos": "Danh từ",
+   "vi": "nghĩa vụ",
+   "example": {
+    "hanzi": "权利和义务",
+    "pinyin": "quánlì hé yìwù",
+    "vi": "quyền và nghĩa vụ"
+   }
+  },
+  {
+   "hanzi": "不得",
+   "pinyin": "bùdé",
+   "hanViet": "bất đắc",
+   "pos": "Phó từ",
+   "vi": "không được",
+   "example": {
+    "hanzi": "不得转让",
+    "pinyin": "bùdé zhuǎnràng",
+    "vi": "không được chuyển nhượng"
+   }
+  },
+  {
+   "hanzi": "不可抗力",
+   "pinyin": "bùkěkànglì",
+   "hanViet": "bất khả kháng lực",
+   "pos": "Danh từ",
+   "vi": "bất khả kháng",
+   "example": {
+    "hanzi": "不可抗力因素",
+    "pinyin": "bùkěkànglì yīnsù",
+    "vi": "yếu tố bất khả kháng"
+   }
+  },
+  {
+   "hanzi": "履行",
+   "pinyin": "lǚxíng",
+   "hanViet": "lý hành",
+   "pos": "Động từ",
+   "vi": "thực hiện",
+   "example": {
+    "hanzi": "履行合同",
+    "pinyin": "lǚxíng hétong",
+    "vi": "thực hiện hợp đồng"
+   }
+  },
+  {
+   "hanzi": "违约",
+   "pinyin": "wéiyuē",
+   "hanViet": "vi ước",
+   "pos": "Động từ",
+   "vi": "vi phạm hợp đồng",
+   "example": {
+    "hanzi": "违约金",
+    "pinyin": "wéiyuējīn",
+    "vi": "tiền phạt vi phạm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bên A phải thanh toán trong bao lâu?",
+   "audio": "甲方应于收到货物之日起十五日内支付全部货款。",
+   "options": [
+    "Trong 15 ngày kể từ ngày nhận hàng",
+    "Trong 50 ngày",
+    "Ngay khi ký hợp đồng"
+   ],
+   "answer": 0,
+   "explain": "十五日内."
+  },
+  {
+   "type": "choice",
+   "prompt": "履行 nghĩa là gì?",
+   "options": [
+    "điều khoản",
+    "thực hiện",
+    "nghĩa vụ",
+    "vi phạm hợp đồng"
+   ],
+   "answer": 1,
+   "explain": "履行 (lǚxíng): thực hiện."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong hợp đồng, \"应\" nên dịch là gì?",
+   "options": [
+    "phải",
+    "nên",
+    "có thể"
+   ],
+   "answer": 0,
+   "explain": "应 = phải (nghĩa vụ)."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"不得\" thể hiện điều gì?",
+   "options": [
+    "Cấm đoán",
+    "Quyền lợi",
+    "Lời khuyên"
+   ],
+   "answer": 0,
+   "explain": "不得 = không được."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "义务",
+     "nghĩa vụ"
+    ],
+    [
+     "条款",
+     "điều khoản"
+    ],
+    [
+     "履行",
+     "thực hiện"
+    ],
+    [
+     "货款",
+     "tiền hàng"
+    ]
+   ],
+   "explain": "义务 nghĩa vụ · 条款 điều khoản · 履行 thực hiện · 货款 tiền hàng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "宁可慢一点",
+    "也不能",
+    "出错"
+   ],
+   "vi": "Thà chậm một chút, cũng không được sai.",
+   "explain": "宁可……也不……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "不得",
+   "answer": "bùdé",
+   "vi": "không được",
+   "explain": "不得 đọc là bùdé."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我会译成：“Bên A phải thanh toán toàn bộ tiền hàng trong vòng mười lăm ngày kể từ ngày nhận được hàng.”",
+   "pinyin": "Wǒ huì yì chéng: \"Bên A phải thanh toán toàn bộ tiền hàng trong vòng mười lăm ngày kể từ ngày nhận được hàng.\"",
+   "vi": "Mình sẽ dịch: \"Bên A phải thanh toán toàn bộ tiền hàng trong vòng 15 ngày kể từ ngày nhận được hàng.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“有权”是“có quyền”，表示权利；“不得”是“không được”，表示禁止。一字之差，法律后果完全不同。",
+   "pinyin": "\"Yǒuquán\" shì \"có quyền\", biǎoshì quánlì; \"bùdé\" shì \"không được\", biǎoshì jìnzhǐ. Yí zì zhī chā, fǎlǜ hòuguǒ wánquán bù tóng.",
+   "vi": "\"有权\" là \"có quyền\", thể hiện quyền lợi; \"不得\" là \"không được\", thể hiện cấm đoán. Khác một chữ, hậu quả pháp lý hoàn toàn khác."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“不可抗力”是“bất khả kháng”，“违约责任”是“trách nhiệm do vi phạm hợp đồng”。你掌握得很好。",
+   "pinyin": "\"Bùkěkànglì\" shì \"bất khả kháng\", \"wéiyuē zérèn\" shì \"trách nhiệm do vi phạm hợp đồng\". Nǐ zhǎngwò de hěn hǎo.",
+   "vi": "\"不可抗力\" là \"bất khả kháng\", \"违约责任\" là \"trách nhiệm do vi phạm hợp đồng\". Cậu nắm rất tốt."
+  }
+ ]
+}

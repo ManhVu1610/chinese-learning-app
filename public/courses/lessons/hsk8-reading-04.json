@@ -1,0 +1,309 @@
+{
+ "id": "hsk8-reading-04",
+ "course": "hsk8",
+ "module": "reading",
+ "number": 4,
+ "title": "Bình luận thời sự: phân tích đa chiều",
+ "desc": "Đọc bài bình luận về \"giao đồ ăn\" từ nhiều góc độ: người tiêu dùng, người giao hàng, nền tảng, xã hội. Nhận diện cách chuyển góc nhìn.",
+ "grammar": "多角度分析",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "外卖行业的迅猛发展，深刻改变了城市居民的饮食习惯。",
+   "pinyin": "Wàimài hángyè de xùnměng fāzhǎn, shēnkè gǎibiàn le chéngshì jūmín de yǐnshí xíguàn.",
+   "vi": "Sự phát triển vũ bão của ngành giao đồ ăn đã thay đổi sâu sắc thói quen ăn uống của cư dân đô thị."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "从消费者的角度看，外卖省时省力，满足了快节奏生活的需求。",
+   "pinyin": "Cóng xiāofèizhě de jiǎodù kàn, wàimài shěng shí shěng lì, mǎnzú le kuài jiézòu shēnghuó de xūqiú.",
+   "vi": "Từ góc độ người tiêu dùng, giao đồ ăn tiết kiệm thời gian công sức, đáp ứng nhu cầu cuộc sống nhịp nhanh."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "就骑手而言，这份工作门槛低、收入灵活，却也意味着长时间奔波与缺乏保障。",
+   "pinyin": "Jiù qíshǒu ér yán, zhè fèn gōngzuò ménkǎn dī, shōurù línghuó, què yě yìwèizhe cháng shíjiān bēnbō yǔ quēfá bǎozhàng.",
+   "vi": "Đối với người giao hàng, công việc này yêu cầu thấp, thu nhập linh hoạt, nhưng cũng có nghĩa là bôn ba nhiều giờ và thiếu bảo đảm."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "算法不断压缩配送时间，骑手不得不与时间赛跑，交通安全隐患随之增加。",
+   "pinyin": "Suànfǎ búduàn yāsuō pèisòng shíjiān, qíshǒu bùdé bù yǔ shíjiān sàipǎo, jiāotōng ānquán yǐnhuàn suí zhī zēngjiā.",
+   "vi": "Thuật toán liên tục rút ngắn thời gian giao, người giao hàng buộc phải chạy đua với thời gian, nguy cơ an toàn giao thông theo đó tăng lên."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "对平台来说，效率与利润固然重要，但社会责任同样不可忽视。",
+   "pinyin": "Duì píngtái lái shuō, xiàolǜ yǔ lìrùn gùrán zhòngyào, dàn shèhuì zérèn tóngyàng bù kě hūshì.",
+   "vi": "Đối với nền tảng, hiệu suất và lợi nhuận tất nhiên quan trọng, nhưng trách nhiệm xã hội cũng không thể xem nhẹ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "放眼整个社会，外卖包装带来的塑料垃圾问题也日益突出。",
+   "pinyin": "Fàngyǎn zhěnggè shèhuì, wàimài bāozhuāng dài lái de sùliào lājī wèntí yě rìyì tūchū.",
+   "vi": "Nhìn rộng ra toàn xã hội, vấn đề rác nhựa từ bao bì đồ ăn giao cũng ngày càng nổi cộm."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "可见，一个看似简单的行业，牵动着多方利益与公共议题。",
+   "pinyin": "Kějiàn, yí gè kànsì jiǎndān de hángyè, qiāndòng zhe duō fāng lìyì yǔ gōnggòng yìtí.",
+   "vi": "Có thể thấy, một ngành tưởng đơn giản lại liên quan đến lợi ích nhiều bên và vấn đề công cộng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "唯有兼顾各方，才能让便利不以牺牲他人和环境为代价。",
+   "pinyin": "Wéiyǒu jiāngù gè fāng, cái néng ràng biànlì bù yǐ xīshēng tārén hé huánjìng wéi dàijià.",
+   "vi": "Chỉ có cân nhắc mọi bên, mới có thể khiến sự tiện lợi không phải trả giá bằng hy sinh người khác và môi trường."
+  }
+ ],
+ "lecture": [
+  "Chuyển góc nhìn: 从……的角度看 / 就……而言 / 对……来说 / 放眼…….",
+  "Câu 3 dùng 却也意味着 để chỉ mặt trái của cùng một sự việc.",
+  "Câu 5: 固然……但…… – thừa nhận rồi nhấn mạnh điều khác.",
+  "Câu 7–8: tổng hợp (可见) và giải pháp (唯有……才能……)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đối với… mà nói",
+   "formula": "就 + N + 而言，……",
+   "examples": [
+    {
+     "hanzi": "就价格而言，这款手机很有优势。",
+     "pinyin": "Jiù jiàgé ér yán, zhè kuǎn shǒujī hěn yǒu yōushì.",
+     "vi": "Về mặt giá cả, mẫu điện thoại này rất có lợi thế."
+    },
+    {
+     "hanzi": "就我个人而言，我更喜欢安静的生活。",
+     "pinyin": "Jiù wǒ gèrén ér yán, wǒ gèng xǐhuan ānjìng de shēnghuó.",
+     "vi": "Riêng cá nhân tôi, tôi thích cuộc sống yên tĩnh hơn."
+    }
+   ]
+  },
+  {
+   "title": "Tất nhiên… nhưng…",
+   "formula": "……固然……，但……",
+   "examples": [
+    {
+     "hanzi": "成绩固然重要，但健康更重要。",
+     "pinyin": "Chéngjì gùrán zhòngyào, dàn jiànkāng gèng zhòngyào.",
+     "vi": "Thành tích tất nhiên quan trọng, nhưng sức khỏe quan trọng hơn."
+    },
+    {
+     "hanzi": "这个办法固然好，但成本太高。",
+     "pinyin": "Zhège bànfǎ gùrán hǎo, dàn chéngběn tài gāo.",
+     "vi": "Cách này tất nhiên tốt, nhưng chi phí quá cao."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "外卖 = đồ ăn giao tận nơi; 骑手 = người giao hàng (shipper); 奔波 = bôn ba; 隐患 = mối nguy tiềm ẩn; 牵动 = tác động, liên quan."
+ ],
+ "vocab": [
+  {
+   "hanzi": "迅猛",
+   "pinyin": "xùnměng",
+   "hanViet": "tấn mãnh",
+   "pos": "Tính từ",
+   "vi": "vũ bão, mạnh mẽ",
+   "example": {
+    "hanzi": "迅猛发展",
+    "pinyin": "xùnměng fāzhǎn",
+    "vi": "phát triển vũ bão"
+   }
+  },
+  {
+   "hanzi": "骑手",
+   "pinyin": "qíshǒu",
+   "hanViet": "kỵ thủ",
+   "pos": "Danh từ",
+   "vi": "người giao hàng",
+   "example": {
+    "hanzi": "外卖骑手",
+    "pinyin": "wàimài qíshǒu",
+    "vi": "shipper giao đồ ăn"
+   }
+  },
+  {
+   "hanzi": "奔波",
+   "pinyin": "bēnbō",
+   "hanViet": "bôn ba",
+   "pos": "Động từ",
+   "vi": "bôn ba",
+   "example": {
+    "hanzi": "四处奔波",
+    "pinyin": "sìchù bēnbō",
+    "vi": "bôn ba khắp nơi"
+   }
+  },
+  {
+   "hanzi": "保障",
+   "pinyin": "bǎozhàng",
+   "hanViet": "bảo chướng",
+   "pos": "Danh từ",
+   "vi": "bảo đảm",
+   "example": {
+    "hanzi": "社会保障",
+    "pinyin": "shèhuì bǎozhàng",
+    "vi": "an sinh xã hội"
+   }
+  },
+  {
+   "hanzi": "压缩",
+   "pinyin": "yāsuō",
+   "hanViet": "áp súc",
+   "pos": "Động từ",
+   "vi": "nén, rút ngắn",
+   "example": {
+    "hanzi": "压缩成本",
+    "pinyin": "yāsuō chéngběn",
+    "vi": "cắt giảm chi phí"
+   }
+  },
+  {
+   "hanzi": "隐患",
+   "pinyin": "yǐnhuàn",
+   "hanViet": "ẩn hoạn",
+   "pos": "Danh từ",
+   "vi": "mối nguy tiềm ẩn",
+   "example": {
+    "hanzi": "安全隐患",
+    "pinyin": "ānquán yǐnhuàn",
+    "vi": "nguy cơ an toàn"
+   }
+  },
+  {
+   "hanzi": "固然",
+   "pinyin": "gùrán",
+   "hanViet": "cố nhiên",
+   "pos": "Liên từ",
+   "vi": "tất nhiên",
+   "example": {
+    "hanzi": "固然重要",
+    "pinyin": "gùrán zhòngyào",
+    "vi": "tất nhiên quan trọng"
+   }
+  },
+  {
+   "hanzi": "牵动",
+   "pinyin": "qiāndòng",
+   "hanViet": "khiên động",
+   "pos": "Động từ",
+   "vi": "tác động, liên quan",
+   "example": {
+    "hanzi": "牵动人心",
+    "pinyin": "qiāndòng rénxīn",
+    "vi": "làm xao động lòng người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "固然 nghĩa là gì?",
+   "options": [
+    "bảo đảm",
+    "nén",
+    "tất nhiên",
+    "bôn ba"
+   ],
+   "answer": 2,
+   "explain": "固然 (gùrán): tất nhiên."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bài viết phân tích vấn đề giao đồ ăn từ bao nhiêu góc độ?",
+   "options": [
+    "Nhiều góc độ: người dùng, shipper, nền tảng, xã hội",
+    "Chỉ góc độ người tiêu dùng",
+    "Chỉ góc độ nền tảng"
+   ],
+   "answer": 0,
+   "explain": "从……角度看 / 就……而言 / 对……来说 / 放眼……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài, thuật toán gây ra vấn đề gì cho người giao hàng?",
+   "options": [
+    "Rút ngắn thời gian giao, tăng nguy cơ an toàn",
+    "Tăng lương đáng kể",
+    "Giảm số đơn hàng"
+   ],
+   "answer": 0,
+   "explain": "算法不断压缩配送时间."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "迅猛",
+     "vũ bão"
+    ],
+    [
+     "骑手",
+     "người giao hàng"
+    ],
+    [
+     "牵动",
+     "tác động"
+    ],
+    [
+     "隐患",
+     "mối nguy tiềm ẩn"
+    ]
+   ],
+   "explain": "迅猛 vũ bão · 骑手 người giao hàng · 牵动 tác động · 隐患 mối nguy tiềm ẩn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "成绩",
+   "after": "重要，但健康更重要。",
+   "options": [
+    "固然",
+    "虽说是",
+    "尽管是"
+   ],
+   "answer": 0,
+   "vi": "Thành tích tất nhiên quan trọng, nhưng sức khỏe quan trọng hơn.",
+   "explain": "固然……但……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "就价格而言",
+    "这款手机",
+    "很有",
+    "优势"
+   ],
+   "vi": "Về mặt giá cả, mẫu điện thoại này rất có lợi thế.",
+   "explain": "就……而言."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "骑手",
+   "answer": "qíshǒu",
+   "vi": "người giao hàng",
+   "explain": "骑手 đọc là qíshǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "就骑手而言，这份工作门槛低、收入灵活，却也意味着长时间奔波与缺乏保障。",
+   "pinyin": "Jiù qíshǒu ér yán, zhè fèn gōngzuò ménkǎn dī, shōurù línghuó, què yě yìwèizhe cháng shíjiān bēnbō yǔ quēfá bǎozhàng.",
+   "vi": "Đối với người giao hàng, công việc này yêu cầu thấp, thu nhập linh hoạt, nhưng cũng có nghĩa là bôn ba nhiều giờ và thiếu bảo đảm."
+  }
+ ]
+}

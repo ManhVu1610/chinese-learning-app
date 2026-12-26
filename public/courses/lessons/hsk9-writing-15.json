@@ -1,0 +1,303 @@
+{
+ "id": "hsk9-writing-15",
+ "course": "hsk9",
+ "module": "writing",
+ "number": 15,
+ "title": "Nghị luận: phản bác quan điểm phổ biến",
+ "desc": "Luyện viết bài bác luận (驳论): nêu một quan điểm phổ biến, chỉ ra chỗ sai về luận điểm, luận cứ hoặc lập luận, rồi xác lập quan điểm của mình.",
+ "grammar": "驳论",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "今天练驳论文。题目给出一个流行说法：\"读书无用，不如早点赚钱。\"你打算怎么反驳？",
+   "pinyin": "Jīntiān liàn bólùnwén. Tímù gěichū yí gè liúxíng shuōfǎ: \"Dúshū wú yòng, bùrú zǎodiǎn zhuàn qián.\" Nǐ dǎsuàn zěnme fǎnbó?",
+   "vi": "Hôm nay luyện văn bác luận. Đề đưa ra một cách nói phổ biến: \"Đọc sách vô dụng, chi bằng sớm kiếm tiền.\" Em định phản bác thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我想先承认它的部分合理性：确实有人没上大学也成功了。",
+   "pinyin": "Wǒ xiǎng xiān chéngrèn tā de bùfen hélǐxìng: quèshí yǒu rén méi shàng dàxué yě chénggōng le.",
+   "vi": "Em muốn trước hết thừa nhận phần hợp lý của nó: đúng là có người không học đại học vẫn thành công."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "好，这是让步。接下来要找到它的漏洞：是论点错了，论据不足，还是推理有问题？",
+   "pinyin": "Hǎo, zhè shì ràngbù. Jiē xiàlái yào zhǎodào tā de lòudòng: shì lùndiǎn cuò le, lùnjù bùzú, háishi tuīlǐ yǒu wèntí?",
+   "vi": "Tốt, đó là nhượng bộ. Tiếp theo phải tìm lỗ hổng của nó: luận điểm sai, luận cứ không đủ, hay suy luận có vấn đề?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我觉得是以偏概全：用少数个案推出普遍结论，而且把\"读书\"狭隘地等同于\"拿文凭\"。",
+   "pinyin": "Wǒ juéde shì yǐ piān gài quán: yòng shǎoshù gè'àn tuīchū pǔbiàn jiélùn, érqiě bǎ \"dúshū\" xiá'ài de děngtóng yú \"ná wénpíng\".",
+   "vi": "Em thấy đó là lấy bộ phận khái quát toàn thể: dùng số ít trường hợp suy ra kết luận chung, hơn nữa đánh đồng hẹp hòi \"đọc sách\" với \"lấy bằng cấp\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "非常准确！指出了偷换概念，就击中了要害。最后还要\"破中有立\"，提出你自己的观点。",
+   "pinyin": "Fēicháng zhǔnquè! Zhǐchū le tōuhuàn gàiniàn, jiù jīzhòng le yàohài. Zuìhòu hái yào \"pò zhōng yǒu lì\", tíchū nǐ zìjǐ de guāndiǎn.",
+   "vi": "Rất chính xác! Chỉ ra được đánh tráo khái niệm là đánh trúng chỗ hiểm. Cuối cùng còn phải \"trong phá có lập\", nêu quan điểm của mình."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "比如：\"读书的价值不在于一纸文凭，而在于塑造思维方式，这恰恰是赚钱也买不到的。\"",
+   "pinyin": "Bǐrú: \"Dúshū de jiàzhí bú zàiyú yì zhǐ wénpíng, ér zàiyú sùzào sīwéi fāngshì, zhè qiàqià shì zhuàn qián yě mǎi bu dào de.\"",
+   "vi": "Ví dụ: \"Giá trị của đọc sách không nằm ở một tờ bằng, mà ở việc định hình cách tư duy, đó chính là thứ kiếm tiền cũng không mua được.\""
+  }
+ ],
+ "lecture": [
+  "Cấu trúc bác luận: nêu quan điểm → nhượng bộ → tìm lỗ hổng → lập quan điểm.",
+  "Ba chỗ để bác: luận điểm, luận cứ, suy luận.",
+  "Lỗi trong \"读书无用\": 以偏概全 và 偷换概念 (đọc sách = bằng cấp).",
+  "破中有立: phá xong phải lập."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đánh đồng A với B",
+   "formula": "把A等同于B",
+   "examples": [
+    {
+     "hanzi": "不能把成功等同于赚钱。",
+     "pinyin": "Bù néng bǎ chénggōng děngtóng yú zhuàn qián.",
+     "vi": "Không thể đánh đồng thành công với kiếm tiền."
+    }
+   ]
+  },
+  {
+   "title": "Đánh trúng chỗ hiểm",
+   "formula": "击中要害",
+   "examples": [
+    {
+     "hanzi": "这篇评论击中了问题的要害。",
+     "pinyin": "Zhè piān pínglùn jīzhòng le wèntí de yàohài.",
+     "vi": "Bài bình luận này đánh trúng chỗ hiểm của vấn đề."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "驳论 = bác luận; 让步 = nhượng bộ; 狭隘 = hẹp hòi; 要害 = chỗ hiểm; 破中有立 = trong phá có lập."
+ ],
+ "vocab": [
+  {
+   "hanzi": "反驳",
+   "pinyin": "fǎnbó",
+   "hanViet": "phản bác",
+   "pos": "Động từ",
+   "vi": "phản bác",
+   "example": {
+    "hanzi": "有力地反驳",
+    "pinyin": "yǒulì de fǎnbó",
+    "vi": "phản bác mạnh mẽ"
+   }
+  },
+  {
+   "hanzi": "合理性",
+   "pinyin": "hélǐxìng",
+   "hanViet": "hợp lý tính",
+   "pos": "Danh từ",
+   "vi": "tính hợp lý",
+   "example": {
+    "hanzi": "有一定合理性",
+    "pinyin": "yǒu yídìng hélǐxìng",
+    "vi": "có tính hợp lý nhất định"
+   }
+  },
+  {
+   "hanzi": "让步",
+   "pinyin": "ràngbù",
+   "hanViet": "nhượng bộ",
+   "pos": "Động từ",
+   "vi": "nhượng bộ",
+   "example": {
+    "hanzi": "让步论证",
+    "pinyin": "ràngbù lùnzhèng",
+    "vi": "lập luận nhượng bộ"
+   }
+  },
+  {
+   "hanzi": "推理",
+   "pinyin": "tuīlǐ",
+   "hanViet": "suy lý",
+   "pos": "Động từ",
+   "vi": "suy luận",
+   "example": {
+    "hanzi": "逻辑推理",
+    "pinyin": "luóji tuīlǐ",
+    "vi": "suy luận logic"
+   }
+  },
+  {
+   "hanzi": "狭隘",
+   "pinyin": "xiá'ài",
+   "hanViet": "hiệp ải",
+   "pos": "Tính từ",
+   "vi": "hẹp hòi",
+   "example": {
+    "hanzi": "眼光狭隘",
+    "pinyin": "yǎnguāng xiá'ài",
+    "vi": "tầm nhìn hẹp"
+   }
+  },
+  {
+   "hanzi": "等同",
+   "pinyin": "děngtóng",
+   "hanViet": "đẳng đồng",
+   "pos": "Động từ",
+   "vi": "đánh đồng",
+   "example": {
+    "hanzi": "等同起来",
+    "pinyin": "děngtóng qǐlái",
+    "vi": "đánh đồng với nhau"
+   }
+  },
+  {
+   "hanzi": "文凭",
+   "pinyin": "wénpíng",
+   "hanViet": "văn bằng",
+   "pos": "Danh từ",
+   "vi": "bằng cấp",
+   "example": {
+    "hanzi": "大学文凭",
+    "pinyin": "dàxué wénpíng",
+    "vi": "bằng đại học"
+   }
+  },
+  {
+   "hanzi": "要害",
+   "pinyin": "yàohài",
+   "hanViet": "yếu hại",
+   "pos": "Danh từ",
+   "vi": "chỗ hiểm, điểm then chốt",
+   "example": {
+    "hanzi": "切中要害",
+    "pinyin": "qièzhòng yàohài",
+    "vi": "trúng điểm then chốt"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "推理 nghĩa là gì?",
+   "options": [
+    "suy luận",
+    "chỗ hiểm",
+    "bằng cấp",
+    "phản bác"
+   ],
+   "answer": 0,
+   "explain": "推理 (tuīlǐ): suy luận."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lỗi lập luận Mỹ Linh chỉ ra trong \"读书无用\" là gì?",
+   "options": [
+    "Lấy bộ phận khái quát toàn thể và đánh tráo khái niệm",
+    "Đánh vào cảm xúc",
+    "Dẫn chuyên gia sai"
+   ],
+   "answer": 0,
+   "explain": "以偏概全……把\"读书\"狭隘地等同于\"拿文凭\"."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"破中有立\" nghĩa là gì?",
+   "options": [
+    "Phản bác xong phải nêu quan điểm của mình",
+    "Chỉ phản bác",
+    "Chỉ nêu quan điểm"
+   ],
+   "answer": 0,
+   "explain": "最后还要\"破中有立\"，提出你自己的观点."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "文凭",
+     "bằng cấp"
+    ],
+    [
+     "让步",
+     "nhượng bộ"
+    ],
+    [
+     "等同",
+     "đánh đồng"
+    ],
+    [
+     "反驳",
+     "phản bác"
+    ]
+   ],
+   "explain": "文凭 bằng cấp · 让步 nhượng bộ · 等同 đánh đồng · 反驳 phản bác."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước nhượng bộ trong bài là gì?",
+   "options": [
+    "Thừa nhận có người không học đại học vẫn thành công",
+    "Phủ nhận hoàn toàn",
+    "Nêu số liệu"
+   ],
+   "answer": 0,
+   "explain": "先承认它的部分合理性."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "不能把成功",
+   "after": "于赚钱。",
+   "options": [
+    "等同",
+    "同等",
+    "相同"
+   ],
+   "answer": 0,
+   "vi": "Không thể đánh đồng thành công với kiếm tiền.",
+   "explain": "把A等同于B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这篇评论",
+    "击中了",
+    "问题的要害"
+   ],
+   "vi": "Bài bình luận này đánh trúng chỗ hiểm của vấn đề.",
+   "explain": "击中要害."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "狭隘",
+   "answer": "xiá'ài",
+   "vi": "hẹp hòi",
+   "explain": "狭隘 đọc là xiá'ài."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "反驳",
+   "answer": "fǎnbó",
+   "vi": "phản bác",
+   "explain": "反驳 đọc là fǎnbó."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-32",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 32,
+ "title": "Dịch: văn bản kinh tế thương mại",
+ "desc": "Học dịch văn bản kinh tế thương mại Việt – Trung: thuật ngữ chuẩn, số liệu, cách nói trang trọng trong hợp đồng và thông cáo kinh tế.",
+ "grammar": "经贸翻译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "经贸翻译最重要的是术语准确。比如越南语里那个对应\"金额\"的汉越词，用在进出口上，中文怎么说？",
+   "pinyin": "Jīngmào fānyì zuì zhòngyào de shì shùyǔ zhǔnquè. Bǐrú Yuènányǔ lǐ nàge duìyìng \"jīn'é\" de Hàn-Yuè cí, yòng zài jìn chūkǒu shang, Zhōngwén zěnme shuō?",
+   "vi": "Dịch kinh tế thương mại quan trọng nhất là thuật ngữ chính xác. Ví dụ \"kim ngạch xuất nhập khẩu\" tiếng Việt, tiếng Trung nói thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"进出口贸易额\"。汉越词直译的\"金额\"在这里不能直接用。",
+   "pinyin": "\"Jìn chūkǒu màoyì'é\". Hàn-Yuè cí zhíyì de \"jīn'é\" zài zhèlǐ bù néng zhíjiē yòng.",
+   "vi": "\"进出口贸易额\". Từ Hán Việt \"kim ngạch\" ứng với \"金额\" ở đây không thể dùng thẳng."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "很好，这就是汉越词的陷阱。再看数字：越南新闻里说贸易额达到一千七百一十亿美元，同比增长百分之十二点三。",
+   "pinyin": "Hěn hǎo, zhè jiù shì Hàn-Yuè cí de xiànjǐng. Zài kàn shùzì: Yuènán xīnwén lǐ shuō màoyì'é dádào yìqiān qībǎi yìshí yì měiyuán, tóngbǐ zēngzhǎng bǎi fēn zhī shí'èr diǎn sān.",
+   "vi": "Rất tốt, đây chính là bẫy từ Hán Việt. Xem tiếp con số: tin Việt Nam nói kim ngạch đạt 171 tỷ đô la Mỹ, tăng 12,3% so với cùng kỳ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我会译成：\"双边贸易额达一千七百一十亿美元，同比增长百分之十二点三。\"注意越南语的数字单位是\"十亿\"，中文要换算成\"亿\"。",
+   "pinyin": "Wǒ huì yì chéng: \"Shuāngbiān màoyì'é dá yìqiān qībǎi yìshí yì měiyuán, tóngbǐ zēngzhǎng bǎi fēn zhī shí'èr diǎn sān.\" Zhùyì Yuènányǔ de shùzì dānwèi shì \"shí yì\", Zhōngwén yào huànsuàn chéng \"yì\".",
+   "vi": "Em sẽ dịch: \"双边贸易额达一千七百一十亿美元，同比增长百分之十二点三。\" Chú ý \"tỷ\" tiếng Việt là mười \"亿\", tiếng Trung phải quy đổi sang \"亿\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "对，数字单位是经贸翻译最容易出错的地方。另外，\"同比\"是和去年同期比，\"环比\"是和上一个周期比，不能混用。",
+   "pinyin": "Duì, shùzì dānwèi shì jīngmào fānyì zuì róngyì chū cuò de dìfang. Lìngwài, \"tóngbǐ\" shì hé qùnián tóngqī bǐ, \"huánbǐ\" shì hé shàng yí gè zhōuqī bǐ, bù néng hùnyòng.",
+   "vi": "Đúng, đơn vị số là chỗ dễ sai nhất trong dịch kinh tế. Ngoài ra, \"同比\" là so với cùng kỳ năm trước, \"环比\" là so với kỳ liền trước, không được dùng lẫn."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "看来经贸翻译不仅要懂语言，还要懂一点经济常识。",
+   "pinyin": "Kànlái jīngmào fānyì bùjǐn yào dǒng yǔyán, hái yào dǒng yìdiǎn jīngjì chángshí.",
+   "vi": "Xem ra dịch kinh tế không chỉ cần hiểu ngôn ngữ, còn cần hiểu chút kiến thức kinh tế."
+  }
+ ],
+ "lecture": [
+  "Thuật ngữ chuẩn: kim ngạch xuất nhập khẩu → 进出口贸易额 (không dùng 金额).",
+  "Bẫy từ Hán Việt: cùng gốc chữ Hán nhưng cách dùng khác.",
+  "Đơn vị số: 1 tỷ = 10 亿; 171 tỷ = 1710 亿; kiểm tra kỹ khi quy đổi.",
+  "同比 = so với cùng kỳ năm trước; 环比 = so với kỳ liền trước."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So với cùng kỳ tăng",
+   "formula": "同比增长 + %",
+   "examples": [
+    {
+     "hanzi": "销售额同比增长百分之八。",
+     "pinyin": "Xiāoshòu'é tóngbǐ zēngzhǎng bǎi fēn zhī bā.",
+     "vi": "Doanh thu tăng 8% so với cùng kỳ."
+    }
+   ]
+  },
+  {
+   "title": "Quy đổi thành",
+   "formula": "把A换算成B",
+   "examples": [
+    {
+     "hanzi": "请把美元换算成人民币。",
+     "pinyin": "Qǐng bǎ měiyuán huànsuàn chéng rénmínbì.",
+     "vi": "Hãy quy đổi đô la Mỹ sang nhân dân tệ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "经贸 = kinh tế thương mại; 术语 = thuật ngữ; 贸易额 = kim ngạch; 同比 = so cùng kỳ; 环比 = so kỳ trước; 换算 = quy đổi."
+ ],
+ "vocab": [
+  {
+   "hanzi": "经贸",
+   "pinyin": "jīngmào",
+   "hanViet": "kinh mậu",
+   "pos": "Danh từ",
+   "vi": "kinh tế thương mại",
+   "example": {
+    "hanzi": "经贸合作",
+    "pinyin": "jīngmào hézuò",
+    "vi": "hợp tác kinh tế thương mại"
+   }
+  },
+  {
+   "hanzi": "术语",
+   "pinyin": "shùyǔ",
+   "hanViet": "thuật ngữ",
+   "pos": "Danh từ",
+   "vi": "thuật ngữ",
+   "example": {
+    "hanzi": "专业术语",
+    "pinyin": "zhuānyè shùyǔ",
+    "vi": "thuật ngữ chuyên ngành"
+   }
+  },
+  {
+   "hanzi": "贸易额",
+   "pinyin": "màoyì'é",
+   "hanViet": "mậu dịch ngạch",
+   "pos": "Danh từ",
+   "vi": "kim ngạch thương mại",
+   "example": {
+    "hanzi": "进出口贸易额",
+    "pinyin": "jìn chūkǒu màoyì'é",
+    "vi": "kim ngạch xuất nhập khẩu"
+   }
+  },
+  {
+   "hanzi": "陷阱",
+   "pinyin": "xiànjǐng",
+   "hanViet": "hãm tỉnh",
+   "pos": "Danh từ",
+   "vi": "cái bẫy",
+   "example": {
+    "hanzi": "落入陷阱",
+    "pinyin": "luò rù xiànjǐng",
+    "vi": "rơi vào bẫy"
+   }
+  },
+  {
+   "hanzi": "双边",
+   "pinyin": "shuāngbiān",
+   "hanViet": "song biên",
+   "pos": "Tính từ",
+   "vi": "song phương",
+   "example": {
+    "hanzi": "双边关系",
+    "pinyin": "shuāngbiān guānxì",
+    "vi": "quan hệ song phương"
+   }
+  },
+  {
+   "hanzi": "同比",
+   "pinyin": "tóngbǐ",
+   "hanViet": "đồng tỷ",
+   "pos": "Động từ",
+   "vi": "so với cùng kỳ",
+   "example": {
+    "hanzi": "同比下降",
+    "pinyin": "tóngbǐ xiàjiàng",
+    "vi": "giảm so với cùng kỳ"
+   }
+  },
+  {
+   "hanzi": "换算",
+   "pinyin": "huànsuàn",
+   "hanViet": "hoán toán",
+   "pos": "Động từ",
+   "vi": "quy đổi",
+   "example": {
+    "hanzi": "单位换算",
+    "pinyin": "dānwèi huànsuàn",
+    "vi": "quy đổi đơn vị"
+   }
+  },
+  {
+   "hanzi": "混用",
+   "pinyin": "hùnyòng",
+   "hanViet": "hỗn dụng",
+   "pos": "Động từ",
+   "vi": "dùng lẫn",
+   "example": {
+    "hanzi": "不能混用",
+    "pinyin": "bù néng hùnyòng",
+    "vi": "không được dùng lẫn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "术语 nghĩa là gì?",
+   "options": [
+    "so với cùng kỳ",
+    "kim ngạch thương mại",
+    "kinh tế thương mại",
+    "thuật ngữ"
+   ],
+   "answer": 3,
+   "explain": "术语 (shùyǔ): thuật ngữ."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Kim ngạch xuất nhập khẩu\" dịch sang tiếng Trung là gì?",
+   "options": [
+    "进出口贸易额",
+    "进出口金额",
+    "金钱出入"
+   ],
+   "answer": 0,
+   "explain": "“进出口贸易额”."
+  },
+  {
+   "type": "choice",
+   "prompt": "171 tỷ đô la Mỹ bằng bao nhiêu \"亿美元\"?",
+   "options": [
+    "1710亿",
+    "171亿",
+    "17.1亿"
+   ],
+   "answer": 0,
+   "explain": "越南语单位是十亿，要换算成“亿”."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "贸易额",
+     "kim ngạch thương mại"
+    ],
+    [
+     "混用",
+     "dùng lẫn"
+    ],
+    [
+     "经贸",
+     "kinh tế thương mại"
+    ],
+    [
+     "换算",
+     "quy đổi"
+    ]
+   ],
+   "explain": "贸易额 kim ngạch thương mại · 混用 dùng lẫn · 经贸 kinh tế thương mại · 换算 quy đổi."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"同比\" nghĩa là gì?",
+   "options": [
+    "So với cùng kỳ năm trước",
+    "So với kỳ liền trước",
+    "So với kế hoạch"
+   ],
+   "answer": 0,
+   "explain": "“同比”是和去年同期比."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "销售额",
+   "after": "增长百分之八。",
+   "options": [
+    "同比",
+    "环比",
+    "换算"
+   ],
+   "answer": 0,
+   "vi": "Doanh thu tăng 8% so với cùng kỳ.",
+   "explain": "同比增长."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "双边贸易额",
+    "同比增长",
+    "百分之十二点三"
+   ],
+   "vi": "Kim ngạch song phương tăng 12,3% so với cùng kỳ.",
+   "explain": "同比增长."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "陷阱",
+   "answer": "xiànjǐng",
+   "vi": "cái bẫy",
+   "explain": "陷阱 đọc là xiànjǐng."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "换算",
+   "answer": "huànsuàn",
+   "vi": "quy đổi",
+   "explain": "换算 đọc là huànsuàn."
+  }
+ ]
+}

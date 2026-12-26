@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-51",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 51,
+ "title": "Nhìn biểu đồ rồi nói",
+ "desc": "Dạng nhìn biểu đồ, hình ảnh rồi nói: mô tả nhanh thông tin chính, so sánh, nêu nguyên nhân khả dĩ và nhận định. Kết hợp kỹ năng mô tả số liệu với lập luận.",
+ "grammar": "看图说话",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，这是一张饼图，显示大学生课余时间的分配：刷手机百分之四十五，学习百分之二十五，运动百分之十，打工百分之十五，其他百分之五。",
+   "pinyin": "Měilíng, zhè shì yì zhāng bǐngtú, xiǎnshì dàxuéshēng kèyú shíjiān de fēnpèi: shuā shǒujī bǎi fēn zhī sìshíwǔ, xuéxí bǎi fēn zhī èrshíwǔ, yùndòng bǎi fēn zhī shí, dǎgōng bǎi fēn zhī shíwǔ, qítā bǎi fēn zhī wǔ.",
+   "vi": "Mỹ Linh, đây là biểu đồ tròn thể hiện phân bổ thời gian rảnh của sinh viên: lướt điện thoại 45%, học 25%, thể thao 10%, làm thêm 15%, khác 5%."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"这张饼图反映了大学生课余时间的分配情况。最引人注目的是，刷手机占了将近一半。\"",
+   "pinyin": "\"Zhè zhāng bǐngtú fǎnyìng le dàxuéshēng kèyú shíjiān de fēnpèi qíngkuàng. Zuì yǐnrén zhùmù de shì, shuā shǒujī zhàn le jiāngjìn yíbàn.\"",
+   "vi": "\"Biểu đồ tròn này phản ánh tình hình phân bổ thời gian rảnh của sinh viên. Đáng chú ý nhất là lướt điện thoại chiếm gần một nửa.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "好。接着比较一下。",
+   "pinyin": "Hǎo. Jiēzhe bǐjiào yíxià.",
+   "vi": "Tốt. Tiếp theo so sánh."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"相比之下，学习只占四分之一，而运动仅占百分之十，不到刷手机时间的四分之一。\"",
+   "pinyin": "\"Xiāngbǐ zhī xià, xuéxí zhǐ zhàn sì fēn zhī yī, ér yùndòng jǐn zhàn bǎi fēn zhī shí, bú dào shuā shǒujī shíjiān de sì fēn zhī yī.\"",
+   "vi": "\"So ra, học chỉ chiếm một phần tư, còn thể thao chỉ chiếm 10%, chưa đến một phần tư thời gian lướt điện thoại.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "然后分析原因，给出看法。",
+   "pinyin": "Ránhòu fēnxī yuányīn, gěichū kànfǎ.",
+   "vi": "Sau đó phân tích nguyên nhân, đưa nhận định."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"造成这种现象的原因可能有两个：一是短视频内容容易让人上瘾，二是校园缺少有吸引力的课余活动。\"",
+   "pinyin": "\"Zàochéng zhè zhǒng xiànxiàng de yuányīn kěnéng yǒu liǎng ge: yī shì duǎn shìpín nèiróng róngyì ràng rén shàngyǐn, èr shì xiàoyuán quēshǎo yǒu xīyǐnlì de kèyú huódòng.\"",
+   "vi": "\"Nguyên nhân gây ra hiện tượng này có thể có hai: một là nội dung video ngắn dễ gây nghiện, hai là trường thiếu hoạt động ngoại khóa hấp dẫn.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"因此，我建议学校多组织社团和体育活动，同学们也应该有意识地控制屏幕时间。\"",
+   "pinyin": "\"Yīncǐ, wǒ jiànyì xuéxiào duō zǔzhī shètuán hé tǐyù huódòng, tóngxuémen yě yīnggāi yǒu yìshí de kòngzhì píngmù shíjiān.\"",
+   "vi": "\"Vì vậy, tôi đề nghị nhà trường tổ chức nhiều câu lạc bộ và hoạt động thể thao, các bạn sinh viên cũng nên có ý thức kiểm soát thời gian dùng màn hình.\""
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "描述、比较、原因、建议，结构非常完整。",
+   "pinyin": "Miáoshù, bǐjiào, yuányīn, jiànyì, jiégòu fēicháng wánzhěng.",
+   "vi": "Mô tả, so sánh, nguyên nhân, đề xuất, cấu trúc rất hoàn chỉnh."
+  }
+ ],
+ "lecture": [
+  "Bốn bước: 描述 (这张图反映了……) → 比较 (最引人注目的是 / 相比之下) → 原因 (造成……的原因可能有……) → 建议 (因此，我建议……).",
+  "Từ cho biểu đồ tròn: 占 + 将近一半 / 四分之一 / 仅占 / 不到…….",
+  "Nguyên nhân dùng 可能 – không khẳng định tuyệt đối khi chỉ dựa vào biểu đồ.",
+  "Đề xuất cho nhiều bên: 学校……，同学们也应该……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đáng chú ý nhất là",
+   "formula": "最引人注目的是，+ mệnh đề",
+   "examples": [
+    {
+     "hanzi": "最引人注目的是，老年用户增长最快。",
+     "pinyin": "Zuì yǐnrén zhùmù de shì, lǎonián yònghù zēngzhǎng zuì kuài.",
+     "vi": "Đáng chú ý nhất là người dùng cao tuổi tăng nhanh nhất."
+    },
+    {
+     "hanzi": "最引人注目的是那座红色的塔。",
+     "pinyin": "Zuì yǐnrén zhùmù de shì nà zuò hóngsè de tǎ.",
+     "vi": "Nổi bật nhất là ngọn tháp màu đỏ kia."
+    }
+   ]
+  },
+  {
+   "title": "Nguyên nhân có thể có",
+   "formula": "造成 + 这种现象 + 的原因可能有 + số + 个：一是……，二是……",
+   "examples": [
+    {
+     "hanzi": "造成堵车的原因可能有三个：一是车多，二是路窄，三是管理不善。",
+     "pinyin": "Zàochéng dǔchē de yuányīn kěnéng yǒu sān ge: yī shì chē duō, èr shì lù zhǎi, sān shì guǎnlǐ búshàn.",
+     "vi": "Nguyên nhân gây tắc đường có thể có ba: một là nhiều xe, hai là đường hẹp, ba là quản lý kém."
+    },
+    {
+     "hanzi": "造成失败的原因可能有两个。",
+     "pinyin": "Zàochéng shībài de yuányīn kěnéng yǒu liǎng ge.",
+     "vi": "Nguyên nhân thất bại có thể có hai."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "饼图 = biểu đồ tròn; 课余 = ngoài giờ học; 上瘾 = nghiện; 屏幕时间 = thời gian dùng màn hình."
+ ],
+ "vocab": [
+  {
+   "hanzi": "饼图",
+   "pinyin": "bǐngtú",
+   "hanViet": "bính đồ",
+   "pos": "Danh từ",
+   "vi": "biểu đồ tròn",
+   "example": {
+    "hanzi": "画饼图",
+    "pinyin": "huà bǐngtú",
+    "vi": "vẽ biểu đồ tròn"
+   }
+  },
+  {
+   "hanzi": "课余",
+   "pinyin": "kèyú",
+   "hanViet": "khóa dư",
+   "pos": "Danh từ",
+   "vi": "ngoài giờ học",
+   "example": {
+    "hanzi": "课余时间",
+    "pinyin": "kèyú shíjiān",
+    "vi": "thời gian rảnh ngoài giờ học"
+   }
+  },
+  {
+   "hanzi": "分配",
+   "pinyin": "fēnpèi",
+   "hanViet": "phân phối",
+   "pos": "Động từ",
+   "vi": "phân bổ",
+   "example": {
+    "hanzi": "时间分配",
+    "pinyin": "shíjiān fēnpèi",
+    "vi": "phân bổ thời gian"
+   }
+  },
+  {
+   "hanzi": "引人注目",
+   "pinyin": "yǐnrén zhùmù",
+   "hanViet": "dẫn nhân chú mục",
+   "pos": "Thành ngữ",
+   "vi": "thu hút sự chú ý",
+   "example": {
+    "hanzi": "最引人注目",
+    "pinyin": "zuì yǐnrén zhùmù",
+    "vi": "nổi bật nhất"
+   }
+  },
+  {
+   "hanzi": "将近",
+   "pinyin": "jiāngjìn",
+   "hanViet": "tương cận",
+   "pos": "Phó từ",
+   "vi": "gần, xấp xỉ",
+   "example": {
+    "hanzi": "将近一半",
+    "pinyin": "jiāngjìn yíbàn",
+    "vi": "gần một nửa"
+   }
+  },
+  {
+   "hanzi": "上瘾",
+   "pinyin": "shàngyǐn",
+   "hanViet": "thượng ẩn",
+   "pos": "Động từ",
+   "vi": "nghiện",
+   "example": {
+    "hanzi": "容易上瘾",
+    "pinyin": "róngyì shàngyǐn",
+    "vi": "dễ nghiện"
+   }
+  },
+  {
+   "hanzi": "社团",
+   "pinyin": "shètuán",
+   "hanViet": "xã đoàn",
+   "pos": "Danh từ",
+   "vi": "câu lạc bộ, đoàn thể",
+   "example": {
+    "hanzi": "学生社团",
+    "pinyin": "xuésheng shètuán",
+    "vi": "câu lạc bộ sinh viên"
+   }
+  },
+  {
+   "hanzi": "屏幕",
+   "pinyin": "píngmù",
+   "hanViet": "bình mạc",
+   "pos": "Danh từ",
+   "vi": "màn hình",
+   "example": {
+    "hanzi": "屏幕时间",
+    "pinyin": "píngmù shíjiān",
+    "vi": "thời gian dùng màn hình"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Thời gian lướt điện thoại chiếm bao nhiêu?",
+   "audio": "刷手机百分之四十五。",
+   "options": [
+    "25%",
+    "45%",
+    "15%"
+   ],
+   "answer": 1,
+   "explain": "百分之四十五 = 45%."
+  },
+  {
+   "type": "choice",
+   "prompt": "课余 nghĩa là gì?",
+   "options": [
+    "biểu đồ tròn",
+    "gần",
+    "ngoài giờ học",
+    "phân bổ"
+   ],
+   "answer": 2,
+   "explain": "课余 (kèyú): ngoài giờ học."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn nêu điểm nổi bật nhất của biểu đồ, bạn nói:",
+   "options": [
+    "最引人注目的是……",
+    "这张图很漂亮。",
+    "我看不懂。"
+   ],
+   "answer": 0,
+   "explain": "最引人注目的是……."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bốn bước nói về biểu đồ là gì?",
+   "options": [
+    "Mô tả – so sánh – nguyên nhân – đề xuất",
+    "Chỉ đọc số liệu",
+    "Kể chuyện riêng"
+   ],
+   "answer": 0,
+   "explain": "描述、比较、原因、建议."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "社团",
+     "câu lạc bộ"
+    ],
+    [
+     "饼图",
+     "biểu đồ tròn"
+    ],
+    [
+     "将近",
+     "gần"
+    ],
+    [
+     "上瘾",
+     "nghiện"
+    ]
+   ],
+   "explain": "社团 câu lạc bộ · 饼图 biểu đồ tròn · 将近 gần · 上瘾 nghiện."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "造成失败的原因",
+    "可能",
+    "有",
+    "两个"
+   ],
+   "vi": "Nguyên nhân thất bại có thể có hai.",
+   "explain": "造成……的原因可能有……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "屏幕",
+   "answer": "píngmù",
+   "vi": "màn hình",
+   "explain": "屏幕 đọc là píngmù."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "美玲，这是一张饼图，显示大学生课余时间的分配：刷手机百分之四十五，学习百分之二十五，运动百分之十，打工百分之十五，其他百分之五。",
+   "pinyin": "Měilíng, zhè shì yì zhāng bǐngtú, xiǎnshì dàxuéshēng kèyú shíjiān de fēnpèi: shuā shǒujī bǎi fēn zhī sìshíwǔ, xuéxí bǎi fēn zhī èrshíwǔ, yùndòng bǎi fēn zhī shí, dǎgōng bǎi fēn zhī shíwǔ, qítā bǎi fēn zhī wǔ.",
+   "vi": "Mỹ Linh, đây là biểu đồ tròn thể hiện phân bổ thời gian rảnh của sinh viên: lướt điện thoại 45%, học 25%, thể thao 10%, làm thêm 15%, khác 5%."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"这张饼图反映了大学生课余时间的分配情况。最引人注目的是，刷手机占了将近一半。\"",
+   "pinyin": "\"Zhè zhāng bǐngtú fǎnyìng le dàxuéshēng kèyú shíjiān de fēnpèi qíngkuàng. Zuì yǐnrén zhùmù de shì, shuā shǒujī zhàn le jiāngjìn yíbàn.\"",
+   "vi": "\"Biểu đồ tròn này phản ánh tình hình phân bổ thời gian rảnh của sinh viên. Đáng chú ý nhất là lướt điện thoại chiếm gần một nửa.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"造成这种现象的原因可能有两个：一是短视频内容容易让人上瘾，二是校园缺少有吸引力的课余活动。\"",
+   "pinyin": "\"Zàochéng zhè zhǒng xiànxiàng de yuányīn kěnéng yǒu liǎng ge: yī shì duǎn shìpín nèiróng róngyì ràng rén shàngyǐn, èr shì xiàoyuán quēshǎo yǒu xīyǐnlì de kèyú huódòng.\"",
+   "vi": "\"Nguyên nhân gây ra hiện tượng này có thể có hai: một là nội dung video ngắn dễ gây nghiện, hai là trường thiếu hoạt động ngoại khóa hấp dẫn.\""
+  }
+ ]
+}

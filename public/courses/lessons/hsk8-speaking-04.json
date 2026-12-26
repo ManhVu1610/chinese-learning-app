@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-04",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 4,
+ "title": "Bình luận bài báo cáo",
+ "desc": "Cách bình luận báo cáo của người khác: ghi nhận ưu điểm, chỉ ra điểm cần bàn, đặt câu hỏi gợi mở, đưa gợi ý.",
+ "grammar": "点评",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "美玲，刚才那位研究生的报告由你来点评，你打算从哪儿说起？",
+   "pinyin": "Měilíng, gāngcái nà wèi yánjiūshēng de bàogào yóu nǐ lái diǎnpíng, nǐ dǎsuàn cóng nǎr shuō qǐ?",
+   "vi": "Mỹ Linh, báo cáo của cậu nghiên cứu sinh vừa rồi do cậu bình luận, cậu định bắt đầu từ đâu?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先肯定优点：“这份报告选题新颖，数据翔实，结构也很清晰。”",
+   "pinyin": "Xiān kěndìng yōudiǎn: \"Zhè fèn bàogào xuǎntí xīnyǐng, shùjù xiángshí, jiégòu yě hěn qīngxī.\"",
+   "vi": "Trước tiên ghi nhận ưu điểm: \"Báo cáo này chọn đề tài mới mẻ, số liệu chi tiết, kết cấu cũng rất rõ ràng.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "然后呢？总不能只说好话吧。",
+   "pinyin": "Ránhòu ne? Zǒng bù néng zhǐ shuō hǎohuà ba.",
+   "vi": "Sau đó thì sao? Đâu thể chỉ nói lời hay."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "当然。“不过，有几点值得商榷：样本只有五十人，结论是否具有普遍性？”",
+   "pinyin": "Dāngrán. \"Búguò, yǒu jǐ diǎn zhídé shāngquè: yàngběn zhǐ yǒu wǔshí rén, jiélùn shìfǒu jùyǒu pǔbiànxìng?\"",
+   "vi": "Tất nhiên. \"Tuy nhiên, có vài điểm cần bàn thêm: mẫu chỉ có 50 người, kết luận liệu có tính phổ quát không?\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "用“值得商榷”比直接说“有问题”客气多了。",
+   "pinyin": "Yòng \"zhídé shāngquè\" bǐ zhíjiē shuō \"yǒu wèntí\" kèqi duō le.",
+   "vi": "Dùng \"值得商榷\" lịch sự hơn nhiều so với nói thẳng \"có vấn đề\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "最后给建议：“如果能扩大样本，并补充访谈材料，相信研究会更有说服力。”",
+   "pinyin": "Zuìhòu gěi jiànyì: \"Rúguǒ néng kuòdà yàngběn, bìng bǔchōng fǎngtán cáiliào, xiāngxìn yánjiū huì gèng yǒu shuōfúlì.\"",
+   "vi": "Cuối cùng đưa gợi ý: \"Nếu có thể mở rộng mẫu và bổ sung tư liệu phỏng vấn, tin rằng nghiên cứu sẽ thuyết phục hơn.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "先扬后抑，再给出路，这样对方容易接受。",
+   "pinyin": "Xiān yáng hòu yì, zài gěi chūlù, zhèyàng duìfāng róngyì jiēshòu.",
+   "vi": "Khen trước chê sau, rồi đưa hướng đi, như vậy đối phương dễ tiếp nhận."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对，点评的目的不是挑毛病，而是帮助对方进步。",
+   "pinyin": "Duì, diǎnpíng de mùdì bú shì tiāo máobìng, ér shì bāngzhù duìfāng jìnbù.",
+   "vi": "Đúng, mục đích bình luận không phải bắt lỗi, mà là giúp đối phương tiến bộ."
+  }
+ ],
+ "lecture": [
+  "Ghi nhận: 选题新颖 (đề tài mới), 数据翔实 (số liệu chi tiết), 结构清晰, 论证严密.",
+  "Nêu điểm cần bàn: 有几点值得商榷 / 是否…… / 我有一点疑问.",
+  "Gợi ý: 如果能……，相信……会更…… / 建议进一步…….",
+  "Nguyên tắc: 先扬后抑 (khen trước chê sau), 不是挑毛病，而是……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đáng bàn thêm",
+   "formula": "……值得商榷",
+   "examples": [
+    {
+     "hanzi": "这个结论还值得商榷。",
+     "pinyin": "Zhège jiélùn hái zhídé shāngquè.",
+     "vi": "Kết luận này còn đáng bàn thêm."
+    },
+    {
+     "hanzi": "他的部分观点值得商榷。",
+     "pinyin": "Tā de bùfen guāndiǎn zhídé shāngquè.",
+     "vi": "Một số quan điểm của anh ấy đáng bàn thêm."
+    }
+   ]
+  },
+  {
+   "title": "Nếu có thể…, tin rằng…",
+   "formula": "如果能……，相信……会……",
+   "examples": [
+    {
+     "hanzi": "如果能多加练习，相信你会进步得更快。",
+     "pinyin": "Rúguǒ néng duō jiā liànxí, xiāngxìn nǐ huì jìnbù de gèng kuài.",
+     "vi": "Nếu có thể luyện tập thêm, tin rằng bạn sẽ tiến bộ nhanh hơn."
+    },
+    {
+     "hanzi": "如果能得到支持，相信项目会顺利完成。",
+     "pinyin": "Rúguǒ néng dédào zhīchí, xiāngxìn xiàngmù huì shùnlì wánchéng.",
+     "vi": "Nếu được hỗ trợ, tin rằng dự án sẽ hoàn thành suôn sẻ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "点评 = bình luận, nhận xét; 商榷 = bàn bạc thêm; 翔实 = chi tiết đầy đủ; 先扬后抑 = khen trước chê sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "点评",
+   "pinyin": "diǎnpíng",
+   "hanViet": "điểm bình",
+   "pos": "Động từ",
+   "vi": "nhận xét, bình luận",
+   "example": {
+    "hanzi": "专家点评",
+    "pinyin": "zhuānjiā diǎnpíng",
+    "vi": "chuyên gia nhận xét"
+   }
+  },
+  {
+   "hanzi": "新颖",
+   "pinyin": "xīnyǐng",
+   "hanViet": "tân dĩnh",
+   "pos": "Tính từ",
+   "vi": "mới mẻ",
+   "example": {
+    "hanzi": "构思新颖",
+    "pinyin": "gòusī xīnyǐng",
+    "vi": "ý tưởng mới mẻ"
+   }
+  },
+  {
+   "hanzi": "翔实",
+   "pinyin": "xiángshí",
+   "hanViet": "tường thực",
+   "pos": "Tính từ",
+   "vi": "chi tiết xác thực",
+   "example": {
+    "hanzi": "资料翔实",
+    "pinyin": "zīliào xiángshí",
+    "vi": "tư liệu chi tiết"
+   }
+  },
+  {
+   "hanzi": "商榷",
+   "pinyin": "shāngquè",
+   "hanViet": "thương xác",
+   "pos": "Động từ",
+   "vi": "bàn bạc, trao đổi thêm",
+   "example": {
+    "hanzi": "值得商榷",
+    "pinyin": "zhídé shāngquè",
+    "vi": "đáng bàn thêm"
+   }
+  },
+  {
+   "hanzi": "样本",
+   "pinyin": "yàngběn",
+   "hanViet": "dạng bản",
+   "pos": "Danh từ",
+   "vi": "mẫu (nghiên cứu)",
+   "example": {
+    "hanzi": "样本数量",
+    "pinyin": "yàngběn shùliàng",
+    "vi": "số lượng mẫu"
+   }
+  },
+  {
+   "hanzi": "普遍性",
+   "pinyin": "pǔbiànxìng",
+   "hanViet": "phổ biến tính",
+   "pos": "Danh từ",
+   "vi": "tính phổ quát",
+   "example": {
+    "hanzi": "具有普遍性",
+    "pinyin": "jùyǒu pǔbiànxìng",
+    "vi": "có tính phổ quát"
+   }
+  },
+  {
+   "hanzi": "说服力",
+   "pinyin": "shuōfúlì",
+   "hanViet": "thuyết phục lực",
+   "pos": "Danh từ",
+   "vi": "sức thuyết phục",
+   "example": {
+    "hanzi": "很有说服力",
+    "pinyin": "hěn yǒu shuōfúlì",
+    "vi": "rất thuyết phục"
+   }
+  },
+  {
+   "hanzi": "挑毛病",
+   "pinyin": "tiāo máobìng",
+   "hanViet": "khiêu mao bệnh",
+   "pos": "Cụm động từ",
+   "vi": "bắt lỗi, soi mói",
+   "example": {
+    "hanzi": "爱挑毛病",
+    "pinyin": "ài tiāo máobìng",
+    "vi": "hay bắt lỗi"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Mỹ Linh chỉ ra vấn đề gì trong báo cáo?",
+   "audio": "不过，有几点值得商榷：样本只有五十人，结论是否具有普遍性？",
+   "options": [
+    "Mẫu quá nhỏ",
+    "Đề tài quá cũ",
+    "Kết cấu lộn xộn"
+   ],
+   "answer": 0,
+   "explain": "样本只有五十人."
+  },
+  {
+   "type": "choice",
+   "prompt": "说服力 nghĩa là gì?",
+   "options": [
+    "bàn bạc",
+    "mẫu (nghiên cứu)",
+    "sức thuyết phục",
+    "chi tiết xác thực"
+   ],
+   "answer": 2,
+   "explain": "说服力 (shuōfúlì): sức thuyết phục."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn chỉ ra điểm yếu một cách lịch sự, bạn nói:",
+   "options": [
+    "这一点值得商榷。",
+    "这完全是错的。",
+    "你根本不懂。"
+   ],
+   "answer": 0,
+   "explain": "值得商榷 lịch sự hơn 有问题."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo Mỹ Linh, mục đích của việc bình luận là gì?",
+   "options": [
+    "Giúp đối phương tiến bộ",
+    "Bắt lỗi đối phương",
+    "Thể hiện bản thân"
+   ],
+   "answer": 0,
+   "explain": "不是挑毛病，而是帮助对方进步."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "点评",
+     "nhận xét"
+    ],
+    [
+     "新颖",
+     "mới mẻ"
+    ],
+    [
+     "挑毛病",
+     "bắt lỗi"
+    ],
+    [
+     "普遍性",
+     "tính phổ quát"
+    ]
+   ],
+   "explain": "点评 nhận xét · 新颖 mới mẻ · 挑毛病 bắt lỗi · 普遍性 tính phổ quát."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "如果能多加练习",
+    "相信你",
+    "会进步得更快"
+   ],
+   "vi": "Nếu có thể luyện tập thêm, tin rằng bạn sẽ tiến bộ nhanh hơn.",
+   "explain": "如果能……相信……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "新颖",
+   "answer": "xīnyǐng",
+   "vi": "mới mẻ",
+   "explain": "新颖 đọc là xīnyǐng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "先肯定优点：“这份报告选题新颖，数据翔实，结构也很清晰。”",
+   "pinyin": "Xiān kěndìng yōudiǎn: \"Zhè fèn bàogào xuǎntí xīnyǐng, shùjù xiángshí, jiégòu yě hěn qīngxī.\"",
+   "vi": "Trước tiên ghi nhận ưu điểm: \"Báo cáo này chọn đề tài mới mẻ, số liệu chi tiết, kết cấu cũng rất rõ ràng.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "当然。“不过，有几点值得商榷：样本只有五十人，结论是否具有普遍性？”",
+   "pinyin": "Dāngrán. \"Búguò, yǒu jǐ diǎn zhídé shāngquè: yàngběn zhǐ yǒu wǔshí rén, jiélùn shìfǒu jùyǒu pǔbiànxìng?\"",
+   "vi": "Tất nhiên. \"Tuy nhiên, có vài điểm cần bàn thêm: mẫu chỉ có 50 người, kết luận liệu có tính phổ quát không?\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "最后给建议：“如果能扩大样本，并补充访谈材料，相信研究会更有说服力。”",
+   "pinyin": "Zuìhòu gěi jiànyì: \"Rúguǒ néng kuòdà yàngběn, bìng bǔchōng fǎngtán cáiliào, xiāngxìn yánjiū huì gèng yǒu shuōfúlì.\"",
+   "vi": "Cuối cùng đưa gợi ý: \"Nếu có thể mở rộng mẫu và bổ sung tư liệu phỏng vấn, tin rằng nghiên cứu sẽ thuyết phục hơn.\""
+  }
+ ]
+}

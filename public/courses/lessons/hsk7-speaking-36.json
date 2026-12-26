@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-36",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 36,
+ "title": "Phiên dịch: tin tức",
+ "desc": "Dịch bản tin từ tiếng Trung sang tiếng Việt: nắm cấu trúc bản tin (ai – làm gì – khi nào – ở đâu – kết quả), xử lý câu dài, định ngữ dài và thuật ngữ chính trị kinh tế.",
+ "grammar": "新闻口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，新闻句子一般很长，你听这句：\"由中越两国企业共同投资建设的海防工业园区昨天正式投入使用。\"",
+   "pinyin": "Měilíng, xīnwén jùzi yìbān hěn cháng, nǐ tīng zhè jù: \"Yóu Zhōng Yuè liǎng guó qǐyè gòngtóng tóuzī jiànshè de Hǎifáng gōngyè yuánqū zuótiān zhèngshì tóurù shǐyòng.\"",
+   "vi": "Mỹ Linh, câu tin tức thường rất dài, cậu nghe câu này: \"Khu công nghiệp Hải Phòng do doanh nghiệp hai nước Trung – Việt cùng đầu tư xây dựng đã chính thức đi vào hoạt động hôm qua.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "中文的定语放在名词前面，越南语放在后面。我会先说主干：\"Khu công nghiệp Hải Phòng đã chính thức đi vào hoạt động hôm qua\"，再补充定语。",
+   "pinyin": "Zhōngwén de dìngyǔ fàng zài míngcí qiánmian, Yuènányǔ fàng zài hòumian. Wǒ huì xiān shuō zhǔgàn, zài bǔchōng dìngyǔ.",
+   "vi": "Định ngữ tiếng Trung đặt trước danh từ, tiếng Việt đặt sau. Mình sẽ nói phần chính trước: \"Khu công nghiệp Hải Phòng đã chính thức đi vào hoạt động hôm qua\", rồi bổ sung định ngữ."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "对，这叫\"顺句驱动\"加调整语序。下一句：\"园区预计每年可创造产值三十亿美元，提供就业岗位约一万五千个。\"",
+   "pinyin": "Duì, zhè jiào \"shùn jù qūdòng\" jiā tiáozhěng yǔxù. Xià yí jù: \"Yuánqū yùjì měi nián kě chuàngzào chǎnzhí sānshí yì měiyuán, tígōng jiùyè gǎngwèi yuē yí wàn wǔqiān ge.\"",
+   "vi": "Đúng, đây gọi là \"dịch theo trình tự câu\" kết hợp điều chỉnh trật tự từ. Câu tiếp: \"Khu công nghiệp dự kiến mỗi năm tạo giá trị sản lượng 3 tỉ USD, cung cấp khoảng 15.000 việc làm.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"三十亿\"是三 tỉ，\"一万五千\"是mười lăm nghìn。数字我已经记在笔记上了。",
+   "pinyin": "\"Sānshí yì\" shì ba tỉ, \"yí wàn wǔqiān\" shì mười lăm nghìn. Shùzì wǒ yǐjīng jì zài bǐjì shang le.",
+   "vi": "\"三十亿\" là 3 tỉ, \"一万五千\" là mười lăm nghìn. Con số mình đã ghi vào giấy rồi."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "很好。新闻里常有\"双方一致认为\"、\"进一步深化合作\"这样的套话，要积累固定译法。",
+   "pinyin": "Hěn hǎo. Xīnwén li cháng yǒu \"shuāngfāng yízhì rènwéi\", \"jìnyíbù shēnhuà hézuò\" zhèyàng de tàohuà, yào jīlěi gùdìng yìfǎ.",
+   "vi": "Rất tốt. Tin tức thường có những câu khuôn mẫu như \"hai bên nhất trí cho rằng\", \"làm sâu sắc thêm hợp tác\", phải tích lũy cách dịch cố định."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"进一步深化合作\"越南语一般说\"tiếp tục làm sâu sắc hơn nữa hợp tác\"。",
+   "pinyin": "\"Jìnyíbù shēnhuà hézuò\" Yuènányǔ yìbān shuō \"tiếp tục làm sâu sắc hơn nữa hợp tác\".",
+   "vi": "\"进一步深化合作\" tiếng Việt thường nói \"tiếp tục làm sâu sắc hơn nữa hợp tác\"."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "没错。听新闻时先抓五个要素：谁、什么时候、在哪儿、做了什么、结果如何。",
+   "pinyin": "Méi cuò. Tīng xīnwén shí xiān zhuā wǔ ge yàosù: shéi, shénme shíhou, zài nǎr, zuò le shénme, jiéguǒ rúhé.",
+   "vi": "Không sai. Nghe tin tức trước hết nắm năm yếu tố: ai, khi nào, ở đâu, làm gì, kết quả ra sao."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "抓住这五点，句子再长也不怕了。",
+   "pinyin": "Zhuāzhù zhè wǔ diǎn, jùzi zài cháng yě bú pà le.",
+   "vi": "Nắm được năm điểm này thì câu dài mấy cũng không sợ."
+  }
+ ],
+ "lecture": [
+  "Định ngữ dài: tiếng Trung đặt trước danh từ, tiếng Việt đặt sau → nói phần chính (主干) trước, bổ sung định ngữ sau.",
+  "顺句驱动: dịch theo trình tự nghe được, điều chỉnh nhỏ trật tự từ để tự nhiên.",
+  "Con số lớn: 亿 = 100 triệu (三十亿 = 3 tỉ), 万 = 10 nghìn (一万五千 = 15 nghìn).",
+  "Câu khuôn mẫu: 双方一致认为 (hai bên nhất trí cho rằng), 进一步深化合作, 正式投入使用 (chính thức đi vào hoạt động)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Do… (cùng) làm",
+   "formula": "由 + chủ thể + 共同 + V + 的 + N",
+   "examples": [
+    {
+     "hanzi": "由两所大学共同举办的论坛今天开幕。",
+     "pinyin": "Yóu liǎng suǒ dàxué gòngtóng jǔbàn de lùntán jīntiān kāimù.",
+     "vi": "Diễn đàn do hai trường đại học cùng tổ chức khai mạc hôm nay."
+    },
+    {
+     "hanzi": "由政府投资建设的医院明年完工。",
+     "pinyin": "Yóu zhèngfǔ tóuzī jiànshè de yīyuàn míngnián wángōng.",
+     "vi": "Bệnh viện do chính phủ đầu tư xây dựng sẽ hoàn thành năm sau."
+    }
+   ]
+  },
+  {
+   "title": "Dù… mấy cũng",
+   "formula": "A + 再 + Adj，也 + 不 + V",
+   "examples": [
+    {
+     "hanzi": "题目再难，也不要放弃。",
+     "pinyin": "Tímù zài nán, yě búyào fàngqì.",
+     "vi": "Đề khó mấy cũng đừng bỏ cuộc."
+    },
+    {
+     "hanzi": "路再远，我们也要去。",
+     "pinyin": "Lù zài yuǎn, wǒmen yě yào qù.",
+     "vi": "Đường xa mấy chúng tôi cũng phải đi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "工业园区 = khu công nghiệp; 产值 = giá trị sản lượng; 岗位 = vị trí việc làm; 套话 = câu khuôn mẫu."
+ ],
+ "vocab": [
+  {
+   "hanzi": "投入使用",
+   "pinyin": "tóurù shǐyòng",
+   "hanViet": "đầu nhập sử dụng",
+   "pos": "Cụm từ",
+   "vi": "đưa vào sử dụng",
+   "example": {
+    "hanzi": "正式投入使用",
+    "pinyin": "zhèngshì tóurù shǐyòng",
+    "vi": "chính thức đi vào hoạt động"
+   }
+  },
+  {
+   "hanzi": "园区",
+   "pinyin": "yuánqū",
+   "hanViet": "viên khu",
+   "pos": "Danh từ",
+   "vi": "khu (công nghiệp, công nghệ)",
+   "example": {
+    "hanzi": "工业园区",
+    "pinyin": "gōngyè yuánqū",
+    "vi": "khu công nghiệp"
+   }
+  },
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "长定语",
+    "pinyin": "cháng dìngyǔ",
+    "vi": "định ngữ dài"
+   }
+  },
+  {
+   "hanzi": "主干",
+   "pinyin": "zhǔgàn",
+   "hanViet": "chủ cán",
+   "pos": "Danh từ",
+   "vi": "thành phần chính",
+   "example": {
+    "hanzi": "句子主干",
+    "pinyin": "jùzi zhǔgàn",
+    "vi": "phần chính của câu"
+   }
+  },
+  {
+   "hanzi": "产值",
+   "pinyin": "chǎnzhí",
+   "hanViet": "sản trị",
+   "pos": "Danh từ",
+   "vi": "giá trị sản lượng",
+   "example": {
+    "hanzi": "年产值",
+    "pinyin": "nián chǎnzhí",
+    "vi": "giá trị sản lượng năm"
+   }
+  },
+  {
+   "hanzi": "岗位",
+   "pinyin": "gǎngwèi",
+   "hanViet": "cương vị",
+   "pos": "Danh từ",
+   "vi": "vị trí việc làm",
+   "example": {
+    "hanzi": "就业岗位",
+    "pinyin": "jiùyè gǎngwèi",
+    "vi": "chỗ làm việc"
+   }
+  },
+  {
+   "hanzi": "深化",
+   "pinyin": "shēnhuà",
+   "hanViet": "thâm hóa",
+   "pos": "Động từ",
+   "vi": "làm sâu sắc",
+   "example": {
+    "hanzi": "深化合作",
+    "pinyin": "shēnhuà hézuò",
+    "vi": "làm sâu sắc hợp tác"
+   }
+  },
+  {
+   "hanzi": "要素",
+   "pinyin": "yàosù",
+   "hanViet": "yếu tố",
+   "pos": "Danh từ",
+   "vi": "yếu tố",
+   "example": {
+    "hanzi": "五个要素",
+    "pinyin": "wǔ ge yàosù",
+    "vi": "năm yếu tố"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Khu công nghiệp cung cấp khoảng bao nhiêu việc làm?",
+   "audio": "提供就业岗位约一万五千个。",
+   "options": [
+    "1.500",
+    "15.000",
+    "150.000"
+   ],
+   "answer": 1,
+   "explain": "一万五千 = 15.000."
+  },
+  {
+   "type": "choice",
+   "prompt": "园区 nghĩa là gì?",
+   "options": [
+    "giá trị sản lượng",
+    "vị trí việc làm",
+    "khu (công nghiệp",
+    "làm sâu sắc"
+   ],
+   "answer": 2,
+   "explain": "园区 (yuánqū): khu (công nghiệp, công nghệ)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Gặp câu có định ngữ rất dài trước danh từ, khi dịch sang tiếng Việt nên:",
+   "options": [
+    "Nói phần chính trước rồi bổ sung định ngữ",
+    "Giữ nguyên trật tự tiếng Trung",
+    "Bỏ định ngữ"
+   ],
+   "answer": 0,
+   "explain": "先说主干，再补充定语."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"三十亿美元\" là bao nhiêu?",
+   "options": [
+    "3 tỉ USD",
+    "30 triệu USD",
+    "300 triệu USD"
+   ],
+   "answer": 0,
+   "explain": "亿 = 100 triệu, 三十亿 = 3 tỉ."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "要素",
+     "yếu tố"
+    ],
+    [
+     "投入使用",
+     "đưa vào sử dụng"
+    ],
+    [
+     "园区",
+     "khu (công nghiệp"
+    ],
+    [
+     "深化",
+     "làm sâu sắc"
+    ]
+   ],
+   "explain": "要素 yếu tố · 投入使用 đưa vào sử dụng · 园区 khu (công nghiệp · 深化 làm sâu sắc."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "题目",
+    "再难",
+    "也不要",
+    "放弃"
+   ],
+   "vi": "Đề khó mấy cũng đừng bỏ cuộc.",
+   "explain": "再……也……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "深化",
+   "answer": "shēnhuà",
+   "vi": "làm sâu sắc",
+   "explain": "深化 đọc là shēnhuà."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "中文的定语放在名词前面，越南语放在后面。我会先说主干：\"Khu công nghiệp Hải Phòng đã chính thức đi vào hoạt động hôm qua\"，再补充定语。",
+   "pinyin": "Zhōngwén de dìngyǔ fàng zài míngcí qiánmian, Yuènányǔ fàng zài hòumian. Wǒ huì xiān shuō zhǔgàn, zài bǔchōng dìngyǔ.",
+   "vi": "Định ngữ tiếng Trung đặt trước danh từ, tiếng Việt đặt sau. Mình sẽ nói phần chính trước: \"Khu công nghiệp Hải Phòng đã chính thức đi vào hoạt động hôm qua\", rồi bổ sung định ngữ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "对，这叫\"顺句驱动\"加调整语序。下一句：\"园区预计每年可创造产值三十亿美元，提供就业岗位约一万五千个。\"",
+   "pinyin": "Duì, zhè jiào \"shùn jù qūdòng\" jiā tiáozhěng yǔxù. Xià yí jù: \"Yuánqū yùjì měi nián kě chuàngzào chǎnzhí sānshí yì měiyuán, tígōng jiùyè gǎngwèi yuē yí wàn wǔqiān ge.\"",
+   "vi": "Đúng, đây gọi là \"dịch theo trình tự câu\" kết hợp điều chỉnh trật tự từ. Câu tiếp: \"Khu công nghiệp dự kiến mỗi năm tạo giá trị sản lượng 3 tỉ USD, cung cấp khoảng 15.000 việc làm.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"进一步深化合作\"越南语一般说\"tiếp tục làm sâu sắc hơn nữa hợp tác\"。",
+   "pinyin": "\"Jìnyíbù shēnhuà hézuò\" Yuènányǔ yìbān shuō \"tiếp tục làm sâu sắc hơn nữa hợp tác\".",
+   "vi": "\"进一步深化合作\" tiếng Việt thường nói \"tiếp tục làm sâu sắc hơn nữa hợp tác\"."
+  }
+ ]
+}

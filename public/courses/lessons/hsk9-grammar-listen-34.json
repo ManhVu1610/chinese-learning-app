@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-34",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 34,
+ "title": "Câu vị ngữ chủ vị",
+ "desc": "Câu vị ngữ chủ vị: vị ngữ là một cụm chủ–vị nhỏ, mô tả chủ ngữ lớn: 他个子很高, 这座城市气候宜人, 这件事我们已经讨论过了.",
+ "grammar": "主谓谓语句",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cf",
+   "hanzi": "苏雯，你去过大理吗？那里怎么样？",
+   "pinyin": "Sū Wén, nǐ qù guo Dàlǐ ma? Nàlǐ zěnmeyàng?",
+   "vi": "Tô Văn, cậu đến Đại Lý chưa? Ở đó thế nào?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "去过两次。大理气候宜人，四季如春。",
+   "pinyin": "Qù guo liǎng cì. Dàlǐ qìhòu yírén, sìjì rú chūn.",
+   "vi": "Đến hai lần rồi. Đại Lý khí hậu dễ chịu, bốn mùa như xuân."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "当地人性格怎么样？",
+   "pinyin": "Dāngdì rén xìnggé zěnmeyàng?",
+   "vi": "Người địa phương tính cách thế nào?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "白族人热情好客，我住的那家民宿老板娘心地特别善良。",
+   "pinyin": "Báizú rén rèqíng hàokè, wǒ zhù de nà jiā mínsù lǎobǎnniáng xīndì tèbié shànliáng.",
+   "vi": "Người Bạch nhiệt tình hiếu khách, bà chủ homestay mình ở tâm địa đặc biệt hiền lành."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "听起来很不错。交通方便吗？",
+   "pinyin": "Tīng qǐlái hěn búcuò. Jiāotōng fāngbiàn ma?",
+   "vi": "Nghe hay đấy. Giao thông có tiện không?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "古城面积不大，景点大多步行就能到。",
+   "pinyin": "Gǔchéng miànjī bú dà, jǐngdiǎn dàduō bùxíng jiù néng dào.",
+   "vi": "Cố thành diện tích không lớn, các điểm tham quan phần lớn đi bộ là tới."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "那里的菜你吃得惯吗？",
+   "pinyin": "Nàlǐ de cài nǐ chī de guàn ma?",
+   "vi": "Món ăn ở đó cậu ăn có quen không?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "大理的菜我都很喜欢，尤其是乳扇，味道独特。",
+   "pinyin": "Dàlǐ de cài wǒ dōu hěn xǐhuan, yóuqí shì rǔshàn, wèidao dútè.",
+   "vi": "Món ăn Đại Lý mình đều rất thích, nhất là nhũ phiến (phô mai sữa), hương vị độc đáo."
+  }
+ ],
+ "lecture": [
+  "Cấu trúc: Chủ ngữ lớn + [Chủ ngữ nhỏ + Vị ngữ nhỏ] — 大理 / 气候宜人.",
+  "Chủ ngữ nhỏ thường là bộ phận/thuộc tính của chủ ngữ lớn: 他身体很好, 这本书内容丰富.",
+  "Dạng khác: tân ngữ đưa lên đầu làm chủ đề — 这件事我已经知道了, 大理的菜我都很喜欢.",
+  "Rất hay gặp trong miêu tả người, nơi chốn trong bài nghe."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Miêu tả thuộc tính",
+   "formula": "Chủ ngữ lớn + chủ ngữ nhỏ + tính từ",
+   "examples": [
+    {
+     "hanzi": "这家餐厅环境优雅，价格合理。",
+     "pinyin": "Zhè jiā cāntīng huánjìng yōuyǎ, jiàgé hélǐ.",
+     "vi": "Nhà hàng này không gian thanh lịch, giá cả hợp lý."
+    },
+    {
+     "hanzi": "老张工作认真，为人正直。",
+     "pinyin": "Lǎo Zhāng gōngzuò rènzhēn, wéirén zhèngzhí.",
+     "vi": "Ông Trương làm việc nghiêm túc, làm người chính trực."
+    }
+   ]
+  },
+  {
+   "title": "Đưa chủ đề lên đầu",
+   "formula": "Tân ngữ (chủ đề) + chủ ngữ + động từ",
+   "examples": [
+    {
+     "hanzi": "这个问题我们下次再讨论。",
+     "pinyin": "Zhège wèntí wǒmen xià cì zài tǎolùn.",
+     "vi": "Vấn đề này chúng ta lần sau bàn tiếp."
+    },
+    {
+     "hanzi": "那本书我已经看完了。",
+     "pinyin": "Nà běn shū wǒ yǐjīng kàn wán le.",
+     "vi": "Cuốn sách đó tôi đọc xong rồi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "宜人 = dễ chịu; 好客 = hiếu khách; 乳扇 = nhũ phiến, món phô mai sữa của người Bạch."
+ ],
+ "vocab": [
+  {
+   "hanzi": "宜人",
+   "pinyin": "yírén",
+   "hanViet": "nghi nhân",
+   "pos": "Tính từ",
+   "vi": "dễ chịu",
+   "example": {
+    "hanzi": "景色宜人",
+    "pinyin": "jǐngsè yírén",
+    "vi": "phong cảnh dễ chịu"
+   }
+  },
+  {
+   "hanzi": "四季如春",
+   "pinyin": "sìjì rú chūn",
+   "hanViet": "tứ quý như xuân",
+   "pos": "Thành ngữ",
+   "vi": "bốn mùa như xuân",
+   "example": {
+    "hanzi": "昆明四季如春",
+    "pinyin": "Kūnmíng sìjì rú chūn",
+    "vi": "Côn Minh bốn mùa như xuân"
+   }
+  },
+  {
+   "hanzi": "好客",
+   "pinyin": "hàokè",
+   "hanViet": "hiếu khách",
+   "pos": "Tính từ",
+   "vi": "hiếu khách",
+   "example": {
+    "hanzi": "热情好客",
+    "pinyin": "rèqíng hàokè",
+    "vi": "nhiệt tình hiếu khách"
+   }
+  },
+  {
+   "hanzi": "心地",
+   "pinyin": "xīndì",
+   "hanViet": "tâm địa",
+   "pos": "Danh từ",
+   "vi": "tấm lòng, tâm địa",
+   "example": {
+    "hanzi": "心地善良",
+    "pinyin": "xīndì shànliáng",
+    "vi": "tấm lòng lương thiện"
+   }
+  },
+  {
+   "hanzi": "善良",
+   "pinyin": "shànliáng",
+   "hanViet": "thiện lương",
+   "pos": "Tính từ",
+   "vi": "hiền lành, tốt bụng",
+   "example": {
+    "hanzi": "善良的人",
+    "pinyin": "shànliáng de rén",
+    "vi": "người tốt bụng"
+   }
+  },
+  {
+   "hanzi": "面积",
+   "pinyin": "miànjī",
+   "hanViet": "diện tích",
+   "pos": "Danh từ",
+   "vi": "diện tích",
+   "example": {
+    "hanzi": "占地面积",
+    "pinyin": "zhàndì miànjī",
+    "vi": "diện tích chiếm đất"
+   }
+  },
+  {
+   "hanzi": "景点",
+   "pinyin": "jǐngdiǎn",
+   "hanViet": "cảnh điểm",
+   "pos": "Danh từ",
+   "vi": "điểm tham quan",
+   "example": {
+    "hanzi": "旅游景点",
+    "pinyin": "lǚyóu jǐngdiǎn",
+    "vi": "điểm du lịch"
+   }
+  },
+  {
+   "hanzi": "独特",
+   "pinyin": "dútè",
+   "hanViet": "độc đặc",
+   "pos": "Tính từ",
+   "vi": "độc đáo",
+   "example": {
+    "hanzi": "风格独特",
+    "pinyin": "fēnggé dútè",
+    "vi": "phong cách độc đáo"
+   }
+  },
+  {
+   "hanzi": "正直",
+   "pinyin": "zhèngzhí",
+   "hanViet": "chính trực",
+   "pos": "Tính từ",
+   "vi": "chính trực",
+   "example": {
+    "hanzi": "为人正直",
+    "pinyin": "wéirén zhèngzhí",
+    "vi": "làm người chính trực"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Khí hậu Đại Lý thế nào?",
+   "audio": "去过两次。大理气候宜人，四季如春。",
+   "options": [
+    "Dễ chịu, bốn mùa như xuân",
+    "Nóng quanh năm",
+    "Lạnh và khô"
+   ],
+   "answer": 0,
+   "explain": "气候宜人，四季如春."
+  },
+  {
+   "type": "choice",
+   "prompt": "面积 nghĩa là gì?",
+   "options": [
+    "độc đáo",
+    "hiếu khách",
+    "diện tích",
+    "hiền lành"
+   ],
+   "answer": 2,
+   "explain": "面积 (miànjī): diện tích."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这家餐厅环境",
+   "after": "，价格合理。",
+   "options": [
+    "优雅",
+    "遭到",
+    "均"
+   ],
+   "answer": 0,
+   "vi": "Nhà hàng này không gian thanh lịch, giá cả hợp lý.",
+   "explain": "Chủ ngữ nhỏ + tính từ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "这个问题",
+    "我们下次",
+    "再讨论"
+   ],
+   "vi": "Vấn đề này chúng ta lần sau bàn tiếp.",
+   "explain": "Chủ đề lên đầu câu."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "善良",
+     "hiền lành"
+    ],
+    [
+     "景点",
+     "điểm tham quan"
+    ],
+    [
+     "正直",
+     "chính trực"
+    ],
+    [
+     "心地",
+     "tấm lòng"
+    ]
+   ],
+   "explain": "善良 hiền lành · 景点 điểm tham quan · 正直 chính trực · 心地 tấm lòng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong \"他个子很高\", vị ngữ là gì?",
+   "options": [
+    "个子很高",
+    "很高",
+    "他个子"
+   ],
+   "answer": 0,
+   "explain": "Vị ngữ là cụm chủ–vị 个子很高."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "面积",
+   "answer": "miànjī",
+   "vi": "diện tích",
+   "explain": "面积 đọc là miànjī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "白族人热情好客，我住的那家民宿老板娘心地特别善良。",
+   "pinyin": "Báizú rén rèqíng hàokè, wǒ zhù de nà jiā mínsù lǎobǎnniáng xīndì tèbié shànliáng.",
+   "vi": "Người Bạch nhiệt tình hiếu khách, bà chủ homestay mình ở tâm địa đặc biệt hiền lành."
+  }
+ ]
+}

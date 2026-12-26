@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-05",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 5,
+ "title": "Nêu giả thuyết và luận chứng",
+ "desc": "Cách nêu giả thuyết, dẫn chứng, suy luận từng bước và rút ra kết luận khi nói; phân biệt tương quan và nhân quả.",
+ "grammar": "假设 · 论证",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "我在研究为什么越南年轻人越来越喜欢学中文，想先提出一个假设。",
+   "pinyin": "Wǒ zài yánjiū wèishénme Yuènán niánqīngrén yuè lái yuè xǐhuan xué Zhōngwén, xiǎng xiān tíchū yí gè jiǎshè.",
+   "vi": "Mình đang nghiên cứu vì sao người trẻ Việt Nam ngày càng thích học tiếng Trung, muốn nêu một giả thuyết trước."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好啊，你的假设是什么？",
+   "pinyin": "Hǎo a, nǐ de jiǎshè shì shénme?",
+   "vi": "Được đấy, giả thuyết của cậu là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“我们不妨假设，就业机会是推动学习的主要动力。”",
+   "pinyin": "\"Wǒmen bùfáng jiǎshè, jiùyè jīhuì shì tuīdòng xuéxí de zhǔyào dònglì.\"",
+   "vi": "\"Chúng ta thử giả định, cơ hội việc làm là động lực chính thúc đẩy việc học.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "有什么证据支持呢？",
+   "pinyin": "Yǒu shénme zhèngjù zhīchí ne?",
+   "vi": "Có bằng chứng gì ủng hộ không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“调查显示，百分之六十八的受访者表示，学中文是为了进中资企业工作。”",
+   "pinyin": "\"Diàochá xiǎnshì, bǎi fēn zhī liùshíbā de shòufǎngzhě biǎoshì, xué Zhōngwén shì wèile jìn zhōngzī qǐyè gōngzuò.\"",
+   "vi": "\"Khảo sát cho thấy, 68% người được hỏi cho biết học tiếng Trung là để vào làm ở doanh nghiệp vốn Trung Quốc.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "不错。但要小心：两件事同时发生，并不意味着一定有因果关系。",
+   "pinyin": "Búcuò. Dàn yào xiǎoxīn: liǎng jiàn shì tóngshí fāshēng, bìng bú yìwèizhe yídìng yǒu yīnguǒ guānxi.",
+   "vi": "Không tệ. Nhưng phải cẩn thận: hai việc xảy ra cùng lúc không có nghĩa là nhất định có quan hệ nhân quả."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "对，所以我还排除了其他因素，比如影视剧和旅游的影响。",
+   "pinyin": "Duì, suǒyǐ wǒ hái páichú le qítā yīnsù, bǐrú yǐngshìjù hé lǚyóu de yǐngxiǎng.",
+   "vi": "Đúng, nên mình còn loại trừ các yếu tố khác, như ảnh hưởng của phim truyền hình và du lịch."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "这样推理就严谨了。由此可见，你的结论是有根据的。",
+   "pinyin": "Zhèyàng tuīlǐ jiù yánjǐn le. Yóu cǐ kějiàn, nǐ de jiélùn shì yǒu gēnjù de.",
+   "vi": "Như vậy suy luận chặt chẽ rồi. Từ đó có thể thấy, kết luận của cậu có căn cứ."
+  }
+ ],
+ "lecture": [
+  "Nêu giả thuyết: 我们不妨假设…… / 假如……，那么…….",
+  "Dẫn chứng: 调查显示 / 数据表明 / 以……为例.",
+  "Cảnh báo logic: ……并不意味着…… / 相关不等于因果 (tương quan không phải nhân quả).",
+  "Kết luận: 由此可见 / 综上所述 / 因此我们可以得出结论……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không có nghĩa là",
+   "formula": "……并不意味着……",
+   "examples": [
+    {
+     "hanzi": "考试成绩高并不意味着能力强。",
+     "pinyin": "Kǎoshì chéngjì gāo bìng bú yìwèizhe nénglì qiáng.",
+     "vi": "Điểm thi cao không có nghĩa là năng lực giỏi."
+    },
+    {
+     "hanzi": "沉默并不意味着同意。",
+     "pinyin": "Chénmò bìng bú yìwèizhe tóngyì.",
+     "vi": "Im lặng không có nghĩa là đồng ý."
+    }
+   ]
+  },
+  {
+   "title": "Từ đó có thể thấy",
+   "formula": "由此可见，……",
+   "examples": [
+    {
+     "hanzi": "由此可见，坚持锻炼对健康很重要。",
+     "pinyin": "Yóu cǐ kějiàn, jiānchí duànliàn duì jiànkāng hěn zhòngyào.",
+     "vi": "Từ đó có thể thấy, kiên trì tập luyện rất quan trọng với sức khỏe."
+    },
+    {
+     "hanzi": "由此可见，这个计划是可行的。",
+     "pinyin": "Yóu cǐ kějiàn, zhège jìhuà shì kěxíng de.",
+     "vi": "Từ đó có thể thấy, kế hoạch này khả thi."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "假设 = giả thuyết; 因果关系 = quan hệ nhân quả; 严谨 = chặt chẽ; 中资企业 = doanh nghiệp vốn Trung Quốc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "假设",
+   "pinyin": "jiǎshè",
+   "hanViet": "giả thiết",
+   "pos": "Danh từ",
+   "vi": "giả thuyết",
+   "example": {
+    "hanzi": "提出假设",
+    "pinyin": "tíchū jiǎshè",
+    "vi": "nêu giả thuyết"
+   }
+  },
+  {
+   "hanzi": "动力",
+   "pinyin": "dònglì",
+   "hanViet": "động lực",
+   "pos": "Danh từ",
+   "vi": "động lực",
+   "example": {
+    "hanzi": "学习动力",
+    "pinyin": "xuéxí dònglì",
+    "vi": "động lực học tập"
+   }
+  },
+  {
+   "hanzi": "证据",
+   "pinyin": "zhèngjù",
+   "hanViet": "chứng cứ",
+   "pos": "Danh từ",
+   "vi": "bằng chứng",
+   "example": {
+    "hanzi": "充分的证据",
+    "pinyin": "chōngfèn de zhèngjù",
+    "vi": "bằng chứng đầy đủ"
+   }
+  },
+  {
+   "hanzi": "受访者",
+   "pinyin": "shòufǎngzhě",
+   "hanViet": "thụ phỏng giả",
+   "pos": "Danh từ",
+   "vi": "người được phỏng vấn",
+   "example": {
+    "hanzi": "多数受访者",
+    "pinyin": "duōshù shòufǎngzhě",
+    "vi": "đa số người được hỏi"
+   }
+  },
+  {
+   "hanzi": "意味着",
+   "pinyin": "yìwèizhe",
+   "hanViet": "ý vị trước",
+   "pos": "Động từ",
+   "vi": "có nghĩa là",
+   "example": {
+    "hanzi": "这意味着失败",
+    "pinyin": "zhè yìwèizhe shībài",
+    "vi": "điều này có nghĩa là thất bại"
+   }
+  },
+  {
+   "hanzi": "因果",
+   "pinyin": "yīnguǒ",
+   "hanViet": "nhân quả",
+   "pos": "Danh từ",
+   "vi": "nhân quả",
+   "example": {
+    "hanzi": "因果关系",
+    "pinyin": "yīnguǒ guānxi",
+    "vi": "quan hệ nhân quả"
+   }
+  },
+  {
+   "hanzi": "因素",
+   "pinyin": "yīnsù",
+   "hanViet": "nhân tố",
+   "pos": "Danh từ",
+   "vi": "yếu tố",
+   "example": {
+    "hanzi": "主要因素",
+    "pinyin": "zhǔyào yīnsù",
+    "vi": "yếu tố chính"
+   }
+  },
+  {
+   "hanzi": "严谨",
+   "pinyin": "yánjǐn",
+   "hanViet": "nghiêm cẩn",
+   "pos": "Tính từ",
+   "vi": "chặt chẽ, nghiêm cẩn",
+   "example": {
+    "hanzi": "逻辑严谨",
+    "pinyin": "luójí yánjǐn",
+    "vi": "logic chặt chẽ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Bao nhiêu phần trăm người được hỏi học tiếng Trung để vào làm doanh nghiệp vốn Trung Quốc?",
+   "audio": "调查显示，百分之六十八的受访者表示，学中文是为了进中资企业工作。",
+   "options": [
+    "68%",
+    "86%",
+    "48%"
+   ],
+   "answer": 0,
+   "explain": "百分之六十八."
+  },
+  {
+   "type": "choice",
+   "prompt": "意味着 nghĩa là gì?",
+   "options": [
+    "có nghĩa là",
+    "bằng chứng",
+    "người được phỏng vấn",
+    "động lực"
+   ],
+   "answer": 0,
+   "explain": "意味着 (yìwèizhe): có nghĩa là."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn nhắc rằng tương quan chưa chắc là nhân quả, bạn nói:",
+   "options": [
+    "两件事同时发生，并不意味着有因果关系。",
+    "两件事一定有关系。",
+    "这没有意义。"
+   ],
+   "answer": 0,
+   "explain": "并不意味着 = không có nghĩa là."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh làm gì để suy luận chặt chẽ hơn?",
+   "options": [
+    "Loại trừ các yếu tố khác",
+    "Tăng số câu hỏi",
+    "Bỏ bớt số liệu"
+   ],
+   "answer": 0,
+   "explain": "排除了其他因素."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "受访者",
+     "người được phỏng vấn"
+    ],
+    [
+     "因果",
+     "nhân quả"
+    ],
+    [
+     "严谨",
+     "chặt chẽ"
+    ],
+    [
+     "因素",
+     "yếu tố"
+    ]
+   ],
+   "explain": "受访者 người được phỏng vấn · 因果 nhân quả · 严谨 chặt chẽ · 因素 yếu tố."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "沉默",
+    "并不意味着",
+    "同意"
+   ],
+   "vi": "Im lặng không có nghĩa là đồng ý.",
+   "explain": "并不意味着."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "意味着",
+   "answer": "yìwèizhe",
+   "vi": "có nghĩa là",
+   "explain": "意味着 đọc là yìwèizhe."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我在研究为什么越南年轻人越来越喜欢学中文，想先提出一个假设。",
+   "pinyin": "Wǒ zài yánjiū wèishénme Yuènán niánqīngrén yuè lái yuè xǐhuan xué Zhōngwén, xiǎng xiān tíchū yí gè jiǎshè.",
+   "vi": "Mình đang nghiên cứu vì sao người trẻ Việt Nam ngày càng thích học tiếng Trung, muốn nêu một giả thuyết trước."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“调查显示，百分之六十八的受访者表示，学中文是为了进中资企业工作。”",
+   "pinyin": "\"Diàochá xiǎnshì, bǎi fēn zhī liùshíbā de shòufǎngzhě biǎoshì, xué Zhōngwén shì wèile jìn zhōngzī qǐyè gōngzuò.\"",
+   "vi": "\"Khảo sát cho thấy, 68% người được hỏi cho biết học tiếng Trung là để vào làm ở doanh nghiệp vốn Trung Quốc.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "不错。但要小心：两件事同时发生，并不意味着一定有因果关系。",
+   "pinyin": "Búcuò. Dàn yào xiǎoxīn: liǎng jiàn shì tóngshí fāshēng, bìng bú yìwèizhe yídìng yǒu yīnguǒ guānxi.",
+   "vi": "Không tệ. Nhưng phải cẩn thận: hai việc xảy ra cùng lúc không có nghĩa là nhất định có quan hệ nhân quả."
+  }
+ ]
+}

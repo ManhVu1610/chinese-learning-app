@@ -1,6 +1,5 @@
-import clsx from 'clsx'
 import { ArrowRight, Check, Plus, RotateCcw, Sparkles, Trophy } from 'lucide-react'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { READY_LESSONS, type LessonData, type PathLesson } from '../data'
 import { useAddToReview } from '../ui'
@@ -23,7 +22,19 @@ export default function Result({
   onRestart: () => void
 }) {
   const review = useAddToReview()
+  // Học xong bài: tự thêm từ của bài vào bộ thẻ ôn tập (từ đã có thì giữ nguyên lịch ôn).
+  // Chỉ chạy một lần, khi từ điển và bộ thẻ đã nạp xong.
   const [added, setAdded] = useState<number | null>(null)
+  const addRef = useRef(review.add)
+  useEffect(() => {
+    addRef.current = review.add
+  })
+  const doneRef = useRef(false)
+  useEffect(() => {
+    if (!review.ready || doneRef.current) return
+    doneRef.current = true
+    setAdded(addRef.current(lesson.vocab.map((v) => v.hanzi)))
+  }, [review.ready, lesson])
   const pct = result.total ? Math.round((result.correct / result.total) * 100) : 100
   // Từ cần ôn: từ của bài xuất hiện trong các câu làm sai.
   // Từ dài: có trong câu hỏi/đáp án là tính; chữ đơn: chỉ tính khi chính nó là đáp án (ô điền, ô sắp xếp, ô ghép).
@@ -88,15 +99,20 @@ export default function Result({
           <RotateCcw size={16} />
           {result.wrong.length ? `Ôn lại chỗ sai (${result.wrong.length})` : 'Không có câu sai'}
         </button>
-        <button
-          type="button"
-          className={clsx('btn min-h-12 px-5', added != null && 'bg-sage')}
-          disabled={!review.ready}
-          onClick={() => setAdded(review.add(lesson.vocab.map((v) => v.hanzi)))}
-        >
-          {added != null ? <Check size={16} /> : <Plus size={16} />}
-          {added != null ? (added ? `Đã thêm ${added} từ vào ôn tập` : 'Cả bài đã có trong ôn tập') : 'Thêm cả bài vào ôn tập'}
-        </button>
+        {added == null ? (
+          <span className="btn min-h-12 px-5 opacity-70" aria-live="polite">
+            <Plus size={16} /> Đang thêm từ vào ôn tập…
+          </span>
+        ) : (
+          <Link to="/flashcard" className="btn min-h-12 bg-sage px-5" aria-live="polite">
+            <Check size={16} />
+            {added
+              ? `Đã thêm ${added} từ mới vào ôn tập · Ôn ngay`
+              : lesson.vocab.some((v) => review.inDict(v.hanzi))
+                ? 'Từ của bài đã có trong ôn tập · Ôn ngay'
+                : 'Ôn flashcard'}
+          </Link>
+        )}
         <button type="button" className="btn min-h-12 px-5" onClick={onRestart}>
           <Sparkles size={16} /> Học lại bài này
         </button>

@@ -1,0 +1,326 @@
+{
+ "id": "hsk9-grammar-listen-38",
+ "course": "hsk9",
+ "module": "grammar-listen",
+ "number": 38,
+ "title": "Câu dài và cách tách ý",
+ "desc": "Câu dài trong bài nghe HSK 9 có nhiều định ngữ, trạng ngữ. Cách hiểu: tìm nòng cốt chủ–vị–tân trước, rồi gắn các định ngữ (……的) và trạng ngữ (在……, 通过……) vào.",
+ "grammar": "长句",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "cf": {
+   "name": "楚凡",
+   "hanViet": "Sở Phàm",
+   "color": "sky"
+  },
+  "sw": {
+   "name": "苏雯",
+   "hanViet": "Tô Văn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "cf",
+   "hanzi": "苏雯，这段新闻我听了三遍还没完全听懂，你帮我分析一下。",
+   "pinyin": "Sū Wén, zhè duàn xīnwén wǒ tīng le sān biàn hái méi wánquán tīng dǒng, nǐ bāng wǒ fēnxī yíxià.",
+   "vi": "Tô Văn, đoạn tin này mình nghe ba lần vẫn chưa hiểu hết, cậu phân tích giúp mình."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "你念一下。",
+   "pinyin": "Nǐ niàn yíxià.",
+   "vi": "Cậu đọc thử đi."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "\"由我国科学家自主研发的新一代深海探测器昨日在南海成功完成了首次万米级下潜试验。\"",
+   "pinyin": "\"Yóu wǒguó kēxuéjiā zìzhǔ yánfā de xīn yí dài shēnhǎi tàncèqì zuórì zài Nánhǎi chénggōng wánchéng le shǒucì wàn mǐ jí xiàqián shìyàn.\"",
+   "vi": "\"Tàu thăm dò biển sâu thế hệ mới do các nhà khoa học nước ta tự nghiên cứu phát triển hôm qua đã hoàn thành thành công thử nghiệm lặn cấp vạn mét lần đầu tại Biển Đông.\""
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "先找主干：探测器完成了试验。",
+   "pinyin": "Xiān zhǎo zhǔgàn: tàncèqì wánchéng le shìyàn.",
+   "vi": "Trước hết tìm nòng cốt: tàu thăm dò hoàn thành thử nghiệm."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "那\"由我国科学家自主研发的新一代深海\"都是修饰\"探测器\"的？",
+   "pinyin": "Nà \"yóu wǒguó kēxuéjiā zìzhǔ yánfā de xīn yí dài shēnhǎi\" dōu shì xiūshì \"tàncèqì\" de?",
+   "vi": "Vậy \"do các nhà khoa học nước ta tự nghiên cứu phát triển, thế hệ mới, biển sâu\" đều bổ nghĩa cho \"tàu thăm dò\"?"
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "对。\"昨日在南海成功\"是状语，说明时间、地点和结果。",
+   "pinyin": "Duì. \"Zuórì zài Nánhǎi chénggōng\" shì zhuàngyǔ, shuōmíng shíjiān, dìdiǎn hé jiéguǒ.",
+   "vi": "Đúng. \"Hôm qua tại Biển Đông thành công\" là trạng ngữ, nói thời gian, địa điểm và kết quả."
+  },
+  {
+   "speaker": "cf",
+   "hanzi": "\"首次万米级下潜\"就是修饰\"试验\"的定语了。",
+   "pinyin": "\"Shǒucì wàn mǐ jí xiàqián\" jiù shì xiūshì \"shìyàn\" de dìngyǔ le.",
+   "vi": "\"Lần đầu, cấp vạn mét, lặn\" chính là định ngữ bổ nghĩa cho \"thử nghiệm\"."
+  },
+  {
+   "speaker": "sw",
+   "hanzi": "没错。先抓主干，再补枝叶，长句就不难了。",
+   "pinyin": "Méi cuò. Xiān zhuā zhǔgàn, zài bǔ zhīyè, chángjù jiù bù nán le.",
+   "vi": "Chính xác. Nắm nòng cốt trước rồi bổ sung cành lá, câu dài sẽ không khó nữa."
+  }
+ ],
+ "lecture": [
+  "Bước 1: tìm nòng cốt chủ ngữ – động từ – tân ngữ (主干).",
+  "Bước 2: gắn định ngữ (thường kết thúc bằng 的) vào danh từ đứng sau nó.",
+  "Bước 3: xác định trạng ngữ (thời gian, nơi chốn, cách thức) trước động từ.",
+  "Thứ tự trạng ngữ hay gặp: thời gian → nơi chốn → cách thức/mức độ → động từ."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Định ngữ nhiều tầng",
+   "formula": "[Định ngữ 1 的] + [Định ngữ 2] + danh từ",
+   "examples": [
+    {
+     "hanzi": "这是一座有着五百年历史的古老石桥。",
+     "pinyin": "Zhè shì yí zuò yǒuzhe wǔbǎi nián lìshǐ de gǔlǎo shíqiáo.",
+     "vi": "Đây là một cây cầu đá cổ có lịch sử năm trăm năm."
+    },
+    {
+     "hanzi": "他是我们公司最年轻的技术总监。",
+     "pinyin": "Tā shì wǒmen gōngsī zuì niánqīng de jìshù zǒngjiān.",
+     "vi": "Anh ấy là giám đốc kỹ thuật trẻ nhất công ty chúng tôi."
+    }
+   ]
+  },
+  {
+   "title": "Trạng ngữ nhiều tầng",
+   "formula": "Thời gian + nơi chốn + cách thức + động từ",
+   "examples": [
+    {
+     "hanzi": "代表团昨天在北京热情地会见了各国记者。",
+     "pinyin": "Dàibiǎotuán zuótiān zài Běijīng rèqíng de huìjiàn le gè guó jìzhě.",
+     "vi": "Đoàn đại biểu hôm qua tại Bắc Kinh đã nhiệt tình gặp gỡ phóng viên các nước."
+    },
+    {
+     "hanzi": "学生们每天早上在操场上认真地做操。",
+     "pinyin": "Xuéshengmen měitiān zǎoshang zài cāochǎng shang rènzhēn de zuò cāo.",
+     "vi": "Học sinh mỗi sáng trên sân tập nghiêm túc tập thể dục."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "主干 = nòng cốt câu; 修饰 = bổ nghĩa; 定语/状语 = định ngữ/trạng ngữ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "分析",
+   "pinyin": "fēnxī",
+   "hanViet": "phân tích",
+   "pos": "Động từ",
+   "vi": "phân tích",
+   "example": {
+    "hanzi": "分析原因",
+    "pinyin": "fēnxī yuányīn",
+    "vi": "phân tích nguyên nhân"
+   }
+  },
+  {
+   "hanzi": "自主",
+   "pinyin": "zìzhǔ",
+   "hanViet": "tự chủ",
+   "pos": "Tính từ",
+   "vi": "tự chủ",
+   "example": {
+    "hanzi": "自主研发",
+    "pinyin": "zìzhǔ yánfā",
+    "vi": "tự nghiên cứu phát triển"
+   }
+  },
+  {
+   "hanzi": "探测器",
+   "pinyin": "tàncèqì",
+   "hanViet": "thám trắc khí",
+   "pos": "Danh từ",
+   "vi": "thiết bị thăm dò",
+   "example": {
+    "hanzi": "深海探测器",
+    "pinyin": "shēnhǎi tàncèqì",
+    "vi": "tàu thăm dò biển sâu"
+   }
+  },
+  {
+   "hanzi": "下潜",
+   "pinyin": "xiàqián",
+   "hanViet": "hạ tiềm",
+   "pos": "Động từ",
+   "vi": "lặn xuống",
+   "example": {
+    "hanzi": "下潜深度",
+    "pinyin": "xiàqián shēndù",
+    "vi": "độ sâu lặn"
+   }
+  },
+  {
+   "hanzi": "试验",
+   "pinyin": "shìyàn",
+   "hanViet": "thí nghiệm",
+   "pos": "Danh từ",
+   "vi": "thử nghiệm",
+   "example": {
+    "hanzi": "科学试验",
+    "pinyin": "kēxué shìyàn",
+    "vi": "thử nghiệm khoa học"
+   }
+  },
+  {
+   "hanzi": "主干",
+   "pinyin": "zhǔgàn",
+   "hanViet": "chủ cán",
+   "pos": "Danh từ",
+   "vi": "thân chính, nòng cốt",
+   "example": {
+    "hanzi": "句子主干",
+    "pinyin": "jùzi zhǔgàn",
+    "vi": "nòng cốt câu"
+   }
+  },
+  {
+   "hanzi": "修饰",
+   "pinyin": "xiūshì",
+   "hanViet": "tu sức",
+   "pos": "Động từ",
+   "vi": "bổ nghĩa, trang trí",
+   "example": {
+    "hanzi": "修饰成分",
+    "pinyin": "xiūshì chéngfèn",
+    "vi": "thành phần bổ nghĩa"
+   }
+  },
+  {
+   "hanzi": "状语",
+   "pinyin": "zhuàngyǔ",
+   "hanViet": "trạng ngữ",
+   "pos": "Danh từ",
+   "vi": "trạng ngữ",
+   "example": {
+    "hanzi": "时间状语",
+    "pinyin": "shíjiān zhuàngyǔ",
+    "vi": "trạng ngữ thời gian"
+   }
+  },
+  {
+   "hanzi": "定语",
+   "pinyin": "dìngyǔ",
+   "hanViet": "định ngữ",
+   "pos": "Danh từ",
+   "vi": "định ngữ",
+   "example": {
+    "hanzi": "多层定语",
+    "pinyin": "duō céng dìngyǔ",
+    "vi": "định ngữ nhiều tầng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Nòng cốt của câu tin tức là gì?",
+   "audio": "先找主干：探测器完成了试验。",
+   "options": [
+    "Tàu thăm dò hoàn thành thử nghiệm",
+    "Nhà khoa học nghiên cứu biển",
+    "Biển Đông rất sâu"
+   ],
+   "answer": 0,
+   "explain": "探测器完成了试验."
+  },
+  {
+   "type": "choice",
+   "prompt": "修饰 nghĩa là gì?",
+   "options": [
+    "trạng ngữ",
+    "định ngữ",
+    "thân chính",
+    "bổ nghĩa"
+   ],
+   "answer": 3,
+   "explain": "修饰 (xiūshì): bổ nghĩa, trang trí."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这是一座有着五百年历史",
+   "after": "古老石桥。",
+   "options": [
+    "的",
+    "地",
+    "得"
+   ],
+   "answer": 0,
+   "vi": "Đây là một cây cầu đá cổ có lịch sử năm trăm năm.",
+   "explain": "Định ngữ + 的."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "代表团昨天",
+    "在北京热情地",
+    "会见了各国记者"
+   ],
+   "vi": "Đoàn đại biểu hôm qua tại Bắc Kinh đã nhiệt tình gặp gỡ phóng viên các nước.",
+   "explain": "Thời gian → nơi chốn → cách thức."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "主干",
+     "thân chính"
+    ],
+    [
+     "探测器",
+     "thiết bị thăm dò"
+    ],
+    [
+     "试验",
+     "thử nghiệm"
+    ],
+    [
+     "自主",
+     "tự chủ"
+    ]
+   ],
+   "explain": "主干 thân chính · 探测器 thiết bị thăm dò · 试验 thử nghiệm · 自主 tự chủ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bước đầu tiên để hiểu câu dài là gì?",
+   "options": [
+    "Tìm nòng cốt chủ–vị–tân",
+    "Tra hết từ mới",
+    "Dịch từng chữ"
+   ],
+   "answer": 0,
+   "explain": "先抓主干."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "自主",
+   "answer": "zìzhǔ",
+   "vi": "tự chủ",
+   "explain": "自主 đọc là zìzhǔ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"由我国科学家自主研发的新一代深海探测器昨日在南海成功完成了首次万米级下潜试验。\"",
+   "pinyin": "\"Yóu wǒguó kēxuéjiā zìzhǔ yánfā de xīn yí dài shēnhǎi tàncèqì zuórì zài Nánhǎi chénggōng wánchéng le shǒucì wàn mǐ jí xiàqián shìyàn.\"",
+   "vi": "\"Tàu thăm dò biển sâu thế hệ mới do các nhà khoa học nước ta tự nghiên cứu phát triển hôm qua đã hoàn thành thành công thử nghiệm lặn cấp vạn mét lần đầu tại Biển Đông.\""
+  }
+ ]
+}

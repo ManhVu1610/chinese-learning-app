@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-75",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 75,
+ "title": "Ôn tập tổng hợp (1)",
+ "desc": "Ôn tổng hợp nửa đầu khóa: phó từ văn viết (尚, 曾, 颇, 日益), hư từ văn ngôn (之, 以, 于, 其), câu phức văn viết. Luyện nhận diện trong ngữ cảnh nghe.",
+ "grammar": "复习",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yq",
+   "hanzi": "快考试了，我们把前半部分的语法串一遍吧。",
+   "pinyin": "Kuài kǎoshì le, wǒmen bǎ qián bàn bùfen de yǔfǎ chuàn yí biàn ba.",
+   "vi": "Sắp thi rồi, mình cùng xâu chuỗi lại ngữ pháp nửa đầu nhé."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "好。先说书面副词：“此事尚无定论”里的“尚”是什么意思？",
+   "pinyin": "Hǎo. Xiān shuō shūmiàn fùcí: \"Cǐ shì shàng wú dìnglùn\" lǐ de \"shàng\" shì shénme yìsi?",
+   "vi": "Được. Nói phó từ văn viết trước: chữ \"尚\" trong \"此事尚无定论\" nghĩa là gì?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "“尚”就是“还”，这件事还没有定论。",
+   "pinyin": "\"Shàng\" jiù shì \"hái\", zhè jiàn shì hái méiyǒu dìnglùn.",
+   "vi": "\"尚\" chính là \"还\", việc này vẫn chưa có kết luận."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "对。再听这句：“随着科技日益发达，人们对隐私的担忧颇为普遍。”",
+   "pinyin": "Duì. Zài tīng zhè jù: \"Suízhe kējì rìyì fādá, rénmen duì yǐnsī de dānyōu pōwéi pǔbiàn.\"",
+   "vi": "Đúng. Nghe tiếp câu này: \"Cùng với khoa học ngày càng phát triển, nỗi lo về quyền riêng tư khá phổ biến.\""
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "“日益”是一天比一天，“颇为”是相当。",
+   "pinyin": "\"Rìyì\" shì yì tiān bǐ yì tiān, \"pōwéi\" shì xiāngdāng.",
+   "vi": "\"日益\" là ngày một hơn, \"颇为\" là khá, tương đối."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "然后是文言虚词：“以人为本”“取之于民，用之于民”。",
+   "pinyin": "Ránhòu shì wényán xūcí: \"Yǐ rén wéi běn\" \"qǔ zhī yú mín, yòng zhī yú mín\".",
+   "vi": "Sau đó là hư từ văn ngôn: \"lấy con người làm gốc\", \"lấy của dân, dùng cho dân\"."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "“以……为……”是把什么当作什么；“之”代指前面的东西，“于”相当于“从”或“在”。",
+   "pinyin": "\"Yǐ……wéi……\" shì bǎ shénme dàngzuò shénme; \"zhī\" dàizhǐ qiánmian de dōngxi, \"yú\" xiāngdāng yú \"cóng\" huò \"zài\".",
+   "vi": "\"以……为……\" là coi cái gì là cái gì; \"之\" thay cho vật phía trước, \"于\" tương đương \"从\" hoặc \"在\"."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "最后是复句：与其抱怨环境，不如改变自己；唯有坚持，才能成功。",
+   "pinyin": "Zuìhòu shì fùjù: yǔqí bàoyuàn huánjìng, bùrú gǎibiàn zìjǐ; wéiyǒu jiānchí, cái néng chénggōng.",
+   "vi": "Cuối cùng là câu phức: thay vì oán trách hoàn cảnh, chi bằng thay đổi bản thân; chỉ có kiên trì mới thành công."
+  }
+ ],
+ "lecture": [
+  "Phó từ văn viết: 尚 = 还; 曾 = 曾经; 将 = 将要; 颇 = 相当; 日益 = 越来越; 始终 = từ đầu đến cuối.",
+  "Hư từ văn ngôn: 之 (的 / thay thế), 以 (dùng, để), 于 (ở, từ, so với), 其 (của nó), 则 (thì).",
+  "Câu phức: 与其……不如; 宁可……也不; 唯有……才; 一旦……就; 之所以……是因为.",
+  "Mẹo nghe: hư từ văn ngôn đọc nhẹ, nên nghe cả cụm cố định (以人为本, 取之于民)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Coi A là B",
+   "formula": "以 + A + 为 + B",
+   "examples": [
+    {
+     "hanzi": "公司以客户为中心。",
+     "pinyin": "Gōngsī yǐ kèhù wéi zhōngxīn.",
+     "vi": "Công ty lấy khách hàng làm trung tâm."
+    },
+    {
+     "hanzi": "我们以学生为主体。",
+     "pinyin": "Wǒmen yǐ xuésheng wéi zhǔtǐ.",
+     "vi": "Chúng tôi lấy học sinh làm chủ thể."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ có… mới",
+   "formula": "唯有 + điều kiện，才 + kết quả",
+   "examples": [
+    {
+     "hanzi": "唯有坚持，才能成功。",
+     "pinyin": "Wéiyǒu jiānchí, cái néng chénggōng.",
+     "vi": "Chỉ có kiên trì mới thành công."
+    },
+    {
+     "hanzi": "唯有合作，才能共赢。",
+     "pinyin": "Wéiyǒu hézuò, cái néng gòngyíng.",
+     "vi": "Chỉ có hợp tác mới cùng thắng."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "尚 = vẫn; 日益 = ngày càng; 颇为 = khá; 以……为…… = coi… là…; 唯有……才 = chỉ có… mới."
+ ],
+ "vocab": [
+  {
+   "hanzi": "定论",
+   "pinyin": "dìnglùn",
+   "hanViet": "định luận",
+   "pos": "Danh từ",
+   "vi": "kết luận cuối cùng",
+   "example": {
+    "hanzi": "尚无定论",
+    "pinyin": "shàng wú dìnglùn",
+    "vi": "vẫn chưa có kết luận"
+   }
+  },
+  {
+   "hanzi": "日益",
+   "pinyin": "rìyì",
+   "hanViet": "nhật ích",
+   "pos": "Phó từ",
+   "vi": "ngày càng",
+   "example": {
+    "hanzi": "日益增长",
+    "pinyin": "rìyì zēngzhǎng",
+    "vi": "ngày càng tăng"
+   }
+  },
+  {
+   "hanzi": "颇为",
+   "pinyin": "pōwéi",
+   "hanViet": "phả vi",
+   "pos": "Phó từ",
+   "vi": "khá, tương đối",
+   "example": {
+    "hanzi": "颇为满意",
+    "pinyin": "pōwéi mǎnyì",
+    "vi": "khá hài lòng"
+   }
+  },
+  {
+   "hanzi": "隐私",
+   "pinyin": "yǐnsī",
+   "hanViet": "ẩn tư",
+   "pos": "Danh từ",
+   "vi": "quyền riêng tư",
+   "example": {
+    "hanzi": "保护隐私",
+    "pinyin": "bǎohù yǐnsī",
+    "vi": "bảo vệ quyền riêng tư"
+   }
+  },
+  {
+   "hanzi": "担忧",
+   "pinyin": "dānyōu",
+   "hanViet": "đảm ưu",
+   "pos": "Danh từ",
+   "vi": "nỗi lo",
+   "example": {
+    "hanzi": "引起担忧",
+    "pinyin": "yǐnqǐ dānyōu",
+    "vi": "gây lo ngại"
+   }
+  },
+  {
+   "hanzi": "虚词",
+   "pinyin": "xūcí",
+   "hanViet": "hư từ",
+   "pos": "Danh từ",
+   "vi": "hư từ",
+   "example": {
+    "hanzi": "文言虚词",
+    "pinyin": "wényán xūcí",
+    "vi": "hư từ văn ngôn"
+   }
+  },
+  {
+   "hanzi": "代指",
+   "pinyin": "dàizhǐ",
+   "hanViet": "đại chỉ",
+   "pos": "Động từ",
+   "vi": "thay cho, chỉ",
+   "example": {
+    "hanzi": "代指前文",
+    "pinyin": "dàizhǐ qiánwén",
+    "vi": "chỉ phần trước"
+   }
+  },
+  {
+   "hanzi": "抱怨",
+   "pinyin": "bàoyuàn",
+   "hanViet": "bão oán",
+   "pos": "Động từ",
+   "vi": "oán trách",
+   "example": {
+    "hanzi": "抱怨工作",
+    "pinyin": "bàoyuàn gōngzuò",
+    "vi": "than phiền công việc"
+   }
+  },
+  {
+   "hanzi": "唯有",
+   "pinyin": "wéiyǒu",
+   "hanViet": "duy hữu",
+   "pos": "Liên từ",
+   "vi": "chỉ có",
+   "example": {
+    "hanzi": "唯有努力",
+    "pinyin": "wéiyǒu nǔlì",
+    "vi": "chỉ có nỗ lực"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: \"尚\" trong \"此事尚无定论\" nghĩa là gì?",
+   "audio": "“尚”就是“还”，这件事还没有定论。",
+   "options": [
+    "还 (vẫn)",
+    "曾经 (từng)",
+    "将要 (sắp)"
+   ],
+   "answer": 0,
+   "explain": "尚 = 还."
+  },
+  {
+   "type": "choice",
+   "prompt": "隐私 nghĩa là gì?",
+   "options": [
+    "ngày càng",
+    "khá",
+    "quyền riêng tư",
+    "thay cho"
+   ],
+   "answer": 2,
+   "explain": "隐私 (yǐnsī): quyền riêng tư."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "公司以客户",
+   "after": "中心。",
+   "options": [
+    "为",
+    "作",
+    "成"
+   ],
+   "answer": 0,
+   "vi": "Công ty lấy khách hàng làm trung tâm.",
+   "explain": "以 + A + 为 + B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "唯有合作",
+    "才能",
+    "共赢"
+   ],
+   "vi": "Chỉ có hợp tác mới cùng thắng.",
+   "explain": "唯有……才……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "唯有",
+     "chỉ có"
+    ],
+    [
+     "颇为",
+     "khá"
+    ],
+    [
+     "代指",
+     "thay cho"
+    ],
+    [
+     "日益",
+     "ngày càng"
+    ]
+   ],
+   "explain": "唯有 chỉ có · 颇为 khá · 代指 thay cho · 日益 ngày càng."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"颇为普遍\" nghĩa là gì?",
+   "options": [
+    "Khá phổ biến",
+    "Hoàn toàn không phổ biến",
+    "Ngày càng ít"
+   ],
+   "answer": 0,
+   "explain": "颇为 = 相当."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "唯有",
+   "answer": "wéiyǒu",
+   "vi": "chỉ có",
+   "explain": "唯有 đọc là wéiyǒu."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“以……为……”是把什么当作什么；“之”代指前面的东西，“于”相当于“从”或“在”。",
+   "pinyin": "\"Yǐ……wéi……\" shì bǎ shénme dàngzuò shénme; \"zhī\" dàizhǐ qiánmian de dōngxi, \"yú\" xiāngdāng yú \"cóng\" huò \"zài\".",
+   "vi": "\"以……为……\" là coi cái gì là cái gì; \"之\" thay cho vật phía trước, \"于\" tương đương \"从\" hoặc \"在\"."
+  }
+ ]
+}

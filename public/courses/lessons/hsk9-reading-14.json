@@ -1,0 +1,309 @@
+{
+ "id": "hsk9-reading-14",
+ "course": "hsk9",
+ "module": "reading",
+ "number": 14,
+ "title": "Chuyên đề: trí tuệ nhân tạo",
+ "desc": "Đọc bài phân tích về \"AI tạo sinh và sáng tạo nghệ thuật\", hiểu các lập luận về quyền tác giả, giá trị sáng tạo và vai trò của con người.",
+ "grammar": "人工智能",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "一幅由人工智能生成的画作在某国际比赛中获奖，消息传出，艺术界一片哗然。",
+   "pinyin": "Yì fú yóu réngōng zhìnéng shēngchéng de huàzuò zài mǒu guójì bǐsài zhōng huòjiǎng, xiāoxi chuán chū, yìshùjiè yí piàn huárán.",
+   "vi": "Một bức tranh do trí tuệ nhân tạo tạo ra đoạt giải trong một cuộc thi quốc tế, tin truyền ra, giới nghệ thuật xôn xao."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "争论的焦点在于：没有情感与经历的机器，其作品能否称得上真正的艺术？",
+   "pinyin": "Zhēnglùn de jiāodiǎn zàiyú: méiyǒu qínggǎn yǔ jīnglì de jīqì, qí zuòpǐn néngfǒu chēng de shàng zhēnzhèng de yìshù?",
+   "vi": "Tiêu điểm tranh luận là: máy móc không có cảm xúc và trải nghiệm, tác phẩm của nó có xứng được gọi là nghệ thuật thực sự không?"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "批评者认为，AI不过是对海量既有作品的拼贴与重组，本质上是一种高级模仿。",
+   "pinyin": "Pīpíngzhě rènwéi, AI búguò shì duì hǎiliàng jìyǒu zuòpǐn de pīntiē yǔ chóngzǔ, běnzhì shang shì yì zhǒng gāojí mófǎng.",
+   "vi": "Phe phê phán cho rằng, AI chẳng qua là cắt dán và tổ hợp lại khối lượng khổng lồ tác phẩm có sẵn, bản chất là một kiểu bắt chước cao cấp."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "更令人担忧的是，许多画家的作品在未经授权的情况下被用于训练模型，版权问题悬而未决。",
+   "pinyin": "Gèng lìng rén dānyōu de shì, xǔduō huàjiā de zuòpǐn zài wèi jīng shòuquán de qíngkuàng xià bèi yòng yú xùnliàn móxíng, bǎnquán wèntí xuán ér wèi jué.",
+   "vi": "Đáng lo hơn là, tác phẩm của nhiều họa sĩ bị dùng để huấn luyện mô hình khi chưa được cấp phép, vấn đề bản quyền còn bỏ ngỏ chưa giải quyết."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "支持者则反驳道：摄影术诞生之初，同样被斥为\"机械复制\"，如今却已是公认的艺术门类。",
+   "pinyin": "Zhīchízhě zé fǎnbó dào: shèyǐngshù dànshēng zhī chū, tóngyàng bèi chì wéi \"jīxiè fùzhì\", rújīn què yǐ shì gōngrèn de yìshù ménlèi.",
+   "vi": "Phe ủng hộ thì phản bác: lúc nhiếp ảnh mới ra đời cũng bị chê là \"sao chép máy móc\", nay đã là loại hình nghệ thuật được công nhận."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "在他们看来，AI只是工具，真正决定作品高下的，是使用者的构思与审美判断。",
+   "pinyin": "Zài tāmen kàn lái, AI zhǐ shì gōngjù, zhēnzhèng juédìng zuòpǐn gāoxià de, shì shǐyòngzhě de gòusī yǔ shěnměi pànduàn.",
+   "vi": "Theo họ, AI chỉ là công cụ, thứ thực sự quyết định tác phẩm hay dở là ý tưởng và phán đoán thẩm mỹ của người dùng."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "平心而论，两种观点各有其合理性，而技术的发展速度显然已经跑在了规则前面。",
+   "pinyin": "Píng xīn ér lùn, liǎng zhǒng guāndiǎn gè yǒu qí hélǐ xìng, ér jìshù de fāzhǎn sùdù xiǎnrán yǐjīng pǎo zài le guīzé qiánmiàn.",
+   "vi": "Công bằng mà nói, hai quan điểm đều có cái hợp lý, mà tốc độ phát triển công nghệ rõ ràng đã chạy trước quy tắc."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "当务之急，是尽快建立明确的版权规则，在保护创作者与鼓励创新之间找到平衡点。",
+   "pinyin": "Dāng wù zhī jí, shì jǐnkuài jiànlì míngquè de bǎnquán guīzé, zài bǎohù chuàngzuòzhě yǔ gǔlì chuàngxīn zhī jiān zhǎodào pínghéng diǎn.",
+   "vi": "Việc cấp bách trước mắt là nhanh chóng xây dựng quy tắc bản quyền rõ ràng, tìm điểm cân bằng giữa bảo vệ người sáng tạo và khuyến khích đổi mới."
+  }
+ ],
+ "lecture": [
+  "Câu 1–2: sự kiện dẫn đề và tiêu điểm tranh luận (焦点在于).",
+  "Câu 3–4: phe phê phán (不过是……; 更令人担忧的是 bản quyền).",
+  "Câu 5–6: phe ủng hộ phản bác bằng so sánh lịch sử (nhiếp ảnh).",
+  "Câu 7–8: đánh giá công bằng (平心而论) + đề xuất cấp bách (当务之急)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chẳng qua là",
+   "formula": "……不过是……",
+   "examples": [
+    {
+     "hanzi": "他说的不过是借口。",
+     "pinyin": "Tā shuō de búguò shì jièkǒu.",
+     "vi": "Những gì anh ấy nói chẳng qua là cái cớ."
+    },
+    {
+     "hanzi": "失败不过是成功路上的一站。",
+     "pinyin": "Shībài búguò shì chénggōng lù shang de yí zhàn.",
+     "vi": "Thất bại chẳng qua là một trạm trên đường đến thành công."
+    }
+   ]
+  },
+  {
+   "title": "Công bằng mà nói",
+   "formula": "平心而论，……",
+   "examples": [
+    {
+     "hanzi": "平心而论，这部电影拍得不错。",
+     "pinyin": "Píng xīn ér lùn, zhè bù diànyǐng pāi de búcuò.",
+     "vi": "Công bằng mà nói, bộ phim này quay khá tốt."
+    },
+    {
+     "hanzi": "平心而论，他的建议有一定道理。",
+     "pinyin": "Píng xīn ér lùn, tā de jiànyì yǒu yídìng dàolǐ.",
+     "vi": "Công bằng mà nói, đề xuất của anh ấy có lý nhất định."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "悬而未决 = còn bỏ ngỏ chưa giải quyết; 平心而论 = công bằng mà nói; 当务之急 = việc cấp bách trước mắt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "生成",
+   "pinyin": "shēngchéng",
+   "hanViet": "sinh thành",
+   "pos": "Động từ",
+   "vi": "tạo ra",
+   "example": {
+    "hanzi": "生成图像",
+    "pinyin": "shēngchéng túxiàng",
+    "vi": "tạo hình ảnh"
+   }
+  },
+  {
+   "hanzi": "焦点",
+   "pinyin": "jiāodiǎn",
+   "hanViet": "tiêu điểm",
+   "pos": "Danh từ",
+   "vi": "tiêu điểm",
+   "example": {
+    "hanzi": "争论焦点",
+    "pinyin": "zhēnglùn jiāodiǎn",
+    "vi": "tiêu điểm tranh luận"
+   }
+  },
+  {
+   "hanzi": "拼贴",
+   "pinyin": "pīntiē",
+   "hanViet": "bính thiếp",
+   "pos": "Động từ",
+   "vi": "cắt dán, ghép",
+   "example": {
+    "hanzi": "拼贴画",
+    "pinyin": "pīntiē huà",
+    "vi": "tranh cắt dán"
+   }
+  },
+  {
+   "hanzi": "授权",
+   "pinyin": "shòuquán",
+   "hanViet": "thụ quyền",
+   "pos": "Động từ",
+   "vi": "cấp phép, ủy quyền",
+   "example": {
+    "hanzi": "获得授权",
+    "pinyin": "huòdé shòuquán",
+    "vi": "được cấp phép"
+   }
+  },
+  {
+   "hanzi": "悬而未决",
+   "pinyin": "xuán ér wèi jué",
+   "hanViet": "huyền nhi vị quyết",
+   "pos": "Thành ngữ",
+   "vi": "còn bỏ ngỏ",
+   "example": {
+    "hanzi": "问题悬而未决",
+    "pinyin": "wèntí xuán ér wèi jué",
+    "vi": "vấn đề còn bỏ ngỏ"
+   }
+  },
+  {
+   "hanzi": "反驳",
+   "pinyin": "fǎnbó",
+   "hanViet": "phản bác",
+   "pos": "Động từ",
+   "vi": "phản bác",
+   "example": {
+    "hanzi": "有力反驳",
+    "pinyin": "yǒulì fǎnbó",
+    "vi": "phản bác mạnh mẽ"
+   }
+  },
+  {
+   "hanzi": "构思",
+   "pinyin": "gòusī",
+   "hanViet": "cấu tứ",
+   "pos": "Danh từ",
+   "vi": "ý tưởng, cấu tứ",
+   "example": {
+    "hanzi": "巧妙的构思",
+    "pinyin": "qiǎomiào de gòusī",
+    "vi": "ý tưởng khéo léo"
+   }
+  },
+  {
+   "hanzi": "当务之急",
+   "pinyin": "dāng wù zhī jí",
+   "hanViet": "đương vụ chi cấp",
+   "pos": "Thành ngữ",
+   "vi": "việc cấp bách trước mắt",
+   "example": {
+    "hanzi": "当务之急是救人",
+    "pinyin": "dāng wù zhī jí shì jiù rén",
+    "vi": "việc cấp bách là cứu người"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "当务之急 nghĩa là gì?",
+   "options": [
+    "việc cấp bách trước mắt",
+    "cắt dán",
+    "tiêu điểm",
+    "còn bỏ ngỏ"
+   ],
+   "answer": 0,
+   "explain": "当务之急 (dāng wù zhī jí): việc cấp bách trước mắt."
+  },
+  {
+   "type": "choice",
+   "prompt": "Phe ủng hộ dùng ví dụ nào để phản bác?",
+   "options": [
+    "Nhiếp ảnh từng bị chê là sao chép máy móc",
+    "AI rất rẻ",
+    "Họa sĩ đều dùng AI"
+   ],
+   "answer": 0,
+   "explain": "摄影术诞生之初，同样被斥为\"机械复制\"."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tác giả cho rằng việc cấp bách là gì?",
+   "options": [
+    "Xây dựng quy tắc bản quyền rõ ràng",
+    "Cấm AI vẽ tranh",
+    "Hủy giải thưởng"
+   ],
+   "answer": 0,
+   "explain": "当务之急，是尽快建立明确的版权规则."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "拼贴",
+     "cắt dán"
+    ],
+    [
+     "焦点",
+     "tiêu điểm"
+    ],
+    [
+     "反驳",
+     "phản bác"
+    ],
+    [
+     "生成",
+     "tạo ra"
+    ]
+   ],
+   "explain": "拼贴 cắt dán · 焦点 tiêu điểm · 反驳 phản bác · 生成 tạo ra."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "他说的",
+   "after": "借口。",
+   "options": [
+    "不过是",
+    "不仅是",
+    "不只是"
+   ],
+   "answer": 0,
+   "vi": "Những gì anh ấy nói chẳng qua là cái cớ.",
+   "explain": "不过是 = chẳng qua là."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "平心而论",
+    "这部电影",
+    "拍得",
+    "不错"
+   ],
+   "vi": "Công bằng mà nói, bộ phim này quay khá tốt.",
+   "explain": "平心而论."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "授权",
+   "answer": "shòuquán",
+   "vi": "cấp phép",
+   "explain": "授权 đọc là shòuquán."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "更令人担忧的是，许多画家的作品在未经授权的情况下被用于训练模型，版权问题悬而未决。",
+   "pinyin": "Gèng lìng rén dānyōu de shì, xǔduō huàjiā de zuòpǐn zài wèi jīng shòuquán de qíngkuàng xià bèi yòng yú xùnliàn móxíng, bǎnquán wèntí xuán ér wèi jué.",
+   "vi": "Đáng lo hơn là, tác phẩm của nhiều họa sĩ bị dùng để huấn luyện mô hình khi chưa được cấp phép, vấn đề bản quyền còn bỏ ngỏ chưa giải quyết."
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "hsk9-reading-27",
+ "course": "hsk9",
+ "module": "reading",
+ "number": 27,
+ "title": "Ôn: văn học",
+ "desc": "Đọc bài giới thiệu về cách đọc văn học (tản văn, truyện ngắn, thơ, phê bình, tùy bút), ôn các khái niệm: hình ảnh, chi tiết, biểu tượng, mắt văn, kết thúc mở.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "读文学作品与读说明文最大的不同在于：前者不仅要读懂\"说了什么\"，更要体会\"怎么说\"。",
+   "pinyin": "Dú wénxué zuòpǐn yǔ dú shuōmíngwén zuì dà de bùtóng zàiyú: qiánzhě bùjǐn yào dú dǒng \"shuō le shénme\", gèng yào tǐhuì \"zěnme shuō\".",
+   "vi": "Khác biệt lớn nhất giữa đọc tác phẩm văn học và đọc văn thuyết minh là: cái trước không chỉ phải hiểu \"nói gì\", mà càng phải cảm nhận \"nói thế nào\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "读散文，要抓住\"文眼\"，即那句点明全文情感的关键句，它往往出现在转折或结尾处。",
+   "pinyin": "Dú sǎnwén, yào zhuā zhù \"wényǎn\", jí nà jù diǎnmíng quánwén qínggǎn de guānjiàn jù, tā wǎngwǎng chūxiàn zài zhuǎnzhé huò jiéwěi chù.",
+   "vi": "Đọc tản văn phải nắm \"mắt văn\", tức câu then chốt làm rõ tình cảm cả bài, nó thường xuất hiện ở chỗ chuyển ý hoặc kết thúc."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "读小说，要留意那些看似平常却反复出现的细节，比如一块停摆的手表。",
+   "pinyin": "Dú xiǎoshuō, yào liúyì nàxiē kànsì píngcháng què fǎnfù chūxiàn de xìjié, bǐrú yí kuài tíngbǎi de shǒubiǎo.",
+   "vi": "Đọc tiểu thuyết phải chú ý những chi tiết trông bình thường nhưng xuất hiện nhiều lần, ví dụ một chiếc đồng hồ đã ngừng chạy."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "许多小说采用开放式结局，作者有意留白，把思考的空间交还给读者。",
+   "pinyin": "Xǔduō xiǎoshuō cǎiyòng kāifàng shì jiéjú, zuòzhě yǒuyì liúbái, bǎ sīkǎo de kōngjiān jiāohuán gěi dúzhě.",
+   "vi": "Nhiều tiểu thuyết dùng kết thúc mở, tác giả cố ý để khoảng trống, trao lại không gian suy nghĩ cho người đọc."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "读诗，则要从意象入手：一座桥、一盏灯，往往承载着远超字面的含义。",
+   "pinyin": "Dú shī, zé yào cóng yìxiàng rùshǒu: yí zuò qiáo, yì zhǎn dēng, wǎngwǎng chéngzài zhe yuǎn chāo zìmiàn de hányì.",
+   "vi": "Đọc thơ thì phải bắt đầu từ hình ảnh: một cây cầu, một ngọn đèn thường chứa đựng hàm ý vượt xa nghĩa đen."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "至于文学评论，要看评论者是否做到有理有据、褒贬得当。",
+   "pinyin": "Zhìyú wénxué pínglùn, yào kàn pínglùnzhě shìfǒu zuòdào yǒu lǐ yǒu jù, bāobiǎn dédàng.",
+   "vi": "Còn về phê bình văn học, phải xem nhà phê bình có làm được có lý có cứ, khen chê thỏa đáng hay không."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "而哲理随笔往往从日常小事写起，层层推进，最后升华为对人生的思考。",
+   "pinyin": "Ér zhélǐ suíbǐ wǎngwǎng cóng rìcháng xiǎoshì xiě qǐ, céngcéng tuījìn, zuìhòu shēnghuá wéi duì rénshēng de sīkǎo.",
+   "vi": "Còn tùy bút triết lý thường viết từ chuyện nhỏ hằng ngày, đẩy dần từng tầng, cuối cùng nâng thành suy tư về đời người."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "说到底，文学阅读是一场与作者的对话，读者带着自己的经历走进文本，也带着新的感悟走出来。",
+   "pinyin": "Shuō dàodǐ, wénxué yuèdú shì yì chǎng yǔ zuòzhě de duìhuà, dúzhě dài zhe zìjǐ de jīnglì zǒujìn wénběn, yě dài zhe xīn de gǎnwù zǒu chūlái.",
+   "vi": "Nói cho cùng, đọc văn học là một cuộc đối thoại với tác giả, người đọc mang trải nghiệm của mình bước vào văn bản, rồi mang cảm ngộ mới bước ra."
+  }
+ ],
+ "lecture": [
+  "Câu 1: khác biệt căn bản: không chỉ \"nói gì\" mà còn \"nói thế nào\".",
+  "Câu 2–5: phương pháp riêng cho từng thể loại: tản văn (文眼), tiểu thuyết (chi tiết, kết thúc mở), thơ (意象).",
+  "Câu 6–7: phê bình (有理有据、褒贬得当) và tùy bút (từ nhỏ đến lớn, 升华).",
+  "Câu 8: khái quát đọc văn học là đối thoại."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Còn về",
+   "formula": "至于 + N，……",
+   "examples": [
+    {
+     "hanzi": "至于结果如何，只能等待了。",
+     "pinyin": "Zhìyú jiéguǒ rúhé, zhǐ néng děngdài le.",
+     "vi": "Còn về kết quả ra sao thì chỉ có thể chờ."
+    },
+    {
+     "hanzi": "至于费用问题，我们以后再谈。",
+     "pinyin": "Zhìyú fèiyòng wèntí, wǒmen yǐhòu zài tán.",
+     "vi": "Còn về chuyện chi phí, chúng ta bàn sau."
+    }
+   ]
+  },
+  {
+   "title": "Trao lại cho",
+   "formula": "把 + N + 交还给 + 人",
+   "examples": [
+    {
+     "hanzi": "他把选择权交还给了用户。",
+     "pinyin": "Tā bǎ xuǎnzé quán jiāohuán gěi le yònghù.",
+     "vi": "Anh ấy trao lại quyền lựa chọn cho người dùng."
+    },
+    {
+     "hanzi": "请把钥匙交还给前台。",
+     "pinyin": "Qǐng bǎ yàoshi jiāohuán gěi qiántái.",
+     "vi": "Xin trả lại chìa khóa cho lễ tân."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "文眼 = mắt văn; 有理有据 = có lý có cứ; 褒贬得当 = khen chê thỏa đáng; 升华 = nâng tầm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "说明文",
+   "pinyin": "shuōmíngwén",
+   "hanViet": "thuyết minh văn",
+   "pos": "Danh từ",
+   "vi": "văn thuyết minh",
+   "example": {
+    "hanzi": "阅读说明文",
+    "pinyin": "yuèdú shuōmíngwén",
+    "vi": "đọc văn thuyết minh"
+   }
+  },
+  {
+   "hanzi": "体会",
+   "pinyin": "tǐhuì",
+   "hanViet": "thể hội",
+   "pos": "Động từ",
+   "vi": "cảm nhận, thấu hiểu",
+   "example": {
+    "hanzi": "深有体会",
+    "pinyin": "shēn yǒu tǐhuì",
+    "vi": "cảm nhận sâu sắc"
+   }
+  },
+  {
+   "hanzi": "点明",
+   "pinyin": "diǎnmíng",
+   "hanViet": "điểm minh",
+   "pos": "Động từ",
+   "vi": "chỉ rõ",
+   "example": {
+    "hanzi": "点明主题",
+    "pinyin": "diǎnmíng zhǔtí",
+    "vi": "chỉ rõ chủ đề"
+   }
+  },
+  {
+   "hanzi": "停摆",
+   "pinyin": "tíngbǎi",
+   "hanViet": "đình bãi",
+   "pos": "Động từ",
+   "vi": "ngừng chạy (đồng hồ); đình trệ",
+   "example": {
+    "hanzi": "钟表停摆",
+    "pinyin": "zhōngbiǎo tíngbǎi",
+    "vi": "đồng hồ ngừng chạy"
+   }
+  },
+  {
+   "hanzi": "留白",
+   "pinyin": "liúbái",
+   "hanViet": "lưu bạch",
+   "pos": "Động từ",
+   "vi": "để khoảng trống",
+   "example": {
+    "hanzi": "有意留白",
+    "pinyin": "yǒuyì liúbái",
+    "vi": "cố ý để trống"
+   }
+  },
+  {
+   "hanzi": "承载",
+   "pinyin": "chéngzài",
+   "hanViet": "thừa tải",
+   "pos": "Động từ",
+   "vi": "chứa đựng, mang",
+   "example": {
+    "hanzi": "承载记忆",
+    "pinyin": "chéngzài jìyì",
+    "vi": "chứa đựng ký ức"
+   }
+  },
+  {
+   "hanzi": "褒贬",
+   "pinyin": "bāobiǎn",
+   "hanViet": "bao biếm",
+   "pos": "Động từ",
+   "vi": "khen chê",
+   "example": {
+    "hanzi": "褒贬不一",
+    "pinyin": "bāobiǎn bù yī",
+    "vi": "khen chê không đồng nhất"
+   }
+  },
+  {
+   "hanzi": "感悟",
+   "pinyin": "gǎnwù",
+   "hanViet": "cảm ngộ",
+   "pos": "Danh từ",
+   "vi": "cảm ngộ",
+   "example": {
+    "hanzi": "人生感悟",
+    "pinyin": "rénshēng gǎnwù",
+    "vi": "cảm ngộ cuộc đời"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "体会 nghĩa là gì?",
+   "options": [
+    "cảm nhận",
+    "để khoảng trống",
+    "chứa đựng",
+    "khen chê"
+   ],
+   "answer": 0,
+   "explain": "体会 (tǐhuì): cảm nhận, thấu hiểu."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mắt văn\" của tản văn thường xuất hiện ở đâu?",
+   "options": [
+    "Chỗ chuyển ý hoặc kết thúc",
+    "Câu đầu tiên luôn luôn",
+    "Tiêu đề phụ"
+   ],
+   "answer": 0,
+   "explain": "往往出现在转折或结尾处."
+  },
+  {
+   "type": "choice",
+   "prompt": "Đọc thơ nên bắt đầu từ đâu?",
+   "options": [
+    "Hình ảnh (意象)",
+    "Số chữ mỗi dòng",
+    "Tên tác giả"
+   ],
+   "answer": 0,
+   "explain": "读诗，则要从意象入手."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "体会",
+     "cảm nhận"
+    ],
+    [
+     "点明",
+     "chỉ rõ"
+    ],
+    [
+     "感悟",
+     "cảm ngộ"
+    ],
+    [
+     "承载",
+     "chứa đựng"
+    ]
+   ],
+   "explain": "体会 cảm nhận · 点明 chỉ rõ · 感悟 cảm ngộ · 承载 chứa đựng."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "",
+   "after": "结果如何，只能等待了。",
+   "options": [
+    "至于",
+    "关于",
+    "对于"
+   ],
+   "answer": 0,
+   "vi": "Còn về kết quả ra sao thì chỉ có thể chờ.",
+   "explain": "至于 = còn về."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "他把选择权",
+    "交还给了",
+    "用户"
+   ],
+   "vi": "Anh ấy trao lại quyền lựa chọn cho người dùng.",
+   "explain": "交还给."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "说明文",
+   "answer": "shuōmíngwén",
+   "vi": "văn thuyết minh",
+   "explain": "说明文 đọc là shuōmíngwén."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "说到底，文学阅读是一场与作者的对话，读者带着自己的经历走进文本，也带着新的感悟走出来。",
+   "pinyin": "Shuō dàodǐ, wénxué yuèdú shì yì chǎng yǔ zuòzhě de duìhuà, dúzhě dài zhe zìjǐ de jīnglì zǒujìn wénběn, yě dài zhe xīn de gǎnwù zǒu chūlái.",
+   "vi": "Nói cho cùng, đọc văn học là một cuộc đối thoại với tác giả, người đọc mang trải nghiệm của mình bước vào văn bản, rồi mang cảm ngộ mới bước ra."
+  }
+ ]
+}

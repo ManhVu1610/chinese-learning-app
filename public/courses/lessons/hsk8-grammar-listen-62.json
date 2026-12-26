@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-62",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 62,
+ "title": "Nghe chuyên đề: trí tuệ nhân tạo",
+ "desc": "Nghe tọa đàm về trí tuệ nhân tạo: ứng dụng trong y tế, giáo dục, việc làm; tranh luận về lợi ích và rủi ro. Luyện nghe lập luận hai chiều.",
+ "grammar": "人工智能",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "hc",
+   "hanzi": "今天的科技访谈节目讨论人工智能对就业的影响，你怎么看？",
+   "pinyin": "Jīntiān de kējì fǎngtán jiémù tǎolùn réngōng zhìnéng duì jiùyè de yǐngxiǎng, nǐ zěnme kàn?",
+   "vi": "Chương trình tọa đàm công nghệ hôm nay bàn về tác động của trí tuệ nhân tạo đến việc làm, cậu thấy sao?"
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "我认为人工智能会取代一些重复性的工作，比如数据录入和客服。",
+   "pinyin": "Wǒ rènwéi réngōng zhìnéng huì qǔdài yìxiē chóngfùxìng de gōngzuò, bǐrú shùjù lùrù hé kèfú.",
+   "vi": "Mình cho rằng trí tuệ nhân tạo sẽ thay thế một số công việc lặp đi lặp lại, như nhập liệu và chăm sóc khách hàng."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "嘉宾也这么说，但他强调，同时也会创造新的岗位，比如算法工程师和数据标注员。",
+   "pinyin": "Jiābīn yě zhème shuō, dàn tā qiángdiào, tóngshí yě huì chuàngzào xīn de gǎngwèi, bǐrú suànfǎ gōngchéngshī hé shùjù biāozhùyuán.",
+   "vi": "Khách mời cũng nói vậy, nhưng ông nhấn mạnh, đồng thời cũng sẽ tạo ra vị trí mới, như kỹ sư thuật toán và nhân viên gán nhãn dữ liệu."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "在医疗方面，人工智能已经能辅助医生诊断癌症，准确率超过百分之九十。",
+   "pinyin": "Zài yīliáo fāngmiàn, réngōng zhìnéng yǐjīng néng fǔzhù yīshēng zhěnduàn áizhèng, zhǔnquèlǜ chāoguò bǎi fēn zhī jiǔshí.",
+   "vi": "Về y tế, trí tuệ nhân tạo đã có thể hỗ trợ bác sĩ chẩn đoán ung thư, độ chính xác trên 90%."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "但也存在风险，比如隐私泄露和算法偏见。",
+   "pinyin": "Dàn yě cúnzài fēngxiǎn, bǐrú yǐnsī xièlòu hé suànfǎ piānjiàn.",
+   "vi": "Nhưng cũng tồn tại rủi ro, như rò rỉ quyền riêng tư và thiên kiến thuật toán."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "所以需要制定相关法规，让技术在规则内发展。",
+   "pinyin": "Suǒyǐ xūyào zhìdìng xiāngguān fǎguī, ràng jìshù zài guīzé nèi fāzhǎn.",
+   "vi": "Vì vậy cần ban hành quy định liên quan, để công nghệ phát triển trong khuôn khổ."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "嘉宾最后说：\"人工智能是工具，关键在于人类如何使用它。\"",
+   "pinyin": "Jiābīn zuìhòu shuō: \"Réngōng zhìnéng shì gōngjù, guānjiàn zàiyú rénlèi rúhé shǐyòng tā.\"",
+   "vi": "Khách mời cuối cùng nói: \"Trí tuệ nhân tạo là công cụ, mấu chốt nằm ở cách con người sử dụng nó.\""
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "我同意。与其害怕被取代，不如学会和它合作。",
+   "pinyin": "Wǒ tóngyì. Yǔqí hàipà bèi qǔdài, bùrú xuéhuì hé tā hézuò.",
+   "vi": "Mình đồng ý. Thay vì sợ bị thay thế, chi bằng học cách hợp tác với nó."
+  }
+ ],
+ "lecture": [
+  "Ứng dụng: 辅助诊断 (hỗ trợ chẩn đoán), 智能客服, 自动驾驶, 个性化学习.",
+  "Việc làm: 取代 (thay thế), 创造新岗位, 重复性工作.",
+  "Rủi ro: 隐私泄露 (rò rỉ riêng tư), 算法偏见 (thiên kiến thuật toán), 法规 (quy định).",
+  "Lập luận hai chiều: 一方面……另一方面, 但也存在……, 关键在于……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hỗ trợ ai làm gì",
+   "formula": "辅助 + 人 + V",
+   "examples": [
+    {
+     "hanzi": "机器人可以辅助医生做手术。",
+     "pinyin": "Jīqìrén kěyǐ fǔzhù yīshēng zuò shǒushù.",
+     "vi": "Robot có thể hỗ trợ bác sĩ phẫu thuật."
+    },
+    {
+     "hanzi": "这个软件辅助老师批改作业。",
+     "pinyin": "Zhège ruǎnjiàn fǔzhù lǎoshī pīgǎi zuòyè.",
+     "vi": "Phần mềm này hỗ trợ giáo viên chấm bài."
+    }
+   ]
+  },
+  {
+   "title": "Mấu chốt nằm ở",
+   "formula": "关键在于 + 如何/是否……",
+   "examples": [
+    {
+     "hanzi": "成功的关键在于坚持。",
+     "pinyin": "Chénggōng de guānjiàn zàiyú jiānchí.",
+     "vi": "Mấu chốt của thành công nằm ở sự kiên trì."
+    },
+    {
+     "hanzi": "问题的关键在于如何落实。",
+     "pinyin": "Wèntí de guānjiàn zàiyú rúhé luòshí.",
+     "vi": "Mấu chốt vấn đề nằm ở cách thực hiện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "人工智能 = trí tuệ nhân tạo; 算法 = thuật toán; 数据标注 = gán nhãn dữ liệu; 隐私 = quyền riêng tư; 偏见 = thiên kiến."
+ ],
+ "vocab": [
+  {
+   "hanzi": "人工智能",
+   "pinyin": "réngōng zhìnéng",
+   "hanViet": "nhân công trí năng",
+   "pos": "Danh từ",
+   "vi": "trí tuệ nhân tạo",
+   "example": {
+    "hanzi": "人工智能技术",
+    "pinyin": "réngōng zhìnéng jìshù",
+    "vi": "công nghệ trí tuệ nhân tạo"
+   }
+  },
+  {
+   "hanzi": "就业",
+   "pinyin": "jiùyè",
+   "hanViet": "tựu nghiệp",
+   "pos": "Động từ",
+   "vi": "có việc làm",
+   "example": {
+    "hanzi": "就业机会",
+    "pinyin": "jiùyè jīhuì",
+    "vi": "cơ hội việc làm"
+   }
+  },
+  {
+   "hanzi": "取代",
+   "pinyin": "qǔdài",
+   "hanViet": "thủ đại",
+   "pos": "Động từ",
+   "vi": "thay thế",
+   "example": {
+    "hanzi": "被机器取代",
+    "pinyin": "bèi jīqì qǔdài",
+    "vi": "bị máy móc thay thế"
+   }
+  },
+  {
+   "hanzi": "岗位",
+   "pinyin": "gǎngwèi",
+   "hanViet": "cương vị",
+   "pos": "Danh từ",
+   "vi": "vị trí công việc",
+   "example": {
+    "hanzi": "工作岗位",
+    "pinyin": "gōngzuò gǎngwèi",
+    "vi": "vị trí làm việc"
+   }
+  },
+  {
+   "hanzi": "算法",
+   "pinyin": "suànfǎ",
+   "hanViet": "toán pháp",
+   "pos": "Danh từ",
+   "vi": "thuật toán",
+   "example": {
+    "hanzi": "推荐算法",
+    "pinyin": "tuījiàn suànfǎ",
+    "vi": "thuật toán gợi ý"
+   }
+  },
+  {
+   "hanzi": "辅助",
+   "pinyin": "fǔzhù",
+   "hanViet": "phụ trợ",
+   "pos": "Động từ",
+   "vi": "hỗ trợ",
+   "example": {
+    "hanzi": "辅助工具",
+    "pinyin": "fǔzhù gōngjù",
+    "vi": "công cụ hỗ trợ"
+   }
+  },
+  {
+   "hanzi": "诊断",
+   "pinyin": "zhěnduàn",
+   "hanViet": "chẩn đoán",
+   "pos": "Động từ",
+   "vi": "chẩn đoán",
+   "example": {
+    "hanzi": "诊断疾病",
+    "pinyin": "zhěnduàn jíbìng",
+    "vi": "chẩn đoán bệnh"
+   }
+  },
+  {
+   "hanzi": "隐私",
+   "pinyin": "yǐnsī",
+   "hanViet": "ẩn tư",
+   "pos": "Danh từ",
+   "vi": "quyền riêng tư",
+   "example": {
+    "hanzi": "保护隐私",
+    "pinyin": "bǎohù yǐnsī",
+    "vi": "bảo vệ quyền riêng tư"
+   }
+  },
+  {
+   "hanzi": "法规",
+   "pinyin": "fǎguī",
+   "hanViet": "pháp quy",
+   "pos": "Danh từ",
+   "vi": "quy định pháp luật",
+   "example": {
+    "hanzi": "制定法规",
+    "pinyin": "zhìdìng fǎguī",
+    "vi": "ban hành quy định"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Độ chính xác của AI khi hỗ trợ chẩn đoán ung thư là bao nhiêu?",
+   "audio": "在医疗方面，人工智能已经能辅助医生诊断癌症，准确率超过百分之九十。",
+   "options": [
+    "Trên 90%",
+    "Khoảng 50%",
+    "Dưới 70%"
+   ],
+   "answer": 0,
+   "explain": "准确率超过百分之九十."
+  },
+  {
+   "type": "choice",
+   "prompt": "诊断 nghĩa là gì?",
+   "options": [
+    "hỗ trợ",
+    "trí tuệ nhân tạo",
+    "vị trí công việc",
+    "chẩn đoán"
+   ],
+   "answer": 3,
+   "explain": "诊断 (zhěnduàn): chẩn đoán."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "成功的关键",
+   "after": "坚持。",
+   "options": [
+    "在于",
+    "对于",
+    "由于"
+   ],
+   "answer": 0,
+   "vi": "Mấu chốt của thành công nằm ở sự kiên trì.",
+   "explain": "关键在于."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "机器人可以",
+    "辅助医生",
+    "做手术"
+   ],
+   "vi": "Robot có thể hỗ trợ bác sĩ phẫu thuật.",
+   "explain": "辅助 + 人 + V."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "诊断",
+     "chẩn đoán"
+    ],
+    [
+     "就业",
+     "có việc làm"
+    ],
+    [
+     "取代",
+     "thay thế"
+    ],
+    [
+     "法规",
+     "quy định pháp luật"
+    ]
+   ],
+   "explain": "诊断 chẩn đoán · 就业 có việc làm · 取代 thay thế · 法规 quy định pháp luật."
+  },
+  {
+   "type": "choice",
+   "prompt": "Rủi ro nào của AI được nhắc đến?",
+   "options": [
+    "Rò rỉ quyền riêng tư và thiên kiến thuật toán",
+    "Tiêu tốn quá ít điện",
+    "Làm việc quá chậm"
+   ],
+   "answer": 0,
+   "explain": "隐私泄露和算法偏见."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "取代",
+   "answer": "qǔdài",
+   "vi": "thay thế",
+   "explain": "取代 đọc là qǔdài."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "嘉宾也这么说，但他强调，同时也会创造新的岗位，比如算法工程师和数据标注员。",
+   "pinyin": "Jiābīn yě zhème shuō, dàn tā qiángdiào, tóngshí yě huì chuàngzào xīn de gǎngwèi, bǐrú suànfǎ gōngchéngshī hé shùjù biāozhùyuán.",
+   "vi": "Khách mời cũng nói vậy, nhưng ông nhấn mạnh, đồng thời cũng sẽ tạo ra vị trí mới, như kỹ sư thuật toán và nhân viên gán nhãn dữ liệu."
+  }
+ ]
+}

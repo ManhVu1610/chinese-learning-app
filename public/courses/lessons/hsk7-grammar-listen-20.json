@@ -1,0 +1,327 @@
+{
+ "id": "hsk7-grammar-listen-20",
+ "course": "hsk7",
+ "module": "grammar-listen",
+ "number": 20,
+ "title": "Chỉ cần… là",
+ "desc": "只要……便……: điều kiện đủ (chỉ cần… là…). 便 là dạng văn viết của 就. Phân biệt với 只有……才…… (điều kiện cần duy nhất).",
+ "grammar": "只要……便",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "jy": {
+   "name": "江远",
+   "hanViet": "Giang Viễn",
+   "color": "sky"
+  },
+  "xm": {
+   "name": "许曼",
+   "hanViet": "Hứa Mạn",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "jy",
+   "hanzi": "许曼，你用的这个翻译软件好用吗？",
+   "pinyin": "Xǔ Màn, nǐ yòng de zhè ge fānyì ruǎnjiàn hǎo yòng ma?",
+   "vi": "Hứa Mạn, phần mềm dịch cậu dùng có tốt không?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "很方便。只要把文件拖进去，几秒钟便能翻译完。",
+   "pinyin": "Hěn fāngbiàn. Zhǐyào bǎ wénjiàn tuō jìnqù, jǐ miǎozhōng biàn néng fānyì wán.",
+   "vi": "Rất tiện. Chỉ cần kéo tài liệu vào, vài giây là dịch xong."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "准确吗？我担心专业术语翻得不对。",
+   "pinyin": "Zhǔnquè ma? Wǒ dānxīn zhuānyè shùyǔ fān de bú duì.",
+   "vi": "Có chính xác không? Mình lo thuật ngữ chuyên ngành dịch sai."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "一般的句子没问题。只要提前导入术语表，专业词也便能翻得很准。",
+   "pinyin": "Yìbān de jùzi méi wèntí. Zhǐyào tíqián dǎorù shùyǔbiǎo, zhuānyè cí yě biàn néng fān de hěn zhǔn.",
+   "vi": "Câu thông thường thì ổn. Chỉ cần nhập trước bảng thuật ngữ, từ chuyên ngành cũng dịch rất chuẩn."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "那还需要人工检查吗？",
+   "pinyin": "Nà hái xūyào réngōng jiǎnchá ma?",
+   "vi": "Vậy còn cần người kiểm tra không?"
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "当然需要。只有经过人工校对，译文才能达到出版的标准。",
+   "pinyin": "Dāngrán xūyào. Zhǐyǒu jīngguò réngōng jiàoduì, yìwén cái néng dádào chūbǎn de biāozhǔn.",
+   "vi": "Tất nhiên cần. Chỉ khi qua người hiệu đính, bản dịch mới đạt chuẩn xuất bản."
+  },
+  {
+   "speaker": "jy",
+   "hanzi": "明白了。软件提高效率，人负责把关。",
+   "pinyin": "Míngbai le. Ruǎnjiàn tígāo xiàolǜ, rén fùzé bǎguān.",
+   "vi": "Hiểu rồi. Phần mềm tăng hiệu suất, con người chịu trách nhiệm kiểm soát."
+  },
+  {
+   "speaker": "xm",
+   "hanzi": "对，只要分工清楚，便能又快又好。",
+   "pinyin": "Duì, zhǐyào fēngōng qīngchu, biàn néng yòu kuài yòu hǎo.",
+   "vi": "Đúng, chỉ cần phân công rõ ràng là vừa nhanh vừa tốt."
+  }
+ ],
+ "lecture": [
+  "只要……便/就…… = chỉ cần… là… (điều kiện đủ; có điều kiện này là đạt kết quả, nhưng không loại trừ cách khác).",
+  "便 = 就 (văn viết); đứng sau chủ ngữ của vế sau, trước động từ.",
+  "只有……才…… = chỉ có… mới… (điều kiện cần duy nhất; thiếu nó thì không được).",
+  "Không trộn: ✗只要……才, ✗只有……就."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Chỉ cần… là…",
+   "formula": "只要 + điều kiện，(S) + 便/就 + V",
+   "examples": [
+    {
+     "hanzi": "只要坚持锻炼，身体便会越来越好。",
+     "pinyin": "Zhǐyào jiānchí duànliàn, shēntǐ biàn huì yuè lái yuè hǎo.",
+     "vi": "Chỉ cần kiên trì tập luyện, sức khỏe sẽ ngày càng tốt."
+    },
+    {
+     "hanzi": "只要你愿意，随时便可以来找我。",
+     "pinyin": "Zhǐyào nǐ yuànyì, suíshí biàn kěyǐ lái zhǎo wǒ.",
+     "vi": "Chỉ cần bạn muốn, lúc nào cũng có thể đến tìm tôi."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ có… mới…",
+   "formula": "只有 + điều kiện duy nhất，(S) + 才 + V",
+   "examples": [
+    {
+     "hanzi": "只有多练习，才能说得流利。",
+     "pinyin": "Zhǐyǒu duō liànxí, cái néng shuō de liúlì.",
+     "vi": "Chỉ có luyện nhiều mới nói lưu loát được."
+    },
+    {
+     "hanzi": "只有亲身经历，才能真正理解。",
+     "pinyin": "Zhǐyǒu qīnshēn jīnglì, cái néng zhēnzhèng lǐjiě.",
+     "vi": "Chỉ có tự mình trải qua mới thật sự hiểu được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "术语 = thuật ngữ; 校对 = hiệu đính, soát lỗi; 把关 = kiểm soát, giữ cửa ải chất lượng."
+ ],
+ "vocab": [
+  {
+   "hanzi": "便",
+   "pinyin": "biàn",
+   "hanViet": "tiện",
+   "pos": "Phó từ",
+   "vi": "liền, thì (văn viết)",
+   "example": {
+    "hanzi": "一看便知",
+    "pinyin": "yí kàn biàn zhī",
+    "vi": "nhìn là biết"
+   }
+  },
+  {
+   "hanzi": "软件",
+   "pinyin": "ruǎnjiàn",
+   "hanViet": "nhuyễn kiện",
+   "pos": "Danh từ",
+   "vi": "phần mềm",
+   "example": {
+    "hanzi": "翻译软件",
+    "pinyin": "fānyì ruǎnjiàn",
+    "vi": "phần mềm dịch"
+   }
+  },
+  {
+   "hanzi": "术语",
+   "pinyin": "shùyǔ",
+   "hanViet": "thuật ngữ",
+   "pos": "Danh từ",
+   "vi": "thuật ngữ",
+   "example": {
+    "hanzi": "专业术语",
+    "pinyin": "zhuānyè shùyǔ",
+    "vi": "thuật ngữ chuyên ngành"
+   }
+  },
+  {
+   "hanzi": "导入",
+   "pinyin": "dǎorù",
+   "hanViet": "đạo nhập",
+   "pos": "Động từ",
+   "vi": "nhập vào (dữ liệu)",
+   "example": {
+    "hanzi": "导入数据",
+    "pinyin": "dǎorù shùjù",
+    "vi": "nhập dữ liệu"
+   }
+  },
+  {
+   "hanzi": "人工",
+   "pinyin": "réngōng",
+   "hanViet": "nhân công",
+   "pos": "Tính từ",
+   "vi": "do người làm, nhân tạo",
+   "example": {
+    "hanzi": "人工检查",
+    "pinyin": "réngōng jiǎnchá",
+    "vi": "người kiểm tra"
+   }
+  },
+  {
+   "hanzi": "校对",
+   "pinyin": "jiàoduì",
+   "hanViet": "hiệu đối",
+   "pos": "Động từ",
+   "vi": "hiệu đính",
+   "example": {
+    "hanzi": "校对稿子",
+    "pinyin": "jiàoduì gǎozi",
+    "vi": "hiệu đính bản thảo"
+   }
+  },
+  {
+   "hanzi": "出版",
+   "pinyin": "chūbǎn",
+   "hanViet": "xuất bản",
+   "pos": "Động từ",
+   "vi": "xuất bản",
+   "example": {
+    "hanzi": "出版社",
+    "pinyin": "chūbǎnshè",
+    "vi": "nhà xuất bản"
+   }
+  },
+  {
+   "hanzi": "把关",
+   "pinyin": "bǎguān",
+   "hanViet": "bả quan",
+   "pos": "Động từ",
+   "vi": "kiểm soát chất lượng",
+   "example": {
+    "hanzi": "严格把关",
+    "pinyin": "yángé bǎguān",
+    "vi": "kiểm soát nghiêm ngặt"
+   }
+  },
+  {
+   "hanzi": "分工",
+   "pinyin": "fēngōng",
+   "hanViet": "phân công",
+   "pos": "Động từ",
+   "vi": "phân công",
+   "example": {
+    "hanzi": "分工合作",
+    "pinyin": "fēngōng hézuò",
+    "vi": "phân công hợp tác"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Để dịch chuẩn từ chuyên ngành cần làm gì?",
+   "audio": "只要提前导入术语表，专业词也便能翻得很准。",
+   "options": [
+    "Nhập trước bảng thuật ngữ",
+    "Mua bản trả phí",
+    "Dịch từng câu"
+   ],
+   "answer": 0,
+   "explain": "只要提前导入术语表."
+  },
+  {
+   "type": "choice",
+   "prompt": "术语 nghĩa là gì?",
+   "options": [
+    "phân công",
+    "do người làm",
+    "nhập vào (dữ liệu)",
+    "thuật ngữ"
+   ],
+   "answer": 3,
+   "explain": "术语 (shùyǔ): thuật ngữ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "只要坚持锻炼，身体",
+   "after": "会越来越好。",
+   "options": [
+    "便",
+    "才",
+    "况且"
+   ],
+   "answer": 0,
+   "vi": "Chỉ cần kiên trì tập luyện, sức khỏe sẽ ngày càng tốt.",
+   "explain": "只要……便……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "只有多练习",
+    "才能",
+    "说得",
+    "流利"
+   ],
+   "vi": "Chỉ có luyện nhiều mới nói lưu loát được.",
+   "explain": "只有……才……."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "分工",
+     "phân công"
+    ],
+    [
+     "校对",
+     "hiệu đính"
+    ],
+    [
+     "导入",
+     "nhập vào (dữ liệu)"
+    ],
+    [
+     "把关",
+     "kiểm soát chất lượng"
+    ]
+   ],
+   "explain": "分工 phân công · 校对 hiệu đính · 导入 nhập vào (dữ liệu) · 把关 kiểm soát chất lượng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Cặp nào ĐÚNG?",
+   "options": [
+    "只要……便",
+    "只要……才",
+    "只有……就"
+   ],
+   "answer": 0,
+   "explain": "只要……便(就)，只有……才."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "校对",
+   "answer": "jiàoduì",
+   "vi": "hiệu đính",
+   "explain": "校对 đọc là jiàoduì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "一般的句子没问题。只要提前导入术语表，专业词也便能翻得很准。",
+   "pinyin": "Yìbān de jùzi méi wèntí. Zhǐyào tíqián dǎorù shùyǔbiǎo, zhuānyè cí yě biàn néng fān de hěn zhǔn.",
+   "vi": "Câu thông thường thì ổn. Chỉ cần nhập trước bảng thuật ngữ, từ chuyên ngành cũng dịch rất chuẩn."
+  }
+ ]
+}

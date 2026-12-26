@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-07",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 7,
+ "title": "Bình luận thời sự",
+ "desc": "Đưa ra bình luận ngắn về một sự kiện thời sự: nêu sự việc, phân tích nguyên nhân, đánh giá tác động và đề xuất. Luyện: 折射出, 值得深思, 不容忽视.",
+ "grammar": "时事评论",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "最近\"外卖骑手被困系统\"的报道引起了热议，你怎么看？",
+   "pinyin": "Zuìjìn \"wàimài qíshǒu bèi kùn xìtǒng\" de bàodào yǐnqǐ le rèyì, nǐ zěnme kàn?",
+   "vi": "Gần đây bài báo \"shipper bị mắc kẹt trong hệ thống\" gây bàn tán sôi nổi, cậu thấy thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我认为这件事折射出平台经济中算法与劳动者权益之间的矛盾。",
+   "pinyin": "Wǒ rènwéi zhè jiàn shì zhéshè chū píngtái jīngjì zhōng suànfǎ yǔ láodòngzhě quányì zhī jiān de máodùn.",
+   "vi": "Mình cho rằng việc này phản ánh mâu thuẫn giữa thuật toán và quyền lợi người lao động trong kinh tế nền tảng."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "能具体分析一下原因吗？",
+   "pinyin": "Néng jùtǐ fēnxī yíxià yuányīn ma?",
+   "vi": "Có thể phân tích cụ thể nguyên nhân không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "平台为了追求效率，不断压缩配送时间，骑手只好闯红灯、超速，安全隐患不容忽视。",
+   "pinyin": "Píngtái wèile zhuīqiú xiàolǜ, búduàn yāsuō pèisòng shíjiān, qíshǒu zhǐhǎo chuǎng hóngdēng, chāosù, ānquán yǐnhuàn bùróng hūshì.",
+   "vi": "Nền tảng vì theo đuổi hiệu suất mà liên tục rút ngắn thời gian giao hàng, shipper đành vượt đèn đỏ, chạy quá tốc độ, mối nguy an toàn không thể xem nhẹ."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "那么责任该由谁来承担？",
+   "pinyin": "Nàme zérèn gāi yóu shéi lái chéngdān?",
+   "vi": "Vậy trách nhiệm nên do ai gánh vác?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "我觉得不能简单归咎于某一方。平台、监管部门和消费者都值得深思。",
+   "pinyin": "Wǒ juéde bù néng jiǎndān guījiù yú mǒu yì fāng. Píngtái, jiānguǎn bùmén hé xiāofèizhě dōu zhídé shēnsī.",
+   "vi": "Mình thấy không thể đơn giản đổ lỗi cho một bên. Nền tảng, cơ quan quản lý và người tiêu dùng đều đáng suy ngẫm."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "最后给出你的建议吧。",
+   "pinyin": "Zuìhòu gěi chū nǐ de jiànyì ba.",
+   "vi": "Cuối cùng đưa ra đề xuất của cậu đi."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "算法应当有温度：平台要留出合理时间，监管要完善规则，消费者也多一分耐心。",
+   "pinyin": "Suànfǎ yīngdāng yǒu wēndù: píngtái yào liú chū hélǐ shíjiān, jiānguǎn yào wánshàn guīzé, xiāofèizhě yě duō yì fēn nàixīn.",
+   "vi": "Thuật toán nên có hơi ấm: nền tảng phải để thời gian hợp lý, quản lý phải hoàn thiện quy tắc, người tiêu dùng cũng thêm một phần kiên nhẫn."
+  }
+ ],
+ "lecture": [
+  "Khung bình luận: sự việc → nguyên nhân → tác động → trách nhiệm → đề xuất.",
+  "折射出 dùng để nói một sự việc nhỏ phản ánh vấn đề lớn.",
+  "Tránh quy kết một chiều: 不能简单归咎于某一方.",
+  "Câu kết nên có hình ảnh dễ nhớ: 算法应当有温度."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Phản ánh vấn đề",
+   "formula": "A + 折射出 + B",
+   "examples": [
+    {
+     "hanzi": "这个现象折射出城乡教育的差距。",
+     "pinyin": "Zhège xiànxiàng zhéshè chū chéngxiāng jiàoyù de chājù.",
+     "vi": "Hiện tượng này phản ánh khoảng cách giáo dục thành thị – nông thôn."
+    },
+    {
+     "hanzi": "一张照片折射出一个时代的变迁。",
+     "pinyin": "Yì zhāng zhàopiàn zhéshè chū yí gè shídài de biànqiān.",
+     "vi": "Một bức ảnh phản ánh sự đổi thay của cả một thời đại."
+    }
+   ]
+  },
+  {
+   "title": "Không thể xem nhẹ",
+   "formula": "……不容忽视",
+   "examples": [
+    {
+     "hanzi": "网络暴力的危害不容忽视。",
+     "pinyin": "Wǎngluò bàolì de wēihài bùróng hūshì.",
+     "vi": "Tác hại của bạo lực mạng không thể xem nhẹ."
+    },
+    {
+     "hanzi": "老龄化带来的压力不容忽视。",
+     "pinyin": "Lǎolínghuà dài lái de yālì bùróng hūshì.",
+     "vi": "Áp lực do già hóa mang lại không thể xem nhẹ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "归咎于 = đổ lỗi cho; 隐患 = mối nguy tiềm ẩn; 值得深思 = đáng suy ngẫm."
+ ],
+ "vocab": [
+  {
+   "hanzi": "折射",
+   "pinyin": "zhéshè",
+   "hanViet": "chiết xạ",
+   "pos": "Động từ",
+   "vi": "phản ánh, khúc xạ",
+   "example": {
+    "hanzi": "折射出问题",
+    "pinyin": "zhéshè chū wèntí",
+    "vi": "phản ánh vấn đề"
+   }
+  },
+  {
+   "hanzi": "算法",
+   "pinyin": "suànfǎ",
+   "hanViet": "toán pháp",
+   "pos": "Danh từ",
+   "vi": "thuật toán",
+   "example": {
+    "hanzi": "推荐算法",
+    "pinyin": "tuījiàn suànfǎ",
+    "vi": "thuật toán gợi ý"
+   }
+  },
+  {
+   "hanzi": "权益",
+   "pinyin": "quányì",
+   "hanViet": "quyền ích",
+   "pos": "Danh từ",
+   "vi": "quyền lợi",
+   "example": {
+    "hanzi": "维护权益",
+    "pinyin": "wéihù quányì",
+    "vi": "bảo vệ quyền lợi"
+   }
+  },
+  {
+   "hanzi": "压缩",
+   "pinyin": "yāsuō",
+   "hanViet": "áp súc",
+   "pos": "Động từ",
+   "vi": "cắt giảm, nén",
+   "example": {
+    "hanzi": "压缩成本",
+    "pinyin": "yāsuō chéngběn",
+    "vi": "cắt giảm chi phí"
+   }
+  },
+  {
+   "hanzi": "隐患",
+   "pinyin": "yǐnhuàn",
+   "hanViet": "ẩn hoạn",
+   "pos": "Danh từ",
+   "vi": "mối nguy tiềm ẩn",
+   "example": {
+    "hanzi": "消除隐患",
+    "pinyin": "xiāochú yǐnhuàn",
+    "vi": "loại bỏ mối nguy"
+   }
+  },
+  {
+   "hanzi": "归咎",
+   "pinyin": "guījiù",
+   "hanViet": "quy cữu",
+   "pos": "Động từ",
+   "vi": "đổ lỗi",
+   "example": {
+    "hanzi": "归咎于他人",
+    "pinyin": "guījiù yú tārén",
+    "vi": "đổ lỗi cho người khác"
+   }
+  },
+  {
+   "hanzi": "监管",
+   "pinyin": "jiānguǎn",
+   "hanViet": "giám quản",
+   "pos": "Động từ",
+   "vi": "giám sát quản lý",
+   "example": {
+    "hanzi": "加强监管",
+    "pinyin": "jiāqiáng jiānguǎn",
+    "vi": "tăng cường giám sát"
+   }
+  },
+  {
+   "hanzi": "深思",
+   "pinyin": "shēnsī",
+   "hanViet": "thâm tư",
+   "pos": "Động từ",
+   "vi": "suy ngẫm sâu",
+   "example": {
+    "hanzi": "值得深思",
+    "pinyin": "zhídé shēnsī",
+    "vi": "đáng suy ngẫm"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vì sao shipper vượt đèn đỏ?",
+   "audio": "平台为了追求效率，不断压缩配送时间，骑手只好闯红灯、超速。",
+   "options": [
+    "Thời gian giao hàng bị rút ngắn liên tục",
+    "Họ thích chạy nhanh",
+    "Đường quá vắng"
+   ],
+   "answer": 0,
+   "explain": "不断压缩配送时间."
+  },
+  {
+   "type": "choice",
+   "prompt": "折射 nghĩa là gì?",
+   "options": [
+    "suy ngẫm sâu",
+    "cắt giảm",
+    "giám sát quản lý",
+    "phản ánh"
+   ],
+   "answer": 3,
+   "explain": "折射 (zhéshè): phản ánh, khúc xạ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Muốn nói \"sự việc này phản ánh một vấn đề lớn\", dùng:",
+   "options": [
+    "折射出",
+    "归咎于",
+    "压缩了"
+   ],
+   "answer": 0,
+   "explain": "折射出 = phản ánh."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh nghĩ trách nhiệm thuộc về ai?",
+   "options": [
+    "Không thể đổ cho một bên; nhiều bên cùng suy ngẫm",
+    "Chỉ shipper",
+    "Chỉ người tiêu dùng"
+   ],
+   "answer": 0,
+   "explain": "不能简单归咎于某一方."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "隐患",
+     "mối nguy tiềm ẩn"
+    ],
+    [
+     "权益",
+     "quyền lợi"
+    ],
+    [
+     "监管",
+     "giám sát quản lý"
+    ],
+    [
+     "折射",
+     "phản ánh"
+    ]
+   ],
+   "explain": "隐患 mối nguy tiềm ẩn · 权益 quyền lợi · 监管 giám sát quản lý · 折射 phản ánh."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "网络暴力的",
+    "危害",
+    "不容忽视"
+   ],
+   "vi": "Tác hại của bạo lực mạng không thể xem nhẹ.",
+   "explain": "……不容忽视."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "监管",
+   "answer": "jiānguǎn",
+   "vi": "giám sát quản lý",
+   "explain": "监管 đọc là jiānguǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "平台为了追求效率，不断压缩配送时间，骑手只好闯红灯、超速，安全隐患不容忽视。",
+   "pinyin": "Píngtái wèile zhuīqiú xiàolǜ, búduàn yāsuō pèisòng shíjiān, qíshǒu zhǐhǎo chuǎng hóngdēng, chāosù, ānquán yǐnhuàn bùróng hūshì.",
+   "vi": "Nền tảng vì theo đuổi hiệu suất mà liên tục rút ngắn thời gian giao hàng, shipper đành vượt đèn đỏ, chạy quá tốc độ, mối nguy an toàn không thể xem nhẹ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "我觉得不能简单归咎于某一方。平台、监管部门和消费者都值得深思。",
+   "pinyin": "Wǒ juéde bù néng jiǎndān guījiù yú mǒu yì fāng. Píngtái, jiānguǎn bùmén hé xiāofèizhě dōu zhídé shēnsī.",
+   "vi": "Mình thấy không thể đơn giản đổ lỗi cho một bên. Nền tảng, cơ quan quản lý và người tiêu dùng đều đáng suy ngẫm."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "算法应当有温度：平台要留出合理时间，监管要完善规则，消费者也多一分耐心。",
+   "pinyin": "Suànfǎ yīngdāng yǒu wēndù: píngtái yào liú chū hélǐ shíjiān, jiānguǎn yào wánshàn guīzé, xiāofèizhě yě duō yì fēn nàixīn.",
+   "vi": "Thuật toán nên có hơi ấm: nền tảng phải để thời gian hợp lý, quản lý phải hoàn thiện quy tắc, người tiêu dùng cũng thêm một phần kiên nhẫn."
+  }
+ ]
+}

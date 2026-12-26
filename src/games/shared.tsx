@@ -148,7 +148,15 @@ export function GameFrame({
   // Toàn màn hình: phủ kín cửa sổ (ẩn thanh điều hướng của app), thanh trên cùng cố định, phần chơi ở giữa.
   // Cùng một cây phần tử cho cả hai chế độ để phần chơi không bị dựng lại khi bật / tắt.
   return (
-    <section className={full ? 'fixed inset-0 z-[100] flex flex-col overflow-y-auto bg-paper' : clsx('mx-auto px-3 py-6 sm:px-4', width)}>
+    // theme-light: bàn chơi giữ màu sáng khi bật chế độ tối (các trò có nhiều màu vẽ cố định); ở chế độ sáng không đổi gì.
+    <section
+      className={clsx(
+        'theme-light',
+        full
+          ? 'fixed inset-0 z-[100] flex flex-col overflow-y-auto bg-paper'
+          : clsx('mx-auto px-3 py-6 sm:px-4 dark:my-4 dark:rounded-3xl dark:bg-paper', width),
+      )}
+    >
       <div className={full ? 'sticky top-0 z-10 border-b-2 border-ink bg-card/95 backdrop-blur' : ''}>
         <div className={clsx('flex flex-wrap items-center gap-2', full && clsx('mx-auto px-4 py-2.5', width))}>{bar}</div>
       </div>

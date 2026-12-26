@@ -1,0 +1,309 @@
+{
+ "id": "hsk8-reading-14",
+ "course": "hsk8",
+ "module": "reading",
+ "number": 14,
+ "title": "Chuyên đề: kinh tế số",
+ "desc": "Đọc bài chuyên đề về kinh tế số: thương mại điện tử, thanh toán di động, nền tảng; cơ hội cho doanh nghiệp nhỏ và rủi ro độc quyền.",
+ "grammar": "数字经济",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "数字经济是指以数据为关键生产要素、以网络为主要载体的新型经济形态。",
+   "pinyin": "Shùzì jīngjì shì zhǐ yǐ shùjù wéi guānjiàn shēngchǎn yàosù, yǐ wǎngluò wéi zhǔyào zàitǐ de xīnxíng jīngjì xíngtài.",
+   "vi": "Kinh tế số là chỉ hình thái kinh tế mới lấy dữ liệu làm yếu tố sản xuất then chốt, lấy mạng làm phương tiện chủ yếu."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "在东南亚，电子商务与移动支付的普及速度令人瞩目，越南便是其中的佼佼者。",
+   "pinyin": "Zài Dōngnányà, diànzǐ shāngwù yǔ yídòng zhīfù de pǔjí sùdù lìng rén zhǔmù, Yuènán biàn shì qízhōng de jiǎojiǎozhě.",
+   "vi": "Ở Đông Nam Á, tốc độ phổ cập thương mại điện tử và thanh toán di động thu hút sự chú ý, Việt Nam là một trong những nước nổi bật."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "对中小企业而言，数字平台大大降低了进入市场的门槛。",
+   "pinyin": "Duì zhōng xiǎo qǐyè ér yán, shùzì píngtái dàdà jiàngdī le jìnrù shìchǎng de ménkǎn.",
+   "vi": "Đối với doanh nghiệp vừa và nhỏ, nền tảng số đã hạ thấp đáng kể rào cản gia nhập thị trường."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "一个偏远山区的农户，只需一部手机，便能把自家的茶叶卖到全国各地。",
+   "pinyin": "Yí gè piānyuǎn shānqū de nónghù, zhǐ xū yí bù shǒujī, biàn néng bǎ zìjiā de cháyè mài dào quánguó gèdì.",
+   "vi": "Một hộ nông dân vùng núi xa xôi, chỉ cần một chiếc điện thoại là có thể bán chè nhà mình đi khắp cả nước."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "然而，数字经济在带来红利的同时，也潜藏着不容忽视的风险。",
+   "pinyin": "Rán'ér, shùzì jīngjì zài dài lái hónglì de tóngshí, yě qiáncáng zhe bù róng hūshì de fēngxiǎn.",
+   "vi": "Tuy nhiên, kinh tế số đồng thời mang lại lợi ích cũng tiềm ẩn rủi ro không thể xem nhẹ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "少数大型平台凭借数据优势形成垄断，商家的议价能力随之削弱。",
+   "pinyin": "Shǎoshù dàxíng píngtái píngjiè shùjù yōushì xíngchéng lǒngduàn, shāngjiā de yìjià nénglì suí zhī xuēruò.",
+   "vi": "Một số ít nền tảng lớn dựa vào lợi thế dữ liệu hình thành độc quyền, năng lực thương lượng giá của người bán theo đó suy yếu."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "此外，数据泄露、算法歧视等问题也引起了监管部门的高度关注。",
+   "pinyin": "Cǐwài, shùjù xièlòu, suànfǎ qíshì děng wèntí yě yǐnqǐ le jiānguǎn bùmén de gāodù guānzhù.",
+   "vi": "Ngoài ra, các vấn đề như rò rỉ dữ liệu, phân biệt đối xử bằng thuật toán cũng gây sự chú ý cao của cơ quan quản lý."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "如何在鼓励创新与防范风险之间找到平衡，是各国共同面临的课题。",
+   "pinyin": "Rúhé zài gǔlì chuàngxīn yǔ fángfàn fēngxiǎn zhī jiān zhǎodào pínghéng, shì gè guó gòngtóng miànlín de kètí.",
+   "vi": "Làm thế nào tìm được cân bằng giữa khuyến khích đổi mới và phòng ngừa rủi ro là đề tài chung các nước phải đối mặt."
+  }
+ ],
+ "lecture": [
+  "Định nghĩa: A是指以……为……、以……为……的…… (hai vế 以……为……).",
+  "Ví dụ minh họa: 只需……，便能…… – từ khái niệm đến đời sống.",
+  "Mặt trái: 在带来……的同时，也潜藏着…… / 凭借……形成垄断.",
+  "Kết: 如何在A与B之间找到平衡，是……的课题."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Đồng thời với việc…, cũng…",
+   "formula": "在 + V + 的同时，也……",
+   "examples": [
+    {
+     "hanzi": "在发展经济的同时，也要保护环境。",
+     "pinyin": "Zài fāzhǎn jīngjì de tóngshí, yě yào bǎohù huánjìng.",
+     "vi": "Đồng thời với phát triển kinh tế, cũng phải bảo vệ môi trường."
+    },
+    {
+     "hanzi": "他在工作的同时，也在读研究生。",
+     "pinyin": "Tā zài gōngzuò de tóngshí, yě zài dú yánjiūshēng.",
+     "vi": "Anh ấy vừa đi làm vừa học cao học."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ cần… là có thể",
+   "formula": "只需 + V，便能 + V",
+   "examples": [
+    {
+     "hanzi": "只需扫一下二维码，便能完成支付。",
+     "pinyin": "Zhǐ xū sǎo yíxià èrwéimǎ, biàn néng wánchéng zhīfù.",
+     "vi": "Chỉ cần quét mã QR là có thể hoàn tất thanh toán."
+    },
+    {
+     "hanzi": "只需十分钟，便能学会。",
+     "pinyin": "Zhǐ xū shí fēnzhōng, biàn néng xuéhuì.",
+     "vi": "Chỉ cần mười phút là học được."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "生产要素 = yếu tố sản xuất; 佼佼者 = người nổi bật; 红利 = lợi ích, cổ tức; 垄断 = độc quyền; 议价 = thương lượng giá."
+ ],
+ "vocab": [
+  {
+   "hanzi": "要素",
+   "pinyin": "yàosù",
+   "hanViet": "yếu tố",
+   "pos": "Danh từ",
+   "vi": "yếu tố",
+   "example": {
+    "hanzi": "关键要素",
+    "pinyin": "guānjiàn yàosù",
+    "vi": "yếu tố then chốt"
+   }
+  },
+  {
+   "hanzi": "瞩目",
+   "pinyin": "zhǔmù",
+   "hanViet": "chúc mục",
+   "pos": "Động từ",
+   "vi": "chú ý, dõi theo",
+   "example": {
+    "hanzi": "举世瞩目",
+    "pinyin": "jǔshì zhǔmù",
+    "vi": "cả thế giới chú ý"
+   }
+  },
+  {
+   "hanzi": "佼佼者",
+   "pinyin": "jiǎojiǎozhě",
+   "hanViet": "giảo giảo giả",
+   "pos": "Danh từ",
+   "vi": "người nổi bật",
+   "example": {
+    "hanzi": "行业佼佼者",
+    "pinyin": "hángyè jiǎojiǎozhě",
+    "vi": "người nổi bật trong ngành"
+   }
+  },
+  {
+   "hanzi": "偏远",
+   "pinyin": "piānyuǎn",
+   "hanViet": "thiên viễn",
+   "pos": "Tính từ",
+   "vi": "xa xôi, hẻo lánh",
+   "example": {
+    "hanzi": "偏远地区",
+    "pinyin": "piānyuǎn dìqū",
+    "vi": "vùng xa xôi"
+   }
+  },
+  {
+   "hanzi": "红利",
+   "pinyin": "hónglì",
+   "hanViet": "hồng lợi",
+   "pos": "Danh từ",
+   "vi": "lợi ích, cổ tức",
+   "example": {
+    "hanzi": "人口红利",
+    "pinyin": "rénkǒu hónglì",
+    "vi": "lợi tức dân số"
+   }
+  },
+  {
+   "hanzi": "潜藏",
+   "pinyin": "qiáncáng",
+   "hanViet": "tiềm tàng",
+   "pos": "Động từ",
+   "vi": "tiềm ẩn",
+   "example": {
+    "hanzi": "潜藏危机",
+    "pinyin": "qiáncáng wēijī",
+    "vi": "tiềm ẩn khủng hoảng"
+   }
+  },
+  {
+   "hanzi": "垄断",
+   "pinyin": "lǒngduàn",
+   "hanViet": "lũng đoạn",
+   "pos": "Động từ",
+   "vi": "độc quyền",
+   "example": {
+    "hanzi": "市场垄断",
+    "pinyin": "shìchǎng lǒngduàn",
+    "vi": "độc quyền thị trường"
+   }
+  },
+  {
+   "hanzi": "削弱",
+   "pinyin": "xuēruò",
+   "hanViet": "tước nhược",
+   "pos": "Động từ",
+   "vi": "làm suy yếu",
+   "example": {
+    "hanzi": "削弱影响",
+    "pinyin": "xuēruò yǐngxiǎng",
+    "vi": "làm suy yếu ảnh hưởng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "削弱 nghĩa là gì?",
+   "options": [
+    "làm suy yếu",
+    "người nổi bật",
+    "chú ý",
+    "lợi ích"
+   ],
+   "answer": 0,
+   "explain": "削弱 (xuēruò): làm suy yếu."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo bài, nền tảng số mang lại lợi ích gì cho doanh nghiệp nhỏ?",
+   "options": [
+    "Hạ thấp rào cản gia nhập thị trường",
+    "Tăng thuế",
+    "Giảm số khách hàng"
+   ],
+   "answer": 0,
+   "explain": "大大降低了进入市场的门槛."
+  },
+  {
+   "type": "choice",
+   "prompt": "Rủi ro nào được nêu trong bài?",
+   "options": [
+    "Độc quyền, rò rỉ dữ liệu, phân biệt bằng thuật toán",
+    "Mất điện thường xuyên",
+    "Thiếu điện thoại"
+   ],
+   "answer": 0,
+   "explain": "垄断、数据泄露、算法歧视."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "佼佼者",
+     "người nổi bật"
+    ],
+    [
+     "瞩目",
+     "chú ý"
+    ],
+    [
+     "潜藏",
+     "tiềm ẩn"
+    ],
+    [
+     "要素",
+     "yếu tố"
+    ]
+   ],
+   "explain": "佼佼者 người nổi bật · 瞩目 chú ý · 潜藏 tiềm ẩn · 要素 yếu tố."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "只需扫一下二维码，",
+   "after": "能完成支付。",
+   "options": [
+    "便",
+    "才",
+    "再"
+   ],
+   "answer": 0,
+   "vi": "Chỉ cần quét mã QR là có thể hoàn tất thanh toán.",
+   "explain": "只需……便能……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "在发展经济的同时",
+    "也要",
+    "保护",
+    "环境"
+   ],
+   "vi": "Đồng thời với phát triển kinh tế, cũng phải bảo vệ môi trường.",
+   "explain": "在……的同时，也……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "偏远",
+   "answer": "piānyuǎn",
+   "vi": "xa xôi",
+   "explain": "偏远 đọc là piānyuǎn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "在东南亚，电子商务与移动支付的普及速度令人瞩目，越南便是其中的佼佼者。",
+   "pinyin": "Zài Dōngnányà, diànzǐ shāngwù yǔ yídòng zhīfù de pǔjí sùdù lìng rén zhǔmù, Yuènán biàn shì qízhōng de jiǎojiǎozhě.",
+   "vi": "Ở Đông Nam Á, tốc độ phổ cập thương mại điện tử và thanh toán di động thu hút sự chú ý, Việt Nam là một trong những nước nổi bật."
+  }
+ ]
+}

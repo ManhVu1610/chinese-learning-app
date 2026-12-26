@@ -1,0 +1,325 @@
+{
+ "id": "hsk9-speaking-33",
+ "course": "hsk9",
+ "module": "speaking",
+ "number": 33,
+ "title": "Phiên dịch: số liệu và biểu đồ",
+ "desc": "Luyện dịch số liệu: số lớn (万, 亿 ↔ nghìn, triệu, tỷ), phần trăm, điểm phần trăm, xu hướng tăng giảm trên biểu đồ. Luyện: 同比, 环比, 翻一番.",
+ "grammar": "数据口译",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zb": {
+   "name": "周博",
+   "hanViet": "Chu Bác",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zb",
+   "hanzi": "数字口译是很多译员的噩梦。你觉得最难的是什么？",
+   "pinyin": "Shùzì kǒuyì shì hěn duō yìyuán de èmèng. Nǐ juéde zuì nán de shì shénme?",
+   "vi": "Dịch số liệu là ác mộng của nhiều phiên dịch viên. Cậu thấy khó nhất là gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "是单位换算。中文以\"万\"和\"亿\"为单位，越南语以\"nghìn\"、\"triệu\"、\"tỷ\"为单位，三位一节，要迅速换算。",
+   "pinyin": "Shì dānwèi huànsuàn. Zhōngwén yǐ \"wàn\" hé \"yì\" wéi dānwèi, Yuènányǔ yǐ \"nghìn\", \"triệu\", \"tỷ\" wéi dānwèi, sān wèi yì jié, yào xùnsù huànsuàn.",
+   "vi": "Là quy đổi đơn vị. Tiếng Trung lấy \"vạn\" và \"ức\" làm đơn vị, tiếng Việt lấy \"nghìn\", \"triệu\", \"tỷ\", ba chữ số một nhóm, phải quy đổi nhanh."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "试试这个：\"今年前三季度，该省进出口总额达三千六百亿元，同比增长百分之八点五。\"",
+   "pinyin": "Shìshi zhège: \"Jīnnián qián sān jìdù, gāi shěng jìn chūkǒu zǒng'é dá sānqiān liùbǎi yì yuán, tóngbǐ zēngzhǎng bǎi fēn zhī bā diǎn wǔ.\"",
+   "vi": "Thử câu này: \"Ba quý đầu năm nay, tổng kim ngạch xuất nhập khẩu của tỉnh này đạt 360 tỷ nhân dân tệ, tăng 8,5% so với cùng kỳ.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"三千六百亿\"就是三千六百个一亿，等于三百六十 tỷ。\"同比\"是和去年同期比，译成\"so với cùng kỳ năm trước\"。",
+   "pinyin": "\"Sānqiān liùbǎi yì\" jiù shì sānqiān liùbǎi gè yí yì, děngyú sānbǎi liùshí tỷ. \"Tóngbǐ\" shì hé qùnián tóngqī bǐ, yì chéng \"so với cùng kỳ năm trước\".",
+   "vi": "\"三千六百亿\" là 3.600 lần một trăm triệu, bằng 360 tỷ. \"同比\" là so với cùng kỳ năm ngoái, dịch là \"so với cùng kỳ năm trước\"."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "那\"环比\"呢？",
+   "pinyin": "Nà \"huánbǐ\" ne?",
+   "vi": "Vậy \"环比\" thì sao?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "\"环比\"是和上一个周期比，比如这个月和上个月比，译成\"so với tháng trước\"或\"so với quý trước\"。",
+   "pinyin": "\"Huánbǐ\" shì hé shàng yí gè zhōuqī bǐ, bǐrú zhège yuè hé shàng ge yuè bǐ, yì chéng \"so với tháng trước\" huò \"so với quý trước\".",
+   "vi": "\"环比\" là so với chu kỳ liền trước, ví dụ tháng này so với tháng trước, dịch là \"so với tháng trước\" hoặc \"so với quý trước\"."
+  },
+  {
+   "speaker": "zb",
+   "hanzi": "描述图表时，\"翻了一番\"和\"增加了一倍\"一样吗？",
+   "pinyin": "Miáoshù túbiǎo shí, \"fān le yì fān\" hé \"zēngjiā le yí bèi\" yíyàng ma?",
+   "vi": "Khi mô tả biểu đồ, \"翻了一番\" và \"增加了一倍\" có giống nhau không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "一样，都是变成原来的两倍，译成\"tăng gấp đôi\"。但\"翻了两番\"是四倍，很多人会搞错。",
+   "pinyin": "Yíyàng, dōu shì biàn chéng yuánlái de liǎng bèi, yì chéng \"tăng gấp đôi\". Dàn \"fān le liǎng fān\" shì sì bèi, hěn duō rén huì gǎo cuò.",
+   "vi": "Giống nhau, đều là thành gấp hai ban đầu, dịch là \"tăng gấp đôi\". Nhưng \"翻了两番\" là gấp bốn, nhiều người hay nhầm."
+  }
+ ],
+ "lecture": [
+  "万 = 10 nghìn; 亿 = 100 triệu; 十亿 = 1 tỷ.",
+  "同比 = so với cùng kỳ năm trước; 环比 = so với kỳ liền trước.",
+  "翻一番 = gấp đôi; 翻两番 = gấp bốn.",
+  "Ghi số ngay khi nghe, đọc lại theo nhóm ba chữ số."
+ ],
+ "grammarPoints": [
+  {
+   "title": "So với cùng kỳ tăng",
+   "formula": "同比/环比 + 增长/下降 + 百分比",
+   "examples": [
+    {
+     "hanzi": "十月份销售额环比下降了百分之三。",
+     "pinyin": "Shí yuèfèn xiāoshòu é huánbǐ xiàjiàng le bǎi fēn zhī sān.",
+     "vi": "Doanh số tháng 10 giảm 3% so với tháng trước."
+    },
+    {
+     "hanzi": "上半年利润同比增长两成。",
+     "pinyin": "Shàng bànnián lìrùn tóngbǐ zēngzhǎng liǎng chéng.",
+     "vi": "Lợi nhuận nửa đầu năm tăng 20% so với cùng kỳ."
+    }
+   ]
+  },
+  {
+   "title": "Gấp lên",
+   "formula": "翻 + 数词 + 番",
+   "examples": [
+    {
+     "hanzi": "十年来，城市人口翻了一番。",
+     "pinyin": "Shí nián lái, chéngshì rénkǒu fān le yì fān.",
+     "vi": "Mười năm qua, dân số đô thị tăng gấp đôi."
+    },
+    {
+     "hanzi": "公司计划五年内营收翻两番。",
+     "pinyin": "Gōngsī jìhuà wǔ nián nèi yíngshōu fān liǎng fān.",
+     "vi": "Công ty dự định trong năm năm doanh thu tăng gấp bốn."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "同比 = so với cùng kỳ; 环比 = so với kỳ trước; 成 = mười phần trăm (两成 = 20%)."
+ ],
+ "vocab": [
+  {
+   "hanzi": "噩梦",
+   "pinyin": "èmèng",
+   "hanViet": "ngạc mộng",
+   "pos": "Danh từ",
+   "vi": "ác mộng",
+   "example": {
+    "hanzi": "一场噩梦",
+    "pinyin": "yì chǎng èmèng",
+    "vi": "một cơn ác mộng"
+   }
+  },
+  {
+   "hanzi": "换算",
+   "pinyin": "huànsuàn",
+   "hanViet": "hoán toán",
+   "pos": "Động từ",
+   "vi": "quy đổi",
+   "example": {
+    "hanzi": "单位换算",
+    "pinyin": "dānwèi huànsuàn",
+    "vi": "quy đổi đơn vị"
+   }
+  },
+  {
+   "hanzi": "季度",
+   "pinyin": "jìdù",
+   "hanViet": "quý độ",
+   "pos": "Danh từ",
+   "vi": "quý (ba tháng)",
+   "example": {
+    "hanzi": "第一季度",
+    "pinyin": "dì yī jìdù",
+    "vi": "quý một"
+   }
+  },
+  {
+   "hanzi": "总额",
+   "pinyin": "zǒng'é",
+   "hanViet": "tổng ngạch",
+   "pos": "Danh từ",
+   "vi": "tổng số tiền, tổng kim ngạch",
+   "example": {
+    "hanzi": "贸易总额",
+    "pinyin": "màoyì zǒng'é",
+    "vi": "tổng kim ngạch thương mại"
+   }
+  },
+  {
+   "hanzi": "同比",
+   "pinyin": "tóngbǐ",
+   "hanViet": "đồng tỷ",
+   "pos": "Động từ",
+   "vi": "so với cùng kỳ",
+   "example": {
+    "hanzi": "同比增长",
+    "pinyin": "tóngbǐ zēngzhǎng",
+    "vi": "tăng so với cùng kỳ"
+   }
+  },
+  {
+   "hanzi": "环比",
+   "pinyin": "huánbǐ",
+   "hanViet": "hoàn tỷ",
+   "pos": "Động từ",
+   "vi": "so với kỳ trước",
+   "example": {
+    "hanzi": "环比下降",
+    "pinyin": "huánbǐ xiàjiàng",
+    "vi": "giảm so với kỳ trước"
+   }
+  },
+  {
+   "hanzi": "翻番",
+   "pinyin": "fānfān",
+   "hanViet": "phiên phiên",
+   "pos": "Động từ",
+   "vi": "tăng gấp bội",
+   "example": {
+    "hanzi": "收入翻番",
+    "pinyin": "shōurù fānfān",
+    "vi": "thu nhập tăng gấp đôi"
+   }
+  },
+  {
+   "hanzi": "图表",
+   "pinyin": "túbiǎo",
+   "hanViet": "đồ biểu",
+   "pos": "Danh từ",
+   "vi": "biểu đồ",
+   "example": {
+    "hanzi": "分析图表",
+    "pinyin": "fēnxī túbiǎo",
+    "vi": "phân tích biểu đồ"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tổng kim ngạch tăng bao nhiêu so với cùng kỳ?",
+   "audio": "该省进出口总额达三千六百亿元，同比增长百分之八点五。",
+   "options": [
+    "8,5%",
+    "3,6%",
+    "85%"
+   ],
+   "answer": 0,
+   "explain": "同比增长百分之八点五."
+  },
+  {
+   "type": "choice",
+   "prompt": "翻番 nghĩa là gì?",
+   "options": [
+    "quy đổi",
+    "tăng gấp bội",
+    "tổng số tiền",
+    "biểu đồ"
+   ],
+   "answer": 1,
+   "explain": "翻番 (fānfān): tăng gấp bội."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"翻了两番\" nghĩa là:",
+   "options": [
+    "Tăng gấp bốn",
+    "Tăng gấp đôi",
+    "Tăng hai phần trăm"
+   ],
+   "answer": 0,
+   "explain": "翻两番 = ×4."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"三千六百亿元\" bằng:",
+   "options": [
+    "360 tỷ nhân dân tệ",
+    "3.600 tỷ nhân dân tệ",
+    "36 tỷ nhân dân tệ"
+   ],
+   "answer": 0,
+   "explain": "1亿 = 100 triệu."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "总额",
+     "tổng số tiền"
+    ],
+    [
+     "换算",
+     "quy đổi"
+    ],
+    [
+     "翻番",
+     "tăng gấp bội"
+    ],
+    [
+     "季度",
+     "quý (ba tháng)"
+    ]
+   ],
+   "explain": "总额 tổng số tiền · 换算 quy đổi · 翻番 tăng gấp bội · 季度 quý (ba tháng)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "十年来",
+    "城市人口",
+    "翻了一番"
+   ],
+   "vi": "Mười năm qua, dân số đô thị tăng gấp đôi.",
+   "explain": "翻一番."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "同比",
+   "answer": "tóngbǐ",
+   "vi": "so với cùng kỳ",
+   "explain": "同比 đọc là tóngbǐ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "是单位换算。中文以\"万\"和\"亿\"为单位，越南语以\"nghìn\"、\"triệu\"、\"tỷ\"为单位，三位一节，要迅速换算。",
+   "pinyin": "Shì dānwèi huànsuàn. Zhōngwén yǐ \"wàn\" hé \"yì\" wéi dānwèi, Yuènányǔ yǐ \"nghìn\", \"triệu\", \"tỷ\" wéi dānwèi, sān wèi yì jié, yào xùnsù huànsuàn.",
+   "vi": "Là quy đổi đơn vị. Tiếng Trung lấy \"vạn\" và \"ức\" làm đơn vị, tiếng Việt lấy \"nghìn\", \"triệu\", \"tỷ\", ba chữ số một nhóm, phải quy đổi nhanh."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"三千六百亿\"就是三千六百个一亿，等于三百六十 tỷ。\"同比\"是和去年同期比，译成\"so với cùng kỳ năm trước\"。",
+   "pinyin": "\"Sānqiān liùbǎi yì\" jiù shì sānqiān liùbǎi gè yí yì, děngyú sānbǎi liùshí tỷ. \"Tóngbǐ\" shì hé qùnián tóngqī bǐ, yì chéng \"so với cùng kỳ năm trước\".",
+   "vi": "\"三千六百亿\" là 3.600 lần một trăm triệu, bằng 360 tỷ. \"同比\" là so với cùng kỳ năm ngoái, dịch là \"so với cùng kỳ năm trước\"."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "\"环比\"是和上一个周期比，比如这个月和上个月比，译成\"so với tháng trước\"或\"so với quý trước\"。",
+   "pinyin": "\"Huánbǐ\" shì hé shàng yí gè zhōuqī bǐ, bǐrú zhège yuè hé shàng ge yuè bǐ, yì chéng \"so với tháng trước\" huò \"so với quý trước\".",
+   "vi": "\"环比\" là so với chu kỳ liền trước, ví dụ tháng này so với tháng trước, dịch là \"so với tháng trước\" hoặc \"so với quý trước\"."
+  }
+ ]
+}

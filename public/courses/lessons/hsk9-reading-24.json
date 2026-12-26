@@ -1,0 +1,309 @@
+{
+ "id": "hsk9-reading-24",
+ "course": "hsk9",
+ "module": "reading",
+ "number": 24,
+ "title": "Văn học: thơ hiện đại",
+ "desc": "Đọc một bài thơ hiện đại (sáng tác minh họa) \"Cây cầu\" và lời bình, hiểu hình ảnh biểu tượng, cách ngắt dòng và cảm xúc trong thơ tự do.",
+ "grammar": "现代诗",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "《桥》",
+   "pinyin": "\"Qiáo\"",
+   "vi": "\"Cây cầu\""
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "我是一座桥／一头连着你的方言／一头连着我的乡音",
+   "pinyin": "Wǒ shì yí zuò qiáo, yì tóu lián zhe nǐ de fāngyán, yì tóu lián zhe wǒ de xiāngyīn",
+   "vi": "Tôi là một cây cầu / một đầu nối với phương ngữ của em / một đầu nối với giọng quê của tôi"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "河水从我身下流过／带走了许多个春天／却带不走两岸的灯火",
+   "pinyin": "Héshuǐ cóng wǒ shēn xià liú guò, dài zǒu le xǔduō gè chūntiān, què dài bù zǒu liǎng àn de dēnghuǒ",
+   "vi": "Nước sông chảy qua dưới thân tôi / mang đi biết bao mùa xuân / nhưng không mang đi được ánh đèn hai bờ"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "你说，桥是用来走过去的／我说，桥是用来停下来的／停下来，看看彼此的脸",
+   "pinyin": "Nǐ shuō, qiáo shì yòng lái zǒu guòqù de, wǒ shuō, qiáo shì yòng lái tíng xiàlái de, tíng xiàlái, kànkan bǐcǐ de liǎn",
+   "vi": "Em nói, cầu là để đi qua / tôi nói, cầu là để dừng lại / dừng lại, nhìn khuôn mặt của nhau"
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "评论：这首诗以\"桥\"为核心意象，象征着不同语言与文化之间的连接。",
+   "pinyin": "Pínglùn: zhè shǒu shī yǐ \"qiáo\" wéi héxīn yìxiàng, xiàngzhēng zhe bùtóng yǔyán yǔ wénhuà zhī jiān de liánjiē.",
+   "vi": "Lời bình: Bài thơ lấy \"cây cầu\" làm hình ảnh trung tâm, tượng trưng cho sự kết nối giữa các ngôn ngữ và văn hóa khác nhau."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "\"方言\"与\"乡音\"的对举，暗示桥两端是来自不同地方的人。",
+   "pinyin": "\"Fāngyán\" yǔ \"xiāngyīn\" de duìjǔ, ànshì qiáo liǎng duān shì láizì bùtóng dìfang de rén.",
+   "vi": "Việc đặt \"phương ngữ\" và \"giọng quê\" đối nhau ngầm cho thấy hai đầu cầu là những người đến từ những nơi khác nhau."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "\"带不走两岸的灯火\"一句，以流水喻时间，以灯火喻人间温情，表达了情谊的恒久。",
+   "pinyin": "\"Dài bù zǒu liǎng àn de dēnghuǒ\" yí jù, yǐ liúshuǐ yù shíjiān, yǐ dēnghuǒ yù rénjiān wēnqíng, biǎodá le qíngyì de héngjiǔ.",
+   "vi": "Câu \"không mang đi được ánh đèn hai bờ\" lấy nước chảy ví thời gian, lấy ánh đèn ví tình người ấm áp, thể hiện sự bền lâu của tình nghĩa."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "结尾一节由\"走过去\"转向\"停下来\"，打破了人们对桥的常规理解，赋予全诗深刻的哲理意味。",
+   "pinyin": "Jiéwěi yì jié yóu \"zǒu guòqù\" zhuǎnxiàng \"tíng xiàlái\", dǎpò le rénmen duì qiáo de chángguī lǐjiě, fùyǔ quán shī shēnkè de zhélǐ yìwèi.",
+   "vi": "Khổ cuối chuyển từ \"đi qua\" sang \"dừng lại\", phá vỡ cách hiểu thông thường về cây cầu, đem lại cho cả bài ý vị triết lý sâu sắc."
+  }
+ ],
+ "lecture": [
+  "Thơ tự do: ngắt dòng (／) tạo nhịp và nhấn mạnh hình ảnh.",
+  "Biểu tượng trung tâm 桥 = kết nối ngôn ngữ, văn hóa, con người.",
+  "Ẩn dụ: 流水 = thời gian, 灯火 = tình người; cấu trúc 以A喻B.",
+  "Khổ cuối đảo ngược kỳ vọng (走过去 → 停下来) tạo chiều sâu triết lý."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Lấy A ví B",
+   "formula": "以 + A + 喻 + B",
+   "examples": [
+    {
+     "hanzi": "诗人以月亮喻思念。",
+     "pinyin": "Shīrén yǐ yuèliang yù sīniàn.",
+     "vi": "Nhà thơ lấy mặt trăng ví nỗi nhớ."
+    },
+    {
+     "hanzi": "作者以松树喻坚强的品格。",
+     "pinyin": "Zuòzhě yǐ sōngshù yù jiānqiáng de pǐngé.",
+     "vi": "Tác giả lấy cây tùng ví phẩm cách kiên cường."
+    }
+   ]
+  },
+  {
+   "title": "Chuyển từ… sang…",
+   "formula": "由 + A + 转向 + B",
+   "examples": [
+    {
+     "hanzi": "经济由高速增长转向高质量发展。",
+     "pinyin": "Jīngjì yóu gāosù zēngzhǎng zhuǎnxiàng gāo zhìliàng fāzhǎn.",
+     "vi": "Kinh tế chuyển từ tăng trưởng tốc độ cao sang phát triển chất lượng cao."
+    },
+    {
+     "hanzi": "话题由工作转向了家庭。",
+     "pinyin": "Huàtí yóu gōngzuò zhuǎnxiàng le jiātíng.",
+     "vi": "Chủ đề chuyển từ công việc sang gia đình."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "意象 = hình ảnh thơ (mang ý nghĩa); 对举 = đặt đối nhau; 赋予 = trao cho, đem lại."
+ ],
+ "vocab": [
+  {
+   "hanzi": "方言",
+   "pinyin": "fāngyán",
+   "hanViet": "phương ngôn",
+   "pos": "Danh từ",
+   "vi": "phương ngữ",
+   "example": {
+    "hanzi": "说方言",
+    "pinyin": "shuō fāngyán",
+    "vi": "nói phương ngữ"
+   }
+  },
+  {
+   "hanzi": "乡音",
+   "pinyin": "xiāngyīn",
+   "hanViet": "hương âm",
+   "pos": "Danh từ",
+   "vi": "giọng quê",
+   "example": {
+    "hanzi": "乡音未改",
+    "pinyin": "xiāngyīn wèi gǎi",
+    "vi": "giọng quê chưa đổi"
+   }
+  },
+  {
+   "hanzi": "灯火",
+   "pinyin": "dēnghuǒ",
+   "hanViet": "đăng hỏa",
+   "pos": "Danh từ",
+   "vi": "ánh đèn",
+   "example": {
+    "hanzi": "万家灯火",
+    "pinyin": "wàn jiā dēnghuǒ",
+    "vi": "ánh đèn muôn nhà"
+   }
+  },
+  {
+   "hanzi": "意象",
+   "pinyin": "yìxiàng",
+   "hanViet": "ý tượng",
+   "pos": "Danh từ",
+   "vi": "hình ảnh thơ",
+   "example": {
+    "hanzi": "核心意象",
+    "pinyin": "héxīn yìxiàng",
+    "vi": "hình ảnh trung tâm"
+   }
+  },
+  {
+   "hanzi": "象征",
+   "pinyin": "xiàngzhēng",
+   "hanViet": "tượng trưng",
+   "pos": "Động từ",
+   "vi": "tượng trưng",
+   "example": {
+    "hanzi": "象征和平",
+    "pinyin": "xiàngzhēng hépíng",
+    "vi": "tượng trưng hòa bình"
+   }
+  },
+  {
+   "hanzi": "暗示",
+   "pinyin": "ànshì",
+   "hanViet": "ám thị",
+   "pos": "Động từ",
+   "vi": "ngầm cho thấy, ám chỉ",
+   "example": {
+    "hanzi": "暗示对方",
+    "pinyin": "ànshì duìfāng",
+    "vi": "ám chỉ đối phương"
+   }
+  },
+  {
+   "hanzi": "恒久",
+   "pinyin": "héngjiǔ",
+   "hanViet": "hằng cửu",
+   "pos": "Tính từ",
+   "vi": "bền lâu",
+   "example": {
+    "hanzi": "恒久不变",
+    "pinyin": "héngjiǔ bú biàn",
+    "vi": "bền lâu không đổi"
+   }
+  },
+  {
+   "hanzi": "赋予",
+   "pinyin": "fùyǔ",
+   "hanViet": "phú dữ",
+   "pos": "Động từ",
+   "vi": "trao cho, đem lại",
+   "example": {
+    "hanzi": "赋予意义",
+    "pinyin": "fùyǔ yìyì",
+    "vi": "đem lại ý nghĩa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "意象 nghĩa là gì?",
+   "options": [
+    "giọng quê",
+    "phương ngữ",
+    "hình ảnh thơ",
+    "trao cho"
+   ],
+   "answer": 2,
+   "explain": "意象 (yìxiàng): hình ảnh thơ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình ảnh \"cây cầu\" trong bài thơ tượng trưng cho gì?",
+   "options": [
+    "Sự kết nối giữa các ngôn ngữ, văn hóa",
+    "Giao thông thành phố",
+    "Sự chia ly"
+   ],
+   "answer": 0,
+   "explain": "象征着不同语言与文化之间的连接."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"灯火\" trong câu \"带不走两岸的灯火\" được ví với:",
+   "options": [
+    "Tình người ấm áp",
+    "Thời gian trôi",
+    "Dòng sông"
+   ],
+   "answer": 0,
+   "explain": "以灯火喻人间温情."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "象征",
+     "tượng trưng"
+    ],
+    [
+     "乡音",
+     "giọng quê"
+    ],
+    [
+     "方言",
+     "phương ngữ"
+    ],
+    [
+     "灯火",
+     "ánh đèn"
+    ]
+   ],
+   "explain": "象征 tượng trưng · 乡音 giọng quê · 方言 phương ngữ · 灯火 ánh đèn."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "诗人以月亮",
+   "after": "思念。",
+   "options": [
+    "喻",
+    "给",
+    "对"
+   ],
+   "answer": 0,
+   "vi": "Nhà thơ lấy mặt trăng ví nỗi nhớ.",
+   "explain": "以A喻B."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "话题",
+    "由工作",
+    "转向了",
+    "家庭"
+   ],
+   "vi": "Chủ đề chuyển từ công việc sang gia đình.",
+   "explain": "由A转向B."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "暗示",
+   "answer": "ànshì",
+   "vi": "ngầm cho thấy",
+   "explain": "暗示 đọc là ànshì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "结尾一节由\"走过去\"转向\"停下来\"，打破了人们对桥的常规理解，赋予全诗深刻的哲理意味。",
+   "pinyin": "Jiéwěi yì jié yóu \"zǒu guòqù\" zhuǎnxiàng \"tíng xiàlái\", dǎpò le rénmen duì qiáo de chángguī lǐjiě, fùyǔ quán shī shēnkè de zhélǐ yìwèi.",
+   "vi": "Khổ cuối chuyển từ \"đi qua\" sang \"dừng lại\", phá vỡ cách hiểu thông thường về cây cầu, đem lại cho cả bài ý vị triết lý sâu sắc."
+  }
+ ]
+}

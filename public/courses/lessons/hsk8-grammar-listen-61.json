@@ -1,0 +1,326 @@
+{
+ "id": "hsk8-grammar-listen-61",
+ "course": "hsk8",
+ "module": "grammar-listen",
+ "number": 61,
+ "title": "Nghe chuyên đề: tài chính",
+ "desc": "Nghe bản tin và trao đổi về tài chính: lãi suất, tỷ giá, thị trường chứng khoán, ngân hàng số. Luyện nghe số liệu và thuật ngữ tài chính.",
+ "grammar": "金融",
+ "minutes": 12,
+ "xp": 15,
+ "speakers": {
+  "hc": {
+   "name": "韩冲",
+   "hanViet": "Hàn Xung",
+   "color": "sky"
+  },
+  "yq": {
+   "name": "叶晴",
+   "hanViet": "Diệp Tình",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "yq",
+   "hanzi": "你听今天的财经新闻了吗？央行宣布下调基准利率零点二五个百分点。",
+   "pinyin": "Nǐ tīng jīntiān de cáijīng xīnwén le ma? Yāngháng xuānbù xiàtiáo jīzhǔn lìlǜ líng diǎn èr wǔ gè bǎifēndiǎn.",
+   "vi": "Cậu nghe tin tài chính hôm nay chưa? Ngân hàng trung ương công bố hạ lãi suất cơ bản 0,25 điểm phần trăm."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "听了。降息的目的是刺激消费和投资，让企业更容易贷款。",
+   "pinyin": "Tīng le. Jiàngxī de mùdì shì cìjī xiāofèi hé tóuzī, ràng qǐyè gèng róngyì dàikuǎn.",
+   "vi": "Nghe rồi. Mục đích hạ lãi suất là kích thích tiêu dùng và đầu tư, giúp doanh nghiệp vay vốn dễ hơn."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "消息一出，股市就上涨了百分之一点八。",
+   "pinyin": "Xiāoxi yì chū, gǔshì jiù shàngzhǎng le bǎi fēn zhī yī diǎn bā.",
+   "vi": "Tin vừa ra, thị trường chứng khoán đã tăng 1,8%."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "不过专家提醒，降息也可能导致越南盾贬值，进口商品价格上升。",
+   "pinyin": "Búguò zhuānjiā tíxǐng, jiàngxī yě kěnéng dǎozhì Yuènándùn biǎnzhí, jìnkǒu shāngpǐn jiàgé shàngshēng.",
+   "vi": "Nhưng chuyên gia nhắc nhở, hạ lãi suất cũng có thể khiến đồng Việt Nam mất giá, giá hàng nhập khẩu tăng."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "对，汇率波动对外贸企业影响很大。",
+   "pinyin": "Duì, huìlǜ bōdòng duì wàimào qǐyè yǐngxiǎng hěn dà.",
+   "vi": "Đúng, biến động tỷ giá ảnh hưởng lớn tới doanh nghiệp ngoại thương."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "另外，新闻还说数字银行用户已经突破三千万，现金使用率逐年下降。",
+   "pinyin": "Lìngwài, xīnwén hái shuō shùzì yínháng yònghù yǐjīng tūpò sānqiān wàn, xiànjīn shǐyònglǜ zhúnián xiàjiàng.",
+   "vi": "Ngoài ra, tin còn nói người dùng ngân hàng số đã vượt 30 triệu, tỷ lệ dùng tiền mặt giảm dần qua các năm."
+  },
+  {
+   "speaker": "yq",
+   "hanzi": "现在买菜都扫码付款了，确实很少用现金。",
+   "pinyin": "Xiànzài mǎi cài dōu sǎomǎ fùkuǎn le, quèshí hěn shǎo yòng xiànjīn.",
+   "vi": "Giờ mua rau cũng quét mã thanh toán, đúng là ít dùng tiền mặt."
+  },
+  {
+   "speaker": "hc",
+   "hanzi": "但也要注意网络诈骗，保护好个人信息。",
+   "pinyin": "Dàn yě yào zhùyì wǎngluò zhàpiàn, bǎohù hǎo gèrén xìnxī.",
+   "vi": "Nhưng cũng phải cẩn thận lừa đảo qua mạng, bảo vệ tốt thông tin cá nhân."
+  }
+ ],
+ "lecture": [
+  "Lãi suất: 利率, 基准利率, 降息 (hạ lãi suất), 加息 (tăng lãi suất).",
+  "Tỷ giá: 汇率, 升值 (tăng giá), 贬值 (mất giá), 波动 (biến động).",
+  "Chứng khoán: 股市, 上涨/下跌, 股票, 投资者.",
+  "Đọc số: 0.25 = 零点二五; 个百分点 (điểm phần trăm) khác 百分之 (phần trăm)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Hạ/tăng bao nhiêu điểm phần trăm",
+   "formula": "下调/上调 + N + ……个百分点",
+   "examples": [
+    {
+     "hanzi": "银行上调存款利率零点五个百分点。",
+     "pinyin": "Yínháng shàngtiáo cúnkuǎn lìlǜ líng diǎn wǔ gè bǎifēndiǎn.",
+     "vi": "Ngân hàng tăng lãi suất tiền gửi 0,5 điểm phần trăm."
+    },
+    {
+     "hanzi": "失业率下降了一个百分点。",
+     "pinyin": "Shīyèlǜ xiàjiàng le yí gè bǎifēndiǎn.",
+     "vi": "Tỷ lệ thất nghiệp giảm một điểm phần trăm."
+    }
+   ]
+  },
+  {
+   "title": "Vượt mốc",
+   "formula": "突破 + số lượng",
+   "examples": [
+    {
+     "hanzi": "用户数量突破一亿。",
+     "pinyin": "Yònghù shùliàng tūpò yí yì.",
+     "vi": "Số người dùng vượt mốc 100 triệu."
+    },
+    {
+     "hanzi": "出口额首次突破四千亿美元。",
+     "pinyin": "Chūkǒu'é shǒucì tūpò sìqiān yì měiyuán.",
+     "vi": "Kim ngạch xuất khẩu lần đầu vượt 400 tỷ USD."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "央行 = ngân hàng trung ương; 贷款 = vay vốn; 汇率 = tỷ giá; 贬值 = mất giá; 扫码 = quét mã."
+ ],
+ "vocab": [
+  {
+   "hanzi": "央行",
+   "pinyin": "yāngháng",
+   "hanViet": "ương hành",
+   "pos": "Danh từ",
+   "vi": "ngân hàng trung ương",
+   "example": {
+    "hanzi": "央行行长",
+    "pinyin": "yāngháng hángzhǎng",
+    "vi": "thống đốc ngân hàng trung ương"
+   }
+  },
+  {
+   "hanzi": "利率",
+   "pinyin": "lìlǜ",
+   "hanViet": "lợi suất",
+   "pos": "Danh từ",
+   "vi": "lãi suất",
+   "example": {
+    "hanzi": "贷款利率",
+    "pinyin": "dàikuǎn lìlǜ",
+    "vi": "lãi suất cho vay"
+   }
+  },
+  {
+   "hanzi": "刺激",
+   "pinyin": "cìjī",
+   "hanViet": "thứ kích",
+   "pos": "Động từ",
+   "vi": "kích thích",
+   "example": {
+    "hanzi": "刺激经济",
+    "pinyin": "cìjī jīngjì",
+    "vi": "kích thích kinh tế"
+   }
+  },
+  {
+   "hanzi": "贷款",
+   "pinyin": "dàikuǎn",
+   "hanViet": "thải khoản",
+   "pos": "Động từ",
+   "vi": "vay vốn",
+   "example": {
+    "hanzi": "向银行贷款",
+    "pinyin": "xiàng yínháng dàikuǎn",
+    "vi": "vay ngân hàng"
+   }
+  },
+  {
+   "hanzi": "股市",
+   "pinyin": "gǔshì",
+   "hanViet": "cổ thị",
+   "pos": "Danh từ",
+   "vi": "thị trường chứng khoán",
+   "example": {
+    "hanzi": "股市大涨",
+    "pinyin": "gǔshì dà zhǎng",
+    "vi": "chứng khoán tăng mạnh"
+   }
+  },
+  {
+   "hanzi": "贬值",
+   "pinyin": "biǎnzhí",
+   "hanViet": "biếm trị",
+   "pos": "Động từ",
+   "vi": "mất giá",
+   "example": {
+    "hanzi": "货币贬值",
+    "pinyin": "huòbì biǎnzhí",
+    "vi": "tiền tệ mất giá"
+   }
+  },
+  {
+   "hanzi": "汇率",
+   "pinyin": "huìlǜ",
+   "hanViet": "hối suất",
+   "pos": "Danh từ",
+   "vi": "tỷ giá",
+   "example": {
+    "hanzi": "汇率波动",
+    "pinyin": "huìlǜ bōdòng",
+    "vi": "biến động tỷ giá"
+   }
+  },
+  {
+   "hanzi": "突破",
+   "pinyin": "tūpò",
+   "hanViet": "đột phá",
+   "pos": "Động từ",
+   "vi": "vượt mốc, đột phá",
+   "example": {
+    "hanzi": "突破纪录",
+    "pinyin": "tūpò jìlù",
+    "vi": "phá kỷ lục"
+   }
+  },
+  {
+   "hanzi": "诈骗",
+   "pinyin": "zhàpiàn",
+   "hanViet": "trá biển",
+   "pos": "Động từ",
+   "vi": "lừa đảo",
+   "example": {
+    "hanzi": "网络诈骗",
+    "pinyin": "wǎngluò zhàpiàn",
+    "vi": "lừa đảo qua mạng"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Ngân hàng trung ương hạ lãi suất bao nhiêu?",
+   "audio": "你听今天的财经新闻了吗？央行宣布下调基准利率零点二五个百分点。",
+   "options": [
+    "0,25 điểm phần trăm",
+    "2,5%",
+    "25%"
+   ],
+   "answer": 0,
+   "explain": "零点二五个百分点."
+  },
+  {
+   "type": "choice",
+   "prompt": "股市 nghĩa là gì?",
+   "options": [
+    "vượt mốc",
+    "vay vốn",
+    "thị trường chứng khoán",
+    "ngân hàng trung ương"
+   ],
+   "answer": 2,
+   "explain": "股市 (gǔshì): thị trường chứng khoán."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "用户数量",
+   "after": "一亿。",
+   "options": [
+    "突破",
+    "突然",
+    "打破"
+   ],
+   "answer": 0,
+   "vi": "Số người dùng vượt mốc 100 triệu.",
+   "explain": "突破 + số lượng."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "失业率",
+    "下降了",
+    "一个百分点"
+   ],
+   "vi": "Tỷ lệ thất nghiệp giảm một điểm phần trăm.",
+   "explain": "……个百分点."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "利率",
+     "lãi suất"
+    ],
+    [
+     "贷款",
+     "vay vốn"
+    ],
+    [
+     "央行",
+     "ngân hàng trung ương"
+    ],
+    [
+     "汇率",
+     "tỷ giá"
+    ]
+   ],
+   "explain": "利率 lãi suất · 贷款 vay vốn · 央行 ngân hàng trung ương · 汇率 tỷ giá."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo chuyên gia, hạ lãi suất có thể gây hậu quả gì?",
+   "options": [
+    "Đồng Việt Nam mất giá, hàng nhập khẩu tăng giá",
+    "Thất nghiệp giảm mạnh",
+    "Chứng khoán đóng cửa"
+   ],
+   "answer": 0,
+   "explain": "导致越南盾贬值，进口商品价格上升."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "刺激",
+   "answer": "cìjī",
+   "vi": "kích thích",
+   "explain": "刺激 đọc là cìjī."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "你听今天的财经新闻了吗？央行宣布下调基准利率零点二五个百分点。",
+   "pinyin": "Nǐ tīng jīntiān de cáijīng xīnwén le ma? Yāngháng xuānbù xiàtiáo jīzhǔn lìlǜ líng diǎn èr wǔ gè bǎifēndiǎn.",
+   "vi": "Cậu nghe tin tài chính hôm nay chưa? Ngân hàng trung ương công bố hạ lãi suất cơ bản 0,25 điểm phần trăm."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-50",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 50,
+ "title": "Phân tích biểu đồ phức tạp",
+ "desc": "Mô tả và phân tích biểu đồ nhiều đường hoặc nhiều cột: so sánh, tìm xu hướng, điểm bất thường, giải thích nguyên nhân, dự báo.",
+ "grammar": "图表分析",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "这张图表显示了二〇一五年到二〇二五年越南三种出行方式的变化：摩托车、汽车和公共交通。",
+   "pinyin": "Zhè zhāng túbiǎo xiǎnshì le èr líng yī wǔ nián dào èr líng èr wǔ nián Yuènán sān zhǒng chūxíng fāngshì de biànhuà: mótuōchē, qìchē hé gōnggòng jiāotōng.",
+   "vi": "Biểu đồ này thể hiện sự thay đổi của ba phương thức đi lại ở Việt Nam từ 2015 đến 2025: xe máy, ô tô và giao thông công cộng."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "先总体描述：“总体来看，摩托车所占比例逐年下降，而汽车和公共交通呈上升趋势。”",
+   "pinyin": "Xiān zǒngtǐ miáoshù: \"Zǒngtǐ lái kàn, mótuōchē suǒ zhàn bǐlì zhúnián xiàjiàng, ér qìchē hé gōnggòng jiāotōng chéng shàngshēng qūshì.\"",
+   "vi": "Mô tả tổng thể trước: \"Nhìn chung, tỷ lệ xe máy giảm dần qua các năm, còn ô tô và giao thông công cộng có xu hướng tăng.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好。然后说具体数据。",
+   "pinyin": "Hǎo. Ránhòu shuō jùtǐ shùjù.",
+   "vi": "Tốt. Sau đó nói số liệu cụ thể."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“摩托车从百分之八十二降到了百分之六十五，汽车则从百分之八翻了一番，达到百分之十六。”",
+   "pinyin": "\"Mótuōchē cóng bǎi fēn zhī bāshí'èr jiàng dào le bǎi fēn zhī liùshíwǔ, qìchē zé cóng bǎi fēn zhī bā fān le yì fān, dádào bǎi fēn zhī shíliù.\"",
+   "vi": "\"Xe máy giảm từ 82% xuống 65%, còn ô tô tăng gấp đôi từ 8%, đạt 16%.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "图上二〇二〇年公共交通有一个明显的低谷，你怎么解释？",
+   "pinyin": "Tú shàng èr líng èr líng nián gōnggòng jiāotōng yǒu yí gè míngxiǎn de dīgǔ, nǐ zěnme jiěshì?",
+   "vi": "Trên biểu đồ năm 2020 giao thông công cộng có một đáy rõ rệt, cậu giải thích thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“值得注意的是，二〇二〇年公共交通出现了短暂下滑，这很可能与疫情期间人们减少聚集有关。此后随着地铁开通，迅速回升。”",
+   "pinyin": "\"Zhídé zhùyì de shì, èr líng èr líng nián gōnggòng jiāotōng chūxiàn le duǎnzàn xiàhuá, zhè hěn kěnéng yǔ yìqíng qījiān rénmen jiǎnshǎo jùjí yǒuguān. Cǐhòu suízhe dìtiě kāitōng, xùnsù huíshēng.\"",
+   "vi": "\"Đáng chú ý là, năm 2020 giao thông công cộng sụt giảm ngắn, rất có thể liên quan đến việc mọi người hạn chế tụ tập trong dịch. Sau đó cùng với việc tàu điện ngầm khai trương, nhanh chóng tăng trở lại.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "很全面。最后可以做个预测。",
+   "pinyin": "Hěn quánmiàn. Zuìhòu kěyǐ zuò gè yùcè.",
+   "vi": "Rất toàn diện. Cuối cùng có thể đưa ra dự báo."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“可以预见，随着城市轨道交通的完善，公共交通的比例将进一步提高。”",
+   "pinyin": "\"Kěyǐ yùjiàn, suízhe chéngshì guǐdào jiāotōng de wánshàn, gōnggòng jiāotōng de bǐlì jiāng jìn yí bù tígāo.\"",
+   "vi": "\"Có thể dự kiến, cùng với sự hoàn thiện của giao thông đường sắt đô thị, tỷ lệ giao thông công cộng sẽ tăng thêm nữa.\""
+  }
+ ],
+ "lecture": [
+  "Tổng thể: 总体来看，A逐年下降，而B呈上升趋势.",
+  "Số liệu: 从……降到了…… / 翻了一番 (tăng gấp đôi) / 达到…….",
+  "Bất thường: 值得注意的是，……出现了短暂下滑，这很可能与……有关.",
+  "Dự báo: 可以预见，随着……，……将进一步……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Có xu hướng",
+   "formula": "N + 呈 + 上升/下降 + 趋势",
+   "examples": [
+    {
+     "hanzi": "房价呈下降趋势。",
+     "pinyin": "Fángjià chéng xiàjiàng qūshì.",
+     "vi": "Giá nhà có xu hướng giảm."
+    },
+    {
+     "hanzi": "网购人数呈逐年上升趋势。",
+     "pinyin": "Wǎnggòu rénshù chéng zhúnián shàngshēng qūshì.",
+     "vi": "Số người mua sắm trực tuyến có xu hướng tăng qua các năm."
+    }
+   ]
+  },
+  {
+   "title": "Liên quan đến",
+   "formula": "……与 + N + 有关",
+   "examples": [
+    {
+     "hanzi": "这次事故可能与天气有关。",
+     "pinyin": "Zhè cì shìgù kěnéng yǔ tiānqì yǒuguān.",
+     "vi": "Sự cố lần này có thể liên quan đến thời tiết."
+    },
+    {
+     "hanzi": "成绩下降与睡眠不足有关。",
+     "pinyin": "Chéngjì xiàjiàng yǔ shuìmián bùzú yǒuguān.",
+     "vi": "Thành tích giảm liên quan đến thiếu ngủ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "翻了一番 = tăng gấp đôi; 低谷 = đáy; 下滑 = sụt giảm; 回升 = tăng trở lại; 轨道交通 = giao thông đường sắt."
+ ],
+ "vocab": [
+  {
+   "hanzi": "图表",
+   "pinyin": "túbiǎo",
+   "hanViet": "đồ biểu",
+   "pos": "Danh từ",
+   "vi": "biểu đồ",
+   "example": {
+    "hanzi": "分析图表",
+    "pinyin": "fēnxī túbiǎo",
+    "vi": "phân tích biểu đồ"
+   }
+  },
+  {
+   "hanzi": "出行",
+   "pinyin": "chūxíng",
+   "hanViet": "xuất hành",
+   "pos": "Động từ",
+   "vi": "đi lại",
+   "example": {
+    "hanzi": "出行方式",
+    "pinyin": "chūxíng fāngshì",
+    "vi": "phương thức đi lại"
+   }
+  },
+  {
+   "hanzi": "翻番",
+   "pinyin": "fānfān",
+   "hanViet": "phiên phiên",
+   "pos": "Động từ",
+   "vi": "tăng gấp đôi",
+   "example": {
+    "hanzi": "收入翻番",
+    "pinyin": "shōurù fānfān",
+    "vi": "thu nhập tăng gấp đôi"
+   }
+  },
+  {
+   "hanzi": "低谷",
+   "pinyin": "dīgǔ",
+   "hanViet": "đê cốc",
+   "pos": "Danh từ",
+   "vi": "đáy, điểm thấp",
+   "example": {
+    "hanzi": "走出低谷",
+    "pinyin": "zǒuchū dīgǔ",
+    "vi": "thoát khỏi đáy"
+   }
+  },
+  {
+   "hanzi": "下滑",
+   "pinyin": "xiàhuá",
+   "hanViet": "hạ hoạt",
+   "pos": "Động từ",
+   "vi": "sụt giảm",
+   "example": {
+    "hanzi": "销量下滑",
+    "pinyin": "xiāoliàng xiàhuá",
+    "vi": "doanh số sụt giảm"
+   }
+  },
+  {
+   "hanzi": "聚集",
+   "pinyin": "jùjí",
+   "hanViet": "tụ tập",
+   "pos": "Động từ",
+   "vi": "tụ tập",
+   "example": {
+    "hanzi": "人群聚集",
+    "pinyin": "rénqún jùjí",
+    "vi": "đám đông tụ tập"
+   }
+  },
+  {
+   "hanzi": "回升",
+   "pinyin": "huíshēng",
+   "hanViet": "hồi thăng",
+   "pos": "Động từ",
+   "vi": "tăng trở lại",
+   "example": {
+    "hanzi": "经济回升",
+    "pinyin": "jīngjì huíshēng",
+    "vi": "kinh tế phục hồi"
+   }
+  },
+  {
+   "hanzi": "预见",
+   "pinyin": "yùjiàn",
+   "hanViet": "dự kiến",
+   "pos": "Động từ",
+   "vi": "dự kiến, thấy trước",
+   "example": {
+    "hanzi": "可以预见",
+    "pinyin": "kěyǐ yùjiàn",
+    "vi": "có thể dự kiến"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Tỷ lệ ô tô thay đổi thế nào?",
+   "audio": "摩托车从百分之八十二降到了百分之六十五，汽车则从百分之八翻了一番，达到百分之十六。",
+   "options": [
+    "Tăng gấp đôi từ 8% lên 16%",
+    "Giảm từ 16% xuống 8%",
+    "Giữ nguyên 8%"
+   ],
+   "answer": 0,
+   "explain": "从百分之八翻了一番."
+  },
+  {
+   "type": "choice",
+   "prompt": "图表 nghĩa là gì?",
+   "options": [
+    "biểu đồ",
+    "tăng trở lại",
+    "tăng gấp đôi",
+    "sụt giảm"
+   ],
+   "answer": 0,
+   "explain": "图表 (túbiǎo): biểu đồ."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn chỉ ra điểm bất thường trên biểu đồ, bạn mở đầu:",
+   "options": [
+    "值得注意的是，……",
+    "总而言之，……",
+    "首先，……"
+   ],
+   "answer": 0,
+   "explain": "值得注意的是."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"翻了一番\" nghĩa là gì?",
+   "options": [
+    "Tăng gấp đôi",
+    "Giảm một nửa",
+    "Tăng một chút"
+   ],
+   "answer": 0,
+   "explain": "翻一番 = gấp đôi."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "出行",
+     "đi lại"
+    ],
+    [
+     "回升",
+     "tăng trở lại"
+    ],
+    [
+     "聚集",
+     "tụ tập"
+    ],
+    [
+     "图表",
+     "biểu đồ"
+    ]
+   ],
+   "explain": "出行 đi lại · 回升 tăng trở lại · 聚集 tụ tập · 图表 biểu đồ."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "网购人数",
+    "呈逐年上升",
+    "趋势"
+   ],
+   "vi": "Số người mua sắm trực tuyến có xu hướng tăng qua các năm.",
+   "explain": "呈……趋势."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "翻番",
+   "answer": "fānfān",
+   "vi": "tăng gấp đôi",
+   "explain": "翻番 đọc là fānfān."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "这张图表显示了二〇一五年到二〇二五年越南三种出行方式的变化：摩托车、汽车和公共交通。",
+   "pinyin": "Zhè zhāng túbiǎo xiǎnshì le èr líng yī wǔ nián dào èr líng èr wǔ nián Yuènán sān zhǒng chūxíng fāngshì de biànhuà: mótuōchē, qìchē hé gōnggòng jiāotōng.",
+   "vi": "Biểu đồ này thể hiện sự thay đổi của ba phương thức đi lại ở Việt Nam từ 2015 đến 2025: xe máy, ô tô và giao thông công cộng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“摩托车从百分之八十二降到了百分之六十五，汽车则从百分之八翻了一番，达到百分之十六。”",
+   "pinyin": "\"Mótuōchē cóng bǎi fēn zhī bāshí'èr jiàng dào le bǎi fēn zhī liùshíwǔ, qìchē zé cóng bǎi fēn zhī bā fān le yì fān, dádào bǎi fēn zhī shíliù.\"",
+   "vi": "\"Xe máy giảm từ 82% xuống 65%, còn ô tô tăng gấp đôi từ 8%, đạt 16%.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“值得注意的是，二〇二〇年公共交通出现了短暂下滑，这很可能与疫情期间人们减少聚集有关。此后随着地铁开通，迅速回升。”",
+   "pinyin": "\"Zhídé zhùyì de shì, èr líng èr líng nián gōnggòng jiāotōng chūxiàn le duǎnzàn xiàhuá, zhè hěn kěnéng yǔ yìqíng qījiān rénmen jiǎnshǎo jùjí yǒuguān. Cǐhòu suízhe dìtiě kāitōng, xùnsù huíshēng.\"",
+   "vi": "\"Đáng chú ý là, năm 2020 giao thông công cộng sụt giảm ngắn, rất có thể liên quan đến việc mọi người hạn chế tụ tập trong dịch. Sau đó cùng với việc tàu điện ngầm khai trương, nhanh chóng tăng trở lại.\""
+  }
+ ]
+}

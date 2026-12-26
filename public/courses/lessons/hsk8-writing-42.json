@@ -1,0 +1,303 @@
+{
+ "id": "hsk8-writing-42",
+ "course": "hsk8",
+ "module": "writing",
+ "number": 42,
+ "title": "Ôn: các thể loại khác",
+ "desc": "Ôn tổng hợp các thể loại: tóm tắt học thuật, bình luận thời sự, tản văn, bình luận sách và phim; nhận diện yêu cầu và giọng văn của từng loại.",
+ "grammar": "复习",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ls": {
+   "name": "刘老师",
+   "hanViet": "Cô Lưu",
+   "color": "sage"
+  },
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ls",
+   "hanzi": "我们来做个配对游戏。\"客观、无评价、有研究方法\"是哪种文体？",
+   "pinyin": "Wǒmen lái zuò gè pèiduì yóuxì. \"Kèguān, wú píngjià, yǒu yánjiū fāngfǎ\" shì nǎ zhǒng wéntǐ?",
+   "vi": "Chúng ta chơi trò ghép đôi. \"Khách quan, không đánh giá, có phương pháp nghiên cứu\" là thể loại nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "学术摘要，常用\"本文旨在\"\"结果表明\"。",
+   "pinyin": "Xuéshù zhāiyào, chángyòng \"běnwén zhǐzài\" \"jiéguǒ biǎomíng\".",
+   "vi": "Tóm tắt học thuật, hay dùng \"本文旨在\", \"结果表明\"."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "\"新、快、深，要亮明观点\"呢？还有\"形散神不散，留有余味\"？",
+   "pinyin": "\"Xīn, kuài, shēn, yào liàngmíng guāndiǎn\" ne? Hái yǒu \"xíng sǎn shén bú sǎn, liú yǒu yúwèi\"?",
+   "vi": "Còn \"mới, nhanh, sâu, phải nêu rõ quan điểm\"? Và \"hình tán thần không tán, để lại dư vị\"?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "前者是时评，用\"笔者认为\"；后者是散文，靠意象和感官细节打动人。",
+   "pinyin": "Qiánzhě shì shípíng, yòng \"bǐzhě rènwéi\"; hòuzhě shì sǎnwén, kào yìxiàng hé gǎnguān xìjié dǎdòng rén.",
+   "vi": "Cái trước là bình luận thời sự, dùng \"笔者认为\"; cái sau là tản văn, dựa vào hình ảnh và chi tiết giác quan để lay động người đọc."
+  },
+  {
+   "speaker": "ls",
+   "hanzi": "最后一个：\"简介两三句，重点在评，有褒有贬\"。",
+   "pinyin": "Zuìhòu yí gè: \"Jiǎnjiè liǎng sān jù, zhòngdiǎn zài píng, yǒu bāo yǒu biǎn\".",
+   "vi": "Cái cuối: \"Giới thiệu hai ba câu, trọng tâm ở bình, có khen có chê\"."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "书评影评。看来每种文体的\"脾气\"都不同，写之前一定要先想清楚是哪一种。",
+   "pinyin": "Shūpíng yǐngpíng. Kànlái měi zhǒng wéntǐ de \"píqi\" dōu bù tóng, xiě zhīqián yídìng yào xiān xiǎng qīngchu shì nǎ yì zhǒng.",
+   "vi": "Bình luận sách phim. Xem ra \"tính khí\" mỗi thể loại đều khác, trước khi viết nhất định phải nghĩ rõ là loại nào."
+  }
+ ],
+ "lecture": [
+  "学术摘要: khách quan, 目的-方法-结果-结论, 本文旨在/结果表明.",
+  "时评: 新快深, 简述事件 + 亮明观点, 笔者认为, 透过现象看本质.",
+  "散文: 形散神不散, 核心意象, 感官细节, 余味.",
+  "书评影评: giới thiệu ngắn, trọng tâm 评, 有褒有贬."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Dựa vào … để lay động",
+   "formula": "靠A打动人",
+   "examples": [
+    {
+     "hanzi": "这首歌靠真情打动人。",
+     "pinyin": "Zhè shǒu gē kào zhēnqíng dǎdòng rén.",
+     "vi": "Bài hát này lay động người nghe bằng chân tình."
+    }
+   ]
+  },
+  {
+   "title": "Trọng tâm ở",
+   "formula": "重点在(于)……",
+   "examples": [
+    {
+     "hanzi": "这次会议的重点在于落实。",
+     "pinyin": "Zhè cì huìyì de zhòngdiǎn zàiyú luòshí.",
+     "vi": "Trọng tâm cuộc họp lần này là triển khai thực hiện."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "配对 = ghép đôi; 文体 = thể loại; 脾气 = tính khí; 打动 = lay động. Ôn bốn thể loại: 学术摘要, 时评, 散文, 书评影评."
+ ],
+ "vocab": [
+  {
+   "hanzi": "配对",
+   "pinyin": "pèiduì",
+   "hanViet": "phối đối",
+   "pos": "Động từ",
+   "vi": "ghép đôi",
+   "example": {
+    "hanzi": "配对练习",
+    "pinyin": "pèiduì liànxí",
+    "vi": "bài tập ghép đôi"
+   }
+  },
+  {
+   "hanzi": "评价",
+   "pinyin": "píngjià",
+   "hanViet": "bình giá",
+   "pos": "Danh từ",
+   "vi": "đánh giá",
+   "example": {
+    "hanzi": "客观评价",
+    "pinyin": "kèguān píngjià",
+    "vi": "đánh giá khách quan"
+   }
+  },
+  {
+   "hanzi": "打动",
+   "pinyin": "dǎdòng",
+   "hanViet": "đả động",
+   "pos": "Động từ",
+   "vi": "lay động",
+   "example": {
+    "hanzi": "打动人心",
+    "pinyin": "dǎdòng rénxīn",
+    "vi": "lay động lòng người"
+   }
+  },
+  {
+   "hanzi": "简介",
+   "pinyin": "jiǎnjiè",
+   "hanViet": "giản giới",
+   "pos": "Danh từ",
+   "vi": "giới thiệu ngắn",
+   "example": {
+    "hanzi": "产品简介",
+    "pinyin": "chǎnpǐn jiǎnjiè",
+    "vi": "giới thiệu sản phẩm"
+   }
+  },
+  {
+   "hanzi": "重点",
+   "pinyin": "zhòngdiǎn",
+   "hanViet": "trọng điểm",
+   "pos": "Danh từ",
+   "vi": "trọng tâm",
+   "example": {
+    "hanzi": "抓住重点",
+    "pinyin": "zhuā zhù zhòngdiǎn",
+    "vi": "nắm trọng tâm"
+   }
+  },
+  {
+   "hanzi": "脾气",
+   "pinyin": "píqi",
+   "hanViet": "tì khí",
+   "pos": "Danh từ",
+   "vi": "tính khí",
+   "example": {
+    "hanzi": "脾气很好",
+    "pinyin": "píqi hěn hǎo",
+    "vi": "tính tình rất tốt"
+   }
+  },
+  {
+   "hanzi": "褒贬",
+   "pinyin": "bāobiǎn",
+   "hanViet": "bao biếm",
+   "pos": "Danh từ",
+   "vi": "khen chê",
+   "example": {
+    "hanzi": "褒贬不一",
+    "pinyin": "bāobiǎn bù yī",
+    "vi": "khen chê lẫn lộn"
+   }
+  },
+  {
+   "hanzi": "真情",
+   "pinyin": "zhēnqíng",
+   "hanViet": "chân tình",
+   "pos": "Danh từ",
+   "vi": "chân tình",
+   "example": {
+    "hanzi": "真情实感",
+    "pinyin": "zhēnqíng shígǎn",
+    "vi": "tình cảm chân thật"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "重点 nghĩa là gì?",
+   "options": [
+    "trọng tâm",
+    "chân tình",
+    "khen chê",
+    "giới thiệu ngắn"
+   ],
+   "answer": 0,
+   "explain": "重点 (zhòngdiǎn): trọng tâm."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Khách quan, không đánh giá, có phương pháp nghiên cứu\" là thể loại nào?",
+   "options": [
+    "Tóm tắt học thuật",
+    "Tản văn",
+    "Bình luận phim"
+   ],
+   "answer": 0,
+   "explain": "学术摘要."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tản văn lay động người đọc bằng gì?",
+   "options": [
+    "Hình ảnh và chi tiết giác quan",
+    "Số liệu thống kê",
+    "Điều khoản pháp luật"
+   ],
+   "answer": 0,
+   "explain": "靠意象和感官细节打动人."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "评价",
+     "đánh giá"
+    ],
+    [
+     "褒贬",
+     "khen chê"
+    ],
+    [
+     "重点",
+     "trọng tâm"
+    ],
+    [
+     "简介",
+     "giới thiệu ngắn"
+    ]
+   ],
+   "explain": "评价 đánh giá · 褒贬 khen chê · 重点 trọng tâm · 简介 giới thiệu ngắn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Bình luận thời sự dùng cách nói nào để nêu quan điểm?",
+   "options": [
+    "笔者认为",
+    "本文旨在",
+    "此致敬礼"
+   ],
+   "answer": 0,
+   "explain": "时评，用“笔者认为”."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng",
+   "before": "这首歌靠真情",
+   "after": "人。",
+   "options": [
+    "打动",
+    "配对",
+    "简介"
+   ],
+   "answer": 0,
+   "vi": "Bài hát này lay động người nghe bằng chân tình.",
+   "explain": "打动 = lay động."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "写之前",
+    "一定要先想清楚",
+    "是哪种文体"
+   ],
+   "vi": "Trước khi viết nhất định phải nghĩ rõ là thể loại nào.",
+   "explain": "想清楚."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "简介",
+   "answer": "jiǎnjiè",
+   "vi": "giới thiệu ngắn",
+   "explain": "简介 đọc là jiǎnjiè."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "脾气",
+   "answer": "píqi",
+   "vi": "tính khí",
+   "explain": "脾气 đọc là píqi."
+  }
+ ]
+}

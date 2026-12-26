@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-18",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 18,
+ "title": "Tư vấn chuyên môn",
+ "desc": "Ngôn ngữ tư vấn: hỏi rõ nhu cầu, phân tích tình huống, đưa ra các phương án kèm ưu nhược điểm, khuyến nghị và để khách quyết định.",
+ "grammar": "专业咨询",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wt",
+   "hanzi": "美玲，我想去中国读研，但不知道选什么专业，你能帮我分析一下吗？",
+   "pinyin": "Měilíng, wǒ xiǎng qù Zhōngguó dú yán, dàn bù zhīdào xuǎn shénme zhuānyè, nǐ néng bāng wǒ fēnxī yíxià ma?",
+   "vi": "Mỹ Linh, mình muốn sang Trung Quốc học cao học nhưng không biết chọn ngành gì, cậu giúp mình phân tích được không?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "当然。先了解一下你的情况：你本科学的是什么？将来想做什么工作？",
+   "pinyin": "Dāngrán. Xiān liǎojiě yíxià nǐ de qíngkuàng: nǐ běnkē xué de shì shénme? Jiānglái xiǎng zuò shénme gōngzuò?",
+   "vi": "Tất nhiên. Trước hết tìm hiểu tình hình của cậu: đại học cậu học gì? Sau này muốn làm công việc gì?"
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "我本科学经济，以后想在中越贸易公司工作。",
+   "pinyin": "Wǒ běnkē xué jīngjì, yǐhòu xiǎng zài Zhōng Yuè màoyì gōngsī gōngzuò.",
+   "vi": "Đại học mình học kinh tế, sau này muốn làm ở công ty thương mại Trung – Việt."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "那你有两个方向：一是国际贸易，二是汉语国际教育。",
+   "pinyin": "Nà nǐ yǒu liǎng ge fāngxiàng: yī shì guójì màoyì, èr shì Hànyǔ guójì jiàoyù.",
+   "vi": "Vậy cậu có hai hướng: một là thương mại quốc tế, hai là giáo dục Hán ngữ quốc tế."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "各有什么优缺点？",
+   "pinyin": "Gè yǒu shénme yōuquēdiǎn?",
+   "vi": "Mỗi hướng có ưu nhược điểm gì?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "国际贸易和你的本科衔接得好，就业面广，但竞争比较激烈；汉语教育对语言要求高，可是和你的职业目标关系不大。",
+   "pinyin": "Guójì màoyì hé nǐ de běnkē xiánjiē de hǎo, jiùyè miàn guǎng, dàn jìngzhēng bǐjiào jīliè; Hànyǔ jiàoyù duì yǔyán yāoqiú gāo, kěshì hé nǐ de zhíyè mùbiāo guānxi bú dà.",
+   "vi": "Thương mại quốc tế nối tiếp tốt với ngành đại học của cậu, cơ hội việc làm rộng nhưng cạnh tranh khá gay gắt; giáo dục Hán ngữ yêu cầu ngôn ngữ cao, nhưng ít liên quan đến mục tiêu nghề nghiệp của cậu."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "那你建议我选哪个？",
+   "pinyin": "Nà nǐ jiànyì wǒ xuǎn nǎge?",
+   "vi": "Vậy cậu khuyên mình chọn cái nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "从你的目标来看，我更推荐国际贸易。当然，最后还是要你自己决定。",
+   "pinyin": "Cóng nǐ de mùbiāo lái kàn, wǒ gèng tuījiàn guójì màoyì. Dāngrán, zuìhòu háishi yào nǐ zìjǐ juédìng.",
+   "vi": "Xét theo mục tiêu của cậu, mình khuyên thương mại quốc tế hơn. Tất nhiên cuối cùng vẫn do cậu tự quyết."
+  }
+ ],
+ "lecture": [
+  "Quy trình tư vấn: tìm hiểu nhu cầu (先了解一下你的情况) → đưa phương án (一是……，二是……) → phân tích ưu nhược (……，但……) → khuyến nghị (从……来看，我更推荐……) → tôn trọng quyết định.",
+  "Hỏi nhu cầu: 你的预算是多少？/ 你最看重的是什么？/ 将来想……？",
+  "Khuyến nghị mềm: 我更推荐 / 比较适合你的是 / 如果是我，我会……",
+  "Tôn trọng: 当然，最后还是要你自己决定 / 仅供参考 (chỉ để tham khảo)."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Xét theo",
+   "formula": "从 + A + 来看，……",
+   "examples": [
+    {
+     "hanzi": "从长远来看，这项投资是值得的。",
+     "pinyin": "Cóng chángyuǎn lái kàn, zhè xiàng tóuzī shì zhíde de.",
+     "vi": "Xét về lâu dài, khoản đầu tư này đáng giá."
+    },
+    {
+     "hanzi": "从你的预算来看，这款车比较合适。",
+     "pinyin": "Cóng nǐ de yùsuàn lái kàn, zhè kuǎn chē bǐjiào héshì.",
+     "vi": "Xét theo ngân sách của bạn, mẫu xe này khá phù hợp."
+    }
+   ]
+  },
+  {
+   "title": "Nối tiếp tốt với",
+   "formula": "A + 和 + B + 衔接得好 / 衔接紧密",
+   "examples": [
+    {
+     "hanzi": "这门课和高中内容衔接得很好。",
+     "pinyin": "Zhè mén kè hé gāozhōng nèiróng xiánjiē de hěn hǎo.",
+     "vi": "Môn này nối tiếp tốt với nội dung cấp ba."
+    },
+    {
+     "hanzi": "两个阶段的工作需要衔接紧密。",
+     "pinyin": "Liǎng ge jiēduàn de gōngzuò xūyào xiánjiē jǐnmì.",
+     "vi": "Công việc hai giai đoạn cần nối tiếp chặt chẽ."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "读研 = học cao học; 本科 = đại học (hệ chính quy); 就业面 = phạm vi việc làm; 衔接 = nối tiếp."
+ ],
+ "vocab": [
+  {
+   "hanzi": "咨询",
+   "pinyin": "zīxún",
+   "hanViet": "tư tuân",
+   "pos": "Động từ",
+   "vi": "tư vấn",
+   "example": {
+    "hanzi": "专业咨询",
+    "pinyin": "zhuānyè zīxún",
+    "vi": "tư vấn chuyên môn"
+   }
+  },
+  {
+   "hanzi": "读研",
+   "pinyin": "dú yán",
+   "hanViet": "độc nghiên",
+   "pos": "Động từ",
+   "vi": "học cao học",
+   "example": {
+    "hanzi": "出国读研",
+    "pinyin": "chūguó dú yán",
+    "vi": "du học cao học"
+   }
+  },
+  {
+   "hanzi": "本科",
+   "pinyin": "běnkē",
+   "hanViet": "bản khoa",
+   "pos": "Danh từ",
+   "vi": "đại học (cử nhân)",
+   "example": {
+    "hanzi": "本科生",
+    "pinyin": "běnkēshēng",
+    "vi": "sinh viên đại học"
+   }
+  },
+  {
+   "hanzi": "贸易",
+   "pinyin": "màoyì",
+   "hanViet": "mậu dịch",
+   "pos": "Danh từ",
+   "vi": "thương mại",
+   "example": {
+    "hanzi": "国际贸易",
+    "pinyin": "guójì màoyì",
+    "vi": "thương mại quốc tế"
+   }
+  },
+  {
+   "hanzi": "优缺点",
+   "pinyin": "yōuquēdiǎn",
+   "hanViet": "ưu khuyết điểm",
+   "pos": "Danh từ",
+   "vi": "ưu nhược điểm",
+   "example": {
+    "hanzi": "分析优缺点",
+    "pinyin": "fēnxī yōuquēdiǎn",
+    "vi": "phân tích ưu nhược điểm"
+   }
+  },
+  {
+   "hanzi": "衔接",
+   "pinyin": "xiánjiē",
+   "hanViet": "hàm tiếp",
+   "pos": "Động từ",
+   "vi": "nối tiếp",
+   "example": {
+    "hanzi": "衔接紧密",
+    "pinyin": "xiánjiē jǐnmì",
+    "vi": "nối tiếp chặt chẽ"
+   }
+  },
+  {
+   "hanzi": "就业面",
+   "pinyin": "jiùyè miàn",
+   "hanViet": "tựu nghiệp diện",
+   "pos": "Danh từ",
+   "vi": "phạm vi việc làm",
+   "example": {
+    "hanzi": "就业面广",
+    "pinyin": "jiùyè miàn guǎng",
+    "vi": "cơ hội việc làm rộng"
+   }
+  },
+  {
+   "hanzi": "推荐",
+   "pinyin": "tuījiàn",
+   "hanViet": "thôi tiến",
+   "pos": "Động từ",
+   "vi": "khuyên, giới thiệu",
+   "example": {
+    "hanzi": "更推荐",
+    "pinyin": "gèng tuījiàn",
+    "vi": "khuyên hơn"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Vương Đào học ngành gì ở đại học?",
+   "audio": "我本科学经济，以后想在中越贸易公司工作。",
+   "options": [
+    "Ngôn ngữ",
+    "Kinh tế",
+    "Luật"
+   ],
+   "answer": 1,
+   "explain": "本科学经济."
+  },
+  {
+   "type": "choice",
+   "prompt": "就业面 nghĩa là gì?",
+   "options": [
+    "tư vấn",
+    "phạm vi việc làm",
+    "ưu nhược điểm",
+    "khuyên"
+   ],
+   "answer": 1,
+   "explain": "就业面 (jiùyè miàn): phạm vi việc làm."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Kết thúc lời khuyên một cách tôn trọng, bạn nói:",
+   "options": [
+    "当然，最后还是要你自己决定。",
+    "你必须听我的。",
+    "随便你。"
+   ],
+   "answer": 0,
+   "explain": "Tôn trọng quyết định của người được tư vấn."
+  },
+  {
+   "type": "choice",
+   "prompt": "Mỹ Linh khuyên Vương Đào chọn ngành nào?",
+   "options": [
+    "Thương mại quốc tế",
+    "Giáo dục Hán ngữ",
+    "Không chọn gì"
+   ],
+   "answer": 0,
+   "explain": "更推荐国际贸易."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "推荐",
+     "khuyên"
+    ],
+    [
+     "贸易",
+     "thương mại"
+    ],
+    [
+     "就业面",
+     "phạm vi việc làm"
+    ],
+    [
+     "本科",
+     "đại học (cử nhân)"
+    ]
+   ],
+   "explain": "推荐 khuyên · 贸易 thương mại · 就业面 phạm vi việc làm · 本科 đại học (cử nhân)."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "从长远来看",
+    "这项投资",
+    "是",
+    "值得的"
+   ],
+   "vi": "Xét về lâu dài, khoản đầu tư này đáng giá.",
+   "explain": "从……来看."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "贸易",
+   "answer": "màoyì",
+   "vi": "thương mại",
+   "explain": "贸易 đọc là màoyì."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "美玲，我想去中国读研，但不知道选什么专业，你能帮我分析一下吗？",
+   "pinyin": "Měilíng, wǒ xiǎng qù Zhōngguó dú yán, dàn bù zhīdào xuǎn shénme zhuānyè, nǐ néng bāng wǒ fēnxī yíxià ma?",
+   "vi": "Mỹ Linh, mình muốn sang Trung Quốc học cao học nhưng không biết chọn ngành gì, cậu giúp mình phân tích được không?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "当然。先了解一下你的情况：你本科学的是什么？将来想做什么工作？",
+   "pinyin": "Dāngrán. Xiān liǎojiě yíxià nǐ de qíngkuàng: nǐ běnkē xué de shì shénme? Jiānglái xiǎng zuò shénme gōngzuò?",
+   "vi": "Tất nhiên. Trước hết tìm hiểu tình hình của cậu: đại học cậu học gì? Sau này muốn làm công việc gì?"
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "国际贸易和你的本科衔接得好，就业面广，但竞争比较激烈；汉语教育对语言要求高，可是和你的职业目标关系不大。",
+   "pinyin": "Guójì màoyì hé nǐ de běnkē xiánjiē de hǎo, jiùyè miàn guǎng, dàn jìngzhēng bǐjiào jīliè; Hànyǔ jiàoyù duì yǔyán yāoqiú gāo, kěshì hé nǐ de zhíyè mùbiāo guānxi bú dà.",
+   "vi": "Thương mại quốc tế nối tiếp tốt với ngành đại học của cậu, cơ hội việc làm rộng nhưng cạnh tranh khá gay gắt; giáo dục Hán ngữ yêu cầu ngôn ngữ cao, nhưng ít liên quan đến mục tiêu nghề nghiệp của cậu."
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "hsk9-reading-32",
+ "course": "hsk9",
+ "module": "reading",
+ "number": 32,
+ "title": "Văn ngôn: câu đặc biệt trong văn ngôn",
+ "desc": "Đọc bài giới thiệu các kiểu câu đặc biệt trong văn ngôn: câu phán đoán, câu bị động, đảo tân ngữ, đảo định ngữ và trạng ngữ hậu trí.",
+ "grammar": "文言句式",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "wz": {
+   "name": "短文",
+   "hanViet": "Bài đọc",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "wz",
+   "hanzi": "除了虚词，文言文中一些特殊句式也常令现代读者困惑。",
+   "pinyin": "Chúle xūcí, wényánwén zhōng yìxiē tèshū jùshì yě cháng lìng xiàndài dúzhě kùnhuò.",
+   "vi": "Ngoài hư từ, một số kiểu câu đặc biệt trong văn ngôn cũng thường khiến người đọc hiện đại bối rối."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "首先是判断句。古人常用\"……者，……也\"表判断，如\"陈胜者，阳城人也\"，即\"陈胜是阳城人\"。",
+   "pinyin": "Shǒuxiān shì pànduàn jù. Gǔrén cháng yòng \"……zhě, ……yě\" biǎo pànduàn, rú \"Chén Shèng zhě, Yángchéng rén yě\", jí \"Chén Shèng shì Yángchéng rén\".",
+   "vi": "Trước hết là câu phán đoán. Người xưa thường dùng \"……者，……也\" để phán đoán, như \"Trần Thắng là người Dương Thành\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "其次是被动句，常借助\"为……所……\"或\"见\"来表示，如\"为天下笑\"，即\"被天下人耻笑\"。",
+   "pinyin": "Qícì shì bèidòng jù, cháng jièzhù \"wéi……suǒ……\" huò \"jiàn\" lái biǎoshì, rú \"wéi tiānxià xiào\", jí \"bèi tiānxià rén chǐxiào\".",
+   "vi": "Thứ hai là câu bị động, thường nhờ \"为……所……\" hoặc \"见\" để biểu thị, như \"为天下笑\" tức là \"bị thiên hạ chê cười\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "再次是宾语前置。在否定句或疑问句中，代词宾语常放在动词前面，如\"何陋之有\"，即\"有何陋\"。",
+   "pinyin": "Zàicì shì bīnyǔ qiánzhì. Zài fǒudìng jù huò yíwèn jù zhōng, dàicí bīnyǔ cháng fàng zài dòngcí qiánmiàn, rú \"hé lòu zhī yǒu\", jí \"yǒu hé lòu\".",
+   "vi": "Thứ ba là tân ngữ đặt trước. Trong câu phủ định hoặc câu hỏi, tân ngữ là đại từ thường đặt trước động từ, như \"何陋之有\" tức \"có gì sơ sài đâu\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "此外，还有定语后置，如\"马之千里者\"，即\"千里马\"；以及状语后置，如\"青于蓝\"，即\"比蓝青\"。",
+   "pinyin": "Cǐwài, hái yǒu dìngyǔ hòuzhì, rú \"mǎ zhī qiān lǐ zhě\", jí \"qiān lǐ mǎ\"; yǐjí zhuàngyǔ hòuzhì, rú \"qīng yú lán\", jí \"bǐ lán qīng\".",
+   "vi": "Ngoài ra còn có định ngữ đặt sau, như \"马之千里者\" tức \"ngựa thiên lý\"; và trạng ngữ đặt sau, như \"青于蓝\" tức \"xanh hơn chàm\"."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "这些句式之所以与现代汉语不同，是语言历经两千多年演变的结果。",
+   "pinyin": "Zhèxiē jùshì zhī suǒyǐ yǔ xiàndài Hànyǔ bùtóng, shì yǔyán lìjīng liǎngqiān duō nián yǎnbiàn de jiéguǒ.",
+   "vi": "Những kiểu câu này sở dĩ khác tiếng Hán hiện đại là kết quả của ngôn ngữ trải qua hơn hai nghìn năm diễn biến."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "翻译时，应先调整语序，使其符合现代汉语习惯，再补出省略的成分。",
+   "pinyin": "Fānyì shí, yīng xiān tiáozhěng yǔxù, shǐ qí fúhé xiàndài Hànyǔ xíguàn, zài bǔ chū shěnglüè de chéngfèn.",
+   "vi": "Khi dịch, nên điều chỉnh trật tự từ trước cho phù hợp thói quen tiếng Hán hiện đại, rồi bổ sung thành phần bị lược bỏ."
+  },
+  {
+   "speaker": "wz",
+   "hanzi": "掌握了句式规律，再读古文，便能化繁为简，事半功倍。",
+   "pinyin": "Zhǎngwò le jùshì guīlǜ, zài dú gǔwén, biàn néng huà fán wéi jiǎn, shì bàn gōng bèi.",
+   "vi": "Nắm được quy luật câu, đọc lại cổ văn sẽ có thể biến phức tạp thành đơn giản, làm ít được nhiều."
+  }
+ ],
+ "lecture": [
+  "Câu phán đoán: ……者，……也.",
+  "Câu bị động: 为……所……, 见.",
+  "Tân ngữ đặt trước: 何陋之有 = 有何陋.",
+  "Định ngữ đặt sau (马之千里者) và trạng ngữ đặt sau (青于蓝); khi dịch: chỉnh trật tự, bổ sung thành phần lược."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Bị… (văn ngôn)",
+   "formula": "为 + A + 所 + V",
+   "examples": [
+    {
+     "hanzi": "他的才华不为世人所知。",
+     "pinyin": "Tā de cáihuá bù wéi shìrén suǒ zhī.",
+     "vi": "Tài năng của ông không được người đời biết đến."
+    },
+    {
+     "hanzi": "这一观点为大多数学者所接受。",
+     "pinyin": "Zhè yí guāndiǎn wéi dà duōshù xuézhě suǒ jiēshòu.",
+     "vi": "Quan điểm này được đa số học giả chấp nhận."
+    }
+   ]
+  },
+  {
+   "title": "Biến phức tạp thành đơn giản",
+   "formula": "化繁为简",
+   "examples": [
+    {
+     "hanzi": "好的老师善于化繁为简。",
+     "pinyin": "Hǎo de lǎoshī shànyú huà fán wéi jiǎn.",
+     "vi": "Giáo viên giỏi biết biến phức tạp thành đơn giản."
+    },
+    {
+     "hanzi": "这个方法能把复杂问题化繁为简。",
+     "pinyin": "Zhège fāngfǎ néng bǎ fùzá wèntí huà fán wéi jiǎn.",
+     "vi": "Phương pháp này có thể đơn giản hóa vấn đề phức tạp."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "判断句 = câu phán đoán; 宾语前置 = tân ngữ đặt trước; 定语后置 = định ngữ đặt sau; 状语后置 = trạng ngữ đặt sau."
+ ],
+ "vocab": [
+  {
+   "hanzi": "句式",
+   "pinyin": "jùshì",
+   "hanViet": "cú thức",
+   "pos": "Danh từ",
+   "vi": "kiểu câu",
+   "example": {
+    "hanzi": "特殊句式",
+    "pinyin": "tèshū jùshì",
+    "vi": "kiểu câu đặc biệt"
+   }
+  },
+  {
+   "hanzi": "困惑",
+   "pinyin": "kùnhuò",
+   "hanViet": "khốn hoặc",
+   "pos": "Tính từ",
+   "vi": "bối rối",
+   "example": {
+    "hanzi": "感到困惑",
+    "pinyin": "gǎndào kùnhuò",
+    "vi": "cảm thấy bối rối"
+   }
+  },
+  {
+   "hanzi": "判断句",
+   "pinyin": "pànduàn jù",
+   "hanViet": "phán đoán cú",
+   "pos": "Danh từ",
+   "vi": "câu phán đoán",
+   "example": {
+    "hanzi": "文言判断句",
+    "pinyin": "wényán pànduàn jù",
+    "vi": "câu phán đoán văn ngôn"
+   }
+  },
+  {
+   "hanzi": "耻笑",
+   "pinyin": "chǐxiào",
+   "hanViet": "sỉ tiếu",
+   "pos": "Động từ",
+   "vi": "chê cười",
+   "example": {
+    "hanzi": "被人耻笑",
+    "pinyin": "bèi rén chǐxiào",
+    "vi": "bị người chê cười"
+   }
+  },
+  {
+   "hanzi": "宾语",
+   "pinyin": "bīnyǔ",
+   "hanViet": "tân ngữ",
+   "pos": "Danh từ",
+   "vi": "tân ngữ",
+   "example": {
+    "hanzi": "宾语前置",
+    "pinyin": "bīnyǔ qiánzhì",
+    "vi": "tân ngữ đặt trước"
+   }
+  },
+  {
+   "hanzi": "演变",
+   "pinyin": "yǎnbiàn",
+   "hanViet": "diễn biến",
+   "pos": "Động từ",
+   "vi": "diễn biến, tiến hóa",
+   "example": {
+    "hanzi": "语言演变",
+    "pinyin": "yǔyán yǎnbiàn",
+    "vi": "diễn biến ngôn ngữ"
+   }
+  },
+  {
+   "hanzi": "省略",
+   "pinyin": "shěnglüè",
+   "hanViet": "tỉnh lược",
+   "pos": "Động từ",
+   "vi": "lược bỏ",
+   "example": {
+    "hanzi": "省略主语",
+    "pinyin": "shěnglüè zhǔyǔ",
+    "vi": "lược bỏ chủ ngữ"
+   }
+  },
+  {
+   "hanzi": "化繁为简",
+   "pinyin": "huà fán wéi jiǎn",
+   "hanViet": "hóa phồn vi giản",
+   "pos": "Thành ngữ",
+   "vi": "biến phức thành đơn giản",
+   "example": {
+    "hanzi": "化繁为简的能力",
+    "pinyin": "huà fán wéi jiǎn de nénglì",
+    "vi": "năng lực đơn giản hóa"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "prompt": "困惑 nghĩa là gì?",
+   "options": [
+    "diễn biến",
+    "câu phán đoán",
+    "kiểu câu",
+    "bối rối"
+   ],
+   "answer": 3,
+   "explain": "困惑 (kùnhuò): bối rối."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"何陋之有\" thuộc kiểu câu nào?",
+   "options": [
+    "Tân ngữ đặt trước",
+    "Câu bị động",
+    "Câu phán đoán"
+   ],
+   "answer": 0,
+   "explain": "何陋之有 = 有何陋."
+  },
+  {
+   "type": "choice",
+   "prompt": "\"为天下笑\" nghĩa là:",
+   "options": [
+    "Bị thiên hạ chê cười",
+    "Làm cho thiên hạ cười vui",
+    "Cười thiên hạ"
+   ],
+   "answer": 0,
+   "explain": "为……所…… / 为 biểu thị bị động."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "判断句",
+     "câu phán đoán"
+    ],
+    [
+     "化繁为简",
+     "biến phức thành đơn giản"
+    ],
+    [
+     "句式",
+     "kiểu câu"
+    ],
+    [
+     "省略",
+     "lược bỏ"
+    ]
+   ],
+   "explain": "判断句 câu phán đoán · 化繁为简 biến phức thành đơn giản · 句式 kiểu câu · 省略 lược bỏ."
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn từ đúng để điền vào chỗ trống",
+   "before": "这一观点",
+   "after": "大多数学者所接受。",
+   "options": [
+    "为",
+    "把",
+    "使"
+   ],
+   "answer": 0,
+   "vi": "Quan điểm này được đa số học giả chấp nhận.",
+   "explain": "为……所……."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "好的老师",
+    "善于",
+    "化繁为简"
+   ],
+   "vi": "Giáo viên giỏi biết biến phức tạp thành đơn giản.",
+   "explain": "化繁为简."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "耻笑",
+   "answer": "chǐxiào",
+   "vi": "chê cười",
+   "explain": "耻笑 đọc là chǐxiào."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "此外，还有定语后置，如\"马之千里者\"，即\"千里马\"；以及状语后置，如\"青于蓝\"，即\"比蓝青\"。",
+   "pinyin": "Cǐwài, hái yǒu dìngyǔ hòuzhì, rú \"mǎ zhī qiān lǐ zhě\", jí \"qiān lǐ mǎ\"; yǐjí zhuàngyǔ hòuzhì, rú \"qīng yú lán\", jí \"bǐ lán qīng\".",
+   "vi": "Ngoài ra còn có định ngữ đặt sau, như \"马之千里者\" tức \"ngựa thiên lý\"; và trạng ngữ đặt sau, như \"青于蓝\" tức \"xanh hơn chàm\"."
+  }
+ ]
+}

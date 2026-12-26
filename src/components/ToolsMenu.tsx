@@ -3,7 +3,7 @@ import { ChevronDown, Wrench } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { NavLink, useLocation } from 'react-router-dom'
-import { featureGroups, features } from '../data/features'
+import { featureGroups, visibleFeatures } from '../data/features'
 import { tools } from '../data/tools'
 
 /**
@@ -52,7 +52,7 @@ export default function ToolsMenu({ variant }: { variant: 'navbar' | 'tabbar' })
                 active || open ? 'bg-coral text-ink' : 'text-ink-soft',
               )
             : clsx(
-                'flex items-center gap-1 whitespace-nowrap rounded-full border-2 px-3.5 py-1.5 text-sm font-bold transition-colors',
+                'flex items-center gap-1 whitespace-nowrap rounded-full border-2 px-2.5 py-1.5 text-sm font-bold transition-colors xl:px-3.5',
                 active || open
                   ? 'border-ink bg-coral text-ink shadow-block-sm'
                   : 'border-transparent text-ink-soft hover:bg-brick-soft hover:text-ink',
@@ -76,7 +76,7 @@ export default function ToolsMenu({ variant }: { variant: 'navbar' | 'tabbar' })
           )}
         >
           {featureGroups.map((g) => {
-            const items = features.filter((f) => f.group === g)
+            const items = visibleFeatures.filter((f) => f.group === g)
             if (!items.length) return null
             return (
               // Các cột bằng nhau; nhóm dài thì cuộn trong cột.

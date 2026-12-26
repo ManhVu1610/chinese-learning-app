@@ -1,0 +1,326 @@
+{
+ "id": "hsk7-speaking-15",
+ "course": "hsk7",
+ "module": "speaking",
+ "number": 15,
+ "title": "Họp báo, phát ngôn",
+ "desc": "Ngôn ngữ họp báo: thông báo chính thức, trả lời phóng viên, từ chối bình luận khéo léo, dùng cách nói chuẩn mực.",
+ "grammar": "新闻发布",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "wt": {
+   "name": "王涛",
+   "hanViet": "Vương Đào",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ml",
+   "hanzi": "各位记者朋友，大家上午好。下面我代表组委会发布本届国际美食节的有关情况。",
+   "pinyin": "Gèwèi jìzhě péngyou, dàjiā shàngwǔ hǎo. Xiàmian wǒ dàibiǎo zǔwěihuì fābù běn jiè guójì měishí jié de yǒuguān qíngkuàng.",
+   "vi": "Các bạn phóng viên, chào buổi sáng. Sau đây tôi thay mặt ban tổ chức công bố tình hình liên quan đến lễ hội ẩm thực quốc tế lần này."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "本届美食节将于十月十日至十五日举行，预计吸引游客五十万人次。",
+   "pinyin": "Běn jiè měishí jié jiāng yú shí yuè shí rì zhì shíwǔ rì jǔxíng, yùjì xīyǐn yóukè wǔshí wàn réncì.",
+   "vi": "Lễ hội lần này sẽ diễn ra từ ngày 10 đến 15 tháng 10, dự kiến thu hút 500 nghìn lượt khách."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "我是《城市晚报》的记者。请问，今年的安全措施有什么变化？",
+   "pinyin": "Wǒ shì \"Chéngshì Wǎnbào\" de jìzhě. Qǐngwèn, jīnnián de ānquán cuòshī yǒu shénme biànhuà?",
+   "vi": "Tôi là phóng viên báo \"Thành phố Buổi chiều\". Xin hỏi biện pháp an ninh năm nay có gì thay đổi?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "感谢您的关注。今年我们增加了两百名安保人员，并实行分时段预约入场。",
+   "pinyin": "Gǎnxiè nín de guānzhù. Jīnnián wǒmen zēngjiā le liǎngbǎi míng ānbǎo rényuán, bìng shíxíng fēn shíduàn yùyuē rùchǎng.",
+   "vi": "Cảm ơn sự quan tâm của anh. Năm nay chúng tôi tăng 200 nhân viên an ninh và thực hiện đặt chỗ vào cửa theo khung giờ."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "听说有一家赞助商出了食品安全问题，组委会怎么看？",
+   "pinyin": "Tīngshuō yǒu yì jiā zànzhùshāng chū le shípǐn ānquán wèntí, zǔwěihuì zěnme kàn?",
+   "vi": "Nghe nói có một nhà tài trợ gặp vấn đề an toàn thực phẩm, ban tổ chức nhìn nhận thế nào?"
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "相关部门正在调查，在调查结果公布之前，我们不便发表评论。",
+   "pinyin": "Xiāngguān bùmén zhèngzài diàochá, zài diàochá jiéguǒ gōngbù zhīqián, wǒmen búbiàn fābiǎo pínglùn.",
+   "vi": "Cơ quan liên quan đang điều tra, trước khi công bố kết quả, chúng tôi không tiện bình luận."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "但我可以明确地说，食品安全是我们的底线，一旦确认违规，将坚决取消其参展资格。",
+   "pinyin": "Dàn wǒ kěyǐ míngquè de shuō, shípǐn ānquán shì wǒmen de dǐxiàn, yídàn quèrèn wéiguī, jiāng jiānjué qǔxiāo qí cānzhǎn zīgé.",
+   "vi": "Nhưng tôi có thể nói rõ, an toàn thực phẩm là giới hạn cuối của chúng tôi, một khi xác nhận vi phạm sẽ kiên quyết hủy tư cách tham gia."
+  },
+  {
+   "speaker": "wt",
+   "hanzi": "谢谢。",
+   "pinyin": "Xièxie.",
+   "vi": "Cảm ơn."
+  }
+ ],
+ "lecture": [
+  "Mở đầu họp báo: 各位记者朋友，大家好。下面我代表……发布……的有关情况.",
+  "Ngôn ngữ chuẩn: 将于……举行 (sẽ được tổ chức vào), 预计…… (dự kiến), 人次 (lượt người).",
+  "Trả lời phóng viên: 感谢您的关注 / 关于这个问题，……",
+  "Từ chối bình luận khéo: 在……之前，我们不便发表评论; rồi khẳng định lập trường: 但我可以明确地说……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không tiện bình luận",
+   "formula": "在 + A + 之前，我们不便 + 发表评论 / 透露",
+   "examples": [
+    {
+     "hanzi": "在合同签订之前，我们不便透露细节。",
+     "pinyin": "Zài hétong qiāndìng zhīqián, wǒmen búbiàn tòulù xìjié.",
+     "vi": "Trước khi ký hợp đồng, chúng tôi không tiện tiết lộ chi tiết."
+    },
+    {
+     "hanzi": "在事实查清之前，我们不便发表评论。",
+     "pinyin": "Zài shìshí cháqīng zhīqián, wǒmen búbiàn fābiǎo pínglùn.",
+     "vi": "Trước khi làm rõ sự thật, chúng tôi không tiện bình luận."
+    }
+   ]
+  },
+  {
+   "title": "Một khi… sẽ",
+   "formula": "一旦 + điều kiện，将 + biện pháp",
+   "examples": [
+    {
+     "hanzi": "一旦发现问题，将立即停止销售。",
+     "pinyin": "Yídàn fāxiàn wèntí, jiāng lìjí tíngzhǐ xiāoshòu.",
+     "vi": "Một khi phát hiện vấn đề, sẽ lập tức ngừng bán."
+    },
+    {
+     "hanzi": "一旦确认违规，将依法处理。",
+     "pinyin": "Yídàn quèrèn wéiguī, jiāng yīfǎ chǔlǐ.",
+     "vi": "Một khi xác nhận vi phạm, sẽ xử lý theo pháp luật."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "组委会 = ban tổ chức; 人次 = lượt người; 安保 = an ninh bảo vệ; 赞助商 = nhà tài trợ."
+ ],
+ "vocab": [
+  {
+   "hanzi": "发布",
+   "pinyin": "fābù",
+   "hanViet": "phát bố",
+   "pos": "Động từ",
+   "vi": "công bố",
+   "example": {
+    "hanzi": "新闻发布会",
+    "pinyin": "xīnwén fābùhuì",
+    "vi": "họp báo"
+   }
+  },
+  {
+   "hanzi": "组委会",
+   "pinyin": "zǔwěihuì",
+   "hanViet": "tổ ủy hội",
+   "pos": "Danh từ",
+   "vi": "ban tổ chức",
+   "example": {
+    "hanzi": "大会组委会",
+    "pinyin": "dàhuì zǔwěihuì",
+    "vi": "ban tổ chức đại hội"
+   }
+  },
+  {
+   "hanzi": "人次",
+   "pinyin": "réncì",
+   "hanViet": "nhân thứ",
+   "pos": "Lượng từ",
+   "vi": "lượt người",
+   "example": {
+    "hanzi": "百万人次",
+    "pinyin": "bǎiwàn réncì",
+    "vi": "triệu lượt người"
+   }
+  },
+  {
+   "hanzi": "措施",
+   "pinyin": "cuòshī",
+   "hanViet": "thố thi",
+   "pos": "Danh từ",
+   "vi": "biện pháp",
+   "example": {
+    "hanzi": "安全措施",
+    "pinyin": "ānquán cuòshī",
+    "vi": "biện pháp an ninh"
+   }
+  },
+  {
+   "hanzi": "赞助商",
+   "pinyin": "zànzhùshāng",
+   "hanViet": "tán trợ thương",
+   "pos": "Danh từ",
+   "vi": "nhà tài trợ",
+   "example": {
+    "hanzi": "主要赞助商",
+    "pinyin": "zhǔyào zànzhùshāng",
+    "vi": "nhà tài trợ chính"
+   }
+  },
+  {
+   "hanzi": "不便",
+   "pinyin": "búbiàn",
+   "hanViet": "bất tiện",
+   "pos": "Tính từ",
+   "vi": "không tiện",
+   "example": {
+    "hanzi": "不便透露",
+    "pinyin": "búbiàn tòulù",
+    "vi": "không tiện tiết lộ"
+   }
+  },
+  {
+   "hanzi": "底线",
+   "pinyin": "dǐxiàn",
+   "hanViet": "để tuyến",
+   "pos": "Danh từ",
+   "vi": "giới hạn cuối",
+   "example": {
+    "hanzi": "道德底线",
+    "pinyin": "dàodé dǐxiàn",
+    "vi": "giới hạn đạo đức"
+   }
+  },
+  {
+   "hanzi": "违规",
+   "pinyin": "wéiguī",
+   "hanViet": "vi quy",
+   "pos": "Động từ",
+   "vi": "vi phạm quy định",
+   "example": {
+    "hanzi": "违规操作",
+    "pinyin": "wéiguī cāozuò",
+    "vi": "thao tác sai quy định"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Năm nay tăng bao nhiêu nhân viên an ninh?",
+   "audio": "今年我们增加了两百名安保人员。",
+   "options": [
+    "20",
+    "200",
+    "2000"
+   ],
+   "answer": 1,
+   "explain": "两百名 = 200."
+  },
+  {
+   "type": "choice",
+   "prompt": "措施 nghĩa là gì?",
+   "options": [
+    "biện pháp",
+    "vi phạm quy định",
+    "giới hạn cuối",
+    "công bố"
+   ],
+   "answer": 0,
+   "explain": "措施 (cuòshī): biện pháp."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Phóng viên hỏi điều đang điều tra, người phát ngôn nên nói:",
+   "options": [
+    "在调查结果公布之前，我们不便发表评论。",
+    "我也不知道。",
+    "这是谣言，别问了。"
+   ],
+   "answer": 0,
+   "explain": "Từ chối bình luận khéo léo."
+  },
+  {
+   "type": "choice",
+   "prompt": "Lễ hội dự kiến thu hút bao nhiêu lượt khách?",
+   "options": [
+    "500 nghìn lượt",
+    "50 nghìn lượt",
+    "5 triệu lượt"
+   ],
+   "answer": 0,
+   "explain": "五十万人次."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "底线",
+     "giới hạn cuối"
+    ],
+    [
+     "人次",
+     "lượt người"
+    ],
+    [
+     "不便",
+     "không tiện"
+    ],
+    [
+     "发布",
+     "công bố"
+    ]
+   ],
+   "explain": "底线 giới hạn cuối · 人次 lượt người · 不便 không tiện · 发布 công bố."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "一旦",
+    "确认违规",
+    "将",
+    "依法处理"
+   ],
+   "vi": "Một khi xác nhận vi phạm, sẽ xử lý theo pháp luật.",
+   "explain": "一旦……将……."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "赞助商",
+   "answer": "zànzhùshāng",
+   "vi": "nhà tài trợ",
+   "explain": "赞助商 đọc là zànzhùshāng."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "各位记者朋友，大家上午好。下面我代表组委会发布本届国际美食节的有关情况。",
+   "pinyin": "Gèwèi jìzhě péngyou, dàjiā shàngwǔ hǎo. Xiàmian wǒ dàibiǎo zǔwěihuì fābù běn jiè guójì měishí jié de yǒuguān qíngkuàng.",
+   "vi": "Các bạn phóng viên, chào buổi sáng. Sau đây tôi thay mặt ban tổ chức công bố tình hình liên quan đến lễ hội ẩm thực quốc tế lần này."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "感谢您的关注。今年我们增加了两百名安保人员，并实行分时段预约入场。",
+   "pinyin": "Gǎnxiè nín de guānzhù. Jīnnián wǒmen zēngjiā le liǎngbǎi míng ānbǎo rényuán, bìng shíxíng fēn shíduàn yùyuē rùchǎng.",
+   "vi": "Cảm ơn sự quan tâm của anh. Năm nay chúng tôi tăng 200 nhân viên an ninh và thực hiện đặt chỗ vào cửa theo khung giờ."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "但我可以明确地说，食品安全是我们的底线，一旦确认违规，将坚决取消其参展资格。",
+   "pinyin": "Dàn wǒ kěyǐ míngquè de shuō, shípǐn ānquán shì wǒmen de dǐxiàn, yídàn quèrèn wéiguī, jiāng jiānjué qǔxiāo qí cānzhǎn zīgé.",
+   "vi": "Nhưng tôi có thể nói rõ, an toàn thực phẩm là giới hạn cuối của chúng tôi, một khi xác nhận vi phạm sẽ kiên quyết hủy tư cách tham gia."
+  }
+ ]
+}

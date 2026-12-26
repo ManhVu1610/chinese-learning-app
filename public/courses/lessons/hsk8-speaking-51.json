@@ -1,0 +1,325 @@
+{
+ "id": "hsk8-speaking-51",
+ "course": "hsk8",
+ "module": "speaking",
+ "number": 51,
+ "title": "Trả lời câu hỏi tranh luận",
+ "desc": "Dạng đề nêu quan điểm về vấn đề gây tranh cãi: lập trường rõ ràng, lập luận hai chiều, bác bỏ, kết luận cân bằng trong 2–3 phút.",
+ "grammar": "论辩题",
+ "minutes": 10,
+ "xp": 15,
+ "speakers": {
+  "ml": {
+   "name": "美玲",
+   "hanViet": "Mỹ Linh",
+   "color": "coral"
+  },
+  "zh": {
+   "name": "郑浩",
+   "hanViet": "Trịnh Hạo",
+   "color": "sky"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "zh",
+   "hanzi": "考题：“有人认为城市应该禁止私家车进入市中心，你怎么看？”给你两分钟。",
+   "pinyin": "Kǎotí: \"Yǒu rén rènwéi chéngshì yīnggāi jìnzhǐ sījiāchē jìnrù shì zhōngxīn, nǐ zěnme kàn?\" Gěi nǐ liǎng fēnzhōng.",
+   "vi": "Đề thi: \"Có người cho rằng thành phố nên cấm xe riêng vào trung tâm, bạn thấy sao?\" Cho cậu hai phút."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“关于这个问题，我的立场是：有条件地支持。”先亮明态度。",
+   "pinyin": "\"Guānyú zhège wèntí, wǒ de lìchǎng shì: yǒu tiáojiàn de zhīchí.\" Xiān liàngmíng tàidu.",
+   "vi": "\"Về vấn đề này, lập trường của tôi là: ủng hộ có điều kiện.\" Bày tỏ rõ thái độ trước."
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "好，接着说支持的理由。",
+   "pinyin": "Hǎo, jiēzhe shuō zhīchí de lǐyóu.",
+   "vi": "Tốt, tiếp theo nói lý do ủng hộ."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“首先，限制私家车能有效缓解拥堵、减少尾气污染；其次，能把街道还给行人，让城市更有活力。”",
+   "pinyin": "\"Shǒuxiān, xiànzhì sījiāchē néng yǒuxiào huǎnjiě yōngdǔ, jiǎnshǎo wěiqì wūrǎn; qícì, néng bǎ jiēdào huán gěi xíngrén, ràng chéngshì gèng yǒu huólì.\"",
+   "vi": "\"Trước hết, hạn chế xe riêng có thể giảm ùn tắc hiệu quả, giảm ô nhiễm khí thải; thứ hai, có thể trả lại đường phố cho người đi bộ, giúp thành phố sống động hơn.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "对方会说：“这会给居民和商家带来不便。”",
+   "pinyin": "Duìfāng huì shuō: \"Zhè huì gěi jūmín hé shāngjiā dàilái búbiàn.\"",
+   "vi": "Phía phản đối sẽ nói: \"Điều này gây bất tiện cho cư dân và cửa hàng.\""
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“这种担心不无道理，所以我说‘有条件’：前提是公共交通必须足够便利，同时为居民和送货车辆设置例外。”",
+   "pinyin": "\"Zhè zhǒng dānxīn bù wú dàolǐ, suǒyǐ wǒ shuō 'yǒu tiáojiàn': qiántí shì gōnggòng jiāotōng bìxū zúgòu biànlì, tóngshí wèi jūmín hé sònghuò chēliàng shèzhì lìwài.\"",
+   "vi": "\"Nỗi lo này không phải không có lý, nên tôi nói 'có điều kiện': tiền đề là giao thông công cộng phải đủ tiện lợi, đồng thời đặt ngoại lệ cho cư dân và xe giao hàng.\""
+  },
+  {
+   "speaker": "zh",
+   "hanzi": "最后总结。",
+   "pinyin": "Zuìhòu zǒngjié.",
+   "vi": "Cuối cùng tổng kết."
+  },
+  {
+   "speaker": "ml",
+   "hanzi": "“总而言之，禁车不是目的，而是手段，真正的目标是建设一个以人为本的城市。”",
+   "pinyin": "\"Zǒng ér yán zhī, jìn chē bú shì mùdì, ér shì shǒuduàn, zhēnzhèng de mùbiāo shì jiànshè yí gè yǐ rén wéi běn de chéngshì.\"",
+   "vi": "\"Tóm lại, cấm xe không phải mục đích mà là phương tiện, mục tiêu thực sự là xây dựng một thành phố lấy con người làm gốc.\""
+  }
+ ],
+ "lecture": [
+  "Lập trường: 我的立场是：支持 / 反对 / 有条件地支持.",
+  "Lý do: 首先……；其次……；再者…….",
+  "Bác bỏ: 这种担心不无道理，所以…… / 前提是…….",
+  "Kết: 总而言之，A不是……，而是……，真正的目标是……."
+ ],
+ "grammarPoints": [
+  {
+   "title": "Không phải không có",
+   "formula": "……不无 + N (道理/关系/遗憾)",
+   "examples": [
+    {
+     "hanzi": "他的话不无道理。",
+     "pinyin": "Tā de huà bù wú dàolǐ.",
+     "vi": "Lời anh ấy không phải không có lý."
+    },
+    {
+     "hanzi": "这次失败与准备不足不无关系。",
+     "pinyin": "Zhè cì shībài yǔ zhǔnbèi bùzú bù wú guānxi.",
+     "vi": "Thất bại lần này không phải không liên quan đến chuẩn bị chưa đủ."
+    }
+   ]
+  },
+  {
+   "title": "Tiền đề là",
+   "formula": "前提是 + mệnh đề",
+   "examples": [
+    {
+     "hanzi": "我可以帮你，前提是你要认真。",
+     "pinyin": "Wǒ kěyǐ bāng nǐ, qiántí shì nǐ yào rènzhēn.",
+     "vi": "Tôi có thể giúp bạn, tiền đề là bạn phải nghiêm túc."
+    },
+    {
+     "hanzi": "合作可以，前提是互相尊重。",
+     "pinyin": "Hézuò kěyǐ, qiántí shì hùxiāng zūnzhòng.",
+     "vi": "Hợp tác được, tiền đề là tôn trọng lẫn nhau."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "私家车 = xe riêng; 亮明 = bày tỏ rõ; 尾气 = khí thải; 不无 = không phải không có; 以人为本 = lấy con người làm gốc."
+ ],
+ "vocab": [
+  {
+   "hanzi": "私家车",
+   "pinyin": "sījiāchē",
+   "hanViet": "tư gia xa",
+   "pos": "Danh từ",
+   "vi": "xe riêng",
+   "example": {
+    "hanzi": "私家车主",
+    "pinyin": "sījiāchē zhǔ",
+    "vi": "chủ xe riêng"
+   }
+  },
+  {
+   "hanzi": "亮明",
+   "pinyin": "liàngmíng",
+   "hanViet": "lượng minh",
+   "pos": "Động từ",
+   "vi": "bày tỏ rõ ràng",
+   "example": {
+    "hanzi": "亮明观点",
+    "pinyin": "liàngmíng guāndiǎn",
+    "vi": "nêu rõ quan điểm"
+   }
+  },
+  {
+   "hanzi": "缓解",
+   "pinyin": "huǎnjiě",
+   "hanViet": "hoãn giải",
+   "pos": "Động từ",
+   "vi": "giảm bớt, xoa dịu",
+   "example": {
+    "hanzi": "缓解压力",
+    "pinyin": "huǎnjiě yālì",
+    "vi": "giảm áp lực"
+   }
+  },
+  {
+   "hanzi": "尾气",
+   "pinyin": "wěiqì",
+   "hanViet": "vĩ khí",
+   "pos": "Danh từ",
+   "vi": "khí thải",
+   "example": {
+    "hanzi": "汽车尾气",
+    "pinyin": "qìchē wěiqì",
+    "vi": "khí thải ô tô"
+   }
+  },
+  {
+   "hanzi": "活力",
+   "pinyin": "huólì",
+   "hanViet": "hoạt lực",
+   "pos": "Danh từ",
+   "vi": "sức sống",
+   "example": {
+    "hanzi": "充满活力",
+    "pinyin": "chōngmǎn huólì",
+    "vi": "tràn đầy sức sống"
+   }
+  },
+  {
+   "hanzi": "前提",
+   "pinyin": "qiántí",
+   "hanViet": "tiền đề",
+   "pos": "Danh từ",
+   "vi": "tiền đề",
+   "example": {
+    "hanzi": "基本前提",
+    "pinyin": "jīběn qiántí",
+    "vi": "tiền đề cơ bản"
+   }
+  },
+  {
+   "hanzi": "例外",
+   "pinyin": "lìwài",
+   "hanViet": "lệ ngoại",
+   "pos": "Danh từ",
+   "vi": "ngoại lệ",
+   "example": {
+    "hanzi": "没有例外",
+    "pinyin": "méiyǒu lìwài",
+    "vi": "không có ngoại lệ"
+   }
+  },
+  {
+   "hanzi": "手段",
+   "pinyin": "shǒuduàn",
+   "hanViet": "thủ đoạn",
+   "pos": "Danh từ",
+   "vi": "phương tiện, biện pháp",
+   "example": {
+    "hanzi": "技术手段",
+    "pinyin": "jìshù shǒuduàn",
+    "vi": "biện pháp kỹ thuật"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "type": "listen-choice",
+   "prompt": "Nghe và chọn: Lập trường của Mỹ Linh là gì?",
+   "audio": "关于这个问题，我的立场是：有条件地支持。",
+   "options": [
+    "Ủng hộ có điều kiện",
+    "Phản đối hoàn toàn",
+    "Không có ý kiến"
+   ],
+   "answer": 0,
+   "explain": "有条件地支持."
+  },
+  {
+   "type": "choice",
+   "prompt": "亮明 nghĩa là gì?",
+   "options": [
+    "xe riêng",
+    "sức sống",
+    "bày tỏ rõ ràng",
+    "giảm bớt"
+   ],
+   "answer": 2,
+   "explain": "亮明 (liàngmíng): bày tỏ rõ ràng."
+  },
+  {
+   "type": "choice",
+   "prompt": "Tình huống: Muốn thừa nhận lo ngại của phía phản đối có lý, bạn nói:",
+   "options": [
+    "这种担心不无道理，……",
+    "你们想太多了。",
+    "这根本不是问题。"
+   ],
+   "answer": 0,
+   "explain": "不无道理."
+  },
+  {
+   "type": "choice",
+   "prompt": "Theo kết luận của Mỹ Linh, mục tiêu thực sự là gì?",
+   "options": [
+    "Xây thành phố lấy con người làm gốc",
+    "Cấm hoàn toàn ô tô",
+    "Tăng thu phí đỗ xe"
+   ],
+   "answer": 0,
+   "explain": "建设一个以人为本的城市."
+  },
+  {
+   "type": "match",
+   "prompt": "Ghép chữ Hán với nghĩa",
+   "pairs": [
+    [
+     "例外",
+     "ngoại lệ"
+    ],
+    [
+     "私家车",
+     "xe riêng"
+    ],
+    [
+     "活力",
+     "sức sống"
+    ],
+    [
+     "前提",
+     "tiền đề"
+    ]
+   ],
+   "explain": "例外 ngoại lệ · 私家车 xe riêng · 活力 sức sống · 前提 tiền đề."
+  },
+  {
+   "type": "order",
+   "prompt": "Sắp xếp thành câu đúng",
+   "tokens": [
+    "合作可以",
+    "前提是",
+    "互相尊重"
+   ],
+   "vi": "Hợp tác được, tiền đề là tôn trọng lẫn nhau.",
+   "explain": "前提是."
+  },
+  {
+   "type": "pinyin",
+   "prompt": "Gõ pinyin của từ này (có thể bỏ dấu thanh)",
+   "hanzi": "手段",
+   "answer": "shǒuduàn",
+   "vi": "phương tiện",
+   "explain": "手段 đọc là shǒuduàn."
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“首先，限制私家车能有效缓解拥堵、减少尾气污染；其次，能把街道还给行人，让城市更有活力。”",
+   "pinyin": "\"Shǒuxiān, xiànzhì sījiāchē néng yǒuxiào huǎnjiě yōngdǔ, jiǎnshǎo wěiqì wūrǎn; qícì, néng bǎ jiēdào huán gěi xíngrén, ràng chéngshì gèng yǒu huólì.\"",
+   "vi": "\"Trước hết, hạn chế xe riêng có thể giảm ùn tắc hiệu quả, giảm ô nhiễm khí thải; thứ hai, có thể trả lại đường phố cho người đi bộ, giúp thành phố sống động hơn.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“这种担心不无道理，所以我说‘有条件’：前提是公共交通必须足够便利，同时为居民和送货车辆设置例外。”",
+   "pinyin": "\"Zhè zhǒng dānxīn bù wú dàolǐ, suǒyǐ wǒ shuō 'yǒu tiáojiàn': qiántí shì gōnggòng jiāotōng bìxū zúgòu biànlì, tóngshí wèi jūmín hé sònghuò chēliàng shèzhì lìwài.\"",
+   "vi": "\"Nỗi lo này không phải không có lý, nên tôi nói 'có điều kiện': tiền đề là giao thông công cộng phải đủ tiện lợi, đồng thời đặt ngoại lệ cho cư dân và xe giao hàng.\""
+  },
+  {
+   "type": "shadow",
+   "prompt": "Nghe rồi nói lại câu này",
+   "hanzi": "“总而言之，禁车不是目的，而是手段，真正的目标是建设一个以人为本的城市。”",
+   "pinyin": "\"Zǒng ér yán zhī, jìn chē bú shì mùdì, ér shì shǒuduàn, zhēnzhèng de mùbiāo shì jiànshè yí gè yǐ rén wéi běn de chéngshì.\"",
+   "vi": "\"Tóm lại, cấm xe không phải mục đích mà là phương tiện, mục tiêu thực sự là xây dựng một thành phố lấy con người làm gốc.\""
+  }
+ ]
+}
